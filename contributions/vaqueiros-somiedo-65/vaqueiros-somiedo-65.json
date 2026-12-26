@@ -1,0 +1,644 @@
+{
+ "schema": 3,
+ "batch": "vaqueiros-somiedo-65",
+ "study": "vaqueiros",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "vaqueiros-somiedo-65/report.md"
+ ],
+ "sources": {
+  "som": {
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1069,34",
+   "type": "case_file",
+   "date": "1564-09..1564-10",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4087971",
+   "method": "image"
+  },
+  "sal": {
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1866,6",
+   "type": "case_file",
+   "date": "1598-07-23",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7034188",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "pds": {
+   "name": "Pero Díaz de Saliencia",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Encabezó a los vecinos de Saliencia en el pleito por los puertos de verano de Somiedo, entre 1536 y 1548. La otra parte lo acusaba de quedarse con el dinero de los arriendos."
+  },
+  "ver": {
+   "name": "Fernán Verdasca",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Juez ordinario de Somiedo en 1537. En marzo le pidieron en Saliencia una copia de la ordenanza contra los vaqueros. La lectura del apellido es dudosa."
+  },
+  "aas": {
+   "name": "Alonso Álvarez de Saliencia",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Vecino y regidor de Somiedo. Pidió una copia nueva de la sentencia sobre los puertos porque la antigua estaba rota. Se la dieron en 1598."
+  },
+  "aru": {
+   "name": "Álvaro Rodríguez de Urria",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Procurador general del concejo de Somiedo. En 1561 pidió al juez que no tuviera por vecino a quien no viviese allí también en invierno."
+  },
+  "ars": {
+   "name": "Álvaro Rodríguez de Saliencia",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Procurador del concejo de Somiedo en 1561, con poder para pleitear contra quienes pasaban el invierno fuera con su familia."
+  }
+ },
+ "collectives": {},
+ "events": {
+  "com": {
+   "title_es": "La Chancillería declara comunes los puertos de verano de Somiedo",
+   "type": "LAWSUIT",
+   "date": "1538-03-01",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "source": "som",
+   "page": "imagen 23 dcha.",
+   "description_es": "Manda que las feligresías no arrienden los pastos y que sirvan a todos sus vecinos. Revoca lo que había decidido el alcalde mayor Magallanes. Después se discutió quién contaba como vecino.",
+   "speaker": "judge",
+   "places_affected": [
+    {
+     "place": "Somiedo (Asturias)"
+    }
+   ]
+  },
+  "mar": {
+   "title_es": "Una parte de los vecinos de Somiedo dice que quien inverna junto al mar no es vecino",
+   "type": "LAWSUIT",
+   "date": "1539-09",
+   "place": "Valladolid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "som",
+   "page": "imágenes 23 dcha. y 24",
+   "description_es": "Quieren arrendar la hierba para pagar puentes, caminos e impuestos y ayudar a los pobres en un año de carestía. Se quejan de gente con mucho ganado que vive en la costa en invierno, con casa y familia, y vuelve a comer los pastos. Presentan la orden del rey que no los tiene por vecinos.",
+   "speaker": "lawyer",
+   "places_affected": [
+    {
+     "place": "Somiedo (Asturias)"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "refuse",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ],
+   "groups": [
+    "COM.VAQUEIRO"
+   ]
+  },
+  "inv": {
+   "title_es": "La otra parte responde que todo Somiedo lleva el ganado a la costa en invierno",
+   "type": "LAWSUIT",
+   "date": "1538-03-01..1548-07-06",
+   "place": "Valladolid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "sal",
+   "page": "imagen 23",
+   "description_es": "Dicen que la sierra es fría y tiene mucha nieve. Los ricos mandaban a sus criados. Los pobres se iban con casa y familia porque no tenían qué comer. Pagaban impuestos y vivían allí la mayor parte del año, así que seguían siendo vecinos. Habían apelado contra la ordenanza.",
+   "speaker": "lawyer",
+   "places_affected": [
+    {
+     "place": "Somiedo (Asturias)"
+    }
+   ],
+   "date_kind": "within",
+   "groups": [
+    "COM.VAQUEIRO"
+   ]
+  },
+  "rev": {
+   "title_es": "La Chancillería limita los pastos de Somiedo a quien viva allí según la ordenanza",
+   "type": "LAWSUIT",
+   "date": "1548-07-06",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "source": "som",
+   "page": "imagen 26 dcha.",
+   "description_es": "Solo pueden aprovecharlos los vecinos que cumplan la ordenanza del mariscal de León y paguen impuestos. La ordenanza pedía casa habitada en invierno, con mujer e hijos. Es la sentencia que el concejo usó en 1561 contra los vaqueros.",
+   "speaker": "judge",
+   "places_affected": [
+    {
+     "place": "Somiedo (Asturias)"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "demand_proof",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ],
+   "groups": [
+    "COM.VAQUEIRO"
+   ]
+  },
+  "sob": {
+   "title_es": "Cuatro vecinos de Somiedo consiguen que se vuelva a mandar cumplir la sentencia de los pastos",
+   "type": "LAWSUIT",
+   "date": "1559-06-20",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "source": "sal",
+   "page": "imágenes 25 y 26",
+   "description_es": "Son Juan Salgado, Domingo Castro, Pedro Salgado y Juan de Castro. El concejo ya los había denunciado como vaqueros en 1558. Aquí piden ellos, contra los de Saliencia. La pena por no cumplir son 30.000 maravedís. El papel no dice sus razones.",
+   "speaker": "judge",
+   "places_affected": [
+    {
+     "place": "Somiedo (Asturias)"
+    },
+    {
+     "place": "Saliencia (Somiedo, Asturias)"
+    }
+   ]
+  },
+  "pod": {
+   "title_es": "El concejo de Somiedo da poder contra quienes se van en invierno con sus hijos y mujeres",
+   "type": "OWN_ACTION",
+   "date": "1560-12..1561-05",
+   "place": "Pola de Somiedo (Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "som",
+   "page": "imágenes 27 dcha. y 28 izq.",
+   "description_es": "Los jueces y regidores dicen que vuelven en verano a pastar y que los demás cargan con sus impuestos. Les habían mandado vivir allí todo el año, pero no querían y apelaban. No se lee bien si el poder es de 1560 o de 1561.",
+   "speaker": "administration",
+   "date_kind": "within",
+   "places_affected": [
+    {
+     "place": "Somiedo (Asturias)"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "demand_proof",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ]
+  },
+  "ped": {
+   "title_es": "El procurador de Somiedo pide que solo sea vecino quien viva allí en invierno y en verano",
+   "type": "LAWSUIT",
+   "date": "1561-05-28",
+   "place": "Pola de Somiedo (Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "som",
+   "page": "imagen 27 dcha.",
+   "description_es": "Álvaro Rodríguez de Urria presenta al juez Lope González la sentencia de 1548. Pide casa habitada todo el año, con mujer e hijos. El día y el mes son de lectura dudosa. En junio el juez mandó a los vaqueros sacar el ganado.",
+   "speaker": "clerk",
+   "places_affected": [
+    {
+     "place": "Somiedo (Asturias)"
+    }
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "demand_proof",
+     "basis": "text",
+     "group_code": "COM.VAQUEIRO"
+    }
+   ],
+   "groups": [
+    "COM.VAQUEIRO"
+   ]
+  },
+  "cop": {
+   "title_es": "Saliencia consigue una copia nueva de la sentencia sobre los puertos de Somiedo",
+   "type": "GRACE",
+   "date": "1598-07-23",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "source": "sal",
+   "page": "imágenes 26 a 28",
+   "description_es": "La antigua se había roto con el tiempo. La pide Alonso Álvarez de Saliencia, regidor. La copia vuelve a incluir la ordenanza sobre los vaqueros, sesenta años después.",
+   "speaker": "clerk",
+   "places_affected": [
+    {
+     "place": "Saliencia (Somiedo, Asturias)"
+    },
+    {
+     "place": "Somiedo (Asturias)"
+    }
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "pds",
+   "predicate": "takes_part_in",
+   "source": "sal",
+   "page": "imagen 23",
+   "quote": "el dicho pero diaz de saliencia e sus consortes se lo gastarian[?] con lo que rentasen los dichos puertos entonces",
+   "object": "inv",
+   "value": "claimant",
+   "date": "1538-03-01..1548-07-06",
+   "date_kind": "within",
+   "speaker": "lawyer"
+  },
+  {
+   "subject": "pds",
+   "predicate": "resides_in",
+   "source": "sal",
+   "page": "imagen 20",
+   "value": "Saliencia (Somiedo, Asturias)",
+   "date": "1539",
+   "speaker": "clerk",
+   "note": "No transcription: el poder de 1539 lo nombra entre los de la feligresía, y el nombre lleva el del pueblo; no dice vecino de Saliencia."
+  },
+  {
+   "subject": "ver",
+   "predicate": "occupation",
+   "source": "som",
+   "page": "imagen 25 izq.",
+   "quote": "ante fernan vordasca[?] juez hordinario en el dicho conçejo por su magestad",
+   "value": "juez ordinario de Somiedo",
+   "date": "1537-03-06",
+   "speaker": "clerk",
+   "term": "juez hordinario"
+  },
+  {
+   "subject": "aas",
+   "predicate": "occupation",
+   "source": "sal",
+   "page": "imagen 27",
+   "quote": "alonso alvarez de saliencia vecino e regidor del concejo de somiedo",
+   "value": "regidor de Somiedo",
+   "date": "1598-07-23",
+   "speaker": "lawyer",
+   "term": "regidor",
+   "on_behalf_of": "aas"
+  },
+  {
+   "subject": "aas",
+   "predicate": "vecino_of",
+   "source": "sal",
+   "page": "imagen 27",
+   "quote": "alonso alvarez de saliencia vecino e regidor del concejo de somiedo",
+   "value": "Somiedo (Asturias)",
+   "date": "1598-07-23",
+   "speaker": "lawyer",
+   "on_behalf_of": "aas"
+  },
+  {
+   "subject": "aas",
+   "predicate": "takes_part_in",
+   "source": "sal",
+   "page": "imagen 27",
+   "quote": "luis de astudillo en nonbre de alonso alvarez de saliencia",
+   "object": "cop",
+   "value": "petitioner",
+   "date": "1598-07-23",
+   "speaker": "lawyer",
+   "on_behalf_of": "aas"
+  },
+  {
+   "subject": "aru",
+   "predicate": "occupation",
+   "source": "som",
+   "page": "imagen 27 dcha.",
+   "quote": "de urria procurador general del dicho conçejo de somyedo",
+   "value": "procurador general del concejo de Somiedo",
+   "date": "1561-05-28",
+   "speaker": "clerk",
+   "term": "procurador general"
+  },
+  {
+   "subject": "aru",
+   "predicate": "takes_part_in",
+   "source": "som",
+   "page": "imagen 27 dcha.",
+   "quote": "de urria procurador general del dicho conçejo de somyedo",
+   "object": "ped",
+   "value": "claimant",
+   "date": "1561-05-28",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "ars",
+   "predicate": "occupation",
+   "source": "som",
+   "page": "imagen 28 izq.",
+   "quote": "a albaro rrodriguez de salençia personero procurador general del dicho conçejo",
+   "value": "procurador general del concejo de Somiedo",
+   "date": "1560-12..1561-05",
+   "date_kind": "within",
+   "speaker": "clerk",
+   "term": "procurador general"
+  },
+  {
+   "subject": "ars",
+   "predicate": "takes_part_in",
+   "source": "som",
+   "page": "imagen 28 izq.",
+   "quote": "a albaro rrodriguez de salençia personero procurador general del dicho conçejo",
+   "object": "pod",
+   "value": "mentioned",
+   "date": "1560-12..1561-05",
+   "date_kind": "within",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "P-ac52cbe6059b",
+   "predicate": "takes_part_in",
+   "source": "som",
+   "page": "imagen 27 dcha.",
+   "quote": "pareçieron presentes los nobles señores lope gonçalez del coto",
+   "object": "pod",
+   "value": "author",
+   "date": "1560-12..1561-05",
+   "date_kind": "within",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "P-ac52cbe6059b",
+   "predicate": "takes_part_in",
+   "source": "som",
+   "page": "imagen 27 dcha.",
+   "quote": "ante lope gonçalez del coto juez en el dicho conçejo de somyedo ante quien",
+   "object": "ped",
+   "value": "judge",
+   "date": "1561-05-28",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "P-ac52cbe6059b",
+   "predicate": "called",
+   "source": "som",
+   "page": "imagen 27 dcha.",
+   "quote": "ante lope gonçalez del coto juez en el dicho conçejo de somyedo ante quien",
+   "value": "Lope González del Coto",
+   "term": "lope gonçalez del coto",
+   "date": "1561-05-28",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "P-a186b3f831c4",
+   "predicate": "occupation",
+   "source": "som",
+   "page": "imagen 23 dcha.",
+   "quote": "otra sentençia dada por el liçenciado magallanes alcalde mayor que fuera del partido de cangas y tineo",
+   "value": "alcalde mayor del partido de Cangas y Tineo",
+   "date": "1539-09",
+   "speaker": "lawyer",
+   "term": "alcalde mayor",
+   "on_behalf_of": "pds"
+  },
+  {
+   "subject": "P-9777968668eb",
+   "predicate": "takes_part_in",
+   "source": "sal",
+   "page": "imágenes 25 y 26",
+   "quote": "Entre juan salgado e domingo castro e juan",
+   "object": "sob",
+   "value": "claimant",
+   "date": "1559-06-20",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "P-907cfe2f3168",
+   "predicate": "takes_part_in",
+   "source": "sal",
+   "page": "imágenes 25 y 26",
+   "quote": "Entre juan salgado e domingo castro e juan",
+   "object": "sob",
+   "value": "claimant",
+   "date": "1559-06-20",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "P-ca0a36e4a7bb",
+   "predicate": "takes_part_in",
+   "source": "sal",
+   "page": "imágenes 25 y 26",
+   "quote": "e pero salgado y juan frey[?] e juan de castro vecinos de los concejos de somiedo",
+   "object": "sob",
+   "value": "claimant",
+   "date": "1559-06-20",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "P-ca0a36e4a7bb",
+   "predicate": "vecino_of",
+   "source": "sal",
+   "page": "imagen 26",
+   "quote": "e pero salgado y juan frey[?] e juan de castro vecinos de los concejos de somiedo",
+   "value": "Somiedo (Asturias)",
+   "date": "1559-06-20",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "P-47d961259ae0",
+   "predicate": "takes_part_in",
+   "source": "sal",
+   "page": "imágenes 25 y 26",
+   "quote": "e pero salgado y juan frey[?] e juan de castro vecinos de los concejos de somiedo",
+   "object": "sob",
+   "value": "claimant",
+   "date": "1559-06-20",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "P-47d961259ae0",
+   "predicate": "vecino_of",
+   "source": "sal",
+   "page": "imagen 26",
+   "quote": "e pero salgado y juan frey[?] e juan de castro vecinos de los concejos de somiedo",
+   "value": "Somiedo (Asturias)",
+   "date": "1559-06-20",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "P-ca0a36e4a7bb",
+   "predicate": "vecino_of",
+   "source": "sal",
+   "page": "imagen 25",
+   "quote": "de pero salgado e sus consortes vecinos del valle del lago",
+   "value": "Valle de Lago (Somiedo, Asturias)",
+   "date": "1559-06-20",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "P-ca0a36e4a7bb",
+   "predicate": "tied_to",
+   "source": "sal",
+   "page": "imagen 25",
+   "quote": "de pero salgado e sus consortes vecinos del valle del lago",
+   "object": "P-9777968668eb",
+   "tie_kind": "complicity",
+   "value": "Pleitean juntos",
+   "date": "1559-06-20",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "ped",
+   "predicate": "responds_to",
+   "source": "som",
+   "page": "imagen 27 dcha.",
+   "quote": "le rrequeria con la dicha nuestra carta executoria para que la guardase",
+   "object": "rev",
+   "date": "1561-05-28",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "rev",
+   "predicate": "responds_to",
+   "source": "som",
+   "page": "imagen 26 dcha.",
+   "quote": "conforme a el capitulo de las hordenanças hechas por el mariscal de leon corregidor que fue del prençipado de asturias",
+   "object": "E-9ca3a214c254",
+   "date": "1548-07-06",
+   "speaker": "judge"
+  },
+  {
+   "subject": "E-082794c614c8",
+   "predicate": "responds_to",
+   "source": "som",
+   "page": "imágenes 27 dcha. y 30",
+   "object": "ped",
+   "date": "1561-06-07",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "note": "No transcription: la petición de Rodríguez de Urria está justo antes de la orden del 7 de junio en el mismo pleito."
+  },
+  {
+   "subject": "E-9ca3a214c254",
+   "predicate": "other",
+   "source": "som",
+   "page": "imagen 25 dcha.",
+   "quote": "fecho en la villa de tineo a nuebe dias del mes de otubre de mill e quinientos e treynta e seis años",
+   "value": "Fecha según otra copia de la misma ordenanza: 9 de octubre de 1536. La imagen 10 dice 1537. Pidieron una copia en marzo de 1537, y eso hace más probable 1536",
+   "date": "1536-10-09",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "E-9ca3a214c254",
+   "predicate": "other",
+   "source": "sal",
+   "page": "imagen 18",
+   "quote": "les consienten hacer algunos vecinos del dicho concejo principales porque les dan e sirven con potros e bacas e otras cosas",
+   "value": "Los vecinos principales aceptaban potros y vacas de los vaqueros para dejarlos pasar por vecinos",
+   "date": "1536-10-09..1537-10-09",
+   "date_kind": "within",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ver",
+   "predicate": "was_in",
+   "source": "som",
+   "page": "imagen 25 izq.",
+   "quote": "en el lugar de salençia que es en el conçejo de somyedo a seis dias del mes de março de mill e quinientos e treynta e siete años",
+   "value": "Saliencia (Somiedo, Asturias)",
+   "date": "1537-03-06",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "aru",
+   "predicate": "was_in",
+   "source": "som",
+   "page": "imagen 27 dcha.",
+   "quote": "de urria procurador general del dicho conçejo de somyedo",
+   "value": "Pola de Somiedo (Asturias)",
+   "date": "1561-05-28",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "ars",
+   "predicate": "tied_to",
+   "source": "som",
+   "page": "imagen 28 izq.",
+   "quote": "a albaro rrodriguez de salençia personero procurador general del dicho conçejo",
+   "object": "P-ac52cbe6059b",
+   "tie_kind": "work",
+   "value": "El juez y los regidores le dan poder para pleitear",
+   "date": "1560-12..1561-05",
+   "date_kind": "within",
+   "speaker": "clerk"
+  },
+  {
+   "subject": "P-a186b3f831c4",
+   "predicate": "takes_part_in",
+   "source": "som",
+   "page": "imagen 23 dcha.",
+   "quote": "fuera rrebocada otra sentençia dada por el liçenciado magallanes",
+   "object": "com",
+   "value": "mentioned",
+   "date": "1538-03-01",
+   "speaker": "lawyer",
+   "on_behalf_of": "pds"
+  },
+  {
+   "subject": "P-e39c7f7e6b39",
+   "predicate": "takes_part_in",
+   "source": "som",
+   "page": "imagen 26 dcha.",
+   "quote": "hordenanças hechas por el mariscal de leon corregidor que fue del prençipado de asturias",
+   "object": "rev",
+   "value": "mentioned",
+   "date": "1548-07-06",
+   "speaker": "judge"
+  }
+ ],
+ "corrections": [],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "Listas de vecinos de Endriga, Saliencia, Veigas y La Llera en los poderes de 1536 y 1539: transcribirlas enteras y compararlas con los vaqueros de 1561",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "place": "Somiedo (Asturias)",
+   "seen_in": "PARES 7034188, imágenes 7, 9, 10, 12, 20 y 21"
+  }
+ ],
+ "readings": [
+  {
+   "source": "som",
+   "images_read": "18-28",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "sal",
+   "images_read": "1-29",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ]
+}
