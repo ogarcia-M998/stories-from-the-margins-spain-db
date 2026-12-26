@@ -26,7 +26,7 @@ Nothing is deleted when it turns out to be wrong, and three things are kept apar
 
 The documents and their words are kept away from everything we say about them, so that anyone can check us or read the evidence differently. Every table belongs to one layer, and the [data dictionary](data-dictionary.md) says which:
 
-1. **Sources.** `sources` lists the documents and on what terms their words may be published (`reuse`). `v_sources` shows how close we have come to each: its image, an automatic text, a study, or only a catalogue entry. `readings` lists what was read and what was not.
+1. **Sources.** `sources` lists the documents and on what terms their words may be published (`reuse`). `v_sources` shows how close we have come to each: its image, an automatic text, a study, or only a catalogue entry. `readings` lists what was read and what was not, and how much of it was copied.
 2. **Passages.** `passages` holds words copied from a document and nothing else. No summary, no score, no modern spelling of ours. `words_by` says whose words they are, because the entry in an archive catalogue is not the document. `passage_locations` says on which folios and images they stand and who read them. `passage_checks` records each second reading, whether it was blind, what differed and which reading is preferred.
 3. **Statements.** `claims` and the tables around it: what we say that the sources say.
 4. **Analysis.** Joined persons, summaries, links, inferred ties and hypotheses.
@@ -106,6 +106,10 @@ Between the two there is the **joined life** (`lives`, with an identifier V-…)
 Ties between people carry a `basis`. *Written* means that a source states the tie. *Inferred* means that we propose it, with a probability and arguments for and against. A written tie without an estimate shows "no estimate", not a number. A parent can be by birth, adoptive, foster or step. `tools/path_doubt.py` gives the doubt along a line of kinship, as a range.
 
 ## The reasons that documents give
+
+**On what basis a speaker defines a group** goes in `group_bases`: blood, trade, way of life, religion and others, one row for each, with the exact words, and also when the speaker rejects it. The view `v_group_bases` puts beside it the older `grounds`, which have no words, and says in `said_by` whether the speaker of the document, a modern scholar or we say it. Never count the three together. Most names have no basis noted: that is our gap, and not a speaker who gives none.
+
+**A rule that somebody invokes** goes in `rules_invoked`: which rule, what it orders as that speaker tells it, whether the document copies, summarises or only names it, and whether we have read the rule itself. It is not proof that the rule existed or said so.
 
 A document may call somebody a slave or a vaquero, and it may also argue: this woman was born free, those men pay their taxes. Four tables keep those reasons apart from what happened and from what people were called. `argument_texts` holds each occasion on which somebody speaks. `arguments` holds each reason, with its exact words. `argument_links` says which one answers, settles or repeats which other. `argument_readings` holds what a reader thinks an argument does, with what speaks against it and whether a person has accepted it.
 
@@ -216,4 +220,4 @@ Some fields exist and are empty in this build, because the papers were read befo
 - `date` is in our reckoning: the year begins on 1 January. If the document counts otherwise, its own words are in `date_as_written`. Days before October 1582 are Julian, as written. **Nobody noted the style of the year in the data entered so far**: 1,247 exact days between 1 January and 24 March before 1700 may be a year out (STATUS says how to list them).
 - `hypotheses` holds our own explanations, each with its rivals and, in `hypothesis_evidence`, what speaks for and against. A third of those pieces point to an event or a person; the rest are remarks about studies, or about our own search.
 - Two in five of the people entered as convicted have no row in `penalties`: their sentence is told only in the description of the event. Counts of punishments are a floor.
-- `searches` says what was looked through, and how many units were read where we know it. Where it is empty, a wave of cases may be only a wave of reading.
+- `searches` says what was looked through, and how many units were read where we know it. `chosen_by` says how what was looked at was chosen: only what was drawn at random, or read in order from end to end, can say how common something was. Where it is empty, a wave of cases may be only a wave of reading.

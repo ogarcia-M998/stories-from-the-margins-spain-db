@@ -2,7 +2,7 @@
 """python3 tools/verify_release.py            checks that this copy is whole and agrees with itself
 python3 tools/verify_release.py --full     also makes the SQLite file and the dictionary again from tables/, with the program of pipeline/, and compares
 Needs only Python 3.9 or later. It writes nothing in the repository and uses no network. What it cannot check is whether a reading of a document is right: for that see docs/PROVENANCE.md."""
-import sys,os,json,gzip,hashlib,sqlite3,tempfile,shutil,csv
+import sys,os,re,json,gzip,hashlib,sqlite3,tempfile,shutil,csv
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'
 sha=lambda b:hashlib.sha256(b).hexdigest()
 def read(p):
@@ -29,6 +29,7 @@ def main(full):
                 continue
             F[f'tables/{t}.jsonl']=text=read(p).decode(); col=[r[1] for r in c.execute(f'PRAGMA table_info("{t}")')]; f=lambda v:json.dumps(v,ensure_ascii=False) if isinstance(v,(list,dict)) else v
             A=sorted(repr([f(x.get(k)) for k in col]) for x in map(json.loads,text.splitlines())); B=sorted(repr(list(r)) for r in c.execute(f'SELECT * FROM "{t}"'))
+            if {k for x in map(json.loads,text.splitlines()) for k in x}-set(col): wrong.append(f'{t}: the file has fields that the SQLite file does not')
             if A!=B: wrong.append(f'{t}: {len(set(A)^set(B))} rows differ')
         say('tables/*.jsonl say the same as the SQLite file',wrong,f'{len(F)} tables')
         lost={k:x for k,s in dict(claims_without_source="SELECT COUNT(*) FROM claims WHERE source_id IS NOT NULL AND source_id NOT IN (SELECT id FROM sources)",claims_about_nobody="SELECT COUNT(*) FROM claims WHERE subject NOT IN (SELECT id FROM entities)",objects_that_do_not_exist="SELECT COUNT(*) FROM claims WHERE object IS NOT NULL AND object NOT IN (SELECT id FROM entities)",passages_without_source="SELECT COUNT(*) FROM passages WHERE source_id NOT IN (SELECT id FROM sources)",links_without_passage="SELECT COUNT(*) FROM passage_links WHERE passage_id NOT IN (SELECT id FROM passages)",places_that_do_not_exist="SELECT COUNT(*) FROM claims WHERE place_id IS NOT NULL AND place_id NOT IN (SELECT id FROM places)",identifiers_twice="SELECT COUNT(*) FROM (SELECT id FROM claims GROUP BY id HAVING COUNT(*)>1)").items() for x in c.execute(s).fetchone() if x}
@@ -37,6 +38,14 @@ def main(full):
         say('README, data/README and the database name one release',[p for p in('README.md','data/README.md') if f'release {V}' not in read(p).decode()]+([] if c.execute("SELECT value FROM meta WHERE key='release'").fetchone()[0]==V else ['meta']),V)
         if full:
             sys.path.insert(0,R+'pipeline/tools'); sys.dont_write_bytecode=True; import export_public
+            later=[]   # columns that the program already has and this release does not: they are new, and come with the next one
+            for t in n:
+                if t not in export_public.PUBLIC: continue
+                have={r[1] for r in c.execute(f'PRAGMA table_info("{t}")')}; later+=[f'{t}.{k}' for k in export_public.PUBLIC[t].split() if k not in have]; export_public.PUBLIC[t]=' '.join(k for k in export_public.PUBLIC[t].split() if k in have)
+            D_=export_public.D_; new={t for t in export_public.PUBLIC if t not in n}   # a view that reads a table of the next release waits with it
+            for W in(D_.VIEWS,D_.PUBLIC_VIEWS):
+                for v in [v for v,(_,q) in W.items() if any(re.search(rf'\b(?:FROM|JOIN)\s+{t}\b',q) for t in new)]: later.append(v); del W[v]
+            if later: print('note  columns and views for the next release, not in this one: '+', '.join(later))
             text,*_=export_public.database(tmp+'/b.sqlite',F); say('the dictionary, made again',[] if text.encode()==read('data/DICTIONARY.md') else 'it differs','the same, byte for byte')
             same=sha(open(tmp+'/b.sqlite','rb').read())==m['sqlite_sha256']; a,b=[[l for l in sqlite3.connect(tmp+x).iterdump() if 'sqlite_stat' not in l] for x in('/a.sqlite','/b.sqlite')]   # sqlite_stat1 holds the notes of SQLite on its own indexes, and each version writes others
             say('the SQLite file, made again from tables/',[] if a==b else 'the content differs, for example: '+' <> '.join(next((x[:150],y[:150]) for x,y in zip(a+[''],b+['']) if x!=y)),'the same, byte for byte' if same else f'the same content; the bytes differ because this SQLite is {sqlite3.sqlite_version} and the release used {m["made_with"]["sqlite"]}')

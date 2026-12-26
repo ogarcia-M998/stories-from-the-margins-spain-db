@@ -26,15 +26,15 @@ sources='id shelfmark title type date url pares_id variants reuse credit found_b
 passage_links='passage_id claim_id event_id impact relation words words_en page',passage_checks='passage_id second_passage_id blind result differing_words preferred_passage_id checked_on',places='id name type province region country lat lon radius_km checked',cases='measure code amount quantity_min quantity_max unit detail joint derived words our_words who_id who_kind sex event_id event_found_by_us date_from date_to office office_basis papers_of claim_id source_id page status standing modality speaker voice stance',
 event_sizes='event_id aspect unit per sex reach lowest highest open_below open_above approximate different_figures speakers sources origins state',
 vocabulary='vocabulary code label_en label_es definition_en',
-groups='code name_en name_es definition_en definition_es not_included_en not_included_es who_uses_the_word_en who_uses_the_word_es reviewed',searches='id question where_searched series territory date_from date_to route terms units_total units_read units_with_findings status limits',
+groups='code name_en name_es definition_en definition_es not_included_en not_included_es who_uses_the_word_en who_uses_the_word_es reviewed',searches='id question where_searched series territory date_from date_to route terms units_total units_read units_with_findings chosen_by unit count_note status limits',
 stops='who_id who_kind position order_from meaning was_there stance date_text date_from date_to began_by date_kind date_said sequence duration journey place_words place_text place_id place place_type lat lon radius_km place_confidence is_one_of_rival_places meaning_assumed event_id claim_id source_id page modality status standing speaker_label voice stands',
 route_steps='who_id who_kind track from_position to_position from_place to_place from_place_id to_place_id from_lat from_lon to_lat to_lon from_meaning to_meaning from_date to_date to_date_from to_date_to how draw another_stop_may_fall_between weakest_presence lowest_place_confidence meaning_assumed same_record from_claim_id to_claim_id',
 life_stops=None,life_route_steps=None,
-argument_texts='id batch position source_id images speaker_label speaker_persons composed_by reaches_us kind for_whom to_whom date_text date_from date_to place place_id answers reasons asks_es asks_en note_es note_en',
+argument_texts='id batch position source_id images speaker_label speaker_persons composed_by reaches_us kind for_whom to_whom date_text date_from date_to place place_id answers reasons discourse discourse_sure discourse_why_es discourse_why_en asks_es asks_en note_es note_en',
 arguments='id batch position text_id source_id image words gist_es gist_en group_named kind side act even_if sure found_by differences note_es',argument_links='id from_id to_id kind basis found_by note_es',
 argument_readings='id argument_ids level does_es does_en against_es against_en would_disprove_es would_disprove_en reader read_on state checked_by checked_on',
 corrections='about what before after cause reason corrected_on',
-readings='source_id images_read images_not_read not_found reader read_on',source_remarks='source_id kind value other_source_id words speaker reason',
+readings='source_id images_read images_not_read not_found copied not_copied reader read_on',group_bases='claim_id event_id argument_id source_id page group_code group_named basis words told use speaker speaker_name sure found_by note',rules_invoked='claim_id event_id source_id page rule rule_event_id rule_source_id given_as rule_read words our_words invoked_by invoked_by_name only_known_from_this_side note',source_remarks='source_id kind value other_source_id words speaker reason',
 works='id batch position title part_of author form language written first_printed dates_note_es truth discourse read read_note_es groups summary_es summary_en refers_to',
 work_editions='id batch position work_id title place printer year edition_kind url page_images_es opened_on read_from reuse holder note_es',
 work_passages='id batch position edition_id page image text read_from',
@@ -57,7 +57,7 @@ def make(db):
             if t=='passages':
                 x['text_state']='left_out_belongs_to_somebody_else' if x['id'] in barred else 'as_transcribed'
                 if x['id'] in barred: x.pop('text',None); n["passages without their text: the edition is somebody else's"]+=1
-            if t in('arguments','source_remarks') and x['source_id'] in shut: x.pop('words',None)
+            if t in('arguments','source_remarks','rules_invoked','group_bases') and x['source_id'] in shut: x.pop('words',None)
             if t=='work_passages' and x['edition_id'] in shut_works: x.pop('text',None)
             if t=='passage_links' and x['passage_id'] in barred: x.pop('words',None); x.pop('words_en',None)
             rows[t].append(x)
