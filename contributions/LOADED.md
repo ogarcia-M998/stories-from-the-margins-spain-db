@@ -267,3 +267,7 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [moriscos-esclavizados-archidona-1517-1532-01](moriscos-esclavizados-archidona-1517-1532-01/report.md) | 6.0.54 | Morisco families and enslaved people in the first book of baptisms of Archidona, 1517-1532 |
 | [mulatos-encarnacion-jalisco-familias-1758-1822-01](mulatos-encarnacion-jalisco-familias-1758-1822-01/report.md) | 6.0.54 | Free mulatto families of Encarnación (Jalisco), 1758-1822 |
 | [transcription-links-13](transcription-links-13/report.md) | 6.0.54 | Three lawsuits of the vaqueiros de alzada, read on the images (1736-1832) |
+| [inclusa-madrid-gaceta-1815-1848-58](inclusa-madrid-gaceta-1815-1848-58/report.md) | 6.0.55 | The foundling house of Madrid in the Gaceta de Madrid, 1815-1848 |
+| [nodrizas-criadas-jornaleros-gaceta-1808-1849-57](nodrizas-criadas-jornaleros-gaceta-1808-1849-57/report.md) | 6.0.55 | Wet nurses, servants and day labourers in the Gaceta de Madrid, 1808-1849 |
+| [literatura-gitanos-judios-chuetas-01](literatura-gitanos-judios-chuetas-01/report.md) | 6.0.55 | Five literary works about gitanos, Jews and chuetas: characters, scenes and quotations |
+| [ciegos-sordos-gaceta-1783-1870-59](ciegos-sordos-gaceta-1783-1870-59/report.md) | 6.0.55 | Blind and deaf people in the Gaceta de Madrid, 1783-1870 |

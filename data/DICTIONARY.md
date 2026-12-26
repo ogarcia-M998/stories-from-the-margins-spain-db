@@ -151,6 +151,28 @@ Charges, endings, punishments and harms in one list: the view v_cases, saved.
 - `voice`
 - `stance`
 
+## characters
+
+Those who appear in a work. Never persons of the database.
+
+- `id`: Identifier CH-…
+- `batch`: File it came in
+- `position`: Order in the file
+- `work_id`: The work
+- `name`: Name as the work gives it, or a description
+- `other_names`: Other names in the work
+- `kind`: Invented, or a real person put into a fiction
+- `sex`: As the work presents them
+- `age`: Age, in the words of the work
+- `groups`: The groups that the work gives them: {code, word, said_by, passage_id}
+- `summary_es`: Who they are in the work, in Spanish. Ours
+- `summary_en`: The same, in English
+- `pages`: Where they appear
+- `turns_out_es`: What the work reveals at the end, in Spanish
+- `turns_out_en`: The same, in English
+- `real_person_id`: The person of the database they are taken from. Only a pointer: what the work tells never enters that person's record
+- `real_person_basis_es`: Who makes the identification, and how sure it is
+
 ## claim_codes
 
 Household, housing, tax status, literacy, hunger, what a speaker says about consent, and what a proof was. No row means not recorded.
@@ -274,6 +296,30 @@ Every person, event and collective in one list, so that any claim can point to a
 - `id`: Identifier: P- person, E- event, C- collective. If two are joined, the one that was public first stays, and records or versions says where the other went
 - `kind`: person, event or collective
 - `label`: Name, title or description to show
+
+## episodes
+
+What happens in a work, in order. Never events of the database.
+
+- `id`: Identifier EP-…
+- `batch`: File it came in
+- `position`: Order in the file
+- `work_id`: The work
+- `story_order`: Order in the story
+- `title_es`: Title, in Spanish. Ours
+- `title_en`: The same, in English
+- `what_es`: What happens, in Spanish. Ours
+- `what_en`: The same, in English
+- `by_ids`: Characters who do it
+- `to_ids`: Characters to whom it is done
+- `acts`: What kind of act, with the codes used for real events, so that both can be compared and never added
+- `place`: Place, as the work gives it
+- `place_kind`: Whether the place exists
+- `place_role`: Whether the scene happens there or is only told
+- `place_id`: The place in our list, only if it is real. For a map of its own
+- `story_time`: Time inside the story. Never a date of history
+- `pages`: Where in the edition
+- `passage_ids`: Passages of work_passages that tell it
 
 ## event_groups
 
@@ -731,6 +777,30 @@ Places, located. All coordinates come from the memory of an AI model unless chec
 - `radius_km`: How far the point may be from the truth, or from the edge of a large place
 - `checked`: 1 if checked against a gazetteer
 
+## portrayals
+
+One thing that a work says about somebody because of the group, or about the group, with the exact words and whoever says them.
+
+- `id`: Identifier PO-…
+- `batch`: File it came in
+- `position`: Order in the file
+- `work_id`: The work
+- `passage_id`: Where the words stand
+- `words`: The exact words
+- `voice_in_work`: Author, narrator or character: three different voices
+- `speaker_id`: The character who speaks
+- `speaker_es`: Who speaks, if they have no record
+- `about_ids`: Characters of whom it is said
+- `groups`: Groups of whom it is said
+- `group_named`: The name used, as written. Empty if none is there
+- `race_word`: The word raza or its forms, as written. Empty if it is not there
+- `name_use`: What the speaker does with the name
+- `gist_es`: One plain sentence, in Spanish. Ours
+- `gist_en`: The same, in English
+- `sure`: 1 to 3: how clear it is that the words say this
+- `found_by`: How many independent readers found it, 1 or 2
+- `note_es`: Note, in Spanish
+
 ## primary_sources
 
 The document behind what we read, when we read a study, a web page or a catalogue entry that cites it: which document it is, and who says so. With a claim or an event, it backs that one; with neither, everything that rests on the source. It is a reference, not a reading: nobody of ours has seen that document unless primary_source_id has claims read in its image.
@@ -912,6 +982,64 @@ Every controlled code used in the tables, with its label in both languages.
 - `label_en`: Label in English
 - `label_es`: Label in Spanish
 - `definition_en`: Definition, where the label is not enough
+
+## work_editions
+
+The copy of a work that was opened.
+
+- `id`: Identifier WE-…
+- `batch`: File it came in
+- `position`: Order in the file
+- `work_id`: The work
+- `title`: Title of the book, as printed
+- `place`: Place of printing
+- `printer`: Printer or publisher
+- `year`: Year printed on it
+- `edition_kind`: First, later, collected, facsimile, modern
+- `url`: Link that opens it
+- `page_images_es`: How a page is found among the images, in Spanish
+- `opened_on`: When it was opened
+- `read_from`: Image, or text read by a machine
+- `reuse`: Whether its text may be copied
+- `holder`: Who keeps the copy
+- `note_es`: Note, in Spanish
+
+## work_passages
+
+Words copied from an edition of a work.
+
+- `id`: Identifier WP-…
+- `batch`: File it came in
+- `position`: Order in the file
+- `edition_id`: The edition
+- `page`: Page or folio
+- `image`: Image. 0 if the edition is known only by its text
+- `text`: The words, letter by letter
+- `read_from`: ocr means that nobody has looked at the image yet
+
+## works
+
+Novels, tales, plays, songs and the like that speak of a group. A work shows what was written, and not what happened. Nobody and nothing in these six tables is a person, an event, a claim or a source of the database, and no figure or network may mix them.
+
+- `id`: Identifier WK-…
+- `batch`: File it came in
+- `position`: Order in the file
+- `title`: Title
+- `part_of`: The book it belongs to
+- `author`: Author, as we write the name
+- `form`: Kind of work
+- `language`: Language
+- `written`: When it was written, as we write the date
+- `first_printed`: When it was first printed
+- `dates_note_es`: Note about the dates, in Spanish
+- `truth`: Whether the work presents what it tells as invented or as true
+- `discourse`: In what setting the words were used
+- `read`: How much of it was read
+- `read_note_es`: Exactly what was read, in Spanish
+- `groups`: Groups that the work speaks of
+- `summary_es`: Summary, in Spanish. Ours
+- `summary_en`: The same, in English
+- `refers_to`: Records of the database that the work is about, each with its reason: {id, why_es}
 
 ## Views
 

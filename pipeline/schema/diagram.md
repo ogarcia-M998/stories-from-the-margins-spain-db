@@ -285,9 +285,14 @@ erDiagram
   sources ||--o{ arguments : "source_id"
   arguments ||--o{ argument_links : "from_id"
   arguments ||--o{ argument_links : "to_id"
+  work_editions ||--o{ work_passages : "edition_id"
+  persons |o--o{ characters : "real_person_id"
+  places |o--o{ episodes : "place_id"
+  work_passages ||--o{ portrayals : "passage_id"
+  characters |o--o{ portrayals : "speaker_id"
 ```
 
-No declared links: `withdrawn`, `translations`, `vocabulary`, `corrections`, `searches`, `argument_readings`, `hypotheses`, `objections`, `decisions`, `meta`. `decisions` keeps identifiers inside its field `data`. `corrections.about`, `withdrawn.id` and `hypothesis_evidence.target_id` hold identifiers of several kinds, also of things that are no longer there.
+No declared links: `withdrawn`, `translations`, `vocabulary`, `corrections`, `searches`, `argument_readings`, `works`, `hypotheses`, `objections`, `decisions`, `meta`. `decisions` keeps identifiers inside its field `data`. `corrections.about`, `withdrawn.id` and `hypothesis_evidence.target_id` hold identifiers of several kinds, also of things that are no longer there.
 
 ## Reading a claim
 

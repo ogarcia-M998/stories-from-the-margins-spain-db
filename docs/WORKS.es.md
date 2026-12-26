@@ -83,6 +83,10 @@ Una cosa que la obra dice de alguien por su grupo, o del grupo.
 
 `leads` guarda lo que se vio y no se leyó.
 
+## En la base de datos
+
+Desde la versión 6.0.55 cada archivo llena seis tablas: `works`, `work_editions`, `work_passages`, `characters`, `episodes` y `portrayals`. Los campos se llaman como en esta página, con estas diferencias: una clave pasa a ser un identificador (`work_id`, `edition_id`, `passage_id`, `speaker_id`, `real_person_id`), una lista de claves pasa a ser una lista de identificadores (`by_ids`, `to_ids`, `about_ids`, `passage_ids`), y `order` es `story_order`. `leads` se queda en el archivo. Si un personaje tiene `real_person_id`, en la ficha de esa persona no cambia nada.
+
 ## Cómo se añade un archivo
 
 Se escriben `contributions/<area>-<tema>-NN/works.json` y un `report.md` con todos los pasajes. Después se ejecuta:

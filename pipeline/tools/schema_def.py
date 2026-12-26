@@ -600,6 +600,110 @@ read_on D! | When
 state T! #reading_state | Whether a person has accepted it
 checked_by T | The person who accepted or rejected it
 checked_on D | When
+@works | Novels, tales, plays, songs and the like that speak of a group. A work shows what was written, and not what happened. Nobody and nothing in these six tables is a person, an event, a claim or a source of the database, and no figure or network may mix them. | pk id
+id T! | Identifier WK-…
+batch T! | File it came in
+position I! | Order in the file
+title T! | Title
+part_of T | The book it belongs to
+author T! | Author, as we write the name
+form T! #work_form | Kind of work
+language T! | Language
+written T | When it was written, as we write the date
+first_printed T | When it was first printed
+dates_note_es T | Note about the dates, in Spanish
+truth T! #work_truth | Whether the work presents what it tells as invented or as true
+discourse T! #discourse | In what setting the words were used
+read T! #work_read | How much of it was read
+read_note_es T! | Exactly what was read, in Spanish
+groups J #group | Groups that the work speaks of
+summary_es T! | Summary, in Spanish. Ours
+summary_en T! | The same, in English
+refers_to J | Records of the database that the work is about, each with its reason: {id, why_es}
+@work_editions | The copy of a work that was opened. | pk id
+id T! | Identifier WE-…
+batch T! | File it came in
+position I! | Order in the file
+work_id T! >works.id | The work
+title T! | Title of the book, as printed
+place T! | Place of printing
+printer T! | Printer or publisher
+year T! | Year printed on it
+edition_kind T! #edition_kind | First, later, collected, facsimile, modern
+url T! | Link that opens it
+page_images_es T! | How a page is found among the images, in Spanish
+opened_on D! | When it was opened
+read_from T! #work_read_from | Image, or text read by a machine
+reuse T! | Whether its text may be copied
+holder T | Who keeps the copy
+note_es T | Note, in Spanish
+@work_passages | Words copied from an edition of a work. | pk id
+id T! | Identifier WP-…
+batch T! | File it came in
+position I! | Order in the file
+edition_id T! >work_editions.id | The edition
+page T! | Page or folio
+image I! | Image. 0 if the edition is known only by its text
+text T! | The words, letter by letter
+read_from T! #work_read_from | ocr means that nobody has looked at the image yet
+@characters | Those who appear in a work. Never persons of the database. | pk id
+id T! | Identifier CH-…
+batch T! | File it came in
+position I! | Order in the file
+work_id T! >works.id | The work
+name T! | Name as the work gives it, or a description
+other_names J | Other names in the work
+kind T! #character_kind | Invented, or a real person put into a fiction
+sex T! #character_sex | As the work presents them
+age T | Age, in the words of the work
+groups J | The groups that the work gives them: {code, word, said_by, passage_id}
+summary_es T! | Who they are in the work, in Spanish. Ours
+summary_en T! | The same, in English
+pages T! | Where they appear
+turns_out_es T | What the work reveals at the end, in Spanish
+turns_out_en T | The same, in English
+real_person_id T >persons.id | The person of the database they are taken from. Only a pointer: what the work tells never enters that person's record
+real_person_basis_es T | Who makes the identification, and how sure it is
+@episodes | What happens in a work, in order. Never events of the database. | pk id
+id T! | Identifier EP-…
+batch T! | File it came in
+position I! | Order in the file
+work_id T! >works.id | The work
+story_order I! | Order in the story
+title_es T! | Title, in Spanish. Ours
+title_en T! | The same, in English
+what_es T! | What happens, in Spanish. Ours
+what_en T! | The same, in English
+by_ids J | Characters who do it
+to_ids J | Characters to whom it is done
+acts J #mechanism | What kind of act, with the codes used for real events, so that both can be compared and never added
+place T! | Place, as the work gives it
+place_kind T! #work_place_kind | Whether the place exists
+place_role T! #work_place_role | Whether the scene happens there or is only told
+place_id T >places.id | The place in our list, only if it is real. For a map of its own
+story_time T | Time inside the story. Never a date of history
+pages T! | Where in the edition
+passage_ids J | Passages of work_passages that tell it
+@portrayals | One thing that a work says about somebody because of the group, or about the group, with the exact words and whoever says them. | pk id
+id T! | Identifier PO-…
+batch T! | File it came in
+position I! | Order in the file
+work_id T! >works.id | The work
+passage_id T! >work_passages.id | Where the words stand
+words T! | The exact words
+voice_in_work T! #voice_in_work | Author, narrator or character: three different voices
+speaker_id T >characters.id | The character who speaks
+speaker_es T | Who speaks, if they have no record
+about_ids J | Characters of whom it is said
+groups J #group | Groups of whom it is said
+group_named T | The name used, as written. Empty if none is there
+race_word T | The word raza or its forms, as written. Empty if it is not there
+name_use T! #name_use | What the speaker does with the name
+gist_es T! | One plain sentence, in Spanish. Ours
+gist_en T! | The same, in English
+sure I! | 1 to 3: how clear it is that the words say this
+found_by I! | How many independent readers found it, 1 or 2
+note_es T | Note, in Spanish
 @hypotheses | Rival explanations. Our reasoning, written by an AI model and not reviewed, kept apart from the sources. | pk id
 id T! | Identifier
 topic T! | Question they compete on
@@ -658,7 +762,7 @@ for l in _T.strip().split('\n'):
             if x[0]=='#': c['vocab']=x[1:]
         TABLES[t]['columns'].append(c)
 LAYERS={1:('Sources','The documents themselves.'),2:('Passages','Words copied from the documents, never altered.'),3:('Statements','What we say that the sources say, each one tied to its source.'),4:('Analysis','What we add: joining, summaries, links, judgements, hypotheses.'),0:('Book-keeping','Lists of codes, places and files.')}
-LAYER={**dict.fromkeys(['sources','readings'],1),**dict.fromkeys(['passages','passage_locations'],2),**dict.fromkeys(['claims','claim_links','place_readings','records','names','versions','event_impacts','money','measures','claim_codes','offences','outcomes','penalties','harms','unverified_quotes','argument_texts','arguments','argument_links'],3),**dict.fromkeys(['entities','persons','lives','life_persons','life_clashes','argument_readings','events','collectives','event_groups','passage_checks','passage_links','source_remarks','primary_sources','withdrawn','claim_trades','corrections','novelty','discarded','searches','leads','hypotheses','hypothesis_evidence','objections','decisions'],4),**dict.fromkeys(['groups','vocabulary','places','place_wordings','batches','meta','translations'],0)}
+LAYER={**dict.fromkeys(['sources','readings'],1),**dict.fromkeys(['passages','passage_locations'],2),**dict.fromkeys(['claims','claim_links','place_readings','records','names','versions','event_impacts','money','measures','claim_codes','offences','outcomes','penalties','harms','unverified_quotes','argument_texts','arguments','argument_links','works','work_editions','work_passages','characters','episodes','portrayals'],3),**dict.fromkeys(['entities','persons','lives','life_persons','life_clashes','argument_readings','events','collectives','event_groups','passage_checks','passage_links','source_remarks','primary_sources','withdrawn','claim_trades','corrections','novelty','discarded','searches','leads','hypotheses','hypothesis_evidence','objections','decisions'],4),**dict.fromkeys(['groups','vocabulary','places','place_wordings','batches','meta','translations'],0)}
 SQLTYPE=dict(T='TEXT',I='INTEGER',R='REAL',J='TEXT',B='INTEGER',D='TEXT')
 def create(t,vocab):
     d=TABLES[t]; L=[]

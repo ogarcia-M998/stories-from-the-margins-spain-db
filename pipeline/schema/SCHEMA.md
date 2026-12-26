@@ -109,6 +109,8 @@ Ties between people carry a `basis`. *Written* means that a source states the ti
 
 A document may call somebody a slave or a vaquero, and it may also argue: this woman was born free, those men pay their taxes. Four tables keep those reasons apart from what happened and from what people were called. `argument_texts` holds each occasion on which somebody speaks. `arguments` holds each reason, with its exact words. `argument_links` says which one answers, settles or repeats which other. `argument_readings` holds what a reader thinks an argument does, with what speaks against it and whether a person has accepted it.
 
+**Literary works** stand apart from all of this. `works`, `work_editions`, `work_passages`, `characters`, `episodes` and `portrayals` keep what a novel, a play or a song says about a group, who says it in the work, and what happens in the story. A character is not a person, a scene is not an event, and the book is not one of our `sources`, so nothing invented enters a count, a map of events or a network. If a character is taken from a real person, `real_person_id` points to them, and their record does not change.
+
 An argument is always somebody's. It is never a fact, it gives nobody a group, and no count of people or events looks at it. Their number measures nothing: a long lawsuit has many and a short letter has few. The build refuses an argument whose words are not, letter by letter, in a passage of its document. In the files that contributions bring, the fields are called `source`, `text`, `from`, `to`, `on` and `speaker`: here they are `source_id`, `text_id`, `from_id`, `to_id`, `argument_ids` and `speaker_label`. [ARGUMENTS.md](../../docs/ARGUMENTS.md) gives the rules.
 
 ## Identifiers

@@ -159,6 +159,60 @@ right|derecho|Custom, possession, title, proof, law
 worth|valía|Honour, religion as merit
 measure|medida|What should be done
 motive|motivo|Why somebody does it"""),
+work_form=_v("""novel|novela|A long story in prose
+short_novel|novela corta|A short novel, as those of Cervantes
+tale|cuento o leyenda|A short story or legend
+play|teatro|Written to be performed
+poem|poema|In verse, to be read
+song|canción|In verse, to be sung
+sketch|cuadro de costumbres|A picture of customs
+essay|ensayo|An essay with literary aim
+other|otra|Another form: say which in the note"""),
+work_truth=_v("""fiction|ficción|The work is presented as invented
+presented_as_true|dice que ocurrió|The work says that it happened
+mixed|mezcla|Invented things mixed with things presented as true"""),
+work_read=_v("""whole|entera|Read whole
+part|en parte|Read in part: the note says which
+not_opened|sin abrir|Not opened"""),
+work_read_from=_v("""image|imagen|Read on the image of the page
+ocr|texto de máquina|Read in a text made by a machine, and nobody has looked at the image yet"""),
+edition_kind=_v("""first|primera|First edition
+later|posterior|A later edition of its time
+collected|obras reunidas|In collected works
+facsimile|facsímil|A facsimile
+modern|moderna|A modern edition
+unknown|no se sabe|Not known"""),
+discourse=_v("""legal|jurídico|Courts, and the making of general rules
+administrative|administrativo|The crown and its officers dealing with one case
+religious|religioso|Sermons, catechisms, church writing
+scholarly|erudito|Studies and treatises
+press|prensa|Press and public debate, pamphlets too
+literary|literario|Novels, tales, plays, poems, sketches
+oral|oral|Songs, sayings and tales passed on by word of mouth
+private|privado|Letters and papers not meant for others"""),
+character_kind=_v("""fictional|inventado|Invented by the work
+real_person_in_fiction|persona real en una ficción|Somebody who existed, as the work imagines them
+unclear|no está claro|The work does not let us know"""),
+character_sex=_v("""male|hombre|A man
+female|mujer|A woman
+unknown|no se dice|Not said
+group|grupo|Several people together"""),
+work_place_kind=_v("""real|real|The place exists
+invented|inventado|The place is invented
+not_located|sin localizar|We do not know which place it is"""),
+work_place_role=_v("""set_there|ocurre allí|The scene happens there
+told_of|se cuenta|Somebody tells of it"""),
+voice_in_work=_v("""author|autor|The author, in their own name
+narrator|narrador|The voice that tells the story
+character|personaje|A character. It is not what the author thought
+stage_direction|acotación|A stage direction
+lyric|voz lírica|The voice of a poem or song
+quoted_text|texto citado|A text quoted inside the work"""),
+name_use=_v("""applied|aplicado a otros|The speaker gives the name to others
+claimed|asumido|The speaker takes it for themselves
+denied|negado|The speaker denies it
+given_up|abandonado|The speaker gives it up
+mocked|burlado|The speaker mocks it"""),
 argument_side=_v("""for|a favor|Of those to whom the name is applied
 against|en contra|Against those to whom the name is applied
 neither|ni a favor ni en contra|
