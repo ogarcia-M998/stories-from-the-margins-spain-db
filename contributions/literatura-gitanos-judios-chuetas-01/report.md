@@ -14,9 +14,11 @@ Cinco obras de dominio público, con sus personajes, lo que les pasa y las palab
 |---|---|
 | Cervantes, «La gitanilla» (1613) | Entera |
 | Bécquer, «La rosa de pasión» (edición de 1871) | Entera |
-| Blasco Ibáñez, *Los muertos mandan* (1909) | En parte |
-| Pérez Galdós, *Gloria* (edición de 1890) | En parte |
-| Estébanez Calderón, «Asamblea general» (edición de 1883) | En parte |
+| Blasco Ibáñez, *Los muertos mandan* (1909) | En parte: todas las páginas que nombran a los grupos |
+| Pérez Galdós, *Gloria* (edición de 1890) | En parte: todas las páginas que nombran a los judíos |
+| Estébanez Calderón, «Asamblea general» (edición de 1883) | Entera |
+
+**Segunda lectura, el mismo día:** se añadieron pasajes, personajes y episodios de las tres últimas obras. No se quitó nada de lo anterior. Otras cuatro obras, con «raza gitana» y «raza de agotes», están en [literatura-gitanos-judios-agotes-01](../literatura-gitanos-judios-agotes-01/report.md).
 
 ## La palabra «raza»
 
@@ -319,6 +321,36 @@ Transcritos de la imagen, salvo donde se dice otra cosa. Se escribe *s* por la e
 
 > —De todos modos, haces mal. Debes salir de tus apuros como puedas, pero de otra manera... Los amigos te ayudaremos. ¿Casarte tú con una chueta?...
 
+**p. 26, imagen n27** ([abrir](https://archive.org/details/losmuertosmandan00blas/page/n27))
+
+> —No, madó... Es una chueta.
+> […]
+> —No, madó. Me caso con una chueta... Me caso con la hija de don Benito Valls. Para eso voy hoy á Valldemosa.
+
+**p. 143, imagen n144** ([abrir](https://archive.org/details/losmuertosmandan00blas/page/n144))
+
+> mestiza, producto del cruzamiento de sangres enemigas, de razas antagónicas […] Dejaba bienes á los hijos de sus esclavas, mestizos de otras razas, porque eran de su sangre, […] pero les prohibía que usasen el apellido de su padre
+
+**p. 145, imagen n146** ([abrir](https://archive.org/details/losmuertosmandan00blas/page/n146))
+
+> Archívese la pragmática: se acata, pero no se cumple. ¿Para qué necesitan los chuetas tener dignidad como cualquiera de nosotros? Con tal que no les toquen la bolsa ó la mujer, se dan por contentos.
+
+**p. 147, imagen n148** ([abrir](https://archive.org/details/losmuertosmandan00blas/page/n148))
+
+> los chuetas, que, según la opinión popular, no eran lo mismo que las otras personas; seres de miseria sórdida y contacto viscoso que debían ocultar terribles deformidades […] hebreos verdaderos, que conservaban su religión y su independencia de raza, no sintió la instintiva repugnancia que le inspiraban el devoto don Benito y otros chuetas de Mallorca
+
+**p. 166, imagen n167** ([abrir](https://archive.org/details/losmuertosmandan00blas/page/n167))
+
+> aquel regidor perpetuo que consideraba como una raza aparte y envilecida á los judíos conversos de la isla. Los muertos mandan. Ahora se explicaba la repugnancia inevitable, la altivez que había sentido al ponerse en contacto con aquel don Benito
+
+**p. 383, imagen n384** ([abrir](https://archive.org/details/losmuertosmandan00blas/page/n384))
+
+> Y aquí entro yo, pequeño Garau: yo, el réprobo, el chueta, el rabudo, que deseo ser adorado y reverenciado por ti como si fuese la Providencia. […] todos los pecados de su raza
+
+**p. 384, imagen n385** ([abrir](https://archive.org/details/losmuertosmandan00blas/page/n385))
+
+> con la seguridad de los de su raza para desentrañar los más confusos negocios
+
 ### Benito Pérez Galdós, «Gloria»
 
 **primera parte, p. 5, imagen n12** ([abrir](https://archive.org/details/gloria00prez/page/n12))
@@ -366,7 +398,48 @@ Transcritos de la imagen, salvo donde se dice otra cosa. Se escribe *s* por la e
 
 > Daniel, Daniel, ¿qué has hecho del amor inmenso de tus padres, qué de la santa Ley que te enseñaron desde la cuna, qué del recuerdo de tus venerables antepasados, en cuyo nombre estuvieron vinculados el amor y el prestigio que restan á la raza judía? ¿Qué has hecho de esto, loco? Hemos conservado hasta ahora, al través de tantos siglos, la dignidad de nuestra desgracia, hemos dado á todos los hebreos del mundo un ejemplo de constancia, de firmeza, de rectitud, en medio de las mil desgracias de nuestro pueblo; y ahora, tú, el que parecía nacido para enaltecer más y más todavía nuestro nombre; tú, mi hijo, el amado entre los amados, el predilecto de Dios y de los hombres, todo lo desprecias, todo lo pisoteas, nombre y familia, tu pobre raza sin patria, la Ley santa, tan antigua como el mundo, esa Ley y esa tradición, Daniel, que existen desde que el primer hombre abrió sus ojos á la luz acabada de hacer...! No, no te conozco, no eres tú mi hijo. Un hijo mío moriría cien veces antes que arrodillarse delante de un sacerdote cristiano, y español por añadidura, y proclamar al Cristo en la misma tierra que impíamente nos echó de sí, como á séres inmundos.
 
-### Serafín Estébanez Calderón, «Asamblea general»
+**primera parte, p. 242, imagen n249** ([abrir](https://archive.org/details/gloria00prez/page/n249))
+
+> su semejanza con el semblante mortal del Salvador del mundo era perfecta […] Gloria: yo no soy cristiano; soy judío.
+> —¡Jesús! ¡Padre y Redentor mío!
+
+**primera parte, p. 247, imagen n254** ([abrir](https://archive.org/details/gloria00prez/page/n254))
+
+> Desde mis remotos abuelos, que eran de Córdoba y fueron expulsados de España por una ley inícua, hasta el presente y en todas estas sucesivas generaciones de honrados israelitas que constituyen mi familia, ni uno solo ha abjurado la ley.
+
+**primera parte, p. 262, imagen n269** ([abrir](https://archive.org/details/gloria00prez/page/n269))
+
+> —¡Deicida, sal de aquí!
+
+**segunda parte, p. 76, imagen n347** ([abrir](https://archive.org/details/gloria00prez/page/n347))
+
+> —¡El judío!... ¡El judío!
+
+**segunda parte, p. 77, imagen n348** ([abrir](https://archive.org/details/gloria00prez/page/n348))
+
+> En mi casa no se maltrata á nadie. Caballero, salga usted.
+
+**segunda parte, p. 82, imagen n353** ([abrir](https://archive.org/details/gloria00prez/page/n353))
+
+> —Tome usted sus doblones, que ningún cristiano recibe el dinero porque fué vendido el Señor.
+
+**segunda parte, p. 88, imagen n359** ([abrir](https://archive.org/details/gloria00prez/page/n359))
+
+> su dinero de usted, Sr. D. Daniel, me quema las manos...
+
+**segunda parte, p. 210, imagen n481** ([abrir](https://archive.org/details/gloria00prez/page/n481))
+
+> hijo de padre desconocido, aunque se supone que será de un judío á quien escupió el mar en Ficóbriga
+
+**segunda parte, p. 223, imagen n494** ([abrir](https://archive.org/details/gloria00prez/page/n494))
+
+> Esther Spinoza, mujer de Moisés Morton, opulentísimo negociante de Hamburgo, establecido últimamente en Londres […] Daniel Spinoza, judío de Córdoba, comprendido en la proscripción de 1492. Esther Spinoza era española de sangre, si no de nacimiento
+
+**segunda parte, p. 224, imagen n495** ([abrir](https://archive.org/details/gloria00prez/page/n495))
+
+> Los judíos españoles, la mayor parte degenerados, conservan la lengua de sus mayores […] amor al nombre y á la historia de una casta desgraciada […] las virtudes domésticas que son comunes en las clases elevadas de aquella raza
+
+### Serafín Estébanez Calderón, «Asamblea general de los caballeros y damas de Triana, y toma de hábito en la orden de cierta rubia bailadora»
 
 **p. 298, imagen n311** ([abrir](https://archive.org/details/escenasandaluzas00estb/page/n311))
 
@@ -376,6 +449,38 @@ Transcritos de la imagen, salvo donde se dice otra cosa. Se escribe *s* por la e
 **p. 300, imagen n313** ([abrir](https://archive.org/details/escenasandaluzas00estb/page/n313))
 
 > lo que cantó la gitanilla no fué la Malagueña de aquella célebre cantadora, sino otra cosa nueva con diversa entonación, con distinta caída y de mayor dificultad, y que por el nombre de quien con tal gracia la entonaba, pudiera llamársela Dolora. […] era que, como velada de Señora Santa Ana, todo el barrio de Triana, iluminado como una hoguera, cantaba, bailaba y se daba perdidamente al placer y al regocijo.
+
+**p. 275, imagen n288** ([abrir](https://archive.org/details/escenasandaluzas00estb/page/n288))
+
+> que lo rico y bueno de todo ello es uno propio, ya venga del Poniente, ya de la banda de Levante; y no hay más que decir, que si lo legítimo y de buena cepa se separó y dispersó y anda por el mundo, Undebel los junta y amanoja cada, como y conforme quiere. Y por eso mismito está de cuerpo presente en la ciudad de Madrid
+
+**p. 276, imagen n289** ([abrir](https://archive.org/details/escenasandaluzas00estb/page/n289))
+
+> (que es más allá de Ronda) una bailadora Nin-plus-ultra, que es de los nuestros y nuestra propia calidad y prosapia en todo su drupillo y en toda su ánima, sin dudar en ello, y á declararlo así y á tenerlo por firme y valedero nos vemos achantados y juntos aquí para libanarlo y escriturarlo en forma
+
+**p. 282, imagen n295** ([abrir](https://archive.org/details/escenasandaluzas00estb/page/n295))
+
+> el Sr. Planeta, Conde y Príncipe de la Cofradía, Rey de los dos polos, é imperante en los calis de Sesé
+
+**p. 286, imagen n299** ([abrir](https://archive.org/details/escenasandaluzas00estb/page/n299))
+
+> dichos altos señores y atemorizadores de hombres fallaron en toda regla que debían declarar y declararon á la referida bailadora, mujer legítima de la tierra, serrana líquida y trianera apurada por todos cuatro costados, y que por tal la señalan y fallan una, dos y tres veces y las demás necesarias en derecho, sin que nadie pueda venir en contrario […] entendiéndose que este repartimiento de sal no es el que pagan los Romanés de Sesé por firmán del capataz Mon, sino que es el donativo de sandunga y salero que dan diariamente al mundo las mujeres de nuestro bando
+
+**p. 290, imagen n303** ([abrir](https://archive.org/details/escenasandaluzas00estb/page/n303))
+
+> Y se la amonesta que componga la boca en esto del habla, que por las malas compañas en que ha andado de gringos y de gabachos, suele tropezar y salen á medio bautizar las palabrillas; y para que en
+
+**p. 291, imagen n304** ([abrir](https://archive.org/details/escenasandaluzas00estb/page/n304))
+
+> esto entre en ringla y pauta, se da comisión en forma al Solitario para que la arregle y concuerde la lengua […] derramándolas por el universo mundo para edificación de los nacidos y cudicia de aquellos y aquellas que tengan buena sangre y quieran venirse á nuestra banda.
+
+**p. 297, imagen n310** ([abrir](https://archive.org/details/escenasandaluzas00estb/page/n310))
+
+> ¡Bien venida sea la flor de la gracia! ¡Viva la rubia Carmela! ¡Ya es nuestra, como la carnecilla de nuestros huesos! ¡Hagámosla Emperadora del aire y Condesa de toda esta tierra!
+
+**p. 299, imagen n312** ([abrir](https://archive.org/details/escenasandaluzas00estb/page/n312))
+
+> Ello es que el Planeta, el Fillo y toda la asamblea, clamaron en unísono y conjunto: «que había mucho de novedad y no poco de excelencia en tal bailadora, todo de manera que la ponía y encimaba sobre cualquier encarecimiento, salvo, empero, si era en contraste con la rubilla Carmela
 
 ## Lo que pasa en cada obra
 
@@ -438,7 +543,7 @@ Personajes:
 
 ### Los muertos mandan
 
-Jaime Febrer, noble arruinado de Palma, piensa casarse con Catalina Valls, hija de un chueta rico. El capitán Pablo Valls, tío de ella, presume en voz alta de su origen judío y se opone a la boda, porque la isla no la perdonaría. El narrador cuenta cómo se trata a los chuetas y resume las quemas de 1691. Es una novela, pero mezcla personas y hechos reales. Este resumen sale de las páginas leídas, no de la novela entera.
+Jaime Febrer, noble arruinado de Palma, piensa casarse con Catalina Valls, hija de un chueta rico. El capitán Pablo Valls, tío de ella, presume en voz alta de su origen judío y se opone a la boda, porque la isla no la perdonaría. El narrador cuenta cómo se trata a los chuetas y resume las quemas de 1691. Es una novela, pero mezcla personas y hechos reales. Al final Jaime renuncia a Catalina, se va a Ibiza y se une a Margalida, una campesina. Pablo Valls le salva unos quince mil duros de su fortuna. Este resumen sale de las páginas leídas, no de la novela entera.
 
 1. **La Inquisición quema a sospechosos de judaísmo en el Borne** (el Borne, Palma; p. 106). El narrador resume quemas, azotes, vergüenza pública y confiscaciones. Mezcla hechos reales con su manera de contarlos.
 2. **Un alguacil los lleva a misa entre insultos y pedradas** (catedral de Palma; p. 106). Los domingos los forma en rebaño y les pone un manto para que nadie los confunda.
@@ -449,6 +554,11 @@ Jaime Febrer, noble arruinado de Palma, piensa casarse con Catalina Valls, hija 
 7. **Las niñas del colegio molestan a Catalina** (un colegio de Mallorca; p. 118). La llaman la chueta, por envidia y por un odio aprendido en casa.
 8. **El capitán Valls aconseja a Jaime que no se case** (Palma; pp. 124-126). Dice que la isla no perdonaría la boda y cuenta que unos belgas dejaron de saludarlo.
 9. **Tòni Clapés se opone a la boda con una chueta** (Mallorca; p. 131). Le ofrece ayuda para salir de la ruina de otra manera.
+10. **Jaime dice a su criada que se casa con una chueta** (palacio de los Febrer, Palma; p. 26). Ella ríe creyendo que es broma y luego enmudece.
+11. **Un comendador niega su apellido a los hijos de sus esclavas** (Mallorca; p. 143). Les deja bienes en el testamento.
+12. **Un regidor archiva la pragmática que protege a los chuetas** (Palma; p. 145). La orden del rey los llamaba «gente laboriosa y honrada» y mandaba prisión para quien los insultara.
+13. **Jaime renuncia a casarse con Catalina** (Mallorca; pp. 166-167). Siente que sus antepasados mandan en su repugnancia.
+14. **Pablo Valls salva parte de la fortuna de Jaime** (Mallorca; pp. 383-384). Se lo cuenta por carta y se burla de los insultos de siempre.
 
 Personajes:
 
@@ -459,37 +569,56 @@ Personajes:
 - **Tòni Clapés** (p. 131). Contrabandista y payés, amigo de Jaime. Le dice que hace mal casándose con una chueta.
 - **Los chuetas de Palma** (pp. 96-131). La novela habla de ellos como de un grupo real de la isla: católicos, apartados y sin entrada en seminarios ni conventos.
 - **Rafael Valls** (pp. 106-109). Reúne en un huerto a las familias que quieren huir de la isla. La novela lo llama «hombre animoso y de gran cultura».
+- **madó Antonia** (p. 26). Criada vieja de Jaime. Toma a broma que vaya a casarse con una chueta y luego se queda sin habla.
+- **el comendador don Príamo Febrer** (p. 143). Antepasado de Jaime. Dejó bienes a los hijos de sus esclavas y les prohibió su apellido.
+- **el regidor Febrer** (pp. 145-146, 166). Antepasado de Jaime que archivó la pragmática de Carlos III en favor de los chuetas.
+- **la Papisa Juana** (p. 383). Tía de Jaime. Ve en Pablo Valls todos los pecados de su raza.
 
 ### Gloria
 
-Gloria de Lantigua, católica, y Daniel Morton, judío nacido en Altona, se quieren en Ficóbriga, una villa inventada. Cuando él confiesa su religión, ella lo rechaza con horror. La familia de Gloria quiere que él se bautice. Su madre, Esther, le recuerda la historia de los suyos. Personajes de los dos lados hablan de raza: unos para acusar a los judíos de la muerte de Jesús y otros para decir que son su propio pueblo. Este resumen sale de las páginas leídas, no de la novela entera.
+Gloria de Lantigua, católica, y Daniel Morton, judío nacido en Altona, se quieren en Ficóbriga, una villa inventada. Cuando él confiesa su religión, ella lo rechaza con horror. La familia de Gloria quiere que él se bautice. Su madre, Esther, le recuerda la historia de los suyos. Personajes de los dos lados hablan de raza: unos para acusar a los judíos de la muerte de Jesús y otros para decir que son su propio pueblo. Cuando Daniel vuelve al pueblo le cierran las puertas y le tiran piedras. Su madre lo acusa en falso de una condena por fraude para impedir el bautismo. Gloria muere en sus brazos. Este resumen sale de las páginas leídas, no de la novela entera.
 
 1. **Gloria rechaza a Daniel al saber que es judío** (Ficóbriga; primera parte, pp. 243-251). Lo llama impostor y maldice a su raza. Él le pide que no comparta un odio vulgar.
 2. **Don Buenaventura pide a Daniel que se bautice** (Ficóbriga; segunda parte, pp. 101-106). Daniel se niega y cuenta la expulsión, las hogueras y los oficios prohibidos. Don Buenaventura dice que fue un castigo merecido.
 3. **Serafinita dice a Gloria que su caída es la más deshonrosa** (Ficóbriga; segunda parte, p. 160). Le dice que su hijo lleva en sí la deshonra, porque el padre es judío, y que debe sufrir para salvarse.
 4. **El cardenal prepara el bautismo de Daniel** (Ficóbriga; segunda parte, p. 219). Quiere tenerlo dos o tres días encerrado e instruirlo antes de bautizarlo y casarlo.
 5. **Esther niega a su hijo si se hace cristiano** (Ficóbriga; segunda parte, pp. 229-231). Le recuerda la expulsión de España y la historia de la familia.
+6. **El obispo echa a Daniel de la casa** (Ficóbriga; primera parte, p. 262). Lo llama deicida cuando don Juan cae al suelo.
+7. **El pueblo cierra las puertas a Daniel** (Ficóbriga; segunda parte, pp. 76-82). Cruzan la calle al verlo, los niños le tiran piedras, le piden cinco y diez duros por el pan y nadie quiere alojarlo.
+8. **El guarda del cementerio aloja a Daniel** (Ficóbriga; segunda parte, p. 88). No quiere su dinero.
+9. **Esther acusa en falso a su hijo** (Ficóbriga; segunda parte, pp. 253-262). El alcalde lo detiene por una condena de Londres por fraude. Era una acusación de su madre para impedir el bautismo. Se leyó en el texto de máquina.
+10. **Gloria muere en brazos de Daniel** (Ficóbriga; segunda parte, pp. 287-299). Los Morton se van después del pueblo. Se leyó en el texto de máquina.
 
 Personajes:
 
 - **Gloria de Lantigua** (primera parte, pp. 243-251; segunda parte, pp. 160-162). Católica, enamorada de Daniel. Al saber que es judío lo llama impostor y le dice que huya.
 - **Daniel Morton** (primera parte, pp. 106-251; segunda parte, pp. 101-231). Judío rico, nacido en Altona, de familia de Inglaterra. Oculta su religión y luego la confiesa. Defiende a los suyos y dice que obedece a una ley de raza. Por Gloria se declara dispuesto a ser cristiano.
-- **Esther** (segunda parte, pp. 229-231). Madre de Daniel. No perdona a España la expulsión y no reconoce a su hijo si se bautiza.
+- **Esther** (segunda parte, pp. 223-262). Madre de Daniel. No perdona a España la expulsión y no reconoce a su hijo si se bautiza. Se llama Esther Spinoza y viene de un judío de Córdoba echado en 1492. Es mujer de Moisés Morton, negociante de Hamburgo que vive en Londres.
 - **Don Buenaventura de Lantigua** (segunda parte, pp. 101-106, 219-221). Tío de Gloria. Discute con Daniel y dice que el castigo de los judíos es merecido.
 - **Serafinita de Lantigua** (segunda parte, pp. 160-162). Tía de Gloria, muy devota. Dice que el demonio usó de cebo a un hombre de raza maldita.
-- **Don Ángel de Lantigua** (segunda parte, pp. 219-220). Cardenal, hermano de don Buenaventura. Quiere bautizar él mismo a Daniel.
+- **Don Ángel de Lantigua** (primera parte, p. 262; segunda parte, pp. 219-220). Prelado, hermano de don Buenaventura. Es obispo en la primera parte, donde echa a Daniel de la casa, y cardenal en la segunda, donde quiere bautizarlo él mismo.
 - **Sansón** (segunda parte, p. 220). Criado judío de Daniel. Lee el Salterio con gestos que hacen reír a la casa.
+- **Don Juan de Lantigua** (primera parte, p. 262). Padre de Gloria. Cae enfermo de golpe al saber quién es Daniel.
+- **la gente de Ficóbriga** (segunda parte, pp. 70-88). Se aparta de Daniel, le cierra las puertas y no quiere su dinero. Los niños le tiran piedras.
+- **Caifás, el guarda del cementerio** (segunda parte, p. 88). Da techo a Daniel cuando nadie lo quiere, y le dice que su dinero le quema las manos.
+- **el hijo de Gloria y Daniel** (segunda parte, pp. 160, 210). Niño nacido sin que se casaran. En el pueblo se dice que es hijo de un judío.
 
-### Asamblea general
+### Asamblea general de los caballeros y damas de Triana, y toma de hábito en la orden de cierta rubia bailadora
 
-Fiesta de cante y baile en Triana la noche de Santa Ana. Entra la Dolores, y el narrador describe su cuerpo como el tipo de su raza. Es un cuadro de costumbres: no dice qué hay de vivido y qué de inventado. Este resumen sale de las páginas leídas.
+Víspera de Santa Ana en un patio de Triana. El Planeta preside una asamblea que imita con burla un tribunal. Don Poyato lee una «carta» en lenguaje de escribano que declara de los suyos, «mujer legítima de la tierra», a una bailadora rubia de Madrid, Virginia, a la que llaman Carmela. Le mandan corregir el habla, estropeada por andar con «gringos» y «gabachos», y la gente grita que ya es nuestra. Después entra la Dolores, y el narrador describe su cuerpo como el tipo acabado de su raza. La asamblea la pone por debajo de Carmela en el baile, y le da el triunfo en el cante. Es un cuadro de costumbres: no dice qué hay de vivido y qué de inventado.
 
 1. **La Dolores canta en una fiesta de Triana** (Triana, Sevilla; pp. 298-300). Llega con su compañía la noche de Santa Ana. Canta algo nuevo que el narrador llama Dolora.
+2. **La asamblea declara a Carmela de los suyos** (un patio de Triana, Sevilla; pp. 275-297). Una carta que imita las sentencias la hace vecina de Triana y le manda aprender la lengua. En el texto pasa antes de que llegue la Dolores.
+3. **La asamblea juzga el baile de la Dolores** (un patio de Triana, Sevilla; p. 299). La ponen por encima de todas menos de Carmela.
 
 Personajes:
 
 - **La Dolores** (pp. 298-300). Cantadora y bailadora que llega con su compañía. El narrador la llama gitanilla y la describe por su color, sus ojos y su pelo.
-- **Don Poyato** (p. 298). Presenta a la Dolores y pide que la dejen entrar.
+- **Don Poyato** (pp. 276-298). Hombre de unos sesenta años, alto y flaco, que hace de escribano y lee la carta. También presenta a la Dolores y pide que la dejen entrar.
+- **el Planeta** (pp. 275-299). Preside la asamblea de Triana con títulos de burla. Propone declarar a la bailadora de los suyos.
+- **el Fillo** (p. 299). Está con el Planeta en la asamblea y juzga a la Dolores.
+- **Carmela, la rubia** (pp. 276-299). Bailadora rubia venida de Madrid. La asamblea la admite por carta y le manda corregir el habla.
+- **la asamblea de Triana** (pp. 259-301). Gente del cante y del baile reunida la víspera de Santa Ana.
 
 ## Lo que no tiene campo todavía
 
@@ -502,9 +631,9 @@ Personajes:
 
 ## Lo que no se ha leído
 
-- *Los muertos mandan*: solo las pp. 92-131, la p. 430 y los contextos de «raza».
-- *Gloria*: solo las páginas dichas en su ficha y los contextos de «raza».
-- «Asamblea general»: el principio de la pieza.
+- *Los muertos mandan*: no se ha leído de corrido. Se leyeron las pp. 92-131 y todas las páginas con las palabras dichas en su ficha.
+- *Gloria*: no se ha leído de corrido. Se leyeron las páginas dichas en su ficha y todas las que nombran a los judíos.
+- «Asamblea general»: se leyó entera en el texto de máquina. En imagen se vieron solo las páginas citadas.
 - «La gitanilla»: se leyó entera en la edición de 1922. En el facsímil solo se miraron los folios citados. Los folios que llevan «aprox.» están calculados y no vistos.
 - Los poemas de «La gitanilla» se leyeron, pero no se han copiado.
 
@@ -769,4 +898,1353 @@ iglesia. Cavando en aquel lugar y tratando de inquirir el origen de aquella mara
 enterrados con ella otros tantos atributos divinos como la flor tenia. El cadáver, aunque nunca se pudo averiguar de quién era, se conservó
 por largos años con veneración especial en la ermita de San Pedro el Verde, y la flor, que hoy se ha hecho bastante común , se llama Sosa de
 Pasión.
+```
+
+## Segunda lectura: texto de máquina de lo leído
+
+Sin corregir. Los números de página de las ventanas son aproximados. Para citar, use la imagen.
+
+### «Asamblea general», texto completo
+
+```text
+ASAMBLEA GENERAL DE LOS CABALLEROS Y DAMAS DE TRIAN A, Y TOMA DE HÁBITO EN LA ORDEN DE CIERTA RUBIA BAILADORA. Mientra el Conde-Duque Pierde
+al Rey la España , Perla bailadora, Solázame y baila. Que tu pie tan sólo , Si pulido danza , Pintando en les aires , Saltando en las tablas
+, Podrá y tu hernaosara Borrarme del alma Pensamientos tristes , Amargara y ansias : Y tu lindo aseo Y donaire y gracia E! placer y gusto
+Sacarme á la cara. (Comedia Verdadera.) L día de la convocatoria era domingo: la hora fué al punto del crepúsculo vespertino, y el lugar en
+cierta casa ubicada en la capital del mundo, cabeza visible de la España (el barrio de Triana), con frontispicio á la calle Non plus ultra,
+que es la de Castilla , y con tapiales al mar de los ríos y al río de la gloria, quinto del Paraíso, á quien al pre26o ESCENAS ANDALUZAS.
+senté los nacidos llamamos Guadalquivir. Si este palacio por su humilde sobrescrito y modesta apariencia no lo hubiera escogido por suyo
+ningún Dux de Venecia , en cambio no lo desdeñara para regalada mansión nocturna el visir más amigo de frescuras y de perfumes , si le
+dejaran contemplar el paisaje mágico y la vista deliciosa que desde el jardín de la casa se alcanzaba. Y si una tarde del mes de mayo se
+sintiera halagado en los sentidos por el aroma de las ílores y por el manso ruido de las aguas y de los árboles que allí se goza ,
+desabrochando aquéllas sus capullos y columpiándose éstos al impulso del viento que consigo trae el murmullo lejano del río y que se lleva
+tras sí el sonoroso estruendo de los inmediatos raudales desprendidos de la alta alberca ; no hay más decir, sino que, dejando los pensiles
+del Oriente , vendría á tomar asiento en Sevilla y á avecindarse en Triana. Aquel verjel y cerco de verdura era en verdad agradable por
+extremo. La puerta que llevaba al zaguán y á los aposentos bajos de la casa se cobijaba con dos hermosos parrales de una pámpana verde ,
+vivida y luciente , que se confundía con los vastagos de muchos jazmines altos y enredados por las paredes de la cerca. Tales jazmines, que
+si éstos eran reales , aquéllos eran moriscos, dejaban todos asomar por entre las oscuras y aspaASAMBLEA GENhRAL. 20 1 das ramas de sus
+vastagos los blanquísimos pétalos y los perfumados cálices de sus flores. Con los jazmines , la madreselva y la pasionaria se entrelazaban
+confundidas, ostentando éstas su morado ribete y aquéllas sus perfiles albos y olorosos. En los arriates de en medio crecían varios
+carambucos y mirabeles , si coronados éstos de sus ramos de nácar y oro , aquéllos lloviendo sus glóbulos de topacio que resaltaban más
+entre los tallos de limoneros , cidros y naranjos vestidos de azahar que se mecían pomposamente al viento. Número sin cuento de tiestos y
+macetas de flores se levantaban al frente en anfiteatro , colocadas en andenes de tablas invisibles á los ojos por los festones de ramaje y
+verdura que de todas partes rebosaban y se desprendían. Aquí remedando á la rosa, las mosquetas y diamelas daban alarma á la vista,
+disparando antes su aroma al ambiente : allí la nicaragua , las campánulas , las arreboleras, avergonzaban la pura luz del sol con sus
+matices y cambiantes. El galán de día, abrochando ya sus capullos que durante la siesta embalsamaban el contorno , daba lugar á que la dama
+de noche desabrochara los suyos para embriagar en suavísimas esencias el aire y los sentidos. También el nardo y los jacintos pagaban allí
+copiosamente su tributo de olores para formar con las demás flores aquella nube de volup202 ESCENAS ANDALUZAS. tuosidad y de amor que
+cobijaba toda la estancia. De los ramos y de los vastagos de arbustos y de árboles de aquí y de allá , colgaban alternativamente con cintas
+de todos colores , tallas de fresquísimo barro y faroles pintados , aquéllas sin duda para resfriar el agua al halago del ambiente, y éstos
+para alumbrar la escena que á poco había de representarse. Alguno que otro pájaro y colorín revolaba entre las ramas como queriendo saber
+las aventuras de dos ó tres mirlos y verderoles , que, encerrados en sus jaulas de caña y alambre colgadas entre las flores, se deshacían en
+gorjeos, y carrerillas , y sentidas entonaciones , celebrando sin duda los encantos de aquel lugar. Es indudable que cuantos pormenores van
+aquí apuntados , más parecieran preparativos para pintar un pasaje de Dafnis y Lise, que para bambochar una escena de Rinconete y
+Cortadillo, si más al lejos de la estancia que hemos copiado fielmente no se dejaran ver otros cachivaches y menudencias, menos bucólicas en
+verdad por lo que se apartan del idilio, pero mucho más á propósito por la boca, que los apuntes herbolarios y botánicos que van
+bosquejados. Ello es que entre la sombra de las vides y debajo de los ramos flexibles de varios plátanos y laureles que cerraban al lejos el
+jardín, se dejaba ver larga mesa corrida, cubierta á trozos (pues no llegaba ASAMBLEA GENERAL. 265 á más la tela) con manteles de gusanillo,
+blancos y almidonados como vestimenta de altar. A un lado y otro se miraban cestos de mimbres colmados de pan rubio ó candeal bajo mil
+formas caprichosas y lucidas, pero todas tentando sabrosamente el paladar. Aquí las teleras rubias de los panaderos de la Macarena, allí las
+roscas y hostias del bizcocho delicado de Alcalá. Los bollos y panecillos crocantes, las hogazas y cuartales con anís, los roscones de
+pellizco y empedrado, y el pan reblandecido y de miga, se miraba en altos y anchos rimeros , dando á entender golosamente el menester para
+que servían y la buena ocasión en que debían emplearse con las viandas, según la calidad de las salsas y aliños en que éstas se brindasen al
+apetito. En una mesa de pino de travesano, apoyada por el un cabecero á la pared del huerto, se dejaban ver cubiertas de pámpanos dos
+candiotas gualdrapeadas , es decir, cada su piquera por opuesto lado, sin duda para que los escanciadores del vino, llegado el caso, más
+holgadamente y con mayor prontitud pudiesen desempeñar su cometido de chirriar la piquera , soltar el caldo , llenar la vasija, y pasarla en
+redondo á los sedientos , que se ahogaran lastimosamente sin tan soberano auxilio. Como para que fuese éste más eficaz y súpito si tocaban á
+fuego los gargueros de los convidados, se miraban en derredor profundas hileras y 264 ESCENAS ANDALUZAS. anchas falanjes de toda laya de
+cristalería. Los cortadillos, medios y chiquitas, eran como los cazadores de tales escuadrones. Los vasos de menor talla, entre los cuales
+se miraban como de uniforme y gala por sus colores y dibujos los ricos y antiguos artefactos de la casa de la China, formaban el cuerpo de
+batalla, y los vasos de ancha cabida y estupenda estatura de toda procedencia y de toda diversidad de raza, eran las mangas escogidas de
+granaderos y zapadores de aquel numeroso y bien dispuesto ejército. Aunque todo él reflejaba luz y brillantez por la limpieza y casi bruñido
+del cristal, bien se dejaba ver, por la manquedad de unos vasos, la melladura de otros, las lañas curiosas de lacre de éstos y las
+cicatrices y falta de continuidad en aquéllos, que tales legiones de cristales y vasería habían rodado y peregrinado por muchas partes, y,
+sobre todo, que habían militado y tomado parte en muchas escaramuzas, encuentros y refriegas del jaez y calibre propio de la que por
+entonces se preparaba. Este aparato guardaba consonancia con los vidrios de diversos colores que se ostentaban en dos grandes y corridos
+vasares que á mediana altura se miraban en la pared frontera. En ellos había frasquillos , redomas , botellas y limetines de todos tamaños y
+de todas edades , encerrando y brindando al mismo tiempo los más vistosos ASAMBLEA GENERAL. 26^ licores. Aquí había refinado, allí rosoli,
+este frasco decía misiela, aquél champurrado, con otros apelativos y denominaciones curiosas y de gran facundia y novedad, Al mismo tiempo ,
+en la mesa que ya hemos descrito , iban situando de trecho en trecho muchos barrilillos y cuñetes de las aceitunas más ricas de la tierra ,
+con diversos aliños y encurtidos en verdad; pero todas puras, mondas y sin toque ni mácula alguna. Entre estos incentivos y aditamentos del
+paladar se veían en larga fila anchos barreños de la loza sevillana con sus flores azules y su barniz luciente y blanco , conteniendo y
+celando al propio tiempo algo de apetitoso y mucho de condimento , cuya fisonomía y carácter no se podía distinguir por estar enmonterado
+con otra vasija cada plato y barreño. Solo en medio de la mesa, como en anchísimo palenque, se dejaba ver descubierto y por estilo de plaza
+mayor un eterno lebrillo alfombrado y entapizado una, dos ó cien veces con capas geológicamente dispuestas de anchoas malagueñas, ahogadas
+copiosamente en salsamenta de alioli y otros adherentes , y adornado con mil juguetes y figuras pintadas diestramente por mano maestra con
+la ayuda de la clara y yema de muchos huevos y el verdor salpimentado del perejil , cebolleta y mejorana, que en doble y triple cenefa
+orlaban la dilatada redondez de tan ancha cuanto pro206 ESCENAS ANDALUZAS. funda alberca. Lo frondoso del sitio contrastaba agradablemente
+con aquellos abundantes y sustanciosos pertrechos y sabrosísimas provisiones; pero el concurso que debía de llenar aquel y emplearse en esto
+, no parecía, y el ámbito se miraba desierto, como huérfana la pitanza. A más andar declinaba la tardecilla , y se dejaba sentir el
+cefirillo que á tal hora rasando las aguas sube traveseando río arriba del Guadalquivir , trayendo consigo el consuelo y la frescura. Un
+color plácido de Aurora sonrosaba el ambiente , dando un tinte delicioso é inexplicable á los edificios y montes que se parecían al lejos, y
+el humo ya esparcido que los hornos de porcelana y azulejos vomitaban en columnas rectas ó en parábolas y espirales, obedeciendo fácil y
+elegantemente al halago del viento, dieran el último remate al cuadro , si no se hubieran detenido (para darlo, ellas, en las revueltas de
+Gelves, apareciendo entonces) dos ó tres embarcaciones que á vela tendida emparejaban entonces la Torre del Oro, con proras pintadas y
+airosas banderolas y gallardetes. En este punto entraba por la puerta del jardín cierta persona, que por su traza singular y por venir como
+de guía de gran séquito y acompañamiento, exige con razón punto redondo y párrafo aparte. El entrante era ya en verdad de edad provecta y
+aun madura : la cara no era nada desagraASAMBLEA GENERAL. 267 dable : ovalada, con ojos negros, vivos é inteligentes, con la nariz regular,
+con boca ancha, pero dejando ver regulares y blancos dientes, con la frente levantada y bien calzada de pelo, y con cierto gesto de
+autoridad afectada, pero por nadie contradicha , daban al todo de la persona las afueras y exterior de algún patriarca de aviesa y
+enrevesada laya. Un pañolillo de hierbas doblado cuidadosamente como para el cuello , rodeaba la cabeza con cierto primor y lisura para dar
+entrada ajustada al sombrerillo calañés de ala estrecha y copa encaramada que, con faja de terciopelo negro y pespuntes y rapacejos azules,
+daban cima y corona á esta nuestra figura del primer término. Un marsellés rico, con mangas primorosamente bordadas y golpes de sedería en
+lugar correspondiente , cobijaba sus brazos y espaldas, dejando ver por los remates de todo el ruedo, caídas, solapas y cuello, la ancha
+franja de pasamanería , en donde resaltaban en esmerada labor y prolijo dibujo de sedas de varios y vivos matices, todos los encuentros,
+grupos, lances y suertes de una corrida real de toros , desde el enchiqueramiento de las fieras hasta el trance del cachetín y el
+arrastradero de las mulillas y caleserillos. El marsellés era, en verdad, lo que nosotros los hombres llamamos una prenda de Rey. El jubetín
+era morado y muy abierto , dejando ver la camisa 208 ESCENAS ANDALUZAS. blancamente almidonada , con cuellecillo arrollado , ciñéndolo en
+rededor un cabrestillo encarnado de seda catalana. El calzón era de pana azul , tomados los jarretes con cenojiles copiosos de lana fina de
+colores , dibujándose en todo lo largo del pernil la botonadura de alcachofiUas de plata, que venían corriendo entre dos cordoncillos
+bordados de burato celeste. La faja era también encarnada , y un primoroso botín vaquero, aunque algo usado, cubría la pantorriUa cobijando
+el zapato , que era voltizo aunque airoso y bien cortado , con tapas bien bordadas y sujetándolos con plantillas de correas, apuntadas con
+cada tres cabezas por banda , de broches de metal relucientes como el oro. Este personaje, tan autorizado por este vestido lleno de majeza,
+cuanto por cierta deferencia que todos le tributaban, traía debajo del brazo, con aire gentil y desembarazado, una rica vihuela que no era
+preciso que cantase para conocer al punto que era natural de Málaga, é hija legítima de las primorosas é inteligentes manos del famoso y
+antiguo artífice Martínez. Tal guitarra era ancha en el fundamento, delineada á maravilla en el corte, el mástil llamándose atrás con
+graciosidad gentil, el pontezuelo de ébano, así como los trastes, las clavijas con ojete eran de granadino y el clavijero de marfil , de
+donde colgaba en cintas blancas y rojas el moño ó fiaASAMBLEA GENERAL. 269 dor. El instrumento era, pues, de toda orquesta, es decir, de á
+seis órdenes, y el encordaje de lo más fino, con bordones sonoros ó de argentería. Se conocía desde luego que era el órgano maestro de
+aquella catedral, el arpa druídica de aquel conclave, y el contrapunto y maestro de capilla que había de guiar y dar la entonación á todo el
+instrumental que allí se convocase. Al descender el mampirlán de la puerta del jardín , el de la vihuela (sacándola de debajo del brazo y
+trayéndola con la mano al costado derecho) dijo al que de más cerca le seguía, con voz catedrática y preceptiva, estas palabras : — Te digo,
+El Filio, que esa voz del Broncano es criía y no de recibo ; y en cuanto al estilo, ni es fino, ni de la tierra. Así^ te pido por favor (en
+esto daba mayor autoridad á su voz, marcando mejor la entonación de imperio) que no camines por sus aguas, y te atengas á la pauta antigua,
+y no salgas un sacramento del camino trillado. — Ya estaba yo en eso, Sr. Planeta (respondió El Filio). Aunque me separe así y por allá
+alguna pizca de los decumentos de la gente buena, en cuanto me hace seña la capitana, entro en el rumbo y me recojo al convoy. Este El Filh
+formaba contraste por la sencillez de sus arreos con el atildamiento del amigo Planeta, á quien ya conocen nuestros lectores. Una antigua
+gorrilla miliciana de las de manga 270 ESCENAS ANDALUZAS. azul y copa encarnada con escudete, se le ajustaba á la cabeza ; pantalones altos
+de pretina y cortos de vuelo confinando por allí hasta el pecho y llegando por aquí apenas al comienzo del tobillo cubrían su persona,
+embutiendo un pie perfectamente descarnado y sin calcetas en unos zapatillos muy averiados, y pasando los brazos y las espaldas por una
+chupilla tan encogida y angosta , que dejaba ver así los botones adonde se aseguraban los orillos amarillos que sujetaban los pantalones ,
+como el movimiento de los omoplatos cada vez que se ponía en movimiento la persona de aquel buen amigo. Ambos protagonistas tomaron asiento
+en el lugar más aparente de aquel anfiteatro , llegan do en pos de ellos, y tomando también lugar adecuado , larga comitiva de personajes ,
+héroes, proceres y magnates, que por su aire señoril y contoneo , bien manifestaban el valor de sus personas y el crédito que alcanzaban
+entre contemporáneos, naturales y extranjeros. Fuera prolijo por extremo hacer alarde y reseña de aquel escuadrón escogido de notabilidades,
+que ni aun hoy día , siendo la época que es , pudiera hallarse mejor en Madrid. Nos bastará decir á los curiosos que, andando el tiempo,
+pensamos escribir unas vidas paralelas de aquellos y de estotros héroes , cuyos nombres reservamos aquí en el magín , cuya obra estamos
+seguros ha de ASAMBLEA GENERAL. 27 I alcanzar tanta nombradía como la famosa de Plutarco. Entre tanto, diremos que allí á la banda derecha
+se miraba á Juilón , al Felpudo , al Nene , al Pintado, á Fortuna y al Isleño, con sus respectivas escuadras y clientes : al siniestro lado
+se parecían Listones , Longanizo , Malos-Pelos, Ghivatín , Garfaña, Turulín, Holofernes y Siete Cabezas con los suyos y allegados, y más
+cerca, y como en lugar de privilegio, se ufanaban altivamente, sin duda por sus circunstancias y habilidades artísticas, el Canario ,
+Querubín , el Cañero, Gallagloria, Parlerín, el Taño, Clarines, Esquilones , Campaniles , el Pardillo , Suavidades y Ruiseñores , con gran
+séquito de otros tocadores y cantadores, que tomaban su apelativo y cognomento de esta ó la otra singularidad de la voz, de la persona, ó de
+algún dote particular de la figura ó condición. Fuera más fácil pintar los matices encontrados y caprichosos del prado más variado y florido
+por el mes de Mayo , y sujetar á cálculo los innumerables cambiantes y caprichos de los cuadros, colores, adornos, festones , cenefas y
+guirnaldas , que se ven en la cámara moviente del caleidoscopio , que dibujar uno por uno los trajes, disfraces, vestimentas, arreos, capas,
+tocados y cataduras de todo linaje y laya que allí se parecían. Es cierto que si se aparta este ó 272 ESCENAS ANDALUZAS. aquel vestido de
+majeza y boato como el que hemos bosquejado , todo lo demás más requería el pincel picaresco de Velázquez , Goya y Alenza, que no las tintas
+y toques delicados de Murillo, Morales y Madrazo , si es que se habían de representar con toda su desmalazada y truhanesca propiedad. Allí
+se veía la sotana y el manteo sacristanesco y estudiantil trasformados en chupa, manta y en capotillo alicortado: acá el dormán y ferreruelo
+de húsar convertido en pelliza de algún pillo del matadero : á este lado el vestido corto de campo en contraste con uniformes de todo género
+, de todas armas y de todo regimiento , si bien de diverso corte y de encontrados colores, conformes, sin embargo, en ofrecer á la vista un
+aspecto venerable de veteranos é inválidos, con esta y la otra amputación honrosa del faldón, de las mangas y del collarín. Allí se miraban
+descubiertas las cabezas ó ceñidas sólo con el lazo y nudo de pañuelos y tocas de todos colores; por acá se veían los castoreños y calañeses
+del picador ó del hombre del camino; por acullá la montera alta y manchega ó la de caireles y arramales; á esta mano el sombrerín alto y de
+copa ; por la otra el estache feo y sin adornos ; por aquí y por allí el sombrero faldudo , ya tendido y á la chamberga , ya apuntados y de
+tricornio, de todo corte y de toda buena y mala estampa. Al ver tal diASAMBLEA GENERAL. 273 versidad y taracea de figuras y colores, sin
+estar más en la mano , se venía á la memoria aquella copla preliminar que sirve de introito é introducción á todo cantar y baile gitano, que
+dice: La capa del estudiante Parece un jardín de flores , Toda llena de remiendos De diferentes colores. En el cuartel y andanada femenil la
+variedad era menos desconforme, ajustándose en gran parte á la pauta general y recibida de la belleza, y si acaso algo pudiera encontrarse
+en él de extraño y peregrino , aumentaba á lo picante y curioso del cuadro. Cuatro matronas vistosamente vestidas y en años treintenas,
+cuando más, eran como las capitanas de aquel escuadrón mujeril. María de las Nieves, Tránsito, la Accidentes y Entrecejos se miraban de
+primera , dirigiendo con la vista (á par de ojos por barba, negros como la endrina) las hileras de gitanillas y muchachas bailantes y
+cantadoras que se agolpaban en su derredor con los palillos entre los dedos , con muchas flores en la cabeza , el canto y la sonrisa en los
+labios , el primor de la danza en los pies , y los movimientos y los pecados mortales todos en el talle y la cintura. Allí se miraban
+Perlerina , Suspiros, la Tirana, Remates, Encanta-glorias, Paraísos, Terciopelos, - VI - 18 274 ESCENAS ANDALUZAS. Trini , Pespuntes y
+veinte más famosas por su canto y sus gorjeos, mientras acá se re vibraban en los asientos ó se columpiaban saltando en el terrizo , la
+Triscante , Saltitos , Tres-golpes , Saleros, Corpinos, Zaranda, Serení, Vendavales y Culebrita , la Rigorosa , y muchas otras mentadas y
+nombradas en la ancha Andalucía por su gracia y donaire en los bailes de la tierra. Fuera imposible dar cuenta cumplida y hacer retrato
+perfecto de cuantas y tantas cosas buenas y apetitosas como en aquellas mujeres se miraba. Bastará decir, en cuanto á los vestidos , que
+todos los cambiantes del iris se empleaban en su textura y matiz ; en cuanto á las figuras , que el negro más de ébano campeaba en las
+trenzas, en las cejas y en las pestañas de aquellas morenas y serranas ; que la grandeza se admiraba sólo en los ojos y lo breve y recogido
+en tres cosas diversas ; á saber : la boca , el talle y el pie , sin meternos nosotros en más honduras y curiosidades. Muchos ramilletes en
+la cabeza y en el regazo , mucho aseo en la persona y calzado, y mucho derrame de gracia, donaire y sal por todas partes completaban el
+conjunto personal y colectivo de toda aquella grey y comitiva , capaz por sí sola de poner en la anarquía más completa á los penitentes de
+la Tebaida, y de provocar Jas peticiones más extrañas en el Sínodo y Concilio más ascético y venerable. ASAMBLEA GENERAL. 275 Todo aquel
+concurso en plena audiencia y conclave solemne, como estaba , bien daba á entender, por su gesto y frases sueltas que aquí y allí se oían,
+que alguna ocasión alta y de empeño era causa del consistorio , y que algo de grande y de estruendoso había de sobrevenir. Poco se tardó
+para abrirse de par en par las ansiadas puertas de aquel misterio. Fué el caso que dando para señal, con airoso blandir del brazo, un
+estallido con la tralla, que asordó las orejas, el zagal Pingano , famoso entre toda la gente de galeras y calesines , y que hacía funciones
+de ayudante , callaron todos , y levantándose el Planeta, requiriendo antes el sombrero, llamándoselo á los ojos, y pasando y repasando la
+mano derecha á rodo y contrapelo por los morros, como para abrir camino á sus palabras y elocuencia , dirigió al auditorio estas ó muy
+parecidas palabras: — Gente buena, y no digo más : ello es que digo , como iba diciendo , que lo que aquí nos trae es eso mismo que todos
+decimos : que lo rico y bueno de todo ello es uno propio, ya venga del Poniente , ya de la banda de Levante; y no hay más que decir, que si
+lo legítimo y de buena cepa se separó y dispersó y anda por el mundo , Undehel los junta, y amanoja cada, como y conforme quiere. Y por eso
+mismito está de cuerpo presente en la ciudad de Madrid 276 ESCENAS ANDALUZAS. (que es más allá de Ronda) una bailadora Ninplus-uJha , que es
+de los nuestros y nuestra propia calidad y prosapia en todo su dnipillo y en toda su ánima, sin dudar en ello, y á declararlo así y á
+tenerlo por firme y valedero nos vemos achantados y juntos aquí para lihanarlo y escriturarlo en forma : ¡ Tropa de acá ! ¡ tropa de allá!
+¡gatería de todas partes! (dijo volviéndose á uno y otro lado) : ¿os sabe y os acondiciona bien tal manifactura? ¡ ChacMpé!, gritaron los
+unos : / Oiie si-qué /, dijeron otros: «¡Bien nos sabe!,» exclamaron aquellos , y por doquiera resonaron y se notaron las muestras más
+inequívocas del común asentimiento. — Pues entonces (prosiguió el Planeta), que D. Poyato haga de su mano, y que menee el oficio. Al oir
+esto , todos volvieron los ojos á cierto paraje del patio , en donde el concurso más en pina y de montón parecía , y vieron enarbolarse ,
+izarse y enastarse en alto una efigie magra, flaca, de muy cerca de seis pies de talla, que presentaba al público una cara inexplicable de
+malignidad y burlonería , confundiéndose en ella lo sarcástico y lo truhán con los rasgos más finos de la inteligencia y con cierto gesto de
+bondad dulzaina y socarrona. El tal personaje era como hasta de sesenta años : lo enflautado y ASAMBLEA GENERAL. 277 lo encanutado de su
+figura y el amojamamiento de sus carnes daban mayor apariencia á lo mayúsculo y encaramado de su estatura ; y como los brazos eran tan
+descarnados y las piernas tan prolijas y largas , cuantos movimientos marcaba y señalaba , hacían recordar al punto el continente y el
+talante de los gerbos del Retiro, siempre que marchan , se mueven y revuelven. D. Poyato se miraba casi calvo , y á remediar la desnudez del
+colodrillo subían, como en red artísticamente entretejida , los tufos descompuestos y prolongados y canos que entapizaban todavía la parte
+inferior de la cabeza, sujetándose los cabos de esta red por un mordente ó peinecillo de hueso negro en lo alto , para cobijar y alfombrar
+el colodro, los temporales y la frente. El traje que llevaba este varón insigne era una casaca que había sido negra , pero que el tiempo ,
+único tinte que tiene imperio sobre tal color , la había trasformado en mezclilla de mala especie. El corte era redondo, y en su prístino
+estado debió ser prenda de algún fiel de fechos, médico ó alguacil mayor. Las mangas deshermanaban del cuerpo , y lo accesorio no era de la
+naturaleza de lo principal. Por ello, el manguil derecho era azul y muy holgado y ancho , al paso que el siniestro, que hubo de ser muy
+angosto y de cerbatana desde su primer 27B ESCENAS ANDALUZAS. engendro y nacimiento , para que pudiera prestar servicio, estaba abierto por
+las costuras, dando así entrada al brazo. La manga quedaba así en bandola, corneando de una parte á otra á modo de manípulo, y como los
+aforros eran encarnados, siempre que se movía el brazo guadañil de D. Poyato , semejaba un banderol de vigía que daba señales y consignas.
+Los calzones habían sido también negros y ahora incalificables , sujetos por su hebilla ferruginosa á las rodillas y encabestrándose allí
+con dos medias de estambre negro, con sus correspondientes marras , puntos y carreras, que dejaban entrever una piel curtida y denegrida,
+que valiera veinte pesos para cubiertas y tapas de algún libro becerro de ayuntamiento. Los zapatos estaban en toda regla , siendo de notar
+sólo cierta agradable variedad , pues éste era chato y romo con hebilla clerical, y aquél de larga punta á la inglesa , con moños ajados de
+ribete. El sombrero era una alhaja : al principio se engendró para un juez de Audiencia de grado de Sevilla ; después lo heredó un
+capigorrón de la iglesia de San Llórente; luego pasó á ser prenda de un alguacil de juzgado ; de aquí á formar parte de la guardarropía del
+teatro , en donde diariamente tomaba parte en la representación, ya de El Vinatero de Madrid, ya de El Leñador escocés ; ora en los
+entremeses del teatro antiguo , ora en los saineASAMBLEA GENERAL. 279 tes de Castillo y de D. Ramón de la Cruz. De la guardarropía fué de
+donde D. Poyato hubo y adquirió aquel venerable sombrero , que le hermoseaba, poniendo cima y remate á su figura peregrina. Siempre que en
+algún concurso se levantaba D. Poyato de su asiento , temeroso él mismo de desplegarse al pronto y de antubión encaramando su prolongada
+estatura , con susto y sobresalto de los espectadores , lo ensayaba poco á poco y gradualmente , manteniendo inclinada la parte superior del
+cuerpo y recogidas en dos dobleces las dos prolongas de sus descarnadas piernas. Por lo mismo, al levantarse y tomar la palabra en este
+trance solemne , dibujaba con su persona y con bastante corrección la figura Z. Se quitó, pues, el sombrero con las cinco tenazas de la
+siniestra mano , descomponiendo al saludo los mal avenidos y compaginados cabellos del colodrillo , cayendo sobre la oreja derecha unos
+aladares canos que comenzaron á guardar compasillo con los movimientos y accidentes de la cabeza , y á caminar de acuerdo con la hopalanda
+volante del manguil siniestro. D. Poyato, con el sombrero en la mano, paseó un saludo asaz cortés y comedido por todos los cuatro vientos
+cardinales del auditorio, y su boca, que era ni pizca más ni pizca menos que las que el Sr. Haya nos presenta en 28o ESCENAS ANDALUZAS. las
+láminas del país de las monas ó los viajes de Wanton , demostraba con sonrisa perenne é inefable la dentadura almenada , con que de verde,
+gualda y negro se guarnecía. Con efecto: aquel buen amigo pretendía, con su gesto benévolo y su ademán humilde , captarse el asentimiento y
+buena voluntad de la asamblea. Según el agrado con que todos le miraban y contemplaban, fácil fué conocer el buen logro de sus deseos y el
+interés que inspiraba , por lo que el presunto orador ó prolocutor, más animado ya, y enderezando un tanto la curvatura de sus espaldas, y
+modulando la boca de esta y la otra manera, como herramienta que se requiere y ensaya para usar de ella en el trance inmediato y próximo,
+comenzó así á parlar, con voz cascadilla, pero penetrante y muy inteligible: —Infierno de hombres y gloria de mujeres: ¿queréis, deseáis y
+se os parece y antoja bien que se relate y lea el dicumento en cuistión , por vuestro Coronista en forma y Faraute en ejercicio , dignidades
+ambas que en indivisible diptongo se juntan y confunden , enlazan y matrimonian en esta humilde persona? — ¡Que se deletree y decore; que se
+relate, lea y relea, con todos sus tildes, puntos y comas! — gritó á un tiempo toda aquella gatería. — Pues SI así es (dijo D. Poyato) ,
+allá va eso. Y poniéndose el sombrero pando con aire ASAMBLEA GENERAL. 28 I algún tanto soldadesco , echó mano al propio tiempo al bolsillo
+hondón de la casaca , y sacó una cartera de á folio, algo mugrienta y aforrada en badana negra, leyéndose en el tejolete del tomo , en letra
+asaz curiosa y clara, estas palabras ; Historia del Marques de Mantua y de los Doce Pares. D. Poyato abrió el cartapacio por lugar y
+registro determinado , y sobre papel de á todo folio , algo moreno y muy semejante al de saetía, escrito en caracteres bastardos y con mucho
+de rasgueo , lazos y ringorrangos , comenzó á leer de esta manera , paseando de tiempo en tiempo la cabeza , derramando la vista sobre el
+auditorio, y llevando el compás con la mano izquierda, puesta en acto de doctor sustentante que argumenta ó distingue , mano acompañada
+inseparablemente del susodicho brazo , á quien seguía tan de cerca aquel manguil abierto y hopalandero: iiCarta de vecindad y alhalá de
+naturalización Trianesca que en son de Real Ejecutoria, firme y valedera y en favor y gracia de cierta bailadora, que se pinta sola por alto
+y por bajo en la ciudad del Olén-del-0 clave (Madrid), ha librado y despachado el conclave, una, dos y tres veces respitable, de la gente
+legítima , buena y rigular , grandes y chicos , granados y menudos , ellas y ellos , cantadores y cantadoras , convocados para el caso en
+lugar aparente y mediando las ceremonias , chasca, utensilios y boato 282 ESCENAS ANDALUZAS. que en tanta y tal solemnidad es requerihle y
+precisa : Alención y sonsoniche: ))Estando en los estrados de costumbre, juntos en uno, en consejo abierto, convocado á son de campana y
+jarro tañido , en día diputado y señalado para el caso , según es antiguo fuero y usanza en el pueblo y república de los hombres de verdad y
+mujeres de carne y hueso, tacto y contacto : puesto por cabecera y presidencia, en lugar de privilegio, el Sr. Planeta, Conde y Príncipe de
+la Cofradía , Rey de los dos polos , é imperante en los calis de Sesé , acompañado y rodeado de todos sus chambelanes, senescales ,
+maestresalas , mayordomos , escuderos , gentiles-hombres y demás tropa y gavilla, y puesto todo á punto, é instruidos y bien cerciorados de
+lo que se trata, y con asesoramiento de personas de ciencia y conciencia , larga vida, mucho visto, más oído y aprendido, de muchas entradas
+y salidas , y de infinittid de noticias, historias, casos y sucedidos , todos con su propia boca dijeron : que se les ha hecho buena y
+circunstanciada relación , leal , legítima y de á ojos vistas y de innegable certinidad, sin más dudar en ello , por viandantes ,
+peregrinos, pasajeros , gente que va y viene , que oye , escucha y entiende , peritos en la materia y rematados en el arte , de haber
+aparecido en los Madriles del Rey cierta bailadora hija del aire , nieASAMBLEA GENERAL. 283 tezuela del fuego, mapa del mundo, crema del
+licor , flor de la canela y remate de lo bueno, que por alto y por bajo , por liso y raso , por menudo y repicado , por lo cabriolín y
+trenzadillo y por los qu'iebres y requiebres , provocaciones y tentaciones de su cuerpecillo y cintura, es maravilla de la naturaleza ,
+asombro de los nacidos , estimulante de la vida , y sabroso mortificante de la carne , que vuela sin plumas, que quema sin candela, que
+aparece y desaparece ligera como el pensamiento, triscadora , impalpable , aérea , divina , celestial , etc. ))Y dichos señores, no
+dejándose llevar de voces vanas , ni de pronto y súpito , antes bien dando tiempo al tiempo , consultando , interrogando é inquiriendo según
+la importancia del caso requiere , siempre salía y remanecía lo mismo, pintiparado, á saber : que la dicha bailadora era cosa rica y grande;
+y no contentos con ello, nombraron personas diputadas y señaladas de su seno y grey , para que se llevasen ellas á sí mismas , y en brazos ó
+en piernas se trasportasen y porteasen al sitio y lugar en donde se parecía y mostraba tanta maravilla , para que dieran informe por escrito
+y de palabra de lo que viesen y entendiesen , resultando de todo mayor canonización , gloria y edificación ; por todo lo cual , mirando ,
+considerando y contem284 ESCENAS ANDALUZAS. piando esto, aquello, lo otro y lo de más allá, dichos señores dijeron: ))Que por cuanto dicha
+bailadora tiene la estampa y el corte legítimo de la tierra , retrepada y echada atrás, con sus debidos dares y tomares, y sus altibajos
+correspondientes en el cuerpeci11o, cinturilla de anillo, pie de relicario, pantorrilla de gran catedral, y de allí á los cielos, y á que
+los brazos son, si los despliega, las alas en la paloma, y si los enarca , las armas del dios Cupido; el pecho, búcaro de claveles, y el
+cuello y la cabeza, como los de la garza, si mira al sol y luego á la tierra ; atendiendo á que mide el suelo y hiende el aire con la
+majestad de corregidora, la gracia y la sabiduría de la Gitanilla de Menfis ; á que suena y tañe, pica y repica los palillos con rigor y
+brío, salero y compás, como bailadora deputada de rifas y festejos ; á que lleva y trae el mundillo con vendaval y riguridades, con sus
+correspondientes temblores, moHnete, estremecimientos y serenidades ; á que da el paseo y hace la procesión con el boato y la misma gala que
+la Jura del Rey y la festividad del Corpus Christi; á que sube y baja su zaranda como Dios manda, pidiendo á voz en grito harina y mohína
+para su zarandillo y cedazo; á que se coge y encoge, dilata y desliza como anguila en el agua : teniendo en cuenta su manera de navegar y
+tomar y soltar rizos, que se empavesa ASAMBLEA GENERAL. 285 y arrisca, echando juanetes y escandalosa, con flámulas y gallardetes,
+llegándose hasta los cielos, amainando y arriando de súpito, quedando en facha , desafiando con bandera de guerra potentados de la tierra y
+de los mares ; considerando que aquel braceo es de todo recibo, como de jardinera que coge rosas y flores, ó gitanilla que lucha y baila con
+su propia sombra ; mirando muy en ello aquellos disparos y estalles de pies, que no los alcanzan los ojos, ni puede divisarlos el
+pensamiento del alma ; á que con los susodichos pies escribe en el aire y pinta en la misma luz , tirándolos como cosilla perdida hacia los
+cuatro ángulos de la tierra , trayéndolos empero á su voluntad, como rayos que tiene Undehel en la mano, á su verdadero centro y asiento
+debido ; á que los juega y esgrime como maestro de espada prieta , que los escarcea y engaratusa , los baraja , vibra y ondea como el
+escardillo y sus resplandores en la pared ; á que los teje y trenza como los bolillos en manos de la encajera ; á que fija el uno en la
+tierra tan firme cuanto el polo antartico , levanta el otro y se hace chapitel de torre que el viento revuelve ó lo recoge, y se convierte
+en el pájaro que hace la letra Y, ó lo extiende y se hace reloj que señala desde las seis á las siete, y, en fin, á que los bate y desplega
+como sus alas las aves y las mariposas, y su abanico las mozuelas y las viu286 ESCENAS ANDALUZAS. das; contemplando que en todos los
+trances, pasos y accidentes del baile pone cuanto condimento y especias son convinientes, sin omitir el comino y la alcarabea ; á que toma
+tierra con gracia y aseo ; á que es pernera, chazadora, galopante y lomo levantado ; á que lleva los jaeces con rumbo, y á que todos los
+arreos los sacude con gala y aire , dejando ver mucho y adivinar más : dichos altos señores y atemorizadores de hombres fallaron en toda
+regla que debían declarar y declararon á la referida bailadora, mujer legítima de la tierra , serrana líquida y trianera apurada por todos
+cuatro costados , y que por tal la señalan y fallan una , dos y tres YQCQS y las demás necesarias en derecho , sin que nadie pueda venir en
+contrario , y que por lo mismo se la inscriba en el número de las primeras y decuriones de la Hermandad , señalándosele aposento en el
+barrio de Triana como feligresa y colegiala , y haciéndosele ya repartimiento de sal por su derecho de vecindaje ; entendiéndose que este
+repartimiento de sal no es el que pagan los Romanes de Sesé por firman del capataz Mon , sino que es el donativo de sandunga y salero que
+dan diariamente al mundo las mujeres de nuestro bando , para que se rocíe por todas partes y no mueran de desaborimiento los hombres, y que
+á ésta se la cargue la mano, que tiene mina de sales, y si da mucha, más ASAMBLEA GENERAL. 287 le queda ; se declara asimesmo que su
+personilla es la estampa de lo bueno, y cortada de molde para la historia de nuestros bailes , y que ni pizca más ni pizca menos fuera tan
+de recibo cuanto al presente lo es en propia esencia y potencia ; que las vueltas , revueltas y mudanzas que finge , las carrerillas que
+hace , los encuentros y golpes que da y las suertes que saca, es que lo pinta soberanamente. Y se declara que de cintura á la zaga es la
+reina de todos los movimientos. Se declara también que, cual ninguna, pinta la Chacona y la Gambada, las campanelas y la Gallarda, y que el
+Vigía de Cádiz no tiene más señales ni las levanta más en alto que ella los pemiles y pinreles; que si mata la araña con todo conocimiento y
+tilín, con gran primor y aseo, y valiéndose de la punta, luego con el calcaño desmenuza el mundo y trocara en cibera los perdigones; que
+hace el bien parado, y que juega á guardas y metedores como nadie ; que finge el capeo con el trapo de sus sayas; que gallea, cita al
+torillo, entra y sale en jurisdicción, pone arponcillos siempre rematando y sin enfi-ontilarse ni quedando en embroque, sino cuando lo
+quiere y es su gusto; que llama los poUitos como la clueca moñona, que llamaba uno y salían veinte.» — Y yo cacareando (añadió entre
+renglones el Sr. Poyato, dando á su gesto, siempre en sonrisa. 288 ESCENAS ANDALUZAS. cierto gracejo de endiablada galantería, paseando de
+nuevo la vista por todo el concurso, como pidiendo venia y asentimiento) : y yo cacareando,— repitió relamiéndose. Pero considerando que tal
+exclamación no concordaba bien con la autoridad y severidad del acto, apagó el resplandor de regocijo lascivo que asomaba en su rostro, y
+prosiguió al momento, alzando la voz para hacer olvidar su desmán : «Y se declara asimismo que da las pavitas de Roma como paje de Cardenal
+; que su paso es callado, corto, cuco y cortés, pulido, prusiano, perdido y puntero, según y conforme es útil y se necesita al caso ; que su
+cuerpecillo es tunante , picarillo , muy pitero y con mucho gancho en la retrechería ; que en el cuneo parece que va al calacuerda, y que es
+sonsacador, provocativo, cudicioso y con mucha jim-^a de chupe ; que hace la tijera con soberano poder, como en flóMca de cravos y capaz de
+cortar á cercén la cabeza de una criatura , y esto aunque tenga turbante ; que tiene el mareo muy suave , y que no hay más que tenderle la
+manta; y por final y postre, se afirma , falla, sentencia y ratifica que en la sota de bastos es para matarla , y que en el remangue parece
+la Ríal de España que iza bandera ; que en la culebrita y sierpe enreda y ciñe al prójimo por la cinturilla arriba con los huesecillos y
+coyunturas, y que si se regocija y rebuASAMBLEA GENERAL. 289 lie y toca á aleluya, parece sábado de gloria que hará repicar todos los
+campanarios del mundito y disparar todas las baterías del sentiiiiido. ))Se le previene á la dicha bailadora que de hoy más se tenga por tal
+serrana líquida y trianera recocida , haciéndose guardar las franquezas y privilegios de tal, sin sufrir cosa en contrario, mirándose
+c^bligada á vestir siempre saya corta, justillo ceñido y mantellina blanca ó negra, cogida por la oreja con aire recio y de desenfado: se le
+advierte que ha de confirmarse el nombre, tomando el de Malcna , Lola , CurriUa , Trini, Carmela ü otro por el estilo de nuestra propia
+cosecha y trapío, calendario y ahninaquey martihgio , pues el de Virginia es de mal agüero y siempre acaba en mal ,^ amonestándola que si
+toma D. Cuyo no se llame Pablo , que suena á bobón y para poco , sino que se nombre Paco, Goro , el Chano, Jusepón, Tóbalo í\ otro así, que
+con los de esta laya podrá accidentarse , pero nunca ahogarse : se la hará entender que por su buen derecho , propia autoridad y saludable
+efecto de esta declaración , puede andar y campar sola por toda la jurisdicción de Sevilla , entrando como ama y saliendo como Reina en
+Torreblanca, venta de Eritaña, Macarena, Tomares y demás sitios famosos de este cerco de tierra, recibiendo agasajos, tomando yantares y
+desperdiciando bebía y licores , sin estar obligada á - VI - 19 290 ESCENAS ANDALUZAS. pago alguno de hostelaje, pea^je y pontazgo, haciendo
+sobrada satisfacción con echar dos riaks de sus movimientos , si es que se los piden y ella viene en ello por voluntariedad de su gustito ;
+que tal ha sido , es y será siempre el privilegio y juro que en esta banda tienen los cuerpecillos buenos y recocidos. Cuando vaya á
+Mairena, Roció y feria de Santiponce, será la primera en romper el baile, y será llevada y traída en las carretas endoseladas al lado de la
+médica y de la Mayordoma de la Hermandad ; se pregonará y hará entender á todo hombre de camino, ya vaya franco ó ya de carguío , que la dé
+grupas siempre que las pida, llevándola como en urna y bajo dosel adonde ella quiera y señale ; pagándola el gasto, y siempre con mucho
+miramiento y muchísimo aquel , sin atropellarse en nada , y siempre por la buena ; y si ella observa mano oculta y mar de fondo , que largue
+un bofetón de categoría y arremeta á la cara trayéndose leña entre las manos, y siga el camino, que si el terremoto arrecia y ella dice
+¡favor á Carmela!, las aristas del campo se trocarán en jaurías de hombres como erizos , que la harán más sigura que en el Consistorio. Y se
+la amonesta que componga la boca en esto del habla , que por las malas compañas en que ha andado de gringos y de gabachos, suele tropezar y
+salen á medio bautizar las palabrillas ; y para que en ASAMBLEA GENERAL. 29I esto entre en ringla y pauta , se da comisión en forma al
+Solitario para que la arregle y concuerde la lengua como en tales casos acontece , encargándole al delegado que la ejercite y adiestre en la
+acentuación de la jota y en la pronunciación de aquellas palabras mayúsculas que son la llave maestra del idioma : que en desempeñar su
+comisión con buen fruto y lucimiento , adelantará en merecimientos mucho el delegado y se le tendrá en cuenta , y esto aparte de los
+emolumentos, gajes y adehalas personales que ella quiera satisfacer hecho el ajuste cuerpo á cuerpo, sin mediar chalán ni corredor. Y,
+últimamente, se manda que de esta ejecutoria y albalá de fallo definitivo, se saquen copias y testimonios, derramándolas por el universo
+mundo para edificación de los nacidos y cudicia de aquellos y aquellas que tengan buena sangre y quieran venirse á nuestra banda. Y se
+enviarán copias en pergamino á nuestros hermanillos de Xerez , los Puertos 5 Utrera y Cádiz , Córdoba , Málaga y Ronda, para que al propio
+tiempo de hacerse en la materia y de curtirse , la archiven en lugar correspondiente, poniéndolas siempre á salvo de las garfias de los
+señores de la Amortización, por si viene chubasco de supresiones , desarmes y esas cosas que andan. En fuerza de lo cual así lo dijeron y
+firmó el que supo en la ciudad de Sevilla, orillita del río, víspera de la Señora Santa 292 ESCENAS ANDALUZAS. Ana, de todo lo cual (y se
+destocó de nuevo el Sr. Poyato con aire de sumisión) yo el Secretario de esta Gobernación y de esta cámara doy fe.» — Caterva de hombres y
+colmenilla de mujeres (dijo levantándose el Planeta mirando á todas partes): ¿os parece bien la relación y letra menuda del Faraute Poyato ,
+y si así es , admitís y tenéis por vuestra , para defenderla y matarse por ella como lobos rabiosos, á esa Pan de Cielo, antes Virginia y
+ahora llamada por nuestra confirmación y potestad buena y rebuena , la rubi11a Carmela? — ¡Aprobado, y admitida y bautizada! (gritaron á una
+voz en diversas entonaciones las muchas y diversas gentes de aquella admirable grey.) Todo aprobado , y más firme (añadieron) que las
+murallas de Cádiz y el Peñón de Gibraltar. Entonces el Sr. Planeta dijo : — Pues si así es, allá va mi firma. Y metiendo mano á la
+faltriquera del calzón, sacó una tabletilla con mango de hueso, en la que de estampilla y de manera inversa había esculpido el nombre del
+presidente el hábil punzón y escoplo del carretero Penantes, muy ducho y perito en escribir, y, sobre todo, muy variado. En las nueve letras
+de la palabra el Planeta se encontraban seis caracteres diversos, y los que eran de la propia laya tenían la amena variedad ASAMBLEA
+GENKRAL. 293 deser los unos minúsculos y los otros versales. El presidente sacó, en efecto, su sello, y con ademán de importancia y
+autorizado, lo cubrió de tinta, estampándolo en seguida en el papel, que reprodujo la firma el Planeta, cuya estampilla contempló con
+indecible placer por un instante aquel diestro pendolista. Después añadió : — Tropa: llegad, jurad al uso del día, y firmad, que asi
+ganaréis la vida. Y así fué, que todos iban llegando y estampaban con mano ministerial, por lo vacilante, tales figuras y visiones, que á
+poco parecía el papel traslado fiel del arca de Noé, ó trasunto de un cuadro de las tentaciones de San Antonio. En tanto , cierto agradable
+bullicio y cierto sonoroso estruendo se^ parecía y oía por todas partes, y era que la orquesta se preparaba y el banquete no estaba lejos.
+En efecto : al lado de la vihuela maestra se iban colocando otras guitarras de menos alcance , una tiorba con teclado corrido, dos
+bandurrias y un discante de pluma, todo punteado y rajado por manos diestras é incansables por extremo. Dos muchachos manejaban los
+platillos engendrados con sendas planchas de veloneros ; y un chicuchín que fué un tiempo de la banda del regimiento de Ecija, y dando el
+tin-tan con la ayuda de cierto antiguo tamborilero de los batallones de Marina, ponían la corona al instrumental. Por el otro lado se 294
+ESCENAS ANDALUZAS. estremecían platos y se trasegaban líquidos , se encendían las candilejas y faroles, y se quemaban candeladas y hogueras
+de San Juan. En algunas de éstas, sobre trébedes de hierro y en anafes muy pintados, se levantaba el goloso aparato de los pestiños,
+borrachuelos y buñuelos, viéndose aquí hervir el aceite como si fuese oro líquido, saltar y estallar allí la masa somorgujándose y bañándose
+después por los estanques de miel viva y rubia, y que todo después, en salvilla rústica, pero limpia, sevillana, iba á llenar los ámbitos de
+la mesa. En esta se descobijaban y desmonteraban los hondos platos y dilatadas fuentes, que ofrecían de pronto, ora altos rimeros de
+pescados fritos, rubios como las candelas, los albures, las bogas, las lisas, las pescadillas y el abadejo, ora anchos mares de salsas
+apetitosas, en donde misteriosamente se embozaban los menudillos, la uña de vaca y de carnero, los tasajos de carne, los trozos de sollo y
+de pescada, y los restos de muchos habitadores de los gallineros y vivares. El tomate y el pimiento ocupaban lugar de privilegio,
+mostrándose, no en coalición mentida, sino en confederación y maridaje firme, perenne y sabroso con las entrañuelas de las aves, embutidos
+de sangre, y en frescas ensaladasy gazpachos, que eran como el rocío y lluvia bonancible de aquella zona tórrida de bebidas y de manjares.
+Los mariscos eran ASAiMBLEA GENERAL. 295 innumerables, pues además de varios guisos de ostiones, burgados, cañadillas y coquinas del
+morcillón, almejas y de la lapa, hechos y preparados según el recetario de Pedro de la Cambra, habían llegado por el vapor, y se mostraban
+allí, con su capa de grana, grandes escuadrones de cangrejos, bocas de la Isla, langostines y camarones, gran cuantía de conchas,
+caracolillos, büzanos, centollas y otra porción de llamativos y poderosos conjuros para alejar el agua y acercar el vino. En cuanto á
+postres, frutas, golosinas y chucherías, el abastecimiento no era menor. A este costado se levantaba, como el balerío de las baterías de
+Matagorda, la pirámide de melones de Copero y sandías de Q.uijano; éstas derramando púrpura, y almíbar destilando aquéllos. Al otro,
+resplandecían en anchas canastas de caña y sauce altos montes de naranjas de los Remedios y Ranillas, ó perfumaban el aire las limas
+acimbogas, cidras y limones, mientras que en azafates de juncos , diestramente pintados y aunados los colores, se dejaban ver la guinda y
+garrafales de la Serranía, los damascos y albarillos de Aracena, las cermeñas y perillas de olor y la damascena, la claudia, la zaragocí, la
+imperial y los cascabelillos de los jardines y vergeles del paraíso de Andalucía. Los confites, alegrías, roscos y polvorones de Morón se
+mostraban en un casillero muy pintado y adornado 296 ESCENAS ANDALUZAS. con papel de colores, brindando con cien géneros de frutas bañadas y
+garapiñadas, formando pareja con mucha especie de turrón de diversas castas y traza distinta , y con melcocha, mostachón, almendrados,
+melindres y merengues. La alcorza, el alajú y alfajor, entre pañizuelos blancos y en canastillos muy lindos, provocaban mucho el gusto por
+su golosa apariencia, que cautivaba los ojos al dejarse ver entre hostias blanquísimas de masa, tomando varia traza y figura, como sierpes,
+ruedas, roscas, espirales y otros caprichos, objetos y baratijas. Blanca mesa, limpia como un ara, que se parecía cual mostrador delante de
+aquel armadijo, brindaba, para irritar la sed en diversos calibres, copiosa munición de anises y grajea de opuestos colores y matices. En
+este género era de contemplar también y muy de ver, grueso pertrecho de azúcar rosada que se ofrecía por todas partes bajo la varia forma y
+nomenclatura de hielos, panales, bolados y azucarillos, que hacían mejor todavía y recomendaban más el agua cristalina pura y delgadísima de
+Tomares que se refrescaba al oreo del aire en los búcaros y alcarrazas, ó que se ofrecía en el lujoso aparato de dos ó tres aguaduchos que,
+ya iluminados y resplandecientes, adornaban todo aquel ámbito y cerco. La fiesta, el baile, los cantares y el bateo, todo tuvo principio al
+mismo punto, y el que ahora cantaba ASAMBLEA GENERAL. 297 es que ya hubo de bailar , y se preparaba para dar en la despensa y bastimento
+como en real de enemigos, y vice versa, y todos así. El alboroto y algazara cundió por todas partes como pronunciamiento bien motivado, y
+los vivas, y las salvas, y el repique de los panderos y sonajas, y el trino de la prima y el discante, y el eco y dejo de los bordones, y
+los motes, los estribillos y las coplas, no dejaban vacío en el aire ni descanso á los oídos. De tiempo en tiempo se escuchaban estas
+palabras : ¡Bien venida sea la flor de la gracia! ¡Viva la rubia Carmela! ¡Ya es nuestra^ como la carnecilla de nuestros huesos! ¡Hagámosla
+la Emperadora del aire y Condesa de toda esta tierra! La zambra en tal punto, se dejó entrar por las puertas del zaguán cierto pajecillo de
+pocos años, si de muchos harapos, y que si no mostraba gran riqueza en ellas, llamaba la atención por lo natural y fresco de sus libreas,
+que casi eran todas de cuero y carne, á pique siempre en sus movimientos de brotar y rebosar la ejecutoria de su sexo. El tal perillán,
+dando una vuelta sobre un pie como para jugar á la coxcojita, y teniendo presente sin duda lo del romance en quintillas de Moratin : Hincó
+la rodilla y dijo , — Si de aquí y de allá se ha congregado la 298 ESCENAS ANDALUZAS. gente de prosapia para coronar á la perla bailadora,
+¿se le antoja también á este conclave que arriben, vengan y lleguen de Cádiz y allende el mar, no la estrella de guía, ni los tres Reyes
+Magos, sino la estrella de las gitanas y los Magos y Reyes de los movimientos y circunstancias, para traer su feudo y tributo de adoraciones
+y contentamientos al caso que aquí se constituye? La caterva iba, sin dudaren ello, á dar su asentimiento por los diversos diapasones que ya
+conocemos, cuando D. Poyato, emprolongándose desde su asiento y poniendo en feria de nuevo su figura, dijo : — ; Pues no han de entrar ! Y
+pido y suplico que se nombre comitiva y acompañamiento de buena acogida y recibir : que ella es, sin poder ser otra, la Dolores y su
+comparsa de Espeletilla, Enriquillo, el Granadino, la Mosca y demás zarandajas. — ¡Pues que entren! — dijeron todos Y entrando que entraron,
+se dejó ver de capitana y adalid la muchacha anunciada por D. Poyato : y en verdad que era ella un tipo acabado de su raza y su país. Bella
+y gentil en la persona, era su color soberanamente bronceado, y negros los ojos y rasgados con muchísima intención y fuego; el pelo no hay
+que mentarlo, negro también como el cuervo, y, como zíngaro, seguido y flácido ; la boca albeando con una dentadura ASAMBLEA GENERAL. 299 de
+piñones blanquísimos; eí talle suelto y ágil á maravilla, y los pies de la mejor traza, así como el arranque de las piernas, que, en lo que
+dejaron ver luego sus estalles y campanelas, pregonábanse de gran morbidez y perfecto perfil. En las mudanzas y vueltas de la rondeña y
+zapateado estuvo de lo más apurado que puede verse; pero en tocando que llegaron á los éxtasis y últimos golpes de la yerha-huena , las
+seguidillas y la Tana, fué cosa para vista y admirada, que no para puesta aquí en relato. Ello es que el Planeta, el Filio y toda la
+asamblea, clamaron en unísono y conjunto : a que había mucho de novedad y no poco de excelencia en tal bailadora, todo de manera que la
+ponía y encimaba sobre cualquier encarecimiento, salvo, empero, si era en contraste con la ruhílla Carmela ^ á tal punto aclamada y admitida
+por reina del donaire y de la gentileza, y quede esto, añadieron, así sabido y asentado.» Por nuestra parte, vamos al capítulo de los
+cantares, que en esto sí que podremos adjudicarle el primer punto y merecimiento. Entre las cosas que cantó, dos de ellas sobre todo fueron
+alabadas. Erase una la Malagueña por el estilo de la Jabera, y la otra ciertas copliUas á quienes los aficionados llaman Perteneras. Cuantos
+habían oído á la Jabera, todos á una la dieron en esto el triunfo, y decían y aseI 300 ESCENAS ANDALUZAS. guraban que lo que cantó la
+gitanilla no fué la Malagueña de aquella célebre cantadora, sino otra cosa nueva con diversa entonación, con distinta caída y de mayor
+dificultad, y que por el nombre de quien con tal gracia la entonaba, pudiera llamársela Dolora. La copla tenía principio en un arranque á lo
+malagueño muy corrido y con mucho estilo , retrayéndose luego y viniendo á dar salida á las desinencias del Polo Tóbalo, con mucha hondura y
+fuerza de pecho, concluyendo con otra subida al primer entono: fué cosa que arrebató siempre que la oyó el concurso. Tocante á las Perf
+eneras, son como seguidillas que van por aire más vivo; pero la voz penetrante de la cantora dábanles una melancolía inexplicable. El tiempo
+andaba entre tanto, y el festejo se encendía cada vez más, y era que, como velada de Señora Santa Ana, todo el barrio de Triana, iluminado
+como una hoguera, cantaba, bailaba y se daba perdidamente al placer y al regocijo. La numerosa y escogida cofradía con quien también nos
+hemos contentado y regocijado nosotros, para aumentar tanto rebato y estrepitosa alegría y dilatar más la hora de vivísima algazara que
+aquella noche trae consigo siempre en Sevilla, no tuvo más que trocar el sitio de su sesión, sacándolo de la casa consabida y traspasándolo
+al ancho ámbito del Arenal y cercanos ASAMBLEA GENERAL. 3OI huertos y melonares. Allí volvió á enredarse la fiesta, el baile y los cantares,
+dando también cada uno de por sí aventajada muestra por su persona Ezpeletilla y los demás continuos y familiares de la Dolores ; sólo se
+notó que el poder central de la vihuela maestra se había debilitado mucho, puesto que aquí y allí, al son de otros instrumentos emancipados
+del centro común y en derredor de ellos, se formaban y aparecían otras ruedas y bailes, de donde se separaban en seguida otros grupos y
+corros menos numerosos, que al fin se apartaban y dividían todos en parejas silenciosas y furtivas, que iban á esperar el alba por debajo de
+los limoneros y olivares. Dejémoslas, pues, en tan beatífico estado, y digamos con el Sr. Poyato : ALLÁ VA ESO.
+```
+
+### Los muertos mandan: las ventanas leídas
+
+```text
+[9@5626] e Oriente en las escalas del Asia Menor, traficaban con Venecia, Pisa y Genova, ó pasando las columnas de Hércules sumíanse^ LOS
+MUERTOS MANDAN 9 en las brumas de los mares del Norte para llevar á Flandes y á las repúblicas anseáticas la loza de los moriscos
+valencianos, llamada mayólica por los extranjeros, á causa de su procedencia mallorquina. Esta navegación continua á través de mares
+infestados de piratas había hecho de la familia de ricos mercaderes una tribu de valerosos soldados. Los Feb
+
+[9@6843] s^ que simbolizaba las ocho bienaventuranzas, y al ser hombres capitaneaban galeras de la belicosa Orden y acababan sus días como
+ricos comendadores de Malta, contando sus proezas álos hijos de sus sobrinas y haciéndose cuidar achaques y heridas por esclavas infieles
+que vivían con ellos, á pesar del voto de castidad. Monarcas famosos, al pasar por Mallorca habían salido del alcázar de la Almudaina 10 V.
+BLASCO IBÁÑEZ para visitar á los Febrer en su palacio. Unos habían sido almirantes de las fl
+
+[26@31098] tan alegre! Lo mismo que su abuelo: decía las cosas más estupendas é increíbles con una seriedad que engañaba á las gentes. ¡Y
+ella, pobre boba que había creído tales bromas! Tal vez hasta lo del casamiento era mentira... — No, madó. Me caso con una chueta.,. Me caso
+con la hija de don Benito Valls. Para eso voy hoy á Valldemosa. La voz apagada con que hablaba Jaime, sus ojos bajos, el acento tímido con
+que susurró estas palabras, quitaron toda duda á la sirviente. Quedó ésta con la boca abierta
+
+[34@42783] as alpargatas. El pecho ocultaba sus contornos salientes bajo un mantonciilo amarillento con flores rojas. De él surgían unas
+mangas de terciopelo de distinto color que el jubón, adornadas con doble fila de botones de filigrana^ obra de los plateros chuetas. Una
+triple cadena de oro, deslumbrante y rematada por una cruz, partía su pecho, pero con eslabones tan enormes, que á no ser huecos la hubiesen
+agobiado bajo su pesadumbre. El pelo negro y brillante separábase en LOS MUERTOS MANDAN 35 dos b
+
+[57@74710] nados al «querido enfermo». Loa chicuelos de Valldemosa apedreaban á los pequeños franceses, creyéndolos moros, enemigos de Dios;
+las mujeres robaban á la madre al venderla los comestibles, y además la apodaban la Bruja. Todos hacían la cruz á estos gitanos que se
+atrevían á vivir en una celda del monasterio, cerca de los muertos, en continuo trato con el fraile fantasma que se paseaba por el claustro.
+De día, mientras descansaba el enfermo, preparaba ella el puchero y ayudaba á la sirvienta, co
+
+[67@89440] aluña y las provincias del Norte. ¡Que no la hablasen de Jaime Febrer, el antiguo marino! Ella era una verdadera hutifa7'ra, una
+defensora de la tradición, y hacía sacrificios para que España fuese gobernada por caballeros. Su primo era menos que un chueta: era un
+descamisado. Y según afirmaba la gente, á este odio de ideas iba unida la amargura por ciertas decepciones del pasado que no había podido
+olvidar. 68 V. BLASCO IBÁÑBZ Al restaurarse los Borbones, el progresista, el palatino de don Amad
+
+[92@125108] mano. En esta situación, alguien le sugirió una idea á la salida del Casino, á altas horas de la noche, en esos momentos en que
+el insomnio nervioso hace ver las cosas con una luz extraordinaria que les da distinto relieve. Don Benito Valls, el rico chueta, le quería
+mucho. Varias veces había intervenida espontáneamente en sus asuntos, librándole de inminentes peligros. Era simpatía á su persona y respeto
+á su nombre. Valls no tenía más que una heredera, y además estaba enfermo: la exuberancia p
+
+[95@128825] alls era conocido en toda Palma. Cuando tomaba asiento en la terraza de un café del Borne, formábase en torno de él apretado
+círculo de oyentes, que sonreían ante sus ademanes enérgicos y su voz ruidosa, incapaz de sonar en tonos discretos. — Yo soy chueta, ¿y
+qué?... ¡Judío de lo más judío! Todos los de mi familia procedemos de la calle. Cuando yo mandaba el Roger de Lauria, una vez que estuve en
+Argel, me detuve á la puerta de la sinagoga, y un viejo, luego de mirarme, me dijo: «Tú puedes pasar: tú eres de los nuestros.» Y yo le di
+la mano, y le contesté: «Gracias, correligionario.» Los oyentes reían, y el capitán Valls, declarando á gritos su calidad de chuela, miraba
+á todas partes como si desafiase á las casas, las personas y al alma de la isla, hostil á su raza por un odio absurdo de siglos. Su rostro
+delataba su origen. Las patillas rubias y canosas, con bigote corto, revelaban al maLOS MUERTOS MANDAN 97 riño retirado de la navegación,
+perosobre estos adornos capilares resaltaban su perfil semita, de curva y pesada nariz, su mentón saliente y unos ojos de párpados
+prolongados, con la pupila de ámbar y oro, según era la luz, y en la que flotaban algunas pintas de color de tab acó. Había navegado mucho:
+había vivido largas temporadas en
+
+[97@130410] ión y desprecio, ocultaban su origen, ó querían hacerlo olvidar con su mansedumbre. El capitán Valls aprovechaba todas las
+ocasiones para hablar de él, ostentándolo como un título de nobleza, como un reto que lanzaba á la general preocupación. — Soy judío, ¿y
+qué?... — seguía gritando — .Correligionario de Jesús, de San Pablo y otros santos, á los que se venera en los altares. Los butifarras
+hablan con orgullo de sus abuelos, que datan casi de ayer. Yo soy más noble, más antiguo. Mis ascendientes fueron los patriarcas de la
+Biblia. Luego, indignándose contra las preocupaciones que se habían ensañado en su raza, volvíase agresivo. — En España — decía gravemente —
+no hay cristiano que pueda levantar el dedo. Todos somos 7 98 V. BLASCO IBÁÑEZ nietos de judíos ó de moros. Y el que no... el que no... Aquí
+se detenía, y tras breve pausa afirmaba con resolución: — Y el que no, es nieto de fraile. En la Península no se conoce el odio tradicional
+al judío que aun separa la población de Mallorca en dos castas. Pablo Valls se enfurecía hablando de su patria. No existían en ella judíos
+de religión. Hacía siglos que había quedado disuelta la última sinagoga. Todos se habían convertido en masa, j los rebeldes fueron quemados
+por la Inquisición. Los chuelas de ahora eran los católicos más fervorosos de Mallorca, llevando á sus creencias un fanatismo semita.
+Rezaban en alta voz, hacían sacerdotes á sus hijos, buscaban inñuencia para meter á sus hijas en los conventos, figuraban como gente de
+dinero entre los partidarios de las ideas más conservadoras, y sin embargo, pesaba sobre sus personas la m
+
+[99@132584] refiriéndose á sus hermanos de raza: — Bien empleado les está: por cobardes, por tener demasiado amor á la isla, á esta Roqueta
+en la que hemos nacido. Por no abandonarla se hicieron cristianos, y hoy que lo son de veras les pagan á coces. De seguir judíos,
+esparciéndose por el mundo como lo hicieron otros, tal vez serían á estas horas personajes y banqueros de reyes, en vez de estar en las
+tiendecitas de la calle fabricando bolsillos de plata. Escéptico en materias religiosas^ despreciaba ó atacaba á todos; á los judíos fieles
+á sus antiguas creencias, á los conversos, á los católicos, á ios musulmanes, con los que había vivido en sus víajes á las costas de África
+y las escalas de Asia Menor. Otras^ veces sentíase dominado por una ternura atávica, mostrando cierto respeto religioso hacia su raza. El
+era semita: lo declaraba con orgullo golpeándose el pecho. «El primer pueblo del mundo.» — Eramos unos piojosos muertos de hambre cuando
+estábamos en Asia, porque allí no había con quien comerciar ni á quien prestarle dinero. Pero nadie más que nosotros
+
+[100@134025] ama Rothschild, y es el capitán de todos los que guardan el dinero: por otro lado se llama Carlos Marx, y es el apóstol de los
+que quieren quitárselo á los ricos. La historia de su raza en la isla condensábala Valls á su modo en breves palabras. Los judíos eran
+muchos, muchísimos, en otros tiempos. Casi todo el comercio estaba en sus manos; gran parte de las naves eran suyas. Los Febrer y otros
+potentados cristianos no tenían reparo en ser sus socios. Los tiempos antiguos podían llamarse de libertad: la persecución y la barbarie
+eran relativamente modernas. Judíos eran los tesoreros de los reyes, los médicos y otros cortesanos en las monarquías de la Península. Al
+iniciarse los odios religiosos, los hebreos más ricos y astutos de la isla habían sabido convertirse á tiempo, voluntariamente, fundiéndose
+con las familias del país y haciendo olvidar su origen. Estos católicos nuevos eran los que después, con el fervor del neófito, habían
+azuzado la persecución contra sus antiguos hermanos. Los chuetas de ahora, los únicos mallorquines de origen judío conocido, eran los
+descendientes de los últimos convertidos, los nietos de las familias en las que se había ensañado la Inquisición. Ser chuetüy proceder de la
+calle de la Platería, á la que se llamaba por antonomasia la calley era la peor desgracia que le podía ocurrir á un mallorquín. En vano se
+habían hecho revoluciones en España y aclamado leyes liberales que reconocían LOS MUERTOS MANDAN 101 la igualdad de todos los españoles: el
+chueta, al pasar á la Península, era un ciudadano como los otros, pero en Mallorca un reprobo, una especie de apestado que sólo podía
+emparentar con los suyos. Valls comentaba irónicamente el orden social en que habían vivido, escalonadas durante sig
+
+[101@136195] ía poblar á su capricho. Indudablemente tras los mallorquines nobles y plebeyos venían en orden de consideración los cerdos,
+los perros, los asnos, los gatos, las ratas... y á la cola de todas estas bestias del Señor el odiado vecino de la calle, el chueta^ paria
+de la isla. Nada importaba que fuese rico como el hermano del capitán Valls, ó inteligente como otros. Muchos chuetas funcionarios del
+Estado en la Península^ militares, magistrados, hacendistas, al volver á Mallorca encontraban que el último mendigo se consideraba superior
+á ellos, y al creerse molestado prorrumpía en insultos contra sus personas y familias
+
+[102@137396] e que viesen todos que comían tocino. Los odios tradicionales de separación no caían vencidos. La Iglesia católica, que se
+titula universal, era cruel é inabordable para ellos en la isla, pagando su adhesión con hurañas repulsiones. Los hijos de los chuetas que
+deseaban ser curas no encontraban sitio en el Seminario. Los conventos cerraban las puertas á toda novicia procedente de la calle. Las hijas
+de los chuetas se casaban en la Península con hombres notables ó de gran fortuna, pero en la isla apenas encontraban quien aceptase su mano
+y sus riquezas. — ¡Gente mala! — seguía diciendo irónicamente Valls — . Son trabajadores, ahorran, viven en paz en el seno de sus familias,
+hasta son más católicos que los otros, pero son chuetas, y algo tendrán cuando les odian. Tienen... algo: ¿se enteran ustedes? Algo. El que
+quiera saber más que averigüe. Y el marino reía hablando de los pobres payeses del campo que hasta pocos afios antes añrmaban de buena fe
+que los chuetas estaban cubiertos LOS MUERTOS MANDAN 103 de grasa y tenían rabo, aprovechando la ocasión de encontrar solo á un niño de la
+caite para desnudarlo y convencerse de si era cierto lo del apéndice caudal. — ¿Y lo de mi hermano? — proseguía Valls —
+
+[105@141112] aña en caso de guerra, los soldados se amotinaban, salían del cuartel y^ saqueaban la calle. Cuando las reacciones sucedían en
+España á las revoluciones, los realistas, para LOS MUERTOS MANDAN 105 celebrar su triunfo, asaltaban las platerías de los^ chuetasy se
+apoderaban de sus riquezas y hacían hogueras con los muebles, arrojando á las llamas hasta los crucifijos... ¡Crucifijos de antiguo judío,
+que forzosamente habían de ser falsos! — ¿Y quiénes son los de la calle? — gritaba el capitán— . Ya se sabe: los que tienen la nariz y los
+ojos como yo; y hay muchos que son romos y na presentan nada del tipo común. En cambio, ¿cuántos hay que se tienen por caballeros rancios,
+de nobleza orgullosa, con una cara que ni la de Abraham y Jacob?... Existía una lista de apellidos sospechosos para conocer á los verdaderos
+chuetas. Fero estos mismos apellidos los llevaban cristianos viejos, y era el capricho tradicional el que separaba á unos de otros. Sólo
+habían quedado marcadas por el odio popular las familias descendientes de los que fueron azotados ó quemados por la Inquisición. El famoso
+catálogo de los apellidos estaba sacado indudablemente de los autos del Santo Oficio. — ¡Una felicidad el hacerse cristiano! Los abuelos
+achicharrados en la hoguera y los nietos marcados y malditos por los siglos de los siglos... El capitán perdía su tono irónico al recordar
+la historia horripilante de los chuetas de Mallorca. Se coloreaban sus mejillas y brillaban sus ojos con fulgores de odio. Para vivir
+tranquilos se habían convertido todos en masa en el siglo XV. No quedaba un judío en la isla, pero á la Inquisición 106 V. BLASCO IBÁÑEZ le
+era preciso hacer algo para justificar su existencia, y hubo quemas de sospechosos de judaismo en el Borne, espectáculos organizados, como
+decían los cronistas de la época, «con arreglo
+
+[106@143553] iese, y así los llevaba al templo entre las rechiflas, insultos y pedradas del devoto populacho. Esto era un domingo y otro
+domingo, y en este suplicio semanal y sin término morían los padres, y se convertían en hombres los hijos, engendrando nuevos chuetas
+destinados al insulto público. Unas cuantas familias se concertaron para huir de la vergonzosa esclavitud. Se reunían en un huerto inmediato
+á la muralla y las aconsejaba y dirigía un tal Rafael Valls, hombre animoso y de gran cultura. — No sé ciertamente si fué pariente mío —
+decía el capitán—. ¡Han pasado más de dos siglos desde LOS MUERTOS
+
+[112@153461]  dueño, sintióse molestado por su respiración jadeante, por las grandes aspiraciones con que interrumpía sus palabras. En el
+silencio que envuelve siempre el principio de toda comida sonaba trabajosamente el silbido de sus pulmones enfermos. El rico chueta avanzaba
+los labios, poniéndolos en forma circular como la boca de una trompetilla, y aspiraba el aire con ruido fatigoso. Como todos los enfermos,
+sentía la necesidad de hablar, y sus palabras eran inter8 114 V. BLASCO IBÁÑEZ minables, entre
+
+[116@156912] s vociferaciones en los cafés, era el principal culpable de que las personas decentes guardasen cierta prevención contra... de
+que hablasen mal de... Y el viejo acompañaba sus truncadas expresiones con gestos humildes, evitando pronunciar la palabra chueta y nombrar
+la famosa calle, ' El capitán, con las mejillas coloreadas por el arrepentimiento de su acometividad, queria hacer olvidar las anteriores
+palabras y comía vorazmente, teniendo la cabeza baja. La sobrina rió de su buen apetito. Siempr
+
+[118@160433] cha!... Era un Febrer, y ella iba á decirle que sí. Recordaba sus años infantiles en el colegio, rodeada de niñas más pobres
+que aprovechaban todas las ocasiones para molestarla, por envidia á su riqueza y por un odio aprendido de sus padres. Era la chueta. Sólo
+podía juntarse con las de su raza, y aun éstas, ansiosas de congraciarse con el enemigo, se traicionaLOS MUERTOS MANDAN 119 ban mutuamente,
+sin energía ni cohesión para la defensa común. A la hora de salida, las chuetas marchábanse antes por indicación de las monjas, para evitar
+los insultos y ataques de las otras alumnas al verse juntas en la calle. Hasta las criadas que acompañaban á las nifias peleábanse,
+asumiendo los odios y preocupaciones de sus amos. También en las escuelas de niños^ los chuetas salían antes, huyendo de las pedradas y
+correazos de los cristianos viejos. La hija de Valls había sufrido los tormentos del alfilerazo traidor, del arañazo oculto, del golpe de
+tijera en la trenza, y luego, al ser mujer, el odio y el desprec
+
+[121@164845]  por colocarse al nivel del pensamiento de la muchacha, por halagarla con estas descripciones de gloria femenil. Jaime no decía
+más, pero Catalina adivinaba el propósito que había precedido á estas palabras. Ella, la infeliz muchacha de la calle, la chueta, habituada
+á ver á los suyos plegados y temerosos 122 V. BLASCO IBÁÑEZ bajo el peso de un odio tradicional, visitaría estas ciudades, se mezclaría en
+los desfiles de riqueza, tendría francas las puertas que había contemplado Bíempre cerradas,
+
+[123@168560] rate. Jaime le miró con asombro. ¡Disparate casarse con un Febrer! ¿Acaso deseaba más para su sobrina?... — Disparate por parte
+de ellos y disparate por la tuya — afirmó Valls — . ¿Te has olvidado de dónde vives? Tú puedes ser mi amigo^ el amigo del chueta Pablo
+Valls, al que ves en el café, en el Casino, y que además tienen las gentes por medio loco. ¡Pera casarte con una mujer de mi familia!... Y
+el marino reía al pensar en esta unión. Lo& parientes de Jaime iban á indignarse contra él, ne* gá
+
+[125@169382] ro que al fin era una paz, por una vida infernal de disgustos, humillaciones y desprecios. — No; te lo repito: el tío se opone.
+Hasta las gentes del populacho que se decían enemigos de los ricos se indignarían al ver á un butifarra casándose con una chueta. Había que
+respetar el ambiente tradicional de la isla, so pena de morir, como moriría su hermano Benito, por falta de aire. Era peligroso querer
+modificar de un golpe la obra de siglos. Hasta los que llegaban de fuera, limpios de prejuicios, sufrían al poco tiempo la influencia de
+esta repulsión de razas, que parecía diluida en la atmósfera. — Una vez — continuó Valls — vino un matrimonio belga á establecerse en la
+isla, recomendado á mí por un amigo de Amberes. Los atendí, les hice toda clase de favores. «Tengan ustedes cuidado — les decía yo — ,
+piensen que soy chueta, y los chuetas son gente muy mala.» La mujer se reía. ¡Qué barbaridad! ¡Qué atraso el de la isla! Judíos los había en
+todas partes y eran gentes iguales á las otras. Nos vimos menos, trataron á otras personas; al año me encontraron en la calle y miraron á
+todos lados antes de saludarme: ahora me ven y vuelven la cara siempre que pueden... ¡Lo mis
+
+[126@171083] n España es indisoluble^ no hay divorcio, y el hacer experiencias resulta caro. Por eso él se había mantenido célibe. Febrer,
+irritado por estas palabras^ apeló al recuerdo de las ruidosas propagandas que hacía Pablo en contra de los enemigos de los chuetas. —¿Pero
+tú no deseas la dignificación de los tuyos? ¿No te irritas de que miren á los de la calle como personas diferentes á las otras?... ¡Qué
+mejor que este matrimonio para combatir las preocupaciones!... El capitán agitó sus manos con un s
+
+[127@172748] ano te es aún más simpático. El se encargará indudablemente de arreglar tus asuntos. Llorará al ver el dinero que le cuestas,
+pero tiene la manía del nombre; respeta y adora lo antiguo, y pasará por todo... Pero no te fíes, Jaime. Es el tipo de enos judíos que salen
+en las comedias, con un bolsón de oro, ayudando á las gentes en una mala hora, para exprimirlas después. Esos son lo& que nos desacreditan:
+yo soy otra cosa. Cuando te tenga en su poder te arrepentirás del negocio que has hecho. Febr
+
+[131@178461]  expresión negativa. El rudo payés, el contrabandista burlador de las leyes, parecía estupefacto por la noticia. — De todos
+modos, haces mal. Debes salir de tus apuros como puedas, pero de otra manera... Los amigos te ayudaremos. ¿Casarte tú con una chueta?... Se
+despidió de él con un vigoroso apretón de manos, como si le viese marchar hacia un peligro de muerte. — Haces mal... piénsalo — dijo con
+expresión de reproche—. ¡Haces mal, Jaime! IV Cuando Jaime se metió en la cama, tres horas después
+
+[131@179153] n risa irónica. «No hagas eso», aconsejaba el contrabandista con gesto grave. Había pasado la noche en el Casino, silencioso y
+malhumorado bajo la obsesión de estas protestas. ¿Qué tenía su proyecto de extraño y absurdo para que lo repeliesen, aquel chueta^ á pesar
+de constituir un honor para su familia, y aquel payés, rudo y falto de escrúpulos^ que viví^ casi fuera de la ley?... Era cierto que en la
+isla este matrimonio iba á producir escándalo y protestas: pero ¿y él? ¿no tenía derecho á busc
+
+[133@180286] en el ambiente inmóvil de la isla, que no lograban conmover lejanas y tardas ondulaciones venidas de fuera. Jaime agitábase
+inquieto en su lecho. No tenía sueño... ¡Los Febrer! ¡Qué pasado tan glorioso! ¡Y cómo gravitaba sobre él, como una cadena de esclavitud que
+aun hacía más penosa su miseria!... Había pasado muchas tardes en el archivo de la casa, la pieza inmediata al comedor, registrando los
+legajos apilados en armarios con puertas de alambre, á la luz suave que se filtraba por las persian
+
+[137@188311] enrojecían. Guerrero de la Iglesia, santo caballero que había pronunciado voto de castidad al entrar en la Orden, llevaba
+siempre mujeres en su galera; cristianas rescatadas al musulmán que no tenía prisa en devolver á sus hogares, ó infieles hechas esclavas en
+sus audaces desembarcos. Cuando se procedía al reparto del botín, miraba indiferente las riquezas en montón, dejándolas LOS MUERTOS MANDAN
+139 para el Gran Maestre. El sólo tenía interés en apropiarse las hembras. Si le amenazaban con la
+
+[140@190271] ijo Dragut. — ¡Cosas de la fortuna!— contestó el comendador. Se estrecharon la mano y no dijeron más. Ni el uno ofreció favor
+ni el otro pidió misericordia. La& gentes de Argel acudían ansiosas para conocer al Demonio de Malta amarrado á su banco de esclavo,, pero
+al verle fiero y ceñudo como un aguilucha cautivo, no se atrevían á insultarle. La Orden dio por el rescate de su heroico guerrero
+centenares de esclavos, naves y cargamentos, como si fuese un príncipe. Años después fué don Priamo el que, entrando en una galera de Malta,
+encontró encadenado en un banco de remero al intrépido Dragut. Se repitió la escena sin sorpresa de ambos, como si el encue
+
+[141@191783] l castillo de una embarcación enemiga. Lo único cierto era que había vivido en Túnez en un palacio, á orillas del mar, con una
+mora de espléndida belleza, parienta de su amigo el Bey. Dos cartas atestiguaban en el archivo esta dulce é incomprensible esclavitud. Al
+morir la musulmana, don Priamo volvía á Malta, dando por terminada su carrera. Los más importantes dignatarios de la Orden quisieron
+favorecerle si cambiaba de conducta, hablando de nombrarlo Bailio de Negroponto ó Gran Castellán de Am
+
+[141@192858] ellas islas. Viejo ya y cansado, retirábase á Mallorca, viviendo de los bie142 V. BLASCO IBÁÑBZ nes de su encomienda situados
+en Cataluña. La impiedad y los vicios del héroe aterraban á la familia y escandalizaban á la isla. Tres moras jóvenes y una judía de gran
+belleza le acompañaban como sirvientes en las habitaciones de toda un ala del caserón de los Febrer, mucho más grande en aquella época.
+Además, conservaba varios esclavos, turcos unos, tártaros otros, que temblaban al verle. Andaba en tratos con viejas tenidas por brujas,
+consultaba á curanderos hebreos, se encerraba en su dormitorio con esta gente sospechosa y los vecinos temblaban viendo á altas horas de la
+noche sus ventanas inflamadas por un fuego de infierno. Algunos de sus esclavos languidecían pálidos coma si les chupasen la vida. La gente
+murmuraba que el comendador había empleado su sangre para mágicos bebedizos. Don Priamo quería volver á la juventud: ansiaba reanimar con
+fuego vital sus fuerzas pasionales. El gran
+
+[143@194379]  como las armas y trofeos^ LOS MUERTOS MANDAN 143 á los hijos de su hermano mayor, lo mismo que la habían hecho todos los
+segundones de la casa. Pero á continuación figuraba una larga lista de mandas, todas para hijos suyos que declaraba habidos con esclavas
+moras ó amigas judías, armenias y griegas que debían vegetar, decrépitas y arrugadas, en algún puerto de Levante: una descendencia de
+patriarca bíblico, pero toda irregular, mestiza, producto del cruzamiento de sangres enemigas, de razas antagónicas. ¡Famoso comendador!
+Parecía que al quebrantar sus votos intentase aminorar esta falta, escogiendo siempre mujeres infieles. A su pecado de impureza unía lo
+vergonzoso del comercio con hembras enemigas del verdadero Dios. Admirábalo Jaime, como á un precursor que le salvaba de sus dudas. ¿Qué
+tenía de extraña que él se uniese á una chueta^ igual á las otras mujeres en costumbres, creencias y educación, si el más famoso de los
+Febrer en una época de intolerancia había vivido fuera de toda ley, con hembras infieles?... Pero los prejuicios de familia despertábanse en
+Jaime como un remordimiento, haciéndole recordar una cláusula del testamento del comendador. Dejaba bienes á los hijos de sus esclavas,
+mestizos de otras razas, porque eran de su sangre, y deseaba evitarles los sufrimientos de la miseria, pero les prohibía que usasen el
+apellido de su padre, eí nombre de los Febrer, que se habían mantenido siempre puros de cruzamientos vergonzosos en su casa de Mallorca. 144
+V. BLASCO IBÁÑEZ Al recordar esto, sonreía Jaime en la obscuridad. ¿Quién podía responder del pasado? ¿Qué misterios no se ocultaban en las
+raíces del tronco de su estirpe, allá en los tiempos medioevales, cuando los Febrer y los ricos de la sinagoga balear comerciaban juntos y
+cargaban sus naves en Puerto Pi? Muchos de su familia, y hasta él mismo, con otros de la antigua nobleza mallorquína, tenían algo de judaico
+en el rostro. La pureza de las razas era una ilusión. La vida de los pue
+
+[144@196564] de los prejuicios del pasado, experimentaba un sentimiento irresistible de altivez al lado de don Benito, que había de ser su
+suegro. Se consideraba superior á él; le toleraba con una bondad lastimera; se había sublevado interiormente cuando el rico chueta le habló
+de su pretendida amistad con don Horacio. No; los Febrer no habían tratado nunca á aquellas gentes. Cuando sus abuelos iban á Argel con el
+Emperador, los abuelos de Catalina estaban tal vez recluidos en el barrio de la Calatrava, fabr
+
+[145@197429] bios finos y descoloridos, peluca blanca y casaca de seda roja, que según rezaba la cartela del lienzo, había sido regidor
+perpetuo de la ciudad de Palma. EL rey Carlos III enviaba una pragmática á la isla prohibiendo que se insultase á los antiguos judíos,
+«gente laboriosa y honrada», amenazando con pena de presidio al que los llamase chuetas. El concejo se alborotaba con esta disposición
+absurda del monarca, sobradamente bondadoso, y el regidor Febrer solucionaba el asunto con la autoridad de su nombre. «Archívese la
+pragmática: se acata, pero no se cumple. ¿Para qué necesitan los chuetas tener dignidad como cualquiera de nosotros? Con tal que no les
+toquen la bolsa ó la mujer, se dan por contentos.» Y todos reían, diciéndose que Febrer hablaba por experiencia propia, pues era gran
+aficionado á visitar la calle, encargando tra
+
+[146@199246]  pacífico mallorquín que al volver á su casa encontraba esta cartulina de visita, debía sentir un espeluznamiento de terror.
+Además, venía á su memoria otro de sus ascendientes, aquel á quien mencionaba iracundo Pablo Valls al recordar las quemas de chuetas y el
+librita del padre Garau. Era un Febrer elegante y galanteador que había entusiasmado á las damas de Palma en el famoso auto de Fe, con un
+vestido nuevo de paño de Florencia recamado de oro^ jinete sobre un corcel tan vistoso como su dueñ
+
+[147@201101] o: no era como los de su raza, inmóviles, en la misma postura durante siglos, reproduciéndose sobre el montón de su vileza y
+cobardía, sin fuerzas ni solidaridad para levantarse é imponer respeto. Jaime conocía en París y en Berlín ricas familias de judíos. Hasta
+había solicitado que le presentasen á los altos barones de Israel, pero al ponerse en contacto con estos hebreos verdaderos, que conservaban
+su religión y su independencia de raza, no sintió la instintiva repugnancia que le inspiraban el devoto don Benito y otros chuelas de
+Mallorca. ¿Era el ambiente que influía en él? ¿Era que 148 V. BLASCO IBÁÑlfiZ un
+
+[166@227690] isidor Decano, el de la tarjeta horripilante, y las almas del famoso comendador y de otros ascendientes. Su mentalidad de
+hombre moderno guardaba en su masa algo de la de aquel regidor perpetuo que consideraba como una raza aparte y envilecida á los judíos
+conversos de la isla. Los muertos mandan. Ahora se explicaba la repugnancia inevitable, la altivez que había sentido al ponerse en contacto
+con aquel don Benito tan obsequioso y humilde... ¡Y estos sentimientos eran irresistibles! ¡Y su modo d
+
+[179@245072] a el faro en el estrecho de los Freus, pero Godoy dio orden para que lo canjeasen por otros españoles. Su padre había visto
+estos grandes sucesos: iba de paje en el jabeque de Riquer. Luego había caído cautivo de los argelinos, siendo de los últimos esclavos,
+antes de que llegasen los franceses á Argel. Allí se vio en peligro de muerte un día que los diezmaron á todos por el asesinato de un moro
+perverso, cuyo cadáver apareció embutido en una letrina. El tío Ventolera acordábase de los relatos q
+
+[192@261274] rincesa de Tiro ó Ascalón, no lo sé cierto: pero lo que sé indiscutiblemente es que estaba reservada para míy que me amaba
+cuatro mil años antes de nacer yo, y 192 V. BLASCO IBÁÑEZ que ha venido á buscarme á través de los siglos. Tenia barcos, tenia esclavos,
+tenia trajes de púrpura y palacios con terrazas que eran jardines, pero lo abandonó todo por ocultarse en el mar, esperando docenas de
+siglos que una ola la llevase á la playa para que la recogiera el tio Ventolera y me la trajese á casa...
+
+[194@266306]  en su nueva existencia. En Palma todo lo mismo. Pablo Valls no le escribía porque estaba enfadado con él. ¡Marcharse sin
+avisarle!... Pero era un buen amigo y se ocupaba en desenmarañar sus asuntos. Tenía para esto una habilidad diabólica. ¡Al fin, chueta!...
+Ya le daría más noticias. Después habían transcurrido dos meses sin que por suerte llegase otra carta. ¿Qué le importaban á él estas
+noticias de un mundo al cual no había de volver?... No sabía ciertamente qué le reservaba el destino, no q
+
+[262@358114] era parecía ofendido por haber quedado sin respuesta su carta anterior. Le hablaba del capitán Pablo. Siempre enfadado con
+Febrer, pero trabajando hábilmente para desenmarañar sus asuntos. El contrabandista tenía fe en Valls. Era el más listo de los chuetas y
+generoso como ninguno de ellos. Indudablemente sacaría á flote los restos de la fortuna de Jaime, y éste podría pasar el resto de su
+existencia en Mallorca, tranquilo y feliz. Ya tendría noticias del capitán. Valls no quería hablar hasta qu
+
+[262@359847] ento, conservando todas las angulosidades cortantes de su rudeza ancestral. Vistos de lejos, por corto tiempo, seducían con el
+encanto de la novedad; pero él había penetrado en fius costumbres, casi era uno de ellos, y le pesaba como una caída en la esclavitud esta
+existencia inferior, que parecía chocar á cada instante con ideas y prejuicios de su pasado. Debía alejarse de este ambiente; ¿pero adonde
+ir? ¿cómo escapar?... Era pobre. Todo su capital consistía en unas cuantas docenas de duros que
+
+[275@376278] toría de la costa. Detúvose ante algunas ventanas convertidas en escaparates, examinando los géneros expuestos con la misma
+delectación que había contemplado en otra época las lujosas vitrinas de los bulevares ó del Eegent Street. Una platería de un chueta le
+retuvo largo tiempo. Admiraba las cadenas de oro hueco fabricadas para las payesas, los botones de filigrana con una piedra en el centro,
+reputando en su interior todos estos objetos como las obras más perfectas y maravillosas creadas por e
+
+[289@396100]  entregarse al infortunio sin protesta alguna y perecer. ¡La muerte era preferible antes que abdicar del origen, de la noble
+fatalidad del nacimiento! Para los fuertes no había en la tierra y en el mar satisfacción ni vida fuera de su ambiente. Eran esclavos de su
+propia grandeza: la casta traía para ellos, con ios honores, la desgracia. ¡Y siempre sería lo mismo!... Los muertos eran los únicos que
+gobernaban lo existente. Los primeros seres que iniciaron una acción para vivir, formaron con sus
+
+[292@402113] ndan: los muertos no gobiernan. Jaime, como si fuese un hombre nuevo, se burló de sus pensamientos de poco antes. Aquellas
+bestias rudimentarias que él contemplaba entre los peñascos, y con ellas todos los animales del mar y de la tierra, sufrían la esclavitud
+del medio. Mandaban los muertos sobre ellas porque hacían lo mismo que habían hecho sus antecesores, lo mismo que harían sus descendientes.
+Pero el hombre no era esclavo del medio: era su colaborador y á veces su dueño. El hombre era un ente de razón y de progreso, y podía
+modificar el ambiente según sus conveniencias. Había sido su siervo en otros tiempos, en remotas edades, pero al vencer á la Naturaleza y
+
+[301@412118]  capricho. Amaba á Margalida, á la gentil Flor de almendro; estaba convencido de su pasión é iría adonde ella le arrastrase. Su
+propósito era hacer en adelante lo que le ordenara la voluntad, fiin escrúpulos ni prejuicios. Bastante tiempo había sido esclavo de ellos.
+No; ni reflexión ni arrepentimiento. Amaba á Margalida, y era uno de sus pre302 V. BLASCO IBÁÑEZ tendientes, con el mismo derecho que
+cualquier atlot de la isla. Ya estaba dicho. Pép, escandalizado por estas palabras, herida en sus
+
+[824@443575]  primeros versos, una carcajada general resonó en la cocina, celebrando la gracia irónica del rústico poeta. Febrer no entendía
+gran cosa. Cuando escuchaba esta música monótona y relinchante, que parecía recordar los primeros cantos de los marineros semitas esparcidos
+por el Mediterráneo, recogíase en sus pensamientos para hacer corta la espera y sufrir menos con la extraordinaria longitud del romance. La
+carcajada de los atlots atrajo su atención, como algo que adivinaba confusamente hostil par
+
+[327@447116] d amorosa, cuando el Cantó distrajo su atención. Se había librado del tamboril incrustado en su cabeza: se limpiaba la sangre
+de la frente: lloraba con la rabia del débil furioso que se considera capaz de las mayores venganzas á la vez que se siente esclavo de su
+impotencia. — ¡Á mí! ¡á mí! — gemía asombrado de este ataque. De pronto se agachó buscando piedras en la obscuridad, y comenzó á arrojarlas
+contra Febrer, alejándose á cada pedrada algunos pasos, como para defenderse de una nueva agresi
+
+[380@518533] ereza y otros méritos de su barca. La reparaba año tras año, na quedando en ella ni una astilla de su primitiva construcción.
+Pescaron al abrigo de las rocas hasta media tarde. Al volver á la torre, Febrer vio al Capellanet que corría por la playa, agitando en la
+alto una cosa blanca. Antes de saltar á tierra, cuando la barca hundía su proa en la grava, el muchacho le gritó con la impaciencia del que
+guarda una gran noticia: — ¡Una carta y don Chaume! ¡Una carta!... Verdaderamente, en aquel rinc
+
+[381@521163] rgullo, que le habían impulsado á huir sin despedirse de los amigos. «Al fin, de raza de inquisidores.» Sus abuelos habían
+quemado á los de Valls: ¡que no lo olvidase! Pera en algo debían de distinguirse los buenos de los malos, y él, el reprobo, el chueta, el
+hereje aborrecido de unos y otros, había correspondido á esta falta de amistad ocupándose de los asuntos de Jaime. Ya le habría escrito
+varias veces hablándole de esto su amigo Tóni Clapés, cuyos negocios marchaban bien, como siempre, aunq
+
+[381@523422] ía sus bienes á los sacerdotes de su corte, yendo á encerrarse en un convento con todas las comodidades de una dama de
+privilegio. La Papisa se alejaba para siempre: imposible esperar nada de ella. «Y aquí entro yo, pequeño Garau: yo, el reprobo, el chueta,
+el rabudo, que deseo ser adorado y reverenciado por ti coma si fuese la Providencia.» Al fin el hombre práctico, el enemigo de las
+divagaciones, cumplía su promesa y el estilo de la S84 V. BLASCO IBÁÑBZ carta tornábase conciso, con una sequedad comercial. Primero un
+largo relato de los bienes que aun poseía Jaime antes de partir de Mallorca, esclavos de toda clase de gravámenes é hipotecas; luego una
+lista de sus acreedores, que era mayor que la de los bienes, seguida de una relación de intereses y obligaciones, enmarañada red en la que
+se perdía la memoria de Febrer, pero por en medio d
+
+[414@565087] garse. Luego se veía mondo y pulido en su blancura de esqueleto, y una voz lejana parecía murmurar una horrible consagración en
+sus orejas ausentes. «Había llegado el momento de verdadera grandeza: dejaba de ser hombre para convertirse en muerto. El esclavo había
+pasado por la gran iniciación, trocándose en semidiós.» Los muertos mandan. No había más que ver con qué supersticioso respeto, con qué
+miedo servil saludaban los vivos en las ciudades á los que se marchaban. El poderoso descubría su fr
+
+[422@576216] in!... Definitivamente, abominaba él de la rueda, la hacía trizas con la imaginación, sintiendo el goce del preso que pasa la
+puerta delencierro y aspira 422 V. BLASCO IBÁÑBZ el aire libre. Creía que de sus ojos caían escamas como de los del apóstol hebreo en el
+camino de Damasco. Contemplaba una luz nueva. El hombre era libre y podía libertarse del tirón de los muertos, organizar su vida con arreglo
+á sus deseos, cortando el lazo de esclavitud que le soldaba á estos déspotas invisibles. Cesó de soñar: se sumió en la nada con el placer
+íntimo y silencioso del trabajador que descansa tras una jornada de provecho. Cuando después de mucho tiempo, ¡mucho! abrió los ojos, se
+encontró
+
+[425@581367] sacara de la isla, habituándola á otros usos y otros trajes con la facilidad de asimilación que tienen las hembras para todo lo
+bueno, nadie reconocería á la antigua payesa. — Yo he arreglado tu porvenir, pequeño inquisidor. Ya sabes que tu amigo el judío consigue
+siem426 V. BLASCO IBÁÑBZ pre lo que se propone. Te queda en Mallorca con que vivir modestamente. No muevas la cabeza: ya sé que deseas
+trabajar, y más atiera que estás enamorado y quieres constituir una familia. Trabajarás: entre los d
+
+[425@582478] ra los dos viejos verla marcharse de la isla, pero preferían esta tristeza á conservar á su lado como yerno á Febrer, que les
+inspiraba un respeto irresistible. Al Capellanet le faltaba poco para arrodillarse ante Valls. ¡Y aun dicen en Palma si los chuetas son
+malos!... Bien se conocía que eran mallorquines los que hablaban. ¡Gente injusta y orguUosa!... El capitán era un santo. Gracias á él, ya no
+iría al Seminario. Sería payés; Can Mallorquí quedaba para él. Hasta había recobrado de su padre
+
+[428@584919]  venir detrás de ellos?... ¡Los muertos, siempre los malditos muertos, queriendo mezclarse en todo, complicando nuestra
+existencia!... Valls sonrió, mirándole con ojos maliciosos. Varias veces le había escuchado en su delirio hablar de los muertos, agitando
+los brazos como si pelease con ellos, queriendo repelerlos de sus angustias terroríficas. Al escuchar las explicaciones que le dio Jaime, al
+enterarse de su respeto al pasado y de aquella sumisión á la influencia de los muertos que había ento
+
+[429@585712]  otros tiempos mandaban como déspotas: esto era indudable. Ahora podía ser que sólo mandasen en unos lugares, perdiendo en
+otros para siempre toda esperanza de poder. En Mallorca LOS MUERTOS MANDAN 429 aun gobernaban con mano fuerte: lo decía él, el chueta. En
+otros países, tal vez no. Febrer sentía honda irritación al recordar sus errores y angustias. ¡Malditos muertos! La humanidad no sería feliz
+y libre mientras no acabase con ellos. — Pablo, ¡matemos á los muertos! El capitán miró un instante con cierta zozobra á su amigo, pero al
+ver la serenidad de sus ojos, Be tranquilizó, y dijo sonriendo: — Por mí, ¡que los maten! Luego, recobrando su gravedad y reclinándose en el
+asiento, mientras lanzaba una bocanada de humo, añadió el chueta: — Tienes razón. Matemos á los muertos: pisoteemos los obstáculos inútiles,
+las cosas viejas que obstruyen y complican nuestro camino. Vivimos con arreglo á lo que dijo Moisés, á lo que dijo el Buda, Jesús, Mahoma ú
+otros pastores de hombres,
+
+
+```
+
+### Gloria: las ventanas leídas
+
+```text
+[11@17937] — Nada; que Su Ilustrísima querrá decir misa en ella como la otra vez. ¡En bonito estado se hallaba la capilla! Ha sido preciso
+dar tres jabonaduras al Cristo, en cuyo santo cuerpo las moscas habían hecho más desperfectos que los judíos. El manto de la Virgen,
+perdido: he tenido que quemarlo y hacer otro nuevo con el terciopelo que compré para mí. Yo creí que no saldrían con toda la tiza que hay en
+la casa las manchas de los candeleros. Afortunadamente Cai
+
+[25@28557] ria, viéndole sumergido en hondos comentarios sobre la unidad religiosa impuesta á los Estados después de la unidad política, se
+permitiese decirle que en su sentir los reyes de España habían hecho j mal en arrojar del país á los judíos y á los moj ros, Lantigua abrió
+mucho los ojos, y después de contemplarla en silencio, mientras duró el breve paroxismo de su asombro, le dijo: — Eso es saber más de la
+cuenta. ¿Qué entiendes tií de eso? Vete á tocar el pia
+
+[29@40112] o humano y humanamente lo dicen todo. »Los poetas, los grandes guerreros, los frailes, los teólogos, los hombres de inteligencia
+cultivada entreven una sociedad mejor, vislumbran un mundo moral superior á aquel en que viven y se agitan los pedigüeños y desnudos, los
+holgazanes, picaros y demás gente menuda. Luchan unos con otros. La cosa no va bien; pero no se sabe cómo puede enmendarse. Los unos piden
+pan, destinos, bienestar material, y no hallando quien
+
+[73@94797] cos brazos del suelo. Por las abiertas ogivas entraron ráfagas violentas que recorrieron las bóvedas cantando con atronadores
+bramidos , y dieron vuelta á toda la Iglesia, rozando los bancos, difundiendo el polvo de los altares, agitando los huecos vestidos de las
+imágenes. Derribaron una lámpara, que rompió al caer la urna ó sepulcro de cristal en que estaba el Señor difunto. Azotaron con un ramo de
+flores de trapo el rostro de San José, y le arrancaron l
+
+[97@125594] hierro, fortalecida con el frecuente ejercicio de la caza y la pesca, diversiones que ocupaban gran parte de su existencia. Su
+casa era, pues, un arsenal venatorio y pizcatorio, cual no se veía en aquellos contornos. Escopetas, carabinas, cuchillos, trampas, mil
+artificios ingeniosos, ora aprendidos, ora inventados por su propio genial caap.rn.en, y que tenían por objeto apoderarse ae la mitad del
+reino volátil, ocupaban una regular pieza. En la otra no fa
+
+[117@152392]  ninguna pieza á Caifás. — Voy al instante arriba — dijo el obispo. Gloria le acompañó hasta la escalera. Después corrió á la
+cocina. Su alma revoloteaba en el seno del éter más puro, en plena luz celestial, como los ángeles que agitan sus alas junto al Trono del
+Señor de todas las cosas. GLORIA 119 XXI Sepulcro blanqueado. Y era en verdad contraste singular que mientras su alma, como dice el
+salmista, escapaba al monte cual ave, estuviese su cuerpo en lug
+
+[141@182240] con franqueza. En ningún país del mundo hay menos creencias, siendo de notar que en ninguno existen tantas" pretensión es do
+poseerlas. No ^óló los católicos belgas y franceses, sino los protestantes de todas las confesiones, los judíos y aun los mahometanos
+practican su doctrina con más ardor que los españoles. Yo he visto lo que pasa aquí en las grandes ciudades, las cuales parece han de ser
+reguladoras de todo el sentir de la Nación, y me ha causado sor
+
+[193@252027] os. Tú no has gozado de este beneficio de la limpieza de tu entendimiento, sino que conservas tu's errores, estás encariñada
+con ellos, según me has dicho, los tienes enclavados en tu espíri tu como el rótulo de ignominia que los judíos pusieron en la cruz, y en
+vez de arrancarte} os y arrojarlos al fuego, los acaricias. \ró e^ es^° 1° (lne me -has querido decir? eñor — repuso la penitente con
+respeto, pero^, %ien? estás infestada de una pesti- ' ñau o om^
+
+[216@280682] e había cerrado poco después de la última copa. — Hemos combatido como buenoá — añadió el cura, que gustaba de emplear, hasta
+en los sermones, símiles guerreros, — y seguiremos combatiendo. En los libros santos se ha dicho: «Y tú Jehová, Dios de los ejércitos, no
+hayas »misericordia de los que se rebelan con ini- »quidad... Acábalos con furor, acábalos y no »sean; y sepan que Dios domina en Jacob
+»hasta los confines de la tierra.» Y en otro pasaje: «Fuego
+
+[241@314807]  gritó Morton con súbito arranque. — Gloria, yo no soy cristiano. — ¿Qué dices? ¡Daniel, por Dios y la Virgen! — Es preciso
+decírtelo al fin — añadió el extranjero con voz trémula, — y te lo diré. Gloria: yo no soy cristiano; soy judío. — ¡Jesús! ¡Padre y Redentor
+mío! Estas palabras las pronunció Gloria con el espanto del que muere cosido á puñaladas, del que ve abrirse bajo sus piés la tierra f salir
+las llamas del Infierno. Diciéndolas, cayó sin sentido
+
+[241@315989]  dijo Gloria con desesperación. — Tú no puedes tener fe en esa doctrina. — ¡Quizás más que tú en la tuya! — repuso Morton. —
+Mentira, mentira — exclamó la joven de rodillas en el suelo y retorciéndose los brazos. ^ — Si fueses tú israelita, es imposible que yo te
+líúLiese querido. ¡Ah! parece que la lengua se me quema al decir esa palabra.;. Si el nombre sólo de tu religión es una blasfemia... ¿Es
+posible, di, que no creas en Jesucristo, que no le ames?...
+
+[245@318813] o por qué?... Pero no... tú me estás engañando ahora... tú no puedes ser lo" que dijiste, Daniel, porque tú has practicado la
+caridad. — Nuestra ley nos dice: «Bienaventurado »el que piensa en el pobre. En el día malo lo »librará Jehová.» — Tú no puedes pertenecer á
+esa secta abominable— añadió Gloria asiéndose á su incredulidad como á un clavo ardiendo. — Aunque mil veces me lo jures, mil veces me
+negare á creerlo... Silo eres, qué horrible disimulo el tu
+
+[247@321445] s honrados hogares y en la santa ley en que nacemos y morimos. Desde mis remotos abuelos, que eran de Córdoba y fueron
+expulsados de España por una ley inicua, hasta el presente y en todas estas sucesivas generaciones de honrados israelitas que constituyen mi
+familia, ni uno solo ha abjurado la ley. — ¡Ni uno solo! — dijo Gloria con amargo desconsuelo. — ¿Y crees que gozan de Dios?... — Los que
+fueron buenos, como lo es mi padre, gozará de El por los siglo
+
+[247@324563] e equivalía al suicidio... Entonces pense en los medios para conseguir una unión perpetua contigo; pero el problema religioso
+me espantaba, me volvía loco, me aturdía más que los mil truenos del Sinaí y que todas las venganzas de Jehová... Al fin comprendí que no
+había solución. Nuestro amor era una contradicción horrible entre Dios y la Humanidad, un absurdo espantoso, la idea absoluta de la
+irreconciliación; y al entenderlo así, retrocedí y saqué fuerzas
+
+[250@326051] o la funesta disparidad de nuestras creencias, y verás cuán gran parte quitas á mi iniquidad. — ¡Oh, no mezcles el nombre de
+Dios á esto... no lo mezcles! — Yo digo: «¡Tu justicia, como los montes; »tus juicios, abismo grande, oh Jehová!...» Obra de Dios es este
+conflicto supremo. El amor vivísimo que á entrambos nos inflama obra suya es. Maldigamos... pero ¿á quién hemos de maldecir? A Dios no es
+posible; á nuestro amor tampoco... Maldigamos á las edades
+
+[251@326639] ..— dijo Gloria con brío.- — No creo en tu confesión, porque tu alma está á obscuras. Huye de mí. El mismo amor que te tengo, y
+que no puedo vencer, aumenta mi horror. GLORIA 251 — ¡Oh, Gloria, Gloria! — exclamó lleno de dolor el hebreo, — no consientas en ser
+inferior á mí, porque yo aborrezco el catolicismo y á tí te venero; porque sé distinguir entre tu falsa creencia, que desprecio, y tú misma,
+á quien pongo sobre todas las cosas de la tierra. Entre lo
+
+[251@327357] aba creyéndolo posible! ¡Cómo había de sospechar este horrible conflicto! Dios me ha desamparado, Dios me ha abandonado para
+siempre. — Si el tuyo te deja — dijo Morton corriendo hacia ella, — el mío te recoge. «¡Tus juicios, oh, Jehová, abismo grande!» — Déjame —
+gritó Gloria huyendo de él. — No me toques. Pero no pudo impedir que Morton la estrechara entre sus brazos. Trémula y sobrecogida, Gloria se
+arrodilló, y abrazándole los piés, gritó con voz dolor
+
+[251@328831] o ? Pero ganar un alma para el reino de Jesucristo, bien lo merece. — Mi pacto es otro — prosiguió Morton con febril
+impaciencia. — Cada cual trata de convertir al otro á su religión. Si tú vences seré católico, si yo venzo serás judía. Grloria volvió el
+rostro conliorror. — Eso no puede ser — declaró; — la idea de no ser cristiana me espanta más que la de la condenación eterna. — Y yo no
+puedo ser cristiano, no puedo. — Daniel— ♦murmuró Gloria desfallecie
+
+[255@332280] de los padres bondadosos y confiados. — No comprendo... — Pues acabaré de una vez. Debe usted vigilar mucho, pero mucho á su
+hija. B. PEREZ GALDÓS ¡A doria! — exclamó D. Juan lanzando un gri t o. —A la señorita Gloria — afirmó el judío cris! Laño. Ella es buena, no
+lo dudo; pero está en la edad de las pasiones... No encuentro yó vituperable que las muchachas tengan novio, es muy natural; pero al menos
+que le escojan católico. Don Juan, ¿que farsa es esa? —
+
+[257@338394] ura, que había venido de la capital de la provincia, — cierto amigo que encontró en ViUamojada y que acaba de llegar de Madrid,
+me ha informado de la religión de ese señor Morton , á quien D . Juan ha nombrado . Es nada menos que judío. Una exclamación de sorpresa y
+espanto sonó en toda la sala. — ¿Es eso verdad? — preguntó Lantigua echando fuego por los ojos. — ¡Tan verdad!... Daniel Morton es hijo de
+un riquísimo israelita de Hamburgo, rabí de la secta, ó como si dijéramos, el sumo sacerdote ó el papa de los judíos. — A pesar de eso, no
+me pesa haberle salvado la vida — dijo con petulancia D. Silvestre,— porque está escrito: Bendecid a los que os GLORIA 261 maldicen y haced
+bien á los que os aborrecen... ¡Qué día aquel! — Muy bien — a
+
+[262@341090] obre el cuerpo del infeliz padre. Le examinaron: parecía muerto. Dióronse voces de socorro y acudieron atropelladamente los
+criados. Guando levantaban á D. Juan, el prelado separó con vigorosa mano á Daniel Morton, diciéndole: — ¡Deicida, sal de aquí! Por primera
+vez en su vida se había visto la ira en el semblante del glorioso hijo de Ficóbriga. GLORIA 263 El hebreo salió como un muerto que anda. En
+tanto vino el médico, y dijo que don Juan de Lantigua había sido atacado de una aplopegía fulminante y que duraría pocas horas. Sin embargo,
+se aplicaron con actividad febril todos los reme
+
+[13@363218] as pupilas en las puntas de las dos agujas, que, chocando con fuerza, parecíanlas espadas de irritados duelistas que se batían
+furiosamente. Después de un rato de silencio, Serafinita dijo: — ¡Ventura, Ventura!... ¿Has escrito al hebreo? — Sí, y vendrá. — Tal vez no.
+Ya sabes que en Diciembre estuvo aquí , y nuestra sobrina no quiso recibirle. — Ya lo sé. — Y que le ha escrito muchas cartas... — Sin que
+ella se haya dignado leerlas. También lo sé. — Pues a
+
+[39@393142]  señoras? — agregó observándolas preocupadas. — ¿No quieren poner el ramo en las alforjas? Aspirando el delicado olor de las
+tempranas rosas, hizo un mohín grotesco. — Señoras — se dejó decir, — ¿saben ustedes que esto me huele á judiito pasado? En fin, voy por
+aquello. De un brinco se puso en la puerta y desapareció. Las tres damas habían revestido su semblante de una seriedad oficiosa, y la más
+respetable de ellas expresó el pensamiento de la cofradía en
+
+[47@403271] a empezado á cantar la dramática relación del Exodo: «Y llegaron á »Elim, donde había doce fuentes de agua y »setenta palmas; y
+asentaron allí junto á las » aguas.» Este sublime capítulo mosáico, contiene las murmuraciones de los israelitas contra Moisés por haberles
+llevado al desierto después de p asar el mar Rojo, la escasez que sufrieron, y óyese la tremenda voz de Jehová que les dice: Ecce ego phiam
+vobis panes de coelo. «Hó aquí que os haré llover pan del cielo.» Gloria conocía perfectamente estos cantos y toda la serie , de
+interesantes ceremonias de aquel clásico día. Sabía que la salida
+
+[70@436013] ada por la lluvia puede dar idea de tal escena. Veíase por una calle la cruz, poniéndose en salvo sin ayuda de los ciriales.
+Estos iban á escape por otra, llevados al hombro, como los fusiles después de un rompan filas. El cura, agitando la capa pluvial cual si
+fuera á terciársela en la cintura para arremeter, llamaba 'a gritos al diácono. Furioso y descompuesto D. Silvestre parecía decir: «¡Ah! si
+yo no tuviera este demonche de paño morado encima...» y co
+
+[73@438557] sí se hallaban miserablemente mutilados. Pero lo que aterró verdaderamente á S.erafinita fue que los grupos de gente que con
+aquellas diversas partes de la deshecha procesión iban entrando , decían con azoramiento y enojo: — «¡El judío, el judío!» Cuatro momentos
+de terrible asombro y dolor inmenso había tenido aquella virtuosa dama en su trágica vida. Primero: cuando vió morir á su madre. Segundo:
+cuando su infame esposo cometió la cobarde y villana acción de herir su cara en público. Tercero: cuando supo sin preparación alguna la
+muerte de su hermano Juan y la ignominia de Gloria. Cuarto: cuando oyó decir en la Iglesia de Ficóbriga: — «¡El judío, el judío!» 74 B.
+PÉREZ GALBOS IX El Maldito. Toda la tarde estuvo Daniel Morton detenido en el Ayuntamiento: pero después de anochecido, D. Juan Amarillo fue
+en persona i darle libertad para que buscase alojamiento. Parece incomprens
+
+[75@441839] fonda, posada, mesón ó cuchitril además del establecimiento de Mr. Mirabeafí. Dos mujeres le conocieron, y lanzando una
+exclamación que más parecía de terror que de sorpresa, se apartaron de él gritando: 76 B. PÉTtEZ GALDÓS — ¡El judío!... ¡El judío! — Llevo
+dinero — pensó, — y al fin encontraré un techo. A pesar de que las calles de Ficóbriga estaban muy obscuras, casi todos los que andaban por
+ellas conocían á Daniel Morton. Algunos al verle venir pasaban á la acera o
+
+[77@443750] , donde había tres mujeres en chachara, una de ellas gritó: — ¡Ese, ese es! ' Y el asombro más vivo pintóse en los semblantes.
+Una mujer menos prudente que las demás se asomó á la ventana y gritó con el discorde chillido: ' — ¡El judío, el judío! Subieron
+atropelladamente varios de los marineros que había en la taberna. — Le conozco — dijo uno. — Es el que salvamos cuando se perdió el vapor
+ingles. Mujeres y hombres, todos le miraban ccn estupor vivísimo. Hubo al fi
+
+[77@444819] osna — repuso con gravedad el tabernero. — Caridad — añadió un marinero. — Nosotros somos así. — Tú me salvaste la vida — dijo
+Morton á uno de ellos, poniéndole la mano en el pecho. — Sí; ese es mi oficio. — Pues bien — añadió el hebreo. — Dame ahora un vaso de agua,
+Dios te lo pagará. El marinero trajo el vaso de agua. Morton, después de beber, salió llevándose el pan. Ya con tan preciosa conquista
+sintióse medianamente satisfecho, como Robinsón cuando en
+
+[79@446677] de espesos árboles. Sentóse allí. El si'tio era relativamente cómodo y resguardado del cierzo. Al poco rato aparecieron dos
+perros , á quienes Morton dió lo que había sobrado del pan, obsequio que no rechazaron. — Vamos — dijo el hebreo, — ya no se podrá decir que
+hasta los perros huyen de mí. Al menos es un consuelo. Poco después acercóse un anciano mendigo con una niña en brazos, y alargó la mano
+tostada y angulosa para pedir una limosna. — ¿Eres de Ficó
+
+[79@450037] mbién me conoces? — ¡Ah! No... no... señor — balbuceó el viejo; — ¡pero este dinero, tanto dinero...! ¡Darle así!... Es la
+primera vez que le veo á usted; pero no hay más que un hombre que así tire el dinero... y ese hombre es el judío, — Ese soy yo — dijo
+gravemente Daniel. El anciano quisó poner las monedas en la mano del hebreo; mas como éste no las toma2.a PARTE Ü 82 B. PÉREZ GALDÓS ra,
+arrojólas al suelo, diciendo con tremenda voz: —Tome usted sus doblones, que ningún cristiano recibe el dinero porque fue vendido el Señor.
+Daniel Morton quedóse
+
+[85@453578] n terreno que parecía íiuerta. — ¿Qué es esto! — preguntó Daniel sin soltar el brazo de Mundideo que le guiaba en la obscuridad.
+— Esta es la alcoba grande donde todos heñías de dormir. — ¡El cementerio de Ficóbriga! — exclamó el hebreo, sintiendo frío en sus huesos. —
+Esto es muy húmedo — dijo Caifás.— No se detenga usted. — Ya veo las cruces... ¡cuántas cruces!... y esa mole blanca... — Es el sepulcro que
+se está construyendo para D. Juan de Lantigua. Mo
+
+[86@455307] eo, poniendo en el sofá manta y almohada.— Ahora Sr. Morton, mi situación no es tan mala como cuando usted tuvo la bondad de
+favorecerme. — Me alegro infinito . ¿ Has variado de fortuna? — Así, así. La actitud de Caifás frente al israelita era algo cohibida. Sus
+miradas indicaban el respeto y la veneración que su favorecedor le inspiraba; pero á tal respeto uníase cierto recoló ó más bien
+repugnancia, torpeza en las palabras, miedo quizás. No era preciso s
+
+[86@457021] io. ss 15. PÉREZ GALDÓS No se ofenda el Sr. D. Daniel, ni crea que soy malo, ni que dejo de apreciarle... Yo... vamos no sé lo
+que me pasa... No lo puedo remediar. Cuando supe la muerte del Sr. D. Juan y que usted era... — Yo soy judío — afirmó Morton gravemente. —
+Sí — añadió Caifas sollozando, — y su dinero de usted, Sr. D. Daniel, me quema las manos... El confesor me dijo que devolviera ese dinero,
+aunque para ganarlo tuviera que estar barriendo las cal
+
+[95@467287] e su raza de usted, á quienes estimo mucho, he sabido que no tendré que habérmelas con un calavera, ni con un hombre corrompido
+y sin conciencia, insensible á los estímulos del honor. — ¡No soy un malvado para usted!... — dijo el hebreo con expresión de gratitud. —
+Mayor consuelo no podía yo recibir después de tantos ultrajes... ¡No soy para usted un apestado, un réprobo, un paria, un hombre ignominioso
+colocado fuera de todas las leyes!... ¡No inspiro hor
+
+[97@470320] ogue? — Con el mayor gusto — dijo Lantigua orgullosamente, creyéndose más fuerte que su contrario. Pues bien, supongamos que
+usted va á Hamburgo, á Amsterdan, á Londres... — Ya, ya veo su intención. Supongamos que amo á una joven israelita, que... Vamos, que se
+repite este caso con los términos invertidos. — ¿Se apresuraría usted á hacer la reparación debida, sacrificando su religión? — Según fuera
+la joven. — Como Gloria, lo mismo que Gloria. Se supone que usted la amaría con pasión irresistible. GLORIA 99 — Hombre, eso de hacerse
+judío es demasiado fuerte. Comprendo que se abrace el protestantismo, cualquier cosa... Pero, en fin, concedida la pasión, las
+circunstancias terribles de este caso... sí... aseguro á usted que me haría judío. — Señor de Lantigua — dijo Morton con entereza y
+dignidad. — Usted no tiene religión: usted no es católico. Asombrado y balbuciente se quedó el español; mas repuesto pronto de su confusión,
+habló así: — Soy católico sincero
+
+[99@471780] creo firmemente en el perdón de los pecados y en la vida eterna. — Nada de eso prueba una fe muy ardiente, Acepta usted lo que
+más le acomoda y lo de* más lo rechaza. Pero aun con fe tan tibia no le' creo á usted capáz de hacerse judío por amor, por el cariño de una
+mujer, por cosas de un día. — Y por deber, por la responsabilidad terrible de una gran falta — añadió Lantigua con energía.— Por estas
+razones y otras no vaciT¡. PÉREZ GALPÓS l^ría 633 cambiar,
+
+[101@475453] ides del partido católico son racionalistas m pectore. Ahora en cambio de sus concesiones yo voy á hacer otras. Don
+Buenaventura decía para sí: — ¡Quién me había de decir que yo vaciaría estas heces de mi conciencia delante de un judío!... Pero es preciso
+transigir, sí, transigir, ceder un poco, para que él ceda otro poco y nos entendamos. — Mi familia, como la de usted — dijo el hebreo,— se
+ha distinguido por su fervor religioso, ha sido y es, como la de usted, una familia respetada y querida por sus virtudes y su generosidad;
+ha tenido y tiene gran prestigio en nuestra raza, por sostener con noble tesón
+
+[101@478676] . A D. Buenaventura se le vinieron á la boca mil argumentos terribles, abrumadores, sin réplica; pero se contuvo antes de
+enunciarlos, y llenándose ele paciencia, siguió escuchando. — Hay razones históricas y sociales — añadió el hebreo, — razones terribles,
+amigo mío, para que nuestra abjuración sea más deshonrosa que la de otro hombre cualquiera. Don Buenaventura dejó ver una sonrisa de desdén.
+— Además de que siento un instintivo amor al Dios de mis pad
+
+[105@480125]  fraternidad y negándonos hasta el goce de los derechos naturales; que nos ha considerado siempre como una excepción en la
+humanidad, como una raza abyecta y manchada, y nos ha estadio martirizando con la infame y absurda nota de deicidas, ¡de haber matado á
+Dios!... No, no puede ser, entre nosotros no habrá un solo hombre de honor que se pase á este implacable y feroz eilemigo. Dieciocho siglos
+de venganza por haber dado muerte á un filósofo, al más grand
+
+[105@482312] n horrible; he pasado años enteros en soledad sombría, como los anacoretas, meditando en la pasión y crucificación de un pueblo
+inocente, y después, lanzándome al mundo y á los viajes infatigables por todos los países donde había israelitas, he tomado el tiento á la
+terrible carga de esta empresa. Mas á pesar de hallarla muy pesada, no he renunciado á G LOE, TA 107 echarla sobre los hombros , y en horas
+de duda ó vacilación he sentido en mí un aliento poderoso , una inspiración , una solemne voz de mi ultrajado Jehová que me decía:
+«Adelante.» »Y á un hombre de tal temple, á un hombre que tiene eLf^natismo santo de su casta, que no vacila en morir cien veces por ver
+realizada una rehabilitación que el siglo cree imposible; á un hombre qu
+
+[109@488451] usted las consecuencias de mi idea. — Deseo saberla. — Confíe usted en mí — dijo el banquero levantándose.— Nos veremos luego.
+Voy á ocuparme de usted. No quiso dar más explicaciones el noble señor de Lantigua, y salió dejando al hebreo en confusión no menos grande
+que la que al principio de la conferencia tenía. Morton se asomó á la ventana y vió á Caifás enterrando otro muerto. — Un enemigo menos en
+Ficóbriga, pensó. En tanto Lantigua corría presuroso en
+
+[113@492530] reglo era posible con tal que se encontrase la fórmula. Amaba tan tiernamente á su sobrina Gloria, que en su corazón no la
+distinguía de sus propias hijas. En Madrid había tomado informes de Morton, y por el barón de W... y otros israelitas con quienes tenía
+relaciones de cordial amistad ó de negocios, supo nuestro banquero las sobresalientes cualidades de todos los individuos de la familia de
+Daniel y de Daniel mismo. — O yo valgo poco, ó les caso — decía
+
+[113@495502] sentada en el fondo de la conciencia... Si mi hermano sospechase esto... El día de la conferencia que hemos descripto habló con
+D. Silvestre antes de misa or, y ambos se pusieron de acuerdo sobre la conveniencia de rehabilitar al hebreo en el concepto público de
+Ficóbriga , y proporcionarle una entrevista con Gloria. — ¡Ah! — decía D. Buenaventura. — Si esa desgraciada se empeña en no verle, yo
+probaré que tengo autoridad... Bueno es el misticismo; pero ah
+
+[123@505119] d de la de Lantigua, per124 B. PÉREZ GALDÓS sona incapaz do mentir. La horrible invención corrió de boca en boca por todo el
+círculo de beatas, neutralizando el buen efecto que produjera en Ficóbriga el rumor de la conversión del israelita. — Al principio no creí
+prudente contarte estas abominaciones — añadió Serafinita^ con el acento de la lealtad más pura; — pero des-^ pues he decidido que lo sepas
+, para que tengas el gusto inefable de perdonar á esas p
+
+[127@511337] á la proverbial hospitalidad de aquella noble raza, cerrar á un ser humano con impía dureza todas las puertas. A estas razones
+expresadas por el Sr. de Lantigua, añadió Amarillo otras no inferiores en peso, á saber: que siendo el hebreo persona de elevadísima
+posición social y de grandes posibles, no debía en todo rigor aplicársele el criterio del vulgo; que nada perdía nuestra santa religión
+porque se diese posada al -peregrino, y qüe la doctrina evangélica prescribía hacer bien á los enemigos. Corno al mismo tiempo se había
+levantado el rumor de la conversión del israelita, el alcalde no temió que su pueblo se alborotase; y viendo que todo favorecía su
+propósito, dirigióse ante la presencia de Isidorita la del Rebenque (que solía en tiempo de baños poner varias piezas de su casa á
+disposición de los forasteros) y le propuso tomar bajo su manto protector al hebreo. Oyó Isidorita la proposición con grandísimo
+descontento, y si no exajeran los autores que de esto han tratado, así como los cronisGrLOEIA 129 tas del linaje de Rebenque, se le cortó el
+habla, cambiáronse en azucenas las ro
+
+[127@513456] jaran ver en las calles de Ficóbriga. Así lo prometieron ambos, mostrándose muy gustosos por la deferencia de aquel celoso
+representante de la autoridad, que tan bien comprendía los deberes de su alto cargo. El criado era también judío y de los recalcitrantes.
+Llamábase Sansón y hacía honor á su nombre, pues era un coloso rudo y fuerte, con cada mano como una maza, leal y cariñoso con su amo,
+displicente con los demás, B. PÉREZ C¡ ALPÓS niin i nal en el se
+
+[127@516008] cíprocamente no entendían. Desde que tan gran novedad ocurría en casa de la del , Rebenque, Teresita no faltó una sola noche en
+acudir á ella, para inquirir, indagar, hacer comentarios, recoger y glosar cada palabra del caballero hebreo. Ni gesto, ni acción, ni voz,
+ni salida ni entrada del joven quedaba sin ser sometida á prolija discusin. Ocupáronse también las tres (pues antes faltara en el cielo la
+casta Diana que á las tertulias la Gobernadora de las
+
+[133@518547] hará lo que guste. Si una noche no le ve á usted el Sr. D. Buenaventura, otra noche puede verle, y tendremos un disgusto, un
+verdadero disgusto. — Señora... teme usted que nos vea D. Buenaventura... ¿dónde? ¿á qué hora? — dijo el hebreo con gran interés. — Eso
+ustedes lo sabrán. Mi cuñada, que es persona incapáz de mentir, ha visto á la señorita Gloria salir de la casa á media noche con un
+hombre... — ¡Salir de la casa! — Con un hombre... — ¡Con un hombre!
+
+[133@519559] oria sale... — En busca de usted. Es natural... En fin, me estoy metiendo en lo que no me importa. L34 B. PÉREZ QSILBÓS ,m es
+verdad, Sr. i). Daniel? ¡Qué importusoy!... Que pase usted buenas noches, caballero. S si> reí iró, E¡] hebreo cayó en profunda meditación.
+Largo rato paseó por su cuarto. Cuando su criado (pliso desnudarle, le dijo; —Nos vamos á. la calle, anda. 135 ¿A dónde va? ¿A dónde ha ido?
+Teniendo llave ele la puerta principal, podían entrar
+
+[133@524468] a dirigir á un caballo impaciente. Corrieron los perseguidores; pero no habían avanzado mucho, cuando vióse partir un brech,
+que llevaba al parecer más de una persona. El vehículo iba rápidamente en busca del camino real. Los dos hebreos corrieron tras él; pero el
+coche avanzaba mucho y al poco tiempo desr apareció. Su ruido sordo duró algo más, pero al fin difundióse también en el hondo monólogo de la
+noche. Daniel se halló en el camino real desconsolado
+
+[133@525813] Amigo — dijo Daniel desarrollando su tema, — yo creo que aquí hay algo grande que no comprendemos. — Lo que yo comprendo —
+repuso el servidor,— es que se ha dicho: «Sima profunda es la mujer. Aquél contra el cual estuviese airado Jehová, caerá en ella.» : —
+Sansón, Sansón — manifestó Daniel regocijándose con una idea lisonjera, que brillaba en su mente como luz que nace y crece. — Yo estoy
+seguro de que volverá. El corazón me dice que volverá. — ¿Y estarem
+
+[10@527134]  ojos del último término visible del camino real y de las colinas que se sucedían tierra adentro. Nada pudo distinguir en
+aquella masa obscura, á ratos mal iluminada por la luna. Los negros árboles ocultaban los senderos; pero el hebreo, empleando su alma toda
+en la atención, buscaba en la inmensidad negra un rastro del ave cuyo vuelo había visto, y tan grande es el poder del espíritu que al fin lo
+hallaba. No veía nada con los ojos, pero su curiosidad, ex
+
+[141@528365] , allá va!» — Ha de volver — pensó, dirigiendo ávidas miradas hacia las colinas. — Si el corazón me engaña esta vez dudaré de
+él toda mi vida. Había transcurrido poco mas de hora y media desde la desaparición del coche, cuando el israelita creyó sentir torbellino de
+ruedas. No era todavía más que un convencimiento íntimo, sin nada real que resultara de una sensación clara. Esperó, y al cabo de cierto
+tiempo adquirió la certidumbre de que un coche venía. —
+
+[141@530227]  habló nada. Quiso luchar un instante con los brazos que la robaban; pero esto no era posible. Morton la sacó del coche,
+llevándola como á un niño. — Señor Morton, por amor de Dios — dijo Caifas poniéndose de rodillas delante del hebreo. — Márchate — le dijo
+Daniel. — Sansón, yete tú también con el coche á la entrada del pueblo. — Déjame — murmuró Gloria sordamente cuando los demás se alejaban. —
+Déjame; yo no te he llamado, ni te he buscado, ni te. quiero
+
+[143@535465] istiría el alma. Acercando sus labios al oído de la joven, pronunció unas palabras que ni el áura de la noche pudo oir. Gloria
+cerró los ojos, en cuyas pestañas brillaban temblando algunas lágrimas. — ¿Es cierto? — le preguntó el hebreo besándola con ardor. Gloria
+palideció más de lo que estaba, y GrLOBIA 147 cruzó sus manos en la actitud de los muertos. — ¿Es cierto? — repitió él con frenesí. La joven
+exhaló tenue suspiro, y con él, como el último vagido
+
+[143@536261]  frialdad en su frente; tuvo miedo; la llamó. — ¡Gloria! ¡Gloria! — oyeron las soledades del campo. La joven no respondía; pero
+entreabrió ligeramente los ojos, sonrió después y sus manos crispadas apretaron con más vigor las del hebreo. — ¡Gloria! ¡Gloria! — gritó
+éste de nuevo. Los labios de la hija de Lantigua quisieron hablar, mas nada dijeron. Hizo un gran esfuerzo, y entreabriéndose sus párpados,
+mostraron las negras pupilas que parecían decir con su
+
+[143@537123] o. ¿Qué es eso, señor? — preguntó Sansón. — Un desmayo, sin duda — indicó Caifás, examinando á la señorita. — ¡Rayos y
+centellas! ¿y á dónde la llevamos ahora? — A su casa. — ¡Jesús, María y José! — No perdamos tiempo — indicó el hebreo. ■ — Adelante. A casa
+de Lantigua. Temo cualquier accidente desgraciado si no la auxiliamos pronto... Tú, Caifás, guía... por aquí. Llegaron. La verja del jardín
+estaba abierta, por ser costumbre de la casa no cerrarla nunc
+
+[151@540796] a salido...! ¡Gloria! — No... es que— repuso D. Buenaventura pálido y balbuciente. — Sí... en efecto... salió... Ya ves cómo ha
+regresado. La pobre ha tenido un susto. — ¿Y este hombre quién es? — preguntó Serafinita señalando al hebreo. —Es... un señor... un amigo
+mío— replicó Lantigua. — Daniel Morton — dijo él presentándose con respeto. Serafinita tembló como si sintiera súbito y abrasador el
+calofrío de una enfermedad fulminante. Acudió á ella prontame
+
+[153@543676] sión!... Pero no es oportuno reprender... no... Un preciosísimo sentimiento te ha guiado... No necesito explicaciones respecto
+á la circunstancia de volver acompañada... Segura estoy de que no es culpa tuya. Doña Serafina miró al hebreo sin rencor ni curiosidad, como
+si tratara más bien de pedirle con suplicante modo estrecha cuenta de la perdición de un alma, que de confundirle con anatemas. — Ahora, á
+descansar — propuso D. Buenaventura;— estás fatigada,
+
+[159@553136] as olvidado que tu caída es la más deshonrosa que se puede imaginar? Jamás el demonio tendió lazo más horrible. Escogió la
+mejor criatura para víctima, y para cebo... un hombre de raza maldita por Dios, la cual expía el crimen de deicidio con su dispersión y
+envilecimiento. Gloria que había oído la anterior arenga con indecible congoja, sintió, al llegar el último punto, que sus cabellos se
+erizaban, que sus músculos se contraían, que su sangre se paraliza
+
+[173@569433] . Pero seguía, aletargada, y como esto tranquilizara á la buena señora, arrodillóse junto á la cama y empezó á rezar con el
+mayor recogimiento. GLORIA 173 XX ¿Qué haré? Daniel Morton y D. Buenaventura hablaron larguísimo rato. El hebreo salió de la casa cuando
+todavía era noche obscura, pues la luna, no queriendo esperar al sol, desapareció volviendo atrás el rostro como novia enojada que huye de
+su amante observando si éste la sigue. Sansón unióse á su am
+
+[174@574220]  «aquí me tienes á tus piés, aquí está el que se vanagloriaba de no pertenecerte jamás, el que ha tratado de enaltecer á los
+suyos para apartarles de caer en tí, aquí está el más soberbio de tus enemigos»... Y yo he de decir á mi Jehová: «Ya no te pertenezco. Soy
+como el siervo á quien su amo ha distinguido poniendo en él toda su confianza; y hé aquí que este ingrato siervo huye de la casa de su
+Señor, robándole, y después va á casa del enemigo y pide sala
+
+[181@581879]  No quiero pensar en su enojo, en su soledad. En mi familia se llora al hijo muerto; pero al renegado... al renegado se le
+mirará como si no hubiera nacido. La imagen de mi madre, que es personificación sublime de la consecuencia israelita, me abruma más que mil
+razonamientos incontestables... ¡Mi madre , de cuyos brazos escapé en silencio para venir aquí; mi madre que ha de venir en mi seguimiento
+para detenerme; esa mujer que adora en mí el orgullo de su raza y que morirá de seguro cuando sepa...! No, no mil veces, esto no puede ser,
+no será. Si es imposible, si es como beberse toda esa agua que tengo delante, si es como decirle á la marea: «no subas más»... ¡Oh, Dios
+mío! ¿por qué me criáste si sabías que había de llegar esta hora? Levantóse frenético, y agitando los brazos, vuelta la cara hacia al cielo,
+gritó desaforadamente: — ¡Oh, Señor, Señor, yo digo que tu obra no está bien así! El día había avanzado considerablemente sin que él lo
+notase, y las risueñas horas de la mañana v
+
+[183@583862] l fin, ya sé lo que debo hacer. GLORIA 183 XXI Jueves Sanio. Gloria abrió los ojos después de un prolongado letargo, durante el
+cual su fatigado espíritu logró algún reposo. Había soñado con la pasión de Cristo, con los horribles judíos que le azotaban, había visto
+elevar el madero con la Divina Persona clavada por pies y manos; y este cuadro lamentable que se le representaba al vivo por el poderoso
+fingir del sueño, llenó su alma de patética y dolorosa co
+
+[193@598971] al anunciar á entrambas que nuestra santa religión ha hecho hoy una gran conquista. El Sr. Morton, que está presente, abraza el
+catolicismo El efecto de estas palabras fué tremendo, 2.a PARTE 13 L94 B. PÉREZ GALDÓS oomo la voz de Jehová en las alturas. Gloria y su tía
+eran dos estatuas. — Lo que mi ilustre amigo dice — manifestó Daniel, — es verdad. Al tomar esta resolución he creído deber anunciarlo á
+quien puede vanagloriarse de ser el ángel de mi conver
+
+[193@600136] a razón externa , siempre quedó en el espíritu de la señora algo que no era el júbilo de la Iglesia triunfante. Podremos
+expresar, aunque pálidamente, el estado de su alma, diciendo que se resignó á alegrarse por la salvación del judío. Este sentimiento extraño
+tomaba la forma de lástima de su sobrina, por la desviación que iba á sufrir una preciosa vida llamada ya á las deliciosas esferas de la
+perfección. — Querida hija — dijo D. Buenaventura, acariciand
+
+[197@604205] nismo, sino que te sientes cristiano. Brillaba en los hermosos ojos de Gloria la inspiración divina. Sus palabras, como salidas
+de un corazón lleno de verdad, no podían oírse sin entusiasmo y devoción. El que ya no debemos llamar hebreo se levantó de su asiento.
+Estaba su rostro cadavérico, y sus manos temblablan como las del enfermo calenturiento. — Creo en tu Dios, en el único Dios — exclamó con
+voz de delincuente, — en... No pudo decir más. Su brazo cay
+
+[197@605769]  de los dos ciriales, siguió el primero de los pasos que era la Oración en el Huerto; y los que conducían cruz, pendón, cirios
+e imagen, se quedaron mirando al balcón de Lantigua, donde había una cosa extraordinaria, inaudita, el judío de rodillas, mirando la
+procesión. A la derecha se veía el alambre telegráfico lleno de pájaros en fila, con tanto comedimiento y gravedad atentos á la comitiva,
+que parecían tocados de la más pura devoción. Oíanse allá lejos los acordes de fúnebre marcha, tañida por los implacables trombones y
+cornetines de la banda del pueblo, y la larga masa de gente avanzaba despacio por la calle principal. De las descubiertas cabezas
+sobresalían los ramos de oliva del primer paso, el flotante vestido de terciopelo bordado de oro, los feroces judíos azotadores, y más
+GLORIA 199 atrás una señora vestida de negro, y un palio negro también. Pasó la primera imagen, pasaron dos filas de individuos que
+componían la cofradía más numerosa de Ficóbriga, todos con vela en la mano, y ni uno solo dejó de apartar su vista y su mente de los
+lastimosos cuadros de la Pasión para fijarlas en la casa de Lantigua. Antes de que acabase la larga fila de los cofrades, vino el grupo de
+los azotes, y hasta los feroces judíos de sañudo aspecto parecía que se quedaban mirando al balcón de Lantigua, suspendiendo sus impíos
+golpes. Gran número de mujeres rodeaban aquel grupo, encapotadas con negros mantos las unas, otras con humildes pañuelos, seño
+
+[199@608208] ededor de ella estaba lo más notable del pueblo. Los señores alcurniados llevaban las varas del palio, que iba detrás, como de
+respeto; seguía el clero, y por último el Ayuntamiento con la banda de música y la media compañía de carabineros. Marineros y señores, los
+del palio y los que cargaban la imagen, clérigos y monaguillos, Sildo con el incensario y Caifas con el piporro, cantores y alguaciles, el
+soplado alcalde D. Juan y el jefe de los carabineros, los chicos que agitaban en la inquieta mano las carracas, todo lo viviente en fin
+miraba al balcón de Lantigua. El cura dijo algunas palabras por lo bajo al padre Poquito, y Amarillo frunció el ceño, como enojado de que
+
+[201@615754] las armas, sudorosa y fatigada por haber seguido á la procesión en todo su trayecto. — Esta noche no voy á las Lamentaciones —
+dijo Teresita quitándose el manto. — No me muevo de aquí hasta ver en qué para esto. — Es la madre del judío — dijo la Gobernadora.— Esa voz
+se ha corrido por el pueblo. No se habla de otra cosa. Dicen que viene también á convertirse. Estaban en el comedor de la casa, y habían
+mandado á los chicos y al padre á las Lamentaciones par
+
+[201@616761] ! no; cuando se han cometido ciertas faltas, es fuerza pagarlas. Si los malos fueran recompensados, ¡qué detestable ejemplo
+para los buenos! Nadie querría ser bueno, ¿verdad? — ¿Y ha llegado el cardenal? — Ha llegado junto con la judía... ¡qué cosas se ven! Estos
+Lantiguas... Parece que se GLORIA 207 rompió por la mitad el coche de Su Eminencia... Yo digo que aquí va á pasar algo tremendo. Tú,
+Isidorilla, es la que vas ganando, porque entran libras esterlinas que es una bendición de Dios. ¡Ay, Jesús, que blasfemia he dicho!... El
+dinero de esa gente... — Es como el de todo el mundo — dijo Isidorita en defensa de su amor propio. — No hables mal de la judía, porque 4es
+una señora muy fina, muy guapa, muy decente. ¡Si vieras qué equipajes!... — ¡Cuántos baúles! — ¿Grandes? — Como hoy y mañana. Imagínate lo
+más rico, lo más variado en trajes, sombreros, adornos... ¡Jesús, y qué b
+
+[208@619215] que Gloria estaba mala esta mañana. Me lo dijo la Francisca... La joya de Ficóbriga estaba muy encarnada cuando salió al
+balcón... Ya se ve... Como anoche se descubrió la tramoya indigna de las salidas nocturnas de la niña con el hebreo... Y vaya usted á decir
+á estos burros de Ficóbriga que los Lantiguas no son ángeles del cielo... ¡Ah! ¡Oh! Los señores... parece que no hay en el mundo más gente
+formal que ellos, ni más gente rica que ellos, ni ningún san
+
+[210@621223] loria de Lantigua, alias la perla de Ficó2/ PARTE 14 210 B. PÉREZ GALDÓS ►briga, sobrina del Eminentísimo señor Carxlcnal, dio
+á luz un niño robusto, aunque sietemesino, hijo de padre desconocido, aunque »se supone que será de un judío á quien escupió el mar en
+Ficóbriga, y fue aposentado en nasa de Lantigua para edificación de los » cristianos.» Las dos amigas soltaron la risa. Siguieron hablando.
+Sus lenguas eran tres hachas y ellas tres implacables leña
+
+[217@633549]  ni asistencia del público, les daré la bendición matrimonial. Todo podrá quedar terminado el segundo ó tercer día de Pascua...
+¡Oh! qué grandísimo favor me hará Dios si permite que sea yo quien diga á ese infeliz réprobo de raza deicida y que tantos trastornos y
+desgracias ha traído á nuestra familia: «Ven: todas tus faltas te son perdonadas. Si bebes del agua que yo te daré, »para siempre no tendrás
+sed, porque será en »ti una fuente de agua que salte pa
+
+[217@634952] era de las tinieblas. Ni madres, ni padres , ni abuelos pueden nada contra un alma que ha visto la salvación y corre hacia
+ella. Otras cosas santas y bellas dijo el cardenal; mas no son del caso. D. Buenaventura corrió á casa del hebreo á quien no encontró, ni
+tampoco á su madre, que había ido con la señorita de compañía á visitar ¡cosa inaudita! al señor de Amarillo y su esposa. El único de la
+raza que estaba allí era Sansón, preparándose, por más señas,
+
+[217@635718] llas de cerveza. Después de buscar á Daniel por todo el pueble, D. Buenaventura le halló en casa de Caifás , circunstancia que
+no dejó de causarle GLOKIA 5221 extrañeza. Informóle del plan de D. Angel, teniendo el gusto de que el hebreo lo creyese acertado por todos
+conceptos. De nuevo hizo protestas de la firmeza de su propósito, asegurando que la intervención y los halagos de su madre no le harían
+vacilar. Con todas estas cosas hallábase el generoso Lant
+
+[223@638652] rlo cortésmente, se dignó tomarlo! GLORIA 223 XXVI Madama Esther. Esther Spinoza, mujer de Moisés Morton, opulentísimo
+negociante de Hamburgo, establecido liltimamente en Londres, descendía, lo mismo que su esposo, de una familia hebrea española; pero si el
+linaje de Morton aparecía confuso por los enlaces con castas alemanas y holandesas, el de Spinoza conservábase puro, y siguiendo su clara
+genealogía, podían los últimos vástagos de él remontarse hasta Daniel Spinoza, judío de Córdoba, comprendido en la proscripción de 1492.
+Esther Spinoza era española de sangre, si no de nacimiento, española por la gravedad, por la vehemencia contenida, por la fidelidad de los
+deberes, por la luz y la expresión melancólica de sus ojos negros, su esbelta figura y su gracioso andar. Era además española por la lengua,
+pues desde la cuna aprendió á hablar como Ñebrija. Es sabido que todas las familias israelitas que proceden de las expulsiones españolas
+conservan su lengua, aunque adulterada por la falta de renovación, y todo el que viaje hoy por Constantinopla, Salónica, Jerusalén, Venecia,
+Roma, el Cairo, por todos los puntos en donde buscó refugio aquel miserable polvo humano arrojado de España, oye hablar un castellano
+arcáico, que produce en el ánimo dulce y melancólica sorpresa, cual si oyera un eco de la patria pasada y muerta, que aun B. VKUEZ G ALDOS
+después de cuatro siglos lanza desde el fondo de la tierra su gemido. Los judíos españoles, ta mayor parte degenerados, conservan la lengua
+de sus mayores, y leen sus oraciones en los libros rabínicos impresos en nuestro idioma. Subsiste en ellos el amor al suelo antiguo que no
+han de volver á ver, y lo lloran como lidiaban hace dos mil quinientos años sobre los ríos de Babilonia. En los judíos ricos no se conservó
+tanto esta costumbre. Los Spinozas amaban, sí, aquella triste memoria de la perdida patria madrastra; pero Esther la aborrecía de todo
+corazón, exceptuando tan sólo la lengua, que cultivó con esmero y e
+
+[223@640874] ciada. Esta era objeto de su pasión más viva, de un fanatismo capáz de reproducir en ella, si los tiempos lo consintieran, las
+grandes figuras de Débora, la mujer-juez, de Jael la que con un clavo mataba al enemigo, de la trágica Judith y la dulce Esther. La moral la
+cautivaba; pero el rito no merecía de ella el mismo amor, y si lo practicaba con sus hijos y deudos, nacíalo por creer que convenía
+perpetuar aquel poderoso lazo de unión, especie de territori
+
+[225@641686]  como suponen muclios, en la superior cultura y educacióri. Buena esposa y madre amorosa, había dado lugar á que se dijese de
+ella que merecía ser cristiana. Esther y su esposo poseían enormes riquezas. De ellos podía decirse que Jehová había prosperado sus caminos.
+Vivían en paz dichosa, rodeados de los esplendores de las artes. Sus palacios hacían verosímiles las fábulas de la corte de Haroum-al-
+Raschid. Eran estimados de todo el mundo y distinguidos por
+
+[225@642509]  lo que es patrimonio de los poderosos, lo tenían ellos. Eran como dioses, á quienes incensaban á porfía los Ministros de
+Hacienda de todos los países. Hasta el Papa, como Rey de L Roma, les dió títulos, cruces, y jamás les llamó deicidas, sino honorables
+señores. Hallándose en Roma Esther Spinoza, un cardenal le sirvió de cicerone para ver los museos. Otro cardenal le regalaba mosáicos,
+carneas y cornarinas. Otro le vendió un Cristo de marfil en mil libra
+
+[227@648592] , ¿qué has hecho del amor inmenso de tus padres, qué de la santa Ley que te enseñaron desde la cuna, qué del recuerdo de tus
+venerables antepasados, en cuyo nombre estuvieron vinculados el amor y el prestigio que restan á la raza judía? ¿Qué has hecho de esto,
+loco? Hemos conservado hasta ahora, al través de tantos siglos, la dignidad de nuestra desgracia, hemos dado á todos los hebreos del mundo
+un ejemplo de constancia, de firmeza, de rectitud, en medio de las mil desgracias de nuestro pueblo; y ahora, tú, el que parecía nacido para
+enaltecer más y más todavía nuestro nombre; tú, mi hijo, el amado entre
+
+[234@655654] e claridad celeste después de haber vivido largo tiempo en horribles tinieblas... ¡Ay! madre mía, si es cierto que el Espíritu
+creador y gobernador de todas las cosas habla alguna vez directamente á la razón del hombre, el Señor, Jehová, ó como quieras llamarle,
+deslizó su palabra dentro de mí en aquel momento. Yo le sentía, sentía su voz, un divino soplo entrando en mí y llenándome; yo le sentía
+penetrarme todo en la forma de una convicción consoladora; y
+
+[236@657528] ... Tú sabes cuáles son mis ideas y su admirable extensión. Ya comprenderás que mi conquista no ha de reducirse á traer un
+adepto al rito hebráico, que considero estrecho ó insuficiente. No, yo GLOKIA 237 adoro al Dios grande, al Jehová primitivo y augusto, al
+que dio los mandamientos y desde entonces no dijo más porque no había más que decir; al que en su grandeza nos exige ofrendas de verdad,
+justicia y bondad, no formas de culto idolátrico; nos exige pé
+
+[240@662600] tidos. Aun considerando en esa joven el amor más ardiente hacia tí, no concibo que reniegue de la religión de sus padres, de
+esa religión viva y que salta á la vista, y se oye y se habla. La nuestra y tu deísmo son como el idioma hebreo, una lengua sublime, pero
+que nadie entiende. ¡Infeliz hijo mío, infeliz mozo, extraviado por los delirios de la mente! No supongas en ese Dios grande, como dices, en
+ese Dios frío y sencillo como las ideas, una atracción q
+
+[253@679948] ro, diciendo: ■ — Se ha sometido usted á mi voluntad, para que yo dirija sus acciones conforme á la doctrina evangélica . . .
+Pues bien , yo le mando á usted que no haga resistencia á la autoridad. — No puedo obedecer — repuso el hebreo sombríamente y con
+respiración fatigosa. - — Es preciso que el señor parta mañana para Inglaterra — añadió el fiero alcalde, — por cuyo gobierno es reclamado
+en calidad de reo, que ha cometido un crimen en su país. — ¡Yo!..
+
+[255@684044] n el pecho, como quien la pone sobre los Evangelios para jurar, la huérfana de Lantigua, con voz de ángel más que de mujer,
+dijo así: — Si para todos eres criminal, para mí eres inocente. — ¡Oh, bendita tú mil veces! — exclamó el israelita abrazándola con
+violencia, antes que nadie lo pudiera impedir. — ¡Y habrá quien pretenda separarme de tí!... Eres mi esposa... Me perteneces... Te
+reclamo... te llevaré conmigo de grado ó por fuerza, sin consideración á nadie ni á nada... ¡Señor cardenal, señores, repito que quiero ser
+cristiano... pronto! El cardenal tomó á Gloria de la mano y la apartó del hebreo. — Nosotros... — balbució frunciendo el ceño. — Nosotros...
+Las circunstancias han cambiado. GLOEÍA 257 Todos volvieron á mirar á Esther, que se abalanzó hacía su hijo, diciéndole con violento gesto y
+tono imperativo: — Vam
+
+[255@688152] te lo que dijo ella. No te creyó, ella no duda de mi inocencia. — Pero ha renunciado á ser tu mujer. Ha demostrado tener buen
+juicio y una rectitud que tú no conoces. — ¡Impostora! — ¡Y lo dices tú! Yo he aprendido de tí. También Jehová ha hablado á mi corazón y me
+ha dicho: «sálvale»... ¿Orees que tú sólo eres capáz de ser iluminado? — agregó con ironía. — O el Señor habla para todos ó para ninguno. —
+¡Ella no te ha-creído! no, no podía creerte. Entre su
+
+[262@691762] ho todo lo que se ha podido. Daniel se levantó. Parecía que llevaba encima todo el peso del mundo. Esther y su hijo salieron.
+Ella iba como quien va á la patria, el como quien marcha al destierro. Al poner el pié en el jardín, el hebreo se estremeció de pies á
+cabeza sintiendo una voz... Era la voz de Gloria que reía. Nunca había oído Daniel aquella hermosa voz desplegarse en risa semejante. —
+Adelante; no te detengas — dijo Esther guiándole como el lazari
+
+[262@694197] e morir? — dijo Su Eminencia examinando con recelo el semblante de la joven. — Llamo yo morir á esto. — Tiene razón — indicó
+Serafinita. — Morir para todo y vivir sólo para Dios. Don Buenaventura salió del cuarto para anunciar al hebreo que la resolución de la
+huérfana era irrevocable. — Irás al convento cuando te repongas un poco — dijo el prelado. — Tu salud no es buena ¡pobre y desgraciada
+niñita! No puedes ocultar que padeces mucho. La resolución heroi
+
+[269@700801]  Tío — dijo Gloria con voz muy débil, — ¿quiere usted decirme una cosa? — Lo que quieras, queridita — repuso Lantigua con el
+mayor cariño. — ¿Qué deseas saber? — Una cosa. ¿Se han ido? * — ¿Quiénes? — Esa gente. — ¿Los...?^ — Los judíos — dijo Gloria bajando tanto
+la voz que apenas se oía. — ¿A qué te afanas por lo que no te importa? Duerme en paz. — Deseo saberlo... Lo deseo mucho: — Pues bien, niña
+mía, se van mañana temprano. La madre y el hijo están pr
+
+[282@717691] u semblante una sombra lúgubre; á ratos temblaba con frío de enfermedad, y si sus ojos lucían con 282 B. PÉREZ G ALDOS
+extraordinaria viveza, su hermosa cabeza apenas podía sostenerse sin el auxilio de la mano. Vida mía — dijo el hebreo rodeándole los hombros
+con su brazo, — estás intranquila. Si es por lo que he intentado esta noche, cálmate. No haré sino tu voluntad. - — Ya no tengo voluntad. —
+La has tenido bien firme y bien enérgica —prosiguió Morton e
+
+[283@719580] emente á mi lado, confundidos nuestros pensamientos como nuestra vida, yo le haré cristiano verdadero. Insensiblemente
+vendremos á pensar y creer lo mismo.» — ¿Y por qué, por qué no has persistido en esa noble idea? — preguntó el israelita con desesperación.—
+¿Por qué cuando yo estaba á punto de salvarte has huido, desairándome de un modo incomprensible. — ¡Ah!... Mi conciencia no me permitía
+privarte de tu madre. Yo la vi como una leona á quien han robado
+
+[287@724954] izo lo que ella le mandaba. — Voy á llamar. — No, te ruego que no llames. No necesito nada. Estoy muy bien. Me siento ahora
+como nunca. Pero díme, ¿estamos solos? — Enteramente solos... ¿Por qué no duermes, alma mía? — le dijo el hebreo abrazando con pasión su
+hermosa cabeza. — A eso voy, querido — replicó ella con festiva confianza. — Y te aseguro que tardaré un ratito en despertar. — Espera;
+llamaré á esa mujer — repitió Morton cada vez más inquieto. — 1
+
+[8@727034] .. Vivirás y serás mía. Dame la mano. — El corazón te doy — dijo Gloria con la voz más divina que puede oirse, tomando la mano de
+su amigo y oprimiéndola contra su pecho. — Desde que al nacer dio el primer latido fué tuyo. Te amó judío lo mismo que te habría amado
+cristiano, porque te amó en Jesucristo para quien todos los hombres son iguales. Esposo... te doy con la boca el mismo nombre que hace
+tiempo y á todas horas te doy con mi pensamiento... He vivid
+
+[292@732854] o con su brazo derecho al pobre niño, que seguía durmiendo. — Te suplico que ames mucho á mis tíos; pues todos son buenos y han
+deseado mi bien... Me enterrarán al lado de mi padre y de mis hermanitos. Horrible angustia sintió el hebreo. Comprendiendo la gravedad del
+estado de Grloria, no se atrevía á separarse de ella. Y sin embargo, era indispensable llamar, pedir socorro. Llamó á la dueña de la casa,
+pero nadie le respondió. GLORIA 293 — ¿Están ahí mis
+
+[294@736246] ana y otras dos mujeres. GKLOKIA 295 — ¡Se muere, se muere! — clamó Daniel con desesperación. — Avisemos á la casa. • — Sí, sí.
+¿No hay un médico aquí? — Sí señor: le llamaremos... Corre, corre tú... — Grloria, Grloria — gritó el hebreo llamando á su amiga. — ¿No me
+oyes? — Sí — contestó con entera voz. — Esposo, esposo mío, soy feliz, porque estaró unida á tí en la vida sin fin. ¿Dónde estás? — Aquí...
+contigo... ¿no me ves? — ¿Y mi hijo? — Aquí también.
+
+[297@738775] te asido, como presa que va á ser arrastrada, y con los últimos alientos de la joven oyó estas palabras: GLORIA 297 — Mañana...
+mañana serás conmigo en el Paraíso. Todo movimiento y la fuerza nerviosa que estrechaba el cuello del hebreo cesaron. Separóse la persona de
+Gloria de la armonía de lo viviente, y su bella faz se fué apagando como ascua, quedando en perfecta calma aquella ceniza hermosa y tibia, á
+cada instante más fría, más blanca y más inmóvil.
+
+[298@740465] o, después de los primeros momentos de sorpresa y dolor, pidió explicaciones que no le fueron dadas. Más tarde, y cuando lo que
+restaba de la señorita fué trasladado á Ficóbriga, D. Buenaventura, á quien acompañó por el camino el hebreo , parecía no tener dudas acerca
+de la inocencia de éste en tan desastroso fin. Don Angel, medio muerto de pena, no quiso salir de su habitación. Madama Esther, encerrada
+también en la suya, tenía los ojos encendidos de tant
+
+[299@742956] isputas, y corriendo á presentar su querella ante el Juez absoluto. En el mismo día partieron D. Angel y su hermana, el uno
+para su diócesis, la otra para su convento ó antesala de la bienaventuranza eterna. Partieron también los hebreos, como desterrados. D.
+Buenaventura se quedó tres días más para arreglar ciertas cosas; pero al fin marchó también. Rechinaron las llaves de la casa, se cerró
+todo; no quedó allí más que el viento, que jugaba con las persia
+
+
 ```
