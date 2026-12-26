@@ -13,7 +13,7 @@ CODES={
  'text.kind':('petition','claim','answer','reply','appeal','ruling','order','letter','report','statement','deed','testament','power_of_attorney'),
  'composed_by':('party','lawyer','authority','not_stated'), 'reaches_us':('copied','retold','not_stated'),
  'reasons':('given','none_given','left_out_by_edition'),
- 'argument.kind':('origin','character','comparison','harm','status','right','worth','measure','motive'),
+ 'argument.kind':('origin','character','offence','comparison','harm','status','right','worth','measure','motive'),
  'side':('for','against','neither','unclear'), 'act':('states','doubts','asks','orders'),
  'link.kind':('answers','decides_on','takes_up'), 'basis':('stated','inferred'),
  'level':('document_tells','words_show','cannot_tell'), 'state':('proposal','accepted','rejected')}
