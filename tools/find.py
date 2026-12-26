@@ -27,7 +27,7 @@ def db():
 def q(s,*a): return db().execute(s,a).fetchall()
 def cols(t): return {r[1] for r in q(f'PRAGMA table_info({t})')}
 def cut(s,n=150): s=re.sub(r'\s+',' ',str(s or '')); return s if len(s)<=n else s[:n-1]+'…'
-def identifiers(): return {r[0] for t in('persons','events','collectives','sources','claims','passages') for r in q(f'SELECT id FROM {t}')}
+def identifiers(): return {r[0] for t in('persons','events','collectives','sources','claims','passages') for r in q(f'SELECT id FROM {t}')}|{r[0] for r in q('SELECT record_id FROM redirects')}   # somebody joined to another is still somebody
 def loose(s):   # b/v, c/z/s, g/j/x, i/y and h sound alike; small words do not count
     s=norm(s)
     for a,b in((r'\b(de|del|la|las|los|el|y|don|dona)\b',' '),('ph','f'),('h',''),('v','b'),('[zç]','s'),('c(?=[ei])','s'),('qu(?=[ei])','c'),('k','c'),('y','i'),('[xj]','g'),(r'(.)\1',r'\1')): s=re.sub(a,b,s)

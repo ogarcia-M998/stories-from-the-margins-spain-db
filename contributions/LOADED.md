@@ -271,3 +271,27 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [nodrizas-criadas-jornaleros-gaceta-1808-1849-57](nodrizas-criadas-jornaleros-gaceta-1808-1849-57/report.md) | 6.0.55 | Wet nurses, servants and day labourers in the Gaceta de Madrid, 1808-1849 |
 | [literatura-gitanos-judios-chuetas-01](literatura-gitanos-judios-chuetas-01/report.md) | 6.0.55 | Five literary works about gitanos, Jews and chuetas: characters, scenes and quotations |
 | [ciegos-sordos-gaceta-1783-1870-59](ciegos-sordos-gaceta-1783-1870-59/report.md) | 6.0.55 | Blind and deaf people in the Gaceta de Madrid, 1783-1870 |
+| [cagots-landas-bearn-familias-1367-1784-01](cagots-landas-bearn-familias-1367-1784-01/report.md) | 6.0.56 | Cagot families of the Landes, Béarn and Bigorre, 1367-1784 |
+| [cagots-pleitos-1697-1763-01](cagots-pleitos-1697-1763-01/report.md) | 6.0.56 | Agote and cagot families in court, 1697-1763 |
+| [gitanos-gaceta-1848-1919-01](gitanos-gaceta-1848-1919-01/report.md) | 6.0.56 | People called gitanos in court notices of the Gaceta de Madrid, 1848-1919 |
+| [gitanos-gaceta-1920-1936-01](gitanos-gaceta-1920-1936-01/report.md) | 6.0.56 | People called gitanos in court notices of the Gaceta de Madrid, 1920-1936 |
+| [gitanos-salamanca-1542-01](gitanos-salamanca-1542-01/report.md) | 6.0.56 | Salamanca’s instruction and the petition of the Cortes about the gitanos, 1542 |
+| [literatura-gitanos-judios-agotes-01](literatura-gitanos-judios-agotes-01/report.md) | 6.0.56 | Gitanos, Jews and agotes in four literary works, 1847-1905 |
+| [oficios-moviles-gaceta-1873-1890-01](oficios-moviles-gaceta-1873-1890-01/report.md) | 6.0.56 | Itinerant trades in the Gaceta de Madrid, 1873-1890 |
+| [oficios-moviles-gaceta-1891-1900-02](oficios-moviles-gaceta-1891-1900-02/report.md) | 6.0.56 | Itinerant trades in the Gaceta de Madrid, 1891-1900 |
+| [oficios-moviles-gaceta-1901-1908-03](oficios-moviles-gaceta-1901-1908-03/report.md) | 6.0.56 | Itinerant trades in the Gaceta de Madrid, 1901-1908 |
+| [presos-visita-carceles-madrid-1820-62](presos-visita-carceles-madrid-1820-62/report.md) | 6.0.56 | Prisoners of Madrid seen in the prison visit of 23 December 1820 |
+| [presos-visitas-carceles-1820-60](presos-visitas-carceles-1820-60/report.md) | 6.0.56 | Prisoners in six cities, visit of 23 December 1820 |
+| [presos-visitas-carceles-1820-61](presos-visitas-carceles-1820-61/report.md) | 6.0.56 | Prisoners seen in the prison visits of Valladolid, Valencia, Seville and Barcelona, 23 December 1820 |
+| [transcription-links-14](transcription-links-14/report.md) | 6.0.56 | More images of three lawsuits of the vaqueiros de alzada (1552-1832) |
+| [xuetes-testamentos-arboles-palma-1737-1942-01](xuetes-testamentos-arboles-palma-1737-1942-01/report.md) | 6.0.56 | Chueta families of Palma in 93 wills and five family trees, 1737-1942 |
+| [cagots-bearn-montaner-1365-1396-01](cagots-bearn-montaner-1365-1396-01/report.md) | 6.0.56 | The crestiaas of Béarn and the castle of Montaner, 1365-1434 |
+| [esclavos-leyes-pardos-gaceta-1766-1845-63](esclavos-leyes-pardos-gaceta-1766-1845-63/report.md) | 6.0.56 | Laws of the slave trade, pardos rewarded in Venezuela and captives who fled Algiers, 1766-1845 |
+| [gitanos-gaceta-1894-abril-mayo-01](gitanos-gaceta-1894-abril-mayo-01/report.md) | 6.0.56 | Gitanos in every issue of the Gaceta de Madrid of April and May 1894 |
+| [gitanos-pares-1609-1646-01](gitanos-pares-1609-1646-01/report.md) | 6.0.56 | Gitanos before judges, 1609-1646: six documents from PARES |
+| [pleitos-libertad-moriscos-02](pleitos-libertad-moriscos-02/report.md) | 6.0.56 | Nine lawsuits for the freedom of moriscos captured as children, 1578-1584 |
+| [gitanos-pares-1581-1625-01](gitanos-pares-1581-1625-01/report.md) | 6.0.56 | Gitanos before the high court, 1581-1625: Castrofuerte, Mijares and Cogolludo |
+| [vaqueiros-somiedo-65](vaqueiros-somiedo-65/report.md) | 6.0.56 | Somiedo, 1536-1598: the lawsuit over the summer pastures, in its two copies |
+| [corona-aragon-registro-3999-66](corona-aragon-registro-3999-66/report.md) | 6.0.56 | Joannes Navarro, an oarsman of Alicante who begged for his ransom, 1555 |
+| [bases-y-consecuencias-tres-casos-01](bases-y-consecuencias-tres-casos-01/report.md) | 6.0.56 | On what ground somebody is one of a group, and what is said to follow: three cases |
+| [negar-nombre-rasgo-o-trato-01](negar-nombre-rasgo-o-trato-01/report.md) | 6.0.56 | Denying a name, a trait or a treatment: four records told apart |
