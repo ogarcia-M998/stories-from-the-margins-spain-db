@@ -1660,3 +1660,91 @@ donde me parto, seré un soldado cristiano , que morirá muy presto peleando con
 Jimeno del aposento mortuorio , halló abrazadas á Inés y Catalina. Acababan de tomar las dos una misma resolución : la de entrar juntas en
 el m
 ```
+
+## Corrección del 26 de diciembre de 2026: el nombre y lo que va atado a él
+
+Óscar señaló que varias citas marcadas como «lo niega» no niegan el nombre, sino algo atado a él. Se releyeron todas las citas. `name_use` dice ahora solo qué se hace con el nombre, y `attributes` dice qué se le ata y si se afirma, se niega, se burla o se cuenta.
+
+| Cita | Antes | Ahora | Por qué |
+|---|---|---|---|
+| `blanca-p10`: «se procuró destruir la odiosidad de los agotes con una ley, prohibiendo el uso de este nom» | `applied` | `forbidden` | Aquí nadie aplica el nombre: se cuenta que una ley prohibió usarlo. |
+| `blanca-p12`: «¡Cuanto me alegro de que los caballeros se tornen agotes!» | `mocked` | `applied` | La misma confusión: la burla va contra los caballeros que caen, no contra el nombre de agote. |
+| `blanca-p17`: «¿villano?—Es poco; ¿un judio? Menos... ¡un agote!» | `mocked` | `applied` | La misma confusión: Jimeno pone el nombre en una escala de desprecio. No se burla de él. |
+| `bodega-p05`: «me dice eso por pudrirme la sangre. Por la salusita de mi mare que too es mentira...» | `denied` | `untouched` | Alcaparrón niega que robe. En estas palabras no toca el nombre de gitano. |
+| `examen-p02`: «El saludable rigor con que se obligaba á cumplir con parroquia» | `applied` | `untouched` | Estas palabras no dicen el nombre ni meten a nadie en el grupo. |
+| `examen-p03`: «trátase de una muerte, el pae cura lo sabe, y temo que vamos á entrar en chirona» | `mocked` | `untouched` | La gracia va contra el joven, y el nombre no aparece en estas palabras. |
+
+Lo que se niega en estas citas:
+
+- `loco-p06`: la creencia de los untos con sangre (`all`).
+- `bodega-p05`: robar (`these`).
+- `bodega-p11`: ser carcelero o verdugo (`all`).
+- `bodega-p18`: ser soldados (`all`).
+
+## Por qué se es del grupo, según quien habla
+
+Añadido el 26 de diciembre de 2026, después de pedir Óscar que la base recoja cómo se define a cada grupo. Son lecturas de las palabras copiadas, hechas por un solo lector. No dicen qué es el grupo, sino qué dice cada voz de cada obra. Los códigos están en [docs/WORKS.es.md](../../docs/WORKS.es.md).
+
+| Cita | Base | Palabras | Cómo se dice | Para qué | Seguridad |
+|---|---|---|---|---|---|
+| `loco-p02` | `race` | «raza sin patria ni hacienda» | `stated` | `defines` | 3 |
+| `loco-p02` | `nation` | «sin patria» | `stated` | `sign` | 2 |
+| `loco-p02` | `poverty` | «sin patria ni hacienda» | `stated` | `sign` | 2 |
+| `loco-p03` | `conduct` | «el pillaje sus hazañas» | `stated` | `defines` | 3 |
+| `loco-p04` | `race` | «conservan su raza» | `stated` | `defines` | 3 |
+| `loco-p04` | `endogamy` | «conservan su raza vírgen con celo tenaz» | `stated` | `sign` | 3 |
+| `loco-p06` | `way_of_life` | «nómade, errante y rapaz» | `stated` | `sign` | 3 |
+| `loco-p07` | `endogamy` | «jamás se mezcla su raza» | `stated` | `sign` | 3 |
+| `loco-p07` | `race` | «su raza y su religion» | `stated` | `defines` | 3 |
+| `loco-p07` | `religion` | «su raza y su religion» | `stated` | `defines` | 3 |
+| `loco-p08` | `race` | «no hay raza que mas conserve» | `stated` | `defines` | 3 |
+| `loco-p08` | `body` | «de su tipo la pureza» | `stated` | `sign` | 2 |
+| `loco-p09` | `nation` | «oriundos del Oriente» | `stated` | `defines` | 3 |
+| `loco-p09` | `character` | «perezosos y holgazanes» | `stated` | `sign` | 3 |
+| `loco-p10` | `race` | «raza gitana» | `in_the_name` | `defines` | 3 |
+| `loco-p12` | `race` | «raza gitana» | `in_the_name` | `defines` | 3 |
+| `loco-p12` | `character` | «de la astúcia y la doblez» | `stated` | `defines` | 3 |
+| `loco-p13` | `race` | «raza gitana» | `in_the_name` | `defines` | 3 |
+| `blanca-p01` | `descent` | «hijo de un miserable judío» | `stated` | `defines` | 3 |
+| `blanca-p02` | `religion` | «Cristiano nuevo» | `in_the_name` | `defines` | 3 |
+| `blanca-p03` | `religion` | «cristiano nuevo» | `in_the_name` | `defines` | 3 |
+| `blanca-p04` | `race` | «una raza maldecida» | `stated` | `defines` | 3 |
+| `blanca-p04` | `divine_curse` | «una raza maldecida» | `inferred` | `defines` | 2 |
+| `blanca-p05` | `illness` | «gafos ó leprosos» | `stated` | `defines` | 3 |
+| `blanca-p05` | `residence` | «en el valle de Bastan» | `stated` | `sign` | 2 |
+| `blanca-p06` | `descent` | «cuyos ascendientes hubiesen sido atacados de la lepra» | `stated` | `defines` | 3 |
+| `blanca-p06` | `illness` | «atacados de la lepra» | `stated` | `defines` | 3 |
+| `blanca-p06` | `race` | «esta raza» | `stated` | `defines` | 3 |
+| `blanca-p07` | `divine_curse` | «maldita del cielo» | `stated` | `defines` | 3 |
+| `blanca-p07` | `race` | «semejante raza» | `stated` | `defines` | 3 |
+| `blanca-p09` | `contact` | «¡No os acerqueis á mí..!» | `inferred` | `defines` | 2 |
+| `blanca-p13` | `race` | «tipo de una raza» | `stated` | `defines` | 3 |
+| `blanca-p14` | `illness` | «hebreo y de leproso» | `stated` | `defines` | 2 |
+| `blanca-p21` | `race` | «raza de judíos» | `in_the_name` | `defines` | 3 |
+| `blanca-p22` | `race` | «raza de agotes» | `in_the_name` | `defines` | 3 |
+| `blanca-p23` | `illness` | «es un leproso, es un agote» | `stated` | `defines` | 3 |
+| `bodega-p01` | `race` | «ocultos cruzamientos de raza» | `stated` | `supposed` | 3 |
+| `bodega-p02` | `race` | «propios de la raza» | `stated` | `defines` | 3 |
+| `bodega-p02` | `character` | «el lloriqueo servil y la codicia insaciable propios de la raza» | `stated` | `sign` | 3 |
+| `bodega-p04` | `conduct` | «un ladrón como toos los gitanos» | `stated` | `sign` | 3 |
+| `bodega-p06` | `race` | «las razas eternamente perseguidas» | `stated` | `defines` | 3 |
+| `bodega-p08` | `race` | «una raza perseguida» | `stated` | `defines` | 3 |
+| `bodega-p09` | `race` | «la indolencia de raza» | `stated` | `defines` | 3 |
+| `bodega-p09` | `character` | «la indolencia de raza» | `stated` | `sign` | 3 |
+| `bodega-p11` | `occupation` | «Tampoco dengún gitano es carselero ni verdugo» | `stated` | `sign` | 3 |
+| `bodega-p13` | `race` | «raza gitana» | `in_the_name` | `defines` | 3 |
+| `bodega-p13` | `character` | «la expansión trágica de la raza gitana» | `stated` | `sign` | 3 |
+| `bodega-p14` | `race` | «su raza» | `stated` | `defines` | 3 |
+| `bodega-p15` | `race` | «su raza» | `stated` | `defines` | 3 |
+| `bodega-p15` | `culture` | «un rito de su raza» | `stated` | `sign` | 3 |
+| `bodega-p16` | `race` | «la gente de su raza» | `stated` | `defines` | 3 |
+| `bodega-p17` | `race` | «nuestra casta» | `stated` | `defines` | 3 |
+| `bodega-p18` | `occupation` | «muchos gitanos que fuesen soldados» | `inferred` | `sign` | 2 |
+| `bodega-p19` | `race` | «sus atávicos instintos de raza» | `stated` | `defines` | 3 |
+| `bodega-p19` | `character` | «sus atávicos instintos de raza» | `stated` | `sign` | 3 |
+| `examen-p01` | `race` | «raza gitanesca» | `in_the_name` | `defines` | 3 |
+| `examen-p01` | `residence` | «del barrio de Triana» | `stated` | `sign` | 2 |
+
+**La base `race` sale mucho por cómo se buscó.** Las obras se encontraron buscando «raza gitana» y expresiones parecidas. Estos números no dicen cuánto pesaba la raza en la literatura de la época.
+
+En estas citas las palabras no dicen por qué se es del grupo: `loco-p01`, `loco-p05`, `loco-p11`, `blanca-p08`, `blanca-p10`, `blanca-p11`, `blanca-p12`, `blanca-p15`, `blanca-p16`, `blanca-p17`, `blanca-p18`, `blanca-p19`, `blanca-p20`, `blanca-p24`, `bodega-p03`, `bodega-p05`, `bodega-p07`, `bodega-p10`, `bodega-p12`, `examen-p02`, `examen-p03`.

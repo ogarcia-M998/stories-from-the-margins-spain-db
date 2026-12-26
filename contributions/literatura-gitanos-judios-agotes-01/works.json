@@ -1328,7 +1328,21 @@
    "groups": [
     "COM.GITANO"
    ],
-   "group_named": "gitanos"
+   "group_named": "gitanos",
+   "attributes": [
+    {
+     "what_es": "ser hijos de Dios",
+     "what_en": "being children of God",
+     "words": "somos hijos de Undivel",
+     "stance": "affirmed"
+    },
+    {
+     "what_es": "gratitud",
+     "what_en": "gratitude",
+     "words": "somos agradecidos",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "loco-p02",
@@ -1345,7 +1359,38 @@
    "groups": [
     "COM.GITANO"
    ],
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "no tener patria ni bienes",
+     "what_en": "having neither homeland nor property",
+     "words": "sin patria ni hacienda",
+     "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "raza sin patria ni hacienda",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "nation",
+     "words": "sin patria",
+     "told": "stated",
+     "use": "sign",
+     "sure": 2
+    },
+    {
+     "basis": "poverty",
+     "words": "sin patria ni hacienda",
+     "told": "stated",
+     "use": "sign",
+     "sure": 2
+    }
+   ]
   },
   {
    "key": "loco-p03",
@@ -1361,6 +1406,29 @@
    "found_by": 1,
    "groups": [
     "COM.GITANO"
+   ],
+   "attributes": [
+    {
+     "what_es": "mentir",
+     "what_en": "lying",
+     "words": "Su tráfico es la mentira",
+     "stance": "affirmed"
+    },
+    {
+     "what_es": "robar",
+     "what_en": "plundering",
+     "words": "el pillaje sus hazañas",
+     "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "conduct",
+     "words": "el pillaje sus hazañas",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    }
    ]
   },
   {
@@ -1378,7 +1446,38 @@
    "groups": [
     "COM.GITANO"
    ],
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "infamia",
+     "what_en": "infamy",
+     "words": "como á infames",
+     "stance": "reported",
+     "note_es": "Es lo que hace la sociedad con ellos."
+    },
+    {
+     "what_es": "no mezclarse",
+     "what_en": "not mixing",
+     "words": "conservan su raza",
+     "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "conservan su raza",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "endogamy",
+     "words": "conservan su raza\nvírgen con celo tenaz",
+     "told": "stated",
+     "use": "sign",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "loco-p05",
@@ -1395,7 +1494,16 @@
    "groups": [
     "COM.GITANO"
    ],
-   "note_es": "El narrador llama a esta creencia «vulgar é insensata» y dice que ella los condena a vivir errantes."
+   "note_es": "El narrador llama a esta creencia «vulgar é insensata» y dice que ella los condena a vivir errantes.",
+   "attributes": [
+    {
+     "what_es": "hacer untos con sangre y grasa de niños y difuntos",
+     "what_en": "making ointments from the blood and fat of children and the dead",
+     "words": "de niños y de difuntos",
+     "stance": "reported",
+     "note_es": "El narrador la llama creencia vulgar e insensata en los versos que siguen."
+    }
+   ]
   },
   {
    "key": "loco-p06",
@@ -1411,6 +1519,30 @@
    "found_by": 1,
    "groups": [
     "COM.GITANO"
+   ],
+   "attributes": [
+    {
+     "what_es": "la creencia de los untos con sangre",
+     "what_en": "the belief about ointments made of blood",
+     "words": "vulgar é insensata",
+     "stance": "denied",
+     "of_whom": "all"
+    },
+    {
+     "what_es": "vida errante y rapaz, impuesta por esa creencia",
+     "what_en": "a wandering and thieving life, forced on them by that belief",
+     "words": "nómade, errante y rapaz",
+     "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "way_of_life",
+     "words": "nómade, errante y rapaz",
+     "told": "stated",
+     "use": "sign",
+     "sure": 3
+    }
    ]
   },
   {
@@ -1428,7 +1560,38 @@
    "groups": [
     "COM.GITANO"
    ],
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "no mezclarse",
+     "what_en": "not mixing",
+     "words": "jamás se mezcla su raza",
+     "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "endogamy",
+     "words": "jamás se mezcla su raza",
+     "told": "stated",
+     "use": "sign",
+     "sure": 3
+    },
+    {
+     "basis": "race",
+     "words": "su raza y su religion",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "religion",
+     "words": "su raza y su religion",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "loco-p08",
@@ -1445,7 +1608,31 @@
    "groups": [
     "COM.GITANO"
    ],
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "pureza de tipo",
+     "what_en": "purity of type",
+     "words": "de su tipo la pureza",
+     "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "no hay raza que mas conserve",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "body",
+     "words": "de su tipo la pureza",
+     "told": "stated",
+     "use": "sign",
+     "sure": 2
+    }
+   ]
   },
   {
    "key": "loco-p09",
@@ -1461,6 +1648,30 @@
    "found_by": 1,
    "groups": [
     "COM.GITANO"
+   ],
+   "attributes": [
+    {
+     "what_es": "pereza",
+     "what_en": "laziness",
+     "words": "perezosos y holgazanes",
+     "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "nation",
+     "words": "oriundos del Oriente",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "character",
+     "words": "perezosos y holgazanes",
+     "told": "stated",
+     "use": "sign",
+     "sure": 3
+    }
    ]
   },
   {
@@ -1479,7 +1690,16 @@
     "COM.GITANO"
    ],
    "group_named": "raza gitana",
-   "race_word": "raza"
+   "race_word": "raza",
+   "bases": [
+    {
+     "basis": "race",
+     "words": "raza gitana",
+     "told": "in_the_name",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "loco-p11",
@@ -1496,7 +1716,15 @@
    "groups": [
     "COM.GITANO"
    ],
-   "group_named": "gitano"
+   "group_named": "gitano",
+   "attributes": [
+    {
+     "what_es": "agradecer como un perro",
+     "what_en": "being grateful like a dog",
+     "words": "como el perro",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "loco-p12",
@@ -1516,7 +1744,31 @@
     "COM.GITANO"
    ],
    "group_named": "raza gitana",
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "astucia y doblez",
+     "what_en": "cunning and duplicity",
+     "words": "de la astúcia y la doblez",
+     "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "raza gitana",
+     "told": "in_the_name",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "character",
+     "words": "de la astúcia y la doblez",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "loco-p13",
@@ -1536,7 +1788,25 @@
    ],
    "group_named": "raza gitana",
    "race_word": "raza",
-   "note_es": "Lo dice una gitana, hablando del miedo de otros."
+   "note_es": "Lo dice una gitana, hablando del miedo de otros.",
+   "attributes": [
+    {
+     "what_es": "poder mágico",
+     "what_en": "magic power",
+     "words": "la mágica influencia",
+     "stance": "reported",
+     "note_es": "Habla del miedo de otros."
+    }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "raza gitana",
+     "told": "in_the_name",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "blanca-p01",
@@ -1557,7 +1827,24 @@
    "groups": [
     "REL.JEW"
    ],
-   "group_named": "judío"
+   "group_named": "judío",
+   "attributes": [
+    {
+     "what_es": "ser miserable",
+     "what_en": "being wretched",
+     "words": "un miserable judío",
+     "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "descent",
+     "words": "hijo de un miserable judío",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "blanca-p02",
@@ -1577,7 +1864,16 @@
     "REL.CONVERSO"
    ],
    "group_named": "Cristiano nuevo",
-   "speaker_es": "los caballeros"
+   "speaker_es": "los caballeros",
+   "bases": [
+    {
+     "basis": "religion",
+     "words": "Cristiano nuevo",
+     "told": "in_the_name",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "blanca-p03",
@@ -1598,7 +1894,24 @@
     "REL.CONVERSO"
    ],
    "group_named": "cristiano nuevo",
-   "note_es": "La frase sigue en la p. 143: «uno de vosotros»."
+   "note_es": "La frase sigue en la p. 143: «uno de vosotros».",
+   "attributes": [
+    {
+     "what_es": "honradez",
+     "what_en": "honesty",
+     "words": "tan bueno y tan honrado como cada",
+     "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "religion",
+     "words": "cristiano nuevo",
+     "told": "in_the_name",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "blanca-p04",
@@ -1618,7 +1931,38 @@
    "groups": [
     "REL.JEW"
    ],
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "estar malditos",
+     "what_en": "being accursed",
+     "words": "una raza maldecida",
+     "stance": "affirmed"
+    },
+    {
+     "what_es": "poder tener un alma noble",
+     "what_en": "being able to have a noble soul",
+     "words": "un alma noble, pura, inmaculada",
+     "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "una raza maldecida",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "divine_curse",
+     "words": "una raza maldecida",
+     "told": "inferred",
+     "use": "defines",
+     "sure": 2,
+     "note_es": "No dice quién la maldijo."
+    }
+   ]
   },
   {
    "key": "blanca-p05",
@@ -1635,7 +1979,31 @@
    "groups": [
     "COM.AGOTE"
    ],
-   "group_named": "agotes"
+   "group_named": "agotes",
+   "attributes": [
+    {
+     "what_es": "lepra",
+     "what_en": "leprosy",
+     "words": "gafos ó leprosos",
+     "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "illness",
+     "words": "gafos ó leprosos",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "residence",
+     "words": "en el valle de Bastan",
+     "told": "stated",
+     "use": "sign",
+     "sure": 2
+    }
+   ]
   },
   {
    "key": "blanca-p06",
@@ -1652,7 +2020,38 @@
    "groups": [
     "COM.AGOTE"
    ],
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "lepra de los antepasados",
+     "what_en": "leprosy of forebears",
+     "words": "cuyos ascendientes hubiesen sido atacados de la lepra",
+     "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "descent",
+     "words": "cuyos ascendientes hubiesen sido atacados de la lepra",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "illness",
+     "words": "atacados de la lepra",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "race",
+     "words": "esta raza",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "blanca-p07",
@@ -1669,7 +2068,32 @@
    "groups": [
     "COM.AGOTE"
    ],
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "estar malditos por el cielo",
+     "what_en": "being cursed by heaven",
+     "words": "reputada por maldita del cielo",
+     "stance": "reported",
+     "note_es": "El narrador lo achaca a la superstición y la ignorancia."
+    }
+   ],
+   "bases": [
+    {
+     "basis": "divine_curse",
+     "words": "maldita del cielo",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "race",
+     "words": "semejante raza",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "blanca-p08",
@@ -1687,7 +2111,16 @@
     "COM.AGOTE",
     "REL.JEW"
    ],
-   "group_named": "agotes de Navarra y del Bearne"
+   "group_named": "agotes de Navarra y del Bearne",
+   "attributes": [
+    {
+     "what_es": "ser odiados y envilecidos más que nadie",
+     "what_en": "being hated and debased more than anybody",
+     "words": "tan ecsecrados, tan envilecidos, tan abyectos",
+     "stance": "reported",
+     "note_es": "Habla del trato que recibían."
+    }
+   ]
   },
   {
    "key": "blanca-p09",
@@ -1707,7 +2140,25 @@
    "groups": [
     "COM.AGOTE"
    ],
-   "group_named": "agote"
+   "group_named": "agote",
+   "attributes": [
+    {
+     "what_es": "contagiar",
+     "what_en": "being contagious",
+     "words": "¡No os acerqueis á mí..!",
+     "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "contact",
+     "words": "¡No os acerqueis á mí..!",
+     "told": "inferred",
+     "use": "defines",
+     "sure": 2,
+     "note_es": "El narrador dice en el mismo pasaje: «Tocar á un agote bastaba para ser reputado por tal»."
+    }
+   ]
   },
   {
    "key": "blanca-p10",
@@ -1716,7 +2167,7 @@
    "words": "se procuró destruir la odiosidad de los agotes con una ley, prohibiendo el uso de este nombre",
    "voice_in_work": "author",
    "about": [],
-   "name_use": "applied",
+   "name_use": "forbidden",
    "gist_es": "El autor cita en nota la ley 69 de las Cortes de 1817 y 1818.",
    "gist_en": "In a footnote the author cites law 69 of the Cortes of 1817 and 1818.",
    "sure": 3,
@@ -1744,7 +2195,15 @@
     "COM.AGOTE"
    ],
    "group_named": "agote",
-   "speaker_es": "unos vecinos con trazas de pelaires"
+   "speaker_es": "unos vecinos con trazas de pelaires",
+   "attributes": [
+    {
+     "what_es": "una mancha que no se quita",
+     "what_en": "a stain that does not come off",
+     "words": "la mancha del agote",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "blanca-p12",
@@ -1755,7 +2214,7 @@
    "about": [
     "jimeno"
    ],
-   "name_use": "mocked",
+   "name_use": "applied",
    "gist_es": "Una voz del pueblo se alegra de que un noble caiga tan bajo.",
    "gist_en": "A voice from the crowd is glad to see a noble fall so low.",
    "sure": 3,
@@ -1764,7 +2223,16 @@
     "COM.AGOTE"
    ],
    "group_named": "agotes",
-   "speaker_es": "una voz del pueblo"
+   "speaker_es": "una voz del pueblo",
+   "attributes": [
+    {
+     "what_es": "ser lo más bajo a lo que cae un noble",
+     "what_en": "being the lowest a noble can fall",
+     "words": "se tornen agotes",
+     "stance": "affirmed",
+     "note_es": "La burla va contra los caballeros. Da por hecho el desprecio a los agotes."
+    }
+   ]
   },
   {
    "key": "blanca-p13",
@@ -1784,7 +2252,30 @@
     "REL.JEW",
     "COM.AGOTE"
    ],
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "ser perseguidos",
+     "what_en": "being persecuted",
+     "words": "perseguida tambien y bárbaramente sacrificada",
+     "stance": "reported"
+    },
+    {
+     "what_es": "ser viles, los agotes más que los judíos",
+     "what_en": "being abject, the agotes more than the Jews",
+     "words": "abyecta",
+     "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "tipo de una raza",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "blanca-p14",
@@ -1804,7 +2295,24 @@
     "REL.JEW",
     "COM.AGOTE"
    ],
-   "group_named": "hebreo"
+   "group_named": "hebreo",
+   "attributes": [
+    {
+     "what_es": "estar proscritos",
+     "what_en": "being outcast",
+     "words": "la doble proscripcion de hebreo y de leproso",
+     "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "illness",
+     "words": "hebreo y de leproso",
+     "told": "stated",
+     "use": "defines",
+     "sure": 2
+    }
+   ]
   },
   {
    "key": "blanca-p15",
@@ -1852,7 +2360,7 @@
    "about": [
     "jimeno"
    ],
-   "name_use": "mocked",
+   "name_use": "applied",
    "gist_es": "Pone en escala el desprecio: villano, judío y, por debajo de todos, agote.",
    "gist_en": "He sets contempt on a scale: commoner, Jew and, below them all, agote.",
    "sure": 3,
@@ -1863,7 +2371,16 @@
     "COM.AGOTE"
    ],
    "group_named": "agote",
-   "note_es": "Habla con la reina, que no sabe quién es él."
+   "note_es": "Habla con la reina, que no sabe quién es él.",
+   "attributes": [
+    {
+     "what_es": "estar por debajo de todos",
+     "what_en": "being below everybody",
+     "words": "un judio? Menos... ¡un agote!",
+     "stance": "affirmed",
+     "note_es": "Habla con ironía y piensa en sí mismo, pero no lo dice."
+    }
+   ]
   },
   {
    "key": "blanca-p18",
@@ -1883,7 +2400,16 @@
     "REL.MUSLIM"
    ],
    "group_named": "agotes",
-   "note_es": "Es la opinión del fraile de Irache; el narrador la llama descaminada."
+   "note_es": "Es la opinión del fraile de Irache; el narrador la llama descaminada.",
+   "attributes": [
+    {
+     "what_es": "ser una plaga",
+     "what_en": "being a plague",
+     "words": "infestado de moros y judíos",
+     "stance": "reported",
+     "note_es": "Es la opinión del fraile. El narrador la llama descaminada."
+    }
+   ]
   },
   {
    "key": "blanca-p19",
@@ -1903,7 +2429,15 @@
     "REL.JEW",
     "REL.MUSLIM"
    ],
-   "group_named": "agotes"
+   "group_named": "agotes",
+   "attributes": [
+    {
+     "what_es": "ser los pecadores",
+     "what_en": "being the sinners",
+     "words": "los pecadores",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "blanca-p20",
@@ -1921,7 +2455,15 @@
    "groups": [
     "REL.JEW"
    ],
-   "group_named": "judíos"
+   "group_named": "judíos",
+   "attributes": [
+    {
+     "what_es": "prestar dinero",
+     "what_en": "lending money",
+     "words": "quién nos presta dinero",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "blanca-p21",
@@ -1942,7 +2484,16 @@
     "REL.JEW"
    ],
    "group_named": "raza de judíos",
-   "race_word": "raza"
+   "race_word": "raza",
+   "bases": [
+    {
+     "basis": "race",
+     "words": "raza de judíos",
+     "told": "in_the_name",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "blanca-p22",
@@ -1965,7 +2516,16 @@
     "REL.JEW"
    ],
    "group_named": "raza de agotes",
-   "race_word": "raza"
+   "race_word": "raza",
+   "bases": [
+    {
+     "basis": "race",
+     "words": "raza de agotes",
+     "told": "in_the_name",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "blanca-p23",
@@ -1985,7 +2545,24 @@
    "groups": [
     "COM.AGOTE"
    ],
-   "group_named": "agote"
+   "group_named": "agote",
+   "attributes": [
+    {
+     "what_es": "lepra",
+     "what_en": "leprosy",
+     "words": "es un leproso",
+     "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "illness",
+     "words": "es un leproso, es un agote",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "blanca-p24",
@@ -2024,7 +2601,16 @@
    "groups": [
     "COM.GITANO"
    ],
-   "race_word": "raza"
+   "race_word": "raza",
+   "bases": [
+    {
+     "basis": "race",
+     "words": "ocultos cruzamientos de raza",
+     "told": "stated",
+     "use": "supposed",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "bodega-p02",
@@ -2041,7 +2627,31 @@
    "groups": [
     "COM.GITANO"
    ],
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "servilismo y codicia",
+     "what_en": "servility and greed",
+     "words": "el lloriqueo servil y la codicia insaciable propios de la raza",
+     "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "propios de la raza",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "character",
+     "words": "el lloriqueo servil y la codicia insaciable propios de la raza",
+     "told": "stated",
+     "use": "sign",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "bodega-p03",
@@ -2081,7 +2691,24 @@
    "groups": [
     "COM.GITANO"
    ],
-   "group_named": "gitanos"
+   "group_named": "gitanos",
+   "attributes": [
+    {
+     "what_es": "robar",
+     "what_en": "stealing",
+     "words": "un ladrón como toos los gitanos",
+     "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "conduct",
+     "words": "un ladrón como toos los gitanos",
+     "told": "stated",
+     "use": "sign",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "bodega-p05",
@@ -2092,7 +2719,7 @@
    "about": [
     "alcaparron"
    ],
-   "name_use": "denied",
+   "name_use": "untouched",
    "gist_es": "Niega que sea ladrón.",
    "gist_en": "He denies being a thief.",
    "sure": 3,
@@ -2101,7 +2728,16 @@
    "groups": [
     "COM.GITANO"
    ],
-   "note_es": "Lo que niega es el cargo de ladrón, no el nombre de gitano."
+   "note_es": "Lo que niega es el cargo de ladrón, no el nombre de gitano.",
+   "attributes": [
+    {
+     "what_es": "robar",
+     "what_en": "stealing",
+     "words": "too es mentira",
+     "stance": "denied",
+     "of_whom": "these"
+    }
+   ]
   },
   {
    "key": "bodega-p06",
@@ -2120,7 +2756,24 @@
    "groups": [
     "COM.GITANO"
    ],
-   "race_word": "razas"
+   "race_word": "razas",
+   "attributes": [
+    {
+     "what_es": "adular",
+     "what_en": "flattery",
+     "words": "la sonrisa aduladora",
+     "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "las razas eternamente perseguidas",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "bodega-p07",
@@ -2140,7 +2793,15 @@
     "COM.GITANO"
    ],
    "group_named": "gitanos",
-   "note_es": "El narrador habla por el personaje."
+   "note_es": "El narrador habla por el personaje.",
+   "attributes": [
+    {
+     "what_es": "estar oprimidos",
+     "what_en": "being oppressed",
+     "words": "los pobres gitanos",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "bodega-p08",
@@ -2158,7 +2819,30 @@
     "COM.GITANO"
    ],
    "race_word": "raza",
-   "note_es": "El narrador resume lo que Rafael cuenta a Salvatierra."
+   "note_es": "El narrador resume lo que Rafael cuenta a Salvatierra.",
+   "attributes": [
+    {
+     "what_es": "pedir y robar",
+     "what_en": "begging and stealing",
+     "words": "pedigüeños y un tanto ladrones",
+     "stance": "affirmed"
+    },
+    {
+     "what_es": "docilidad",
+     "what_en": "meekness",
+     "words": "la docilidad de una raza perseguida",
+     "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "una raza perseguida",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "bodega-p09",
@@ -2175,7 +2859,31 @@
    "groups": [
     "COM.GITANO"
    ],
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "pereza",
+     "what_en": "laziness",
+     "words": "la indolencia de raza",
+     "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "la indolencia de raza",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "character",
+     "words": "la indolencia de raza",
+     "told": "stated",
+     "use": "sign",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "bodega-p10",
@@ -2193,7 +2901,15 @@
    "groups": [
     "COM.GITANO"
    ],
-   "group_named": "gitanos"
+   "group_named": "gitanos",
+   "attributes": [
+    {
+     "what_es": "no tener poder",
+     "what_en": "having no power",
+     "words": "los cañís no somos ná",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "bodega-p11",
@@ -2211,7 +2927,25 @@
    "groups": [
     "COM.GITANO"
    ],
-   "group_named": "gitano"
+   "group_named": "gitano",
+   "attributes": [
+    {
+     "what_es": "ser carcelero o verdugo",
+     "what_en": "being a gaoler or an executioner",
+     "words": "Tampoco dengún gitano es carselero ni verdugo",
+     "stance": "denied",
+     "of_whom": "all"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "occupation",
+     "words": "Tampoco dengún gitano es carselero ni verdugo",
+     "told": "stated",
+     "use": "sign",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "bodega-p12",
@@ -2251,7 +2985,31 @@
     "COM.GITANO"
    ],
    "group_named": "raza gitana",
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "dolor desbordado",
+     "what_en": "unrestrained grief",
+     "words": "la expansión trágica",
+     "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "raza gitana",
+     "told": "in_the_name",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "character",
+     "words": "la expansión trágica de la raza gitana",
+     "told": "stated",
+     "use": "sign",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "bodega-p14",
@@ -2271,7 +3029,24 @@
    "groups": [
     "COM.GITANO"
    ],
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "superstición ante la muerte",
+     "what_en": "superstition about death",
+     "words": "el respeto supersticioso",
+     "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "su raza",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "bodega-p15",
@@ -2288,7 +3063,31 @@
    "groups": [
     "COM.GITANO"
    ],
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "tener ritos propios",
+     "what_en": "having rites of their own",
+     "words": "un rito de su raza",
+     "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "su raza",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "culture",
+     "words": "un rito de su raza",
+     "told": "stated",
+     "use": "sign",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "bodega-p16",
@@ -2307,7 +3106,16 @@
    "groups": [
     "COM.GITANO"
    ],
-   "race_word": "raza"
+   "race_word": "raza",
+   "bases": [
+    {
+     "basis": "race",
+     "words": "la gente de su raza",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "bodega-p17",
@@ -2328,7 +3136,16 @@
     "COM.GITANO"
    ],
    "race_word": "casta",
-   "note_es": "La frase sigue: «una calé sin familia». Calé suele decirse de los gitanos, así que el texto se contradice o usa la palabra de otro modo."
+   "note_es": "La frase sigue: «una calé sin familia». Calé suele decirse de los gitanos, así que el texto se contradice o usa la palabra de otro modo.",
+   "bases": [
+    {
+     "basis": "race",
+     "words": "nuestra casta",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "bodega-p18",
@@ -2348,7 +3165,26 @@
     "COM.GITANO"
    ],
    "group_named": "gitanos",
-   "note_es": "El narrador repite lo que contesta Alcaparrón."
+   "note_es": "El narrador repite lo que contesta Alcaparrón.",
+   "attributes": [
+    {
+     "what_es": "ser soldados",
+     "what_en": "being soldiers",
+     "words": "muchos gitanos que fuesen soldados",
+     "stance": "denied",
+     "of_whom": "all"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "occupation",
+     "words": "muchos gitanos que fuesen soldados",
+     "told": "inferred",
+     "use": "sign",
+     "sure": 2,
+     "note_es": "Contesta que los gitanos no son soldados."
+    }
+   ]
   },
   {
    "key": "bodega-p19",
@@ -2367,7 +3203,31 @@
    "groups": [
     "COM.GITANO"
    ],
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "instinto de robar",
+     "what_en": "an instinct to steal",
+     "words": "sus atávicos instintos de raza",
+     "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "sus atávicos instintos de raza",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "character",
+     "words": "sus atávicos instintos de raza",
+     "told": "stated",
+     "use": "sign",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "examen-p01",
@@ -2387,7 +3247,23 @@
     "COM.GITANO"
    ],
    "group_named": "raza gitanesca",
-   "race_word": "raza"
+   "race_word": "raza",
+   "bases": [
+    {
+     "basis": "race",
+     "words": "raza gitanesca",
+     "told": "in_the_name",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "residence",
+     "words": "del barrio de Triana",
+     "told": "stated",
+     "use": "sign",
+     "sure": 2
+    }
+   ]
   },
   {
    "key": "examen-p02",
@@ -2398,7 +3274,7 @@
    "about": [
     "gitanos-triana"
    ],
-   "name_use": "applied",
+   "name_use": "untouched",
    "gist_es": "Aprueba que los obligaran a confesarse.",
    "gist_en": "He approves of their being forced to confess.",
    "sure": 3,
@@ -2418,7 +3294,7 @@
     "joven-triana",
     "gitanos-triana"
    ],
-   "name_use": "mocked",
+   "name_use": "untouched",
    "gist_es": "La gracia está en que ignora la doctrina y teme siempre la cárcel.",
    "gist_en": "The joke is that he knows no doctrine and always fears prison.",
    "sure": 3,
@@ -2426,6 +3302,20 @@
    "speaker": "joven-triana",
    "groups": [
     "COM.GITANO"
+   ],
+   "attributes": [
+    {
+     "what_es": "temer siempre la cárcel",
+     "what_en": "always fearing prison",
+     "words": "vamos á entrar en chirona",
+     "stance": "affirmed"
+    },
+    {
+     "what_es": "no saber la doctrina",
+     "what_en": "not knowing the doctrine",
+     "words": "trátase de una muerte",
+     "stance": "affirmed"
+    }
    ]
   }
  ],
@@ -2509,6 +3399,62 @@
    "what": "F. Machado y Álvarez, F. Rodríguez Marín, J. Tineo Rebolledo, F. M. Pabanó y Julián de Zugasti: «raza gitana» en libros de estudio (1877-1915)",
    "why_es": "Discurso erudito, no literario. Sirve para el nivel «scholarly». Visto en el texto de máquina de archive.org el 26-12-2026. No se ha leído la obra.",
    "seen_in": "Archive.org, búsqueda de texto completo de «raza gitana»: 582 títulos distintos en 26 páginas de resultados"
+  }
+ ],
+ "corrections": [
+  {
+   "table": "portrayals",
+   "record": "blanca-p10",
+   "field": "name_use",
+   "before": "applied",
+   "after": "forbidden",
+   "reason_es": "Aquí nadie aplica el nombre: se cuenta que una ley prohibió usarlo.",
+   "on": "2026-12-26"
+  },
+  {
+   "table": "portrayals",
+   "record": "blanca-p12",
+   "field": "name_use",
+   "before": "mocked",
+   "after": "applied",
+   "reason_es": "La misma confusión: la burla va contra los caballeros que caen, no contra el nombre de agote.",
+   "on": "2026-12-26"
+  },
+  {
+   "table": "portrayals",
+   "record": "blanca-p17",
+   "field": "name_use",
+   "before": "mocked",
+   "after": "applied",
+   "reason_es": "La misma confusión: Jimeno pone el nombre en una escala de desprecio. No se burla de él.",
+   "on": "2026-12-26"
+  },
+  {
+   "table": "portrayals",
+   "record": "bodega-p05",
+   "field": "name_use",
+   "before": "denied",
+   "after": "untouched",
+   "reason_es": "Óscar señaló el 26 de diciembre de 2026 que se niega lo que va atado al nombre y no el nombre. Alcaparrón niega que robe. En estas palabras no toca el nombre de gitano.",
+   "on": "2026-12-26"
+  },
+  {
+   "table": "portrayals",
+   "record": "examen-p02",
+   "field": "name_use",
+   "before": "applied",
+   "after": "untouched",
+   "reason_es": "Estas palabras no dicen el nombre ni meten a nadie en el grupo.",
+   "on": "2026-12-26"
+  },
+  {
+   "table": "portrayals",
+   "record": "examen-p03",
+   "field": "name_use",
+   "before": "mocked",
+   "after": "untouched",
+   "reason_es": "La gracia va contra el joven, y el nombre no aparece en estas palabras.",
+   "on": "2026-12-26"
   }
  ]
 }

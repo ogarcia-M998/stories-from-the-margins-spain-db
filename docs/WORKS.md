@@ -77,11 +77,35 @@ One thing that the work says about somebody because of the group, or about the g
 | `voice_in_work` | `author`, `narrator`, `character`, `stage_direction`, `lyric`, `quoted_text` |
 | `speaker`, `about` | Which characters. `speaker_es` if the speaker has no record |
 | `group_named`, `race_word` | The name used and the word "raza" or its forms, as written. Empty if they are not there |
-| `name_use` | `applied` to others, `claimed` for oneself, `denied`, `given_up`, or `mocked` |
+| `name_use` | What is done with the name, and only with the name: `applied` to others, `claimed` for oneself, `denied`, `given_up`, `mocked`, `replaced` (another word is put in its place), `forbidden` (somebody bans the word) or `untouched` (these words do nothing with it) |
+| `attributes` | What is tied to the name: see below |
+| `bases` | What makes somebody one of the group, for this speaker: see below |
 | `gist_es`, `gist_en` | One plain sentence |
 | `sure`, `found_by` | 1 to 3, and how many independent readers found it |
 
-`leads` holds what was seen and not read.
+#### The name and what is tied to it
+
+Denying a name and denying what is said of those who bear it are two different things. When Preciosa says "no somos ladronas", she still calls herself a gitana. What she denies is theft. So `name_use` is `claimed`, and the denial goes in `attributes`.
+
+Each entry of `attributes` has:
+
+- `what_es`, `what_en`: the attribute, in a few plain words.
+- `words`: the exact words, inside `words` of the portrayal.
+- `stance`: `affirmed`, `denied`, `mocked`, or `reported` (the speaker tells that others say it, without taking it up). It is always what the speaker of these words does, not what we think.
+- `of_whom`: `all` the group, `not_all`, or only `these`. It is required when something is denied. "No todas somos malas" is `not_all`: it grants that some are.
+- `note_es`: a doubt, or what is only implied.
+
+A portrayal without `attributes` ties nothing to the name in the words quoted.
+
+#### What makes somebody one of the group
+
+`bases` says on what ground the speaker decides who belongs: descent, blood, race, religion, trade, way of life and so on. It has the names and the rules of `group_bases`, which does the same for real documents ([how](EXTRACTION_GUIDE.md)), so the two levels can be compared without being mixed.
+
+Each entry has `basis` (a code of `grounds`), `words` (exact, inside `words` of the portrayal), `told` (`stated`, `in_the_name` or `inferred`), `use` (`defines`, `sign`, `proof`, `against`, `supposed` or `rejected`), `sure` (1 to 3) and `note_es`, which is required when something is inferred.
+
+`race` and `blood` are used only when the words say *raza*, *casta*, *semita* or *sangre*. The word is recorded as written, and never with today's meaning. An attribute is what members are said to be like. A basis is what makes them members. The same words can be both: "son en ellos como acidentes inseparables".
+
+`leads` holds what was seen and not read. `corrections` keeps every value that was changed: `table`, `record`, `field`, `before`, `after`, `reason_es` and `on` (the day).
 
 ## In the database
 

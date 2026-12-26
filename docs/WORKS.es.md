@@ -77,11 +77,35 @@ Una cosa que la obra dice de alguien por su grupo, o del grupo.
 | `voice_in_work` | `author`, `narrator`, `character`, `stage_direction` (acotación), `lyric` (letra de una canción), `quoted_text` (texto citado dentro de la obra) |
 | `speaker`, `about` | Qué personajes. `speaker_es` si quien habla no tiene ficha |
 | `group_named`, `race_word` | El nombre usado y la palabra «raza» o sus formas, como están escritos. Vacíos si no están |
-| `name_use` | `applied` (se aplica a otros), `claimed` (se dice de uno mismo), `denied` (se niega), `given_up` (se abandona) o `mocked` (se usa con burla) |
+| `name_use` | Qué se hace con el nombre, y solo con el nombre: `applied` (se aplica a otros), `claimed` (se dice de uno mismo), `denied` (se niega), `given_up` (se abandona), `mocked` (se burla de él), `replaced` (se pone otra palabra en su lugar), `forbidden` (alguien prohíbe la palabra) o `untouched` (estas palabras no lo tocan) |
+| `attributes` | Lo que va atado al nombre: véase más abajo |
+| `bases` | Lo que hace a alguien del grupo, para quien habla: véase más abajo |
 | `gist_es`, `gist_en` | Una frase sencilla |
 | `sure`, `found_by` | De 1 a 3, y cuántos lectores independientes la encontraron |
 
-`leads` guarda lo que se vio y no se leyó.
+#### El nombre y lo que va atado a él
+
+Negar un nombre y negar lo que se dice de quien lo lleva son dos cosas distintas. Cuando Preciosa dice «no somos ladronas», se sigue llamando gitana. Lo que niega es el robo. Por eso `name_use` es `claimed`, y la negación va en `attributes`.
+
+Cada entrada de `attributes` lleva:
+
+- `what_es`, `what_en`: el atributo, en pocas palabras sencillas.
+- `words`: las palabras exactas, dentro de `words` de la cita.
+- `stance`: `affirmed` (lo afirma), `denied` (lo niega), `mocked` (se burla de ello) o `reported` (cuenta que otros lo dicen, sin hacerlo suyo). Es siempre lo que hace quien habla, no lo que pensamos nosotros.
+- `of_whom`: de `all` (todo el grupo), `not_all` (no de todos) o solo de `these` (estas personas). Es obligatorio cuando se niega algo. «No todas somos malas» es `not_all`: concede que algunas lo son.
+- `note_es`: una duda, o lo que solo se da a entender.
+
+Una cita sin `attributes` no ata nada al nombre en las palabras copiadas.
+
+#### Qué hace a alguien del grupo
+
+`bases` dice por qué razón decide quien habla quién es del grupo: ascendencia, sangre, raza, religión, oficio, modo de vida y demás. Tiene los nombres y las reglas de `group_bases`, que hace lo mismo con los documentos reales ([cómo](EXTRACTION_GUIDE.md)). Así se pueden comparar los dos niveles sin mezclarlos.
+
+Cada entrada lleva `basis` (un código de `grounds`), `words` (exactas, dentro de `words` de la cita), `told` (`stated`: dicho; `in_the_name`: en el nombre; `inferred`: deducido), `use` (`defines`: define; `sign`: señal; `proof`: prueba; `against`: en contra; `supposed`: solo supuesto; `rejected`: rechazado), `sure` (de 1 a 3) y `note_es`, que es obligatoria cuando algo se deduce.
+
+`race` y `blood` se ponen solo cuando las palabras dicen *raza*, *casta*, *semita* o *sangre*. La palabra se guarda como está escrita, y nunca con el sentido de hoy. Un atributo es cómo se dice que son. Una base es lo que los hace del grupo. Las mismas palabras pueden ser las dos cosas: «son en ellos como acidentes inseparables».
+
+`leads` guarda lo que se vio y no se leyó. `corrections` guarda cada valor cambiado: `table`, `record`, `field`, `before` (antes), `after` (después), `reason_es` y `on` (el día).
 
 ## En la base de datos
 
