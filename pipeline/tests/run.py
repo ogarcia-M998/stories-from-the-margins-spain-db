@@ -175,9 +175,10 @@ def a_literary_work_is_nobody_real():
      passages=[dict(key='p',edition='e',page='1',image=1,text='Dijo que era gitana',read_from='image')],
      characters=[dict(key='c',work='w',name='Inés',kind='real_person_in_fiction',sex='female',summary_es='x',summary_en='x',pages='1',real_person=p,real_person_basis_es='x')],
      episodes=[dict(key='s',work='w',order=1,title_es='x',title_en='x',what_es='x',what_en='x',place='Madrid',place_kind='real',place_role='set_there',pages='1',by=['c'])],
-     portrayals=[dict(key='q',work='w',passage='p',words='era gitana',voice_in_work='narrator',about=['c'],name_use='applied',gist_es='x',gist_en='x',sure=3,found_by=1)])
+     portrayals=[dict(key='q',work='w',passage='p',words='era gitana',voice_in_work='narrator',about=['c'],groups=['COM.GITANO'],name_use='claimed',gist_es='x',gist_en='x',sure=3,found_by=1,attributes=[dict(what_es='x',what_en='x',words='era',stance='denied',of_whom='not_all')],bases=[dict(basis='blood',words='era',told='stated',use='rejected',sure=3)])],
+     corrections=[dict(table='portrayals',record='q',field='name_use',before='denied',after='claimed',reason_es='x',on='2026-12-26')])
     put('data/works/novel.json',j); build(); Z=dump(); six={'works','work_editions','work_passages','characters','episodes','portrayals'}
-    assert {t for t in A_ if A_[t]!=Z[t]}<=six|{'ledger'} and all(len(Z[t])==1 for t in six),[t for t in A_ if A_[t]!=Z[t]]; assert q('select real_person_id from characters')==[(p,)]
+    assert {t for t in A_ if A_[t]!=Z[t]}<=six|{'ledger','corrections'} and all(len(Z[t])==1 for t in six),[t for t in A_ if A_[t]!=Z[t]]; assert q('select real_person_id from characters')==[(p,)]; assert q('select about,before,after from corrections where batch="novel"')==[(q('select id from portrayals')[0][0],'denied','claimed')]; assert q('select level,denied from v_denials where level="literature" order by 2')==[('literature','ground'),('literature','trait')]
     j['characters'][0]['real_person']='P-000000000000'; put('data/works/novel.json',j); assert build(ok=False).returncode
 @test
 def the_route_of_a_person():
@@ -300,6 +301,15 @@ def on_what_basis_a_speaker_defines_a_group():
         d.update(group_bases=[dict(source='s1',claim='g1',group='COM.GITANO',basis=b,words='no tenía casa',told='stated',use=u,speaker='judge',sure=3) for b,u in(('way_of_life','defines'),('blood','rejected'))]+[dict(source='s1',event='trial',group='COM.GITANO',basis='occupation',words='texedora',told='inferred',note='x',use='sign',speaker='administration',sure=1)])))
     build(); build()
     assert sorted(q('select found_in,basis,use,said_by from v_group_bases'),key=str)==sorted([('claims','descent',None,'speaker'),('claims','document',None,'us'),('group_bases','way_of_life','defines','speaker'),('group_bases','blood','rejected','speaker'),('group_bases','occupation','sign','speaker')],key=str)
+    from bad_batches import K_; E,_=VA.validate(make(K_())); assert not E,E
+    k=lambda **z:dict(dict(source='s1',claim='g1',group='COM.GITANO',domain='liberty',direction='worsens',words='huyendo de su amo',told='stated',stance='asserted',speaker='judge',sure=3),**z)
+    again(lambda d:d.update(group_consequences=[k(key='jail',basis_words='no tenía casa'),k(stance='undone',undoes='jail')])); build(); build()
+    assert q('select stance,basis,tied_by,count(*) from v_basis_name_consequence group by 1,2,3 order by 1,2')==[('asserted','blood','document',1),('asserted','way_of_life','document',1),('undone','blood','us',1),('undone','way_of_life','us',1)]
+    assert q("select a.stance from group_consequences u join group_consequences a on a.id=u.undoes_id")==[('asserted',)]
+    from bad_batches import A_; E,_=VA.validate(make(A_(stance='denied',of_whom='not_all'))); assert not E,E
+    a=lambda **z:dict(dict(source='s1',claim='g1',group='COM.GITANO',what_es='huyen',what_en='they run away',words='huyendo de su amo',told='stated',stance='affirmed',speaker='judge',sure=3),**z)
+    again(lambda d:(d.update(group_attributes=[a(),a(stance='denied',of_whom='not_all')]),d['group_consequences'].append(k(stance='contested',even_if=True)))); build(); build()
+    assert sorted(q("select level,denied,count(*) from v_denials where ref_id in(select claim_id from group_attributes) or ref_id like 'GC-%' group by 1,2"))==[('documents','ground',1),('documents','trait',1),('documents','treatment',1)],q('select level,denied,ref_id from v_denials')
     again(lambda d:d['group_bases'].append(dict(source='s1',argument='AG-0123456789ab',group='COM.GITANO',basis='blood',words='no tenía casa',told='stated',use='defines',speaker='judge',sure=3))); assert build(ok=False).returncode
 @test
 def an_old_claim_stays_beside_the_corrected_event():

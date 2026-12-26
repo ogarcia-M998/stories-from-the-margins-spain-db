@@ -311,7 +311,7 @@ threat_of_torture|amenaza de tormento|
 torture|tormento|
 other|otra|"""),
 stance=_v("""affirms|afirma|The speaker applies the name
-denies|niega|The speaker rejects it. The opposite word, if given, goes in contrast
+denies|niega|The speaker rejects that the name applies. The opposite word, if given, goes in contrast. To reject only a trait tied to the name, or what should follow from it, is not this
 doubts|duda|
 disputes_grounds|impugna el motivo|Does not discuss the name, or the charge, but rejects the reason given for it
 reports|refiere|Repeats what others say
@@ -470,6 +470,9 @@ other|otra cosa|None of these. The note says what"""),
 basis_told=_v("""stated|dicho|The words say that this is what makes them so, or how they are known
 in_the_name|en el nombre|The name itself says it: "cristiano nuevo", "de color negro". "Gitano" or "morisco" does not say one
 inferred|deducido|A reader sees it in what the words tell. The words do not say it"""),
+consequence_stance=_v("""asserted|afirmada|The speaker says that it follows, or orders it because of the name
+contested|discutida|The speaker says that it does not follow, or must not
+undone|deshecha|A later act takes it back. undoes says which"""),
 basis_use=_v("""defines|define|This makes somebody one of the group
 sign|señal|By this they are recognised
 proof|prueba|Brought to show that somebody is one of them

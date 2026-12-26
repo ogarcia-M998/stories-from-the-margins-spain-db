@@ -126,6 +126,14 @@ not_stated|no consta|"""),
 reaches_us=_v("""copied|copiado|The text itself is there
 retold|contado por otro|Somebody else reports it: "he said that…"
 not_stated|no consta|"""),
+discourse=_v("""legal|legal|Courts, and the making of general rules: laws, petitions to the Cortes, ordinances. A paper copied into a lawsuit too
+administrative|administrativo|The crown and its officers dealing with one case
+religious|religioso|Sermons, catechisms, letters and writings of the Church
+scholarly|erudito|Studies and treatises
+press|prensa y debate público|Press and public debate, pamphlets too
+literary|literario|Novels, tales, plays, poems, sketches
+oral|oral|Songs, sayings and tales passed on by word of mouth
+private|privado|Letters and papers not meant for others"""),
 argument_text_kind=_v("""petition|petición|
 claim|demanda|
 answer|contestación|
@@ -174,14 +182,6 @@ collected|obras reunidas|In collected works
 facsimile|facsímil|A facsimile
 modern|moderna|A modern edition
 unknown|no se sabe|Not known"""),
-discourse=_v("""legal|jurídico|Courts, and the making of general rules
-administrative|administrativo|The crown and its officers dealing with one case
-religious|religioso|Sermons, catechisms, church writing
-scholarly|erudito|Studies and treatises
-press|prensa|Press and public debate, pamphlets too
-literary|literario|Novels, tales, plays, poems, sketches
-oral|oral|Songs, sayings and tales passed on by word of mouth
-private|privado|Letters and papers not meant for others"""),
 character_kind=_v("""fictional|inventado|Invented by the work
 real_person_in_fiction|persona real en una ficción|Somebody who existed, as the work imagines them
 unclear|no está claro|The work does not let us know"""),
@@ -200,11 +200,21 @@ character|personaje|A character. It is not what the author thought
 stage_direction|acotación|A stage direction
 lyric|voz lírica|The voice of a poem or song
 quoted_text|texto citado|A text quoted inside the work"""),
-name_use=_v("""applied|aplicado a otros|The speaker gives the name to others
-claimed|asumido|The speaker takes it for themselves
-denied|negado|The speaker denies it
+name_use=_v("""applied|aplicado a otros|The speaker puts others under the name, or in the group without saying the name
+claimed|asumido|The speaker takes it for themselves, or speaks as one of the group
+denied|negado|The speaker denies the name itself, and not something tied to it
 given_up|abandonado|The speaker gives it up
-mocked|burlado|The speaker mocks it"""),
+mocked|burlado|The speaker mocks the name itself, and not something tied to it
+replaced|cambiado por otro|The speaker puts another word in the place of the name
+forbidden|prohibido|Somebody forbids the use of the name
+untouched|sin tocar|The words do nothing with the name"""),
+attribute_stance=_v("""affirmed|afirmado|The speaker ties it to the name
+denied|negado|The speaker says that it is false. The name can stand
+mocked|burlado|The speaker mocks it, or those who believe it
+reported|contado|The speaker tells that others say it, without taking it up"""),
+attribute_of=_v("""all|de todo el grupo|Of every one of the group. If denied: none of them is so
+not_all|no de todos|Denied of every one, and so granted of some
+these|solo de estas personas|Only of those spoken of"""),
 argument_side=_v("""for|a favor|Of those to whom the name is applied
 against|en contra|Against those to whom the name is applied
 neither|ni a favor ni en contra|
@@ -301,7 +311,7 @@ threat_of_torture|amenaza de tormento|
 torture|tormento|
 other|otra|"""),
 stance=_v("""affirms|afirma|The speaker applies the name
-denies|niega|The speaker rejects it. The opposite word, if given, goes in contrast
+denies|niega|The speaker rejects that the name applies. The opposite word, if given, goes in contrast. To reject only a trait tied to the name, or what should follow from it, is not this
 doubts|duda|
 disputes_grounds|impugna el motivo|Does not discuss the name, or the charge, but rejects the reason given for it
 reports|refiere|Repeats what others say
@@ -460,6 +470,9 @@ other|otra cosa|None of these. The note says what"""),
 basis_told=_v("""stated|dicho|The words say that this is what makes them so, or how they are known
 in_the_name|en el nombre|The name itself says it: "cristiano nuevo", "de color negro". "Gitano" or "morisco" does not say one
 inferred|deducido|A reader sees it in what the words tell. The words do not say it"""),
+consequence_stance=_v("""asserted|afirmada|The speaker says that it follows, or orders it because of the name
+contested|discutida|The speaker says that it does not follow, or must not
+undone|deshecha|A later act takes it back. undoes says which"""),
 basis_use=_v("""defines|define|This makes somebody one of the group
 sign|señal|By this they are recognised
 proof|prueba|Brought to show that somebody is one of them

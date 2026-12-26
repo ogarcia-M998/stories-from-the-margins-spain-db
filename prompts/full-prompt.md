@@ -109,7 +109,7 @@ Go through the document in this order, so that nothing is left out:
 15. **Sizes**: how many people, houses, days, deaths, with who gives the figure.
 16. **The document behind** each study, page or entry you used: `primary_sources`.
 17. **What failed**: `discarded` for what you left out and why, `leads` for what you only saw in a search engine, `readings` for what you read, what you did not, and how much of it you copied (`copied`), `searches` for what you looked for, how you chose it and how much you read.
-18. **On what basis each speaker defines the group** (blood, trade, way of life, religion…), also when they reject one: `group_bases`, with the exact words.
+18. **On what basis each speaker defines the group** (blood, trade, way of life, religion…), also when they reject one: `group_bases`, with the exact words. When somebody denies something, say which: that the name applies, a trait tied to it ("no todas somos malas" keeps the name), or what should follow from it. Only the first is `stance: denies`.
 
 For each claim ask five questions: *who says it, in which act, how surely, when, and on which page?*
 
