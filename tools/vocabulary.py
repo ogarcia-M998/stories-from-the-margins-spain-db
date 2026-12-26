@@ -126,6 +126,14 @@ not_stated|no consta|"""),
 reaches_us=_v("""copied|copiado|The text itself is there
 retold|contado por otro|Somebody else reports it: "he said that…"
 not_stated|no consta|"""),
+discourse=_v("""legal|legal|Courts, and the making of general rules: laws, petitions to the Cortes, ordinances. A paper copied into a lawsuit too
+administrative|administrativo|The crown and its officers dealing with one case
+religious|religioso|Sermons, catechisms, letters and writings of the Church
+scholarly|erudito|Studies and treatises
+press|prensa y debate público|Press and public debate, pamphlets too
+literary|literario|Novels, tales, plays, poems, sketches
+oral|oral|Songs, sayings and tales passed on by word of mouth
+private|privado|Letters and papers not meant for others"""),
 argument_text_kind=_v("""petition|petición|
 claim|demanda|
 answer|contestación|
@@ -192,11 +200,21 @@ character|personaje|A character. It is not what the author thought
 stage_direction|acotación|A stage direction
 lyric|voz lírica|The voice of a poem or song
 quoted_text|texto citado|A text quoted inside the work"""),
-name_use=_v("""applied|aplicado a otros|The speaker gives the name to others
-claimed|asumido|The speaker takes it for themselves
-denied|negado|The speaker denies it
+name_use=_v("""applied|aplicado a otros|The speaker puts others under the name, or in the group without saying the name
+claimed|asumido|The speaker takes it for themselves, or speaks as one of the group
+denied|negado|The speaker denies the name itself, and not something tied to it
 given_up|abandonado|The speaker gives it up
-mocked|burlado|The speaker mocks it"""),
+mocked|burlado|The speaker mocks the name itself, and not something tied to it
+replaced|cambiado por otro|The speaker puts another word in the place of the name
+forbidden|prohibido|Somebody forbids the use of the name
+untouched|sin tocar|The words do nothing with the name"""),
+attribute_stance=_v("""affirmed|afirmado|The speaker ties it to the name
+denied|negado|The speaker says that it is false. The name can stand
+mocked|burlado|The speaker mocks it, or those who believe it
+reported|contado|The speaker tells that others say it, without taking it up"""),
+attribute_of=_v("""all|de todo el grupo|Of every one of the group. If denied: none of them is so
+not_all|no de todos|Denied of every one, and so granted of some
+these|solo de estas personas|Only of those spoken of"""),
 argument_side=_v("""for|a favor|Of those to whom the name is applied
 against|en contra|Against those to whom the name is applied
 neither|ni a favor ni en contra|
