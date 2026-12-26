@@ -113,6 +113,8 @@ Ties between people carry a `basis`. *Written* means that a source states the ti
 
 **What a speaker says must follow from the name** goes in `group_consequences`. The view `v_basis_name_consequence` joins ground, name and consequence, and says in `tied_by` whether the document ties them or only we do.
 
+**When the words do not say on what basis**, that is noted too. `basis_readings` has one row for each mention read for this, with `said`, `silent` or `unclear`. The view `v_basis_readings` is where to count: of so many mentions read, so many give a ground. A mention without a row has not been read, and is never counted as silent.
+
 **What a speaker says of those who bear the name** goes in `group_attributes`: a trait or a deed, affirmed, denied, mocked or reported. The view `v_group_attributes` puts the documents and the literary works side by side, each with its level. The view `v_denials` keeps four denials apart: of the name, of the ground, of a trait and of the treatment.
 
 **A rule that somebody invokes** goes in `rules_invoked`: which rule, what it orders as that speaker tells it, whether the document copies, summarises or only names it, and whether we have read the rule itself. It is not proof that the rule existed or said so.

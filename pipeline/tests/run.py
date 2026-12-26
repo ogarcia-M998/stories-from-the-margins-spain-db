@@ -306,6 +306,10 @@ def on_what_basis_a_speaker_defines_a_group():
     again(lambda d:d.update(group_consequences=[k(key='jail',basis_words='no tenía casa'),k(stance='undone',undoes='jail')])); build(); build()
     assert q('select stance,basis,tied_by,count(*) from v_basis_name_consequence group by 1,2,3 order by 1,2')==[('asserted','blood','document',1),('asserted','way_of_life','document',1),('undone','blood','us',1),('undone','way_of_life','us',1)]
     assert q("select a.stance from group_consequences u join group_consequences a on a.id=u.undoes_id")==[('asserted',)]
+    from bad_batches import D_; E,_=VA.validate(make(D_())); assert not E,E
+    r=lambda **z:dict(dict(source='s1',group='COM.GITANO',result='said',words_seen='all_we_hold'),**z)
+    again(lambda d:d.update(basis_readings=[r(claim='g1'),r(claim='g2',same_words_as='g1'),r(event='trial',result='silent',group='COM.XUETA')])); build(); build()
+    assert q('select result,count(*),count(distinct said_in),count(bases) from v_basis_readings group by 1 order by 1')==[('said',2,1,2),('silent',1,1,1)]
     from bad_batches import A_; E,_=VA.validate(make(A_(stance='denied',of_whom='not_all'))); assert not E,E
     a=lambda **z:dict(dict(source='s1',claim='g1',group='COM.GITANO',what_es='huyen',what_en='they run away',words='huyendo de su amo',told='stated',stance='affirmed',speaker='judge',sure=3),**z)
     again(lambda d:(d.update(group_attributes=[a(),a(stance='denied',of_whom='not_all')]),d['group_consequences'].append(k(stance='contested',even_if=True)))); build(); build()

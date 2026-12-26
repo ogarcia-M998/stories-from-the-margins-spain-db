@@ -40,6 +40,7 @@ Goes in: the file itself.
 | `group_bases` | block, see below |  |
 | `group_consequences` | block, see below |  |
 | `group_attributes` | block, see below |  |
+| `basis_readings` | block, see below |  |
 
 ## source
 
@@ -600,6 +601,24 @@ Goes in: `group_attributes`, a list.
 | `speaker` | code [speaker](data-dictionary.md#codes-speaker) | yes |
 | `speaker_name` | text |  |
 | `sure` | number | yes |
+| `found_by` | number |  |
+| `note` | text |  |
+
+## basis_reading
+
+Goes in: `basis_readings`, a list.
+
+| Key | Type | Required |
+|---|---|---|
+| `claim` | text |  |
+| `event` | text |  |
+| `argument` | text |  |
+| `source` | key or identifier | yes |
+| `group` | code [group](data-dictionary.md#codes-groups) |  |
+| `group_named` | text |  |
+| `result` | code [basis_reading](data-dictionary.md#codes-basis_reading) | yes |
+| `words_seen` | code [words_seen](data-dictionary.md#codes-words_seen) | yes |
+| `same_words_as` | text |  |
 | `found_by` | number |  |
 | `note` | text |  |
 

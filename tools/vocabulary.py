@@ -404,7 +404,8 @@ occupation|oficio|
 worship|culto|
 family|familia|
 honour|honor|
-institutional_access|acceso a instituciones|"""),
+institutional_access|acceso a instituciones|
+customs|modo de vida|How they may dress, speak, call themselves or live: an order to leave the dress of the egipcianos"""),
 direction=_v("""worsens|agrava|
 eases|alivia|
 maintains|mantiene|
@@ -467,6 +468,12 @@ reputation|fama|What people say or hold them to be
 document|documento|
 honour|honra|
 other|otra cosa|None of these. The note says what"""),
+basis_reading=_v("""said|dicho|The words say, carry in the name or let a reader see on what basis. Its rows are in group_bases
+silent|callado|The words were read for this, and they use the name without a word of why. It is an answer, not a gap
+unclear|dudoso|Something in the words may be a basis, and it cannot be told. The note says what"""),
+words_seen=_v("""all_we_hold|todo lo que tenemos|Every word that the database holds of that passage. The document itself may say more
+around_the_name|alrededor del nombre|Only the lines around the name. The rest of the passage may say it
+whole_document|todo el documento|The whole document was read for this"""),
 basis_told=_v("""stated|dicho|The words say that this is what makes them so, or how they are known
 in_the_name|en el nombre|The name itself says it: "cristiano nuevo", "de color negro". "Gitano" or "morisco" does not say one
 inferred|deducido|A reader sees it in what the words tell. The words do not say it"""),
