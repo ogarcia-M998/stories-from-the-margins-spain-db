@@ -88,6 +88,10 @@ One occasion on which somebody gives reasons: a claim, an answer, a ruling, a pe
 - `place_id`: Where, if the place is in our list
 - `answers`: Identifiers of the texts that it replies to or decides on
 - `reasons`: Only for decisions read whole: whether they give reasons. Nobody guesses a reason that is not given
+- `discourse`: In what setting the words were used: not the trade of the speaker, nor the kind of book where we read them. Empty until somebody has read the text for it
+- `discourse_sure`: How clear the setting is, 1 to 3
+- `discourse_why_es`: Why this setting, in Spanish
+- `discourse_why_en`: The same, in English
 - `asks_es`: What the speaker wants, in Spanish
 - `asks_en`: The same, in English
 - `note_es`: Note, in Spanish
@@ -410,6 +414,78 @@ One event, after joining versions judged to be the same event. A SUMMARY: date, 
 - `standing`: 1 if it can be counted. 0 if it was our error, was superseded, or lost its support
 - `n_versions`: Versions joined
 - `response`: Answer to a petition, if known
+
+## group_attributes
+
+A trait or a deed that a speaker ties to those who bear the name of a group: that they steal, that they are clean, that they dance. It is neither what makes somebody one of them (group_bases) nor what should be done with them (group_consequences). To deny a trait is not to deny the name.
+
+- `claim_id`: The claim in which it is said
+- `event_id`: The event in which it is said, such as a law
+- `argument_id`: The argument in which it is said
+- `source_id`: The document
+- `page`: Where in the document
+- `group_code`: The group, by our code. Empty if our list has none
+- `group_named`: The name that the speaker uses, as written. Empty if they use none
+- `what_es`: The trait, in a few plain words, in Spanish. Ours
+- `what_en`: The same, in English
+- `words`: The exact words
+- `told`: Whether the words tie it to the name, or a reader does
+- `stance`: What the speaker does with it: affirms, denies, mocks or reports it
+- `of_whom`: Of the whole group, not of all, or only of these people. Always there when it is denied
+- `speaker`: Who says it
+- `speaker_name`: Name or description of whoever says it
+- `sure`: 1 to 3: how clear it is that the words say this
+- `found_by`: How many independent readers found it
+- `note`: Note
+
+## group_bases
+
+On what basis somebody defines a group, or says that a person is one of it: blood, trade, way of life… One row for each basis, so one act can have several. It is what that speaker says, never what the group was. What WE conclude is not here: it stays in claims.grounds, with the speaker researcher.
+
+- `claim_id`: The claim in which it is said
+- `event_id`: The event in which it is said, such as a law
+- `argument_id`: The argument in which it is said
+- `source_id`: The document
+- `page`: Where in the document
+- `group_code`: The group, by our code. Empty if our list has none for the name, such as "castellano"
+- `group_named`: The name that the speaker uses, as written. Empty if they use none
+- `basis`: What the definition rests on
+- `words`: The exact words
+- `told`: Whether the words say it, the name carries it, or a reader deduced it
+- `use`: What the speaker does with it: it defines, it is a sign, it proves, or it is rejected
+- `speaker`: Who says it
+- `speaker_name`: Name or description of whoever says it
+- `sure`: 1 to 3: how clear it is that the words say this
+- `found_by`: How many independent readers found it
+- `note`: Note
+
+## group_consequences
+
+What a speaker says must follow, or orders, because somebody is called by the name of a group. It is the second half of group_bases: basis to name, and name to consequence. No row means that nobody noted one, not that there was none.
+
+- `id`: Identifier GC-…
+- `claim_id`: The claim in which it is said
+- `event_id`: The event in which it is said, such as a law
+- `argument_id`: The argument in which it is said
+- `source_id`: The document
+- `page`: Where in the document
+- `group_code`: The group, by our code. Empty if our list has none, or if a joined name ("xitano e bagabundo") takes two
+- `group_named`: The name that the speaker uses, as written
+- `domain`: What part of life it touches. Empty if the words do not say: "castigado"
+- `direction`: Whether the consequence itself is for worse or for better, also when it is contested or undone
+- `words`: The exact words
+- `told`: Whether the words tie it to the name, or a reader does
+- `stance`: Asserted, contested or undone
+- `even_if`: 1 if the name is granted only for the sake of argument. Never an admission
+- `undoes_id`: The consequence that this one takes back
+- `basis_words`: The words of the ground to which the document itself ties it, if it does
+- `speaker`: Who says it here
+- `speaker_name`: Name or description of whoever says it
+- `act_by`: Who did the act, when the speaker only tells it
+- `only_known_from_this_side`: 1 if we know it only through a party with an interest in it
+- `sure`: 1 to 3: how clear it is that the words say this
+- `found_by`: How many independent readers found it
+- `note`: Note
 
 ## groups
 
@@ -795,6 +871,8 @@ One thing that a work says about somebody because of the group, or about the gro
 - `group_named`: The name used, as written. Empty if none is there
 - `race_word`: The word raza or its forms, as written. Empty if it is not there
 - `name_use`: What the speaker does with the name
+- `attributes`: What is tied to the name: what_es, what_en, words, stance (attribute_stance), of_whom (attribute_of), note_es
+- `bases`: On what basis these words define the group: basis (grounds), words, told (basis_told), use (basis_use), sure, note_es
 - `gist_es`: One plain sentence, in Spanish. Ours
 - `gist_en`: The same, in English
 - `sure`: 1 to 3: how clear it is that the words say this
@@ -823,6 +901,8 @@ Which images of a source were read, which were not, and what was not found there
 - `images_read`: Images, folios or pages read
 - `images_not_read`: Those left unread
 - `not_found`: What was looked for and does not appear
+- `copied`: How much of the document we copied. It is not text_state, which only says whether the public copy shows the words. Empty = nobody noted it
+- `not_copied`: Which part was not copied, and what it holds
 - `reader`: Kind of reader
 - `read_on`: Date
 
@@ -866,6 +946,26 @@ The steps between places: the view v_route_steps, saved.
 - `from_claim_id`
 - `to_claim_id`
 
+## rules_invoked
+
+A rule that somebody leans on in a document: a law, a privilege, a statute, a custom. What it orders is told as the one who invokes it tells it. That somebody invokes a rule does not show that it existed, that it said so, or that it was obeyed.
+
+- `claim_id`: The claim in which it is invoked
+- `event_id`: The event in which it is invoked, if it is not in a claim
+- `source_id`: The document in which it is invoked
+- `page`: Where in the document
+- `rule`: Which rule: kind, who gave it, date, as far as the document says
+- `rule_event_id`: The rule itself, if it is one of our events
+- `rule_source_id`: The document or edition of the rule itself, if we have it
+- `given_as`: How the document gives it: copied, summarised, only named
+- `rule_read`: Whether we have read the rule itself
+- `words`: What it orders, in the words of the document that invokes it
+- `our_words`: What it orders, in our words
+- `invoked_by`: Who invokes it
+- `invoked_by_name`: Name or description of whoever invokes it
+- `only_known_from_this_side`: 1 if we know the rule only because this party, with an interest in the case, cites it
+- `note`: Note
+
 ## searches
 
 Searches made, also those that found nothing, and how much was read. Without them a blank area looks like an absence, and a wave of reading looks like a wave of persecution.
@@ -882,6 +982,9 @@ Searches made, also those that found nothing, and how much was read. Without the
 - `units_total`: Units in that series and period (issues, files, folios); empty = unknown
 - `units_read`: Units read; empty = unknown
 - `units_with_findings`: Units in which something was found; empty = unknown
+- `chosen_by`: How what was looked at was chosen: by a word, in order, at random, because something pointed there. Empty = nobody has said yet; not_known = asked, and nobody noted it
+- `unit`: What one unit is in the three counts: an issue, an image, a file
+- `count_note`: What is not known of the counts, and why
 - `status`: How it ended
 - `limits`: Limits of the search
 
@@ -1067,6 +1170,10 @@ Novels, tales, plays, songs and the like that speak of a group. A work shows wha
 - `v_co_accused`: Pairs of people accused in the same case, once each. It does not show that they knew each other.
 - `v_by_sex_and_group`: Women and men who carry the same name, compared: charges, endings, punishments, harms, money and situations, each with its denominator, one reading area at a time. people_with_the_name = everybody of that sex who carries it in this database; sources_on_them = documents behind them. named_by says whose label it is. area = the reading campaign through which the person first came in: compare women and men inside one area, because we read different papers in each. Fewer women in the papers does not mean that fewer women were affected.
 - `v_kin_without_the_name`: Kin of people who carry a group name, who do not carry it themselves in anything we have read. Wives known only through their husbands are here. It does NOT say that the name belonged to them.
+- `v_group_bases`: ON WHAT BASIS EACH SPEAKER DEFINES A GROUP, one row for each basis. said_by tells the speaker of the document (speaker) from a modern scholar or cataloguer (modern) and from us (us): never count them together. words is empty where only a code was noted, before December 2026. A name without a row has no basis noted yet: that is not the same as a speaker who gives none.
+- `v_basis_name_consequence`: FROM THE GROUND TO THE NAME AND TO WHAT FOLLOWS, one row for each consequence and each basis of the same name said in the same place. tied_by = document when the document itself ties that ground to the consequence; us when only we set the two side by side; empty when no basis of that name was noted there. Rows multiply when a text has several of each: count consequence_id, never rows.
+- `v_group_attributes`: WHAT IS SAID OF THOSE WHO BEAR A NAME, in the documents and in literature, one row for each trait and group. level tells them apart: never add them up, for a character of a novel is not a witness. stance is what that speaker does with the trait; it says nothing of whether it was true.
+- `v_denials`: WHAT IS DENIED, in four kinds that must not be mixed: name (the name does not apply), ground (the reason given for the name), trait (the name stands, and what is said of those who bear it is rejected), treatment (what should follow from the name is rejected). level tells documents from literature. A denial is somebody's word, and shows neither that they were nor that they were not.
 - `v_sex_as_reason`: Where a speaker gives being a woman or a man as a reason, with the other reasons beside it; and where somebody argues that it was one (gender_reading). found_in tells them apart. case_id groups rows from one case.
 - `v_claim_evidence`: Each claim beside the words it rests on, in the whole passage and in the part that matters, with where they stand, whether they were read again and which reading is preferred. Start here to check a claim.
 - `v_to_transcribe`: What is missing in the source layer, document by document: claims whose words nobody has copied, quotations to confirm, and claims read in an image with no page. Those with most claims first.

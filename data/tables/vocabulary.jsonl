@@ -88,9 +88,25 @@
 {"vocabulary": "asset", "code": "livestock", "label_en": "livestock", "label_es": "ganado"}
 {"vocabulary": "asset", "code": "other", "label_en": "other", "label_es": "otros"}
 {"vocabulary": "asset", "code": "tools", "label_en": "tools", "label_es": "herramientas"}
+{"vocabulary": "attribute_of", "code": "all", "label_en": "all", "label_es": "de todo el grupo", "definition_en": "Of every one of the group. If denied: none of them is so"}
+{"vocabulary": "attribute_of", "code": "not_all", "label_en": "not all", "label_es": "no de todos", "definition_en": "Denied of every one, and so granted of some"}
+{"vocabulary": "attribute_of", "code": "these", "label_en": "these", "label_es": "solo de estas personas", "definition_en": "Only of those spoken of"}
+{"vocabulary": "attribute_stance", "code": "affirmed", "label_en": "affirmed", "label_es": "afirmado", "definition_en": "The speaker ties it to the name"}
+{"vocabulary": "attribute_stance", "code": "denied", "label_en": "denied", "label_es": "negado", "definition_en": "The speaker says that it is false. The name can stand"}
+{"vocabulary": "attribute_stance", "code": "mocked", "label_en": "mocked", "label_es": "burlado", "definition_en": "The speaker mocks it, or those who believe it"}
+{"vocabulary": "attribute_stance", "code": "reported", "label_en": "reported", "label_es": "contado", "definition_en": "The speaker tells that others say it, without taking it up"}
 {"vocabulary": "basis", "code": "inferred", "label_en": "inferred", "label_es": "inferido", "definition_en": "We infer it; probability required"}
 {"vocabulary": "basis", "code": "not_given", "label_en": "not given", "label_es": "sin decir", "definition_en": "The reader did not say which"}
 {"vocabulary": "basis", "code": "written", "label_en": "written", "label_es": "escrito", "definition_en": "The source writes the tie"}
+{"vocabulary": "basis_told", "code": "in_the_name", "label_en": "in the name", "label_es": "en el nombre", "definition_en": "The name itself says it: \"cristiano nuevo\", \"de color negro\". \"Gitano\" or \"morisco\" does not say one"}
+{"vocabulary": "basis_told", "code": "inferred", "label_en": "inferred", "label_es": "deducido", "definition_en": "A reader sees it in what the words tell. The words do not say it"}
+{"vocabulary": "basis_told", "code": "stated", "label_en": "stated", "label_es": "dicho", "definition_en": "The words say that this is what makes them so, or how they are known"}
+{"vocabulary": "basis_use", "code": "against", "label_en": "against", "label_es": "en contra", "definition_en": "Brought to show that somebody is NOT one of them: born in these kingdoms, so not a gitano"}
+{"vocabulary": "basis_use", "code": "defines", "label_en": "defines", "label_es": "define", "definition_en": "This makes somebody one of the group"}
+{"vocabulary": "basis_use", "code": "proof", "label_en": "proof", "label_es": "prueba", "definition_en": "Brought to show that somebody is one of them"}
+{"vocabulary": "basis_use", "code": "rejected", "label_en": "rejected", "label_es": "rechazado", "definition_en": "The speaker says that this does NOT make somebody one of the group"}
+{"vocabulary": "basis_use", "code": "sign", "label_en": "sign", "label_es": "señal", "definition_en": "By this they are recognised"}
+{"vocabulary": "basis_use", "code": "supposed", "label_en": "supposed", "label_es": "solo supuesto", "definition_en": "Granted only for the sake of argument: \"even if he were one\". Never an admission"}
 {"vocabulary": "birth_basis", "code": "baptism", "label_en": "baptism", "label_es": "por el bautismo", "definition_en": "The date of the baptism: born then or a few days before"}
 {"vocabulary": "birth_basis", "code": "before_baptism", "label_en": "before baptism", "label_es": "antes del bautismo", "definition_en": "Born some time before a baptism that was not that of a newborn child"}
 {"vocabulary": "birth_basis", "code": "computed", "label_en": "computed", "label_es": "calculada por la edad", "definition_en": "Worked out from an age that somebody gives: one or several years wide"}
@@ -118,6 +134,11 @@
 {"vocabulary": "character_sex", "code": "unknown", "label_en": "unknown", "label_es": "no se dice", "definition_en": "Not said"}
 {"vocabulary": "check_result", "code": "agrees", "label_en": "agrees", "label_es": "coincide"}
 {"vocabulary": "check_result", "code": "differs", "label_en": "differs", "label_es": "difiere", "definition_en": "differing_words required"}
+{"vocabulary": "chosen_by", "code": "not_known", "label_en": "not known", "label_es": "no se sabe", "definition_en": "Nobody noted how they were chosen"}
+{"vocabulary": "chosen_by", "code": "random", "label_en": "random", "label_es": "al azar", "definition_en": "Drawn by lot. The only kind that can say how common something was"}
+{"vocabulary": "chosen_by", "code": "reference", "label_en": "reference", "label_es": "por una cita", "definition_en": "Because another document, a study or a catalogue pointed there"}
+{"vocabulary": "chosen_by", "code": "sequence", "label_en": "sequence", "label_es": "por orden", "definition_en": "One after another, whatever they hold: the images of a box, the issues of a year"}
+{"vocabulary": "chosen_by", "code": "word", "label_en": "word", "label_es": "por palabras", "definition_en": "What the searched words brought up. It finds only what we name"}
 {"vocabulary": "claim_relation", "code": "answers", "label_en": "answers", "label_es": "responde a", "definition_en": "the first is what somebody answers to the second: a question, a charge or an order"}
 {"vocabulary": "claim_relation", "code": "rests_on", "label_en": "rests on", "label_es": "se apoya en", "definition_en": "the first is deduced from the second"}
 {"vocabulary": "claim_relation", "code": "rival_of", "label_en": "rival of", "label_es": "rival de", "definition_en": "two versions of the same thing"}
@@ -207,6 +228,9 @@
 {"vocabulary": "concerns_because", "code": "measure", "label_en": "measure", "label_es": "una medida", "definition_en": "An effect aimed at a group"}
 {"vocabulary": "concerns_because", "code": "name_in_source", "label_en": "name in source", "label_es": "un nombre que da una fuente", "definition_en": "A paper, a scholar or a catalogue gives a group name to somebody the event is about, or the words copied from its document have it"}
 {"vocabulary": "concerns_because", "code": "name_our_reading", "label_en": "name our reading", "label_es": "un nombre que ponemos nosotros", "definition_en": "The group name is there only by our own reading"}
+{"vocabulary": "consequence_stance", "code": "asserted", "label_en": "asserted", "label_es": "afirmada", "definition_en": "The speaker says that it follows, or orders it because of the name"}
+{"vocabulary": "consequence_stance", "code": "contested", "label_en": "contested", "label_es": "discutida", "definition_en": "The speaker says that it does not follow, or must not"}
+{"vocabulary": "consequence_stance", "code": "undone", "label_en": "undone", "label_es": "deshecha", "definition_en": "A later act takes it back. undoes says which"}
 {"vocabulary": "correction_cause", "code": "already_published", "label_en": "already published", "label_es": "ya publicado"}
 {"vocabulary": "correction_cause", "code": "catalogue", "label_en": "catalogue", "label_es": "catálogo"}
 {"vocabulary": "correction_cause", "code": "entry", "label_en": "entry", "label_es": "error al introducir", "definition_en": "A slip in entering what the report says"}
@@ -246,12 +270,12 @@
 {"vocabulary": "direction", "code": "undetermined", "label_en": "undetermined", "label_es": "indeterminada"}
 {"vocabulary": "direction", "code": "worsens", "label_en": "worsens", "label_es": "agrava"}
 {"vocabulary": "discourse", "code": "administrative", "label_en": "administrative", "label_es": "administrativo", "definition_en": "The crown and its officers dealing with one case"}
-{"vocabulary": "discourse", "code": "legal", "label_en": "legal", "label_es": "jurídico", "definition_en": "Courts, and the making of general rules"}
+{"vocabulary": "discourse", "code": "legal", "label_en": "legal", "label_es": "legal", "definition_en": "Courts, and the making of general rules: laws, petitions to the Cortes, ordinances. A paper copied into a lawsuit too"}
 {"vocabulary": "discourse", "code": "literary", "label_en": "literary", "label_es": "literario", "definition_en": "Novels, tales, plays, poems, sketches"}
 {"vocabulary": "discourse", "code": "oral", "label_en": "oral", "label_es": "oral", "definition_en": "Songs, sayings and tales passed on by word of mouth"}
-{"vocabulary": "discourse", "code": "press", "label_en": "press", "label_es": "prensa", "definition_en": "Press and public debate, pamphlets too"}
+{"vocabulary": "discourse", "code": "press", "label_en": "press", "label_es": "prensa y debate público", "definition_en": "Press and public debate, pamphlets too"}
 {"vocabulary": "discourse", "code": "private", "label_en": "private", "label_es": "privado", "definition_en": "Letters and papers not meant for others"}
-{"vocabulary": "discourse", "code": "religious", "label_en": "religious", "label_es": "religioso", "definition_en": "Sermons, catechisms, church writing"}
+{"vocabulary": "discourse", "code": "religious", "label_en": "religious", "label_es": "religioso", "definition_en": "Sermons, catechisms, letters and writings of the Church"}
 {"vocabulary": "discourse", "code": "scholarly", "label_en": "scholarly", "label_es": "erudito", "definition_en": "Studies and treatises"}
 {"vocabulary": "domain", "code": "family", "label_en": "family", "label_es": "familia"}
 {"vocabulary": "domain", "code": "honour", "label_en": "honour", "label_es": "honor"}
@@ -295,27 +319,44 @@
 {"vocabulary": "evidence", "code": "passage_not_judged", "label_en": "passage not judged", "label_es": "hay texto, sin comprobar", "definition_en": "Words of the document stand beside the claim, but nobody has checked that they say it"}
 {"vocabulary": "evidence", "code": "quote_unverified", "label_en": "quote unverified", "label_es": "cita sin confirmar", "definition_en": "A quotation was offered but could not be confirmed"}
 {"vocabulary": "evidence", "code": "transcribed", "label_en": "transcribed", "label_es": "transcrito", "definition_en": "Words of the document are in passages, and they say this"}
+{"vocabulary": "extent_copied", "code": "extract", "label_en": "extract", "label_es": "extracto", "definition_en": "Some passages were copied, word for word. not_copied says what is missing"}
+{"vocabulary": "extent_copied", "code": "nothing", "label_en": "nothing", "label_es": "nada", "definition_en": "It was read, and nothing of it was kept"}
+{"vocabulary": "extent_copied", "code": "summary", "label_en": "summary", "label_es": "resumen", "definition_en": "Nothing was copied word for word: what we keep is in our own words. not_copied says what was left out"}
+{"vocabulary": "extent_copied", "code": "whole", "label_en": "whole", "label_es": "entero", "definition_en": "The whole document was copied"}
 {"vocabulary": "figure_origin", "code": "calculated", "label_en": "calculated", "label_es": "calculado", "definition_en": "obtained by adding or dividing other figures or a full list; formula required"}
 {"vocabulary": "figure_origin", "code": "estimated", "label_en": "estimated", "label_es": "estimado", "definition_en": "a judgement by a scholar or by us; formula says on what"}
 {"vocabulary": "figure_origin", "code": "stated", "label_en": "stated", "label_es": "dicho", "definition_en": "the speaker gives the figure, true or not"}
 {"vocabulary": "grounds", "code": "age", "label_en": "age", "label_es": "edad"}
-{"vocabulary": "grounds", "code": "birthplace", "label_en": "birthplace", "label_es": "nacimiento"}
+{"vocabulary": "grounds", "code": "allegiance", "label_en": "allegiance", "label_es": "lealtad", "definition_en": "Being loyal or a rebel, an enemy or a subject; taken in a just war or not"}
+{"vocabulary": "grounds", "code": "birthplace", "label_en": "birthplace", "label_es": "nacimiento", "definition_en": "The place where the person was born"}
+{"vocabulary": "grounds", "code": "blood", "label_en": "blood", "label_es": "sangre", "definition_en": "Blood that is clean, stained or mixed, or that passes something on"}
 {"vocabulary": "grounds", "code": "body", "label_en": "body", "label_es": "cuerpo"}
+{"vocabulary": "grounds", "code": "character", "label_en": "character", "label_es": "carácter", "definition_en": "A nature, vice or virtue that is laid to all of them"}
 {"vocabulary": "grounds", "code": "colour", "label_en": "colour", "label_es": "color"}
-{"vocabulary": "grounds", "code": "conduct", "label_en": "conduct", "label_es": "conducta"}
-{"vocabulary": "grounds", "code": "descent", "label_en": "descent", "label_es": "ascendencia"}
+{"vocabulary": "grounds", "code": "company", "label_en": "company", "label_es": "compañía", "definition_en": "Whom they live or travel with"}
+{"vocabulary": "grounds", "code": "conduct", "label_en": "conduct", "label_es": "conducta", "definition_en": "Things that they are said to do"}
+{"vocabulary": "grounds", "code": "contact", "label_en": "contact", "label_es": "contacto", "definition_en": "Touching or being near one of the group is said to make somebody one"}
+{"vocabulary": "grounds", "code": "culture", "label_en": "culture", "label_es": "cultura o costumbres", "definition_en": "Customs, ceremonies, food, music, marriages: what they do in common"}
+{"vocabulary": "grounds", "code": "descent", "label_en": "descent", "label_es": "ascendencia", "definition_en": "Parents, forebears, lineage"}
+{"vocabulary": "grounds", "code": "divine_curse", "label_en": "divine curse", "label_es": "maldición divina", "definition_en": "God is said to have cursed or marked them"}
 {"vocabulary": "grounds", "code": "document", "label_en": "document", "label_es": "documento"}
 {"vocabulary": "grounds", "code": "dress", "label_en": "dress", "label_es": "traje"}
+{"vocabulary": "grounds", "code": "endogamy", "label_en": "endogamy", "label_es": "matrimonio entre ellos", "definition_en": "They marry or mix only among themselves, or are kept apart from the rest"}
 {"vocabulary": "grounds", "code": "honour", "label_en": "honour", "label_es": "honra"}
 {"vocabulary": "grounds", "code": "illness", "label_en": "illness", "label_es": "enfermedad"}
 {"vocabulary": "grounds", "code": "language", "label_en": "language", "label_es": "lengua"}
-{"vocabulary": "grounds", "code": "occupation", "label_en": "occupation", "label_es": "oficio"}
+{"vocabulary": "grounds", "code": "legal_status", "label_en": "legal status", "label_es": "condición legal", "definition_en": "Enslaved, freed, free, resident, subject"}
+{"vocabulary": "grounds", "code": "nation", "label_en": "nation", "label_es": "nación o país", "definition_en": "The people or country that they are said to come from, also long ago, or being foreign"}
+{"vocabulary": "grounds", "code": "occupation", "label_en": "occupation", "label_es": "oficio", "definition_en": "The trade, or having none"}
+{"vocabulary": "grounds", "code": "other", "label_en": "other", "label_es": "otra cosa", "definition_en": "None of these. The note says what"}
 {"vocabulary": "grounds", "code": "poverty", "label_en": "poverty", "label_es": "pobreza"}
-{"vocabulary": "grounds", "code": "religion", "label_en": "religion", "label_es": "religión"}
-{"vocabulary": "grounds", "code": "reputation", "label_en": "reputation", "label_es": "fama"}
-{"vocabulary": "grounds", "code": "residence", "label_en": "residence", "label_es": "residencia"}
+{"vocabulary": "grounds", "code": "race", "label_en": "race", "label_es": "raza o casta", "definition_en": "The speaker says raza or casta, or tells of kinds of people told apart by nature. The word has meant different things: read it in the quotation, and never put today's meaning into it"}
+{"vocabulary": "grounds", "code": "religion", "label_en": "religion", "label_es": "religión", "definition_en": "Faith, baptism, rites"}
+{"vocabulary": "grounds", "code": "reputation", "label_en": "reputation", "label_es": "fama", "definition_en": "What people say or hold them to be"}
+{"vocabulary": "grounds", "code": "residence", "label_en": "residence", "label_es": "residencia", "definition_en": "Where they live or are allowed to live"}
 {"vocabulary": "grounds", "code": "sex", "label_en": "sex", "label_es": "sexo", "definition_en": "A speaker gives being a woman or a man as the reason, in words of the text"}
-{"vocabulary": "grounds", "code": "way_of_life", "label_en": "way of life", "label_es": "modo de vida"}
+{"vocabulary": "grounds", "code": "upbringing", "label_en": "upbringing", "label_es": "crianza", "definition_en": "Who brought them up, whatever their birth"}
+{"vocabulary": "grounds", "code": "way_of_life", "label_en": "way of life", "label_es": "modo de vida", "definition_en": "How they live: moving about, without a fixed home, without a master"}
 {"vocabulary": "grounds", "code": "widowhood_or_marriage", "label_en": "widowhood or marriage", "label_es": "viudez o matrimonio"}
 {"vocabulary": "group_axis", "code": "COM", "label_en": "com", "label_es": "Comunidad o linaje señalado", "definition_en": "Community or lineage marked out"}
 {"vocabulary": "group_axis", "code": "DIS", "label_en": "dis", "label_es": "Disidencia perseguida", "definition_en": "Persecuted dissent"}
@@ -476,11 +517,14 @@
 {"vocabulary": "name_type", "code": "married_name", "label_en": "married name", "label_es": "nombre de casada"}
 {"vocabulary": "name_type", "code": "nickname", "label_en": "nickname", "label_es": "apodo"}
 {"vocabulary": "name_type", "code": "spelling", "label_en": "spelling", "label_es": "grafía"}
-{"vocabulary": "name_use", "code": "applied", "label_en": "applied", "label_es": "aplicado a otros", "definition_en": "The speaker gives the name to others"}
-{"vocabulary": "name_use", "code": "claimed", "label_en": "claimed", "label_es": "asumido", "definition_en": "The speaker takes it for themselves"}
-{"vocabulary": "name_use", "code": "denied", "label_en": "denied", "label_es": "negado", "definition_en": "The speaker denies it"}
+{"vocabulary": "name_use", "code": "applied", "label_en": "applied", "label_es": "aplicado a otros", "definition_en": "The speaker puts others under the name, or in the group without saying the name"}
+{"vocabulary": "name_use", "code": "claimed", "label_en": "claimed", "label_es": "asumido", "definition_en": "The speaker takes it for themselves, or speaks as one of the group"}
+{"vocabulary": "name_use", "code": "denied", "label_en": "denied", "label_es": "negado", "definition_en": "The speaker denies the name itself, and not something tied to it"}
+{"vocabulary": "name_use", "code": "forbidden", "label_en": "forbidden", "label_es": "prohibido", "definition_en": "Somebody forbids the use of the name"}
 {"vocabulary": "name_use", "code": "given_up", "label_en": "given up", "label_es": "abandonado", "definition_en": "The speaker gives it up"}
-{"vocabulary": "name_use", "code": "mocked", "label_en": "mocked", "label_es": "burlado", "definition_en": "The speaker mocks it"}
+{"vocabulary": "name_use", "code": "mocked", "label_en": "mocked", "label_es": "burlado", "definition_en": "The speaker mocks the name itself, and not something tied to it"}
+{"vocabulary": "name_use", "code": "replaced", "label_en": "replaced", "label_es": "cambiado por otro", "definition_en": "The speaker puts another word in the place of the name"}
+{"vocabulary": "name_use", "code": "untouched", "label_en": "untouched", "label_es": "sin tocar", "definition_en": "The words do nothing with the name"}
 {"vocabulary": "named_by", "code": "in_the_passage", "label_en": "in the passage", "label_es": "en el pasaje copiado", "definition_en": "A passage copied from the document of this event has the word. Nobody has noted who says it, nor of whom: read the passage"}
 {"vocabulary": "named_by", "code": "modern", "label_en": "modern", "label_es": "moderna", "definition_en": "A scholar or a cataloguer gives it"}
 {"vocabulary": "named_by", "code": "not_recorded", "label_en": "not recorded", "label_es": "no consta", "definition_en": "Nobody has noted who gives it"}
@@ -808,6 +852,7 @@
 {"vocabulary": "role", "code": "clerk", "label_en": "clerk", "label_es": "escribano", "definition_en": "Writes the statement down. The words are those of whoever speaks"}
 {"vocabulary": "role", "code": "complainant", "label_en": "complainant", "label_es": "denunciante"}
 {"vocabulary": "role", "code": "convicted", "label_en": "convicted", "label_es": "condenado"}
+{"vocabulary": "role", "code": "countersigner", "label_en": "countersigner", "label_es": "refrendador", "definition_en": "Signs an order of the king, or of another authority, after them and because of their office (refrendar), so that it holds. Not the clerk who writes it down, and not a party to a contract"}
 {"vocabulary": "role", "code": "defendant", "label_en": "defendant", "label_es": "demandado", "definition_en": "Is sued in a civil suit"}
 {"vocabulary": "role", "code": "enforcer", "label_en": "enforcer", "label_es": "ejecutor"}
 {"vocabulary": "role", "code": "judge", "label_en": "judge", "label_es": "juez", "definition_en": "A person or an office"}
@@ -817,6 +862,12 @@
 {"vocabulary": "role", "code": "signatory", "label_en": "signatory", "label_es": "firmante", "definition_en": "Party to a contract"}
 {"vocabulary": "role", "code": "victim", "label_en": "victim", "label_es": "víctima", "definition_en": "A coded harm, or harm_not_stated, is required"}
 {"vocabulary": "role", "code": "witness", "label_en": "witness", "label_es": "testigo"}
+{"vocabulary": "rule_given", "code": "copied", "label_en": "copied", "label_es": "copiada", "definition_en": "The document that invokes it copies it, whole or in part"}
+{"vocabulary": "rule_given", "code": "named_only", "label_en": "named only", "label_es": "solo nombrada", "definition_en": "It names the rule and does not say what it orders"}
+{"vocabulary": "rule_given", "code": "summarised", "label_en": "summarised", "label_es": "resumida", "definition_en": "It says in its own words what the rule orders"}
+{"vocabulary": "rule_read", "code": "not_found", "label_en": "not found", "label_es": "buscada y no hallada", "definition_en": "We looked for the rule itself and did not find it"}
+{"vocabulary": "rule_read", "code": "not_read", "label_en": "not read", "label_es": "no leída", "definition_en": "We know it only through whoever invokes it"}
+{"vocabulary": "rule_read", "code": "read", "label_en": "read", "label_es": "leída", "definition_en": "We have read the rule itself, in another document or in an edition"}
 {"vocabulary": "scope", "code": "family", "label_en": "family", "label_es": "familia"}
 {"vocabulary": "scope", "code": "kingdom", "label_en": "kingdom", "label_es": "reino"}
 {"vocabulary": "scope", "code": "locality", "label_en": "locality", "label_es": "localidad"}
@@ -873,7 +924,7 @@
 {"vocabulary": "speaker", "code": "witness", "label_en": "witness", "label_es": "testigo", "definition_en": "Name required, or not_named"}
 {"vocabulary": "stance", "code": "affirms", "label_en": "affirms", "label_es": "afirma", "definition_en": "The speaker applies the name"}
 {"vocabulary": "stance", "code": "compares", "label_en": "compares", "label_es": "compara", "definition_en": "Says that they live or look like others so called, not that they are"}
-{"vocabulary": "stance", "code": "denies", "label_en": "denies", "label_es": "niega", "definition_en": "The speaker rejects it. The opposite word, if given, goes in contrast"}
+{"vocabulary": "stance", "code": "denies", "label_en": "denies", "label_es": "niega", "definition_en": "The speaker rejects that the name applies. The opposite word, if given, goes in contrast. To reject only a trait tied to the name, or what should follow from it, is not this"}
 {"vocabulary": "stance", "code": "disputes_grounds", "label_en": "disputes grounds", "label_es": "impugna el motivo", "definition_en": "Does not discuss the name, or the charge, but rejects the reason given for it"}
 {"vocabulary": "stance", "code": "doubts", "label_en": "doubts", "label_es": "duda"}
 {"vocabulary": "stance", "code": "ironic", "label_en": "ironic", "label_es": "ironiza", "definition_en": "Uses the name in mockery or irony, without applying it"}
@@ -1030,6 +1081,7 @@
 {"vocabulary": "stop_meaning", "code": "denied_took_part_in_event_as_clerk", "label_en": "somebody denies: took part in an event there, as clerk", "label_es": "alguien niega: intervino allí en un suceso, como escribano"}
 {"vocabulary": "stop_meaning", "code": "denied_took_part_in_event_as_complainant", "label_en": "somebody denies: took part in an event there, as complainant", "label_es": "alguien niega: intervino allí en un suceso, como denunciante"}
 {"vocabulary": "stop_meaning", "code": "denied_took_part_in_event_as_convicted", "label_en": "somebody denies: took part in an event there, as convicted", "label_es": "alguien niega: intervino allí en un suceso, como condenado"}
+{"vocabulary": "stop_meaning", "code": "denied_took_part_in_event_as_countersigner", "label_en": "somebody denies: took part in an event there, as countersigner", "label_es": "alguien niega: intervino allí en un suceso, como refrendador"}
 {"vocabulary": "stop_meaning", "code": "denied_took_part_in_event_as_defendant", "label_en": "somebody denies: took part in an event there, as defendant", "label_es": "alguien niega: intervino allí en un suceso, como demandado"}
 {"vocabulary": "stop_meaning", "code": "denied_took_part_in_event_as_enforcer", "label_en": "somebody denies: took part in an event there, as enforcer", "label_es": "alguien niega: intervino allí en un suceso, como ejecutor"}
 {"vocabulary": "stop_meaning", "code": "denied_took_part_in_event_as_judge", "label_en": "somebody denies: took part in an event there, as judge", "label_es": "alguien niega: intervino allí en un suceso, como juez"}
@@ -1147,6 +1199,7 @@
 {"vocabulary": "stop_meaning", "code": "took_part_in_event_as_clerk", "label_en": "took part in an event there, as clerk", "label_es": "intervino allí en un suceso, como escribano", "definition_en": "Whether they were there in person is not known"}
 {"vocabulary": "stop_meaning", "code": "took_part_in_event_as_complainant", "label_en": "took part in an event there, as complainant", "label_es": "intervino allí en un suceso, como denunciante", "definition_en": "Whether they were there in person is not known"}
 {"vocabulary": "stop_meaning", "code": "took_part_in_event_as_convicted", "label_en": "took part in an event there, as convicted", "label_es": "intervino allí en un suceso, como condenado", "definition_en": "Whether they were there in person is not known"}
+{"vocabulary": "stop_meaning", "code": "took_part_in_event_as_countersigner", "label_en": "took part in an event there, as countersigner", "label_es": "intervino allí en un suceso, como refrendador", "definition_en": "Whether they were there in person is not known"}
 {"vocabulary": "stop_meaning", "code": "took_part_in_event_as_defendant", "label_en": "took part in an event there, as defendant", "label_es": "intervino allí en un suceso, como demandado", "definition_en": "Whether they were there in person is not known"}
 {"vocabulary": "stop_meaning", "code": "took_part_in_event_as_enforcer", "label_en": "took part in an event there, as enforcer", "label_es": "intervino allí en un suceso, como ejecutor", "definition_en": "Whether they were there in person is not known"}
 {"vocabulary": "stop_meaning", "code": "took_part_in_event_as_judge", "label_en": "took part in an event there, as judge", "label_es": "intervino allí en un suceso, como juez", "definition_en": "Whether they were there in person is not known"}

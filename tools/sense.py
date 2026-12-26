@@ -242,7 +242,7 @@ def sense(d,e,a,P,G,X,F):
             try: r=birth_from_age(h.get('value'),*rng(h['date']))
             except Exception: pass
             if r and (r[1]+1<int(B[k][0][:4]) or r[0]-1>int(B[k][1][:4])): a(w(h),f'this age does not go with being born in {B[k][0][:4]}: enter both only if the sources disagree, and then exclude_from_dates on the one you do not believe')
-        if q=='takes_part_in' and k in D and D[k][1] and when and h.get('value') in('accused','convicted','defendant','witness','petitioner','complainant','judge','author','signatory') and h.get('presence')!='not_there':
+        if q=='takes_part_in' and k in D and D[k][1] and when and h.get('value') in('accused','convicted','defendant','witness','petitioner','complainant','judge','author','signatory','countersigner') and h.get('presence')!='not_there':
             x=rng(X[h['object']]['date'])[0] if h.get('object') in X and X[h['object']].get('date') else None
             if x and x>D[k][1]: a(w(h),'after the person had died: a trial of the dead? Then add presence: not_there. If not, another person')
     # --- a place that our own text gives somebody and no field of theirs has
