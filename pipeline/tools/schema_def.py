@@ -372,6 +372,41 @@ url T | Its address, if it has one that opens the document or its record
 stated_by T! #speaker | Who gives the reference: scholar, cataloguer, press, or researcher when it is us who found it
 note T | How far it was checked, or what is missing in the reference
 batch T! >batches.batch | Batch
+@group_bases | On what basis somebody defines a group, or says that a person is one of it: blood, trade, way of life… One row for each basis, so one act can have several. It is what that speaker says, never what the group was. What WE conclude is not here: it stays in claims.grounds, with the speaker researcher. |
+claim_id T >claims.id | The claim in which it is said
+event_id T >events.id | The event in which it is said, such as a law
+argument_id T >arguments.id | The argument in which it is said
+source_id T! >sources.id | The document
+page T | Where in the document
+group_code T >groups.code | The group, by our code. Empty if our list has none for the name, such as "castellano"
+group_named T | The name that the speaker uses, as written. Empty if they use none
+basis T! #grounds | What the definition rests on
+words T! | The exact words
+told T! #basis_told | Whether the words say it, the name carries it, or a reader deduced it
+use T! #basis_use | What the speaker does with it: it defines, it is a sign, it proves, or it is rejected
+speaker T! #speaker | Who says it
+speaker_name T | Name or description of whoever says it
+sure I! | 1 to 3: how clear it is that the words say this
+found_by I! | How many independent readers found it
+note T | Note
+batch T! >batches.batch | Batch
+@rules_invoked | A rule that somebody leans on in a document: a law, a privilege, a statute, a custom. What it orders is told as the one who invokes it tells it. That somebody invokes a rule does not show that it existed, that it said so, or that it was obeyed. |
+claim_id T >claims.id | The claim in which it is invoked
+event_id T >events.id | The event in which it is invoked, if it is not in a claim
+source_id T! >sources.id | The document in which it is invoked
+page T | Where in the document
+rule T! | Which rule: kind, who gave it, date, as far as the document says
+rule_event_id T >events.id | The rule itself, if it is one of our events
+rule_source_id T >sources.id | The document or edition of the rule itself, if we have it
+given_as T! #rule_given | How the document gives it: copied, summarised, only named
+rule_read T! #rule_read | Whether we have read the rule itself
+words T | What it orders, in the words of the document that invokes it
+our_words T | What it orders, in our words
+invoked_by T! #speaker | Who invokes it
+invoked_by_name T | Name or description of whoever invokes it
+only_known_from_this_side B! | 1 if we know the rule only because this party, with an interest in the case, cites it
+note T | Note
+batch T! >batches.batch | Batch
 @passages | Words copied from a source, and nothing else: no summary, no score, no judgement. Never changed. A better reading is another passage; one that turns out to hold words of ours is withdrawn, with a reason, to the table withdrawn. | pk id
 id T! | Identifier T-…; depends on the source and the words, so any change of a letter would give another
 source_id T! >sources.id | The document the words belong to
@@ -412,6 +447,8 @@ source_id T! >sources.id | Source
 images_read T | Images, folios or pages read
 images_not_read T | Those left unread
 not_found T | What was looked for and does not appear
+copied T #extent_copied | How much of the document we copied. It is not text_state, which only says whether the public copy shows the words. Empty = nobody noted it
+not_copied T | Which part was not copied, and what it holds
 reader T #reader | Kind of reader
 read_on T | Date
 report T | Report
@@ -519,6 +556,9 @@ terms J | Words searched
 units_total I | Units in that series and period (issues, files, folios); empty = unknown
 units_read I | Units read; empty = unknown
 units_with_findings I | Units in which something was found; empty = unknown
+chosen_by T #chosen_by | How what was looked at was chosen: by a word, in order, at random, because something pointed there. Empty = nobody has said yet; not_known = asked, and nobody noted it
+unit T | What one unit is in the three counts: an issue, an image, a file
+count_note T | What is not known of the counts, and why
 status T #search_status | How it ended
 limits T | Limits of the search
 groups J | Group codes
@@ -552,6 +592,10 @@ place T | Where, in words
 place_id T >places.id | Where, if the place is in our list
 answers J | Identifiers of the texts that it replies to or decides on
 reasons T #reasons_given | Only for decisions read whole: whether they give reasons. Nobody guesses a reason that is not given
+discourse T #discourse | In what setting the words were used: not the trade of the speaker, nor the kind of book where we read them. Empty until somebody has read the text for it
+discourse_sure I | How clear the setting is, 1 to 3
+discourse_why_es T | Why this setting, in Spanish
+discourse_why_en T | The same, in English
 asks_es T | What the speaker wants, in Spanish
 asks_en T | The same, in English
 note_es T | Note, in Spanish
@@ -762,7 +806,7 @@ for l in _T.strip().split('\n'):
             if x[0]=='#': c['vocab']=x[1:]
         TABLES[t]['columns'].append(c)
 LAYERS={1:('Sources','The documents themselves.'),2:('Passages','Words copied from the documents, never altered.'),3:('Statements','What we say that the sources say, each one tied to its source.'),4:('Analysis','What we add: joining, summaries, links, judgements, hypotheses.'),0:('Book-keeping','Lists of codes, places and files.')}
-LAYER={**dict.fromkeys(['sources','readings'],1),**dict.fromkeys(['passages','passage_locations'],2),**dict.fromkeys(['claims','claim_links','place_readings','records','names','versions','event_impacts','money','measures','claim_codes','offences','outcomes','penalties','harms','unverified_quotes','argument_texts','arguments','argument_links','works','work_editions','work_passages','characters','episodes','portrayals'],3),**dict.fromkeys(['entities','persons','lives','life_persons','life_clashes','argument_readings','events','collectives','event_groups','passage_checks','passage_links','source_remarks','primary_sources','withdrawn','claim_trades','corrections','novelty','discarded','searches','leads','hypotheses','hypothesis_evidence','objections','decisions'],4),**dict.fromkeys(['groups','vocabulary','places','place_wordings','batches','meta','translations'],0)}
+LAYER={**dict.fromkeys(['sources','readings'],1),**dict.fromkeys(['passages','passage_locations'],2),**dict.fromkeys(['claims','claim_links','place_readings','records','names','versions','event_impacts','money','measures','claim_codes','offences','outcomes','penalties','harms','unverified_quotes','argument_texts','arguments','argument_links','works','work_editions','work_passages','characters','episodes','portrayals','rules_invoked','group_bases'],3),**dict.fromkeys(['entities','persons','lives','life_persons','life_clashes','argument_readings','events','collectives','event_groups','passage_checks','passage_links','source_remarks','primary_sources','withdrawn','claim_trades','corrections','novelty','discarded','searches','leads','hypotheses','hypothesis_evidence','objections','decisions'],4),**dict.fromkeys(['groups','vocabulary','places','place_wordings','batches','meta','translations'],0)}
 SQLTYPE=dict(T='TEXT',I='INTEGER',R='REAL',J='TEXT',B='INTEGER',D='TEXT')
 def create(t,vocab):
     d=TABLES[t]; L=[]
@@ -874,6 +918,8 @@ FROM c JOIN stops a ON a.who_id=c.who_id AND a.position=c.ap JOIN stops b ON b.w
  f"WITH g AS (SELECT DISTINCT c.subject,c.value group_code,CASE WHEN {voice('c')} IN('period','period_as_reported') THEN 'period' WHEN {voice('c')}='not_recorded' THEN 'not_recorded' ELSE 'ours_or_modern' END named_by FROM claims c WHERE c.predicate='group' AND c.stance='affirms' AND c.standing=1),s AS (SELECT p.id,p.sex,(SELECT MIN(rtrim(rtrim(r.batch,'0123456789'),'-')) FROM records r WHERE r.person_id=p.id) area FROM persons p UNION ALL SELECT k.id,k.sex,(SELECT MIN(rtrim(rtrim(r.batch,'0123456789'),'-')) FROM versions r WHERE r.entity_id=k.id) FROM collectives k),t AS (SELECT g.group_code,g.named_by,s.area,COALESCE(s.sex,'not recorded') sex,COUNT(DISTINCT g.subject) people,COUNT(DISTINCT c.source_id) sources FROM g JOIN s ON s.id=g.subject JOIN claims c ON c.subject=g.subject AND c.standing=1 GROUP BY 1,2,3,4),z AS (SELECT measure,code,who_id subject,claim_id,source_id,modality,derived,standing FROM v_cases UNION ALL SELECT 'money',kind||COALESCE(' '||direction,''),who_id,claim_id,source_id,modality,0,standing FROM v_money UNION ALL SELECT 'situation',q.code,c.subject,c.id,c.source_id,c.modality,0,c.standing FROM claim_codes q JOIN claims c ON c.id=q.claim_id) SELECT g.group_code,g.named_by,s.area,z.measure,z.code,z.modality,COALESCE(s.sex,'not recorded') sex,COUNT(DISTINCT z.subject) people_named_here,t.people people_with_the_name,COUNT(DISTINCT z.source_id) sources,t.sources sources_on_them,SUM(z.derived) unchecked_rows FROM z JOIN g ON g.subject=z.subject JOIN s ON s.id=z.subject JOIN t ON t.group_code=g.group_code AND t.named_by=g.named_by AND t.sex=COALESCE(s.sex,'not recorded') AND t.area IS s.area WHERE z.standing=1 GROUP BY 1,2,3,4,5,6,7"),
 'v_kin_without_the_name':('Kin of people who carry a group name, who do not carry it themselves in anything we have read. Wives known only through their husbands are here. It does NOT say that the name belonged to them.',
  "SELECT DISTINCT g.value group_code,"+voice('g')+" named_by,t.subject kin_id,k.label kin,COALESCE(k.sex,'not recorded') sex,t.predicate,t.object named_id,t.id claim_id,t.source_id,t.status,t.speaker FROM (SELECT id,subject,predicate,object,source_id,status,speaker FROM claims WHERE standing=1 AND predicate IN('father_of','mother_of','spouse_of','partner_of','betrothed_to','sibling_of','relative_of') UNION ALL SELECT id,object,'(of) '||predicate,subject,source_id,status,speaker FROM claims WHERE standing=1 AND predicate IN('father_of','mother_of','spouse_of','partner_of','betrothed_to','sibling_of','relative_of')) t JOIN claims g ON g.subject=t.object AND g.predicate='group' AND g.stance='affirms' AND g.standing=1 JOIN persons k ON k.id=t.subject WHERE NOT EXISTS(SELECT 1 FROM claims x WHERE x.subject=t.subject AND x.predicate='group' AND x.value=g.value AND x.standing=1)"),
+'v_group_bases':('ON WHAT BASIS EACH SPEAKER DEFINES A GROUP, one row for each basis. said_by tells the speaker of the document (speaker) from a modern scholar or cataloguer (modern) and from us (us): never count them together. words is empty where only a code was noted, before December 2026. A name without a row has no basis noted yet: that is not the same as a speaker who gives none.',
+ "SELECT 'group_bases' found_in,COALESCE(g.claim_id,g.event_id,g.argument_id) ref_id,g.group_code,g.group_named,g.basis,g.told,g.use,g.words,g.speaker,CASE WHEN g.speaker IN ('cataloguer','scholar') THEN 'modern' ELSE 'speaker' END said_by,g.sure,COALESCE(c.date_from,e.date_from,t.date_from) date_from,COALESCE(c.date_to,e.date_to,t.date_to) date_to,g.source_id FROM group_bases g LEFT JOIN claims c ON c.id=g.claim_id LEFT JOIN events e ON e.id=g.event_id LEFT JOIN arguments a ON a.id=g.argument_id LEFT JOIN argument_texts t ON t.id=a.text_id WHERE COALESCE(c.standing,e.standing,1)=1 UNION ALL SELECT 'claims',c.id,c.value,c.term,j.value,NULL,CASE WHEN c.stance IN ('denies','disputes_grounds') THEN 'in_a_denial' END,NULL,c.speaker,CASE WHEN c.speaker='researcher' OR c.modality='deduced' THEN 'us' WHEN c.speaker IN ('cataloguer','scholar') THEN 'modern' ELSE 'speaker' END,NULL,c.date_from,c.date_to,c.source_id FROM claims c,json_each(c.grounds) j WHERE c.predicate='group' AND c.standing=1 AND NOT EXISTS(SELECT 1 FROM group_bases g WHERE g.claim_id=c.id AND g.basis=j.value) UNION ALL SELECT 'event_impacts',i.event_id,i.group_code,NULL,j.value,NULL,NULL,NULL,i.speaker,CASE WHEN i.speaker='researcher' OR i.speaker IS NULL THEN 'us' WHEN i.speaker IN ('cataloguer','scholar') THEN 'modern' ELSE 'speaker' END,NULL,e.date_from,e.date_to,e.source_id FROM event_impacts i JOIN events e ON e.id=i.event_id,json_each(i.grounds) j WHERE i.group_code IS NOT NULL AND e.standing=1"),
 'v_sex_as_reason':('Where a speaker gives being a woman or a man as a reason, with the other reasons beside it; and where somebody argues that it was one (gender_reading). found_in tells them apart. case_id groups rows from one case.',
  "SELECT CASE c.predicate WHEN 'gender_reading' THEN 'argument' ELSE 'claim' END found_in,COALESCE("+ev('c')+",c.source_id) case_id,c.subject who_id,c.predicate what,c.value,c.grounds,c.stance,"+WORDS.replace('{a}','c')+" words,c.evidence evidence,"+ids('c')+" FROM claims c WHERE (c.grounds LIKE '%\"sex\"%' OR c.predicate='gender_reading') AND c.standing=1 UNION ALL SELECT 'impact',i.event_id,NULL,i.domain,i.direction,i.grounds,NULL,(SELECT GROUP_CONCAT(k.words,' // ') FROM passage_links k WHERE k.event_id=e.id AND k.impact=1),CASE WHEN EXISTS(SELECT 1 FROM unverified_quotes u WHERE u.event_id=e.id) THEN 'quote_unverified' WHEN EXISTS(SELECT 1 FROM passage_links k WHERE k.event_id=e.id AND k.impact=1) THEN 'transcribed' ELSE 'no_transcription_yet' END,i.id,e.source_id,e.page,e.status,e.standing,i.basis,i.speaker,NULL,"+voice('i').replace('i.method','e.method')+" FROM event_impacts i JOIN events e ON e.id=i.event_id WHERE (i.grounds LIKE '%\"sex\"%' OR i.applies_to_sex IS NOT NULL) AND e.standing=1"),
 'v_claim_evidence':('Each claim beside the words it rests on, in the whole passage and in the part that matters, with where they stand, whether they were read again and which reading is preferred. Start here to check a claim.',

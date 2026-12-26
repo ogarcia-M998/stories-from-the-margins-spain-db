@@ -16,7 +16,7 @@ Un campo vacío solo dice una cosa: **nadie apuntó aquí la respuesta**. No dic
 | **6. La edición lo quita** | Una recopilación que imprime lo que la ley manda y deja fuera sus motivos | `reasons: left_out_by_edition`, y la edición con su nombre. Nunca `none_given` |
 | **7. No lo copiamos** | `[...]` en una transcripción | `transcription_rules`: `gap_skipped` si lo saltamos, `gap_unread` si no supimos leerlo, `gap_damaged` si el papel está roto |
 | **8. No lo leímos** | Las imágenes 13 a 39 de un pleito | `readings.images_not_read` |
-| **9. No buscamos, o buscamos y no salió nada** | Buscar una palabra en un catálogo | `searches`, con sus límites. Si no hay fila, nadie anotó una búsqueda |
+| **9. No buscamos, o buscamos y no salió nada** | Buscar una palabra en un catálogo | `searches`, con sus límites, cómo se eligió lo que se miró (`chosen_by`) y cuántas unidades se leyeron de cuántas. Si no hay fila, nadie anotó una búsqueda |
 
 Solo las seis primeras tratan del papel. De la 7 a la 9 tratan de nosotros.
 
@@ -47,4 +47,4 @@ WHERE r.not_found IS NOT NULL;
 - `readings` y `source_remarks` se publican desde la primera versión posterior a la 6.0.52. Antes solo estaban en los archivos de trabajo.
 - `not_found` está escrito en una de cada cien lecturas, más o menos, y las anteriores al 26 de diciembre de 2026 no usan los dos comienzos. Un `not_found` vacío quiere decir que nadie lo anotó.
 - Ningún pasaje lleva todavía la marca de tachado. Otro proyecto de la misma persona avisa de un caso, en el Archivo de la Corona de Aragón, Cancillería, registro 3974, página 80. Nuestra transcripción no lo recoge, y no hemos vuelto a mirar la imagen.
-- Cuánto se copió de un documento (entero, en parte, en resumen) no tiene campo todavía.
+- Cuánto se copió de un documento se escribe en `readings.copied` (`whole`, `extract`, `summary`, `nothing`), y lo que falta, en `not_copied`. Los dos campos son del 26 de diciembre de 2026: en las lecturas anteriores están vacíos, y eso quiere decir que nadie lo anotó.

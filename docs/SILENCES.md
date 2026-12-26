@@ -16,7 +16,7 @@ An empty field says one thing only: **nobody wrote the answer down here**. It do
 | **6. The edition takes it out** | A collection of laws that prints what a law orders and leaves out its motives | `reasons: left_out_by_edition`, and the edition by its name. Never `none_given` |
 | **7. We did not copy it** | `[...]` in a transcription | `transcription_rules`: `gap_skipped` if we chose to, `gap_unread` if we could not read it, `gap_damaged` if the paper is broken |
 | **8. We did not read it** | Images 13 to 39 of a lawsuit | `readings.images_not_read` |
-| **9. We did not look, or we looked and found nothing** | A search for a word in a catalogue | `searches`, with its limits. If there is no row, nobody noted a search |
+| **9. We did not look, or we looked and found nothing** | A search for a word in a catalogue | `searches`, with its limits, how what was looked at was chosen (`chosen_by`), and how many units were read out of how many. If there is no row, nobody noted a search |
 
 Only 1 to 6 are about the paper. 7 to 9 are about us.
 
@@ -47,4 +47,4 @@ WHERE r.not_found IS NOT NULL;
 - `readings` and `source_remarks` are published from the first release after 6.0.52. Before, they were only in the working files.
 - `not_found` is filled in about 1 of every 100 readings, and those written before 26 December 2026 do not use the two beginnings. An empty `not_found` means that nobody noted it.
 - No passage is marked as crossed out yet. Another project of the same owner reports one case, in the Archive of the Crown of Aragon, Cancillería, register 3974, page 80. Our transcription does not note it, and we have not looked at the image again.
-- How much of a document was copied (whole, in part, in summary) has no field yet.
+- How much of a document was copied goes in `readings.copied` (`whole`, `extract`, `summary`, `nothing`), and what is missing in `not_copied`. Both fields date from 26 December 2026. In earlier readings they are empty, which means that nobody noted it.

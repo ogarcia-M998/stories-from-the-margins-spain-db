@@ -329,6 +329,7 @@ beneficiary|beneficiario|
 author|autor|
 signatory|firmante|Party to a contract
 clerk|escribano|Writes the statement down. The words are those of whoever speaks
+countersigner|refrendador|Signs an order of the king, or of another authority, after them and because of their office (refrendar), so that it holds. Not the clerk who writes it down, and not a party to a contract
 mentioned|mencionado|"""),
 event_type=_v("""RULE|norma|Pragmatic, general order, ordinance, statute
 MEASURE|medida|Expulsion, levy, distribution, confiscation, registration
@@ -424,25 +425,47 @@ exempt|eximir|Frees somebody from a rule, a tax, a charge or a punishment that w
 recognise|reconocer|An authority declares that they have a right, a status or a neighbourhood, or that a name does not apply to them
 assist|asistir|Gives help: food, shelter, money, care, ransom, legal help
 admit|admitir|Lets them in where they were or could be kept out: a town, a guild, a brotherhood, an office, a convent"""),
-grounds=_v("""descent|ascendencia|
-religion|religión|
-residence|residencia|
-way_of_life|modo de vida|
-occupation|oficio|
+grounds=_v("""descent|ascendencia|Parents, forebears, lineage
+blood|sangre|Blood that is clean, stained or mixed, or that passes something on
+race|raza o casta|The speaker says raza or casta, or tells of kinds of people told apart by nature. The word has meant different things: read it in the quotation, and never put today's meaning into it
+nation|nación o país|The people or country that they are said to come from, also long ago, or being foreign
+birthplace|nacimiento|The place where the person was born
+religion|religión|Faith, baptism, rites
+culture|cultura o costumbres|Customs, ceremonies, food, music, marriages: what they do in common
 language|lengua|
 dress|traje|
-body|cuerpo|
-document|documento|
-reputation|fama|
+way_of_life|modo de vida|How they live: moving about, without a fixed home, without a master
+residence|residencia|Where they live or are allowed to live
+occupation|oficio|The trade, or having none
+conduct|conducta|Things that they are said to do
+character|carácter|A nature, vice or virtue that is laid to all of them
 colour|color|
-birthplace|nacimiento|
+body|cuerpo|
 illness|enfermedad|
-conduct|conducta|
 sex|sexo|A speaker gives being a woman or a man as the reason, in words of the text
 age|edad|
 poverty|pobreza|
 widowhood_or_marriage|viudez o matrimonio|
-honour|honra|"""),
+legal_status|condición legal|Enslaved, freed, free, resident, subject
+allegiance|lealtad|Being loyal or a rebel, an enemy or a subject; taken in a just war or not
+company|compañía|Whom they live or travel with
+endogamy|matrimonio entre ellos|They marry or mix only among themselves, or are kept apart from the rest
+upbringing|crianza|Who brought them up, whatever their birth
+contact|contacto|Touching or being near one of the group is said to make somebody one
+divine_curse|maldición divina|God is said to have cursed or marked them
+reputation|fama|What people say or hold them to be
+document|documento|
+honour|honra|
+other|otra cosa|None of these. The note says what"""),
+basis_told=_v("""stated|dicho|The words say that this is what makes them so, or how they are known
+in_the_name|en el nombre|The name itself says it: "cristiano nuevo", "de color negro". "Gitano" or "morisco" does not say one
+inferred|deducido|A reader sees it in what the words tell. The words do not say it"""),
+basis_use=_v("""defines|define|This makes somebody one of the group
+sign|señal|By this they are recognised
+proof|prueba|Brought to show that somebody is one of them
+against|en contra|Brought to show that somebody is NOT one of them: born in these kingdoms, so not a gitano
+supposed|solo supuesto|Granted only for the sake of argument: "even if he were one". Never an admission
+rejected|rechazado|The speaker says that this does NOT make somebody one of the group"""),
 response=_v("""granted|concedida|
 denied|denegada|
 partial|parcial|
@@ -835,6 +858,21 @@ passage_not_judged|hay texto, sin comprobar|Words of the document stand beside t
 quote_unverified|cita sin confirmar|A quotation was offered but could not be confirmed
 no_transcription_yet|sin transcripción aún|Read, but the report only paraphrases it
 inferred|inferido|No document says it: we deduce it"""),
+chosen_by=_v("""word|por palabras|What the searched words brought up. It finds only what we name
+sequence|por orden|One after another, whatever they hold: the images of a box, the issues of a year
+random|al azar|Drawn by lot. The only kind that can say how common something was
+reference|por una cita|Because another document, a study or a catalogue pointed there
+not_known|no se sabe|Nobody noted how they were chosen"""),
+extent_copied=_v("""whole|entero|The whole document was copied
+extract|extracto|Some passages were copied, word for word. not_copied says what is missing
+summary|resumen|Nothing was copied word for word: what we keep is in our own words. not_copied says what was left out
+nothing|nada|It was read, and nothing of it was kept"""),
+rule_given=_v("""copied|copiada|The document that invokes it copies it, whole or in part
+summarised|resumida|It says in its own words what the rule orders
+named_only|solo nombrada|It names the rule and does not say what it orders"""),
+rule_read=_v("""read|leída|We have read the rule itself, in another document or in an edition
+not_read|no leída|We know it only through whoever invokes it
+not_found|buscada y no hallada|We looked for the rule itself and did not find it"""),
 search_status=_v("""searched_found|buscado y hallado|
 searched_not_found|buscado y no hallado|
 partial|parcial|Only part of what exists was searched

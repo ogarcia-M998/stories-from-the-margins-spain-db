@@ -18,7 +18,7 @@ def rows(base,person,source,place,texts):
             i=I[b,x['key']]; a,z=parse_date(x.get('date'))[:2]; s=source(x['source'])
             if not s: E.append(f'{i} ({b}, {x["key"]}): the source {x["source"]} does not exist')
             P=[person(p) for p in x.get('speaker_persons',[])]; E+=[f'{i} ({b}, {x["key"]}): the person {p} does not exist' for p,q in zip(x.get('speaker_persons',[]),P) if not q]
-            T.append(dict({k:x.get(k) for k in('images','composed_by','reaches_us','kind','for_whom','to_whom','reasons','asks_es','asks_en','note_es','note_en','place')},id=i,batch=b,position=n,source_id=s,speaker_label=x['speaker'],speaker_persons=P,date_text=x.get('date'),date_from=a,date_to=z,place_id=place(x.get('place')),answers=[at(k) for k in x.get('answers',[])]))
+            T.append(dict({k:x.get(k) for k in('images','composed_by','reaches_us','kind','for_whom','to_whom','reasons','discourse','discourse_sure','discourse_why_es','discourse_why_en','asks_es','asks_en','note_es','note_en','place')},id=i,batch=b,position=n,source_id=s,speaker_label=x['speaker'],speaker_persons=P,date_text=x.get('date'),date_from=a,date_to=z,place_id=place(x.get('place')),answers=[at(k) for k in x.get('answers',[])]))
         for n,x in enumerate(j.get('arguments') or [],1):
             i=I[b,x['key']]; s=source(x['source'])
             if not any(x['words'] in t for t in texts.get(s,())): E.append(f'{i} ({b}, {x["key"]}): these words are in no passage of {s}: «{x["words"]}»')

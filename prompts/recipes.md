@@ -208,10 +208,37 @@ With `event` or `claim` it backs only that one. If the document is already here,
 ## What was read, what was not, and what is only a lead
 
 ```json
-{"readings":[{"source":"juicio","images_read":"1-12","images_not_read":"13-39","reader":"ai_model","read_on":"2026-12-24"}],
+{"readings":[{"source":"juicio","images_read":"1-12","images_not_read":"13-39","copied":"extract","not_copied":"Las respuestas de los testigos 3 a 9","reader":"ai_model","read_on":"2026-12-24"}],
 "discarded":[{"what":"Otra Lucía, de Cádiz","reason":"Solo coincide el nombre"}],
 "leads":[{"what":"Pleito de una lavandera liberta en Murcia, 1618","seen_in":"Buscador de PARES, solo el título","date":"1618","place":"Murcia"}]}
 ```
+
+`copied` says how much of the document you copied: `whole`, `extract`, `summary` or `nothing`. With an extract or a summary, `not_copied` says what is missing.
+
+## A search, and how much was read
+
+```json
+{"searches":[{"id":"lavanderas-murcia-1600-1650","question":"Lavanderas libertas ante los jueces de Murcia","where_searched":"Archivo Municipal de Murcia, pleitos","period":"1600..1650","chosen_by":"sequence","unit":"pleito","units_total":412,"units_read":60,"units_with_findings":2,"status":"partial","limits":"Leídos los 60 primeros"}]}
+```
+
+If you do not know how many there are, or how many you read, leave the number out and say so in `count_note`. A search that found nothing is entered too. The example is invented.
+
+## On what basis somebody defines a group
+
+```json
+{"group_bases":[{"claim":"alegato","source":"juicio","page":"f. 12r","group":"COM.GITANO","group_named":"gitanos","basis":"way_of_life","words":"son gitanos los que andan sin casa","told":"stated","use":"defines","speaker":"litigant","sure":3},
+{"claim":"alegato","source":"juicio","page":"f. 12r","group":"COM.GITANO","group_named":"gitanos","basis":"descent","words":"y no por ser hijos de gitanos","told":"stated","use":"rejected","speaker":"litigant","sure":3}]}
+```
+
+One row for each basis, always with the exact words. The words of the example are invented. Two people of one lawsuit may define the same group in two ways: that disagreement is what we want to see.
+
+## A rule that somebody invokes
+
+```json
+{"rules_invoked":[{"claim":"alegato","source":"juicio","page":"f. 12r","rule":"Privilegio de la villa, de fecha que no se dice","given_as":"summarised","our_words":"Que los vecinos no paguen portazgo","rule_read":"not_read","invoked_by":"litigant","only_known_from_this_side":true}]}
+```
+
+The document says that somebody leaned on the rule. It does not show that the rule existed or that it said so. When you have read the rule itself, name its document in `rule_source`.
 
 ## One life from several records
 

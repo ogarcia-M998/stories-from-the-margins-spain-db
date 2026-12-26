@@ -7,7 +7,7 @@ from lib import *; import vocabulary as V, passages as PS, sense as SE
 VO=V.VOCAB; ENTER={k:[c for c in v if c not in V.ONLY_SUMMARY.get(k,())] for k,v in VO.items()}
 # key: type. t text, n number, % 0 to 100, b true or false, d date, L list of texts, r reference to a key or identifier, w reference or plain words, #list code, #list* list of codes, @kind list of objects. ! = required
 SPEC=dict(
-root='schema:n! batch:t! study:#study! created_on:t! created_by:t! model:t reports:L! notes:t sources:x persons:x collectives:x events:x claims:x corrections:x novelty:x discarded:x not_same:x passages:x links:x checks:x readings:x source_remarks:x primary_sources:x leads:x objections:x',
+root='schema:n! batch:t! study:#study! created_on:t! created_by:t! model:t reports:L! notes:t sources:x persons:x collectives:x events:x claims:x corrections:x novelty:x discarded:x not_same:x passages:x links:x checks:x readings:x source_remarks:x primary_sources:x leads:x objections:x searches:x rules_invoked:x group_bases:x',
 source='id:t shelfmark:t title:t type:#source_type date:d url:t pares_id:t method:#method! page:t note:t copy_of:r reuse:#reuse credit:t found_by:t',
 person='id:t name:t descriptor:t sex:#sex level:#level! reason:t study:#study* spellings:L aliases:L names:@name summary_es:t summary_en:t life_story_es:t life_story_en:t translation_status:t not_to_confuse_with:t note:t',
 name='wording:t! type:#name_type! source:r speaker:#speaker date:d doubtful:b',
@@ -23,8 +23,11 @@ penalty='kind:#penalty! amount:t each:b joint:t places:L place_sense:#presence s
 passage='key:t source:r! read_in_source:r page:t folio:t image_from:n image_to:n position:#position hand:t text:t! languages:L words_by:#words_by! read_from:#read_from! reader:#reader read_on:t transcription_rules:#transcription_rule* image_hash:t',
 link='claim:t event:t passage:t! relation:#relation! words:t words_en:t page:t reason:t!',
 check='passage:t! second_passage:t blind:b result:#check_result! differing_words:t preferred:t reason:t reader:#reader! checked_on:t!',
-reading='source:r! images_read:t images_not_read:t not_found:t reader:#reader read_on:t report:t', lead='what:t! groups:#group* date:d place:t seen_in:t! cited_work:t note:t',
+reading='source:r! images_read:t images_not_read:t not_found:t copied:#extent_copied not_copied:t reader:#reader read_on:t report:t', lead='what:t! groups:#group* date:d place:t seen_in:t! cited_work:t note:t',
 source_remark='source:r! kind:#remark! value:t other_source:r words:t speaker:#speaker reason:t',
+search='id:t! question:t! where_searched:t! series:t territory:L period:t! route:t terms:L chosen_by:#chosen_by! unit:t units_total:n units_read:n units_with_findings:n count_note:t status:#search_status! limits:t groups:#group* report:t',
+rule_invoked='claim:t event:t source:r! page:t rule:t! rule_event:r rule_source:r given_as:#rule_given! rule_read:#rule_read! words:t our_words:t invoked_by:#speaker! invoked_by_name:t only_known_from_this_side:b note:t',
+group_basis='claim:t event:t argument:t source:r! page:t group:#group group_named:t basis:#grounds! words:t! told:#basis_told! use:#basis_use! speaker:#speaker! speaker_name:t sure:n! found_by:n note:t',
 primary_source='claim:t event:t source:r! primary_source:r reference:t page:t url:t stated_by:#speaker! note:t',
 correction='about:r! what:t! before:t after:t cause:#correction_cause! reason:t file:t corrected_on:t', novelty='about:r! probability:% scope:t note:t published_in:t', discarded='what:t! reason:t',
 objection='about:t! kind:#objection! raised_by:t raised_on:t! text:t! answer:t state:#objection_state!', not_same='ids:L! reason:t!')
@@ -78,7 +81,7 @@ def validate(d,path='',known=None,new=False):
     new: the batch is not in the database yet. What we now ask of everybody, and old batches do not have, is an error only here."""
     if not isinstance(d,dict): return ['root: not an object'],[]
     E,A=[],[]; e=lambda w,m:E.append(f'{w}: {m}'); a=lambda w,m:A.append(f'{w}: {m}')
-    DD=('sources','persons','collectives','events'); LL={'claims':'claim','corrections':'correction','novelty':'novelty','discarded':'discarded','not_same':'not_same','passages':'passage','links':'link','checks':'check','readings':'reading','source_remarks':'source_remark','primary_sources':'primary_source','leads':'lead','objections':'objection'}
+    DD=('sources','persons','collectives','events'); LL={'claims':'claim','corrections':'correction','novelty':'novelty','discarded':'discarded','not_same':'not_same','passages':'passage','links':'link','checks':'check','readings':'reading','source_remarks':'source_remark','primary_sources':'primary_source','leads':'lead','objections':'objection','searches':'search','rules_invoked':'rule_invoked','group_bases':'group_basis'}
     for k in DD:
         if not isinstance(d.get(k) or {},dict): e(k,'must be an object {key: …}')
         else: [e(f'{k}.{i}','not an object') for i,x in (d.get(k) or {}).items() if not isinstance(x,dict)]
@@ -406,8 +409,8 @@ def validate(d,path='',known=None,new=False):
         for i,o in enumerate(d.get(n) or []):
             w=f'{n}[{i}]'
             if not check(o,t,w): continue
-            for z in('source','read_in_source','other_source','primary_source'):
-                if o.get(z) and o[z] not in F and not(t=='primary_source' and re.fullmatch(r'F-[0-9a-f]{12}',o[z]) and (known is None or o[z] in known)): e(w,z+' does not exist: '+o[z])
+            for z in('source','read_in_source','other_source','primary_source','rule_source'):
+                if o.get(z) and o[z] not in F and not(t in('primary_source','rule_invoked','group_basis') and re.fullmatch(r'F-[0-9a-f]{12}',o[z]) and (known is None or o[z] in known)): e(w,z+' does not exist: '+o[z])
             if t in('correction','novelty') and not kind(o['about']) and not(t=='correction' and (ANY_ID.fullmatch(o['about']) or ARG_ID.fullmatch(o['about']))): e(w,f'"about" does not exist: {o["about"]}')
             if t=='not_same' and (len(o['ids'])<2 or any(not kind(x) or kind(x)=='events' for x in o['ids'])): e(w,'ids: two or more persons, or two or more collectives, that exist')
             if t=='passage':
@@ -419,6 +422,40 @@ def validate(d,path='',known=None,new=False):
             if t=='link' and bool(o.get('claim'))==bool(o.get('event')): e(w,'a link goes to a claim or to an event')
             if t=='source_remark' and o['kind'] in('forged','altered','misdated','authorship') and not o.get('speaker'): e(w,'who says it? speaker')
             if t=='primary_source' and o.get('claim') and o.get('event'): e(w,'it backs a claim or an event: one row for each')
+            if t=='rule_invoked':
+                if o.get('claim') and o.get('event'): e(w,'it is invoked in a claim or in an event: one row for each')
+                if o['given_as']=='copied' and not o.get('words'): e(w,'the document copies the rule: put what it orders in "words", as it stands there')
+                if o['given_as']=='summarised' and not(o.get('words') or o.get('our_words')): e(w,'the document says what the rule orders: "words", or "our_words"')
+                if o['given_as']=='named_only' and(o.get('words') or o.get('our_words')): e(w,'named_only: the document does not say what the rule orders. If it does, it is copied or summarised')
+                if o['rule_read']=='read' and not(o.get('rule_source') or o.get('rule_event')): e(w,'you have read the rule: where? rule_source, or rule_event')
+                if o['rule_read']=='read' and o.get('only_known_from_this_side'): e(w,'a rule that we have read is not known only through one party')
+                if o.get('rule_event') and kind(o['rule_event'])!='events': e(w,'rule_event must be an event')
+                words(o,w,src=o.get('source'))
+            if t=='group_basis':
+                if sum(bool(o.get(z)) for z in('claim','event','argument'))!=1: e(w,'where is it said? One of: claim, event, argument')
+                if o.get('argument') and not ARG_ID.fullmatch(o['argument']): e(w,'argument must be AG-…')
+                if not o.get('group') and not o.get('group_named'): e(w,'which group? group, or group_named if our list has no code for it (as for a name of the other side: "castellano")')
+                if o['speaker']=='researcher': e(w,'this table holds what speakers say. What we conclude goes in "grounds" of a claim, with speaker researcher')
+                if o['basis']=='sex' and o['speaker'] in V.MODERN: e(w,'sex as a reason must be said by a voice of the period')
+                if o['sure'] not in(1,2,3): e(w,'sure: 1, 2 or 3')
+                if o.get('found_by') not in(None,1,2,3): e(w,'found_by: how many independent readers, 1 to 3')
+                if o['told']=='inferred' and not o.get('note'): e(w,'inferred: the note says what in the words leads to it')
+                if o['told']=='in_the_name' and not o.get('group_named'): e(w,'in_the_name: which name? group_named')
+                if o['basis']=='other' and not o.get('note'): e(w,'other: the note says what it is')
+                if o.get('group_named') and norm(o['group_named']) not in norm(o['words']) and not o.get('note'): a(w,'group_named is not inside the words: is it the name that this speaker uses here?')
+                words(o,w,src=o.get('source'))
+            if t=='reading':
+                if o.get('copied')=='whole' and o.get('not_copied'): e(w,'copied whole, and yet something was not copied: which of the two?')
+                if o.get('copied') in('extract','summary') and not o.get('not_copied'): e(w,'not_copied: which part was not copied, and what it holds')
+            if t=='search':
+                if not re.fullmatch(r'[a-z0-9][a-z0-9-]{2,60}',o['id']): e(w,'id: lower case, figures and hyphens')
+                try: parse_date(o['period'])
+                except Exception as x: e(w,f'period: {x}')
+                if o['chosen_by']=='word' and not o.get('terms'): e(w,'chosen by a word: which words? terms')
+                if any(o.get(z) is None for z in('units_total','units_read')) and not o.get('count_note') and o['status']!='not_searched': e(w,'units_total and units_read, or count_note to say that it is not known and why')
+                if (o.get('units_total') is not None or o.get('units_read') is not None) and not o.get('unit'): e(w,'unit: what was counted (issues, images, files)')
+                Q=[o.get(z) for z in('units_with_findings','units_read','units_total')]; Q=[z for z in Q if isinstance(z,(int,float))]
+                if Q!=sorted(Q) or any(z<0 or z!=int(z) for z in Q): e(w,'the counts are whole numbers, and there cannot be more with findings than read, nor more read than there are')
             if t=='primary_source' and not o.get('reference') and not o.get('primary_source'): e(w,'which document? reference, or primary_source')
             if t=='primary_source' and o.get('primary_source')==o['source']: e(w,'a document is not the source of itself')
             if t=='source_remark' and o['kind']=='copy' and not o.get('other_source'): e(w,'copy needs other_source')
