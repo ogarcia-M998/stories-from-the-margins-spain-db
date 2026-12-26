@@ -152,6 +152,7 @@ none_given|no da ninguna|The decision was read whole and gives no reason
 left_out_by_edition|la edición la quita|What we read is an edition or a summary that leaves the reasons out. The document may give them: say in the note which edition it is"""),
 argument_kind=_v("""origin|origen|Birth, descent, homeland
 character|carácter o costumbres|Habits, language, way of living
+offence|delito o condena|An offence charged to the person, or a punishment already received: theft, flight, rebellion, galleys, banishment broken. Also when it is denied. The damage or danger itself is harm
 comparison|comparación|
 harm|daño o peligro|Danger or damage, to them or by them
 status|condición|Free, enslaved, resident, a body or not
