@@ -1,0 +1,1314 @@
+{
+ "schema": 3,
+ "batch": "mineros-vizcaya-1890-1904-68",
+ "study": "work_and_lawsuits",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "mineros-vizcaya-1890-1904-68/report.md"
+ ],
+ "sources": {
+  "i": {
+   "shelfmark": "Instituto de Reformas Sociales, Informe referente á las minas de Vizcaya, Madrid, 1904",
+   "title": "Informe referente á las minas de Vizcaya",
+   "type": "book",
+   "date": "1904",
+   "url": "https://archive.org/details/informereferent00spagoog",
+   "method": "ocr"
+  }
+ },
+ "persons": {
+  "vma": {
+   "name": "Vicente Martínez",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Minero de Vizcaya. En octubre de 1903 formó parte del grupo que pidió a los dueños de las minas cobrar cada semana. Contó en la plaza de Gallarta que no habían querido ni hablar con ellos."
+  },
+  "sei": {
+   "name": "Leandro Seisdedos",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Habló a miles de mineros en huelga en la plaza de Gallarta, en Vizcaya, en octubre de 1903. Les dijo que un obrero ya no tenía que pedir lo suyo con la frente baja."
+  },
+  "per": {
+   "name": "Facundo Perezagua",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Socialista que habló a los mineros en huelga de Vizcaya en octubre de 1903. Les dijo que no pagaran nada en las tiendas donde los obligaban a comprar."
+  },
+  "mpe": {
+   "name": "Manuel Pérez",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "En octubre de 1903 pidió a los mineros en huelga de Vizcaya que siguieran sin trabajar y no pelearan con la Guardia Civil."
+  },
+  "zap": {
+   "name": "Enrique Zappino",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "General que acabó con la huelga de los mineros de Vizcaya en 1903. Ordenó que les pagaran cada semana y que nadie los obligara a dormir o comprar en un sitio."
+  },
+  "lom": {
+   "name": "General Loma",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "General enviado a Bilbao durante la huelga de mayo de 1890. Habló con los dueños de las minas y anunció el acuerdo."
+  },
+  "lor": {
+   "descriptor": "Minero de la mina Lorenza, en Cotorrio, 1903",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vivía con su casa en la zona minera de Vizcaya. En 1903 dijo a unos enviados del gobierno que a él le daba igual cuándo le pagaran, y que preguntaran a los que venían de fuera."
+  }
+ },
+ "collectives": {
+  "min": {
+   "description_es": "Mineros de la zona minera de Vizcaya, 1903",
+   "type": "trade",
+   "place": "Zona minera de Vizcaya",
+   "source": "i",
+   "page": "p. 10"
+  },
+  "amb": {
+   "description_es": "Mineros llegados de otras provincias a Vizcaya, 1903",
+   "type": "trade",
+   "place": "Zona minera de Vizcaya",
+   "source": "i",
+   "page": "p. 11"
+  },
+  "pin": {
+   "description_es": "Muchachos que trabajaban en las minas de Vizcaya, 1903",
+   "type": "trade",
+   "place": "Cotorrio (Vizcaya)",
+   "source": "i",
+   "page": "p. 15"
+  },
+  "h90": {
+   "description_es": "Trabajadores en huelga en Vizcaya en mayo de 1890",
+   "type": "people_named_together",
+   "place": "Zona minera de Vizcaya",
+   "source": "i",
+   "page": "p. 32"
+  },
+  "h92": {
+   "description_es": "Mineros en huelga en Vizcaya en enero y febrero de 1892",
+   "type": "people_named_together",
+   "place": "Zona minera de Vizcaya",
+   "source": "i",
+   "page": "p. 33"
+  },
+  "elv": {
+   "description_es": "Mineros de la mina Elvira, en Galdames, 1903",
+   "type": "work_crew",
+   "place": "Galdames (Vizcaya)",
+   "source": "i",
+   "page": "p. 124"
+  },
+  "gal": {
+   "description_es": "Obreros que hablaron con la comisión en Gallarta, 1903",
+   "type": "people_named_together",
+   "place": "Gallarta (Vizcaya)",
+   "source": "i",
+   "page": "p. 99"
+  }
+ },
+ "events": {
+  "a90": {
+   "title_es": "Los dueños de las minas aceptan que los obreros duerman donde quieran",
+   "type": "RULE",
+   "date": "1890-05-20",
+   "place": "Bilbao",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "También prometieron quitar las tiendas de los capataces y trabajar once horas en verano y nueve en invierno. En 1903 los mineros seguían quejándose de lo mismo.",
+   "source": "i",
+   "page": "pp. 32-33",
+   "speaker": "administration",
+   "groups": [
+    "OCC.DAY_LABOURER"
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "group_code": "OCC.DAY_LABOURER",
+     "scope_ordered": "region"
+    },
+    {
+     "domain": "occupation",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "group_code": "OCC.DAY_LABOURER",
+     "scope_ordered": "region"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Zona minera de Vizcaya"
+    }
+   ]
+  },
+  "p03": {
+   "title_es": "Los mineros piden cobrar cada semana para poder comprar donde quieran",
+   "type": "OWN_ACTION",
+   "date": "1903-08-14",
+   "place": "Zona minera de Vizcaya",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Cobraban una vez al mes y con retraso. Sin dinero tenían que comprar a crédito en la tienda del capataz, que era más cara. Los dueños dijeron que no.",
+   "source": "i",
+   "page": "pp. 35-36",
+   "speaker": "administration",
+   "groups": [
+    "OCC.DAY_LABOURER"
+   ],
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "maintains",
+     "mechanism": "refuse",
+     "basis": "text",
+     "group_code": "OCC.DAY_LABOURER",
+     "scope_ordered": "region"
+    }
+   ]
+  },
+  "h03": {
+   "title_es": "Los mineros de Vizcaya hacen huelga para cobrar cada semana",
+   "type": "OWN_ACTION",
+   "date": "1903-10-18..1903-11-01",
+   "place": "Zona minera de Vizcaya",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "A finales de mes hubo tiros en Bilbao, asaltos a panaderías y barricadas. El ejército ocupó la ciudad. La huelga acabó cuando un general les dio la razón en casi todo.",
+   "source": "i",
+   "page": "pp. 38-46",
+   "speaker": "administration",
+   "groups": [
+    "OCC.DAY_LABOURER"
+   ],
+   "impacts": [
+    {
+     "domain": "occupation",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "group_code": "OCC.DAY_LABOURER",
+     "scope_ordered": "region"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "m03": {
+   "title_es": "Unos cuatro mil mineros se reúnen en la plaza de Gallarta",
+   "type": "OWN_ACTION",
+   "date": "1903-10-24",
+   "place": "Gallarta (Vizcaya)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Hablaron cuatro hombres. Contaron que los dueños no habían querido recibirlos y pidieron seguir con la huelga sin atacar a los soldados. Un testigo apuntó sus palabras.",
+   "source": "i",
+   "page": "pp. 41 y 303-308",
+   "speaker": "administration",
+   "groups": [
+    "OCC.DAY_LABOURER"
+   ]
+  },
+  "b03": {
+   "title_es": "Un general ordena pagar cada semana a los mineros de Vizcaya",
+   "type": "RULE",
+   "date": "1903-10-31",
+   "place": "Bilbao",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "La orden empezaba en enero de 1904. También prohibía obligarlos a dormir en un sitio o a comprar en una tienda. Los dueños dijeron que la obedecían a la fuerza.",
+   "source": "i",
+   "page": "pp. 308-309",
+   "speaker": "administration",
+   "groups": [
+    "OCC.DAY_LABOURER"
+   ],
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "group_code": "OCC.DAY_LABOURER",
+     "scope_ordered": "region"
+    },
+    {
+     "domain": "residence",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "group_code": "OCC.DAY_LABOURER",
+     "scope_ordered": "region"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Zona minera de Vizcaya"
+    }
+   ]
+  },
+  "d03": {
+   "title_es": "Los mineros de Vizcaya duermen de dos en dos en las casas de los capataces",
+   "type": "EVERYDAY",
+   "date": "1903-11",
+   "place": "Zona minera de Vizcaya",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Quien llegaba de fuera preguntaba si había cama libre, porque así le daban trabajo. En una sola habitación contaron diez camas, con el pan y el tocino colgados del techo.",
+   "source": "i",
+   "page": "pp. 94-103",
+   "speaker": "administration",
+   "groups": [
+    "OCC.DAY_LABOURER"
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "settle",
+     "basis": "text",
+     "group_code": "OCC.DAY_LABOURER",
+     "scope_ordered": "region"
+    }
+   ]
+  },
+  "t03": {
+   "title_es": "Muchos mineros de Vizcaya compran la comida en la tienda del capataz",
+   "type": "EVERYDAY",
+   "date": "1903-11",
+   "place": "Zona minera de Vizcaya",
+   "place_role": "happened",
+   "reality": "disputed",
+   "level": "main",
+   "description_es": "Apuntaban lo que se llevaban en una libreta y se lo quitaban de la paga. En unas minas los obreros dijeron que eran libres de comprar fuera, y en otras que no.",
+   "source": "i",
+   "page": "pp. 121-124",
+   "speaker": "administration",
+   "groups": [
+    "OCC.DAY_LABOURER"
+   ],
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "dispossess",
+     "basis": "text",
+     "group_code": "OCC.DAY_LABOURER",
+     "scope_ordered": "region"
+    }
+   ]
+  },
+  "n03": {
+   "title_es": "Muchachos de diez a dieciséis años trabajan hasta trece horas al día en las minas de Vizcaya",
+   "type": "EVERYDAY",
+   "date": "1903-11",
+   "place": "Cotorrio (Vizcaya)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "La ley no permitía tantas horas a su edad. Los que lavaban el mineral pasaban el día de pie, con las manos mojadas. En invierno se las calentaban en hogueras.",
+   "source": "i",
+   "page": "p. 15",
+   "speaker": "administration",
+   "groups": [
+    "OCC.DAY_LABOURER"
+   ],
+   "impacts": [
+    {
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "force_labour",
+     "basis": "text",
+     "group_code": "OCC.DAY_LABOURER",
+     "scope_ordered": "region"
+    }
+   ]
+  },
+  "h90e": {
+   "title_es": "Más de veinte mil trabajadores de Vizcaya hacen huelga por la comida, la cama y las horas",
+   "type": "OWN_ACTION",
+   "date": "1890-05-13..1890-05-20",
+   "place": "Zona minera de Vizcaya",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Empezó cuando una compañía echó a cinco obreros socialistas. Los mineros no querían dormir ni comprar donde mandaba el capataz. Hubo un muerto y muchos heridos.",
+   "source": "i",
+   "page": "pp. 31-33",
+   "speaker": "administration",
+   "groups": [
+    "OCC.DAY_LABOURER"
+   ],
+   "impacts": [
+    {
+     "domain": "occupation",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "group_code": "OCC.DAY_LABOURER",
+     "scope_ordered": "region"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "h92e": {
+   "title_es": "Los mineros de La Arboleda hacen huelga y vuelven sin haber conseguido nada",
+   "type": "OWN_ACTION",
+   "date": "1892-01-21..1892-02-16",
+   "place": "La Arboleda (Vizcaya)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Protestaban por la forma de cargar el mineral. Hubo explosiones y vías rotas, y llegó el ejército. Los de La Arboleda fueron los últimos en volver.",
+   "source": "i",
+   "page": "p. 33",
+   "speaker": "administration",
+   "groups": [
+    "OCC.DAY_LABOURER"
+   ],
+   "date_kind": "within"
+  }
+ },
+ "claims": [
+  {
+   "subject": "min",
+   "predicate": "group",
+   "source": "i",
+   "page": "p. 57",
+   "quote": "Al ser preguntada la comisión de Gallarta sobre este punto, dijo que los jornales corrientes en las minas de Vizcaya eran éstos",
+   "speaker": "administration",
+   "value": "OCC.DAY_LABOURER",
+   "term": "jornales",
+   "stance": "affirms",
+   "date": "1903-11",
+   "modality": "recorded"
+  },
+  {
+   "subject": "min",
+   "predicate": "occupation",
+   "source": "i",
+   "page": "p. 13",
+   "quote": "2.ª, operarios, que son los que arrancan y cargan el mineral en la cantera",
+   "speaker": "administration",
+   "value": "Mineros: unos hacían los agujeros para la dinamita y otros arrancaban y cargaban el mineral",
+   "term": "operarios",
+   "date": "1903-11",
+   "modality": "recorded"
+  },
+  {
+   "subject": "min",
+   "predicate": "other",
+   "source": "i",
+   "page": "p. 14",
+   "quote": "es de diez horas y media en el invierno",
+   "speaker": "administration",
+   "value": "Trabajaban diez horas y media al día en invierno y trece en verano",
+   "date": "1903-11",
+   "modality": "recorded"
+  },
+  {
+   "subject": "min",
+   "predicate": "other",
+   "source": "i",
+   "page": "p. 56",
+   "quote": "son, á lo más, veinticuatro en cada mes",
+   "speaker": "administration",
+   "value": "Como mucho cobraban veinticuatro días al mes, porque con lluvia no se trabajaba",
+   "date": "1903-11",
+   "modality": "recorded"
+  },
+  {
+   "subject": "min",
+   "predicate": "other",
+   "source": "i",
+   "page": "p. 57",
+   "quote": "Barrenadores Pesetas 3,25, 3,50 y 3,75 Operarios — 2,75, 3,00 y 3,25 Pinches — 1,25, 1,50 y 2,00",
+   "speaker": "self",
+   "value": "Ganaban entre 2,75 y 3,75 pesetas al día, y los muchachos entre 1,25 y 2",
+   "date": "1903-11",
+   "modality": "recorded"
+  },
+  {
+   "subject": "min",
+   "predicate": "condition",
+   "source": "i",
+   "page": "p. 101",
+   "quote": "En cada cama duermen siempre dos obreros",
+   "speaker": "administration",
+   "codes": [
+    "household.in_masters_house"
+   ],
+   "value": "Dormían dos en cada cama, en casas alquiladas por el capataz",
+   "date": "1903-11",
+   "modality": "recorded"
+  },
+  {
+   "subject": "min",
+   "predicate": "other",
+   "source": "i",
+   "page": "p. 101",
+   "quote": "cuando uno de aquéllos enferma, no se cambia al compañero de lugar, sino que se le obliga á ocupar el mismo",
+   "speaker": "administration",
+   "value": "Si uno caía enfermo, su compañero tenía que seguir durmiendo con él",
+   "date": "1903-11",
+   "note": "Lo dijeron algunos trabajadores.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "min",
+   "predicate": "other",
+   "source": "i",
+   "page": "p. 102",
+   "quote": "con la circunstancia de que del techo colgaban algunos alimentos, tales como pan, tocino, tasajo y cebollas",
+   "speaker": "administration",
+   "value": "En una habitación contaron diez camas, con la comida colgada del techo",
+   "date": "1903-11",
+   "modality": "recorded"
+  },
+  {
+   "subject": "min",
+   "predicate": "other",
+   "source": "i",
+   "page": "p. 102",
+   "quote": "aquellas ropas se mudan, cuando más, una vez al mes",
+   "speaker": "administration",
+   "value": "Les cambiaban las sábanas una vez al mes como mucho",
+   "date": "1903-11",
+   "note": "Lo dijeron tres barreneros de Galdames.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "min",
+   "predicate": "custom",
+   "source": "i",
+   "page": "p. 103",
+   "quote": "los trozos de pan, procedimiento que usan los obreros",
+   "speaker": "administration",
+   "value": "Colgaban el pan del techo para que se pusiera duro y así comer menos",
+   "date": "1903-11",
+   "modality": "recorded"
+  },
+  {
+   "subject": "min",
+   "predicate": "other",
+   "source": "i",
+   "page": "p. 105",
+   "quote": "Los únicos alimentos de esta clase son el tasajo y el tocino",
+   "speaker": "administration",
+   "value": "La única carne que comían era tocino y carne salada de Argentina",
+   "date": "1903-11",
+   "modality": "recorded"
+  },
+  {
+   "subject": "min",
+   "predicate": "takes_part_in",
+   "source": "i",
+   "page": "p. 121",
+   "quote": "El patrono, por sí, ó por mediación de una persona de su confianza, se convierte en comerciante",
+   "speaker": "administration",
+   "object": "t03",
+   "value": "affected",
+   "date": "1903-11",
+   "modality": "recorded"
+  },
+  {
+   "subject": "min",
+   "predicate": "takes_part_in",
+   "source": "i",
+   "page": "p. 95",
+   "quote": "La de los que se albergan en las casas edificadas por las Compañías ó patronos particulares",
+   "speaker": "administration",
+   "object": "d03",
+   "value": "affected",
+   "date": "1903-11",
+   "modality": "recorded"
+  },
+  {
+   "subject": "min",
+   "predicate": "takes_part_in",
+   "source": "i",
+   "page": "p. 38",
+   "quote": "se celebró un mitin muy numeroso en San Julián de Musques, y en él se acordó el paro general de los trabajos",
+   "speaker": "administration",
+   "object": "h03",
+   "value": "author",
+   "date": "1903-10-18",
+   "modality": "recorded"
+  },
+  {
+   "subject": "min",
+   "predicate": "takes_part_in",
+   "source": "i",
+   "page": "p. 35",
+   "quote": "en nombre de las Sociedades de obreros mineros de Vizcaya, remitieron una exposición",
+   "speaker": "administration",
+   "object": "p03",
+   "value": "petitioner",
+   "date": "1903-08-14",
+   "modality": "recorded"
+  },
+  {
+   "subject": "min",
+   "predicate": "takes_part_in",
+   "source": "i",
+   "page": "p. 41",
+   "quote": "al que asistieron unos cuatro mil trabajadores",
+   "speaker": "administration",
+   "object": "m03",
+   "value": "author",
+   "date": "1903-10-24",
+   "modality": "recorded"
+  },
+  {
+   "subject": "min",
+   "predicate": "takes_part_in",
+   "source": "i",
+   "page": "p. 309",
+   "quote": "Desde el 1.º de Enero de 1904, el pago á los obreros mineros se hará por semanas vencidas",
+   "speaker": "administration",
+   "object": "b03",
+   "value": "beneficiary",
+   "date": "1903-10-31",
+   "modality": "recorded"
+  },
+  {
+   "subject": "min",
+   "predicate": "other",
+   "source": "i",
+   "page": "p. 43",
+   "quote": "asaltaron varias panaderías y tiendas de comestibles",
+   "speaker": "administration",
+   "value": "Asaltaron panaderías y tiendas de comida en Bilbao",
+   "date": "1903-10-26..1903-10-27",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "amb",
+   "predicate": "native_of",
+   "source": "i",
+   "page": "p. 11",
+   "quote": "proceden en su mayor parte de las provincias de Coruña, Lugo, Orense, Pontevedra, León, Soria",
+   "speaker": "administration",
+   "value": "Galicia",
+   "date": "1903-11",
+   "note": "También de León, Soria, Asturias, Palencia, Zamora, Salamanca y Burgos. Eran más de siete de cada diez mineros.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "amb",
+   "predicate": "other",
+   "source": "i",
+   "page": "p. 11",
+   "quote": "en tanto que el obrero ambulante, soltero, ó casado que ha dejado á su mujer é hijos en la tierra",
+   "speaker": "administration",
+   "value": "Dejaban a su mujer y a sus hijos en su tierra porque allí no podían vivir",
+   "date": "1903-11",
+   "modality": "recorded"
+  },
+  {
+   "subject": "amb",
+   "predicate": "other",
+   "source": "i",
+   "page": "p. 12",
+   "quote": "pensando constantemente en marcharse á su país",
+   "speaker": "administration",
+   "value": "Se quedaban unos meses o unos pocos años y volvían a su tierra",
+   "date": "1903-11",
+   "modality": "recorded"
+  },
+  {
+   "subject": "amb",
+   "predicate": "other",
+   "source": "i",
+   "page": "p. 12",
+   "quote": "ingresa en los alojamientos de los capataces, razón por la cual éstos le consideran más",
+   "speaker": "administration",
+   "value": "Dormían en casa del capataz, que por eso los prefería a los que tenían casa",
+   "date": "1903-11",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gal",
+   "predicate": "other",
+   "source": "i",
+   "page": "p. 99",
+   "quote": "no pregunta si hay trabajo, sino si hay cama libre",
+   "speaker": "self",
+   "value": "Contaron que quien llegaba de fuera no preguntaba si había trabajo, sino si había cama",
+   "date": "1903-11",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gal",
+   "predicate": "other",
+   "source": "i",
+   "page": "p. 99",
+   "quote": "que nunca era inferior á 50 pesetas",
+   "speaker": "self",
+   "value": "Contaron que algunas dueñas de posada cobraban 50 pesetas o más por buscar trabajo a alguien",
+   "date": "1903-11",
+   "modality": "alleged",
+   "note": "Los enviados del gobierno preguntaron en todas las minas y no pudieron comprobarlo."
+  },
+  {
+   "subject": "gal",
+   "predicate": "other",
+   "source": "i",
+   "page": "p. 122",
+   "quote": "el que compra en ellas es mejor considerado que el que se surte de alimentos en otro sitio",
+   "speaker": "self",
+   "value": "Dijeron que trataban mejor a quien compraba en la tienda del capataz",
+   "date": "1903-11",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gal",
+   "predicate": "other",
+   "source": "i",
+   "page": "p. 106",
+   "quote": "sino que son mucho más caros",
+   "speaker": "self",
+   "value": "Dijeron que la comida era peor y más cara que en Bilbao",
+   "date": "1903-11",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gal",
+   "predicate": "was_in",
+   "source": "i",
+   "page": "p. 95",
+   "quote": "Los obreros que conferenciaron en Gallarta con los comisionados, afirmaron",
+   "speaker": "administration",
+   "value": "Gallarta (Vizcaya)",
+   "presence": "present",
+   "date": "1903-11",
+   "modality": "recorded"
+  },
+  {
+   "subject": "elv",
+   "predicate": "other",
+   "source": "i",
+   "page": "p. 124",
+   "quote": "se ven en la necesidad de comprar en la cantina del encargado",
+   "speaker": "self",
+   "value": "Compraban en la tienda del encargado porque no había otra cerca",
+   "date": "1903-11",
+   "modality": "recorded"
+  },
+  {
+   "subject": "elv",
+   "predicate": "takes_part_in",
+   "source": "i",
+   "page": "p. 124",
+   "quote": "porque no hay otra tienda de comestibles hasta La Arboleda",
+   "speaker": "self",
+   "object": "t03",
+   "value": "affected",
+   "date": "1903-11",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pin",
+   "predicate": "group",
+   "source": "i",
+   "page": "p. 13",
+   "quote": "pinches, muchachos de once á diez y ocho años, á quienes se emplea",
+   "speaker": "administration",
+   "value": "OCC.DAY_LABOURER",
+   "term_unconfirmed": "pinches",
+   "stance": "affirms",
+   "date": "1903-11",
+   "note": "Cobraban un jornal, como los adultos.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pin",
+   "predicate": "other",
+   "source": "i",
+   "page": "p. 15",
+   "quote": "varios muchachos, mayores de diez años y menores de diez y seis",
+   "speaker": "administration",
+   "value": "Tenían más de diez años y menos de dieciséis",
+   "date": "1903-11",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pin",
+   "predicate": "other",
+   "source": "i",
+   "page": "p. 15",
+   "quote": "las horas de trabajo que tienen en invierno son diez y media y trece en el verano",
+   "speaker": "self",
+   "value": "Trabajaban trece horas en verano y diez y media en invierno, como los adultos",
+   "date": "1903-11",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pin",
+   "predicate": "takes_part_in",
+   "source": "i",
+   "page": "p. 15",
+   "quote": "unánimemente han respondido éstos",
+   "speaker": "administration",
+   "object": "n03",
+   "value": "affected",
+   "date": "1903-11",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pin",
+   "predicate": "health",
+   "source": "i",
+   "page": "p. 15",
+   "quote": "para que en el invierno no se les congelen, necesitan calentárselas en hogueras y braseros",
+   "speaker": "administration",
+   "value": "En invierno se les helaban las manos",
+   "date": "1903-11",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pin",
+   "predicate": "was_in",
+   "source": "i",
+   "page": "p. 15",
+   "quote": "En la comarca de Cotorrio ha preguntado á varios muchachos",
+   "speaker": "administration",
+   "value": "Cotorrio (Vizcaya)",
+   "presence": "present",
+   "date": "1903-11",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lor",
+   "predicate": "testimony",
+   "source": "i",
+   "page": "p. 12",
+   "quote": "Eso, pregúntenselo ustedes á los peones ambulantes",
+   "speaker": "self",
+   "value": "Eso, pregúntenselo ustedes a los peones ambulantes",
+   "date": "1903-11",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lor",
+   "predicate": "other",
+   "source": "i",
+   "page": "p. 12",
+   "quote": "Por eso nos es igual",
+   "speaker": "self",
+   "value": "Vivía allí con su casa y le daba igual cuándo le pagaran",
+   "date": "1903-11",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lor",
+   "predicate": "was_in",
+   "source": "i",
+   "page": "p. 12",
+   "quote": "al preguntar á tres ó cuatro obreros de la mina Lorenza, en Cotorrio",
+   "speaker": "administration",
+   "value": "Cotorrio (Vizcaya)",
+   "presence": "lived",
+   "date": "1903-11",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lor",
+   "predicate": "occupation",
+   "source": "i",
+   "page": "p. 12",
+   "quote": "al preguntar á tres ó cuatro obreros de la mina Lorenza, en Cotorrio",
+   "speaker": "administration",
+   "value": "Minero",
+   "term": "obreros de la mina Lorenza",
+   "date": "1903-11",
+   "modality": "recorded"
+  },
+  {
+   "subject": "h90",
+   "predicate": "takes_part_in",
+   "source": "i",
+   "page": "p. 32",
+   "quote": "en vista de que los huelguistas pasaban de 21.000",
+   "speaker": "administration",
+   "object": "h90e",
+   "value": "author",
+   "date": "1890-05-14",
+   "modality": "recorded"
+  },
+  {
+   "subject": "h90",
+   "predicate": "size",
+   "source": "i",
+   "page": "p. 32",
+   "quote": "en vista de que los huelguistas pasaban de 21.000",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "21000 person",
+     "origin": "stated",
+     "words": "pasaban de 21.000"
+    }
+   ],
+   "date": "1890-05-14",
+   "note": "Eran más de 21.000.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "h90",
+   "predicate": "group",
+   "source": "i",
+   "page": "p. 31",
+   "quote": "Venían siendo frecuentes en la zona minera las quejas de los trabajadores",
+   "speaker": "administration",
+   "value": "OCC.DAY_LABOURER",
+   "term": "trabajadores",
+   "stance": "affirms",
+   "date": "1890-05",
+   "modality": "recorded"
+  },
+  {
+   "subject": "h90",
+   "predicate": "other",
+   "source": "i",
+   "page": "p. 32",
+   "quote": "un muerto y numerosos heridos",
+   "speaker": "administration",
+   "value": "Murió una persona y muchas quedaron heridas",
+   "date": "1890-05-13..1890-05-20",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "h90",
+   "predicate": "other",
+   "source": "i",
+   "page": "p. 31",
+   "quote": "con motivo de obligárseles á habitar en casas y barracones insalubres",
+   "speaker": "administration",
+   "value": "Se quejaban de que los obligaban a dormir en barracas insalubres y a comprar a los capataces",
+   "date": "1890-05",
+   "modality": "recorded"
+  },
+  {
+   "subject": "h90",
+   "predicate": "takes_part_in",
+   "source": "i",
+   "page": "p. 32",
+   "quote": "Que los patronos concederían á los obreros libertad de habitar donde más les conviniese",
+   "speaker": "administration",
+   "object": "a90",
+   "value": "beneficiary",
+   "date": "1890-05-20",
+   "modality": "recorded"
+  },
+  {
+   "subject": "h92",
+   "predicate": "takes_part_in",
+   "source": "i",
+   "page": "p. 33",
+   "quote": "se declararon en huelga los obreros del término de La Arboleda",
+   "speaker": "administration",
+   "object": "h92e",
+   "value": "author",
+   "date": "1892-01-21",
+   "modality": "recorded"
+  },
+  {
+   "subject": "h92",
+   "predicate": "group",
+   "source": "i",
+   "page": "p. 33",
+   "quote": "se declararon en huelga los obreros del término de La Arboleda",
+   "speaker": "administration",
+   "value": "OCC.DAY_LABOURER",
+   "term": "obreros",
+   "stance": "affirms",
+   "date": "1892-01-21",
+   "modality": "recorded"
+  },
+  {
+   "subject": "h92",
+   "predicate": "other",
+   "source": "i",
+   "page": "p. 33",
+   "quote": "no tuvo resultado favorable para los obreros",
+   "speaker": "administration",
+   "value": "Volvieron al trabajo igual que antes de la huelga",
+   "date": "1892-02-16",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vma",
+   "predicate": "takes_part_in",
+   "source": "i",
+   "page": "p. 303",
+   "quote": "Como individuo de la comisión nombrada en el mitin del día pasado",
+   "speaker": "administration",
+   "object": "m03",
+   "value": "author",
+   "date": "1903-10-24",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vma",
+   "predicate": "was_in",
+   "source": "i",
+   "page": "p. 303",
+   "quote": "Como individuo de la comisión nombrada en el mitin del día pasado",
+   "speaker": "administration",
+   "value": "Gallarta (Vizcaya)",
+   "presence": "present",
+   "date": "1903-10-24",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vma",
+   "predicate": "tied_to",
+   "source": "i",
+   "page": "p. 303",
+   "quote": "Como individuo de la comisión nombrada en el mitin del día pasado",
+   "speaker": "administration",
+   "object": "min",
+   "tie_kind": "defence",
+   "value": "Les habló en la plaza de Gallarta durante la huelga",
+   "date": "1903-10-24",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sei",
+   "predicate": "takes_part_in",
+   "source": "i",
+   "page": "p. 305",
+   "quote": "Leandro Seisdedos. — Dice que la burguesía vizcaína es la más dura de corazón",
+   "speaker": "administration",
+   "object": "m03",
+   "value": "author",
+   "date": "1903-10-24",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sei",
+   "predicate": "was_in",
+   "source": "i",
+   "page": "p. 305",
+   "quote": "Leandro Seisdedos. — Dice que la burguesía vizcaína es la más dura de corazón",
+   "speaker": "administration",
+   "value": "Gallarta (Vizcaya)",
+   "presence": "present",
+   "date": "1903-10-24",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sei",
+   "predicate": "tied_to",
+   "source": "i",
+   "page": "p. 305",
+   "quote": "Leandro Seisdedos. — Dice que la burguesía vizcaína es la más dura de corazón",
+   "speaker": "administration",
+   "object": "min",
+   "tie_kind": "defence",
+   "value": "Les habló en la plaza de Gallarta durante la huelga",
+   "date": "1903-10-24",
+   "modality": "recorded"
+  },
+  {
+   "subject": "per",
+   "predicate": "takes_part_in",
+   "source": "i",
+   "page": "p. 306",
+   "quote": "Facundo Perezagua. — Altamente repugnante y altamente inhumana y soberbia",
+   "speaker": "administration",
+   "object": "m03",
+   "value": "author",
+   "date": "1903-10-24",
+   "modality": "recorded"
+  },
+  {
+   "subject": "per",
+   "predicate": "was_in",
+   "source": "i",
+   "page": "p. 306",
+   "quote": "Facundo Perezagua. — Altamente repugnante y altamente inhumana y soberbia",
+   "speaker": "administration",
+   "value": "Gallarta (Vizcaya)",
+   "presence": "present",
+   "date": "1903-10-24",
+   "modality": "recorded"
+  },
+  {
+   "subject": "per",
+   "predicate": "tied_to",
+   "source": "i",
+   "page": "p. 306",
+   "quote": "Facundo Perezagua. — Altamente repugnante y altamente inhumana y soberbia",
+   "speaker": "administration",
+   "object": "min",
+   "tie_kind": "defence",
+   "value": "Les habló en la plaza de Gallarta durante la huelga",
+   "date": "1903-10-24",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mpe",
+   "predicate": "takes_part_in",
+   "source": "i",
+   "page": "p. 308",
+   "quote": "Manuel Pérez. — Aconseja persistir en la huelga",
+   "speaker": "administration",
+   "object": "m03",
+   "value": "author",
+   "date": "1903-10-24",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mpe",
+   "predicate": "was_in",
+   "source": "i",
+   "page": "p. 308",
+   "quote": "Manuel Pérez. — Aconseja persistir en la huelga",
+   "speaker": "administration",
+   "value": "Gallarta (Vizcaya)",
+   "presence": "present",
+   "date": "1903-10-24",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mpe",
+   "predicate": "tied_to",
+   "source": "i",
+   "page": "p. 308",
+   "quote": "Manuel Pérez. — Aconseja persistir en la huelga",
+   "speaker": "administration",
+   "object": "min",
+   "tie_kind": "defence",
+   "value": "Les habló en la plaza de Gallarta durante la huelga",
+   "date": "1903-10-24",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vma",
+   "predicate": "testimony",
+   "source": "i",
+   "page": "p. 304",
+   "quote": "pero los patronos son soberbios, y se niegan á toda transacción",
+   "speaker": "self",
+   "value": "Los dueños son soberbios y no quieren llegar a ningún acuerdo",
+   "date": "1903-10-24",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vma",
+   "predicate": "other",
+   "source": "i",
+   "page": "p. 303",
+   "quote": "Hemos tratado con el Gobernador, el cual nos recibió muy bien",
+   "speaker": "self",
+   "value": "Fue uno de los que pidieron al gobernador cobrar cada siete días",
+   "date": "1903-10-24",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sei",
+   "predicate": "testimony",
+   "source": "i",
+   "page": "p. 305",
+   "quote": "Más el obrero de hoy no es como el obrero de hace veinte años",
+   "speaker": "self",
+   "value": "El obrero de hoy no es como el de hace veinte años y no quiere rebajarse ante nadie",
+   "date": "1903-10-24",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sei",
+   "predicate": "testimony",
+   "source": "i",
+   "page": "p. 305",
+   "quote": "porque temen que les manchéis con el rojo polvillo del mineral, que les ha enriquecido",
+   "speaker": "self",
+   "value": "Los dueños temen que los manchéis con el polvo rojo del mineral que los ha hecho ricos",
+   "date": "1903-10-24",
+   "modality": "recorded"
+  },
+  {
+   "subject": "per",
+   "predicate": "testimony",
+   "source": "i",
+   "page": "p. 307",
+   "quote": "Dado el modo de vivir vuestro, el escaso salario que os dan, tenéis que comprar al fiado",
+   "speaker": "self",
+   "value": "Con lo poco que os pagan tenéis que comprar a crédito",
+   "date": "1903-10-24",
+   "modality": "recorded"
+  },
+  {
+   "subject": "per",
+   "predicate": "testimony",
+   "source": "i",
+   "page": "p. 307",
+   "quote": "ahora es la guerra de clases, la guerra de los obreros contra los explotadores",
+   "speaker": "self",
+   "value": "Ahora la guerra es de los obreros contra los explotadores",
+   "date": "1903-10-24",
+   "modality": "recorded"
+  },
+  {
+   "subject": "zap",
+   "predicate": "occupation",
+   "source": "i",
+   "page": "p. 43",
+   "quote": "llegó de Burgos el General Sr. Zappino con un regimiento de artillería de montaña",
+   "speaker": "administration",
+   "value": "General del ejército",
+   "term": "General",
+   "date": "1903-10-29",
+   "modality": "recorded"
+  },
+  {
+   "subject": "zap",
+   "predicate": "was_in",
+   "source": "i",
+   "page": "p. 43",
+   "quote": "llegó de Burgos el General Sr. Zappino con un regimiento de artillería de montaña",
+   "speaker": "administration",
+   "value": "Bilbao",
+   "presence": "arrived",
+   "date": "1903-10-29",
+   "modality": "recorded"
+  },
+  {
+   "subject": "zap",
+   "predicate": "takes_part_in",
+   "source": "i",
+   "page": "p. 309",
+   "quote": "he resuelto, como arbitro de las diferencias surgidas entre unos y otros",
+   "speaker": "administration",
+   "object": "b03",
+   "value": "author",
+   "date": "1903-10-31",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lom",
+   "predicate": "occupation",
+   "source": "i",
+   "page": "p. 32",
+   "quote": "disponer que el General Loma, con la fuerza de su mando, se dirigiese á Bilbao",
+   "speaker": "administration",
+   "value": "General del ejército",
+   "term": "General",
+   "date": "1890-05-14",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lom",
+   "predicate": "takes_part_in",
+   "source": "i",
+   "page": "p. 32",
+   "quote": "después de varias entrevistas que el General Loma celebró con los patronos",
+   "speaker": "administration",
+   "object": "a90",
+   "value": "author",
+   "date": "1890-05-20",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lom",
+   "predicate": "was_in",
+   "source": "i",
+   "page": "p. 32",
+   "quote": "disponer que el General Loma, con la fuerza de su mando, se dirigiese á Bilbao",
+   "speaker": "administration",
+   "value": "Bilbao",
+   "presence": "bound_for",
+   "date": "1890-05-14",
+   "modality": "recorded"
+  },
+  {
+   "subject": "b03",
+   "predicate": "responds_to",
+   "source": "i",
+   "page": "p. 309",
+   "quote": "enterado de las pretensiones que directamente me han expuesto los obreros mineros",
+   "speaker": "administration",
+   "object": "h03",
+   "date": "1903-10-31",
+   "modality": "recorded"
+  },
+  {
+   "subject": "a90",
+   "predicate": "responds_to",
+   "source": "i",
+   "page": "p. 32",
+   "quote": "fueron las mismas que más arriba quedan indicadas",
+   "speaker": "administration",
+   "object": "h90e",
+   "date": "1890-05-20",
+   "modality": "recorded"
+  },
+  {
+   "subject": "h03",
+   "predicate": "responds_to",
+   "source": "i",
+   "page": "p. 41",
+   "quote": "quejándose de que los patronos no hubiesen querido tratar con aquélla",
+   "speaker": "administration",
+   "object": "p03",
+   "date": "1903-10-24",
+   "modality": "recorded"
+  }
+ ],
+ "corrections": [],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "La información oral y escrita de la Comisión de Reformas Sociales (1889-1893), con obreros y obreras de muchas ciudades que cuentan su vida",
+   "groups": [
+    "OCC.DAY_LABOURER"
+   ],
+   "place": "España",
+   "seen_in": "No está en el Internet Archive con ese nombre"
+  },
+  {
+   "what": "La Memoria de 1904 sobre la vida de los jornaleros del campo en las dos Castillas",
+   "groups": [
+    "OCC.DAY_LABOURER"
+   ],
+   "place": "España",
+   "seen_in": "https://archive.org/details/memoriaacercade00aleggoog"
+  },
+  {
+   "what": "Las opiniones de Rafael Salillas y Eduardo Sanz y Escartín sobre los mineros, y las tablas de enfermedades y accidentes",
+   "groups": [
+    "OCC.DAY_LABOURER"
+   ],
+   "place": "Zona minera de Vizcaya",
+   "seen_in": "https://archive.org/details/informereferent00spagoog"
+  }
+ ],
+ "readings": [
+  {
+   "source": "i",
+   "images_read": "pp. 5-15, 31-47, 71-74, 94-110, 121-125, 299-311, 314-315",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ]
+}
