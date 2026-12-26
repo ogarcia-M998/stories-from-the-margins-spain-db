@@ -8,6 +8,7 @@ BASE=dict(schema=3,batch='t-01',study='several',created_on='2026-12-24',created_
  claims=[dict(W,subject='a',predicate='spouse_of',object='b'),dict(W,subject='a',predicate='takes_part_in',object='e',value='accused',modality='charged'),dict(W,subject='b',predicate='mother_of',object='k')])
 def C(**k): return lambda d:d['claims'].append(dict(dict(source='s1',page='f. 2'),**k))
 def R_(**k): return lambda d:d.update(rules_invoked=[dict(dict(source='s1',claim=None,rule='Pragmática de 1609',given_as='named_only',rule_read='not_read',invoked_by='judge'),**k)])
+def B_(**k): return lambda d:d.update(group_bases=[dict(dict(source='s1',claim='c1',group='COM.GITANO',basis='way_of_life',words='vive como los de su nación',told='stated',use='defines',speaker='judge',sure=3),**k)])
 def Q_(**k): return lambda d:d.update(searches=[dict(dict(id='prueba',question='x',where_searched='x',period='1600..1650',chosen_by='sequence',unit='image',units_total=10,units_read=5,status='partial'),**k)])
 def V_(**k): return lambda d:d.update(readings=[dict(dict(source='s1'),**k)])
 def E(**k): return lambda d:d['events']['e'].update(k)
@@ -88,6 +89,12 @@ BAD=[
 ('a rule that is a person',R_(rule_event='a')),
 ('an extract that does not say what is missing',V_(copied='extract')),
 ('copied whole, with something missing',V_(copied='whole',not_copied='el final')),
+('a basis that hangs from nothing',B_(claim=None)),
+('a basis that is ours, given to a speaker',B_(speaker='researcher')),
+('a basis without the words',B_(words=None)),
+('a basis that a reader deduced, and does not say from what',B_(told='inferred')),
+('a basis in the name, and no name',B_(told='in_the_name')),
+('another basis, and not which',B_(basis='other')),
 ('a search by word without words',Q_(chosen_by='word')),
 ('a search that does not say how much was read',Q_(units_read=None)),
 ('more read than there is',Q_(units_read=11)),

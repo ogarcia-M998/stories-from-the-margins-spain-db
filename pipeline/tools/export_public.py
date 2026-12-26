@@ -30,11 +30,11 @@ groups='code name_en name_es definition_en definition_es not_included_en not_inc
 stops='who_id who_kind position order_from meaning was_there stance date_text date_from date_to began_by date_kind date_said sequence duration journey place_words place_text place_id place place_type lat lon radius_km place_confidence is_one_of_rival_places meaning_assumed event_id claim_id source_id page modality status standing speaker_label voice stands',
 route_steps='who_id who_kind track from_position to_position from_place to_place from_place_id to_place_id from_lat from_lon to_lat to_lon from_meaning to_meaning from_date to_date to_date_from to_date_to how draw another_stop_may_fall_between weakest_presence lowest_place_confidence meaning_assumed same_record from_claim_id to_claim_id',
 life_stops=None,life_route_steps=None,
-argument_texts='id batch position source_id images speaker_label speaker_persons composed_by reaches_us kind for_whom to_whom date_text date_from date_to place place_id answers reasons asks_es asks_en note_es note_en',
+argument_texts='id batch position source_id images speaker_label speaker_persons composed_by reaches_us kind for_whom to_whom date_text date_from date_to place place_id answers reasons discourse discourse_sure discourse_why_es discourse_why_en asks_es asks_en note_es note_en',
 arguments='id batch position text_id source_id image words gist_es gist_en group_named kind side act even_if sure found_by differences note_es',argument_links='id from_id to_id kind basis found_by note_es',
 argument_readings='id argument_ids level does_es does_en against_es against_en would_disprove_es would_disprove_en reader read_on state checked_by checked_on',
 corrections='about what before after cause reason corrected_on',
-readings='source_id images_read images_not_read not_found copied not_copied reader read_on',rules_invoked='claim_id event_id source_id page rule rule_event_id rule_source_id given_as rule_read words our_words invoked_by invoked_by_name only_known_from_this_side note',source_remarks='source_id kind value other_source_id words speaker reason',
+readings='source_id images_read images_not_read not_found copied not_copied reader read_on',group_bases='claim_id event_id argument_id source_id page group_code group_named basis words told use speaker speaker_name sure found_by note',rules_invoked='claim_id event_id source_id page rule rule_event_id rule_source_id given_as rule_read words our_words invoked_by invoked_by_name only_known_from_this_side note',source_remarks='source_id kind value other_source_id words speaker reason',
 meta='key value')
 FROM=dict(claims='(SELECT claims.*,'+D_.voice('claims')+' voice FROM claims)',event_sizes='v_event_size_range',redirects='(SELECT id record_id,person_id FROM records)',stops='stops',route_steps='route_steps',life_stops='life_stops',life_route_steps='life_route_steps')
 PUBLIC['life_stops']=PUBLIC['stops']+' person_id'; PUBLIC['life_route_steps']=PUBLIC['route_steps']+' from_person_id to_person_id rests_on_join'
@@ -50,7 +50,7 @@ def make(db):
             if t=='passages':
                 x['text_state']='left_out_belongs_to_somebody_else' if x['id'] in barred else 'as_transcribed'
                 if x['id'] in barred: x.pop('text',None); n["passages without their text: the edition is somebody else's"]+=1
-            if t in('arguments','source_remarks','rules_invoked') and x['source_id'] in shut: x.pop('words',None)
+            if t in('arguments','source_remarks','rules_invoked','group_bases') and x['source_id'] in shut: x.pop('words',None)
             if t=='passage_links' and x['passage_id'] in barred: x.pop('words',None); x.pop('words_en',None)
             rows[t].append(x)
     line=lambda x:json.dumps(x,ensure_ascii=False)+'\n'

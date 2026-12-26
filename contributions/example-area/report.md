@@ -23,3 +23,7 @@ No consta si cobró.
 
 ## Por hacer
 Leer las imágenes 10-14.
+
+## AHN, Inquisición, 0000, Exp.01
+
+Palabras inventadas para el ejemplo de las recetas (`prompts/recipes.md`). F. 12r: «son gitanos los que andan sin casa» y «y no por ser hijos de gitanos»

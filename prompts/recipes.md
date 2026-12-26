@@ -223,10 +223,19 @@ With `event` or `claim` it backs only that one. If the document is already here,
 
 If you do not know how many there are, or how many you read, leave the number out and say so in `count_note`. A search that found nothing is entered too. The example is invented.
 
+## On what basis somebody defines a group
+
+```json
+{"group_bases":[{"claim":"alegato","source":"juicio","page":"f. 12r","group":"COM.GITANO","group_named":"gitanos","basis":"way_of_life","words":"son gitanos los que andan sin casa","told":"stated","use":"defines","speaker":"litigant","sure":3},
+{"claim":"alegato","source":"juicio","page":"f. 12r","group":"COM.GITANO","group_named":"gitanos","basis":"descent","words":"y no por ser hijos de gitanos","told":"stated","use":"rejected","speaker":"litigant","sure":3}]}
+```
+
+One row for each basis, always with the exact words. The words of the example are invented. Two people of one lawsuit may define the same group in two ways: that disagreement is what we want to see.
+
 ## A rule that somebody invokes
 
 ```json
-{"rules_invoked":[{"claim":"alegato","source":"juicio","page":"f. 12r","rule":"Privilegio de la villa, de fecha que no se dice","given_as":"summarised","our_words":"Que los vecinos no paguen portazgo","rule_read":"not_read","invoked_by":"defence","only_known_from_this_side":true}]}
+{"rules_invoked":[{"claim":"alegato","source":"juicio","page":"f. 12r","rule":"Privilegio de la villa, de fecha que no se dice","given_as":"summarised","our_words":"Que los vecinos no paguen portazgo","rule_read":"not_read","invoked_by":"litigant","only_known_from_this_side":true}]}
 ```
 
 The document says that somebody leaned on the rule. It does not show that the rule existed or that it said so. When you have read the rule itself, name its document in `rule_source`.

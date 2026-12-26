@@ -7,7 +7,7 @@ os.makedirs(M+'/t'); os.makedirs(B)
 [shutil.copytree(f'{R}/{x}',f'{B}/{x}',ignore=shutil.ignore_patterns('__pycache__')) for x in('tools','schema')]
 WORDS='Inés Prova dijo que venía huyendo de su amo y que no tenía casa'
 W2='la dicha moça se llama Lucía Escondida y es natural de Inca'
-open(M+'/t/r.md','w').write(f'# Report\n\nAHN, leg. 1, f. 1: «{WORDS}». Trade: «texedora».\n\nf. 9: «{W2}».\n\n«trató con ella por fuerza»\n')
+open(M+'/t/r.md','w').write(f'# Report\n\nAHN, leg. 1, f. 1: «{WORDS}». Trade: «texedora».\n\nf. 9: «{W2}».\n\n«trató con ella por fuerza»\n\nAHN, Inquisición, leg. 1, exp. 2, f. 3: «vive como los de su nación»\n')
 os.environ['PROJECT_ROOT']=M; sys.path[:0]=[B+'/tools',H]
 from lib import hid; import validate as VA; from bad_batches import BAD,BASE,make; import bad_sense
 def put(p,x): os.makedirs(os.path.dirname(f'{B}/{p}'),exist_ok=True); json.dump(x,open(f'{B}/{p}','w'),ensure_ascii=False)
@@ -135,13 +135,13 @@ def a_joined_life_moves_nothing():
 @test
 def an_argument_is_somebodys_and_labels_nobody():
     reset(); build(); a=dump(); s=q("select id from sources where shelfmark like '%Inquisición%'")[0][0]
-    one=dict(schema=1,batch='why',created_by='t',created_on='2026-12-24',reports=[],texts=[dict(key='t1',source=s,images=[1],speaker='Inés Prova',speaker_persons=[I('one','ines')],composed_by='party',reaches_us='retold',kind='claim',date='1604'),dict(key='t2',source=s,images=[1],speaker='el juez',composed_by='authority',reaches_us='copied',kind='ruling',reasons='none_given',answers=['t1'])],
+    one=dict(schema=1,batch='why',created_by='t',created_on='2026-12-24',reports=[],texts=[dict(key='t1',source=s,images=[1],speaker='Inés Prova',speaker_persons=[I('one','ines')],composed_by='party',reaches_us='retold',kind='claim',date='1604',discourse='legal',discourse_sure=3,discourse_why_es='en un pleito'),dict(key='t2',source=s,images=[1],speaker='el juez',composed_by='authority',reaches_us='copied',kind='ruling',reasons='none_given',answers=['t1'])],
      arguments=[dict(key='a1',text='t1',source=s,image=1,words='que no tenía casa',gist_es='No tenía casa.',kind='harm',side='for',act='states',even_if=False,sure=3,found_by=2),dict(key='a2',text='t2',source=s,image=1,words='venía huyendo de su amo',gist_es='Huía.',kind='status',side='against',act='states',even_if=False,sure=2,found_by=1)],
      links=[{'from':'a2','to':'a1','kind':'answers','basis':'inferred','found_by':1}],readings=[dict(key='r1',on=['a1'],level='words_show',does_es='x',against_es='y',would_disprove_es='z',reader='t',date='2026-12-24',state='proposal')])
-    put('data/arguments/why.json',one); build(); b=dump(); assert q('select count(*) from arguments')==[(2,)] and q('select b.words from argument_links l join arguments b on b.id=l.to_id')==[('que no tenía casa',)]
+    put('data/arguments/why.json',one); build(); b=dump(); assert q('select count(*) from arguments')==[(2,)] and q('select b.words from argument_links l join arguments b on b.id=l.to_id')==[('que no tenía casa',)] and sorted(q('select discourse,discourse_sure from argument_texts'),key=str)==[('legal',3),(None,None)]
     assert {t for t in a if a[t]!=b[t]}<={'argument_texts','arguments','argument_links','argument_readings','ledger'},[t for t in a if a[t]!=b[t]]
     def bad(f): x=copy.deepcopy(one); f(x); put('data/arguments/why.json',x); assert build(ok=False).returncode,'accepted'
-    bad(lambda x:x['arguments'][0].update(words='palabras que nadie dijo')); bad(lambda x:x['links'][0].update(to='a9')); bad(lambda x:x['readings'][0].update(state='accepted')); bad(lambda x:x['arguments'].pop()); bad(lambda x:x['arguments'][0].update(side='maybe'))
+    bad(lambda x:x['arguments'][0].update(words='palabras que nadie dijo')); bad(lambda x:x['links'][0].update(to='a9')); bad(lambda x:x['readings'][0].update(state='accepted')); bad(lambda x:x['arguments'].pop()); bad(lambda x:x['arguments'][0].update(side='maybe')); bad(lambda x:x['texts'][0].update(discourse='gossip'))
 @test
 def refuting_keeps_and_silences():
     reset(); build(); i=q("select id from claims where predicate='native_of'")[0][0]; dec(dict(id='r',type='refute',targets=[i])); build(); assert q('select status,reason from claims where id=?',i)[0][0]=='refuted' and q('select stands from v_stops where claim_id=?',i)==[(0,)] and not q('select 1 from v_route_steps where ? in(from_claim_id,to_claim_id)',i)
@@ -280,6 +280,15 @@ def how_much_was_copied_searched_and_which_rule_is_invoked():
     assert q('select copied,not_copied from readings')==[('extract','la sentencia')]; assert q('select chosen_by,unit,units_total,units_read,date_from,date_to from searches')==[('random','image',10,5,'1600-01-01','1650-12-31')]
     e=I('one','trial','E'); assert q('select event_id,rule_event_id,our_words,only_known_from_this_side from rules_invoked where event_id is not null')==[(e,e,'que salgan',1)]; assert q("select count(*) from rules_invoked r join claims c on c.id=r.claim_id where c.predicate='occupation' and r.only_known_from_this_side=0")==[(1,)]
     put('data/searches/s.json',[dict(id='prueba',question='x')]); r=build(ok=False); assert r.returncode and 'used 2 times' in r.stdout+r.stderr
+@test
+def on_what_basis_a_speaker_defines_a_group():
+    from bad_batches import B_
+    E,_=VA.validate(make(B_())); assert not E,E
+    reset(); build(); again(lambda d:(d['claims'].extend([c('ines','group','COM.GITANO',term='texedora',stance='affirms',speaker='judge',grounds=['descent'],key='g1'),c('boy','group','COM.GITANO',stance='affirms',speaker='researcher',modality='deduced',grounds=['document'],key='g2')]),
+        d.update(group_bases=[dict(source='s1',claim='g1',group='COM.GITANO',basis=b,words='no tenía casa',told='stated',use=u,speaker='judge',sure=3) for b,u in(('way_of_life','defines'),('blood','rejected'))]+[dict(source='s1',event='trial',group='COM.GITANO',basis='occupation',words='texedora',told='inferred',note='x',use='sign',speaker='administration',sure=1)])))
+    build(); build()
+    assert sorted(q('select found_in,basis,use,said_by from v_group_bases'),key=str)==sorted([('claims','descent',None,'speaker'),('claims','document',None,'us'),('group_bases','way_of_life','defines','speaker'),('group_bases','blood','rejected','speaker'),('group_bases','occupation','sign','speaker')],key=str)
+    again(lambda d:d['group_bases'].append(dict(source='s1',argument='AG-0123456789ab',group='COM.GITANO',basis='blood',words='no tenía casa',told='stated',use='defines',speaker='judge',sure=3))); assert build(ok=False).returncode
 @test
 def an_old_claim_stays_beside_the_corrected_event():
     reset(); build(); e=I('one','trial','E'); i,v=q("select id,date_text from claims where subject=? and predicate='occurred_on'",e)[0]

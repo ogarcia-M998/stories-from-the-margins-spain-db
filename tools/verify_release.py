@@ -2,7 +2,7 @@
 """python3 tools/verify_release.py            checks that this copy is whole and agrees with itself
 python3 tools/verify_release.py --full     also makes the SQLite file and the dictionary again from tables/, with the program of pipeline/, and compares
 Needs only Python 3.9 or later. It writes nothing in the repository and uses no network. What it cannot check is whether a reading of a document is right: for that see docs/PROVENANCE.md."""
-import sys,os,json,gzip,hashlib,sqlite3,tempfile,shutil,csv
+import sys,os,re,json,gzip,hashlib,sqlite3,tempfile,shutil,csv
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'
 sha=lambda b:hashlib.sha256(b).hexdigest()
 def read(p):
@@ -42,7 +42,10 @@ def main(full):
             for t in n:
                 if t not in export_public.PUBLIC: continue
                 have={r[1] for r in c.execute(f'PRAGMA table_info("{t}")')}; later+=[f'{t}.{k}' for k in export_public.PUBLIC[t].split() if k not in have]; export_public.PUBLIC[t]=' '.join(k for k in export_public.PUBLIC[t].split() if k in have)
-            if later: print('note  columns for the next release, not in this one: '+', '.join(later))
+            D_=export_public.D_; new={t for t in export_public.PUBLIC if t not in n}   # a view that reads a table of the next release waits with it
+            for W in(D_.VIEWS,D_.PUBLIC_VIEWS):
+                for v in [v for v,(_,q) in W.items() if any(re.search(rf'\b(?:FROM|JOIN)\s+{t}\b',q) for t in new)]: later.append(v); del W[v]
+            if later: print('note  columns and views for the next release, not in this one: '+', '.join(later))
             text,*_=export_public.database(tmp+'/b.sqlite',F); say('the dictionary, made again',[] if text.encode()==read('data/DICTIONARY.md') else 'it differs','the same, byte for byte')
             same=sha(open(tmp+'/b.sqlite','rb').read())==m['sqlite_sha256']; a,b=[[l for l in sqlite3.connect(tmp+x).iterdump() if 'sqlite_stat' not in l] for x in('/a.sqlite','/b.sqlite')]   # sqlite_stat1 holds the notes of SQLite on its own indexes, and each version writes others
             say('the SQLite file, made again from tables/',[] if a==b else 'the content differs, for example: '+' <> '.join(next((x[:150],y[:150]) for x,y in zip(a+[''],b+['']) if x!=y)),'the same, byte for byte' if same else f'the same content; the bytes differ because this SQLite is {sqlite3.sqlite_version} and the release used {m["made_with"]["sqlite"]}')

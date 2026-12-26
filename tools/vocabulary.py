@@ -379,25 +379,47 @@ exempt|eximir|Frees somebody from a rule, a tax, a charge or a punishment that w
 recognise|reconocer|An authority declares that they have a right, a status or a neighbourhood, or that a name does not apply to them
 assist|asistir|Gives help: food, shelter, money, care, ransom, legal help
 admit|admitir|Lets them in where they were or could be kept out: a town, a guild, a brotherhood, an office, a convent"""),
-grounds=_v("""descent|ascendencia|
-religion|religión|
-residence|residencia|
-way_of_life|modo de vida|
-occupation|oficio|
+grounds=_v("""descent|ascendencia|Parents, forebears, lineage
+blood|sangre|Blood that is clean, stained or mixed, or that passes something on
+race|raza o casta|The speaker says raza or casta, or tells of kinds of people told apart by nature. The word has meant different things: read it in the quotation, and never put today's meaning into it
+nation|nación o país|The people or country that they are said to come from, also long ago, or being foreign
+birthplace|nacimiento|The place where the person was born
+religion|religión|Faith, baptism, rites
+culture|cultura o costumbres|Customs, ceremonies, food, music, marriages: what they do in common
 language|lengua|
 dress|traje|
-body|cuerpo|
-document|documento|
-reputation|fama|
+way_of_life|modo de vida|How they live: moving about, without a fixed home, without a master
+residence|residencia|Where they live or are allowed to live
+occupation|oficio|The trade, or having none
+conduct|conducta|Things that they are said to do
+character|carácter|A nature, vice or virtue that is laid to all of them
 colour|color|
-birthplace|nacimiento|
+body|cuerpo|
 illness|enfermedad|
-conduct|conducta|
 sex|sexo|A speaker gives being a woman or a man as the reason, in words of the text
 age|edad|
 poverty|pobreza|
 widowhood_or_marriage|viudez o matrimonio|
-honour|honra|"""),
+legal_status|condición legal|Enslaved, freed, free, resident, subject
+allegiance|lealtad|Being loyal or a rebel, an enemy or a subject; taken in a just war or not
+company|compañía|Whom they live or travel with
+endogamy|matrimonio entre ellos|They marry or mix only among themselves, or are kept apart from the rest
+upbringing|crianza|Who brought them up, whatever their birth
+contact|contacto|Touching or being near one of the group is said to make somebody one
+divine_curse|maldición divina|God is said to have cursed or marked them
+reputation|fama|What people say or hold them to be
+document|documento|
+honour|honra|
+other|otra cosa|None of these. The note says what"""),
+basis_told=_v("""stated|dicho|The words say that this is what makes them so, or how they are known
+in_the_name|en el nombre|The name itself says it: "cristiano nuevo", "de color negro". "Gitano" or "morisco" does not say one
+inferred|deducido|A reader sees it in what the words tell. The words do not say it"""),
+basis_use=_v("""defines|define|This makes somebody one of the group
+sign|señal|By this they are recognised
+proof|prueba|Brought to show that somebody is one of them
+against|en contra|Brought to show that somebody is NOT one of them: born in these kingdoms, so not a gitano
+supposed|solo supuesto|Granted only for the sake of argument: "even if he were one". Never an admission
+rejected|rechazado|The speaker says that this does NOT make somebody one of the group"""),
 response=_v("""granted|concedida|
 denied|denegada|
 partial|parcial|
