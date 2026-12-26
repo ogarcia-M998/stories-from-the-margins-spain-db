@@ -39,7 +39,8 @@ def compare(old,new):
         for i,a in A.items():
             z=Z.get(i)
             if not z:
-                if i not in moved: bad.append(f'{t}: {i} is gone')
+                if i in moved or t=='event_impacts' and 'impacts' in told[(old.execute('SELECT event_id FROM event_impacts WHERE id=?',(i,)).fetchone() or [None])[0]]: continue   # an effect that no source says may go, when a correction of that event says why
+                bad.append(f'{t}: {i} is gone')
                 continue
             for f in k[1:]:
                 if f=='method':

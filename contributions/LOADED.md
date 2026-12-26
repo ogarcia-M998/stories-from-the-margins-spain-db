@@ -295,3 +295,35 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [corona-aragon-registro-3999-66](corona-aragon-registro-3999-66/report.md) | 6.0.56 | Joannes Navarro, an oarsman of Alicante who begged for his ransom, 1555 |
 | [bases-y-consecuencias-tres-casos-01](bases-y-consecuencias-tres-casos-01/report.md) | 6.0.56 | On what ground somebody is one of a group, and what is said to follow: three cases |
 | [negar-nombre-rasgo-o-trato-01](negar-nombre-rasgo-o-trato-01/report.md) | 6.0.56 | Denying a name, a trait or a treatment: four records told apart |
+| [base-de-cada-nombre-01](base-de-cada-nombre-01/report.md) | 6.0.57 | On what ground somebody is called gitano, agote or converso |
+| [base-de-cada-nombre-02](base-de-cada-nombre-02/report.md) | 6.0.57 | On what ground somebody is called enslaved, leper, mad or foreign |
+| [bases-rasgos-y-consecuencias-argumentos-01](bases-rasgos-y-consecuencias-argumentos-01/report.md) | 6.0.57 | Grounds, traits and consequences in the arguments of the database |
+| [cagots-capbreton-lectoure-1582-1655-01](cagots-capbreton-lectoure-1582-1655-01/report.md) | 6.0.57 | The gahets of Capbreton and the carpenters of Lectoure, 1582-1655 |
+| [esclavitud-puerto-rico-cuba-1844-1850-67](esclavitud-puerto-rico-cuba-1844-1850-67/report.md) | 6.0.57 | Freedom by lottery in Puerto Rico, and a plan to send free Black people from Cuba to Guinea, 1844-1850 |
+| [gitanos-cadiz-jerez-puerto-flamenco-familias-1809-1936-01](gitanos-cadiz-jerez-puerto-flamenco-familias-1809-1936-01/report.md) | 6.0.57 | Gitano families of Cádiz, Jerez and El Puerto, 1809-1936, in the Revista de Flamencología |
+| [gitanos-consejo-y-censo-1633-1785-01](gitanos-consejo-y-censo-1633-1785-01/report.md) | 6.0.57 | The gitanos of Catalonia counted in 1785, and what the Council of Castile said of gitanos between 1633 and 1695 |
+| [gitanos-escuela-1594-1903-01](gitanos-escuela-1594-1903-01/report.md) | 6.0.57 | Gitano children: at school, taken away, taught by priests (1594-1903) |
+| [gitanos-gaceta-1852-1935-01](gitanos-gaceta-1852-1935-01/report.md) | 6.0.57 | People called gitanos in court notices of the Gaceta de Madrid, 1852-1935: a second search |
+| [gitanos-pares-1586-1595-01](gitanos-pares-1586-1595-01/report.md) | 6.0.57 | Gitanos before the high court, 1586-1595: captain Malla in Zazuar, and four men of the fairs in Medinaceli |
+| [guinea-espanola-gaceta-1841-1938-64](guinea-espanola-gaceta-1841-1938-64/report.md) | 6.0.57 | Fernando Poo, Annobón and Spanish Guinea in the official gazette, and three notices of Cuba, 1778-1938 |
+| [jornaleros-castilla-1904-69](jornaleros-castilla-1904-69/report.md) | 6.0.57 | Day labourers of Castile in the summer of 1904: bread, wages, children and strikes |
+| [mineros-vizcaya-1890-1904-68](mineros-vizcaya-1890-1904-68/report.md) | 6.0.57 | The iron miners of Vizcaya: lodgings, food, company shops and strikes, 1890-1903 |
+| [pleitos-libertad-moriscos-03](pleitos-libertad-moriscos-03/report.md) | 6.0.57 | Ten lawsuits for the freedom of moriscos captured as children, 1573-1590 |
+| [pragmatica-1499-manuscrito-01](pragmatica-1499-manuscrito-01/report.md) | 6.0.57 | The pragmatic of 1499 against the gitanos, read in the manuscript register |
+| [quincalleros-prensa-bautismo-1882-1909-01](quincalleros-prensa-bautismo-1882-1909-01/report.md) | 6.0.57 | Quincalleros in the press of Badajoz (1890-1909) and in a baptism of Jorquera (1882) |
+| [transcription-links-15](transcription-links-15/report.md) | 6.0.57 | Court notices of the Gaceta de Madrid: the words beside the claims |
+| [xuetes-autos-1691-garau-01](xuetes-autos-1691-garau-01/report.md) | 6.0.57 | The 88 people of the four autos de fe of Palma, 1691, from Garau's book |
+| [xuetes-clientes-sureda-pinya-1695-1700-01](xuetes-clientes-sureda-pinya-1695-1700-01/report.md) | 6.0.57 | The Chueta buyers of the company of Joan Sureda and Gabriel Pinya, Palma, 1695-1700 |
+| [xuetes-muntaner-pico-grabador-1711-1805-01](xuetes-muntaner-pico-grabador-1711-1805-01/report.md) | 6.0.57 | The engraver Francisco Muntaner and the silversmith who raised his mother, Palma and Madrid, 1711-1805 |
+| [xuetes-sambenitos-1645-1695-01](xuetes-sambenitos-1645-1695-01/report.md) | 6.0.57 | The penitential garments of Santo Domingo, Palma, 1645-1695, from the list of 1755 |
+| [curanderas-brujas-gitanas-mal-de-ojo-1905-71](curanderas-brujas-gitanas-mal-de-ojo-1905-71/report.md) | 6.0.57 | Healers, women called witches and Gitanas blamed for the evil eye, about 1905 |
+| [gitanos-borrow-1826-1840-01](gitanos-borrow-1826-1840-01/report.md) | 6.0.57 | Gitanos of Badajoz, Madrid, Granada, Córdoba and Tarifa, met by George Borrow (1836-1840) |
+| [mujeres-registro-higiene-madrid-1865-1902-70](mujeres-registro-higiene-madrid-1865-1902-70/report.md) | 6.0.57 | Women on the police register of prostitutes in Madrid, 1865-1902 |
+| [base-de-cada-nombre-03](base-de-cada-nombre-03/report.md) | 6.0.57 | On what ground somebody is called freed, captive, prisoner or penanced |
+| [brujas-burgui-familias-1525-1570-01](brujas-burgui-familias-1525-1570-01/report.md) | 6.0.57 | Mothers, daughters and granddaughters accused of witchcraft in Burgui (Roncal valley), 1525-1570 |
+| [brujas-inza-araiz-familias-1595-01](brujas-inza-araiz-familias-1595-01/report.md) | 6.0.57 | An uncle, his niece and her daughters: the seventeen of Inza accused of witchcraft, 1595 |
+| [brujas-montana-navarra-familias-1525-1576-01](brujas-montana-navarra-familias-1525-1576-01/report.md) | 6.0.57 | Families accused of witchcraft in the mountains of Navarre, 1525-1576 |
+| [mineros-riotinto-1913-72](mineros-riotinto-1913-72/report.md) | 6.0.57 | Miners of Riotinto, 1913 |
+| [cebreros-olarte-ejecutorias-01](cebreros-olarte-ejecutorias-01/report.md) | 6.0.57 | Three lawsuits against the brotherhood of the Blood of Cebreros, 1579-1612, and the end of Olarte against Loydi, 1598 |
+| [razones-delito-y-tipos-01](razones-delito-y-tipos-01/report.md) | 6.0.57 | Reasons that stood under the wrong kind, and a new kind: offence |
+| [argumentos-libertad-moriscos-02](argumentos-libertad-moriscos-02/report.md) | 6.0.57 | The arguments of nine lawsuits for the freedom of moriscos, 1578-1584 |

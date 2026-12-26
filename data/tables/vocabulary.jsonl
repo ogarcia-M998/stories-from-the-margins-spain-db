@@ -23,6 +23,7 @@
 {"vocabulary": "argument_kind", "code": "harm", "label_en": "harm", "label_es": "daño o peligro", "definition_en": "Danger or damage, to them or by them"}
 {"vocabulary": "argument_kind", "code": "measure", "label_en": "measure", "label_es": "medida", "definition_en": "What should be done"}
 {"vocabulary": "argument_kind", "code": "motive", "label_en": "motive", "label_es": "motivo", "definition_en": "Why somebody does it"}
+{"vocabulary": "argument_kind", "code": "offence", "label_en": "offence", "label_es": "delito o condena", "definition_en": "An offence charged to the person, or a punishment already received: theft, flight, rebellion, galleys, banishment broken. Also when it is denied. The damage or danger itself is harm"}
 {"vocabulary": "argument_kind", "code": "origin", "label_en": "origin", "label_es": "origen", "definition_en": "Birth, descent, homeland"}
 {"vocabulary": "argument_kind", "code": "right", "label_en": "right", "label_es": "derecho", "definition_en": "Custom, possession, title, proof, law"}
 {"vocabulary": "argument_kind", "code": "status", "label_en": "status", "label_es": "condición", "definition_en": "Free, enslaved, resident, a body or not"}
@@ -98,6 +99,9 @@
 {"vocabulary": "basis", "code": "inferred", "label_en": "inferred", "label_es": "inferido", "definition_en": "We infer it; probability required"}
 {"vocabulary": "basis", "code": "not_given", "label_en": "not given", "label_es": "sin decir", "definition_en": "The reader did not say which"}
 {"vocabulary": "basis", "code": "written", "label_en": "written", "label_es": "escrito", "definition_en": "The source writes the tie"}
+{"vocabulary": "basis_reading", "code": "said", "label_en": "said", "label_es": "dicho", "definition_en": "The words say, carry in the name or let a reader see on what basis. Its rows are in group_bases"}
+{"vocabulary": "basis_reading", "code": "silent", "label_en": "silent", "label_es": "callado", "definition_en": "The words were read for this, and they use the name without a word of why. It is an answer, not a gap"}
+{"vocabulary": "basis_reading", "code": "unclear", "label_en": "unclear", "label_es": "dudoso", "definition_en": "Something in the words may be a basis, and it cannot be told. The note says what"}
 {"vocabulary": "basis_told", "code": "in_the_name", "label_en": "in the name", "label_es": "en el nombre", "definition_en": "The name itself says it: \"cristiano nuevo\", \"de color negro\". \"Gitano\" or \"morisco\" does not say one"}
 {"vocabulary": "basis_told", "code": "inferred", "label_en": "inferred", "label_es": "deducido", "definition_en": "A reader sees it in what the words tell. The words do not say it"}
 {"vocabulary": "basis_told", "code": "stated", "label_en": "stated", "label_es": "dicho", "definition_en": "The words say that this is what makes them so, or how they are known"}
@@ -277,6 +281,7 @@
 {"vocabulary": "discourse", "code": "private", "label_en": "private", "label_es": "privado", "definition_en": "Letters and papers not meant for others"}
 {"vocabulary": "discourse", "code": "religious", "label_en": "religious", "label_es": "religioso", "definition_en": "Sermons, catechisms, letters and writings of the Church"}
 {"vocabulary": "discourse", "code": "scholarly", "label_en": "scholarly", "label_es": "erudito", "definition_en": "Studies and treatises"}
+{"vocabulary": "domain", "code": "customs", "label_en": "customs", "label_es": "modo de vida", "definition_en": "How they may dress, speak, call themselves or live: an order to leave the dress of the egipcianos"}
 {"vocabulary": "domain", "code": "family", "label_en": "family", "label_es": "familia"}
 {"vocabulary": "domain", "code": "honour", "label_en": "honour", "label_es": "honor"}
 {"vocabulary": "domain", "code": "institutional_access", "label_en": "institutional access", "label_es": "acceso a instituciones"}
@@ -331,6 +336,7 @@
 {"vocabulary": "grounds", "code": "birthplace", "label_en": "birthplace", "label_es": "nacimiento", "definition_en": "The place where the person was born"}
 {"vocabulary": "grounds", "code": "blood", "label_en": "blood", "label_es": "sangre", "definition_en": "Blood that is clean, stained or mixed, or that passes something on"}
 {"vocabulary": "grounds", "code": "body", "label_en": "body", "label_es": "cuerpo"}
+{"vocabulary": "grounds", "code": "capture", "label_en": "capture", "label_es": "captura", "definition_en": "Taken in war, at sea or in a raid: \"de buena guerra\". What makes somebody a slave or a captive for this speaker"}
 {"vocabulary": "grounds", "code": "character", "label_en": "character", "label_es": "carácter", "definition_en": "A nature, vice or virtue that is laid to all of them"}
 {"vocabulary": "grounds", "code": "colour", "label_en": "colour", "label_es": "color"}
 {"vocabulary": "grounds", "code": "company", "label_en": "company", "label_es": "compañía", "definition_en": "Whom they live or travel with"}
@@ -354,6 +360,7 @@
 {"vocabulary": "grounds", "code": "religion", "label_en": "religion", "label_es": "religión", "definition_en": "Faith, baptism, rites"}
 {"vocabulary": "grounds", "code": "reputation", "label_en": "reputation", "label_es": "fama", "definition_en": "What people say or hold them to be"}
 {"vocabulary": "grounds", "code": "residence", "label_en": "residence", "label_es": "residencia", "definition_en": "Where they live or are allowed to live"}
+{"vocabulary": "grounds", "code": "sale", "label_en": "sale", "label_es": "compra, venta o herencia", "definition_en": "Bought, sold, given or inherited. What makes somebody a slave for this speaker"}
 {"vocabulary": "grounds", "code": "sex", "label_en": "sex", "label_es": "sexo", "definition_en": "A speaker gives being a woman or a man as the reason, in words of the text"}
 {"vocabulary": "grounds", "code": "upbringing", "label_en": "upbringing", "label_es": "crianza", "definition_en": "Who brought them up, whatever their birth"}
 {"vocabulary": "grounds", "code": "way_of_life", "label_en": "way of life", "label_es": "modo de vida", "definition_en": "How they live: moving about, without a fixed home, without a master"}
@@ -1341,6 +1348,9 @@
 {"vocabulary": "words_by", "code": "document", "label_en": "document", "label_es": "documento"}
 {"vocabulary": "words_by", "code": "scholar", "label_en": "scholar", "label_es": "estudioso"}
 {"vocabulary": "words_by", "code": "unclear", "label_en": "unclear", "label_es": "sin aclarar", "definition_en": "Read in a study that may be quoting a document or speaking for itself"}
+{"vocabulary": "words_seen", "code": "all_we_hold", "label_en": "all we hold", "label_es": "todo lo que tenemos", "definition_en": "Every word that the database holds of that passage. The document itself may say more"}
+{"vocabulary": "words_seen", "code": "around_the_name", "label_en": "around the name", "label_es": "alrededor del nombre", "definition_en": "Only the lines around the name. The rest of the passage may say it"}
+{"vocabulary": "words_seen", "code": "whole_document", "label_en": "whole document", "label_es": "todo el documento", "definition_en": "The whole document was read for this"}
 {"vocabulary": "work_form", "code": "essay", "label_en": "essay", "label_es": "ensayo", "definition_en": "An essay with literary aim"}
 {"vocabulary": "work_form", "code": "novel", "label_en": "novel", "label_es": "novela", "definition_en": "A long story in prose"}
 {"vocabulary": "work_form", "code": "other", "label_en": "other", "label_es": "otra", "definition_en": "Another form: say which in the note"}

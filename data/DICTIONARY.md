@@ -120,6 +120,22 @@ One reason, claim, denial, request or order that turns on somebody belonging to 
 - `differences`: Where two readers did not agree, both answers
 - `note_es`: Note, in Spanish
 
+## basis_readings
+
+Which mentions of a group were read to find on what basis it is defined, and what the reading gave, also when the words do not say. One row for each mention. It is the total against which group_bases can be counted: a mention without a row here has not been read for this.
+
+- `claim_id`: The claim in which the group is named
+- `event_id`: The event in which it is named, such as a law
+- `argument_id`: The argument in which it is named
+- `source_id`: The document
+- `group_code`: The group, by our code
+- `group_named`: The name that the speaker uses, as written
+- `result`: said, silent or unclear
+- `words_seen`: How much was read to say so
+- `same_words_as`: Another claim resting on the same words, where the rows of group_bases stand. Several people named in one line share one ground: count it once
+- `found_by`: How many independent readers read it
+- `note`: Note
+
 ## cases
 
 Charges, endings, punishments and harms in one list: the view v_cases, saved.
@@ -1171,6 +1187,7 @@ Novels, tales, plays, songs and the like that speak of a group. A work shows wha
 - `v_by_sex_and_group`: Women and men who carry the same name, compared: charges, endings, punishments, harms, money and situations, each with its denominator, one reading area at a time. people_with_the_name = everybody of that sex who carries it in this database; sources_on_them = documents behind them. named_by says whose label it is. area = the reading campaign through which the person first came in: compare women and men inside one area, because we read different papers in each. Fewer women in the papers does not mean that fewer women were affected.
 - `v_kin_without_the_name`: Kin of people who carry a group name, who do not carry it themselves in anything we have read. Wives known only through their husbands are here. It does NOT say that the name belonged to them.
 - `v_group_bases`: ON WHAT BASIS EACH SPEAKER DEFINES A GROUP, one row for each basis. said_by tells the speaker of the document (speaker) from a modern scholar or cataloguer (modern) and from us (us): never count them together. words is empty where only a code was noted, before December 2026. A name without a row has no basis noted yet: that is not the same as a speaker who gives none.
+- `v_basis_readings`: HOW OFTEN THE WORDS SAY ON WHAT BASIS, one row for each mention of a group that was read for this. Count silent as an answer. A mention that is not here was not read: never count it as silent. bases holds the grounds found, with what the speaker does with each. Several rows can rest on the same words: count said_in to count each statement once. These are the papers somebody kept and we read, not all that were said.
 - `v_basis_name_consequence`: FROM THE GROUND TO THE NAME AND TO WHAT FOLLOWS, one row for each consequence and each basis of the same name said in the same place. tied_by = document when the document itself ties that ground to the consequence; us when only we set the two side by side; empty when no basis of that name was noted there. Rows multiply when a text has several of each: count consequence_id, never rows.
 - `v_group_attributes`: WHAT IS SAID OF THOSE WHO BEAR A NAME, in the documents and in literature, one row for each trait and group. level tells them apart: never add them up, for a character of a novel is not a witness. stance is what that speaker does with the trait; it says nothing of whether it was true.
 - `v_denials`: WHAT IS DENIED, in four kinds that must not be mixed: name (the name does not apply), ground (the reason given for the name), trait (the name stands, and what is said of those who bear it is rejected), treatment (what should follow from the name is rejected). level tells documents from literature. A denial is somebody's word, and shows neither that they were nor that they were not.
