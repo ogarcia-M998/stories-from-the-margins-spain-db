@@ -168,6 +168,18 @@ def a_passage_written_out_enters_or_stops_the_build():
 def one_reason_given_as_a_word_is_kept_as_a_list():
     reset(); build(); again(lambda d:d['claims'].append(c('ines','group','COM.GITANO',term_unconfirmed='gitana',stance='affirms',speaker='researcher',modality='deduced',grounds='descent'))); build(); assert q("select grounds from claims where predicate='group'")==[('["descent"]',)]
 @test
+def a_literary_work_is_nobody_real():
+    reset(); build(); A_=dump(); p=I('one','ines'); w=lambda **k:dict(dict(title='t',place='x'),**k)
+    j=dict(batch='novel',works=[dict(key='w',title='Novela',author='A',form='tale',language='es',truth='fiction',discourse='literary',read='whole',read_note_es='x',groups=[],summary_es='x',summary_en='x')],
+     editions=[dict(key='e',work='w',title='t',place='Madrid',printer='x',year='1613',edition_kind='first',url='https://a/b',page_images_es='x',opened_on='2026-12-26',read_from='image',reuse='free')],
+     passages=[dict(key='p',edition='e',page='1',image=1,text='Dijo que era gitana',read_from='image')],
+     characters=[dict(key='c',work='w',name='Inés',kind='real_person_in_fiction',sex='female',summary_es='x',summary_en='x',pages='1',real_person=p,real_person_basis_es='x')],
+     episodes=[dict(key='s',work='w',order=1,title_es='x',title_en='x',what_es='x',what_en='x',place='Madrid',place_kind='real',place_role='set_there',pages='1',by=['c'])],
+     portrayals=[dict(key='q',work='w',passage='p',words='era gitana',voice_in_work='narrator',about=['c'],name_use='applied',gist_es='x',gist_en='x',sure=3,found_by=1)])
+    put('data/works/novel.json',j); build(); Z=dump(); six={'works','work_editions','work_passages','characters','episodes','portrayals'}
+    assert {t for t in A_ if A_[t]!=Z[t]}<=six|{'ledger'} and all(len(Z[t])==1 for t in six),[t for t in A_ if A_[t]!=Z[t]]; assert q('select real_person_id from characters')==[(p,)]
+    j['characters'][0]['real_person']='P-000000000000'; put('data/works/novel.json',j); assert build(ok=False).returncode
+@test
 def the_route_of_a_person():
     reset(); build(); p=I('one','ines'); L=q('select place_text,meaning,was_there from v_stops where who_id=?',p); D={(x[0],x[2]) for x in L}
     assert ('Jaén','stated') in D and ('Toledo','stated') in D and ('Toledo','no') in D and ('Granada','origin') in D,L

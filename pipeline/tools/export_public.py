@@ -35,6 +35,12 @@ arguments='id batch position text_id source_id image words gist_es gist_en group
 argument_readings='id argument_ids level does_es does_en against_es against_en would_disprove_es would_disprove_en reader read_on state checked_by checked_on',
 corrections='about what before after cause reason corrected_on',
 readings='source_id images_read images_not_read not_found copied not_copied reader read_on',group_bases='claim_id event_id argument_id source_id page group_code group_named basis words told use speaker speaker_name sure found_by note',rules_invoked='claim_id event_id source_id page rule rule_event_id rule_source_id given_as rule_read words our_words invoked_by invoked_by_name only_known_from_this_side note',source_remarks='source_id kind value other_source_id words speaker reason',
+works='id batch position title part_of author form language written first_printed dates_note_es truth discourse read read_note_es groups summary_es summary_en refers_to',
+work_editions='id batch position work_id title place printer year edition_kind url page_images_es opened_on read_from reuse holder note_es',
+work_passages='id batch position edition_id page image text read_from',
+characters='id batch position work_id name other_names kind sex age groups summary_es summary_en pages turns_out_es turns_out_en real_person_id real_person_basis_es',
+episodes='id batch position work_id story_order title_es title_en what_es what_en by_ids to_ids acts place place_kind place_role place_id story_time pages passage_ids',
+portrayals='id batch position work_id passage_id words voice_in_work speaker_id speaker_es about_ids groups group_named race_word name_use gist_es gist_en sure found_by note_es',   # literary works: apart from persons, events and sources
 meta='key value')
 FROM=dict(claims='(SELECT claims.*,'+D_.voice('claims')+' voice FROM claims)',event_sizes='v_event_size_range',redirects='(SELECT id record_id,person_id FROM records)',stops='stops',route_steps='route_steps',life_stops='life_stops',life_route_steps='life_route_steps')
 PUBLIC['life_stops']=PUBLIC['stops']+' person_id'; PUBLIC['life_route_steps']=PUBLIC['route_steps']+' from_person_id to_person_id rests_on_join'
@@ -43,6 +49,7 @@ def make(db):
     c=sqlite3.connect('file:'+db+'?mode=ro',uri=True); c.row_factory=sqlite3.Row; q=lambda s:c.execute(s).fetchall(); n=collections.Counter(); rows={}
     barred={r[0] for r in q("SELECT p.id FROM passages p JOIN sources s ON s.id=p.source_id WHERE s.reuse='link_only' OR p.read_from='edition_or_study'")}   # somebody else's edition: only the reference
     shut={r[0] for r in q("SELECT id FROM sources WHERE reuse='link_only'")}
+    shut_works={r[0] for r in q("SELECT id FROM work_editions WHERE reuse='link_only'")}
     for t,cols in PUBLIC.items():
         rows[t]=[]
         for r in q(f'SELECT {",".join(chr(34)+x+chr(34) for x in cols.split())} FROM {FROM.get(t,t)}'):
@@ -51,6 +58,7 @@ def make(db):
                 x['text_state']='left_out_belongs_to_somebody_else' if x['id'] in barred else 'as_transcribed'
                 if x['id'] in barred: x.pop('text',None); n["passages without their text: the edition is somebody else's"]+=1
             if t in('arguments','source_remarks','rules_invoked','group_bases') and x['source_id'] in shut: x.pop('words',None)
+            if t=='work_passages' and x['edition_id'] in shut_works: x.pop('text',None)
             if t=='passage_links' and x['passage_id'] in barred: x.pop('words',None); x.pop('words_en',None)
             rows[t].append(x)
     line=lambda x:json.dumps(x,ensure_ascii=False)+'\n'

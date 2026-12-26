@@ -83,6 +83,10 @@ One thing that the work says about somebody because of the group, or about the g
 
 `leads` holds what was seen and not read.
 
+## In the database
+
+From release 6.0.55 each file fills six tables: `works`, `work_editions`, `work_passages`, `characters`, `episodes` and `portrayals`. The fields have the names of this page, with these differences: a key becomes an identifier (`work_id`, `edition_id`, `passage_id`, `speaker_id`, `real_person_id`), a list of keys becomes a list of identifiers (`by_ids`, `to_ids`, `about_ids`, `passage_ids`), and `order` is `story_order`. `leads` stays in the file. If a character has `real_person_id`, nothing changes in the record of that person.
+
 ## How to add a file
 
 Write `contributions/<area>-<topic>-NN/works.json` and a `report.md` with every passage. Then run:

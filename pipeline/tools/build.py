@@ -6,7 +6,7 @@
 Tables, columns, types and links come from schema_def.py; the logic of each value is here. The order of the files never changes the result."""
 import functools,sys,os,glob,sqlite3,shutil,collections,csv,tempfile,datetime,copy,time
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-from lib import *; import vocabulary as V, schema_def as D, stamp as ST_, passages as PS, arguments as ARG_, support as SU, trades as TR
+from lib import *; import vocabulary as V, schema_def as D, stamp as ST_, passages as PS, arguments as ARG_, works as WO_, support as SU, trades as TR
 from validate import validate,check_life
 DD=collections.defaultdict; MIN,MAX='0000-01-01','9999-12-31'
 class Stop(Exception): pass
@@ -691,6 +691,8 @@ def compute(batches,today,known_ledger,public,av):
     [stop(f'correction in {c["batch"]} about the passage {c["about"]}, which does not exist') for c in corr if c['about'][:2]=='T-' and c['about'] not in psg]
     # --- arguments: the reasons that the documents give
     said_in_=collections.defaultdict(list); [said_in_[x['source_id']].append(x['text']) for x in psg.values()]
+    known_places_={x['id'] for x in pl['places']}
+    WORK,bad_=WO_.rows(BASE+'data',lambda i:i if i in srcs or i in known_places_ else R(i) if exists(R(i)) else None); [stop(m) for m in bad_]
     ARG,argcor,bad_=ARG_.rows(BASE+'data',lambda i:R(i) if R(i) in PP else None,lambda i:i if i in srcs else None,lambda s:geo(s),said_in_); [stop(m) for m in bad_]; known_a={x['id'] for t in list(ARG)[:2] for x in (ARG[t] if isinstance(ARG,dict) else t)}
     [stop(f'correction in {c["batch"]} about {c["about"]}, and no argument or text has that identifier') for c in corr if ARG_ID.fullmatch(c['about']) and c['about'] not in known_a]; corr=list(corr)+argcor
     [stop(f'{o["batch"]}: group_bases names {o["argument_id"]}, and no argument has that identifier') for o in gbas if o['argument_id'] and o['argument_id'] not in known_a]
@@ -702,15 +704,15 @@ def compute(batches,today,known_ledger,public,av):
     now_.update({i:sha([q['shelfmark'],q['title'],q['type'],q['date'],q['url'],q['pares_id'],q['reuse']]) for i,q in srcs.items()}); now_.update({i:sha({k:x.get(k) for k in PS.CORE}) for i,x in list(disk[0].items())+[(x['id'],x) for x in new['passages']]}); now_.update({'R-'+os.path.basename(p)[:-3]:'-' for p in glob.glob(PS.FROZEN+'*.md')})
     now_.update({'W-'+i[2:]:'-' for i in disk[4]}); now_.update({'O-'+sha([o.get(k) for k in('passage_id',)+PS.PLACE]):'-' for o in list(disk[1])+list(new['locations'])})
     now_.update({'L-'+sha([x.get('claim_id') or x.get('event_id'),x['passage_id'],'supports' if x['relation']=='not_judged' else x['relation']]):'-' for x in plinks if x.get('claim_id')})
-    now_.update({x['id']:sha(x) for L_ in ARG.values() for x in L_})
+    now_.update({x['id']:sha(x) for L_ in [*ARG.values(),*WORK.values()] for x in L_})
     for i in list(known_ledger):
         if i in now_:
             if i[0]=='T' and known_ledger[i] not in('0',now_[i]): stop(f'passage {i} has been changed: passages are never edited (a better reading is another passage; a reader\'s decision goes in passages/words-by)')
         elif i[0]=='F':
             if i not in gone: left[i].append(('source',None)); gone[i]=dict(id=None,reason='No batch in force cites it',decided_on=None)
-        elif i[0]=='L': av.append(['link_to_passage_gone',i])
-        elif i[0]=='W': stop(f'T-{i[2:]} was withdrawn, and the line that says so has gone from data/passages/withdrawn: bring it back, or the bad passage returns')
-        elif i[0]=='O': stop(f'a location of a passage has been changed or deleted ({i}): rows are only added to data/passages/locations')
+        elif i[:2]=='L-': av.append(['link_to_passage_gone',i])
+        elif i[:2]=='W-': stop(f'T-{i[2:]} was withdrawn, and the line that says so has gone from data/passages/withdrawn: bring it back, or the bad passage returns')
+        elif i[:2]=='O-': stop(f'a location of a passage has been changed or deleted ({i}): rows are only added to data/passages/locations')
         elif i not in gone: stop(f'{i} has disappeared'+(': a frozen report is missing' if i[0]=='R' else ': bring it back, or enter a decision withdraw that names it and says why'))
     halt()
     changed=sorted(i for i,h in now_.items() if known_ledger.get(i,h) not in(h,'0'))
@@ -720,7 +722,7 @@ def compute(batches,today,known_ledger,public,av):
     for e in ev2: e['speaker_name']=sp(e['_sp']) if e['_sp'] and ID.fullmatch(str(e['_sp'])) else e['_sp']
     lit=collections.Counter(h['place_text'] for h in claims.values() if h.get('place_text')); lit.update(c['place'] for c in cols.values() if c.get('place')); lit.update(x['place_text'] for x in preads)
     ROWS=dict(entities=[dict(id=p['id'],kind='person',label=p['label']) for p in pers]+[dict(id=e['id'],kind='event',label=e['title_es']) for e in ev2]+[dict(id=c['id'],kind='collective',label=c['description_es']) for c in col2],
-     persons=pers,**ARG,lives=lives,life_persons=lpers,life_clashes=lcl,records=[dict(f,id=i,person_id=pmap[i]) for i,f in records.items()],names=names,events=ev2,
+     persons=pers,**ARG,**WORK,lives=lives,life_persons=lpers,life_clashes=lcl,records=[dict(f,id=i,person_id=pmap[i]) for i,f in records.items()],names=names,events=ev2,
      versions=[dict(o,id=i,entity_id=emap[i],speaker_name=o.get('speaker_id'),status=o.get('status','current')) for i,o in evs.items()]+[dict(o,id=i,entity_id=cmap[i],title_es=o['description_es'],description_es=None,speaker_name=o.get('speaker_id'),status=o.get('status','current')) for i,o in cols.items()],
      event_groups=[dict(event_id=e,group_code=g,basis=b,named_by=en_[e,g]) for (e,g),b in eg.items()],event_impacts=imp,collectives=col2,claims=list(claims.values()),claim_links=[dict(claim_id=a,relation=k,other_id=b) for a,k,b in clinks if a in claims],place_readings=preads,
      money=money,measures=meas,claim_codes=codes,claim_trades=trd,translations=list(tra.values()),offences=offs,outcomes=outs,penalties=pens,harms=harms,sources=list(srcs.values()),source_remarks=remarks,primary_sources=prim,rules_invoked=ruls,group_bases=gbas,passages=list(psg.values()),passage_locations=locs,passage_checks=checks,readings=readings,passage_links=plinks,unverified_quotes=unver,
