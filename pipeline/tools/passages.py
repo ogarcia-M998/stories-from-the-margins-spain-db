@@ -102,8 +102,8 @@ def quoted(reports):
     if k not in _C: _C[k]=' | '.join(' '+norm(x)+' ' for r in k if os.path.isfile(ROOT+r) for q in(spans(r)[2],[b for b in spans(r)[3] if declared(r,b)]) for x in q if not OURS.search(x))
     return _C[k]
 def is_quoted(w,reports,more=()):
-    w=norm(re.sub(r'\[[^\]]*\]|…',' ',str(w)))
-    return bool(w) and (' '+w+' ' in quoted(reports) or any(' '+w+' ' in ' '+norm(x)+' ' for x in more if x))
+    W={norm(re.sub(r'\[[^\]]*\]|…',' ',str(w))),norm(str(w))}-{''}   # the second form: the report has the same sign of the reader, such as "navan [nacían ?]"
+    return any(' '+w+' ' in quoted(reports) or any(' '+w+' ' in ' '+norm(x)+' ' for x in more if x) for w in W)
 def former():
     """{source identifier: the shelfmarks it had before somebody corrected them}: the report goes on saying the old one"""
     if 'former' not in _C:

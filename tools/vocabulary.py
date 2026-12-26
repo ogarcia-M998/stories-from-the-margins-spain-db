@@ -460,6 +460,9 @@ other|otra cosa|None of these. The note says what"""),
 basis_told=_v("""stated|dicho|The words say that this is what makes them so, or how they are known
 in_the_name|en el nombre|The name itself says it: "cristiano nuevo", "de color negro". "Gitano" or "morisco" does not say one
 inferred|deducido|A reader sees it in what the words tell. The words do not say it"""),
+consequence_stance=_v("""asserted|afirmada|The speaker says that it follows, or orders it because of the name
+contested|discutida|The speaker says that it does not follow, or must not
+undone|deshecha|A later act takes it back. undoes says which"""),
 basis_use=_v("""defines|define|This makes somebody one of the group
 sign|señal|By this they are recognised
 proof|prueba|Brought to show that somebody is one of them

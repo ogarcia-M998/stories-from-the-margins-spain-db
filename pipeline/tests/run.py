@@ -300,6 +300,11 @@ def on_what_basis_a_speaker_defines_a_group():
         d.update(group_bases=[dict(source='s1',claim='g1',group='COM.GITANO',basis=b,words='no tenía casa',told='stated',use=u,speaker='judge',sure=3) for b,u in(('way_of_life','defines'),('blood','rejected'))]+[dict(source='s1',event='trial',group='COM.GITANO',basis='occupation',words='texedora',told='inferred',note='x',use='sign',speaker='administration',sure=1)])))
     build(); build()
     assert sorted(q('select found_in,basis,use,said_by from v_group_bases'),key=str)==sorted([('claims','descent',None,'speaker'),('claims','document',None,'us'),('group_bases','way_of_life','defines','speaker'),('group_bases','blood','rejected','speaker'),('group_bases','occupation','sign','speaker')],key=str)
+    from bad_batches import K_; E,_=VA.validate(make(K_())); assert not E,E
+    k=lambda **z:dict(dict(source='s1',claim='g1',group='COM.GITANO',domain='liberty',direction='worsens',words='huyendo de su amo',told='stated',stance='asserted',speaker='judge',sure=3),**z)
+    again(lambda d:d.update(group_consequences=[k(key='jail',basis_words='no tenía casa'),k(stance='undone',undoes='jail')])); build(); build()
+    assert q('select stance,basis,tied_by,count(*) from v_basis_name_consequence group by 1,2,3 order by 1,2')==[('asserted','blood','document',1),('asserted','way_of_life','document',1),('undone','blood','us',1),('undone','way_of_life','us',1)]
+    assert q("select a.stance from group_consequences u join group_consequences a on a.id=u.undoes_id")==[('asserted',)]
     again(lambda d:d['group_bases'].append(dict(source='s1',argument='AG-0123456789ab',group='COM.GITANO',basis='blood',words='no tenía casa',told='stated',use='defines',speaker='judge',sure=3))); assert build(ok=False).returncode
 @test
 def an_old_claim_stays_beside_the_corrected_event():

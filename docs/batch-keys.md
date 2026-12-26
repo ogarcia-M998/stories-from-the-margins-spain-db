@@ -40,6 +40,7 @@ Goes in: the file itself.
 | `searches` | block, see below |  |
 | `rules_invoked` | block, see below |  |
 | `group_bases` | block, see below |  |
+| `group_consequences` | block, see below |  |
 
 ## source
 
@@ -544,6 +545,36 @@ Goes in: `group_bases`, a list.
 | `use` | code [basis_use](data-dictionary.md#codes-basis_use) | yes |
 | `speaker` | code [speaker](data-dictionary.md#codes-speaker) | yes |
 | `speaker_name` | text |  |
+| `sure` | number | yes |
+| `found_by` | number |  |
+| `note` | text |  |
+
+## group_consequence
+
+Goes in: `group_consequences`, a list.
+
+| Key | Type | Required |
+|---|---|---|
+| `key` | text |  |
+| `claim` | text |  |
+| `event` | text |  |
+| `argument` | text |  |
+| `source` | key or identifier | yes |
+| `page` | text |  |
+| `group` | code [group](data-dictionary.md#codes-groups) |  |
+| `group_named` | text |  |
+| `domain` | code [domain](data-dictionary.md#codes-domain) |  |
+| `direction` | code [direction](data-dictionary.md#codes-direction) | yes |
+| `words` | text | yes |
+| `told` | code [basis_told](data-dictionary.md#codes-basis_told) | yes |
+| `stance` | code [consequence_stance](data-dictionary.md#codes-consequence_stance) | yes |
+| `even_if` | true or false |  |
+| `undoes` | text |  |
+| `basis_words` | text |  |
+| `speaker` | code [speaker](data-dictionary.md#codes-speaker) | yes |
+| `speaker_name` | text |  |
+| `act_by` | text |  |
+| `only_known_from_this_side` | true or false |  |
 | `sure` | number | yes |
 | `found_by` | number |  |
 | `note` | text |  |
