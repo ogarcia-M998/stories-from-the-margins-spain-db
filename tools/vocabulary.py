@@ -467,6 +467,8 @@ divine_curse|maldición divina|God is said to have cursed or marked them
 reputation|fama|What people say or hold them to be
 document|documento|
 honour|honra|
+capture|captura|Taken in war, at sea or in a raid: "de buena guerra". What makes somebody a slave or a captive for this speaker
+sale|compra, venta o herencia|Bought, sold, given or inherited. What makes somebody a slave for this speaker
 other|otra cosa|None of these. The note says what"""),
 basis_reading=_v("""said|dicho|The words say, carry in the name or let a reader see on what basis. Its rows are in group_bases
 silent|callado|The words were read for this, and they use the name without a word of why. It is an answer, not a gap
