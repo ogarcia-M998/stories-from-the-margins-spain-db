@@ -152,10 +152,16 @@ The rest of image 28 holds the usual clauses of the power, with leave to name ot
 
 The lists of neighbours on images 7, 9, 10, 12, 20 and 21 were not transcribed whole. These names were read clearly: Fernando Álvarez, Pero Negro, Fernando de Alva, Martín Alonso, Pero Nieto, Esteban Fernández, Ruy Colado, Fernán Menéndez, Alonso Mallo, García Mallo, Pero Fernández el bermejo, Menén Llana, Menendo de la Moral, Marcos de Robledo, Domingo Nieto (image 9), Pero Rubio, Pero Menéndez de Endriga, and the witnesses Alonso Colado, Lope Marrón and Marcos de Castro. The papers do not say that any of them was a vaquero. A Domingo Nieto of Saliencia is a vaquero in 1561, some 25 years later: whether he is the same man is not said.
 
-## Two doubts about who speaks
+## Three doubts about who speaks
+
+- **Nobody calls them vaqueiros.** Those who answer in image 23 of caja 1866,6 present themselves as neighbours («los dichos sus partes»). The ordinance they had appealed against speaks of «personas baqueros», but the writ does not say that these neighbours were. The event has no group for that reason.
 
 - The petition for letting the grass is presented for Endriga, Veigas and La Llera in caja 1866,6 (image 16), and for Endriga and Saliencia in caja 1069,34 (image 23). The answer of image 23 of caja 1866,6 is against Pero Díaz de Saliencia, so Saliencia was on the side that wanted to let it. We say only «one part of the parishes» and «the other part».
 - The judge of 1537 is written «vordasca» or «verdasca». Berdasca is the surname of one of the vaqueros of 1561. The surname does not prove kinship, nor that the judge was a vaquero.
+
+## A lawsuit of 1536 that may be this one
+
+The database has a lawsuit of 1536 (E-83c990cb0779), taken from a modern study, in which vaqueiros argue that the poor have to move with family and cattle. Image 23 gives nearly the same argument: the poor «se yvan con sus casas e familias por no tener que comer». The study's shelfmark is not known to us, so the link is only probable and the two records are kept apart. In this writ those who argue it are neighbours, not people called vaqueiros.
 
 ## What has no field yet
 

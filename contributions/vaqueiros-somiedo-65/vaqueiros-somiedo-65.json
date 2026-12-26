@@ -92,18 +92,6 @@
     {
      "place": "Somiedo (Asturias)"
     }
-   ],
-   "impacts": [
-    {
-     "domain": "property",
-     "direction": "worsens",
-     "mechanism": "refuse",
-     "basis": "text",
-     "group_code": "COM.VAQUEIRO"
-    }
-   ],
-   "groups": [
-    "COM.VAQUEIRO"
    ]
   },
   "inv": {
@@ -116,17 +104,14 @@
    "level": "main",
    "source": "sal",
    "page": "imagen 23",
-   "description_es": "Dicen que la sierra es fría y tiene mucha nieve. Los ricos mandaban a sus criados. Los pobres se iban con casa y familia porque no tenían qué comer. Pagaban impuestos y vivían allí la mayor parte del año, así que seguían siendo vecinos. Habían apelado contra la ordenanza.",
+   "description_es": "Son los vecinos de una parte de las feligresías. Dicen que la sierra es fría y tiene mucha nieve. Los ricos mandaban a sus criados. Los pobres se iban con casa y familia porque no tenían qué comer. Pagaban impuestos y vivían allí la mayor parte del año, así que seguían siendo vecinos. Habían apelado contra la ordenanza.",
    "speaker": "lawyer",
    "places_affected": [
     {
      "place": "Somiedo (Asturias)"
     }
    ],
-   "date_kind": "within",
-   "groups": [
-    "COM.VAQUEIRO"
-   ]
+   "date_kind": "within"
   },
   "rev": {
    "title_es": "La Chancillería limita los pastos de Somiedo a quien viva allí según la ordenanza",
@@ -613,6 +598,26 @@
    "value": "mentioned",
    "date": "1548-07-06",
    "speaker": "judge"
+  },
+  {
+   "subject": "E-83c990cb0779",
+   "predicate": "other",
+   "source": "sal",
+   "page": "imagen 23",
+   "quote": "e los que eran pobres se yvan con sus casas e familias por no tener que comer",
+   "value": "Este pleito, sacado de un estudio de 1989 que no da la signatura, puede ser el de los puertos de Somiedo. Allí hay casi el mismo argumento, pero nadie llama vaqueiros a quienes lo dicen",
+   "date": "1538-03-01..1548-07-06",
+   "date_kind": "within",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 65,
+   "arguments": [
+    "+ el mismo argumento sobre los pobres que se van con familia y ganado",
+    "+ las mismas ordenanzas",
+    "- el estudio no da la signatura",
+    "- aquí nadie los llama vaqueiros"
+   ]
   }
  ],
  "corrections": [],
