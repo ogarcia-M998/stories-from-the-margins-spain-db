@@ -126,6 +126,14 @@ not_stated|no consta|"""),
 reaches_us=_v("""copied|copiado|The text itself is there
 retold|contado por otro|Somebody else reports it: "he said that…"
 not_stated|no consta|"""),
+discourse=_v("""legal|legal|Courts, and the making of general rules: laws, petitions to the Cortes, ordinances. A paper copied into a lawsuit too
+administrative|administrativo|The crown and its officers dealing with one case
+religious|religioso|Sermons, catechisms, letters and writings of the Church
+scholarly|erudito|Studies and treatises
+press|prensa y debate público|Press and public debate, pamphlets too
+literary|literario|Novels, tales, plays, poems, sketches
+oral|oral|Songs, sayings and tales passed on by word of mouth
+private|privado|Letters and papers not meant for others"""),
 argument_text_kind=_v("""petition|petición|
 claim|demanda|
 answer|contestación|
