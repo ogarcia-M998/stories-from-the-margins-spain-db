@@ -1,0 +1,952 @@
+{
+ "schema": 3,
+ "batch": "quincalleros-prensa-bautismo-1882-1909-01",
+ "study": "quinquis",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "quincalleros-prensa-bautismo-1882-1909-01/report.md"
+ ],
+ "sources": {
+  "db1890": {
+   "shelfmark": "Diario de Badajoz, año VIII, núm. 2978, 25 de octubre de 1890",
+   "type": "press",
+   "date": "1890-10-25",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=8562457&presentacion=pagina&posicion=2",
+   "method": "image"
+  },
+  "nd1906": {
+   "shelfmark": "Nuevo diario de Badajoz, año XV, núm. 4217, 7 de julio de 1906",
+   "type": "press",
+   "date": "1906-07-07",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=2032759&presentacion=pagina&posicion=2",
+   "method": "image"
+  },
+  "ne1909": {
+   "shelfmark": "Noticiero extremeño, año VI, núm. 1708, 19 de agosto de 1909",
+   "type": "press",
+   "date": "1909-08-19",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=8434454&presentacion=pagina&posicion=3",
+   "method": "image"
+  },
+  "jo1882": {
+   "shelfmark": "Parroquia de Nuestra Señora de la Asunción de Jorquera, Bautismos 1882-1890, partida núm. 33, bautismo de Esteban, 29 de mayo de 1882",
+   "type": "parish_entry",
+   "date": "1882-05-29",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DCS3-W89",
+   "method": "image",
+   "note": "FamilySearch, colección «Spain, Diocese of Albacete, Catholic Church Records, 1504-1979», imagen 15 de 219. Hace falta una cuenta gratuita para abrirla."
+  }
+ },
+ "persons": {
+  "fabian": {
+   "name": "Fabián Fernández Requejo",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Quinquillero de dieciocho años, vecino de Burguillos. Lo buscaba el juez de Aracena en octubre de 1889. Un año después la Guardia Civil lo detuvo en Mérida por un hurto.",
+   "life_story_es": "Era hijo de Pedro y de María Josefa, soltero, y vendía quincalla. En octubre de 1889 un anuncio del juzgado de Aracena lo llamaba, ya procesado. En octubre de 1890 la Guardia Civil lo detuvo en Mérida. Sospechaba que había robado el dinero de Francisco Mariani, que había dado allí dos o tres funciones con perros amaestrados. El periódico no dice si lo juzgaron ni cómo acabó.",
+   "id": "P-81ec68540809",
+   "note": "La Gaceta de 1889 y el diario de 1890 coinciden en el nombre con los dos apellidos, el oficio, la edad (18 años en los dos) y el pueblo (Burguillo en uno y Burguillos en el otro). Por eso los tomamos por la misma persona. Ningún papel lo dice."
+  },
+  "suero": {
+   "name": "Julián Suero Durán",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Vecino de Fregenal de la Sierra. En 1890 un diario de Badajoz dijo que parecía tener alguna parte en el hurto de Mérida por el que detuvieron a Fabián Fernández Requejo."
+  },
+  "mariani": {
+   "name": "Francisco Mariani",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Daba funciones con perros amaestrados. En octubre de 1890 le quitaron en Mérida el dinero que había ganado."
+  },
+  "felechon": {
+   "name": "José García Felechón",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Quinquillero ambulante, natural de Benamejí. En 1906 lo detuvieron en Aceuchal con Pedro Martínez Rueda, como sospechoso de un robo de caballerías.",
+   "life_story_es": "Era de Benamejí, en Córdoba, y vendía quincalla de un sitio a otro. A primeros de julio de 1906 lo detuvieron en Aceuchal junto a Pedro Martínez Rueda, de su mismo pueblo. Los tenían por presuntos autores de un robo de caballerías hecho el 23 de junio en la dehesa de la Jorilla, en Nogales. La noticia no dice en qué se fundaba la sospecha ni qué pasó después.",
+   "spellings": [
+    "José García Felechon"
+   ],
+   "note": "La primera letra del segundo apellido está mal impresa. Se lee F, no con total seguridad."
+  },
+  "rueda": {
+   "name": "Pedro Martínez Rueda",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Quinquillero ambulante, natural de Benamejí. En 1906 lo detuvieron en Aceuchal con José García Felechón, como sospechoso de un robo de caballerías.",
+   "life_story_es": "Era de Benamejí, en Córdoba, y vendía quincalla de un sitio a otro. A primeros de julio de 1906 lo detuvieron en Aceuchal junto a José García Felechón. Los tenían por presuntos autores de un robo de caballerías hecho el 23 de junio en la dehesa de la Jorilla, en Nogales. La noticia no dice en qué se fundaba la sospecha ni qué pasó después."
+  },
+  "ruiz": {
+   "name": "Juan Ruiz",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Quincallero de Abengibre, casado con Ana López, de Jorquera. En mayo de 1882 bautizaron en Jorquera a su hijo Esteban.",
+   "life_story_es": "Era de Abengibre, hijo de Juan Ruiz y de María Cruz, y tenía el oficio de quincallero. Se casó con Ana López, de Jorquera. El 27 de mayo de 1882 nació en Jorquera su hijo Esteban, que recibió el nombre del abuelo materno. Lo bautizaron dos días después. La madrina, Isidora Cebrián, era de Minglanilla, en Cuenca. La partida no dice dónde vivía la familia.",
+   "not_to_confuse_with": "su padre, que se llamaba también Juan Ruiz"
+  },
+  "ana": {
+   "name": "Ana López",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "De Jorquera, mujer del quincallero Juan Ruiz y madre de Esteban, bautizado en 1882.",
+   "spellings": [
+    "Ana Lopez"
+   ]
+  },
+  "esteban": {
+   "name": "Esteban",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Hijo del quincallero Juan Ruiz y de Ana López. Nació en Jorquera el 27 de mayo de 1882 y lo bautizaron el 29.",
+   "note": "La partida solo le da el nombre de Esteban. No le pone apellidos."
+  },
+  "ruiz-p": {
+   "name": "Juan Ruiz",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "De Abengibre, padre del quincallero Juan Ruiz y abuelo de Esteban.",
+   "not_to_confuse_with": "su hijo Juan Ruiz, quincallero"
+  },
+  "cruz": {
+   "name": "María Cruz",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "De Abengibre, madre del quincallero Juan Ruiz y abuela de Esteban.",
+   "spellings": [
+    "Maria Cruz"
+   ]
+  },
+  "lopez-e": {
+   "name": "Esteban López",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "De Jorquera, padre de Ana López y abuelo de Esteban.",
+   "spellings": [
+    "Esteban Lopez"
+   ]
+  },
+  "ibanez": {
+   "name": "Josefa Ibáñez",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "De Bormate, madre de Ana López y abuela de Esteban.",
+   "spellings": [
+    "Josefa Ybáñez"
+   ]
+  },
+  "cebrian": {
+   "name": "Isidora Cebrián",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "quinquis"
+   ],
+   "summary_es": "Soltera, natural de Minglanilla. En 1882 fue madrina en Jorquera de Esteban, hijo de un quincallero.",
+   "spellings": [
+    "Ysidora Cebrian"
+   ]
+  }
+ },
+ "collectives": {
+  "c-feria": {
+   "description_es": "Los quinquilleros que ponían puesto en la feria de Villalba de los Barros y pasaban después a la de La Parra, en agosto de 1909. La noticia no dice cuántos eran ni da nombres.",
+   "type": "trade",
+   "place": "Villalba de los Barros (Badajoz)",
+   "date": "1909-08-19",
+   "groups": [
+    "OCC.QUINCALLERO"
+   ],
+   "level": "main",
+   "source": "ne1909",
+   "page": "p. 3",
+   "speaker": "press",
+   "speaker_id": "Ricardo Romero Barroso"
+  }
+ },
+ "events": {
+  "e-merida": {
+   "title_es": "La Guardia Civil detiene en Mérida a un quinquillero de dieciocho años por un hurto",
+   "type": "PROSECUTION",
+   "subtype": "detención",
+   "date": "..1890-10-25",
+   "date_kind": "unknown",
+   "place": "Mérida (Badajoz)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "El puesto de Mérida detiene a Fabián Fernández Requejo. Sospecha que le quitó el dinero a Francisco Mariani, que había dado en la ciudad dos o tres funciones con perros amaestrados. El diario añade que parece tener alguna parte un vecino de Fregenal de la Sierra, Julián Suero Durán. No dice el día, la cantidad ni qué pasó después.",
+   "source": "db1890",
+   "page": "p. 2",
+   "quote": "por recaer fundadas sospechas sea autor de un hurto, llevado á cabo en dicha ciudad",
+   "offences": [
+    "theft"
+   ],
+   "groups": [
+    "OCC.QUINCALLERO"
+   ],
+   "note": "La fecha es la del periódico. La detención es de ese día o de los anteriores."
+  },
+  "e-jorilla": {
+   "title_es": "Roban unas caballerías en la dehesa de la Jorilla, en Nogales",
+   "type": "VIOLENCE",
+   "subtype": "robo de caballerías",
+   "date": "1906-06-23",
+   "place": "Nogales (Badajoz)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "background",
+   "description_es": "El robo fue en la dehesa de la Jorilla, del término de Nogales. La noticia no dice cuántas caballerías eran ni de quién.",
+   "source": "nd1906",
+   "page": "p. 2",
+   "quote": "robo de caballerías verificado el 23 de Junio último, en la dehesa de la Jorilla, del término de Nogales",
+   "offences": [
+    "robbery"
+   ]
+  },
+  "e-aceuchal": {
+   "title_es": "Detienen en Aceuchal a dos quinquilleros de Benamejí por un robo de caballerías",
+   "type": "PROSECUTION",
+   "subtype": "detención",
+   "date": "1906-06-23..1906-07-07",
+   "date_kind": "within",
+   "place": "Aceuchal (Badajoz)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Detienen a José García Felechón y a Pedro Martínez Rueda, quinquilleros ambulantes, como presuntos autores del robo del 23 de junio en Nogales. La noticia no dice quién los detuvo, qué pruebas había ni qué pasó después.",
+   "source": "nd1906",
+   "page": "p. 2",
+   "quote": "han sido detenidos los quinquilleros ambulantes José García Felechon y Pedro Martínez Rueda",
+   "offences": [
+    "robbery"
+   ],
+   "groups": [
+    "OCC.QUINCALLERO"
+   ]
+  },
+  "e-feria": {
+   "title_es": "Los quinquilleros pasan de la feria de Villalba de los Barros a la de La Parra",
+   "type": "EVERYDAY",
+   "subtype": "feria",
+   "date": "1909-08-19",
+   "date_kind": "published",
+   "place": "Villalba de los Barros (Badajoz)",
+   "place_role": "happened",
+   "places": [
+    {
+     "place": "La Parra (Badajoz)"
+    }
+   ],
+   "reality": "established",
+   "level": "main",
+   "description_es": "El corresponsal Ricardo Romero Barroso anuncia la feria de Villalba. Dice que dura dos días y medio, porque al tercero ya se marchan los quinquilleros, los turroneros y los demás puestos a la feria de La Parra, que es el día 24. Lo cuenta como algo que pasa siempre.",
+   "source": "ne1909",
+   "page": "p. 3",
+   "quote": "al tercero ya empiezan á salir los quinquilleros, turroneros y demás puestos, para otra que se celebra el 24 en el inmediato pueblo de La Parra",
+   "groups": [
+    "OCC.QUINCALLERO"
+   ],
+   "speaker": "press",
+   "speaker_id": "Ricardo Romero Barroso, corresponsal en Villalba de los Barros"
+  },
+  "e-bautismo": {
+   "title_es": "Bautizan en Jorquera a Esteban, hijo del quincallero Juan Ruiz",
+   "type": "EVERYDAY",
+   "subtype": "bautismo",
+   "date": "1882-05-29",
+   "place": "Jorquera (Albacete)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Lo bautiza el cura ecónomo Leandro Barberá Serrano. La madrina es Isidora Cebrián, soltera, natural de Minglanilla. Los testigos son los sacristanes Miguel Piqueras y José Atienzar.",
+   "source": "jo1882",
+   "page": "img. 15, página derecha, núm. 33",
+   "quote": "al que puse el nombre de Esteban, hijo legítimo de los consortes Juan Ruiz, quincallero, de Abengibre, y Ana Lopez, de Jorquera",
+   "groups": [
+    "OCC.QUINCALLERO"
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "fabian",
+   "predicate": "group",
+   "source": "db1890",
+   "page": "p. 2",
+   "quote": "un sujeto de profesión quinquillero, de 18 años de edad",
+   "value": "OCC.QUINCALLERO",
+   "term": "quinquillero",
+   "date": "1890-10-25",
+   "speaker": "press",
+   "modality": "alleged",
+   "stance": "affirms"
+  },
+  {
+   "subject": "fabian",
+   "predicate": "occupation",
+   "source": "db1890",
+   "page": "p. 2",
+   "quote": "un sujeto de profesión quinquillero, de 18 años de edad",
+   "value": "quinquillero",
+   "term": "de profesión quinquillero",
+   "date": "1890-10-25"
+  },
+  {
+   "subject": "fabian",
+   "predicate": "age",
+   "source": "db1890",
+   "page": "p. 2",
+   "quote": "un sujeto de profesión quinquillero, de 18 años de edad",
+   "value": "18",
+   "date": "1890-10-25"
+  },
+  {
+   "subject": "fabian",
+   "predicate": "vecino_of",
+   "source": "db1890",
+   "page": "p. 2",
+   "quote": "vecino de Burguillos",
+   "value": "Burguillos",
+   "date": "1890-10-25",
+   "note": "El periódico no dice cuál de los pueblos llamados Burguillos es. Hay uno en Badajoz (Burguillos del Cerro) y otro en Sevilla."
+  },
+  {
+   "subject": "fabian",
+   "predicate": "takes_part_in",
+   "source": "db1890",
+   "page": "p. 2",
+   "quote": "por recaer fundadas sospechas sea autor de un hurto",
+   "value": "accused",
+   "object": "e-merida",
+   "date": "..1890-10-25",
+   "decided_by": "Guardia Civil del puesto de Mérida",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "hurto"
+    }
+   ],
+   "modality": "charged"
+  },
+  {
+   "subject": "fabian",
+   "predicate": "was_in",
+   "source": "db1890",
+   "page": "p. 2",
+   "quote": "La guardia civil del puesto de Mérida ha detenido á un sujeto",
+   "value": "Mérida (Badajoz)",
+   "date": "..1890-10-25",
+   "presence": "present"
+  },
+  {
+   "subject": "suero",
+   "predicate": "takes_part_in",
+   "source": "db1890",
+   "page": "p. 2",
+   "quote": "Parece ser que en el citado hurto tiene alguna participación un vecino de Fregenal de la Sierra, llamado Julián Suero Durán",
+   "value": "accused",
+   "object": "e-merida",
+   "date": "..1890-10-25",
+   "speaker": "press",
+   "modality": "alleged",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "hurto"
+    }
+   ],
+   "note": "No consta que lo detuvieran."
+  },
+  {
+   "subject": "suero",
+   "predicate": "vecino_of",
+   "source": "db1890",
+   "page": "p. 2",
+   "quote": "un vecino de Fregenal de la Sierra, llamado Julián Suero Durán",
+   "value": "Fregenal de la Sierra (Badajoz)",
+   "date": "1890-10-25"
+  },
+  {
+   "subject": "mariani",
+   "predicate": "takes_part_in",
+   "source": "db1890",
+   "page": "p. 2",
+   "quote": "cuyos fondos son los que le fueron cogidos",
+   "value": "victim",
+   "object": "e-merida",
+   "date": "..1890-10-25",
+   "harms": [
+    {
+     "code": "dispossession",
+     "words": "cuyos fondos son los que le fueron cogidos"
+    }
+   ]
+  },
+  {
+   "subject": "mariani",
+   "predicate": "occupation",
+   "source": "db1890",
+   "page": "p. 2",
+   "quote": "había dado dos ó tres funciones con unos perros amaestrados",
+   "value": "daba funciones con perros amaestrados",
+   "term": "funciones con unos perros amaestrados",
+   "date": "..1890-10-25"
+  },
+  {
+   "subject": "mariani",
+   "predicate": "was_in",
+   "source": "db1890",
+   "page": "p. 2",
+   "quote": "accidentalmente había dado dos ó tres funciones",
+   "value": "Mérida (Badajoz)",
+   "date": "..1890-10-25",
+   "presence": "present"
+  },
+  {
+   "subject": "felechon",
+   "predicate": "group",
+   "source": "nd1906",
+   "page": "p. 2",
+   "quote": "los quinquilleros ambulantes José García Felechon y Pedro Martínez Rueda",
+   "value": "OCC.QUINCALLERO",
+   "term": "quinquilleros ambulantes",
+   "date": "1906-07-07",
+   "speaker": "press",
+   "modality": "alleged",
+   "stance": "affirms"
+  },
+  {
+   "subject": "felechon",
+   "predicate": "occupation",
+   "source": "nd1906",
+   "page": "p. 2",
+   "quote": "los quinquilleros ambulantes José García Felechon y Pedro Martínez Rueda",
+   "value": "quinquillero ambulante",
+   "term": "quinquilleros ambulantes",
+   "date": "1906-07-07"
+  },
+  {
+   "subject": "felechon",
+   "predicate": "native_of",
+   "source": "nd1906",
+   "page": "p. 2",
+   "quote": "naturales de Benamegí (Córdoba)",
+   "value": "Benamejí (Córdoba)",
+   "place_words": "Benamegí (Córdoba)"
+  },
+  {
+   "subject": "felechon",
+   "predicate": "takes_part_in",
+   "source": "nd1906",
+   "page": "p. 2",
+   "quote": "como presuntos autores del robo de caballerías",
+   "value": "accused",
+   "object": "e-aceuchal",
+   "date": "1906-06-23..1906-07-07",
+   "date_kind": "within",
+   "offences": [
+    {
+     "code": "robbery",
+     "words": "robo de caballerías"
+    }
+   ],
+   "modality": "charged"
+  },
+  {
+   "subject": "felechon",
+   "predicate": "was_in",
+   "source": "nd1906",
+   "page": "p. 2",
+   "quote": "En el pueblo de Aceuchal han sido detenidos",
+   "value": "Aceuchal (Badajoz)",
+   "date": "1906-06-23..1906-07-07",
+   "date_kind": "within",
+   "presence": "present"
+  },
+  {
+   "subject": "rueda",
+   "predicate": "group",
+   "source": "nd1906",
+   "page": "p. 2",
+   "quote": "los quinquilleros ambulantes José García Felechon y Pedro Martínez Rueda",
+   "value": "OCC.QUINCALLERO",
+   "term": "quinquilleros ambulantes",
+   "date": "1906-07-07",
+   "speaker": "press",
+   "modality": "alleged",
+   "stance": "affirms"
+  },
+  {
+   "subject": "rueda",
+   "predicate": "occupation",
+   "source": "nd1906",
+   "page": "p. 2",
+   "quote": "los quinquilleros ambulantes José García Felechon y Pedro Martínez Rueda",
+   "value": "quinquillero ambulante",
+   "term": "quinquilleros ambulantes",
+   "date": "1906-07-07"
+  },
+  {
+   "subject": "rueda",
+   "predicate": "native_of",
+   "source": "nd1906",
+   "page": "p. 2",
+   "quote": "naturales de Benamegí (Córdoba)",
+   "value": "Benamejí (Córdoba)",
+   "place_words": "Benamegí (Córdoba)"
+  },
+  {
+   "subject": "rueda",
+   "predicate": "takes_part_in",
+   "source": "nd1906",
+   "page": "p. 2",
+   "quote": "como presuntos autores del robo de caballerías",
+   "value": "accused",
+   "object": "e-aceuchal",
+   "date": "1906-06-23..1906-07-07",
+   "date_kind": "within",
+   "offences": [
+    {
+     "code": "robbery",
+     "words": "robo de caballerías"
+    }
+   ],
+   "modality": "charged"
+  },
+  {
+   "subject": "rueda",
+   "predicate": "was_in",
+   "source": "nd1906",
+   "page": "p. 2",
+   "quote": "En el pueblo de Aceuchal han sido detenidos",
+   "value": "Aceuchal (Badajoz)",
+   "date": "1906-06-23..1906-07-07",
+   "date_kind": "within",
+   "presence": "present"
+  },
+  {
+   "subject": "e-aceuchal",
+   "predicate": "follows",
+   "source": "nd1906",
+   "page": "p. 2",
+   "object": "e-jorilla"
+  },
+  {
+   "subject": "felechon",
+   "predicate": "tied_to",
+   "source": "nd1906",
+   "page": "p. 2",
+   "quote": "los quinquilleros ambulantes José García Felechon y Pedro Martínez Rueda",
+   "object": "rueda",
+   "value": "Los detuvieron juntos y eran del mismo pueblo",
+   "date": "1906-06-23..1906-07-07",
+   "date_kind": "within"
+  },
+  {
+   "subject": "c-feria",
+   "predicate": "custom",
+   "source": "ne1909",
+   "page": "p. 3",
+   "quote": "al tercero ya empiezan á salir los quinquilleros, turroneros y demás puestos, para otra que se celebra el 24",
+   "value": "Iban de feria en feria: dejaban la de Villalba al tercer día para llegar a la de La Parra, el 24 de agosto",
+   "date": "1909-08-19",
+   "speaker": "press",
+   "modality": "recorded"
+  },
+  {
+   "subject": "c-feria",
+   "predicate": "takes_part_in",
+   "source": "ne1909",
+   "page": "p. 3",
+   "value": "mentioned",
+   "object": "e-feria",
+   "date": "1909-08-19"
+  },
+  {
+   "subject": "ruiz",
+   "predicate": "group",
+   "source": "jo1882",
+   "page": "img. 15, página derecha, núm. 33",
+   "quote": "Juan Ruiz, quincallero, de Abengibre",
+   "value": "OCC.QUINCALLERO",
+   "term": "quincallero",
+   "date": "1882-05-29",
+   "speaker": "clergy",
+   "speaker_id": "Leandro Barberá Serrano, cura ecónomo",
+   "modality": "recorded",
+   "stance": "affirms"
+  },
+  {
+   "subject": "ruiz",
+   "predicate": "occupation",
+   "source": "jo1882",
+   "page": "img. 15, página derecha, núm. 33",
+   "quote": "Juan Ruiz, quincallero, de Abengibre",
+   "value": "quincallero",
+   "term": "quincallero",
+   "date": "1882-05-29"
+  },
+  {
+   "subject": "ruiz",
+   "predicate": "native_of",
+   "source": "jo1882",
+   "page": "img. 15, página derecha, núm. 33",
+   "quote": "Juan Ruiz, quincallero, de Abengibre",
+   "value": "Abengibre (Albacete)",
+   "modality": "deduced",
+   "note": "La partida dice solo «de». Puede ser el lugar donde nació o donde vivía."
+  },
+  {
+   "subject": "ana",
+   "predicate": "native_of",
+   "source": "jo1882",
+   "page": "img. 15, página derecha, núm. 33",
+   "quote": "Ana Lopez, de Jorquera",
+   "value": "Jorquera (Albacete)",
+   "modality": "deduced",
+   "note": "La partida dice solo «de». Puede ser el lugar donde nació o donde vivía."
+  },
+  {
+   "subject": "ruiz-p",
+   "predicate": "native_of",
+   "source": "jo1882",
+   "page": "img. 15, página derecha, núm. 33",
+   "quote": "Abuelos paternos Juan Ruiz y Maria Cruz, de Abengibre",
+   "value": "Abengibre (Albacete)",
+   "modality": "deduced",
+   "note": "La partida dice solo «de». Puede ser el lugar donde nació o donde vivía."
+  },
+  {
+   "subject": "cruz",
+   "predicate": "native_of",
+   "source": "jo1882",
+   "page": "img. 15, página derecha, núm. 33",
+   "quote": "Abuelos paternos Juan Ruiz y Maria Cruz, de Abengibre",
+   "value": "Abengibre (Albacete)",
+   "modality": "deduced",
+   "note": "La partida dice solo «de». Puede ser el lugar donde nació o donde vivía."
+  },
+  {
+   "subject": "lopez-e",
+   "predicate": "native_of",
+   "source": "jo1882",
+   "page": "img. 15, página derecha, núm. 33",
+   "quote": "Maternos Esteban Lopez, de Jorquera y Josefa Ybáñez, de Bormate",
+   "value": "Jorquera (Albacete)",
+   "modality": "deduced",
+   "note": "La partida dice solo «de». Puede ser el lugar donde nació o donde vivía."
+  },
+  {
+   "subject": "ibanez",
+   "predicate": "native_of",
+   "source": "jo1882",
+   "page": "img. 15, página derecha, núm. 33",
+   "quote": "Maternos Esteban Lopez, de Jorquera y Josefa Ybáñez, de Bormate",
+   "value": "Bormate",
+   "modality": "deduced",
+   "note": "La partida dice solo «de». Puede ser el lugar donde nació o donde vivía."
+  },
+  {
+   "subject": "cebrian",
+   "predicate": "native_of",
+   "source": "jo1882",
+   "page": "img. 15, página derecha, núm. 33",
+   "quote": "Fué su madrina Ysidora Cebrian, soltera, natural de Minglanilla",
+   "value": "Minglanilla (Cuenca)"
+  },
+  {
+   "subject": "cebrian",
+   "predicate": "marital_status",
+   "source": "jo1882",
+   "page": "img. 15, página derecha, núm. 33",
+   "quote": "Fué su madrina Ysidora Cebrian, soltera, natural de Minglanilla",
+   "value": "soltera",
+   "date": "1882-05-29"
+  },
+  {
+   "subject": "ruiz",
+   "predicate": "spouse_of",
+   "source": "jo1882",
+   "page": "img. 15, página derecha, núm. 33",
+   "quote": "hijo legítimo de los consortes Juan Ruiz, quincallero, de Abengibre, y Ana Lopez, de Jorquera",
+   "object": "ana",
+   "date": "1882-05-29",
+   "basis": "written"
+  },
+  {
+   "subject": "ruiz",
+   "predicate": "father_of",
+   "source": "jo1882",
+   "page": "img. 15, página derecha, núm. 33",
+   "quote": "hijo legítimo de los consortes Juan Ruiz, quincallero, de Abengibre, y Ana Lopez, de Jorquera",
+   "object": "esteban",
+   "basis": "written"
+  },
+  {
+   "subject": "ana",
+   "predicate": "mother_of",
+   "source": "jo1882",
+   "page": "img. 15, página derecha, núm. 33",
+   "quote": "hijo legítimo de los consortes Juan Ruiz, quincallero, de Abengibre, y Ana Lopez, de Jorquera",
+   "object": "esteban",
+   "basis": "written"
+  },
+  {
+   "subject": "ruiz-p",
+   "predicate": "father_of",
+   "source": "jo1882",
+   "page": "img. 15, página derecha, núm. 33",
+   "quote": "Abuelos paternos Juan Ruiz y Maria Cruz, de Abengibre",
+   "object": "ruiz",
+   "basis": "written"
+  },
+  {
+   "subject": "cruz",
+   "predicate": "mother_of",
+   "source": "jo1882",
+   "page": "img. 15, página derecha, núm. 33",
+   "quote": "Abuelos paternos Juan Ruiz y Maria Cruz, de Abengibre",
+   "object": "ruiz",
+   "basis": "written"
+  },
+  {
+   "subject": "lopez-e",
+   "predicate": "father_of",
+   "source": "jo1882",
+   "page": "img. 15, página derecha, núm. 33",
+   "quote": "Maternos Esteban Lopez, de Jorquera y Josefa Ybáñez, de Bormate",
+   "object": "ana",
+   "basis": "written"
+  },
+  {
+   "subject": "ibanez",
+   "predicate": "mother_of",
+   "source": "jo1882",
+   "page": "img. 15, página derecha, núm. 33",
+   "quote": "Maternos Esteban Lopez, de Jorquera y Josefa Ybáñez, de Bormate",
+   "object": "ana",
+   "basis": "written"
+  },
+  {
+   "subject": "cebrian",
+   "predicate": "godparent_of",
+   "source": "jo1882",
+   "page": "img. 15, página derecha, núm. 33",
+   "quote": "Fué su madrina Ysidora Cebrian, soltera, natural de Minglanilla",
+   "object": "esteban",
+   "date": "1882-05-29",
+   "basis": "written"
+  },
+  {
+   "subject": "esteban",
+   "predicate": "birth",
+   "source": "jo1882",
+   "page": "img. 15, página derecha, núm. 33",
+   "quote": "nació en éste pueblo, el dia veinte y siete del mismo mes, á las cinco de la tarde",
+   "value": "Nació a las cinco de la tarde",
+   "date": "1882-05-27",
+   "place": "Jorquera (Albacete)"
+  },
+  {
+   "subject": "esteban",
+   "predicate": "baptism",
+   "source": "jo1882",
+   "page": "img. 15, página derecha, núm. 33",
+   "quote": "al que puse el nombre de Esteban",
+   "date": "1882-05-29",
+   "place": "Jorquera (Albacete)"
+  },
+  {
+   "subject": "esteban",
+   "predicate": "takes_part_in",
+   "source": "jo1882",
+   "page": "img. 15, página derecha, núm. 33",
+   "value": "mentioned",
+   "object": "e-bautismo",
+   "date": "1882-05-29"
+  },
+  {
+   "subject": "ruiz",
+   "predicate": "takes_part_in",
+   "source": "jo1882",
+   "page": "img. 15, página derecha, núm. 33",
+   "value": "mentioned",
+   "object": "e-bautismo",
+   "date": "1882-05-29"
+  },
+  {
+   "subject": "ana",
+   "predicate": "takes_part_in",
+   "source": "jo1882",
+   "page": "img. 15, página derecha, núm. 33",
+   "value": "mentioned",
+   "object": "e-bautismo",
+   "date": "1882-05-29"
+  },
+  {
+   "subject": "cebrian",
+   "predicate": "takes_part_in",
+   "source": "jo1882",
+   "page": "img. 15, página derecha, núm. 33",
+   "value": "witness",
+   "object": "e-bautismo",
+   "date": "1882-05-29",
+   "note": "Como madrina."
+  }
+ ],
+ "passages": [
+  {
+   "key": "t-db1890",
+   "source": "db1890",
+   "page": "p. 2",
+   "text": "La guardia civil del puesto de Mérida ha detenido á un sujeto de profesión quinquillero, de 18 años de edad, llamado Fabián Fernández Requejo, vecino de Burguillos por recaer fundadas sospechas sea autor de un hurto, llevado á cabo en dicha ciudad, á D. Francisco Mariani, que accidentalmente había dado dos ó tres funciones con unos perros amaestrados, y cuyos fondos son los que le fueron cogidos. Parece ser que en el citado hurto tiene alguna participación un vecino de Fregenal de la Sierra, llamado Julián Suero Durán.",
+   "words_by": "document",
+   "read_from": "image"
+  },
+  {
+   "key": "t-nd1906",
+   "source": "nd1906",
+   "page": "p. 2",
+   "text": "En el pueblo de Aceuchal han sido detenidos los quinquilleros ambulantes José García Felechon y Pedro Martínez Rueda, naturales de Benamegí (Córdoba) como presuntos autores del robo de caballerías verificado el 23 de Junio último, en la dehesa de la Jorilla, del término de Nogales.",
+   "words_by": "document",
+   "read_from": "image"
+  },
+  {
+   "key": "t-ne1909",
+   "source": "ne1909",
+   "page": "p. 3",
+   "text": "Se aproxima la feria de esta villa, para la que hay ya contratada una compañía de zarzuela y la música de Santa Marta. Más bien que feria de negocio puede decirse que es una velada que dura dos días y medio, porque al tercero ya empiezan á salir los quinquilleros, turroneros y demás puestos, para otra que se celebra el 24 en el inmediato pueblo de La Parra.",
+   "words_by": "document",
+   "read_from": "image"
+  },
+  {
+   "key": "t-jo1882",
+   "source": "jo1882",
+   "page": "img. 15, página derecha, núm. 33",
+   "text": "En la Yglesia Parroquial de N.ª Sra. de la Asuncion de la Villa de Jorquera, prov.ª de Albacete, Diócesis de Cartagena, á veinte y nueve de Mayo de mil ochocientos ochenta y dos; yo D.n Leandro Barberá Serrano, Pbro., Cura Ecónomo de la misma, bauticé solemnemente y crismé é hice los demas exorcismos á un niño que nació en éste pueblo, el dia veinte y siete del mismo mes, á las cinco de la tarde, al que puse el nombre de Esteban, hijo legítimo de los consortes Juan Ruiz, quincallero, de Abengibre, y Ana Lopez, de Jorquera. Abuelos paternos Juan Ruiz y Maria Cruz, de Abengibre. Maternos Esteban Lopez, de Jorquera y Josefa Ybáñez, de Bormate. Fué su madrina Ysidora Cebrian, soltera, natural de Minglanilla, á la que advertí el parentesco espiritual y demas obligaciones que contrajo, ante los testigos Miguel Piqueras y José Atienzar, sacristanes, lo que anoto y firmo fecha ut supra. Leandro Barberá.",
+   "words_by": "document",
+   "read_from": "image"
+  }
+ ],
+ "readings": [
+  {
+   "source": "db1890",
+   "images_read": "la noticia entera, en la p. 2",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-26",
+   "report": "quincalleros-prensa-bautismo-1882-1909-01/report.md"
+  },
+  {
+   "source": "nd1906",
+   "images_read": "la noticia entera, en la p. 2",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-26",
+   "report": "quincalleros-prensa-bautismo-1882-1909-01/report.md"
+  },
+  {
+   "source": "ne1909",
+   "images_read": "los dos primeros párrafos y parte del tercero de la carta de Villalba de los Barros, en la p. 3; el final, solo en el texto automático",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-26",
+   "report": "quincalleros-prensa-bautismo-1882-1909-01/report.md"
+  },
+  {
+   "source": "jo1882",
+   "images_read": "la partida núm. 33, entera, en la imagen 15",
+   "images_not_read": "las otras partidas de la imagen y las otras 218 imágenes del libro",
+   "reader": "ai_model",
+   "read_on": "2026-12-26",
+   "report": "quincalleros-prensa-bautismo-1882-1909-01/report.md"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Fabián Fernández Requejo, apodado Zorro, de oficio minero, citado como denunciado en un juicio de faltas por amenazas con arma blanca. Boletín oficial de la provincia de Córdoba, núm. 169 (20-7-1903), p. 3, y núm. 195 (19-8-1903), p. 3, rutas 8053766 y 8053792",
+   "date": "1903",
+   "seen_in": "Buscador de la Biblioteca Virtual de Prensa Histórica, solo el fragmento de la lista de resultados",
+   "place": "Pozoblanco (Córdoba)",
+   "note": "Coincide el nombre completo, pero el oficio es otro y nada dice que sea el quinquillero detenido en Mérida en 1890."
+  },
+  {
+   "what": "Fabián Fernández Requejo riñe con Javier Sánchez García en Peñarroya. El defensor de Córdoba, núm. 1285 (18-1-1904), p. 2, ruta 5001199",
+   "date": "1904-01",
+   "seen_in": "Buscador de la Biblioteca Virtual de Prensa Histórica, solo el fragmento de la lista de resultados",
+   "place": "Peñarroya (Córdoba)",
+   "note": "Coincide el nombre completo, pero el oficio es otro y nada dice que sea el quinquillero detenido en Mérida en 1890."
+  },
+  {
+   "what": "Fabián Fernández Requejo, nombrado en una noticia sobre Fuente Obejuna. Diario de Córdoba, núm. 16767 (19-12-1905), p. 2, ruta 4042252",
+   "date": "1905-12-19",
+   "seen_in": "Buscador de la Biblioteca Virtual de Prensa Histórica, solo el fragmento de la lista de resultados",
+   "place": "Fuente Obejuna (Córdoba)",
+   "note": "Coincide el nombre completo, pero el oficio es otro y nada dice que sea el quinquillero detenido en Mérida en 1890."
+  },
+  {
+   "what": "Fabián Fernández Requejo, nombrado en una noticia sobre una banca de juego. El defensor de Córdoba, núm. 5684 (12-4-1918), p. 3, ruta 5006525",
+   "date": "1918-04-12",
+   "seen_in": "Buscador de la Biblioteca Virtual de Prensa Histórica, solo el fragmento de la lista de resultados",
+   "note": "Coincide el nombre completo, pero el oficio es otro y nada dice que sea el quinquillero detenido en Mérida en 1890."
+  },
+  {
+   "what": "Fabián Fernández Requejo, apodado Zorrito, nombrado junto a Justo Fernández Requejo. El Liberal de Sevilla, núm. 9144 (9-1-1926), ruta 460010",
+   "date": "1926-01-09",
+   "seen_in": "Buscador de la Biblioteca Virtual de Prensa Histórica, solo el fragmento de la lista de resultados",
+   "note": "Coincide el nombre completo. El apodo se parece al de Pozoblanco en 1903. No consta que sea el quinquillero de 1890."
+  },
+  {
+   "what": "Fabián Fernández Requejo, llamado a declarar en un sumario por hurto. Boletín oficial de la provincia de Córdoba, núm. 99 (26-4-1929), p. 4, ruta 8061748",
+   "date": "1929-04-26",
+   "seen_in": "Buscador de la Biblioteca Virtual de Prensa Histórica, solo el fragmento de la lista de resultados",
+   "note": "Coincide el nombre completo, pero el oficio es otro y nada dice que sea el quinquillero detenido en Mérida en 1890."
+  },
+  {
+   "what": "Caballerías que se suponen robadas por unos quinquilleros, con sus señas. Boletín Oficial de la Provincia de Guadalajara, núm. 103 (28-8-1901), p. 7, ruta 4031187",
+   "date": "1901-08",
+   "seen_in": "Buscador de la Biblioteca Virtual de Prensa Histórica, solo el fragmento de la lista de resultados",
+   "note": "No se ha leído la página."
+  }
+ ],
+ "notes": "Tres noticias de prensa de Badajoz y una partida de bautismo de Jorquera, leídas sobre la imagen."
+}
