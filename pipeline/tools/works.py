@@ -8,6 +8,13 @@ KIND={'works':('works','WK'),'editions':('work_editions','WE'),'passages':('work
 # field of the file -> (column, table of the file where its key is looked for)
 ONE={'work':('work_id','works'),'edition':('edition_id','editions'),'passage':('passage_id','passages'),'speaker':('speaker_id','characters')}
 MANY={'by':('by_ids','characters'),'to':('to_ids','characters'),'about':('about_ids','characters'),'passages':('passage_ids','passages')}
+def corrections(base):
+    """What a file says that it changed, for the table of corrections: about = the identifier of the record"""
+    L=[]; t=lambda v:v if v is None or isinstance(v,str) else json.dumps(v,ensure_ascii=False)
+    for p in sorted(glob.glob(os.path.join(base,'works','*.json'))):
+        j=json.load(open(p,encoding='utf-8'))
+        L+=[dict(about=hid(KIND[c['table']][1],j['batch'],c['table'],c['record']),what=c['field'],before=t(c.get('before')),after=t(c.get('after')),cause=c.get('cause') or 'misreading',reason=c['reason_es'],corrected_on=c['on'],batch=j['batch']) for c in j.get('corrections') or []]
+    return L
 def rows(base,today):
     """-> (the six tables, errors). today turns the identifier of a person, an event, a source, a collective or a place into the one of today, or None"""
     T={t:[] for t,_ in KIND.values()}; E=[]

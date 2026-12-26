@@ -10,6 +10,7 @@ def C(**k): return lambda d:d['claims'].append(dict(dict(source='s1',page='f. 2'
 def R_(**k): return lambda d:d.update(rules_invoked=[dict(dict(source='s1',claim=None,rule='Pragmática de 1609',given_as='named_only',rule_read='not_read',invoked_by='judge'),**k)])
 def B_(**k): return lambda d:d.update(group_bases=[dict(dict(source='s1',claim='c1',group='COM.GITANO',basis='way_of_life',words='vive como los de su nación',told='stated',use='defines',speaker='judge',sure=3),**k)])
 def K_(**k): return lambda d:d.update(group_consequences=[dict(dict(source='s1',claim='c1',group='COM.GITANO',direction='worsens',words='vive como los de su nación',told='stated',stance='asserted',speaker='judge',sure=3),**k)])
+def A_(**k): return lambda d:d.update(group_attributes=[dict(dict(source='s1',claim='c1',group='COM.GITANO',what_es='roban',what_en='they steal',words='vive como los de su nación',told='stated',stance='affirmed',speaker='judge',sure=3),**k)])
 def Q_(**k): return lambda d:d.update(searches=[dict(dict(id='prueba',question='x',where_searched='x',period='1600..1650',chosen_by='sequence',unit='image',units_total=10,units_read=5,status='partial'),**k)])
 def V_(**k): return lambda d:d.update(readings=[dict(dict(source='s1'),**k)])
 def E(**k): return lambda d:d['events']['e'].update(k)
@@ -99,6 +100,8 @@ BAD=[
 ('undone, and not what',K_(stance='undone')),
 ('it undoes what is not there',K_(stance='undone',undoes='zz')),
 ('a consequence without a name',K_(group=None)),
+('a trait denied, and not of whom',A_(stance='denied')),
+('a trait that the name says',A_(told='in_the_name',group_named='x')),
 ('a search by word without words',Q_(chosen_by='word')),
 ('a search that does not say how much was read',Q_(units_read=None)),
 ('more read than there is',Q_(units_read=11)),

@@ -111,6 +111,8 @@ Ties between people carry a `basis`. *Written* means that a source states the ti
 
 **What a speaker says must follow from the name** goes in `group_consequences`. The view `v_basis_name_consequence` joins ground, name and consequence, and says in `tied_by` whether the document ties them or only we do.
 
+**What a speaker says of those who bear the name** goes in `group_attributes`: a trait or a deed, affirmed, denied, mocked or reported. The view `v_group_attributes` puts the documents and the literary works side by side, each with its level. The view `v_denials` keeps four denials apart: of the name, of the ground, of a trait and of the treatment.
+
 **A rule that somebody invokes** goes in `rules_invoked`: which rule, what it orders as that speaker tells it, whether the document copies, summarises or only names it, and whether we have read the rule itself. It is not proof that the rule existed or said so.
 
 A document may call somebody a slave or a vaquero, and it may also argue: this woman was born free, those men pay their taxes. Four tables keep those reasons apart from what happened and from what people were called. `argument_texts` holds each occasion on which somebody speaks. `arguments` holds each reason, with its exact words. `argument_links` says which one answers, settles or repeats which other. `argument_readings` holds what a reader thinks an argument does, with what speaks against it and whether a person has accepted it.

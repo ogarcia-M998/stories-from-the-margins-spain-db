@@ -8,7 +8,7 @@
 | Se niega | Ejemplo | Dónde va |
 |---|---|---|
 | El nombre | «no hera xitano sino castellano» (1595) | `stance: denies` en la afirmación de grupo |
-| Un rasgo pegado al nombre | «No todas somos malas» (La gitanilla) | no es una negación del nombre |
+| Un rasgo pegado al nombre | «No todas somos malas» (La gitanilla) | `group_attributes`, `stance: denied` |
 | Lo que se seguiría de él | «en caso negado que fuera xitano, no por esso abia de ser castigado» (1595) | `group_consequences`, `stance: contested` |
 
 ## Qué se miró
