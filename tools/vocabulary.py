@@ -182,14 +182,6 @@ collected|obras reunidas|In collected works
 facsimile|facsímil|A facsimile
 modern|moderna|A modern edition
 unknown|no se sabe|Not known"""),
-discourse=_v("""legal|jurídico|Courts, and the making of general rules
-administrative|administrativo|The crown and its officers dealing with one case
-religious|religioso|Sermons, catechisms, church writing
-scholarly|erudito|Studies and treatises
-press|prensa|Press and public debate, pamphlets too
-literary|literario|Novels, tales, plays, poems, sketches
-oral|oral|Songs, sayings and tales passed on by word of mouth
-private|privado|Letters and papers not meant for others"""),
 character_kind=_v("""fictional|inventado|Invented by the work
 real_person_in_fiction|persona real en una ficción|Somebody who existed, as the work imagines them
 unclear|no está claro|The work does not let us know"""),
