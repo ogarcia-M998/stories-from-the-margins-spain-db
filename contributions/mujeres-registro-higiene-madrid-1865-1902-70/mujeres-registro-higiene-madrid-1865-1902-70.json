@@ -1,0 +1,873 @@
+{
+ "schema": 3,
+ "batch": "mujeres-registro-higiene-madrid-1865-1902-70",
+ "study": "medicine",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "mujeres-registro-higiene-madrid-1865-1902-70/report.md"
+ ],
+ "sources": {
+  "h": {
+   "shelfmark": "Philiph Hauser, Madrid bajo el punto de vista médico-social, tomo II, Madrid, 1902",
+   "title": "Madrid bajo el punto de vista médico-social. Segunda parte",
+   "type": "book",
+   "date": "1902",
+   "url": "https://archive.org/details/b21358898",
+   "method": "ocr"
+  }
+ },
+ "persons": {
+  "hau": {
+   "name": "Philiph Hauser",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Médico de Madrid. En 1902 escribió que había que acabar con el registro de mujeres que vivían de la prostitución, porque no servía y hacía daño."
+  },
+  "esl": {
+   "name": "Rafael G. Eslava",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Jefe de la oficina de la policía de Madrid que apuntaba a las mujeres que vivían de la prostitución. En 1900 publicó un libro con sus datos."
+  }
+ },
+ "collectives": {
+  "reg": {
+   "description_es": "Mujeres que la policía de Madrid tenía apuntadas en el registro de «prostitutas», 1899-1902",
+   "type": "people_named_together",
+   "place": "Madrid",
+   "source": "h",
+   "page": "p. 140",
+   "sex": "female"
+  },
+  "cla": {
+   "description_es": "Mujeres de Madrid detenidas por sospecha de vivir de la prostitución sin estar en el registro, 1902",
+   "type": "people_named_together",
+   "place": "Madrid",
+   "source": "h",
+   "page": "p. 151",
+   "sex": "female"
+  },
+  "cas": {
+   "description_es": "Mujeres casadas que pedían entrar en el hospital de San Juan de Dios de Madrid, 1900",
+   "type": "people_named_together",
+   "place": "Madrid",
+   "source": "h",
+   "page": "p. 148",
+   "sex": "female"
+  },
+  "ofi": {
+   "description_es": "Sección de Higiene especial de Madrid, la oficina que apuntaba a las mujeres que vivían de la prostitución",
+   "type": "office",
+   "place": "Madrid",
+   "source": "h",
+   "page": "p. 134"
+  },
+  "hos": {
+   "description_es": "Hospital de San Juan de Dios de Madrid",
+   "type": "hospital",
+   "place": "Madrid",
+   "source": "h",
+   "page": "pp. 151-152"
+  },
+  "mod": {
+   "description_es": "Modistas de Madrid, 1902",
+   "type": "trade",
+   "place": "Madrid",
+   "source": "h",
+   "page": "p. 143",
+   "sex": "female"
+  },
+  "vec": {
+   "description_es": "Familias pobres de las casas de vecindad de Madrid, 1902",
+   "type": "people_named_together",
+   "place": "Madrid",
+   "source": "h",
+   "page": "p. 143"
+  }
+ },
+ "events": {
+  "r65": {
+   "title_es": "El gobierno obliga a pasar una revisión médica a las mujeres que viven de la prostitución en Madrid",
+   "type": "RULE",
+   "date": "1865-11-05",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Fue después de una epidemia de cólera. Hasta ese año no había ninguna norma. Un médico podía mandar a la policía que detuviera a las mujeres sin inscribir.",
+   "source": "h",
+   "page": "pp. 133-134",
+   "speaker": "physician",
+   "groups": [
+    "OCC.SEX_SELLER"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "register",
+     "basis": "text",
+     "group_code": "OCC.SEX_SELLER",
+     "scope_ordered": "locality"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Madrid"
+    }
+   ]
+  },
+  "r77": {
+   "title_es": "Las mujeres que viven de la prostitución en Madrid tienen que llevar una libreta y pasar dos revisiones por semana",
+   "type": "RULE",
+   "date": "1877-07-31",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Pagaban un impuesto cada mes. No podían ir a ciertas calles ni pararse en su puerta. Las normas seguían igual en 1902.",
+   "source": "h",
+   "page": "pp. 134-137",
+   "speaker": "physician",
+   "groups": [
+    "OCC.SEX_SELLER"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "register",
+     "basis": "text",
+     "group_code": "OCC.SEX_SELLER",
+     "scope_ordered": "locality"
+    },
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "tax",
+     "basis": "text",
+     "group_code": "OCC.SEX_SELLER",
+     "scope_ordered": "locality"
+    },
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "group_code": "OCC.SEX_SELLER",
+     "scope_ordered": "locality"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Madrid"
+    }
+   ]
+  },
+  "sal": {
+   "title_es": "Las mujeres del registro de Madrid necesitan permiso del gobernador para que las borren",
+   "type": "EVERYDAY",
+   "date": "1877..1902",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Tenía que probar que podía vivir de otra cosa y que alguien respondía por ella. Un médico escribió que así casi ninguna podía salir del registro.",
+   "source": "h",
+   "page": "pp. 136 y 147",
+   "speaker": "physician",
+   "groups": [
+    "OCC.SEX_SELLER"
+   ],
+   "impacts": [
+    {
+     "domain": "institutional_access",
+     "direction": "worsens",
+     "mechanism": "demand_proof",
+     "basis": "text",
+     "group_code": "OCC.SEX_SELLER",
+     "scope_ordered": "locality"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "hsp": {
+   "title_es": "Las mujeres enfermas del registro de Madrid pasan meses en un hospital sin agua corriente",
+   "type": "EVERYDAY",
+   "date": "1899..1902",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Usaban la misma jeringa para todas y las curaban en la cama, a la luz de una vela. Unas 650 mujeres entraban cada año.",
+   "source": "h",
+   "page": "pp. 151-153",
+   "speaker": "physician",
+   "groups": [
+    "OCC.SEX_SELLER"
+   ],
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "group_code": "OCC.SEX_SELLER",
+     "scope_ordered": "locality"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "det": {
+   "title_es": "La policía de Madrid lleva presas a mujeres que no aguantan los abusos de los agentes",
+   "type": "PROSECUTION",
+   "date": "1890..1902",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Lo contó un antiguo fiscal. Las acusaban de no cumplir las normas y él las dejaba libres al ver que no habían hecho nada más.",
+   "source": "h",
+   "page": "p. 151",
+   "speaker": "physician",
+   "groups": [
+    "OCC.SEX_SELLER"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "group_code": "OCC.SEX_SELLER",
+     "scope_ordered": "locality"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "neg": {
+   "title_es": "El hospital de San Juan de Dios de Madrid no admite a mujeres casadas si no se apuntan en el registro de la policía",
+   "type": "EVERYDAY",
+   "date": "1900",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Sus maridos les habían contagiado la enfermedad. Tenían que elegir entre quedarse sin cura o apuntarse como si vivieran de la prostitución.",
+   "source": "h",
+   "page": "p. 148",
+   "speaker": "physician",
+   "groups": [
+    "OCC.SEX_SELLER"
+   ],
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "refuse",
+     "basis": "text",
+     "target": "Mujeres enfermas sin inscribir",
+     "scope_ordered": "locality"
+    }
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "reg",
+   "predicate": "group",
+   "source": "h",
+   "page": "p. 140",
+   "quote": "Que pasan de 1.500 las mujeres que se hallan inscritas en la Sección de Higiene",
+   "speaker": "physician",
+   "value": "OCC.SEX_SELLER",
+   "term": "mujeres que se hallan inscritas en la Sección de Higiene",
+   "stance": "affirms",
+   "date": "1899..1900",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "reg",
+   "predicate": "size",
+   "source": "h",
+   "page": "p. 140",
+   "quote": "Que pasan de 1.500 las mujeres que se hallan inscritas en la Sección de Higiene",
+   "speaker": "physician",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "1500 person",
+     "origin": "stated",
+     "words": "pasan de 1.500"
+    }
+   ],
+   "date": "1899..1900",
+   "note": "Eran más de 1.500. En la p. 138 el libro da 1.434.",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "reg",
+   "predicate": "other",
+   "source": "h",
+   "page": "p. 140",
+   "quote": "las criadas de servir dan un contingente de 27 por 100; las modistas, en todas sus formas, el 6 por 100",
+   "speaker": "physician",
+   "value": "De cada 100, 27 habían sido criadas y 6 modistas",
+   "date": "1899..1900",
+   "note": "Son las cuentas de la oficina de la policía.",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "reg",
+   "predicate": "other",
+   "source": "h",
+   "page": "p. 140",
+   "quote": "las arrastradas por el pauperismo el 24 por 100",
+   "speaker": "physician",
+   "value": "De cada 100, 24 estaban allí por pobreza",
+   "date": "1899..1900",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "reg",
+   "predicate": "other",
+   "source": "h",
+   "page": "p. 140",
+   "quote": "las vendidas por sus familias el 3 por 100",
+   "speaker": "physician",
+   "value": "A 3 de cada 100 las había vendido su familia",
+   "date": "1899..1900",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "reg",
+   "predicate": "native_of",
+   "source": "h",
+   "page": "p. 140",
+   "quote": "corresponden 638 á Madrid y su provincia, 135 á la de Toledo, 113 á la de Valladolid, y 114 á la de Guadalajara",
+   "speaker": "physician",
+   "value": "Madrid",
+   "date": "1899..1900",
+   "note": "638 eran de Madrid o su provincia, 135 de la de Toledo, 114 de la de Guadalajara y 113 de la de Valladolid. No dice de dónde eran las demás.",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "reg",
+   "predicate": "other",
+   "source": "h",
+   "page": "p. 140",
+   "quote": "hay 900 de veintiuno á veinticinco años de edad, y 148 de más de cincuenta años",
+   "speaker": "physician",
+   "value": "La mayoría tenía entre 21 y 25 años y 148 pasaban de los 50",
+   "date": "1899..1900",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "reg",
+   "predicate": "condition",
+   "source": "h",
+   "page": "p. 144",
+   "quote": "un 75 por 100 de prostitutas que no saben leer ni escribir",
+   "speaker": "physician",
+   "codes": [
+    "literacy.cannot_read"
+   ],
+   "value": "Tres de cada cuatro no sabían leer ni escribir",
+   "date": "1899..1900",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "reg",
+   "predicate": "other",
+   "source": "h",
+   "page": "p. 136",
+   "quote": "se la entrega al mismo tiempo una cartilla sanitaria, que lleva su nombre y el número de orden correspondiente",
+   "speaker": "physician",
+   "value": "Llevaban una libreta con su nombre, sus señas y el resultado de cada revisión",
+   "date": "1877..1902",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "reg",
+   "predicate": "other",
+   "source": "h",
+   "page": "p. 136",
+   "quote": "Está obligada á enseñar el librito á todo visitador que lo solicite",
+   "speaker": "physician",
+   "value": "Tenían que enseñar la libreta a quien la pidiera",
+   "date": "1877..1902",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "reg",
+   "predicate": "property",
+   "source": "h",
+   "page": "p. 137",
+   "quote": "Las prostitutas con domicilio propio pagan una cuota mensual de 5 á 2,50 pesetas, según su categoría",
+   "speaker": "physician",
+   "money": [
+    {
+     "kind": "tax",
+     "amount": "5 peseta",
+     "direction": "out"
+    }
+   ],
+   "date": "1877..1902",
+   "note": "Cada mes, entre 2,50 y 5 pesetas. La libreta costaba una peseta más.",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "reg",
+   "predicate": "other",
+   "source": "h",
+   "page": "p. 150",
+   "quote": "en realidad emplean apenas dos minutos",
+   "speaker": "physician",
+   "value": "El médico las miraba dos minutos cada vez",
+   "date": "1902",
+   "modality": "recorded"
+  },
+  {
+   "subject": "reg",
+   "predicate": "other",
+   "source": "h",
+   "page": "p. 141",
+   "quote": "Enviadas al Hospital de San Juan de Dios 664",
+   "speaker": "physician",
+   "value": "En 1899 mandaron a 664 al hospital de San Juan de Dios y a 55 a un convento",
+   "date": "1899",
+   "note": "Otras 53 volvieron con su familia, 114 se retiraron, 128 se fueron a otra provincia y 5 murieron.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "reg",
+   "predicate": "other",
+   "source": "h",
+   "page": "p. 151",
+   "quote": "la mayoría pertenece á la categoría de las prostitutas de tercera clase; muy pocas á las de segunda, y ninguna á la de primera",
+   "speaker": "physician",
+   "value": "Las que ganaban más dinero no iban al hospital",
+   "date": "1902",
+   "modality": "recorded"
+  },
+  {
+   "subject": "reg",
+   "predicate": "takes_part_in",
+   "source": "h",
+   "page": "p. 136",
+   "quote": "Está prohibido á las mujeres públicas frecuentar ciertas calles ó paseos públicos",
+   "speaker": "physician",
+   "object": "r77",
+   "value": "affected",
+   "date": "1877..1902",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "reg",
+   "predicate": "takes_part_in",
+   "source": "h",
+   "page": "p. 147",
+   "quote": "no puede fácilmente borrarse del Registro",
+   "speaker": "physician",
+   "object": "sal",
+   "value": "affected",
+   "date": "1877..1902",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "reg",
+   "predicate": "takes_part_in",
+   "source": "h",
+   "page": "p. 151",
+   "quote": "De 650 mujeres que ingresan anualmente, por término medio, como enfermas en el Hospital",
+   "speaker": "physician",
+   "object": "hsp",
+   "value": "affected",
+   "date": "1899..1902",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "reg",
+   "predicate": "takes_part_in",
+   "source": "h",
+   "page": "p. 151",
+   "quote": "con frecuencia fueron llevadas presas un número crecido de mujeres públicas",
+   "speaker": "physician",
+   "object": "det",
+   "value": "affected",
+   "date": "1890..1902",
+   "note": "El libro no da la fecha.",
+   "date_kind": "unknown",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cla",
+   "predicate": "group",
+   "source": "h",
+   "page": "p. 151",
+   "quote": "unas 150 solamente proceden de la prostitución clandestina",
+   "speaker": "physician",
+   "value": "OCC.SEX_SELLER",
+   "term": "prostitución clandestina",
+   "stance": "affirms",
+   "date": "1902",
+   "note": "Las llama así el médico. La policía las detenía por sospecha.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cla",
+   "predicate": "takes_part_in",
+   "source": "h",
+   "page": "p. 134",
+   "quote": "También son reconocidas allí todas las mujeres sospechosas de estar enfermas, ó las recogidas por la Policía",
+   "speaker": "physician",
+   "object": "r77",
+   "value": "affected",
+   "date": "1877..1902",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cla",
+   "predicate": "takes_part_in",
+   "source": "h",
+   "page": "p. 151",
+   "quote": "unas 150 solamente proceden de la prostitución clandestina",
+   "speaker": "physician",
+   "object": "hsp",
+   "value": "affected",
+   "date": "1902",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cas",
+   "predicate": "takes_part_in",
+   "source": "h",
+   "page": "p. 148",
+   "quote": "no las sirven ni las súplicas más humildes ni las protestas más ardientes de ser casadas honradas",
+   "speaker": "physician",
+   "object": "neg",
+   "value": "affected",
+   "date": "1900",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cas",
+   "predicate": "marital_status",
+   "source": "h",
+   "page": "p. 148",
+   "quote": "ser casadas honradas, víctimas de sus maridos infieles",
+   "speaker": "physician",
+   "value": "Casadas",
+   "date": "1900",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cas",
+   "predicate": "other",
+   "source": "h",
+   "page": "p. 148",
+   "quote": "ser casadas honradas, víctimas de sus maridos infieles",
+   "speaker": "physician",
+   "value": "Sus maridos les habían contagiado la enfermedad",
+   "date": "1900",
+   "modality": "alleged",
+   "note": "Lo decían ellas para que las admitieran."
+  },
+  {
+   "subject": "ofi",
+   "predicate": "takes_part_in",
+   "source": "h",
+   "page": "p. 134",
+   "quote": "La oficina de la Sección de Higiene especial se encuentra instalada en el Gobierno civil",
+   "speaker": "physician",
+   "object": "r77",
+   "value": "enforcer",
+   "date": "1877..1902",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ofi",
+   "predicate": "other",
+   "source": "h",
+   "page": "p. 135",
+   "quote": "las observaciones relativas á su conducta y á las de su ama de casa",
+   "speaker": "physician",
+   "value": "Apuntaba en un libro dónde vivía cada mujer y cómo se portaba",
+   "date": "1877..1902",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hos",
+   "predicate": "other",
+   "source": "h",
+   "page": "p. 152",
+   "quote": "pues sin agua no hay limpieza posible",
+   "speaker": "physician",
+   "value": "No llegaba agua suficiente para limpiar",
+   "date": "1902",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hos",
+   "predicate": "other",
+   "source": "h",
+   "page": "p. 152",
+   "quote": "se inyecta por medio de una jeringa común para todas",
+   "speaker": "physician",
+   "value": "Usaban una sola jeringa para todas las enfermas",
+   "date": "1902",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hos",
+   "predicate": "other",
+   "source": "h",
+   "page": "p. 152",
+   "quote": "se efectúan en las mismas camas donde duermen, auxiliándose de una luz artificial (una vela ó una cerilla)",
+   "speaker": "physician",
+   "value": "Curaban a las enfermas en su cama a la luz de una vela o una cerilla",
+   "date": "1902",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hos",
+   "predicate": "other",
+   "source": "h",
+   "page": "p. 152",
+   "quote": "la comida de mala calidad que se da á las enfermas de este Hospital",
+   "speaker": "physician",
+   "value": "Unos diputados denunciaron que la comida era mala",
+   "date": "1902",
+   "modality": "alleged"
+  },
+  {
+   "subject": "hos",
+   "predicate": "takes_part_in",
+   "source": "h",
+   "page": "p. 151",
+   "quote": "las salas de mujeres, que están ocupadas por 130 camas",
+   "speaker": "physician",
+   "object": "hsp",
+   "value": "enforcer",
+   "date": "1902",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hos",
+   "predicate": "takes_part_in",
+   "source": "h",
+   "page": "p. 148",
+   "quote": "Allí se las exige la cartilla",
+   "speaker": "physician",
+   "object": "neg",
+   "value": "enforcer",
+   "date": "1900",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mod",
+   "predicate": "other",
+   "source": "h",
+   "page": "p. 143",
+   "quote": "no ganando una trabajadora como modista más de 1,50 pesetas diarias, cantidad apenas suficiente para la manutención de una persona",
+   "speaker": "physician",
+   "value": "Ganaban como mucho 1,50 pesetas al día, que apenas daba para comer una persona",
+   "date": "1902",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mod",
+   "predicate": "occupation",
+   "source": "h",
+   "page": "p. 143",
+   "quote": "no ganando una trabajadora como modista más de 1,50 pesetas diarias",
+   "speaker": "physician",
+   "value": "Modistas",
+   "term": "modista",
+   "date": "1902",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vec",
+   "predicate": "size",
+   "source": "h",
+   "page": "p. 143",
+   "quote": "existen 52.000 habitantes que se albergan en 438 casas insalubres",
+   "speaker": "physician",
+   "measures": [
+    {
+     "aspect": "population",
+     "amount": "52000 person",
+     "origin": "stated",
+     "words": "52.000 habitantes"
+    }
+   ],
+   "date": "1902",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vec",
+   "predicate": "other",
+   "source": "h",
+   "page": "p. 143",
+   "quote": "existen 52.000 habitantes que se albergan en 438 casas insalubres, donde se hallan hacinadas numerosas familias",
+   "speaker": "physician",
+   "value": "Vivían 52.000 personas en 438 casas llenas de gente",
+   "date": "1902",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vec",
+   "predicate": "group",
+   "source": "h",
+   "page": "p. 143",
+   "quote": "pertenecientes en su gran mayoría á la clase jornalera",
+   "speaker": "physician",
+   "value": "OCC.DAY_LABOURER",
+   "term": "clase jornalera",
+   "stance": "affirms",
+   "date": "1902",
+   "note": "La gran mayoría. Otros eran empleados con poco sueldo, barrenderos, criados sin casa o gente sin trabajo.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hau",
+   "predicate": "testimony",
+   "source": "h",
+   "page": "p. 154",
+   "quote": "convendría suprimir, ante todo, el reglamento, que es, no sólo ineficaz, sino inmoral y contraproducente",
+   "speaker": "self",
+   "value": "Hay que quitar las normas, porque no sirven y son inmorales",
+   "date": "1902",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hau",
+   "predicate": "was_in",
+   "source": "h",
+   "page": "p. 152",
+   "quote": "la comida de mala calidad que se da á las enfermas de este Hospital",
+   "speaker": "self",
+   "value": "Madrid",
+   "presence": "lived",
+   "date": "1902",
+   "note": "Visitó el hospital de San Juan de Dios.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hau",
+   "predicate": "occupation",
+   "source": "h",
+   "page": "p. 151",
+   "quote": "basta girar una visita al Hospital de San Juan de Dios",
+   "speaker": "self",
+   "value": "Médico",
+   "term_unconfirmed": "médico higienista",
+   "date": "1902",
+   "note": "Médico higienista, según la portada.",
+   "modality": "recorded"
+  },
+  {
+   "subject": "esl",
+   "predicate": "occupation",
+   "source": "h",
+   "page": "p. 134",
+   "quote": "un jefe de la Inspección general, que es hoy día el Sr. Eslava",
+   "speaker": "physician",
+   "value": "Jefe de la oficina que apuntaba a las mujeres",
+   "term": "jefe de la Inspección general",
+   "date": "1902",
+   "modality": "recorded"
+  },
+  {
+   "subject": "esl",
+   "predicate": "member_of",
+   "source": "h",
+   "page": "p. 134",
+   "quote": "un jefe de la Inspección general, que es hoy día el Sr. Eslava",
+   "speaker": "physician",
+   "object": "ofi",
+   "value": "La dirigía",
+   "date": "1902",
+   "modality": "recorded"
+  },
+  {
+   "subject": "esl",
+   "predicate": "was_in",
+   "source": "h",
+   "page": "p. 134",
+   "quote": "un jefe de la Inspección general, que es hoy día el Sr. Eslava",
+   "speaker": "physician",
+   "value": "Madrid",
+   "presence": "lived",
+   "date": "1902",
+   "modality": "recorded"
+  },
+  {
+   "subject": "r77",
+   "predicate": "responds_to",
+   "source": "h",
+   "page": "p. 134",
+   "quote": "á solicitud del Cuerpo de Beneficencia se reformó aquel reglamento en 31 de Julio de 1877",
+   "speaker": "physician",
+   "object": "r65",
+   "date": "1877-07-31",
+   "modality": "recorded"
+  }
+ ],
+ "corrections": [],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "El libro de Rafael G. Eslava, La prostitución en Madrid (1900), de donde salen las cifras",
+   "groups": [
+    "OCC.SEX_SELLER"
+   ],
+   "place": "Madrid",
+   "seen_in": "Citado en las pp. 133, 139 y 144 del libro de Hauser"
+  },
+  {
+   "what": "El registro de mujeres de la Sección de Higiene del Gobierno Civil de Madrid, 1865-1935",
+   "groups": [
+    "OCC.SEX_SELLER"
+   ],
+   "place": "Madrid",
+   "seen_in": "Descrito en las pp. 134-136 del libro de Hauser. No sabemos si se conserva"
+  },
+  {
+   "what": "La mortalidad de los pobres de Madrid por distritos y las casas de vecindad",
+   "groups": [
+    "POV.POOR"
+   ],
+   "place": "Madrid",
+   "seen_in": "https://archive.org/details/b21358898, capítulo VIII, y el tomo I"
+  }
+ ],
+ "readings": [
+  {
+   "source": "h",
+   "images_read": "pp. 133-154",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ]
+}
