@@ -2248,3 +2248,31 @@ todo; no quedó allí más que el viento, que jugaba con las persia
 
 
 ```
+
+## Corrección del 26 de diciembre de 2026: el nombre y lo que va atado a él
+
+Óscar señaló que varias citas marcadas como «lo niega» no niegan el nombre, sino algo atado a él. Se releyeron todas las citas. `name_use` dice ahora solo qué se hace con el nombre, y `attributes` dice qué se le ata y si se afirma, se niega, se burla o se cuenta.
+
+| Cita | Antes | Ahora | Por qué |
+|---|---|---|---|
+| `gitanilla-p10`: «No todas somos malas» | `denied` | `claimed` | Preciosa dice «somos»: sigue llamándose gitana y niega que todas sean malas. |
+| `gitanilla-p11`: «en verdad que no somos ladronas, ni rogamos a nadie» | `denied` | `claimed` | Preciosa dice «no somos ladronas»: guarda el nombre y niega el robo y el pedir. |
+| `gitanilla-p18`: «antes Angel q(ue) Gitana» | `denied` | `replaced` | Doña Guiomar no niega que la vieja sea gitana. Pone «ángel» en lugar del nombre, para alabarla. |
+| `rosa-p02`: «tan ruin tronco haya dado de sí tan hermoso vástago» | `applied` | `untouched` | Estas palabras hablan de un padre y de su hija, no del nombre ni del grupo. |
+| `rosa-p06`: «una grosera calumnia, inventada por el vulgo para apostrofar y zaherir á los hebreos» | `denied` | `applied` | Se niega una acusación contra los hebreos. El nombre sigue en pie. |
+| `rosa-p08`: «esa infame, que ha vendido su honra, su religion y sus hermanos» | `applied` | `untouched` | Daniel la acusa de traición. En estas palabras no le da ni le quita el nombre. |
+| `muertos-p06`: «somos aún los malditos, los réprobos, como antes de la conversión» | `mocked` | `claimed` | La misma confusión: Valls dice «somos». No se burla del nombre, se queja de cómo los tratan. |
+| `muertos-p09`: «hasta son más católicos que los otros, pero son chuetas, y algo tendrán cuando les odian» | `mocked` | `applied` | La misma confusión: la burla va contra quien dice que «algo tendrán», no contra el nombre. |
+| `muertos-p10`: «los pobres payeses del campo que hasta pocos años antes afirmaban de buena fe que los chue» | `mocked` | `applied` | La misma confusión: el narrador cuenta una creencia sobre los chuetas. No se burla del nombre. |
+| `muertos-p14`: «piensen que soy chueta, y los chuetas son gente muy mala» | `mocked` | `claimed` | La misma confusión: Valls dice «soy chueta». Se burla de que los tengan por mala gente. |
+| `gloria-p05`: «nos ha considerado siempre como una excepción en la humanidad, como una raza abyecta y man» | `denied` | `claimed` | Daniel dice «nos»: habla como judío y rechaza que los tengan por viles. |
+| `muertos-p22`: «yo, el réprobo, el chueta, el rabudo» | `mocked` | `claimed` | La misma confusión: Valls se llama chueta. Se burla de los insultos que van con el nombre. |
+
+Lo que se niega en estas citas:
+
+- `gitanilla-p10`: que todas sean malas (`not_all`).
+- `gitanilla-p11`: robar (`these`).
+- `gitanilla-p11`: pedir (`these`).
+- `rosa-p06`: haber crucificado a un niño (`all`).
+- `gloria-p05`: ser viles y estar manchados (`all`).
+- `gloria-p06`: haber matado a Dios (`all`).

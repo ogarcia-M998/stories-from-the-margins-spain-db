@@ -1660,3 +1660,23 @@ donde me parto, seré un soldado cristiano , que morirá muy presto peleando con
 Jimeno del aposento mortuorio , halló abrazadas á Inés y Catalina. Acababan de tomar las dos una misma resolución : la de entrar juntas en
 el m
 ```
+
+## Corrección del 26 de diciembre de 2026: el nombre y lo que va atado a él
+
+Óscar señaló que varias citas marcadas como «lo niega» no niegan el nombre, sino algo atado a él. Se releyeron todas las citas. `name_use` dice ahora solo qué se hace con el nombre, y `attributes` dice qué se le ata y si se afirma, se niega, se burla o se cuenta.
+
+| Cita | Antes | Ahora | Por qué |
+|---|---|---|---|
+| `blanca-p10`: «se procuró destruir la odiosidad de los agotes con una ley, prohibiendo el uso de este nom» | `applied` | `forbidden` | Aquí nadie aplica el nombre: se cuenta que una ley prohibió usarlo. |
+| `blanca-p12`: «¡Cuanto me alegro de que los caballeros se tornen agotes!» | `mocked` | `applied` | La misma confusión: la burla va contra los caballeros que caen, no contra el nombre de agote. |
+| `blanca-p17`: «¿villano?—Es poco; ¿un judio? Menos... ¡un agote!» | `mocked` | `applied` | La misma confusión: Jimeno pone el nombre en una escala de desprecio. No se burla de él. |
+| `bodega-p05`: «me dice eso por pudrirme la sangre. Por la salusita de mi mare que too es mentira...» | `denied` | `untouched` | Alcaparrón niega que robe. En estas palabras no toca el nombre de gitano. |
+| `examen-p02`: «El saludable rigor con que se obligaba á cumplir con parroquia» | `applied` | `untouched` | Estas palabras no dicen el nombre ni meten a nadie en el grupo. |
+| `examen-p03`: «trátase de una muerte, el pae cura lo sabe, y temo que vamos á entrar en chirona» | `mocked` | `untouched` | La gracia va contra el joven, y el nombre no aparece en estas palabras. |
+
+Lo que se niega en estas citas:
+
+- `loco-p06`: la creencia de los untos con sangre (`all`).
+- `bodega-p05`: robar (`these`).
+- `bodega-p11`: ser carcelero o verdugo (`all`).
+- `bodega-p18`: ser soldados (`all`).
