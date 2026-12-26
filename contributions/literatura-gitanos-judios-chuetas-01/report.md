@@ -2276,3 +2276,93 @@ Lo que se niega en estas citas:
 - `rosa-p06`: haber crucificado a un niño (`all`).
 - `gloria-p05`: ser viles y estar manchados (`all`).
 - `gloria-p06`: haber matado a Dios (`all`).
+
+## Por qué se es del grupo, según quien habla
+
+Añadido el 26 de diciembre de 2026, después de pedir Óscar que la base recoja cómo se define a cada grupo. Son lecturas de las palabras copiadas, hechas por un solo lector. No dicen qué es el grupo, sino qué dice cada voz de cada obra. Los códigos están en [docs/WORKS.es.md](../../docs/WORKS.es.md).
+
+| Cita | Base | Palabras | Cómo se dice | Para qué | Seguridad |
+|---|---|---|---|---|---|
+| `gitanilla-p01` | `conduct` | «solamente nacieron en el mundo para ser ladrones» | `stated` | `defines` | 3 |
+| `gitanilla-p01` | `descent` | «solamente nacieron» | `inferred` | `defines` | 1 |
+| `gitanilla-p02` | `character` | «son en ellos como acidentes inseparables» | `stated` | `defines` | 3 |
+| `gitanilla-p03` | `nation` | «desta nacion» | `stated` | `defines` | 2 |
+| `gitanilla-p04` | `language` | «como Gitana hablaua ceçoso» | `stated` | `sign` | 3 |
+| `gitanilla-p05` | `nation` | «las de tu nacion» | `stated` | `defines` | 2 |
+| `gitanilla-p12` | `culture` | «la ley de la amistad» | `stated` | `sign` | 2 |
+| `gitanilla-p14` | `culture` | «la barbara, è insolente licencia» | `inferred` | `sign` | 2 |
+| `gitanilla-p14` | `descent` | «estos mis parie(n)tes» | `inferred` | `sign` | 1 |
+| `gitanilla-p15` | `endogamy` | «no nos casamos sino con Gitanas» | `stated` | `sign` | 3 |
+| `rosa-p01` | `race` | «como todos los de su raza» | `stated` | `defines` | 3 |
+| `rosa-p01` | `character` | «rencoroso y vengativo como todos los de su raza» | `stated` | `sign` | 3 |
+| `rosa-p02` | `descent` | «tan ruin tronco haya dado de sí tan hermoso vástago» | `stated` | `defines` | 2 |
+| `rosa-p03` | `race` | «raza de judíos» | `stated` | `defines` | 3 |
+| `rosa-p05` | `race` | «los de su raza» | `stated` | `defines` | 3 |
+| `rosa-p07` | `religion` | «porque soy cristiana» | `stated` | `against` | 3 |
+| `rosa-p07` | `descent` | «me avergüenzo de mi orígen» | `stated` | `defines` | 2 |
+| `rosa-p08` | `religion` | «ha vendido su honra, su religion» | `stated` | `defines` | 2 |
+| `muertos-p02` | `race` | «su raza» | `stated` | `defines` | 3 |
+| `muertos-p03` | `religion` | «Correligionario de Jesús, de San Pablo y otros santos» | `stated` | `defines` | 2 |
+| `muertos-p04` | `race` | «su raza» | `stated` | `defines` | 3 |
+| `muertos-p05` | `race` | «un fanatismo semita» | `inferred` | `sign` | 2 |
+| `muertos-p06` | `religion` | «como antes de la conversión» | `stated` | `rejected` | 3 |
+| `muertos-p07` | `residence` | «proceder de la calle de la Platería» | `stated` | `defines` | 3 |
+| `muertos-p08` | `endogamy` | «sólo podía emparentar con los suyos» | `stated` | `sign` | 3 |
+| `muertos-p09` | `religion` | «hasta son más católicos que los otros, pero son chuetas» | `stated` | `rejected` | 3 |
+| `muertos-p09` | `reputation` | «algo tendrán cuando les odian» | `stated` | `rejected` | 2 |
+| `muertos-p10` | `body` | «los chuetas estaban cubiertos» | `stated` | `sign` | 3 |
+| `muertos-p11` | `religion` | «odio de religión y de raza» | `stated` | `defines` | 3 |
+| `muertos-p11` | `race` | «odio de religión y de raza» | `stated` | `defines` | 3 |
+| `muertos-p12` | `race` | «las de su raza» | `stated` | `defines` | 3 |
+| `muertos-p12` | `endogamy` | «Sólo podía juntarse con las de su raza» | `stated` | `sign` | 3 |
+| `muertos-p13` | `race` | «esta repulsión de razas» | `stated` | `defines` | 3 |
+| `gloria-p01` | `race` | «mi desgraciada raza» | `stated` | `defines` | 3 |
+| `gloria-p02` | `religion` | «como tienes mala religión» | `stated` | `defines` | 3 |
+| `gloria-p02` | `body` | «¿por qué no tuviste mala apariencia» | `stated` | `rejected` | 2 |
+| `gloria-p03` | `race` | «tu raza» | `stated` | `defines` | 3 |
+| `gloria-p03` | `conduct` | «sacrificando á Jesús» | `stated` | `defines` | 3 |
+| `gloria-p04` | `race` | «una ley de raza» | `stated` | `defines` | 3 |
+| `gloria-p05` | `race` | «una raza abyecta y manchada» | `stated` | `defines` | 2 |
+| `gloria-p08` | `race` | «el acendrado fuego de la raza» | `stated` | `sign` | 3 |
+| `gloria-p09` | `race` | «mi raza» | `stated` | `defines` | 3 |
+| `gloria-p10` | `race` | «raza maldita por Dios» | `stated` | `defines` | 3 |
+| `gloria-p10` | `divine_curse` | «maldita por Dios» | `stated` | `defines` | 3 |
+| `gloria-p10` | `conduct` | «el crimen de deicidio» | `stated` | `defines` | 3 |
+| `gloria-p11` | `race` | «raza deicida» | `stated` | `defines` | 3 |
+| `gloria-p11` | `conduct` | «raza deicida» | `stated` | `defines` | 3 |
+| `gloria-p12` | `race` | «El único de la raza» | `stated` | `defines` | 3 |
+| `gloria-p13` | `race` | «la raza judía» | `stated` | `defines` | 3 |
+| `gloria-p13` | `descent` | «tus venerables antepasados» | `stated` | `defines` | 3 |
+| `gloria-p14` | `race` | «tu pobre raza sin patria» | `stated` | `defines` | 3 |
+| `gloria-p14` | `religion` | «la Ley santa» | `stated` | `defines` | 3 |
+| `gloria-p14` | `descent` | «nombre y familia» | `stated` | `defines` | 2 |
+| `asamblea-p01` | `race` | «un tipo acabado de su raza» | `stated` | `defines` | 3 |
+| `asamblea-p02` | `body` | «como zíngaro, seguido y flácido» | `stated` | `sign` | 3 |
+| `asamblea-p02` | `colour` | «negro también como el cuervo» | `stated` | `sign` | 2 |
+| `asamblea-p05` | `descent` | «nuestra propia calidad y prosapia» | `stated` | `defines` | 3 |
+| `asamblea-p07` | `descent` | «apurada por todos cuatro costados» | `stated` | `proof` | 3 |
+| `asamblea-p09` | `descent` | «como la carnecilla de nuestros huesos» | `inferred` | `defines` | 1 |
+| `muertos-p16` | `descent` | «una chueta... Me caso con la hija de don Benito Valls» | `inferred` | `defines` | 2 |
+| `muertos-p17` | `blood` | «mestizos de otras razas, porque eran de su sangre» | `stated` | `defines` | 3 |
+| `muertos-p17` | `race` | «mestizos de otras razas» | `stated` | `defines` | 3 |
+| `muertos-p19` | `body` | «debían ocultar terribles deformidades» | `stated` | `sign` | 3 |
+| `muertos-p20` | `religion` | «hebreos verdaderos, que conservaban su religión» | `stated` | `defines` | 3 |
+| `muertos-p20` | `race` | «su independencia de raza» | `stated` | `defines` | 3 |
+| `muertos-p21` | `race` | «una raza aparte y envilecida» | `stated` | `defines` | 3 |
+| `muertos-p21` | `religion` | «judíos conversos» | `in_the_name` | `defines` | 3 |
+| `muertos-p22` | `body` | «el rabudo» | `stated` | `sign` | 3 |
+| `muertos-p23` | `race` | «su raza» | `stated` | `defines` | 3 |
+| `muertos-p24` | `race` | «los de su raza» | `stated` | `defines` | 3 |
+| `muertos-p24` | `character` | «la seguridad de los de su raza para desentrañar los más confusos negocios» | `stated` | `sign` | 3 |
+| `gloria-p15` | `religion` | «yo no soy cristiano; soy judío» | `stated` | `defines` | 3 |
+| `gloria-p16` | `religion` | «ni uno solo ha abjurado la ley» | `stated` | `defines` | 3 |
+| `gloria-p16` | `descent` | «generaciones de honrados israelitas que constituyen mi familia» | `stated` | `defines` | 3 |
+| `gloria-p17` | `conduct` | «Deicida» | `in_the_name` | `defines` | 3 |
+| `gloria-p21` | `blood` | «española de sangre, si no de nacimiento» | `stated` | `defines` | 3 |
+| `gloria-p21` | `birthplace` | «si no de nacimiento» | `stated` | `rejected` | 3 |
+| `gloria-p22` | `language` | «conservan la lengua de sus mayores» | `stated` | `sign` | 3 |
+| `gloria-p23` | `race` | «aquella raza» | `stated` | `defines` | 3 |
+
+**La base `race` sale mucho por cómo se buscó.** Los pasajes se eligieron en parte por la palabra «raza». Estos números no dicen cuánto pesaba la raza en la literatura de la época.
+
+En estas citas las palabras no dicen por qué se es del grupo: `gitanilla-p06`, `gitanilla-p07`, `gitanilla-p08`, `gitanilla-p09`, `gitanilla-p10`, `gitanilla-p11`, `gitanilla-p13`, `gitanilla-p16`, `gitanilla-p17`, `gitanilla-p18`, `gitanilla-p19`, `gitanilla-p20`, `gitanilla-p21`, `gitanilla-p22`, `rosa-p04`, `rosa-p06`, `muertos-p01`, `muertos-p14`, `muertos-p15`, `gloria-p06`, `gloria-p07`, `asamblea-p03`, `asamblea-p04`, `asamblea-p06`, `asamblea-p08`, `muertos-p18`, `gloria-p18`, `gloria-p19`, `gloria-p20`.

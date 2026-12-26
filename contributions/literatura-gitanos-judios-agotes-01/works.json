@@ -1367,6 +1367,29 @@
      "words": "sin patria ni hacienda",
      "stance": "affirmed"
     }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "raza sin patria ni hacienda",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "nation",
+     "words": "sin patria",
+     "told": "stated",
+     "use": "sign",
+     "sure": 2
+    },
+    {
+     "basis": "poverty",
+     "words": "sin patria ni hacienda",
+     "told": "stated",
+     "use": "sign",
+     "sure": 2
+    }
    ]
   },
   {
@@ -1396,6 +1419,15 @@
      "what_en": "plundering",
      "words": "el pillaje sus hazañas",
      "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "conduct",
+     "words": "el pillaje sus hazañas",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
     }
    ]
   },
@@ -1428,6 +1460,22 @@
      "what_en": "not mixing",
      "words": "conservan su raza",
      "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "conservan su raza",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "endogamy",
+     "words": "conservan su raza\nvírgen con celo tenaz",
+     "told": "stated",
+     "use": "sign",
+     "sure": 3
     }
    ]
   },
@@ -1486,6 +1534,15 @@
      "words": "nómade, errante y rapaz",
      "stance": "affirmed"
     }
+   ],
+   "bases": [
+    {
+     "basis": "way_of_life",
+     "words": "nómade, errante y rapaz",
+     "told": "stated",
+     "use": "sign",
+     "sure": 3
+    }
    ]
   },
   {
@@ -1510,6 +1567,29 @@
      "what_en": "not mixing",
      "words": "jamás se mezcla su raza",
      "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "endogamy",
+     "words": "jamás se mezcla su raza",
+     "told": "stated",
+     "use": "sign",
+     "sure": 3
+    },
+    {
+     "basis": "race",
+     "words": "su raza y su religion",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "religion",
+     "words": "su raza y su religion",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
     }
    ]
   },
@@ -1536,6 +1616,22 @@
      "words": "de su tipo la pureza",
      "stance": "affirmed"
     }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "no hay raza que mas conserve",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "body",
+     "words": "de su tipo la pureza",
+     "told": "stated",
+     "use": "sign",
+     "sure": 2
+    }
    ]
   },
   {
@@ -1560,6 +1656,22 @@
      "words": "perezosos y holgazanes",
      "stance": "affirmed"
     }
+   ],
+   "bases": [
+    {
+     "basis": "nation",
+     "words": "oriundos del Oriente",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "character",
+     "words": "perezosos y holgazanes",
+     "told": "stated",
+     "use": "sign",
+     "sure": 3
+    }
    ]
   },
   {
@@ -1578,7 +1690,16 @@
     "COM.GITANO"
    ],
    "group_named": "raza gitana",
-   "race_word": "raza"
+   "race_word": "raza",
+   "bases": [
+    {
+     "basis": "race",
+     "words": "raza gitana",
+     "told": "in_the_name",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "loco-p11",
@@ -1631,6 +1752,22 @@
      "words": "de la astúcia y la doblez",
      "stance": "affirmed"
     }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "raza gitana",
+     "told": "in_the_name",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "character",
+     "words": "de la astúcia y la doblez",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    }
    ]
   },
   {
@@ -1659,6 +1796,15 @@
      "words": "la mágica influencia",
      "stance": "reported",
      "note_es": "Habla del miedo de otros."
+    }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "raza gitana",
+     "told": "in_the_name",
+     "use": "defines",
+     "sure": 3
     }
    ]
   },
@@ -1689,6 +1835,15 @@
      "words": "un miserable judío",
      "stance": "affirmed"
     }
+   ],
+   "bases": [
+    {
+     "basis": "descent",
+     "words": "hijo de un miserable judío",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    }
    ]
   },
   {
@@ -1709,7 +1864,16 @@
     "REL.CONVERSO"
    ],
    "group_named": "Cristiano nuevo",
-   "speaker_es": "los caballeros"
+   "speaker_es": "los caballeros",
+   "bases": [
+    {
+     "basis": "religion",
+     "words": "Cristiano nuevo",
+     "told": "in_the_name",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "blanca-p03",
@@ -1737,6 +1901,15 @@
      "what_en": "honesty",
      "words": "tan bueno y tan honrado como cada",
      "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "religion",
+     "words": "cristiano nuevo",
+     "told": "in_the_name",
+     "use": "defines",
+     "sure": 3
     }
    ]
   },
@@ -1772,6 +1945,23 @@
      "words": "un alma noble, pura, inmaculada",
      "stance": "affirmed"
     }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "una raza maldecida",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "divine_curse",
+     "words": "una raza maldecida",
+     "told": "inferred",
+     "use": "defines",
+     "sure": 2,
+     "note_es": "No dice quién la maldijo."
+    }
    ]
   },
   {
@@ -1796,6 +1986,22 @@
      "what_en": "leprosy",
      "words": "gafos ó leprosos",
      "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "illness",
+     "words": "gafos ó leprosos",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "residence",
+     "words": "en el valle de Bastan",
+     "told": "stated",
+     "use": "sign",
+     "sure": 2
     }
    ]
   },
@@ -1822,6 +2028,29 @@
      "words": "cuyos ascendientes hubiesen sido atacados de la lepra",
      "stance": "affirmed"
     }
+   ],
+   "bases": [
+    {
+     "basis": "descent",
+     "words": "cuyos ascendientes hubiesen sido atacados de la lepra",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "illness",
+     "words": "atacados de la lepra",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "race",
+     "words": "esta raza",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    }
    ]
   },
   {
@@ -1847,6 +2076,22 @@
      "words": "reputada por maldita del cielo",
      "stance": "reported",
      "note_es": "El narrador lo achaca a la superstición y la ignorancia."
+    }
+   ],
+   "bases": [
+    {
+     "basis": "divine_curse",
+     "words": "maldita del cielo",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "race",
+     "words": "semejante raza",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
     }
    ]
   },
@@ -1902,6 +2147,16 @@
      "what_en": "being contagious",
      "words": "¡No os acerqueis á mí..!",
      "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "contact",
+     "words": "¡No os acerqueis á mí..!",
+     "told": "inferred",
+     "use": "defines",
+     "sure": 2,
+     "note_es": "El narrador dice en el mismo pasaje: «Tocar á un agote bastaba para ser reputado por tal»."
     }
    ]
   },
@@ -2011,6 +2266,15 @@
      "words": "abyecta",
      "stance": "affirmed"
     }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "tipo de una raza",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    }
    ]
   },
   {
@@ -2038,6 +2302,15 @@
      "what_en": "being outcast",
      "words": "la doble proscripcion de hebreo y de leproso",
      "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "illness",
+     "words": "hebreo y de leproso",
+     "told": "stated",
+     "use": "defines",
+     "sure": 2
     }
    ]
   },
@@ -2211,7 +2484,16 @@
     "REL.JEW"
    ],
    "group_named": "raza de judíos",
-   "race_word": "raza"
+   "race_word": "raza",
+   "bases": [
+    {
+     "basis": "race",
+     "words": "raza de judíos",
+     "told": "in_the_name",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "blanca-p22",
@@ -2234,7 +2516,16 @@
     "REL.JEW"
    ],
    "group_named": "raza de agotes",
-   "race_word": "raza"
+   "race_word": "raza",
+   "bases": [
+    {
+     "basis": "race",
+     "words": "raza de agotes",
+     "told": "in_the_name",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "blanca-p23",
@@ -2261,6 +2552,15 @@
      "what_en": "leprosy",
      "words": "es un leproso",
      "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "illness",
+     "words": "es un leproso, es un agote",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
     }
    ]
   },
@@ -2301,7 +2601,16 @@
    "groups": [
     "COM.GITANO"
    ],
-   "race_word": "raza"
+   "race_word": "raza",
+   "bases": [
+    {
+     "basis": "race",
+     "words": "ocultos cruzamientos de raza",
+     "told": "stated",
+     "use": "supposed",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "bodega-p02",
@@ -2325,6 +2634,22 @@
      "what_en": "servility and greed",
      "words": "el lloriqueo servil y la codicia insaciable propios de la raza",
      "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "propios de la raza",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "character",
+     "words": "el lloriqueo servil y la codicia insaciable propios de la raza",
+     "told": "stated",
+     "use": "sign",
+     "sure": 3
     }
    ]
   },
@@ -2373,6 +2698,15 @@
      "what_en": "stealing",
      "words": "un ladrón como toos los gitanos",
      "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "conduct",
+     "words": "un ladrón como toos los gitanos",
+     "told": "stated",
+     "use": "sign",
+     "sure": 3
     }
    ]
   },
@@ -2429,6 +2763,15 @@
      "what_en": "flattery",
      "words": "la sonrisa aduladora",
      "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "las razas eternamente perseguidas",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
     }
    ]
   },
@@ -2490,6 +2833,15 @@
      "words": "la docilidad de una raza perseguida",
      "stance": "affirmed"
     }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "una raza perseguida",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    }
    ]
   },
   {
@@ -2514,6 +2866,22 @@
      "what_en": "laziness",
      "words": "la indolencia de raza",
      "stance": "affirmed"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "la indolencia de raza",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "character",
+     "words": "la indolencia de raza",
+     "told": "stated",
+     "use": "sign",
+     "sure": 3
     }
    ]
   },
@@ -2568,6 +2936,15 @@
      "stance": "denied",
      "of_whom": "all"
     }
+   ],
+   "bases": [
+    {
+     "basis": "occupation",
+     "words": "Tampoco dengún gitano es carselero ni verdugo",
+     "told": "stated",
+     "use": "sign",
+     "sure": 3
+    }
    ]
   },
   {
@@ -2616,6 +2993,22 @@
      "words": "la expansión trágica",
      "stance": "affirmed"
     }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "raza gitana",
+     "told": "in_the_name",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "character",
+     "words": "la expansión trágica de la raza gitana",
+     "told": "stated",
+     "use": "sign",
+     "sure": 3
+    }
    ]
   },
   {
@@ -2644,6 +3037,15 @@
      "words": "el respeto supersticioso",
      "stance": "affirmed"
     }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "su raza",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    }
    ]
   },
   {
@@ -2669,6 +3071,22 @@
      "words": "un rito de su raza",
      "stance": "affirmed"
     }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "su raza",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "culture",
+     "words": "un rito de su raza",
+     "told": "stated",
+     "use": "sign",
+     "sure": 3
+    }
    ]
   },
   {
@@ -2688,7 +3106,16 @@
    "groups": [
     "COM.GITANO"
    ],
-   "race_word": "raza"
+   "race_word": "raza",
+   "bases": [
+    {
+     "basis": "race",
+     "words": "la gente de su raza",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "bodega-p17",
@@ -2709,7 +3136,16 @@
     "COM.GITANO"
    ],
    "race_word": "casta",
-   "note_es": "La frase sigue: «una calé sin familia». Calé suele decirse de los gitanos, así que el texto se contradice o usa la palabra de otro modo."
+   "note_es": "La frase sigue: «una calé sin familia». Calé suele decirse de los gitanos, así que el texto se contradice o usa la palabra de otro modo.",
+   "bases": [
+    {
+     "basis": "race",
+     "words": "nuestra casta",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
   },
   {
    "key": "bodega-p18",
@@ -2738,6 +3174,16 @@
      "stance": "denied",
      "of_whom": "all"
     }
+   ],
+   "bases": [
+    {
+     "basis": "occupation",
+     "words": "muchos gitanos que fuesen soldados",
+     "told": "inferred",
+     "use": "sign",
+     "sure": 2,
+     "note_es": "Contesta que los gitanos no son soldados."
+    }
    ]
   },
   {
@@ -2765,6 +3211,22 @@
      "words": "sus atávicos instintos de raza",
      "stance": "affirmed"
     }
+   ],
+   "bases": [
+    {
+     "basis": "race",
+     "words": "sus atávicos instintos de raza",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "character",
+     "words": "sus atávicos instintos de raza",
+     "told": "stated",
+     "use": "sign",
+     "sure": 3
+    }
    ]
   },
   {
@@ -2785,7 +3247,23 @@
     "COM.GITANO"
    ],
    "group_named": "raza gitanesca",
-   "race_word": "raza"
+   "race_word": "raza",
+   "bases": [
+    {
+     "basis": "race",
+     "words": "raza gitanesca",
+     "told": "in_the_name",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "residence",
+     "words": "del barrio de Triana",
+     "told": "stated",
+     "use": "sign",
+     "sure": 2
+    }
+   ]
   },
   {
    "key": "examen-p02",
