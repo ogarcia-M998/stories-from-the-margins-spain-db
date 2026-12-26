@@ -1,0 +1,484 @@
+{
+ "schema": 3,
+ "batch": "esclavitud-puerto-rico-cuba-1844-1850-67",
+ "study": "enslaved",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "esclavitud-puerto-rico-cuba-1844-1850-67/report.md"
+ ],
+ "sources": {
+  "p": {
+   "shelfmark": "AHN, ULTRAMAR,5070,Exp.9",
+   "type": "case_file",
+   "date": "1849-08-01..1850-04-17",
+   "pares_id": "1314093",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/1314093",
+   "method": "image"
+  },
+  "c": {
+   "shelfmark": "AHN, ULTRAMAR,4620,Exp.8",
+   "type": "case_file",
+   "date": "1844..1845",
+   "pares_id": "5850735",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5850735",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "mar": {
+   "name": "Martín",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Esclavizado en Ponce, en Puerto Rico, donde nació hacia 1809. En noviembre de 1849 un sorteo le dio la libertad. Según el gobernador, no quiso dejar la casa en la que había servido siempre."
+  },
+  "dia": {
+   "name": "Santos Diana",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Vecino de Ponce y dueño de Martín. En 1849 cobró trescientos pesos por su libertad."
+  },
+  "goe": {
+   "name": "José María Goenaga",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Multado en Puerto Rico, no más tarde de enero de 1846, por no cumplir el reglamento de esclavos."
+  },
+  "pez": {
+   "name": "Juan de la Pezuela",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Gobernador de Puerto Rico. En 1849 dispuso que las multas a los dueños de personas esclavizadas pagaran la libertad de una al año."
+  },
+  "mir": {
+   "name": "Conde de Mirasol",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Gobernador de Puerto Rico. Multó a José María Goenaga por no cumplir el reglamento de esclavos."
+  }
+ },
+ "collectives": {},
+ "events": {
+  "sor": {
+   "title_es": "Un sorteo da la libertad a Martín, esclavizado en Ponce",
+   "type": "GRACE",
+   "date": "1849-11-19",
+   "place": "San Juan (Puerto Rico)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "p",
+   "page": "imágenes 4-5, 13 y 14",
+   "speaker": "administration",
+   "response": "granted",
+   "groups": [
+    "LEG.ENSLAVED"
+   ],
+   "places_affected": [
+    {
+     "place": "Ponce (Puerto Rico)"
+    }
+   ],
+   "description_es": "Se hizo ante el ayuntamiento, el día de la reina. El dueño recibió trescientos pesos, el precio que él mismo puso. Salían de las multas a los dueños que no cumplían el reglamento de esclavos.",
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "eases",
+     "mechanism": "exempt",
+     "basis": "text",
+     "target": "Martín"
+    }
+   ]
+  },
+  "cir": {
+   "title_es": "El gobernador de Puerto Rico dispone liberar cada año a una persona esclavizada",
+   "type": "RULE",
+   "date": "1849-08-01",
+   "place": "San Juan (Puerto Rico)",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "source": "p",
+   "page": "imágenes 9-12",
+   "speaker": "administration",
+   "groups": [
+    "LEG.ENSLAVED"
+   ],
+   "places_affected": [
+    {
+     "place": "Puerto Rico"
+    }
+   ],
+   "description_es": "Se elegiría por su buena conducta y se pagaría con las multas a los dueños. Juan de la Pezuela reconoce que nadie había hecho cumplir el reglamento de 1826. En veinte años solo se había cobrado una multa.",
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "eases",
+     "mechanism": "exempt",
+     "basis": "text",
+     "group_code": "LEG.ENSLAVED"
+    }
+   ]
+  },
+  "mul": {
+   "title_es": "Multan a José María Goenaga por no cumplir el reglamento de esclavos",
+   "type": "MEASURE",
+   "date": "..1846-01",
+   "date_kind": "unknown",
+   "place": "Puerto Rico",
+   "place_role": "took_effect",
+   "reality": "established",
+   "level": "main",
+   "source": "p",
+   "page": "imagen 10",
+   "speaker": "administration",
+   "groups": [
+    "LEG.ENSLAVED"
+   ],
+   "description_es": "Dos tercios de la multa fueron treinta y tres pesos, cuatro reales y veintidós maravedís. Desde 1826 hasta que Pezuela llegó al gobierno no se había cobrado otra. No consta qué hizo."
+  },
+  "ext": {
+   "title_es": "La reina aprueba echar de Cuba a personas negras y mulatas libres nacidas fuera",
+   "type": "MEASURE",
+   "date": "1844-06-16",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "source": "c",
+   "page": "imágenes 5-6",
+   "speaker": "administration",
+   "groups": [
+    "ORI.NEGRO",
+    "ORI.MULATO"
+   ],
+   "places_affected": [
+    {
+     "place": "Cuba"
+    }
+   ],
+   "description_es": "Afecta a las que habían llegado ya adultas de otros países. Lo pidió el capitán general tras la acusación de Matanzas. También propuso echar poco a poco a todas, unas 152.000. Eso quedó sin decidir.",
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "group_code": "ORI.NEGRO"
+    }
+   ]
+  },
+  "gui": {
+   "title_es": "El Gobierno quiere poblar Fernando Poo con personas negras y mulatas libres de Cuba",
+   "type": "MEASURE",
+   "date": "1845-09-05..1845-09-13",
+   "date_kind": "within",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "source": "c",
+   "page": "imágenes 2-8",
+   "speaker": "administration",
+   "groups": [
+    "ORI.NEGRO",
+    "ORI.MULATO"
+   ],
+   "places_affected": [
+    {
+     "place": "Cuba"
+    },
+    {
+     "place": "Fernando Poo (Guinea Ecuatorial)"
+    },
+    {
+     "place": "Annobón (Guinea Ecuatorial)"
+    }
+   ],
+   "description_es": "El capitán general quería mandar también a la fuerza a quien creyera un peligro. En Madrid prefieren que solo vaya quien quiera. No quieren llevar condenados, porque las islas no tienen medios para vigilarlos. No sabemos si alguien fue.",
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "undetermined",
+     "mechanism": "relocate",
+     "basis": "text",
+     "group_code": "ORI.NEGRO"
+    }
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "mar",
+   "predicate": "takes_part_in",
+   "source": "p",
+   "page": "imagen 13",
+   "quote": "habiendo designado la suerte al moreno nombrado Martin natural de esta Ysla de la propiedad de D. Santos Diana vecino de Ponce",
+   "speaker": "administration",
+   "object": "sor",
+   "value": "beneficiary",
+   "date": "1849-11-19"
+  },
+  {
+   "subject": "dia",
+   "predicate": "takes_part_in",
+   "source": "p",
+   "page": "imagen 13",
+   "quote": "se entregaron al dueño trescientos pesos en que lo apreció y al esclavo su carta de manumision",
+   "speaker": "administration",
+   "object": "sor",
+   "value": "affected",
+   "date": "1849-11-19"
+  },
+  {
+   "subject": "mar",
+   "predicate": "group",
+   "source": "p",
+   "page": "imagen 13",
+   "quote": "al esclavo su carta de manumision en nombre de la Reyna",
+   "speaker": "administration",
+   "value": "LEG.ENSLAVED",
+   "term": "esclavo",
+   "stance": "affirms",
+   "date": "..1849-11-19"
+  },
+  {
+   "subject": "mar",
+   "predicate": "group",
+   "source": "p",
+   "page": "imagen 13",
+   "quote": "al esclavo su carta de manumision en nombre de la Reyna",
+   "speaker": "administration",
+   "value": "LEG.FREED",
+   "term": "carta de manumision",
+   "stance": "affirms",
+   "date": "1849-11-19..1849-12-30",
+   "date_kind": "within"
+  },
+  {
+   "subject": "mar",
+   "predicate": "group",
+   "source": "p",
+   "page": "imagen 13",
+   "quote": "habiendo designado la suerte al moreno nombrado Martin natural de esta Ysla de la propiedad de D. Santos Diana vecino de Ponce",
+   "speaker": "administration",
+   "value": "ORI.NEGRO",
+   "term": "moreno",
+   "stance": "affirms",
+   "date": "1849-11-19"
+  },
+  {
+   "subject": "mar",
+   "predicate": "native_of",
+   "source": "p",
+   "page": "imagen 13",
+   "quote": "habiendo designado la suerte al moreno nombrado Martin natural de esta Ysla de la propiedad de D. Santos Diana vecino de Ponce",
+   "speaker": "administration",
+   "value": "Puerto Rico"
+  },
+  {
+   "subject": "mar",
+   "predicate": "age",
+   "source": "p",
+   "page": "imagen 13",
+   "quote": "acreditadas con no haber conocido otro Señor en los cuarenta años de edad que cuenta",
+   "speaker": "administration",
+   "value": "40 años",
+   "date": "1849-12-30"
+  },
+  {
+   "subject": "mar",
+   "predicate": "resides_in",
+   "source": "p",
+   "page": "imagen 13",
+   "quote": "habiendo designado la suerte al moreno nombrado Martin natural de esta Ysla de la propiedad de D. Santos Diana vecino de Ponce",
+   "speaker": "researcher",
+   "value": "Ponce (Puerto Rico)",
+   "date": "1849-11-19",
+   "note": "Lo deducimos de que su dueño vivía allí y de que no se separó de la casa.",
+   "modality": "deduced"
+  },
+  {
+   "subject": "pez",
+   "predicate": "was_in",
+   "source": "p",
+   "page": "imagen 13",
+   "quote": "Dios guarde á V.E. muchos años. Puerto Rico 30 de Diciembre de 1849",
+   "speaker": "administration",
+   "value": "Puerto Rico",
+   "date": "1849-12-30"
+  },
+  {
+   "subject": "dia",
+   "predicate": "master_of",
+   "source": "p",
+   "page": "imagen 13",
+   "quote": "habiendo designado la suerte al moreno nombrado Martin natural de esta Ysla de la propiedad de D. Santos Diana vecino de Ponce",
+   "speaker": "administration",
+   "object": "mar",
+   "date": "..1849-11-19"
+  },
+  {
+   "subject": "dia",
+   "predicate": "vecino_of",
+   "source": "p",
+   "page": "imagen 13",
+   "quote": "habiendo designado la suerte al moreno nombrado Martin natural de esta Ysla de la propiedad de D. Santos Diana vecino de Ponce",
+   "speaker": "administration",
+   "value": "Ponce (Puerto Rico)",
+   "date": "1849-12-30"
+  },
+  {
+   "subject": "dia",
+   "predicate": "property",
+   "source": "p",
+   "page": "imagen 13",
+   "quote": "se entregaron al dueño trescientos pesos en que lo apreció y al esclavo su carta de manumision",
+   "speaker": "administration",
+   "value": "Trescientos pesos por la libertad de Martín",
+   "money": [
+    {
+     "kind": "freedom_price",
+     "amount": "300 peso",
+     "direction": "in",
+     "paid_by": "institution"
+    }
+   ],
+   "date": "1849-11-19"
+  },
+  {
+   "subject": "mar",
+   "predicate": "other",
+   "source": "p",
+   "page": "imagen 13",
+   "quote": "acreditadas con no haber conocido otro Señor en los cuarenta años de edad que cuenta",
+   "speaker": "administration",
+   "value": "Siempre sirvió al mismo dueño",
+   "date": "1849-12-30"
+  },
+  {
+   "subject": "mar",
+   "predicate": "other",
+   "source": "p",
+   "page": "imagen 14",
+   "quote": "y no haberse querido separar de la casa á pesar de haber obtenido su libertad",
+   "speaker": "administration",
+   "value": "No quiso dejar la casa después de ser libre, según el gobernador",
+   "date": "1849-11-19..1849-12-30",
+   "date_kind": "within"
+  },
+  {
+   "subject": "pez",
+   "predicate": "takes_part_in",
+   "source": "p",
+   "page": "imagen 11",
+   "quote": "hé creido muy conveniente disponer que se inviertan en dar libertad á aquellos esclavos",
+   "speaker": "administration",
+   "object": "cir",
+   "value": "author",
+   "date": "1849-08-01"
+  },
+  {
+   "subject": "pez",
+   "predicate": "takes_part_in",
+   "source": "p",
+   "page": "imagen 13",
+   "quote": "Tambien tubo efecto en esta Capital y ante el Excmo Ayuntamiento el sorteo que dispuse á favor de un esclavo",
+   "speaker": "administration",
+   "object": "sor",
+   "value": "author",
+   "date": "1849-11-19"
+  },
+  {
+   "subject": "goe",
+   "predicate": "takes_part_in",
+   "source": "p",
+   "page": "imagen 10",
+   "quote": "de una multa que impuso á Don José Maria Goenaga por infraccion al mismo",
+   "speaker": "administration",
+   "object": "mul",
+   "value": "convicted",
+   "date": "..1846-01"
+  },
+  {
+   "subject": "mir",
+   "predicate": "takes_part_in",
+   "source": "p",
+   "page": "imagen 10",
+   "quote": "por disposicion del General Conde de Mirasol se dió entrada á 33 pesos",
+   "speaker": "administration",
+   "object": "mul",
+   "value": "enforcer",
+   "date": "..1846-01"
+  },
+  {
+   "subject": "sor",
+   "predicate": "carries_out",
+   "source": "p",
+   "page": "imagen 13",
+   "quote": "conforme lo participé á V.E. en comunicacion del 1º de Agosto de este año",
+   "speaker": "administration",
+   "object": "cir",
+   "date": "1849-11-19"
+  },
+  {
+   "subject": "ext",
+   "predicate": "responds_to",
+   "source": "c",
+   "page": "imágenes 4-5",
+   "quote": "El descubrimiento de un horrible plan de conspiracion de negros en Matanzas",
+   "speaker": "administration",
+   "object": "E-a41acf1a9442",
+   "date": "1844-04-26"
+  },
+  {
+   "subject": "P-0b98e47c1a7e",
+   "predicate": "takes_part_in",
+   "source": "c",
+   "page": "imagen 5",
+   "quote": "obligó á aquel Gobernador Capitan General á proponer en 26 de Abril del citado año la medida",
+   "speaker": "researcher",
+   "object": "ext",
+   "value": "petitioner",
+   "date": "1844-04-26",
+   "modality": "deduced",
+   "note": "El papel solo dice «Gobernador Capitan General». O’Donnell lo era en 1844."
+  }
+ ],
+ "corrections": [],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "Imágenes 17 a 118: las cartas del capitán general de Cuba de 1844 y 1845 sobre la población negra y mulata libre, y si alguien fue a Fernando Poo",
+   "groups": [
+    "ORI.NEGRO",
+    "ORI.MULATO"
+   ],
+   "place": "Cuba",
+   "seen_in": "PARES 5850735"
+  },
+  {
+   "what": "Otros expedientes del reglamento de esclavos de Puerto Rico",
+   "groups": [
+    "LEG.ENSLAVED"
+   ],
+   "place": "Puerto Rico",
+   "seen_in": "PARES 1314047 a 1314050"
+  }
+ ],
+ "readings": [
+  {
+   "source": "p",
+   "images_read": "1-16",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "c",
+   "images_read": "1-16",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ]
+}
