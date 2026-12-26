@@ -301,7 +301,7 @@ threat_of_torture|amenaza de tormento|
 torture|tormento|
 other|otra|"""),
 stance=_v("""affirms|afirma|The speaker applies the name
-denies|niega|The speaker rejects it. The opposite word, if given, goes in contrast
+denies|niega|The speaker rejects that the name applies. The opposite word, if given, goes in contrast. To reject only a trait tied to the name, or what should follow from it, is not this
 doubts|duda|
 disputes_grounds|impugna el motivo|Does not discuss the name, or the charge, but rejects the reason given for it
 reports|refiere|Repeats what others say
