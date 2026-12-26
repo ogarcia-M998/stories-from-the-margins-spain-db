@@ -1,0 +1,314 @@
+{
+ "schema": 3,
+ "batch": "corona-aragon-registro-3999-66",
+ "study": "several",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "corona-aragon-registro-3999-66/report.md"
+ ],
+ "sources": {
+  "r": {
+   "shelfmark": "ACA, Cancillería, reg. 3999",
+   "type": "register",
+   "date": "1554-08-31..1556-06-22",
+   "pares_id": "2337521",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2337521",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "nav": {
+   "name": "Joannes Navarro",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Remero pobre. En 1554 lo cautivaron con ocho compañeros mientras pescaba en Alicante. Lo rescataron, y en 1555 pudo pedir limosna para pagar los cien ducados que debía."
+  }
+ },
+ "collectives": {
+  "oct": {
+   "description_es": "Ocho hombres que pescaban con Joannes Navarro en Alicante",
+   "type": "people_named_together",
+   "date": "1554",
+   "level": "main",
+   "source": "r",
+   "page": "pág. 229"
+  }
+ },
+ "events": {
+  "cap": {
+   "title_es": "Unas galeotas se llevan a nueve hombres que pescaban en Alicante",
+   "type": "TRAFFICKING",
+   "date": "1554",
+   "place": "Alicante (Alicante)",
+   "place_role": "happened",
+   "reality": "alleged",
+   "level": "main",
+   "source": "r",
+   "page": "pág. 229",
+   "speaker": "complainant",
+   "groups": [
+    "LEG.CAPTIVE"
+   ],
+   "description_es": "Joannes Navarro iba de remero con ocho compañeros. Gente de Alicante consiguió el rescate de todos por mil cien ducados de oro. La carta no dice adónde los llevaron.",
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "target": "Joannes Navarro y sus ocho compañeros"
+    }
+   ]
+  },
+  "lic": {
+   "title_es": "Un remero de Alicante obtiene licencia para pedir limosna y pagar su rescate",
+   "type": "GRACE",
+   "date": "1555-04-27",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "source": "r",
+   "page": "págs. 228-230",
+   "speaker": "administration",
+   "response": "granted",
+   "groups": [
+    "LEG.CAPTIVE",
+    "POV.POOR"
+   ],
+   "description_es": "Debía cien ducados de oro. Puede pedirlos durante dos años en toda la Corona de Aragón. Quien se lo impida pagará mil florines. Uno o dos hombres de cada parroquia deben ir con él. Los escribanos copiaron esta carta para otros cautivos.",
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "target": "Joannes Navarro"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Cataluña",
+     "confidence": 85,
+     "reason": "La licencia vale en todos los reinos de la Corona de Aragón y la carta no los nombra uno a uno"
+    },
+    {
+     "place": "Reino de Valencia",
+     "confidence": 85,
+     "reason": "La licencia vale en todos los reinos de la Corona de Aragón y la carta no los nombra uno a uno"
+    },
+    {
+     "place": "Reino de Aragón",
+     "confidence": 85,
+     "reason": "La licencia vale en todos los reinos de la Corona de Aragón y la carta no los nombra uno a uno"
+    }
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "nav",
+   "predicate": "takes_part_in",
+   "source": "r",
+   "page": "pág. 229",
+   "quote": "dicta scapha fuit Invasa per duas[?] triremes sive galeotas maurorum nostre sancte fidei Inimicorum et ea capta una cum eo",
+   "object": "cap",
+   "value": "victim",
+   "date": "1554",
+   "harms": [
+    {
+     "code": "abduction",
+     "our_words": "Se lo llevaron con todos los del barco"
+    }
+   ],
+   "modality": "alleged",
+   "speaker": "self"
+  },
+  {
+   "subject": "oct",
+   "predicate": "takes_part_in",
+   "source": "r",
+   "page": "pág. 229",
+   "quote": "alijs suis socijs qui octo erant numero",
+   "object": "cap",
+   "value": "victim",
+   "date": "1554",
+   "harms": [
+    {
+     "code": "abduction",
+     "our_words": "Se los llevaron con el barco"
+    }
+   ],
+   "modality": "alleged",
+   "speaker": "self"
+  },
+  {
+   "subject": "oct",
+   "predicate": "size",
+   "source": "r",
+   "page": "pág. 229",
+   "quote": "alijs suis socijs qui octo erant numero",
+   "measures": [
+    {
+     "aspect": "captured",
+     "amount": "8 person",
+     "origin": "stated"
+    }
+   ],
+   "value": "ocho compañeros",
+   "date": "1554",
+   "modality": "alleged",
+   "speaker": "self"
+  },
+  {
+   "subject": "nav",
+   "predicate": "group",
+   "source": "r",
+   "page": "pág. 229",
+   "quote": "dicta scapha fuit Invasa per duas[?] triremes sive galeotas maurorum nostre sancte fidei Inimicorum et ea capta una cum eo",
+   "value": "LEG.CAPTIVE",
+   "term": "capta",
+   "stance": "affirms",
+   "date": "1554",
+   "modality": "alleged",
+   "speaker": "self"
+  },
+  {
+   "subject": "nav",
+   "predicate": "group",
+   "source": "r",
+   "page": "pág. 229",
+   "quote": "Ipse nunc pauper existat neque sciat unde possit dictam summam habere",
+   "value": "POV.POOR",
+   "term": "pauper",
+   "stance": "affirms",
+   "date": "1555-04-27",
+   "modality": "alleged",
+   "speaker": "self"
+  },
+  {
+   "subject": "nav",
+   "predicate": "occupation",
+   "source": "r",
+   "page": "pág. 229",
+   "quote": "ex quo parti sue contigerunt centum ducati tantum quia pauper erat et remiger dicte scaphe",
+   "value": "remero en un barco de pesca",
+   "term": "remiger",
+   "date": "1554",
+   "modality": "alleged",
+   "speaker": "self"
+  },
+  {
+   "subject": "nav",
+   "predicate": "was_in",
+   "source": "r",
+   "page": "pág. 229",
+   "quote": "et piscaretur In litore civitatis alicantis",
+   "value": "Alicante (Alicante)",
+   "date": "1554",
+   "modality": "alleged",
+   "speaker": "self"
+  },
+  {
+   "subject": "nav",
+   "predicate": "tied_to",
+   "source": "r",
+   "page": "pág. 229",
+   "quote": "una cum eo et alijs suis socijs qui octo erant numero",
+   "object": "oct",
+   "tie_kind": "work",
+   "value": "Pescaban en el mismo barco",
+   "date": "1554",
+   "modality": "alleged",
+   "speaker": "self"
+  },
+  {
+   "subject": "nav",
+   "predicate": "property",
+   "source": "r",
+   "page": "pág. 229",
+   "quote": "ex quo parti sue contigerunt centum ducati tantum quia pauper erat et remiger dicte scaphe",
+   "value": "Su parte del rescate: cien ducados de oro de mil cien, menos que los demás por ser pobre",
+   "money": [
+    {
+     "kind": "freedom_price",
+     "amount": "100 ducat",
+     "direction": "out",
+     "paid_by": "self"
+    }
+   ],
+   "date": "1554..1555-04-27",
+   "date_kind": "within",
+   "modality": "alleged",
+   "speaker": "self"
+  },
+  {
+   "subject": "nav",
+   "predicate": "other",
+   "source": "r",
+   "page": "pág. 229",
+   "quote": "ad quos solvendos se obligavit fidejussoresque Idoneos pro eis dedit",
+   "value": "Dio fiadores por la deuda del rescate",
+   "date": "1554..1555-04-27",
+   "date_kind": "within",
+   "modality": "alleged",
+   "speaker": "self"
+  },
+  {
+   "subject": "nav",
+   "predicate": "takes_part_in",
+   "source": "r",
+   "page": "pág. 229",
+   "quote": "Pro parte fidelis regij Joannis navarro fuit coram serenitate nostra humiliter expossitum",
+   "object": "lic",
+   "value": "petitioner",
+   "date": "1555-04-27",
+   "speaker": "administration"
+  },
+  {
+   "subject": "nav",
+   "predicate": "takes_part_in",
+   "source": "r",
+   "page": "pág. 230",
+   "quote": "quod quotienscunque predictus Joannes navarro aut aliquis pro eo ad vos ecclesias civitates",
+   "object": "lic",
+   "value": "beneficiary",
+   "date": "1555-04-27",
+   "speaker": "administration"
+  },
+  {
+   "subject": "lic",
+   "predicate": "responds_to",
+   "source": "r",
+   "page": "pág. 229",
+   "quote": "ut licenciam et facultatem petendi Elemosinas usque ad dictam summam Centum ducatorum auri pro dicto debito solvendo",
+   "object": "cap",
+   "date": "1555-04-27",
+   "speaker": "administration"
+  },
+  {
+   "subject": "E-6c2ed3452df9",
+   "predicate": "other",
+   "source": "r",
+   "page": "págs. 228-230 y 239-240",
+   "value": "La carta de Navarro a la que remite esta licencia es la del 27 de abril de 1555. Por eso también vale dos años y pide que vayan con ella uno o dos hombres de la parroquia",
+   "date": "1555-05-17",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "note": "No transcription: la licencia de Linares dice «prout in alia» y «mutatis mutandis». Se ha leído la carta entera de Navarro."
+  }
+ ],
+ "corrections": [],
+ "primary_sources": [],
+ "leads": [],
+ "readings": [
+  {
+   "source": "r",
+   "images_read": "228-230",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ]
+}
