@@ -1,0 +1,1447 @@
+{
+ "schema": 3,
+ "batch": "curanderas-brujas-gitanas-mal-de-ojo-1905-71",
+ "study": "medicine",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "curanderas-brujas-gitanas-mal-de-ojo-1905-71/report.md"
+ ],
+ "sources": {
+  "s": {
+   "shelfmark": "Rafael Salillas, La fascinación en España, Madrid, 1905",
+   "title": "La fascinación en España",
+   "type": "book",
+   "date": "1905",
+   "url": "https://archive.org/details/lafascinacinenes00sali",
+   "method": "ocr"
+  }
+ },
+ "persons": {
+  "men": {
+   "name": "La tía Menora",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Sus vecinos de la provincia de Salamanca la llamaban bruja. Un hombre le dio una paliza porque creía que le había hecho daño."
+  },
+  "cla": {
+   "name": "La tía Clavelina",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Vivía en San Bartolomé, un pueblo de Ávila. Una familia la culpaba de haber convertido a un hombre en gato."
+  },
+  "que": {
+   "name": "La tía Querubina",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Anciana de Alpedrete, en Madrid. Nadie sabía de dónde venía y por eso la llamaban bruja. Una vecina la culpó de la enfermedad de una niña."
+  },
+  "ros": {
+   "name": "La tía Rosquillera",
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Vecina de Alpedrete, en Madrid. Dijo que una anciana había puesto enferma a una niña con la mirada."
+  },
+  "can": {
+   "name": "La tía Canija",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "En Fuentepelayo, en Segovia, la llamaban bruja. Algunos vecinos le daban lo que pedía por miedo."
+  },
+  "pro": {
+   "descriptor": "Anciana de El Provencio a la que llamaban «bruja» y «la tía Caca», 1905",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Vecina de El Provencio, en Cuenca. La llamaban bruja y le habían puesto un mote que era un insulto."
+  },
+  "yai": {
+   "descriptor": "Mujer de Yaiza a la que llamaban «bruja», muerta entre 1825 y 1830",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Murió en Yaiza, en Lanzarote. Como la tenían por bruja, no la dejaron enterrar en el cementerio y la enterraron entre unos matorrales."
+  },
+  "esc": {
+   "descriptor": "Curandera de El Escorial, 1905",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Curaba en El Escorial, en Madrid. Dijo que una niña estaba enferma porque una anciana la había mirado mal."
+  },
+  "mdc": {
+   "descriptor": "Curandera de Medina del Campo, 1905",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Curaba en Medina del Campo a quienes creían tener mal de ojo. Rezaba delante de un crucifijo y mandaba llevar escapularios."
+  },
+  "nav": {
+   "descriptor": "Muchacha de quince años de Nava del Rey que vendía leche, 1905",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Hija de unos pastores de Nava del Rey. Se puso enferma, el médico no la curó y su familia la llevó a una curandera."
+  },
+  "cie": {
+   "descriptor": "Ciego que curaba el mal de ojo en Sayatón, 1905",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "En Sayatón, en Guadalajara, le llevaban a los niños enfermos. Echaba aceite en agua para saber si tenían mal de ojo."
+  },
+  "sma": {
+   "descriptor": "Mujer de la provincia de Salamanca apaleada después de pedir limosna, 1905",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Pidió limosna a un vecino y él no se la dio. Después la culpó de dejar sin leche a su mujer y le dio una paliza."
+  }
+ },
+ "collectives": {
+  "noy": {
+   "description_es": "Dos mujeres solas de aldeas cerca de Noia, apaleadas a las que sus vecinos llamaban «brujas»",
+   "type": "people_named_together",
+   "place": "Aldeas cerca de Noia (A Coruña)",
+   "source": "s",
+   "page": "p. 38",
+   "sex": "female"
+  },
+  "cur": {
+   "description_es": "Mujeres que curaban el mal de ojo en España, 1905",
+   "type": "people_named_together",
+   "place": "España",
+   "source": "s",
+   "page": "pp. 50-51",
+   "sex": "female"
+  },
+  "cye": {
+   "description_es": "Curanderas de Cabañas de Yepes, 1905",
+   "type": "people_named_together",
+   "place": "Cabañas de Yepes (Toledo)",
+   "source": "s",
+   "page": "p. 49",
+   "sex": "female"
+  },
+  "ncu": {
+   "description_es": "Mujeres de Noia que decían curar el aire a los niños, 1905",
+   "type": "people_named_together",
+   "place": "Noia (A Coruña)",
+   "source": "s",
+   "page": "p. 51",
+   "sex": "female"
+  },
+  "git": {
+   "description_es": "Gitanas a las que culpaban del mal de ojo en muchos pueblos de España, 1905",
+   "type": "people_named_together",
+   "place": "España",
+   "source": "s",
+   "page": "pp. 11-20 y 25",
+   "sex": "female"
+  },
+  "bru": {
+   "description_es": "Mujeres mayores y pobres a las que sus vecinos llamaban «brujas», España, 1905",
+   "type": "people_named_together",
+   "place": "España",
+   "source": "s",
+   "page": "pp. 33-35",
+   "sex": "female"
+  },
+  "men2": {
+   "description_es": "Gente que pedía limosna por la comarca de Azpeitia, 1905",
+   "type": "people_named_together",
+   "place": "Azpeitia (Gipuzkoa)",
+   "source": "s",
+   "page": "p. 14"
+  }
+ },
+ "events": {
+  "enoy": {
+   "title_es": "Vecinos de dos aldeas gallegas sacan de casa y apalean a dos mujeres acusadas de brujas",
+   "type": "VIOLENCE",
+   "date": "1905",
+   "place": "Aldeas cerca de Noia (A Coruña)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Las culpaban de la enfermedad de un niño y les pedían que lo curaran. Las dos vivían solas.",
+   "source": "s",
+   "page": "p. 38",
+   "speaker": "scholar",
+   "groups": [],
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "attack",
+     "basis": "text",
+     "target": "Mujeres a las que sus vecinos acusaban de brujas",
+     "scope_ordered": "locality"
+    }
+   ],
+   "date_kind": "published"
+  },
+  "emen": {
+   "title_es": "Un hombre da una paliza a la tía Menora porque cree que le ha hecho daño",
+   "type": "VIOLENCE",
+   "date": "1905",
+   "place": "Provincia de Salamanca",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Después fue a que le leyeran los Evangelios. Otro hombre pegó a otra mujer por lo mismo.",
+   "source": "s",
+   "page": "p. 39",
+   "speaker": "scholar",
+   "groups": [],
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "attack",
+     "basis": "text",
+     "target": "Mujeres a las que sus vecinos acusaban de brujas",
+     "scope_ordered": "locality"
+    }
+   ],
+   "date_kind": "published"
+  },
+  "esma": {
+   "title_es": "Un hombre de la provincia de Salamanca apalea a una mujer a la que había negado limosna",
+   "type": "VIOLENCE",
+   "date": "1905",
+   "place": "Provincia de Salamanca",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Su mujer se había quedado sin leche para la niña, y la burra que compró también. Él decía que era una venganza.",
+   "source": "s",
+   "page": "p. 23",
+   "speaker": "scholar",
+   "groups": [
+    "MOV.BEGGAR"
+   ],
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "attack",
+     "basis": "text",
+     "target": "Mujeres a las que sus vecinos acusaban de brujas",
+     "scope_ordered": "locality"
+    }
+   ],
+   "date_kind": "published"
+  },
+  "ealp": {
+   "title_es": "Una curandera manda cortar la falda de una anciana de Alpedrete para curar a una niña",
+   "type": "EVERYDAY",
+   "date": "1905",
+   "place": "Alpedrete (Madrid)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Una vecina había dicho que la anciana le había echado mal de ojo. Había que quemar la tela con trigo y especias junto a la niña.",
+   "source": "s",
+   "page": "pp. 34 y 60",
+   "speaker": "scholar",
+   "groups": [
+    "OCC.HEALER"
+   ],
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Mujeres a las que sus vecinos acusaban de brujas",
+     "scope_ordered": "locality"
+    }
+   ],
+   "date_kind": "published"
+  },
+  "eyai": {
+   "title_es": "En Yaiza no dejan enterrar en el cementerio a una mujer acusada de bruja",
+   "type": "EVERYDAY",
+   "date": "1825..1830",
+   "place": "Yaiza (Lanzarote)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "La enterraron entre unos matorrales, en un lugar que llaman la Alberca.",
+   "source": "s",
+   "page": "p. 30",
+   "speaker": "scholar",
+   "groups": [],
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "worsens",
+     "mechanism": "separate",
+     "basis": "text",
+     "target": "Mujeres a las que sus vecinos acusaban de brujas",
+     "scope_ordered": "locality"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "egit": {
+   "title_es": "En pueblos de toda España culpan a las gitanas cuando enferma un niño",
+   "type": "EVERYDAY",
+   "date": "1905",
+   "place": "España",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Lo cuentan veinte de los informes que reunió un médico de Madrid. En Soria, una madre culpaba a una gitana si su marido le había negado un poco de paja o de pan.",
+   "source": "s",
+   "page": "pp. 11-20 y 25",
+   "speaker": "scholar",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "group_code": "COM.GITANO",
+     "scope_ordered": "monarchy"
+    }
+   ],
+   "date_kind": "published"
+  },
+  "emen2": {
+   "title_es": "En Azpeitia culpan del mal de ojo a la gente de fuera que pide limosna",
+   "type": "EVERYDAY",
+   "date": "1905",
+   "place": "Azpeitia (Gipuzkoa)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Eran personas que pasaban por la comarca cada cierto tiempo.",
+   "source": "s",
+   "page": "p. 14",
+   "speaker": "scholar",
+   "groups": [
+    "MOV.BEGGAR"
+   ],
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "group_code": "MOV.BEGGAR",
+     "scope_ordered": "locality"
+    }
+   ],
+   "date_kind": "published"
+  },
+  "enav": {
+   "title_es": "La familia de una muchacha de Nava del Rey la lleva a una curandera de Medina del Campo",
+   "type": "EVERYDAY",
+   "date": "1905",
+   "place": "Medina del Campo (Valladolid)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Un médico la había tratado y estaba peor. La curandera rezó y le mandó llevar escapularios. Dicen que se curó pronto.",
+   "source": "s",
+   "page": "pp. 23 y 53",
+   "speaker": "scholar",
+   "groups": [
+    "OCC.HEALER"
+   ],
+   "impacts": [
+    {
+     "domain": "life_body",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "target": "Una muchacha enferma",
+     "scope_ordered": "person"
+    }
+   ],
+   "date_kind": "published"
+  }
+ },
+ "claims": [
+  {
+   "subject": "men",
+   "predicate": "called",
+   "source": "s",
+   "page": "p. 28 y 39",
+   "quote": "dos casos de apaleamiento de dos supuestas brujas, una de ellas la tía Menora",
+   "speaker": "scholar",
+   "term": "supuestas brujas",
+   "value": "Bruja",
+   "note": "El libro es de 1905 y no dice en qué año pasó.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "men",
+   "predicate": "group",
+   "source": "s",
+   "page": "p. 39",
+   "quote": "dos casos de apaleamiento de dos supuestas brujas, una de ellas la tía Menora",
+   "speaker": "scholar",
+   "value": "DIS.SORCERY",
+   "term": "supuestas brujas",
+   "stance": "affirms",
+   "note": "Se lo llamaban otros. El libro es de 1905 y no dice en qué año pasó.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "men",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "p. 39",
+   "quote": "una de ellas la tía Menora, realizado por dos ofendidos por ella",
+   "speaker": "scholar",
+   "object": "emen",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "blows",
+     "our_words": "Le dieron una paliza"
+    }
+   ],
+   "date": "1905",
+   "note": "El libro es de 1905 y no dice en qué año pasó.",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "men",
+   "predicate": "was_in",
+   "source": "s",
+   "page": "p. 39",
+   "quote": "El informe de los alumnos del profesor Maldonado (Salamanca), cita dos casos de apaleamiento",
+   "speaker": "scholar",
+   "value": "Provincia de Salamanca",
+   "presence": "lived",
+   "note": "Es lo que se entiende del informe. No dice el pueblo.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cla",
+   "predicate": "group",
+   "source": "s",
+   "page": "p. 23",
+   "quote": "Este embrujamiento fué obra de la tía Clavelina",
+   "speaker": "scholar",
+   "value": "DIS.SORCERY",
+   "term": "embrujamiento",
+   "stance": "affirms",
+   "note": "Lo decía la familia del hombre. El libro es de 1905 y no dice en qué año pasó.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cla",
+   "predicate": "was_in",
+   "source": "s",
+   "page": "p. 23",
+   "quote": "la tía Clavelina en San Bartolomé, pueblo de la provincia de Ávila, cercano á la Sierra de Béjar",
+   "speaker": "scholar",
+   "value": "San Bartolomé de Béjar (Ávila)",
+   "presence": "lived",
+   "note": "El libro es de 1905 y no dice en qué año pasó.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cla",
+   "predicate": "other",
+   "source": "s",
+   "page": "p. 23",
+   "quote": "según su familia, se volvió gato, costando trabajo volverle á su primitivo estado",
+   "speaker": "rumour",
+   "value": "Una familia la culpaba de haber convertido a un hombre en gato",
+   "modality": "alleged",
+   "note": "El libro es de 1905 y no dice en qué año pasó.",
+   "date": "1905",
+   "date_kind": "published"
+  },
+  {
+   "subject": "que",
+   "predicate": "group",
+   "source": "s",
+   "page": "p. 34",
+   "quote": "siendo la aludida anciana de origen desconocido la consideraban como bruja",
+   "speaker": "scholar",
+   "value": "DIS.SORCERY",
+   "term": "bruja",
+   "stance": "affirms",
+   "note": "Se lo llamaban sus vecinos. El libro es de 1905 y no dice en qué año pasó.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "que",
+   "predicate": "called",
+   "source": "s",
+   "page": "p. 34",
+   "quote": "por su horrible fealdad llamaban la tía Querubina",
+   "speaker": "scholar",
+   "term": "la tía Querubina",
+   "value": "La tía Querubina, para burlarse de su cara",
+   "note": "El libro es de 1905 y no dice en qué año pasó.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "que",
+   "predicate": "was_in",
+   "source": "s",
+   "page": "p. 34",
+   "quote": "siendo la aludida anciana de origen desconocido la consideraban como bruja",
+   "speaker": "scholar",
+   "value": "Alpedrete (Madrid)",
+   "presence": "lived",
+   "note": "El libro es de 1905 y no dice en qué año pasó.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "que",
+   "predicate": "other",
+   "source": "s",
+   "page": "p. 34",
+   "quote": "siendo la aludida anciana de origen desconocido la consideraban como bruja",
+   "speaker": "scholar",
+   "value": "Nadie sabía de dónde venía",
+   "note": "El libro es de 1905 y no dice en qué año pasó.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "que",
+   "predicate": "other",
+   "source": "s",
+   "page": "p. 34",
+   "quote": "los sábados por la noche salía de su casa, montada en una escoba, por la chimenea",
+   "speaker": "rumour",
+   "value": "Decían que los sábados salía por la chimenea en una escoba",
+   "modality": "alleged",
+   "date": "1905",
+   "date_kind": "published"
+  },
+  {
+   "subject": "que",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "p. 34",
+   "quote": "una mujer acusada por la tía Rosquillera de haber causado mal de ojo á un niño",
+   "speaker": "scholar",
+   "object": "ealp",
+   "value": "accused",
+   "date": "1905",
+   "note": "El informe dice una vez niño y otra niña.",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ros",
+   "predicate": "accuses",
+   "source": "s",
+   "page": "p. 34",
+   "quote": "una mujer acusada por la tía Rosquillera de haber causado mal de ojo á un niño",
+   "speaker": "scholar",
+   "object": "que",
+   "value": "De poner enferma a una niña con la mirada",
+   "note": "El libro es de 1905 y no dice en qué año pasó.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ros",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "p. 34",
+   "quote": "una mujer acusada por la tía Rosquillera de haber causado mal de ojo á un niño",
+   "speaker": "scholar",
+   "object": "ealp",
+   "value": "complainant",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ros",
+   "predicate": "was_in",
+   "source": "s",
+   "page": "p. 34",
+   "quote": "una mujer acusada por la tía Rosquillera de haber causado mal de ojo á un niño",
+   "speaker": "scholar",
+   "value": "Alpedrete (Madrid)",
+   "presence": "lived",
+   "note": "El libro es de 1905 y no dice en qué año pasó.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "can",
+   "predicate": "group",
+   "source": "s",
+   "page": "p. 37",
+   "quote": "cita como la bruja más reconocida como tal á la tía Canija",
+   "speaker": "scholar",
+   "value": "DIS.SORCERY",
+   "term": "bruja",
+   "stance": "affirms",
+   "note": "Se lo llamaban sus vecinos.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "can",
+   "predicate": "was_in",
+   "source": "s",
+   "page": "p. 37",
+   "quote": "cita como la bruja más reconocida como tal á la tía Canija",
+   "speaker": "scholar",
+   "value": "Fuentepelayo (Segovia)",
+   "presence": "lived",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "can",
+   "predicate": "other",
+   "source": "s",
+   "page": "p. 37",
+   "quote": "procuran halagar á la que suponen causante de su desgracia, no negándole nada de lo que les pide",
+   "speaker": "scholar",
+   "value": "Le daban todo lo que pedía por miedo a que les hiciera daño",
+   "note": "El informe lo dice de las mujeres a las que llamaban brujas en el pueblo.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pro",
+   "predicate": "group",
+   "source": "s",
+   "page": "p. 29",
+   "quote": "en el pueblo viven unas cuantas brujas (que suelen ser pobres viejas de aspecto infernal y hediondo)",
+   "speaker": "scholar",
+   "value": "DIS.SORCERY",
+   "term": "brujas",
+   "stance": "affirms",
+   "note": "Se lo llamaban sus vecinos.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pro",
+   "predicate": "called",
+   "source": "s",
+   "page": "p. 29",
+   "quote": "la llaman por mal nombre la tía Caca",
+   "speaker": "scholar",
+   "term": "la tía Caca",
+   "value": "La tía Caca, un mote para insultarla",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pro",
+   "predicate": "was_in",
+   "source": "s",
+   "page": "p. 29",
+   "quote": "residente en el Provencio",
+   "speaker": "scholar",
+   "value": "El Provencio (Cuenca)",
+   "presence": "lived",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "yai",
+   "predicate": "group",
+   "source": "s",
+   "page": "p. 30",
+   "quote": "La última bruja auténtica de que tengo noticia, bajo el punto de vista oficial",
+   "speaker": "scholar",
+   "value": "DIS.SORCERY",
+   "term": "bruja",
+   "stance": "affirms",
+   "date": "1825..1830",
+   "note": "Lo escribió un médico de Tenerife muchos años después.",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "yai",
+   "predicate": "death",
+   "source": "s",
+   "page": "p. 30",
+   "quote": "murió en Yáiza (isla de Lanzarote), entre los años 25 y 30 del siglo XIX",
+   "speaker": "scholar",
+   "value": "Yaiza (Lanzarote)",
+   "date": "1825..1830",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "yai",
+   "predicate": "burial",
+   "source": "s",
+   "page": "p. 30",
+   "quote": "La negaron sepultura sagrada y fué enterrada en unos matorrales que llaman la Alberca",
+   "speaker": "scholar",
+   "value": "Yaiza (Lanzarote)",
+   "date": "1825..1830",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "yai",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "p. 30",
+   "quote": "La negaron sepultura sagrada y fué enterrada en unos matorrales que llaman la Alberca",
+   "speaker": "scholar",
+   "object": "eyai",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "exclusion",
+     "our_words": "No la dejaron enterrar en el cementerio"
+    }
+   ],
+   "date": "1825..1830",
+   "date_kind": "within",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sma",
+   "predicate": "group",
+   "source": "s",
+   "page": "p. 23",
+   "quote": "cita el caso de una (bruja) que por haberla negado limosna un vecino, tomó venganza",
+   "speaker": "scholar",
+   "value": "DIS.SORCERY",
+   "term": "bruja",
+   "stance": "affirms",
+   "note": "Se lo llamaba el hombre que le pegó.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sma",
+   "predicate": "group",
+   "source": "s",
+   "page": "p. 23",
+   "quote": "por haberla negado limosna un vecino",
+   "speaker": "scholar",
+   "value": "MOV.BEGGAR",
+   "term": "limosna",
+   "stance": "affirms",
+   "note": "Había pedido limosna a un vecino.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sma",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "p. 23",
+   "quote": "dando una soberana paliza á la bruja",
+   "speaker": "scholar",
+   "object": "esma",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "blows",
+     "our_words": "Un vecino le dio una paliza"
+    }
+   ],
+   "date": "1905",
+   "note": "El libro es de 1905 y no dice en qué año pasó.",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sma",
+   "predicate": "was_in",
+   "source": "s",
+   "page": "p. 23",
+   "quote": "cita el caso de una (bruja) que por haberla negado limosna un vecino, tomó venganza",
+   "speaker": "scholar",
+   "value": "Provincia de Salamanca",
+   "presence": "lived",
+   "note": "Es lo que se entiende del informe. No dice el pueblo.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "noy",
+   "predicate": "group",
+   "source": "s",
+   "page": "p. 38",
+   "quote": "tras de insultarlas, llamándolas repetidamente brujas",
+   "speaker": "scholar",
+   "value": "DIS.SORCERY",
+   "term": "brujas",
+   "stance": "affirms",
+   "note": "Se lo llamaban quienes les pegaron.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "noy",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "p. 38",
+   "quote": "fueron bárbaramente apaleadas en castigo de la maldad hecha al niño ó niña enfermos",
+   "speaker": "scholar",
+   "object": "enoy",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "blows",
+     "our_words": "Las sacaron de casa y les pegaron con palos"
+    },
+    {
+     "code": "insult",
+     "our_words": "Las llamaron brujas muchas veces"
+    }
+   ],
+   "date": "1905",
+   "note": "El libro es de 1905 y no dice en qué año pasó.",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "noy",
+   "predicate": "condition",
+   "source": "s",
+   "page": "p. 38",
+   "quote": "suelen ser solas y solteronas de no buena fama",
+   "speaker": "scholar",
+   "codes": [
+    "household.alone"
+   ],
+   "value": "Vivían solas y no estaban casadas",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "esc",
+   "predicate": "group",
+   "source": "s",
+   "page": "p. 60",
+   "quote": "Consultada ésta (la curandera del Escorial)",
+   "speaker": "scholar",
+   "value": "OCC.HEALER",
+   "term": "curandera",
+   "stance": "affirms",
+   "note": "El libro es de 1905 y no dice en qué año pasó.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "esc",
+   "predicate": "occupation",
+   "source": "s",
+   "page": "p. 60",
+   "quote": "Consultada ésta (la curandera del Escorial)",
+   "speaker": "scholar",
+   "value": "Curandera",
+   "term": "curandera",
+   "note": "El libro es de 1905 y no dice en qué año pasó.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "esc",
+   "predicate": "was_in",
+   "source": "s",
+   "page": "p. 60",
+   "quote": "Consultada ésta (la curandera del Escorial)",
+   "speaker": "scholar",
+   "value": "El Escorial (Madrid)",
+   "presence": "lived",
+   "note": "El libro es de 1905 y no dice en qué año pasó.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "esc",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "p. 60",
+   "quote": "aseguró que la enfermedad de la pequeña no era otra cosa que mal de ojo",
+   "speaker": "scholar",
+   "object": "ealp",
+   "value": "author",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mdc",
+   "predicate": "group",
+   "source": "s",
+   "page": "p. 53",
+   "quote": "en donde reside una curandera de tal maleficio",
+   "speaker": "scholar",
+   "value": "OCC.HEALER",
+   "term": "curandera",
+   "stance": "affirms",
+   "note": "El libro es de 1905 y no dice en qué año pasó.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mdc",
+   "predicate": "occupation",
+   "source": "s",
+   "page": "p. 53",
+   "quote": "en donde reside una curandera de tal maleficio",
+   "speaker": "scholar",
+   "value": "Curandera del mal de ojo",
+   "term": "curandera",
+   "note": "El libro es de 1905 y no dice en qué año pasó.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mdc",
+   "predicate": "was_in",
+   "source": "s",
+   "page": "p. 53",
+   "quote": "en donde reside una curandera de tal maleficio",
+   "speaker": "scholar",
+   "value": "Medina del Campo (Valladolid)",
+   "presence": "lived",
+   "note": "El libro es de 1905 y no dice en qué año pasó.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mdc",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "p. 53",
+   "quote": "ordenó á la enferma que lo mirase con atención mientras ella recitó algunas ininteligibles oraciones",
+   "speaker": "scholar",
+   "object": "enav",
+   "value": "author",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "nav",
+   "predicate": "age",
+   "source": "s",
+   "page": "p. 23",
+   "quote": "Una robusta muchacha de 15 años, hija de unos pastores",
+   "speaker": "scholar",
+   "value": "15",
+   "note": "El libro es de 1905 y no dice en qué año pasó.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "nav",
+   "predicate": "occupation",
+   "source": "s",
+   "page": "p. 23",
+   "quote": "se dedicaba á vender leche y hacer cuajada",
+   "speaker": "scholar",
+   "value": "Vendía leche y cuajada",
+   "term": "vender leche",
+   "note": "El libro es de 1905 y no dice en qué año pasó.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "nav",
+   "predicate": "other",
+   "source": "s",
+   "page": "p. 23",
+   "quote": "Una robusta muchacha de 15 años, hija de unos pastores",
+   "speaker": "scholar",
+   "value": "Sus padres eran pastores",
+   "note": "El libro es de 1905 y no dice en qué año pasó.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "nav",
+   "predicate": "was_in",
+   "source": "s",
+   "page": "p. 53",
+   "quote": "la familia decidió llevarla á Medina del Campo",
+   "speaker": "scholar",
+   "value": "Medina del Campo (Valladolid)",
+   "presence": "present",
+   "note": "El libro es de 1905 y no dice en qué año pasó.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "nav",
+   "predicate": "health",
+   "source": "s",
+   "page": "p. 53",
+   "quote": "Tratada por un facultativo, siguió de mal en peor",
+   "speaker": "scholar",
+   "value": "El médico no consiguió curarla",
+   "note": "El libro es de 1905 y no dice en qué año pasó.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "nav",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "p. 53",
+   "quote": "la familia decidió llevarla á Medina del Campo",
+   "speaker": "scholar",
+   "object": "enav",
+   "value": "affected",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cie",
+   "predicate": "group",
+   "source": "s",
+   "page": "p. 48",
+   "quote": "Este ciego, para hacer la comprobación, toma en brazos al niño",
+   "speaker": "scholar",
+   "value": "HEA.DISABILITY",
+   "term": "ciego",
+   "stance": "affirms",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cie",
+   "predicate": "group",
+   "source": "s",
+   "page": "p. 51",
+   "quote": "En Sayatón tienen la virtud curativa los ciegos",
+   "speaker": "scholar",
+   "value": "OCC.HEALER",
+   "term": "virtud curativa",
+   "stance": "affirms",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cie",
+   "predicate": "was_in",
+   "source": "s",
+   "page": "p. 51",
+   "quote": "En Sayatón tienen la virtud curativa los ciegos",
+   "speaker": "scholar",
+   "value": "Sayatón (Guadalajara)",
+   "presence": "lived",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cie",
+   "predicate": "other",
+   "source": "s",
+   "page": "p. 48",
+   "quote": "deja caer un par de gotas en un vaso de cristal con agua hasta la mitad",
+   "speaker": "scholar",
+   "value": "Dejaba caer aceite en un vaso de agua para saber si un niño tenía mal de ojo",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cur",
+   "predicate": "group",
+   "source": "s",
+   "page": "p. 51",
+   "quote": "las mujeres son siempre las curanderas del mal de ojo",
+   "speaker": "scholar",
+   "value": "OCC.HEALER",
+   "term": "curanderas",
+   "stance": "affirms",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cur",
+   "predicate": "called",
+   "source": "s",
+   "page": "p. 51",
+   "quote": "“la entendida”, “la privilegiada”, “la que posee esta gracia”, “la que tiene la virtud”, “la saludadora” y “la persignadora”",
+   "speaker": "scholar",
+   "term": "la entendida",
+   "value": "La entendida, la privilegiada, la que tiene la virtud, la saludadora",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cye",
+   "predicate": "group",
+   "source": "s",
+   "page": "p. 49",
+   "quote": "lo mandan á la curandera de aojamiento",
+   "speaker": "scholar",
+   "value": "OCC.HEALER",
+   "term": "curandera de aojamiento",
+   "stance": "affirms",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cye",
+   "predicate": "custom",
+   "source": "s",
+   "page": "p. 49",
+   "quote": "Colocan el mechón entre las manos, una sobre otra",
+   "speaker": "scholar",
+   "value": "Ponían un mechón de pelo del niño entre sus manos y rezaban",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cye",
+   "predicate": "testimony",
+   "source": "s",
+   "page": "p. 49",
+   "quote": "Tres te han aojao y cuatro te tienen que desaojar: Jesús, María y la Santísima Trinidad",
+   "speaker": "self",
+   "value": "Tres te han mirado mal y cuatro te tienen que curar: Jesús, María y la Santísima Trinidad",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cye",
+   "predicate": "other",
+   "source": "s",
+   "page": "p. 50",
+   "quote": "si no saltan es que está enfermo de otra cosa, y entonces llaman al médico",
+   "speaker": "scholar",
+   "value": "Si no era mal de ojo, llamaban al médico",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ncu",
+   "predicate": "group",
+   "source": "s",
+   "page": "p. 51",
+   "quote": "se atribuyen la virtud de curar ó cortar el aire",
+   "speaker": "scholar",
+   "value": "OCC.HEALER",
+   "term": "curar",
+   "stance": "affirms",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ncu",
+   "predicate": "other",
+   "source": "s",
+   "page": "p. 51",
+   "quote": "algunas aprovechadas mujeres, de vida algún tanto licenciosa, ó dedicadas al alcoholismo",
+   "speaker": "scholar",
+   "value": "Quien escribió el informe decía que bebían y se aprovechaban de la gente",
+   "modality": "alleged",
+   "date": "1905",
+   "date_kind": "published"
+  },
+  {
+   "subject": "git",
+   "predicate": "other",
+   "source": "s",
+   "page": "p. 11",
+   "quote": "en toda la región hay la creencia de que las gitanas son las que causan el mal de ojo",
+   "speaker": "rumour",
+   "value": "En Frechilla creían que ponían enfermos a los niños con la mirada",
+   "modality": "alleged",
+   "note": "Lo escribió una persona del pueblo que no dice de quién lo oyó.",
+   "date": "1905",
+   "date_kind": "published"
+  },
+  {
+   "subject": "git",
+   "predicate": "other",
+   "source": "s",
+   "page": "p. 12",
+   "quote": "se cree que pueden hacerlo las mujeres y especialmente las gitanas",
+   "speaker": "rumour",
+   "value": "En Piedrabuena creían que ponían enfermos a los niños con la mirada",
+   "modality": "alleged",
+   "note": "Lo escribió una persona del pueblo que no dice de quién lo oyó.",
+   "date": "1905",
+   "date_kind": "published"
+  },
+  {
+   "subject": "git",
+   "predicate": "other",
+   "source": "s",
+   "page": "p. 16",
+   "quote": "la idea de que las gitanas pueden influir con el mal de ojo sobre los recién nacidos",
+   "speaker": "rumour",
+   "value": "En Gandía creían que ponían enfermos a los niños con la mirada",
+   "modality": "alleged",
+   "note": "Lo escribió una persona del pueblo que no dice de quién lo oyó.",
+   "date": "1905",
+   "date_kind": "published"
+  },
+  {
+   "subject": "git",
+   "predicate": "other",
+   "source": "s",
+   "page": "p. 18",
+   "quote": "se cree que las gitanas hacen el mal de ojo que produce la muerte del niño",
+   "speaker": "rumour",
+   "value": "En Castuera creían que ponían enfermos a los niños con la mirada",
+   "modality": "alleged",
+   "note": "Lo escribió una persona del pueblo que no dice de quién lo oyó.",
+   "date": "1905",
+   "date_kind": "published"
+  },
+  {
+   "subject": "git",
+   "predicate": "other",
+   "source": "s",
+   "page": "p. 19",
+   "quote": "se cree que pueden hacerlo los enterradores y las gitanas",
+   "speaker": "rumour",
+   "value": "En Ronda creían que ponían enfermos a los niños con la mirada",
+   "modality": "alleged",
+   "note": "Lo escribió una persona del pueblo que no dice de quién lo oyó.",
+   "date": "1905",
+   "date_kind": "published"
+  },
+  {
+   "subject": "git",
+   "predicate": "other",
+   "source": "s",
+   "page": "p. 20",
+   "quote": "contra el mal de ojo, que suelen hacer las gitanas",
+   "speaker": "rumour",
+   "value": "En Santa Fe creían que ponían enfermos a los niños con la mirada",
+   "modality": "alleged",
+   "note": "Lo escribió una persona del pueblo que no dice de quién lo oyó.",
+   "date": "1905",
+   "date_kind": "published"
+  },
+  {
+   "subject": "git",
+   "predicate": "group",
+   "source": "s",
+   "page": "p. 11",
+   "quote": "el mal de ojo suponen que lo hacen las gitanas",
+   "speaker": "scholar",
+   "value": "COM.GITANO",
+   "term": "gitanas",
+   "stance": "affirms",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "git",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "p. 25",
+   "quote": "Gitanas 20",
+   "speaker": "scholar",
+   "object": "egit",
+   "value": "affected",
+   "note": "Es el número de informes que las culpan.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "git",
+   "predicate": "other",
+   "source": "s",
+   "page": "p. 38",
+   "quote": "será porque su marido le negó un poco de paja, ó un poco de tocino, pan, aceite, manteca, etc",
+   "speaker": "scholar",
+   "value": "Una madre de Soria culpaba a una gitana si su marido le había negado paja o pan",
+   "modality": "alleged",
+   "date": "1905",
+   "date_kind": "published"
+  },
+  {
+   "subject": "bru",
+   "predicate": "group",
+   "source": "s",
+   "page": "p. 34",
+   "quote": "de las que dicen que son brujas",
+   "speaker": "scholar",
+   "value": "DIS.SORCERY",
+   "term": "brujas",
+   "stance": "affirms",
+   "note": "Se lo llamaban sus vecinos.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bru",
+   "predicate": "other",
+   "source": "s",
+   "page": "p. 34",
+   "quote": "jamás se da este nombre á la mujer rica y bien acomodada",
+   "speaker": "scholar",
+   "value": "Eran siempre mujeres mayores y pobres. A una rica no la llamaban bruja",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "men2",
+   "predicate": "group",
+   "source": "s",
+   "page": "p. 14",
+   "quote": "se cree autores del mal de ojo á los mendigos extraños á la localidad",
+   "speaker": "scholar",
+   "value": "MOV.BEGGAR",
+   "term": "mendigos",
+   "stance": "affirms",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "men2",
+   "predicate": "takes_part_in",
+   "source": "s",
+   "page": "p. 14",
+   "quote": "se cree autores del mal de ojo á los mendigos extraños á la localidad",
+   "speaker": "scholar",
+   "object": "emen2",
+   "value": "affected",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-70509c44ca88",
+   "predicate": "testimony",
+   "source": "s",
+   "page": "p. 35",
+   "quote": "Puede decirse que la bruja no nace, sino que la hacen; no se define, sino que la definen",
+   "speaker": "self",
+   "value": "La bruja no nace. Son los demás quienes la hacen",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-70509c44ca88",
+   "predicate": "testimony",
+   "source": "s",
+   "page": "p. 40",
+   "quote": "Tienen los gitanos muy asentada la reputación de ladrones",
+   "speaker": "self",
+   "value": "Los gitanos tienen fama de ladrones",
+   "note": "También escribe que son «gente maleante y dañina». Es lo que él piensa.",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-70509c44ca88",
+   "predicate": "testimony",
+   "source": "s",
+   "page": "p. 40",
+   "quote": "La caridad, en ocasiones, es temor",
+   "speaker": "self",
+   "value": "A veces se da limosna por miedo",
+   "date": "1905",
+   "date_kind": "published",
+   "modality": "recorded"
+  }
+ ],
+ "corrections": [],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "Las respuestas originales al cuestionario del Ateneo de Madrid sobre nacimiento, matrimonio y muerte, con los pueblos y los nombres de quienes contestaron",
+   "groups": [
+    "DIS.SORCERY",
+    "OCC.HEALER",
+    "COM.GITANO"
+   ],
+   "place": "España",
+   "seen_in": "Citadas en todo el libro"
+  },
+  {
+   "what": "La mujer de Yaiza a la que negaron el entierro entre 1825 y 1830: libro de entierros de la parroquia",
+   "groups": [
+    "DIS.SORCERY"
+   ],
+   "place": "Yaiza (Lanzarote)",
+   "seen_in": "p. 30, nota"
+  },
+  {
+   "what": "Causas judiciales por la muerte de mujeres acusadas de brujas en el siglo XIX",
+   "groups": [
+    "DIS.SORCERY"
+   ],
+   "place": "Provincia de Salamanca",
+   "seen_in": "p. 39, según Manuel Gil Maestre"
+  }
+ ],
+ "readings": [
+  {
+   "source": "s",
+   "images_read": "pp. 5-9, 23-41, 47-56, 60-64; pp. 10-22 en parte",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ]
+}
