@@ -20,7 +20,7 @@ CODES={
  'place_kind':('real','invented','not_located'),
  'place_role':('set_there','told_of'),
  'voice_in_work':('author','narrator','character','stage_direction','lyric','quoted_text'),
- 'name_use':('applied','claimed','denied','given_up','mocked')}
+ 'name_use':tuple(V_.VOCAB['name_use'])}
 # (required, optional)
 FIELDS={
  'works':(('key','title','author','form','language','truth','discourse','read','read_note_es','groups','summary_es','summary_en'),('part_of','written','first_printed','dates_note_es','refers_to')),
@@ -28,9 +28,10 @@ FIELDS={
  'passages':(('key','edition','page','image','text','read_from'),()),
  'characters':(('key','work','name','kind','sex','summary_es','summary_en','pages'),('other_names','age','groups','turns_out_es','turns_out_en','real_person','real_person_basis_es')),
  'episodes':(('key','work','order','title_es','title_en','what_es','what_en','place','place_kind','place_role','pages'),('by','to','acts','place_id','story_time','passages')),
- 'portrayals':(('key','work','passage','words','voice_in_work','about','name_use','gist_es','gist_en','sure','found_by'),('speaker','speaker_es','groups','group_named','race_word','note_es')),
+ 'portrayals':(('key','work','passage','words','voice_in_work','about','name_use','gist_es','gist_en','sure','found_by'),('speaker','speaker_es','groups','group_named','race_word','attributes','note_es')),
  'leads':(('what','why_es','seen_in'),('note_es',))}
-TOP={'schema','batch','created_by','created_on','model','reports','notes'}|set(FIELDS)
+ATTRIBUTE=('what_es','what_en','words','stance','of_whom','note_es')
+TOP={'schema','batch','created_by','created_on','model','reports','notes','corrections'}|set(FIELDS)
 CODE_OF={('works','discourse'):'discourse',('works','truth'):'truth',('works','form'):'form',('works','read'):'read',('editions','edition_kind'):'edition_kind',('editions','read_from'):'read_from',('passages','read_from'):'read_from',
  ('characters','kind'):'character.kind',('characters','sex'):'sex',('episodes','place_kind'):'place_kind',('episodes','place_role'):'place_role',('portrayals','voice_in_work'):'voice_in_work',('portrayals','name_use'):'name_use'}
 TABLES={'works':('works','WK'),'editions':('work_editions','WE'),'passages':('work_passages','WP'),'characters':('characters','CH'),'episodes':('episodes','EP'),'portrayals':('portrayals','PO')}
@@ -104,9 +105,23 @@ def check(folder):
         if x['voice_in_work']=='character' and not(x.get('speaker') or x.get('speaker_es')): E.append(f'{w}: a character speaks. Say which: "speaker" or "speaker_es"')
         E+=[f'{w}: the character "{c}" is not in that work' for c in x['about']+([x['speaker']] if x.get('speaker') else []) if c not in C or C[c]['work']!=x['work']]
         if not x['about'] and not x.get('groups'): E.append(f'{w}: about nobody. Fill "about" or "groups"')
+        for n,a in enumerate(x.get('attributes') or []):
+            v=f'{w}.attributes[{n}]'
+            E+=[f'{v}: missing "{f}"' for f in('what_es','what_en','words','stance') if not a.get(f)]+[f'{v}: unknown field "{f}"' for f in a if f not in ATTRIBUTE]
+            if a.get('words') and a['words'] not in x['words']: E.append(f'{v}: «{a["words"]}» is not in the words of the portrayal')
+            for f,l in(('stance','attribute_stance'),('of_whom','attribute_of')):
+                if a.get(f) and a[f] not in V_.VOCAB[l]: E.append(f'{v}: {f} "{a[f]}" is not one of {", ".join(V_.VOCAB[l])}')
+            if a.get('stance')=='denied' and not a.get('of_whom'): E.append(f'{v}: something is denied. Say of whom: "of_whom"')
         if x['sure'] not in(1,2,3) or x['found_by'] not in(1,2): E.append(f'{w}: "sure" is 1 to 3 and "found_by" is 1 or 2')
         if (x['passage'],x['words']) in seen: E.append(f'{w}: the same words are here twice')
         seen.add((x['passage'],x['words']))
+    for n,c in enumerate(j.get('corrections') or []):
+        w=f'corrections[{n}]'; x=I.get(c.get('table'),{}).get(c.get('record'))
+        if not x: E.append(f'{w}: {c.get("table")}.{c.get("record")} is not here'); continue
+        if not c.get('field') or not c.get('reason_es') or not c.get('on') or 'before' not in c: E.append(f'{w}: it needs "field", "before", "after", "reason_es" and "on"')
+        last=[d for d in j['corrections'] if all(d.get(f)==c.get(f) for f in('table','record','field'))][-1]
+        if last is c and c.get('after')!=x.get(c.get('field')): E.append(f'{w}: "after" is not what the record says now')
+        if c.get('before')==c.get('after'): E.append(f'{w}: nothing changes')
     used={x['passage'] for x in I['portrayals'].values()}|{a for x in I['episodes'].values() for a in x.get('passages',[])}|{g['passage'] for x in C.values() for g in x.get('groups',[]) if 'passage' in g}
     A+=[f'passages.{k}: nothing rests on it' for k in P if k not in used]+[f'passages.{k}: read from the machine text and not from the image' for k,x in P.items() if x['read_from']=='ocr']
     return E,A,j

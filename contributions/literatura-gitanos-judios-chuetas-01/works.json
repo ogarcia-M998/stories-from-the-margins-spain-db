@@ -2629,7 +2629,15 @@
    "groups": [
     "COM.GITANO"
    ],
-   "group_named": "Gitanos, y Gitanas"
+   "group_named": "Gitanos, y Gitanas",
+   "attributes": [
+    {
+     "what_es": "nacidos para robar",
+     "what_en": "born to steal",
+     "words": "solamente nacieron en el mundo para ser ladrones",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "gitanilla-p02",
@@ -2647,6 +2655,14 @@
    "found_by": 1,
    "groups": [
     "COM.GITANO"
+   ],
+   "attributes": [
+    {
+     "what_es": "ganas de robar que no se quitan",
+     "what_en": "an urge to steal that never leaves them",
+     "words": "la gana del hurtar, y el hurtar son en ellos como acidentes inseparables",
+     "stance": "affirmed"
+    }
    ]
   },
   {
@@ -2667,7 +2683,15 @@
     "COM.GITANO"
    ],
    "group_named": "nacion",
-   "note_es": "La novela dice «nación». La palabra «raza» no sale en ella."
+   "note_es": "La novela dice «nación». La palabra «raza» no sale en ella.",
+   "attributes": [
+    {
+     "what_es": "maestría en robar",
+     "what_en": "mastery of theft",
+     "words": "jubilada en la ciencia de Caco",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "gitanilla-p04",
@@ -2686,7 +2710,15 @@
    "groups": [
     "COM.GITANO"
    ],
-   "group_named": "Gitana"
+   "group_named": "Gitana",
+   "attributes": [
+    {
+     "what_es": "cecear, por artificio y no por naturaleza",
+     "what_en": "lisping, as an artifice and not by nature",
+     "words": "hablaua ceçoso",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "gitanilla-p05",
@@ -2707,7 +2739,15 @@
     "COM.GITANO"
    ],
    "group_named": "nacion",
-   "note_es": "Es un verso del romance que el paje da a Preciosa."
+   "note_es": "Es un verso del romance que el paje da a Preciosa.",
+   "attributes": [
+    {
+     "what_es": "hechicería",
+     "what_en": "witchcraft",
+     "words": "Dizen que son hechizeras",
+     "stance": "reported"
+    }
+   ]
   },
   {
    "key": "gitanilla-p06",
@@ -2728,7 +2768,15 @@
    "groups": [
     "COM.GITANO"
    ],
-   "group_named": "Gitano"
+   "group_named": "Gitano",
+   "attributes": [
+    {
+     "what_es": "ingenio",
+     "what_en": "quick wits",
+     "words": "no ay Gitano necio, ni Gitana lerda",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "gitanilla-p07",
@@ -2748,7 +2796,15 @@
    "groups": [
     "COM.GITANO"
    ],
-   "group_named": "Gitana"
+   "group_named": "Gitana",
+   "attributes": [
+    {
+     "what_es": "pobreza, que ella lleva a gusto",
+     "what_en": "poverty, which she bears gladly",
+     "words": "pobre",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "gitanilla-p08",
@@ -2770,7 +2826,15 @@
     "COM.GITANO"
    ],
    "group_named": "Gitanas",
-   "note_es": "La frase pasa del f. 10r al 10v."
+   "note_es": "La frase pasa del f. 10r al 10v.",
+   "attributes": [
+    {
+     "what_es": "tener el diablo en el cuerpo",
+     "what_en": "having the devil in them",
+     "words": "El diablo tienen",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "gitanilla-p09",
@@ -2790,6 +2854,14 @@
    "speaker": "caballero-sala",
    "groups": [
     "COM.GITANO"
+   ],
+   "attributes": [
+    {
+     "what_es": "no saber guardar un secreto",
+     "what_en": "not keeping a secret",
+     "words": "desdichada de aquella que en vuestras lenguas deposita su secreto",
+     "stance": "affirmed"
+    }
    ]
   },
   {
@@ -2801,7 +2873,7 @@
    "about": [
     "preciosa"
    ],
-   "name_use": "denied",
+   "name_use": "claimed",
    "gist_es": "No todas las gitanas son malas.",
    "gist_en": "Not all gitanas are bad.",
    "sure": 3,
@@ -2809,6 +2881,16 @@
    "speaker": "preciosa",
    "groups": [
     "COM.GITANO"
+   ],
+   "attributes": [
+    {
+     "what_es": "que todas sean malas",
+     "what_en": "that all of them are bad",
+     "words": "No todas somos malas",
+     "stance": "denied",
+     "of_whom": "not_all",
+     "note_es": "No dice que ninguna lo sea."
+    }
    ]
   },
   {
@@ -2821,7 +2903,7 @@
     "preciosa",
     "vieja"
    ],
-   "name_use": "denied",
+   "name_use": "claimed",
    "gist_es": "No son ladronas ni piden nada a nadie.",
    "gist_en": "They are not thieves and beg from nobody.",
    "sure": 3,
@@ -2829,6 +2911,22 @@
    "speaker": "preciosa",
    "groups": [
     "COM.GITANO"
+   ],
+   "attributes": [
+    {
+     "what_es": "robar",
+     "what_en": "stealing",
+     "words": "no somos ladronas",
+     "stance": "denied",
+     "of_whom": "these"
+    },
+    {
+     "what_es": "pedir",
+     "what_en": "begging",
+     "words": "ni rogamos a nadie",
+     "stance": "denied",
+     "of_whom": "these"
+    }
    ]
   },
   {
@@ -2848,6 +2946,14 @@
    "speaker": "viejo",
    "groups": [
     "COM.GITANO"
+   ],
+   "attributes": [
+    {
+     "what_es": "lealtad con los amigos",
+     "what_en": "loyalty to friends",
+     "words": "guardamos inuiolableme(n)te la ley de la amistad",
+     "stance": "affirmed"
+    }
    ]
   },
   {
@@ -2867,6 +2973,20 @@
    "speaker": "viejo",
    "groups": [
     "COM.GITANO"
+   ],
+   "attributes": [
+    {
+     "what_es": "callar en el tormento",
+     "what_en": "silence under torture",
+     "words": "en el potro callamos",
+     "stance": "affirmed"
+    },
+    {
+     "what_es": "robar de noche",
+     "what_en": "stealing by night",
+     "words": "de noche hurtamos",
+     "stance": "affirmed"
+    }
    ]
   },
   {
@@ -2886,6 +3006,14 @@
    "speaker": "preciosa",
    "groups": [
     "COM.GITANO"
+   ],
+   "attributes": [
+    {
+     "what_es": "dejar o castigar a las mujeres a su antojo",
+     "what_en": "leaving or punishing women as they please",
+     "words": "barbara, è insolente licencia",
+     "stance": "affirmed"
+    }
    ]
   },
   {
@@ -2908,7 +3036,15 @@
     "COM.GITANO"
    ],
    "group_named": "Gitanos",
-   "note_es": "Andrés no es gitano. Lo dice para rechazar a Carducha."
+   "note_es": "Andrés no es gitano. Lo dice para rechazar a Carducha.",
+   "attributes": [
+    {
+     "what_es": "casarse solo entre ellos",
+     "what_en": "marrying only among themselves",
+     "words": "no nos casamos sino con Gitanas",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "gitanilla-p16",
@@ -2929,7 +3065,15 @@
     "COM.GITANO"
    ],
    "group_named": "Gitanos",
-   "speaker_es": "el narrador cuenta lo que grita el alcalde"
+   "speaker_es": "el narrador cuenta lo que grita el alcalde",
+   "attributes": [
+    {
+     "what_es": "robar en público y en los caminos",
+     "what_en": "theft and highway robbery",
+     "words": "publicos ladrones, y salteadores de caminos",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "gitanilla-p17",
@@ -2950,7 +3094,15 @@
    "groups": [
     "COM.GITANO"
    ],
-   "note_es": "La frase es irónica en su forma."
+   "note_es": "La frase es irónica en su forma.",
+   "attributes": [
+    {
+     "what_es": "merecer galeras todos",
+     "what_en": "all deserving the galleys",
+     "words": "bien aya quien no os echa en galeras a todos",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "gitanilla-p18",
@@ -2961,7 +3113,7 @@
    "about": [
     "vieja"
    ],
-   "name_use": "denied",
+   "name_use": "replaced",
    "gist_es": "Llama a la gitana vieja ángel antes que gitana, porque trae noticia de su hija.",
    "gist_en": "She calls the old gitana an angel rather than a gitana, because she brings news of her daughter.",
    "sure": 3,
@@ -2970,7 +3122,16 @@
    "groups": [
     "COM.GITANO"
    ],
-   "group_named": "Gitana"
+   "group_named": "Gitana",
+   "attributes": [
+    {
+     "what_es": "que gitana y ángel son cosas opuestas",
+     "what_en": "that gitana and angel are opposites",
+     "words": "antes Angel q(ue) Gitana",
+     "stance": "affirmed",
+     "note_es": "No lo dice así. Va dentro del elogio: para alabarla le quita el nombre, y el mal sentido de «gitana» se queda."
+    }
+   ]
   },
   {
    "key": "gitanilla-p19",
@@ -2990,7 +3151,15 @@
    "groups": [
     "COM.GITANO"
    ],
-   "group_named": "Gitano"
+   "group_named": "Gitano",
+   "attributes": [
+    {
+     "what_es": "que ser gitano pesa más que robar y matar",
+     "what_en": "that being gitano weighs more than theft and murder",
+     "words": "y sobre todo Gitano",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "gitanilla-p20",
@@ -3030,7 +3199,15 @@
    "groups": [
     "COM.GITANO"
    ],
-   "group_named": "Gitana"
+   "group_named": "Gitana",
+   "attributes": [
+    {
+     "what_es": "que de una gitana se espera menos",
+     "what_en": "that less is expected of a gitana",
+     "words": "no es poco serlo, para ser Gitana",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "gitanilla-p22",
@@ -3049,7 +3226,15 @@
    "groups": [
     "COM.GITANO"
    ],
-   "group_named": "gitano"
+   "group_named": "gitano",
+   "attributes": [
+    {
+     "what_es": "ser como demonios",
+     "what_en": "being like devils",
+     "words": "aun entre los demonios ay vnos peores que otros",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "rosa-p01",
@@ -3070,7 +3255,21 @@
     "REL.JEW"
    ],
    "group_named": "judío",
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "rencor y venganza en todos",
+     "what_en": "spite and vengefulness in all of them",
+     "words": "rencoroso y vengativo como todos los de su raza",
+     "stance": "affirmed"
+    },
+    {
+     "what_es": "engaño e hipocresía",
+     "what_en": "deceit and hypocrisy",
+     "words": "más que ninguno engañador é hipócrita",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "rosa-p02",
@@ -3082,7 +3281,7 @@
     "daniel-levi",
     "sara"
    ],
-   "name_use": "applied",
+   "name_use": "untouched",
    "gist_es": "Admira que un padre así tenga una hija tan hermosa.",
    "gist_en": "It is a wonder that such a father has so beautiful a daughter.",
    "sure": 3,
@@ -3108,7 +3307,15 @@
     "REL.JEW"
    ],
    "group_named": "judíos",
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "ser cosa del diablo",
+     "what_en": "being of the devil",
+     "words": "endiablada",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "rosa-p04",
@@ -3127,6 +3334,14 @@
    "speaker": "barquero",
    "groups": [
     "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "what_es": "trato con el diablo",
+     "what_en": "dealings with the devil",
+     "words": "cita con Satanás",
+     "stance": "affirmed"
+    }
    ]
   },
   {
@@ -3148,7 +3363,15 @@
     "REL.JEW"
    ],
    "race_word": "raza",
-   "note_es": "El narrador cuenta lo que Sara recuerda."
+   "note_es": "El narrador cuenta lo que Sara recuerda.",
+   "attributes": [
+    {
+     "what_es": "crímenes secretos",
+     "what_en": "secret crimes",
+     "words": "misteriosos crímenes",
+     "stance": "reported"
+    }
+   ]
   },
   {
    "key": "rosa-p06",
@@ -3159,7 +3382,7 @@
    "about": [
     "judios-toledo"
    ],
-   "name_use": "denied",
+   "name_use": "applied",
    "gist_es": "Sara había creído que el crimen del niño era una calumnia contra los judíos.",
    "gist_en": "Sara had believed that the crime of the child was a slander against the Jews.",
    "sure": 3,
@@ -3168,7 +3391,17 @@
     "REL.JEW"
    ],
    "group_named": "hebreos",
-   "note_es": "El narrador cuenta lo que Sara pensaba hasta entonces. El cuento le hace cambiar de idea."
+   "note_es": "El narrador cuenta lo que Sara pensaba hasta entonces. El cuento le hace cambiar de idea.",
+   "attributes": [
+    {
+     "what_es": "haber crucificado a un niño",
+     "what_en": "having crucified a child",
+     "words": "una grosera calumnia, inventada por el vulgo",
+     "stance": "denied",
+     "of_whom": "all",
+     "note_es": "Es lo que Sara creía hasta entonces. En el cuento deja de creerlo."
+    }
+   ]
   },
   {
    "key": "rosa-p07",
@@ -3187,6 +3420,14 @@
    "speaker": "sara",
    "groups": [
     "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "what_es": "un origen que da vergüenza",
+     "what_en": "an origin to be ashamed of",
+     "words": "me avergüenzo de mi orígen",
+     "stance": "affirmed"
+    }
    ]
   },
   {
@@ -3198,7 +3439,7 @@
    "about": [
     "sara"
    ],
-   "name_use": "applied",
+   "name_use": "untouched",
    "gist_es": "Sara ha traicionado su honra, su religión y a los suyos.",
    "gist_en": "Sara has betrayed her honour, her religion and her people.",
    "sure": 3,
@@ -3243,7 +3484,16 @@
    "groups": [
     "COM.XUETA"
    ],
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "ser odiados desde hace siglos",
+     "what_en": "being hated for centuries",
+     "words": "odio absurdo de siglos",
+     "stance": "reported",
+     "note_es": "El narrador llama absurdo a ese odio."
+    }
+   ]
   },
   {
    "key": "muertos-p03",
@@ -3302,7 +3552,15 @@
    "groups": [
     "COM.XUETA"
    ],
-   "group_named": "semita"
+   "group_named": "semita",
+   "attributes": [
+    {
+     "what_es": "fanatismo",
+     "what_en": "fanaticism",
+     "words": "un fanatismo semita",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "muertos-p06",
@@ -3314,7 +3572,7 @@
     "pablo-valls",
     "chuetas"
    ],
-   "name_use": "mocked",
+   "name_use": "claimed",
    "gist_es": "Tras cuatro siglos y medio de bautismo los siguen teniendo por malditos.",
    "gist_en": "After four and a half centuries of baptism they are still held to be accursed.",
    "sure": 3,
@@ -3322,6 +3580,15 @@
    "speaker": "pablo-valls",
    "groups": [
     "COM.XUETA"
+   ],
+   "attributes": [
+    {
+     "what_es": "estar malditos",
+     "what_en": "being accursed",
+     "words": "los malditos, los réprobos",
+     "stance": "reported",
+     "note_es": "Se queja de que los sigan teniendo por eso."
+    }
    ]
   },
   {
@@ -3341,7 +3608,15 @@
    "groups": [
     "COM.XUETA"
    ],
-   "group_named": "chueta"
+   "group_named": "chueta",
+   "attributes": [
+    {
+     "what_es": "ser una desgracia",
+     "what_en": "being a misfortune",
+     "words": "la peor desgracia que le podía ocurrir á un mallorquín",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "muertos-p08",
@@ -3359,6 +3634,15 @@
    "found_by": 1,
    "groups": [
     "COM.XUETA"
+   ],
+   "attributes": [
+    {
+     "what_es": "ser como un apestado",
+     "what_en": "being like a carrier of plague",
+     "words": "un réprobo, una especie de apestado",
+     "stance": "reported",
+     "note_es": "El narrador cuenta cómo los tratan en Mallorca."
+    }
    ]
   },
   {
@@ -3370,7 +3654,7 @@
    "about": [
     "chuetas"
    ],
-   "name_use": "mocked",
+   "name_use": "applied",
    "gist_es": "Se burla de quien los odia sin saber decir por qué.",
    "gist_en": "He mocks those who hate them without being able to say why.",
    "sure": 3,
@@ -3379,7 +3663,21 @@
    "groups": [
     "COM.XUETA"
    ],
-   "group_named": "chuetas"
+   "group_named": "chuetas",
+   "attributes": [
+    {
+     "what_es": "tener algo malo que explique el odio",
+     "what_en": "having something wrong that explains the hatred",
+     "words": "algo tendrán cuando les odian",
+     "stance": "mocked"
+    },
+    {
+     "what_es": "ser muy católicos",
+     "what_en": "being very Catholic",
+     "words": "más católicos que los otros",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "muertos-p10",
@@ -3390,7 +3688,7 @@
    "about": [
     "chuetas"
    ],
-   "name_use": "mocked",
+   "name_use": "applied",
    "gist_es": "Los payeses creían que los chuetas estaban cubiertos de grasa y tenían rabo.",
    "gist_en": "Country people believed that chuetas were covered in grease and had a tail.",
    "sure": 3,
@@ -3399,7 +3697,16 @@
     "COM.XUETA"
    ],
    "group_named": "chuetas",
-   "note_es": "La frase sigue en la p. 103: «de grasa y tenían rabo»."
+   "note_es": "La frase sigue en la p. 103: «de grasa y tenían rabo».",
+   "attributes": [
+    {
+     "what_es": "estar cubiertos de grasa y tener rabo",
+     "what_en": "being covered in grease and having a tail",
+     "words": "los chuetas estaban cubiertos",
+     "stance": "reported",
+     "note_es": "El final de la frase está en la p. 103."
+    }
+   ]
   },
   {
    "key": "muertos-p11",
@@ -3440,7 +3747,15 @@
    ],
    "group_named": "chueta",
    "race_word": "raza",
-   "note_es": "El narrador cuenta lo que Catalina recuerda del colegio."
+   "note_es": "El narrador cuenta lo que Catalina recuerda del colegio.",
+   "attributes": [
+    {
+     "what_es": "tener que tratarse solo entre ellas",
+     "what_en": "having to keep to their own",
+     "words": "Sólo podía juntarse con las de su raza",
+     "stance": "reported"
+    }
+   ]
   },
   {
    "key": "muertos-p13",
@@ -3471,7 +3786,7 @@
     "pablo-valls",
     "chuetas"
    ],
-   "name_use": "mocked",
+   "name_use": "claimed",
    "gist_es": "Avisa con burla a unos belgas de que es chueta.",
    "gist_en": "He jokingly warns a Belgian couple that he is a chueta.",
    "sure": 3,
@@ -3480,7 +3795,15 @@
    "groups": [
     "COM.XUETA"
    ],
-   "group_named": "chueta"
+   "group_named": "chueta",
+   "attributes": [
+    {
+     "what_es": "ser mala gente",
+     "what_en": "being bad people",
+     "words": "los chuetas son gente muy mala",
+     "stance": "mocked"
+    }
+   ]
   },
   {
    "key": "muertos-p15",
@@ -3520,7 +3843,15 @@
    "groups": [
     "REL.JEW"
    ],
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "desgracia",
+     "what_en": "misfortune",
+     "words": "mi desgraciada raza",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "gloria-p02",
@@ -3539,6 +3870,14 @@
    "speaker": "gloria-l",
    "groups": [
     "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "what_es": "mala religión",
+     "what_en": "a bad religion",
+     "words": "mala religión",
+     "stance": "affirmed"
+    }
    ]
   },
   {
@@ -3559,7 +3898,21 @@
    "groups": [
     "REL.JEW"
    ],
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "haber matado a Jesús",
+     "what_en": "having killed Jesus",
+     "words": "sacrificando á Jesús",
+     "stance": "affirmed"
+    },
+    {
+     "what_es": "no poder salvarse",
+     "what_en": "being beyond redemption",
+     "words": "se imposibilitó en conjunto para la redención",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "gloria-p04",
@@ -3579,7 +3932,15 @@
    "groups": [
     "REL.JEW"
    ],
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "obedecer una ley de raza",
+     "what_en": "obeying a law of race",
+     "words": "una ley de raza",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "gloria-p05",
@@ -3590,7 +3951,7 @@
    "about": [
     "daniel-morton"
    ],
-   "name_use": "denied",
+   "name_use": "claimed",
    "gist_es": "Los cristianos los han tenido siempre por una raza baja y manchada.",
    "gist_en": "Christians have always held them to be a base and stained race.",
    "sure": 3,
@@ -3599,7 +3960,16 @@
    "groups": [
     "REL.JEW"
    ],
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "ser viles y estar manchados",
+     "what_en": "being abject and stained",
+     "words": "una raza abyecta y manchada",
+     "stance": "denied",
+     "of_whom": "all"
+    }
+   ]
   },
   {
    "key": "gloria-p06",
@@ -3619,7 +3989,16 @@
    "groups": [
     "REL.JEW"
    ],
-   "group_named": "deicidas"
+   "group_named": "deicidas",
+   "attributes": [
+    {
+     "what_es": "haber matado a Dios",
+     "what_en": "having killed God",
+     "words": "la infame y absurda nota de deicidas",
+     "stance": "denied",
+     "of_whom": "all"
+    }
+   ]
   },
   {
    "key": "gloria-p07",
@@ -3638,6 +4017,14 @@
    "speaker": "buenaventura",
    "groups": [
     "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "what_es": "merecer el insulto",
+     "what_en": "deserving the insult",
+     "words": "Merecido baldón",
+     "stance": "affirmed"
+    }
    ]
   },
   {
@@ -3658,7 +4045,15 @@
    "groups": [
     "REL.JEW"
    ],
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "pasión",
+     "what_en": "passion",
+     "words": "el acendrado fuego de la raza",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "gloria-p09",
@@ -3678,7 +4073,15 @@
    "groups": [
     "REL.JEW"
    ],
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "desgracia",
+     "what_en": "misfortune",
+     "words": "la suerte infelíz de mi raza",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "gloria-p10",
@@ -3698,7 +4101,21 @@
    "groups": [
     "REL.JEW"
    ],
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "estar malditos por Dios",
+     "what_en": "being cursed by God",
+     "words": "raza maldita por Dios",
+     "stance": "affirmed"
+    },
+    {
+     "what_es": "haber matado a Dios",
+     "what_en": "having killed God",
+     "words": "expía el crimen de deicidio",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "gloria-p11",
@@ -3718,7 +4135,15 @@
    "groups": [
     "REL.JEW"
    ],
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "haber matado a Dios",
+     "what_en": "having killed God",
+     "words": "raza deicida",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "gloria-p12",
@@ -3761,7 +4186,15 @@
     "REL.JEW"
    ],
    "group_named": "raza judía",
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "amor y prestigio de la familia",
+     "what_en": "the love and prestige of the family",
+     "words": "el amor y el prestigio",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "gloria-p14",
@@ -3782,7 +4215,15 @@
    "groups": [
     "REL.JEW"
    ],
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "no tener patria",
+     "what_en": "having no homeland",
+     "words": "raza sin patria",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "asamblea-p01",
@@ -3821,7 +4262,15 @@
    "groups": [
     "COM.GITANO"
    ],
-   "group_named": "zíngaro"
+   "group_named": "zíngaro",
+   "attributes": [
+    {
+     "what_es": "pelo negro, seguido y lacio",
+     "what_en": "black, long and straight hair",
+     "words": "negro también como el cuervo",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "asamblea-p03",
@@ -3918,7 +4367,15 @@
    "groups": [
     "COM.GITANO"
    ],
-   "note_es": "«Por todos cuatro costados» es fórmula de las pruebas de linaje. Aquí se da por carta a una forastera."
+   "note_es": "«Por todos cuatro costados» es fórmula de las pruebas de linaje. Aquí se da por carta a una forastera.",
+   "attributes": [
+    {
+     "what_es": "linaje probado",
+     "what_en": "proven descent",
+     "words": "apurada por todos cuatro costados",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "asamblea-p08",
@@ -3991,7 +4448,15 @@
    "groups": [
     "LEG.ENSLAVED"
    ],
-   "race_word": "razas"
+   "race_word": "razas",
+   "attributes": [
+    {
+     "what_es": "sangre mezclada",
+     "what_en": "mixed blood",
+     "words": "mestizos de otras razas",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "muertos-p18",
@@ -4011,7 +4476,15 @@
    "groups": [
     "COM.XUETA"
    ],
-   "group_named": "chuetas"
+   "group_named": "chuetas",
+   "attributes": [
+    {
+     "what_es": "no necesitar dignidad",
+     "what_en": "having no need of dignity",
+     "words": "¿Para qué necesitan los chuetas tener dignidad",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "muertos-p19",
@@ -4030,7 +4503,21 @@
    "groups": [
     "COM.XUETA"
    ],
-   "note_es": "El narrador lo da como «opinión popular»."
+   "note_es": "El narrador lo da como «opinión popular».",
+   "attributes": [
+    {
+     "what_es": "suciedad y avaricia",
+     "what_en": "filth and meanness",
+     "words": "seres de miseria sórdida y contacto viscoso",
+     "stance": "reported"
+    },
+    {
+     "what_es": "deformidades ocultas",
+     "what_en": "hidden deformities",
+     "words": "debían ocultar terribles deformidades",
+     "stance": "reported"
+    }
+   ]
   },
   {
    "key": "muertos-p20",
@@ -4048,7 +4535,15 @@
     "REL.JEW"
    ],
    "group_named": "hebreos",
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "fidelidad a su religión",
+     "what_en": "faithfulness to their religion",
+     "words": "conservaban su religión y su independencia de raza",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "muertos-p21",
@@ -4070,7 +4565,16 @@
     "REL.CONVERSO"
    ],
    "group_named": "judíos conversos",
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "ser aparte y viles",
+     "what_en": "being apart and debased",
+     "words": "una raza aparte y envilecida",
+     "stance": "reported",
+     "note_es": "Es lo que pensaba el antepasado."
+    }
+   ]
   },
   {
    "key": "muertos-p22",
@@ -4081,7 +4585,7 @@
    "about": [
     "pablo-valls"
    ],
-   "name_use": "mocked",
+   "name_use": "claimed",
    "gist_es": "Repite con burla los insultos que le ponen.",
    "gist_en": "He repeats in mockery the insults put on him.",
    "sure": 3,
@@ -4090,7 +4594,21 @@
    "groups": [
     "COM.XUETA"
    ],
-   "group_named": "chueta"
+   "group_named": "chueta",
+   "attributes": [
+    {
+     "what_es": "estar condenado",
+     "what_en": "being damned",
+     "words": "el réprobo",
+     "stance": "mocked"
+    },
+    {
+     "what_es": "tener rabo",
+     "what_en": "having a tail",
+     "words": "el rabudo",
+     "stance": "mocked"
+    }
+   ]
   },
   {
    "key": "muertos-p23",
@@ -4110,7 +4628,16 @@
     "COM.XUETA"
    ],
    "race_word": "raza",
-   "note_es": "El narrador da el parecer de la Papisa Juana."
+   "note_es": "El narrador da el parecer de la Papisa Juana.",
+   "attributes": [
+    {
+     "what_es": "pecados propios de la raza",
+     "what_en": "sins belonging to the race",
+     "words": "todos los pecados de su raza",
+     "stance": "reported",
+     "note_es": "Es el parecer de la Papisa Juana."
+    }
+   ]
   },
   {
    "key": "muertos-p24",
@@ -4129,7 +4656,15 @@
    "groups": [
     "COM.XUETA"
    ],
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "habilidad para los negocios",
+     "what_en": "skill in business",
+     "words": "la seguridad de los de su raza para desentrañar los más confusos negocios",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "gloria-p15",
@@ -4169,7 +4704,21 @@
    "groups": [
     "REL.JEW"
    ],
-   "group_named": "israelitas"
+   "group_named": "israelitas",
+   "attributes": [
+    {
+     "what_es": "honradez",
+     "what_en": "honesty",
+     "words": "honrados israelitas",
+     "stance": "affirmed"
+    },
+    {
+     "what_es": "fidelidad a su ley",
+     "what_en": "faithfulness to their law",
+     "words": "ni uno solo ha abjurado la ley",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "gloria-p17",
@@ -4189,7 +4738,15 @@
    "groups": [
     "REL.JEW"
    ],
-   "group_named": "Deicida"
+   "group_named": "Deicida",
+   "attributes": [
+    {
+     "what_es": "haber matado a Dios",
+     "what_en": "having killed God",
+     "words": "Deicida",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "gloria-p18",
@@ -4228,7 +4785,15 @@
    "groups": [
     "REL.JEW"
    ],
-   "speaker_es": "un mendigo viejo"
+   "speaker_es": "un mendigo viejo",
+   "attributes": [
+    {
+     "what_es": "tener el dinero de Judas",
+     "what_en": "having the money of Judas",
+     "words": "el dinero porque fué vendido el Señor",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "gloria-p20",
@@ -4286,7 +4851,21 @@
    "groups": [
     "REL.JEW"
    ],
-   "group_named": "judíos españoles"
+   "group_named": "judíos españoles",
+   "attributes": [
+    {
+     "what_es": "decadencia",
+     "what_en": "decline",
+     "words": "la mayor parte degenerados",
+     "stance": "affirmed"
+    },
+    {
+     "what_es": "guardar el español de sus mayores",
+     "what_en": "keeping their forebears' Spanish",
+     "words": "conservan la lengua de sus mayores",
+     "stance": "affirmed"
+    }
+   ]
   },
   {
    "key": "gloria-p23",
@@ -4305,7 +4884,15 @@
    "groups": [
     "REL.JEW"
    ],
-   "race_word": "raza"
+   "race_word": "raza",
+   "attributes": [
+    {
+     "what_es": "virtudes de familia",
+     "what_en": "family virtues",
+     "words": "las virtudes domésticas",
+     "stance": "affirmed"
+    }
+   ]
   }
  ],
  "leads": [
@@ -4328,6 +4915,116 @@
    "what": "Serafín Estébanez Calderón, Escenas andaluzas: «legítima raza mora», dicho del bolero",
    "why_es": "Raza aplicada a un baile. Visto en el texto de máquina, p. 36 o 37; no se ha leído la pieza.",
    "seen_in": "https://archive.org/details/escenasandaluzas00estb"
+  }
+ ],
+ "corrections": [
+  {
+   "table": "portrayals",
+   "record": "gitanilla-p10",
+   "field": "name_use",
+   "before": "denied",
+   "after": "claimed",
+   "reason_es": "Óscar señaló el 26 de diciembre de 2026 que se niega lo que va atado al nombre y no el nombre. Preciosa dice «somos»: sigue llamándose gitana y niega que todas sean malas.",
+   "on": "2026-12-26"
+  },
+  {
+   "table": "portrayals",
+   "record": "gitanilla-p11",
+   "field": "name_use",
+   "before": "denied",
+   "after": "claimed",
+   "reason_es": "Óscar señaló el 26 de diciembre de 2026 que se niega lo que va atado al nombre y no el nombre. Preciosa dice «no somos ladronas»: guarda el nombre y niega el robo y el pedir.",
+   "on": "2026-12-26"
+  },
+  {
+   "table": "portrayals",
+   "record": "gitanilla-p18",
+   "field": "name_use",
+   "before": "denied",
+   "after": "replaced",
+   "reason_es": "Óscar señaló el 26 de diciembre de 2026 que se niega lo que va atado al nombre y no el nombre. Doña Guiomar no niega que la vieja sea gitana. Pone «ángel» en lugar del nombre, para alabarla.",
+   "on": "2026-12-26"
+  },
+  {
+   "table": "portrayals",
+   "record": "rosa-p02",
+   "field": "name_use",
+   "before": "applied",
+   "after": "untouched",
+   "reason_es": "Estas palabras hablan de un padre y de su hija, no del nombre ni del grupo.",
+   "on": "2026-12-26"
+  },
+  {
+   "table": "portrayals",
+   "record": "rosa-p06",
+   "field": "name_use",
+   "before": "denied",
+   "after": "applied",
+   "reason_es": "Óscar señaló el 26 de diciembre de 2026 que se niega lo que va atado al nombre y no el nombre. Se niega una acusación contra los hebreos. El nombre sigue en pie.",
+   "on": "2026-12-26"
+  },
+  {
+   "table": "portrayals",
+   "record": "rosa-p08",
+   "field": "name_use",
+   "before": "applied",
+   "after": "untouched",
+   "reason_es": "Daniel la acusa de traición. En estas palabras no le da ni le quita el nombre.",
+   "on": "2026-12-26"
+  },
+  {
+   "table": "portrayals",
+   "record": "muertos-p06",
+   "field": "name_use",
+   "before": "mocked",
+   "after": "claimed",
+   "reason_es": "La misma confusión: Valls dice «somos». No se burla del nombre, se queja de cómo los tratan.",
+   "on": "2026-12-26"
+  },
+  {
+   "table": "portrayals",
+   "record": "muertos-p09",
+   "field": "name_use",
+   "before": "mocked",
+   "after": "applied",
+   "reason_es": "La misma confusión: la burla va contra quien dice que «algo tendrán», no contra el nombre.",
+   "on": "2026-12-26"
+  },
+  {
+   "table": "portrayals",
+   "record": "muertos-p10",
+   "field": "name_use",
+   "before": "mocked",
+   "after": "applied",
+   "reason_es": "La misma confusión: el narrador cuenta una creencia sobre los chuetas. No se burla del nombre.",
+   "on": "2026-12-26"
+  },
+  {
+   "table": "portrayals",
+   "record": "muertos-p14",
+   "field": "name_use",
+   "before": "mocked",
+   "after": "claimed",
+   "reason_es": "La misma confusión: Valls dice «soy chueta». Se burla de que los tengan por mala gente.",
+   "on": "2026-12-26"
+  },
+  {
+   "table": "portrayals",
+   "record": "gloria-p05",
+   "field": "name_use",
+   "before": "denied",
+   "after": "claimed",
+   "reason_es": "Óscar señaló el 26 de diciembre de 2026 que se niega lo que va atado al nombre y no el nombre. Daniel dice «nos»: habla como judío y rechaza que los tengan por viles.",
+   "on": "2026-12-26"
+  },
+  {
+   "table": "portrayals",
+   "record": "muertos-p22",
+   "field": "name_use",
+   "before": "mocked",
+   "after": "claimed",
+   "reason_es": "La misma confusión: Valls se llama chueta. Se burla de los insultos que van con el nombre.",
+   "on": "2026-12-26"
   }
  ]
 }
