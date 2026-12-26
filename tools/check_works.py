@@ -28,9 +28,10 @@ FIELDS={
  'passages':(('key','edition','page','image','text','read_from'),()),
  'characters':(('key','work','name','kind','sex','summary_es','summary_en','pages'),('other_names','age','groups','turns_out_es','turns_out_en','real_person','real_person_basis_es')),
  'episodes':(('key','work','order','title_es','title_en','what_es','what_en','place','place_kind','place_role','pages'),('by','to','acts','place_id','story_time','passages')),
- 'portrayals':(('key','work','passage','words','voice_in_work','about','name_use','gist_es','gist_en','sure','found_by'),('speaker','speaker_es','groups','group_named','race_word','attributes','note_es')),
+ 'portrayals':(('key','work','passage','words','voice_in_work','about','name_use','gist_es','gist_en','sure','found_by'),('speaker','speaker_es','groups','group_named','race_word','attributes','bases','note_es')),
  'leads':(('what','why_es','seen_in'),('note_es',))}
 ATTRIBUTE=('what_es','what_en','words','stance','of_whom','note_es')
+BASIS=('basis','words','told','use','sure','note_es')
 TOP={'schema','batch','created_by','created_on','model','reports','notes','corrections'}|set(FIELDS)
 CODE_OF={('works','discourse'):'discourse',('works','truth'):'truth',('works','form'):'form',('works','read'):'read',('editions','edition_kind'):'edition_kind',('editions','read_from'):'read_from',('passages','read_from'):'read_from',
  ('characters','kind'):'character.kind',('characters','sex'):'sex',('episodes','place_kind'):'place_kind',('episodes','place_role'):'place_role',('portrayals','voice_in_work'):'voice_in_work',('portrayals','name_use'):'name_use'}
@@ -112,6 +113,16 @@ def check(folder):
             for f,l in(('stance','attribute_stance'),('of_whom','attribute_of')):
                 if a.get(f) and a[f] not in V_.VOCAB[l]: E.append(f'{v}: {f} "{a[f]}" is not one of {", ".join(V_.VOCAB[l])}')
             if a.get('stance')=='denied' and not a.get('of_whom'): E.append(f'{v}: something is denied. Say of whom: "of_whom"')
+        for n,a in enumerate(x.get('bases') or []):
+            v=f'{w}.bases[{n}]'
+            E+=[f'{v}: missing "{f}"' for f in BASIS[:5] if not a.get(f)]+[f'{v}: unknown field "{f}"' for f in a if f not in BASIS]
+            if a.get('words') and a['words'] not in x['words']: E.append(f'{v}: «{a["words"]}» is not in the words of the portrayal')
+            for f,l in(('basis','grounds'),('told','basis_told'),('use','basis_use')):
+                if a.get(f) and a[f] not in V_.VOCAB[l]: E.append(f'{v}: {f} "{a[f]}" is not one of {", ".join(V_.VOCAB[l])}')
+            if a.get('sure') not in(1,2,3): E.append(f'{v}: "sure" is 1 to 3')
+            if (a.get('told')=='inferred' or a.get('basis')=='other') and not a.get('note_es'): E.append(f'{v}: inferred or other: "note_es" says what leads to it')
+            if a.get('told')=='in_the_name' and not x.get('group_named'): E.append(f'{v}: in_the_name: which name? "group_named"')
+            if a.get('basis') in('blood','race') and not re.search('sangre|raza|casta|semita' if a['basis']=='race' else 'sangre',a.get('words',''),re.I): E.append(f'{v}: {a["basis"]} only when the words say it. If not, "descent"')
         if x['sure'] not in(1,2,3) or x['found_by'] not in(1,2): E.append(f'{w}: "sure" is 1 to 3 and "found_by" is 1 or 2')
         if (x['passage'],x['words']) in seen: E.append(f'{w}: the same words are here twice')
         seen.add((x['passage'],x['words']))
