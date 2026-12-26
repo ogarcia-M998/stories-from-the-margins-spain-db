@@ -1,0 +1,1103 @@
+{
+ "schema": 3,
+ "batch": "gitanos-consejo-y-censo-1633-1785-01",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitanos-consejo-y-censo-1633-1785-01/report.md"
+ ],
+ "sources": {
+  "s7133": {
+   "shelfmark": "AHN, Consejos, leg. 7133",
+   "type": "other",
+   "date": "1633-03-03",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/2921603.pdf",
+   "page": "pp. 78-80",
+   "method": "study",
+   "note": "No hemos visto el original. Lo conocemos por M.-H. Sánchez Ortega, «La minoría gitana en el siglo XVII: represión, discriminación legal e intentos de asentamiento e integración», Anales de Historia Contemporánea, 25 (2009), pp. 78-80."
+  },
+  "s51442": {
+   "shelfmark": "AHN, Consejos, leg. 51442, nº 6",
+   "type": "other",
+   "date": "1674..1695",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/2921603.pdf",
+   "page": "pp. 84-90",
+   "method": "study",
+   "note": "No hemos visto el original. Lo conocemos por M.-H. Sánchez Ortega, «La minoría gitana en el siglo XVII: represión, discriminación legal e intentos de asentamiento e integración», Anales de Historia Contemporánea, 25 (2009), pp. 84-90."
+  },
+  "sgj1005": {
+   "shelfmark": "Archivo General de Simancas, Gracia y Justicia, leg. 1005",
+   "type": "register",
+   "date": "1785~",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/847778.pdf",
+   "page": "pp. 283-292",
+   "method": "study",
+   "note": "No hemos visto el original. Lo conocemos por M. Cuartas Rivero, «Los gitanos catalanes en el último tercio del siglo XVIII», AO, XXVI, pp. 283-292."
+  }
+ },
+ "persons": {
+  "mms": {
+   "name": "Manuel Montilla de Salas",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Sacerdote y abogado. Hacia 1674 pidió al rey más dureza con los gitanos de Andalucía. Sentía que no los hubieran echado como a los moriscos."
+  }
+ },
+ "collectives": {
+  "ct": {
+   "description_es": "Los gitanos de Cataluña que apuntaron hacia 1785",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Cataluña",
+   "date": "1785~",
+   "level": "main",
+   "source": "sgj1005",
+   "page": "pp. 283-292"
+  },
+  "ta": {
+   "description_es": "Los gitanos de la provincia de Tarragona que apuntaron hacia 1785",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Tarragona",
+   "date": "1785~",
+   "level": "main",
+   "source": "sgj1005",
+   "page": "pp. 283-292"
+  },
+  "bc": {
+   "description_es": "Los gitanos de la provincia de Barcelona que apuntaron hacia 1785",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Barcelona",
+   "date": "1785~",
+   "level": "main",
+   "source": "sgj1005",
+   "page": "pp. 283-292"
+  },
+  "gi": {
+   "description_es": "Los gitanos de la provincia de Girona que apuntaron hacia 1785",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Girona",
+   "date": "1785~",
+   "level": "main",
+   "source": "sgj1005",
+   "page": "pp. 283-292"
+  },
+  "ll": {
+   "description_es": "Los gitanos de la provincia de Lleida que apuntaron hacia 1785",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Lleida",
+   "date": "1785~",
+   "level": "main",
+   "source": "sgj1005",
+   "page": "pp. 283-292"
+  },
+  "es": {
+   "description_es": "Los niños gitanos de Cataluña que iban a la escuela hacia 1785",
+   "type": "people_named_together",
+   "sex": null,
+   "place": "Cataluña",
+   "date": "1785~",
+   "level": "main",
+   "source": "sgj1005",
+   "page": "pp. 283-292"
+  },
+  "fb": {
+   "description_es": "Dos niños gitanos que trabajaban en una fábrica de Barcelona hacia 1785",
+   "type": "people_named_together",
+   "sex": "male",
+   "place": "Barcelona",
+   "date": "1785~",
+   "level": "main",
+   "source": "sgj1005",
+   "page": "pp. 283-292"
+  },
+  "mu": {
+   "description_es": "Las mujeres y niñas gitanas de Cataluña que trabajaban hacia 1785",
+   "type": "people_named_together",
+   "sex": "female",
+   "place": "Cataluña",
+   "date": "1785~",
+   "level": "main",
+   "source": "sgj1005",
+   "page": "pp. 283-292"
+  }
+ },
+ "events": {
+  "e33": {
+   "title_es": "El Consejo de Castilla desaconseja echar a los gitanos porque el reino quedó vacío sin los moriscos",
+   "type": "MEASURE",
+   "date": "1633-03-03",
+   "description_es": "Repasó las leyes anteriores y vio que ninguna había servido. Propuso prohibirles el traje, la lengua, los oficios, sus barrios y casarse entre ellos, y hacer esclavos a los que cogieran por los campos. El rey lo aprobó, y en mayo salió la ley.",
+   "source": "s7133",
+   "reality": "established",
+   "level": "main",
+   "page": "pp. 78-80",
+   "place": "Madrid",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Corona de Castilla"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "mixed",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "target": "Los gitanos del reino",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "family",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "target": "Los gitanos que quisieran casarse entre ellos",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "enslave",
+     "basis": "text",
+     "target": "Los gitanos que cogieran por los campos",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 90,
+   "interpretation_confidence": 90
+  },
+  "e74": {
+   "title_es": "Un sacerdote de Andalucía se queja al rey de que hace cuarenta años que no se ahorca a un gitano",
+   "type": "OWN_ACTION",
+   "date": "..1674-05-08",
+   "description_es": "Decía que eran cincuenta o cien mil, y sentía que no los hubieran echado como a los judíos y a los moriscos. El Consejo contestó que ya recordaba las leyes a los jueces, y no hizo más.",
+   "source": "s51442",
+   "reality": "established",
+   "level": "main",
+   "page": "pp. 84-85",
+   "place": "Madrid",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Andalucía"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "accuse",
+     "basis": "text",
+     "target": "Los gitanos de Andalucía",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 90,
+   "interpretation_confidence": 90,
+   "date_kind": "unknown"
+  },
+  "e78": {
+   "title_es": "El Consejo de Castilla piensa en formar cuadrillas armadas contra los gitanos, y no lo hace",
+   "type": "MEASURE",
+   "date": "1678-12-19",
+   "description_es": "Las formarían en los pueblos pequeños por donde pasaban. No se puso en práctica.",
+   "source": "s51442",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 85",
+   "place": "Madrid",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Corona de Castilla"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "undetermined",
+     "mechanism": "confine",
+     "basis": "text",
+     "target": "Los gitanos que iban por los pueblos pequeños",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 90,
+   "interpretation_confidence": 90
+  },
+  "e86": {
+   "title_es": "El Consejo de Castilla manda quitar el cargo a los jueces que no persigan a los gitanos",
+   "type": "MEASURE",
+   "date": "1686-09-24",
+   "description_es": "Se quejaba de que cada vez había más.",
+   "source": "s51442",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 85",
+   "place": "Madrid",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Corona de Castilla"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "target": "Los gitanos que iban en cuadrilla",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 90,
+   "interpretation_confidence": 90
+  },
+  "e93": {
+   "title_es": "El Consejo manda a todos los jueces que no dejen instalarse a ningún gitano que no sea ya vecino",
+   "type": "MEASURE",
+   "date": "1693-02-26",
+   "description_es": "Los que ya lo fueran solo podrían trabajar en el campo.",
+   "source": "s51442",
+   "reality": "established",
+   "level": "main",
+   "page": "p. 87",
+   "place": "Madrid",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Corona de Castilla"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "target": "Los gitanos sin vecindad",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "target": "Los gitanos avecindados",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 90,
+   "interpretation_confidence": 90
+  },
+  "e95": {
+   "title_es": "El Consejo manda a las compañías de a caballo salir con los jueces contra los gitanos",
+   "type": "MEASURE",
+   "date": "1695-06-27",
+   "description_es": "Lo mandó quince días después de la ley de 1695. Creía que habían venido más gitanos porque los perseguían en Portugal y en Valencia.",
+   "source": "s51442",
+   "reality": "established",
+   "level": "main",
+   "page": "pp. 87, 89-90",
+   "place": "Madrid",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Corona de Castilla"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "target": "Los gitanos que iban por los caminos",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 90,
+   "interpretation_confidence": 90
+  },
+  "e85": {
+   "title_es": "Los funcionarios del rey apuntan a los gitanos de Cataluña: 849 personas de 215 familias",
+   "type": "MEASURE",
+   "date": "1785~",
+   "description_es": "Casi todos los hombres tenían oficio: labraban, comerciaban, esquilaban o llevaban cargas. Más de la mitad eran niños, y veintiuno iban a la escuela. Las listas no llevan fecha: el estudio la deduce.",
+   "source": "sgj1005",
+   "reality": "established",
+   "level": "main",
+   "page": "pp. 283-292",
+   "place": "Cataluña",
+   "place_role": "happened",
+   "places_affected": [
+    {
+     "place": "Tarragona"
+    },
+    {
+     "place": "Barcelona"
+    },
+    {
+     "place": "Girona"
+    },
+    {
+     "place": "Lleida"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "mixed",
+     "mechanism": "register",
+     "basis": "text",
+     "target": "Los gitanos de Cataluña",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 90,
+   "interpretation_confidence": 90
+  }
+ },
+ "claims": [
+  {
+   "subject": "e33",
+   "predicate": "cause_of",
+   "source": "s7133",
+   "page": "pp. 78-80",
+   "object": "E-bcc2ffc92181",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mms",
+   "predicate": "takes_part_in",
+   "source": "s51442",
+   "page": "pp. 84-85",
+   "quote": "se an aumentado i estendido en todos estos reinos, y en particular en estas Andalucías, por ser güena tierra",
+   "object": "e74",
+   "value": "author",
+   "speaker": "self"
+  },
+  {
+   "subject": "mms",
+   "predicate": "occupation",
+   "source": "s51442",
+   "page": "pp. 84-85",
+   "value": "sacerdote y abogado",
+   "date": "1674",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mms",
+   "predicate": "other",
+   "source": "s51442",
+   "page": "pp. 84-85",
+   "quote": "En ellos no se conoce la más mínima demostración de cristiandad",
+   "value": "Decía que los gitanos no daban ninguna muestra de ser cristianos",
+   "speaker": "self",
+   "date": "1674"
+  },
+  {
+   "subject": "mms",
+   "predicate": "other",
+   "source": "s51442",
+   "page": "pp. 84-85",
+   "quote": "jamás an serbido ni sirben a V.M. en la guerra ni en la paz",
+   "value": "Decía que los gitanos nunca habían servido al rey ni pagado impuestos",
+   "speaker": "self",
+   "date": "1674"
+  },
+  {
+   "subject": "mms",
+   "predicate": "other",
+   "source": "s51442",
+   "page": "pp. 84-85",
+   "quote": "sin comparación fuera más difícil cosa la expulsión de los judíos y moriscos de España y se consiguió con sólo una zédula real",
+   "value": "Comparaba a los gitanos con los judíos y los moriscos, a los que sí se echó",
+   "speaker": "self",
+   "date": "1674"
+  },
+  {
+   "subject": "e93",
+   "predicate": "follows",
+   "source": "s51442",
+   "page": "p. 87",
+   "object": "E-364ebd0c91f0",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "e95",
+   "predicate": "carries_out",
+   "source": "s51442",
+   "page": "pp. 87, 89-90",
+   "object": "E-99b7593074cc",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "e85",
+   "predicate": "carries_out",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "object": "E-3dfeae53c628",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "ct",
+   "predicate": "size",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "value": "849 personas",
+   "date": "1785~",
+   "measures": [
+    {
+     "amount": "849 person",
+     "aspect": "other",
+     "origin": "stated",
+     "our_words": "849 personas"
+    }
+   ],
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "ct",
+   "predicate": "size",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "value": "215 familias",
+   "date": "1785~",
+   "measures": [
+    {
+     "amount": "215 household",
+     "aspect": "other",
+     "origin": "stated",
+     "our_words": "215 familias"
+    }
+   ],
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "ct",
+   "predicate": "other",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "value": "Más de la mitad tenían menos de quince años, y 45 pasaban de los sesenta",
+   "date": "1785~",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "ct",
+   "predicate": "other",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "value": "Las familias tenían tres o cuatro hijos de media. En muchas casas vivían también hermanos y otros parientes, casi siempre del marido",
+   "date": "1785~",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "ct",
+   "predicate": "other",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "quote": "no hacen nada",
+   "value": "Solo de dos familias se dice que no trabajaban",
+   "date": "1785~",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "ct",
+   "predicate": "other",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "value": "Muchos de sus apellidos ya estaban en el censo de gitanos de 1729: Ximénez, Escudero, Batista, Hernández, Romero, Patrach o Cantarell, entre otros. No prueba que fueran las mismas familias",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "date": "1785~"
+  },
+  {
+   "subject": "ta",
+   "predicate": "size",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "value": "380 personas",
+   "date": "1785~",
+   "measures": [
+    {
+     "amount": "380 person",
+     "aspect": "other",
+     "origin": "stated",
+     "our_words": "380 personas"
+    }
+   ],
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "ta",
+   "predicate": "occupation",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "value": "labradores y comerciantes a partes iguales, y después tratantes",
+   "date": "1785~",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "ta",
+   "predicate": "other",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "value": "La mayoría vivía en Reus, Tarragona y Tortosa",
+   "date": "1785~",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "bc",
+   "predicate": "size",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "value": "231 personas",
+   "date": "1785~",
+   "measures": [
+    {
+     "amount": "231 person",
+     "aspect": "other",
+     "origin": "stated",
+     "our_words": "231 personas"
+    }
+   ],
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "bc",
+   "predicate": "occupation",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "value": "sobre todo labradores y esquiladores. También había jornaleros, arrieros, braceros y un trabajador de fábrica",
+   "date": "1785~",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "bc",
+   "predicate": "other",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "value": "En la ciudad vivían 82. Casi todos los demás estaban cerca: Granollers, Mataró, Vilanova i la Geltrú, Sants y Sarrià",
+   "date": "1785~",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "gi",
+   "predicate": "size",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "value": "186 personas",
+   "date": "1785~",
+   "measures": [
+    {
+     "amount": "186 person",
+     "aspect": "other",
+     "origin": "stated",
+     "our_words": "186 personas"
+    }
+   ],
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "gi",
+   "predicate": "occupation",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "value": "arrieros, trabajadores de la tierra, jornaleros y esquiladores, y algunos que trabajaban en el mar",
+   "date": "1785~",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "gi",
+   "predicate": "other",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "value": "Vivían entre Olot y la costa, sobre todo en Figueres",
+   "date": "1785~",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "ll",
+   "predicate": "size",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "value": "101 personas",
+   "date": "1785~",
+   "measures": [
+    {
+     "amount": "101 person",
+     "aspect": "other",
+     "origin": "stated",
+     "our_words": "101 personas"
+    }
+   ],
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "ll",
+   "predicate": "occupation",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "value": "casi todos jornaleros y esquiladores",
+   "date": "1785~",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "ll",
+   "predicate": "other",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "value": "Vivían casi todos en Balaguer y en la ciudad",
+   "date": "1785~",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "es",
+   "predicate": "size",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "value": "21 niños",
+   "date": "1785~",
+   "measures": [
+    {
+     "amount": "21 person",
+     "aspect": "other",
+     "origin": "stated",
+     "our_words": "21 niños"
+    }
+   ],
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "es",
+   "predicate": "age",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "value": "De 5 a 14 años",
+   "date": "1785~",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "es",
+   "predicate": "occupation",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "value": "estudiantes: iban a la escuela",
+   "date": "1785~",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "es",
+   "predicate": "other",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "value": "Casi todos vivían en Tarragona, Tortosa y Figueres. La mayoría eran hijos de labradores",
+   "date": "1785~",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "fb",
+   "predicate": "size",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "value": "2 niños",
+   "date": "1785~",
+   "measures": [
+    {
+     "amount": "2 person",
+     "aspect": "other",
+     "origin": "stated",
+     "our_words": "2 niños"
+    }
+   ],
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "fb",
+   "predicate": "age",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "value": "7 y 8 años",
+   "date": "1785~",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "fb",
+   "predicate": "occupation",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "value": "trabajadores de una fábrica",
+   "date": "1785~",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mu",
+   "predicate": "occupation",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "value": "unas eran lavanderas. Las demás hilaban y hacían cordones y medias",
+   "date": "1785~",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mu",
+   "predicate": "other",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "value": "También trabajaban niñas desde los tres años. Las hilanderas eran sobre todo de Pals, Santa Coloma de Farners, Torroella de Montgrí, L’Hospitalet y Vic",
+   "date": "1785~",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "ct",
+   "predicate": "group",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "quote": "a las personas conocidas con el nombre de gitanos",
+   "value": "COM.GITANO",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1785~",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ct",
+   "predicate": "takes_part_in",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "object": "e85",
+   "value": "affected",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "ta",
+   "predicate": "group",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "quote": "a las personas conocidas con el nombre de gitanos",
+   "value": "COM.GITANO",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1785~",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ta",
+   "predicate": "takes_part_in",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "object": "e85",
+   "value": "affected",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "bc",
+   "predicate": "group",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "quote": "a las personas conocidas con el nombre de gitanos",
+   "value": "COM.GITANO",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1785~",
+   "speaker": "administration"
+  },
+  {
+   "subject": "bc",
+   "predicate": "takes_part_in",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "object": "e85",
+   "value": "affected",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "gi",
+   "predicate": "group",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "quote": "a las personas conocidas con el nombre de gitanos",
+   "value": "COM.GITANO",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1785~",
+   "speaker": "administration"
+  },
+  {
+   "subject": "gi",
+   "predicate": "takes_part_in",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "object": "e85",
+   "value": "affected",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "ll",
+   "predicate": "group",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "quote": "a las personas conocidas con el nombre de gitanos",
+   "value": "COM.GITANO",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1785~",
+   "speaker": "administration"
+  },
+  {
+   "subject": "ll",
+   "predicate": "takes_part_in",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "object": "e85",
+   "value": "affected",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "es",
+   "predicate": "group",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "quote": "a las personas conocidas con el nombre de gitanos",
+   "value": "COM.GITANO",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1785~",
+   "speaker": "administration"
+  },
+  {
+   "subject": "es",
+   "predicate": "takes_part_in",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "object": "e85",
+   "value": "affected",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "fb",
+   "predicate": "group",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "quote": "a las personas conocidas con el nombre de gitanos",
+   "value": "COM.GITANO",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1785~",
+   "speaker": "administration"
+  },
+  {
+   "subject": "fb",
+   "predicate": "takes_part_in",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "object": "e85",
+   "value": "affected",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mu",
+   "predicate": "group",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "quote": "a las personas conocidas con el nombre de gitanos",
+   "value": "COM.GITANO",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1785~",
+   "speaker": "administration"
+  },
+  {
+   "subject": "mu",
+   "predicate": "takes_part_in",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "object": "e85",
+   "value": "affected",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "ta",
+   "predicate": "member_of",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "object": "ct",
+   "value": "Parte de los gitanos de Cataluña",
+   "date": "1785~",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "bc",
+   "predicate": "member_of",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "object": "ct",
+   "value": "Parte de los gitanos de Cataluña",
+   "date": "1785~",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "gi",
+   "predicate": "member_of",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "object": "ct",
+   "value": "Parte de los gitanos de Cataluña",
+   "date": "1785~",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "ll",
+   "predicate": "member_of",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "object": "ct",
+   "value": "Parte de los gitanos de Cataluña",
+   "date": "1785~",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "es",
+   "predicate": "member_of",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "object": "ct",
+   "value": "Parte de los gitanos de Cataluña",
+   "date": "1785~",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "mu",
+   "predicate": "member_of",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "object": "ct",
+   "value": "Parte de los gitanos de Cataluña",
+   "date": "1785~",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "fb",
+   "predicate": "member_of",
+   "source": "sgj1005",
+   "page": "pp. 283-292",
+   "object": "bc",
+   "value": "Parte de los gitanos de la provincia de Barcelona",
+   "date": "1785~",
+   "note": "No transcription: solo lo conocemos por el resumen del estudio.",
+   "speaker": "scholar"
+  }
+ ],
+ "primary_sources": [
+  {
+   "source": "s7133",
+   "reference": "AHN, Consejos, leg. 7133",
+   "stated_by": "scholar"
+  },
+  {
+   "source": "s51442",
+   "reference": "AHN, Consejos, leg. 51442, nº 6",
+   "stated_by": "scholar"
+  },
+  {
+   "source": "sgj1005",
+   "reference": "Archivo General de Simancas, Gracia y Justicia, leg. 1005",
+   "stated_by": "scholar"
+  }
+ ],
+ "readings": [
+  {
+   "source": "s7133",
+   "images_read": "Solo lo que cuenta y copia el estudio, pp. 78-80. El estudio se ha leído entero",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "s51442",
+   "images_read": "Solo lo que cuenta y copia el estudio, pp. 84-90. El estudio se ha leído entero",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "sgj1005",
+   "images_read": "Solo lo que cuenta y copia el estudio, pp. 283-292. El estudio se ha leído entero",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ]
+}
