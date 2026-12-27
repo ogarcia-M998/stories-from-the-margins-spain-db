@@ -397,3 +397,9 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [transcription-links-50](transcription-links-50/report.md) | 6.0.66 | Transcription links 50: the king's orders on the Moriscos of Granada, 1571-1572 |
 | [correcciones-cartas-reales-05](correcciones-cartas-reales-05/report.md) | 6.0.66 | Corrections: the letters on the Greeks of 1488 |
 | [correcciones-cedulas-moriscos-01](correcciones-cedulas-moriscos-01/report.md) | 6.0.66 | Corrections: the king's orders on the Moriscos of Granada, 1571-1572 |
+| [transcription-links-51](transcription-links-51/report.md) | 6.0.67 | Transcription links 51: the king's orders on the Moriscos, 1575-1579 |
+| [transcription-links-52](transcription-links-52/report.md) | 6.0.67 | Transcription links 52: George Borrow on the Gitanos, 1836-1840 |
+| [transcription-links-53](transcription-links-53/report.md) | 6.0.67 | Transcription links 53: the trial of Yucé Franco, 1490-1491 |
+| [transcription-links-54](transcription-links-54/report.md) | 6.0.67 | Transcription links 54: Taronjí on the chuetas (1877) and the farm inquiry of 1904 |
+| [correcciones-cedulas-moriscos-02](correcciones-cedulas-moriscos-02/report.md) | 6.0.67 | Corrections: the king's orders on the Moriscos, 1575-1579 |
+| [correcciones-impresos-01](correcciones-impresos-01/report.md) | 6.0.67 | Corrections: Borrow, Yucé Franco, Taronjí and the farm inquiry of 1904 |
