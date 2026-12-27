@@ -347,3 +347,7 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [transcription-links-19](transcription-links-19/report.md) | 6.0.60 | Claims without a page, joined to words that the database already held |
 | [dichos-libertad-01](dichos-libertad-01/report.md) | 6.0.60 | Free or enslaved? Who says it in nine lawsuits, and one certificate |
 | [ideas-de-rasgos-01](ideas-de-rasgos-01/report.md) | 6.0.60 | Under which idea each trait that was already here is put |
+| [transcription-links-20](transcription-links-20/report.md) | 6.0.61 | Court notices of the Gaceta de Madrid, copied whole, and the day at the head of each issue |
+| [transcription-links-21](transcription-links-21/report.md) | 6.0.61 | The shepherds' brotherhood of Mota del Marqués, the register 3974 of the Crown of Aragon, and other pages already copied |
+| [dichos-oficios-ambulantes-01](dichos-oficios-ambulantes-01/report.md) | 6.0.61 | What is said of quinquilleros, pedlars, coppersmiths, saludadores, tanners and illegitimate children: eight laws (1562-1784) and two books (1896 and 1898) |
+| [literatura-quinquilleros-01](literatura-quinquilleros-01/report.md) | 6.0.61 | "Tomás el quinquillero", a play of 1865 |
