@@ -374,3 +374,16 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [correcciones-procesos-01](correcciones-procesos-01/report.md) | 6.0.63 | Corrections to the trials of Quiteria Martí and Agustín Cortés de Alfonso |
 | [transcription-links-36](transcription-links-36/report.md) | 6.0.63 | Transcription links 36: the trial of Agustín Cortés de Alfonso |
 | [correcciones-citados-y-vaqueros-01](correcciones-citados-y-vaqueros-01/report.md) | 6.0.63 | People only summoned, the vaqueros who sued the count of Luna, and three letters |
+| [dichos-respuestas-01](dichos-respuestas-01/report.md) | 6.0.64 | How ten questions and rules were met: eight texts read for who says what |
+| [transcription-links-37](transcription-links-37/report.md) | 6.0.64 | Transcription links 37: the book of Pere Miquel Carbonell on the Inquisition of Barcelona |
+| [transcription-links-38](transcription-links-38/report.md) | 6.0.64 | Transcription links 38: the wills and the family trees of the chuetas of Palma |
+| [transcription-links-39](transcription-links-39/report.md) | 6.0.64 | Transcription links 39: licences to beg for the ransom of captives, register 3974 and its neighbours |
+| [transcription-links-40](transcription-links-40/report.md) | 6.0.64 | Transcription links 40: the vaqueros of Asturias against the count of Luna, 1527-1557 |
+| [correcciones-cartas-reales-01](correcciones-cartas-reales-01/report.md) | 6.0.64 | Corrections: royal letters of Aragon and Valencia, a notice of 1903, and 364 homes in Barcelona that were our deduction |
+| [correcciones-cartas-reales-02](correcciones-cartas-reales-02/report.md) | 6.0.64 | Corrections: royal letters of Aragon and Valencia, second part |
+| [transcription-links-41](transcription-links-41/report.md) | 6.0.64 | Transcription links 41: letters about captives in 45 registers of the chancery of Aragon |
+| [transcription-links-42](transcription-links-42/report.md) | 6.0.64 | Transcription links 42: letters about Moriscos in 29 registers of the chancery of Aragon |
+| [transcription-links-43](transcription-links-43/report.md) | 6.0.64 | Transcription links 43: letters about Muslims in 40 registers of the chancery of Aragon |
+| [transcription-links-44](transcription-links-44/report.md) | 6.0.64 | Transcription links 44: more letters about Muslims in 53 registers of the chancery of Aragon |
+| [transcription-links-45](transcription-links-45/report.md) | 6.0.64 | Transcription links 45: captives, enslaved people and Jews in 19 registers of the chancery of Aragon |
+| [transcription-links-46](transcription-links-46/report.md) | 6.0.64 | Transcription links 46: poor people, brothels, Muslims, Jews and servants in 43 registers of the chancery of Aragon |
