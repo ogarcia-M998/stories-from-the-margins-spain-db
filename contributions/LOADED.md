@@ -327,3 +327,13 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [cebreros-olarte-ejecutorias-01](cebreros-olarte-ejecutorias-01/report.md) | 6.0.57 | Three lawsuits against the brotherhood of the Blood of Cebreros, 1579-1612, and the end of Olarte against Loydi, 1598 |
 | [razones-delito-y-tipos-01](razones-delito-y-tipos-01/report.md) | 6.0.57 | Reasons that stood under the wrong kind, and a new kind: offence |
 | [argumentos-libertad-moriscos-02](argumentos-libertad-moriscos-02/report.md) | 6.0.57 | The arguments of nine lawsuits for the freedom of moriscos, 1578-1584 |
+| [gitanos-pares-1556-1587-01](gitanos-pares-1556-1587-01/report.md) | 6.0.58 | Gitanos before the high court, 1556-1587: Guadalajara, Plasencia, Toro, Requena de Campos and Aranda |
+| [lugares-bearn-landas-01](lugares-bearn-landas-01/report.md) | 6.0.58 | 142 villages for the map, most of them in Béarn and the Landes |
+| [presos-visita-carceles-madrid-1821-73](presos-visita-carceles-madrid-1821-73/report.md) | 6.0.58 | Prisoners of Madrid seen in the prison visit of 24 December 1821 |
+| [presos-visitas-carceles-1821-74](presos-visitas-carceles-1821-74/report.md) | 6.0.58 | Prisoners of ten cities seen in the prison visits of 24 December 1821 |
+| [transcription-links-16](transcription-links-16/report.md) | 6.0.58 | The words behind group membership and punishment: seven printed books (1287-1817) |
+| [xuetes-licencias-matrimonio-1799-1873-01](xuetes-licencias-matrimonio-1799-1873-01/report.md) | 6.0.58 | Couples of Manacor, Artà, Llucmajor and Palma in the marriage licences, 1799-1873 |
+| [literatura-gitanos-lorca-01](literatura-gitanos-lorca-01/report.md) | 6.0.58 | García Lorca and the gitanos: three works, 1922-1931 |
+| [argumentos-libertad-moriscos-03](argumentos-libertad-moriscos-03/report.md) | 6.0.58 | The arguments of ten more lawsuits for the freedom of moriscos, 1573-1590 |
+| [bases-y-lecturas-argumentos-02](bases-y-lecturas-argumentos-02/report.md) | 6.0.58 | On what ground somebody is said to be a slave, or not to be one, in the freedom lawsuits |
+| [olarte-loydi-principio-01](olarte-loydi-principio-01/report.md) | 6.0.58 | Martín de Olarte and his brother against Andrés de Loydi: the first images of the lawsuit |
