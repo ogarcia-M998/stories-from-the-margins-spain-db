@@ -423,3 +423,21 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [transcription-links-72](transcription-links-72/report.md) | 6.0.68 | Transcription links 72: the farm of La Silva, the band of José Cañete, and two brañas of Cangas (1609-1831) |
 | [correcciones-enlaces-01](correcciones-enlaces-01/report.md) | 6.0.68 | Corrections that came from reading batches 55 to 63 |
 | [correcciones-enlaces-02](correcciones-enlaces-02/report.md) | 6.0.68 | Corrections that came from reading batches 64 to 72 |
+| [transcription-links-73](transcription-links-73/report.md) | 6.0.69 | Transcription links 73: a wet nurse of Bilbao, a Flemish gunner in Florida, and two black men before the Inquisition of Toledo (1554-1650) |
+| [transcription-links-74](transcription-links-74/report.md) | 6.0.69 | Transcription links 74: a morisca of Tíjola before the Inquisition of Toledo, and three trials of the Calle in Palma (1587-1694) |
+| [transcription-links-75](transcription-links-75/report.md) | 6.0.69 | Transcription links 75: two lawsuits of the House of Trade in Seville (1530-1601) |
+| [transcription-links-76](transcription-links-76/report.md) | 6.0.69 | Transcription links 76: four trials of the Calle in Palma (1677-1691) |
+| [transcription-links-77](transcription-links-77/report.md) | 6.0.69 | Transcription links 77: a file of several trials, and the merchant who did not come back (Palma, 1669-1720) |
+| [transcription-links-78](transcription-links-78/report.md) | 6.0.69 | Transcription links 78: the patients who could not say who they were (Arahal, 1797-1832), and Úrsula Forteza (Palma, 1694) |
+| [transcription-links-79](transcription-links-79/report.md) | 6.0.69 | Transcription links 79: a merchant tried after his death, and an old silversmith buried in the yard (Palma, 1682-1694) |
+| [transcription-links-80](transcription-links-80/report.md) | 6.0.69 | Transcription links 80: a beggar «de todo el mundo» and a shopkeeper who came back (Toledo, 1561-1570; Palma, 1698-1724) |
+| [transcription-links-81](transcription-links-81/report.md) | 6.0.69 | Transcription links 81: the English ship, and two brothers who went away (Palma, 1682-1691) |
+| [transcription-links-82](transcription-links-82/report.md) | 6.0.69 | Transcription links 82: the gowns of the jurats, and a sister who would not take it back (Palma, 1669-1692) |
+| [transcription-links-83](transcription-links-83/report.md) | 6.0.69 | Transcription links 83: two papers of services, one to enslave and one to stop paying (Trinidad, 1612; Penonomé, 1613-1618) |
+| [transcription-links-84](transcription-links-84/report.md) | 6.0.69 | Transcription links 84: the papers on the vaqueiros that Acevedo printed (Asturias, 1500-1844) |
+| [transcription-links-85](transcription-links-85/report.md) | 6.0.69 | Transcription links 85: three lawsuits over brañas in Tineo and Cangas (1579-1592) |
+| [transcription-links-86](transcription-links-86/report.md) | 6.0.69 | Transcription links 86: the brañas of Modreros and Torayo (Tineo and Somiedo, 1581-1624) |
+| [transcription-links-87](transcription-links-87/report.md) | 6.0.69 | Transcription links 87: the miners of Riotinto and Vizcaya before two commissions of the State (1890-1913) |
+| [transcription-links-88](transcription-links-88/report.md) | 6.0.69 | Transcription links 88: a doctor of Madrid, a survey on the evil eye and a teacher of Oviedo (1902-1925) |
+| [correcciones-enlaces-03](correcciones-enlaces-03/report.md) | 6.0.69 | Corrections that came from reading batches 73 to 84, and two of 6.0.68 undone |
+| [correcciones-enlaces-04](correcciones-enlaces-04/report.md) | 6.0.69 | Notes that came from reading batches 85 to 88 |

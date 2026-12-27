@@ -1,11 +1,11 @@
 {
  "manifest": 1,
- "release": "6.0.68",
+ "release": "6.0.69",
  "schema": "3",
- "made_on": "2026-12-27T18:52:36+00:00",
+ "made_on": "2026-12-27T19:30:48+00:00",
  "title": "Stories from the margins of Spain and its empire: database",
  "licence": "CC BY-NC 4.0",
- "how_to_cite": "Stories from the margins of Spain and its empire, database, release 6.0.68. Cite the source of each claim (shelfmark and page) together with its identifier H-…",
+ "how_to_cite": "Stories from the margins of Spain and its empire, database, release 6.0.69. Cite the source of each claim (shelfmark and page) together with its identifier H-…",
  "written_by": "Read, entered and summarised by AI models (Claude, Anthropic) under human direction. Most of it has not been checked by a person: see verification, evidence, assumed and derived.",
  "warnings": [
   "This is what we have read, not a sample of the past. No count here says how common anything was, and a rise in one decade may be a rise in our reading: look at the table searches.",
@@ -15,19 +15,19 @@
   "Rival sums and figures are rival rows. Never add money of different systems, or units of different kinds."
  ],
  "previous": {
-  "release": "6.0.67",
-  "commit": "87e4c381efa2889252e7d811fa49bed722316be6",
-  "sha256": "500e18306c8b73093e5145d101bee16da53d615f7a8eff29dfd78f22e4f9fcd0"
+  "release": "6.0.68",
+  "commit": "51256030c90ca8a273394b86017135903717ca58",
+  "sha256": "51a951c9c59aef0713721eb8bfd6e06ae6bd2e8763ba835646d3b8573f3135bf"
  },
- "commit": "the one that adds this file: git log --format=%H -1 -- releases/6.0.68/manifest.json",
+ "commit": "the one that adds this file: git log --format=%H -1 -- releases/6.0.69/manifest.json",
  "made_with": {
   "python": "3.13.18",
   "sqlite": "3.55.0",
   "program": "pipeline/tools/build.py and pipeline/tools/export_public.py, in this same commit"
  },
- "build_fingerprint": "b290c8aec5c07308",
+ "build_fingerprint": "2669b38a8524edda",
  "built_twice_with_the_same_bytes": true,
- "sqlite_sha256": "ae552e9fd88acb5b7da190f9f62b7ec412b837a0cf37d6e583bda958d9faa005",
+ "sqlite_sha256": "648f2ae3a5d40ca4c91aa1f1b5e377bcc47a3b2c3dfb9648138d1d9d5815994d",
  "rows": {
   "argument_links": 1068,
   "argument_readings": 18,
@@ -38,10 +38,10 @@
   "characters": 106,
   "claim_codes": 949,
   "claim_links": 123,
-  "claim_trades": 8154,
+  "claim_trades": 8155,
   "claims": 145751,
   "collectives": 2009,
-  "corrections": 4695,
+  "corrections": 4775,
   "entities": 35212,
   "episodes": 79,
   "event_groups": 9487,
@@ -73,9 +73,9 @@
   "offences": 7113,
   "outcomes": 4003,
   "passage_checks": 23,
-  "passage_links": 124822,
-  "passage_locations": 34787,
-  "passages": 33200,
+  "passage_links": 126287,
+  "passage_locations": 35087,
+  "passages": 33444,
   "penalties": 3111,
   "persons": 25837,
   "phrase_groups": 255,
@@ -102,11 +102,11 @@
   "stance_records": 101,
   "stances": 863,
   "statements": 823,
-  "stops": 68785,
+  "stops": 68784,
   "trait_ideas": 241,
   "translations": 0,
   "unknowns": 97,
-  "unverified_quotes": 2564,
+  "unverified_quotes": 2482,
   "vocabulary": 1700,
   "voices": 162,
   "work_editions": 14,
@@ -114,99 +114,87 @@
   "works": 13
  },
  "rows_added": {
-  "claims": -3,
-  "corrections": 354,
-  "institution_mentions": -22,
-  "names": 7,
-  "passage_links": 3541,
-  "passage_locations": 684,
-  "passages": 531,
-  "place_wordings": 1,
-  "route_steps": -1,
-  "stops": -11,
-  "unverified_quotes": -49
+  "claim_trades": 1,
+  "corrections": 80,
+  "passage_links": 1465,
+  "passage_locations": 300,
+  "passages": 244,
+  "stops": -1,
+  "unverified_quotes": -82
  },
  "schema_changes": {},
  "contributions_added": [
   {
-   "folder": "contributions/transcription-links-55",
-   "holds": "Transcription links 55: Garau's *La fee triunfante* (1691) and the sambenitos of Palma (1755)"
+   "folder": "contributions/transcription-links-73",
+   "holds": "Transcription links 73: a wet nurse of Bilbao, a Flemish gunner in Florida, and two black men before the Inquisition of Toledo (1554-1650)"
   },
   {
-   "folder": "contributions/transcription-links-56",
-   "holds": "Transcription links 56: agotes of 1519, gitano families of 1746, cigar makers of 1845, children of Plasencia of 1802"
+   "folder": "contributions/transcription-links-74",
+   "holds": "Transcription links 74: a morisca of Tíjola before the Inquisition of Toledo, and three trials of the Calle in Palma (1587-1694)"
   },
   {
-   "folder": "contributions/transcription-links-57",
-   "holds": "Transcription links 57: eight lawsuits for freedom, 1558-1611"
+   "folder": "contributions/transcription-links-75",
+   "holds": "Transcription links 75: two lawsuits of the House of Trade in Seville (1530-1601)"
   },
   {
-   "folder": "contributions/transcription-links-58",
-   "holds": "Transcription links 58: ten gazettes, 1766-1894"
+   "folder": "contributions/transcription-links-76",
+   "holds": "Transcription links 76: four trials of the Calle in Palma (1677-1691)"
   },
   {
-   "folder": "contributions/transcription-links-59",
-   "holds": "Transcription links 59: six papers on gitanos, 1638-1784"
+   "folder": "contributions/transcription-links-77",
+   "holds": "Transcription links 77: a file of several trials, and the merchant who did not come back (Palma, 1669-1720)"
   },
   {
-   "folder": "contributions/transcription-links-60",
-   "holds": "Transcription links 60: round-ups, women prisoners and a pedlar, 1784-1833"
+   "folder": "contributions/transcription-links-78",
+   "holds": "Transcription links 78: the patients who could not say who they were (Arahal, 1797-1832), and Úrsula Forteza (Palma, 1694)"
   },
   {
-   "folder": "contributions/transcription-links-61",
-   "holds": "Transcription links 61: the witch trials of Burgui, 1535-1570, and short notices of the Gaceta, 1736-1903"
+   "folder": "contributions/transcription-links-79",
+   "holds": "Transcription links 79: a merchant tried after his death, and an old silversmith buried in the yard (Palma, 1682-1694)"
   },
   {
-   "folder": "contributions/transcription-links-62",
-   "holds": "Transcription links 62: gitanos, enslaved people in the ports, prisoners and vagrants, 1525-1856"
+   "folder": "contributions/transcription-links-80",
+   "holds": "Transcription links 80: a beggar «de todo el mundo» and a shopkeeper who came back (Toledo, 1561-1570; Palma, 1698-1724)"
   },
   {
-   "folder": "contributions/transcription-links-63",
-   "holds": "Transcription links 63: forty-three papers, almost all from the Gaceta de Madrid, 1467-1938"
+   "folder": "contributions/transcription-links-81",
+   "holds": "Transcription links 81: the English ship, and two brothers who went away (Palma, 1682-1691)"
   },
   {
-   "folder": "contributions/transcription-links-64",
-   "holds": "Transcription links 64: the vaqueros of Somiedo and the family Enciso Medrano, two lawsuits of Valladolid, 1510-1613"
+   "folder": "contributions/transcription-links-82",
+   "holds": "Transcription links 82: the gowns of the jurats, and a sister who would not take it back (Palma, 1669-1692)"
   },
   {
-   "folder": "contributions/transcription-links-65",
-   "holds": "Transcription links 65: a prisoner, a healer, a farrier and a day labourer before the Inquisition, 1704-1763"
+   "folder": "contributions/transcription-links-83",
+   "holds": "Transcription links 83: two papers of services, one to enslave and one to stop paying (Trinidad, 1612; Penonomé, 1613-1618)"
   },
   {
-   "folder": "contributions/transcription-links-66",
-   "holds": "Transcription links 66: the vaqueros of Lavio and of Las Cerezales before the Chancillería of Valladolid, 1690-1780"
+   "folder": "contributions/transcription-links-84",
+   "holds": "Transcription links 84: the papers on the vaqueiros that Acevedo printed (Asturias, 1500-1844)"
   },
   {
-   "folder": "contributions/transcription-links-67",
-   "holds": "Transcription links 67: a pedlar, two sisters, a wife and a healer before the Inquisition, 1749-1765"
+   "folder": "contributions/transcription-links-85",
+   "holds": "Transcription links 85: three lawsuits over brañas in Tineo and Cangas (1579-1592)"
   },
   {
-   "folder": "contributions/transcription-links-68",
-   "holds": "Transcription links 68: five lawsuits for freedom, 1511-1584"
+   "folder": "contributions/transcription-links-86",
+   "holds": "Transcription links 86: the brañas of Modreros and Torayo (Tineo and Somiedo, 1581-1624)"
   },
   {
-   "folder": "contributions/transcription-links-69",
-   "holds": "Transcription links 69: four more lawsuits over freedom, 1494-1586"
+   "folder": "contributions/transcription-links-87",
+   "holds": "Transcription links 87: the miners of Riotinto and Vizcaya before two commissions of the State (1890-1913)"
   },
   {
-   "folder": "contributions/transcription-links-70",
-   "holds": "Transcription links 70: León to Trujillo (1529), Joló (1655), Jorge de Soto (1595), the Olarte brothers (1596-1598)"
+   "folder": "contributions/transcription-links-88",
+   "holds": "Transcription links 88: a doctor of Madrid, a survey on the evil eye and a teacher of Oviedo (1902-1925)"
   },
   {
-   "folder": "contributions/transcription-links-71",
-   "holds": "Transcription links 71: two brañas of Asturias, two brotherhoods, and a robbery in Requena de Campos (1549-1612)"
+   "folder": "contributions/correcciones-enlaces-03",
+   "holds": "Corrections that came from reading batches 73 to 84, and two of 6.0.68 undone"
   },
   {
-   "folder": "contributions/transcription-links-72",
-   "holds": "Transcription links 72: the farm of La Silva, the band of José Cañete, and two brañas of Cangas (1609-1831)"
-  },
-  {
-   "folder": "contributions/correcciones-enlaces-01",
-   "holds": "Corrections that came from reading batches 55 to 63"
-  },
-  {
-   "folder": "contributions/correcciones-enlaces-02",
-   "holds": "Corrections that came from reading batches 64 to 72"
+   "folder": "contributions/correcciones-enlaces-04",
+   "holds": "Notes that came from reading batches 85 to 88"
   }
  ],
  "files": {
@@ -215,20 +203,20 @@
    "bytes": 115801
   },
   "data/README.md": {
-   "sha256": "a8462657f00575c12fb6a9214cab95e05914f00fd6b8d78df27e15cd50dd8a87",
+   "sha256": "70c6260d6cbdc110a6920fa062d30cdfa565d306f94395c4aaf5ac48194fb1c9",
    "bytes": 1253
   },
   "data/SHA256SUMS": {
-   "sha256": "bbb6b24a46c8a14a94ad70b0bfbc776c68fa8050e01f43717ef234aab330499d",
+   "sha256": "d74fa2695edd7176d4b33c102980e6e9ee69dc4f2acdd4eac306e025927c8c16",
    "bytes": 94
   },
   "data/marginalia-public.sqlite.gz": {
-   "sha256": "51a951c9c59aef0713721eb8bfd6e06ae6bd2e8763ba835646d3b8573f3135bf",
-   "bytes": 46777908
+   "sha256": "e7e49028924fa5afe7f02e467e0f5d249d9ab731f0748c97db67659e8855fa53",
+   "bytes": 46891987
   },
   "data/graph/edges.csv": {
-   "sha256": "2954f9433161291db68d4f98a85375396a9054cca1a0a45dfb434ab7ab572a7d",
-   "bytes": 4855107
+   "sha256": "fdced696a3f00984b9a8672c0567d717081c7e2846613fcccb8bbe8f3720cabd",
+   "bytes": 4855103
   },
   "data/graph/nodes.csv": {
    "sha256": "919b75585581d01f4bca9131148f775aeb02d137a6010f8096b52541cce737b2",
@@ -255,7 +243,7 @@
    "bytes": 884691
   },
   "data/tables/cases.jsonl": {
-   "sha256": "d562557f0fdb4fb31a78c7ef75cef2f4f376f2f2d8e2bdc2ed9e2110d8e9e239",
+   "sha256": "7b71c5bafd1d6d4c157b1e315de2bd4ff51998775b4f9d11dc65b668988f0154",
    "bytes": 8403324
   },
   "data/tables/characters.jsonl": {
@@ -271,27 +259,27 @@
    "bytes": 10711
   },
   "data/tables/claim_trades.jsonl": {
-   "sha256": "e2ae0f24b6804028dac6559a0cf4feb102cb57a88c4bbb9f81e351013346108f",
-   "bytes": 595648
+   "sha256": "6a1db956a9daf066fa200ab2172c0a46c90686de6fa08deee6723b9eeb15fa4d",
+   "bytes": 595718
   },
   "data/tables/claims.jsonl": {
-   "sha256": "d396b23435e52ec01b5cb9f75736a68cdb44f261e839f7fa696accc432a442d7",
-   "bytes": 68639636
+   "sha256": "6a614205cc3073a44e6a10a71d2e9c444f76b308b300e3a8d3229c6ab5d83546",
+   "bytes": 68627934
   },
   "data/tables/collectives.jsonl": {
    "sha256": "983a95879cf1e1eefbc59d179e182a83c132f88def572ef49cb12f71dac623d6",
    "bytes": 624484
   },
   "data/tables/corrections.jsonl": {
-   "sha256": "e07615a7332dd74e90a96bd6dfb2027810c883a9b75d61b13e773173c30235c2",
-   "bytes": 1449816
+   "sha256": "ec49b75ac946869df6b5daff5dea897101e53cc81ce901e8ce992d9b02f3b27a",
+   "bytes": 1474299
   },
   "data/tables/episodes.jsonl": {
    "sha256": "8e79a4ca0c4901db8e06df24ccb089aeb0fd1e6ac56546c788cad9578bbc3bb5",
    "bytes": 60600
   },
   "data/tables/event_groups.jsonl": {
-   "sha256": "33c35a5b2909ce78fbfa65c03e5ef24af024adc92c283dfccbcef707aa628e93",
+   "sha256": "e1f0380928fc671a7693bfc8343d860c2e44587b81b20c099b38349fbf165ba7",
    "bytes": 1025432
   },
   "data/tables/event_impacts.jsonl": {
@@ -383,7 +371,7 @@
    "bytes": 168073
   },
   "data/tables/meta.jsonl": {
-   "sha256": "d032c70b2c224ba670bedc655da4880ca2b9d9976bf3dd91766018b1547c3fdd",
+   "sha256": "f5bab9745e12c4df99e23e5aa90b69f2b350f6d03868a71817a186f2f8aad33c",
    "bytes": 1865
   },
   "data/tables/money.jsonl": {
@@ -391,8 +379,8 @@
    "bytes": 738236
   },
   "data/tables/names.jsonl": {
-   "sha256": "75176520c00d32c67c14bc3a3aa662418092d4fe76f2f008f16d1990fa542427",
-   "bytes": 7542103
+   "sha256": "a7e7e77220cf2d1d984462272ae464071c846d5ab51f4c168c1b5e783288a88e",
+   "bytes": 7542883
   },
   "data/tables/offences.jsonl": {
    "sha256": "14eecc0160ceec9c3b011dc7b67927b123601309bbe692737624ec70cd3f271a",
@@ -407,24 +395,24 @@
    "bytes": 4608
   },
   "data/tables/passage_links.jsonl": {
-   "sha256": "1f05f0cdf92b1e5b0c4c61372f3bd9db12b22ed44d613416452a8485986b4c6f",
-   "bytes": 21603192
+   "sha256": "b2ef9f8167e329cd0d4720cd9d680df515d431b85a297829286442d8125fa1ce",
+   "bytes": 21785421
   },
   "data/tables/passage_locations.jsonl": {
-   "sha256": "05714e044b5af1d795dc0d2496a6aee011f5850a1715877ce94f13b41cada16b",
-   "bytes": 4783493
+   "sha256": "5de99d6f75850f1a80cb7562d84dcf303ea3f55b456edaf3f0653f7b39a9af0c",
+   "bytes": 4826531
   },
   "data/tables/passages.jsonl": {
-   "sha256": "34351427c20ae62ae2a0b070231f9d58bbe5b61caa0e5f18e24f8808627fc146",
-   "bytes": 13977946
+   "sha256": "2fc8e0323b90c8c48cbe36a6b34a7a435717a29676e2b3608885bd1a661a1478",
+   "bytes": 14101679
   },
   "data/tables/penalties.jsonl": {
    "sha256": "9e55143de9fb4fcd34f8b3e05fdcaeb5945ddd1f6ae51ade88d5d4fbd78a8cbd",
    "bytes": 488709
   },
   "data/tables/persons.jsonl": {
-   "sha256": "91e38851a3d6c20fcd6a5b2c60c4f02a1b3f03b69e5c8a7c8f2eab1f7deca755",
-   "bytes": 11746168
+   "sha256": "a482b62c3f3b60766e702ce22b1d46ebfc2639c4c839080ab6b28c662b012427",
+   "bytes": 11746182
   },
   "data/tables/phrase_groups.jsonl": {
    "sha256": "854cc7fb14e1d4cf039998b34101498f1d6f76833166c691cd5324636757f868",
@@ -443,7 +431,7 @@
    "bytes": 10975
   },
   "data/tables/place_wordings.jsonl": {
-   "sha256": "a49308e5d92859b83196a526fa30a0b241c84334a72547d70dc17b08fb351086",
+   "sha256": "3a754a564bf1cbd318a4850eee2b278208df2272442210a090deaf36b69dbe28",
    "bytes": 366804
   },
   "data/tables/places.jsonl": {
@@ -471,7 +459,7 @@
    "bytes": 1714041
   },
   "data/tables/route_steps.jsonl": {
-   "sha256": "b31a7340e0736c607a6c798b6824fc022950ee5bc443bec0e321dab62384ba39",
+   "sha256": "dae062f6655b9183074e6eb130cc12a39de6e4b3da36a4fc4898d743ccfb7bcd",
    "bytes": 1633098
   },
   "data/tables/rules_invoked.jsonl": {
@@ -523,8 +511,8 @@
    "bytes": 203155
   },
   "data/tables/stops.jsonl": {
-   "sha256": "53295480070e83179ef873a3046e490c240de0e5b615b53fe0e61c2d2be0c41f",
-   "bytes": 46735955
+   "sha256": "d4348277dda12eeecaa6c041dadd3502fa03ebb1e257c91be87a635548947e54",
+   "bytes": 46735379
   },
   "data/tables/trait_ideas.jsonl": {
    "sha256": "1f908fd5fd1208197cf7659039fbb42a1dedeb1475eb169bfa776f2be237f9db",
@@ -539,8 +527,8 @@
    "bytes": 20429
   },
   "data/tables/unverified_quotes.jsonl": {
-   "sha256": "9c7994562b61c4be2fedb434b0e2c1d461de5eeae0a6b791337f7e541e22bb87",
-   "bytes": 258120
+   "sha256": "067949358e5cee804bdab4aaf326a72318376b1d87f4c7125d2b431078da8abe",
+   "bytes": 249061
   },
   "data/tables/vocabulary.jsonl": {
    "sha256": "e031b0618cfcdf6f3711ff5134fc07510ebd6780e65cc1b250ee4b21f0fd6ab9",
@@ -563,7 +551,7 @@
    "bytes": 24921
   }
  },
- "checks": "releases/6.0.68/tests.json",
- "provenance": "releases/6.0.68/provenance.json",
+ "checks": "releases/6.0.69/tests.json",
+ "provenance": "releases/6.0.69/provenance.json",
  "how_to_verify": "python3 tools/verify_release.py --full"
 }
