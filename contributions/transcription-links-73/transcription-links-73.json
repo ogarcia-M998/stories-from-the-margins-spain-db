@@ -1,0 +1,818 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-73",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-73/report.md"
+ ],
+ "notes": "Joins claims already in the database to the words of four documents: Mari Pérez de Arguinao in Bilbao (1564-1567), Jacobo Pierres in Florida (1565-1568), and Juan de Contreras (1649-1650) and Bernaldino de Matute (1554) before the Inquisition of Toledo. No person, event or claim is new. See report.md.",
+ "sources": {
+  "b": {
+   "id": "F-c49892555733",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1113,19",
+   "type": "case_file",
+   "date": "1567-03-11",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4205652",
+   "method": "image"
+  },
+  "f": {
+   "id": "F-dfa2adbd6f55",
+   "shelfmark": "AGI, JUSTICIA, 1166, N.5, R.2",
+   "type": "case_file",
+   "date": "1568-04-05..1568-05-22",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/93613",
+   "method": "image"
+  },
+  "c": {
+   "id": "F-de6a6b90b547",
+   "shelfmark": "AHN, Inquisición, 33, Exp.46",
+   "type": "case_file",
+   "date": "1649..1650",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4389003",
+   "method": "image"
+  },
+  "m": {
+   "id": "F-42da50fa7b8e",
+   "shelfmark": "AHN, Inquisición, 40, Exp.35",
+   "type": "case_file",
+   "date": "1554",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4399478",
+   "method": "image"
+  }
+ },
+ "passages": [
+  {
+   "key": "b_sen",
+   "source": "b",
+   "page": "image 4",
+   "text": "Fallo, atento lo prozesado y meritos del, que el d(ic)ho San/cho Ortiz probo su querella […] a diez y ocho dias del mes de junio / del año pasado de mill e qui(niento)s y sesenta y çinco / años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "b_jma",
+   "source": "b",
+   "page": "image 4",
+   "text": "Fallo que el d(octor) Ant(oni)o Perez de / Zavala […] juzgo y pr(onunci)o vien y la susod(ic)ha a/pelo mal, por ende que devo de confirmar / y confirmo su juizio […] veyn/te y ocho dias del mes de se(tiemb)re del año pasado / de mill e quin(iento)s y sesentta y seis",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "b_rev",
+   "source": "b",
+   "page": "images 2, 5",
+   "text": "debemos rrevocar y rrebocamos su juicio y / sen(tenci)a del d(ic)ho juez mayor y aciendo justi(ci)a debemos de / absolber y absolbemos a la d(ic)ha M(ari)a Perez de / Arguinao de lo que contra ella pedido y acusado por p(ar)te / del d(ic)ho Sancho Ortiz de Monesterio […] veynte y ocho dias del / mes de hebr(er)o deste presente año […] Marzo 1567",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "b_des",
+   "source": "b",
+   "page": "images 4-5",
+   "text": "desestia y apartaba […] del pl(ei)to […] que el d(ic)ho apartam(ien)to no se azia por temor de no al/cancar justicia sino por amor de Dios y porque la susod(ic)ha / hera muy pobre y miserable y abia muncho ttienpo que / estava presa",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "f_vos",
+   "source": "f",
+   "page": "image 8",
+   "text": "Jhuan de Vos, flamenco, natural de Olanda, del lugar de Utrec […] de más de doze años a esta parte […] a sus padres, que son gente pobre que no tienen hazienda más de lo que ganan por su trabajo a offiçio de çerrajero; y el dicho Jacobo Pierres, por ser tan pobre, se vino a España puede aver tres años a ganar su vida al offiçio de marinero, que tanbién lo entiende; y está muy pobre, y este testigo le da de comer de su pobre rraçión que [le da] su amo",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "c_cap",
+   "source": "c",
+   "page": "images 30-31",
+   "text": "Martes a 5 de 8bre. En la audiencia de la mañana del S(an)to officio de la Inq(uisici)on de toledo Cinco dias del mes de octubre de mil y seiscientos y quarenta y nuebe años […] le baupticaron en la yglesia mayor de sevilla abra doçe años y que le bauptiço el canonigo don matheo bazquez Arçediano de Carmona […] Dixo que el naçio en marruecos y se crio alli y fue soldado y le prendio el marques de santa Cruz en un aduar y le trujo a españa y le bendieron en sevilla a don matheo bazquez Arçediano de Carmona",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "c_pal",
+   "source": "c",
+   "page": "images 30, 32",
+   "text": "Martes a 5 de 8bre. En la audiencia de la mañana del S(an)to officio de la Inq(uisici)on de toledo Cinco dias del mes de octubre de mil y seiscientos y quarenta y nuebe años […] le solia tener colgado toda la noche y despues le daba muchos Porraços con un bergajo de un toro, y abra dos semanas que las hiço el sabado passado que le dio tantos palos hechandole en el suelo y poniendose el ençima que le descalabro y le hirio en la cara mui mal y le quebro los dientes y muelas",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "m_sen",
+   "source": "m",
+   "page": "image 12",
+   "text": "vieron este p(ro)çesso hecho contra bernaldino de matute negro horro / e dixe[ron] q(ue) mandavan y mandaron q(ue) le sean dados çient açotes en las carçeles deste s(an)to offº e salga desterrado desta çiudad e su jur(isdici)on por ti(em)po de tres años […] so p(en)a [interlineado: e de … açotes ?] del dicho destierro doblado […] El licdo horozco de arze […] mando q(ue) se le diessen solam(en)te los çinq(uen)ta",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "m_let",
+   "source": "m",
+   "page": "image 20",
+   "text": "estando presente el doctor segª su letrado al qual dio medio pliego de papel de rel[aci]on p(ar)a hazer sus defensas",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "m_pre",
+   "source": "m",
+   "page": "images 9, 24",
+   "text": "bernaldino de matute preso en las carçeles",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-0387866e372e",
+   "passage": "T-321e01fe16be",
+   "relation": "supports",
+   "reason": "Sancho Ortiz, who accuses her, says it."
+  },
+  {
+   "claim": "H-0d02036ca4e9",
+   "passage": "T-321e01fe16be",
+   "relation": "supports",
+   "reason": "Sancho Ortiz, who accuses her, says it."
+  },
+  {
+   "claim": "H-1131fcf44ac0",
+   "passage": "T-ab94c5ebdaf1",
+   "relation": "supports",
+   "reason": "Sancho Ortiz, who accuses her, says it."
+  },
+  {
+   "claim": "H-12960ba13aa7",
+   "passage": "T-321e01fe16be",
+   "relation": "supports",
+   "reason": "Sancho Ortiz, who accuses her, says it."
+  },
+  {
+   "claim": "H-1b7014ff5f9e",
+   "passage": "T-321e01fe16be",
+   "relation": "supports",
+   "reason": "Sancho Ortiz, who accuses her, says it."
+  },
+  {
+   "claim": "H-25548dc4429b",
+   "passage": "T-321e01fe16be",
+   "relation": "supports",
+   "reason": "Sancho Ortiz, who accuses her, says it."
+  },
+  {
+   "claim": "H-2760efe0980e",
+   "passage": "b_des",
+   "relation": "supports",
+   "reason": "His attorney swears it for him."
+  },
+  {
+   "claim": "H-2a6812ea7432",
+   "passage": "T-ab94c5ebdaf1",
+   "relation": "supports",
+   "reason": "The paper gives the day and the town."
+  },
+  {
+   "claim": "H-398e1aceeaa4",
+   "passage": "T-ab94c5ebdaf1",
+   "relation": "supports",
+   "reason": "Sancho Ortiz, who accuses her, says it."
+  },
+  {
+   "claim": "H-48f73f70fb76",
+   "passage": "b_jma",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-4aeb6c9d8d35",
+   "passage": "T-321e01fe16be",
+   "relation": "supports",
+   "reason": "Sancho Ortiz, who accuses her, says it."
+  },
+  {
+   "claim": "H-6d698254dc6a",
+   "passage": "T-321e01fe16be",
+   "relation": "supports",
+   "reason": "Sancho Ortiz, who accuses her, says it."
+  },
+  {
+   "claim": "H-6fbfb854c1c7",
+   "passage": "b_sen",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-7a1407d86449",
+   "passage": "T-ab94c5ebdaf1",
+   "relation": "supports",
+   "reason": "Sancho Ortiz, who accuses her, says it."
+  },
+  {
+   "claim": "H-7b7714d14631",
+   "passage": "b_rev",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-96c8c03a6073",
+   "passage": "b_jma",
+   "relation": "supports",
+   "reason": "The paper tells the part that they had in it."
+  },
+  {
+   "claim": "H-9754f5637434",
+   "passage": "b_des",
+   "relation": "supports",
+   "reason": "His attorney swears it for him."
+  },
+  {
+   "claim": "H-9eb4fb3f6ea8",
+   "passage": "T-ab94c5ebdaf1",
+   "relation": "supports",
+   "reason": "Sancho Ortiz, who accuses her, says it."
+  },
+  {
+   "claim": "H-9fd00dd2cd8d",
+   "passage": "T-ab94c5ebdaf1",
+   "relation": "supports",
+   "reason": "The paper gives the day and the town."
+  },
+  {
+   "claim": "H-c5f92b395aac",
+   "passage": "b_jma",
+   "relation": "supports",
+   "reason": "The second sentence names the judge who gave the first."
+  },
+  {
+   "claim": "H-cd3bf54dac1c",
+   "passage": "T-ab94c5ebdaf1",
+   "relation": "supports",
+   "reason": "Sancho Ortiz, who accuses her, says it."
+  },
+  {
+   "claim": "H-cd4d3a232c52",
+   "passage": "b_rev",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-d04bf348435e",
+   "passage": "b_rev",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-d622c351652b",
+   "passage": "T-ee12c6434995",
+   "relation": "supports",
+   "reason": "The paper tells the part that they had in it."
+  },
+  {
+   "claim": "H-dee7089e368a",
+   "passage": "b_rev",
+   "relation": "supports",
+   "reason": "The paper gives the sentence."
+  },
+  {
+   "claim": "H-e335d32277d7",
+   "passage": "T-9f930724ae08",
+   "relation": "supports",
+   "reason": "The paper says the anteiglesia of [O]lavarieta, which our reader takes for Ceberio."
+  },
+  {
+   "claim": "H-e6233f498146",
+   "passage": "T-ee12c6434995",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-e97ecccc136e",
+   "passage": "T-321e01fe16be",
+   "relation": "supports",
+   "reason": "Sancho Ortiz, who accuses her, says it."
+  },
+  {
+   "claim": "H-f3d5c072801e",
+   "passage": "T-ab94c5ebdaf1",
+   "relation": "supports",
+   "reason": "Sancho Ortiz, who accuses her, says it."
+  },
+  {
+   "claim": "H-f44a7abb3580",
+   "passage": "T-ab94c5ebdaf1",
+   "relation": "supports",
+   "reason": "Sancho Ortiz, who accuses her, says it."
+  },
+  {
+   "claim": "H-0a60b43a2cdd",
+   "passage": "T-f8c8126fd1cc",
+   "relation": "supports",
+   "reason": "The paper gives the month and the year. The day is hard to read."
+  },
+  {
+   "claim": "H-2560fbe95f2a",
+   "passage": "T-5c976ad458a7",
+   "relation": "supports",
+   "reason": "The attorney of Pedro Menéndez says it."
+  },
+  {
+   "claim": "H-2aeb02a48f7f",
+   "passage": "T-7602ba67fff0",
+   "relation": "supports",
+   "reason": "Jacobo Pierres says it in his petition."
+  },
+  {
+   "claim": "H-3016b862d676",
+   "passage": "T-7602ba67fff0",
+   "relation": "supports",
+   "reason": "Jacobo Pierres says it in his petition."
+  },
+  {
+   "claim": "H-3350b337134f",
+   "passage": "T-7602ba67fff0",
+   "relation": "supports",
+   "reason": "Jacobo Pierres says it in his petition."
+  },
+  {
+   "claim": "H-3c075bfd9540",
+   "passage": "f_vos",
+   "relation": "supports",
+   "reason": "Juan de Vos says it as a witness."
+  },
+  {
+   "claim": "H-43683ec2b5b9",
+   "passage": "T-7602ba67fff0",
+   "relation": "supports",
+   "reason": "Jacobo Pierres says it in his petition."
+  },
+  {
+   "claim": "H-45016ed46dae",
+   "passage": "f_vos",
+   "relation": "supports",
+   "reason": "Juan de Vos says it as a witness."
+  },
+  {
+   "claim": "H-48cce1a0e781",
+   "passage": "T-7602ba67fff0",
+   "relation": "supports",
+   "reason": "Jacobo Pierres says it in his petition."
+  },
+  {
+   "claim": "H-5a274e97f555",
+   "passage": "f_vos",
+   "relation": "supports",
+   "reason": "Juan de Vos says it as a witness."
+  },
+  {
+   "claim": "H-5bf8754962ab",
+   "passage": "T-7602ba67fff0",
+   "relation": "supports",
+   "reason": "Jacobo Pierres says it in his petition."
+  },
+  {
+   "claim": "H-6e762e6e4358",
+   "passage": "f_vos",
+   "relation": "supports",
+   "reason": "Juan de Vos says it as a witness."
+  },
+  {
+   "claim": "H-709cd3a430df",
+   "passage": "T-66193c59663d",
+   "relation": "supports",
+   "reason": "Jacobo Pierres says it in his petition."
+  },
+  {
+   "claim": "H-81a3f50e627f",
+   "passage": "T-66193c59663d",
+   "relation": "supports",
+   "reason": "Jacobo Pierres says it in his petition. He does not say how he knew it."
+  },
+  {
+   "claim": "H-864b1a0cfdb2",
+   "passage": "T-f8c8126fd1cc",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-86ddd7cd719b",
+   "passage": "T-7602ba67fff0",
+   "relation": "supports",
+   "reason": "Jacobo Pierres says it in his petition."
+  },
+  {
+   "claim": "H-8daa428fdb80",
+   "passage": "T-7602ba67fff0",
+   "relation": "supports",
+   "reason": "Jacobo Pierres says it in his petition."
+  },
+  {
+   "claim": "H-9b9caffe0d7c",
+   "passage": "T-66193c59663d",
+   "relation": "supports",
+   "reason": "Jacobo Pierres says it in his petition."
+  },
+  {
+   "claim": "H-ad45b856948a",
+   "passage": "T-7602ba67fff0",
+   "relation": "supports",
+   "reason": "Jacobo Pierres says it in his petition."
+  },
+  {
+   "claim": "H-b3984c44da24",
+   "passage": "T-66193c59663d",
+   "relation": "supports",
+   "reason": "Jacobo Pierres says it in his petition."
+  },
+  {
+   "claim": "H-c0cfd0b6a171",
+   "passage": "T-7602ba67fff0",
+   "relation": "supports",
+   "reason": "Jacobo Pierres says it in his petition."
+  },
+  {
+   "claim": "H-d9539186e42a",
+   "passage": "T-7602ba67fff0",
+   "relation": "supports",
+   "reason": "Jacobo Pierres says it in his petition."
+  },
+  {
+   "claim": "H-ef08ae8be1c5",
+   "passage": "T-7602ba67fff0",
+   "relation": "supports",
+   "reason": "Jacobo Pierres says it in his petition."
+  },
+  {
+   "claim": "H-f3640df501b0",
+   "passage": "T-7602ba67fff0",
+   "relation": "supports",
+   "reason": "Jacobo Pierres says it in his petition."
+  },
+  {
+   "claim": "H-f505d918a790",
+   "passage": "f_vos",
+   "relation": "supports",
+   "reason": "Juan de Vos says it as a witness."
+  },
+  {
+   "claim": "H-f7244c503a7a",
+   "passage": "T-7602ba67fff0",
+   "relation": "supports",
+   "reason": "Jacobo Pierres says it in his petition."
+  },
+  {
+   "claim": "H-08970e12f09b",
+   "passage": "T-4d6f4213dd2d",
+   "relation": "supports",
+   "reason": "The paper says where the tribunal sat."
+  },
+  {
+   "claim": "H-11f37a58790a",
+   "passage": "c_pal",
+   "relation": "supports",
+   "reason": "Juan de Contreras says it before the inquisitor, in the summary of the secretary."
+  },
+  {
+   "claim": "H-1eb4f6c8ea4f",
+   "passage": "c_cap",
+   "relation": "supports",
+   "reason": "Juan de Contreras says it before the inquisitor, in the summary of the secretary."
+  },
+  {
+   "claim": "H-208a42ea2c74",
+   "passage": "T-4d6f4213dd2d",
+   "relation": "supports",
+   "reason": "The paper names the inquisitor."
+  },
+  {
+   "claim": "H-20c63f4ef4a8",
+   "passage": "T-4d6f4213dd2d",
+   "relation": "supports",
+   "reason": "Juan de Contreras says it before the inquisitor, in the summary of the secretary."
+  },
+  {
+   "claim": "H-3a6ffd79ea95",
+   "passage": "T-6eb2c4794b69",
+   "relation": "supports",
+   "reason": "The man who treated him says it. He does not say that he saw the fall."
+  },
+  {
+   "claim": "H-3c8f64c93f75",
+   "passage": "T-aa3aec317109",
+   "relation": "supports",
+   "reason": "She says that it is what everybody says."
+  },
+  {
+   "claim": "H-433c64158308",
+   "passage": "c_cap",
+   "relation": "supports",
+   "reason": "Juan de Contreras says it before the inquisitor, in the summary of the secretary."
+  },
+  {
+   "claim": "H-54632f81356d",
+   "passage": "c_cap",
+   "relation": "supports",
+   "reason": "Juan de Contreras says it before the inquisitor, in the summary of the secretary."
+  },
+  {
+   "claim": "H-668fec6dbddd",
+   "passage": "T-84c9fcf390c0",
+   "relation": "supports",
+   "reason": "Juan de Contreras says it before the inquisitor, in the summary of the secretary."
+  },
+  {
+   "claim": "H-76f17ba6d6c1",
+   "passage": "c_pal",
+   "relation": "supports",
+   "reason": "Juan de Contreras says it before the inquisitor, in the summary of the secretary."
+  },
+  {
+   "claim": "H-8172aa3a8c80",
+   "passage": "c_cap",
+   "relation": "supports",
+   "reason": "Juan de Contreras says it before the inquisitor, in the summary of the secretary."
+  },
+  {
+   "claim": "H-8b1d848aad7d",
+   "passage": "T-6eb2c4794b69",
+   "relation": "supports",
+   "reason": "The man who treated him says it. He does not say that he saw the fall."
+  },
+  {
+   "claim": "H-95478d8ffec5",
+   "passage": "T-98a56f06318a",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-ac298e35972e",
+   "passage": "c_cap",
+   "relation": "supports",
+   "reason": "Juan de Contreras says it before the inquisitor, in the summary of the secretary."
+  },
+  {
+   "claim": "H-c0c46c495af7",
+   "passage": "c_cap",
+   "relation": "supports",
+   "reason": "Juan de Contreras says it before the inquisitor, in the summary of the secretary."
+  },
+  {
+   "claim": "H-ccefaeb2a7b7",
+   "passage": "c_cap",
+   "relation": "supports",
+   "reason": "Juan de Contreras says it before the inquisitor, in the summary of the secretary."
+  },
+  {
+   "claim": "H-cf566c78df89",
+   "passage": "T-4d6f4213dd2d",
+   "relation": "supports",
+   "reason": "He comes in as a prisoner that morning."
+  },
+  {
+   "claim": "H-d4f4a9966222",
+   "passage": "T-4d6f4213dd2d",
+   "relation": "supports",
+   "reason": "Juan de Contreras says it before the inquisitor, in the summary of the secretary."
+  },
+  {
+   "claim": "H-ea8d933a7469",
+   "passage": "T-519409517bd3",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-eee5892ea92a",
+   "passage": "T-7b775e1471d6",
+   "relation": "supports",
+   "reason": "Juan de Contreras says it before the inquisitor, in the summary of the secretary."
+  },
+  {
+   "claim": "H-f96f3350e71f",
+   "passage": "T-701e03c968aa",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-fbc1ea1445cb",
+   "passage": "T-7b775e1471d6",
+   "relation": "supports",
+   "reason": "Juan de Contreras says it before the inquisitor, in the summary of the secretary."
+  },
+  {
+   "claim": "H-fe022844afd3",
+   "passage": "c_pal",
+   "relation": "supports",
+   "reason": "Juan de Contreras says it before the inquisitor, in the summary of the secretary."
+  },
+  {
+   "claim": "H-00af2a8a15e9",
+   "passage": "T-1c0e4b4ce2ac",
+   "relation": "supports",
+   "reason": "Bernaldino de Matute says it in the paper that he gave for his defence."
+  },
+  {
+   "claim": "H-125980790e24",
+   "passage": "T-381f880d8f1e",
+   "relation": "supports",
+   "reason": "The chaplain of the inquisitor says it, against Matute."
+  },
+  {
+   "claim": "H-1a0c4eab427e",
+   "passage": "T-d26a46fe0397",
+   "relation": "supports",
+   "reason": "«Esta çiudad» is Toledo, where the tribunal sat."
+  },
+  {
+   "claim": "H-22f2e6bbe345",
+   "passage": "m_pre",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-2351f67eeb90",
+   "passage": "T-bae6548509d9",
+   "relation": "supports",
+   "reason": "Matute says why he went in."
+  },
+  {
+   "claim": "H-31aaa0f8f351",
+   "passage": "T-1a46f9385b8d",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-32c3cdc21e55",
+   "passage": "T-4be34bf0f530",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-36336ffa7d66",
+   "passage": "T-1a46f9385b8d",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-419afbd93894",
+   "passage": "T-1c0e4b4ce2ac",
+   "relation": "supports",
+   "reason": "Bernaldino de Matute says it in the paper that he gave for his defence."
+  },
+  {
+   "claim": "H-53f41d4a5e14",
+   "passage": "T-1c0e4b4ce2ac",
+   "relation": "supports",
+   "reason": "Bernaldino de Matute says it in the paper that he gave for his defence."
+  },
+  {
+   "claim": "H-82d3c33f2e4e",
+   "passage": "T-1a46f9385b8d",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-875cca0e2867",
+   "passage": "T-1c0e4b4ce2ac",
+   "relation": "supports",
+   "reason": "Bernaldino de Matute says it in the paper that he gave for his defence."
+  },
+  {
+   "claim": "H-98c753ef9b66",
+   "passage": "T-1a46f9385b8d",
+   "relation": "supports",
+   "reason": "A servant of the inquisitor says it. He is asked whether he takes him for a vagrant."
+  },
+  {
+   "claim": "H-aa2fbdd0c235",
+   "passage": "T-1a46f9385b8d",
+   "relation": "supports",
+   "reason": "«Esta çiudad» is Toledo, where the tribunal sat."
+  },
+  {
+   "claim": "H-aac67d9c97ad",
+   "passage": "T-1c0e4b4ce2ac",
+   "relation": "supports",
+   "reason": "He names them as those who can speak for him."
+  },
+  {
+   "claim": "H-abc94697d4d4",
+   "passage": "T-1c0e4b4ce2ac",
+   "relation": "supports",
+   "reason": "Bernaldino de Matute says it in the paper that he gave for his defence."
+  },
+  {
+   "claim": "H-b29ae2593168",
+   "passage": "T-bae6548509d9",
+   "relation": "supports",
+   "reason": "Matute says why he went in."
+  },
+  {
+   "claim": "H-b673a70acdfe",
+   "passage": "T-bae6548509d9",
+   "relation": "supports",
+   "reason": "Matute says why he went in."
+  },
+  {
+   "claim": "H-b7969ab7b2bb",
+   "passage": "T-4be34bf0f530",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-ca2876632c1b",
+   "passage": "T-1a46f9385b8d",
+   "relation": "supports",
+   "reason": "A servant of the inquisitor says it. He is asked whether he takes him for a vagrant."
+  },
+  {
+   "claim": "H-ca53fa16d37e",
+   "passage": "T-1a46f9385b8d",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-cd7d2a9fcc2c",
+   "passage": "m_let",
+   "relation": "supports",
+   "reason": "The document tells what this person did for them."
+  },
+  {
+   "claim": "H-d20099aaca20",
+   "passage": "T-304445ca3ca2",
+   "relation": "supports",
+   "reason": "The paper gives the charge."
+  },
+  {
+   "claim": "H-dc27b9fd4d67",
+   "passage": "m_sen",
+   "relation": "supports",
+   "reason": "The paper gives the sentence."
+  },
+  {
+   "claim": "H-ddea95f2b760",
+   "passage": "T-1a46f9385b8d",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-df657c7e9a9b",
+   "passage": "m_sen",
+   "relation": "supports",
+   "reason": "The document names the one who judges it or is to judge it."
+  },
+  {
+   "claim": "H-dff1804a0916",
+   "passage": "T-1c0e4b4ce2ac",
+   "relation": "supports",
+   "reason": "Bernaldino de Matute says it in the paper that he gave for his defence."
+  },
+  {
+   "claim": "H-e14d6a536eb0",
+   "passage": "m_let",
+   "relation": "supports",
+   "reason": "The document tells what this person did for them."
+  }
+ ]
+}
