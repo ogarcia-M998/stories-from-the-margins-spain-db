@@ -1666,8 +1666,7 @@
    "found_by": 1,
    "group_named": "Agotes",
    "groups": [
-    "COM.AGOTE",
-    "REL.JEW"
+    "COM.AGOTE"
    ],
    "attributes": [
     {
@@ -1699,6 +1698,41 @@
      "sure": 3
     }
    ]
+  },
+  {
+   "key": "maragatos-p24b",
+   "work": "maragatos",
+   "passage": "mar-206b",
+   "words": "huelen mal, lo que muchos creen de los Judios de hoy",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "El mal olor que se cuenta de los agotes lo creen muchos también de los judíos.",
+   "gist_en": "The bad smell told of the agotes is believed by many of the Jews too.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "Judios",
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "huelen mal",
+     "stance": "reported",
+     "what_es": "huelen mal",
+     "what_en": "smell bad"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "body",
+     "words": "huelen mal",
+     "told": "stated",
+     "use": "supposed",
+     "sure": 3
+    }
+   ],
+   "note_es": "«Lo que» se lee aquí como el mal olor. Podría referirse también a la lepra."
   },
   {
    "key": "maragatos-p25",
@@ -1991,8 +2025,7 @@
    "found_by": 1,
    "group_named": "Judios",
    "groups": [
-    "COM.MARAGATO",
-    "REL.JEW"
+    "COM.MARAGATO"
    ],
    "bases": [
     {
@@ -2001,7 +2034,25 @@
      "told": "stated",
      "use": "rejected",
      "sure": 3
-    },
+    }
+   ]
+  },
+  {
+   "key": "maragatos-p34b",
+   "work": "maragatos",
+   "passage": "mar-211b",
+   "words": "estos no aspiran á cultivar las utilidades de los que las cultivan, y á recoger todo el dinero de los estados",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "untouched",
+   "gist_es": "Dice de los judíos que quieren recoger todo el dinero.",
+   "gist_en": "He says of the Jews that they want to gather in all the money.",
+   "sure": 2,
+   "found_by": 1,
+   "groups": [
+    "REL.JEW"
+   ],
+   "bases": [
     {
      "basis": "occupation",
      "words": "recoger todo el dinero de los estados",
@@ -2020,13 +2071,37 @@
    "voice_in_work": "author",
    "about": [],
    "name_use": "denied",
-   "gist_es": "Hace lo mismo con los gitanos: los maragatos no son como esos.",
-   "gist_en": "He does the same with the Gitanos: the maragatos are not like those.",
+   "gist_es": "Dice que los maragatos no tienen sangre de gitanos.",
+   "gist_en": "He says that the maragatos have no blood of Gitanos.",
    "sure": 3,
    "found_by": 1,
    "group_named": "Gitanos",
    "groups": [
-    "COM.MARAGATO",
+    "COM.MARAGATO"
+   ],
+   "bases": [
+    {
+     "basis": "blood",
+     "words": "no tienen sangre de Gitanos",
+     "told": "stated",
+     "use": "rejected",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "maragatos-p35b",
+   "work": "maragatos",
+   "passage": "mar-211c",
+   "words": "estos se anidan en las Ciudades con el risible título de avecindados, y salen á robar á los caminos",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "untouched",
+   "gist_es": "Para separar de ellos a los maragatos, dice que los gitanos roban y que su vecindad es de risa.",
+   "gist_en": "To set the maragatos apart from them, he says that the Gitanos rob and that their residence is laughable.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
     "COM.GITANO"
    ],
    "attributes": [
@@ -2044,15 +2119,6 @@
      "what_es": "tienen vecindad en las ciudades",
      "what_en": "have residence in the cities",
      "note_es": "Lo dice de los gitanos."
-    }
-   ],
-   "bases": [
-    {
-     "basis": "blood",
-     "words": "no tienen sangre de Gitanos",
-     "told": "stated",
-     "use": "rejected",
-     "sure": 3
     }
    ]
   },
@@ -2303,10 +2369,35 @@
    "sure": 3,
    "found_by": 1,
    "group_named": "gitanas",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "attributes": [
+    {
+     "words": "encorvadas bajo la misma maldicion",
+     "stance": "affirmed",
+     "what_es": "están bajo una maldición",
+     "what_en": "are under a curse",
+     "of_whom": "all"
+    }
+   ]
+  },
+  {
+   "key": "gueto-p05b",
+   "work": "gueto",
+   "passage": "gue-322",
+   "words": "la raza judía se confunden allí familias gitanas caidas de la misma grandeza y encorvadas bajo la misma maldicion",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Junta a judíos y gitanos en una sola desgracia.",
+   "gist_en": "He joins Jews and Gitanos in a single misfortune.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "raza judía",
    "race_word": "raza judía",
    "groups": [
-    "REL.JEW",
-    "COM.GITANO"
+    "REL.JEW"
    ],
    "attributes": [
     {
@@ -3420,6 +3511,166 @@
    "why_es": "Otro sabio del siglo XVIII que trata de los agotes.",
    "seen_in": "Búsqueda de texto completo «los agotes» en archive.org, 27-12-2026",
    "note_es": "Solo se ha visto el resultado. La ficha de archive.org dice 1800."
+  }
+ ],
+ "corrections": [
+  {
+   "table": "portrayals",
+   "record": "maragatos-p24",
+   "field": "groups",
+   "before": [
+    "COM.AGOTE",
+    "REL.JEW"
+   ],
+   "after": [
+    "COM.AGOTE"
+   ],
+   "reason_es": "Los rasgos se dan a todos los grupos de la lectura, y este no se dice de los dos. Lo encontró Discourse en maragatos-p35 el 27 de diciembre de 2026. Se separa en dos lecturas: nada se pierde, lo quitado de aquí está en maragatos-p24b.",
+   "on": "2026-12-27"
+  },
+  {
+   "table": "portrayals",
+   "record": "maragatos-p34",
+   "field": "groups",
+   "before": [
+    "COM.MARAGATO",
+    "REL.JEW"
+   ],
+   "after": [
+    "COM.MARAGATO"
+   ],
+   "reason_es": "Los rasgos se dan a todos los grupos de la lectura, y este no se dice de los dos. Lo encontró Discourse en maragatos-p35 el 27 de diciembre de 2026. Se separa en dos lecturas: nada se pierde, lo quitado de aquí está en maragatos-p34b.",
+   "on": "2026-12-27"
+  },
+  {
+   "table": "portrayals",
+   "record": "maragatos-p34",
+   "field": "bases",
+   "before": [
+    {
+     "basis": "descent",
+     "words": "en su origen nada tienen de Judios",
+     "told": "stated",
+     "use": "rejected",
+     "sure": 3
+    },
+    {
+     "basis": "occupation",
+     "words": "recoger todo el dinero de los estados",
+     "told": "inferred",
+     "use": "against",
+     "sure": 2,
+     "note_es": "La frase es enredada. Se entiende que lo dice de los judíos."
+    }
+   ],
+   "after": [
+    {
+     "basis": "descent",
+     "words": "en su origen nada tienen de Judios",
+     "told": "stated",
+     "use": "rejected",
+     "sure": 3
+    }
+   ],
+   "reason_es": "Los rasgos se dan a todos los grupos de la lectura, y este no se dice de los dos. Lo encontró Discourse en maragatos-p35 el 27 de diciembre de 2026. Se separa en dos lecturas: nada se pierde, lo quitado de aquí está en maragatos-p34b.",
+   "on": "2026-12-27"
+  },
+  {
+   "table": "portrayals",
+   "record": "maragatos-p35",
+   "field": "groups",
+   "before": [
+    "COM.MARAGATO",
+    "COM.GITANO"
+   ],
+   "after": [
+    "COM.MARAGATO"
+   ],
+   "reason_es": "Los rasgos se dan a todos los grupos de la lectura, y este no se dice de los dos. Lo encontró Discourse en maragatos-p35 el 27 de diciembre de 2026. Se separa en dos lecturas: nada se pierde, lo quitado de aquí está en maragatos-p35b.",
+   "on": "2026-12-27"
+  },
+  {
+   "table": "portrayals",
+   "record": "maragatos-p35",
+   "field": "attributes",
+   "before": [
+    {
+     "words": "salen á robar á los caminos",
+     "stance": "affirmed",
+     "what_es": "roban en los caminos",
+     "what_en": "rob on the roads",
+     "note_es": "Lo dice de los gitanos.",
+     "of_whom": "all"
+    },
+    {
+     "words": "el risible título de avecindados",
+     "stance": "mocked",
+     "what_es": "tienen vecindad en las ciudades",
+     "what_en": "have residence in the cities",
+     "note_es": "Lo dice de los gitanos."
+    }
+   ],
+   "after": null,
+   "reason_es": "Los rasgos se dan a todos los grupos de la lectura, y este no se dice de los dos. Lo encontró Discourse en maragatos-p35 el 27 de diciembre de 2026. Se separa en dos lecturas: nada se pierde, lo quitado de aquí está en maragatos-p35b.",
+   "on": "2026-12-27"
+  },
+  {
+   "table": "portrayals",
+   "record": "maragatos-p35",
+   "field": "gist_es",
+   "before": "Hace lo mismo con los gitanos: los maragatos no son como esos.",
+   "after": "Dice que los maragatos no tienen sangre de gitanos.",
+   "reason_es": "Los rasgos se dan a todos los grupos de la lectura, y este no se dice de los dos. Lo encontró Discourse en maragatos-p35 el 27 de diciembre de 2026. Se separa en dos lecturas: nada se pierde, lo quitado de aquí está en maragatos-p35b.",
+   "on": "2026-12-27"
+  },
+  {
+   "table": "portrayals",
+   "record": "maragatos-p35",
+   "field": "gist_en",
+   "before": "He does the same with the Gitanos: the maragatos are not like those.",
+   "after": "He says that the maragatos have no blood of Gitanos.",
+   "reason_es": "Los rasgos se dan a todos los grupos de la lectura, y este no se dice de los dos. Lo encontró Discourse en maragatos-p35 el 27 de diciembre de 2026. Se separa en dos lecturas: nada se pierde, lo quitado de aquí está en maragatos-p35b.",
+   "on": "2026-12-27"
+  },
+  {
+   "table": "portrayals",
+   "record": "gueto-p05",
+   "field": "groups",
+   "before": [
+    "REL.JEW",
+    "COM.GITANO"
+   ],
+   "after": [
+    "COM.GITANO"
+   ],
+   "reason_es": "Los rasgos se dan a todos los grupos de la lectura, y este no se dice de los dos. Lo encontró Discourse en maragatos-p35 el 27 de diciembre de 2026. Se separa en dos lecturas: nada se pierde, lo quitado de aquí está en gueto-p05b.",
+   "on": "2026-12-27"
+  },
+  {
+   "table": "portrayals",
+   "record": "gueto-p05",
+   "field": "bases",
+   "before": [
+    {
+     "basis": "race",
+     "words": "la raza judía",
+     "told": "in_the_name",
+     "use": "defines",
+     "sure": 3
+    }
+   ],
+   "after": null,
+   "reason_es": "Los rasgos se dan a todos los grupos de la lectura, y este no se dice de los dos. Lo encontró Discourse en maragatos-p35 el 27 de diciembre de 2026. Se separa en dos lecturas: nada se pierde, lo quitado de aquí está en gueto-p05b.",
+   "on": "2026-12-27"
+  },
+  {
+   "table": "portrayals",
+   "record": "gueto-p05",
+   "field": "race_word",
+   "before": "raza judía",
+   "after": null,
+   "reason_es": "Los rasgos se dan a todos los grupos de la lectura, y este no se dice de los dos. Lo encontró Discourse en maragatos-p35 el 27 de diciembre de 2026. Se separa en dos lecturas: nada se pierde, lo quitado de aquí está en gueto-p05b.",
+   "on": "2026-12-27"
   }
  ]
 }
