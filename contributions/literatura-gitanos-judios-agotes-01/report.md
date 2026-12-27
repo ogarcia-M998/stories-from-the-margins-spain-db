@@ -1815,3 +1815,11 @@ Quien cuente personajes por grupo no debe leer el hueco como «no pertenece».
 La cronología del portal de Vicente Blasco Ibáñez en la Biblioteca Virtual Miguel de Cervantes dice, en el año 1905: «Publicación de La bodega en febrero, y en junio de La horda.» ([abrir](https://www.cervantesvirtual.com/portales/vicente_blasco_ibanez/autor_cronologia/), consultada el 27 de diciembre de 2026). No lleva firma ni dice de dónde toma el dato. El libro acaba con «Madrid, Diciembre 1904-Febrero 1905», así que se habría impreso en cuanto se terminó.
 
 No se ha encontrado la portada de la primera edición ni un anuncio de prensa que lo confirme.
+
+## Quién es noble y de qué vive cada uno, 27 de diciembre de 2026
+
+Pasajes añadidos para que se vea en las palabras de la obra el rango o el oficio de algunos personajes. Todos se leyeron en imagen.
+
+- **blanca-14** (p. 14, imagen 19 de gaspar): —¡Condestable! —Y quiza, quizá, es una reina.
+- **blanca-75** (p. 75, imagen 88 de gaspar): al frente de los caballeros navarros el inflecsible y duro mosen Pierres de Peralta,
+- **blanca-151** (p. 151, imagen 172 de gaspar): casada con un judio llamado Samuel Leví, que habia venido desde Navarra para negocios de mercadería;

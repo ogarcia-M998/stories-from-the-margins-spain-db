@@ -2408,3 +2408,16 @@ La explicación entera, con los que siguen sin grupo y por qué, está en el inf
 La cronología del portal de Vicente Blasco Ibáñez en la Biblioteca Virtual Miguel de Cervantes dice, en el año 1909: «Aparece en febrero Los muertos mandan y en mayo Luna Benamor.» ([abrir](https://www.cervantesvirtual.com/portales/vicente_blasco_ibanez/autor_cronologia/), consultada el 27 de diciembre de 2026). No lleva firma ni dice de dónde toma el dato. Encaja con el final del libro, fechado en «Madrid. Mayo y Diciembre 1908»: escrito en 1908 y publicado en 1909. El ejemplar leído lleva «31.000» en la portada y ningún año. El 1909 de su ficha es de la biblioteca. Una ficha de archive.org hecha por un particular (`LosMuertosMandanVicenteBlascoIbanez`) y la base de datos *SheWrote* dan 1908, sin portada ni fuente.
 
 No se ha encontrado la portada de la primera edición ni un anuncio de prensa que lo confirme.
+
+## Quién es noble y de qué vive cada uno, 27 de diciembre de 2026
+
+Pasajes añadidos para que se vea en las palabras de la obra el rango o el oficio de algunos personajes. Todos se leyeron en imagen.
+
+- **git-33v** (f. 33v, imagen 97 de cuesta): Llamauase la niña doña Constança de Azeuedo, y de Menesses, su madre doña Guiomar de Menesses, y su padre don Fernando de Azeuedo, Cauallero del Habito de Calatraua:
+- **gloria-1-20** (primera parte, p. 20, imagen 27 de guirnalda): Su fortuna, que era de las más bonitas, pasó á los cuatro sobrinos, D. Angel, á la sazón capellán de Reyes Nuevos; D. Juan, abogado de mucha fama, y los más jóvenes D. Buenaventura y Serafinita Lantigua.
+- **gloria-1-24** (primera parte, p. 24, imagen 31 de guirnalda): Don Juan de Lantigua no había presidido personalmente á la educación de su única hija.
+- **gloria-1-24b** (primera parte, p. 24, imagen 31 de guirnalda): Gloria, después de residir algunos años en un colegio, á que daba nombre una de las advocaciones más piadosas de la Virgen María, volvió á su casa
+- **gloria-2-7** (segunda parte, p. 7, imagen 278 de guirnalda): su hermana era viuda y no tenía ni había tenido nunca hijos.
+- **gloria-2-9** (segunda parte, p. 9, imagen 280 de guirnalda): Dedicado á los negocios de banca, había sabido acrecentar su fortuna, y vivía holgadísimamente,
+- **muertos-103-creditos** (p. 103, imagen 104 de sempere): El rico chueta se había visto dueño, al cobrar unos créditos, de una casa y valiosas tierras en un pueblo del interior de la isla.
+- **muertos-120-padre** (p. 120, imagen 121 de sempere): no sabía qué pensar de su porvenir y vivía como una enfermera junto al padre,

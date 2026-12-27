@@ -7048,3 +7048,14 @@ el Negro del mejor Amo. E
 Hallarafe en Madrid, en la Imprenta de Antonio Sanz, Calle de laPaz. Año de 17550 
 
 ```
+
+## Quién es noble y de qué vive cada uno, 27 de diciembre de 2026
+
+Pasajes añadidos para que se vea en las palabras de la obra el rango o el oficio de algunos personajes. Todos se leyeron en imagen.
+
+- **am-6-casa** (p. 6 (sin numerar), imagen 5 de amar-s100): y Don Juan de Malec, pues, en quien sangre ilustre dura de los Reyes de Granada, tiene una hija, celebrada por su ingenio, y su hermosura:
+- **am-14-reina** (p. 14 (sin numerar), imagen 13 de amar-s100): y otro hombre de igual nobleza, Don Alvaro Tuzani, Don Juan Malec los concierta, con que Don Fernando reyne, casandose con la bella Doña Isabèl Tuzani su hermana:
+- **am-19-hijo** (p. 19 (sin numerar), imagen 18 de amar-s100): aunque fuera el que sujeta esse hermoso laberinto, como hijo de Carlos Quinto,
+- **am-30-hermano** (p. 30 (sin numerar), imagen 29 de amar-s100): Mi hermano (es verdad) me embia à que esto apacigue yo;
+- **ne-3-ilustre** (p. 3, imagen 2 de amo-1755): Portocarrero ilustre,
+- **ne-6-hermana** (p. 6, imagen 5 de amo-1755): De mi hermana Estrella viene alli la Negra,
