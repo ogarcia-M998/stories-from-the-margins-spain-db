@@ -1,4 +1,4 @@
-# Hasta dónde es seguro: versión 6.0.68
+# Hasta dónde es seguro: versión 6.0.69
 
 *Lo hace `python3 tools/uncertainty.py` a partir de la base pública. No se edita a mano. Las mismas cifras, y todos los casos encontrados, están en `releases/<versión>/uncertainty.json`. [In English](UNCERTAINTY.md).*
 
@@ -9,13 +9,13 @@
 | Qué | Cómo está |
 |---|---|
 | Los datos están bien formados y encajan | **Comprobado** por programas en cada versión (`releases/<versión>/tests.json`) |
-| Una afirmación se puede seguir hasta su fuente y sus palabras | **En parte.** Todas tienen fuente o dicen que son nuestras. El 66 % tiene palabras que, según se ha juzgado, lo dicen |
+| Una afirmación se puede seguir hasta su fuente y sus palabras | **En parte.** Todas tienen fuente o dicen que son nuestras. El 67 % tiene palabras que, según se ha juzgado, lo dicen |
 | A pruebas iguales, trato igual | **En parte.** Hay reglas que rechazan o avisan. Dos codificadores de IA solo coincidieron en entre el 26 % y el 68 % de los códigos, antes de arreglar la guía |
 | La ficha dice lo que dice el documento | **Sin verificar.** Ninguna persona lo ha comparado con los documentos. Más abajo está lo que encontraron modelos de IA al volver a leer |
 
 ## En qué se apoyan las afirmaciones
 
-Las 117.038 afirmaciones en pie que se introdujeron desde una lectura. El 80 % se leyó en el propio documento, en su imagen o en texto de máquina. El 40 % se leyó en la imagen y tiene además palabras que, según se ha juzgado, lo dicen. Cada afirmación tiene una respuesta para cada una de seis preguntas. No hay una nota única, porque leer bien algo dudoso y leer con dudas algo claro son cosas distintas.
+Las 117.038 afirmaciones en pie que se introdujeron desde una lectura. El 80 % se leyó en el propio documento, en su imagen o en texto de máquina. El 41 % se leyó en la imagen y tiene además palabras que, según se ha juzgado, lo dicen. Cada afirmación tiene una respuesta para cada una de seis preguntas. No hay una nota única, porque leer bien algo dudoso y leer con dudas algo claro son cosas distintas.
 
 Para una afirmación, una persona o un suceso: `python3 tools/uncertainty.py show H-…`.
 
@@ -35,31 +35,31 @@ Para una afirmación, una persona o un suceso: `python3 tools/uncertainty.py sho
 
 | Respuesta | Código | Afirmaciones | Parte |
 |---|---|---|---|
-| Copiadas y comparadas con otra lectura | `copied_and_compared` | 185 | menos del 1 % |
-| Copiadas una vez | `copied` | 88.721 | 76 % |
-| Leídas dos veces según el informe, pero no están aquí | `read_twice_not_copied` | 2.569 | 2 % |
-| Una cita que nuestro informe no muestra palabra por palabra | `quotation_not_confirmed` | 1.997 | 2 % |
-| Sin copiar: hay que ir a la página | `not_copied` | 23.566 | 20 % |
+| Copiadas y comparadas con otra lectura | `copied_and_compared` | 186 | menos del 1 % |
+| Copiadas una vez | `copied` | 89.513 | 76 % |
+| Leídas dos veces según el informe, pero no están aquí | `read_twice_not_copied` | 2.493 | 2 % |
+| Una cita que nuestro informe no muestra palabra por palabra | `quotation_not_confirmed` | 1.939 | 2 % |
+| Sin copiar: hay que ir a la página | `not_copied` | 22.907 | 20 % |
 
 ### Si esas palabras lo dicen (`relation`)
 
 | Respuesta | Código | Afirmaciones | Parte |
 |---|---|---|---|
-| Se ha juzgado que lo dicen: un modelo, o porque las palabras de la afirmación están en ellas | `supports` | 77.705 | 66 % |
+| Se ha juzgado que lo dicen: un modelo, o porque las palabras de la afirmación están en ellas | `supports` | 78.940 | 67 % |
 | Dicen otra cosa | `contradicts` | 1 | menos del 1 % |
-| Enlazadas, y nadie lo ha juzgado | `not_judged` | 11.200 | 10 % |
-| No hay palabras que juzgar | `no_words` | 28.132 | 24 % |
+| Enlazadas, y nadie lo ha juzgado | `not_judged` | 10.758 | 9 % |
+| No hay palabras que juzgar | `no_words` | 27.339 | 23 % |
 
 ### Qué clase de afirmación es (`statement`)
 
 | Respuesta | Código | Afirmaciones | Parte |
 |---|---|---|---|
-| Lo afirma, lo falla o lo manda la fuente o una autoridad en ella | `stated` | 24.912 | 21 % |
-| Alguien lo alega, lo imputa o lo repite | `reported` | 22.879 | 20 % |
+| Lo afirma, lo falla o lo manda la fuente o una autoridad en ella | `stated` | 24.918 | 21 % |
+| Alguien lo alega, lo imputa o lo repite | `reported` | 22.881 | 20 % |
 | Lo dice un autor moderno o quien catalogó | `modern_author` | 11.269 | 10 % |
-| Lo deducimos nosotros | `our_inference` | 4.539 | 4 % |
+| Lo deducimos nosotros | `our_inference` | 4.533 | 4 % |
 | Se disputa, se duda o se niega | `contested` | 713 | menos del 1 % |
-| Nadie anotó con qué fuerza se dijo: el programa lo dio por registrado | `force_not_noted` | 52.726 | 45 % |
+| Nadie anotó con qué fuerza se dijo: el programa lo dio por registrado | `force_not_noted` | 52.724 | 45 % |
 
 ### Si sabemos de qué persona se trata (`identity`)
 
@@ -75,13 +75,13 @@ Para una afirmación, una persona o un suceso: `python3 tools/uncertainty.py sho
 
 | Respuesta | Código | Afirmaciones | Parte |
 |---|---|---|---|
-| Comparado con un nomenclátor | `gazetteer` | 12.414 | 11 % |
+| Comparado con un nomenclátor | `gazetteer` | 12.413 | 11 % |
 | De la memoria de un modelo de IA | `estimated` | 5.516 | 5 % |
-| No tiene lugar | `no_place` | 99.108 | 85 % |
+| No tiene lugar | `no_place` | 99.109 | 85 % |
 
 ## Personas, familias, lugares y fechas
 
-- **Personas:** 25.837. De 6.606 nadie ha leído aquí el documento: solo un catálogo, un índice o un estudio. 4.790 no tienen ninguna afirmación con palabras que, según se ha juzgado, la apoyen. 975 son varias fichas que unimos, y 2.060 quizá sean la misma persona que otra ficha.
+- **Personas:** 25.837. De 6.606 nadie ha leído aquí el documento: solo un catálogo, un índice o un estudio. 4.664 no tienen ninguna afirmación con palabras que, según se ha juzgado, la apoyen. 975 son varias fichas que unimos, y 2.060 quizá sean la misma persona que otra ficha.
 - **Nombres de grupo:** de 20.678 veces que alguien recibe uno, 1.653 son deducción nuestra, 2.787 vienen de un autor moderno o de quien catalogó y 444 se discuten.
 - **Lazos de familia:** 10.000 constan como escritos en una fuente y 1.267 los proponemos nosotros. En 5.452 quien leyó no dijo cuál de las dos cosas, y el programa los dio por escritos. Los porcentajes de los lazos propuestos son estimaciones que nadie ha puesto a prueba. Sirven para ordenar y elegir, y no son probabilidades con las que calcular.
 - **Lugares:** 1.634 de 2.798 se compararon con un nomenclátor. Los demás están donde los recuerda un modelo de IA.

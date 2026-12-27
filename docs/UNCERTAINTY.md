@@ -1,4 +1,4 @@
-# How sure this is: release 6.0.68
+# How sure this is: release 6.0.69
 
 *Made by `python3 tools/uncertainty.py` from the public database. Do not edit by hand. The same figures, and every case found, are in `releases/<release>/uncertainty.json`. [En español](UNCERTAINTY.es.md).*
 
@@ -9,13 +9,13 @@
 | What | Where it stands |
 |---|---|
 | The data is well formed and holds together | **Checked** by programs at each release (`releases/<release>/tests.json`) |
-| A claim can be followed to its source and its words | **In part.** All have a source or say that they are ours. 66% have words judged to say it |
+| A claim can be followed to its source and its words | **In part.** All have a source or say that they are ours. 67% have words judged to say it |
 | Like evidence is treated alike | **In part.** Rules refuse or warn. Two AI coders agreed on only 26% to 68% of the codes, before the guide was mended |
 | The record says what the document says | **Not verified.** No person has compared it with the documents. What AI models found on reading again is below |
 
 ## What the claims rest on
 
-The 117,038 claims that stand and were entered from a reading. 80% were read in the document itself, on its image or in machine text. 40% were read on the image and also have words judged to say it. Each claim has one answer to each of six questions. There is no single score, because a good reading of a doubtful statement and a doubtful reading of a good one are different things.
+The 117,038 claims that stand and were entered from a reading. 80% were read in the document itself, on its image or in machine text. 41% were read on the image and also have words judged to say it. Each claim has one answer to each of six questions. There is no single score, because a good reading of a doubtful statement and a doubtful reading of a good one are different things.
 
 For one claim, person or event: `python3 tools/uncertainty.py show H-…`.
 
@@ -35,31 +35,31 @@ For one claim, person or event: `python3 tools/uncertainty.py show H-…`.
 
 | Answer | Code | Claims | Share |
 |---|---|---|---|
-| Copied, and compared with a second reading | `copied_and_compared` | 185 | under 1% |
-| Copied once | `copied` | 88,721 | 76% |
-| Read twice according to the report, but the words are not here | `read_twice_not_copied` | 2,569 | 2% |
-| A quotation that our report does not show word for word | `quotation_not_confirmed` | 1,997 | 2% |
-| Not copied: go to the page | `not_copied` | 23,566 | 20% |
+| Copied, and compared with a second reading | `copied_and_compared` | 186 | under 1% |
+| Copied once | `copied` | 89,513 | 76% |
+| Read twice according to the report, but the words are not here | `read_twice_not_copied` | 2,493 | 2% |
+| A quotation that our report does not show word for word | `quotation_not_confirmed` | 1,939 | 2% |
+| Not copied: go to the page | `not_copied` | 22,907 | 20% |
 
 ### Whether those words say it (`relation`)
 
 | Answer | Code | Claims | Share |
 |---|---|---|---|
-| Judged to say it, by a model or because the words of the claim stand in them | `supports` | 77,705 | 66% |
+| Judged to say it, by a model or because the words of the claim stand in them | `supports` | 78,940 | 67% |
 | They say otherwise | `contradicts` | 1 | under 1% |
-| Linked, and nobody has judged it | `not_judged` | 11,200 | 10% |
-| There are no words to judge | `no_words` | 28,132 | 24% |
+| Linked, and nobody has judged it | `not_judged` | 10,758 | 9% |
+| There are no words to judge | `no_words` | 27,339 | 23% |
 
 ### What kind of statement it is (`statement`)
 
 | Answer | Code | Claims | Share |
 |---|---|---|---|
-| The source, or an authority in it, states, rules or orders it | `stated` | 24,912 | 21% |
-| Somebody alleges it, charges it or repeats it | `reported` | 22,879 | 20% |
+| The source, or an authority in it, states, rules or orders it | `stated` | 24,918 | 21% |
+| Somebody alleges it, charges it or repeats it | `reported` | 22,881 | 20% |
 | A modern author or cataloguer says it | `modern_author` | 11,269 | 10% |
-| We deduce it | `our_inference` | 4,539 | 4% |
+| We deduce it | `our_inference` | 4,533 | 4% |
 | It is disputed, doubted or denied | `contested` | 713 | under 1% |
-| Nobody noted with what force it was said: the program took it as recorded | `force_not_noted` | 52,726 | 45% |
+| Nobody noted with what force it was said: the program took it as recorded | `force_not_noted` | 52,724 | 45% |
 
 ### Whether we know which person it is (`identity`)
 
@@ -75,13 +75,13 @@ For one claim, person or event: `python3 tools/uncertainty.py show H-…`.
 
 | Answer | Code | Claims | Share |
 |---|---|---|---|
-| Compared with a gazetteer | `gazetteer` | 12,414 | 11% |
+| Compared with a gazetteer | `gazetteer` | 12,413 | 11% |
 | From the memory of an AI model | `estimated` | 5,516 | 5% |
-| It has no place | `no_place` | 99,108 | 85% |
+| It has no place | `no_place` | 99,109 | 85% |
 
 ## People, families, places and dates
 
-- **People:** 25,837. For 6,606 nobody here has read the document: only a catalogue, an index or a study. 4,790 have no claim with words judged to support it. 975 are several records that we joined, and 2,060 may be the same as another record.
+- **People:** 25,837. For 6,606 nobody here has read the document: only a catalogue, an index or a study. 4,664 have no claim with words judged to support it. 975 are several records that we joined, and 2,060 may be the same as another record.
 - **Names of groups:** of 20,678 times that somebody is given one, 1,653 are our deduction, 2,787 come from a modern author or cataloguer and 444 are contested.
 - **Family ties:** 10,000 entered as written in a source and 1,267 proposed by us. For 5,452 the reader did not say which, and the program took them as written. The percentages on proposed ties are estimates that nobody has tested. They serve to order and to choose, and are not probabilities to calculate with.
 - **Places:** 1,634 of 2,798 were compared with a gazetteer. The rest are where an AI model remembers them.
