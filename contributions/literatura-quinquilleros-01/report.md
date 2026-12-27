@@ -3779,3 +3779,12 @@ Fuertes.
 Lac.
 
 ```
+
+## Quién es noble y de qué vive cada uno, 27 de diciembre de 2026
+
+Pasajes añadidos para que se vea en las palabras de la obra el rango o el oficio de algunos personajes. Todos se leyeron en imagen.
+
+- **tq-06-viuda** (p. 6, imagen 7 de rod1865): Que es usted la viuda que mas envidias causa á las solteras en diez leguas á la redonda.
+- **tq-07-choza** (p. 7, imagen 8 de rod1865): Yo creo que todos los robos que se cometen en el camino real... un hombre que vive en medio del campo, solo... en una choza...
+- **tq-15-dote** (p. 15, imagen 16 de rod1865): Ese hombre es el depositario del futuro dote de mi Luisa, á quien le será entregado al cumplirse ese plazo,
+- **tq-31-marquesa** (p. 31, imagen 32 de rod1865): ¡Ah! señora marquesa...

@@ -4357,3 +4357,11 @@ part
 
 
 ```
+
+## Quién es noble y de qué vive cada uno, 27 de diciembre de 2026
+
+Pasajes añadidos para que se vea en las palabras de la obra el rango o el oficio de algunos personajes. Todos se leyeron en imagen.
+
+- **q2-24r** (f. 24r, imagen 61 de cuesta1615): vuessa merced me señale salario conocido de lo que me ha de dar cada mes, el tiempo que le siruiere,
+- **q2-237r** (f. 237r, imagen 487 de cuesta1615): DOn Antonio Moreno, se llamaua el huesped de dõ Quixote, Cauallero rico, y discreto,
+- **q2-247r-renegado** (f. 247r, imagen 507 de cuesta1615): vino tãbiẽ conmigo este renegado Español, señalãdo al q̃ auia hablado primero, del qual se yo biẽ q̃ es Christiano encubierto,
