@@ -1,0 +1,789 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-84",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-84/report.md"
+ ],
+ "notes": "Joins claims already in the database to the words of the papers on the vaqueiros of Asturias that Bernardo Acevedo y Huelves printed in 1893: rolls of nobles and commoners, church books, lawsuits and letters, 1472-1844. No person, event or claim is new. See report.md.",
+ "sources": {
+  "a": {
+   "id": "F-a6ecce7c74d5",
+   "shelfmark": "BNE, 2/31995",
+   "title": "B. Acevedo y Huelves, Los vaqueiros de alzada en Asturias (Oviedo, 1893)",
+   "type": "book",
+   "date": "1893",
+   "url": "https://bnedigital.bne.es/bd/es/viewer?id=d3be1bdc-8e3e-40b5-b925-f9235de07013",
+   "method": "image"
+  }
+ },
+ "passages": [
+  {
+   "key": "a_due",
+   "source": "a",
+   "page": "page 56, note 1",
+   "text": "y asimismo por razón de yantar le deben los vecinos de comer y beber à dicno I). Arias y sus criados y al juez de dicha jurisdicción: y que asimismo de todos los preñados que sucedan'en dicha jurisdicción (no siendo de matrimonio) se le paguen seis ducados de vellón que llaman marco […] Real ejecutoria ganada en pleito que falló la Chancilleria de Valladolid por sentencia de 7 de Octubre […] á instancia de p. A. de O. contra los vecinos de las bradas",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-03afab2c3390",
+   "passage": "T-1c78042af46e",
+   "relation": "supports",
+   "reason": "José Fuertes de Sierra says it, against the vaqueiros."
+  },
+  {
+   "claim": "H-0691ccdd4023",
+   "passage": "T-2583918c6528",
+   "relation": "supports",
+   "reason": "It is the roll, as Acevedo copied it."
+  },
+  {
+   "claim": "H-079cb36fa93a",
+   "passage": "T-c2851db6c1de",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-0c975e1e67b9",
+   "passage": "T-88dbbb1ed91e",
+   "relation": "supports",
+   "reason": "José Fuertes de Sierra says it, against the vaqueiros."
+  },
+  {
+   "claim": "H-160c1e2b8fe0",
+   "passage": "T-3ee6d42158b5",
+   "relation": "supports",
+   "reason": "Acevedo tells the lawsuit of 1776 and copies parts of it."
+  },
+  {
+   "claim": "H-164f3ebe1125",
+   "passage": "T-d1c4c57adf48",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-1a879b4f18d5",
+   "passage": "T-4e85c770d8de",
+   "relation": "supports",
+   "reason": "It is the entry of baptism, as Acevedo copied it."
+  },
+  {
+   "claim": "H-1af0038b5d47",
+   "passage": "T-3ee6d42158b5",
+   "relation": "supports",
+   "reason": "Acevedo tells the lawsuit of 1776 and copies parts of it."
+  },
+  {
+   "claim": "H-1c45b4b08298",
+   "passage": "a_due",
+   "relation": "supports",
+   "reason": "The book hides the names under initials."
+  },
+  {
+   "claim": "H-1cf6a28f5edc",
+   "passage": "T-e95980a1c5d3",
+   "relation": "supports",
+   "reason": "Acevedo tells it."
+  },
+  {
+   "claim": "H-1d9b1c9b4197",
+   "passage": "T-d1c4c57adf48",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-1e04dd8ce224",
+   "passage": "T-563cd381575f",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-1ec6483ca15c",
+   "passage": "T-4e85c770d8de",
+   "relation": "supports",
+   "reason": "It is the entry of baptism, as Acevedo copied it."
+  },
+  {
+   "claim": "H-1f763a654753",
+   "passage": "T-dbafd4f261a3",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-20d8f386f8a1",
+   "passage": "T-2583918c6528",
+   "relation": "supports",
+   "reason": "It is the roll, as Acevedo copied it."
+  },
+  {
+   "claim": "H-23e585c3210a",
+   "passage": "T-2583918c6528",
+   "relation": "supports",
+   "reason": "It is the roll, as Acevedo copied it."
+  },
+  {
+   "claim": "H-250ca06862d0",
+   "passage": "T-3dff307e7cc1",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-26a42dd2c9f6",
+   "passage": "T-928e26c77004",
+   "relation": "supports",
+   "reason": "Acevedo copies it from a final judgment of 1589."
+  },
+  {
+   "claim": "H-2cded0c195b5",
+   "passage": "T-d1c4c57adf48",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-2d015968e247",
+   "passage": "T-d1c4c57adf48",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-2d6c6db712ac",
+   "passage": "T-2583918c6528",
+   "relation": "supports",
+   "reason": "It is the roll, as Acevedo copied it."
+  },
+  {
+   "claim": "H-3322cddf1810",
+   "passage": "T-2583918c6528",
+   "relation": "supports",
+   "reason": "It is the roll, as Acevedo copied it."
+  },
+  {
+   "claim": "H-3615543c1b88",
+   "passage": "T-c2851db6c1de",
+   "relation": "supports",
+   "reason": "The document names the one who goes to law, and for whom."
+  },
+  {
+   "claim": "H-39f314d4e70f",
+   "passage": "T-c2851db6c1de",
+   "relation": "supports",
+   "reason": "The document names the one who goes to law, and for whom."
+  },
+  {
+   "claim": "H-3b71c7ab69fb",
+   "passage": "T-2583918c6528",
+   "relation": "supports",
+   "reason": "It is the roll, as Acevedo copied it."
+  },
+  {
+   "claim": "H-3b889e2a2f2a",
+   "passage": "T-d1c4c57adf48",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-3bead7d9d922",
+   "passage": "T-2fc98a59454e",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-3c0bcdbbd35c",
+   "passage": "T-563cd381575f",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-3ca1ded64790",
+   "passage": "T-c2851db6c1de",
+   "relation": "supports",
+   "reason": "The document names the one who goes to law, and for whom."
+  },
+  {
+   "claim": "H-3ef40a6b5a26",
+   "passage": "T-2583918c6528",
+   "relation": "supports",
+   "reason": "It is the roll, as Acevedo copied it."
+  },
+  {
+   "claim": "H-3f778920e7aa",
+   "passage": "T-3ee6d42158b5",
+   "relation": "supports",
+   "reason": "Acevedo tells the lawsuit of 1776 and copies parts of it."
+  },
+  {
+   "claim": "H-41a574d2cb89",
+   "passage": "T-e95980a1c5d3",
+   "relation": "supports",
+   "reason": "Acevedo tells it."
+  },
+  {
+   "claim": "H-41eb0fb89593",
+   "passage": "T-3f3c1fc3131a",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-445881fedf10",
+   "passage": "T-d1c4c57adf48",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-4509a940bbc6",
+   "passage": "T-4e85c770d8de",
+   "relation": "supports",
+   "reason": "It is the entry of baptism, as Acevedo copied it."
+  },
+  {
+   "claim": "H-45520a1a76fd",
+   "passage": "T-2583918c6528",
+   "relation": "supports",
+   "reason": "It is the roll, as Acevedo copied it."
+  },
+  {
+   "claim": "H-4813cf1d9066",
+   "passage": "T-2583918c6528",
+   "relation": "supports",
+   "reason": "It is the roll, as Acevedo copied it."
+  },
+  {
+   "claim": "H-48ee8ac440c3",
+   "passage": "T-563cd381575f",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-4d2181da3289",
+   "passage": "T-4e85c770d8de",
+   "relation": "supports",
+   "reason": "It is the entry of baptism, as Acevedo copied it."
+  },
+  {
+   "claim": "H-512ab0fd80c0",
+   "passage": "T-3e287ae2dcc1",
+   "relation": "supports",
+   "reason": "The claim is that he denied it."
+  },
+  {
+   "claim": "H-547ceb322de4",
+   "passage": "T-1c78042af46e",
+   "relation": "supports",
+   "reason": "José Fuertes de Sierra says it, against the vaqueiros."
+  },
+  {
+   "claim": "H-54e6d9bf415c",
+   "passage": "T-6a3206c05687",
+   "relation": "supports",
+   "reason": "José Fuertes de Sierra says it, against the vaqueiros."
+  },
+  {
+   "claim": "H-57fc3a49e10f",
+   "passage": "T-4e85c770d8de",
+   "relation": "supports",
+   "reason": "It is the entry of baptism, as Acevedo copied it."
+  },
+  {
+   "claim": "H-592b84e1ea81",
+   "passage": "T-d1c4c57adf48",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-5bdcedd697b3",
+   "passage": "T-2583918c6528",
+   "relation": "supports",
+   "reason": "It is the roll, as Acevedo copied it."
+  },
+  {
+   "claim": "H-5f6cb12e3248",
+   "passage": "T-2583918c6528",
+   "relation": "supports",
+   "reason": "It is the roll, as Acevedo copied it."
+  },
+  {
+   "claim": "H-609e8eef12b5",
+   "passage": "T-88dbbb1ed91e",
+   "relation": "supports",
+   "reason": "José Fuertes de Sierra says it, against the vaqueiros."
+  },
+  {
+   "claim": "H-6157f94c6f39",
+   "passage": "T-e95980a1c5d3",
+   "relation": "supports",
+   "reason": "Acevedo tells it."
+  },
+  {
+   "claim": "H-6863b2114621",
+   "passage": "T-2583918c6528",
+   "relation": "supports",
+   "reason": "It is the roll, as Acevedo copied it."
+  },
+  {
+   "claim": "H-68941b899a19",
+   "passage": "T-563cd381575f",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-6ba3dc6f81ff",
+   "passage": "T-3ee6d42158b5",
+   "relation": "supports",
+   "reason": "Acevedo tells the lawsuit of 1776 and copies parts of it."
+  },
+  {
+   "claim": "H-6ff82f1114ff",
+   "passage": "T-af5b7a226e8b",
+   "relation": "supports",
+   "reason": "Acevedo tells the lawsuit of 1776."
+  },
+  {
+   "claim": "H-72fa063002d9",
+   "passage": "T-928e26c77004",
+   "relation": "supports",
+   "reason": "Acevedo copies it from a final judgment of 1589."
+  },
+  {
+   "claim": "H-74bf1b784129",
+   "passage": "T-c2851db6c1de",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-7608256f6e29",
+   "passage": "T-d1c4c57adf48",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-763d42ca13e1",
+   "passage": "T-928e26c77004",
+   "relation": "supports",
+   "reason": "Acevedo copies it from a final judgment of 1589."
+  },
+  {
+   "claim": "H-773f480065ba",
+   "passage": "T-2583918c6528",
+   "relation": "supports",
+   "reason": "It is the roll, as Acevedo copied it."
+  },
+  {
+   "claim": "H-779974a0e7bb",
+   "passage": "T-2583918c6528",
+   "relation": "supports",
+   "reason": "It is the roll, as Acevedo copied it."
+  },
+  {
+   "claim": "H-78231cddf3ad",
+   "passage": "T-d1c4c57adf48",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-7d434fd4efe6",
+   "passage": "T-3ee6d42158b5",
+   "relation": "supports",
+   "reason": "Acevedo tells the lawsuit of 1776 and copies parts of it."
+  },
+  {
+   "claim": "H-7dbd94aeda8c",
+   "passage": "T-2583918c6528",
+   "relation": "supports",
+   "reason": "It is the roll, as Acevedo copied it."
+  },
+  {
+   "claim": "H-7f4724ca1d34",
+   "passage": "T-d1c4c57adf48",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-7f9cd7cd50db",
+   "passage": "T-d4fc68854671",
+   "relation": "supports",
+   "reason": "José Fuertes de Sierra says it, against the vaqueiros."
+  },
+  {
+   "claim": "H-7fb03c67b251",
+   "passage": "T-6a3206c05687",
+   "relation": "supports",
+   "reason": "José Fuertes de Sierra says it, against the vaqueiros."
+  },
+  {
+   "claim": "H-833504d80828",
+   "passage": "T-1f3dbdf01c1f",
+   "relation": "supports",
+   "reason": "It is the entry of burial, as Acevedo copied it."
+  },
+  {
+   "claim": "H-841743cbb090",
+   "passage": "T-d1c4c57adf48",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-89072741723a",
+   "passage": "T-3dff307e7cc1",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-8adabfbd2663",
+   "passage": "T-4e85c770d8de",
+   "relation": "supports",
+   "reason": "It is the entry of baptism, as Acevedo copied it."
+  },
+  {
+   "claim": "H-8fbc0d64c854",
+   "passage": "T-928e26c77004",
+   "relation": "supports",
+   "reason": "Acevedo copies it from a final judgment of 1589."
+  },
+  {
+   "claim": "H-9117011a12eb",
+   "passage": "T-cfed50e26ea7",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-91d63e6ae857",
+   "passage": "T-88dbbb1ed91e",
+   "relation": "supports",
+   "reason": "José Fuertes de Sierra says it, against the vaqueiros."
+  },
+  {
+   "claim": "H-929354d88770",
+   "passage": "T-d1c4c57adf48",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-9c3a25d2ec0d",
+   "passage": "T-1f3dbdf01c1f",
+   "relation": "supports",
+   "reason": "It is the entry of burial, as Acevedo copied it."
+  },
+  {
+   "claim": "H-9ceac560afd5",
+   "passage": "T-d1c4c57adf48",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-9d2ec36afebb",
+   "passage": "T-dbafd4f261a3",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-9e87682ccd29",
+   "passage": "T-2583918c6528",
+   "relation": "supports",
+   "reason": "It is the roll, as Acevedo copied it."
+  },
+  {
+   "claim": "H-9f7210644cf8",
+   "passage": "T-dbafd4f261a3",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-a077b8b92726",
+   "passage": "T-d1c4c57adf48",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-a219d6eefcc6",
+   "passage": "T-563cd381575f",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-a3b6d57f256b",
+   "passage": "T-d1c4c57adf48",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-a5bc925e89b6",
+   "passage": "T-467cdff4b2e0",
+   "relation": "supports",
+   "reason": "José Fuertes de Sierra says it, against the vaqueiros."
+  },
+  {
+   "claim": "H-a618f8ca92d5",
+   "passage": "T-2583918c6528",
+   "relation": "supports",
+   "reason": "It is the roll, as Acevedo copied it."
+  },
+  {
+   "claim": "H-a657f4e54f12",
+   "passage": "T-2583918c6528",
+   "relation": "supports",
+   "reason": "It is the roll, as Acevedo copied it."
+  },
+  {
+   "claim": "H-a817e892d227",
+   "passage": "T-d1c4c57adf48",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-a9684a054bd9",
+   "passage": "T-2583918c6528",
+   "relation": "supports",
+   "reason": "It is the roll, as Acevedo copied it."
+  },
+  {
+   "claim": "H-ac1c1ff95fb3",
+   "passage": "T-0bf9f7d55308",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-aee5169a2b2a",
+   "passage": "T-d4fc68854671",
+   "relation": "supports",
+   "reason": "José Fuertes de Sierra says it, against the vaqueiros."
+  },
+  {
+   "claim": "H-b1ee0ac55e5c",
+   "passage": "a_due",
+   "relation": "supports",
+   "reason": "The book hides the names under initials."
+  },
+  {
+   "claim": "H-b468b6ed315f",
+   "passage": "T-89f11a42db24",
+   "relation": "supports",
+   "reason": "It is the roll, as Acevedo copied it."
+  },
+  {
+   "claim": "H-b8b9f45c351e",
+   "passage": "T-dbafd4f261a3",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-b92b6fd80c37",
+   "passage": "T-d1c4c57adf48",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-bb15fc0fc55e",
+   "passage": "T-2583918c6528",
+   "relation": "supports",
+   "reason": "It is the roll, as Acevedo copied it."
+  },
+  {
+   "claim": "H-bd381b0c715d",
+   "passage": "T-1c78042af46e",
+   "relation": "supports",
+   "reason": "José Fuertes de Sierra says it, against the vaqueiros."
+  },
+  {
+   "claim": "H-c13241373374",
+   "passage": "T-1f3dbdf01c1f",
+   "relation": "supports",
+   "reason": "It is the entry of burial, as Acevedo copied it."
+  },
+  {
+   "claim": "H-c25373460c87",
+   "passage": "T-3dff307e7cc1",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-c53d4b1ced24",
+   "passage": "T-563cd381575f",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-ca182af0705d",
+   "passage": "T-928e26c77004",
+   "relation": "supports",
+   "reason": "Acevedo copies it from a final judgment of 1589."
+  },
+  {
+   "claim": "H-ca62b94ed3a0",
+   "passage": "T-4e85c770d8de",
+   "relation": "supports",
+   "reason": "It is the entry of baptism, as Acevedo copied it."
+  },
+  {
+   "claim": "H-cb84369691c5",
+   "passage": "T-3ee6d42158b5",
+   "relation": "supports",
+   "reason": "Acevedo tells the lawsuit of 1776 and copies parts of it."
+  },
+  {
+   "claim": "H-ccb4586812d0",
+   "passage": "T-2583918c6528",
+   "relation": "supports",
+   "reason": "It is the roll, as Acevedo copied it."
+  },
+  {
+   "claim": "H-cd700184a13c",
+   "passage": "T-1f3dbdf01c1f",
+   "relation": "supports",
+   "reason": "It is the entry of burial, as Acevedo copied it."
+  },
+  {
+   "claim": "H-cf5b9f16d099",
+   "passage": "T-1f3dbdf01c1f",
+   "relation": "supports",
+   "reason": "It is the entry of burial, as Acevedo copied it."
+  },
+  {
+   "claim": "H-cfbd0532109b",
+   "passage": "T-4e85c770d8de",
+   "relation": "supports",
+   "reason": "It is the entry of baptism, as Acevedo copied it."
+  },
+  {
+   "claim": "H-d15e93daa3e6",
+   "passage": "T-89f11a42db24",
+   "relation": "supports",
+   "reason": "It is the roll, as Acevedo copied it."
+  },
+  {
+   "claim": "H-d18d906f62c0",
+   "passage": "T-2583918c6528",
+   "relation": "supports",
+   "reason": "It is the roll, as Acevedo copied it."
+  },
+  {
+   "claim": "H-d1c0268b92b9",
+   "passage": "T-2583918c6528",
+   "relation": "supports",
+   "reason": "It is the roll, as Acevedo copied it."
+  },
+  {
+   "claim": "H-d8eaeb6bc6e6",
+   "passage": "T-3f3c1fc3131a",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-dabdc8df33b1",
+   "passage": "T-e95980a1c5d3",
+   "relation": "supports",
+   "reason": "Acevedo tells it."
+  },
+  {
+   "claim": "H-dac2a16c21e8",
+   "passage": "T-3e287ae2dcc1",
+   "relation": "supports",
+   "reason": "The claim is that he denied it."
+  },
+  {
+   "claim": "H-dc2369600cb3",
+   "passage": "T-4e85c770d8de",
+   "relation": "supports",
+   "reason": "It is the entry of baptism, as Acevedo copied it."
+  },
+  {
+   "claim": "H-dd11075fbc2a",
+   "passage": "a_due",
+   "relation": "supports",
+   "reason": "The book hides the names under initials."
+  },
+  {
+   "claim": "H-df8f19482b24",
+   "passage": "T-2583918c6528",
+   "relation": "supports",
+   "reason": "It is the roll, as Acevedo copied it."
+  },
+  {
+   "claim": "H-dfe2a24fcc1c",
+   "passage": "T-2583918c6528",
+   "relation": "supports",
+   "reason": "It is the roll, as Acevedo copied it."
+  },
+  {
+   "claim": "H-e0fcf79ee4da",
+   "passage": "T-af5b7a226e8b",
+   "relation": "supports",
+   "reason": "Acevedo tells the lawsuit of 1776."
+  },
+  {
+   "claim": "H-e21eb746d806",
+   "passage": "T-dbafd4f261a3",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-e32e8ea8c80c",
+   "passage": "T-dbafd4f261a3",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-e389850ccd46",
+   "passage": "T-1c78042af46e",
+   "relation": "supports",
+   "reason": "José Fuertes de Sierra says it, against the vaqueiros."
+  },
+  {
+   "claim": "H-e73a263962c0",
+   "passage": "T-563cd381575f",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-e782a9957f09",
+   "passage": "T-89f11a42db24",
+   "relation": "supports",
+   "reason": "It is the roll, as Acevedo copied it."
+  },
+  {
+   "claim": "H-e880de892f6b",
+   "passage": "T-c2851db6c1de",
+   "relation": "supports",
+   "reason": "The document names the one who goes to law, and for whom."
+  },
+  {
+   "claim": "H-eb6aef977334",
+   "passage": "T-2583918c6528",
+   "relation": "supports",
+   "reason": "It is the roll, as Acevedo copied it."
+  },
+  {
+   "claim": "H-ef993bd7b738",
+   "passage": "T-1c78042af46e",
+   "relation": "supports",
+   "reason": "José Fuertes de Sierra says it, against the vaqueiros."
+  },
+  {
+   "claim": "H-f17c7a2d4aac",
+   "passage": "T-d1c4c57adf48",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  },
+  {
+   "claim": "H-f582a5096352",
+   "passage": "T-4e85c770d8de",
+   "relation": "supports",
+   "reason": "It is the entry of baptism, as Acevedo copied it."
+  },
+  {
+   "claim": "H-fc9d163be088",
+   "passage": "T-d1c4c57adf48",
+   "relation": "supports",
+   "reason": "It is the roll, as Alejandrino Menéndez de Luarca copied it and Acevedo printed it."
+  }
+ ]
+}

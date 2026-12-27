@@ -1,0 +1,424 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-75",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-75/report.md"
+ ],
+ "notes": "Joins claims already in the database to the words of two lawsuits of the House of Trade in Seville: the estate of the actor Diego Suárez (1589-1601), and Sebastián Caboto against Juan de Junco over Andrés and Margarita (1530-1534). No person, event or claim is new. See report.md.",
+ "sources": {
+  "d": {
+   "id": "F-1dedceb3dea5",
+   "shelfmark": "AGI, Contratación, 255, N.1, R.5",
+   "type": "case_file",
+   "date": "1589..1602",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/71711",
+   "method": "image"
+  },
+  "c": {
+   "id": "F-320c5eeec478",
+   "shelfmark": "AGI, JUSTICIA, 713, N.3",
+   "type": "case_file",
+   "date": "1530..1534",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/88680",
+   "method": "image"
+  }
+ },
+ "passages": [
+  {
+   "key": "d_fec",
+   "source": "d",
+   "page": "images 60-61",
+   "text": "a tres días del mes de diciembre de mill y quinientos y ochenta y nueve",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "d_alc",
+   "source": "d",
+   "page": "images 252-254",
+   "text": "este t(estig)o, para el d(ic)ho viaje, como tal mayordomo de la d(ic)ha cofr(adí)a de San Buenaventura, le dio una bela [?] de la d(ic)ha cofr(adí)a y una alcançía, con promessa que le hizo a este t(estig)o de traerla a la d(ic)ha cofr(adí)a con mucha limosna",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "d_sob",
+   "source": "d",
+   "page": "image 154",
+   "text": "ser [h]eredero de D[iego Xuá]rez, mulato difunto en las Yndias, como sobrino suyo, hijo de su [...] […] y ques verdad ques esclavo del dicho dotor Guillén de Cervantes, porqu[e lo] compró aeste que declara por sus dineros, y por tal su esclavo le tiene en su [casa]",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "c_com",
+   "source": "c",
+   "page": "images 8-9",
+   "text": "teniendo yo por mio e como cosa mya vn yndio que se dize Andres, que lo conpre, mantuve e truxe por mio",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "c_gin",
+   "source": "c",
+   "page": "images 60-62",
+   "text": "Juan Bautista ginoves",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-0ff9a78bdecd",
+   "passage": "d_sob",
+   "relation": "supports",
+   "reason": "The nephew says it himself, and the master says the same."
+  },
+  {
+   "claim": "H-28ee1515b4b3",
+   "passage": "T-647142e6c8b5",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-37749f8e0505",
+   "passage": "T-a576c84194cb",
+   "relation": "supports",
+   "reason": "The steward of the brotherhood says it."
+  },
+  {
+   "claim": "H-5801802fa35a",
+   "passage": "T-178771c19016",
+   "relation": "supports",
+   "reason": "A witness of the accuser says it."
+  },
+  {
+   "claim": "H-5b60d2ee52c9",
+   "passage": "T-647142e6c8b5",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-5f256a16d558",
+   "passage": "T-9ca081567a68",
+   "relation": "supports",
+   "reason": "The convent asks for it."
+  },
+  {
+   "claim": "H-61d093a54505",
+   "passage": "T-a576c84194cb",
+   "relation": "supports",
+   "reason": "The steward of the brotherhood says it."
+  },
+  {
+   "claim": "H-6ab4d5be5abc",
+   "passage": "T-d2851c65fe64",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-76de190e8246",
+   "passage": "T-e28c77ea0255",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-895006780f90",
+   "passage": "T-c57be5b29cd3",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-8acf90cc6f1d",
+   "passage": "T-b7a8e125b840",
+   "relation": "supports",
+   "reason": "Miguel Jerónimo says it, as witness of the accuser. The word for what she sold is doubtful."
+  },
+  {
+   "claim": "H-8ad11127c0ef",
+   "passage": "T-7fc7f7f40ac1",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-9fa6bee57ac6",
+   "passage": "T-b7a8e125b840",
+   "relation": "supports",
+   "reason": "Miguel Jerónimo says it, as witness of the accuser. The word for what she sold is doubtful."
+  },
+  {
+   "claim": "H-a11d92c68452",
+   "passage": "T-d9b9b0062ab8",
+   "relation": "supports",
+   "reason": "The witness denies the charge: he says that the brotherhood took him for an Old Christian."
+  },
+  {
+   "claim": "H-d54e2280e86c",
+   "passage": "T-085b53646811",
+   "relation": "supports",
+   "reason": "The accuser says that he went to the Indies. The costumes are told by other witnesses."
+  },
+  {
+   "claim": "H-d8df8e4cbc01",
+   "passage": "T-c57be5b29cd3",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-debb0d4deb61",
+   "passage": "T-7fc7f7f40ac1",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-e1503bcf1f35",
+   "passage": "d_fec",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-e4682ca1956c",
+   "passage": "T-7f050cedfd05",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-e63e3b1031a4",
+   "passage": "T-178771c19016",
+   "relation": "supports",
+   "reason": "A witness of the accuser says it."
+  },
+  {
+   "claim": "H-f3516f6f0250",
+   "passage": "d_alc",
+   "relation": "supports",
+   "reason": "The steward says it, whose brotherhood received a share of the estate."
+  },
+  {
+   "claim": "H-02260ea60063",
+   "passage": "T-40fb18cdf942",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-0692cdeca7f3",
+   "passage": "T-ba5d0e32210c",
+   "relation": "supports",
+   "reason": "Caboto says it, who brings the charge."
+  },
+  {
+   "claim": "H-0e63b07c11c3",
+   "passage": "T-a82064faf2fd",
+   "relation": "supports",
+   "reason": "The witness says that both were in the same cabin."
+  },
+  {
+   "claim": "H-18d174515e52",
+   "passage": "T-5f3b9263525a",
+   "relation": "supports",
+   "reason": "Juan de Junco says it. Caboto says that he bought him himself."
+  },
+  {
+   "claim": "H-1f972a20516f",
+   "passage": "T-bab994b1ed2d",
+   "relation": "supports",
+   "reason": "A witness of Caboto says it. The sentence also calls her his slave."
+  },
+  {
+   "claim": "H-3354af3a7bf5",
+   "passage": "T-ba5d0e32210c",
+   "relation": "supports",
+   "reason": "Caboto says it, who brings the charge."
+  },
+  {
+   "claim": "H-4286d6d022e3",
+   "passage": "T-797120b84f72",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-47594184c9de",
+   "passage": "T-40fb18cdf942",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-4891d0775c94",
+   "passage": "T-ba5d0e32210c",
+   "relation": "supports",
+   "reason": "Caboto says it, who brings the charge."
+  },
+  {
+   "claim": "H-503e164bb445",
+   "passage": "T-dd49b94a0483",
+   "relation": "supports",
+   "reason": "Juan de Junco says it."
+  },
+  {
+   "claim": "H-53eece8ba59f",
+   "passage": "T-797120b84f72",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-5b5253423880",
+   "passage": "T-6048a0da792c",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-6c39860f18ab",
+   "passage": "c_com",
+   "relation": "supports",
+   "reason": "Caboto says it, who brings the charge. Junco says that the buyer was he."
+  },
+  {
+   "claim": "H-6e31e990a855",
+   "passage": "T-ba5d0e32210c",
+   "relation": "supports",
+   "reason": "Caboto says it, who brings the charge."
+  },
+  {
+   "claim": "H-7151563d6dec",
+   "passage": "T-bad49ab178cb",
+   "relation": "supports",
+   "reason": "Enrique Montes repeats what Margarita and the boys told him."
+  },
+  {
+   "claim": "H-789c175112fd",
+   "passage": "T-38bfa1734432",
+   "relation": "supports",
+   "reason": "The ship is the Santa María del Espinar. The carpenter says that it happened, but not that it was by force."
+  },
+  {
+   "claim": "H-8261c5bd1fdd",
+   "passage": "T-40fb18cdf942",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-82738012fefc",
+   "passage": "T-5f3b9263525a",
+   "relation": "supports",
+   "reason": "Juan de Junco says it."
+  },
+  {
+   "claim": "H-8715551c687a",
+   "passage": "T-a82064faf2fd",
+   "relation": "supports",
+   "reason": "Gabriel Rifos repeats what Margarita and Juana told him."
+  },
+  {
+   "claim": "H-8b7f4336233e",
+   "passage": "T-a63999de1031",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-8bd81d66b21d",
+   "passage": "T-4825603cbb2f",
+   "relation": "supports",
+   "reason": "«Esta çibdad» is Seville, where the court sits."
+  },
+  {
+   "claim": "H-902cddf8ed71",
+   "passage": "T-ba5d0e32210c",
+   "relation": "supports",
+   "reason": "Caboto says it, who brings the charge."
+  },
+  {
+   "claim": "H-9bb56b07ee8f",
+   "passage": "T-d6522c096dc4",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-ad64d5a4c6aa",
+   "passage": "c_com",
+   "relation": "supports",
+   "reason": "Caboto says it, who brings the charge. Junco says that the buyer was he."
+  },
+  {
+   "claim": "H-b572bc1e404a",
+   "passage": "T-5f3b9263525a",
+   "relation": "supports",
+   "reason": "Juan de Junco says it."
+  },
+  {
+   "claim": "H-c01d0a60ee8f",
+   "passage": "T-4825603cbb2f",
+   "relation": "supports",
+   "reason": "«Esta çibdad» is Seville, where the court sits."
+  },
+  {
+   "claim": "H-c089d774c299",
+   "passage": "T-6048a0da792c",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-ceaf98a9803a",
+   "passage": "T-40fb18cdf942",
+   "relation": "supports",
+   "reason": "This is our first reading of the sentence. The second reading, from a larger image, is «no syendo xpiana»."
+  },
+  {
+   "claim": "H-d3d3c130f570",
+   "passage": "T-a5a3943aaacc",
+   "relation": "supports",
+   "reason": "The defence of Junco denies it."
+  },
+  {
+   "claim": "H-d4f4e4b1cde7",
+   "passage": "T-ba5d0e32210c",
+   "relation": "supports",
+   "reason": "Caboto says it, who brings the charge."
+  },
+  {
+   "claim": "H-d62fa6474294",
+   "passage": "T-4825603cbb2f",
+   "relation": "supports",
+   "reason": "«Esta çibdad» is Seville, where the court sits."
+  },
+  {
+   "claim": "H-dc18ecb4ac1c",
+   "passage": "T-5f3b9263525a",
+   "relation": "supports",
+   "reason": "Juan de Junco says it. Caboto says that he bought him himself."
+  },
+  {
+   "claim": "H-e2d12ca33f0d",
+   "passage": "T-40fb18cdf942",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-f628e9e9e539",
+   "passage": "c_gin",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  }
+ ]
+}

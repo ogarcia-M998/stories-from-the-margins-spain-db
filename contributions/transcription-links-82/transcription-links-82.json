@@ -1,0 +1,284 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-82",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-82/report.md"
+ ],
+ "notes": "Joins claims already in the database to the words of two trials of the Inquisition of Mallorca against the dead: Pedro Miguel Martí (1678-1694), with the paper of Agustín Cortés the elder, and Francisca Tarongí (1688-1692). No person, event or claim is new. See report.md.",
+ "sources": {
+  "f": {
+   "id": "F-992bbbcdd2a3",
+   "shelfmark": "AHN, Inquisición, 1711, Exp.12",
+   "title": "Proceso contra la memoria de Francisca Torongí",
+   "type": "case_file",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3567302",
+   "method": "image"
+  }
+ },
+ "passages": [
+  {
+   "key": "f_mor",
+   "source": "f",
+   "page": "images 387-388",
+   "text": "en las Carseles secretas de orden del santo officio por haversele notificado la sentencia de muerte […] que ella queria morir Judia, como havian muerto su madre, Fran.ca Terongi muger de Raphael Joseph Terongi y su hermana Francisca Terongi muger, q(ue) fue de Barth(olo)me Aguiló y otros parientes suyos",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "f_esc",
+   "source": "f",
+   "page": "image 78",
+   "text": "los dias que no tubo escuela que fueron tres o quatro […] hazian retirar el declarante… el qual entendió algunas palabras que desian que se havian de embarcar, pero no adonde, ni paraq̃",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-1286332633b0",
+   "passage": "T-cd48d227bfb9",
+   "relation": "supports",
+   "reason": "The defender says it."
+  },
+  {
+   "claim": "H-12a02773922f",
+   "passage": "T-9e4819588b7f",
+   "relation": "supports",
+   "reason": "Agustín Cortés the elder writes it in the jail."
+  },
+  {
+   "claim": "H-20b9120e8d8e",
+   "passage": "T-9e4819588b7f",
+   "relation": "supports",
+   "reason": "Agustín Cortés the elder writes it in the jail."
+  },
+  {
+   "claim": "H-3071dc919b1e",
+   "passage": "T-9e4819588b7f",
+   "relation": "supports",
+   "reason": "Agustín Cortés the elder writes it in the jail."
+  },
+  {
+   "claim": "H-3fefcb6f1aaf",
+   "passage": "T-9e4819588b7f",
+   "relation": "supports",
+   "reason": "Agustín Cortés the elder writes it in the jail."
+  },
+  {
+   "claim": "H-46f535c07510",
+   "passage": "T-9e4819588b7f",
+   "relation": "supports",
+   "reason": "Agustín Cortés the elder writes it in the jail."
+  },
+  {
+   "claim": "H-4f0a7b5c891f",
+   "passage": "T-9e4819588b7f",
+   "relation": "supports",
+   "reason": "Agustín Cortés the elder writes it in the jail."
+  },
+  {
+   "claim": "H-50e31156a7a9",
+   "passage": "T-9e4819588b7f",
+   "relation": "supports",
+   "reason": "Agustín Cortés the elder writes it in the jail."
+  },
+  {
+   "claim": "H-53fdd4059348",
+   "passage": "T-9e4819588b7f",
+   "relation": "supports",
+   "reason": "Agustín Cortés the elder writes it in the jail."
+  },
+  {
+   "claim": "H-67bad9de226e",
+   "passage": "T-9e4819588b7f",
+   "relation": "supports",
+   "reason": "Agustín Cortés the elder writes it in the jail."
+  },
+  {
+   "claim": "H-6bb7e0aa9a62",
+   "passage": "T-9e4819588b7f",
+   "relation": "supports",
+   "reason": "Agustín Cortés the elder writes it in the jail."
+  },
+  {
+   "claim": "H-6f66cfd3c6e5",
+   "passage": "T-afec7729d6a0",
+   "relation": "supports",
+   "reason": "Magdalena Aguiló says it of her niece."
+  },
+  {
+   "claim": "H-777dd997f484",
+   "passage": "T-9e4819588b7f",
+   "relation": "supports",
+   "reason": "Agustín Cortés the elder writes it in the jail."
+  },
+  {
+   "claim": "H-86ce25c2726b",
+   "passage": "T-9e4819588b7f",
+   "relation": "supports",
+   "reason": "Agustín Cortés the elder writes it in the jail."
+  },
+  {
+   "claim": "H-92e05f29fe7e",
+   "passage": "T-9e4819588b7f",
+   "relation": "supports",
+   "reason": "Agustín Cortés the elder writes it in the jail."
+  },
+  {
+   "claim": "H-9dbc47bcd726",
+   "passage": "T-9e4819588b7f",
+   "relation": "supports",
+   "reason": "Agustín Cortés the elder writes it in the jail."
+  },
+  {
+   "claim": "H-a6c27bf93b78",
+   "passage": "T-9e4819588b7f",
+   "relation": "supports",
+   "reason": "Agustín Cortés the elder writes it in the jail."
+  },
+  {
+   "claim": "H-aaa80f18c1b2",
+   "passage": "T-9e4819588b7f",
+   "relation": "supports",
+   "reason": "Agustín Cortés the elder writes it in the jail."
+  },
+  {
+   "claim": "H-ba653f649aa6",
+   "passage": "T-03a24c5e740a",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-e2e1b196fd3f",
+   "passage": "T-9e4819588b7f",
+   "relation": "supports",
+   "reason": "Agustín Cortés the elder writes it in the jail."
+  },
+  {
+   "claim": "H-eaeddd000b43",
+   "passage": "T-9e4819588b7f",
+   "relation": "supports",
+   "reason": "Agustín Cortés the elder writes it in the jail."
+  },
+  {
+   "claim": "H-0c7315c575ac",
+   "passage": "f_mor",
+   "relation": "supports",
+   "reason": "The rector of San Nicolás says it. He had sat with her for two or three days."
+  },
+  {
+   "claim": "H-13a66e82cae5",
+   "passage": "T-726b08055349",
+   "relation": "supports",
+   "reason": "The rector of San Nicolás repeats what Catalina Tarongí told him."
+  },
+  {
+   "claim": "H-18a843253172",
+   "passage": "T-c52a6b527d20",
+   "relation": "supports",
+   "reason": "She says it of herself."
+  },
+  {
+   "claim": "H-35fe6a68ab42",
+   "passage": "f_mor",
+   "relation": "supports",
+   "reason": "The rector of San Nicolás says it. He had sat with her for two or three days."
+  },
+  {
+   "claim": "H-3b24cb4eacfe",
+   "passage": "T-726b08055349",
+   "relation": "supports",
+   "reason": "The rector of San Nicolás repeats what Catalina Tarongí told him."
+  },
+  {
+   "claim": "H-440276cfac86",
+   "passage": "T-456a6c1bd103",
+   "relation": "supports",
+   "reason": "The maid tells it, and she was one of the two who quarrelled."
+  },
+  {
+   "claim": "H-4fd7bc12e602",
+   "passage": "T-be4df98ed742",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-504158703603",
+   "passage": "T-a1c39698eb37",
+   "relation": "supports",
+   "reason": "It is what she told her husband."
+  },
+  {
+   "claim": "H-5b88b28eff5c",
+   "passage": "T-726b08055349",
+   "relation": "supports",
+   "reason": "The rector of San Nicolás repeats what Catalina Tarongí told him."
+  },
+  {
+   "claim": "H-6ef83c22bd24",
+   "passage": "T-00ec1dddfa85",
+   "relation": "supports",
+   "reason": "Their daughter Margarita tells it."
+  },
+  {
+   "claim": "H-6f1a40d46b44",
+   "passage": "T-bdda59d3ae2e",
+   "relation": "supports",
+   "reason": "The maid tells it."
+  },
+  {
+   "claim": "H-846d6c2550b7",
+   "passage": "T-726b08055349",
+   "relation": "supports",
+   "reason": "The rector of San Nicolás repeats what Catalina Tarongí told him."
+  },
+  {
+   "claim": "H-90c6cfa934c5",
+   "passage": "T-00ec1dddfa85",
+   "relation": "supports",
+   "reason": "Their daughter Margarita tells it."
+  },
+  {
+   "claim": "H-96f8b482c2fd",
+   "passage": "f_esc",
+   "relation": "supports",
+   "reason": "He says it of himself."
+  },
+  {
+   "claim": "H-9e392a5bf231",
+   "passage": "f_esc",
+   "relation": "supports",
+   "reason": "He says it of himself."
+  },
+  {
+   "claim": "H-b6acd46cc427",
+   "passage": "T-00ec1dddfa85",
+   "relation": "supports",
+   "reason": "Their daughter Margarita tells it."
+  },
+  {
+   "claim": "H-bc8af5a930d4",
+   "passage": "T-c52a6b527d20",
+   "relation": "supports",
+   "reason": "She says it of herself."
+  },
+  {
+   "claim": "H-bfc3ad783bc2",
+   "passage": "T-456a6c1bd103",
+   "relation": "supports",
+   "reason": "The maid tells it, and she was one of the two who quarrelled."
+  }
+ ]
+}

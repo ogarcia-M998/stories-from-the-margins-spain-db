@@ -1,0 +1,752 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-74",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-74/report.md"
+ ],
+ "notes": "Joins claims already in the database to the words of four trials of the Inquisition: María de Andrada (Toledo, 1587), and Pedro Juan Simón Forteza (1678-1694), Isabel Tarongí (1688-1690) and Juana Bonín (1678-1693) in Mallorca. No person, event or claim is new. See report.md.",
+ "sources": {
+  "a": {
+   "id": "F-e84058c2f4b0",
+   "shelfmark": "AHN, Inquisición, 191, Exp.12",
+   "title": "Proceso de fe de María de Andrada, Inquisición de Toledo",
+   "type": "case_file",
+   "date": "1587",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4543416",
+   "method": "image"
+  },
+  "p": {
+   "id": "F-079907df5d4b",
+   "shelfmark": "AHN, Inquisición, 1705, Exp.6",
+   "type": "case_file",
+   "date": "1678..1694",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3562485",
+   "method": "image"
+  },
+  "i": {
+   "id": "F-abe1b988a538",
+   "shelfmark": "AHN, Inquisición, 1710, Exp.2",
+   "title": "Proceso de Isabel Terongí, mujer de Agustín Cortés",
+   "type": "case_file",
+   "date": "1688..1689",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3565415",
+   "method": "image"
+  }
+ },
+ "passages": [
+  {
+   "key": "a_mar",
+   "source": "a",
+   "page": "images 6, 10-12",
+   "text": "En la villa de madrid a veynte e çinco dias del mes de mayo de mill e quinientos e ochenta e siete años […] abra catorçe años que la dio dada al marques del Valle, con el qual a catorçe años que esta en su serviçio",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "p_mer",
+   "source": "p",
+   "page": "images 14, 18",
+   "text": "por el interes que tiene, por ser casado con Isabel Angela Forteza, su hija, de la qual tiene tres hijos […] Pedro Juan Fuster, Merader",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "p_cri",
+   "source": "p",
+   "page": "image 28",
+   "text": "se havia acompañado con gente fuera de la calle del Sagell haziendo combites, y meriendas con Christianos viejos, y comiendo de todas las cosas prohibidas por la ley de Moyses. Y que tambien era hombre fatuo, y que se tomava facil, y frequentemente del vino",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "i_rin",
+   "source": "i",
+   "page": "images 258-259",
+   "text": "por mala voluntad, que la tenia, a causa de que la Confessante renia mucho a dicho Raphael Benito, porque hiva muy frequentemente a cassa de Raphael Valls mayor, y como tubo la mayor fama de Judayzante pertinas en la otra complicidad se temia la Confessante de que dicho Raphael Valls mayor todavia fuesse Judio, y que malease a dicho su hermano […] para tener conbersacion, y passar el tiempo",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "i_cue",
+   "source": "i",
+   "page": "images 32-33",
+   "text": "que un hombre que era judio oculto, y vivia en tierra de Christianos quando passava el SS.mo Sacramento, haçia que le acompañassen muchos de su familia con achas mostrandose muy devoto y venerador… exteriormente que le jusgavan, y tenian por santo los Christianos, y que ultimamente quando murio dejo escrita una carta en que decia, y protestaba que siempre havia sido judio, y que moria en la ley de Moyses… y que las obras exteriores que havia hecho de Christiano havian sido todas fingidas […] le parece al declarante que este caso lo refirió dicho Raphael Benito su tio para consuelo de Cathalina su Madre, y de Ysabel, y Margarita sus tias, que estavan afligidas de que no podian haçer algunas cosas en observancia de la ley de Moyses",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "i_esp",
+   "source": "i",
+   "page": "images 39, 42",
+   "text": "Ysavel Terongi muger de Brugea […] Raphael Geronimo Cortes hijo de Agustin Cortes de Raphael alias Brugea y de Ysabel Terongi",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-000ef9534755",
+   "passage": "T-46bd4312cdf5",
+   "relation": "supports",
+   "reason": "María de Andrada says it before the inquisitors."
+  },
+  {
+   "claim": "H-069554ff7570",
+   "passage": "T-6ce801798b44",
+   "relation": "supports",
+   "reason": "María de Andrada says it before the inquisitors."
+  },
+  {
+   "claim": "H-06db06f0947b",
+   "passage": "T-6ce801798b44",
+   "relation": "supports",
+   "reason": "María de Andrada says it before the inquisitors."
+  },
+  {
+   "claim": "H-08fd58e21893",
+   "passage": "T-6ce801798b44",
+   "relation": "supports",
+   "reason": "María de Andrada says it before the inquisitors."
+  },
+  {
+   "claim": "H-0e325810c3a3",
+   "passage": "T-a18841215c3e",
+   "relation": "supports",
+   "reason": "María de Andrada says it before the inquisitors."
+  },
+  {
+   "claim": "H-1cc15821c8bd",
+   "passage": "T-1ca3ffa272cf",
+   "relation": "supports",
+   "reason": "María de Andrada says it before the inquisitors."
+  },
+  {
+   "claim": "H-20df0f3ebc1b",
+   "passage": "T-0b6572a99ef6",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-2207eb01ab05",
+   "passage": "T-0b6572a99ef6",
+   "relation": "supports",
+   "reason": "María de Andrada says it before the inquisitors."
+  },
+  {
+   "claim": "H-26358195f009",
+   "passage": "T-0b6572a99ef6",
+   "relation": "supports",
+   "reason": "María de Andrada says it before the inquisitors."
+  },
+  {
+   "claim": "H-2c9972b59384",
+   "passage": "T-6ce801798b44",
+   "relation": "supports",
+   "reason": "María de Andrada says it before the inquisitors."
+  },
+  {
+   "claim": "H-39de4d4210d1",
+   "passage": "T-6ce801798b44",
+   "relation": "supports",
+   "reason": "María de Andrada says it before the inquisitors."
+  },
+  {
+   "claim": "H-483bc7157d3e",
+   "passage": "T-6ce801798b44",
+   "relation": "supports",
+   "reason": "María de Andrada says it before the inquisitors."
+  },
+  {
+   "claim": "H-5ab5d98bb368",
+   "passage": "T-6ce801798b44",
+   "relation": "supports",
+   "reason": "María de Andrada says it before the inquisitors."
+  },
+  {
+   "claim": "H-5c14df6732d5",
+   "passage": "T-6ce801798b44",
+   "relation": "supports",
+   "reason": "María de Andrada says it before the inquisitors."
+  },
+  {
+   "claim": "H-6f2f5ddebefa",
+   "passage": "T-0b6572a99ef6",
+   "relation": "supports",
+   "reason": "María de Andrada says it before the inquisitors."
+  },
+  {
+   "claim": "H-730e87ccd229",
+   "passage": "T-0b6572a99ef6",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-8365b84407cc",
+   "passage": "T-6ce801798b44",
+   "relation": "supports",
+   "reason": "María de Andrada says it before the inquisitors."
+  },
+  {
+   "claim": "H-93e4147ccd7a",
+   "passage": "T-15261a04b799",
+   "relation": "supports",
+   "reason": "María de Andrada says it before the inquisitors."
+  },
+  {
+   "claim": "H-a2e20f693f54",
+   "passage": "T-6ce801798b44",
+   "relation": "supports",
+   "reason": "María de Andrada says it before the inquisitors."
+  },
+  {
+   "claim": "H-a35cdf27f555",
+   "passage": "T-6ce801798b44",
+   "relation": "supports",
+   "reason": "María de Andrada says it before the inquisitors."
+  },
+  {
+   "claim": "H-adcc6f9c9e57",
+   "passage": "T-0b6572a99ef6",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-b9cdc63cbfb6",
+   "passage": "T-8f7d9f6426fe",
+   "relation": "supports",
+   "reason": "The secretary writes that she signed it."
+  },
+  {
+   "claim": "H-c2437eae2f62",
+   "passage": "T-6ce801798b44",
+   "relation": "supports",
+   "reason": "María de Andrada says it before the inquisitors."
+  },
+  {
+   "claim": "H-cc5e1ac27638",
+   "passage": "T-6ce801798b44",
+   "relation": "supports",
+   "reason": "María de Andrada says it before the inquisitors."
+  },
+  {
+   "claim": "H-d38445ff1bd9",
+   "passage": "T-1ca3ffa272cf",
+   "relation": "supports",
+   "reason": "María de Andrada says it before the inquisitors."
+  },
+  {
+   "claim": "H-d39d2f7173d8",
+   "passage": "T-d33556730f4c",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-d5a719082740",
+   "passage": "T-6ce801798b44",
+   "relation": "supports",
+   "reason": "María de Andrada says it before the inquisitors."
+  },
+  {
+   "claim": "H-e8e5ad677eac",
+   "passage": "T-6ce801798b44",
+   "relation": "supports",
+   "reason": "María de Andrada says it before the inquisitors."
+  },
+  {
+   "claim": "H-e93b93e2ffd4",
+   "passage": "a_mar",
+   "relation": "supports",
+   "reason": "María de Andrada says it before the inquisitors."
+  },
+  {
+   "claim": "H-ecd4bcaa2efb",
+   "passage": "T-6ce801798b44",
+   "relation": "supports",
+   "reason": "María de Andrada says it before the inquisitors."
+  },
+  {
+   "claim": "H-f08321debd40",
+   "passage": "T-0b6572a99ef6",
+   "relation": "supports",
+   "reason": "The document names the one who judges it or is to judge it."
+  },
+  {
+   "claim": "H-f1a017198f75",
+   "passage": "a_mar",
+   "relation": "supports",
+   "reason": "María de Andrada says it before the inquisitors."
+  },
+  {
+   "claim": "H-044c8c3a6729",
+   "passage": "T-112928244e1f",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-0a336ccdba56",
+   "passage": "T-8fe92951eca6",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-248346dc2328",
+   "passage": "T-6d8e7102d072",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-3bd1d7736b41",
+   "passage": "T-8bb221d5d843",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-42f429eda32b",
+   "passage": "T-20e6224db5c1",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-43e5c91c3c26",
+   "passage": "T-20e6224db5c1",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-4d4ecf25a3e2",
+   "passage": "T-9449a727ce80",
+   "relation": "supports",
+   "reason": "A witness for the defence tells it fourteen years later."
+  },
+  {
+   "claim": "H-555d4dfec2b6",
+   "passage": "T-c614aaeee3ad",
+   "relation": "supports",
+   "reason": "His sister-in-law says it."
+  },
+  {
+   "claim": "H-56408e75130c",
+   "passage": "T-f16b93502846",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-5dc63e5a3a7c",
+   "passage": "T-16e5120c6bf4",
+   "relation": "supports",
+   "reason": "The bridegroom tells it twenty-eight years later."
+  },
+  {
+   "claim": "H-66dbaa41c395",
+   "passage": "T-f16b93502846",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-6dd02d08f7e5",
+   "passage": "T-9449a727ce80",
+   "relation": "supports",
+   "reason": "A witness for the defence tells it fourteen years later."
+  },
+  {
+   "claim": "H-7acfcd248d1b",
+   "passage": "p_mer",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-7b19ae507e94",
+   "passage": "T-f16b93502846",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-9db4d49ad86f",
+   "passage": "T-16e5120c6bf4",
+   "relation": "supports",
+   "reason": "The bridegroom tells it twenty-eight years later."
+  },
+  {
+   "claim": "H-ae7ad12f2d25",
+   "passage": "T-f16b93502846",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-b7d78aac40b2",
+   "passage": "T-121e73b1af16",
+   "relation": "supports",
+   "reason": "His son-in-law, who defends him, says it."
+  },
+  {
+   "claim": "H-baf5f2cf2a2c",
+   "passage": "T-70da7ba0504f",
+   "relation": "supports",
+   "reason": "The paper gives the month and the year. The day is hard to read."
+  },
+  {
+   "claim": "H-bbbca140e149",
+   "passage": "T-6cc5117d98a5",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-c041956ff2ea",
+   "passage": "T-8fe92951eca6",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-c3dcc7537a75",
+   "passage": "T-8fe92951eca6",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-c6ef24b90d02",
+   "passage": "T-6d8e7102d072",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-cdb5ecaa78b9",
+   "passage": "T-20e6224db5c1",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-d183aad513d7",
+   "passage": "T-686fb02a92b7",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-daa36353fe56",
+   "passage": "T-51798a09d4e4",
+   "relation": "supports",
+   "reason": "The tribunal votes to hand him over in effigy, take his goods and dig up his bones."
+  },
+  {
+   "claim": "H-e9cce81b74d9",
+   "passage": "T-8bb221d5d843",
+   "relation": "supports",
+   "reason": "The paper calls them the parents-in-law of the witness."
+  },
+  {
+   "claim": "H-f266314e2ef2",
+   "passage": "T-70da7ba0504f",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-f60ae72a4537",
+   "passage": "p_cri",
+   "relation": "supports",
+   "reason": "His son-in-law, who defends him, says it. He denies the charge."
+  },
+  {
+   "claim": "H-fc2eab28cf4c",
+   "passage": "T-9449a727ce80",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-fc2fee061b9c",
+   "passage": "T-831c9edd18ed",
+   "relation": "supports",
+   "reason": "His son-in-law, who defends him, says it. A neighbour says the opposite: that he was a man of ordinary judgement."
+  },
+  {
+   "claim": "H-046bf2c17fca",
+   "passage": "i_esp",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-0c1df2f9395c",
+   "passage": "i_cue",
+   "relation": "supports",
+   "reason": "The boy says it."
+  },
+  {
+   "claim": "H-0d883a899baa",
+   "passage": "T-b36427f4b1e4",
+   "relation": "supports",
+   "reason": "Isabel Tarongí says it."
+  },
+  {
+   "claim": "H-0fc293c66a22",
+   "passage": "i_esp",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-15fbde02ad20",
+   "passage": "T-c4218cd22044",
+   "relation": "supports",
+   "reason": "The boy says it."
+  },
+  {
+   "claim": "H-17a2a6c2d368",
+   "passage": "T-c4218cd22044",
+   "relation": "supports",
+   "reason": "The boy says it."
+  },
+  {
+   "claim": "H-1ba328c95e5e",
+   "passage": "T-c4218cd22044",
+   "relation": "supports",
+   "reason": "The boy says it."
+  },
+  {
+   "claim": "H-2078511ca21a",
+   "passage": "i_cue",
+   "relation": "supports",
+   "reason": "The boy says it."
+  },
+  {
+   "claim": "H-2776bf4b74db",
+   "passage": "T-31eaa13b234d",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-298fff44cb7b",
+   "passage": "T-c4218cd22044",
+   "relation": "supports",
+   "reason": "The boy says it."
+  },
+  {
+   "claim": "H-29cb31067c4f",
+   "passage": "i_rin",
+   "relation": "supports",
+   "reason": "Isabel Tarongí says it."
+  },
+  {
+   "claim": "H-2f59ae30cd3a",
+   "passage": "i_esp",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-341f71ae2da1",
+   "passage": "T-ff4435323c30",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-3c454a3b4a44",
+   "passage": "i_cue",
+   "relation": "supports",
+   "reason": "The boy says it."
+  },
+  {
+   "claim": "H-44e97614b67c",
+   "passage": "i_rin",
+   "relation": "supports",
+   "reason": "Isabel Tarongí says it."
+  },
+  {
+   "claim": "H-63b82864aaf3",
+   "passage": "T-d1d6075d342a",
+   "relation": "supports",
+   "reason": "Isabel Tarongí says it."
+  },
+  {
+   "claim": "H-6c3d4c63d8f6",
+   "passage": "i_rin",
+   "relation": "supports",
+   "reason": "Isabel Tarongí says it."
+  },
+  {
+   "claim": "H-6c5e41724801",
+   "passage": "T-7c44af35ef1a",
+   "relation": "supports",
+   "reason": "The boy says it."
+  },
+  {
+   "claim": "H-6d96fff3791e",
+   "passage": "i_esp",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-82011f0e3bbd",
+   "passage": "i_rin",
+   "relation": "supports",
+   "reason": "Isabel Tarongí says it."
+  },
+  {
+   "claim": "H-978e4969a9c0",
+   "passage": "T-b36427f4b1e4",
+   "relation": "supports",
+   "reason": "Isabel Tarongí says it."
+  },
+  {
+   "claim": "H-9a8ec0c1388e",
+   "passage": "i_rin",
+   "relation": "supports",
+   "reason": "Isabel Tarongí says it."
+  },
+  {
+   "claim": "H-9dc3b5ed4a8a",
+   "passage": "T-bed43f54a6be",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-a13d4fecc0b2",
+   "passage": "T-84e442c2a829",
+   "relation": "supports",
+   "reason": "The paper tells the part that they had in it."
+  },
+  {
+   "claim": "H-b3283650bcc2",
+   "passage": "T-1b792ba9ef0a",
+   "relation": "supports",
+   "reason": "The boy says it."
+  },
+  {
+   "claim": "H-b3c290faf063",
+   "passage": "i_esp",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-b736b2c1ba22",
+   "passage": "i_cue",
+   "relation": "supports",
+   "reason": "The boy says it."
+  },
+  {
+   "claim": "H-d8d69ca037b9",
+   "passage": "T-d1d6075d342a",
+   "relation": "supports",
+   "reason": "Isabel Tarongí says it."
+  },
+  {
+   "claim": "H-dee3680b607c",
+   "passage": "T-31eaa13b234d",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-e0e09b003f09",
+   "passage": "i_cue",
+   "relation": "supports",
+   "reason": "The boy says it."
+  },
+  {
+   "claim": "H-fc5a8aee22e9",
+   "passage": "i_esp",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-03674b887904",
+   "passage": "T-0a70a55ccd1b",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-16d4878fe40c",
+   "passage": "T-a405672331bd",
+   "relation": "supports",
+   "reason": "She answers that it may be so, and gives her reason."
+  },
+  {
+   "claim": "H-32d6c559561d",
+   "passage": "T-887c33d67863",
+   "relation": "supports",
+   "reason": "Her daughter says it."
+  },
+  {
+   "claim": "H-510cd93c8d31",
+   "passage": "T-40aacce90208",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-5672da990deb",
+   "passage": "T-7698f4db2c10",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-6f366176a24a",
+   "passage": "T-40aacce90208",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-7e36a71b0bbd",
+   "passage": "T-40aacce90208",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-7f77ae44430c",
+   "passage": "T-15204eb41ffe",
+   "relation": "supports",
+   "reason": "Her defence says it."
+  },
+  {
+   "claim": "H-87a137c8bf8b",
+   "passage": "T-0a70a55ccd1b",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-978101c16b6f",
+   "passage": "T-40aacce90208",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-9794bb68810d",
+   "passage": "T-f98b89eaa8cb",
+   "relation": "supports",
+   "reason": "His daughter denies it: her father did not keep the fasts."
+  },
+  {
+   "claim": "H-ce316fe2231f",
+   "passage": "T-b9e28460fd56",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-e1e2fc1b1685",
+   "passage": "T-f98b89eaa8cb",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  }
+ ]
+}

@@ -1,0 +1,508 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-79",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-79/report.md"
+ ],
+ "notes": "Joins claims already in the database to the words of two trials of the Inquisition of Mallorca: the memory of Rafael Martí del Arpa (1692-1694), with what it copies on Rafael Benito Tarongí, and Gabriel Piña (1682-1689), with the slave Jaime. No person, event or claim is new. See report.md.",
+ "sources": {
+  "a": {
+   "id": "F-e9ad9bf8ff95",
+   "shelfmark": "AHN, Inquisición, 1709, Exp.4",
+   "title": "Resumen de la causa de Rafael Benito Tarongí, certificado en 1692",
+   "type": "case_file",
+   "date": "1692..1694",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3565013",
+   "method": "image"
+  },
+  "c": {
+   "id": "F-2c100dfa8308",
+   "shelfmark": "AHN, Inquisición, 1706, Exp.20",
+   "type": "case_file",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3563732",
+   "method": "image"
+  }
+ },
+ "passages": [
+  {
+   "key": "a_tes",
+   "source": "a",
+   "page": "images 331-332",
+   "text": "en poder de Guillermo Poderos nott(ari)o… a los 28 Junio 1685",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "a_tra",
+   "source": "a",
+   "page": "images 205-206",
+   "text": "que los de la Calle del Segell tenian mala voluntad, y embidia grande al dho Raphael Marti del Arpa difunto porq(ue) no queria tratar con ellos sino con labradores, y porq(ue) con su cuidado, y aplicacion vendia mas, y lo passava mejor que los otros reconciliados, y que por esso le hauran lebantado los falsos testimonios",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "c_mor",
+   "source": "c",
+   "page": "image 19",
+   "text": "passo un moro, que no nombro […] Ala Dio Grande […] esso es lo mismo, que la fee de los Judios, pues estos, y los moros concuerdan en creher en Dios […] sin dezir palabra, bajo la cabeça, y se fue",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "c_pis",
+   "source": "c",
+   "page": "images 44, 52",
+   "text": "el no iva a parte donde havia traydores, y que si el testigo le ubiese cogido quando era moço, que llevava pistolas, ubiera muerto al testigo […] si le cogiera como en otro tiempo, que trujo por cinco años la xarpa, le havia de hazer pedaços",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "c_dom",
+   "source": "c",
+   "page": "image 48",
+   "text": "si le cogiera como en otro tiempo, no dormiria, ni viviria aquella noche",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "c_nie",
+   "source": "c",
+   "page": "images 45-46",
+   "text": "que Dios le perdonase el ruydo, que havia ocasionado",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "c_dia",
+   "source": "c",
+   "page": "images 44-45",
+   "text": "el Domingo proxime passado, que se contaron siete de este presente mes por la noche […] se avian ausentado de sus Casas, para embarcarse […] Con cuya noticia se hizieron diligencias por este Santo Officio, y los prendieron",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "c_roq",
+   "source": "c",
+   "page": "image 89",
+   "text": "un roquete […] quinze, o veinte libras",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-017ca13fd882",
+   "passage": "T-bac88aae170b",
+   "relation": "supports",
+   "reason": "The notary of the confiscated goods certifies it in 1693."
+  },
+  {
+   "claim": "H-0703465dc884",
+   "passage": "T-45939cc2b0f8",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-124138cbaff7",
+   "passage": "T-70827a627268",
+   "relation": "supports",
+   "reason": "Francisca Cortés says it, and she had it from Teresa Cortés."
+  },
+  {
+   "claim": "H-14c6d46f92da",
+   "passage": "a_tra",
+   "relation": "supports",
+   "reason": "His heirs say it in his defence."
+  },
+  {
+   "claim": "H-154cc010159f",
+   "passage": "T-ac0d8c0a6510",
+   "relation": "supports",
+   "reason": "The friar copies the book of burials: the day is that of the burial."
+  },
+  {
+   "claim": "H-212fd331af03",
+   "passage": "T-ac0d8c0a6510",
+   "relation": "supports",
+   "reason": "The friar copies the book of burials: the day is that of the burial."
+  },
+  {
+   "claim": "H-2325a05e7c48",
+   "passage": "T-5b9a7ca624d8",
+   "relation": "supports",
+   "reason": "Pedro Onofre Cortés says it of himself."
+  },
+  {
+   "claim": "H-30218876833c",
+   "passage": "a_tes",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-34dfd09648df",
+   "passage": "a_tra",
+   "relation": "supports",
+   "reason": "His heirs say it in his defence."
+  },
+  {
+   "claim": "H-42746ba9e24a",
+   "passage": "T-a9eb3b66733a",
+   "relation": "supports",
+   "reason": "The paper tells the part that they had in it."
+  },
+  {
+   "claim": "H-588dd5d276d2",
+   "passage": "T-02d514744f1f",
+   "relation": "supports",
+   "reason": "The widow says it."
+  },
+  {
+   "claim": "H-5cea9dff4f30",
+   "passage": "T-bac88aae170b",
+   "relation": "supports",
+   "reason": "The notary of the confiscated goods certifies it in 1693."
+  },
+  {
+   "claim": "H-5de97c2f0f48",
+   "passage": "T-a9eb3b66733a",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-668d3d41bcdc",
+   "passage": "T-50e3e72128ad",
+   "relation": "supports",
+   "reason": "The paper tells the part that they had in it."
+  },
+  {
+   "claim": "H-6787fee6be92",
+   "passage": "T-02d514744f1f",
+   "relation": "supports",
+   "reason": "The widow says it."
+  },
+  {
+   "claim": "H-723883d3a9e9",
+   "passage": "T-15b37f8e6cb0",
+   "relation": "supports",
+   "reason": "His heirs say it in his defence."
+  },
+  {
+   "claim": "H-853bea5b052a",
+   "passage": "T-5b9a7ca624d8",
+   "relation": "supports",
+   "reason": "Pedro Onofre Cortés says it of himself."
+  },
+  {
+   "claim": "H-9a21e9e48c65",
+   "passage": "T-bac88aae170b",
+   "relation": "supports",
+   "reason": "The notary of the confiscated goods certifies it in 1693."
+  },
+  {
+   "claim": "H-a09784e6aa97",
+   "passage": "T-70827a627268",
+   "relation": "supports",
+   "reason": "Francisca Cortés says it, and she had it from Teresa Cortés."
+  },
+  {
+   "claim": "H-a4f5aac66253",
+   "passage": "T-3e717ace4d3b",
+   "relation": "supports",
+   "reason": "The paper tells the part that they had in it."
+  },
+  {
+   "claim": "H-a9898192e80f",
+   "passage": "T-ac0d8c0a6510",
+   "relation": "supports",
+   "reason": "The friar copies the book of burials: the day is that of the burial."
+  },
+  {
+   "claim": "H-ae1cda3c4c95",
+   "passage": "T-fa0ddab824e9",
+   "relation": "supports",
+   "reason": "Rafael Ventura Cortés says it. The heirs deny it."
+  },
+  {
+   "claim": "H-bf6e81025be5",
+   "passage": "T-bac88aae170b",
+   "relation": "supports",
+   "reason": "The notary of the confiscated goods certifies it in 1693."
+  },
+  {
+   "claim": "H-cb3bdc4c0a15",
+   "passage": "T-4926b5e05743",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it of his father and of Rafael Martí, who had refused his father a loan."
+  },
+  {
+   "claim": "H-cd353843649e",
+   "passage": "T-4926b5e05743",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it of his father and of Rafael Martí, who had refused his father a loan."
+  },
+  {
+   "claim": "H-ce349eeb2173",
+   "passage": "T-fa0ddab824e9",
+   "relation": "supports",
+   "reason": "Rafael Ventura Cortés says it. The heirs deny it."
+  },
+  {
+   "claim": "H-d5b56dfd55b0",
+   "passage": "T-02d514744f1f",
+   "relation": "supports",
+   "reason": "The widow says it."
+  },
+  {
+   "claim": "H-d75dd7323b3e",
+   "passage": "a_tra",
+   "relation": "supports",
+   "reason": "His heirs say it in his defence."
+  },
+  {
+   "claim": "H-deb29d71b097",
+   "passage": "T-4926b5e05743",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it of his father and of Rafael Martí, who had refused his father a loan."
+  },
+  {
+   "claim": "H-f9eee0d637e1",
+   "passage": "T-18003b60195d",
+   "relation": "supports",
+   "reason": "A witness says that these are the words of their prayer."
+  },
+  {
+   "claim": "H-f9ff7097f8b3",
+   "passage": "T-5f04e3307867",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-03ca4d3277e1",
+   "passage": "c_mor",
+   "relation": "supports",
+   "reason": "The priest Miró tells it, and he had it from María Forteza. Gabriel Piña told it in another way."
+  },
+  {
+   "claim": "H-07ade723e6b0",
+   "passage": "c_pis",
+   "relation": "supports",
+   "reason": "Jorge Picó and Miguel Fuster say it."
+  },
+  {
+   "claim": "H-10184587e511",
+   "passage": "c_pis",
+   "relation": "supports",
+   "reason": "Jorge Picó and Miguel Fuster say it."
+  },
+  {
+   "claim": "H-133cd85ffae3",
+   "passage": "T-6f52769915d0",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-1fe9a67e8bc6",
+   "passage": "c_nie",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-2102b2fd896d",
+   "passage": "T-aaafbd20024c",
+   "relation": "supports",
+   "reason": "He says it of himself."
+  },
+  {
+   "claim": "H-223bb90ce665",
+   "passage": "T-e809752d9357",
+   "relation": "supports",
+   "reason": "Gabriel Piña says it of himself."
+  },
+  {
+   "claim": "H-441e50d10a4b",
+   "passage": "c_dom",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-45cc9d0a4945",
+   "passage": "T-e809752d9357",
+   "relation": "supports",
+   "reason": "Gabriel Piña says it of himself."
+  },
+  {
+   "claim": "H-4e8be0353b35",
+   "passage": "c_dia",
+   "relation": "supports",
+   "reason": "He says it on 13 March 1688, and the Sunday before was the 7th."
+  },
+  {
+   "claim": "H-5bf50f44eab6",
+   "passage": "T-34307073c019",
+   "relation": "supports",
+   "reason": "José Sancho says it."
+  },
+  {
+   "claim": "H-5f447686f9fe",
+   "passage": "c_pis",
+   "relation": "supports",
+   "reason": "Jorge Picó and Miguel Fuster say it."
+  },
+  {
+   "claim": "H-63476ce84dc6",
+   "passage": "T-e32e0aa8c80b",
+   "relation": "supports",
+   "reason": "The priest speaks of himself and of another man."
+  },
+  {
+   "claim": "H-65d45603d400",
+   "passage": "T-34307073c019",
+   "relation": "supports",
+   "reason": "José Sancho says it."
+  },
+  {
+   "claim": "H-661fd2db6f9c",
+   "passage": "T-45db3c8573ea",
+   "relation": "supports",
+   "reason": "Jaime says it of himself."
+  },
+  {
+   "claim": "H-6ae19df788a4",
+   "passage": "T-b5d35c81d540",
+   "relation": "supports",
+   "reason": "José Sancho says it."
+  },
+  {
+   "claim": "H-7059ab4d5973",
+   "passage": "c_roq",
+   "relation": "supports",
+   "reason": "Friar Tomás Massanet repeats what the dying man said."
+  },
+  {
+   "claim": "H-7d0632c523d9",
+   "passage": "T-83e6b51aacef",
+   "relation": "supports",
+   "reason": "A confessor denounces him for the question."
+  },
+  {
+   "claim": "H-8b78a26af8a3",
+   "passage": "T-6bc34ea23c27",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-8b7a3d35daca",
+   "passage": "c_mor",
+   "relation": "supports",
+   "reason": "The priest Miró tells it, and he had it from María Forteza. Gabriel Piña told it in another way."
+  },
+  {
+   "claim": "H-8fb8d7499fa8",
+   "passage": "T-e809752d9357",
+   "relation": "supports",
+   "reason": "Gabriel Piña says it of himself."
+  },
+  {
+   "claim": "H-973ee7d5c136",
+   "passage": "T-0a2a01c0fbb0",
+   "relation": "supports",
+   "reason": "Friar Tomás Massanet repeats what the dying man said."
+  },
+  {
+   "claim": "H-a4f735c27592",
+   "passage": "c_mor",
+   "relation": "supports",
+   "reason": "The priest Miró tells it, and he had it from María Forteza. Gabriel Piña told it in another way."
+  },
+  {
+   "claim": "H-bc7f6646ccc8",
+   "passage": "c_dia",
+   "relation": "supports",
+   "reason": "He says it on 13 March 1688, and the Sunday before was the 7th."
+  },
+  {
+   "claim": "H-d4e33665c1d7",
+   "passage": "T-e809752d9357",
+   "relation": "supports",
+   "reason": "Gabriel Piña says it of himself."
+  },
+  {
+   "claim": "H-d55c9e791510",
+   "passage": "T-6bc34ea23c27",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-da93115322e8",
+   "passage": "c_pis",
+   "relation": "supports",
+   "reason": "Jorge Picó and Miguel Fuster say it."
+  },
+  {
+   "claim": "H-edb8469a6df5",
+   "passage": "T-34307073c019",
+   "relation": "supports",
+   "reason": "José Sancho says it."
+  },
+  {
+   "claim": "H-f15950d72f72",
+   "passage": "c_nie",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-fc4498dbeb80",
+   "passage": "T-8597c5142337",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-ff391d4eff40",
+   "passage": "T-45db3c8573ea",
+   "relation": "supports",
+   "reason": "Jaime says it of himself."
+  },
+  {
+   "claim": "H-ffac7865fbad",
+   "passage": "T-b5d35c81d540",
+   "relation": "supports",
+   "reason": "José Sancho says it."
+  }
+ ]
+}

@@ -1,0 +1,588 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-76",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-76/report.md"
+ ],
+ "notes": "Joins claims already in the database to the words of four trials of the Inquisition of Mallorca: Gabriel Cortés Capalt and Gabriel Cortés Pota (1688-1691), Agustín Cortés the elder (1689-1690), Teresa Cortés (1688-1690) and Rafael Forteza (1682-1683). No person, event or claim is new. See report.md.",
+ "sources": {
+  "g": {
+   "id": "F-794976379b71",
+   "shelfmark": "AHN, Inquisición, 1706, Exp.11",
+   "type": "case_file",
+   "date": "1688..1691",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3563034",
+   "method": "image"
+  },
+  "m": {
+   "id": "F-c9869440a7cc",
+   "shelfmark": "AHN, Inquisición, 1714, Exp.10",
+   "type": "case_file",
+   "date": "1688..1690",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3560073",
+   "method": "image"
+  },
+  "f": {
+   "id": "F-94604b649c49",
+   "shelfmark": "AHN, Inquisición, 1709, Exp.10",
+   "type": "case_file",
+   "date": "1677..1683",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3566327",
+   "method": "image"
+  }
+ },
+ "passages": [
+  {
+   "key": "g_rom",
+   "source": "g",
+   "page": "images 157-160",
+   "text": "por el año passado de 81 […] en Liorna trató y comunicó con Miguel de Soria hebreo observante de la ley de Moyses en compañia de dicho Antich y le dió poder para cobrar del Capitan del Navio una poliça [...] quatrocientos y veinte y cinco pesos, y dicho hebreo dió al Confessante 200 escudos para Roma para los gastos de su viaje",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "g_sal",
+   "source": "g",
+   "page": "images 297-299, 306-308",
+   "text": "con pretexto de ver a Don Mig(ue)l Salvá con quien havia tenido amistad, siendo Virey de este Reyno […] valiendose de Don Miguel Salva paraque se lo guardasse, embiandole polizas a Madrid",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "m_viv",
+   "source": "m",
+   "page": "image 231",
+   "text": "que lo que queria saber era: como li hiva en orden al alma, y en que ley vivia […] como catholicos christianos, olvidados totalmente de la ley de Moyses, quedó admirado este reo",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "m_pap",
+   "source": "m",
+   "page": "images 126-127",
+   "text": "de todas ellas, y dixo a dicho Augustin Cortes su Padre, q(ue) le diesse escrito en un papel lo que havia de dezir […] como con efecto le dió dicho papel",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "m_mue",
+   "source": "m",
+   "page": "images 80-82",
+   "text": "havia muerto como buen Judio",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "f_fer",
+   "source": "f",
+   "page": "image 16",
+   "text": "podian tener y tener conosimiento de Jayme Cortes testigo en esta causa y Raphael forteza Platero […] se communican con la familiaridad ord(inari)a q(ue) los de la calle del Segell se communican como dependientes, y parientes q(ue) son unos de otros por ser todos de las familias q(ue) en esta Ciudad llaman Juetes",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "f_xot",
+   "source": "f",
+   "page": "image 20",
+   "text": "una muger vieja q(ue) no sabe su nombre, sino q(ue) le llamaban xotet le enseñó dha ley […] Beatris forteza y Marti muger de Raphael Marti als Jotet difu[n]t[o?]",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-013a2dd70c58",
+   "passage": "T-81dd7dbc1f97",
+   "relation": "supports",
+   "reason": "Bartolomé Cortés, the son, says it."
+  },
+  {
+   "claim": "H-1217c12e1596",
+   "passage": "T-89126c6b36ee",
+   "relation": "supports",
+   "reason": "Gabriel Cortés says it of himself."
+  },
+  {
+   "claim": "H-186934265136",
+   "passage": "g_rom",
+   "relation": "supports",
+   "reason": "Gabriel Cortés says it of himself."
+  },
+  {
+   "claim": "H-25dbd84a0d27",
+   "passage": "g_rom",
+   "relation": "supports",
+   "reason": "Gabriel Cortés says it of himself."
+  },
+  {
+   "claim": "H-316dc3c0b454",
+   "passage": "T-3754fe9593ad",
+   "relation": "supports",
+   "reason": "Onofre Cortés says it, who was a prisoner in the cell below. He later took back a large part of what he had said."
+  },
+  {
+   "claim": "H-40b554022498",
+   "passage": "T-132d407cbb28",
+   "relation": "supports",
+   "reason": "His father says it."
+  },
+  {
+   "claim": "H-5745764cd6df",
+   "passage": "T-3754fe9593ad",
+   "relation": "supports",
+   "reason": "Onofre Cortés says it, who was a prisoner in the cell below. He later took back a large part of what he had said."
+  },
+  {
+   "claim": "H-5e6f30d73ae1",
+   "passage": "T-7e7a3902eb63",
+   "relation": "supports",
+   "reason": "Onofre José Cortés repeats what his uncle told him in prison."
+  },
+  {
+   "claim": "H-6f0a1a10758b",
+   "passage": "T-3754fe9593ad",
+   "relation": "supports",
+   "reason": "Onofre Cortés says it, who was a prisoner in the cell below. He later took back a large part of what he had said."
+  },
+  {
+   "claim": "H-6f8cd64e064c",
+   "passage": "T-81dd7dbc1f97",
+   "relation": "supports",
+   "reason": "Bartolomé Cortés, the son, says it."
+  },
+  {
+   "claim": "H-774bb73663f4",
+   "passage": "T-fea475086b4f",
+   "relation": "supports",
+   "reason": "The Council says it of the case of Gabriel Cortés, Capalt."
+  },
+  {
+   "claim": "H-7bee611c013e",
+   "passage": "T-072a1be9c3b3",
+   "relation": "supports",
+   "reason": "Gabriel Cortés says it of himself."
+  },
+  {
+   "claim": "H-7e49598769a1",
+   "passage": "g_rom",
+   "relation": "supports",
+   "reason": "Gabriel Cortés says it of himself."
+  },
+  {
+   "claim": "H-93fae38d4dc4",
+   "passage": "T-132d407cbb28",
+   "relation": "supports",
+   "reason": "His father says it."
+  },
+  {
+   "claim": "H-9db3e66bebce",
+   "passage": "g_sal",
+   "relation": "supports",
+   "reason": "Onofre José Cortés repeats what his uncle told him in prison."
+  },
+  {
+   "claim": "H-c8d442d5658d",
+   "passage": "g_rom",
+   "relation": "supports",
+   "reason": "Gabriel Cortés says it of himself."
+  },
+  {
+   "claim": "H-c97a4ba37b7b",
+   "passage": "T-1d7a37926e57",
+   "relation": "supports",
+   "reason": "Gabriel Cortés says it of himself."
+  },
+  {
+   "claim": "H-c981005f2d63",
+   "passage": "T-3bebb06920ab",
+   "relation": "supports",
+   "reason": "Onofre Cortés says it, who was a prisoner in the cell below. He later took back a large part of what he had said."
+  },
+  {
+   "claim": "H-cb4af13d7844",
+   "passage": "T-3bebb06920ab",
+   "relation": "supports",
+   "reason": "Onofre Cortés says it, who was a prisoner in the cell below. He later took back a large part of what he had said."
+  },
+  {
+   "claim": "H-d70e2f251b44",
+   "passage": "g_rom",
+   "relation": "supports",
+   "reason": "Gabriel Cortés says it of himself."
+  },
+  {
+   "claim": "H-e88683b62df8",
+   "passage": "T-81dd7dbc1f97",
+   "relation": "supports",
+   "reason": "Bartolomé Cortés, the son, says it."
+  },
+  {
+   "claim": "H-ee920fa630e4",
+   "passage": "T-5782cced16d6",
+   "relation": "supports",
+   "reason": "Onofre Cortés says it, who was a prisoner in the cell below. He later took back a large part of what he had said."
+  },
+  {
+   "claim": "H-f2fa53c3bb54",
+   "passage": "T-a2965458a057",
+   "relation": "supports",
+   "reason": "Onofre Cortés says it of Juan Pomar, son of Benito."
+  },
+  {
+   "claim": "H-fa6dd1f8fe93",
+   "passage": "T-bf8b34fe9b3b",
+   "relation": "supports",
+   "reason": "Onofre José Cortés says it of the son of Jerónimo Diego Cortés."
+  },
+  {
+   "claim": "H-fbf2c3d18091",
+   "passage": "T-132d407cbb28",
+   "relation": "supports",
+   "reason": "His father says it."
+  },
+  {
+   "claim": "H-ffd08f309388",
+   "passage": "T-132d407cbb28",
+   "relation": "supports",
+   "reason": "His father says it."
+  },
+  {
+   "claim": "H-02ff99296eb9",
+   "passage": "T-8d5af13faca5",
+   "relation": "supports",
+   "reason": "Only his son Onofre tells it, and he took back all he had said before he died."
+  },
+  {
+   "claim": "H-1873261220af",
+   "passage": "T-8d5af13faca5",
+   "relation": "supports",
+   "reason": "Only his son Onofre tells it, and he took back all he had said before he died."
+  },
+  {
+   "claim": "H-1fe650c29efd",
+   "passage": "T-4fa914e53b8e",
+   "relation": "supports",
+   "reason": "His widow tells it."
+  },
+  {
+   "claim": "H-2f555f93ed31",
+   "passage": "T-c7e28339a5a4",
+   "relation": "supports",
+   "reason": "Melchor José Forteza hopes to see his wife through him."
+  },
+  {
+   "claim": "H-371dfe254771",
+   "passage": "T-8d5af13faca5",
+   "relation": "supports",
+   "reason": "Only his son Onofre tells it, and he took back all he had said before he died."
+  },
+  {
+   "claim": "H-3de0e06ef0f5",
+   "passage": "T-8d5af13faca5",
+   "relation": "supports",
+   "reason": "Only his son Onofre tells it, and he took back all he had said before he died."
+  },
+  {
+   "claim": "H-40246b6bab9b",
+   "passage": "T-8d5af13faca5",
+   "relation": "supports",
+   "reason": "Only his son Onofre tells it, and he took back all he had said before he died."
+  },
+  {
+   "claim": "H-5bf83f19261e",
+   "passage": "T-8d5af13faca5",
+   "relation": "supports",
+   "reason": "Only his son Onofre tells it, and he took back all he had said before he died."
+  },
+  {
+   "claim": "H-6acf8a0e06e0",
+   "passage": "T-4a76b1e27761",
+   "relation": "supports",
+   "reason": "Only his son Onofre tells it, and he took back all he had said before he died."
+  },
+  {
+   "claim": "H-6ba92d14c1ee",
+   "passage": "T-8d5af13faca5",
+   "relation": "supports",
+   "reason": "Only his son Onofre tells it, and he took back all he had said before he died."
+  },
+  {
+   "claim": "H-7e65273b2532",
+   "passage": "T-8d5af13faca5",
+   "relation": "supports",
+   "reason": "Only his son Onofre tells it, and he took back all he had said before he died."
+  },
+  {
+   "claim": "H-7e7d6eb674e8",
+   "passage": "T-1f6ccaa60500",
+   "relation": "supports",
+   "reason": "Beatriz Cortés says it of Juanot Nicolás Martí."
+  },
+  {
+   "claim": "H-800aabeb0e06",
+   "passage": "T-1137472f6964",
+   "relation": "supports",
+   "reason": "Onofre Cortés says it of a woman who had been reconciled. That she is Ana Cortés is our own conclusion."
+  },
+  {
+   "claim": "H-9718b1903642",
+   "passage": "T-4a76b1e27761",
+   "relation": "supports",
+   "reason": "Only his son Onofre tells it, and he took back all he had said before he died."
+  },
+  {
+   "claim": "H-99666f2478b8",
+   "passage": "m_pap",
+   "relation": "supports",
+   "reason": "Only his son Onofre tells it, and he took back all he had said before he died."
+  },
+  {
+   "claim": "H-9a2b7c815701",
+   "passage": "T-4fa914e53b8e",
+   "relation": "supports",
+   "reason": "His widow tells it."
+  },
+  {
+   "claim": "H-9f4178b7b397",
+   "passage": "T-8d5af13faca5",
+   "relation": "supports",
+   "reason": "Only his son Onofre tells it, and he took back all he had said before he died."
+  },
+  {
+   "claim": "H-a9d4e411c44d",
+   "passage": "m_viv",
+   "relation": "supports",
+   "reason": "A woman of the house tells it, and she is not named in the copy."
+  },
+  {
+   "claim": "H-b3ab3191e6fe",
+   "passage": "m_mue",
+   "relation": "supports",
+   "reason": "His daughter Beatriz says yes to a question that the tribunal had already written down."
+  },
+  {
+   "claim": "H-c169da30d055",
+   "passage": "T-8d5af13faca5",
+   "relation": "supports",
+   "reason": "Only his son Onofre tells it, and he took back all he had said before he died."
+  },
+  {
+   "claim": "H-c9ad5307acd8",
+   "passage": "m_viv",
+   "relation": "supports",
+   "reason": "A woman of the house tells it, and she is not named in the copy."
+  },
+  {
+   "claim": "H-572d6ec7dd49",
+   "passage": "T-bc4f91d2f4c0",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-823b86b21c4e",
+   "passage": "T-e94113dc054f",
+   "relation": "supports",
+   "reason": "Teresa Cortés says it. Three others contradict her, and say that she listened."
+  },
+  {
+   "claim": "H-8594292f354a",
+   "passage": "T-e94113dc054f",
+   "relation": "supports",
+   "reason": "Teresa Cortés says it. Three others contradict her, and say that she listened."
+  },
+  {
+   "claim": "H-886ca2665655",
+   "passage": "T-e94113dc054f",
+   "relation": "supports",
+   "reason": "Teresa Cortés says it. Three others contradict her, and say that she listened."
+  },
+  {
+   "claim": "H-9332b77024bb",
+   "passage": "T-c8b080f027a4",
+   "relation": "supports",
+   "reason": "Teresa Cortés says it."
+  },
+  {
+   "claim": "H-9eff176f1e04",
+   "passage": "T-74e1f75853f2",
+   "relation": "supports",
+   "reason": "Teresa Cortés says it."
+  },
+  {
+   "claim": "H-c425f5ae7bb8",
+   "passage": "T-57dc176e6a05",
+   "relation": "supports",
+   "reason": "This is the vote of Mallorca. Madrid took away the torture and left the rest."
+  },
+  {
+   "claim": "H-eebcb6cb280e",
+   "passage": "T-bc4f91d2f4c0",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-043bdb34c5d7",
+   "passage": "T-222e4aa4bf4a",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-095fa3cd130c",
+   "passage": "T-06d478a93407",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-09690f9268aa",
+   "passage": "T-222e4aa4bf4a",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-450c6e655fb1",
+   "passage": "T-222e4aa4bf4a",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-482cc653d2e4",
+   "passage": "T-b0ec0e3d79a8",
+   "relation": "supports",
+   "reason": "Francisco Forteza de Valentí says it."
+  },
+  {
+   "claim": "H-5d95d320c027",
+   "passage": "T-c1f3d51b32fa",
+   "relation": "supports",
+   "reason": "The garden, the plain and the two gates are of Palma. Jaime Cortés says it."
+  },
+  {
+   "claim": "H-6118cfc6218d",
+   "passage": "T-222e4aa4bf4a",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-639f4cfd8e96",
+   "passage": "T-222e4aa4bf4a",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-65cd5d334994",
+   "passage": "T-222e4aa4bf4a",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-672cbc475c14",
+   "passage": "T-c312e5920884",
+   "relation": "supports",
+   "reason": "It is the street of the silversmiths, in Palma."
+  },
+  {
+   "claim": "H-6bf96542f34d",
+   "passage": "T-222e4aa4bf4a",
+   "relation": "supports",
+   "reason": "The paper gives the charge."
+  },
+  {
+   "claim": "H-6fe0dd0dbffd",
+   "passage": "T-222e4aa4bf4a",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-77c2325654f4",
+   "passage": "T-222e4aa4bf4a",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-83b1857b9efb",
+   "passage": "f_fer",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-8a92c2f39744",
+   "passage": "T-222e4aa4bf4a",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-b6fad54d740c",
+   "passage": "T-222e4aa4bf4a",
+   "relation": "supports",
+   "reason": "The paper gives the charge."
+  },
+  {
+   "claim": "H-c44cba06f613",
+   "passage": "f_xot",
+   "relation": "supports",
+   "reason": "A witness says it. The name of the woman stands in a note in the margin."
+  },
+  {
+   "claim": "H-df4d0d8ce18a",
+   "passage": "f_fer",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-ea4fdb16cf6d",
+   "passage": "T-222e4aa4bf4a",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-f4e253df4e45",
+   "passage": "T-b0ec0e3d79a8",
+   "relation": "supports",
+   "reason": "Francisco Forteza de Valentí says it."
+  },
+  {
+   "claim": "H-f724ca6c949f",
+   "passage": "T-222e4aa4bf4a",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-f7be924dc55d",
+   "passage": "T-b0ec0e3d79a8",
+   "relation": "supports",
+   "reason": "Francisco Forteza de Valentí says it."
+  }
+ ]
+}

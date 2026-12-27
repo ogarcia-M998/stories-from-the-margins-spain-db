@@ -1,0 +1,683 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-77",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-77/report.md"
+ ],
+ "notes": "Joins claims already in the database to the words of two files of the Inquisition of Mallorca: the trials sewn together in Inquisición 1714, Exp.11 (1669-1694), and the trial in absence of Gabriel Cortés, Morrut (1704-1720). No person, event or claim is new. See report.md.",
+ "sources": {
+  "l": {
+   "id": "F-7a0ad4b684e6",
+   "shelfmark": "AHN, Inquisición, 1714, Exp.11",
+   "type": "case_file",
+   "date": "1669..1694",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3561830",
+   "method": "image"
+  },
+  "k": {
+   "id": "F-d056d593011e",
+   "shelfmark": "AHN, Inquisición, 1707, Exp.13",
+   "title": "Proceso de Gabriel Cortés, Morrut",
+   "type": "case_file",
+   "date": "1711..1720",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3563685",
+   "method": "image"
+  }
+ },
+ "passages": [
+  {
+   "key": "l_lin",
+   "source": "l",
+   "page": "images 114-117",
+   "text": "viniendo de fuera de casa el dho Raphael de noche daua una linterna, que trahia encendida a una niña hija suya y dezia: anda, buscale, y la niña andaua un poco, como quien buscaua, y boluiendo, la preguntaua su Padre: hasle hallado? y ella respondia, si, o, no, y ellos se reian",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "l_ent",
+   "source": "l",
+   "page": "images 467-468",
+   "text": "A los diez y ocho de Mayo, 1672. fue enterrada, con el habito del P. S(an) Fran(cis)co, en el entierro de los Torongines, delante de la passion, la S(eño)ra Eleonor Torongi y Marti, muger del S(eñor) Bart(ho)l(om)e Torongi Botiguero […] a los Pobres de la Calle, diez libras",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "l_taf",
+   "source": "l",
+   "page": "images 471-476",
+   "text": "sedas para trabaxarle tafetanes",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "l_xue",
+   "source": "l",
+   "page": "images 297-310",
+   "text": "en particular con las de la calle del sayell […] todos los susodichos han sido y son de los de la Calle del sayell que comunmente llaman Xuetas Christianos nuebos descendientes de combersos de Judios",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "l_cam",
+   "source": "l",
+   "page": "images 44-46",
+   "text": "uino dha Leonor a cassa de la Confesante y persuadio a dho Raphael Augustin Pomar su hijo a que no se fuese con muchos lloros, y muestras de sentimiento de que la dejase […] vino a su casa dha Leonor Valls su suegra, y persuadió a la Confesante, y a dho su marido a que no se fuesen con grandes muestras de sentimiento […] la dio la Confesante dos camisas y unas basquiñas de sarreta [?] negra, y dho su marido la dio otras ropas de que no se acuerda con lo qual se despidio dha Leonor",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "k_pin",
+   "source": "k",
+   "page": "image 106",
+   "text": "dejó al cuydado, y disposicion de d(ic)ho Cortes el que ajustasse la Compra con un assistente del Comissario Ingles, y con efecto d(ic)ho Gabriel Cortes, hizo el concierto, y se concluyo la compra por su medio en cantidad de mil ciento, y cinquenta pesos",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "k_cua",
+   "source": "k",
+   "page": "image 106",
+   "text": "a la Quarta parte, que deseava por precio de quatrocientos pesos, los que le entregó [...] dicho Cortes de su dinero",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "k_cab",
+   "source": "k",
+   "page": "image 108",
+   "text": "en Cabeza del mismo Juan Phelipe Pomar, y que seria lo mismo, que si la hiciesse en cabeza, y á favor de d(ic)ho Gabriel Cortes, porque ellos dos hacian un mesmo negocio",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "k_lev",
+   "source": "k",
+   "page": "image 37",
+   "text": "y de ahi a Levante",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-05540737951b",
+   "passage": "T-a6593cedff88",
+   "relation": "supports",
+   "reason": "The copy hides the name of the witness. Our notes identify him as her widower."
+  },
+  {
+   "claim": "H-154d606644e0",
+   "passage": "T-55842db9a7b7",
+   "relation": "supports",
+   "reason": "Her son Rafael Salvador says it in her defence."
+  },
+  {
+   "claim": "H-1a0af3399d1c",
+   "passage": "T-f033a9db15ca",
+   "relation": "supports",
+   "reason": "Juan Berdica says it."
+  },
+  {
+   "claim": "H-2677dab6bbfb",
+   "passage": "T-73fb019fc0c1",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-32370d2e7aa3",
+   "passage": "T-e047d5911dfc",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-324d6dc3b043",
+   "passage": "l_cam",
+   "relation": "supports",
+   "reason": "Catalina Bonnín, the daughter-in-law, says it."
+  },
+  {
+   "claim": "H-385b35e1686c",
+   "passage": "l_ent",
+   "relation": "supports",
+   "reason": "The friar copies the bequests from her will."
+  },
+  {
+   "claim": "H-3cd277909341",
+   "passage": "T-5abce0751973",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-41f4227c83e3",
+   "passage": "l_cam",
+   "relation": "supports",
+   "reason": "Catalina Bonnín, the daughter-in-law, says it."
+  },
+  {
+   "claim": "H-4c8520e8316f",
+   "passage": "T-e047d5911dfc",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-4f464451ae23",
+   "passage": "T-45e83d1d28fb",
+   "relation": "supports",
+   "reason": "The maid from Artà says it."
+  },
+  {
+   "claim": "H-508fce9ad11e",
+   "passage": "T-f61aa36a41a5",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-593e6c90449d",
+   "passage": "T-1bbb250a2391",
+   "relation": "supports",
+   "reason": "The weaver Francisco Fuster says it."
+  },
+  {
+   "claim": "H-600a16881074",
+   "passage": "l_xue",
+   "relation": "supports",
+   "reason": "She says it of her whole family."
+  },
+  {
+   "claim": "H-61b7ab4f4936",
+   "passage": "l_taf",
+   "relation": "supports",
+   "reason": "The weaver Miguel Piña says it."
+  },
+  {
+   "claim": "H-63b9de5165f8",
+   "passage": "T-a6593cedff88",
+   "relation": "supports",
+   "reason": "The copy hides the name of the witness. Our notes identify him as her widower."
+  },
+  {
+   "claim": "H-658b8bccbe42",
+   "passage": "l_lin",
+   "relation": "supports",
+   "reason": "The maid from Artà says it. She did not know what it meant."
+  },
+  {
+   "claim": "H-6e3616bba60c",
+   "passage": "l_ent",
+   "relation": "supports",
+   "reason": "The paper gives the day of the burial, 18 May 1672, and not the day of the death."
+  },
+  {
+   "claim": "H-6f7564207995",
+   "passage": "T-73fb019fc0c1",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-70bfc130a143",
+   "passage": "T-f033a9db15ca",
+   "relation": "supports",
+   "reason": "Juan Berdica says it."
+  },
+  {
+   "claim": "H-7e441056c8a8",
+   "passage": "T-f033a9db15ca",
+   "relation": "supports",
+   "reason": "Juan Berdica says it."
+  },
+  {
+   "claim": "H-7e47670326a6",
+   "passage": "l_cam",
+   "relation": "supports",
+   "reason": "Catalina Bonnín, the daughter-in-law, says it."
+  },
+  {
+   "claim": "H-88869d78e708",
+   "passage": "T-45e83d1d28fb",
+   "relation": "supports",
+   "reason": "The maid from Artà says it."
+  },
+  {
+   "claim": "H-8a0508a33f58",
+   "passage": "T-1eedf7a32845",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-8be1f6a1df6c",
+   "passage": "l_lin",
+   "relation": "supports",
+   "reason": "The maid from Artà says it. She did not know what it meant."
+  },
+  {
+   "claim": "H-8c4b32552706",
+   "passage": "T-a557aa89e40c",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-8d0307489424",
+   "passage": "T-a557aa89e40c",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-91b552a57791",
+   "passage": "l_lin",
+   "relation": "supports",
+   "reason": "The maid from Artà says it. She did not know what it meant."
+  },
+  {
+   "claim": "H-958a6a7be7c0",
+   "passage": "T-55842db9a7b7",
+   "relation": "supports",
+   "reason": "Her son Rafael Salvador says it in her defence."
+  },
+  {
+   "claim": "H-b390a78e2260",
+   "passage": "T-a557aa89e40c",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-c0051182fdc2",
+   "passage": "T-08b9c54314e1",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-c52f1a4a75d0",
+   "passage": "l_lin",
+   "relation": "supports",
+   "reason": "The maid from Artà says it. She did not know what it meant."
+  },
+  {
+   "claim": "H-c91fd2e4b1e0",
+   "passage": "T-1eedf7a32845",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-d3540c42c397",
+   "passage": "T-546bd5ee05e4",
+   "relation": "supports",
+   "reason": "He says it himself."
+  },
+  {
+   "claim": "H-d48dadfcf749",
+   "passage": "l_ent",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-d521a2a57859",
+   "passage": "T-274fb06feeae",
+   "relation": "supports",
+   "reason": "The maid from Artà says it."
+  },
+  {
+   "claim": "H-d72dcfe4bb9c",
+   "passage": "T-a34f3c9e0260",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-d9395817eee7",
+   "passage": "T-f033a9db15ca",
+   "relation": "supports",
+   "reason": "Juan Berdica says it."
+  },
+  {
+   "claim": "H-ddacc400e21c",
+   "passage": "T-188b0c2095a9",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-edbbbd699ace",
+   "passage": "T-25c43586710f",
+   "relation": "supports",
+   "reason": "Isabel Valls says it of herself."
+  },
+  {
+   "claim": "H-edc6f990937e",
+   "passage": "T-57b22ffc819e",
+   "relation": "supports",
+   "reason": "The paper tells the part that they had in it."
+  },
+  {
+   "claim": "H-ef05ae75ab55",
+   "passage": "T-7f963f38b329",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-f59569b676c4",
+   "passage": "T-73fb019fc0c1",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-f6be4baf8eb2",
+   "passage": "l_cam",
+   "relation": "supports",
+   "reason": "Catalina Bonnín, the daughter-in-law, says it."
+  },
+  {
+   "claim": "H-fd9afe18d2cf",
+   "passage": "l_ent",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-000d13f2d167",
+   "passage": "k_lev",
+   "relation": "supports",
+   "reason": "Judah Cohen writes it from Algiers."
+  },
+  {
+   "claim": "H-02d14c7de335",
+   "passage": "T-a0041be06de6",
+   "relation": "supports",
+   "reason": "Agustín José Cortés says it."
+  },
+  {
+   "claim": "H-04d653217eb4",
+   "passage": "T-625ec1673235",
+   "relation": "supports",
+   "reason": "Rafael Juan Fuster says it."
+  },
+  {
+   "claim": "H-0c82710b164c",
+   "passage": "T-625ec1673235",
+   "relation": "supports",
+   "reason": "Rafael Juan Fuster says it."
+  },
+  {
+   "claim": "H-1377753534a9",
+   "passage": "k_cab",
+   "relation": "supports",
+   "reason": "The skipper Pedro Carbonell says it."
+  },
+  {
+   "claim": "H-1d82679bec11",
+   "passage": "T-e575aa1d935f",
+   "relation": "supports",
+   "reason": "The sailor Andrés Planells says it, who was suing for his money."
+  },
+  {
+   "claim": "H-242f6bb27c11",
+   "passage": "T-651458e3523e",
+   "relation": "supports",
+   "reason": "Lorenzo Mas, who carried the message, says it."
+  },
+  {
+   "claim": "H-29be772a7354",
+   "passage": "T-927c36e84dca",
+   "relation": "supports",
+   "reason": "Agustín José Cortés says it."
+  },
+  {
+   "claim": "H-3325ef70e519",
+   "passage": "T-a0041be06de6",
+   "relation": "supports",
+   "reason": "Agustín José Cortés says it."
+  },
+  {
+   "claim": "H-39ecf4aa6323",
+   "passage": "T-10d460d2ca4c",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-3a72ca868fe4",
+   "passage": "T-927c36e84dca",
+   "relation": "supports",
+   "reason": "Agustín José Cortés says it."
+  },
+  {
+   "claim": "H-42cae03e95ab",
+   "passage": "T-bfded04524e3",
+   "relation": "supports",
+   "reason": "Agustín José Cortés says it."
+  },
+  {
+   "claim": "H-525ca5e13604",
+   "passage": "T-651458e3523e",
+   "relation": "supports",
+   "reason": "Lorenzo Mas, who carried the message, says it."
+  },
+  {
+   "claim": "H-5295832aad19",
+   "passage": "k_cua",
+   "relation": "supports",
+   "reason": "The skipper Pedro Carbonell says it."
+  },
+  {
+   "claim": "H-530f77f96ebf",
+   "passage": "T-05b4bd90d1be",
+   "relation": "supports",
+   "reason": "Friar Juan Roca writes what Gabriel Cortés told him."
+  },
+  {
+   "claim": "H-589186de1c78",
+   "passage": "T-05b4bd90d1be",
+   "relation": "supports",
+   "reason": "Friar Juan Roca writes what Gabriel Cortés told him."
+  },
+  {
+   "claim": "H-653c6a81a9d9",
+   "passage": "T-23ac023e213b",
+   "relation": "supports",
+   "reason": "The skipper Pedro Carbonell says it."
+  },
+  {
+   "claim": "H-7237530ea6f4",
+   "passage": "T-d9e206f817c3",
+   "relation": "supports",
+   "reason": "Pomar says it."
+  },
+  {
+   "claim": "H-728e9f0b1ec0",
+   "passage": "T-7f64452fb6e4",
+   "relation": "supports",
+   "reason": "Fuster says it. He knows only by hearsay that they are brothers-in-law."
+  },
+  {
+   "claim": "H-72935885f40c",
+   "passage": "T-2a109581db40",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-7405974d18a2",
+   "passage": "T-734c12cf9464",
+   "relation": "supports",
+   "reason": "Lorenzo Mas says it of himself."
+  },
+  {
+   "claim": "H-77db345ed4d7",
+   "passage": "T-8f354be8c677",
+   "relation": "supports",
+   "reason": "Judah Cohen writes it from Algiers."
+  },
+  {
+   "claim": "H-7b64ebeba742",
+   "passage": "T-8f354be8c677",
+   "relation": "supports",
+   "reason": "Judah Cohen writes it from Algiers."
+  },
+  {
+   "claim": "H-7d1f9f881b0e",
+   "passage": "T-2a109581db40",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-7ec8ca58b85b",
+   "passage": "T-651458e3523e",
+   "relation": "supports",
+   "reason": "Lorenzo Mas, who carried the message, says it."
+  },
+  {
+   "claim": "H-7f913e9015f8",
+   "passage": "T-23ac023e213b",
+   "relation": "supports",
+   "reason": "The skipper Pedro Carbonell says it."
+  },
+  {
+   "claim": "H-81de9894922a",
+   "passage": "k_cab",
+   "relation": "supports",
+   "reason": "The skipper Pedro Carbonell says it."
+  },
+  {
+   "claim": "H-8bb359ca0b21",
+   "passage": "T-42491a112220",
+   "relation": "supports",
+   "reason": "Violante Aguiló says it, as the sailor Planells repeats."
+  },
+  {
+   "claim": "H-8bd3bcf39f68",
+   "passage": "k_pin",
+   "relation": "supports",
+   "reason": "The skipper Pedro Carbonell says it."
+  },
+  {
+   "claim": "H-8e1d1df9fba1",
+   "passage": "T-05b4bd90d1be",
+   "relation": "supports",
+   "reason": "Friar Juan Roca writes what Gabriel Cortés told him."
+  },
+  {
+   "claim": "H-919140737bae",
+   "passage": "T-8f354be8c677",
+   "relation": "supports",
+   "reason": "Judah Cohen writes it from Algiers."
+  },
+  {
+   "claim": "H-993bc7b5f5bb",
+   "passage": "T-625ec1673235",
+   "relation": "supports",
+   "reason": "Rafael Juan Fuster says it."
+  },
+  {
+   "claim": "H-a82839718df2",
+   "passage": "T-8f354be8c677",
+   "relation": "supports",
+   "reason": "Judah Cohen writes it from Algiers."
+  },
+  {
+   "claim": "H-a8f025e3f343",
+   "passage": "T-e575aa1d935f",
+   "relation": "supports",
+   "reason": "The sailor Andrés Planells says it, who was suing for his money."
+  },
+  {
+   "claim": "H-a9fc4bf1b5fa",
+   "passage": "T-23ac023e213b",
+   "relation": "supports",
+   "reason": "The skipper Pedro Carbonell says it."
+  },
+  {
+   "claim": "H-b39f3771b1af",
+   "passage": "T-d9e206f817c3",
+   "relation": "supports",
+   "reason": "Pomar says it."
+  },
+  {
+   "claim": "H-c5436f9fb47a",
+   "passage": "T-23ac023e213b",
+   "relation": "supports",
+   "reason": "The skipper Pedro Carbonell says it."
+  },
+  {
+   "claim": "H-cb3631cf7d2f",
+   "passage": "T-23ac023e213b",
+   "relation": "supports",
+   "reason": "The skipper Pedro Carbonell says it."
+  },
+  {
+   "claim": "H-ce542c814cdb",
+   "passage": "T-927c36e84dca",
+   "relation": "supports",
+   "reason": "Agustín José Cortés says it."
+  },
+  {
+   "claim": "H-d3a9c4fc0f50",
+   "passage": "T-e575aa1d935f",
+   "relation": "supports",
+   "reason": "The sailor Andrés Planells says it, who was suing for his money."
+  },
+  {
+   "claim": "H-d7fd488d627f",
+   "passage": "T-d9e206f817c3",
+   "relation": "supports",
+   "reason": "Pomar says it."
+  },
+  {
+   "claim": "H-de0615764742",
+   "passage": "T-734c12cf9464",
+   "relation": "supports",
+   "reason": "Lorenzo Mas says it of himself."
+  },
+  {
+   "claim": "H-e860d5a8f700",
+   "passage": "T-23ac023e213b",
+   "relation": "supports",
+   "reason": "The skipper Pedro Carbonell says it."
+  },
+  {
+   "claim": "H-fd427ce59c21",
+   "passage": "T-9af8626a0965",
+   "relation": "supports",
+   "reason": "He says it of himself."
+  },
+  {
+   "claim": "H-fd91f281dd66",
+   "passage": "T-6445882dd3bc",
+   "relation": "supports",
+   "reason": "The skipper Pedro Carbonell says it."
+  }
+ ]
+}
