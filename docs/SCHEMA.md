@@ -41,6 +41,8 @@ A passage is never edited or deleted. Its identifier depends on its letters, and
 
 That a passage is linked to a claim does not mean that it proves it. `passage_links.relation` is `supports` only when a reader has judged so, or when the very words of the claim stand in the passage. The rest are `not_judged`.
 
+`names_person` tells whether the quoted words name the person of the claim, only the rest of the passage does, or neither. A claim can be true with `not_named`: a list or a heading says elsewhere who it is. But the words alone do not show it, so say so when you quote them. A program works it out, and an odd spelling can escape it. When a reader finds that some words do not say what the claim says, that link becomes `not_judged` with the reason, and prevails over the rule.
+
 Two limits. Nearly all readings from images were made by an AI model, not by a palaeographer, and `reader` says so. And the test proves that we copied our reports faithfully, not that the first reading was right: for that, go back to the image.
 
 The folder `generated/evidence/` holds the first two layers alone.

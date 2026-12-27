@@ -2,7 +2,7 @@
 
 *Written by `tools/diagram.py` from the definition of the tables. Do not edit by hand.* [En español](DIAGRAM.es.md).
 
-It has 91 tables, 1191 fields and 276 joins. 80 of the tables are published in [`data/`](../data/README.md). The other 11 belong to the working files: they are described here so that anybody can see how the database is made, but their rows are not published.
+It has 91 tables, 1192 fields and 276 joins. 80 of the tables are published in [`data/`](../data/README.md). The other 11 belong to the working files: they are described here so that anybody can see how the database is made, but their rows are not published.
 
 What each field means is in the [data dictionary](data-dictionary.md), and why the database is built this way in [SCHEMA.md](SCHEMA.md). If a field was added after the last release, it is drawn here already and its data come with the next one.
 
@@ -239,6 +239,7 @@ erDiagram
     text words
     text words_en
     text page
+    text names_person
     text decided_by "not published, required"
     text reason "not published"
   }

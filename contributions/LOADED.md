@@ -351,3 +351,11 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [transcription-links-21](transcription-links-21/report.md) | 6.0.61 | The shepherds' brotherhood of Mota del Marqués, the register 3974 of the Crown of Aragon, and other pages already copied |
 | [dichos-oficios-ambulantes-01](dichos-oficios-ambulantes-01/report.md) | 6.0.61 | What is said of quinquilleros, pedlars, coppersmiths, saludadores, tanners and illegitimate children: eight laws (1562-1784) and two books (1896 and 1898) |
 | [literatura-quinquilleros-01](literatura-quinquilleros-01/report.md) | 6.0.61 | "Tomás el quinquillero", a play of 1865 |
+| [transcription-links-22](transcription-links-22/report.md) | 6.0.62 | Trades, ages, homes and family ties: words that were already copied, joined to their claims |
+| [transcription-links-23](transcription-links-23/report.md) | 6.0.62 | Transcription links 23: the pages of the catalogues, copied |
+| [transcription-links-24](transcription-links-24/report.md) | 6.0.62 | Transcription links 24: lists under one heading, and names in their old spelling |
+| [transcription-links-25](transcription-links-25/report.md) | 6.0.62 | Transcription links 25: the catalogue pages of documents read on their images |
+| [citas-debiles-01](citas-debiles-01/report.md) | 6.0.62 | Quotations that said less than the claim beside them, and a page of 1769 read again |
+| [transcription-links-26](transcription-links-26/report.md) | 6.0.62 | Transcription links 26: notices of the Gaceta de Madrid |
+| [transcription-links-27](transcription-links-27/report.md) | 6.0.62 | Transcription links 27: the prison lists of 1820 and 1821, with their headings |
+| [transcription-links-28](transcription-links-28/report.md) | 6.0.62 | Transcription links 28: words that nobody had judged |

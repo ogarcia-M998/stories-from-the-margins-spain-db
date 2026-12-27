@@ -133,6 +133,14 @@ def a_joined_life_moves_nothing():
     dec(L,dict(id='n',type='not_same',ids=[A,C_],reason='dos personas')); assert build(ok=False).returncode
     dec(L,dict(id='x',type='cancel',cancels='j')); build(); b=dump(); assert {t for t in a if a[t]!=b[t]}<={'ledger'},[t for t in a if a[t]!=b[t]]
 @test
+def the_words_tell_whether_they_name_the_person():
+    import support as SU
+    f=lambda w,t='Inés Prova, esclava, dijo que venía huyendo de su amo':SU.names_whom(w,t,['Inés Prova'])
+    assert [f('Inés Prova'),f('venía huyendo de su amo'),f('huyendo','venía huyendo')]==['in_words','in_passage','not_named']
+    reset(); build(); L=q("select l.claim_id,l.passage_id,l.decided_by from passage_links l join claims c on c.id=l.claim_id where c.predicate='testimony' and l.relation='supports'"); assert L and L[0][2]=='rule',L
+    batch('weak',links=[dict(claim=L[0][0],passage=L[0][1],relation='not_judged',reason='the words do not say it')]); build('--incorporate')
+    assert q('select relation,decided_by from passage_links where claim_id=? and passage_id=?',*L[0][:2])==[('not_judged','reader')],'a reader prevails over the rule'
+@test
 def a_name_stands_beside_the_persons_own_words():
     reset(); build()
     again(lambda d:d['claims'].extend([c('ines','group','COM.GITANO',key='n1',speaker='judge',stance='affirms',term_unconfirmed='gitana'),c('ines','group','COM.GITANO',key='n2',speaker='scholar',stance='affirms',term_unconfirmed='gitana'),c('ines','called','la fugada',key='n3',speaker='judge',term_unconfirmed='la fugada',src='s2')])); build()

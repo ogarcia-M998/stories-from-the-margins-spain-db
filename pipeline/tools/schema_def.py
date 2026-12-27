@@ -525,6 +525,7 @@ relation T! #relation | Supports or contradicts
 words T | The part of the passage that matters here
 words_en T | English translation of that part, ours
 page T | Page as cited with the claim
+names_person T #names_person | Whether those words name the person the claim is about: in_words, in_passage (they do not, but the rest of the passage does) or not_named (the name stands elsewhere in the document, or only in our report). Worked out by a program from the names we know, so an odd spelling can pass for not_named. Empty if the claim is not about a person. It is no judgement on the claim
 decided_by T! #decided_how | rule: a program matched the quotation of the claim; reader: somebody made the link
 reason T | Why, if a reader made it
 @unverified_quotes | Text that a batch offered as a quotation and that could not be confirmed as the words of a source. Not evidence until a reader confirms it. | 

@@ -1,0 +1,386 @@
+{
+ "schema": 3,
+ "batch": "lecturas-corregidas-01",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "claude",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "lecturas-corregidas-01/report.md"
+ ],
+ "sources": {
+  "s1": {
+   "id": "F-6eae45f0d2d2",
+   "shelfmark": "AHN, Inquisición, 1724, Exp.2",
+   "type": "case_file",
+   "method": "image",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7249329"
+  },
+  "s2": {
+   "id": "F-02715b1a30ee",
+   "shelfmark": "AHN, Inquisición, 1710, Exp.12",
+   "type": "case_file",
+   "method": "image",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3566213"
+  },
+  "s3": {
+   "id": "F-22136ea8d707",
+   "shelfmark": "AHN, Inquisición, 196, Exp.5",
+   "type": "case_file",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "abadja": {
+   "name": "Abadja",
+   "sex": "female",
+   "level": "background",
+   "summary_es": "Viuda musulmana de Argel que compró a Catalina Benaula hacia 1555 y se la llevó a Tremecén. A los dos años la vendió al renegado Assan."
+  },
+  "mahamet": {
+   "name": "Mahamet",
+   "spellings": [
+    "Mahamet bocqueta"
+   ],
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Alcaide de Tremecén a quien Assan regaló a Catalina Benaula y a su hija antes de huir. A los cinco meses se las llevó a Argel. La amenazó con quemarla y al fin la dejó rescatar. Su apellido se lee con duda: «bocqueta»."
+  }
+ },
+ "claims": [
+  {
+   "key": "oficio_marido",
+   "source": "s1",
+   "method": "image",
+   "subject": "P-bf9a7ccccde3",
+   "predicate": "occupation",
+   "value": "aserrador",
+   "date": "1569-07-04",
+   "page": "img 576",
+   "speaker": "witness",
+   "modality": "alleged",
+   "quote": "muntaner serredor de la p(rese)nt ciutat de Mallorca",
+   "speaker_id": "P-3a308c155d95",
+   "term": "serredor"
+  },
+  {
+   "key": "duena_abadja",
+   "source": "s1",
+   "method": "image",
+   "subject": "abadja",
+   "predicate": "master_of",
+   "object": "P-3a308c155d95",
+   "date": "1555~..1557~",
+   "page": "img 576-577",
+   "speaker": "witness",
+   "modality": "alleged",
+   "quote": "anomenada Abadja la qual me n aporta a tremicen a hon al cap de dos anys apres ella m vene a hun renegat Italia lo qual havia no(m) Assen lo qual me tengue Cativa tres anys E mig",
+   "note": "Los años son cuenta nuestra: catorce antes de julio de 1569, dos con la viuda y tres y medio con Assan.",
+   "date_kind": "duration",
+   "speaker_id": "P-3a308c155d95"
+  },
+  {
+   "key": "dueno_assan",
+   "source": "s1",
+   "method": "image",
+   "subject": "P-851d8da18b5b",
+   "predicate": "master_of",
+   "object": "P-3a308c155d95",
+   "date": "1557~..1561~",
+   "page": "img 577",
+   "speaker": "witness",
+   "modality": "alleged",
+   "quote": "anomenada Abadja la qual me n aporta a tremicen a hon al cap de dos anys apres ella m vene a hun renegat Italia lo qual havia no(m) Assen lo qual me tengue Cativa tres anys E mig",
+   "note": "Los años son cuenta nuestra: catorce antes de julio de 1569, dos con la viuda y tres y medio con Assan.",
+   "date_kind": "duration",
+   "speaker_id": "P-3a308c155d95"
+  },
+  {
+   "key": "dueno_mahamet",
+   "source": "s1",
+   "method": "image",
+   "subject": "mahamet",
+   "predicate": "master_of",
+   "object": "P-3a308c155d95",
+   "date": "1561~..1569-07",
+   "page": "img 577-579",
+   "speaker": "witness",
+   "modality": "alleged",
+   "quote": "me presenta al Alcayt Mahamet bocqueta[?] quj Era vengut per esser Alcayt de tremicen y apres de cinch mesos que m hague p(rese)ntade a dit Alcayt lo dit Alcayt tornant s en a Alger me n aporta tenint me per cativa sua ensemps ab la dita ma filla",
+   "note": "El principio es cuenta nuestra. En 1569 dice que hace siete años que se declaró renegada ante él.",
+   "date_kind": "duration",
+   "speaker_id": "P-3a308c155d95"
+  },
+  {
+   "key": "cautiva_1",
+   "source": "s1",
+   "method": "image",
+   "subject": "P-3a308c155d95",
+   "predicate": "condition",
+   "value": "cautiva de la viuda Abadja, en Argel y en Tremecén",
+   "date": "1555~..1557~",
+   "page": "img 576-577",
+   "speaker": "self",
+   "modality": "alleged",
+   "quote": "anomenada Abadja la qual me n aporta a tremicen a hon al cap de dos anys apres ella m vene a hun renegat Italia lo qual havia no(m) Assen lo qual me tengue Cativa tres anys E mig",
+   "date_kind": "duration",
+   "codes": [
+    "household.in_masters_house"
+   ]
+  },
+  {
+   "key": "cautiva_2",
+   "source": "s1",
+   "method": "image",
+   "subject": "P-3a308c155d95",
+   "predicate": "condition",
+   "value": "cautiva en casa de Assan, en Tremecén, tres años y medio",
+   "date": "1557~..1561~",
+   "page": "img 577",
+   "speaker": "self",
+   "modality": "alleged",
+   "quote": "anomenada Abadja la qual me n aporta a tremicen a hon al cap de dos anys apres ella m vene a hun renegat Italia lo qual havia no(m) Assen lo qual me tengue Cativa tres anys E mig",
+   "date_kind": "duration",
+   "codes": [
+    "household.in_masters_house"
+   ]
+  },
+  {
+   "key": "cautiva_3",
+   "source": "s1",
+   "method": "image",
+   "subject": "P-3a308c155d95",
+   "predicate": "condition",
+   "value": "cautiva del alcaide Mahamet, con su hija: cinco meses en Tremecén y después en Argel",
+   "date": "1561~..1569-07",
+   "page": "img 577-579",
+   "speaker": "self",
+   "modality": "alleged",
+   "quote": "me presenta al Alcayt Mahamet bocqueta[?] quj Era vengut per esser Alcayt de tremicen y apres de cinch mesos que m hague p(rese)ntade a dit Alcayt lo dit Alcayt tornant s en a Alger me n aporta tenint me per cativa sua ensemps ab la dita ma filla",
+   "date_kind": "duration",
+   "codes": [
+    "household.in_masters_house"
+   ]
+  },
+  {
+   "key": "vive_tremecen",
+   "source": "s1",
+   "method": "image",
+   "subject": "P-3a308c155d95",
+   "predicate": "resides_in",
+   "value": "Tremecén (Argelia)",
+   "place": "Tremecén (Argelia)",
+   "date": "1555~..1562~",
+   "page": "img 577",
+   "speaker": "self",
+   "modality": "alleged",
+   "quote": "anomenada Abadja la qual me n aporta a tremicen a hon al cap de dos anys apres ella m vene a hun renegat Italia lo qual havia no(m) Assen lo qual me tengue Cativa tres anys E mig",
+   "note": "Los años son cuenta nuestra: catorce antes de julio de 1569, dos con la viuda y tres y medio con Assan.",
+   "date_kind": "duration"
+  },
+  {
+   "key": "vive_argel",
+   "source": "s1",
+   "method": "image",
+   "subject": "P-3a308c155d95",
+   "predicate": "resides_in",
+   "value": "Argel (Argelia)",
+   "place": "Argel (Argelia)",
+   "date": "1562~..1569-07",
+   "page": "img 577-579",
+   "speaker": "self",
+   "modality": "alleged",
+   "quote": "me presenta al Alcayt Mahamet bocqueta[?] quj Era vengut per esser Alcayt de tremicen y apres de cinch mesos que m hague p(rese)ntade a dit Alcayt lo dit Alcayt tornant s en a Alger me n aporta tenint me per cativa sua ensemps ab la dita ma filla",
+   "note": "Los años son cuenta nuestra: catorce antes de julio de 1569, dos con la viuda y tres y medio con Assan.",
+   "date_kind": "duration"
+  },
+  {
+   "key": "mariam",
+   "source": "s1",
+   "method": "image",
+   "subject": "P-3a308c155d95",
+   "predicate": "other",
+   "value": "durante un año se hizo llamar Mariam en público, y en Argel hizo una cuaresma de ayuno",
+   "date": "1562~",
+   "page": "img 577",
+   "speaker": "self",
+   "modality": "alleged",
+   "quote": "stigui per tot Un Any apres com a mora hi m feye anomenar Mariam no(m) de mora publicame(n)t E en dit temps yo fiu Una quaresma de las que fan los moros En alger",
+   "note": "El año es cuenta nuestra: siete antes de 1569."
+  },
+  {
+   "key": "alaro_padres",
+   "source": "s1",
+   "method": "image",
+   "subject": "P-3a308c155d95",
+   "predicate": "other",
+   "value": "hija de Jordi Benaula, pelaire, ya muerto, y de Catalina Sampola, «de alaro». No está claro si Alaró se dice de los dos o solo de la madre",
+   "date": "1569-07-04",
+   "page": "img 576",
+   "speaker": "self",
+   "modality": "alleged",
+   "quote": "Catherina Banaule muller de Matheu muntaner serredor de la p(rese)nt ciutat de Mallorca residint de p(rese)nt en Vale(ncia) filla de Jordi benaule q(uonda)m parayre y de catharina sampola de alaro sa muller"
+  },
+  {
+   "key": "esta_abadja_arg",
+   "source": "s1",
+   "method": "image",
+   "subject": "abadja",
+   "predicate": "was_in",
+   "value": "Argel (Argelia)",
+   "place": "Argel (Argelia)",
+   "date": "1555~",
+   "page": "img 576-577",
+   "speaker": "witness",
+   "speaker_id": "P-3a308c155d95",
+   "modality": "alleged",
+   "quote": "En Alger yo fuy Venuda per cativa"
+  },
+  {
+   "key": "esta_abadja_tre",
+   "source": "s1",
+   "method": "image",
+   "subject": "abadja",
+   "predicate": "was_in",
+   "value": "Tremecén (Argelia)",
+   "place": "Tremecén (Argelia)",
+   "date": "1555~..1557~",
+   "page": "img 576-577",
+   "speaker": "witness",
+   "speaker_id": "P-3a308c155d95",
+   "modality": "alleged",
+   "quote": "anomenada Abadja la qual me n aporta a tremicen a hon al cap de dos anys apres ella m vene a hun renegat Italia lo qual havia no(m) Assen lo qual me tengue Cativa tres anys E mig",
+   "date_kind": "within"
+  },
+  {
+   "key": "esta_mahamet_tre",
+   "source": "s1",
+   "method": "image",
+   "subject": "mahamet",
+   "predicate": "was_in",
+   "value": "Tremecén (Argelia)",
+   "place": "Tremecén (Argelia)",
+   "date": "1561~..1562~",
+   "page": "img 576-577",
+   "speaker": "witness",
+   "speaker_id": "P-3a308c155d95",
+   "modality": "alleged",
+   "quote": "me presenta al Alcayt Mahamet bocqueta[?] quj Era vengut per esser Alcayt de tremicen y apres de cinch mesos que m hague p(rese)ntade a dit Alcayt lo dit Alcayt tornant s en a Alger me n aporta tenint me per cativa sua ensemps ab la dita ma filla",
+   "date_kind": "within"
+  },
+  {
+   "key": "esta_mahamet_arg",
+   "source": "s1",
+   "method": "image",
+   "subject": "mahamet",
+   "predicate": "was_in",
+   "value": "Argel (Argelia)",
+   "place": "Argel (Argelia)",
+   "date": "1562~",
+   "page": "img 576-577",
+   "speaker": "witness",
+   "speaker_id": "P-3a308c155d95",
+   "modality": "alleged",
+   "quote": "me presenta al Alcayt Mahamet bocqueta[?] quj Era vengut per esser Alcayt de tremicen y apres de cinch mesos que m hague p(rese)ntade a dit Alcayt lo dit Alcayt tornant s en a Alger me n aporta tenint me per cativa sua ensemps ab la dita ma filla"
+  }
+ ],
+ "corrections": [
+  {
+   "about": "H-081432dc571f",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "misreading",
+   "reason": "La capturó una galeota de Argel: «forem presos en dita sagetia per una [tachado: Sag] fusta de moros de alger». Assan no estuvo allí. La compró dos años después a la viuda Abadja."
+  },
+  {
+   "about": "H-afe6677235c6",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "misreading",
+   "reason": "El papel dice «serredor», aserrador, y no corredor."
+  },
+  {
+   "about": "H-11f55fdcba4a",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "Assan la tuvo tres años y medio, y no catorce. Queda en la clave dueno_assan."
+  },
+  {
+   "about": "H-b21902eb0346",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "Con Assan estuvo tres años y medio. Antes sirvió a la viuda Abadja y después al alcaide Mahamet. Queda en las claves cautiva_1, cautiva_2 y cautiva_3."
+  },
+  {
+   "about": "H-7dc9736db888",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "Vivió en Tremecén solo una parte de esos años. Mahamet se la llevó a Argel. Queda en las claves vive_tremecen y vive_argel."
+  },
+  {
+   "about": "H-645250fd7a06",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "La cuaresma fue «En alger», y no en Tremecén. Queda en la clave mariam."
+  },
+  {
+   "about": "H-db8442068f9b",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "«de alaro» se dice de sus padres, o solo de su madre. De ella no se dice dónde nació. Queda en la clave alaro_padres."
+  },
+  {
+   "about": "P-b629e6121742",
+   "what": "name",
+   "before": null,
+   "after": "Bertomo Benaule",
+   "cause": "omitted_context",
+   "reason": "El papel da su nombre: «a bert(om)o[?] benaule Germa meu y dos fills meus». La lectura de «bertomo» es dudosa."
+  },
+  {
+   "about": "P-3a308c155d95",
+   "what": "summary_es",
+   "before": "Mujer de Alaró, de 38 a 40 años en 1569, mujer de un corredor. Hacia 1555 la capturaron en el mar con dos hijos y un hermano y la vendieron en Berbería. Rescatada por su madre, compareció ante la Inquisición por haberse dicho musulmana.",
+   "after": "Hija de padres de Alaró, o solo de madre de allí, de 38 a 40 años en 1569, mujer de un aserrador («serredor») y no de un corredor. Hacia 1555 la capturó en el mar una galeota de Argel, con dos hijos y un hermano, y la vendieron en Berbería. Tuvo tres dueños: la viuda Abadja, el renegado Assan y el alcaide Mahamet. Rescatada por su madre, compareció ante la Inquisición por haberse dicho musulmana. Dijo que solo lo fingió, para que la dejaran libre con su hija.",
+   "cause": "misreading",
+   "reason": "Leído su caso entero en la imagen (img 576-581)."
+  },
+  {
+   "about": "E-56129ae27970",
+   "what": "description_es",
+   "before": "Iban en una saetía francesa. La venden a una viuda musulmana y después al renegado Assan, en Tremecén.",
+   "after": "Iban en una saetía francesa y los apresó una galeota («fusta») de moros de Argel. En Argel venden a Catalina a una viuda musulmana, Abadja, que se la lleva a Tremecén, y a los dos años al renegado Assan, en Tremecén.",
+   "cause": "omitted_context",
+   "reason": "El papel dice quién los apresó: «forem presos en dita sagetia per una [tachado: Sag] fusta de moros de alger»."
+  },
+  {
+   "about": "E-b8814c82cb85",
+   "what": "date",
+   "before": "1688-10",
+   "after": "1688-10-16",
+   "cause": "omitted_context",
+   "reason": "El auto y el examen llevan fecha: «En la Inqq(isicio)n de Mallorca á dies y seys dias del mes de octubre de mil y seyscientos y ochenta y ocho años»."
+  }
+ ],
+ "source_remarks": [
+  {
+   "source": "s3",
+   "kind": "note",
+   "value": "Los hermanos de Ángela Muñoz pueden ser menos de cinco",
+   "words": "Her(ma)nos desta = fran(cis)co luis m(art)in, diego, veatriz",
+   "reason": "No hay coma entre los tres primeros nombres. La base tiene a Francisco, Luis y Martín como tres hermanos. Podrían ser menos personas con nombres más largos. No se cambia nada."
+  }
+ ]
+}

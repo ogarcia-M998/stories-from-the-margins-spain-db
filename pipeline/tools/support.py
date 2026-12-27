@@ -29,6 +29,9 @@ NAMES={}
 def name_stems(g):   # the word of the name itself: gitano, esclavo, quincallero
     if g not in NAMES: x=V.GROUPS.get(g) or {}; NAMES[g]={y for y in stems(re.sub(r'\(.*?\)','',str(x.get('name_es')))) if len(y)>3}-{'perso','gente','oficio','llama','tenid'}
     return NAMES[g]
+def names_whom(words,text,names):   # do the words name the person, or only the rest of the passage?
+    N=set().union(set(),*(stems(x) for x in names if x))
+    return None if not N else 'in_words' if N&stems(words or text) else 'in_passage' if N&stems(text) else 'not_named'
 def said(q,h,label=lambda i:'',place=lambda i:''):
     """q: the words copied. h: the claim. -> True if the words carry a trace of what the claim says"""
     n=norm(q); s=stems(q); p=h['predicate']; v=str(h.get('value') or '')
