@@ -4,7 +4,8 @@ To add a limit, add a line here. sense.py reads this table with one rule for eac
 GROUP_YEARS={'COM.GITANO':(1415,None),'REL.PROTESTANT':(1520,None),'REL.MORISCO':(1500,1800),'REL.MUDEJAR':(None,1526),'REL.CONVERSO':(1380,1900),'COM.XUETA':(1500,None),'LEG.ENSLAVED':(None,1886),'LEG.FREED':(None,1900),'LEG.GALLEY_CONVICT':(1400,1803),
  'DIS.AGERMANADO':(1519,1535),'DIS.COMUNERO':(1520,1535),'ORI.INDIGENOUS':(1493,None),'HEA.BUBAS':(1493,None),'REL.PENANCED':(1230,1834)}
 # whoever speaks or tries: years in which they exist
-SPEAKER_YEARS={'inquisition':(1478,1834)}
+SPEAKER_YEARS={'inquisition':(1478,1834)}   # the tribunal founded in Castile. Elsewhere there were others, and older
+INQUISITION_COUNTRIES={'España','México','Perú','Colombia'}
 OFFENCE_YEARS={'protestantism':(1520,None),'secret_islam':(1500,1800)}
 SOURCE_YEARS={'gazette':(1618,None),'press':(1700,None)}   # kinds of paper
 SLAVERY_IN_SPAIN=1837   # the end of slavery in the peninsula; in Cuba and Puerto Rico it lasted longer

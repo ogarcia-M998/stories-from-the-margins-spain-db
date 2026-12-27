@@ -223,6 +223,10 @@ def who_says_what_is_no_claim():
         lambda t:t['statements'][3].update(relation='condition_for')):   # the last: an "if" whose condition has no conditional stance
         assert len(one({},f)[1])==1,one({},f)[1]
 @test
+def a_date_with_one_limit_does_not_borrow_the_other_from_the_event():
+    reset(); build(); again(lambda d:d['claims'].append(c('ines','takes_part_in','witness','trial',date='..1500-11-30',key='early')))
+    build(); r=q("select s.date_from,s.date_to from v_stops s join claims c on c.id=s.claim_id where c.date_text='..1500-11-30'"); assert r and set(r)=={(None,'1500-11-30')},r
+@test
 def the_route_of_a_person():
     reset(); build(); p=I('one','ines'); L=q('select place_text,meaning,was_there from v_stops where who_id=?',p); D={(x[0],x[2]) for x in L}
     assert ('Jaén','stated') in D and ('Toledo','stated') in D and ('Toledo','no') in D and ('Granada','origin') in D,L
@@ -254,6 +258,9 @@ def the_public_copy_is_a_database_and_names_everybody():
     assert set(d.execute('select id,name from persons'))==set(q('select id,name from persons')),'somebody lost their name'
     for x in('claims','events','stops','route_steps','names','cases'): assert d.execute(f'select count(*) from {x}').fetchone()==q(f'select count(*) from {x}')[0],x
     assert d.execute("select title_es,description_es from events where title_es like '%Lucía Escondida%'").fetchall(); assert os.path.getsize(o+'/DICTIONARY.md')>5000
+    joins={(t,r[3],r[2]) for t, in d.execute("select name from sqlite_master where type='table'").fetchall() for r in d.execute(f'pragma foreign_key_list("{t}")')}   # whoever opens the file sees how the tables connect
+    assert {('claims','subject','entities'),('claims','source_id','sources'),('names','person_id','persons'),('stances','saying_id','sayings')}<=joins and not d.execute('pragma foreign_key_check').fetchall(),joins
+    assert not [x for x in joins if x[2]=='records'],'a join to a table that is not published'
     r,a=export(); r,b=export(); assert a==b,'two copies of one database differ'
 @test
 def an_event_says_who_names_and_what_it_is_about():
@@ -427,6 +434,32 @@ def a_question_and_its_answer_are_one_link_wherever_it_is_written():
 def what_was_read_and_not_found_is_published():
     reset(); build(); again(lambda d:d.update(readings=[dict(source='s1',images_read='1-3',images_not_read='4-9',not_found='not copied: the sentence',reader='ai_model',read_on='2026-12-26')],source_remarks=[dict(source='s1',kind='misdated',value='El catálogo da otro año',speaker='researcher')])); build()
     r=subprocess.run([sys.executable,'-c','import sys;sys.path.insert(0,sys.argv[1]);import export_public as X;F,n=X.make(sys.argv[2]);print(F["tables/readings.jsonl"]+F["tables/source_remarks.jsonl"])',B+'/tools',B+'/generated/marginalia.sqlite'],capture_output=True,text=True); assert '4-9' in r.stdout and 'not copied' in r.stdout and 'misdated' in r.stdout and '"batch"' not in r.stdout,r.stdout+r.stderr[-300:]
+@test
+def a_case_from_france_enters_like_any_other():
+    """Invented, and dated so that it meets what differs: a year that begins at Easter, livres of Tours, a province that changed crown in 1659, a tribunal of the faith older than that of Castile"""
+    open(M+'/t/fr.md','w').write('# Report\n\nPRUEBA, Archives départementales, 1 B 1, f. 1: «Jehanne la Bohémienne, vagabonde» «le douziesme fevrier mil cinq cens quarante cinq avant Pasques»\n\nPRUEBA, traité, 1660, p. 26: «le Comté de Roussillon demeurera au Roy»\n')
+    reset(); batch('francia',reports=['t/fr.md'],sources=dict(s1=S('PRUEBA, Archives départementales, 1 B 1','case_file','1546'),tr=S('PRUEBA, traité, 1660','case_file','1660')),
+     collectives=dict(par=dict(description_es='Parlamento de Tolosa',type='office',level='background',source='s1')),
+     persons=dict(j=P("Jehanne d'Oc"),k=P('Pierre du Bois','male'),m=P('Marie Provée')),
+     events=dict(ar=dict(title_es='Arresto contra Jehanne',date='1546-02-12',calendar='year_from_easter',date_as_written='le douziesme fevrier mil cinq cens quarante cinq avant Pasques',date_basis='stated',description_es='d',type='PROSECUTION',reality='established',level='main',source='s1',place='Perpiñán',place_role='decided'),
+      inq=dict(title_es='Causa ante el inquisidor de Tolosa',date='1320',description_es='d',type='PROSECUTION',reality='established',level='main',source='s1',place='Francia',place_role='decided',speaker='inquisition')),
+     claims=[c('j','group','COM.GITANO',speaker='judge',stance='affirms',term='Bohémienne',modality='alleged'),c('j','takes_part_in','accused','ar',modality='charged',speaker='judge',offences=[dict(code='vagrancy')],money=[dict(kind='fine',amount='10 livre 5 sou',system='TOURNOIS')]),
+      c('j','resides_in','Perpiñán',date='1650'),c('k','resides_in','Perpiñán',date='1670',date_basis='from_the_paper'),c('m','resides_in','Perpiñán',date='1655..1665')],
+     place_names=[dict(place='Perpiñán',name='Perpignan',language='fra',kind='official',date='1660..',source='tr')],
+     place_relations=[dict(place='Perpiñán',relation='part_of',other_place='Rosellón (Francia)',date='1500..1700',date_kind='duration',source='s1',our_words='x',sure=3),
+      dict(place='Rosellón (Francia)',relation='ruled_by',other_place='España',date='1500',date_end='1659-11-06',source='tr',our_words='x',sure=2),
+      dict(place='Rosellón (Francia)',relation='ruled_by',other_place='Francia',date='1659-11-07..',source='tr',page='p. 26',words='le Comté de Roussillon demeurera au Roy',sure=3),
+      dict(place='Perpiñán',relation='court_district_of',collective='par',date='1546',source='s1',our_words='x',sure=1)])
+    d=json.load(open(B+'/incoming/francia.json')); E,A=VA.validate(d); assert not E,E; assert not [x for x in A if 'inquisition' in x or 'Inquisition' in x or 'livre' in x],A
+    d['events']['ar']['date']='1545-02-12'; d['events']['ar']['date_as_written']='12 fevrier 1545 avant Pasques'; assert any('counts otherwise' in x for x in VA.validate(d)[0])
+    build(); L=q("select who_id,other_place_id,holds,steps from v_place_at where relation='ruled_by' and who_id like 'P-%'"); n=lambda k:I('francia',k); es,fr='L-espana-espana','L-francia-francia'
+    assert set(L)==set([(n('j'),es,'yes',2),(n('k'),fr,'since',2),(n('m'),es,'perhaps',2),(n('m'),fr,'perhaps',2)]),L
+    assert q("select distinct other,holds from v_place_at where relation='court_district_of'")==[('Parlamento de Tolosa','yes')],q("select * from v_place_at where relation='court_district_of'")
+    assert q('select unit,quantity_min from money')==[('denier',2460)],q('select * from money')
+    assert q("select what,date_from,precision,calendar,date_basis from v_times where what='happened' and calendar is not null")==[('happened','1546-02-12','day','year_from_easter','stated')]
+    assert q("select time_of,precision from v_times where what='written' and about_id in(select id from sources where date='1660')")==[('documentary','year')]; assert q("select count(*) from v_place_history")==[(5,)]
+    d['place_relations'][0].update(collective='par'); d['place_relations'][1].pop('our_words'); d['place_names'][0]['source']='nope'; E=' '.join(VA.validate(d)[0]); assert 'one of the two' in E and 'what does the document say' in E and 'nope' in E,E
+    G=dump(); build(); assert dump()==G
 
 if __name__=='__main__':
     bad=0; a=sys.argv[1] if len(sys.argv)>1 else ''; k,n=map(int,a.split('/')) if '/' in a else (0,0)

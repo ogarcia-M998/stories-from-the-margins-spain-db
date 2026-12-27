@@ -92,6 +92,8 @@ A profile must be able to draw the route of a person on a map and follow it in t
 
 - **A fact with no known date**, when a date is required (events): the widest range that the paper allows, with `date_kind: within`. "Before the trial of 1686" is `..1686`. Never the date of the paper as if it were that of the fact.
 - **`date` is always in our reckoning**: the year begins on 1 January. If the document counts otherwise (years of the Incarnation, of the Hijra, of the Jewish calendar), convert it, and keep its own words in `date_as_written`, with `calendar`. In the Crown of Aragon and in many notarial papers, a day between 1 January and 24 March may belong to the next year of ours: check it, or write `within` with both years.
+- **`date_basis`** says how you know the date: `stated`, `from_the_paper` (the paper tells it without a date, and you give that of the paper), `from_an_age`, `from_other_facts`, `from_a_study`. Leave it out if you do not know.
+- In France the year began at Easter until the 1560s: `calendar: year_from_easter`. From 1793 to 1805, `republican`.
 - An age "about 28" goes as `28~`.
 
 ## Cases: offence, ending, punishment, harm (on `takes_part_in`)

@@ -5,7 +5,7 @@
 Marginalia records lives, communities and events at the margins of society in Spain and its empire. This page explains the choices behind the design.
 
 - Every table and field: [data dictionary](data-dictionary.md).
-- How the tables connect: diagram (in the working files, not published).
+- How the tables connect: [diagram of every table, field and join](DIAGRAM.md), also [in Spanish](DIAGRAM.es.md).
 - Working examples: [queries](../data/DICTIONARY.md).
 - How to enter data: [extraction guide](EXTRACTION_GUIDE.md), [decision rules](DECISION_RULES.md) and [allowed keys](batch-keys.md).
 - How to join, refute or withdraw: [decisions](decisions.md).
@@ -129,6 +129,57 @@ The view `v_name_beside_own_words` puts the name that somebody else gives a pers
 
 An argument is always somebody's. It is never a fact, it gives nobody a group, and no count of people or events looks at it. Their number measures nothing: a long lawsuit has many and a short letter has few. The build refuses an argument whose words are not, letter by letter, in a passage of its document. In the files that contributions bring, the fields are called `source`, `text`, `from`, `to`, `on` and `speaker`: here they are `source_id`, `text_id`, `from_id`, `to_id`, `argument_ids` and `speaker_label`. [ARGUMENTS.md](ARGUMENTS.md) gives the rules.
 
+## The tables not told above
+
+Every table and every join is drawn in the diagram. These have not been named yet on this page:
+
+- `entities` lists persons, events and collectives together, so that a claim can point to any of them. `redirects` leads from every old identifier of a person to the one in use.
+- `claim_links` says how one claim depends on another. `place_readings` holds the possible places of a claim that could be in more than one, and `place_wordings` every name that the claims give to a place, with how many times, where we put it and why we could not when we could not.
+- `primary_sources` names the document behind a study or a catalogue entry that we read instead of it. It is a reference, not a reading. `source_remarks` holds what somebody says about a document: that it is forged, misdated or a copy.
+- `corrections` keeps every error found in the data, with the value before, the value after and the reason.
+- `saying_roles` says who takes part in a saying, and how. `stance_records` joins a stance to what another table already keeps of it: an argument, a passage of a work or an event.
+- `trait_ideas` puts a trait kept in `group_attributes`, or in a portrayal, under one plain idea. The view `v_words_said` then sets those traits beside the words of the texts broken down: who says what of whom, in which words, and whether they affirm it. The ideas are ours and the texts are chosen, so it counts nothing.
+- `cases` puts charges, endings, punishments and harms in one list, and `event_sizes` gives the lowest and the highest figure for each event. They are the views `v_cases` and `v_event_size_range`, saved.
+- `vocabulary` holds every code with its labels, and `meta` the release, the licence and the warnings.
+
+`claims.voice` is worked out when the public copy is made: whether the word is of the period, of the period but told by a modern study, of a modern scholar, ours, or not recorded.
+
+## Places through time
+
+`places` holds each place once, with its name, province, region and country **of today**. What it was called, what it was part of and who ruled it changed, so each of those is a row of its own, with its dates and its document:
+
+- **`place_names`**: a name that the place had, in which language, and whether it is the one of a document, of the authority, of the people there or an old one.
+- **`place_relations`**: what the place was `part_of`, by whom it was `ruled_by`, which court or bishopric it belonged to (`court_district_of`, `diocese_of`), which earlier place it `continues`, from which it `split_from`. The other end is a place, or a collective such as a court or a lord. If an event brought it about, a treaty or a sale, the row names it.
+
+**A date says no more than the document.** `1512` means that it was so in 1512. `1659-11-07..` means from that day on. The years in between two documents stay empty, and nobody fills them.
+
+The view `v_place_history` lists all that is recorded of a place. The view `v_place_at` takes each dated place in somebody's life, or in an event, and says who ruled it **at that date**. A town takes what is recorded of the county that it was part of, so a treaty about a county is entered once, on the county. `holds` says how far it can be trusted: `yes`, `since` (it began before, and nothing here says when it ended) or `perhaps`.
+
+There are no old borders drawn on a map. We have no source for their lines that can be published, and a line drawn by guessing would look like a fact.
+
+## One shape for every date
+
+The database keeps three times that must not be mixed: when something happened (`historical`), when it was said or written down (`documentary`), and when we read or corrected it (`research`). Each stays in the table where it belongs. The view `v_times` puts them all in one shape, one row for each date: what it dates, its two limits, how exact it is (`precision`), how the range is to be read (`date_kind`), and the calendar and the words of the document.
+
+`date_basis` says how the date of a claim is known: the document states it, we took the date of the paper, we worked it out from an age, we placed it before or after something else, or a study gives it. It is empty where whoever entered it did not say.
+
+`date_from` and `date_to` are always in our reckoning. `calendar` has codes for the ways of counting that the papers use, those of France included: the year from Easter, and the republican calendar.
+
+## What is general and what belongs to Spain
+
+The database is about Spain and its empire. Its structure is not tied to them: a case from France enters by the same tables and the same steps, and a test of the program (`a_case_from_france_enters_like_any_other`) enters one, invented, every time that something changes. There is no project or country above the rest, and none is needed: a case has places, and a place has a country.
+
+| Part | Would it serve for another country? |
+|---|---|
+| Sources, passages, claims and their details, people and joined lives, events, places and routes, sayings, arguments, literary works | Yes, as it is |
+| Names of groups, their grounds and consequences, and the impact of events | Yes. They describe how somebody is set apart, wherever it happens. The list in `groups` is the one of these papers |
+| Codes of money | One for each kingdom. Those of France are there (`TOURNOIS`, `PARISIS`, `FRANC`). Another country adds its own beside them |
+| Predicates such as `vecino_of` | It names an institution of these kingdoms. Elsewhere `resides_in` and `status` serve |
+| Checks that know a date, such as the years of the Inquisition or the end of slavery | They look at the country of the place, and are silent about others |
+| `claim_trades`, and the program that compares a claim with its words | They know words in Spanish, Catalan and Latin. In another language they judge nothing, so nothing false comes out, and a reader has to look |
+| `sources.pares_id`, and the rules of `names.loose_key` for old spellings | No. They serve the Spanish archives and the languages of these papers |
+| `places.province`, `region` and `country` | They are those of today, for any country. Who ruled there at the time is in `place_relations` |
+
 ## Identifiers
 
 Persons, events, collectives, claims, sources and passages each have an identifier that is given once, written into the batch and never changed: not when a page is added, a shelfmark corrected or two people joined. A ledger keeps every identifier ever given. The build stops if one disappears without a decision that names it.
@@ -147,6 +198,8 @@ The amount is kept as the source counts it. The builder also works out a figure 
 | Castile, silver and vellón (`CAS.PLATA`, `CAS.VELLON`) | 1 real = 34 maravedís; ducado not converted | the ratio of the real, yes |
 | Mallorca, Barcelona, Valencia, Aragon, Sardinia (`MALL`, `BCN`, `VAL`, `JAQ`, `SAR`) | 1 libra = 20 sueldos = 240 dineros | **no** |
 | Indies (`PESO`) | 1 peso = 8 tomines | **no** |
+| France, of Tours and of Paris (`TOURNOIS`, `PARISIS`) | 1 livre = 20 sous = 240 deniers. The two are not added together | **no** |
+| France since 1795 (`FRANC`) | 1 franc = 100 centimes | **no** |
 | Naples, Sicily, Navarre, Portugal (`NAP`, `SIC`, `NAV`, `POR`) | none: the amount stays as written | not applicable |
 
 Castilian sums in reales or ducados before 1497 are not converted. Sums in reales from 1620 on are marked uncertain.
@@ -204,6 +257,7 @@ Some questions of the framework have no field. An empty answer to them means tha
 | Compared with whom? | `event_impacts.compared_with`, new and empty so far. A name used as a comparison is `stance: compares` on the claim `group` (one row today) |
 | How did we find the document? | `sources.found_by`, filled only for the gazette notices |
 | Under which crown was a place at that date? | Nothing. `places` gives today's province and country. Perpignan before and after 1659 is the same place |
+| Which court or office stood above which, and over what territory? | An institution is a row in `collectives`, and `part_of` can join two of them. Hardly any is joined. `cases.office` gives the court in words for two cases in five, most of them deduced from the judge of the case, or knowing only the town of the court |
 | Why did they move, stay or leave? | `why` on a place, with its speaker. New and empty |
 | Was the ordinary law applied or set aside? | The claim `law_applied`, with its speaker. New and empty |
 | Who gained? | `agent` says who did it. `collected_by`, who took the money. Nothing else |

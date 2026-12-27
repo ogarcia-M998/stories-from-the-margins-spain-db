@@ -67,10 +67,26 @@ Two changes of meaning without a change of shape:
 - **6.0.32**: when no reader had written whether a speaker affirms a group name, the database said *affirms*. It now says *not stated*, and *our filing* where the name is only ours. The value stored before is kept in the working files.
 - **6.0.36**: an event counts as `marginalisation` also when the name of a group stands only in its own papers. Decided by the owner of the project.
 
+## Changes that were considered and not made
+
+So that nobody has to think them through again from the start. Any of them can be opened again with a question that the present tables cannot answer and a document as example.
+
+- **To split `claims` into assertion, attribution, context, evidence and assessment** (27 December 2026). A claim is one source saying one thing once, so the five parts would have one row each for every claim, and every question would have to join them again. What can repeat is already apart: words in `passage_links`, money, measures, charges, endings, punishments and harms in their own tables, second readings in `passage_checks`. Where the same thing is said by several voices, `statements` and `stances` do make the split.
+- **A table of its own for institutions, families and norms.** The first two are `collectives`, with a type, and a norm is an event of type `RULE`. A new table would give the same body two identifiers. What is missing is not a table but data: which office judged, and which stood above it.
+- **To turn `vocabulary` into four tables with their own versions.** Each list already has its name, each code its labels and definition, and each release says which codes are new. The word of the document is kept apart from our code in `term`, so a word of Mallorca and one of Navarre are never made equal by a table of equivalences.
+- **A single table for all dates.** A date belongs to the row that it dates, and apart from it nobody would know what it means. The fields mean the same everywhere: `date_from` and `date_to` for the limits, `date_kind` for how to read them, and in a claim `date_said` for when it was said. Whoever wants them together has the view `v_times`. `verify_release.py` refuses a release where a range ends before it begins.
+
+**Made after the same review**: the published SQLite file declares its keys and its joins, as the working one always did, so any program that opens it can see how the tables connect; and `place_wordings`, the names that the papers give to each place, is published. Both come with the next release.
+
+- **Old borders as lines on a map.** Nobody has given us a set for these centuries that can be published, and a line drawn by guessing would look like a fact. Who ruled each place, with its document, is in `place_relations`.
+- **A layer of projects or countries above the tables.** An invented case from France was entered as a test, and nothing asked for it: the place says the country, and the batch says the study.
+
+**Made on 27 December 2026, for the next release: places and dates that serve for any country.** Two tables, `place_names` and `place_relations`; the views `v_place_history`, `v_place_at` and `v_times`; `date_basis`, and the limits of the date of each source and of the day when something was said; codes for the money, the territories and the calendars of France. The columns start empty where nobody has read the answer. No table or column changed its name.
+
 ## How a change is made from now on
 
 1. Propose it in an issue or a pull request: the question that cannot be answered today, the field, and an example from a document.
-2. The table or column goes in `pipeline/tools/schema_def.py`, its codes in `pipeline/tools/vocabulary.py`, the check of what is entered in `validate.py`, and the way it is worked out in `build.py`. A test that fails without it goes in `pipeline/tests/`.
+2. The table or column goes in `pipeline/tools/schema_def.py`, its codes in `pipeline/tools/vocabulary.py`, the check of what is entered in `validate.py`, and the way it is worked out in `build.py`. A test that fails without it goes in `pipeline/tests/`. Then `python3 tools/diagram.py` draws it: a new table needs a theme there, and [SCHEMA.md](SCHEMA.md) must name it.
 3. A new column starts empty where nobody has read the answer. It is never filled by guessing from other fields, unless it is marked as derived.
 4. `tools/no_worse.py` must report 0 losses against the release before.
 5. The next release writes the change in the table above by itself. If a meaning changes, a sentence is added by hand.

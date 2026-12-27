@@ -134,6 +134,23 @@ A place that `find.py place` does not know: write it all the same, and add it to
  "not_located":{"El Villar":"Hay muchos y la ficha no da pista"}}
 ```
 
+### What a place was called, and who ruled it
+
+Two lists of the batch. The date is the one that the document allows: `1625` says that it was so in 1625, `1625..` that it was so from then on. Enter what a document says of a whole territory on the territory, and join each town to it with `part_of`, if a document says that too.
+
+```json
+{"place_names":[
+ {"place":"Lorca (Murcia)","name":"Lorca","language":"spa","kind":"in_a_document","date":"1625","source":"juicio","page":"img 8"}],
+ "place_relations":[
+ {"place":"Lorca (Murcia)","relation":"part_of","other_place":"Reino de Murcia","date":"1625","source":"juicio","page":"img 8","our_words":"El papel pone Lorca en el reino de Murcia","sure":3}]}
+```
+
+With a court, a lord or a chapter write `"collective":"…"` in place of `other_place`. If a treaty or a sale brought it about, `"event":"…"`. If two documents disagree, enter both.
+
+### A case from outside Spain
+
+It enters in the same way, with no other step. The place goes with its country in brackets, `Dax (Francia)`. The money goes with its system: `TOURNOIS`, `PARISIS` or `FRANC` for France. Words stay in their own language. The program does not compare French words with the claims that rest on them, so a second reader has to do it. If the people are not in the list of groups, do not put them under the nearest Spanish name: enter the word that the document gives them with `called`, and propose the group in your report. It is added in `pipeline/schema/groups.json`.
+
 ## Birth, age, marriage, children, death
 
 The subject **is** the predicate of the object: Lucía is the mother of the girl.
