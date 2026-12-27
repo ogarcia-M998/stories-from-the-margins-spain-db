@@ -184,6 +184,19 @@ The database already keeps traits said of a group: `group_attributes`, and the a
 
 The view `v_words_said` puts these beside the words of the texts broken down: who says what of whom, under which idea, and whether they say yes or no. It is the network of words of each group.
 
+### The name of each voice
+
+A reader names a speaker as the paper lets them ("whoever petitions for the man who bought Catalina"), and other tables name them in Spanish. So that a list or a page can show them, a file may have `voices`, beside `texts` or without it:
+
+`{"source": "F-…", "speaker": "Catalina", "name_es": "Catalina González", "name_en": "Catalina González", "stands": "own", "year": 1632, "through_es": "en el escrito de quien la compró", "through_en": "in the petition of the man who bought her"}`
+
+- `speaker` is the name as `v_words_said` has it, letter by letter, in one document (`source`) or one literary work (`work`). It stays where it is. **Never show a vaguer name than the paper gives.**
+- `stands`: `own` if one of those whom the paper or the work sets apart speaks, or their husband, wife or child; `for_them` if somebody speaks for them because it is their task, such as an attorney; `other`; `unclear`. It says who speaks, and puts nobody in a group: whoever answers that they are no gitano is an own voice too.
+- `through`: whose text carries the words to us, if it is not their own. For a literary work leave it out: the view gives the author, because every voice of a novel is the work of whoever wrote it.
+- `year` is that of the words. Leave it out if the passage does not give it.
+
+A voice without a row has an empty name in the view: nobody has looked at it yet. First file: [voces-de-la-red-01](../contributions/voces-de-la-red-01/report.md).
+
 ### Interpretations
 
 `says_en`, `why_en`, and `sure`: 1 a guess, 2 likely, 3 almost sure. They are proposals until a person accepts them.
@@ -248,7 +261,7 @@ Five cases:
 
 ## In the database
 
-Eleven tables: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_records`, `stance_markers`, `idea_words`, `interpretations`, `question_replies` and `unknowns`. A key becomes an identifier. Eight views:
+Twelve tables: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_records`, `stance_markers`, `idea_words`, `interpretations`, `question_replies`, `voices` and `unknowns`. A key becomes an identifier. Eight views:
 
 - `v_stances`: the easiest way in. Who, inside whose saying, says yes or no to what, with the words.
 - `v_statement_voices`: the statements on which there is more than one stance.

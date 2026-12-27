@@ -23,6 +23,10 @@ def check(folder):
     old=SY.kept(P,Q,find.q('SELECT id,source_id,words FROM arguments'),[dict(r) for r in find.q('SELECT id,passage_id,words,attributes FROM portrayals')])
     old['traits']=SY.traits([dict(r) for r in find.q('SELECT claim_id,event_id,argument_id,words FROM group_attributes')],[dict(r) for r in find.q('SELECT id,attributes FROM portrayals')])
     T,e,A=SY.rows_of(j,there,P,Q,there,old); E+=e
+    if T['voices']:
+        works={r[0]:r[1] for r in find.q('SELECT id,work_id FROM work_editions')}; rows=lambda t:[dict(r) for r in find.q(f'SELECT * FROM {t}')]
+        known=SY.speakers(T,works)|SY.speakers({t:rows(t) for t in('saying_texts','sayings','saying_roles')},works)|SY.tellers(rows('group_attributes'),[dict(r) for r in find.q('SELECT p.*,h.name FROM portrayals p LEFT JOIN characters h ON h.id=p.speaker_id')])
+        E+=[f'nobody called "{r["speaker"]}" speaks in {r["source_id"] or r["work_id"]}' for r in T['voices'] if (r['source_id'] or r['work_id'],r['speaker']) not in known]
     for r in j.get('reports') or []:
         if not os.path.isfile(os.path.join(BASE,'contributions',str(r))): E.append(f'the report {r} is not there')
     if os.path.basename(p)=='sayings.json' and j.get('batch')!=os.path.basename(os.path.dirname(os.path.abspath(p))): E.append('"batch" is the name of the folder')

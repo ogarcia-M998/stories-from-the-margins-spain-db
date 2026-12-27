@@ -2,7 +2,7 @@
 
 *Lo escribe `tools/diagram.py` a partir de la definición de las tablas. No se edita a mano.* [In English](DIAGRAM.md).
 
-Tiene 92 tablas, 1208 campos y 281 uniones. De las tablas, 81 están publicadas en [`data/`](../data/README.md). Las otras 11 son de los archivos de trabajo: se describen aquí para que cualquiera vea cómo se hace la base, pero sus filas no se publican.
+Tiene 93 tablas, 1222 campos y 283 uniones. De las tablas, 82 están publicadas en [`data/`](../data/README.md). Las otras 11 son de los archivos de trabajo: se describen aquí para que cualquiera vea cómo se hace la base, pero sus filas no se publican.
 
 Qué significa cada campo está en el [diccionario de datos](data-dictionary.md), y por qué la base está hecha así, en [SCHEMA.md](SCHEMA.md) (los dos, en inglés). Si un campo se añadió después de la última versión, aquí ya sale dibujado y sus datos llegan con la siguiente.
 
@@ -25,7 +25,7 @@ flowchart TB
   places["<b>Lugares y recorridos</b><br/>7 tablas"]
   institutions["<b>Las instituciones: juzgados, consejos, tribunales, parroquias</b><br/>7 tablas"]
   groups["<b>Los nombres de los grupos y las razones que se dan</b><br/>7 tablas"]
-  sayings["<b>Quién dice qué, y si lo afirma</b><br/>11 tablas"]
+  sayings["<b>Quién dice qué, y si lo afirma</b><br/>12 tablas"]
   arguments["<b>Los argumentos</b><br/>4 tablas"]
   works["<b>Las obras literarias, aparte de la gente real</b><br/>6 tablas"]
   codes["<b>Códigos, traducciones y datos de la versión</b><br/>3 tablas"]
@@ -61,8 +61,8 @@ flowchart TB
   groups -->|5| arguments
   groups -->|6| sources
   groups -->|1| works
-  sayings -->|2| sources
-  sayings -->|7| works
+  sayings -->|3| sources
+  sayings -->|8| works
   sayings -->|4| people
   sayings -->|3| groups
   sayings -->|1| claims
@@ -882,7 +882,7 @@ erDiagram
     bool standing
     text speaker_label
     value voice
-    value stands
+    text stands
   }
   route_steps {
     text who_id FK
@@ -951,7 +951,7 @@ erDiagram
     bool standing
     text speaker_label
     value voice
-    value stands
+    text stands
     text person_id FK
   }
   life_route_steps {
@@ -1282,7 +1282,7 @@ erDiagram
 
 ### Quién dice qué, y si lo afirma
 
-- [`saying_texts`](data-dictionary.md#saying_texts), [`sayings`](data-dictionary.md#sayings), [`saying_roles`](data-dictionary.md#saying_roles), [`statements`](data-dictionary.md#statements), [`stances`](data-dictionary.md#stances), [`stance_records`](data-dictionary.md#stance_records), [`stance_markers`](data-dictionary.md#stance_markers), [`idea_words`](data-dictionary.md#idea_words), [`interpretations`](data-dictionary.md#interpretations), [`question_replies`](data-dictionary.md#question_replies), [`unknowns`](data-dictionary.md#unknowns).
+- [`saying_texts`](data-dictionary.md#saying_texts), [`sayings`](data-dictionary.md#sayings), [`saying_roles`](data-dictionary.md#saying_roles), [`statements`](data-dictionary.md#statements), [`stances`](data-dictionary.md#stances), [`stance_records`](data-dictionary.md#stance_records), [`stance_markers`](data-dictionary.md#stance_markers), [`idea_words`](data-dictionary.md#idea_words), [`interpretations`](data-dictionary.md#interpretations), [`question_replies`](data-dictionary.md#question_replies), [`voices`](data-dictionary.md#voices), [`unknowns`](data-dictionary.md#unknowns).
 
 ```mermaid
 erDiagram
@@ -1330,6 +1330,8 @@ erDiagram
   entities |o..o{ question_replies : "asked_who_id"
   characters |o..o{ question_replies : "asked_who_id"
   sayings |o--o{ question_replies : "answer_id"
+  sources |o--o{ voices : "source_id"
+  works |o--o{ voices : "work_id"
   saying_texts ||--o{ unknowns : "text_id"
   saying_texts |o..o{ unknowns : "about_id"
   sayings |o..o{ unknowns : "about_id"
@@ -1454,6 +1456,22 @@ erDiagram
     text reader "required"
     date read_on "required"
     text note_en
+  }
+  voices {
+    text id PK
+    text source_id FK
+    text work_id FK
+    text speaker "required"
+    text name_es "required"
+    text name_en "required"
+    text stands "required"
+    int year
+    text through_es
+    text through_en
+    text why_en
+    text reader "required"
+    date read_on "required"
+    text batch "not published, required"
   }
   unknowns {
     text id PK

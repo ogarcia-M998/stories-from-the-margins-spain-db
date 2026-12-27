@@ -1455,6 +1455,10 @@ cannot_say|no sabe o no puede|They say, or the text says, that they do not know 
 wont_say|no quiere responder|They say, or the text says, that they do not want to answer
 silent|calla|The text says that they said nothing, and speaks neither of will nor of ability
 not_told|no se cuenta|The text gives no reply, and does not say that they stayed quiet. It is no silence of theirs"""),
+voice_stands=_v("""own|voz propia|One of those whom that paper or work sets apart speaks, or their husband, wife or child. It says who speaks and puts nobody in a group: whoever answers "we are no gitanos" is an own voice too
+for_them|en su favor|Somebody else speaks for them because it is their task: an attorney, a protector
+other|voz ajena|Somebody else speaks of them
+unclear|no está claro|The paper or the work does not say enough"""),
 met_told_by=_v("""text|el texto|The clerk, a witness, the judge or the person's own reported words say how it was met
 reader|quien lee|Only we see it, by setting the reply beside the question"""),
 idea=_v("""thief|ladrón|Steals, or is said to live by it
