@@ -32,12 +32,14 @@ jobs:
         run: python3 pipeline/tools/demo.py
       - name: Every contribution
         run: |
-          bad=0
-          for d in contributions/*/; do
-            n=$(basename "$d"); ls "$d$n.json" >/dev/null 2>&1 || continue
-            python3 tools/check_batch.py "contributions/$n" > out.txt || { echo "FAILS $n"; head -20 out.txt; bad=1; }
-          done
-          exit $bad
+          # one check for each processor at a time: every contribution is still checked, and one failure fails the step
+          check() {
+            n=$(basename "$1"); [ -e "$1$n.json" ] || return 0
+            out=$(python3 tools/check_batch.py "contributions/$n") || { printf 'FAILS %s\n%s\n' "$n" "$(head -20 <<<"$out")"; return 1; }
+          }
+          export -f check
+          python3 -c 'import sys; sys.path.insert(0, "tools"); import find; find.identifiers()'   # opens the database once, before the checks share it
+          printf '%s\0' contributions/*/ | xargs -0 -P "$(nproc)" -I{} bash -c 'check "$1"' _ {}
       - name: Every record of literary works
         run: python3 tools/check_works.py contributions/*/works.json
       - name: Every text broken down into who says what
