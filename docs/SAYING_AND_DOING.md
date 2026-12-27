@@ -57,6 +57,14 @@ And what it does not show yet, outside those eight documents:
 
 *Checked in release 6.0.41 (25 December 2026).*
 
+**Since 27 December 2026** there is a place for three of these things, and so far only a few texts use it ([how](SAYINGS.md)):
+
+- **To whom somebody speaks**, who asked, and who brought the idea up: the one who asked or the one who answered.
+- **The hand:** who wrote the words down is kept apart from who said them.
+- **The same event told by several voices**, each with its own words.
+
+The effect of a word still has no field there.
+
 ## What we do not do
 
 - **We do not present an effect that we suppose as a fact.**

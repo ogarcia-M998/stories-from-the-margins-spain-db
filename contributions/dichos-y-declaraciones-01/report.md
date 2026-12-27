@@ -730,3 +730,10 @@ tiritando bajo el polvo»
     UNKNOWN (not_stated) who speaks to Antonio
     UNKNOWN (not_stated) whether it is said to him
 ```
+
+## Unión con lo que ya estaba en la base (27 de diciembre)
+
+Se añadieron a las posturas `same_as` y `tells`. No cambió ninguna palabra, postura ni declaración. Las unió un solo lector.
+
+- **Cinco argumentos y diez retratos** de estos textos descansan en las mismas palabras que alguna postura, y ya están unidos: ninguno quedó fuera.
+- **Hechos que alguna voz cuenta:** el corte de sayas (1957), las cofradías de Villefranque (1737), la orden de las Juntas de Gipuzkoa y dos expulsiones de Gabriel de Iturralde (1697), el ganado quitado a los vaqueros (1485) y la prisión de tres egipcianos (1545).

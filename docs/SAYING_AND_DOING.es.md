@@ -59,6 +59,14 @@ Y lo que no muestra todavía, fuera de esos ocho documentos:
 
 *Comprobado en la versión 6.0.41 (25 de diciembre de 2026).*
 
+**Desde el 27 de diciembre de 2026** hay sitio para tres de estas cosas, y por ahora lo usan pocos textos ([cómo](SAYINGS.es.md)):
+
+- **A quién habla alguien**, quién preguntó, y quién trajo la idea: quien pregunta o quien responde.
+- **La mano:** quién escribió las palabras va aparte de quién las dijo.
+- **Un mismo hecho contado por varias voces**, cada una con sus palabras.
+
+El efecto de una palabra sigue sin campo ahí.
+
 ## Lo que no hacemos
 
 - **No presentamos como un hecho un efecto que suponemos.**
