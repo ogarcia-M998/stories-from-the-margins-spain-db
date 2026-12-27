@@ -1,0 +1,2594 @@
+{
+ "schema": 3,
+ "batch": "correcciones-enlaces-05",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "claude",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "correcciones-enlaces-05/report.md"
+ ],
+ "sources": {
+  "s": {
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1303,28",
+   "type": "case_file",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6087976",
+   "id": "F-92a823833682",
+   "method": "image"
+  },
+  "gd": {
+   "id": "F-aa6a6ebf5b4b",
+   "shelfmark": "Gaceta de Madrid, 1851/6228",
+   "type": "gazette",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1851/6228/A00002-00004.pdf",
+   "method": "ocr"
+  },
+  "gz": {
+   "id": "F-8d61346652e0",
+   "shelfmark": "Gaceta de Madrid, 1884/347",
+   "type": "gazette",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1884/347/A00664-00669.pdf",
+   "method": "ocr"
+  }
+ },
+ "claims": [
+  {
+   "subject": "fa",
+   "predicate": "takes_part_in",
+   "object": "E-a5e84c9ae352",
+   "value": "victim",
+   "source": "gd",
+   "modality": "recorded",
+   "speaker": "judge",
+   "quote": "sobre heridas á Francisco y Ana María Alberola",
+   "harms": [
+    {
+     "code": "blows",
+     "words": "heridas"
+    }
+   ]
+  },
+  {
+   "subject": "am",
+   "predicate": "takes_part_in",
+   "object": "E-a5e84c9ae352",
+   "value": "victim",
+   "source": "gd",
+   "modality": "recorded",
+   "speaker": "judge",
+   "quote": "sobre heridas á Francisco y Ana María Alberola",
+   "harms": [
+    {
+     "code": "blows",
+     "words": "heridas"
+    }
+   ]
+  },
+  {
+   "subject": "C-ad5d6e96f5ba",
+   "predicate": "takes_part_in",
+   "object": "sal",
+   "value": "accused",
+   "source": "gz",
+   "modality": "charged",
+   "speaker": "judge",
+   "date": "1884-11-20",
+   "offences": [
+    {
+     "code": "robbery",
+     "derived": true,
+     "our_words": "intento de robo en el ventorro de Barbadillo"
+    }
+   ]
+  }
+ ],
+ "persons": {
+  "fa": {
+   "name": "Francisco Alberola",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Herido, con Ana María Alberola, por el buhonero Vicente Lamoza. Daimiel, 1849-1851."
+  },
+  "am": {
+   "name": "Ana María Alberola",
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Herida, con Francisco Alberola, por el buhonero Vicente Lamoza. Daimiel, 1849-1851."
+  }
+ },
+ "events": {
+  "sal": {
+   "title_es": "El juez de Salamanca busca a cuatro hombres por un intento de robo en el ventorro de Barbadillo",
+   "type": "PROSECUTION",
+   "subtype": "requisitoria",
+   "date": "1884-11-20",
+   "place": "Salamanca",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "background",
+   "description_es": "Los cuatro estuvieron en el ventorro la noche del 7 de noviembre de 1884. De tres dice que eran quinquilleros. El aviso salió en la Gaceta de Madrid del 12 de diciembre.",
+   "source": "gz"
+  }
+ },
+ "corrections": [
+  {
+   "about": "E-85a1c8ab9bba",
+   "what": "date",
+   "after": "1851-11-26",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Villanueva de los Infantes á 26 de Noviembre de 1851» (Gaceta de Madrid, 1851/6364).",
+   "before": "1851-12-16"
+  },
+  {
+   "about": "E-85a1c8ab9bba",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 16 de diciembre de 1851.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): "
+  },
+  {
+   "about": "E-87ea57363100",
+   "what": "date",
+   "after": "1854-08-19",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Cogolludo á 19 de Agosto de 1854» (Gaceta de Madrid, 1854/602).",
+   "before": "1854-08-26"
+  },
+  {
+   "about": "E-87ea57363100",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 26 de agosto de 1854.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): "
+  },
+  {
+   "about": "E-9aa5c590ba44",
+   "what": "date",
+   "after": "1854-10-29",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Tarancon á 29 de Octubre de 1854» (Gaceta de Madrid, 1854/671).",
+   "before": "1854-11-03"
+  },
+  {
+   "about": "E-9aa5c590ba44",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 3 de noviembre de 1854.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): "
+  },
+  {
+   "about": "E-1659aab5a5bb",
+   "what": "date",
+   "after": "1857-11-21",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Ávila á 21 de Noviembre de 1857» (Gaceta de Madrid, 1857/1785).",
+   "before": "1857-11-24"
+  },
+  {
+   "about": "E-1659aab5a5bb",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 24 de noviembre de 1857.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): "
+  },
+  {
+   "about": "E-61ea000d05e1",
+   "what": "date",
+   "after": "1858-07-08",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en el Burgo de Osma á 8 de Julio de 1858» (Gaceta de Madrid, 1858/195).",
+   "before": "1858-07-14"
+  },
+  {
+   "about": "E-61ea000d05e1",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 14 de julio de 1858.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): "
+  },
+  {
+   "about": "E-f386079df113",
+   "what": "date",
+   "after": "1858-10-30",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Atienza á 30 de Octubre de 1858» (Gaceta de Madrid, 1858/305).",
+   "before": "1858-11-01"
+  },
+  {
+   "about": "E-f386079df113",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 1 de noviembre de 1858.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): "
+  },
+  {
+   "about": "E-657fc7b26e01",
+   "what": "date",
+   "after": "1859-01-06",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Talavera á 6 de Enero de 1859» (Gaceta de Madrid, 1859/029).",
+   "before": "1859-01-29"
+  },
+  {
+   "about": "E-657fc7b26e01",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 29 de enero de 1859.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): "
+  },
+  {
+   "about": "E-e089a501888d",
+   "what": "date",
+   "after": "1860-02-11",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Villarcayo á 11 de Febrero de 1860» (Gaceta de Madrid, 1860/054).",
+   "before": "1860-02-23"
+  },
+  {
+   "about": "E-e089a501888d",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 23 de febrero de 1860.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): "
+  },
+  {
+   "about": "E-d8a34a4bdc90",
+   "what": "date",
+   "after": "1863-08-07",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Hueica A 7 de Agosto de 1863» (Gaceta de Madrid, 1863/221).",
+   "before": "1863-08-09"
+  },
+  {
+   "about": "E-d8a34a4bdc90",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 9 de agosto de 1863.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): "
+  },
+  {
+   "about": "E-ce237837d1d9",
+   "what": "date",
+   "after": "1863-08-07",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Hueica A 7 de Agosto de 1863» (Gaceta de Madrid, 1863/221).",
+   "before": "1863-08-09"
+  },
+  {
+   "about": "E-ce237837d1d9",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 9 de agosto de 1863.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): "
+  },
+  {
+   "about": "E-c7d72286ebbe",
+   "what": "date",
+   "after": "1866-01-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Calatayud á 18 de Enero de 1866» (Gaceta de Madrid, 1866/019).",
+   "before": "1866-01-19"
+  },
+  {
+   "about": "E-c7d72286ebbe",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 19 de enero de 1866.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): "
+  },
+  {
+   "about": "E-041035b8c9e0",
+   "what": "date",
+   "after": "1866-01-23",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en la ciudad de Calatayud á 23 de Enero de 1866» (Gaceta de Madrid, 1866/028).",
+   "before": "1866-01-28"
+  },
+  {
+   "about": "E-041035b8c9e0",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 28 de enero de 1866.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): "
+  },
+  {
+   "about": "E-392b11bed16a",
+   "what": "date",
+   "after": "1869-01-27",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Ilucte á 27 de Enero de 1869» (Gaceta de Madrid, 1869/030).",
+   "before": "1869-01-30"
+  },
+  {
+   "about": "E-392b11bed16a",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 30 de enero de 1869.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): "
+  },
+  {
+   "about": "E-6cd2781352cf",
+   "what": "date",
+   "after": "1873-04-23",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dada en Torrox á 23 de Abril de 1873» (Gaceta de Madrid, 1873/125).",
+   "before": "1873-05-05"
+  },
+  {
+   "about": "E-6cd2781352cf",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 5 de mayo de 1873.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): "
+  },
+  {
+   "about": "E-34d4be852be6",
+   "what": "date",
+   "after": "1873-10-03",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Paleneia á 3 de Octubre de 1873» (Gaceta de Madrid, 1873/284).",
+   "before": "1873-10-11"
+  },
+  {
+   "about": "E-34d4be852be6",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 11 de octubre de 1873.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): "
+  },
+  {
+   "about": "E-881f1951dd0b",
+   "what": "date",
+   "after": "1874-05-12",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dada en Jarandilla á 12 de Mayo de 1874» (Gaceta de Madrid, 1874/159).",
+   "before": "1874-06-08"
+  },
+  {
+   "about": "E-881f1951dd0b",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 8 de junio de 1874.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): "
+  },
+  {
+   "about": "E-5f5c68b1f786",
+   "what": "date",
+   "after": "1874-06-04",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en La Veciila á 4 de Junio de 1874» (Gaceta de Madrid, 1874/164).",
+   "before": "1874-06-13"
+  },
+  {
+   "about": "E-5f5c68b1f786",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 13 de junio de 1874.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): "
+  },
+  {
+   "about": "E-1225e7c21d75",
+   "what": "date",
+   "after": "1874-12-09",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en la Mota del Marqués á 9 de Diciembre de 1874» (Gaceta de Madrid, 1874/361).",
+   "before": "1874-12-27"
+  },
+  {
+   "about": "E-1225e7c21d75",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 27 de diciembre de 1874.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): "
+  },
+  {
+   "about": "E-26869c8e42be",
+   "what": "date",
+   "after": "1876-01-19",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-94): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dada en Ocaña á 19 de Enero de 1876» (Gaceta de Madrid, 1876/024).",
+   "before": "1876-01-24"
+  },
+  {
+   "about": "E-26869c8e42be",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 24 de enero de 1876.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-94): "
+  },
+  {
+   "about": "E-6fd3a071fe47",
+   "what": "date",
+   "after": "1876-06-19",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-94): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dada en Navalmoral de la Mata á 19 de Junio de 1876» (Gaceta de Madrid, 1876/182).",
+   "before": "1876-06-30"
+  },
+  {
+   "about": "E-6fd3a071fe47",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 30 de junio de 1876.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-94): "
+  },
+  {
+   "about": "E-709e049f6905",
+   "what": "date",
+   "after": "1881-11-16",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-94): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Tai ave ra de la Reina á 16 de Noviembre de 1881» (Gaceta de Madrid, 1882/008).",
+   "before": "1882-01-08"
+  },
+  {
+   "about": "E-709e049f6905",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 8 de enero de 1882.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-94): "
+  },
+  {
+   "about": "E-cb05d3cf4ef4",
+   "what": "date",
+   "after": "1883-01-04",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-94): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dada en Logrosán 4 $ de Enero de 1883.» (Gaceta de Madrid, 1883/063).",
+   "before": "1883-03-04"
+  },
+  {
+   "about": "E-cb05d3cf4ef4",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 4 de marzo de 1883.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-94): "
+  },
+  {
+   "about": "E-6b6c477b85ca",
+   "what": "date",
+   "after": "1883-05-30",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-94): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Yalderrobres á 30 de Mayo de 1883» (Gaceta de Madrid, 1883/241).",
+   "before": "1883-08-29"
+  },
+  {
+   "about": "E-6b6c477b85ca",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 29 de agosto de 1883.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-94): "
+  },
+  {
+   "about": "E-9b77c38bc00c",
+   "what": "date",
+   "after": "1884-05-15",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-94): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Huelva á 15 de Mayo de 1884» (Gaceta de Madrid, 1884/196).",
+   "before": "1884-07-14"
+  },
+  {
+   "about": "E-9b77c38bc00c",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 14 de julio de 1884.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-94): "
+  },
+  {
+   "about": "E-b03be0366e47",
+   "what": "date",
+   "after": "1887-04-24",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-95): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Sigüenza á 24 de Abril de 1887» (Gaceta de Madrid, 1887/161).",
+   "before": "1887-06-10"
+  },
+  {
+   "about": "E-b03be0366e47",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 10 de junio de 1887.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-95): "
+  },
+  {
+   "about": "E-f486d6dbc38c",
+   "what": "date",
+   "after": "1888-11-10",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-95): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Huete á 10 de Noviembre de 1888» (Gaceta de Madrid, 1888/337).",
+   "before": "1888-12-02"
+  },
+  {
+   "about": "E-f486d6dbc38c",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 2 de diciembre de 1888.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-95): "
+  },
+  {
+   "about": "E-07ec77aa4c6a",
+   "what": "date",
+   "after": "1897-10-15",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-96): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Ocaña á 15 de Octubre de 1897» (Gaceta de Madrid, 1897/298).",
+   "before": "1897-10-25"
+  },
+  {
+   "about": "E-07ec77aa4c6a",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 25 de octubre de 1897.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-96): "
+  },
+  {
+   "about": "E-a79f555d8c02",
+   "what": "date",
+   "after": "1897-11-15",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-96): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Aracena á 15 de Noviembre de 1897» (Gaceta de Madrid, 1897/336).",
+   "before": "1897-12-02"
+  },
+  {
+   "about": "E-a79f555d8c02",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 2 de diciembre de 1897.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-96): "
+  },
+  {
+   "about": "E-a9222acc4b9e",
+   "what": "date",
+   "after": "1898-12-31",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-96): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Santa María de Nieva á 31 de Diciembre de 1898» (Gaceta de Madrid, 1899/010).",
+   "before": "1899-01-10"
+  },
+  {
+   "about": "E-a9222acc4b9e",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 10 de enero de 1899.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-96): "
+  },
+  {
+   "about": "E-9f5fe5fdea50",
+   "what": "date",
+   "after": "1899-07-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-96): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dada en Aracena á 18 de Julio de 1899» (Gaceta de Madrid, 1899/226).",
+   "before": "1899-08-14"
+  },
+  {
+   "about": "E-9f5fe5fdea50",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 14 de agosto de 1899.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-96): "
+  },
+  {
+   "about": "E-886214ac21d9",
+   "what": "date",
+   "after": "1901-11-07",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-96): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dada en Huete á 7 de Noviembre de 1901» (Gaceta de Madrid, 1901/349).",
+   "before": "1901-12-15"
+  },
+  {
+   "about": "E-886214ac21d9",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 15 de diciembre de 1901.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-96): "
+  },
+  {
+   "about": "E-da91f6ac5c92",
+   "what": "date",
+   "after": "1904-08-29",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Potes á 29 de Agosto de 1904» (Gaceta de Madrid, 1904/259).",
+   "before": "1904-09-15"
+  },
+  {
+   "about": "E-da91f6ac5c92",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 15 de septiembre de 1904.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): "
+  },
+  {
+   "about": "E-e59ead0b97ab",
+   "what": "date",
+   "after": "1904-09-06",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dada en Colmenar Viejo á 6 de Septiembre de 1904» (Gaceta de Madrid, 1904/263).",
+   "before": "1904-09-19"
+  },
+  {
+   "about": "E-e59ead0b97ab",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 19 de septiembre de 1904.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): "
+  },
+  {
+   "about": "E-c8bb22b7c7a2",
+   "what": "date",
+   "after": "1904-09-11",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Puente del Arzobispo á 11 de Septiembre de 1904» (Gaceta de Madrid, 1904/265).",
+   "before": "1904-09-21"
+  },
+  {
+   "about": "E-c8bb22b7c7a2",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 21 de septiembre de 1904.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): "
+  },
+  {
+   "about": "E-14fb072761a4",
+   "what": "date",
+   "after": "1904-09-15",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dada en Sevilla á 15 de Septiembre de 1904» (Gaceta de Madrid, 1904/270).",
+   "before": "1904-09-26"
+  },
+  {
+   "about": "E-14fb072761a4",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 26 de septiembre de 1904.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): "
+  },
+  {
+   "about": "E-1e512ec49826",
+   "what": "date",
+   "after": "1904-09-17",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Potes á 17 de Septiembre de 1904» (Gaceta de Madrid, 1904/270).",
+   "before": "1904-09-26"
+  },
+  {
+   "about": "E-1e512ec49826",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 26 de septiembre de 1904.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): "
+  },
+  {
+   "about": "E-60d1781abcba",
+   "what": "date",
+   "after": "1904-09-14",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dada en Arévalo á 14 de Septiembre de 1904» (Gaceta de Madrid, 1904/277).",
+   "before": "1904-10-03"
+  },
+  {
+   "about": "E-60d1781abcba",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 3 de octubre de 1904.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): "
+  },
+  {
+   "about": "E-9eac6fb95813",
+   "what": "date",
+   "after": "1904-09-26",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Bada en Cartagena á 26 de Septiembre de 1904» (Gaceta de Madrid, 1904/277).",
+   "before": "1904-10-03"
+  },
+  {
+   "about": "E-9eac6fb95813",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 3 de octubre de 1904.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): "
+  },
+  {
+   "about": "E-0626a93f5e70",
+   "what": "date",
+   "after": "1904-10-04",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Arenas de San Pedro á 4 de Octubre de 1904» (Gaceta de Madrid, 1904/282).",
+   "before": "1904-10-08"
+  },
+  {
+   "about": "E-0626a93f5e70",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 8 de octubre de 1904.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): "
+  },
+  {
+   "about": "E-18502084ffd3",
+   "what": "date",
+   "after": "1904-10-08",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dada en Zaragoza á 8 de Octubre de 1904» (Gaceta de Madrid, 1904/288).",
+   "before": "1904-10-14"
+  },
+  {
+   "about": "E-18502084ffd3",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 14 de octubre de 1904.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): "
+  },
+  {
+   "about": "E-b1fe2e1a82b5",
+   "what": "date",
+   "after": "1904-10-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dada en lalavera de la Reina á 18 de Octubre de 1904» (Gaceta de Madrid, 1904/298).",
+   "before": "1904-10-24"
+  },
+  {
+   "about": "E-b1fe2e1a82b5",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 24 de octubre de 1904.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): "
+  },
+  {
+   "about": "E-22c69c668ee7",
+   "what": "date",
+   "after": "1904-10-09",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dada en Vitigudino á 9 de Octubre de 1904» (Gaceta de Madrid, 1904/302).",
+   "before": "1904-10-28"
+  },
+  {
+   "about": "E-22c69c668ee7",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 28 de octubre de 1904.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): "
+  },
+  {
+   "about": "E-41e8e410068b",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dada en la villa de Luarca á 2 de Noviembre de 1904» (Gaceta de Madrid, 1904/316).",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "E-41e8e410068b",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 11 de noviembre de 1904.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): "
+  },
+  {
+   "about": "E-49733e4733e0",
+   "what": "date",
+   "after": "1904-11-05",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dada en Pamplona á 5 de Noviembre de 1904» (Gaceta de Madrid, 1904/318).",
+   "before": "1904-11-13"
+  },
+  {
+   "about": "E-49733e4733e0",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 13 de noviembre de 1904.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): "
+  },
+  {
+   "about": "E-dd690c94384a",
+   "what": "date",
+   "after": "1904-11-11",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Cervera del Río Pisuerga á 11 de Noviembre de 1904» (Gaceta de Madrid, 1904/327).",
+   "before": "1904-11-22"
+  },
+  {
+   "about": "E-dd690c94384a",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 22 de noviembre de 1904.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): "
+  },
+  {
+   "about": "E-63284a65156b",
+   "what": "date",
+   "after": "1904-12-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Puente del Arzobispo á 2 de Diciembre de 1904» (Gaceta de Madrid, 1904/348).",
+   "before": "1904-12-13"
+  },
+  {
+   "about": "E-63284a65156b",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 13 de diciembre de 1904.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): "
+  },
+  {
+   "about": "E-75a29eabb4da",
+   "what": "date",
+   "after": "1905-03-10",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Baltanás á 10 de Marzo de 1905» (Gaceta de Madrid, 1905/085).",
+   "before": "1905-03-26"
+  },
+  {
+   "about": "E-75a29eabb4da",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 26 de marzo de 1905.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): "
+  },
+  {
+   "about": "E-3176791b6082",
+   "what": "date",
+   "after": "1906-10-14",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dada en Cuéllar á 14 de Octubre de 1906» (Gaceta de Madrid, 1906/296).",
+   "before": "1906-10-23"
+  },
+  {
+   "about": "E-3176791b6082",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 23 de octubre de 1906.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): "
+  },
+  {
+   "about": "E-5eea80c8c95c",
+   "what": "date",
+   "after": "1852-03-08",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Mancha Real á 8 de Marzo de 1852» (Gaceta de Madrid, 1852/6486).",
+   "before": "1852-03-26"
+  },
+  {
+   "about": "E-5eea80c8c95c",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 26 de marzo de 1852.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): "
+  },
+  {
+   "about": "E-2a05480749ed",
+   "what": "date",
+   "after": "1854-10-19",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Tarancon á 19 de Octubre de 1854» (Gaceta de Madrid, 1854/661).",
+   "before": "1854-10-24"
+  },
+  {
+   "about": "E-2a05480749ed",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 24 de octubre de 1854.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): "
+  },
+  {
+   "about": "E-4abcbfb3e31f",
+   "what": "date",
+   "after": "1855-12-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Manzanares á 18 de Diciembre de 1855» (Gaceta de Madrid, 1855/1087).",
+   "before": "1855-12-26"
+  },
+  {
+   "about": "E-4abcbfb3e31f",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 26 de diciembre de 1855.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): "
+  },
+  {
+   "about": "E-8b4c5a46ce5a",
+   "what": "date",
+   "after": "1856-05-15",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Granadilla á 15 de Mayo de 1856» (Gaceta de Madrid, 1856/1239).",
+   "before": "1856-05-26"
+  },
+  {
+   "about": "E-8b4c5a46ce5a",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 26 de mayo de 1856.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): "
+  },
+  {
+   "about": "E-ee9a7014ad96",
+   "what": "date",
+   "after": "1857-03-31",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Casas-Ibañez á 31 de Marzo de 1857» (Gaceta de Madrid, 1857/1555).",
+   "before": "1857-04-08"
+  },
+  {
+   "about": "E-ee9a7014ad96",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 8 de abril de 1857.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): "
+  },
+  {
+   "about": "E-db3b4cf9c65f",
+   "what": "date",
+   "after": "1857-07-10",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Cuenca á 10 de Julio de 1857» (Gaceta de Madrid, 1857/1664).",
+   "before": "1857-07-26"
+  },
+  {
+   "about": "E-db3b4cf9c65f",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 26 de julio de 1857.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): "
+  },
+  {
+   "about": "E-ae7ee44d251f",
+   "what": "date",
+   "after": "1858-02-05",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Soria á 5 de febrero de 1858» (Gaceta de Madrid, 1858/042).",
+   "before": "1858-02-11"
+  },
+  {
+   "about": "E-ae7ee44d251f",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 11 de febrero de 1858.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): "
+  },
+  {
+   "about": "E-ab22a6441f21",
+   "what": "date",
+   "after": "1858-07-13",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Zafra á 13 de Julio de 1858» (Gaceta de Madrid, 1858/202).",
+   "before": "1858-07-21"
+  },
+  {
+   "about": "E-ab22a6441f21",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 21 de julio de 1858.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): "
+  },
+  {
+   "about": "E-52a4df368302",
+   "what": "date",
+   "after": "1859-10-03",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Navalcarnero á 3 de Octubre de 1859» (Gaceta de Madrid, 1859/279).",
+   "before": "1859-10-06"
+  },
+  {
+   "about": "E-52a4df368302",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 6 de octubre de 1859.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): "
+  },
+  {
+   "about": "E-59d902ba39c6",
+   "what": "date",
+   "after": "1859-10-23",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Priego á 23 de Octubre de 1859» (Gaceta de Madrid, 1859/311).",
+   "before": "1859-11-07"
+  },
+  {
+   "about": "E-59d902ba39c6",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 7 de noviembre de 1859.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): "
+  },
+  {
+   "about": "E-aaec60d685d9",
+   "what": "date",
+   "after": "1859-10-29",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Villanueva de los Infantes á 29 de Octubre de 1859» (Gaceta de Madrid, 1859/311).",
+   "before": "1859-11-07"
+  },
+  {
+   "about": "E-aaec60d685d9",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 7 de noviembre de 1859.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): "
+  },
+  {
+   "about": "E-743525b6416d",
+   "what": "date",
+   "after": "1861-01-22",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Torrelaguna á 22 de Enero de 1861» (Gaceta de Madrid, 1861/040).",
+   "before": "1861-02-09"
+  },
+  {
+   "about": "E-743525b6416d",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 9 de febrero de 1861.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): "
+  },
+  {
+   "about": "E-92b59d357aa8",
+   "what": "date",
+   "after": "1861-04-09",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Salamanca á 9 de Abril de 1861» (Gaceta de Madrid, 1861/131).",
+   "before": "1861-05-11"
+  },
+  {
+   "about": "E-92b59d357aa8",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 11 de mayo de 1861.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): "
+  },
+  {
+   "about": "E-c2428e6a8d84",
+   "what": "date",
+   "after": "1861-10-14",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Talayera de la Reina á 14 de Octubre de 1861» (Gaceta de Madrid, 1861/290).",
+   "before": "1861-10-17"
+  },
+  {
+   "about": "E-c2428e6a8d84",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 17 de octubre de 1861.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): "
+  },
+  {
+   "about": "E-634b14b54c92",
+   "what": "date",
+   "after": "1862-08-14",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Madrid á 14 de Agosto de 1862» (Gaceta de Madrid, 1862/232).",
+   "before": "1862-08-20"
+  },
+  {
+   "about": "E-634b14b54c92",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 20 de agosto de 1862.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): "
+  },
+  {
+   "about": "E-ac30d35a78ca",
+   "what": "date",
+   "after": "1864-03-04",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Almodóvar del Campo á 4 de Marzo de 1864» (Gaceta de Madrid, 1864/088).",
+   "before": "1864-03-28"
+  },
+  {
+   "about": "E-ac30d35a78ca",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 28 de marzo de 1864.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): "
+  },
+  {
+   "about": "E-38a692e67dea",
+   "what": "date",
+   "after": "1864-11-09",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Medina del Campo á 9 de Noviembre de 1864» (Gaceta de Madrid, 1864/321).",
+   "before": "1864-11-16"
+  },
+  {
+   "about": "E-38a692e67dea",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 16 de noviembre de 1864.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): "
+  },
+  {
+   "about": "E-f183f5f3ced0",
+   "what": "date",
+   "after": "1864-12-06",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Baza á 6 de Diciembre de 1864» (Gaceta de Madrid, 1864/347).",
+   "before": "1864-12-12"
+  },
+  {
+   "about": "E-f183f5f3ced0",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 12 de diciembre de 1864.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): "
+  },
+  {
+   "about": "E-70b41a9a8ec3",
+   "what": "date",
+   "after": "1866-02-17",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Atraodóvar del Campo á 17 de Febrero de 1866» (Gaceta de Madrid, 1866/078).",
+   "before": "1866-03-19"
+  },
+  {
+   "about": "E-70b41a9a8ec3",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 19 de marzo de 1866.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): "
+  },
+  {
+   "about": "E-f750dc2c1099",
+   "what": "date",
+   "after": "1866-12-10",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Talavera de la Reina á 10 de Diciembre de 1866» (Gaceta de Madrid, 1866/356).",
+   "before": "1866-12-22"
+  },
+  {
+   "about": "E-f750dc2c1099",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 22 de diciembre de 1866.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): "
+  },
+  {
+   "about": "E-6890699605d2",
+   "what": "date",
+   "after": "1868-02-21",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Calatayud á 21 de Febrero de 1868» (Gaceta de Madrid, 1868/055).",
+   "before": "1868-02-24"
+  },
+  {
+   "about": "E-6890699605d2",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 24 de febrero de 1868.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): "
+  },
+  {
+   "about": "E-6244de1f37e1",
+   "what": "date",
+   "after": "1849-11-12",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en la ciudad de Alcaraz á 12 de Noviembre de 1849» (Gaceta de Madrid, 1849/5595).",
+   "before": "1849-11-24"
+  },
+  {
+   "about": "E-6244de1f37e1",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 24 de noviembre de 1849.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-1b5a5c4f3cf4",
+   "what": "date",
+   "after": "1850-11-07",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Belmonte á 7 de Noviembre de 1850» (Gaceta de Madrid, 1850/5968).",
+   "before": "1850-11-15"
+  },
+  {
+   "about": "E-1b5a5c4f3cf4",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 15 de noviembre de 1850.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-0d8064f01a69",
+   "what": "date",
+   "after": "1854-03-25",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Priego á 25 de Marzo de 1854» (Gaceta de Madrid, 1854/458).",
+   "before": "1854-04-03"
+  },
+  {
+   "about": "E-0d8064f01a69",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 3 de abril de 1854.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-92f65c174426",
+   "what": "date",
+   "after": "1854-08-29",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Priego á 29 de Agosto de 1854» (Gaceta de Madrid, 1854/611).",
+   "before": "1854-09-04"
+  },
+  {
+   "about": "E-92f65c174426",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 4 de septiembre de 1854.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-a0960a455521",
+   "what": "date",
+   "after": "1854-10-15",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Casas-Ibañez á 15 de Octubre de 1854» (Gaceta de Madrid, 1854/699).",
+   "before": "1854-12-01"
+  },
+  {
+   "about": "E-a0960a455521",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 1 de diciembre de 1854.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-770673179231",
+   "what": "date",
+   "after": "1854-11-11",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Taraneon á 11 de Noviembre de 1854» (Gaceta de Madrid, 1854/702).",
+   "before": "1854-12-04"
+  },
+  {
+   "about": "E-770673179231",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 4 de diciembre de 1854.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-3ed8e177999e",
+   "what": "date",
+   "after": "1856-06-24",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Escalona á 24 de Junio de 1856» (Gaceta de Madrid, 1856/1288).",
+   "before": "1856-07-14"
+  },
+  {
+   "about": "E-3ed8e177999e",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 14 de julio de 1856.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-e008f97026d5",
+   "what": "date",
+   "after": "1857-07-28",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Monlilla á 28 de Julio de 1857» (Gaceta de Madrid, 1857/1677).",
+   "before": "1857-08-08"
+  },
+  {
+   "about": "E-e008f97026d5",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 8 de agosto de 1857.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-83883cef114f",
+   "what": "date",
+   "after": "1858-04-20",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Talavera á 20 de Abril de 1858» (Gaceta de Madrid, 1858/115).",
+   "before": "1858-04-25"
+  },
+  {
+   "about": "E-83883cef114f",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 25 de abril de 1858.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-c6e6a3ac06a4",
+   "what": "date",
+   "after": "1858-06-07",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Toledo á 7 de Junio de 1858» (Gaceta de Madrid, 1858/170).",
+   "before": "1858-06-19"
+  },
+  {
+   "about": "E-c6e6a3ac06a4",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 19 de junio de 1858.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-f680181749b7",
+   "what": "date",
+   "after": "1858-10-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Soria á 2 de Octubre de 1858» (Gaceta de Madrid, 1858/284).",
+   "before": "1858-10-11"
+  },
+  {
+   "about": "E-f680181749b7",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 11 de octubre de 1858.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-b2e30df89e8b",
+   "what": "date",
+   "after": "1859-04-22",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Baeza á 22.de Abril de 1859» (Gaceta de Madrid, 1859/143).",
+   "before": "1859-05-23"
+  },
+  {
+   "about": "E-b2e30df89e8b",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 23 de mayo de 1859.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-0c42dd72a476",
+   "what": "date",
+   "after": "1860-06-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Zaragoza á 18 de Junio de 1860» (Gaceta de Madrid, 1860/189).",
+   "before": "1860-07-07"
+  },
+  {
+   "about": "E-0c42dd72a476",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 7 de julio de 1860.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-00eaac22d6a1",
+   "what": "date",
+   "after": "1860-09-03",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Tarragona á 3 de Setiembre de 1860» (Gaceta de Madrid, 1860/257).",
+   "before": "1860-09-13"
+  },
+  {
+   "about": "E-00eaac22d6a1",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 13 de septiembre de 1860.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-8777c5e28bb3",
+   "what": "date",
+   "after": "1862-11-20",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Segura de la Sierra á 20 de Noviembre de 1862» (Gaceta de Madrid, 1862/329).",
+   "before": "1862-11-25"
+  },
+  {
+   "about": "E-8777c5e28bb3",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 25 de noviembre de 1862.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-23220bb4f596",
+   "what": "date",
+   "after": "1864-09-16",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Daroca á 16 de Setiembre de 1864» (Gaceta de Madrid, 1864/269).",
+   "before": "1864-09-25"
+  },
+  {
+   "about": "E-23220bb4f596",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 25 de septiembre de 1864.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-2b31a7440273",
+   "what": "date",
+   "after": "1865-02-09",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Huesca á 9 de Febrero de 1865» (Gaceta de Madrid, 1865/044).",
+   "before": "1865-02-13"
+  },
+  {
+   "about": "E-2b31a7440273",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 13 de febrero de 1865.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-a0d6ea6b9d8c",
+   "what": "date",
+   "after": "1865-06-01",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Baeza á 1.* de Junio de 1865» (Gaceta de Madrid, 1865/161).",
+   "before": "1865-06-10"
+  },
+  {
+   "about": "E-a0d6ea6b9d8c",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 10 de junio de 1865.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-6a821a46f3b5",
+   "what": "date",
+   "after": "1869-09-15",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Noya á 15 de Setiembre de 1869» (Gaceta de Madrid, 1869/270).",
+   "before": "1869-09-27"
+  },
+  {
+   "about": "E-6a821a46f3b5",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 27 de septiembre de 1869.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-cf83e3d45486",
+   "what": "date",
+   "after": "1869-12-14",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Valladolid á 14 de Diciembre de 1869» (Gaceta de Madrid, 1869/360).",
+   "before": "1869-12-26"
+  },
+  {
+   "about": "E-cf83e3d45486",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 26 de diciembre de 1869.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-a7c528f8299c",
+   "what": "date",
+   "after": "1873-06-19",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Escalona á 19 de Junio de 1873» (Gaceta de Madrid, 1873/181).",
+   "before": "1873-06-30"
+  },
+  {
+   "about": "E-a7c528f8299c",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 30 de junio de 1873.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-b3b5e59d785a",
+   "what": "date",
+   "after": "1873-08-04",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Montefrío á 4 de Agosto de 1873» (Gaceta de Madrid, 1873/223).",
+   "before": "1873-08-11"
+  },
+  {
+   "about": "E-b3b5e59d785a",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 11 de agosto de 1873.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-3bcc7205cf48",
+   "what": "date",
+   "after": "1875-09-16",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Iznalloz á 16 de Setiembre de 1875» (Gaceta de Madrid, 1875/267).",
+   "before": "1875-09-24"
+  },
+  {
+   "about": "E-3bcc7205cf48",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 24 de septiembre de 1875.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-9ccb0ffcabf6",
+   "what": "date",
+   "after": "1875-11-17",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dada en Zaragoza á 17 de Noviembre de 1875» (Gaceta de Madrid, 1875/338).",
+   "before": "1875-12-04"
+  },
+  {
+   "about": "E-9ccb0ffcabf6",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 4 de diciembre de 1875.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-9cda97bc48c5",
+   "what": "date",
+   "after": "1875-12-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Utrera á 18 de Diciembre de 1875» (Gaceta de Madrid, 1875/359).",
+   "before": "1875-12-25"
+  },
+  {
+   "about": "E-9cda97bc48c5",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 25 de diciembre de 1875.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-4d03558202e9",
+   "what": "date",
+   "after": "1877-01-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dada en 'Gijon á 18 de Enero de 1877» (Gaceta de Madrid, 1877/033).",
+   "before": "1877-02-02"
+  },
+  {
+   "about": "E-4d03558202e9",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 2 de febrero de 1877.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-653046b958e4",
+   "what": "date",
+   "after": "1884-01-30",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Na valmoral de la Mata á 30 de Enero de 1884» (Gaceta de Madrid, 1884/042).",
+   "before": "1884-02-11"
+  },
+  {
+   "about": "E-653046b958e4",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 11 de febrero de 1884.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-b2b789ce0e4a",
+   "what": "date",
+   "after": "1887-03-24",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Vitigudino á 24 de Marzo de 1887» (Gaceta de Madrid, 1887/131).",
+   "before": "1887-05-11"
+  },
+  {
+   "about": "E-b2b789ce0e4a",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 11 de mayo de 1887.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-0c9cd2086818",
+   "what": "date",
+   "after": "1892-11-25",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dada en Olivenza á 25 de Noviembre de 1892» (Gaceta de Madrid, 1892/347).",
+   "before": "1892-12-12"
+  },
+  {
+   "about": "E-0c9cd2086818",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 12 de diciembre de 1892.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-aeb595d39f4c",
+   "what": "date",
+   "after": "1897-07-30",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dada en Benavente á 30 de Julio de 1897» (Gaceta de Madrid, 1897/227).",
+   "before": "1897-08-15"
+  },
+  {
+   "about": "E-aeb595d39f4c",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 15 de agosto de 1897.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-2e1d9bdc46aa",
+   "what": "date",
+   "after": "1898-08-24",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Atienza á 24 de Agosto de 1898» (Gaceta de Madrid, 1898/248).",
+   "before": "1898-09-05"
+  },
+  {
+   "about": "E-2e1d9bdc46aa",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 5 de septiembre de 1898.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-1b6805c92680",
+   "what": "date",
+   "after": "1899-08-28",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Piedrahita á 28 de Agosto de 1899» (Gaceta de Madrid, 1899/248).",
+   "before": "1899-09-05"
+  },
+  {
+   "about": "E-1b6805c92680",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 5 de septiembre de 1899.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-ea7071ae0dc2",
+   "what": "date",
+   "after": "1904-10-13",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dada en Potes á 13 de Octubre de 1904» (Gaceta de Madrid, 1904/291).",
+   "before": "1904-10-17"
+  },
+  {
+   "about": "E-ea7071ae0dc2",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 17 de octubre de 1904.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): "
+  },
+  {
+   "about": "E-34466b219851",
+   "what": "date",
+   "after": "1875-10-09",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-101): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dada en Huesca á 9 de Octubre de 1875» (Gaceta de Madrid, 1875/286).",
+   "before": "1875-10-13"
+  },
+  {
+   "about": "E-34466b219851",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 13 de octubre de 1875.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-101): "
+  },
+  {
+   "about": "E-200dc27415fa",
+   "what": "date",
+   "after": "1877-04-16",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-101): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dado en Bri buega á 16 de'Abril de 1877.» (Gaceta de Madrid, 1877/140).",
+   "before": "1877-05-20"
+  },
+  {
+   "about": "E-200dc27415fa",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 20 de mayo de 1877.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-101): "
+  },
+  {
+   "about": "E-688deb787cbd",
+   "what": "date",
+   "after": "1885-09-07",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-101): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dada en Pozoblaneo á 7 de Setiembre de 1885» (Gaceta de Madrid, 1885/277).",
+   "before": "1885-10-04"
+  },
+  {
+   "about": "E-688deb787cbd",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 4 de octubre de 1885.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-101): "
+  },
+  {
+   "about": "E-7d75a90077e0",
+   "what": "date",
+   "after": "1898-11-03",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-101): el día que constaba es el del número de la Gaceta. El edicto lleva el suyo: «Dada en Jarandilla á 3 de Noviembre de 1898» (Gaceta de Madrid, 1898/315).",
+   "before": "1898-11-11"
+  },
+  {
+   "about": "E-7d75a90077e0",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 11 de noviembre de 1898.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-101): "
+  },
+  {
+   "about": "E-ce237837d1d9",
+   "what": "place",
+   "after": "Huesca",
+   "cause": "misreading",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): el edicto está dado en Huesca a 7 de agosto de 1863.",
+   "before": "Albacete"
+  },
+  {
+   "about": "E-ce237837d1d9",
+   "what": "title_es",
+   "after": "Requisitoria o edicto de Huesca: hurto de pañuelos",
+   "cause": "misreading",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): el edicto es de Huesca.",
+   "before": "Requisitoria o edicto de Albacete: hurto de pañuelos"
+  },
+  {
+   "about": "H-c44205c3ea9c",
+   "what": "object",
+   "after": "E-dc1bd6ba8281",
+   "cause": "misreading",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): «Angela Echevarría y Echevarría […] hija de Andrés y Francisca, casada con Domingo Pérez» está en el edicto de Santander. El de Calamocha no la nombra.",
+   "before": "ev-1904-172"
+  },
+  {
+   "about": "E-9eac6fb95813",
+   "what": "place",
+   "after": "Cartagena",
+   "cause": "misreading",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): «Dada en Cartagena á 26 de Septiembre de 1904». Murcia es donde nació y vivía Juan Alfonso Fernández.",
+   "before": "Murcia"
+  },
+  {
+   "about": "E-9eac6fb95813",
+   "what": "title_es",
+   "after": "Requisitoria o edicto de Cartagena: hurto",
+   "cause": "misreading",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): el edicto es de Cartagena.",
+   "before": "Requisitoria o edicto de Murcia: hurto"
+  },
+  {
+   "about": "H-5200aea47bbd",
+   "what": "value",
+   "after": "mentioned",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-93): lo llaman por la petición de indulto de otro. Nada dice que fuera la víctima.",
+   "before": "victim"
+  },
+  {
+   "about": "H-7cd02f32976f",
+   "what": "value",
+   "after": "mentioned",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-95): el sumario es «sobre suicidio de Cirilo Nalina Gil». Nadie lo acusa.",
+   "before": "accused"
+  },
+  {
+   "about": "H-7cd02f32976f",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-95): el sumario es «sobre suicidio de Cirilo Nalina Gil». Nadie lo acusa.",
+   "before": "charged"
+  },
+  {
+   "about": "H-81350116b56a",
+   "what": "value",
+   "after": "witness",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-96): la citan a prestar declaración. El disparo fue contra Juan Ruiz.",
+   "before": "victim"
+  },
+  {
+   "about": "H-d225426a0cb6",
+   "what": "value",
+   "after": "witness",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): «á los testigos José y Julián Bilosta».",
+   "before": "accused"
+  },
+  {
+   "about": "H-d225426a0cb6",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): «á los testigos José y Julián Bilosta».",
+   "before": "charged"
+  },
+  {
+   "about": "H-8c539dfb7002",
+   "what": "value",
+   "after": "witness",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): «á los testigos José y Julián Bilosta».",
+   "before": "accused"
+  },
+  {
+   "about": "H-8c539dfb7002",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): «á los testigos José y Julián Bilosta».",
+   "before": "charged"
+  },
+  {
+   "about": "H-49e809a873f1",
+   "what": "value",
+   "after": "witness",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): la citan «á fin de prestar declaración como testigos».",
+   "before": "accused"
+  },
+  {
+   "about": "H-49e809a873f1",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-97): la citan «á fin de prestar declaración como testigos».",
+   "before": "charged"
+  },
+  {
+   "about": "H-58510ad3b8ff",
+   "what": "predicate",
+   "after": "mother_of",
+   "cause": "misreading",
+   "reason": "Leído al enlazar las palabras (transcription-links-95): «cuya mujer se llama Obdulia […] acompañada de su madre Isabel».",
+   "before": "father_of"
+  },
+  {
+   "about": "H-d1be87abde29",
+   "what": "note",
+   "after": "Corrige el 34, error de OCR. El texto automático de la Gaceta da «34 años». Quien lo corrigió leyó 31.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-95): ",
+   "before": "Corrige el 34, error de OCR."
+  },
+  {
+   "about": "P-4c4cb9b2ccba",
+   "what": "name",
+   "after": "María Candelas Ortiz y Ayllón",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-96): el edicto entero está copiado: «María Candelas Ortiz y Ayllón, de veintiséis años de edad, hija de Antonio y de Francisca, natural de Sartajada, viuda, lencera»."
+  },
+  {
+   "about": "P-4c4cb9b2ccba",
+   "what": "descriptor",
+   "before": "ilegible: cortado en la ventana (1900/008)",
+   "after": "(quitado)",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-96): el edicto entero está copiado: «María Candelas Ortiz y Ayllón, de veintiséis años de edad, hija de Antonio y de Francisca, natural de Sartajada, viuda, lencera»."
+  },
+  {
+   "about": "P-4c4cb9b2ccba",
+   "what": "summary_es",
+   "after": "María Candelas Ortiz y Ayllón, lencera, viuda, de 26 años, natural de Sartajada, sin domicilio fijo. Buscada con Juana Santa Aragón por el hurto de una lata de sardinas, 1900-01-08.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-96): el edicto entero está copiado: «María Candelas Ortiz y Ayllón, de veintiséis años de edad, hija de Antonio y de Francisca, natural de Sartajada, viuda, lencera».",
+   "before": "Sin nombre, lencera, natural de Sartajada. Buscado o procesado por: hurto de una lata de sardinas. Juzgado del partido (ver imagen), 1900-01-08."
+  },
+  {
+   "about": "P-00f04a786a92",
+   "what": "not_to_confuse_with",
+   "after": "solo consta el nombre de pila; padre de María Candelas Ortiz y Ayllón",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-96): el edicto entero está copiado: «María Candelas Ortiz y Ayllón, de veintiséis años de edad, hija de Antonio y de Francisca, natural de Sartajada, viuda, lencera».",
+   "before": "solo consta el nombre de pila; padre de [ilegible: cortado en la ventana]"
+  },
+  {
+   "about": "P-522f92fa61fc",
+   "what": "not_to_confuse_with",
+   "after": "solo consta el nombre de pila; madre de María Candelas Ortiz y Ayllón",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-96): el edicto entero está copiado: «María Candelas Ortiz y Ayllón, de veintiséis años de edad, hija de Antonio y de Francisca, natural de Sartajada, viuda, lencera».",
+   "before": "solo consta el nombre de pila; madre de [ilegible: cortado en la ventana]"
+  },
+  {
+   "about": "H-07f78128a903",
+   "what": "value",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): el ayuntamiento lo llama para ir al ejército. Si no va, lo declararán prófugo.",
+   "before": "accused"
+  },
+  {
+   "about": "H-07f78128a903",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): el ayuntamiento lo llama para ir al ejército. Si no va, lo declararán prófugo.",
+   "before": "charged"
+  },
+  {
+   "about": "H-fab617a113af",
+   "what": "value",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): los citan para notificarles la sentencia contra otro, Eusebio Vera, por hurto. No dice que les robaran a ellos.",
+   "before": "victim"
+  },
+  {
+   "about": "H-b81f025c9993",
+   "what": "value",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): los citan para notificarles la sentencia contra otro, Eusebio Vera, por hurto. No dice que les robaran a ellos.",
+   "before": "victim"
+  },
+  {
+   "about": "H-7494e6664c5b",
+   "what": "value",
+   "after": "victim",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): «causa que se sigue por rapto de la menor Angela Rodríguez Torrijos». El buscado es Emilio Romaguera.",
+   "before": "accused"
+  },
+  {
+   "about": "H-7494e6664c5b",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): «causa que se sigue por rapto de la menor Angela Rodríguez Torrijos». El buscado es Emilio Romaguera.",
+   "before": "charged"
+  },
+  {
+   "about": "H-db09ee308544",
+   "what": "object",
+   "after": "E-72ff3fa8e1fe",
+   "cause": "misreading",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): el robo de la Presa de las Alamedas es de otro edicto, el de Alcaraz. El de Daimiel trata de las heridas a Francisco y Ana María Alberola.",
+   "before": "ev-1851-6228"
+  },
+  {
+   "about": "H-db09ee308544",
+   "what": "note",
+   "after": "El aviso de Alcaraz salió también en este número, el 2 de agosto de 1851.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-98): "
+  },
+  {
+   "about": "H-76e8491c5f8b",
+   "what": "value",
+   "after": "mentioned",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el edicto llama a sus acreedores, en un concurso voluntario. Nadie lo acusa.",
+   "before": "accused"
+  },
+  {
+   "about": "H-76e8491c5f8b",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): el edicto llama a sus acreedores, en un concurso voluntario. Nadie lo acusa.",
+   "before": "charged"
+  },
+  {
+   "about": "H-0fd7967e2cde",
+   "what": "value",
+   "after": "mentioned",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): compró las cintas a Concepción González. La causa busca a los dueños.",
+   "before": "accused"
+  },
+  {
+   "about": "H-0fd7967e2cde",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): compró las cintas a Concepción González. La causa busca a los dueños.",
+   "before": "charged"
+  },
+  {
+   "about": "H-5c06a6726cd8",
+   "what": "value",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): lo llaman solo para declarar.",
+   "before": "accused"
+  },
+  {
+   "about": "H-5c06a6726cd8",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): lo llaman solo para declarar.",
+   "before": "charged"
+  },
+  {
+   "about": "H-bab7046b7462",
+   "what": "value",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): lo llaman para devolverle sus costales, sus libros y su bolsa.",
+   "before": "accused"
+  },
+  {
+   "about": "H-bab7046b7462",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): lo llaman para devolverle sus costales, sus libros y su bolsa.",
+   "before": "charged"
+  },
+  {
+   "about": "H-b031cb4f339e",
+   "what": "value",
+   "after": "mentioned",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): se subastan los bienes que dejó al morir, y se llama a quien tenga derecho a ellos.",
+   "before": "accused"
+  },
+  {
+   "about": "H-b031cb4f339e",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): se subastan los bienes que dejó al morir, y se llama a quien tenga derecho a ellos.",
+   "before": "charged"
+  },
+  {
+   "about": "H-023a1f6f03e3",
+   "what": "value",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): lo llaman a la rectificación de la lista para el ejército.",
+   "before": "accused"
+  },
+  {
+   "about": "H-023a1f6f03e3",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): lo llaman a la rectificación de la lista para el ejército.",
+   "before": "charged"
+  },
+  {
+   "about": "H-584e052d7054",
+   "what": "value",
+   "after": "mentioned",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): un desconocido le vendió la manta. El citado es el desconocido.",
+   "before": "accused"
+  },
+  {
+   "about": "H-584e052d7054",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): un desconocido le vendió la manta. El citado es el desconocido.",
+   "before": "charged"
+  },
+  {
+   "about": "H-3a5009ebaaa4",
+   "what": "value",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): es el padre del muerto, Felipe Hernández Nieto. Lo llaman para declarar y ofrecerle la causa.",
+   "before": "accused"
+  },
+  {
+   "about": "H-3a5009ebaaa4",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): es el padre del muerto, Felipe Hernández Nieto. Lo llaman para declarar y ofrecerle la causa.",
+   "before": "charged"
+  },
+  {
+   "about": "H-2ea3cd0d0c09",
+   "what": "value",
+   "after": "mentioned",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-100): murió de una enfermedad, y se busca a sus herederos.",
+   "before": "victim"
+  },
+  {
+   "about": "H-a93f228338a0",
+   "what": "predicate",
+   "after": "resides_in",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-101): «han habitado de poco tiempo á esta parte en la casa llamada de Salas de Monzon»: no dice que fueran vecinos.",
+   "before": "vecino_of"
+  },
+  {
+   "about": "H-3f101feafa7a",
+   "what": "value",
+   "after": "accused",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-101): los llaman a los cuatro a responder de los cargos por el robo de unas aves.",
+   "before": "mentioned"
+  },
+  {
+   "about": "H-3f101feafa7a",
+   "what": "modality",
+   "after": "charged",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-101): los llaman a los cuatro a responder de los cargos por el robo de unas aves.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-240c46a7dcdb",
+   "what": "value",
+   "after": "accused",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-101): el edicto los llama «dichos procesados».",
+   "before": "mentioned"
+  },
+  {
+   "about": "H-240c46a7dcdb",
+   "what": "modality",
+   "after": "charged",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-101): el edicto los llama «dichos procesados».",
+   "before": "recorded"
+  },
+  {
+   "about": "H-7b4ba8a21134",
+   "what": "value",
+   "after": "accused",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-101): «á responder de los cargos que le resultan en causa que contra el mismo se sigue por hurto de un caballo».",
+   "before": "mentioned"
+  },
+  {
+   "about": "H-7b4ba8a21134",
+   "what": "modality",
+   "after": "charged",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-101): «á responder de los cargos que le resultan en causa que contra el mismo se sigue por hurto de un caballo».",
+   "before": "recorded"
+  },
+  {
+   "about": "H-6ee7125f4fe0",
+   "what": "value",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-101): los llaman «para recibirles declaración».",
+   "before": "accused"
+  },
+  {
+   "about": "H-6ee7125f4fe0",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-101): los llaman «para recibirles declaración».",
+   "before": "charged"
+  },
+  {
+   "about": "H-f60548263a45",
+   "what": "value",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-101): los llaman «para recibirles declaración».",
+   "before": "accused"
+  },
+  {
+   "about": "H-f60548263a45",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-101): los llaman «para recibirles declaración».",
+   "before": "charged"
+  },
+  {
+   "about": "H-b98ea8e86f60",
+   "what": "value",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-101): lo llaman «á rendir declaración» y mandan buscarlo y prenderlo.",
+   "before": "mentioned"
+  },
+  {
+   "about": "H-7101cd9bfeac",
+   "what": "note",
+   "after": "El aviso solo dice de uno de los tres que tenía «aire de quincallero ó tratante».",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-101): "
+  },
+  {
+   "about": "P-85a8764303f5",
+   "what": "note",
+   "after": "edad «50 á 5?»; OCR «tañedor», quizá «lañador» Otra afirmación da 52 años. Hay que ver la imagen.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-101): ",
+   "before": "edad «50 á 5?»; OCR «tañedor», quizá «lañador»"
+  },
+  {
+   "about": "H-110ae9d0a73c",
+   "what": "modality",
+   "after": "ruled",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-102): se volvió a abrir la imagen 5, y la condena la nombra: «e catalina muger de alonso feito».",
+   "before": "deduced"
+  },
+  {
+   "about": "H-110ae9d0a73c",
+   "what": "speaker",
+   "before": "researcher",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-102): ya no es una deducción nuestra."
+  },
+  {
+   "about": "H-110ae9d0a73c",
+   "what": "note",
+   "after": "El encabezamiento de la sentencia se salta su nombre. La condena la nombra: «e mayor muger que fue de pedro cerredo e catalina muger de alonso feito».",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-102): caja 1599,12, imagen 5.",
+   "before": "En la sentencia de 1579 falta su nombre donde debía estar: «e maria rrubia e mayor muger que fue de pedro cerecedo e de alonso feito». Ella era la mujer de Alonso Feito. Hay que volver a mirar la imagen."
+  },
+  {
+   "about": "H-b7dec935e4d2",
+   "what": "modality",
+   "after": "ruled",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-102): se volvió a abrir la imagen 5, y la condena la nombra: «e catalina muger de alonso feito».",
+   "before": "deduced"
+  },
+  {
+   "about": "H-b7dec935e4d2",
+   "what": "speaker",
+   "before": "researcher",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-102): ya no es una deducción nuestra."
+  },
+  {
+   "about": "H-b7dec935e4d2",
+   "what": "note",
+   "after": "El encabezamiento de la sentencia se salta su nombre. La condena la nombra: «e mayor muger que fue de pedro cerredo e catalina muger de alonso feito».",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-102): caja 1599,12, imagen 5.",
+   "before": "En la sentencia de 1579 falta su nombre donde debía estar: «e maria rrubia e mayor muger que fue de pedro cerecedo e de alonso feito». Ella era la mujer de Alonso Feito. Hay que volver a mirar la imagen."
+  },
+  {
+   "about": "H-d116fed1c1a0",
+   "what": "note",
+   "after": "Las palabras copiadas sobre la prisión no la nombran a ella. La sentencia de 1579 sí la nombra entre los condenados.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-102): caja 1599,12.",
+   "before": "En la sentencia de 1579 falta su nombre donde debía estar: «e maria rrubia e mayor muger que fue de pedro cerecedo e de alonso feito». Ella era la mujer de Alonso Feito. Hay que volver a mirar la imagen."
+  },
+  {
+   "about": "E-f17d1144aa38",
+   "what": "date",
+   "after": "1579-10-17",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-102): caja 1440,14, imágenes 2 y 3: la petición, la escritura y el depósito son «este dicho dia mes y año».",
+   "before": "1579-10-17?"
+  },
+  {
+   "about": "E-f17d1144aa38",
+   "what": "note",
+   "after": "La imagen confirma el día. Queda una duda del papel: un testigo dice que fue «el domingo proximo passado», y ese día fue sábado.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-102): "
+  },
+  {
+   "about": "E-cb0a45d111dc",
+   "what": "date",
+   "after": "1573-08",
+   "cause": "misreading",
+   "reason": "Leído al enlazar las palabras (transcription-links-102): caja 1303,28, imagen 3: «a veynte[?] dias del mes de agosto del año passado de mill e quinientos e setenta y tres años».",
+   "before": "1573-05-07..1574-05-14"
+  },
+  {
+   "about": "H-f02001bcd41b",
+   "what": "date",
+   "after": "1573-08",
+   "cause": "misreading",
+   "reason": "Leído al enlazar las palabras (transcription-links-102): caja 1303,28, imagen 3: «a veynte[?] dias del mes de agosto del año passado de mill e quinientos e setenta y tres años».",
+   "before": "1573-05-07..1574-05-14"
+  },
+  {
+   "about": "H-df657df9b15b",
+   "what": "date",
+   "after": "1573-08",
+   "cause": "misreading",
+   "reason": "Leído al enlazar las palabras (transcription-links-102): caja 1303,28, imagen 3: «a veynte[?] dias del mes de agosto del año passado de mill e quinientos e setenta y tres años».",
+   "before": "1573-05-07..1574-05-14"
+  },
+  {
+   "about": "H-e9707a04cf00",
+   "what": "date",
+   "after": "1573-08",
+   "cause": "misreading",
+   "reason": "Leído al enlazar las palabras (transcription-links-102): caja 1303,28, imagen 3: «a veynte[?] dias del mes de agosto del año passado de mill e quinientos e setenta y tres años».",
+   "before": "1573-05-07..1574-05-14"
+  },
+  {
+   "about": "H-8305b5ce8be2",
+   "what": "date",
+   "after": "1573-08",
+   "cause": "misreading",
+   "reason": "Leído al enlazar las palabras (transcription-links-102): caja 1303,28, imagen 3: «a veynte[?] dias del mes de agosto del año passado de mill e quinientos e setenta y tres años».",
+   "before": "1573-05-07..1574-05-14"
+  },
+  {
+   "about": "H-b8b83912f4b7",
+   "what": "date",
+   "after": "1573-08",
+   "cause": "misreading",
+   "reason": "Leído al enlazar las palabras (transcription-links-102): caja 1303,28, imagen 3: «a veynte[?] dias del mes de agosto del año passado de mill e quinientos e setenta y tres años».",
+   "before": "1573-05-07..1574-05-14"
+  },
+  {
+   "about": "H-7af5ccf41bd2",
+   "what": "date",
+   "after": "1573-08",
+   "cause": "misreading",
+   "reason": "Leído al enlazar las palabras (transcription-links-102): caja 1303,28, imagen 3: «a veynte[?] dias del mes de agosto del año passado de mill e quinientos e setenta y tres años».",
+   "before": "1573-05-07..1574-05-14"
+  },
+  {
+   "about": "H-48a9b4034daa",
+   "what": "date",
+   "after": "1573-08",
+   "cause": "misreading",
+   "reason": "Leído al enlazar las palabras (transcription-links-102): caja 1303,28, imagen 3: «a veynte[?] dias del mes de agosto del año passado de mill e quinientos e setenta y tres años».",
+   "before": "1573-05-07..1574-05-14"
+  },
+  {
+   "about": "E-cb0a45d111dc",
+   "what": "description_es",
+   "after": "Dice que «como persona libre pueda hazer e disponer de si dende en adelante lo que quisiere». Manda al conde entregarlo «al corregidor desta villa o su lugarteniente», según la instrucción que el rey había dado para esos niños, y no a su padre. El mes y el año se leen bien: agosto de 1573. El día no: empieza como «veynte», y puede seguir algo más.",
+   "cause": "misreading",
+   "reason": "Leído al enlazar las palabras (transcription-links-102): caja 1303,28, imagen 3, leída otra vez.",
+   "before": "Dice que «como persona libre pueda hazer e disponer de si dende en adelante lo que quisiere», y manda al conde entregarlo a su padre. La fecha se lee mal. La copia lee «15 de abril [?] de 1573 [?]», antes de la primera petición, que es de 7 de mayo de 1573. Puede ser 1574. Falta volver a mirar la imagen."
+  },
+  {
+   "about": "H-48a9b4034daa",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-102): la frase en que se apoyaba estaba mal leída.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-48a9b4034daa",
+   "what": "speaker",
+   "after": "researcher",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-102): la frase en que se apoyaba estaba mal leída.",
+   "before": "administration"
+  },
+  {
+   "about": "H-48a9b4034daa",
+   "what": "note",
+   "after": "El conde debía entregarlo al corregidor de la villa. Que el niño estuviera en Valladolid lo deducimos de eso.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-102): la frase en que se apoyaba estaba mal leída."
+  },
+  {
+   "about": "E-e17af60e1bc3",
+   "what": "date",
+   "after": "1855-09-01",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras (transcription-links-98 a 101): «Dado en Puente del Arzobispo á 1.° de Setiembre de 1805». El año es 1855, mal leído por el programa: el número de la Gaceta es del 18 de septiembre de 1855.",
+   "before": "1855-09-18"
+  },
+  {
+   "about": "E-e17af60e1bc3",
+   "what": "note",
+   "after": "Salió en la Gaceta de Madrid del 18 de septiembre de 1855. El texto automático lee mal el año del edicto, «1805».",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras (transcription-links-101): "
+  },
+  {
+   "about": "H-023a1f6f03e3",
+   "what": "offences",
+   "before": "[{\"code\": \"desertion\", \"derived\": true, \"our_words\": \"quintas\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "El delito del que trata el edicto no se le atribuye a esta persona. Queda en el título y en la descripción del suceso."
+  },
+  {
+   "about": "H-07f78128a903",
+   "what": "offences",
+   "before": "[{\"code\": \"desertion\", \"derived\": true, \"our_words\": \"quinto prófugo o ausente\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "El delito del que trata el edicto no se le atribuye a esta persona. Queda en el título y en la descripción del suceso."
+  },
+  {
+   "about": "H-0fd7967e2cde",
+   "what": "offences",
+   "before": "[{\"code\": \"other\", \"derived\": true, \"our_words\": \"compró cintas\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "El delito del que trata el edicto no se le atribuye a esta persona. Queda en el título y en la descripción del suceso."
+  },
+  {
+   "about": "H-3a5009ebaaa4",
+   "what": "offences",
+   "before": "[{\"code\": \"homicide\", \"derived\": true, \"our_words\": \"muerte de su hijo\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "El delito del que trata el edicto no se le atribuye a esta persona. Queda en el título y en la descripción del suceso."
+  },
+  {
+   "about": "H-49e809a873f1",
+   "what": "offences",
+   "before": "[{\"code\": \"homicide\", \"derived\": true, \"our_words\": \"homicidio de Domingo Pérez García, quincallero, Calzada de la Valdería, 26-2-1908\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "El delito del que trata el edicto no se le atribuye a esta persona. Queda en el título y en la descripción del suceso."
+  },
+  {
+   "about": "H-584e052d7054",
+   "what": "offences",
+   "before": "[{\"code\": \"theft\", \"derived\": true, \"our_words\": \"compró una manta hurtada\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "El delito del que trata el edicto no se le atribuye a esta persona. Queda en el título y en la descripción del suceso."
+  },
+  {
+   "about": "H-5c06a6726cd8",
+   "what": "offences",
+   "before": "[{\"code\": \"theft\", \"derived\": true, \"our_words\": \"hurto de caballerías\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "El delito del que trata el edicto no se le atribuye a esta persona. Queda en el título y en la descripción del suceso."
+  },
+  {
+   "about": "H-6ee7125f4fe0",
+   "what": "offences",
+   "before": "[{\"code\": \"robbery\", \"derived\": true, \"our_words\": \"robo de una mula\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "El delito del que trata el edicto no se le atribuye a esta persona. Queda en el título y en la descripción del suceso."
+  },
+  {
+   "about": "H-7494e6664c5b",
+   "what": "offences",
+   "before": "[{\"code\": \"abduction\", \"derived\": true, \"our_words\": \"rapto de menor\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "El delito del que trata el edicto no se le atribuye a esta persona. Queda en el título y en la descripción del suceso."
+  },
+  {
+   "about": "H-76e8491c5f8b",
+   "what": "offences",
+   "before": "[{\"code\": \"other\", \"derived\": true, \"our_words\": \"concurso voluntario de acreedores\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "El delito del que trata el edicto no se le atribuye a esta persona. Queda en el título y en la descripción del suceso."
+  },
+  {
+   "about": "H-7cd02f32976f",
+   "what": "offences",
+   "before": "[{\"code\": \"other\", \"derived\": true, \"our_words\": \"suicidio en Caltojar\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "El delito del que trata el edicto no se le atribuye a esta persona. Queda en el título y en la descripción del suceso."
+  },
+  {
+   "about": "H-8c539dfb7002",
+   "what": "offences",
+   "before": "[{\"code\": \"theft\", \"derived\": true, \"our_words\": \"hurto de metálico contra Pedro Blanco\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "El delito del que trata el edicto no se le atribuye a esta persona. Queda en el título y en la descripción del suceso."
+  },
+  {
+   "about": "H-b031cb4f339e",
+   "what": "offences",
+   "before": "[{\"code\": \"other\", \"derived\": true, \"our_words\": \"subasta de sus bienes\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "El delito del que trata el edicto no se le atribuye a esta persona. Queda en el título y en la descripción del suceso."
+  },
+  {
+   "about": "H-bab7046b7462",
+   "what": "offences",
+   "before": "[{\"code\": \"other\", \"derived\": true, \"our_words\": \"devolución de sus efectos\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "El delito del que trata el edicto no se le atribuye a esta persona. Queda en el título y en la descripción del suceso."
+  },
+  {
+   "about": "H-d225426a0cb6",
+   "what": "offences",
+   "before": "[{\"code\": \"theft\", \"derived\": true, \"our_words\": \"hurto de metálico contra Pedro Blanco\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "El delito del que trata el edicto no se le atribuye a esta persona. Queda en el título y en la descripción del suceso."
+  },
+  {
+   "about": "H-f60548263a45",
+   "what": "offences",
+   "before": "[{\"code\": \"robbery\", \"derived\": true, \"our_words\": \"robo de una mula\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "El delito del que trata el edicto no se le atribuye a esta persona. Queda en el título y en la descripción del suceso."
+  },
+  {
+   "about": "P-587e10a76d0a",
+   "what": "sex",
+   "before": "male",
+   "after": "female",
+   "cause": "misreading",
+   "reason": "El edicto dice «su madre Isabel» (Gaceta de Madrid, 1892/136)."
+  },
+  {
+   "about": "E-c2b4e19051fa",
+   "what": "groups",
+   "after": "OCC.QUINCALLERO",
+   "cause": "omitted_context",
+   "reason": "El edicto trata de un quincallero, aunque no lo acusa. Al corregir su papel, el suceso dejaba de encontrarse por el nombre de su grupo."
+  },
+  {
+   "about": "E-27d0ad4aa3b4",
+   "what": "groups",
+   "after": "OCC.QUINCALLERO, MOV.ITINERANT",
+   "cause": "omitted_context",
+   "reason": "El edicto trata de un quincallero, aunque no lo acusa. Al corregir su papel, el suceso dejaba de encontrarse por el nombre de su grupo."
+  },
+  {
+   "about": "E-0d7a369725f8",
+   "what": "groups",
+   "after": "OCC.QUINCALLERO",
+   "cause": "omitted_context",
+   "reason": "El edicto trata de un quincallero, aunque no lo acusa. Al corregir su papel, el suceso dejaba de encontrarse por el nombre de su grupo."
+  },
+  {
+   "about": "E-c51231d91bbf",
+   "what": "groups",
+   "after": "OCC.QUINCALLERO",
+   "cause": "omitted_context",
+   "reason": "El edicto trata de un quincallero, aunque no lo acusa. Al corregir su papel, el suceso dejaba de encontrarse por el nombre de su grupo."
+  },
+  {
+   "about": "E-a3e6fb278f3b",
+   "what": "groups",
+   "after": "OCC.QUINCALLERO",
+   "cause": "omitted_context",
+   "reason": "El edicto trata de un quincallero, aunque no lo acusa. Al corregir su papel, el suceso dejaba de encontrarse por el nombre de su grupo."
+  }
+ ],
+ "passages": [
+  {
+   "key": "jf",
+   "source": "s",
+   "page": "imágenes 3-4",
+   "image_from": 3,
+   "image_to": 4,
+   "text": "Entre juan fernandez morisco rresidente en la çiudad de guadalajara de la una parte e de la otra don pedro de castro conde de andrada e su procurador en su nonbre Fallo atento los autos y meritos deste pleito que devo de declarar e declaro al dicho juan fernandez hijo del dicho juan fernandez questa en poder del dicho conde de andrada ser libre e no captivo e como persona libre pueda hazer e disponer de si dende en adelante lo que quisiere e por bien tubiere e conforme a esto devo de mandar e mando al dicho conde de andrada luego que con esta mi sentençia fuere rrequerido dexe y entregue al corregidor desta villa o su lugarteniente al dicho juan fernandez para que […] della conforme a la ynstruçion que su magestad çerca dello tiene dada e por esta mi sentençia difinitiva assi lo pronunçio e mando el liçençiado escudero la qual dicha sentençia se dio e pronunçio por el dicho alcalde en la dicha villa de valladolid […] le havia captivado el capitan villarta ygual no contava ni probaba la dicha menor hedad",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "languages": [
+    "es"
+   ],
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-00b79635ef6d",
+   "passage": "jf",
+   "relation": "supports",
+   "reason": "The father lived in Guadalajara."
+  },
+  {
+   "claim": "H-8a3c9720a36e",
+   "passage": "jf",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-c7b009abe5a3",
+   "passage": "jf",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-e9707a04cf00",
+   "passage": "jf",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-48a9b4034daa",
+   "passage": "jf",
+   "relation": "supports",
+   "reason": "We deduce it from these words: the boy is in the hands of the count, who must give him to the corregidor of the town."
+  }
+ ]
+}
