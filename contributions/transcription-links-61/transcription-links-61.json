@@ -1,0 +1,1622 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-61",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-61/report.md"
+ ],
+ "notes": "Claims already in the database joined to the words of the papers of the witch trials of Burgui, 1535-1570, and of fifteen numbers of the Gaceta de Madrid, 1736-1903, that earlier batches had copied. No person, event or claim is new. See report.md.",
+ "sources": {
+  "bur": {
+   "id": "F-efac2895be16",
+   "shelfmark": "Archivo Diocesano de Pamplona, Procesos, cartón 13, núm. 17",
+   "type": "case_file",
+   "date": "1535..1570",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/144544.pdf",
+   "method": "ocr"
+  },
+  "jpe": {
+   "id": "F-7377d1e37ef1",
+   "shelfmark": "Gaceta de Madrid, 1872/022",
+   "type": "gazette",
+   "date": "1872-01-22",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1872/022/A00231-00233.pdf",
+   "method": "ocr"
+  },
+  "bla": {
+   "id": "F-32a1b4d34328",
+   "shelfmark": "Gaceta de Madrid, 1903/078",
+   "type": "gazette",
+   "date": "1903-03-19",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1903/078/A01183-01187.pdf",
+   "method": "ocr"
+  },
+  "gue": {
+   "id": "F-97b7f1596d8a",
+   "shelfmark": "Gaceta de Madrid, 1887/248",
+   "type": "gazette",
+   "date": "1887-09-05",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1887/248/A00716-00720.pdf",
+   "method": "image"
+  },
+  "pla": {
+   "id": "F-f52927b08163",
+   "shelfmark": "Gaceta de Madrid, 1879/254",
+   "type": "gazette",
+   "date": "1879-09-11",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1879/254/A00836-00842.pdf",
+   "method": "ocr"
+  },
+  "zar": {
+   "id": "F-dc374aca726c",
+   "shelfmark": "Gaceta de Madrid, 1884/079",
+   "type": "gazette",
+   "date": "1884-03-19",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1884/079/A00717-00723.pdf",
+   "method": "ocr"
+  },
+  "val": {
+   "id": "F-33861ca5d8dd",
+   "shelfmark": "Gaceta de Madrid, 1893/021",
+   "type": "gazette",
+   "date": "1893-01-21",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1893/021/A00269-00270.pdf",
+   "method": "image"
+  },
+  "sig": {
+   "id": "F-1d9995f25e59",
+   "shelfmark": "Gaceta de Madrid, 1872/351",
+   "type": "gazette",
+   "date": "1872-12-16",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1872/351/A00849-00854.pdf",
+   "method": "image"
+  },
+  "oca": {
+   "id": "F-63a927b062b9",
+   "shelfmark": "Gaceta de Madrid, 1881/218",
+   "type": "gazette",
+   "date": "1881-08-06",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1881/218/A00378-00382.pdf",
+   "method": "image"
+  },
+  "ama": {
+   "id": "F-2776117f1a1d",
+   "shelfmark": "Gaceta de Madrid, 1851/6334",
+   "type": "gazette",
+   "date": "1851-11-16",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1851/6334/A00004-00004.pdf",
+   "method": "image"
+  },
+  "amb": {
+   "id": "F-e7332d1e5011",
+   "shelfmark": "Gaceta de Madrid, 1822/334",
+   "type": "gazette",
+   "date": "1822-11-14",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1822/334/A01678-01678.pdf",
+   "method": "image"
+  },
+  "per": {
+   "id": "F-6295ded6d3f7",
+   "shelfmark": "Gaceta de Madrid, 1786/085",
+   "type": "gazette",
+   "date": "1786-10-24",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1786/085/A00693-00694.pdf",
+   "method": "image"
+  },
+  "cad": {
+   "id": "F-591f7701ad6b",
+   "shelfmark": "Gaceta de Madrid, 1752/035",
+   "type": "gazette",
+   "date": "1752-08-29",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1752/035/A00283-00284.pdf",
+   "method": "image"
+  },
+  "ali": {
+   "id": "F-6fa09f51e757",
+   "shelfmark": "Gaceta de Madrid, 1778/066",
+   "type": "gazette",
+   "date": "1778-12-22",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1778/066/A00639-00640.pdf",
+   "method": "image"
+  },
+  "gua": {
+   "id": "F-28429fa21259",
+   "shelfmark": "Gaceta de Madrid, 1781/034",
+   "type": "gazette",
+   "date": "1781-04-27",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1781/034/A00350-00350.pdf",
+   "method": "image"
+  },
+  "lio": {
+   "id": "F-2a01f7c1e0a1",
+   "shelfmark": "Gaceta de Madrid, 1736/030",
+   "type": "gazette",
+   "date": "1736-07-24",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1736/030/A00124-00124.pdf",
+   "method": "image"
+  }
+ },
+ "passages": [
+  {
+   "key": "bur_ord",
+   "source": "bur",
+   "page": "doc. 1, ff. 224-226",
+   "text": "Fazemos saber, que por parte de Catalina de Alcacaua, muger de Joan de Alcacan, Catalina Marceta, muger de Joan de Elicalde, Madelena Berrio, muger de Miguel de Borrio, Graxi ErIanz, muger de Joan Erlanz, Catalina, hija de Joan de Alcacan, Madalena Aroca, muger de ...; Gracieta, viuda, todos becinos del lugar de Burgui, en la dicha nuestra Corte […] mandamos a todos y quoalesquiere vezinos y habitantes del dicho lugar de Burgui, que so pena de cada cient libras carlines aplicaderas para nuestra Camara y fisco, cada uno que contrauiniese contra esta nuestra carta, que ningun vecino ni habitante del dicho lugar de Burgui, sean osados de infamar ni afrontar ni dezir palabras algunas contra alguna della, inculpandolas ni difamandolas de bruxas ni de bruxerias, ponzoñeras ni hechiceras. […] Dada en nuestra ciudad de Pamplona so el sello de nuestra Chancilleria, a quinze dias del mes de hebrero de mil y quinientos y treinta y cinco años.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "bur_pet",
+   "source": "bur",
+   "page": "doc. 1, ff. 224-226",
+   "text": "Sacra. Mag.: Catelina Akacaua, mujer de Joan Alcacan, Catilina Martich, mujer de maestre Miguel, Julina Ezquer, muger de Joan Miguel, Graxi Arregui muger de Joan Elicalde, Madalena Borro muger de Miguel Borro; Graxi Erlanz, muger de Joan Herlanz; Catilina, hija de Joan Alcacaua; Madalena Aroca, Magi Gracieta, viuda, vezinos del lugar de Bueguy, dicen que, a pasado de un año, que fueron presas y arrestadas en sus dichas casas por el alcalde del dicho lugar, y puede aber dos meses, poco mas o menos, que los dichos alcaldes mandaron dar licencia a las exponientes, para que de dia podiesen sallir de sus casas y entender en lo que les curnplia. Y siendo ellas en la verdad sin culpa, estan en la dicha carcelería, y lo que peor es, cada día les afruentan y dizen muchas injurias y palabras difamatorias unas y otras, donde ellas y sus maridos reciven grandes afruentas y podrian acaecer algunos inconbinientes y escandalos entre sus maridos y deudos y otros, si esto no se remediase. Suplican a V. Magd. mande prover una provision general, mandando aquella publicar en el dicho lugar so alguna pena, que nadi las aya de infamar ni afrontar ni dezir palabras algunas, inculpando ni disfamandolas de bruxas poncoñeras ni hechizeras, y piden cumplimiento",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "bur_acu",
+   "source": "bur",
+   "page": "doc. 3, ff. 21-23",
+   "text": "El fiscal de la curia de v.m. y Sebastián de Lana, procurador del alcalde, jurados y vecinos del lugar de Burgui, en el valle de Roncal, en la mejor forma y manera que de drecho lugar aya, acusan criminalmente a don Pedro de Lecumberri, clerigo beneficiado en el dicho lugar de Burgui, a Maria Gracieta y Maria Garate, su hija, y Gracieta, nieta, vezinas de dicho lugar, y contando el caso, dicen que, siendo como son los dichos reos baptizados, estando obligados a giiar- . dar la fe aue orofesaron en el baotismo como buenos v fieles christianos. con- L A trabeniendo lo susodicho, los dich& reos son brujos y hechizeros y usan dé brujerias y hechizerias por arte del demonio.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "bur_sen",
+   "source": "bur",
+   "page": "doc. 18, f. 143",
+   "text": "debemos mandar y mandamos al dicho don Pedro de Lecumberri, acusado, a que no se comunique publica ni secretamente, de noche ni de dia, con las personas en el dicho libello acusatorio contenidas, so pena que ser castigado con todo el rigor de derecho, y se absuelve de la instancia desta causa al dicho reo, y se condernna al dicho reo en las costas desta causa […] En la causa y pleyto criminal que ante nos pende, entre el honorable bachiller don Pedro Gascon, fiscal de nuestra Curia, y los alcalde y jurados y vezinos del lugar de Buegui, acusantes de la una, y Maria Gracieta y Maria Lucea Garate, su hija, y Gracieta, nieta, vezinas del dicho lugar de Burgui, sobre que dizen ser bruxas y hechizeras, y otras cosas en el proceso desta causa deducidas. Visto el proceso y lo demos que combino verse, Christi nomine invocato, Fallamos, atentos los autos y meritos del dicho proceso y lo que del resulta, que debemos de mandar y mandamos a las sobredichas Maria Garate, Maria Lucea y a Gracieta, que no se comuniquen de noche con las personas con quien son acusadas, y se absuelben de la instancia de este juicio, y se condemnan en las costas deste proceso",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "bur_wit",
+   "source": "bur",
+   "page": "doc. 7, ff. 112-114",
+   "text": "fueron examinados contra los dichos defendientes por un comisario de la Curia Real, llamado Martin de Mendibil, Andella Garat, hija de Joanco Garat, y Madalena Portaz, hija de Domingo Portaz, y Catalina Bront, hija de Joanco Bront, todas mochachas de poca edad.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "bur_and",
+   "source": "bur",
+   "page": "doc. 2, f. 52",
+   "text": "La dicha Andella Garat, hija de Johanco Garat, y nieta de Vicent Garat, vecinos de la dicha villa de Burgui, de hedad, segun su aspecto y su dicho aguelo dice, de ocho años poco mas o menos, testigo de informacion",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "bur_seb",
+   "source": "bur",
+   "page": "doc. 15 bis, f. 196",
+   "text": "el dicho Sebastian Garat, vezino del dicho lugar de Buegui, testigo presentado por el dicho querellante, en prueba de lo contenido en la primera pregunta, y siendo mediante juramento examinado, de las preguntas generales de la ley, dixo ser de hedad de setenta años poco mas o menos, y que cognosce a los litigantes, y que Juan Garat marido que fue de la dicha Maria Gracieta, acusada, y padre de Maria Lucea, era tio deste testigo, hermano de su padre, pero por ello mo dira sino el hecho de la verdad, ni incurre […] Y la dicha Maria Gracieta, assi bien, es alqada, flaca, de edad de mas de cinquinta años, y la Maria Lucea, es muger tambien dispuesta y mas corpulenta que su madre",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "bur_esc",
+   "source": "bur",
+   "page": "doc. 14, ff. 92-94",
+   "text": "la dicha Maria Escaniz, hija de Miguel de Ezcaniz y Maria, vecinos del dicho lugar de Burgui, testigo presentada por los dichos querellantes en prueba de lo contenido en sus preguntas. Y siendo mediante juramento examinada, dixo ser de hedad de diez años pocos mas o menos, y segun aspeto parece ser de aquella hedad",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "bur_mot",
+   "source": "bur",
+   "page": "doc. 12, ff. 97-98",
+   "text": "habra treynta y quatro años poco mas o menos, habiendo acusado una m g a de Val de Salazar, que hauia en este pueblo muchas bruxas, señalandolas por sus nombres, que entre mugeres y mgas llegaban al numero de veynte personas, y entre otras a la madre de la dicha Maria Gracieta, de cuyos nombres no se acuerda, el almirante que al tiempo era del valle de Roncal, vezino del lugar de Uztarroz, y su teniente de Burgui, Joan 1 Garcia, aguelo deste testigo, aunque no sabe por cuyo mandado, segun publica 1 voz y fama, por bruxas prendieron a las dichas madres de los dichos don Pedro de Lecumberri y Maria Gracieta, y a otras muchas mugeres y m g a s del dicho lugar. Y este dia que las prendieron, la dicha Maria Gracieta estubo escardando en una pieca de los padres deste testigo, y a la noche no vino a la casa dellos ni le bieron mas por estonces. Y los dichos almirantes le andaban buscando para prender, y despues de ay algunos dias, se dixo que, de temor de ser presa, paso a la villa de Sos, al Reyno de Aragon, donde viuio por algunos años.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "bur_her",
+   "source": "bur",
+   "page": "doc. 12, ff. 97-98",
+   "text": "Y entre las mugeres que agota treynta y quatro afios prendieron por brujas, fueron tambien la madre de Maria de Alcacao y una su hermana, y tambien fue presa la madre de Glachi Xurio",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "bur_ana",
+   "source": "bur",
+   "page": "doc. 16, ff. 78-79",
+   "text": "En la ciudad de Pamplona, a diez y nueve dias del mes de septiembre de mil y quinientos sesenta y nuebe a años, Ana Portaz, mayor en dias […] despues que vino a esta ciudad y estando en la carcel della, a esta que depone y a Andella Garat, dixo un dia Domingo Portaz, su padre, que dixesen quando las examinasen, lo que habian dicho y depuesto en Burgui; y si asi lo hacian, las llebaria consigo a casa, y sino, que las dexaria en la carcel.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "bur_pil",
+   "source": "bur",
+   "page": "doc. 16, ff. 78-79",
+   "text": "don Nicolas de Burgui, en la pregunta nombrado, es su padre de pila",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "bur_alc",
+   "source": "bur",
+   "page": "doc. 17, f. 160",
+   "text": "En la ciudad de Pamplona, a quinze dias del mes de octubre de mil y quinientos sesenta y nuebe años, el muy magnifico y muy reverendo señor licenciado don Diego de Valuas, Vicario General de Pamplona, hizo llamar y parecer ante si a Maria de Alcaqaoa, vecina del lugar de Burgui, en esta causa acusada. Y siendo preguntada por su merced, por el tenor de la acusacion contra ella puesta y respondiendo a esta […] Preguntada si persuadiendo asi, llevaba a las dichas mochachas untadas con unguento a sus lugares señalados, dixo que no. Preguntada que diga y declare de lo que pasa cerca del dicho negocio, so pena que sera grauemente tormentada, dixo que no puede dezir ni declarar lo que no saue ni passa. Preguntada que diga y declare si algunas noches se a juntado esta deposante con el dicho don Juan de Lecumberri y con las demas mugeres acusadas, dixo que no y que esta es la verdad",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "bur_fal",
+   "source": "bur",
+   "page": "doc. 15, ff. 155-157",
+   "text": "hice parecer ante mi a la dicha Maria de Alcacaoa en la querella nombrada. Y preguntada por el tenor de la dicha querella, dixo que cognosce a las nombradas en ella, y que todo lo que ella contiene es muy grave maldad y bellaqueria que le lebantan, y que bendito Dios, siempre se ha preciado de apartarse de semejantes casos. Y que no sabe que nadie sea bruxo ni b m a , ni use de echicerias, y que todo lo que le acusan es falso testimonio.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "bur_mar",
+   "source": "bur",
+   "page": "doc. 19, ff. 226-227",
+   "text": "Y que bispera de San Joan ultimo pasado, en el dicho lugar de Burgui, bio que fue la dicha Maria Gracieta, la qual en la misma noche otras beces llebo esta que depone y la Andelleta, la de Garat, y Maria Zabalza, la de Ezcaniz, a la casa de Maria Martich que es la quexante, mujer de Martin Guelaria. […] Y que por esta causa y razon, esta que depone y las demas, han dicho a sus padres y a otros en el docho lugar, que la dicha Maria Martich es broza, porque no a visto, dicho ni sentido, que lo sean Agueda Miguel ni Gracia Sanz, mugeres de Pascoal Torres, y Joane Garcia, y Maria de Torres, muger de Domingo Pascoal.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "bur_tor",
+   "source": "bur",
+   "page": "doc. 10, ff. 217-218",
+   "text": "Pascoal Torres, vezino del lugar de Burgui y alcalde ordinario deste presente año ... dixo ser de edad de cinquenta y dos años poco mas o menos. […] Y que por publico notorio, a oydo decir en el dicho lugar, que los acusados se an alzado por muchas veces, deciendo por publicamente, que las broxas tenian su ayuntamiento en casa de Martin Glaria y su muger, quexantes. Y que a la dicha casa les lebaban sus hijas de noches de las camas, y que las maltrataban y les azian danzar y otras cosas, y que les lleba la dicha Maria Martich, quexante.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "bur_gol",
+   "source": "bur",
+   "page": "doc. 11, ff. 211-212",
+   "text": "Catalina de Roncal, muger de Joanco Bronte, acusado […] el dicho Martin Glaria y el dicho Sebastian Baldan, marido que es de una que aman Graxi Baldan, se asieron a manos y que se daban de golpes el uno contra el otro. Y que este testigo, como sustituto fiscal, y a falta de no aber alcalde ni jurado a la sazom, los prendio a entrambos, y teniendolos presos, en el mismo instante llego Gregorio Ledea, teniente del alcalde, al quoal los entrego y los llebo presos.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "jpe_t",
+   "source": "jpe",
+   "page": "p. 232",
+   "text": "Por el presente segundo edicto y término de nueve dias se cita, llama y emplaza á José Perez y Juan N., quinquilleros, que vivían en Madrid, calle de San José, en Chamberí, núm. 7, en un mismo patio; el primero de 21 años de edad; viste pantalón á cuadros, sombrero blanco; y el segundo de 34 años, pantalón blanco, sombrero negro, chaqueta cazadora, ámbos vendían en la plazuela del Cármen , y cuyo actual paradero se ignora, para que dentro de dicho término se presenten en las cárceles de este partido para responder á los car gos que les resultan en la causa criminal pendiente en este Juzgado y Escribanía de D. José de la Morena por robo de dos muías de la propiedad de D. Manuel Lozano yD iaz, vecino de Villamantilla ; apercibidos que de no verificarlo les parará el perjuicio que haya lugar. Dado en Navalcarnero á 16 de Enero de 1872",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "bla_t",
+   "source": "bla",
+   "page": "p. 1186",
+   "text": "D. Luis de la Sema y Raiz, Juez de instrucción de Saldaña y su partido. Por la presente requisitoria se cita, llama y emplaza á. Manuel Blanco, quinquillero, de cuarenta y ocho á cincuentaaños de edad, de carnes regulares, color pálido, padecs asma,... usa traje deteriorado, sin que sea andrajoso; monta una yegua negra, fina, estrellada, de regular alzada, más bien baja que alta, y muy andadora; le acompaña su esposa Cipriana, cuyo apellido se ignora, de treinta y dos á treinta seis años de edad, alta, gruesa, de buen color, que está eri&ndo un niño ó niña pequeño; otra que dicen es sobrina, d8 diez y siete á diez y ocho años\" alta, delgada, con hoyos pronunciados^de-viruelas, llamada María; un hijo de ocho á diez año??, bien parecido, llamado Eloy; una hija llamada Luciana, de cinco á seis años, bastante crecida, roja; le acompaña una perra pequeña con pintas más blancas que negras, el cual residió últimamente en Cabillas de Rueda, partido judicial deSahagún, provincia de León, y cuyo actual paradero s® ignora, para que dentro del término de diez días, contados desde la presente publicación en la Gaceta de Madrid y Boletines oficiales de esta provincia de Palencia y la de León, comparezca ante este Juzgado al objeto de declarar en la causa que contra el mismo se sigue por el delito de hurto: apercibiéndole que de no comparecer será declarado rebelde y le parará el perjuicio á que hubiere lugar con arreglo á derecho. Al propio tiempo ruego y encargo á todas las Autoridadesy agentes da la policía judicial procedan á la busca, captura y conducción á la cárcel de este partido de expresado Manuel Blanco, poniéndole á mi disposición. Y para su debida publicidad, libro la presente en Saldañaá 6 de Marzo de 1903",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "gue_t",
+   "source": "gue",
+   "page": "p. 718",
+   "text": "D. Millán Díaz y Medina, Juez de instrucción de este partido. Por la presente se cita y llama á Cristóbal García Guité, de unos sesenta años de edad, alto, canoso, desertor de presidio, y á José Villanolla, conocido por el Rubio, de unos veintiocho á treinta años, grueso y bajo de cuerpo, de oficio quincallero, á fin de que en el término de quince días, á contar desde la inserción de esta requisitoria en la GACETA DE MADRID, se presenten en este Juzgado á responder de los cargos que les resultan en causa por robo de caballerías, un aparejo y dos reatas de la venta de Puerto León, término de Almonaster; apercibidos que de no hacerlo serán declarados rebeldes y les parará el perjuicio que haya lugar en derecho.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "pla_t",
+   "source": "pla",
+   "page": "p. 840",
+   "text": "D. Canon Bombín y Olavarría, Juez de-primera instancia de esta ciudad, y su partido. Por la presente se cita y llama á Nieasio Marcos Martínez, soltero, de 31 años de edad, y Francisco Platón Peguero, casado, de 27 años de edad, ambos quinquilleros y vecinos de esta ciudad, para que en el término de 10 (lias, á contar desde el en que aparezca inserta en la Gaceta de Madrid , comparezcan ante este Juzgado A prestar declaración de inquirir en la causa que sobre falso testimonio ss les sigue; apercibidos si así no lo hicieren de pararles el perjuicio que hubiere lugar. Dada y firmada en Santander á 5 ele Setiembre de 1879",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "zar_t",
+   "source": "zar",
+   "page": "p. 720",
+   "text": "Por la presente se cita, llama y emplaza &Felipa Queréndez, cujas señas personales se ignoran, y María Zarranza Moreno, alias la Quinquillera, de 89 años de edad, dedicada al comercio de quincalla <n ambulancia, y domiciliadas que han estado en lagcalle ¿el Coso de esta ciudad, para que en término de 10 días, desde la publicación de esta requisitoria en la Gaceta de Madrid y Boletín oficial de esta [provincia, comparezcan en este Juzgado á fin de recibirles declaración indagatoria,en causa que en el mismo se sigue por lesiones á Remigia Aragón y Manuela Acebedo el día 16 de Setiembre último; bajo apercibimiento que si no comparecieren serán declaradas rebeldes y las pararán los consiguientes perjuicios. Dada en Logroño á 80 de Febrero de 1884",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "val_t",
+   "source": "val",
+   "page": "p. 270",
+   "text": "hija de Bautista y de Polonia, casada con Bautista Valdés, natural de Ermua, partido de Durango, provincia de Vizcaya, sin vecindad fija, y de profesión quincallera ambulante; á Juan Garmendia Echevarría, de veinticinco años, hijo de Francisco y María, soltero, natural de Bilbao, provincia de Vizcaya, ambulante, sin domicilio y profesión engarzador, y á Felipa Valdés Jiménez, de diez y nueve años de edad, hija de Bautista y Polonia, soltera, natural de Isasondo, partido de Tolosa, provincia de Guipúzcoa, sin vecindad fija y profesión ambulante, todos sin instrucción, cuyas señas particulares se expresan á continuación, procesados en causa sobre hurto de dos gallinas, que pende ante este Juzgado, en libertad provisional los tres primeros, mediante no haberse presentado en este Juzgado en 31 de Diciembre último, como se les ordenó, y á ello se obligaron, y presa provisionalmente en la cárcel de este partido la última, de la que se fugó la noche del 13 de Diciembre último;",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "sig_lar",
+   "source": "sig",
+   "page": "p. 853",
+   "text": "D. Pedro Moreno, Juez de primera instancia de esta ciudad y partido de Sigüenza. Por el presente segundo edicto y término de nueve dias cito, llamo y emplazo á Alberto Lara Cáromes, álias el Chato, de estado casado, oficio quinquillero, de 25 años de edad, sin residencia fija por andar ambulante, para que se presente en este Juzgado con el fin de ampliar su indagatoria en la causa criminal que contra él instruyo por lesiones á Anselmo Alvira; apercibido que de no presentarse le parará el perjuicio que haya lugar. Dado en Sigüenza á 29 de Noviembre de 1872.=Pedro Moreno.=Por mandado de S. S., Franco Pastor.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "sig_mul",
+   "source": "sig",
+   "page": "p. 852",
+   "text": "En virtud de providencia dictada por este Juzgado se hace saber, para los efectos de la ley, que existe en el mismo causa criminal pendiente en averiguacion de quiénes fueron tres hombres desconocidos que al anochecer del dia 24 del actual robaron un par de mulas á Pedro Aspesilla, vecino de Menasalbas, al sitio de las Rañas y Valle Repieso, término de dicho pueblo. Navahermosa 30 de Noviembre de 1872.=Manuel Cabrero. Señas de los ladrones. Tres hombres desconocidos: uno de estatura regular, poca barba; viste al parecer pantalon blanco, chaqueta negra y sombrero garibaldino. Otro de estatura alta, tambien con pantalon blanco; y el otro de igual estatura y pantalon blancuzco, al parecer quinquillero. Señas de las caballerías robadas. Una mula, de edad cerrada, pelo castaño claro, de seis cuartas y media de alzada, con su cabezada de correa y manta de cordellate. Un macho mular, alzada la marca, pelo castaño oscuro con una señal en la cadera izquierda en figura de quemadura, edad cerrada, con manta de cordellate.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "oca_not",
+   "source": "oca",
+   "page": "p. 381",
+   "text": "D. Fernando del Rio y Abásolo, Juez de primera instancia de esta villa de Ocaña y su partido. Por el presente se cita, llama y emplaza á un hombre de oficio quinquillero, cuyas señas se expresarán, el cual en union de su mujer y cuatro hijas estuvieron en el dia 1.° de los corrientes en la poblacion de Villamuelas, de este partido judicial, y robaron dos caballerías menores, dos gallinas y tres pollos de la casa de Valentin Perez y Villaseca, cuyas señas tambien se anotarán, para que se presente en union de su familia en el término de ocho dias á responder á los cargos que les resultan en la causa criminal que con tal motivo estoy instruyendo […] Dado en la villa de Ocaña á 7 de Julio de 1881.=Fernando del Rio.=Por mandado de S. S., Juan de Mata Sanchez Espinosa. Señas del hombre y familia. Un hombre desconocido, que parece ser quinquillero, de estatura regular, moreno, de unos 40 á 45 años de edad, vestido con pantalon de paten con pintas blancas y una rodillera negra, y en la otra unos pasos, con chaqueton negro con pintas, chaleco negro, alpargatas moradas con tiras de badana, y elástico, sombrero de media copa negro. Acompañan á dicho hombre una mujer que se titula su esposa, y cuatro niñas, la mayor de 12 á 14 años, y una de ellas de ocho años, enferma, y visten todas ellas de indiana de cuadros azules y blancos.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "oca_ram",
+   "source": "oca",
+   "page": "p. 381-382",
+   "text": "D. Víctor Feijóo y Santalla, Juez de primera instancia del partido de esta villa de la Rambla etc. Por la presente requisitoria se cita, llama y emplaza á Juan José Gomez Rubira y á su mujer llamada María, cuyo paradero se ignora, y sus señas se mencionan á continuacion, para que dentro del término de 10 dias, contados desde la insercion de esta requisitoria en la GACETA DE MADRID, se presenten en este Juzgado al objeto de ser inquiridos en causa que en este dicho Juzgado se sigue por hurto de una yegua; bajo apercibimiento de que en otro caso serán declarados rebeldes y les parará el perjuicio que haya lugar con arreglo á la ley. Asimismo se encarga á todas las Autoridades judiciales y administrativas, fuerza de Guardia civil y demás funcionarios que constituyen la policía judicial procedan á la busca de los referidos; y caso de ser habidos los remitan con las seguridades convenientes como detenidos á disposicion de este Juzgado. Dada en la Rambla á 11 de Julio de 1881.=Víctor Feijóo y Santalla.=Por mandado de S. S., Juan B. Jimenez. Señas de los dos sujetos. Son las del Juan José Gomez Rubira: natural de Osuna y vecino de Sevilla en la calle Conde Negro, núm. 13, de edad de 44 años, casado, quinquillero en buena escala, con mantelería, pañolería de seda y encajes, estatura alta, cenceño, color moreno claro, y ojos azules, nariz afilada, barba regular y habla muy precipitado. Son las de su mujer: se llama María, y cuyos apellidos se ignoran, natural de Marchena, donde tiene otra hermana y familia, de edad como de unos 30 años, estatura regular, morena clara y gruesa, la nariz no muy afilada, ojos negros, con una niña que tendrá cinco años.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "ama_t",
+   "source": "ama",
+   "page": "p. 4",
+   "text": "Se encuentran ya en esta corte tres de las amas elegidas en la provincia de Santander para que las mas á propósito de ellas sirvan de nodrizas al Régio vástago. Hé aquí sus nombres: Doña Ignacia de Miel, natural de Horzales, edad 24 años. Tiene un mes de parida. Doña Brígida Cayo Miranda, natural de Bárcena de Pie de Concha, edad 24 años. Parió hace 36 dias. Doña Tomasa Antonia Lopez, natural de San Pedro del Romeral, edad 23 años y medio. Lleva tres meses y medio de parida. Las tres fueron presentadas el jueves á las cuatro de la tarde á S. M. la Reina, quien las recibió con el mayor agasajo y ternura",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "amb_t",
+   "source": "amb",
+   "page": "p. 1678",
+   "text": "En la gaceta del 1.º de Octubre último se dijo haber sido bautizado en esta corte con licencia del Excmo. Sr. D. Antonio Allué el catecúmeno Majomet Ambar, natural de Guinea y de la secta de Mahoma &c. Hoy nos presenta el arraez moro Brahim Querris un largo párrafo, en que reclama la propiedad del negro Ambar, y se queja de la usurpacion que se le ha hecho, dando acogida y admitiendo en nuestra sagrada religion á aquel esclavo que se fugó de su casa en Enero del presente año. Expone ademas los diversos trámites judiciales que ha seguido ante el Sr. alcalde D. Rodrigo de Aranda y el Sr. juez de primera instancia D. Angel Fernandez de los Rios, en reclamacion del negro, que se halla complicado en una causa criminal. Añade por fin que la licencia para el bautizo fue denegada por el Excmo. Sr. cardenal arzobispo de Toledo, y obtenida despues del Sr. Allué, tal vez abusando de su buena fe. Sin entrometernos en un asunto sobre el cual carecemos de datos, y respecto del que habrán de resolver los tribunales con arreglo á nuestras leyes y á los tratados vigentes con el Emperador de Marruecos, de quien es súbdito el arraez Querris; no hemos podido menos de hacer esta corta indicacion, para que conforme lo desea este extrangero suspenda el público su juicio acerca de aquel suceso.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "per_t",
+   "source": "per",
+   "page": "pp. 693-694",
+   "text": "Habiendo llegado á esta ciudad de la plaza de Gibraltar por Mayo último de este año Perla Toledano, de nacion Hebrea, en edad de 16 años, y manifestado los mas vivos deseos de ser Christiana, fué recogida con la mayor caridad por el zelo del Inquisidor D. Pedro Sanchez Manuel Bernal, Dignidad de Maestreescuela de esta Sta. Iglesia, y Comisario del Sto. Oficio, quien dispuso fuese instruida competentemente en todos los dogmas y misterios de nuestra santa Religion; lo qual verificado á satisfaccion suya y del Ilmo. Sr. Obispo de esta Diócesis, quien la exâminó por sí mismo, se la administró el 11 del corriente el santo Sacramento del bautismo en la Catedral por dicho Inquisidor poniéndole los nombres de Mariana Josepha &c., siendo sus padrinos D. Francisco Fernandez de Rabago, Regidor perpetuo de este Ayuntamiento, y Doña Mariana Rian su esposa, quienes se han ofrecido á conservarla y asistirla manteniéndola consigo para su mejor educacion y conservacion de la Religion.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "cad_t",
+   "source": "cad",
+   "page": "p. 284",
+   "text": "Participan de Cadiz, que el dia 22. de Junio se bautizaron en la Cathedràl de esta Ciudad quatro Moros, de los que el Gefe de Esquadra D. Pedro Stuart apresò en el Combate Navàl, que tuvo con los Navios Argelinos à fines del año passado, haviendo sido su Padrino el Doct. D. Joseph Campins, Capellàn de la Real Armada, quien los havia instruido en los Mysterios de nuestra Santa Fè Catholica, poniendoles los nombres de Fernando Joseph Maria, Jacobo Joseph Maria, Antonio Joseph Maria, y Francisco Maria Joseph, à cuya funcion assistieron los Guarda-Marinas, y muchos Oficiales de la Guarnicion.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "ali_t",
+   "source": "ali",
+   "page": "p. 639",
+   "text": "El 7 se bautizaron en la Colegiata de esta ciudad con la mayor pompa, solemnidad y concurso 3 Moros Marroquíes llamados Maxamet-Ven-Elgachs, de 28 años, hijo de un Capitan de la guardia del Rey de Marruecos, Chilaliven-Maxamet-Venaisa, de 36, hijo de un Alcayde de Provincia, y Abselen Ven-Maxamet El-Miqui, de 30, maestro de escuela, que se vinieron separadamente á Ceuta, desde cuya plaza se trasladaron aquí por orden del Rey N. Sr. en el mes de Junio último, y se les mantiene á expensas Reales. Antes de administrarseles dicho Sacramento fueron catequizados competentemente en los misterios de nuestra Sta. Fé por algunos doctos y zelosos Eclesiásticos. Se les pusieron los nombres al 1º de Carlos Joseph de la Purisima, al 2º Francisco Antonio Maria de S. Nicolás, y al 3º de Pedro Agustin Maria de la Concepcion. Igualmente recibió el bautismo al mismo tiempo una Mahometana del campo de Oran llamada Lima Laxabia Zaida Berxer, á quien se dió el nombre de Ana Maria de la Concepcion. Despues de la sagrada ceremonia oyeron los neofitos Misa y comulgaron, habiendoseles conducido en devota procesion al templo vestidos con túnicas blancas.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "gua_t",
+   "source": "gua",
+   "page": "p. 350",
+   "text": "El dia 26 de Marzo bautizó el Doctor D. Pedro Cabezon, Cura Párroco de la Villa de Leganés, á una Negra llamada Guaza de edad de 23 años, despues de bien instruída en los Misterios de la Religion Católica, y la administró la Sagrada Comunion que recibió con mucho fervor, y con general edificacion de los circunstantes. Esta joven Negra fue robada de Tumbut su patria, llevada á Máscara, pueblo junto á la Plaza de Orán, y vendida á un Moro de cuya esclavitud se huyó. La Divina Providencia la conduxo hasta las puertas de Orán en donde se vendió ella misma por esclava al Mariscal de Campo D. Luis Antonio de Carvajal, Comandante General de aquella Plaza. Habiendo fallecido este antes que la Negra se hallase en estado de ser admitida en nuestra Sta. Religion, su viuda Doña Isabél de Castañeda trabajó con incesante zelo hasta conseguirlo, dándole al mismo tiempo su libertad.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "lio_t",
+   "source": "lio",
+   "page": "p. 124",
+   "text": "El dia 21. de este mes se bautizaron en la Iglesia de San Luis de esta Corte Rachèl Gutierrez, de Nacion Hebrea, de edad de 23. años, un hijo suyo de 33. meses, y una hija suya de diez meses, tambien Hebreos, naturales todos de la Ciudad de Liorna, de donde salieron el dia 29. de Abril en compañia de Don Domingo Suarez, Capellàn Mayor del Regimiento de Reales Guardias de Infanterìa Española, abandonando, por abrazar nuestra Santa Religion, à su marido llamado Moyses de Medico, à su madre, otros dos hijos, sus hermanos, y demàs parientes, y todas sus conveniencias: Fue Madrina de los tres la Excelentissima señora Doña Francisca Perez de Guzmàn el Bueno, Duquesa de Ossuna: Se les puso por nombres, à la madre Maria Josepha Francisca Xavier, al hijo Joseph Pedro Zoylo, y à la hija Maria Faustina Josepha, y por apellido à todos tres Guzmàn el Bueno y Sylva, haviendo precedido la precisa circunstancia de instruir à la madre en los Mysterios de nuestra Santa Fè",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-0287ae66e639",
+   "passage": "bur_sen",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-0809607f1b78",
+   "passage": "bur_pet",
+   "relation": "supports",
+   "reason": "In February 1535 the women say «a pasado de un año, que fueron presas»."
+  },
+  {
+   "claim": "H-0e78344b81cd",
+   "passage": "bur_gol",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-1f5f7bf0f770",
+   "passage": "bur_acu",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-20a83151b34e",
+   "passage": "bur_ord",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-2e9d7152cd7f",
+   "passage": "bur_pet",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-31d13dd364ee",
+   "passage": "bur_acu",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-431407302f0f",
+   "passage": "bur_ana",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-53baf4f02f5d",
+   "passage": "bur_pet",
+   "relation": "supports",
+   "reason": "They were arrested in their houses, in the village."
+  },
+  {
+   "claim": "H-5a7c260797cb",
+   "passage": "bur_seb",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-625169fb686e",
+   "passage": "bur_pet",
+   "relation": "supports",
+   "reason": "The petition calls them all «vezinos del lugar de Bueguy»."
+  },
+  {
+   "claim": "H-65d7bda3d968",
+   "passage": "bur_mot",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-6639795ebc8b",
+   "passage": "bur_wit",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-67d940e400b3",
+   "passage": "bur_tor",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-6afafa7a6bf8",
+   "passage": "bur_mot",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-6b8ec9d4c92b",
+   "passage": "bur_ord",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-73df80227380",
+   "passage": "bur_ord",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-749d535b43a1",
+   "passage": "bur_pet",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-74f4773b6a56",
+   "passage": "bur_ord",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-776c3f88e334",
+   "passage": "bur_ord",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-781bf5932586",
+   "passage": "bur_mot",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-795683e2e488",
+   "passage": "bur_seb",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-83a9530250b2",
+   "passage": "bur_sen",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-8751f1161e52",
+   "passage": "bur_pil",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-89c6b2863f46",
+   "passage": "bur_mot",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-8daf3069ee01",
+   "passage": "bur_her",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-8e1412fe85c6",
+   "passage": "bur_acu",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-8e8090df7541",
+   "passage": "bur_ord",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-8fcbdce4b6ba",
+   "passage": "bur_tor",
+   "relation": "supports",
+   "reason": "The document names the one who complained."
+  },
+  {
+   "claim": "H-93fb4ffabaa1",
+   "passage": "bur_pet",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-99a923b74861",
+   "passage": "bur_ana",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-a445f8c89248",
+   "passage": "bur_ord",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-a72313f253dd",
+   "passage": "bur_esc",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-a8d6e8963286",
+   "passage": "bur_acu",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-aae0b64a84f9",
+   "passage": "bur_pet",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-afd6b0025f37",
+   "passage": "bur_sen",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-b3debde7936b",
+   "passage": "bur_sen",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-b7fab258a134",
+   "passage": "bur_and",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-ba455fed37ca",
+   "passage": "bur_pet",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-bcb99fb5a9f0",
+   "passage": "bur_tor",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-d3c006db8fca",
+   "passage": "bur_alc",
+   "relation": "supports",
+   "reason": "The paper gives the charge, and that she denied it."
+  },
+  {
+   "claim": "H-eb4510fc749f",
+   "passage": "bur_mar",
+   "relation": "supports",
+   "reason": "The house of María Martich is in «el dicho lugar de Burgui»."
+  },
+  {
+   "claim": "H-ee23dce52b09",
+   "passage": "bur_wit",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-ee2a804854af",
+   "passage": "bur_acu",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-ef25eb27247e",
+   "passage": "bur_mar",
+   "relation": "supports",
+   "reason": "The girl says that she never heard that Águeda Miguel was one."
+  },
+  {
+   "claim": "H-f7b5aaf9c263",
+   "passage": "bur_ana",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-fa50d091e712",
+   "passage": "bur_fal",
+   "relation": "supports",
+   "reason": "She denies the name that the complaint gives her."
+  },
+  {
+   "claim": "H-fb85f9af7239",
+   "passage": "bur_ord",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-fc4a2fd0c762",
+   "passage": "bur_gol",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-fe1ef8ab9fe2",
+   "passage": "bur_alc",
+   "relation": "supports",
+   "reason": "The vicar general calls the accused before him in Pamplona."
+  },
+  {
+   "claim": "H-051ead04e953",
+   "passage": "jpe_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-3310b249f3e2",
+   "passage": "jpe_t",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-4dacd0357d0d",
+   "passage": "jpe_t",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-64ba2c7759a5",
+   "passage": "jpe_t",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-b79fbe3cb243",
+   "passage": "jpe_t",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-cf8ddad2d517",
+   "passage": "jpe_t",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-f9a23b9ea3da",
+   "passage": "jpe_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-0b32a23c29a6",
+   "passage": "bla_t",
+   "relation": "supports",
+   "reason": "The notice gives two numbers, and this is the lower."
+  },
+  {
+   "claim": "H-0dcec2d1ae38",
+   "passage": "bla_t",
+   "relation": "supports",
+   "reason": "The notice gives two numbers, and this is the lower."
+  },
+  {
+   "claim": "H-10064a57a4c3",
+   "passage": "bla_t",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-1c39322c8d3c",
+   "passage": "bla_t",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-28abcd8da505",
+   "passage": "bla_t",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-2edc746368f3",
+   "passage": "bla_t",
+   "relation": "supports",
+   "reason": "The notice gives two numbers, and this is the lower."
+  },
+  {
+   "claim": "H-46e44d6c5b70",
+   "passage": "bla_t",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-5c226e7bc574",
+   "passage": "bla_t",
+   "relation": "supports",
+   "reason": "The notice says «otra que dicen es sobrina», and not of which of the two."
+  },
+  {
+   "claim": "H-652232258e9c",
+   "passage": "bla_t",
+   "relation": "supports",
+   "reason": "The notice gives two numbers, and this is the lower."
+  },
+  {
+   "claim": "H-7a81e4fe6057",
+   "passage": "bla_t",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-7f437da56a89",
+   "passage": "bla_t",
+   "relation": "supports",
+   "reason": "The notice says «otra que dicen es sobrina», and not of which of the two."
+  },
+  {
+   "claim": "H-82da72bbe5a7",
+   "passage": "bla_t",
+   "relation": "supports",
+   "reason": "He «residió últimamente» there."
+  },
+  {
+   "claim": "H-8b64ce992664",
+   "passage": "bla_t",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-9cbd11f98ae6",
+   "passage": "bla_t",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-a0ba6542a3c8",
+   "passage": "bla_t",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-a19c1d2097f4",
+   "passage": "bla_t",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-adfb7395b919",
+   "passage": "bla_t",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-bc931e1eca40",
+   "passage": "bla_t",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-c3a2a8b34d43",
+   "passage": "bla_t",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-ce5b10bf956a",
+   "passage": "bla_t",
+   "relation": "supports",
+   "reason": "The notice gives two numbers, and this is the lower."
+  },
+  {
+   "claim": "H-edd6ad9be87c",
+   "passage": "bla_t",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-eded4ca15ae3",
+   "passage": "bla_t",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-f815a62fa253",
+   "passage": "bla_t",
+   "relation": "supports",
+   "reason": "The notice says «otra que dicen es sobrina», and not of which of the two."
+  },
+  {
+   "claim": "H-7fa710a21db3",
+   "passage": "gue_t",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-287561db7b75",
+   "passage": "pla_t",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-82d58b6a710d",
+   "passage": "pla_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-834ef367185e",
+   "passage": "pla_t",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-aea55bab893c",
+   "passage": "pla_t",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-da1c2604349e",
+   "passage": "pla_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-f07c50f46e89",
+   "passage": "pla_t",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-0bfae83c4011",
+   "passage": "zar_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-12de2cfc1c57",
+   "passage": "zar_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-e3145320981f",
+   "passage": "zar_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-1eb207551ac7",
+   "passage": "val_t",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-471bb42894a9",
+   "passage": "sig_lar",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-7b81daf37f62",
+   "passage": "sig_mul",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-ad351fb5f35d",
+   "passage": "sig_lar",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-b157f0893fa4",
+   "passage": "sig_mul",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-b44b86fdf19b",
+   "passage": "sig_lar",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-d36e03892c6a",
+   "passage": "sig_mul",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-ef50d2735331",
+   "passage": "sig_lar",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-0c240f3ad5b7",
+   "passage": "oca_not",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-0e23144a41d7",
+   "passage": "oca_ram",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-0fb490133866",
+   "passage": "oca_not",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-0fd37da2f76e",
+   "passage": "oca_not",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-1011095defb7",
+   "passage": "oca_not",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-1a45f21e160b",
+   "passage": "oca_ram",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-1ac61350409f",
+   "passage": "oca_not",
+   "relation": "supports",
+   "reason": "The notice says «parece ser quinquillero»."
+  },
+  {
+   "claim": "H-22af19cb21fa",
+   "passage": "oca_not",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-70bad0044dd2",
+   "passage": "oca_not",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-850e5fc2ca99",
+   "passage": "oca_not",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-918d980458b9",
+   "passage": "oca_ram",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-9288797557b8",
+   "passage": "oca_not",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-aa9e94efc1bd",
+   "passage": "oca_ram",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-aaa5a13e2672",
+   "passage": "oca_ram",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-b7bb49096d73",
+   "passage": "oca_not",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-b9e2fbd199bd",
+   "passage": "oca_not",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-be9621da7b4f",
+   "passage": "oca_ram",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-cb18a4cbe4fd",
+   "passage": "oca_not",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-d63c92590161",
+   "passage": "oca_not",
+   "relation": "supports",
+   "reason": "The woman with him «se titula su esposa»."
+  },
+  {
+   "claim": "H-db82b7f5cb44",
+   "passage": "oca_not",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-e2e7f9bb1f28",
+   "passage": "oca_ram",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-f22d083419aa",
+   "passage": "oca_not",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-25c4b8afec92",
+   "passage": "ama_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-379afb2a322b",
+   "passage": "ama_t",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-79715de37265",
+   "passage": "ama_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-8309c9889354",
+   "passage": "ama_t",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-867727fb5b6a",
+   "passage": "ama_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-8c69bc96775c",
+   "passage": "ama_t",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-8db4d4c1dc50",
+   "passage": "ama_t",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-a3f2242846e5",
+   "passage": "ama_t",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-d005da6d5dc5",
+   "passage": "ama_t",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-ee681c2516a6",
+   "passage": "ama_t",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-f0702a4a1eff",
+   "passage": "ama_t",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-1d7f0bc02242",
+   "passage": "amb_t",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-42f41602b506",
+   "passage": "amb_t",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-4ebb5571e4b7",
+   "passage": "amb_t",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-56997b329f6f",
+   "passage": "amb_t",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-677e638940c4",
+   "passage": "amb_t",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-75b273a03d78",
+   "passage": "amb_t",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-46eda291af87",
+   "passage": "per_t",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-722ca87ef81a",
+   "passage": "per_t",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-ccf6c5c446c8",
+   "passage": "per_t",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-1d712aa3d924",
+   "passage": "cad_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-513a148a8b20",
+   "passage": "cad_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-6383bfb6841d",
+   "passage": "cad_t",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-8043e9e573f7",
+   "passage": "cad_t",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-811ebd08b959",
+   "passage": "cad_t",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-9dfd1d02c91b",
+   "passage": "cad_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-a408a0c73c9a",
+   "passage": "cad_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-d71e069257b2",
+   "passage": "cad_t",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-f3ac260b4854",
+   "passage": "cad_t",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-f4e480bb3bcd",
+   "passage": "cad_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-4ba4b064b611",
+   "passage": "ali_t",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-a7084dbc0ba3",
+   "passage": "ali_t",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-c214870db0f6",
+   "passage": "ali_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-c83e144081ed",
+   "passage": "ali_t",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-d66e04a6378c",
+   "passage": "ali_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-ee8d8bbc1e9e",
+   "passage": "ali_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-2ce06afacc1e",
+   "passage": "gua_t",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-5839efd662b9",
+   "passage": "gua_t",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-5ed58281dfc8",
+   "passage": "gua_t",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-64f4a6e7a730",
+   "passage": "gua_t",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-b37fddebbaf7",
+   "passage": "gua_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-b80c917d8409",
+   "passage": "gua_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-e9866e711a83",
+   "passage": "gua_t",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-fc4b5a5d718b",
+   "passage": "gua_t",
+   "relation": "supports",
+   "reason": "She is the widow of the master, and she gives her freedom."
+  },
+  {
+   "claim": "H-02caed486950",
+   "passage": "lio_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-1aabee2074d5",
+   "passage": "lio_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-228c0cb5dcf8",
+   "passage": "lio_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-31d7020e175d",
+   "passage": "lio_t",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-36bf59dcb8c0",
+   "passage": "lio_t",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-38a7b3dcfe7c",
+   "passage": "lio_t",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-456efc2407ad",
+   "passage": "lio_t",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-65f6a28746e8",
+   "passage": "lio_t",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-a91346e57d2f",
+   "passage": "lio_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-bb13297a22f7",
+   "passage": "lio_t",
+   "relation": "supports",
+   "reason": "She left Livorno on 29 April, «abandonando» her husband there."
+  },
+  {
+   "claim": "H-c8dac320b549",
+   "passage": "lio_t",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-d42a7d6a042a",
+   "passage": "lio_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-e99ec5035bf9",
+   "passage": "lio_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-fdca792d8fd3",
+   "passage": "lio_t",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  }
+ ]
+}
