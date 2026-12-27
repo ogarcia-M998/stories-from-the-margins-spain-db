@@ -1,8 +1,8 @@
-# Data, release 6.0.61
+# Data, release 6.0.62
 
 | File | What it is |
 |---|---|
-| `marginalia-public.sqlite.gz` | Everything in one SQLite file, compressed. It has 48 views and indexes |
+| `marginalia-public.sqlite.gz` | Everything in one SQLite file, compressed. It has 51 views and indexes |
 | `SHA256SUMS` | Checksum of that file |
 | `manifest.json` | What this release holds, for programs: rows, checksum of every file, contributions added, changes of schema |
 | `tables/*.jsonl` | The same rows, one file for each table, one JSON object on each line |

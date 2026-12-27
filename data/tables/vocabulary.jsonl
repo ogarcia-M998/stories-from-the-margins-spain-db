@@ -116,9 +116,15 @@
 {"vocabulary": "birth_basis", "code": "computed", "label_en": "computed", "label_es": "calculada por la edad", "definition_en": "Worked out from an age that somebody gives: one or several years wide"}
 {"vocabulary": "birth_basis", "code": "computed_ages_disagree", "label_en": "computed ages disagree", "label_es": "calculada por edades que no concuerdan", "definition_en": "Worked out from ages that do not agree with one another: read them"}
 {"vocabulary": "birth_basis", "code": "documented", "label_en": "documented", "label_es": "documentada", "definition_en": "A source gives the date of birth"}
+{"vocabulary": "calendar", "code": "gregorian", "label_en": "gregorian", "label_es": "gregoriano", "definition_en": "The new calendar, said where it is not to be expected: \"new style\""}
+{"vocabulary": "calendar", "code": "hebrew", "label_en": "hebrew", "label_es": "calendario hebreo", "definition_en": "Years from the Creation"}
+{"vocabulary": "calendar", "code": "islamic", "label_en": "islamic", "label_es": "calendario islámico", "definition_en": "Years of the Hegira"}
 {"vocabulary": "calendar", "code": "julian", "label_en": "julian", "label_es": "juliano", "definition_en": "Old calendar in a place or at a date where the new one was already used elsewhere"}
 {"vocabulary": "calendar", "code": "other", "label_en": "other", "label_es": "otro", "definition_en": "See date_as_written"}
+{"vocabulary": "calendar", "code": "republican", "label_en": "republican", "label_es": "calendario republicano francés", "definition_en": "France, 1793 to 1805"}
+{"vocabulary": "calendar", "code": "spanish_era", "label_en": "spanish era", "label_es": "era hispánica", "definition_en": "Counted from 38 BC: the year of the document is ours plus 38"}
 {"vocabulary": "calendar", "code": "year_from_christmas", "label_en": "year from christmas", "label_es": "año de la Natividad", "definition_en": "The year begins on 25 December"}
+{"vocabulary": "calendar", "code": "year_from_easter", "label_en": "year from easter", "label_es": "año desde Pascua", "definition_en": "The year begins at Easter, as in most of France until the 1560s"}
 {"vocabulary": "calendar", "code": "year_from_incarnation", "label_en": "year from incarnation", "label_es": "año de la Encarnación", "definition_en": "The year begins on 25 March"}
 {"vocabulary": "case_measure", "code": "denied_harm", "label_en": "denied harm", "label_es": "daño negado", "definition_en": "Somebody says that they did not suffer it"}
 {"vocabulary": "case_measure", "code": "denied_offence", "label_en": "denied offence", "label_es": "cargo negado", "definition_en": "Somebody says that they did not do it"}
@@ -242,6 +248,11 @@
 {"vocabulary": "correction_cause", "code": "misreading", "label_en": "misreading", "label_es": "error de lectura"}
 {"vocabulary": "correction_cause", "code": "omitted_context", "label_en": "omitted context", "label_es": "contexto omitido"}
 {"vocabulary": "correction_cause", "code": "wrong_inference", "label_en": "wrong inference", "label_es": "error de inferencia"}
+{"vocabulary": "date_basis", "code": "from_a_study", "label_en": "from a study", "label_es": "la da un estudio", "definition_en": "A modern study gives it, and we have not seen on what grounds"}
+{"vocabulary": "date_basis", "code": "from_an_age", "label_en": "from an age", "label_es": "sale de una edad", "definition_en": "Worked out from an age or a number of years"}
+{"vocabulary": "date_basis", "code": "from_other_facts", "label_en": "from other facts", "label_es": "sale de otros hechos", "definition_en": "Placed before or after something else that has a date"}
+{"vocabulary": "date_basis", "code": "from_the_paper", "label_en": "from the paper", "label_es": "es la del documento", "definition_en": "The document tells the fact without a date, and we took the date of the document"}
+{"vocabulary": "date_basis", "code": "stated", "label_en": "stated", "label_es": "la dice el documento", "definition_en": "The document gives the date of the fact"}
 {"vocabulary": "date_kind", "code": "duration", "label_en": "duration", "label_es": "de principio a fin", "definition_en": "It lasted from the first to the last"}
 {"vocabulary": "date_kind", "code": "published", "label_en": "published", "label_es": "publicación", "definition_en": "Date of the paper that gives the news, not of the fact"}
 {"vocabulary": "date_kind", "code": "scope_only", "label_en": "scope only", "label_es": "solo el ámbito", "definition_en": "The years a report covers. It dates nothing"}
@@ -409,6 +420,9 @@
 {"vocabulary": "holds", "code": "not_said", "label_en": "not said", "label_es": "no se dice", "definition_en": "The words do not show it, or it would have to be argued"}
 {"vocabulary": "holds", "code": "often", "label_en": "often", "label_es": "a menudo", "definition_en": "HOW OFTEN. A habit, or something repeated. Never by itself a trait of birth"}
 {"vocabulary": "holds", "code": "once", "label_en": "once", "label_es": "una vez", "definition_en": "HOW OFTEN. One deed or one occasion"}
+{"vocabulary": "holds_at", "code": "perhaps", "label_en": "perhaps", "label_es": "quizá", "definition_en": "They overlap only in part, or one of the two has no sure limits"}
+{"vocabulary": "holds_at", "code": "since", "label_en": "since", "label_es": "desde entonces", "definition_en": "It began before the fact, and nothing here says when it ended"}
+{"vocabulary": "holds_at", "code": "yes", "label_en": "yes", "label_es": "sí", "definition_en": "The date of the fact falls whole inside the time of the relation"}
 {"vocabulary": "hypothesis_side", "code": "against", "label_en": "against", "label_es": "en contra"}
 {"vocabulary": "hypothesis_side", "code": "for", "label_en": "for", "label_es": "a favor"}
 {"vocabulary": "idea", "code": "able", "label_en": "able", "label_es": "capaz", "definition_en": "Fit for something, such as work"}
@@ -577,14 +591,17 @@
 {"vocabulary": "money_system", "code": "CAS", "label_en": "cas", "label_es": "Castilla", "definition_en": "Castile, money of account in maravedís"}
 {"vocabulary": "money_system", "code": "CAS.PLATA", "label_en": "cas.plata", "label_es": "Castilla, plata", "definition_en": "Castilian silver"}
 {"vocabulary": "money_system", "code": "CAS.VELLON", "label_en": "cas.vellon", "label_es": "Castilla, vellón", "definition_en": "Castilian vellón"}
+{"vocabulary": "money_system", "code": "FRANC", "label_en": "franc", "label_es": "Francia, francos", "definition_en": "France since 1795: 1 franc = 100 centimes"}
 {"vocabulary": "money_system", "code": "JAQ", "label_en": "jaq", "label_es": "Aragón (jaquesa)"}
 {"vocabulary": "money_system", "code": "MALL", "label_en": "mall", "label_es": "Mallorca"}
 {"vocabulary": "money_system", "code": "NAP", "label_en": "nap", "label_es": "Nápoles"}
 {"vocabulary": "money_system", "code": "NAV", "label_en": "nav", "label_es": "Navarra"}
+{"vocabulary": "money_system", "code": "PARISIS", "label_en": "parisis", "label_es": "Francia, parisina", "definition_en": "France, livres parisis: 1 livre = 20 sous = 240 deniers"}
 {"vocabulary": "money_system", "code": "PESO", "label_en": "peso", "label_es": "Indias (pesos)"}
 {"vocabulary": "money_system", "code": "POR", "label_en": "por", "label_es": "Portugal"}
 {"vocabulary": "money_system", "code": "SAR", "label_en": "sar", "label_es": "Cerdeña"}
 {"vocabulary": "money_system", "code": "SIC", "label_en": "sic", "label_es": "Sicilia"}
+{"vocabulary": "money_system", "code": "TOURNOIS", "label_en": "tournois", "label_es": "Francia, tornesa", "definition_en": "France, livres tournois: 1 livre = 20 sous = 240 deniers"}
 {"vocabulary": "money_system", "code": "VAL", "label_en": "val", "label_es": "Valencia"}
 {"vocabulary": "name_basis", "code": "found_in_passage", "label_en": "found in passage", "label_es": "la forma está en un texto copiado de ese documento"}
 {"vocabulary": "name_basis", "code": "not_recorded", "label_en": "not recorded", "label_es": "no consta", "definition_en": "Nobody noted which paper writes it so"}
@@ -612,6 +629,9 @@
 {"vocabulary": "named_by", "code": "ours", "label_en": "ours", "label_es": "nuestra", "definition_en": "Nobody recorded in this event gives it, and no passage copied from its document has the word: it is where we file it"}
 {"vocabulary": "named_by", "code": "period", "label_en": "period", "label_es": "de la época", "definition_en": "Somebody of the time gives the name, in the papers of this event"}
 {"vocabulary": "named_by", "code": "period_as_reported", "label_en": "period as reported", "label_es": "de la época, según otro", "definition_en": "The same, but we have it through a catalogue, an index or a study"}
+{"vocabulary": "names_person", "code": "in_passage", "label_en": "in passage", "label_es": "en el pasaje", "definition_en": "The quoted words do not name the person, but the rest of the copied passage does"}
+{"vocabulary": "names_person", "code": "in_words", "label_en": "in words", "label_es": "en las palabras", "definition_en": "The quoted words name the person"}
+{"vocabulary": "names_person", "code": "not_named", "label_en": "not named", "label_es": "sin nombrar", "definition_en": "Neither the words nor the passage name the person. Who it is comes from elsewhere in the document, or only from our report"}
 {"vocabulary": "norm", "code": "banned", "label_en": "banned", "label_es": "está prohibido", "definition_en": "An express ban that the text tells: prohibited, vedado, that nobody dare. Denied: there is no such ban"}
 {"vocabulary": "norm", "code": "can", "label_en": "can", "label_es": "es capaz", "definition_en": "A capacity. Denied: is unable"}
 {"vocabulary": "norm", "code": "may", "label_en": "may", "label_es": "está permitido", "definition_en": "A permission that the text tells. Denied: it is not allowed, and the words do not say whether a ban exists"}
@@ -772,6 +792,18 @@
 {"vocabulary": "per", "code": "unit", "label_en": "unit", "label_es": "unidad"}
 {"vocabulary": "per", "code": "week", "label_en": "week", "label_es": "semana"}
 {"vocabulary": "per", "code": "year", "label_en": "year", "label_es": "año"}
+{"vocabulary": "place_name_kind", "code": "former", "label_en": "former", "label_es": "nombre antiguo", "definition_en": "No longer in use"}
+{"vocabulary": "place_name_kind", "code": "in_a_document", "label_en": "in a document", "label_es": "como la escribe un documento"}
+{"vocabulary": "place_name_kind", "code": "local", "label_en": "local", "label_es": "como la llaman allí", "definition_en": "In the language of the place"}
+{"vocabulary": "place_name_kind", "code": "official", "label_en": "official", "label_es": "nombre oficial", "definition_en": "The one that the authority used at that date"}
+{"vocabulary": "place_name_kind", "code": "other_language", "label_en": "other language", "label_es": "en otra lengua"}
+{"vocabulary": "place_relation", "code": "continues", "label_en": "continues", "label_es": "continúa a", "definition_en": "The same community, on another site or under another name"}
+{"vocabulary": "place_relation", "code": "court_district_of", "label_en": "court district of", "label_es": "distrito de", "definition_en": "The court whose district it was in"}
+{"vocabulary": "place_relation", "code": "diocese_of", "label_en": "diocese of", "label_es": "diócesis de", "definition_en": "The bishopric it belonged to"}
+{"vocabulary": "place_relation", "code": "part_of", "label_en": "part of", "label_es": "es parte de", "definition_en": "Lies inside a larger territory: a village in a county, a county in a kingdom"}
+{"vocabulary": "place_relation", "code": "ruled_by", "label_en": "ruled by", "label_es": "bajo el dominio de", "definition_en": "The crown, state or lord that ruled there"}
+{"vocabulary": "place_relation", "code": "same_as", "label_en": "same as", "label_es": "quizá el mismo que", "definition_en": "Two entries of ours that may be one place"}
+{"vocabulary": "place_relation", "code": "split_from", "label_en": "split from", "label_es": "se separó de"}
 {"vocabulary": "place_role", "code": "decided", "label_en": "decided", "label_es": "se decidió allí", "definition_en": "Seat of the authority that decided or issued it. It does not place the people there"}
 {"vocabulary": "place_role", "code": "happened", "label_en": "happened", "label_es": "ocurrió allí"}
 {"vocabulary": "place_role", "code": "lived_there", "label_en": "lived there", "label_es": "vivía allí", "definition_en": "Home of the person concerned"}
@@ -780,14 +812,22 @@
 {"vocabulary": "place_role", "code": "unknown", "label_en": "unknown", "label_es": "sin saber", "definition_en": "The report gives the place without saying what it is"}
 {"vocabulary": "place_type", "code": "building", "label_en": "building", "label_es": "edificio"}
 {"vocabulary": "place_type", "code": "city", "label_en": "city", "label_es": "ciudad"}
+{"vocabulary": "place_type", "code": "colony", "label_en": "colony", "label_es": "colonia"}
 {"vocabulary": "place_type", "code": "country", "label_en": "country", "label_es": "país"}
+{"vocabulary": "place_type", "code": "county", "label_en": "county", "label_es": "condado"}
+{"vocabulary": "place_type", "code": "department", "label_en": "department", "label_es": "departamento"}
+{"vocabulary": "place_type", "code": "diocese", "label_en": "diocese", "label_es": "diócesis"}
 {"vocabulary": "place_type", "code": "district", "label_en": "district", "label_es": "comarca"}
+{"vocabulary": "place_type", "code": "duchy", "label_en": "duchy", "label_es": "ducado"}
+{"vocabulary": "place_type", "code": "empire", "label_en": "empire", "label_es": "imperio"}
 {"vocabulary": "place_type", "code": "hamlet", "label_en": "hamlet", "label_es": "aldea"}
 {"vocabulary": "place_type", "code": "island", "label_en": "island", "label_es": "isla"}
 {"vocabulary": "place_type", "code": "kingdom", "label_en": "kingdom", "label_es": "reino"}
+{"vocabulary": "place_type", "code": "lordship", "label_en": "lordship", "label_es": "señorío"}
 {"vocabulary": "place_type", "code": "mountain", "label_en": "mountain", "label_es": "monte"}
 {"vocabulary": "place_type", "code": "neighbourhood", "label_en": "neighbourhood", "label_es": "barrio"}
 {"vocabulary": "place_type", "code": "other", "label_en": "other", "label_es": "otro"}
+{"vocabulary": "place_type", "code": "parish", "label_en": "parish", "label_es": "parroquia"}
 {"vocabulary": "place_type", "code": "port", "label_en": "port", "label_es": "puerto"}
 {"vocabulary": "place_type", "code": "province", "label_en": "province", "label_es": "provincia"}
 {"vocabulary": "place_type", "code": "region", "label_en": "region", "label_es": "región"}
@@ -1406,6 +1446,26 @@
 {"vocabulary": "tie_kind", "code": "other", "label_en": "other", "label_es": "otro"}
 {"vocabulary": "tie_kind", "code": "step", "label_en": "step", "label_es": "padrastro o madrastra", "definition_en": "father_of, mother_of"}
 {"vocabulary": "tie_kind", "code": "work", "label_en": "work", "label_es": "trabajo"}
+{"vocabulary": "time_of", "code": "documentary", "label_en": "documentary", "label_es": "del documento", "definition_en": "When it was said or written down"}
+{"vocabulary": "time_of", "code": "historical", "label_en": "historical", "label_es": "del hecho", "definition_en": "When the thing happened or was so"}
+{"vocabulary": "time_of", "code": "research", "label_en": "research", "label_es": "de la investigación", "definition_en": "When we read it or corrected it"}
+{"vocabulary": "time_precision", "code": "day", "label_en": "day", "label_es": "día"}
+{"vocabulary": "time_precision", "code": "month", "label_en": "month", "label_es": "mes"}
+{"vocabulary": "time_precision", "code": "none", "label_en": "none", "label_es": "sin fecha"}
+{"vocabulary": "time_precision", "code": "open", "label_en": "open", "label_es": "solo un límite", "definition_en": "Before a date, or from a date on"}
+{"vocabulary": "time_precision", "code": "range", "label_en": "range", "label_es": "entre dos fechas"}
+{"vocabulary": "time_precision", "code": "year", "label_en": "year", "label_es": "año"}
+{"vocabulary": "time_what", "code": "born", "label_en": "born", "label_es": "nació", "definition_en": "Birth or baptism"}
+{"vocabulary": "time_what", "code": "corrected", "label_en": "corrected", "label_es": "se corrigió", "definition_en": "We, an error of ours"}
+{"vocabulary": "time_what", "code": "died", "label_en": "died", "label_es": "murió", "definition_en": "Death or burial"}
+{"vocabulary": "time_what", "code": "happened", "label_en": "happened", "label_es": "ocurrió", "definition_en": "An event"}
+{"vocabulary": "time_what", "code": "held", "label_en": "held", "label_es": "estuvo en vigor", "definition_en": "A tie of a place with a territory, a power, a court or a bishopric"}
+{"vocabulary": "time_what", "code": "name_used", "label_en": "name used", "label_es": "se usaba el nombre", "definition_en": "The name of a place"}
+{"vocabulary": "time_what", "code": "printed", "label_en": "printed", "label_es": "se imprimió", "definition_en": "The edition of a work"}
+{"vocabulary": "time_what", "code": "read", "label_en": "read", "label_es": "se leyó", "definition_en": "We, a document"}
+{"vocabulary": "time_what", "code": "said", "label_en": "said", "label_es": "se dijo"}
+{"vocabulary": "time_what", "code": "was_so", "label_en": "was so", "label_es": "era así", "definition_en": "Something said of a person, a collective or an event"}
+{"vocabulary": "time_what", "code": "written", "label_en": "written", "label_es": "se escribió", "definition_en": "A document, or a text inside it"}
 {"vocabulary": "trade", "code": "basket_and_sieve_maker", "label_en": "basket and sieve maker", "label_es": "cestero, cedacero y afines", "definition_en": "baskets, sieves, umbrellas, rope sandals, hats, saddles"}
 {"vocabulary": "trade", "code": "beggar", "label_en": "beggar", "label_es": "mendigo", "definition_en": "entered as a trade"}
 {"vocabulary": "trade", "code": "carrier", "label_en": "carrier", "label_es": "arriero"}

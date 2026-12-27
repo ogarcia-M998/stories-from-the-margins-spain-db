@@ -999,6 +999,9 @@ differs|difiere|differing_words required"""),
 relation=_v("""supports|apoya|The words say what the claim says: a reader judged it, or the words of the claim stand in them
 not_judged|sin comprobar|The words come from the same place in the document. Nobody has checked that they say what the claim says
 contradicts|contradice|"""),
+names_person=_v("""in_words|en las palabras|The quoted words name the person
+in_passage|en el pasaje|The quoted words do not name the person, but the rest of the copied passage does
+not_named|sin nombrar|Neither the words nor the passage name the person. Who it is comes from elsewhere in the document, or only from our report"""),
 claim_relation=_v("""superseded_by|sustituido por|the first was so until the second took its place
 rests_on|se apoya en|the first is deduced from the second
 rival_of|rival de|two versions of the same thing
