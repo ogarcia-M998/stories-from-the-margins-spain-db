@@ -1,10 +1,10 @@
 # Quién es cada voz
 
-La red de palabras tiene 162 voces. Esta tanda une 81 de ellas con la persona, el cuerpo o el personaje que ya tiene ficha: 37 de obras literarias y 44 de documentos. Son 99 uniones. No crea a nadie y no añade ninguna palabra. No he abierto documentos: todo sale de la base publicada.
+La red de palabras tiene 162 voces. Esta tanda une 82 de ellas con la persona, el cuerpo o el personaje que ya tiene ficha: 38 de obras literarias y 44 de documentos. Son 100 uniones. No crea a nadie y no añade ninguna palabra. No he abierto documentos: todo sale de la base publicada.
 
 ## Cómo se ha hecho
 
-- **Obras literarias:** el personaje de la misma obra con el mismo nombre. «Daniel» es Daniel Morton, y «Gloria» es Gloria de Lantigua: son dos voces y un solo personaje.
+- **Obras literarias:** el personaje de la misma obra con el mismo nombre. «Daniel» es Daniel Morton, y «Gloria» es Gloria de Lantigua: son dos voces y un solo personaje. «Un caballero» de La gitanilla es el de la sala de juego, porque dice las mismas palabras en el mismo pasaje.
 - **Documentos:** la persona con ficha en el mismo documento. Donde la tabla de argumentos ya unía a quien habla con su ficha, se sigue lo que dice.
 - **Reyes y autores:** Felipe II, Felipe V y Rafael Salillas tienen ficha por otros documentos. Se unen porque la ley o el libro dan su nombre.
 - Dónde un procurador lleva la voz de otro se dice con `through`, y por quién habla una voz, con `for`.
@@ -19,6 +19,7 @@ La red de palabras tiene 162 voces. Esta tanda une 81 de ellas con la persona, e
 | Jimeno | Doña Blanca de Navarra | `is` | Jimeno (`CH-27b1878b0ef7`) |  |
 | El teniente | La gitanilla | `is` | El teniente (`CH-2e753d6a88bf`) |  |
 | Clemente | La gitanilla | `is` | Clemente (`CH-0992638d8ffc`) |  |
+| Un caballero | La gitanilla | `is` | Un caballero de la sala de juego (`CH-d74d3be15a87`) | The same words in the same passage: the portrayal PO-8f32cb5717ec gives them to this character |
 | Ramón, maese Ramón | Cuentos de un loco: episodios de mi vida | `is` | Ramón, maese Ramón (`CH-afa75618fc99`) |  |
 | El joven gitano | El gitano examinándose | `is` | el joven gitano (`CH-8a910faa1b4b`) |  |
 | Doña Leonor | Doña Blanca de Navarra | `is` | doña Leonor (`CH-a0d8d0aff966`) |  |
@@ -115,9 +116,9 @@ La red de palabras tiene 162 voces. Esta tanda une 81 de ellas con la persona, e
 
 ## Voces que no se unen
 
-81 voces quedan sin unir, por una de estas razones:
+80 voces quedan sin unir, por una de estas razones:
 
-- **No son nadie en particular:** narradores, el autor, «un caballero», «un mendigo viejo», «lo que dice la gente».
+- **No son nadie en particular:** narradores, el autor, «un mendigo viejo», «lo que dice la gente».
 - **El papel no da nombre:** un testigo, un vecino, un funcionario, un abogado.
 - **No tienen ficha:** Felipe IV, Carlos II, Fernando VI, Carlos III. De Fernando e Isabel solo hay una ficha, la de Fernando II de Aragón, y no se une porque hablan los dos.
 - **Son cuerpos:** las Cortes, una ciudad, los oidores de Valladolid, un tribunal. No he comprobado cuál de los cuerpos de la base es cada uno, y queda pendiente.
@@ -189,7 +190,6 @@ La red de palabras tiene 162 voces. Esta tanda une 81 de ellas con la persona, e
 | Un abogado | AHN, Inquisición, 1711, Exp.19 |
 | Un abogado | BNE Digital, id 780789b4-0a03-46b9-a335-da726cd39b30 |
 | Un amo | Casa de Plaza-Lazarraga (Duque de Sotomayor), Badator 2906819 |
-| Un caballero | La gitanilla |
 | Un estudioso | P. Madoz, Diccionario geográfico-estadístico-histórico de España, tomo XI (Madrid, 1845-1850), art. MUÑAS (SAN JUAN DE) |
 | Un estudioso | J. de D. de la Rada y Delgado, Viaje de SS. MM. y AA. por Castilla, León, Asturias y Galicia (Madrid, 1860), los vaqueiros |
 | Un funcionario | Archivo Municipal de Murcia, Leg. 4274, n.º 3 |
