@@ -151,7 +151,7 @@ def check(O,F):
         part={s.split('\n',1)[0]:s for s in text('docs/data-dictionary.md').split('\n### ')[1:]}
         say('docs/data-dictionary.md explains every table and field of this release',[f'{t}.{k}' for t in have if t in D.TABLES for k in have[t] if f'| `{k}`' not in part.get(t,'') and k in {x['name'] for x in D.TABLES[t]['columns']}])
         say('docs/data-dictionary.md explains every code of this release',[f'{v}: {k}' for v,k in c.execute('SELECT vocabulary,code FROM vocabulary') if v in V.VOCAB and f'| `{k}`' not in part.get('codes '+v,'')]+[k for k, in c.execute('SELECT code FROM groups') if f'| `{k}`' not in part.get('codes groups','')])
-        key={t:{r[0] for r in c.execute(f'SELECT "{"code" if t=="groups" else "id"}" FROM "{t}"')} for t in {g for *_,g in joins(O)} if t in have}; lost=[]
+        key={t:{r[0] for r in c.execute(f'SELECT "{"id" if "id" in have[t] else have[t][0]}" FROM "{t}"')} for t in {g for *_,g in joins(O)} if t in have}; lost=[]
         for t,d in O.items():
             for f in d['fields']:
                 if f['to'] and t in have and f['name'] in have[t] and all(g in key for g in f['to']):

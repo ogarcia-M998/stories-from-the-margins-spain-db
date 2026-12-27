@@ -1589,12 +1589,12 @@ C-9e0c416775a0,takes_part_in,E-24d41aff3310,accused,,,,current,1,,H-f9b39946ef72
 C-9e1f1da9309c,takes_part_in,E-c18052fc29e1,mentioned,,,,current,1,,H-be717cf6d2c8,F-d459e30bc8ed
 C-9ecb4b98228f,takes_part_in,E-225de55ad124,author,,,,current,1,,H-55914487a0f6,F-20ad8a35a1ce
 C-9ecb4b98228f,takes_part_in,E-92fa153dfd57,affected,,,,current,1,,H-2a9ebbfebe8c,F-20ad8a35a1ce
-C-9f25d883a07f,takes_part_in,E-051f3b23b959,defendant,,,,current,1,,H-eb73b869cca7,F-1ad3fc8f5e72
+C-9f25d883a07f,takes_part_in,E-051f3b23b959,claimant,,,,current,1,,H-eb73b869cca7,F-1ad3fc8f5e72
 C-9f25d883a07f,takes_part_in,E-2fcabcfbd023,petitioner,,,,current,1,,H-f6e9f672ba95,F-1ad3fc8f5e72
 C-9f25d883a07f,takes_part_in,E-392e5dc67e4a,affected,,,,current,1,,H-f3a30b18b20f,F-1ad3fc8f5e72
 C-9f25d883a07f,takes_part_in,E-4ef08c8c19ca,accused,,,,current,1,,H-bd3456159d57,F-1ad3fc8f5e72
 C-9f25d883a07f,takes_part_in,E-804a784464cd,beneficiary,,,,current,1,,H-e7c72b32fa0a,F-1ad3fc8f5e72
-C-9f25d883a07f,takes_part_in,E-86f17a64f05b,defendant,,,,current,1,,H-13906ae1e34d,F-1ad3fc8f5e72
+C-9f25d883a07f,takes_part_in,E-86f17a64f05b,claimant,,,,current,1,,H-13906ae1e34d,F-1ad3fc8f5e72
 C-9f25d883a07f,takes_part_in,E-a2c54ad255d6,victim,,,,current,1,lawyer,H-afc01705b56c,F-1ad3fc8f5e72
 C-9f25d883a07f,takes_part_in,E-a540e48f38af,victim,,,,current,1,complainant,H-59e13f74fd45,F-1ad3fc8f5e72
 C-9f25d883a07f,takes_part_in,E-e238bd6fbbb6,beneficiary,,,,current,1,,H-7a42f2a8ace5,F-1ad3fc8f5e72
@@ -5055,8 +5055,10 @@ P-04bbaaa1c063,member_of,C-60dfa13b6376,,,written,,current,1,judge,H-d5f2bd677be
 P-04bbaaa1c063,takes_part_in,E-bb1776aab4b3,beneficiary,,,,current,1,,H-71a351936d02,F-f860419f0ca5
 P-04bc00ed2dbb,mother_of,P-9a9af46241fc,,birth,written,,current,1,clergy,H-9dea75b9625d,F-491fc2cdc8da
 P-04be1b45d52f,takes_part_in,E-0e2c9b30c192,witness,,,,current,1,,H-2a32e8fd9ff7,F-b10db0b90edd
-P-04be1b45d52f,travels_with,P-141158e90c07,,,written,,current,1,,H-1b3420012216,F-b10db0b90edd
-P-04be1b45d52f,travels_with,P-403ab9733a41,,,written,,current,1,,H-6c91b12a3a68,F-b10db0b90edd
+P-04be1b45d52f,tied_to,P-141158e90c07,"Citados a declarar en la misma causa, por sustracción de vino de la bodega de Trifón Gálvez Machuca",other,written,,current,1,judge,H-c747135529d4,F-b10db0b90edd
+P-04be1b45d52f,tied_to,P-403ab9733a41,"Citados a declarar en la misma causa, por sustracción de vino de la bodega de Trifón Gálvez Machuca",other,written,,current,1,judge,H-0fef1447bf54,F-b10db0b90edd
+P-04be1b45d52f,travels_with,P-141158e90c07,,,written,,corrected,0,,H-1b3420012216,F-b10db0b90edd
+P-04be1b45d52f,travels_with,P-403ab9733a41,,,written,,corrected,0,,H-6c91b12a3a68,F-b10db0b90edd
 P-04c10f775f28,takes_part_in,E-95814333bae1,enforcer,,,,current,1,administration,H-1f5ebd345f94,F-9c5066201f07
 P-04c269a55c2e,spouse_of,P-8ca69620cb4d,,,written,,current,1,,H-a5625c6f4268,F-78aa176ad4d1
 P-04c269a55c2e,spouse_of,P-bff0ac01c30e,,,written,,current,1,,H-38eed77eae19,F-78aa176ad4d1
@@ -5072,7 +5074,8 @@ P-04ca95bfc0a6,takes_part_in,E-d269efd45b20,accused,,,,current,1,,H-30776a566370
 P-04cb2c80a06b,spouse_of,P-9085ada4deb5,,,written,,current,1,,H-df5b3a224cd2,F-b94a5bee61b3
 P-04cd0de88aaf,relative_of,P-2c9f54b1d1e9,primo,,written,,current,1,,H-500be389f8f9,F-5382131a8997
 P-04cd0de88aaf,takes_part_in,E-03388b544fb9,accused,,,,current,1,,H-79ec897b4741,F-5382131a8997
-P-04cd0de88aaf,travels_with,P-2c9f54b1d1e9,,,written,,current,1,,H-838c3de388c4,F-5382131a8997
+P-04cd0de88aaf,tied_to,P-2c9f54b1d1e9,"Procesados en la misma causa, por robo",complicity,written,,current,1,judge,H-611bdecd5bd2,F-5382131a8997
+P-04cd0de88aaf,travels_with,P-2c9f54b1d1e9,,,written,,corrected,0,,H-838c3de388c4,F-5382131a8997
 P-04d02272d87b,takes_part_in,E-99cfffc2015b,convicted,,,,current,1,administration,H-2d64c7cf321a,F-62a9cb70090c
 P-04d16ac1ff85,accuses,P-41289aebc3bd,,,written,,current,1,,H-536161e6bc8c,F-7a0ad4b684e6
 P-04d16ac1ff85,member_of,C-a0886612a247,,,,,current,1,,H-cce0333dc65f,F-345721ce6aa1
@@ -5444,7 +5447,8 @@ P-06979ea6526f,tied_to,P-1ae0c4c461fd,presos juntos cuando jugaban a los naipes,
 P-06979ea6526f,tied_to,P-ba50657da9bc,presos juntos cuando jugaban a los naipes,other,written,,current,1,,H-7644153a8bd8,F-3b70cce72fd2
 P-06983c35e062,takes_part_in,E-def2eb4f138e,accused,,,,current,1,,H-bab7046b7462,F-a8194eca186c
 P-0698519abe19,father_of,P-328fc67794c6,,,written,,current,1,,H-d764e7346685,F-97bd59b6908c
-P-0698519abe19,takes_part_in,E-94a1aaa40788,accused,,,,current,1,,H-3a5009ebaaa4,F-97bd59b6908c
+P-0698519abe19,takes_part_in,E-94a1aaa40788,accused,,,,corrected,0,,H-3a5009ebaaa4,F-97bd59b6908c
+P-0698519abe19,takes_part_in,E-94a1aaa40788,affected,,,,current,1,judge,H-ce3e846823a0,F-97bd59b6908c
 P-06a2cf939479,takes_part_in,E-d3483da3cfa0,beneficiary,,,,current,1,administration,H-f35077289c18,F-1e9aa4a6967d
 P-06a6a9c58f28,takes_part_in,E-341f4ff24387,witness,,,,current,1,,H-c59f34a84735,F-1bc788f08b6e
 P-06ad07e1b1aa,member_of,C-60dfa13b6376,,,written,,current,1,judge,H-85a535440a0d,F-f860419f0ca5
@@ -5510,7 +5514,8 @@ P-0701f6afaf0a,member_of,C-6a0018b60bd4,,,,,current,1,family,H-036987a0ab34,F-02
 P-0701f6afaf0a,member_of,C-a4909676a4be,,,,,current,1,,H-cd2970ce5b96,F-cdffd7777ef6
 P-0705841eb884,takes_part_in,E-0b6238044d90,victim,,,,current,1,not_recorded,H-ccc5c7325d3a,F-61ba1f858b81
 P-070757b686bd,takes_part_in,E-f316d7167088,mentioned,,,,current,1,,H-ec7d70709b8e,F-e0afb3c91974
-P-070757b686bd,travels_with,P-481d89709eeb,,,written,,current,1,,H-e9b0f22d50c2,F-e0afb3c91974
+P-070757b686bd,tied_to,P-481d89709eeb,"Citados por el mismo juez en la misma causa, uno para ampliar su inquisitiva y otro para que lo reconozcan los facultativos; el anuncio no dice por qué delito",complicity,written,,current,1,judge,H-1a514fb5f088,F-e0afb3c91974
+P-070757b686bd,travels_with,P-481d89709eeb,,,written,,corrected,0,,H-e9b0f22d50c2,F-e0afb3c91974
 P-070796e3ce72,mother_of,P-3f6f6e1ed721,,,written,,current,1,,H-b09fa1680754,F-ad52bab7b89b
 P-0713d6d23464,takes_part_in,E-608abc4d5bb5,mentioned,,,,current,1,,H-d8cae02dbd68,F-d7bff67a22fd
 P-0713d6d23464,takes_part_in,E-7ad5c665ce56,accused,,,,current,1,lawyer,H-7a12a576ff11,F-d7bff67a22fd
@@ -5542,7 +5547,8 @@ P-0752a02b5c55,takes_part_in,E-955c80cbef93,mentioned,,,,current,1,,H-b84eb2151c
 P-0752a02b5c55,takes_part_in,E-a04a450349f9,mentioned,,,,current,1,,H-7e1963990132,F-c97b72b86918
 P-075819f7d695,father_of,P-60ebdfab0adb,,,written,,current,1,,H-1a4fcf7e3050,F-9fa14314ec2f
 P-075df35c7598,takes_part_in,E-281fea1880a3,accused,,,,current,1,,H-e1408e3d2ee4,F-40dd3c22a549
-P-075df35c7598,travels_with,P-91f7a7404339,,,written,,current,1,,H-6883dcacc840,F-40dd3c22a549
+P-075df35c7598,tied_to,P-91f7a7404339,"Procesados en la misma causa, por hurto",complicity,written,,current,1,judge,H-5eb9951b9a03,F-40dd3c22a549
+P-075df35c7598,travels_with,P-91f7a7404339,,,written,,corrected,0,,H-6883dcacc840,F-40dd3c22a549
 P-0760c9e2ca68,takes_part_in,E-09a765213654,beneficiary,,,,current,1,,H-5c3d7a1dda5a,F-2b46aa7f8e63
 P-0761146d4751,takes_part_in,E-990d5a736e8b,beneficiary,,,,current,1,administration,H-78526cbd70f7,F-e3483137ca71
 P-076399a3dcbd,sibling_of,P-12a4af636f6a,,,inferred,72.0,current,1,researcher,H-d789b2bee079,F-823463e91f32
@@ -5629,7 +5635,8 @@ P-07ee3b3aecf2,member_of,C-238b80817da6,,,,,current,1,,H-32a8963dd05e,F-eb707329
 P-07ee9f5a7aaa,takes_part_in,E-e49f96f60053,affected,,,,current,1,administration,H-da1460d65374,F-7fc8f99a23bd
 P-07f2a6677b53,master_of,P-4d82890f232b,Amo,,written,,current,1,administration,H-94f92af6341f,F-0110c871d1b4
 P-07f2b0299254,takes_part_in,E-a78ccbc8e6df,accused,,,,current,1,,H-c6a992dd8275,F-a29dba87aa1f
-P-07f2b0299254,travels_with,P-27cace8978d4,,,written,,current,1,,H-4345f9303dc7,F-a29dba87aa1f
+P-07f2b0299254,tied_to,P-27cace8978d4,"Procesados en la misma causa, por hurto de caballerías",complicity,written,,current,1,judge,H-9fe173f36602,F-a29dba87aa1f
+P-07f2b0299254,travels_with,P-27cace8978d4,,,written,,corrected,0,,H-4345f9303dc7,F-a29dba87aa1f
 P-07f7627be51b,mother_of,P-48f8b547b461,,birth,written,,current,1,scholar,H-6563c8344c1c,F-88aaf51287a8
 P-07f7627be51b,mother_of,P-749e99365ead,,birth,written,,current,1,scholar,H-ddcac9f03413,F-88aaf51287a8
 P-07f7627be51b,mother_of,P-7a1783f3b42f,,birth,written,,current,1,scholar,H-f6fc05b6e347,F-88aaf51287a8
@@ -5678,10 +5685,12 @@ P-082a2ebed6c9,tied_to,P-90bc63ac773f,Acusado de robarle,other,written,,current,
 P-082b0a84feb0,takes_part_in,E-35d7653acbb5,accused,,,,current,1,,H-846d1cec9232,F-e5711a155b6e
 P-082b0a84feb0,takes_part_in,E-b12d5e1fe8f5,accused,,,,current,1,,H-c78ed8f24163,F-49d2d08eeedd
 P-082b0a84feb0,takes_part_in,E-d5d130b2b673,accused,,,,current,1,,H-4fdd617d2aaf,F-212d1dbcf35f
+P-082b0a84feb0,tied_to,P-360183128b29,"Procesados en la misma causa, por hurto de una pieza de indiana en Jadraque",complicity,written,,current,1,judge,H-538c70eb07d8,F-e5711a155b6e
+P-082b0a84feb0,tied_to,P-360183128b29,"Procesados en la misma causa, por hurto de una pieza de indiana en Jadraque",complicity,written,,current,1,judge,H-6332cf6f7ede,F-49d2d08eeedd
+P-082b0a84feb0,travels_with,P-360183128b29,,,written,,corrected,0,,H-55ecd0d01c52,F-49d2d08eeedd
+P-082b0a84feb0,travels_with,P-360183128b29,,,written,,corrected,0,,H-94eef1f60fb1,F-49d2d08eeedd
+P-082b0a84feb0,travels_with,P-360183128b29,,,written,,corrected,0,,H-f2ea3ace38e1,F-e5711a155b6e
 P-082b0a84feb0,travels_with,P-360183128b29,,,written,,current,1,,H-519b1d08cca9,F-212d1dbcf35f
-P-082b0a84feb0,travels_with,P-360183128b29,,,written,,current,1,,H-55ecd0d01c52,F-49d2d08eeedd
-P-082b0a84feb0,travels_with,P-360183128b29,,,written,,current,1,,H-94eef1f60fb1,F-49d2d08eeedd
-P-082b0a84feb0,travels_with,P-360183128b29,,,written,,current,1,,H-f2ea3ace38e1,F-e5711a155b6e
 P-082c6b017814,takes_part_in,E-e0d9ff5817d3,accused,,,,current,1,complainant,H-094faa522d64,F-5b328ea5096b
 P-082c6b017814,tied_to,P-27f1faa904ae,"amantes, según el marido",love,written,,current,1,complainant,H-ba77184b7c0b,F-5b328ea5096b
 P-083292b851ee,takes_part_in,E-19b36bc60f00,affected,,,,current,1,administration,H-9db7a4e15e14,F-9a29ebb9aa3c
@@ -6440,7 +6449,9 @@ P-0c002f6adffd,takes_part_in,E-1156e735151e,affected,,,,current,1,administration
 P-0c01bffd90a1,takes_part_in,E-1156e735151e,affected,,,,current,1,administration,H-5ec2b420a5ab,F-16efe125dd3e
 P-0c14676e7a05,takes_part_in,E-b7239e1526c3,convicted,,,,current,1,administration,H-67c4f35be4c8,F-62a9cb70090c
 P-0c151476f13d,takes_part_in,E-4446a1896be0,accused,,,,current,1,,H-e7b2e68f4c2e,F-6812805d004a
-P-0c151476f13d,travels_with,P-d0390ed8c6cb,,,written,,current,1,,H-6c306474457f,F-6812805d004a
+P-0c151476f13d,tied_to,P-d0390ed8c6cb,"Los dos señalaron como residencia la villa de Nerva, mina de Riotinto, calle Sevilla, Pozo Nuevo, corral de Juan Ancho",neighbourhood,written,,current,1,judge,H-6d718326ec8c,F-6812805d004a
+P-0c151476f13d,tied_to,P-d0390ed8c6cb,"Procesados en la misma causa, por expendición de monedas falsas",complicity,written,,current,1,judge,H-dc6f6bd06e77,F-6812805d004a
+P-0c151476f13d,travels_with,P-d0390ed8c6cb,,,written,,corrected,0,,H-6c306474457f,F-6812805d004a
 P-0c16e95ba8e6,stays_in,C-c96c904e5d7f,prisoner,,,,provisional,1,,H-78f0d3dabba0,F-cdf238fc2c69
 P-0c16e95ba8e6,takes_part_in,E-257d7c4469ba,beneficiary,,,,provisional,1,,H-d6fe8a45f998,F-cdf238fc2c69
 P-0c17a12a0298,employer_of,P-9658b28632e4,,,written,,current,1,,H-d0c4f28529a9,F-ce1b504287f8
@@ -7160,8 +7171,9 @@ P-103788f1ae43,takes_part_in,E-655b191baebf,mentioned,,,,current,1,,H-0813292847
 P-103c141cd71e,possibly_same,P-2469b18e3e9d,,,inferred,85.0,current,1,researcher,H-3d7404f135b7,
 P-103c141cd71e,possibly_same,P-5c0f219bd092,,,inferred,90.0,current,1,researcher,H-f4d12d401798,F-97d29b7b3f7d
 P-103c141cd71e,possibly_same,P-ba4ce1ac3104,,,inferred,80.0,current,1,researcher,H-26c96c9fbc15,
-P-103c141cd71e,takes_part_in,E-68a83af297a8,witness,,,,current,1,,H-aa6d46beb426,F-ccf6dbf89000
-P-103c141cd71e,travels_with,P-7e88e13e8998,,,written,,current,1,,H-abf9fb0f0977,F-ccf6dbf89000
+P-103c141cd71e,takes_part_in,E-68a83af297a8,summoned,,,,current,1,,H-aa6d46beb426,F-ccf6dbf89000
+P-103c141cd71e,tied_to,P-7e88e13e8998,"Citados a declarar en la misma causa, por homicidio, seguida contra Luis Rodríguez Sánchez y otro",other,written,,current,1,judge,H-4a49fc1c511a,F-ccf6dbf89000
+P-103c141cd71e,travels_with,P-7e88e13e8998,,,written,,corrected,0,,H-abf9fb0f0977,F-ccf6dbf89000
 P-103d1db2642a,takes_part_in,E-6085b2f1d959,signatory,,,,current,1,,H-ecb410eaa3b0,F-b556cd0c3b97
 P-1040499dc37a,sibling_of,P-c1c33e8f45d7,,,written,,current,1,judge,H-1ec39c5e13d4,F-7b0db65e6011
 P-1040499dc37a,takes_part_in,E-dedf1649923c,mentioned,,,,current,1,judge,H-122b6dc45b44,F-7b0db65e6011
@@ -8314,7 +8326,8 @@ P-179b2acc6973,spouse_of,P-49b5a47857d5,,,written,,current,1,scholar,H-97e434488
 P-179b2acc6973,takes_part_in,E-736da0acda46,author,,,,current,1,press,H-491f39729b33,F-37648652b7f0
 P-179d8756446d,spouse_of,P-c9e9a6e4e229,,,written,,current,1,,H-a08c943efbb1,F-33e4ee7eca6a
 P-179d8756446d,takes_part_in,E-dc430a6c1bcd,accused,,,,current,1,,H-9b3fc694d3ed,F-33e4ee7eca6a
-P-179d8756446d,travels_with,P-3afe9e551f9c,,,written,,current,1,,H-5fe6564abb06,F-33e4ee7eca6a
+P-179d8756446d,tied_to,P-3afe9e551f9c,"Procesados en la misma causa, por expendición de moneda falsa",complicity,written,,current,1,judge,H-2065df2bb06e,F-33e4ee7eca6a
+P-179d8756446d,travels_with,P-3afe9e551f9c,,,written,,corrected,0,,H-5fe6564abb06,F-33e4ee7eca6a
 P-17a2c886248f,takes_part_in,E-c3ccdee08a53,affected,,,,current,1,administration,H-7298321699cb,F-caada3b831d4
 P-17a60da757d1,takes_part_in,E-f15fad3f65d8,accused,,,,current,1,,H-b7c14e2713dd,F-efe59ecd1fb9
 P-17a6be85335c,takes_part_in,E-726584594416,protector,,,,current,1,,H-f5b15284338f,F-03c4a60fe5a4
@@ -8519,8 +8532,9 @@ P-183557555458,takes_part_in,E-5da011faf36a,petitioner,,,,current,1,,H-5a00c3624
 P-183557555458,takes_part_in,E-cb081c961948,accused,,,,current,1,,H-12baefd9b3e9,F-7e18a0cd3a57
 P-183634aea1ad,takes_part_in,E-8486c9a888c7,accused,,,,current,1,,H-dcebcded7706,F-f4588eb91834
 P-183634aea1ad,takes_part_in,E-b2f6c4777ed0,accused,,,,current,1,,H-12297d4575ac,F-945e45b167f2
+P-183634aea1ad,tied_to,P-210f9f254cbd,"Procesados en la misma causa, por robo y disparo de arma de fuego",complicity,written,,current,1,judge,H-336e3161d8e7,F-f4588eb91834
+P-183634aea1ad,travels_with,P-210f9f254cbd,,,written,,corrected,0,,H-6e32533a2932,F-f4588eb91834
 P-183634aea1ad,travels_with,P-210f9f254cbd,,,written,,current,1,,H-4fe278e768c8,F-945e45b167f2
-P-183634aea1ad,travels_with,P-210f9f254cbd,,,written,,current,1,,H-6e32533a2932,F-f4588eb91834
 P-18379274f78a,takes_part_in,E-d6347b19a738,convicted,,,,current,1,administration,H-de346945e983,F-62a9cb70090c
 P-1837fb3bb8e9,takes_part_in,E-c3ccdee08a53,affected,,,,current,1,administration,H-a1a05cdb730e,F-caada3b831d4
 P-1837fb3bb8e9,tied_to,P-565196882ae3,Presos por la misma causa,complicity,written,,current,1,administration,H-60906311deaa,F-caada3b831d4
@@ -8537,8 +8551,10 @@ P-18417e92bd03,takes_part_in,E-db3f4c7659f5,petitioner,,,,current,1,,H-6ab4d5be5
 P-1841d313eb92,takes_part_in,E-cdb58ac9d5b5,victim,,,,current,1,not_recorded,H-2b5c44300032,F-1c66a6391dad
 P-184804b8d543,father_of,P-cc970f457499,,,written,,current,1,administration,H-f66d40c27df8,F-02963fca6832
 P-18497fc58ede,takes_part_in,E-e7e5447a1628,witness,,,,current,1,,H-2b48ac00ce1a,F-de21dc470129
-P-18497fc58ede,travels_with,P-2be0da561a15,,,written,,current,1,,H-f2de5388b5e0,F-de21dc470129
-P-18497fc58ede,travels_with,P-e07c88aa9190,,,written,,current,1,,H-ed85970c89b9,F-de21dc470129
+P-18497fc58ede,tied_to,P-2be0da561a15,"Citados a declarar en la misma causa, por disparo de arma de fuego y lesiones en Trillo",other,written,,current,1,judge,H-b2276f575784,F-de21dc470129
+P-18497fc58ede,tied_to,P-e07c88aa9190,"Citados a declarar en la misma causa, por disparo de arma de fuego y lesiones en Trillo",other,written,,current,1,judge,H-bef05fe212f3,F-de21dc470129
+P-18497fc58ede,travels_with,P-2be0da561a15,,,written,,corrected,0,,H-f2de5388b5e0,F-de21dc470129
+P-18497fc58ede,travels_with,P-e07c88aa9190,,,written,,corrected,0,,H-ed85970c89b9,F-de21dc470129
 P-184a3840c4b1,relative_of,P-5dee8170b20a,pariente,,inferred,58.0,current,1,researcher,H-a1b9e381057a,F-2c01e985893a
 P-184d7e0dba7b,takes_part_in,E-b5d7f082cb0b,accused,,,,current,1,prosecutor,H-52376f3ac01a,F-cbfc18a1ff9a
 P-184e514f5478,takes_part_in,E-7817cdc34263,accused,,,,current,1,,H-6c766d1f8722,F-7339a2389013
@@ -8998,7 +9014,8 @@ P-1afd821168f7,takes_part_in,E-990d5a736e8b,beneficiary,,,,current,1,administrat
 P-1afda9db0443,takes_part_in,E-8374e6dee540,enforcer,,,,current,1,scholar,H-106a445eecfe,F-1240a4eff339
 P-1b022fbfdbde,takes_part_in,E-803fa22f1659,signatory,,,,current,1,witness,H-6a0500387569,F-00283208ee19
 P-1b0242ff31fc,takes_part_in,E-654d5484f012,witness,,,,current,1,,H-28c6706bf468,F-a72dc1a07d33
-P-1b0242ff31fc,travels_with,P-72a67130a671,,,written,,current,1,,H-4805a3d0c02c,F-a72dc1a07d33
+P-1b0242ff31fc,tied_to,P-72a67130a671,"Citados a declarar en la misma causa, por resistencia a la autoridad",other,written,,current,1,judge,H-a0db91a50889,F-a72dc1a07d33
+P-1b0242ff31fc,travels_with,P-72a67130a671,,,written,,corrected,0,,H-4805a3d0c02c,F-a72dc1a07d33
 P-1b0286b3ae6e,takes_part_in,E-68e0c38668ad,judge,,,,current,1,,H-376a3a026311,F-38642be3c98d
 P-1b02d652ff4e,takes_part_in,E-bbe67aa52cee,beneficiary,,,,current,1,,H-0b2a861e2632,F-87e47ad6b8fe
 P-1b050fe997d8,takes_part_in,E-90a3310003ad,judge,,,,current,1,,H-19ba710b86da,F-62a9cb70090c
@@ -9148,7 +9165,8 @@ P-1c1c3b696ab5,takes_part_in,E-0df8f27e5d93,mentioned,,,,current,1,,H-a5ae74867b
 P-1c1c3b696ab5,takes_part_in,E-6ca62c0e2c78,accused,,,,current,1,,H-f58fb2f9d105,F-bf97740b73b1
 P-1c1c3b696ab5,travels_with,P-8ba8a539da6c,,,written,,current,1,,H-5f2a9ad8482c,F-bf97740b73b1
 P-1c1f85fde1e0,takes_part_in,E-7966988ed950,mentioned,,,,current,1,,H-fb082e3a2b5a,F-6c23295a8256
-P-1c1f85fde1e0,travels_with,P-c0d2d1e5624b,,,written,,current,1,,H-5a6b7865e727,F-6c23295a8256
+P-1c1f85fde1e0,tied_to,P-c0d2d1e5624b,"Procesados en la misma causa, por deterioro de estatuas",complicity,written,,current,1,judge,H-61788f287550,F-6c23295a8256
+P-1c1f85fde1e0,travels_with,P-c0d2d1e5624b,,,written,,corrected,0,,H-5a6b7865e727,F-6c23295a8256
 P-1c29bbb676ef,takes_part_in,E-1b4c15b6ab34,claimant,,,,current,1,,H-abd6e6a4f333,F-cfd8defea519
 P-1c29bbb676ef,takes_part_in,E-26a834328084,claimant,,,,current,1,,H-cd68e01798ee,F-cfd8defea519
 P-1c29bbb676ef,takes_part_in,E-88a66d2e4dd2,claimant,,,,current,1,,H-e803e042cbfe,F-cfd8defea519
@@ -9306,8 +9324,10 @@ P-1d0305b0faed,tied_to,P-9ef793d9e065,Preso con él,,written,,current,1,administ
 P-1d0374754a21,guardian_of,P-61969b0a116e,,,written,,current,1,administration,H-7c8b3dd25b8b,F-4c17ee3641ef
 P-1d0374754a21,takes_part_in,E-b9120b0fb745,petitioner,,,,current,1,administration,H-84253bff0038,F-4c17ee3641ef
 P-1d0975a717db,takes_part_in,E-6ab2bdb01e4c,mentioned,,,,current,1,,H-f375930f4417,F-9d896eaff3ed
-P-1d0975a717db,travels_with,P-6956a03e933d,,,written,,current,1,,H-79705cadabac,F-9d896eaff3ed
-P-1d0975a717db,travels_with,P-8ad3a23b48e3,,,written,,current,1,,H-f107f69a89ca,F-9d896eaff3ed
+P-1d0975a717db,tied_to,P-6956a03e933d,"Procesados en la misma causa, por hallazgo de dos fardos de telas que se suponen robados",complicity,written,,current,1,judge,H-4e462ffd0208,F-9d896eaff3ed
+P-1d0975a717db,tied_to,P-8ad3a23b48e3,"Procesados en la misma causa, por hallazgo de dos fardos de telas que se suponen robados",complicity,written,,current,1,judge,H-7c23c3b4543e,F-9d896eaff3ed
+P-1d0975a717db,travels_with,P-6956a03e933d,,,written,,corrected,0,,H-79705cadabac,F-9d896eaff3ed
+P-1d0975a717db,travels_with,P-8ad3a23b48e3,,,written,,corrected,0,,H-f107f69a89ca,F-9d896eaff3ed
 P-1d0d761d27a0,takes_part_in,E-6279bb1457d6,accused,,,,current,1,cataloguer,H-5181f650dc38,F-34b8d21308dd
 P-1d0d761d27a0,tied_to,P-2d1ae6f60f6d,Acusados del mismo delito,complicity,written,,current,1,cataloguer,H-228311fe5662,F-34b8d21308dd
 P-1d0d7a8fcd19,mother_of,P-1effbe702f7d,,,written,,current,1,,H-00f3cd7cf929,F-8e97099632eb
@@ -9380,7 +9400,8 @@ P-1d81a6e0dd59,mother_of,P-261d9a61a4e6,,,written,,current,1,witness,H-2105d64c3
 P-1d8392d134ea,takes_part_in,E-3a859b63fa79,affected,,,,current,1,,H-69350cf77fb2,F-1d0c1b65f243
 P-1d8392d134ea,takes_part_in,E-631e96db7383,witness,,,,current,1,,H-cf0d0a13b1ef,F-1d0c1b65f243
 P-1d91a55eff32,takes_part_in,E-28a3f037cf7a,accused,,,,current,1,,H-19fc80752d32,F-16710b895db8
-P-1d91a55eff32,travels_with,P-107ae62ff925,,,written,,current,1,,H-6500897e738b,F-16710b895db8
+P-1d91a55eff32,tied_to,P-107ae62ff925,Buscados por el mismo juez para recibirles declaración de inquirir; el anuncio no dice por qué delito,complicity,written,,current,1,judge,H-c357ec47a5d3,F-16710b895db8
+P-1d91a55eff32,travels_with,P-107ae62ff925,,,written,,corrected,0,,H-6500897e738b,F-16710b895db8
 P-1d96682d042a,takes_part_in,E-e0a800e1aaec,author,,,,current,1,,H-457594f5c15d,F-794976379b71
 P-1d99b94e5f16,takes_part_in,E-91e4cfdce7a9,affected,,,,current,1,,H-10db5908810f,F-b0289f916959
 P-1d99c01836fe,member_of,C-f37642b9541d,,,,,current,1,,H-b42861e89c78,F-f05937f48e44
@@ -9606,7 +9627,8 @@ P-1f09646e1141,relative_of,P-6f9832bb32ef,sobrina,,written,,current,1,,H-ad7e7f2
 P-1f09646e1141,takes_part_in,E-53b6e80dd093,affected,,,,current,1,,H-caab85f3c9ec,F-6d7dc73e3df1
 P-1f09646e1141,takes_part_in,E-aa704762cdfd,affected,,,,current,1,,H-81ba436c9a4c,F-6d7dc73e3df1
 P-1f0c2f3e33b9,takes_part_in,E-d722208bbb36,accused,,,,current,1,,H-202b8f3fed34,F-c3abfb028f3a
-P-1f0c2f3e33b9,travels_with,P-860f1aa78db5,,,written,,current,1,,H-3090b74f0229,F-c3abfb028f3a
+P-1f0c2f3e33b9,tied_to,P-860f1aa78db5,"Procesados en la misma causa, por hurto de tres pollinas",complicity,written,,current,1,judge,H-d6ea2c5f022a,F-c3abfb028f3a
+P-1f0c2f3e33b9,travels_with,P-860f1aa78db5,,,written,,corrected,0,,H-3090b74f0229,F-c3abfb028f3a
 P-1f0d4ec29b92,takes_part_in,E-706828b8e9bf,accused,,,,current,1,judge,H-4fcf58b5f0fc,F-c3b78108d40e
 P-1f0d90c1fa3b,takes_part_in,E-a754dd8e3a1c,affected,,,,current,1,,H-da09ee073891,F-b7bc3eeb1970
 P-1f0dd8df3626,master_of,P-327f04abdca5,Amo,,written,,current,1,administration,H-29d1195028a5,F-e3483137ca71
@@ -9761,7 +9783,8 @@ P-1fc42ba7cc19,takes_part_in,E-a61815157f37,beneficiary,,,,current,1,,H-22637ebb
 P-1fcc7417e876,takes_part_in,E-e8c06954927b,witness,,,,current,1,judge,H-e3df72172562,F-92afd2d7e98c
 P-1fcf6ababa43,spouse_of,P-8a4f5d2f4431,,,written,,current,1,,H-945928e67e02,F-0c62488c0ab1
 P-1fcf6ababa43,takes_part_in,E-8b32bbbd4ee2,accused,,,,current,1,,H-a6c01603163e,F-0c62488c0ab1
-P-1fcf6ababa43,travels_with,P-3afe9e551f9c,,,written,,current,1,,H-dfd56bd4dc92,F-0c62488c0ab1
+P-1fcf6ababa43,tied_to,P-3afe9e551f9c,"Procesados en la misma causa, por expendición de moneda falsa",complicity,written,,current,1,judge,H-35365ca45c08,F-0c62488c0ab1
+P-1fcf6ababa43,travels_with,P-3afe9e551f9c,,,written,,corrected,0,,H-dfd56bd4dc92,F-0c62488c0ab1
 P-1fcfff995429,takes_part_in,E-ac00d5163d48,victim,,,,current,1,not_recorded,H-3f41d90e31d2,F-4503e55173f2
 P-1fd092348d58,takes_part_in,E-c3ccdee08a53,affected,,,,current,1,administration,H-9c64bccd1fd2,F-caada3b831d4
 P-1fd34d41babd,spouse_of,P-d37e9552544f,,,written,,current,1,administration,H-cd9527113c57,F-62a9cb70090c
@@ -10666,7 +10689,8 @@ P-25dbc8b6a920,father_of,P-8c576e88d45d,,,written,,current,1,judge,H-3ffb567ecd3
 P-25dca59ad797,mother_of,P-b186f5d738ec,,,written,,current,1,administration,H-5ec48a89585d,F-62a9cb70090c
 P-25dca59ad797,takes_part_in,E-99cfffc2015b,convicted,,,,current,1,administration,H-2798f2884b27,F-62a9cb70090c
 P-25e13939a65b,takes_part_in,E-1dc51d1e930a,accused,,,,current,1,,H-0dfe32aa4bf8,F-5e0f7f6b1c08
-P-25e13939a65b,travels_with,P-2dbe37fb7f5b,,,written,,current,1,,H-37c45df32280,F-5e0f7f6b1c08
+P-25e13939a65b,tied_to,P-2dbe37fb7f5b,"Procesados en la misma causa, por juego de azar en un establecimiento público",complicity,written,,current,1,judge,H-35d35547e9af,F-5e0f7f6b1c08
+P-25e13939a65b,travels_with,P-2dbe37fb7f5b,,,written,,corrected,0,,H-37c45df32280,F-5e0f7f6b1c08
 P-25e2535beacc,takes_part_in,E-f4c9281f5068,affected,,,,current,1,administration,H-f4f57da0b3de,F-386ba7f94c5d
 P-25e2d112deee,takes_part_in,E-99cfffc2015b,convicted,,,,current,1,administration,H-b9e4b1deadf3,F-62a9cb70090c
 P-25e6905a8507,takes_part_in,E-1156e735151e,affected,,,,current,1,administration,H-eb0ff0b703fa,F-16efe125dd3e
@@ -11693,9 +11717,15 @@ P-2bd0bf28a5ca,takes_part_in,E-c4f7af24e209,mentioned,,,,current,1,scholar,H-e01
 P-2bd0c2c26c8b,takes_part_in,E-17d2dd937f7f,accused,,,,current,1,,H-327c72a53712,F-a48277622f2c
 P-2bd0c2c26c8b,takes_part_in,E-19f39900ba75,accused,,,,current,1,,H-4216d2ff7534,F-7377d1e37ef1
 P-2bd0c2c26c8b,takes_part_in,E-d76065d6d320,accused,,,,current,1,,H-a4267e39f1e4,F-f0d6a4afa8ee
-P-2bd0c2c26c8b,travels_with,P-02224aa589c8,,,written,,current,1,,H-a906b8f7fba3,F-7377d1e37ef1
-P-2bd0c2c26c8b,travels_with,P-dc0fcd4ce561,,,written,,current,1,,H-9da613cfab17,F-a48277622f2c
-P-2bd0c2c26c8b,travels_with,P-f02ae53a88c1,,,written,,current,1,,H-3417e0bcd36f,F-f0d6a4afa8ee
+P-2bd0c2c26c8b,tied_to,P-02224aa589c8,"Procesados en la misma causa, por robo de dos mulas de Manuel Lozano y Díaz",complicity,written,,current,1,judge,H-833e7836db97,F-7377d1e37ef1
+P-2bd0c2c26c8b,tied_to,P-02224aa589c8,"Vivían en Madrid, calle de San José, en Chamberí, núm. 7, en un mismo patio, y los dos vendían en la plazuela del Carmen",neighbourhood,written,,current,1,judge,H-16d486b4dbab,F-7377d1e37ef1
+P-2bd0c2c26c8b,tied_to,P-dc0fcd4ce561,"Procesados en la misma causa, por robo de dos mulas de Manuel Lozano y Díaz",complicity,written,,current,1,judge,H-d10f7ee8b0c6,F-a48277622f2c
+P-2bd0c2c26c8b,tied_to,P-dc0fcd4ce561,"Vivían en Madrid, calle de San José, en Chamberí, núm. 7, en un mismo patio, y los dos vendían en la plazuela del Carmen",neighbourhood,written,,current,1,judge,H-7f1136000a5f,F-a48277622f2c
+P-2bd0c2c26c8b,tied_to,P-f02ae53a88c1,"Procesados en la misma causa, por robo de dos mulas de Manuel Lozano y Díaz",complicity,written,,current,1,judge,H-dfd8a5b73b4d,F-f0d6a4afa8ee
+P-2bd0c2c26c8b,tied_to,P-f02ae53a88c1,"Vivían en Madrid, calle de San José, en Chamberí, núm. 7, en un mismo patio, y los dos vendían en la plazuela del Carmen",neighbourhood,written,,current,1,judge,H-e957468ad453,F-f0d6a4afa8ee
+P-2bd0c2c26c8b,travels_with,P-02224aa589c8,,,written,,corrected,0,,H-a906b8f7fba3,F-7377d1e37ef1
+P-2bd0c2c26c8b,travels_with,P-dc0fcd4ce561,,,written,,corrected,0,,H-9da613cfab17,F-a48277622f2c
+P-2bd0c2c26c8b,travels_with,P-f02ae53a88c1,,,written,,corrected,0,,H-3417e0bcd36f,F-f0d6a4afa8ee
 P-2bd10291c20e,takes_part_in,E-f70265f20bf4,judge,,,,current,1,,H-ee34735e3186,F-69374b8ead12
 P-2bd4783b2dba,takes_part_in,E-5e7769489813,victim,,,,current,1,judge,H-70311a520517,F-66591dc6442e
 P-2bd528b5d4e6,godparent_of,P-22fc8dadf55c,,,written,,current,1,clergy,H-a41f2167ed6b,F-55ed4acac87a
@@ -12900,8 +12930,9 @@ P-3254ade67811,takes_part_in,E-3a548fee3b2f,witness,,,,current,1,,H-4cbac165b684
 P-3258c3030a8c,takes_part_in,E-0729d7d7f393,convicted,,,,current,1,administration,H-235c155b4a9d,F-62a9cb70090c
 P-3258da3d94c3,takes_part_in,E-914d533d5454,accused,,,,current,1,,H-3e0d0b2aab00,F-8c2d0975edc8
 P-325e7a29854f,takes_part_in,E-1dc51d1e930a,accused,,,,current,1,,H-20f1cb8a272d,F-5e0f7f6b1c08
+P-325e7a29854f,tied_to,P-2dbe37fb7f5b,"Procesados en la misma causa, por juego de azar en un establecimiento público",complicity,written,,current,1,judge,H-0100bc87c066,F-5e0f7f6b1c08
 P-325e7a29854f,travels_with,P-25e13939a65b,,,written,,current,1,,H-06b003fc0215,F-5e0f7f6b1c08
-P-325e7a29854f,travels_with,P-2dbe37fb7f5b,,,written,,current,1,,H-f3525c05b3a2,F-5e0f7f6b1c08
+P-325e7a29854f,travels_with,P-2dbe37fb7f5b,,,written,,corrected,0,,H-f3525c05b3a2,F-5e0f7f6b1c08
 P-3263a2243c80,takes_part_in,E-c7b6c53bc0d1,convicted,,,,current,1,administration,H-98a1d9f48fdf,F-62a9cb70090c
 P-3263ba7aa663,master_of,P-9b249d56ebf7,Amo,,written,,current,1,administration,H-e8a622b1c9e2,F-e3483137ca71
 P-3264d14872e5,takes_part_in,E-71c1033e498d,petitioner,,,,current,1,,H-75f2148e03a0,F-a8f63b870a66
@@ -13706,7 +13737,8 @@ P-36ba568e1be8,takes_part_in,E-49d5cfcf750c,convicted,,,,current,1,administratio
 P-36bf86b75bf6,takes_part_in,E-eddf0ffb0578,accused,,,,current,1,,H-7d0368108de3,F-6132c6f77968
 P-36c11b8757a0,member_of,C-860c7fc067c3,,,,,current,1,,H-6e7c2a0247c8,F-1db0bcdbc8d5
 P-36c66c0568ca,takes_part_in,E-0b1beb58f69e,accused,,,,current,1,,H-22c9d337864b,F-0b52fa9be94e
-P-36c66c0568ca,travels_with,P-390241b91c83,,,written,,current,1,,H-42a8dee5544d,F-0b52fa9be94e
+P-36c66c0568ca,tied_to,P-390241b91c83,"Procesados en la misma causa, por hurto de caballerías",complicity,written,,current,1,judge,H-798bf7d14c01,F-0b52fa9be94e
+P-36c66c0568ca,travels_with,P-390241b91c83,,,written,,corrected,0,,H-42a8dee5544d,F-0b52fa9be94e
 P-36c7f8886fad,mother_of,P-dc80d8a123d3,,,written,,current,1,,H-7b1899bdd87f,F-0a5886b12e14
 P-36c8b0daff77,master_of,P-478337de71a8,Ama,,written,,current,1,administration,H-b869ccf2cdae,F-0110c871d1b4
 P-36cc73579270,takes_part_in,E-e38d68fdbaf1,judge,,,,current,1,,H-c743d0baa0a4,F-47a29aa5900c
@@ -13804,7 +13836,8 @@ P-376c60be944d,takes_part_in,E-4ee604e0b1f4,convicted,,,,current,1,administratio
 P-377985b51f2b,takes_part_in,E-fdc5d91f3eff,affected,,,,current,1,,H-a3f4ba2ce273,F-60c13b0cc651
 P-377b663c4dda,father_of,P-64d5671de7f0,,birth,written,,current,1,scholar,H-8483c0fcc6a5,F-aa714d0de45b
 P-378283b34770,takes_part_in,E-1c93af98c1f4,accused,,,,current,1,,H-22c7158d2650,F-dffc719b20e4
-P-378283b34770,travels_with,P-51856120b140,,,written,,current,1,,H-7cde5851315d,F-dffc719b20e4
+P-378283b34770,tied_to,P-51856120b140,"Procesados en la misma causa, por robo de géneros a Lázaro Rodríguez, de Boñar",complicity,written,,current,1,judge,H-390990c13279,F-dffc719b20e4
+P-378283b34770,travels_with,P-51856120b140,,,written,,corrected,0,,H-7cde5851315d,F-dffc719b20e4
 P-3786ca7f25e0,teacher_of,P-c8070512129a,,,written,,current,1,,H-77244515c900,F-68cac87c2598
 P-3787774b616f,takes_part_in,E-476f5777b3e9,accused,,,,current,1,,H-3a10b6cb9370,F-02a5c90e1155
 P-378f6036ecea,father_of,P-3978d1e7e8d0,,,written,,current,1,,H-59aff61b67f6,F-edb2ab39787c
@@ -14067,7 +14100,8 @@ P-38fb04c3f600,father_of,P-bb709daaf312,,birth,written,,current,1,scholar,H-fc4f
 P-38fb04c3f600,father_of,P-cb91ee71ed71,,birth,written,,current,1,scholar,H-5b4f8e64a883,F-ce4bb2bda4fc
 P-38fc5bcbcb32,takes_part_in,E-c3559aa32ff0,accused,,,,current,1,,H-71f7aaba53d1,F-8cb1806b610e
 P-38fe014bbdbf,takes_part_in,E-2e951b45d306,accused,,,,current,1,,H-e6f4120f208b,F-9a7b3d54fa87
-P-38fe014bbdbf,travels_with,P-7453a6d75f6e,,,written,,current,1,,H-6acbef9f7013,F-9a7b3d54fa87
+P-38fe014bbdbf,tied_to,P-7453a6d75f6e,"Procesados en la misma causa militar; el anuncio, que está copiado sin su principio, no deja ver el delito",complicity,written,,current,1,judge,H-9eaf6725d10d,F-9a7b3d54fa87
+P-38fe014bbdbf,travels_with,P-7453a6d75f6e,,,written,,corrected,0,,H-6acbef9f7013,F-9a7b3d54fa87
 P-38fff39d8128,father_of,P-c8b4bd6dfb2c,,,written,,current,1,,H-529382852a5c,F-2db979ae0b17
 P-390205798f4d,takes_part_in,E-0729d7d7f393,convicted,,,,current,1,administration,H-9e7049d23149,F-62a9cb70090c
 P-390241b91c83,takes_part_in,E-0b1beb58f69e,accused,,,,current,1,,H-ee67b36b6429,F-0b52fa9be94e
@@ -14312,7 +14346,8 @@ P-3a629aed1616,sibling_of,P-ccfd82e0150c,,,inferred,97.0,current,1,researcher,H-
 P-3a629aed1616,takes_part_in,E-afe34e3d81e8,accused,,,,current,1,,H-8f6daab5a8e0,F-a6a5cff03678
 P-3a629aed1616,takes_part_in,E-b3f98494ed8f,accused,,,,current,1,,H-73c7f7ab2e13,F-bae176000523
 P-3a629aed1616,takes_part_in,E-e46148d26dfa,accused,,,,current,1,,H-899c8f4b1499,F-ba2157ae4e3c
-P-3a629aed1616,travels_with,P-51856120b140,,,written,,current,1,,H-56bd43e2953d,F-bae176000523
+P-3a629aed1616,tied_to,P-51856120b140,"Procesados en la misma causa, por hurto de 22 pesetas a Genoveva Bermejo Flores y tentativa de otros hurtos",complicity,written,,current,1,judge,H-96d4099c2175,F-bae176000523
+P-3a629aed1616,travels_with,P-51856120b140,,,written,,corrected,0,,H-56bd43e2953d,F-bae176000523
 P-3a62f1eefb6f,takes_part_in,E-6dcd227da684,judge,,,,current,1,,H-2b54f4049719,F-b2bd8c221346
 P-3a6f2a2532e0,takes_part_in,E-165250902801,author,,,,current,1,,H-87ba04704a3d,F-0d3e1310fd91
 P-3a6f2a2532e0,takes_part_in,E-aa427b23a148,victim,,,,provisional,1,not_recorded,H-35a4805b3fb2,F-0d3e1310fd91
@@ -14335,6 +14370,7 @@ P-3a86e8814fb4,master_of,P-3e26d4a6364b,,,written,,current,1,complainant,H-e449d
 P-3a86e8814fb4,master_of,P-d993f3e6f354,,,written,,current,1,complainant,H-b43637dc4da5,F-2b46aa7f8e63
 P-3a86e8814fb4,takes_part_in,E-aa8d522bde1a,petitioner,,,,current,1,,H-4fe99587f6bc,F-2b46aa7f8e63
 P-3a86e8814fb4,takes_part_in,E-adae0dd68992,complainant,,,,current,1,,H-cd76f7d75384,F-2b46aa7f8e63
+P-3a88b2102571,master_of,P-3a308c155d95,,,written,,current,1,witness,H-05a618defcc5,F-6eae45f0d2d2
 P-3a894d013efe,takes_part_in,E-f3c6ebebaa6f,beneficiary,,,,current,1,administration,H-f33cfe588999,F-0110c871d1b4
 P-3a8a906759c6,master_of,P-d153782dd62c,,,written,,current,1,,H-3aef081ce851,F-c01b7199a4ec
 P-3a8a906759c6,takes_part_in,E-ff12a4167865,mentioned,,,,current,1,,H-3c21a50f02c2,F-c01b7199a4ec
@@ -15220,7 +15256,8 @@ P-3fc1b79cf41b,takes_part_in,E-4d40ca009c18,accused,,,,current,1,,H-7c6bf27c05fb
 P-3fc242ac367e,mother_of,P-88450b373ec5,,birth,written,,current,1,press,H-288ba82539fa,F-8832ed06a607
 P-3fc242ac367e,mother_of,P-a2aba70bd691,,birth,written,,current,1,press,H-90cb7f4de3e2,F-8832ed06a607
 P-3fc77d67c5d9,takes_part_in,E-f810d1b62cb0,accused,,,,current,1,,H-6dcea32ba8b8,F-8d61346652e0
-P-3fc77d67c5d9,travels_with,P-061c9d06cc54,,,written,,current,1,,H-6df317518a9b,F-8d61346652e0
+P-3fc77d67c5d9,tied_to,P-061c9d06cc54,"Procesados en la misma causa, por robo",complicity,written,,current,1,judge,H-41e234ce33ab,F-8d61346652e0
+P-3fc77d67c5d9,travels_with,P-061c9d06cc54,,,written,,corrected,0,,H-6df317518a9b,F-8d61346652e0
 P-3fc780084459,mother_of,P-460e70a925bf,,,written,,current,1,,H-39390e5a72a2,F-8e8709f79b1d
 P-3fc780084459,takes_part_in,E-4785c06a256f,author,,,,current,1,,H-5b7fdb90e01c,F-8e8709f79b1d
 P-3fc90751700c,takes_part_in,E-b78e8c2b8ac0,beneficiary,,,,current,1,administration,H-a8d2d924d0a2,F-accf81b0b5e3
@@ -15535,7 +15572,8 @@ P-418c7c2050c0,takes_part_in,E-75be59b6e273,accused,,,,current,1,,H-6f5532747233
 P-418c7c2050c0,tied_to,P-0b24b4c728c9,Acusado de ser cómplice de su robo,complicity,written,,current,1,cataloguer,H-9ae7b295c9fd,F-4ac1127c1b7b
 P-418df49adcbd,sibling_of,P-bbaf44bfa6f4,,,written,,current,1,administration,H-64b2d79f403b,F-d5c107146f4d
 P-418fcaf81f5d,takes_part_in,E-dc039542644c,accused,,,,current,1,,H-b2bea2b68403,F-f52927b08163
-P-418fcaf81f5d,travels_with,P-f031a83b2a5a,,,written,,current,1,,H-6b7646fa1c25,F-f52927b08163
+P-418fcaf81f5d,tied_to,P-f031a83b2a5a,"Procesados en la misma causa, por falso testimonio",complicity,written,,current,1,judge,H-006d02b6a362,F-f52927b08163
+P-418fcaf81f5d,travels_with,P-f031a83b2a5a,,,written,,corrected,0,,H-6b7646fa1c25,F-f52927b08163
 P-4192307a1cb3,possibly_same,P-6e380ef34b89,,,inferred,60.0,current,1,researcher,H-bfa0dac0896d,F-c163437df521
 P-4192307a1cb3,takes_part_in,E-990d5a736e8b,beneficiary,,,,current,1,administration,H-fbf0776bc19d,F-e3483137ca71
 P-419388662451,accuses,P-b07d2685784f,,,written,,current,1,,H-0405696f0777,F-ec3148cff1ab
@@ -17722,7 +17760,8 @@ P-4f2c171956ef,takes_part_in,E-53b1e29540af,enforcer,,,,current,1,,H-2ed6dda0856
 P-4f2da2d0d59d,possibly_same,P-9da3b0621e02,,,inferred,35.0,current,1,researcher,H-24b55596ab8b,F-7c3c314bbcb0
 P-4f2da2d0d59d,relative_of,P-88e987f958eb,prima,,written,,current,1,clergy,H-17f388602163,F-7c3c314bbcb0
 P-4f387e365372,takes_part_in,E-d51cfa7e50d6,accused,,,,current,1,,H-3537990a6fea,F-5f5b6d03c6d1
-P-4f387e365372,travels_with,P-b20a37accb2f,,,written,,current,1,,H-36b4c9a55c2e,F-5f5b6d03c6d1
+P-4f387e365372,tied_to,P-b20a37accb2f,"Procesados en la misma causa, por lesiones",complicity,written,,current,1,judge,H-479daf04fb89,F-5f5b6d03c6d1
+P-4f387e365372,travels_with,P-b20a37accb2f,,,written,,corrected,0,,H-36b4c9a55c2e,F-5f5b6d03c6d1
 P-4f3ac058101d,takes_part_in,E-0e2967e82ef0,petitioner,,,,current,1,,H-ab9dc4f2fe18,F-ae34550b3628
 P-4f3ac058101d,takes_part_in,E-d8c054f72e47,petitioner,,,,current,1,,H-ae82d3d540d0,F-ae34550b3628
 P-4f3e09a8e145,takes_part_in,E-62632c589f79,mentioned,,,,current,1,,H-14a528247e85,F-f32f352959fd
@@ -18094,10 +18133,14 @@ P-51856120b140,takes_part_in,E-1c93af98c1f4,accused,,,,current,1,,H-0196d083f7b6
 P-51856120b140,takes_part_in,E-b3f98494ed8f,accused,,,,current,1,,H-0a7d1a367a20,F-bae176000523
 P-51856120b140,takes_part_in,E-c157f57e79a6,accused,,,,current,1,,H-cef5d84410bb,F-d48eebb07ce3
 P-51856120b140,takes_part_in,E-e46148d26dfa,accused,,,,current,1,,H-fc8c2649cddc,F-ba2157ae4e3c
-P-51856120b140,travels_with,P-1e5db3af97ae,,,written,,current,1,,H-022d43318af1,F-bae176000523
-P-51856120b140,travels_with,P-4c4d2d38f3ad,,,written,,current,1,,H-df41bbe4f0f3,F-bae176000523
-P-51856120b140,travels_with,P-c1f5393c14d5,,,written,,current,1,,H-d58ccc98e0d4,F-dffc719b20e4
-P-51856120b140,travels_with,P-d494df76132b,,,written,,current,1,,H-a75ac7addc83,F-dffc719b20e4
+P-51856120b140,tied_to,P-1e5db3af97ae,"Procesados en la misma causa, por hurto de 22 pesetas a Genoveva Bermejo Flores y tentativa de otros hurtos",complicity,written,,current,1,judge,H-135b45d459c9,F-bae176000523
+P-51856120b140,tied_to,P-4c4d2d38f3ad,"Procesados en la misma causa, por hurto de 22 pesetas a Genoveva Bermejo Flores y tentativa de otros hurtos",complicity,written,,current,1,judge,H-47ec508b8537,F-bae176000523
+P-51856120b140,tied_to,P-c1f5393c14d5,"Procesados en la misma causa, por robo de géneros a Lázaro Rodríguez, de Boñar",complicity,written,,current,1,judge,H-6f44a196fcce,F-dffc719b20e4
+P-51856120b140,tied_to,P-d494df76132b,"Procesados en la misma causa, por robo de géneros a Lázaro Rodríguez, de Boñar",complicity,written,,current,1,judge,H-899fcb0f3f03,F-dffc719b20e4
+P-51856120b140,travels_with,P-1e5db3af97ae,,,written,,corrected,0,,H-022d43318af1,F-bae176000523
+P-51856120b140,travels_with,P-4c4d2d38f3ad,,,written,,corrected,0,,H-df41bbe4f0f3,F-bae176000523
+P-51856120b140,travels_with,P-c1f5393c14d5,,,written,,corrected,0,,H-d58ccc98e0d4,F-dffc719b20e4
+P-51856120b140,travels_with,P-d494df76132b,,,written,,corrected,0,,H-a75ac7addc83,F-dffc719b20e4
 P-5189b6d0fbf3,takes_part_in,E-990d5a736e8b,beneficiary,,,,current,1,administration,H-e4a7ae7df288,F-e3483137ca71
 P-5189baab0d9f,father_of,P-2c421ce429e9,,birth,written,,current,1,clerk,H-f692dfe9f23b,F-d0b7eac5e37f
 P-518e8a83800f,godparent_of,P-de15fb6ca5ba,,,written,,current,1,clergy,H-2383f91ffe02,F-0bbcd78c8a2e
@@ -18106,7 +18149,8 @@ P-518f82edd6d9,takes_part_in,E-9f693bd39bd4,convicted,,,,current,1,administratio
 P-518ff746fb73,possibly_same,P-8236b05c9bb2,,,inferred,60.0,current,1,researcher,H-6339c73c0f65,
 P-518ff746fb73,possibly_same,P-f4ed93a348c6,,,inferred,60.0,current,1,researcher,H-23e2cb931db3,
 P-518ff746fb73,takes_part_in,E-21dcc20ecd66,accused,,,,current,1,,H-f02f20441f01,F-bbd297c464ff
-P-518ff746fb73,travels_with,P-97fb65335214,,,written,,current,1,,H-30e9124eec6c,F-bbd297c464ff
+P-518ff746fb73,tied_to,P-97fb65335214,"Procesados en la misma causa, por robo de una yegua, un muleto y una jaca",complicity,written,,current,1,judge,H-96ee78d6206c,F-bbd297c464ff
+P-518ff746fb73,travels_with,P-97fb65335214,,,written,,corrected,0,,H-30e9124eec6c,F-bbd297c464ff
 P-5191fa6109f8,spouse_of,P-1a643fd4b6c1,,,written,,current,1,scholar,H-890d60285031,F-9616e6b0858b
 P-5191fa6109f8,spouse_of,P-f7674cea5bee,,,written,,current,1,scholar,H-d7c6c2ae1e2f,F-9616e6b0858b
 P-5193e6bbb5a7,takes_part_in,E-9ba594dc9eb6,mentioned,,,,current,1,,H-b13cb7ada0f9,F-4e73b9baf65d
@@ -18177,7 +18221,8 @@ P-51f0f9b27459,master_of,P-9524a4e378df,,,written,,current,1,clergy,H-38294be4f8
 P-51f0f9b27459,master_of,P-ab8b87454ee3,,,written,,current,1,clergy,H-38463e785204,F-f7617347b8b6
 P-51f0f9b27459,sibling_of,P-48efdbc928e0,,,written,,current,1,scholar,H-e3f8812be34b,F-f7617347b8b6
 P-51f4021756f5,takes_part_in,E-10c810a337ae,accused,,,,current,1,,H-d6b0956ecff7,F-99a4d622866d
-P-51f4021756f5,travels_with,P-f0f46bfd6215,,,written,,current,1,,H-8bc0c074df92,F-99a4d622866d
+P-51f4021756f5,tied_to,P-f0f46bfd6215,"Procesados en la misma causa, por hurto de dinero",complicity,written,,current,1,judge,H-c69bace039fd,F-99a4d622866d
+P-51f4021756f5,travels_with,P-f0f46bfd6215,,,written,,corrected,0,,H-8bc0c074df92,F-99a4d622866d
 P-51f47b73f893,spouse_of,P-2307d66ea103,,,written,,current,1,scholar,H-4a5836829aae,F-423223f03538
 P-51f6e2aebba9,father_of,P-b03b1e5bb8de,,,written,,current,1,judge,H-014f42757809,F-2b367d375626
 P-51f6edb84d5b,takes_part_in,E-eaf3f1c9b38c,accused,,,,current,1,,H-9d2fac1e3d6d,F-0a1e5486aace
@@ -18666,8 +18711,10 @@ P-549ad99ce1ce,takes_part_in,E-9f69ba9d279b,affected,,,,current,1,,H-43147db8804
 P-549c6446aad9,takes_part_in,E-3023418b9f83,accused,,,,current,1,,H-355ca28f40b4,F-f4e2e51c7463
 P-549c6446aad9,takes_part_in,E-8117f77ffd63,accused,,,,current,1,,H-dee952ae6e3e,F-683e52d0bc35
 P-549c6446aad9,takes_part_in,E-85f91842379c,accused,,,,current,1,,H-fb69c0d9c641,F-319a8ad40b33
-P-549c6446aad9,travels_with,P-643061f838ce,,,written,,current,1,,H-e554e31d5761,F-319a8ad40b33
-P-549c6446aad9,travels_with,P-b152316be978,,,written,,current,1,,H-1c919ca6d0e9,F-319a8ad40b33
+P-549c6446aad9,tied_to,P-643061f838ce,"Procesados en la misma causa, por hurto",complicity,written,,current,1,judge,H-1ff16be91c56,F-319a8ad40b33
+P-549c6446aad9,tied_to,P-b152316be978,"Procesados en la misma causa, por hurto",complicity,written,,current,1,judge,H-82e9a77ed6f6,F-319a8ad40b33
+P-549c6446aad9,travels_with,P-643061f838ce,,,written,,corrected,0,,H-e554e31d5761,F-319a8ad40b33
+P-549c6446aad9,travels_with,P-b152316be978,,,written,,corrected,0,,H-1c919ca6d0e9,F-319a8ad40b33
 P-549ccaf6cbd0,takes_part_in,E-990d5a736e8b,beneficiary,,,,current,1,administration,H-dd21e6b7ce0d,F-e3483137ca71
 P-549ce0c3e7d5,member_of,C-a353842daafa,,,,,current,1,,H-c6579c64b500,F-cfe5c1a0528f
 P-549ce0c3e7d5,takes_part_in,E-032f31febabb,affected,,,,current,1,,H-04e326caf183,F-cfe5c1a0528f
@@ -19922,7 +19969,8 @@ P-5cadf7cd7c0a,possibly_same,P-60f851fef32e,,,inferred,80.0,current,1,researcher
 P-5cadf7cd7c0a,spouse_of,P-5bc4c1c46077,,,written,,current,1,scholar,H-de473e7d8248,F-423223f03538
 P-5caf12a230e0,takes_part_in,E-471719e9beb9,convicted,,,,current,1,administration,H-1cf6fc541cc1,F-62a9cb70090c
 P-5cb38069a12e,takes_part_in,E-3ff4ac6ae27f,accused,,,,current,1,,H-fb2531cd3587,F-e47d0bab4d92
-P-5cb38069a12e,travels_with,P-bef6c4b3db33,,,written,,current,1,,H-60ff40c94b60,F-e47d0bab4d92
+P-5cb38069a12e,tied_to,P-bef6c4b3db33,"Procesados en la misma causa, por hurto de cinco piezas de tela; las dos se fugaron de la cárcel de Elche",complicity,written,,current,1,judge,H-ca7ea2ec7e21,F-e47d0bab4d92
+P-5cb38069a12e,travels_with,P-bef6c4b3db33,,,written,,corrected,0,,H-60ff40c94b60,F-e47d0bab4d92
 P-5cbb7bc0ad53,takes_part_in,E-6043c01a15b6,accused,,,,current,1,judge,H-2f365170b136,F-17f011145d8c
 P-5cbcddd1424a,stays_in,C-b71ba24e9a33,prisoner,,,,provisional,1,,H-472e2c8a321c,F-b8c4b6a7d439
 P-5cbcddd1424a,stays_in,C-f3f710f276fa,patient,,,,provisional,1,,H-427b8634ffaf,F-b8c4b6a7d439
@@ -20289,7 +20337,8 @@ P-5f11e4fa49f9,takes_part_in,E-68a8c80620b0,accused,,,,current,1,,H-a4a2764deb3b
 P-5f18d69b31da,takes_part_in,E-c79a9d362740,witness,,,,current,1,,H-5b914998fd27,F-a238e735251e
 P-5f18d69b31da,takes_part_in,E-ecb30c008ede,witness,,,,current,1,,H-a236e960b3eb,F-a238e735251e
 P-5f1ae73dd00a,takes_part_in,E-4e34ba25ba75,accused,,,,current,1,,H-9288bcc6bbaa,F-6cc2f62a13eb
-P-5f1ae73dd00a,travels_with,P-a79e6c1207d9,,,written,,current,1,,H-bf5edf705c23,F-6cc2f62a13eb
+P-5f1ae73dd00a,tied_to,P-a79e6c1207d9,"Procesados en la misma causa, por robo de dinero y efectos a Bernabé del Río",complicity,written,,current,1,judge,H-bb1d38d1c259,F-6cc2f62a13eb
+P-5f1ae73dd00a,travels_with,P-a79e6c1207d9,,,written,,corrected,0,,H-bf5edf705c23,F-6cc2f62a13eb
 P-5f1f30ef8320,takes_part_in,E-2c03bc9e7dae,accused,,,,current,1,,H-fd60217f1071,F-aefd15293394
 P-5f229f4d4b60,father_of,P-245016f7a6cd,,,written,,current,1,administration,H-2cb21e589463,F-6964fc3bd1f9
 P-5f229f4d4b60,father_of,P-dedb4b1390a3,,,written,,current,1,administration,H-6acc9ea01fb6,F-6964fc3bd1f9
@@ -20486,8 +20535,9 @@ P-6052714319f7,takes_part_in,E-4722c9021fb2,witness,,,,current,1,,H-6597e39609a0
 P-605330be9298,takes_part_in,E-3a556f6c8194,affected,,,,current,1,administration,H-4ef2ea850c6a,F-e9ae607f4ac9
 P-60553c62088f,takes_part_in,E-8486c9a888c7,accused,,,,current,1,,H-04df246eac82,F-f4588eb91834
 P-60553c62088f,takes_part_in,E-b2f6c4777ed0,accused,,,,current,1,,H-dc10d7dcd6a5,F-945e45b167f2
+P-60553c62088f,tied_to,P-183634aea1ad,"Procesados en la misma causa, por robo y disparo de arma de fuego",complicity,written,,current,1,judge,H-e78d12cfe047,F-f4588eb91834
+P-60553c62088f,travels_with,P-183634aea1ad,,,written,,corrected,0,,H-c48cb73302e1,F-f4588eb91834
 P-60553c62088f,travels_with,P-183634aea1ad,,,written,,current,1,,H-b3513ff22c92,F-945e45b167f2
-P-60553c62088f,travels_with,P-183634aea1ad,,,written,,current,1,,H-c48cb73302e1,F-f4588eb91834
 P-60553c62088f,travels_with,P-210f9f254cbd,,,written,,current,1,,H-751436c50861,F-945e45b167f2
 P-60553c62088f,travels_with,P-210f9f254cbd,,,written,,current,1,,H-d56450d649e1,F-f4588eb91834
 P-60584edc238d,takes_part_in,E-19b36bc60f00,affected,,,,current,1,administration,H-1723311dceef,F-ee326fce56bc
@@ -21081,7 +21131,8 @@ P-642aaf7d2b50,mother_of,P-fac9bcd4a562,,birth,written,,current,1,self,H-7af7a4e
 P-642b32594a16,takes_part_in,E-19b36bc60f00,affected,,,,current,1,administration,H-38ce4160a703,F-d4f7b968f48e
 P-642b3bf1f2e4,possibly_same,P-c5f6bde17b62,,,inferred,70.0,current,1,researcher,H-ccdb6fa1407e,
 P-642b3bf1f2e4,takes_part_in,E-e83ddd2d4153,accused,,,,current,1,,H-c002906dd442,F-0ad5fc3b407a
-P-642b3bf1f2e4,travels_with,P-c960d46a488e,,,written,,current,1,,H-5c50bd3e2be6,F-0ad5fc3b407a
+P-642b3bf1f2e4,tied_to,P-c960d46a488e,"Procesados en la misma causa, por robo en casa de Juan Loranca, vecino de Alentisque",complicity,written,,current,1,judge,H-978a05b8b656,F-0ad5fc3b407a
+P-642b3bf1f2e4,travels_with,P-c960d46a488e,,,written,,corrected,0,,H-5c50bd3e2be6,F-0ad5fc3b407a
 P-642c254ad5c7,member_of,C-91dfc8966095,,,,,current,1,administration,H-d783967f10ae,F-63ed480f5011
 P-642c254ad5c7,takes_part_in,E-1156e735151e,affected,,,,current,1,administration,H-ea5b97f32a91,F-63ed480f5011
 P-642de7f8ae80,employer_of,P-3029bd8ba204,,,written,,current,1,,H-e473336a0d40,F-0c9f0f07cd49
@@ -21816,7 +21867,8 @@ P-6862026e4795,father_of,P-eaec23c1b8de,,,written,,current,1,administration,H-01
 P-6862026e4795,relative_of,P-aefbf88d5562,cuñado,,written,,current,1,administration,H-8ad675abc432,F-62a9cb70090c
 P-6862026e4795,takes_part_in,E-73edd128a660,convicted,,,,current,1,administration,H-4d00b642c6e4,F-62a9cb70090c
 P-686458fd742c,takes_part_in,E-5e7eb1dbb1bd,mentioned,,,,current,1,,H-3997f7927191,F-9314a8d8a51f
-P-686458fd742c,travels_with,P-157d40e83a2f,,,written,,current,1,,H-1bf0b20cb3ef,F-9314a8d8a51f
+P-686458fd742c,tied_to,P-157d40e83a2f,"Procesados en la misma causa, por disparo y lesiones",complicity,written,,current,1,judge,H-bf9f6f8b967d,F-9314a8d8a51f
+P-686458fd742c,travels_with,P-157d40e83a2f,,,written,,corrected,0,,H-1bf0b20cb3ef,F-9314a8d8a51f
 P-68660f1984d1,takes_part_in,E-eddef6fd9702,accused,,,,current,1,press,H-5507782cb423,F-852084116f5e
 P-686668808c46,spouse_of,P-5c1e1b923557,,,written,,current,1,administration,H-2b534e26a93a,F-2b8f1ff9d604
 P-686668808c46,takes_part_in,E-a3eb044da1d3,beneficiary,,,,current,1,,H-10dd7c348320,F-2b8f1ff9d604
@@ -22540,7 +22592,8 @@ P-6ca947578b41,member_of,C-69aa68cd6d47,,,,,current,1,administration,H-a44408550
 P-6ca947578b41,takes_part_in,E-5f0569feacf9,affected,,,,current,1,administration,H-15089f8eb282,F-3b01c44387a1
 P-6ca9a19fc01a,takes_part_in,E-19b36bc60f00,affected,,,,current,1,administration,H-e7f5c5e27a47,F-7f139c09f490
 P-6cac8e5fb81e,takes_part_in,E-0b1670c9411d,accused,,,,current,1,,H-8c90eaca4d87,F-b05c2f725837
-P-6cac8e5fb81e,travels_with,P-01f1bb2b0007,,,written,,current,1,,H-694d7da7104e,F-b05c2f725837
+P-6cac8e5fb81e,tied_to,P-01f1bb2b0007,"Procesados en la misma causa, por hurto",complicity,written,,current,1,judge,H-ce2636f1b567,F-b05c2f725837
+P-6cac8e5fb81e,travels_with,P-01f1bb2b0007,,,written,,corrected,0,,H-694d7da7104e,F-b05c2f725837
 P-6cada2ee0646,possibly_same,P-f8d0aa40f586,,,inferred,90.0,current,1,researcher,H-b0a9ae39f392,F-58075815ccde
 P-6cada2ee0646,takes_part_in,E-827b7ae7abf6,victim,,,,current,1,administration,H-dba981d87429,F-58075815ccde
 P-6cada2ee0646,takes_part_in,E-a7b5e46fa4a6,beneficiary,,,,current,1,,H-226686d4b229,F-58075815ccde
@@ -22652,6 +22705,7 @@ P-6d5cdf2f4fc6,mother_of,P-490d22d7a338,,birth,written,,current,1,scholar,H-1d87
 P-6d5f8ad6ffbd,sibling_of,P-9e58af7c1ff6,,,written,,current,1,administration,H-82a7bc9c1d70,F-8ef0e5021b12
 P-6d5f8ad6ffbd,takes_part_in,E-3e8c6b9bbbdf,beneficiary,,,,current,1,,H-43814965bff4,F-8ef0e5021b12
 P-6d5f8ad6ffbd,takes_part_in,E-879e2b24c2ff,victim,,,,current,1,family,H-8f7b2068c3c3,F-8ef0e5021b12
+P-6d60ab938db9,master_of,P-3a308c155d95,,,written,,current,1,witness,H-de001d4c2901,F-6eae45f0d2d2
 P-6d651f378a33,takes_part_in,E-1156e735151e,affected,,,,current,1,administration,H-fac2afc47459,F-63ed480f5011
 P-6d651f378a33,tied_to,P-a7f8385de98b,Presos por la misma causa,complicity,written,,current,1,administration,H-b085f51433c4,F-63ed480f5011
 P-6d66b0378b16,takes_part_in,E-d2713c82213f,affected,,,,current,1,administration,H-a413fa6704c8,F-386ba7f94c5d
@@ -22882,7 +22936,8 @@ P-6edf6f749eb5,member_of,C-12f0d5b5e9bd,,,,,current,1,,H-58e3244e6e08,F-f8c66199
 P-6edf6f749eb5,takes_part_in,E-888df73b4b57,victim,,,,current,1,administration,H-bdb69ab72c88,F-f8c66199140b
 P-6edf6f749eb5,tied_to,P-50dbfe75fa7e,parcialidades contrarias,enmity,written,,current,1,administration,H-feee4cdc9e10,F-f8c66199140b
 P-6ee032cb752c,takes_part_in,E-c2428e6a8d84,accused,,,,current,1,,H-ee4ccb3b319a,F-962e3f8d42a9
-P-6ee032cb752c,travels_with,P-2164f6db0ccf,,,written,,current,1,,H-bae56d238553,F-962e3f8d42a9
+P-6ee032cb752c,tied_to,P-2164f6db0ccf,"Procesados en la misma causa, por hurto de relojes",complicity,written,,current,1,judge,H-f979bdcf5ae2,F-962e3f8d42a9
+P-6ee032cb752c,travels_with,P-2164f6db0ccf,,,written,,corrected,0,,H-bae56d238553,F-962e3f8d42a9
 P-6ee651702668,sibling_of,P-97c2eb450f00,,,written,,current,1,scholar,H-443547f3ff0f,F-d5cca9ff4098
 P-6ee7795df73a,takes_part_in,E-6cbfdc2c0a45,defendant,,,,current,1,,H-2a1361d4ad1a,F-170bc172bd73
 P-6ee7795df73a,takes_part_in,E-99756a46eea1,accused,,,,current,1,,H-3a213b03fde8,F-170bc172bd73
@@ -23089,7 +23144,8 @@ P-6feded767f59,takes_part_in,E-cd24b88ab213,mentioned,,,,current,1,,H-613aae741f
 P-6feded767f59,tied_to,P-60fc91b23ca6,compañero de armas,work,written,,current,1,,H-4acd73ee02d7,F-4adedb1c905a
 P-6ff05d0084b5,takes_part_in,E-d2713c82213f,affected,,,,current,1,administration,H-4d4814cf9f71,F-386ba7f94c5d
 P-6ff23ddd6e39,takes_part_in,E-c020e808db42,witness,,,,current,1,,H-de7dcb87ac55,F-9fb80793a81d
-P-6ff23ddd6e39,travels_with,P-954e5d90fd82,,,written,,current,1,,H-99f348e9138b,F-9fb80793a81d
+P-6ff23ddd6e39,tied_to,P-954e5d90fd82,"Citados a declarar en la misma causa, por hurto de caballerías",other,written,,current,1,judge,H-c2b9ebca38ee,F-9fb80793a81d
+P-6ff23ddd6e39,travels_with,P-954e5d90fd82,,,written,,corrected,0,,H-99f348e9138b,F-9fb80793a81d
 P-6ff59b3ae87e,takes_part_in,E-9fffbf7ae762,signatory,,,,current,1,,H-cea990ba47be,F-4716e9012f39
 P-6ff59b3ae87e,tied_to,P-1d00caf7de38,"fiador en la venta, y después para salir de la prisión",,written,,current,1,,H-b53a6c9fe0ed,F-4716e9012f39
 P-6ff616801d31,takes_part_in,E-5e5c94f8e363,mentioned,,,,current,1,,H-255536b419b2,F-673025849566
@@ -23445,7 +23501,8 @@ P-71ffd3073e0c,takes_part_in,E-f52301d1ec18,accused,,,,current,1,cataloguer,H-02
 P-7202673097ae,mother_of,P-604a298485cf,,,written,,current,1,judge,H-1b7516dbb4b9,F-dc1a9f825c96
 P-7206ce794cd9,takes_part_in,E-d4c02e55c8d8,accused,,,,current,1,,H-b5d28b53ce15,F-3e6ca46b5aaf
 P-7206ce794cd9,takes_part_in,E-f6e2680f3065,accused,,,,current,1,,H-f8d9f68140d2,F-b2e519b51c7e
-P-7206ce794cd9,travels_with,P-2e717717340b,,,written,,current,1,,H-0c8105173ec8,F-b2e519b51c7e
+P-7206ce794cd9,tied_to,P-2e717717340b,"Procesados en la misma causa, por haberse fugado de la cárcel del partido de Villadiego",complicity,written,,current,1,judge,H-130524d4f6e3,F-b2e519b51c7e
+P-7206ce794cd9,travels_with,P-2e717717340b,,,written,,corrected,0,,H-0c8105173ec8,F-b2e519b51c7e
 P-7206ce794cd9,travels_with,P-2e717717340b,,,written,,current,1,,H-ec0668528b19,F-3e6ca46b5aaf
 P-720d3e040567,father_of,P-c76b37409834,,birth,written,,current,1,clergy,H-d4fd11dd3d8c,F-46d90164b879
 P-720d3e040567,relative_of,P-4d3c938dbc71,pariente,,inferred,35.0,current,1,researcher,H-70f7438368b0,F-cf869893d3c8
@@ -23533,10 +23590,12 @@ P-7283b06a5cf0,takes_part_in,E-45188599b4d9,accused,,,,current,1,judge,H-b58fe00
 P-72840466c899,takes_part_in,E-4f8aac3526f8,accused,,,,current,1,,H-467146cc54dc,F-d6f8ffb162ad
 P-72840466c899,takes_part_in,E-4f8aac3526f8,accused,,,,current,1,,H-ef977784d9e4,F-d6f8ffb162ad
 P-72840466c899,takes_part_in,E-f7c6e8e50273,witness,,,,current,1,,H-c8a67b5afb2a,F-8dbe9d2f8994
+P-72840466c899,tied_to,P-32cca5545d04,"Citados a declarar en la misma causa, por aprehensión de tabaco, seguida contra Dionisio Ortega",other,written,,current,1,judge,H-57d1731b92e6,F-8dbe9d2f8994
+P-72840466c899,tied_to,P-d52f5d73caca,"Citados a declarar en la misma causa, por aprehensión de tabaco, seguida contra Dionisio Ortega",other,written,,current,1,judge,H-4c094fb702ac,F-8dbe9d2f8994
+P-72840466c899,travels_with,P-32cca5545d04,,,written,,corrected,0,,H-94b65c3fc4a1,F-8dbe9d2f8994
 P-72840466c899,travels_with,P-32cca5545d04,,,written,,current,1,,H-9076d4fa5719,F-d6f8ffb162ad
-P-72840466c899,travels_with,P-32cca5545d04,,,written,,current,1,,H-94b65c3fc4a1,F-8dbe9d2f8994
 P-72840466c899,travels_with,P-56dc7b2a93cd,,,written,,current,1,,H-897991d2df25,F-d6f8ffb162ad
-P-72840466c899,travels_with,P-d52f5d73caca,,,written,,current,1,,H-82c7dc510936,F-8dbe9d2f8994
+P-72840466c899,travels_with,P-d52f5d73caca,,,written,,corrected,0,,H-82c7dc510936,F-8dbe9d2f8994
 P-72840466c899,travels_with,P-d664f1a48511,,,written,,current,1,,H-9bf6574e3402,F-d6f8ffb162ad
 P-728519017b76,takes_part_in,E-b02fc3817abb,accused,,,,current,1,,H-7a786278ff9d,F-0fb5bf4f7a25
 P-7288cdbd87bb,takes_part_in,E-b884e2c2210c,mentioned,,,,current,1,,H-f09eed56486d,F-a0e5fd9c03ab
@@ -24097,7 +24156,8 @@ P-760c0b1aa11c,father_of,P-5bcf0a1d6fbf,,,written,,current,1,administration,H-df
 P-760c45015124,takes_part_in,E-01ed1660d747,witness,,,,current,1,,H-3865c351896d,F-9d40a38027c7
 P-760ede05a366,spouse_of,P-a79f62d62e7a,,,written,,current,1,,H-ddf493de815b,F-d495aa64f0eb
 P-760ede05a366,takes_part_in,E-b440e6d564dd,accused,,,,current,1,,H-3d59f45afc0d,F-d495aa64f0eb
-P-760ede05a366,travels_with,P-e03975d355ea,,,written,,current,1,,H-670d23b5dac4,F-d495aa64f0eb
+P-760ede05a366,tied_to,P-e03975d355ea,"Procesados en la misma causa, por hurto",complicity,written,,current,1,judge,H-2bcc019b7bd1,F-d495aa64f0eb
+P-760ede05a366,travels_with,P-e03975d355ea,,,written,,corrected,0,,H-670d23b5dac4,F-d495aa64f0eb
 P-7613cdd1ee0a,mother_of,P-916083c6b586,,birth,written,,current,1,scholar,H-5d10daacd614,F-2eaa0c5ae09c
 P-7613cdd1ee0a,mother_of,P-9d24f1be0243,,birth,written,,current,1,scholar,H-473143a94e70,F-2eaa0c5ae09c
 P-7613cdd1ee0a,mother_of,P-abbdd990eb56,,birth,written,,current,1,scholar,H-b0c25d3bb5e5,F-2eaa0c5ae09c
@@ -24810,7 +24870,8 @@ P-7ab142db81fa,takes_part_in,E-a0e4f2354f72,accused,,,,current,1,,H-d493d46caf70
 P-7ab142db81fa,travels_with,P-ae0b6ccc8861,,,written,,current,1,,H-739e1d5cb1d6,F-6efe8635d70f
 P-7ab1b3ef7c6f,takes_part_in,E-54619c80ebb9,judge,,,,current,1,,H-0e07a59b6b52,F-16c2fda7d96a
 P-7ab3a9e1a43e,takes_part_in,E-acbfcc943ea8,accused,,,,current,1,,H-5a4949f929cb,F-f1b6cde9d249
-P-7ab3a9e1a43e,travels_with,P-ceb28b9d135b,,,written,,current,1,,H-5380ef8988d4,F-f1b6cde9d249
+P-7ab3a9e1a43e,tied_to,P-ceb28b9d135b,"Procesados en la misma causa, por robo en la casa comercio de Manuel Guzmán Hus, vecino de Alberca",complicity,written,,current,1,judge,H-cc1f3e26cebc,F-f1b6cde9d249
+P-7ab3a9e1a43e,travels_with,P-ceb28b9d135b,,,written,,corrected,0,,H-5380ef8988d4,F-f1b6cde9d249
 P-7ab60e64b4a1,takes_part_in,E-91e4cfdce7a9,affected,,,,current,1,,H-44b652c83dd7,F-b0289f916959
 P-7abc71ab4b02,sibling_of,P-6831407c07f0,,,written,,current,1,scholar,H-830de4761113,F-15a276b3f475
 P-7abc71ab4b02,takes_part_in,E-a28c2f73fa09,affected,,,,current,1,,H-17c3f7fe0a72,F-15a276b3f475
@@ -25008,7 +25069,8 @@ P-7bf68a1ee097,takes_part_in,E-c044aaf3fdf5,affected,,,,current,1,,H-4cea3b72c3e
 P-7bf9a29ad5d2,takes_part_in,E-1c8ce2ee8f13,witness,,,,current,1,,H-df7311b82b73,F-09b484a4bb03
 P-7bf9a29ad5d2,takes_part_in,E-72762f06962e,accused,,,,current,1,,H-13f322c2cd52,F-58468c016e1d
 P-7bf9a29ad5d2,takes_part_in,E-737ec57dcff3,witness,,,,current,1,,H-8cdd795119ae,F-da62cb38f910
-P-7bf9a29ad5d2,travels_with,P-fedd1246a6f3,,,written,,current,1,,H-bcc6edf08b6f,F-da62cb38f910
+P-7bf9a29ad5d2,tied_to,P-fedd1246a6f3,"Citados a declarar en la misma causa, por expendición de moneda falsa y uso de nombre supuesto, seguida contra Nicanora Collado Cruz",other,written,,current,1,judge,H-21e94b582aae,F-da62cb38f910
+P-7bf9a29ad5d2,travels_with,P-fedd1246a6f3,,,written,,corrected,0,,H-bcc6edf08b6f,F-da62cb38f910
 P-7bfeb0bcc59f,spouse_of,P-57fd9c3e0cd8,,,written,,current,1,,H-3d2c340c1b1a,F-eb5c3cf57a89
 P-7bfeb0bcc59f,spouse_of,P-57fd9c3e0cd8,,,written,,current,1,,H-dda6f9fcd3b7,F-eb5c3cf57a89
 P-7bfeb0bcc59f,takes_part_in,E-07a0f51f992a,accused,,,,current,1,,H-ee385fe9e309,F-eb5c3cf57a89
@@ -25510,7 +25572,7 @@ P-7e8634373752,takes_part_in,E-840f5c66ebd9,accused,,,,current,1,press,H-b2a7c22
 P-7e863f1f65e0,member_of,C-9441ef452931,,,,,current,1,administration,H-72107f8c857e,F-2dca709339a8
 P-7e863f1f65e0,takes_part_in,E-9345333553ce,beneficiary,,,,current,1,,H-bb4422d13a2d,F-2dca709339a8
 P-7e883469f352,takes_part_in,E-c0dfb09df143,affected,,,,current,1,,H-cef23989d796,F-292711007703
-P-7e88e13e8998,takes_part_in,E-68a83af297a8,witness,,,,current,1,,H-900eb2d87a96,F-ccf6dbf89000
+P-7e88e13e8998,takes_part_in,E-68a83af297a8,summoned,,,,current,1,,H-900eb2d87a96,F-ccf6dbf89000
 P-7e8a1615d297,takes_part_in,E-52c69f8509b5,affected,,,,current,1,,H-b5e7b2586848,F-15a276b3f475
 P-7e8d36626336,mother_of,P-d2f9bba2908b,,,written,,current,1,scholar,H-803e1fc91fc2,F-1240a4eff339
 P-7e8d36626336,partner_of,P-782128f1da6a,,,written,,current,1,scholar,H-c4f43be8d982,F-1240a4eff339
@@ -25541,7 +25603,8 @@ P-7ec40bfb3f6d,spouse_of,P-e7c636a262da,,,written,,current,1,scholar,H-56b446f51
 P-7ec74778de59,member_of,C-860c7fc067c3,,,,,current,1,,H-75720a52552b,F-1db0bcdbc8d5
 P-7eccc1109967,takes_part_in,E-e5c9ce6dc7ea,affected,,,,current,1,,H-e7f3d400ac0a,F-a952a3f28755
 P-7ed28963e385,takes_part_in,E-3a7e90f6188b,accused,,,,current,1,,H-064ddd44547e,F-97b7f1596d8a
-P-7ed28963e385,travels_with,P-0014e7db79e4,,,written,,current,1,,H-72aa92dff691,F-97b7f1596d8a
+P-7ed28963e385,tied_to,P-0014e7db79e4,"Procesados en la misma causa, por hurto de caballerías a Miguel Tejeiro",complicity,written,,current,1,judge,H-6dd97b0abeab,F-97b7f1596d8a
+P-7ed28963e385,travels_with,P-0014e7db79e4,,,written,,corrected,0,,H-72aa92dff691,F-97b7f1596d8a
 P-7ed568482f0e,takes_part_in,E-98363f907d69,mentioned,,,,current,1,,H-a86e5885b593,F-bb1c73ad1765
 P-7ed6c67ee8ab,possibly_same,P-edffd09837db,,,inferred,12.0,current,1,researcher,H-b6a62c6ce296,F-605adad55ee8
 P-7ed6c67ee8ab,spouse_of,P-55cde2a9db67,,,written,,current,1,clerk,H-ac6ef6c48e39,F-605adad55ee8
@@ -26212,7 +26275,8 @@ P-82b7f148376a,mother_of,P-3ac93269dce6,,,written,,current,1,,H-b5b29328354b,F-8
 P-82b85966c382,sibling_of,P-9f4d92773e8b,,,not_given,,current,1,,H-77ffbd991b55,F-019594d3441d
 P-82b87051a10c,sibling_of,P-f001362ce07d,,,inferred,80.0,current,1,researcher,H-de5c0a6cf6a3,F-03a2345bc8bf
 P-82b87051a10c,takes_part_in,E-38d87b565561,accused,,,,current,1,,H-1e6b97e57ca0,F-2b7d257e1668
-P-82b87051a10c,travels_with,P-cd60f49b0d4c,,,written,,current,1,,H-d88e2b2e63a0,F-2b7d257e1668
+P-82b87051a10c,tied_to,P-cd60f49b0d4c,"Procesados en la misma causa, por robo de géneros de comercio a Miguel Revuelta",complicity,written,,current,1,judge,H-30114cb7291a,F-2b7d257e1668
+P-82b87051a10c,travels_with,P-cd60f49b0d4c,,,written,,corrected,0,,H-d88e2b2e63a0,F-2b7d257e1668
 P-82b87a297a33,takes_part_in,E-aeeb675f70d9,accused,,,,current,1,,H-e3833f2fe6af,F-12837dc25ee6
 P-82b87a297a33,travels_with,P-66294017402a,,,written,,current,1,,H-e018bf519221,F-12837dc25ee6
 P-82bbf0b5972c,member_of,C-60dfa13b6376,,,written,,current,1,judge,H-9cf81278b486,F-f860419f0ca5
@@ -26591,8 +26655,9 @@ P-85156a11ed95,mother_of,P-72b810a0473d,,,written,,current,1,,H-42b3f0457687,F-1
 P-851d79b1d4db,takes_part_in,E-a669a4ccc8a5,accused,,,,current,1,,H-f3dee3b224c9,F-a3bc87c6bfb8
 P-851d79b1d4db,takes_part_in,E-c42d8e63d923,accused,,,,current,1,,H-cb8b0da6a0f1,F-1adc2e14e71c
 P-851d8da18b5b,father_of,P-7499a21bca30,,,written,,current,1,witness,H-3c86dac70bca,F-6eae45f0d2d2
-P-851d8da18b5b,master_of,P-3a308c155d95,,,written,,current,1,self,H-11f55fdcba4a,F-6eae45f0d2d2
-P-851d8da18b5b,takes_part_in,E-56129ae27970,author,,,,current,1,,H-081432dc571f,F-6eae45f0d2d2
+P-851d8da18b5b,master_of,P-3a308c155d95,,,written,,corrected,0,self,H-11f55fdcba4a,F-6eae45f0d2d2
+P-851d8da18b5b,master_of,P-3a308c155d95,,,written,,current,1,witness,H-34b0f10825a5,F-6eae45f0d2d2
+P-851d8da18b5b,takes_part_in,E-56129ae27970,author,,,,corrected,0,,H-081432dc571f,F-6eae45f0d2d2
 P-85270b913d63,takes_part_in,E-38680ed714c6,mentioned,,,,current,1,,H-53f6de6c7528,F-1dedceb3dea5
 P-852aa1a49b65,father_of,P-384f29c2da98,,birth,written,,current,1,scholar,H-d4556bb5c292,F-20e9f25857bf
 P-852aa1a49b65,father_of,P-6c7a4708272a,,birth,written,,current,1,scholar,H-2752965e2d45,F-20e9f25857bf
@@ -27128,7 +27193,8 @@ P-881796a370d6,sibling_of,P-f95ce5b16bc5,,,written,,current,1,,H-abcd88c92e89,F-
 P-881796a370d6,takes_part_in,E-3a4d871656d3,petitioner,,,,current,1,,H-a02502b061c9,F-d7e32391b0d7
 P-88287e7bd046,partner_of,P-bbf3e7e92e77,,,written,,current,1,,H-2d363f0b10dc,F-c1f4369916d2
 P-88287e7bd046,takes_part_in,E-90de4857fcdc,accused,,,,current,1,,H-31e2eeca4551,F-c1f4369916d2
-P-88287e7bd046,travels_with,P-bbf3e7e92e77,,,written,,current,1,,H-bb3a9c3c275d,F-c1f4369916d2
+P-88287e7bd046,tied_to,P-bbf3e7e92e77,"Procesados en la misma causa, por hurto de cuatro caballerías menores en Fresno",complicity,written,,current,1,judge,H-c5c154a851bc,F-c1f4369916d2
+P-88287e7bd046,travels_with,P-bbf3e7e92e77,,,written,,corrected,0,,H-bb3a9c3c275d,F-c1f4369916d2
 P-882a3dd135e5,takes_part_in,E-60d7d05b9e13,accused,,,,current,1,,H-29b0acea6908,F-0f4addd99aa5
 P-882be9870ded,takes_part_in,E-9cc5de89116f,witness,,,,provisional,1,,H-58e0b26b0123,F-b41e8e5a8ad3
 P-882be9870ded,takes_part_in,E-e346b2367270,witness,,,,provisional,1,,H-ab07860d3031,F-b41e8e5a8ad3
@@ -28015,7 +28081,7 @@ P-8d20ee9d6a76,takes_part_in,E-c3ccdee08a53,affected,,,,current,1,administration
 P-8d220299297f,relative_of,P-86a5b3e6b3ed,sobrina,,written,,current,1,,H-64b603b5918d,F-dd02f61ac04d
 P-8d220299297f,takes_part_in,E-1fb5de4e5c53,affected,,,,current,1,,H-aa453bf61ea9,F-dd02f61ac04d
 P-8d234c84ce20,relative_of,P-1e2111d100e9,tío,,written,,current,1,,H-00b886e1375f,F-bb1c73ad1765
-P-8d234c84ce20,takes_part_in,E-9d3a54f3441c,complainant,,,,current,1,,H-7d2113f4f12c,F-bb1c73ad1765
+P-8d234c84ce20,takes_part_in,E-9d3a54f3441c,witness,,,,current,1,,H-7d2113f4f12c,F-bb1c73ad1765
 P-8d273fb98185,mother_of,P-422fe029bd30,,birth,inferred,64.0,current,1,researcher,H-6bebed59282b,F-f42183b4d0e9
 P-8d273fb98185,mother_of,P-8a3cc74c3be6,,birth,inferred,70.0,current,1,researcher,H-31bc736e21e0,F-f42183b4d0e9
 P-8d273fb98185,mother_of,P-8ba3dfe32e12,,birth,inferred,64.0,current,1,researcher,H-615599555021,F-f42183b4d0e9
@@ -28232,8 +28298,10 @@ P-8e47106b8611,takes_part_in,E-4d8a3404c85b,mentioned,,,,current,1,,H-3bba132f88
 P-8e4affa5469b,takes_part_in,E-c4a044b7fd6c,accused,,,,current,1,,H-baa3b841ce67,F-2b8c67dede3b
 P-8e4c0492177f,takes_part_in,E-3524e10163c7,beneficiary,,,,current,1,administration,H-1c2e3fb80c49,F-39bf2a4a0313
 P-8e4cc64b7e39,takes_part_in,E-fcf30bd1182f,accused,,,,current,1,,H-41b74a090f5e,F-bd24e9be2ca2
-P-8e4cc64b7e39,travels_with,P-9dec0e98a638,,,written,,current,1,,H-caead797d333,F-bd24e9be2ca2
-P-8e4cc64b7e39,travels_with,P-b495fceef1be,,,written,,current,1,,H-9784a83c49c3,F-bd24e9be2ca2
+P-8e4cc64b7e39,tied_to,P-9dec0e98a638,"Procesados en la misma causa, por hurto de gallinas",complicity,written,,current,1,judge,H-77af5eade293,F-bd24e9be2ca2
+P-8e4cc64b7e39,tied_to,P-b495fceef1be,"Procesados en la misma causa, por hurto de gallinas",complicity,written,,current,1,judge,H-419a441c0394,F-bd24e9be2ca2
+P-8e4cc64b7e39,travels_with,P-9dec0e98a638,,,written,,corrected,0,,H-caead797d333,F-bd24e9be2ca2
+P-8e4cc64b7e39,travels_with,P-b495fceef1be,,,written,,corrected,0,,H-9784a83c49c3,F-bd24e9be2ca2
 P-8e4e7fd48b23,father_of,P-66bb3661fd7d,,,written,,current,1,,H-f6826128ff78,F-d9d25647e74b
 P-8e4e7fd48b23,possibly_same,P-82b85966c382,,,inferred,40.0,current,1,researcher,H-b45fd31b4b38,F-019594d3441d
 P-8e4e7fd48b23,possibly_same,P-f15c33f492be,,,inferred,50.0,current,1,researcher,H-44fb56821d93,F-d9d25647e74b
@@ -28476,7 +28544,7 @@ P-8fe2ea0e8d6f,sibling_of,P-8674d0fcce7a,,,written,,current,1,clerk,H-bd5f7c9535
 P-8fef91477713,spouse_of,P-bc9a91145886,,,written,,current,1,,H-125f58814e23,F-ce0a6834354e
 P-8fef93c8318d,partner_of,P-a28033c74670,,,written,,current,1,,H-2b130909981f,F-ee134483ac4e
 P-8fef93c8318d,takes_part_in,E-aa53fc3aa36d,accused,,,,current,1,,H-4d39f0a72e2d,F-ee134483ac4e
-P-8fef93c8318d,travels_with,P-a28033c74670,,,written,,current,1,,H-50a55d34f684,F-ee134483ac4e
+P-8fef93c8318d,travels_with,P-a28033c74670,,,written,,corrected,0,,H-50a55d34f684,F-ee134483ac4e
 P-8ff3b26dd870,spouse_of,P-65507ca55b65,,,written,,current,1,,H-db7fb72f5e7d,F-2850f1ec00ac
 P-8ff3b26dd870,takes_part_in,E-6f335b6a27be,witness,,,,current,1,,H-5e09895f7cb6,F-2850f1ec00ac
 P-8ff47a4ad775,relative_of,P-ff8e6604893d,tío,,written,,current,1,,H-1ed505b862b4,F-eb0272bbfa0b
@@ -28732,7 +28800,8 @@ P-91797577c3e9,takes_part_in,E-40c447fd0f0f,victim,,,,current,1,not_recorded,H-1
 P-91797577c3e9,takes_part_in,E-f70265f20bf4,witness,,,,current,1,,H-4a3532ac0bd7,F-69374b8ead12
 P-91797577c3e9,takes_part_in,E-f9122d924235,beneficiary,,,,current,1,,H-8e46dd9c995d,F-69374b8ead12
 P-9179a04fbb67,takes_part_in,E-c5f7008b7c74,accused,,,,current,1,,H-ca88b2af4045,F-1759431f399e
-P-9179a04fbb67,travels_with,P-dff27d5df0c3,,,written,,current,1,,H-47ed2700a0c5,F-1759431f399e
+P-9179a04fbb67,tied_to,P-dff27d5df0c3,"Procesados en la misma causa, por hurto de 21 pesetas y 80 céntimos",complicity,written,,current,1,judge,H-823378f3136a,F-1759431f399e
+P-9179a04fbb67,travels_with,P-dff27d5df0c3,,,written,,corrected,0,,H-47ed2700a0c5,F-1759431f399e
 P-917ebf57e97e,godparent_of,P-b7af9c07c76c,,,written,,current,1,clergy,H-3cc81e40b3ea,F-2d0c972beee4
 P-917ebf57e97e,spouse_of,P-18de9f367eb2,,,written,,current,1,clergy,H-f4512c764165,F-2d0c972beee4
 P-9180dfca2954,master_of,P-fb6ef10294cd,vendedor,,written,,current,1,cataloguer,H-ce3771b3ea6d,F-d613937a7d8e
@@ -28780,7 +28849,7 @@ P-91d287f24ff1,mother_of,P-c7e074035bbd,,,written,,current,1,,H-942b104d13d3,F-7
 P-91d4e85dadfe,master_of,P-995a49b09aef,,,written,,current,1,scholar,H-dc9942d9094f,F-078b13fa20be
 P-91d8b3148c4c,takes_part_in,E-73236a61fbd7,victim,,,,current,1,administration,H-5518e70cf390,F-98a6cbf9e338
 P-91d8b3148c4c,takes_part_in,E-f94f4b4c6c08,victim,,,,current,1,not_recorded,H-17acd1ed1e10,F-98a6cbf9e338
-P-91d8cde3c68b,takes_part_in,E-5095c0e4a0dd,witness,,,,current,1,,H-c3cb1abc3379,F-ec251d8e425b
+P-91d8cde3c68b,takes_part_in,E-5095c0e4a0dd,summoned,,,,current,1,,H-c3cb1abc3379,F-ec251d8e425b
 P-91dfdd02964e,takes_part_in,E-b3b3ce7b3cba,enforcer,,,,current,1,litigant,H-2ba9dbb0bda4,F-c895f1f9512e
 P-91e0db621f3b,tied_to,P-eaa58ff81b1a,parte contraria,,written,,current,1,,H-1010da8a1f9e,F-7102a5715425
 P-91e5ceb1a173,godparent_of,P-6ea98c9a4b1d,,,written,,current,1,,H-3afd25a9616c,F-42b36d985ed1
@@ -30029,7 +30098,8 @@ P-996695e6cb4b,takes_part_in,E-c44346eb6765,petitioner,,,,current,1,,H-444380883
 P-9967285e1dc2,takes_part_in,E-f4c9281f5068,affected,,,,current,1,administration,H-4435e3d9ebb5,F-eac073547ce7
 P-99677360849c,takes_part_in,E-b7239e1526c3,convicted,,,,current,1,administration,H-038c78015bb5,F-62a9cb70090c
 P-9967d868e729,takes_part_in,E-7bd930155459,accused,,,,current,1,,H-f6d0e840c860,F-528cf94cad51
-P-9967d868e729,travels_with,P-3ac8208bbc59,,,written,,current,1,,H-6ac986fa75a0,F-528cf94cad51
+P-9967d868e729,tied_to,P-3ac8208bbc59,"Procesados en la misma causa, por robo de géneros en un tren de mercancías de la línea de Madrid a Zaragoza",complicity,written,,current,1,judge,H-8a7f3dd3f458,F-528cf94cad51
+P-9967d868e729,travels_with,P-3ac8208bbc59,,,written,,corrected,0,,H-6ac986fa75a0,F-528cf94cad51
 P-9969ddae9b52,takes_part_in,E-0729d7d7f393,convicted,,,,current,1,administration,H-6ebcc8960de0,F-62a9cb70090c
 P-996a76ae2530,takes_part_in,E-dad6391a7a4a,signatory,,,,current,1,,H-0d7e27a75b16,F-58675eb3357f
 P-996c01f5237c,guardian_of,P-b130dcaf82b9,,,written,,current,1,administration,H-39a8f81241e7,F-d31b319fc6af
@@ -30366,7 +30436,7 @@ P-9b9bc03f7c8a,takes_part_in,E-f4fc2cd8d28a,victim,,,,current,1,witness,H-88fceb
 P-9b9d0a39d2c6,member_of,C-860c7fc067c3,,,,,current,1,,H-a5e5d6ced649,F-1db0bcdbc8d5
 P-9ba12ca608fb,father_of,P-618f1722eb26,,,written,,current,1,,H-ee4b01f7d034,F-d0b91f800af5
 P-9ba333ded305,takes_part_in,E-157c96a518a5,claimant,,,,current,1,,H-9f844c6556ef,F-d84c589f2c9c
-P-9ba8d59aa713,takes_part_in,E-8d3afe6dc300,complainant,,,,current,1,,H-ce81b4bd6944,F-bb1c73ad1765
+P-9ba8d59aa713,takes_part_in,E-8d3afe6dc300,witness,,,,current,1,,H-ce81b4bd6944,F-bb1c73ad1765
 P-9ba8d59aa713,tied_to,P-e58647cd4948,casera (le alquila la vivienda),,written,,current,1,,H-ef02ea895f2e,F-bb1c73ad1765
 P-9baf2a1c27ce,takes_part_in,E-2ab4d208a4d1,accused,,,,current,1,judge,H-d7a70e671f13,F-0c94e4ca6b8e
 P-9bb74e42b509,member_of,C-860c7fc067c3,,,,,current,1,,H-673f1bce7940,F-1db0bcdbc8d5
@@ -30600,7 +30670,8 @@ P-9d649ad2c5c5,takes_part_in,E-2f745aa63005,affected,,,,current,1,administration
 P-9d65271bacdc,master_of,P-3cb3b37291e0,Amo,,written,,current,1,administration,H-e4475dd31770,F-e3483137ca71
 P-9d65e7f51f42,takes_part_in,E-cece05d7b2b1,accused,,,,current,1,,H-f904cffeb906,F-73e33093312e
 P-9d65e7f51f42,takes_part_in,E-fc47c7963112,accused,,,,current,1,,H-b71524c5611c,F-0ee6eaf68203
-P-9d65e7f51f42,travels_with,P-fdc31bc3a7eb,,,written,,current,1,,H-6b939d3cf5a5,F-0ee6eaf68203
+P-9d65e7f51f42,tied_to,P-fdc31bc3a7eb,"Procesados en la misma causa, por hurto de dinero",complicity,written,,current,1,judge,H-544169f89f4c,F-0ee6eaf68203
+P-9d65e7f51f42,travels_with,P-fdc31bc3a7eb,,,written,,corrected,0,,H-6b939d3cf5a5,F-0ee6eaf68203
 P-9d65e7f51f42,travels_with,P-fdc31bc3a7eb,,,written,,current,1,,H-e7f73af2a138,F-73e33093312e
 P-9d6fde78d34f,master_of,P-c22667471f77,Ama hasta que la vendió,,written,,current,1,scholar,H-d6f0e1e9a706,F-dee7e87190d1
 P-9d6fde78d34f,master_of,P-f68eb371345f,Ama hasta que la vendió,,written,,current,1,scholar,H-cd9e5bb83eec,F-dee7e87190d1
@@ -32180,7 +32251,8 @@ P-a79d6e5b2b59,member_of,C-860c7fc067c3,,,,,current,1,,H-b145591e7f04,F-1db0bcdb
 P-a79e6c1207d9,takes_part_in,E-4e34ba25ba75,accused,,,,current,1,,H-ce6c144be6b3,F-6cc2f62a13eb
 P-a79f62d62e7a,spouse_of,P-760ede05a366,,,written,,current,1,,H-9b3ab6853e93,F-d495aa64f0eb
 P-a79f62d62e7a,takes_part_in,E-b440e6d564dd,accused,,,,current,1,,H-55d7357ae179,F-d495aa64f0eb
-P-a79f62d62e7a,travels_with,P-e03975d355ea,,,written,,current,1,,H-a6c11c0be035,F-d495aa64f0eb
+P-a79f62d62e7a,tied_to,P-e03975d355ea,"Procesados en la misma causa, por hurto",complicity,written,,current,1,judge,H-1468cf150fcd,F-d495aa64f0eb
+P-a79f62d62e7a,travels_with,P-e03975d355ea,,,written,,corrected,0,,H-a6c11c0be035,F-d495aa64f0eb
 P-a7a1089d980a,takes_part_in,E-52ea20e17832,witness,,,,current,1,,H-37ba9c8cf0ab,F-c219e5913f11
 P-a7a673a955ac,father_of,P-8b4816732e41,,,written,,current,1,,H-da8cfb307b91,F-89db2ec41b9b
 P-a7a673a955ac,sibling_of,P-8f609099c28c,,,inferred,90.0,current,1,,H-c36e93e4df9b,F-89db2ec41b9b
@@ -32604,7 +32676,8 @@ P-aa1d1bc01bb4,takes_part_in,E-f14d07e97c94,victim,,,,current,1,self,H-0494702cb
 P-aa21501588b8,takes_part_in,E-5891ffba2eb4,judge,,,,current,1,administration,H-cac7c9f94b30,F-6c490cb33d92
 P-aa2932c4199e,takes_part_in,E-07a976eccba9,judge,,,,current,1,,H-1b80197c9d9d,F-489c566d8a64
 P-aa29a007ee18,takes_part_in,E-d722208bbb36,accused,,,,current,1,,H-7a3ea305cd18,F-c3abfb028f3a
-P-aa29a007ee18,travels_with,P-860f1aa78db5,,,written,,current,1,,H-b7086033438b,F-c3abfb028f3a
+P-aa29a007ee18,tied_to,P-860f1aa78db5,"Procesados en la misma causa, por hurto de tres pollinas",complicity,written,,current,1,judge,H-3c5f45c0f783,F-c3abfb028f3a
+P-aa29a007ee18,travels_with,P-860f1aa78db5,,,written,,corrected,0,,H-b7086033438b,F-c3abfb028f3a
 P-aa2c764bbc3f,takes_part_in,E-08534bef2829,complainant,,,,current,1,complainant,H-5e8be4b72576,F-6eae45f0d2d2
 P-aa2dea655114,mother_of,P-609a8973a903,,,written,,current,1,judge,H-c73b8f5a8811,F-d7628e2c37c6
 P-aa2f739c56af,master_of,P-d2dff1e85c9c,Amo,,written,,current,1,administration,H-588ea2ab818f,F-e3483137ca71
@@ -33245,7 +33318,8 @@ P-aea4d8293b3b,takes_part_in,E-369bf265fea8,convicted,,,,current,1,inquisition,H
 P-aea51c3eed41,member_of,C-310f701f3ce8,,,,,current,1,administration,H-aaf6dff7708b,F-8e73e61d78a4
 P-aea51c3eed41,takes_part_in,E-938127426777,beneficiary,,,,current,1,administration,H-0674b970d2e8,F-8e73e61d78a4
 P-aea5a4ac9a91,takes_part_in,E-4e46a9cc2cb0,accused,,,,current,1,,H-db550feeab0b,F-d6498f46b8ab
-P-aea5a4ac9a91,travels_with,P-98ec740156ea,,,written,,current,1,,H-f4debe7d0716,F-d6498f46b8ab
+P-aea5a4ac9a91,tied_to,P-98ec740156ea,"Procesados en la misma causa, por hurto de tres caballerías mulares de Josefa Galán",complicity,written,,current,1,judge,H-5a7e8442e138,F-d6498f46b8ab
+P-aea5a4ac9a91,travels_with,P-98ec740156ea,,,written,,corrected,0,,H-f4debe7d0716,F-d6498f46b8ab
 P-aeae8e75ffae,mother_of,P-207386f875eb,,,written,,current,1,,H-ee748abb4c09,F-25be0eb7a3b2
 P-aeaf61ddcc67,takes_part_in,E-6a8667ad0e28,witness,,,,current,1,,H-8c0c6478ce40,F-cdffd7777ef6
 P-aeb62b66a091,testimony,E-a2e1dcc54b35,Cuenta quién borró el «no» y cómo,,,,current,1,self,H-ba55486c04ea,F-cc2f3309b1bd
@@ -33840,8 +33914,9 @@ P-b29a078a33f6,member_of,C-860c7fc067c3,,,,,current,1,,H-b3eb0fac2c38,F-1db0bcdb
 P-b29a123db7ec,mother_of,P-50e6f980fced,,birth,written,,current,1,scholar,H-8017571503ee,F-d80be159b521
 P-b29ba4e2cc27,takes_part_in,E-c7b6c53bc0d1,convicted,,,,current,1,administration,H-efbd2ca07d90,F-62a9cb70090c
 P-b29c1222fdf8,takes_part_in,E-471719e9beb9,convicted,,,,current,1,administration,H-f2eae4e44628,F-62a9cb70090c
+P-b2a5fcc8d678,employer_of,P-198bc1388738,"«al servicio del quinquillero», en septiembre de 1873, según el edicto",,written,,current,1,judge,H-31bd5d4ae7e2,F-335ae53ccdd7
 P-b2a5fcc8d678,takes_part_in,E-4ad31e30936a,witness,,,,current,1,,H-2dc1c649281d,F-335ae53ccdd7
-P-b2a5fcc8d678,travels_with,P-198bc1388738,,,written,,current,1,,H-b4815263ed47,F-335ae53ccdd7
+P-b2a5fcc8d678,travels_with,P-198bc1388738,,,written,,corrected,0,,H-b4815263ed47,F-335ae53ccdd7
 P-b2ac86025343,godparent_of,P-7989b4e7d92c,,,written,,current,1,clergy,H-6f5ca96327cd,F-0843fb7f1d51
 P-b2b61b428446,takes_part_in,E-6bb1906fe1cb,author,,,,current,1,,H-090991196429,F-0483e006ebd3
 P-b2b9d1594e9f,takes_part_in,E-1f166be3d0c6,enforcer,,,,current,1,administration,H-b7911dc31c18,F-00d5142f41f6
@@ -34158,7 +34233,8 @@ P-b48dc7c15f8e,takes_part_in,E-83d7becd84ba,convicted,,,,current,1,inquisition,H
 P-b495e80e7821,takes_part_in,E-9ebcdf706d80,witness,,,,current,1,,H-a93464fa65c2,F-27097490a68f
 P-b495fceef1be,possibly_same,P-d8d9de236d0a,,,inferred,90.0,current,1,researcher,H-4297f61c5c31,
 P-b495fceef1be,takes_part_in,E-fcf30bd1182f,accused,,,,current,1,,H-1e1005c51580,F-bd24e9be2ca2
-P-b495fceef1be,travels_with,P-9dec0e98a638,,,written,,current,1,,H-64f5369e44c6,F-bd24e9be2ca2
+P-b495fceef1be,tied_to,P-9dec0e98a638,"Procesados en la misma causa, por hurto de gallinas",complicity,written,,current,1,judge,H-aae61c2d3ae6,F-bd24e9be2ca2
+P-b495fceef1be,travels_with,P-9dec0e98a638,,,written,,corrected,0,,H-64f5369e44c6,F-bd24e9be2ca2
 P-b496463e2000,member_of,C-9c144c7e281e,Preso de la leva,,,,current,1,administration,H-d893173c98d3,F-73dd5845fda2
 P-b496463e2000,stays_in,C-79bdea87ed03,prisoner,,,,current,1,administration,H-b3347c37d0c7,F-73dd5845fda2
 P-b496463e2000,takes_part_in,E-6f34ebb5a49a,accused,,,,current,1,administration,H-6fcff620ce38,F-73dd5845fda2
@@ -34315,7 +34391,8 @@ P-b556fc67ae9d,spouse_of,P-c91bab989b4b,,,written,,current,1,,H-5f37032d3419,F-0
 P-b556fc67ae9d,takes_part_in,E-83d7becd84ba,convicted,,,,current,1,inquisition,H-e65adf11c0fa,F-8df5ab09713d
 P-b556fc67ae9d,takes_part_in,E-9d2e46f2afa6,accused,,,,current,1,,H-20f9e7b589a1,F-22993ca0833f
 P-b55f75fb632c,takes_part_in,E-a34300bbc602,accused,,,,current,1,,H-b0f4d0558646,F-edb2ab39787c
-P-b55f75fb632c,travels_with,P-c727d3977c89,,,written,,current,1,,H-e03771941db5,F-edb2ab39787c
+P-b55f75fb632c,tied_to,P-c727d3977c89,"Procesados en la misma causa, por hurto de un pavo y una gallina (juicio de faltas)",complicity,written,,current,1,judge,H-32bbc4ee4bac,F-edb2ab39787c
+P-b55f75fb632c,travels_with,P-c727d3977c89,,,written,,corrected,0,,H-e03771941db5,F-edb2ab39787c
 P-b561f0188042,takes_part_in,E-9907d1d38024,beneficiary,,,,current,1,scholar,H-2e292b07079a,F-bb3e0e866b4b
 P-b56ba6fa250f,takes_part_in,E-886214ac21d9,accused,,,,current,1,,H-35ed2eefba39,F-baee14126d69
 P-b57064be1ad7,takes_part_in,E-0f8cb1063091,accused,,,,current,1,,H-ab5e7545df53,F-0fee3aea7345
@@ -36023,7 +36100,8 @@ P-bfbed3bec6f1,takes_part_in,E-5f0569feacf9,affected,,,,current,1,administration
 P-bfc4c469f7a2,possibly_same,P-b7a48a2ae468,,,inferred,80.0,current,1,researcher,H-d62ae6ebf5a7,
 P-bfc4c469f7a2,takes_part_in,E-7354323ef99a,mentioned,,,,current,1,,H-4509ee69f69d,F-a63b8410d4f7
 P-bfc4f998bd74,takes_part_in,E-fa21e60b16cf,accused,,,,current,1,,H-2f6b0c8c78cf,F-7ef59dd9873f
-P-bfc4f998bd74,travels_with,P-9c1a62725fb7,,,written,,current,1,,H-6e25f067aa53,F-7ef59dd9873f
+P-bfc4f998bd74,tied_to,P-9c1a62725fb7,"Procesados y presos en las cárceles de Villena, de las que se fugaron la misma madrugada",complicity,written,,current,1,judge,H-7641ec23e7d3,F-7ef59dd9873f
+P-bfc4f998bd74,travels_with,P-9c1a62725fb7,,,written,,corrected,0,,H-6e25f067aa53,F-7ef59dd9873f
 P-bfc775f5dd16,takes_part_in,E-d3421dd8377c,petitioner,,,,current,1,,H-e37b2abc5fed,F-3007890e45ac
 P-bfcbcf5e7152,takes_part_in,E-80426cbbeb1d,convicted,,,,current,1,administration,H-a8702c3b4842,F-62a9cb70090c
 P-bfd434f28515,master_of,P-194a3041c43b,,,written,,current,1,scholar,H-8c671a5cb8d2,F-9dfaa9809d93
@@ -36358,7 +36436,8 @@ P-c1f5393c14d5,sibling_of,P-cd58ec8028db,,,inferred,88.0,current,1,researcher,H-
 P-c1f5393c14d5,takes_part_in,E-1c93af98c1f4,accused,,,,current,1,,H-f344a4f80e3e,F-dffc719b20e4
 P-c1f5393c14d5,takes_part_in,E-c157f57e79a6,accused,,,,current,1,,H-8d69dc4d9328,F-d48eebb07ce3
 P-c1f5393c14d5,takes_part_in,E-df00b1e091cb,accused,,,,current,1,,H-16daff48c555,F-072373d73edc
-P-c1f5393c14d5,travels_with,P-51856120b140,,,written,,current,1,,H-bb0e9b2ef3e5,F-d48eebb07ce3
+P-c1f5393c14d5,tied_to,P-51856120b140,"Procesados en la misma causa, por robo de géneros a Lázaro Rodríguez, de Boñar",complicity,written,,current,1,judge,H-9473616ad554,F-d48eebb07ce3
+P-c1f5393c14d5,travels_with,P-51856120b140,,,written,,corrected,0,,H-bb0e9b2ef3e5,F-d48eebb07ce3
 P-c1f693bbb652,takes_part_in,E-d819ed752faa,signatory,,,,current,1,,H-5ef2c3f52ee9,F-1ad3fc8f5e72
 P-c1fec2cd0466,member_of,C-310f701f3ce8,,,,,current,1,administration,H-4a92b283e369,F-8e73e61d78a4
 P-c1fec2cd0466,takes_part_in,E-938127426777,beneficiary,,,,current,1,administration,H-e22724dadda8,F-8e73e61d78a4
@@ -36685,7 +36764,8 @@ P-c3d1fa7af053,takes_part_in,E-34e8338a6f03,author,,,,current,1,,H-1cf0e1ffcc93,
 P-c3d4fe2f5e52,mother_of,P-99d587bedb22,,birth,written,,current,1,witness,H-ca199751ad6f,F-a3923b890cca
 P-c3d565719fde,mother_of,P-725213543d30,,birth,written,,current,1,scholar,H-047a938b6d4a,F-02f43ca4e286
 P-c3d5ff88d9e4,takes_part_in,E-817232ba9e0a,accused,,,,current,1,,H-f8190cfb0db1,F-83b17b221a26
-P-c3d5ff88d9e4,travels_with,P-d2207be901f8,,,written,,current,1,,H-c8542cc739fc,F-83b17b221a26
+P-c3d5ff88d9e4,tied_to,P-d2207be901f8,"Procesados en la misma causa, por estafa",complicity,written,,current,1,judge,H-8a0c30931174,F-83b17b221a26
+P-c3d5ff88d9e4,travels_with,P-d2207be901f8,,,written,,corrected,0,,H-c8542cc739fc,F-83b17b221a26
 P-c3dec6229a31,takes_part_in,E-b359bfa42883,mentioned,,,,current,1,,H-7f547eedac7b,F-d0a592f4f682
 P-c3e3c38c8304,takes_part_in,E-458f03ff1dc8,accused,,,,current,1,judge,H-278bdde78a35,F-e38f5f2a3fd3
 P-c3eeb00d286f,takes_part_in,E-00bc7fe7d0b9,mentioned,,,,current,1,,H-cbfa3d3b601a,F-87c7929dcf3f
@@ -37110,7 +37190,8 @@ P-c6d616595ba0,takes_part_in,E-fff9d54e4efd,affected,,,,current,1,,H-36752c6081b
 P-c6dc36f3d9dd,sibling_of,P-5b19f85ae54a,,,inferred,85.0,current,1,researcher,H-2f67aab7d160,
 P-c6dc36f3d9dd,sibling_of,P-a46aa9fb6606,,,inferred,95.0,current,1,researcher,H-6f91a01061ac,
 P-c6dc36f3d9dd,takes_part_in,E-93b55dbf0ca4,accused,,,,current,1,,H-2f9fde3a22bb,F-66ba81b6f7a1
-P-c6dc36f3d9dd,travels_with,P-920deb01368c,,,written,,current,1,,H-388b4622e729,F-66ba81b6f7a1
+P-c6dc36f3d9dd,tied_to,P-920deb01368c,"Procesados en la misma causa, por hurto",complicity,written,,current,1,judge,H-dc6caa049d3d,F-66ba81b6f7a1
+P-c6dc36f3d9dd,travels_with,P-920deb01368c,,,written,,corrected,0,,H-388b4622e729,F-66ba81b6f7a1
 P-c6dfa1ca2c28,mother_of,P-90f99852a667,,,written,,current,1,,H-7854107e81c0,F-1d8b1b7e78dd
 P-c6e17b8199f9,takes_part_in,E-98febb896d0b,author,,,,current,1,,H-e75d03391b4b,F-489c566d8a64
 P-c6e17b8199f9,takes_part_in,E-9e1b587c9e40,claimant,,,,current,1,,H-0a57f9949d37,F-489c566d8a64
@@ -37277,7 +37358,8 @@ P-c7d8858435f6,tied_to,P-37bf78d2ea54,Acusado de entrar por la fuerza en su casa
 P-c7db3b433bae,master_of,P-d538adbf71f6,lo compró en Málaga por encargo,,written,,current,1,cataloguer,H-ce68305896cc,F-f4933dd487f7
 P-c7db3b433bae,takes_part_in,E-e96062615239,defendant,,,,current,1,,H-4ff66c7b4016,F-f4933dd487f7
 P-c7e074035bbd,takes_part_in,E-948062c01e97,accused,,,,current,1,,H-a4f3d98c6d90,F-7079ac598774
-P-c7e074035bbd,travels_with,P-83f5eebf280a,,,written,,current,1,,H-539968512757,F-7079ac598774
+P-c7e074035bbd,tied_to,P-83f5eebf280a,"Procesados en la misma causa, por robo en despoblado a más de 20 personas en la cuesta de Cardiel",complicity,written,,current,1,judge,H-32387d53ef45,F-7079ac598774
+P-c7e074035bbd,travels_with,P-83f5eebf280a,,,written,,corrected,0,,H-539968512757,F-7079ac598774
 P-c7e52b5d9cc8,father_of,P-c71572ba608a,,birth,written,,current,1,scholar,H-93d0fb24fc5b,F-423223f03538
 P-c7e52b5d9cc8,spouse_of,P-a6b34546998b,,,written,,current,1,scholar,H-18ff39ce1b83,F-423223f03538
 P-c7e9b039332e,takes_part_in,E-54bf441c6905,victim,,,,current,1,self,H-4c8549a1f2fb,F-d0a592f4f682
@@ -38104,7 +38186,8 @@ P-ccf9be3a9308,member_of,C-6d2b8d4e366d,,,inferred,85.0,current,1,researcher,H-4
 P-ccf9be3a9308,possibly_same,P-58d7e085e692,,,inferred,50.0,current,1,researcher,H-834b931b4719,F-3d4737b315fb
 P-ccfd82e0150c,takes_part_in,E-b3f98494ed8f,accused,,,,current,1,,H-54409639ba0b,F-bae176000523
 P-ccfd82e0150c,takes_part_in,E-e46148d26dfa,accused,,,,current,1,,H-9ead63506709,F-ba2157ae4e3c
-P-ccfd82e0150c,travels_with,P-51856120b140,,,written,,current,1,,H-23ca2cba178f,F-bae176000523
+P-ccfd82e0150c,tied_to,P-51856120b140,"Procesados en la misma causa, por hurto de 22 pesetas a Genoveva Bermejo Flores y tentativa de otros hurtos",complicity,written,,current,1,judge,H-554ae51862ca,F-bae176000523
+P-ccfd82e0150c,travels_with,P-51856120b140,,,written,,corrected,0,,H-23ca2cba178f,F-bae176000523
 P-cd023baa0c2f,takes_part_in,E-e49f96f60053,affected,,,,current,1,administration,H-0b50e0a4c10f,F-7fc8f99a23bd
 P-cd03ace20b00,master_of,P-13921f46ded9,,,written,,current,1,clergy,H-798600572eb5,F-a17e3575f8e9
 P-cd03ace20b00,master_of,P-346f3342ed69,,,written,,current,1,clergy,H-c158dabd287f,F-a17e3575f8e9
@@ -38450,7 +38533,9 @@ P-cec5554ef037,mother_of,P-fe09ce89d635,,,written,,current,1,,H-5ee98248c48d,F-4
 P-cec5554ef037,takes_part_in,E-15c5922347fe,witness,,,,current,1,,H-382659b681c8,F-4e73b9baf65d
 P-cec6d6014dd8,takes_part_in,E-0d2627692401,convicted,,,,current,1,administration,H-429691c7b36e,F-62a9cb70090c
 P-cec6f969a04c,takes_part_in,E-4f6d770a1590,accused,,,,current,1,,H-b3a2cdbf8cc9,F-dc374aca726c
-P-cec6f969a04c,travels_with,P-6beb9acfe9f5,,,written,,current,1,,H-fc4dfe871d03,F-dc374aca726c
+P-cec6f969a04c,tied_to,P-6beb9acfe9f5,"Las dos estuvieron domiciliadas en Logroño, calle del Coso",neighbourhood,written,,current,1,judge,H-78b57f9e4980,F-dc374aca726c
+P-cec6f969a04c,tied_to,P-6beb9acfe9f5,"Procesados en la misma causa, por lesiones a Remigia Aragón y Manuela Acebedo",complicity,written,,current,1,judge,H-afac97cf4ef3,F-dc374aca726c
+P-cec6f969a04c,travels_with,P-6beb9acfe9f5,,,written,,corrected,0,,H-fc4dfe871d03,F-dc374aca726c
 P-cec845e267e0,takes_part_in,E-83d7becd84ba,convicted,,,,current,1,inquisition,H-ba5165276061,F-8df5ab09713d
 P-cec95f16bb01,father_of,P-e97a242d8366,,,written,,provisional,1,,H-f917a548cf7e,F-179d4e724243
 P-ced318a17c4b,takes_part_in,E-4050ab5ab4c4,affected,,,,current,1,administration,H-ea61188fc071,F-4e9881b478fd
@@ -39258,7 +39343,9 @@ P-d3c7997a0f8e,spouse_of,P-2cc8daff70cd,,,written,,current,1,,H-5f6614d1e75f,F-2
 P-d3c7997a0f8e,takes_part_in,E-b301402da912,witness,,,,current,1,,H-481c3f141ea7,F-288329b08391
 P-d3c7997a0f8e,takes_part_in,E-fa06f2e10ce1,accused,,,,current,1,,H-2e62e87f8bb6,F-288329b08391
 P-d3cb2f91b002,takes_part_in,E-2944913ddf98,accused,,,,current,1,,H-173a12adece9,F-e7b4eb0b4012
-P-d3cb2f91b002,travels_with,P-2e0e72f44a12,,,written,,current,1,,H-15dbf93fb297,F-e7b4eb0b4012
+P-d3cb2f91b002,tied_to,P-2e0e72f44a12,"Los dos, domiciliados en León, calle de Santa Ana, núm. 17",neighbourhood,written,,current,1,judge,H-6ad29f120610,F-e7b4eb0b4012
+P-d3cb2f91b002,tied_to,P-2e0e72f44a12,"Procesados en la misma causa, por tentativa de expendición de moneda falsa",complicity,written,,current,1,judge,H-f0d1d94cc9dc,F-e7b4eb0b4012
+P-d3cb2f91b002,travels_with,P-2e0e72f44a12,,,written,,corrected,0,,H-15dbf93fb297,F-e7b4eb0b4012
 P-d3cb45f94ccb,takes_part_in,E-7c2cdb37a08b,accused,,,,current,1,,H-d761793d30fc,F-8881b177be4e
 P-d3d1040cea25,takes_part_in,E-e9de64938f65,enforcer,,,,current,1,administration,H-20f5044db2a8,F-92a823833682
 P-d3d172d624bd,takes_part_in,E-a45d3ee7934c,accused,,,,current,1,,H-42d5fdcb5af6,F-c08417a530e9
@@ -39455,7 +39542,8 @@ P-d52da91865c3,takes_part_in,E-c00a5c656b5f,witness,,,,provisional,1,,H-d9e99d77
 P-d52da91865c3,takes_part_in,E-c62cd2761c79,witness,,,,provisional,1,,H-f9a005f0861c,F-d19ad7e12645
 P-d52f5d73caca,mother_of,P-72840466c899,,,written,,current,1,,H-8f21450c7dad,F-8dbe9d2f8994
 P-d52f5d73caca,takes_part_in,E-f7c6e8e50273,witness,,,,current,1,,H-8f1f47ac362d,F-8dbe9d2f8994
-P-d52f5d73caca,travels_with,P-32cca5545d04,,,written,,current,1,,H-3b1466bb923c,F-8dbe9d2f8994
+P-d52f5d73caca,tied_to,P-32cca5545d04,"Citados a declarar en la misma causa, por aprehensión de tabaco, seguida contra Dionisio Ortega",other,written,,current,1,judge,H-be3567e4ae77,F-8dbe9d2f8994
+P-d52f5d73caca,travels_with,P-32cca5545d04,,,written,,corrected,0,,H-3b1466bb923c,F-8dbe9d2f8994
 P-d537c497271f,takes_part_in,E-1156e735151e,affected,,,,current,1,administration,H-a9ed791ffbd8,F-16efe125dd3e
 P-d538adbf71f6,takes_part_in,E-e96062615239,affected,,,,current,1,,H-abf487e7db72,F-f4933dd487f7
 P-d539272606c7,spouse_of,P-330e2ceb3633,,,written,,current,1,,H-02e50e01f083,F-f42049364a39
@@ -39726,7 +39814,8 @@ P-d712bfb8ba77,father_of,P-31b049a4cd2b,,,written,,current,1,,H-34499ede196f,F-c
 P-d71489662ac4,father_of,P-4e35234f8f8e,,birth,written,,current,1,clergy,H-13542fb0c58e,F-3fb588e9211b
 P-d71489662ac4,spouse_of,P-623fb03b8e7b,,,written,,current,1,clergy,H-04b145b07da3,F-3fb588e9211b
 P-d71b5d99acd5,takes_part_in,E-77f0f29db80a,accused,,,,current,1,,H-8da78f70a22b,F-beb2ec7cd792
-P-d71b5d99acd5,travels_with,P-91fa929bf74f,,,written,,current,1,,H-7103943bdd78,F-beb2ec7cd792
+P-d71b5d99acd5,tied_to,P-91fa929bf74f,"Procesados en la misma causa, por hurto de dos caballerías mayores",complicity,written,,current,1,judge,H-3655fb49a5ec,F-beb2ec7cd792
+P-d71b5d99acd5,travels_with,P-91fa929bf74f,,,written,,corrected,0,,H-7103943bdd78,F-beb2ec7cd792
 P-d71b81fc266e,spouse_of,P-1b3cef1673b3,,,written,,current,1,,H-53c87411f368,F-bf5aa3fc09ec
 P-d71b81fc266e,spouse_of,P-1b3cef1673b3,,,written,,current,1,,H-60f03cfb7e78,F-bf5aa3fc09ec
 P-d71b81fc266e,spouse_of,P-1b3cef1673b3,,,written,,current,1,,H-ed19a27a5878,F-06282b7476af
@@ -39790,7 +39879,8 @@ P-d77a17922987,takes_part_in,E-9716f8e81ae4,beneficiary,,,,current,1,administrat
 P-d77a17922987,takes_part_in,E-c67351cd2462,petitioner,,,,current,1,administration,H-8272949a3241,F-a2bd1b788305
 P-d784934cbb04,takes_part_in,E-1a4644bd1746,victim,,,,current,1,judge,H-380867ed872e,F-f64af5496b7e
 P-d786dad6a076,takes_part_in,E-89021640b973,accused,,,,current,1,,H-4f4591b847c7,F-18d88c412ce0
-P-d786dad6a076,travels_with,P-eac3ee2b51fa,,,written,,current,1,,H-c7cc9d1dfd8f,F-18d88c412ce0
+P-d786dad6a076,tied_to,P-eac3ee2b51fa,"Procesados en la misma causa, por robo frustrado",complicity,written,,current,1,judge,H-7a7eb8b5d246,F-18d88c412ce0
+P-d786dad6a076,travels_with,P-eac3ee2b51fa,,,written,,corrected,0,,H-c7cc9d1dfd8f,F-18d88c412ce0
 P-d78b33567ef3,tied_to,P-df57b764fe1e,padres,other,written,,current,1,,H-4146404d5b05,F-1fe95b7bd29e
 P-d78c20703d7b,member_of,C-860c7fc067c3,,,,,current,1,,H-5ca70f39c639,F-1db0bcdbc8d5
 P-d78c2c284a4e,takes_part_in,E-edeecb7db381,affected,,,,current,1,administration,H-21cd3e32c829,F-1d113f7b0c8d
@@ -40303,7 +40393,8 @@ P-da9db7a84f6f,spouse_of,P-e1c21694028d,,,written,,current,1,administration,H-0e
 P-da9db7a84f6f,takes_part_in,E-7f91d1caed92,affected,,,,current,1,,H-6c34a1ec593c,F-3fa4eb20f987
 P-da9db7a84f6f,takes_part_in,E-b23c438e8515,affected,,,,current,1,,H-b4fe91713bbd,F-cfbac1588c37
 P-da9fbe1fe994,takes_part_in,E-80aa0bb0b60d,accused,,,,current,1,,H-4e665a54cf27,F-b7b394fc2aee
-P-da9fbe1fe994,travels_with,P-90cb895698a2,,,written,,current,1,,H-d8768f5e58a3,F-b7b394fc2aee
+P-da9fbe1fe994,tied_to,P-90cb895698a2,"Procesados en la misma causa, por robo de cuatro caballerías de Vicenta Amo",complicity,written,,current,1,judge,H-c4a41490d8b9,F-b7b394fc2aee
+P-da9fbe1fe994,travels_with,P-90cb895698a2,,,written,,corrected,0,,H-d8768f5e58a3,F-b7b394fc2aee
 P-daa20e45d30c,takes_part_in,E-9f6d5589b9f4,mentioned,,,,current,1,witness,H-be08905a039b,F-efac2895be16
 P-daa73cb062d9,father_of,P-1434934116ef,,,written,,current,1,administration,H-8e104ba7f450,F-62a9cb70090c
 P-daa73cb062d9,possibly_same,P-695bfdea918c,,,inferred,35.0,current,1,researcher,H-6e7701b42bf0,F-62a9cb70090c
@@ -41283,7 +41374,7 @@ P-e0260baf2e6c,takes_part_in,E-dae25f9e86b7,witness,,,,current,1,,H-843b9999b09d
 P-e0260baf2e6c,tied_to,P-1175aeedec10,de su genealogía; parentesco no dicho,,written,,current,1,,H-48f05bdbb03c,F-2619cc728cec
 P-e02907ac8e10,takes_part_in,E-022f9c8c9d09,beneficiary,,,,current,1,administration,H-9d3723544901,F-1ecd89e1f462
 P-e02ac804cbad,takes_part_in,E-61466c08435b,signatory,,,,current,1,witness,H-88191df70828,F-03e6e56c82e8
-P-e02c0c15f365,takes_part_in,E-f65f07ebc6ba,witness,,,,current,1,judge,H-b7152327066a,F-a25c22ee082d
+P-e02c0c15f365,takes_part_in,E-f65f07ebc6ba,summoned,,,,current,1,judge,H-b7152327066a,F-a25c22ee082d
 P-e02e723aa40c,lives_with,P-b105b1264c5c,,,written,,current,1,scholar,H-b776a2e562cd,F-8f45ccd7f41c
 P-e03975d355ea,sibling_of,P-fdf681dab4eb,,,inferred,85.0,current,1,researcher,H-63dcfb013a60,F-d495aa64f0eb
 P-e03975d355ea,takes_part_in,E-b440e6d564dd,accused,,,,current,1,,H-d2a89dcd595b,F-d495aa64f0eb
@@ -41691,9 +41782,10 @@ P-e2d8e0e433e4,spouse_of,P-71028a06f82a,,,written,,current,1,,H-fcb7bb2ce56c,F-a
 P-e2d8e0e433e4,takes_part_in,E-18337df197bc,accused,,,,current,1,,H-88fb66c96a20,F-aee458a327c7
 P-e2d8e0e433e4,takes_part_in,E-8bc8da4eceeb,accused,,,,current,1,,H-e02dafa01024,F-457a617fedb2
 P-e2d8e0e433e4,takes_part_in,E-d4ab3f5022e4,accused,,,,current,1,,H-ba341a2ca234,F-eb7ad4893f1b
+P-e2d8e0e433e4,tied_to,P-176a68cac31c,"Procesados en la misma causa, por hurto",complicity,written,,current,1,judge,H-f3b32ef74a59,F-457a617fedb2
+P-e2d8e0e433e4,travels_with,P-176a68cac31c,,,written,,corrected,0,,H-ba5820780834,F-457a617fedb2
 P-e2d8e0e433e4,travels_with,P-176a68cac31c,,,written,,current,1,,H-2c5c9388f47c,F-aee458a327c7
 P-e2d8e0e433e4,travels_with,P-176a68cac31c,,,written,,current,1,,H-8cd375c91ba2,F-eb7ad4893f1b
-P-e2d8e0e433e4,travels_with,P-176a68cac31c,,,written,,current,1,,H-ba5820780834,F-457a617fedb2
 P-e2d92d15d195,master_of,P-f4c127bedbe4,,,written,,current,1,scholar,H-19cfa368cb11,F-4fad5b6e1db6
 P-e2e0df778cd7,takes_part_in,E-042610c3dfa2,protector,,,,current,1,,H-da25e1f0c51c,F-535ea6ca7695
 P-e2e1c46a4120,takes_part_in,E-43fb22dd4acf,victim,,,,current,1,self,H-11fc059e4cc5,F-d0a592f4f682
@@ -42711,7 +42803,8 @@ P-e8f1723fd9aa,spouse_of,P-ce4ba98c7c29,,,written,,current,1,,H-6b58214bef09,F-4
 P-e8f1723fd9aa,spouse_of,P-ce4ba98c7c29,,,written,,current,1,,H-9e734fc9b605,F-4712c2d77135
 P-e8f1723fd9aa,takes_part_in,E-6b188f61fe91,mentioned,,,,current,1,,H-7849d239047f,F-4712c2d77135
 P-e8f1723fd9aa,takes_part_in,E-7405e9669039,accused,,,,current,1,,H-4d28b980a02e,F-ae12f68e501d
-P-e8f1723fd9aa,travels_with,P-f680b09b1ddb,,,written,,current,1,,H-fe56513de08d,F-4712c2d77135
+P-e8f1723fd9aa,tied_to,P-f680b09b1ddb,"Procesados por el mismo delito, robo de reses lanares, y fugados de la misma cárcel la misma noche",complicity,written,,current,1,judge,H-56247ecb4795,F-4712c2d77135
+P-e8f1723fd9aa,travels_with,P-f680b09b1ddb,,,written,,corrected,0,,H-fe56513de08d,F-4712c2d77135
 P-e8f4899bac52,sibling_of,P-d991ec0e3aef,,,written,,current,1,self,H-3ec8dfd41e6c,F-9c14e8c4e261
 P-e8f4899bac52,takes_part_in,E-0a7c1162484a,mentioned,,,,current,1,,H-3eeb1ffebd5d,F-9c14e8c4e261
 P-e8fa43543f9c,possibly_same,P-8a3481b6b303,,,inferred,35.0,current,1,researcher,H-cb1a89dc696a,F-15a276b3f475
@@ -43018,7 +43111,8 @@ P-eabef2b8d4bb,mother_of,P-7ed28963e385,,,written,,current,1,,H-7183910544f4,F-9
 P-eabef2b8d4bb,mother_of,P-7ed28963e385,,,written,,current,1,,H-d1ea79dcd91c,F-97b7f1596d8a
 P-eabef2b8d4bb,mother_of,P-e241659e6deb,,,written,,current,1,,H-55d4940c7693,F-97b7f1596d8a
 P-eabef2b8d4bb,takes_part_in,E-3a7e90f6188b,accused,,,,current,1,,H-15be3c93df13,F-97b7f1596d8a
-P-eabef2b8d4bb,travels_with,P-e241659e6deb,,,written,,current,1,,H-8c2ad0cc8574,F-97b7f1596d8a
+P-eabef2b8d4bb,tied_to,P-e241659e6deb,"Procesados en la misma causa, por hurto de caballerías a Miguel Tejeiro",complicity,written,,current,1,judge,H-e9525a5a697e,F-97b7f1596d8a
+P-eabef2b8d4bb,travels_with,P-e241659e6deb,,,written,,corrected,0,,H-8c2ad0cc8574,F-97b7f1596d8a
 P-eac2ac1deba8,mother_of,P-3eb50cd7cdfa,,step,written,,current,1,,H-6951cc660611,F-aa0e19d6ebfc
 P-eac3ee2b51fa,takes_part_in,E-89021640b973,accused,,,,current,1,,H-b7f99a8b1a74,F-18d88c412ce0
 P-eac45f01a3aa,master_of,P-da5a38fc7e7e,Ama hasta que la vendió,,written,,current,1,scholar,H-f32b91410f0c,F-57b4a0949650
@@ -45467,8 +45561,10 @@ P-f88ad53e81a9,takes_part_in,E-bca32fde1ed9,accused,,,95.0,current,1,,H-795e8223
 P-f88ad53e81a9,takes_part_in,E-bd864bfd777c,accused,,inferred,80.0,current,1,,H-3e6af6a01a91,F-e38125686319
 P-f88ad53e81a9,takes_part_in,E-e3181e96a26f,accused,,,,current,1,,H-d73046b2fe73,F-4b39f0b6c790
 P-f88ad53e81a9,takes_part_in,E-f160b5324c99,accused,,,,current,1,,H-ac4228cca946,F-a5fd560f8b0d
-P-f88ad53e81a9,travels_with,P-180ac939baba,,,written,,current,1,,H-524c6b1470b6,F-a5fd560f8b0d
-P-f88ad53e81a9,travels_with,P-64c3e6a688a1,,,written,,current,1,,H-c6eb624a538d,F-a5fd560f8b0d
+P-f88ad53e81a9,tied_to,P-180ac939baba,"Procesados en la misma causa, por estafa",complicity,written,,current,1,judge,H-71e0f72a793c,F-a5fd560f8b0d
+P-f88ad53e81a9,tied_to,P-64c3e6a688a1,"Procesados en la misma causa, por estafa",complicity,written,,current,1,judge,H-f96f9e7b63c3,F-a5fd560f8b0d
+P-f88ad53e81a9,travels_with,P-180ac939baba,,,written,,corrected,0,,H-524c6b1470b6,F-a5fd560f8b0d
+P-f88ad53e81a9,travels_with,P-64c3e6a688a1,,,written,,corrected,0,,H-c6eb624a538d,F-a5fd560f8b0d
 P-f88ae11eb125,member_of,C-860c7fc067c3,,,,,current,1,,H-220662bb7a74,F-1db0bcdbc8d5
 P-f88cfc8aa229,sibling_of,P-53ad6e47879c,,,written,,current,1,administration,H-368c4b064e8a,F-5b328ea5096b
 P-f88cfc8aa229,takes_part_in,E-ad89c6edfa96,beneficiary,,,,current,1,,H-2af0c2072f27,F-5b328ea5096b
@@ -45887,7 +45983,8 @@ P-facfa0bb5a7b,spouse_of,P-1f3117288464,,,written,,current,1,,H-de2857a84a07,F-f
 P-facfa0bb5a7b,takes_part_in,E-6dcb771f01b8,accused,,,,current,1,,H-d7636e647345,F-fadd8d08c0d5
 P-facfa0bb5a7b,takes_part_in,E-c84830506d72,accused,,,,current,1,,H-51237b497610,F-80641e7793f0
 P-facfa0bb5a7b,takes_part_in,E-cf8cc509acb8,accused,,,,current,1,,H-fc4d7748d99c,F-6a3b2f36a947
-P-facfa0bb5a7b,travels_with,P-91b06523ea3b,,,written,,current,1,,H-adb6c5583674,F-6a3b2f36a947
+P-facfa0bb5a7b,tied_to,P-91b06523ea3b,"Procesados en la misma causa, por hurto de 10 gallinas y otros efectos",complicity,written,,current,1,judge,H-41ec588f4fb4,F-6a3b2f36a947
+P-facfa0bb5a7b,travels_with,P-91b06523ea3b,,,written,,corrected,0,,H-adb6c5583674,F-6a3b2f36a947
 P-fad00842b8d0,takes_part_in,E-87056e17def3,accused,,,,current,1,,H-d90345c4ecaa,F-3e6ca46b5aaf
 P-fad243289438,master_of,P-af3760baed68,,,written,,current,1,litigant,H-bd1735305d58,F-a7b298932df5
 P-fad243289438,sibling_of,P-1ca9fea89775,,,written,,current,1,litigant,H-b2798400dca8,F-a7b298932df5
@@ -46058,7 +46155,8 @@ P-fbb39506cf76,master_of,P-bb4cf7a60ee7,Amo,,written,,current,1,administration,H
 P-fbb77ea695e2,takes_part_in,E-f3c6ebebaa6f,beneficiary,,,,current,1,administration,H-0a529a4fca33,F-0110c871d1b4
 P-fbb7d1762de2,takes_part_in,E-db012134a4cf,beneficiary,,,,current,1,administration,H-1a888d9bf50c,F-5266610f4b42
 P-fbb9973d116b,takes_part_in,E-7ce86955f823,accused,,,,current,1,,H-0f87c2b21b6f,F-ac2b523b050b
-P-fbb9973d116b,travels_with,P-2dbe37fb7f5b,,,written,,current,1,,H-f2580f58244d,F-ac2b523b050b
+P-fbb9973d116b,tied_to,P-2dbe37fb7f5b,"Procesados en la misma causa, por robo de un reloj y dinero",complicity,written,,current,1,judge,H-6339a57e1bd7,F-ac2b523b050b
+P-fbb9973d116b,travels_with,P-2dbe37fb7f5b,,,written,,corrected,0,,H-f2580f58244d,F-ac2b523b050b
 P-fbb9ea8e31eb,member_of,C-860c7fc067c3,,,,,current,1,,H-ef4b2f7e66d6,F-1db0bcdbc8d5
 P-fbbf4100d423,takes_part_in,E-bed301906b68,affected,,,,current,1,administration,H-8eb3589c0e27,F-4bb04bd74607
 P-fbbf4100d423,tied_to,P-841c176e79ec,Acusado de su muerte,other,written,,current,1,administration,H-dea79a1ec6ab,F-4bb04bd74607
@@ -46252,7 +46350,7 @@ P-fc83eaa17d7e,takes_part_in,E-cc8644f029ae,petitioner,,,,current,1,,H-f9da380e4
 P-fc850567a03a,takes_part_in,E-b5acc202d1ef,affected,,,,current,1,administration,H-4ba4b064b611,F-6fa09f51e757
 P-fc85352b32a0,spouse_of,P-1841d313eb92,,,written,,current,1,,H-6e9b9e481dc2,F-1c66a6391dad
 P-fc85352b32a0,spouse_of,P-1841d313eb92,,,written,,current,1,,H-8989bdcd763a,F-1c66a6391dad
-P-fc85352b32a0,takes_part_in,E-cdb58ac9d5b5,witness,,,,current,1,,H-8f303180372d,F-1c66a6391dad
+P-fc85352b32a0,takes_part_in,E-cdb58ac9d5b5,summoned,,,,current,1,,H-8f303180372d,F-1c66a6391dad
 P-fc873e8c847d,spouse_of,P-68b175d9bd01,,,written,,current,1,cataloguer,H-b02696637ae5,F-62ce303d1956
 P-fc873e8c847d,takes_part_in,E-499760871a84,claimant,,,,current,1,,H-b556d43d7eb5,F-62ce303d1956
 P-fc8882810e1f,takes_part_in,E-9036306f0df9,protector,,inferred,94.0,current,1,researcher,H-831f534834ad,
@@ -46324,7 +46422,8 @@ P-fcdfee006b62,sibling_of,P-abe4f359bd16,,,written,,current,1,judge,H-40c0b4ceb3
 P-fcdfee006b62,sibling_of,P-fdcd287637b4,,,written,,current,1,judge,H-79edb2461fe5,F-266473d4c43f
 P-fcdfee006b62,takes_part_in,E-06cd7f857a7d,witness,,,,current,1,judge,H-c77be58d9160,F-266473d4c43f
 P-fce83bd5b111,takes_part_in,E-1224882250e6,accused,,,,current,1,,H-8140e34e6198,F-54825d25af71
-P-fce83bd5b111,travels_with,P-4abbb7800c98,,,written,,current,1,,H-9428f7580508,F-54825d25af71
+P-fce83bd5b111,tied_to,P-4abbb7800c98,"Procesados por el mismo juez, que manda llevar a efecto su prisión; el anuncio no dice por qué delito",complicity,written,,current,1,judge,H-fe9aded0f64c,F-54825d25af71
+P-fce83bd5b111,travels_with,P-4abbb7800c98,,,written,,corrected,0,,H-9428f7580508,F-54825d25af71
 P-fce8c9721aef,father_of,P-50e7dc06ed7f,padrastro,step,written,,current,1,litigant,H-1fb139028153,F-b55a60b884a2
 P-fcedc62ef61b,spouse_of,P-339e6fe6b16b,,,written,,current,1,administration,H-a7d50c9af336,F-62a9cb70090c
 P-fcedc62ef61b,takes_part_in,E-24a576757b4c,convicted,,,,current,1,administration,H-385cd348147d,F-62a9cb70090c
@@ -46530,8 +46629,10 @@ P-fe24ddcc4d52,takes_part_in,E-8f8542e1e779,mentioned,,,,current,1,,H-b8180b8fa3
 P-fe24ddcc4d52,takes_part_in,E-b15c1be87e26,witness,,,,current,1,,H-79743d2f349e,F-c062ad8ca741
 P-fe257bbd4a9c,master_of,P-10786d1ce2d1,Amo hasta que la vendió,,written,,current,1,scholar,H-ae604c39f123,F-1f8e6c3300b9
 P-fe2b914ac22f,takes_part_in,E-80aa0bb0b60d,accused,,,,current,1,,H-f82b20f82609,F-b7b394fc2aee
-P-fe2b914ac22f,travels_with,P-90cb895698a2,,,written,,current,1,,H-ced574ba2545,F-b7b394fc2aee
-P-fe2b914ac22f,travels_with,P-da9fbe1fe994,,,written,,current,1,,H-2f5b2994f7dc,F-b7b394fc2aee
+P-fe2b914ac22f,tied_to,P-90cb895698a2,"Procesados en la misma causa, por robo de cuatro caballerías de Vicenta Amo",complicity,written,,current,1,judge,H-f5282647dc7f,F-b7b394fc2aee
+P-fe2b914ac22f,tied_to,P-da9fbe1fe994,"Procesados en la misma causa, por robo de cuatro caballerías de Vicenta Amo",complicity,written,,current,1,judge,H-5782d4578662,F-b7b394fc2aee
+P-fe2b914ac22f,travels_with,P-90cb895698a2,,,written,,corrected,0,,H-ced574ba2545,F-b7b394fc2aee
+P-fe2b914ac22f,travels_with,P-da9fbe1fe994,,,written,,corrected,0,,H-2f5b2994f7dc,F-b7b394fc2aee
 P-fe2eae29b23b,tied_to,P-17985bc666c6,Le aconsejó llevar la hostia para tener fortuna,other,written,,current,1,self,H-1e907b56b200,F-0f0a7076fd45
 P-fe30ac98b53a,takes_part_in,E-f32cc3812b33,affected,,,,current,1,,H-5514b55549e7,F-6386638a8c6f
 P-fe32872df800,takes_part_in,E-c3ccdee08a53,affected,,,,current,1,administration,H-a5698aebd3a2,F-caada3b831d4
@@ -46762,7 +46863,7 @@ P-ff9b7d93eba4,sibling_of,P-0e34b11b4e7e,,,written,,current,1,administration,H-b
 P-ff9b7d93eba4,takes_part_in,E-58650d997b79,victim,,,,current,1,self,H-53ec2b923c2d,F-471fbb0907ba
 P-ff9b7d93eba4,takes_part_in,E-c621e601d998,petitioner,,,,current,1,,H-4a8db09399c6,F-471fbb0907ba
 P-ff9b9289f864,takes_part_in,E-ce1ac5f60c6d,judge,,,,current,1,,H-ce50bf8589b6,F-704bc25c60bb
-P-ff9f22ed7c59,takes_part_in,E-292fd88f737a,witness,,,,current,1,judge,H-ebc138466016,F-a72f6bca5ad0
+P-ff9f22ed7c59,takes_part_in,E-292fd88f737a,summoned,,,,current,1,judge,H-ebc138466016,F-a72f6bca5ad0
 P-ffa4d2e5be73,member_of,C-8aeea22987c6,,,,,current,1,administration,H-154e6c7626c5,F-6a986aa4cfe9
 P-ffa4d2e5be73,takes_part_in,E-5f0569feacf9,affected,,,,current,1,administration,H-09063d786491,F-6a986aa4cfe9
 P-ffab3ec720a4,relative_of,P-cca1e5f7362d,pariente,,inferred,58.0,current,1,researcher,H-7e6b580b953d,F-f3b7e35d25b7
