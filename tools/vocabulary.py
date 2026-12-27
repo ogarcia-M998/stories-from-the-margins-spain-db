@@ -1458,6 +1458,71 @@ not_told|no se cuenta|The text gives no reply, and does not say that they stayed
 phrase_about=_v("""group|del grupo|Of the group: of all or some of those who bear the name, or of something tied to them, such as their goods or what is done to them
 these|de estas personas|Of several people, and not of the group
 person|de una persona|Of one person, and not of the group"""),
+profile_aspect=_v("""sex|sexo|Whether a man, a woman or several people speak
+rank|condición|The standing that the text gives, in the order of its time
+living|de qué vive|What they live from, in the text"""),
+profile_phase=_v("""all_through|siempre|The same from beginning to end
+at_first|al aparecer|How they first appear
+at_end|al final|How they end, or who they turn out to be when the truth comes out"""),
+profile_sex=_v("""male|hombre|A man. Also an office that only men could hold then: king, judge, soldier, priest
+female|mujer|A woman
+group|varias personas|Several people, or a body such as a city or a court
+not_stated|no se dice|The text does not show it
+no_sex|no tiene|Nobody in particular speaks: a text, an animal, the voice of a narrator"""),
+profile_rank=_v("""enslaved|en esclavitud|Held as a slave at that moment
+freed|liberto|Was a slave and is free now
+ruler|soberano|King, queen, prince of a ruling house, sultan
+clergy|clero|Priest, friar, nun, bishop, lay brother
+noble|nobleza|Title, knight, gentleman, or a noble line told in the text. "Don" alone is not enough
+commoner|pueblo llano|None of the above, and the text shows them living by trade, service, work, arms or begging, in a lesser office, or rich without nobility. Theft alone gives no rank
+mixed|varias|A group whose members have different ranks
+not_stated|no se dice|A person or a group, and the text shows none of these
+no_rank|no tiene|Not a person: a city, a court, the voice of a narrator or a song, God, an animal, a text"""),
+profile_living=_v("""office|cargo|Rules, judges, governs, or is paid by the crown or a town. Also whoever accuses for it
+arms|armas|Soldier, captain, guard
+church|Iglesia|Lives from the Church
+learning|letras|Writer, poet, doctor, notary, advocate for a client, scholar
+trade|comercio|Buys and sells, keeps a shop or an inn, smuggles, lends
+carrying|transporte|Boat, mules, carts, messages
+craft|oficio manual|Makes or repairs things
+land|campo|Field or herd
+service|servicio|Serves in a house or for a master. Also a foreman
+show|espectáculo|Dances, sings, tells fortunes
+property|rentas|Rents, an estate, inherited money
+begging|limosna|Begs
+taking|robo|Robbery, theft, piracy
+slave_work|trabajo en esclavitud|Enslaved, and the text shows no other work
+kept|en casa de los suyos|The text shows them living in the house of family or husband. To be named as a wife or mother is not enough
+mixed|varias cosas|A group that lives from different things, none above the others
+not_stated|no se dice|A person or a group, and the text does not show it
+no_living|no tiene|Not a person, as in no_rank"""),
+judgement_matter=_v("""power|poder|What the speaker is to those spoken of, in the act of saying these words
+favour|a favor o en contra|How the speaker shows those spoken of, by these words in this place
+treated|trato en la obra|How the work as a whole treats this character"""),
+judgement_power=_v("""self|de sí mismo|Speaks of themselves, or of a group to which they belong
+owner|amo|Owns them, or is their master or employer
+decides|decide|Can order, judge, punish, arrest or free them, or makes law about them
+asks_power|pide al poder|Accuses, reports, petitions or pleads about them before somebody who decides, for or against
+under|depende|Serves them, is held by them or depends on them
+beside|al lado|Lives, works, deals, loves, travels or fights beside or against them, with no power given by office
+tells|cuenta|Only tells or studies: narrator, author, scholar, collector
+not_stated|no se dice|The text does not show it"""),
+judgement_favour=_v("""good|a favor|Praises, defends, pities as wronged, denies a charge, asks for something for them, or claims the name with pride
+bad|en contra|Blames, insults, mocks, suspects, belittles, or gives a harmful trait or a ban as deserved
+mixed|las dos cosas|Both, each in its own words, and neither only a step to the other
+neither|ni lo uno ni lo otro|Names, describes or tells without praising or blaming
+cannot_tell|no se puede saber|Praise and blame are both possible, and the text does not settle it"""),
+judgement_treated=_v("""well|bien|Shown as admirable, wronged or in the right
+badly|mal|Shown as harmful, ridiculous or in the wrong
+mixed|las dos cosas|Clearly both
+neither|ni lo uno ni lo otro|Only passes by, or has a function and no judgement
+cannot_tell|no se puede saber|There are signs both ways that do not settle it"""),
+judgement_covers=_v("""whole|la obra entera|The whole work was read
+part|una parte|Only a part of the work was read, and the judgement is about that part"""),
+voice_person=_v("""is|es|The voice is this person, this body or this character
+one_of|es una de ellas|Several speak together, or a body does, and this is one of them
+through|lleva la voz|Carries the words of the voice because it is their task, such as an attorney who signs the petition
+for|habla por|The voice speaks in the name of this person, who does not speak here"""),
 voice_stands=_v("""own|voz propia|One of those whom that paper or work sets apart speaks, or their husband, wife or child. It says who speaks and puts nobody in a group: whoever answers "we are no gitanos" is an own voice too
 for_them|en su favor|Somebody else speaks for them because it is their task: an attorney, a protector
 other|voz ajena|Somebody else speaks of them

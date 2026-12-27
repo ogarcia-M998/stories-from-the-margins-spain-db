@@ -197,6 +197,41 @@ A reader names a speaker as the paper lets them ("whoever petitions for the man 
 
 A voice without a row has an empty name in the view: nobody has looked at it yet. First file: [voces-de-la-red-01](../contributions/voces-de-la-red-01/report.md).
 
+### Who the voice is
+
+A file may have `voice_people`, which joins a voice to a person, a body or a character that already has a record:
+
+`{"source": "F-…", "speaker": "Catalina", "id": "P-…", "how": "is"}`
+
+- `how`: `is`; `one_of`, if several speak together and this is one of them; `through`, whoever carries the words because it is their task, such as an attorney; `for`, the one in whose name the voice speaks.
+- «Daniel» and «Daniel Morton» are two voices and one character. What is known of the character is kept once, and both share it.
+- Leave out a voice that is nobody in particular, such as a narrator, and one that is doubtful. Say in the report why. A shared name is not enough: they must be the same person in the same document or work, or the law or the book must name its author. First file: [gente-de-las-voces-01](../contributions/gente-de-las-voces-01/report.md).
+
+### Sex, rank and living
+
+A file may have `profiles`: one for each character, or for each voice that is no character.
+
+`{"source": "F-…", "speaker": "Catalina", "sex": "female", "rank": "enslaved", "living": "slave_work", "end": {"rank": "freed", "living": "not_stated"}, "words": {"rank": "…"}}`
+
+- For a character, give `"character": "CH-…"` instead of the speaker, and leave out `sex`, which is on its record.
+- **Exactly one code from each list**, and the lists say what each means: `profile_sex`, `profile_rank`, `profile_living`. If two ranks fit, take the first in the order of the list.
+- Judge only from what the text shows. **A surname, a way of speaking or the name of a group never gives a rank or a living.** `not_stated` is a good answer. `no_rank` and `no_living` are for whoever is no person: a city, a narrator, God.
+- `end` is only for somebody who changes in the story, or who turns out to be somebody else. The first codes are then for how they first appear.
+- `words`: the exact words that show it. Without them, the value rests on our summary.
+- In a document this belongs to the voice in that document, and not to the person: the same person may be enslaved in one paper and free in another.
+
+### What a reader judges
+
+A file may have `judgements`. These are ours, and not facts of the text:
+
+`{"record": "SC-…", "matter": "favour", "reading_1": "good", "reading_2": "neither", "settled": "good", "why_en": "She is defended from a charge"}`
+
+- `power`, of a phrase: what the speaker is to those spoken of, in the act of saying it. The first code of `judgement_power` that fits.
+- `favour`, of a phrase: whether these words, in this place, favour those spoken of. **It is not judged from the word alone, nor as we would see it today.** To deny a charge is in favour. Mockery counts by what is meant.
+- `treated`, of a character: how the work as a whole treats them, by what happens and what the narrator confirms. What other characters say is not enough: that stays in the phrases. It needs `covers`: `whole`, or `part` if the work was not read whole.
+- `favour` and `treated` need two readings, the second made without seeing the first. If they differ, both are kept, with `settled` and the reason.
+- `words` goes only with a claim, an event or an argument, which may keep several phrases.
+
 ### Under which group a phrase is shown
 
 Many phrases speak of somebody and name no group: «declaramos al dicho diego moreno por onbre libre». `subject_group` stays empty, because it is for what the words name. So that the phrase can still be found, a file may have `placed`:
@@ -271,7 +306,7 @@ Five cases:
 
 ## In the database
 
-Thirteen tables: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_records`, `stance_markers`, `idea_words`, `interpretations`, `question_replies`, `voices`, `phrase_groups` and `unknowns`. A key becomes an identifier. Eight views:
+Sixteen tables: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_records`, `stance_markers`, `idea_words`, `interpretations`, `question_replies`, `voices`, `voice_people`, `profiles`, `judgements`, `phrase_groups` and `unknowns`. A key becomes an identifier. Ten views:
 
 - `v_stances`: the easiest way in. Who, inside whose saying, says yes or no to what, with the words.
 - `v_statement_voices`: the statements on which there is more than one stance.
@@ -281,6 +316,8 @@ Thirteen tables: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stanc
 - `v_tellings`: each voice that tells an event, with its words. `texts` is how many texts tell it.
 - `v_kept_twice`: every argument and every portrayal, with the number of stances that rest on the same words. To count what is said, take these or the stances, never both.
 - `v_idea_words`: the words used for each idea, and of whom.
+- `v_voices`: one row for each voice, with who it is, sex, rank and living.
+- `v_characters_shown`: one row for each character, with how the work treats them and, apart, how many phrases favour them.
 
 A character of a novel has an identifier that begins with `CH-`, and is nobody real. Keep them apart in any figure: `edition_id` is filled for works and `source_id` for documents.
 

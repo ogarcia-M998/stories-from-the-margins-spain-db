@@ -2,7 +2,7 @@
 
 *Lo escribe `tools/diagram.py` a partir de la definición de las tablas. No se edita a mano.* [In English](DIAGRAM.md).
 
-Tiene 94 tablas, 1231 campos y 289 uniones. De las tablas, 83 están publicadas en [`data/`](../data/README.md). Las otras 11 son de los archivos de trabajo: se describen aquí para que cualquiera vea cómo se hace la base, pero sus filas no se publican.
+Tiene 97 tablas, 1260 campos y 300 uniones. De las tablas, 86 están publicadas en [`data/`](../data/README.md). Las otras 11 son de los archivos de trabajo: se describen aquí para que cualquiera vea cómo se hace la base, pero sus filas no se publican.
 
 Qué significa cada campo está en el [diccionario de datos](data-dictionary.md), y por qué la base está hecha así, en [SCHEMA.md](SCHEMA.md) (los dos, en inglés). Si un campo se añadió después de la última versión, aquí ya sale dibujado y sus datos llegan con la siguiente.
 
@@ -25,7 +25,7 @@ flowchart TB
   places["<b>Lugares y recorridos</b><br/>7 tablas"]
   institutions["<b>Las instituciones: juzgados, consejos, tribunales, parroquias</b><br/>7 tablas"]
   groups["<b>Los nombres de los grupos y las razones que se dan</b><br/>7 tablas"]
-  sayings["<b>Quién dice qué, y si lo afirma</b><br/>13 tablas"]
+  sayings["<b>Quién dice qué, y si lo afirma</b><br/>16 tablas"]
   arguments["<b>Los argumentos</b><br/>4 tablas"]
   works["<b>Las obras literarias, aparte de la gente real</b><br/>6 tablas"]
   codes["<b>Códigos, traducciones y datos de la versión</b><br/>3 tablas"]
@@ -62,12 +62,12 @@ flowchart TB
   groups -->|6| sources
   groups -->|1| works
   sayings -->|3| sources
-  sayings -->|9| works
-  sayings -->|4| people
+  sayings -->|13| works
+  sayings -->|5| people
   sayings -->|4| groups
-  sayings -->|2| claims
-  sayings -->|2| arguments
-  sayings -->|2| events
+  sayings -->|3| claims
+  sayings -->|3| arguments
+  sayings -->|3| events
   arguments -->|2| sources
   arguments -->|1| people
   arguments -->|1| places
@@ -1282,7 +1282,7 @@ erDiagram
 
 ### Quién dice qué, y si lo afirma
 
-- [`saying_texts`](data-dictionary.md#saying_texts), [`sayings`](data-dictionary.md#sayings), [`saying_roles`](data-dictionary.md#saying_roles), [`statements`](data-dictionary.md#statements), [`stances`](data-dictionary.md#stances), [`stance_records`](data-dictionary.md#stance_records), [`stance_markers`](data-dictionary.md#stance_markers), [`idea_words`](data-dictionary.md#idea_words), [`interpretations`](data-dictionary.md#interpretations), [`question_replies`](data-dictionary.md#question_replies), [`voices`](data-dictionary.md#voices), [`phrase_groups`](data-dictionary.md#phrase_groups), [`unknowns`](data-dictionary.md#unknowns).
+- [`saying_texts`](data-dictionary.md#saying_texts), [`sayings`](data-dictionary.md#sayings), [`saying_roles`](data-dictionary.md#saying_roles), [`statements`](data-dictionary.md#statements), [`stances`](data-dictionary.md#stances), [`stance_records`](data-dictionary.md#stance_records), [`stance_markers`](data-dictionary.md#stance_markers), [`idea_words`](data-dictionary.md#idea_words), [`interpretations`](data-dictionary.md#interpretations), [`question_replies`](data-dictionary.md#question_replies), [`voices`](data-dictionary.md#voices), [`voice_people`](data-dictionary.md#voice_people), [`profiles`](data-dictionary.md#profiles), [`judgements`](data-dictionary.md#judgements), [`phrase_groups`](data-dictionary.md#phrase_groups), [`unknowns`](data-dictionary.md#unknowns).
 
 ```mermaid
 erDiagram
@@ -1332,6 +1332,17 @@ erDiagram
   sayings |o--o{ question_replies : "answer_id"
   sources |o--o{ voices : "source_id"
   works |o--o{ voices : "work_id"
+  voices ||--o{ voice_people : "voice_id"
+  entities |o..o{ voice_people : "who_id"
+  characters |o..o{ voice_people : "who_id"
+  characters |o..o{ profiles : "about_id"
+  voices |o..o{ profiles : "about_id"
+  stances |o..o{ judgements : "record_id"
+  portrayals |o..o{ judgements : "record_id"
+  claims |o..o{ judgements : "record_id"
+  events |o..o{ judgements : "record_id"
+  arguments |o..o{ judgements : "record_id"
+  characters |o..o{ judgements : "record_id"
   stances |o..o{ phrase_groups : "record_id"
   claims |o..o{ phrase_groups : "record_id"
   events |o..o{ phrase_groups : "record_id"
@@ -1474,6 +1485,41 @@ erDiagram
     int year
     text through_es
     text through_en
+    text why_en
+    text reader "required"
+    date read_on "required"
+    text batch "not published, required"
+  }
+  voice_people {
+    text voice_id PK, FK
+    text who_id PK, FK
+    text how "required"
+    text why_en
+    text reader "required"
+    date read_on "required"
+    text batch "not published, required"
+  }
+  profiles {
+    text id PK
+    text about_id FK "required"
+    text aspect "required"
+    text phase "required"
+    text value "required"
+    text words
+    text why_en
+    text reader "required"
+    date read_on "required"
+    text batch "not published, required"
+  }
+  judgements {
+    text id PK
+    text record_id FK "required"
+    text words
+    text matter "required"
+    text value "required"
+    text reading_1 "required"
+    text reading_2
+    text covers
     text why_en
     text reader "required"
     date read_on "required"
@@ -1927,6 +1973,9 @@ No se pueden declarar un campo con una lista de identificadores, uno que puede l
 | `saying_texts.passage_ids` | `passages` |
 | `saying_texts.work_passage_ids` | `work_passages` |
 | `saying_roles.who_id` | `entities`, `characters` |
+| `voice_people.who_id` | `entities`, `characters` |
+| `profiles.about_id` | `characters`, `voices` |
+| `judgements.record_id` | `stances`, `portrayals`, `claims`, `events`, `arguments`, `characters` |
 | `question_replies.asked_who_id` | `entities`, `characters` |
 | `statements.subject_ids` | `entities`, `characters` |
 | `statements.object_ids` | `entities`, `characters` |
@@ -1980,4 +2029,4 @@ Hay dos uniones más que van por el texto y no por un identificador. Un campo co
 - `life_stops`: la vista `v_life_stops`, guardada.
 - `life_route_steps`: la vista `v_life_route_steps`, guardada.
 
-Las 59 vistas no tienen datos propios y no se dibujan. Están en el [diccionario de datos](data-dictionary.md#views).
+Las 61 vistas no tienen datos propios y no se dibujan. Están en el [diccionario de datos](data-dictionary.md#views).

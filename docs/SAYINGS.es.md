@@ -199,6 +199,41 @@ Quien lee nombra a quien habla como el papel le deja («whoever petitions for th
 
 Una voz sin fila sale sin nombre en la vista: nadie la ha mirado todavía. Primer archivo: [voces-de-la-red-01](../contributions/voces-de-la-red-01/report.md).
 
+### Quién es la voz
+
+Un archivo puede llevar `voice_people`, que une una voz con la persona, el cuerpo o el personaje que ya tiene ficha:
+
+`{"source": "F-…", "speaker": "Catalina", "id": "P-…", "how": "is"}`
+
+- `how`: `is`, la voz es esa persona; `one_of`, si hablan varias a la vez y es una de ellas; `through`, quien lleva las palabras porque es su tarea, como un procurador; `for`, la persona en cuyo nombre habla la voz.
+- «Daniel» y «Daniel Morton» son dos voces y un solo personaje. Lo que se sabe del personaje se guarda una vez, y las dos lo comparten.
+- Se deja fuera la voz que no es nadie en particular, como un narrador, y la que es dudosa. El informe dice por qué. No basta con el mismo nombre: tiene que ser la misma persona en el mismo documento o la misma obra, o la ley o el libro tiene que nombrar a su autor. Primer archivo: [gente-de-las-voces-01](../contributions/gente-de-las-voces-01/report.md).
+
+### Sexo, condición y de qué vive
+
+Un archivo puede llevar `profiles`: uno por cada personaje, o por cada voz que no es un personaje.
+
+`{"source": "F-…", "speaker": "Catalina", "sex": "female", "rank": "enslaved", "living": "slave_work", "end": {"rank": "freed", "living": "not_stated"}, "words": {"rank": "…"}}`
+
+- Para un personaje se pone `"character": "CH-…"` en lugar de quien habla, y no se pone `sex`, que está en su ficha.
+- **Un código, y solo uno, de cada lista.** Las listas dicen qué significa cada uno: `profile_sex`, `profile_rank`, `profile_living`. Si caben dos condiciones, se toma la primera en el orden de la lista.
+- Se juzga solo por lo que el texto muestra. **Un apellido, una manera de hablar o el nombre de un grupo nunca dan una condición ni un modo de vida.** `not_stated` es una buena respuesta. `no_rank` y `no_living` son para quien no es una persona: una ciudad, un narrador, Dios.
+- `end` es solo para quien cambia en la historia o resulta ser otra persona. Los primeros códigos dicen entonces cómo aparece.
+- `words`: las palabras exactas que lo muestran. Sin ellas, el valor se apoya en nuestro resumen.
+- En un documento, esto es de la voz en ese documento y no de la persona: la misma persona puede estar en esclavitud en un papel y ser libre en otro.
+
+### Lo que juzga quien lee
+
+Un archivo puede llevar `judgements`. Son juicios nuestros, y no hechos del texto:
+
+`{"record": "SC-…", "matter": "favour", "reading_1": "good", "reading_2": "neither", "settled": "good", "why_en": "She is defended from a charge"}`
+
+- `power`, de una frase: qué es quien habla para aquellos de quienes habla, al decir esas palabras. Se toma el primer código de `judgement_power` que valga.
+- `favour`, de una frase: si esas palabras, en ese lugar, hablan a favor de ellos. **No se juzga solo por la palabra, ni como lo veríamos hoy.** Negar una acusación es hablar a favor. La burla cuenta por lo que quiere decir.
+- `treated`, de un personaje: cómo lo trata la obra en su conjunto, por lo que pasa y por lo que confirma quien narra. No basta con lo que dicen otros personajes: eso se queda en las frases. Necesita `covers`: `whole`, o `part` si la obra no se leyó entera.
+- `favour` y `treated` necesitan dos lecturas, la segunda hecha sin ver la primera. Si no coinciden, se guardan las dos, con `settled` y la razón.
+- `words` va solo con una afirmación, un hecho o un argumento, que pueden guardar varias frases.
+
 ### Bajo qué grupo se enseña una frase
 
 Muchas frases hablan de alguien y no nombran ningún grupo: «declaramos al dicho diego moreno por onbre libre». `subject_group` se queda vacío, porque es para lo que nombran las palabras. Para que la frase se pueda encontrar, un archivo puede llevar `placed`:
@@ -273,7 +308,7 @@ Cinco casos:
 
 ## En la base
 
-Trece tablas: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_records`, `stance_markers`, `idea_words`, `interpretations`, `question_replies`, `voices`, `phrase_groups` y `unknowns`. Una clave pasa a ser un identificador. Ocho vistas:
+Dieciséis tablas: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_records`, `stance_markers`, `idea_words`, `interpretations`, `question_replies`, `voices`, `voice_people`, `profiles`, `judgements`, `phrase_groups` y `unknowns`. Una clave pasa a ser un identificador. Diez vistas:
 
 - `v_stances`: la entrada más fácil. Quién, dentro del dicho de quién, dice sí o no a qué, con las palabras.
 - `v_statement_voices`: las declaraciones sobre las que hay más de una postura.
@@ -283,6 +318,8 @@ Trece tablas: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`
 - `v_tellings`: cada voz que cuenta un hecho, con sus palabras. `texts` dice cuántos textos lo cuentan.
 - `v_kept_twice`: todos los argumentos y todos los retratos, con el número de posturas que se apoyan en las mismas palabras. Para contar lo que se dice se usan estos o las posturas, nunca los dos.
 - `v_idea_words`: las palabras que se usan para cada idea, y de quién.
+- `v_voices`: una fila por voz, con quién es, su sexo, su condición y de qué vive.
+- `v_characters_shown`: una fila por personaje, con cómo lo trata la obra y, aparte, cuántas frases hablan a su favor.
 
 El personaje de una novela tiene un identificador que empieza por `CH-`, y no es nadie real. Hay que separarlos en cualquier cifra: `edition_id` está lleno en las obras y `source_id` en los documentos.
 
