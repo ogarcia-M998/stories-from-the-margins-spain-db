@@ -199,7 +199,7 @@ El sexo de los personajes ya estaba en su ficha, y los lectores lo veían en el 
 
 ## Lo que dicen los libros
 
-Lo buscó el hilo de literatura en los libros, y leyó las líneas en la imagen el 27 de diciembre de 2026. Este valor sustituye al de los dos lectores. Estas palabras entran como pasajes con la PR 379 y aún no están en la versión publicada, así que en el archivo de datos no van y el valor figura como sacado de la ficha.
+Lo buscó el hilo de literatura en los libros, y leyó las líneas en la imagen el 27 de diciembre de 2026. Este valor sustituye al de los dos lectores. Estas palabras entran como pasajes con la PR 379 y aún no están en la versión publicada, así que en el archivo de datos no van y el valor figura como sacado de la ficha. En Preciosa y Luisa, las palabras son del rango final.
 
 | Personaje | Antes | Ahora | Palabras | Dónde |
 | --- | --- | --- | --- | --- |
@@ -299,6 +299,8 @@ One line for each item, nothing else in the file:
 `F01 power=… favour=… | doubt: …`
 Leave out rank2 and living2 when `phase=all_through`. Leave out the doubt when there is none.
 ````
+
+La aclaración de `begging` se añadió después de la lectura, por el caso de doña Paca.
 
 ## Los personajes
 
