@@ -2,7 +2,7 @@
 
 *Lo escribe `tools/diagram.py` a partir de la definición de las tablas. No se edita a mano.* [In English](DIAGRAM.md).
 
-Tiene 82 tablas, 1068 campos y 241 uniones. De las tablas, 71 están publicadas en [`data/`](../data/README.md). Las otras 11 son de los archivos de trabajo: se describen aquí para que cualquiera vea cómo se hace la base, pero sus filas no se publican.
+Tiene 84 tablas, 1111 campos y 250 uniones. De las tablas, 73 están publicadas en [`data/`](../data/README.md). Las otras 11 son de los archivos de trabajo: se describen aquí para que cualquiera vea cómo se hace la base, pero sus filas no se publican.
 
 Qué significa cada campo está en el [diccionario de datos](data-dictionary.md), y por qué la base está hecha así, en [SCHEMA.md](SCHEMA.md) (los dos, en inglés). Si un campo se añadió después de la última versión, aquí ya sale dibujado y sus datos llegan con la siguiente.
 
@@ -22,7 +22,7 @@ flowchart TB
   claims["<b>Lo que dice una fuente: las afirmaciones</b><br/>13 tablas"]
   people["<b>Personas, colectivos y vidas unidas</b><br/>8 tablas"]
   events["<b>Los hechos y lo que hicieron</b><br/>4 tablas"]
-  places["<b>Lugares y recorridos</b><br/>5 tablas"]
+  places["<b>Lugares y recorridos</b><br/>7 tablas"]
   groups["<b>Los nombres de los grupos y las razones que se dan</b><br/>7 tablas"]
   sayings["<b>Quién dice qué, y si lo afirma</b><br/>10 tablas"]
   arguments["<b>Los argumentos</b><br/>4 tablas"]
@@ -46,10 +46,10 @@ flowchart TB
   events -->|2| places
   events -->|1| sources
   events -->|2| groups
-  places -->|7| people
-  places -->|2| events
+  places -->|4| sources
+  places -->|8| people
+  places -->|3| events
   places -->|6| claims
-  places -->|2| sources
   groups -->|7| claims
   groups -->|7| events
   groups -->|5| arguments
@@ -123,6 +123,8 @@ erDiagram
     text url
     text pares_id
     json variants
+    date date_from
+    date date_to
     text reuse "required"
     text credit
     text found_by FK
@@ -307,8 +309,11 @@ erDiagram
     text date_end
     date date_end_to
     text date_said
+    date said_from
+    date said_to
     text date_as_written
     text calendar
+    text date_basis
     int sequence
     text presence
     text journey
@@ -741,10 +746,19 @@ erDiagram
 
 ### Lugares y recorridos
 
-- [`places`](data-dictionary.md#places), `stops`, `route_steps`, `life_stops`, `life_route_steps`.
+- [`places`](data-dictionary.md#places), [`place_names`](data-dictionary.md#place_names), [`place_relations`](data-dictionary.md#place_relations), `stops`, `route_steps`, `life_stops`, `life_route_steps`.
 
 ```mermaid
 erDiagram
+  places |o--o{ place_names : "place_id"
+  sources ||--o{ place_names : "source_id"
+  batches ||--o{ place_names : "batch"
+  places |o--o{ place_relations : "place_id"
+  places |o--o{ place_relations : "other_place_id"
+  collectives |o--o{ place_relations : "collective_id"
+  events |o--o{ place_relations : "event_id"
+  sources ||--o{ place_relations : "source_id"
+  batches ||--o{ place_relations : "batch"
   entities |o..o{ stops : "who_id"
   places |o..o{ stops : "place_id"
   events |o..o{ stops : "event_id"
@@ -780,6 +794,48 @@ erDiagram
     number radius_km
     bool checked
     text note "not published"
+  }
+  place_names {
+    text id PK
+    text place_id FK
+    text place_text "required"
+    text name "required"
+    text language
+    text kind "required"
+    text date_text
+    date date_from
+    date date_to
+    text date_kind
+    text date_end
+    date date_end_to
+    text source_id FK "required"
+    text page
+    text words
+    text note
+    text batch FK "not published, required"
+  }
+  place_relations {
+    text id PK
+    text place_id FK
+    text place_text "required"
+    text relation "required"
+    text other_place_id FK
+    text other_text
+    text collective_id FK
+    text date_text
+    date date_from
+    date date_to
+    text date_kind
+    text date_end
+    date date_end_to
+    text event_id FK
+    text source_id FK "required"
+    text page
+    text words
+    text our_words
+    int sure "required"
+    text note
+    text batch FK "not published, required"
   }
   stops {
     text who_id FK
@@ -1727,4 +1783,4 @@ Hay dos uniones más que van por el texto y no por un identificador. Un campo co
 - `life_stops`: la vista `v_life_stops`, guardada.
 - `life_route_steps`: la vista `v_life_route_steps`, guardada.
 
-Las 50 vistas no tienen datos propios y no se dibujan. Están en el [diccionario de datos](data-dictionary.md#views).
+Las 53 vistas no tienen datos propios y no se dibujan. Están en el [diccionario de datos](data-dictionary.md#views).

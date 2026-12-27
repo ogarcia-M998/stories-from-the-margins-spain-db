@@ -34,7 +34,8 @@ def limits(e,a,P,X,F,J,L,w,born):
             if g=='LEG.ENSLAVED' and yr(t) and yr(t)>LM.SLAVERY_IN_SPAIN:
                 z=geo(h.get('place') or (X.get(h.get('said_in')) or {}).get('place'))
                 if not z or z.get('country')=='España': a(w(h),f'enslaved in {yr(t)}: slavery had ended in Spain (not yet in Cuba or Puerto Rico)')
-        if h.get('speaker') in LM.SPEAKER_YEARS: out(h.get('date_said') or t,LM.SPEAKER_YEARS[h['speaker']],w(h),'speaker '+h['speaker'])
+        z_=geo(h.get('place') or (X.get(h.get('said_in')) or {}).get('place')) or {}
+        if h.get('speaker') in LM.SPEAKER_YEARS and z_.get('country','España') in LM.INQUISITION_COUNTRIES: out(h.get('date_said') or t,LM.SPEAKER_YEARS[h['speaker']],w(h),'speaker '+h['speaker'])
         for x in h.get('offences') or []:
             if isinstance(x,dict):
                 if x.get('code') in LM.OFFENCE_YEARS: out(t,LM.OFFENCE_YEARS[x['code']],w(h),'the charge '+x['code'])
@@ -57,7 +58,7 @@ def limits(e,a,P,X,F,J,L,w,born):
             if 0<=age<(LM.AGE_MOTHER if q=='mother_of' else LM.AGE_FATHER) and h.get('tie_kind','birth')=='birth': a(w(h),f'a parent at about {age} years old?')
     for k,o in X.items():
         ty=(F.get(o.get('source')) or {}).get('type'); z=geo(o.get('place')) or {}
-        if o.get('speaker') in LM.SPEAKER_YEARS: out(o.get('date'),LM.SPEAKER_YEARS[o['speaker']],'events.'+k,'speaker '+o['speaker'])
+        if o.get('speaker') in LM.SPEAKER_YEARS and z.get('country','España') in LM.INQUISITION_COUNTRIES: out(o.get('date'),LM.SPEAKER_YEARS[o['speaker']],'events.'+k,'speaker '+o['speaker'])
         if re.search(r'(?i)\b(?:la|santa) inquisici[oó]n\b',str(o.get('title_es'))) and o.get('type')=='PROSECUTION': out(o.get('date'),(1232,1834),'events.'+k,'a trial by the Inquisition')
         if re.search(r'(?i)inquisici[oó]n de (?:valladolid|sevilla|c[oó]rdoba|toledo|cuenca|llerena|granada|murcia|logroño|santiago)',str(o.get('title_es'))): out(o.get('date'),LM.SPEAKER_YEARS['inquisition'],'events.'+k,'a tribunal of the Inquisition of Castile')
         if z.get('country') in LM.AMERICA: out(o.get('date'),(LM.FIRST_IN_AMERICA,None),'events.'+k,'an event in '+z['name'])
@@ -367,11 +368,12 @@ def sense(d,e,a,P,G,X,F):
         if h.get('calendar') and not h.get('date_as_written'): e(w(h),'calendar needs date_as_written: the date as the document gives it. "date" is the same day in our reckoning')
     def unconverted(o):   # in Castile and Aragon the year began on 25 March or 25 December: from January to March "1502" is our 1503
         t=str(o.get('date') or '')
-        return o.get('calendar')=='year_from_incarnation' and '01-01'<=t[5:10]<='03-24' and re.search(r'\b'+t[:4]+r'\b',str(o.get('date_as_written') or ''))
+        if o.get('calendar') in('spanish_era','islamic','hebrew','republican'): return bool(t[:4].isdigit() and re.search(r'\b'+t[:4]+r'\b',str(o.get('date_as_written') or '')))   # those years are never ours
+        return o.get('calendar') in('year_from_incarnation','year_from_easter') and '01-01'<=t[5:10]<=('03-24' if o['calendar']=='year_from_incarnation' else '03-21') and re.search(r'\b'+t[:4]+r'\b',str(o.get('date_as_written') or ''))
     for h in J:
-        if unconverted(h): e(w(h),f'date {h["date"]} is the year of the document: counted from 25 March, that day falls in {int(h["date"][:4])+1} of ours')
+        if unconverted(h): e(w(h),f'date {h["date"]} is the year of the document, which counts otherwise ({h["calendar"]}): give the same day in our reckoning')
     for k,o in X.items():
-        if unconverted(o): e('events.'+k,f'date {o["date"]} is the year of the document: counted from 25 March, that day falls in {int(o["date"][:4])+1} of ours')
+        if unconverted(o): e('events.'+k,f'date {o["date"]} is the year of the document, which counts otherwise ({o["calendar"]}): give the same day in our reckoning')
         if o.get('calendar') and not o.get('date_as_written'): e('events.'+k,'calendar needs date_as_written: the date as the document gives it. "date" is the same day in our reckoning')
         x=rng(o['date'])[0] if o.get('date') else None
         if x and x<'1100': a('events.'+k,f'date {o["date"]}: a year of another era? date is always in our reckoning')

@@ -2,7 +2,7 @@
 
 *Written by `tools/diagram.py` from the definition of the tables. Do not edit by hand.* [En español](DIAGRAM.es.md).
 
-It has 82 tables, 1068 fields and 241 joins. 71 of the tables are published in [`data/`](../data/README.md). The other 11 belong to the working files: they are described here so that anybody can see how the database is made, but their rows are not published.
+It has 84 tables, 1111 fields and 250 joins. 73 of the tables are published in [`data/`](../data/README.md). The other 11 belong to the working files: they are described here so that anybody can see how the database is made, but their rows are not published.
 
 What each field means is in the [data dictionary](data-dictionary.md), and why the database is built this way in [SCHEMA.md](SCHEMA.md). If a field was added after the last release, it is drawn here already and its data come with the next one.
 
@@ -22,7 +22,7 @@ flowchart TB
   claims["<b>What a source says: the claims</b><br/>13 tables"]
   people["<b>People, collectives and joined lives</b><br/>8 tables"]
   events["<b>Events and what they did</b><br/>4 tables"]
-  places["<b>Places and routes</b><br/>5 tables"]
+  places["<b>Places and routes</b><br/>7 tables"]
   groups["<b>Names of groups, and the reasons given for them</b><br/>7 tables"]
   sayings["<b>Who says what, and whether they affirm it</b><br/>10 tables"]
   arguments["<b>Arguments</b><br/>4 tables"]
@@ -46,10 +46,10 @@ flowchart TB
   events -->|2| places
   events -->|1| sources
   events -->|2| groups
-  places -->|7| people
-  places -->|2| events
+  places -->|4| sources
+  places -->|8| people
+  places -->|3| events
   places -->|6| claims
-  places -->|2| sources
   groups -->|7| claims
   groups -->|7| events
   groups -->|5| arguments
@@ -123,6 +123,8 @@ erDiagram
     text url
     text pares_id
     json variants
+    date date_from
+    date date_to
     text reuse "required"
     text credit
     text found_by FK
@@ -307,8 +309,11 @@ erDiagram
     text date_end
     date date_end_to
     text date_said
+    date said_from
+    date said_to
     text date_as_written
     text calendar
+    text date_basis
     int sequence
     text presence
     text journey
@@ -741,10 +746,19 @@ erDiagram
 
 ### Places and routes
 
-- [`places`](data-dictionary.md#places), `stops`, `route_steps`, `life_stops`, `life_route_steps`.
+- [`places`](data-dictionary.md#places), [`place_names`](data-dictionary.md#place_names), [`place_relations`](data-dictionary.md#place_relations), `stops`, `route_steps`, `life_stops`, `life_route_steps`.
 
 ```mermaid
 erDiagram
+  places |o--o{ place_names : "place_id"
+  sources ||--o{ place_names : "source_id"
+  batches ||--o{ place_names : "batch"
+  places |o--o{ place_relations : "place_id"
+  places |o--o{ place_relations : "other_place_id"
+  collectives |o--o{ place_relations : "collective_id"
+  events |o--o{ place_relations : "event_id"
+  sources ||--o{ place_relations : "source_id"
+  batches ||--o{ place_relations : "batch"
   entities |o..o{ stops : "who_id"
   places |o..o{ stops : "place_id"
   events |o..o{ stops : "event_id"
@@ -780,6 +794,48 @@ erDiagram
     number radius_km
     bool checked
     text note "not published"
+  }
+  place_names {
+    text id PK
+    text place_id FK
+    text place_text "required"
+    text name "required"
+    text language
+    text kind "required"
+    text date_text
+    date date_from
+    date date_to
+    text date_kind
+    text date_end
+    date date_end_to
+    text source_id FK "required"
+    text page
+    text words
+    text note
+    text batch FK "not published, required"
+  }
+  place_relations {
+    text id PK
+    text place_id FK
+    text place_text "required"
+    text relation "required"
+    text other_place_id FK
+    text other_text
+    text collective_id FK
+    text date_text
+    date date_from
+    date date_to
+    text date_kind
+    text date_end
+    date date_end_to
+    text event_id FK
+    text source_id FK "required"
+    text page
+    text words
+    text our_words
+    int sure "required"
+    text note
+    text batch FK "not published, required"
   }
   stops {
     text who_id FK
@@ -1727,4 +1783,4 @@ Two more joins go by text and not by identifier. A field whose values are codes 
 - `life_stops`: the view `v_life_stops`, saved.
 - `life_route_steps`: the view `v_life_route_steps`, saved.
 
-The 50 views hold no data of their own and are not drawn. They are in the [data dictionary](data-dictionary.md#views).
+The 53 views hold no data of their own and are not drawn. They are in the [data dictionary](data-dictionary.md#views).

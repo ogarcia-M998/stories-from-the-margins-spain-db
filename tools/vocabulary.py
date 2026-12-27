@@ -388,7 +388,53 @@ unknown|sin saber|A range whose meaning nobody recorded"""),
 calendar=_v("""julian|juliano|Old calendar in a place or at a date where the new one was already used elsewhere
 year_from_christmas|año de la Natividad|The year begins on 25 December
 year_from_incarnation|año de la Encarnación|The year begins on 25 March
+year_from_easter|año desde Pascua|The year begins at Easter, as in most of France until the 1560s
+gregorian|gregoriano|The new calendar, said where it is not to be expected: "new style"
+spanish_era|era hispánica|Counted from 38 BC: the year of the document is ours plus 38
+islamic|calendario islámico|Years of the Hegira
+hebrew|calendario hebreo|Years from the Creation
+republican|calendario republicano francés|France, 1793 to 1805
 other|otro|See date_as_written"""),
+date_basis=_v("""stated|la dice el documento|The document gives the date of the fact
+from_the_paper|es la del documento|The document tells the fact without a date, and we took the date of the document
+from_an_age|sale de una edad|Worked out from an age or a number of years
+from_other_facts|sale de otros hechos|Placed before or after something else that has a date
+from_a_study|la da un estudio|A modern study gives it, and we have not seen on what grounds"""),
+time_of=_v("""historical|del hecho|When the thing happened or was so
+documentary|del documento|When it was said or written down
+research|de la investigación|When we read it or corrected it"""),
+time_what=_v("""happened|ocurrió|An event
+was_so|era así|Something said of a person, a collective or an event
+born|nació|Birth or baptism
+died|murió|Death or burial
+name_used|se usaba el nombre|The name of a place
+held|estuvo en vigor|A tie of a place with a territory, a power, a court or a bishopric
+said|se dijo|
+written|se escribió|A document, or a text inside it
+printed|se imprimió|The edition of a work
+read|se leyó|We, a document
+corrected|se corrigió|We, an error of ours"""),
+time_precision=_v("""day|día|
+month|mes|
+year|año|
+range|entre dos fechas|
+open|solo un límite|Before a date, or from a date on
+none|sin fecha|"""),
+place_name_kind=_v("""in_a_document|como la escribe un documento|
+official|nombre oficial|The one that the authority used at that date
+local|como la llaman allí|In the language of the place
+other_language|en otra lengua|
+former|nombre antiguo|No longer in use"""),
+place_relation=_v("""part_of|es parte de|Lies inside a larger territory: a village in a county, a county in a kingdom
+ruled_by|bajo el dominio de|The crown, state or lord that ruled there
+court_district_of|distrito de|The court whose district it was in
+diocese_of|diócesis de|The bishopric it belonged to
+continues|continúa a|The same community, on another site or under another name
+split_from|se separó de|
+same_as|quizá el mismo que|Two entries of ours that may be one place"""),
+holds_at=_v("""yes|sí|The date of the fact falls whole inside the time of the relation
+since|desde entonces|It began before the fact, and nothing here says when it ended
+perhaps|quizá|They overlap only in part, or one of the two has no sure limits"""),
 starter=_v("""self|la propia persona|
 kin|parientes|
 neighbour|vecinos|
@@ -562,7 +608,10 @@ SIC|Sicilia|
 SAR|Cerdeña|
 NAV|Navarra|
 POR|Portugal|
-PESO|Indias (pesos)|"""),
+PESO|Indias (pesos)|
+TOURNOIS|Francia, tornesa|France, livres tournois: 1 livre = 20 sous = 240 deniers
+PARISIS|Francia, parisina|France, livres parisis: 1 livre = 20 sous = 240 deniers
+FRANC|Francia, francos|France since 1795: 1 franc = 100 centimes"""),
 per=_v("""day|día|
 week|semana|
 month|mes|
@@ -1177,7 +1226,15 @@ province|provincia|
 sea|mar|
 building|edificio|
 mountain|monte|
-river|río|"""))
+river|río|
+county|condado|
+duchy|ducado|
+lordship|señorío|
+parish|parroquia|
+department|departamento|
+diocese|diócesis|
+empire|imperio|
+colony|colonia|"""))
 MONEY_OUT={'tax','fine','seizure','loss','expense','costs'}; MONEY_NEEDS_DIRECTION={'rent','annuity','annuity_capital','loan','price','settlement'}; MONEY_NO_DIRECTION={'other','trade','price_of_person','freedom_price'}
 WAY_OF_LIFE={'vagrancy','sodomy','bigamy','concubinage','adultery','procuring','prostitution','cross_dressing','sorcery','witchcraft','false_sanctity','judaizing','secret_islam','protestantism','propositions','blasphemy','heresy_other'}   # charges for what people believed, were or how they lived, not for harm to somebody
 SEXUAL={'sexual_force','sexual_attempt','sexual_deceit','sexual_other','forced_prostitution'}
@@ -1349,5 +1406,5 @@ for k,(en,es,d) in list(_M.items()): _M.setdefault('denied_'+k,('somebody denies
 ONLY_SUMMARY={'reality':{'versions_differ'},'sex':{'disputed'}}   # codes the builder writes and nobody enters
 RENAMED={'level':{'core':'main','borderline':'connected','context':'background'}}
 # value of one unit in the smallest unit of its system. Ratios without a sourced check are marked in schema/SCHEMA.md
-UNITS={'CAS':('maravedi',{'maravedi':1,'real':34,'ducado':375}),'CAS.PLATA':('maravedi',{'maravedi':1,'real':34}),'CAS.VELLON':('maravedi',{'maravedi':1,'real':34}),
+UNITS={'TOURNOIS':('denier',{'denier':1,'sou':12,'livre':240}),'PARISIS':('denier',{'denier':1,'sou':12,'livre':240}),'FRANC':('centime',{'centime':1,'franc':100}),'CAS':('maravedi',{'maravedi':1,'real':34,'ducado':375}),'CAS.PLATA':('maravedi',{'maravedi':1,'real':34}),'CAS.VELLON':('maravedi',{'maravedi':1,'real':34}),
  **{s:('dinero',{'dinero':1,'sueldo':12,'libra':240}) for s in('MALL','BCN','VAL','JAQ','SAR')},'PESO':('tomin',{'tomin':1,'peso':8})}

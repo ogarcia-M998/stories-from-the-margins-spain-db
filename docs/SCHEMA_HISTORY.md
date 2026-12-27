@@ -74,11 +74,14 @@ So that nobody has to think them through again from the start. Any of them can b
 - **To split `claims` into assertion, attribution, context, evidence and assessment** (27 December 2026). A claim is one source saying one thing once, so the five parts would have one row each for every claim, and every question would have to join them again. What can repeat is already apart: words in `passage_links`, money, measures, charges, endings, punishments and harms in their own tables, second readings in `passage_checks`. Where the same thing is said by several voices, `statements` and `stances` do make the split.
 - **A table of its own for institutions, families and norms.** The first two are `collectives`, with a type, and a norm is an event of type `RULE`. A new table would give the same body two identifiers. What is missing is not a table but data: which office judged, and which stood above it.
 - **To turn `vocabulary` into four tables with their own versions.** Each list already has its name, each code its labels and definition, and each release says which codes are new. The word of the document is kept apart from our code in `term`, so a word of Mallorca and one of Navarre are never made equal by a table of equivalences.
-- **A single table for all dates.** The fields mean the same everywhere: `date_from` and `date_to` for the limits, `date_kind` for how to read them, and in a claim `date_said` for when it was said. `verify_release.py` refuses a release where a range ends before it begins.
+- **A single table for all dates.** A date belongs to the row that it dates, and apart from it nobody would know what it means. The fields mean the same everywhere: `date_from` and `date_to` for the limits, `date_kind` for how to read them, and in a claim `date_said` for when it was said. Whoever wants them together has the view `v_times`. `verify_release.py` refuses a release where a range ends before it begins.
 
 **Made after the same review**: the published SQLite file declares its keys and its joins, as the working one always did, so any program that opens it can see how the tables connect; and `place_wordings`, the names that the papers give to each place, is published. Both come with the next release.
 
-Waiting for a document that asks for it: **who ruled a place, and from when to when**. Perpignan before and after 1659 is the case at hand.
+- **Old borders as lines on a map.** Nobody has given us a set for these centuries that can be published, and a line drawn by guessing would look like a fact. Who ruled each place, with its document, is in `place_relations`.
+- **A layer of projects or countries above the tables.** An invented case from France was entered as a test, and nothing asked for it: the place says the country, and the batch says the study.
+
+**Made on 27 December 2026, for the next release: places and dates that serve for any country.** Two tables, `place_names` and `place_relations`; the views `v_place_history`, `v_place_at` and `v_times`; `date_basis`, and the limits of the date of each source and of the day when something was said; codes for the money, the territories and the calendars of France. The columns start empty where nobody has read the answer. No table or column changed its name.
 
 ## How a change is made from now on
 

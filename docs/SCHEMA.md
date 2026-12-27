@@ -144,17 +144,41 @@ Every table and every join is drawn in the diagram. These have not been named ye
 
 `claims.voice` is worked out when the public copy is made: whether the word is of the period, of the period but told by a modern study, of a modern scholar, ours, or not recorded.
 
+## Places through time
+
+`places` holds each place once, with its name, province, region and country **of today**. What it was called, what it was part of and who ruled it changed, so each of those is a row of its own, with its dates and its document:
+
+- **`place_names`**: a name that the place had, in which language, and whether it is the one of a document, of the authority, of the people there or an old one.
+- **`place_relations`**: what the place was `part_of`, by whom it was `ruled_by`, which court or bishopric it belonged to (`court_district_of`, `diocese_of`), which earlier place it `continues`, from which it `split_from`. The other end is a place, or a collective such as a court or a lord. If an event brought it about, a treaty or a sale, the row names it.
+
+**A date says no more than the document.** `1512` means that it was so in 1512. `1659-11-07..` means from that day on. The years in between two documents stay empty, and nobody fills them.
+
+The view `v_place_history` lists all that is recorded of a place. The view `v_place_at` takes each dated place in somebody's life, or in an event, and says who ruled it **at that date**. A town takes what is recorded of the county that it was part of, so a treaty about a county is entered once, on the county. `holds` says how far it can be trusted: `yes`, `since` (it began before, and nothing here says when it ended) or `perhaps`.
+
+There are no old borders drawn on a map. We have no source for their lines that can be published, and a line drawn by guessing would look like a fact.
+
+## One shape for every date
+
+The database keeps three times that must not be mixed: when something happened (`historical`), when it was said or written down (`documentary`), and when we read or corrected it (`research`). Each stays in the table where it belongs. The view `v_times` puts them all in one shape, one row for each date: what it dates, its two limits, how exact it is (`precision`), how the range is to be read (`date_kind`), and the calendar and the words of the document.
+
+`date_basis` says how the date of a claim is known: the document states it, we took the date of the paper, we worked it out from an age, we placed it before or after something else, or a study gives it. It is empty where whoever entered it did not say.
+
+`date_from` and `date_to` are always in our reckoning. `calendar` has codes for the ways of counting that the papers use, those of France included: the year from Easter, and the republican calendar.
+
 ## What is general and what belongs to Spain
 
-The database is about Spain and its empire. Most of its structure is not:
+The database is about Spain and its empire. Its structure is not tied to them: a case from France enters by the same tables and the same steps, and a test of the program (`a_case_from_france_enters_like_any_other`) enters one, invented, every time that something changes. There is no project or country above the rest, and none is needed: a case has places, and a place has a country.
 
 | Part | Would it serve for another country? |
 |---|---|
 | Sources, passages, claims and their details, people and joined lives, events, places and routes, sayings, arguments, literary works | Yes, as it is |
 | Names of groups, their grounds and consequences, and the impact of events | Yes. They describe how somebody is set apart, wherever it happens. The list in `groups` is the one of these papers |
-| Codes of money (`CAS`, `MALL`, `BCN`…), and predicates such as `vecino_of` | No. They name institutions of these kingdoms. Others would be added beside them |
+| Codes of money | One for each kingdom. Those of France are there (`TOURNOIS`, `PARISIS`, `FRANC`). Another country adds its own beside them |
+| Predicates such as `vecino_of` | It names an institution of these kingdoms. Elsewhere `resides_in` and `status` serve |
+| Checks that know a date, such as the years of the Inquisition or the end of slavery | They look at the country of the place, and are silent about others |
+| `claim_trades`, and the program that compares a claim with its words | They know words in Spanish, Catalan and Latin. In another language they judge nothing, so nothing false comes out, and a reader has to look |
 | `sources.pares_id`, and the rules of `names.loose_key` for old spellings | No. They serve the Spanish archives and the languages of these papers |
-| `places.province`, `region` and `country` | They are those of today, for any country. None says who ruled there at the time |
+| `places.province`, `region` and `country` | They are those of today, for any country. Who ruled there at the time is in `place_relations` |
 
 ## Identifiers
 
@@ -174,6 +198,8 @@ The amount is kept as the source counts it. The builder also works out a figure 
 | Castile, silver and vellón (`CAS.PLATA`, `CAS.VELLON`) | 1 real = 34 maravedís; ducado not converted | the ratio of the real, yes |
 | Mallorca, Barcelona, Valencia, Aragon, Sardinia (`MALL`, `BCN`, `VAL`, `JAQ`, `SAR`) | 1 libra = 20 sueldos = 240 dineros | **no** |
 | Indies (`PESO`) | 1 peso = 8 tomines | **no** |
+| France, of Tours and of Paris (`TOURNOIS`, `PARISIS`) | 1 livre = 20 sous = 240 deniers. The two are not added together | **no** |
+| France since 1795 (`FRANC`) | 1 franc = 100 centimes | **no** |
 | Naples, Sicily, Navarre, Portugal (`NAP`, `SIC`, `NAV`, `POR`) | none: the amount stays as written | not applicable |
 
 Castilian sums in reales or ducados before 1497 are not converted. Sums in reales from 1620 on are marked uncertain.

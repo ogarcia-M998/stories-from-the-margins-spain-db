@@ -99,7 +99,7 @@ def write_json(p,o,compact=False):
 
 # --- amounts
 _NUM=r'\d+(?:\.\d+)?'; _TOK=re.compile(r'(?:('+_NUM+r')(\.\.)?('+_NUM+r')?([~?]*)|(\?)) ([^\d?]+)')
-SYSTEM_UNITS={'libra','sueldo','dinero','real','maravedi','ducado','peso'}
+SYSTEM_UNITS={'libra','sueldo','dinero','real','maravedi','ducado','peso','livre','sou','denier'}
 def parse_amount(s,system,units,year=None):
     """'1444 libra 17 sueldo 6 dinero' -> (min,max,unit,uncertain). None where it cannot be computed safely. Raises ValueError if unreadable."""
     s=str(s).strip()
