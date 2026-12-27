@@ -2090,8 +2090,7 @@
    "speaker": "juan",
    "group_named": "moreno",
    "groups": [
-    "ORI.NEGRO",
-    "REL.MUSLIM"
+    "ORI.NEGRO"
    ],
    "note_es": "Defiende a los suyos con el mismo insulto echado sobre los musulmanes.",
    "attributes": [
@@ -2111,6 +2110,34 @@
      "use": "defines",
      "sure": 3,
      "note_es": "El color va en el nombre."
+    }
+   ]
+  },
+  {
+   "key": "negro-p04b",
+   "work": "negro",
+   "passage": "vn-01",
+   "words": "ser perro,\nque esse nombre se le dà\nà un Alarbe, à un Turco.",
+   "voice_in_work": "character",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Dice que «perro» es el nombre de los alarbes y los turcos.",
+   "gist_en": "He says that \"dog\" is the name for Arabs and Turks.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "juan",
+   "group_named": "un Alarbe",
+   "groups": [
+    "REL.MUSLIM"
+   ],
+   "note_es": "Defiende a los suyos con el mismo insulto echado sobre los musulmanes.",
+   "attributes": [
+    {
+     "words": "ser perro",
+     "stance": "affirmed",
+     "what_es": "ser perro",
+     "what_en": "being a dog",
+     "of_whom": "all"
     }
    ]
   },
@@ -2808,8 +2835,7 @@
    "speaker": "juan",
    "group_named": "Negro",
    "groups": [
-    "ORI.NEGRO",
-    "LEG.ENSLAVED"
+    "ORI.NEGRO"
    ],
    "attributes": [
     {
@@ -2837,6 +2863,26 @@
      "sure": 2,
      "note_es": "Ser esclavo no va con ser negro."
     }
+   ]
+  },
+  {
+   "key": "negro-p25b",
+   "work": "negro",
+   "passage": "vn-05d",
+   "words": "no he sido esclavo",
+   "voice_in_work": "character",
+   "about": [
+    "juan"
+   ],
+   "name_use": "denied",
+   "gist_es": "Dice que nunca fue esclavo.",
+   "gist_en": "He says that he was never a slave.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "juan",
+   "group_named": "esclavo",
+   "groups": [
+    "LEG.ENSLAVED"
    ]
   },
   {
@@ -6395,6 +6441,36 @@
    "what": "El resto del Coloquio de los perros",
    "why_es": "Solo se han leído los ff. 251r-253r y 267r-269r.",
    "seen_in": "https://archive.org/details/novelasexemplare00cerv"
+  }
+ ],
+ "corrections": [
+  {
+   "table": "portrayals",
+   "record": "negro-p04",
+   "field": "groups",
+   "before": [
+    "ORI.NEGRO",
+    "REL.MUSLIM"
+   ],
+   "after": [
+    "ORI.NEGRO"
+   ],
+   "reason_es": "Los rasgos se dan a todos los grupos de la lectura, y este no se dice de los dos. Lo encontró Discourse en maragatos-p35 el 27 de diciembre de 2026. Se separa en dos lecturas: nada se pierde, lo quitado de aquí está en negro-p04b.",
+   "on": "2026-12-27"
+  },
+  {
+   "table": "portrayals",
+   "record": "negro-p25",
+   "field": "groups",
+   "before": [
+    "ORI.NEGRO",
+    "LEG.ENSLAVED"
+   ],
+   "after": [
+    "ORI.NEGRO"
+   ],
+   "reason_es": "Los rasgos se dan a todos los grupos de la lectura, y este no se dice de los dos. Lo encontró Discourse en maragatos-p35 el 27 de diciembre de 2026. Se separa en dos lecturas: nada se pierde, lo quitado de aquí está en negro-p25b.",
+   "on": "2026-12-27"
   }
  ]
 }

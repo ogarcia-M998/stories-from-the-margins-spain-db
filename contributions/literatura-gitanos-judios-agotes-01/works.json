@@ -2235,8 +2235,7 @@
    "sure": 3,
    "found_by": 1,
    "groups": [
-    "COM.AGOTE",
-    "REL.JEW"
+    "COM.AGOTE"
    ],
    "group_named": "agotes de Navarra y del Bearne",
    "attributes": [
@@ -2248,6 +2247,23 @@
      "note_es": "Habla del trato que recibían."
     }
    ]
+  },
+  {
+   "key": "blanca-p08b",
+   "work": "blanca",
+   "passage": "blanca-202",
+   "words": "ni los judíos en la edad media han sido nunca tan ecsecrados, tan envilecidos, tan abyectos como los agotes",
+   "voice_in_work": "narrator",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Pone a los judíos entre los despreciados, pero menos que a los agotes.",
+   "gist_en": "He puts the Jews among the despised, but less so than the agotes.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "REL.JEW"
+   ],
+   "group_named": "judíos"
   },
   {
    "key": "blanca-p09",
@@ -2494,7 +2510,6 @@
    "found_by": 1,
    "speaker": "jimeno",
    "groups": [
-    "REL.JEW",
     "COM.AGOTE"
    ],
    "group_named": "agote",
@@ -2508,6 +2523,25 @@
      "note_es": "Habla con ironía y piensa en sí mismo, pero no lo dice."
     }
    ]
+  },
+  {
+   "key": "blanca-p17b",
+   "work": "blanca",
+   "passage": "blanca-224",
+   "words": "¿un judio? Menos...",
+   "voice_in_work": "character",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "En su escala, el judío está por debajo del villano y por encima del agote.",
+   "gist_en": "On his scale the Jew is below the commoner and above the agote.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "jimeno",
+   "groups": [
+    "REL.JEW"
+   ],
+   "group_named": "judio",
+   "note_es": "Habla con la reina, que no sabe quién es él."
   },
   {
    "key": "blanca-p18",
@@ -3724,6 +3758,34 @@
    "before": "El texto acaba con «Madrid, Diciembre 1904-Febrero 1905». No se ha comprobado cuándo salió la primera edición.",
    "after": "El texto acaba con «Madrid, Diciembre 1904-Febrero 1905». La primera edición salió en febrero de 1905, según la cronología del portal de Blasco Ibáñez en la Biblioteca Virtual Miguel de Cervantes (https://www.cervantesvirtual.com/portales/vicente_blasco_ibanez/autor_cronologia/), que no dice de dónde toma el dato. No se ha visto la portada de la primera edición.",
    "reason_es": "Se añade cuándo salió la primera edición, y de dónde se sabe.",
+   "on": "2026-12-27"
+  },
+  {
+   "table": "portrayals",
+   "record": "blanca-p08",
+   "field": "groups",
+   "before": [
+    "COM.AGOTE",
+    "REL.JEW"
+   ],
+   "after": [
+    "COM.AGOTE"
+   ],
+   "reason_es": "Los rasgos se dan a todos los grupos de la lectura, y este no se dice de los dos. Lo encontró Discourse en maragatos-p35 el 27 de diciembre de 2026. Se separa en dos lecturas: nada se pierde, lo quitado de aquí está en blanca-p08b.",
+   "on": "2026-12-27"
+  },
+  {
+   "table": "portrayals",
+   "record": "blanca-p17",
+   "field": "groups",
+   "before": [
+    "REL.JEW",
+    "COM.AGOTE"
+   ],
+   "after": [
+    "COM.AGOTE"
+   ],
+   "reason_es": "Los rasgos se dan a todos los grupos de la lectura, y este no se dice de los dos. Lo encontró Discourse en maragatos-p35 el 27 de diciembre de 2026. Se separa en dos lecturas: nada se pierde, lo quitado de aquí está en blanca-p17b.",
    "on": "2026-12-27"
   }
  ]
