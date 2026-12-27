@@ -1,0 +1,1851 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-62",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-62/report.md"
+ ],
+ "notes": "Claims already in the database joined to the words of twenty papers on gitanos, enslaved people in the ports, prisoners and vagrants, 1525-1856, that earlier batches had copied. No person, event or claim is new. See report.md.",
+ "sources": {
+  "oli": {
+   "id": "F-ad5f444fd2c2",
+   "shelfmark": "ARChV, GOBIERNO DE LA SALA DEL CRIMEN,CAJA 53,1",
+   "type": "case_file",
+   "date": "1827-08-02..1827-10-24",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12963506",
+   "method": "image"
+  },
+  "arr": {
+   "id": "F-96ca218ff383",
+   "shelfmark": "AHN, CONSEJOS,L.1406,Exp.169",
+   "type": "case_file",
+   "date": "1815-07-15..1816-03-02",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5249169",
+   "method": "image"
+  },
+  "gan": {
+   "id": "F-27eec159edbd",
+   "shelfmark": "AHNOB, OSUNA,CT.163,D.7",
+   "type": "letter",
+   "date": "1700-05-11",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3928237",
+   "method": "image"
+  },
+  "oct": {
+   "id": "F-f5c4437ac319",
+   "shelfmark": "ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 24,32",
+   "type": "royal_order",
+   "date": "1738-10-08..1738-11-04",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7340281",
+   "method": "image"
+  },
+  "jta": {
+   "id": "F-bf5fd8ea6e42",
+   "shelfmark": "ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 23,21",
+   "type": "royal_order",
+   "date": "1726-10-01..1726-10-26",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7340209",
+   "method": "image"
+  },
+  "ced": {
+   "id": "F-080f85c9e478",
+   "shelfmark": "ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 19,34",
+   "type": "royal_order",
+   "date": "1704-12-06..1710-08-13",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7340033",
+   "method": "image"
+  },
+  "prg": {
+   "id": "F-5747a6528a53",
+   "shelfmark": "ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 17,22",
+   "type": "royal_order",
+   "date": "1695-06-12..1695-06-22",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7339921",
+   "method": "image"
+  },
+  "cor": {
+   "id": "F-28dbaf1666a5",
+   "title": "Cortes de los antiguos reinos de León y de Castilla, IV",
+   "type": "early_print",
+   "url": "https://archive.org/details/cortesdelosantig04leonuoft",
+   "method": "image"
+  },
+  "cov": {
+   "id": "F-c9d5499848b0",
+   "title": "Cortes de los antiguos reinos de León y de Castilla, V (Madrid, 1903)",
+   "type": "book",
+   "date": "1903",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/2981943.pdf",
+   "method": "image"
+  },
+  "mal": {
+   "id": "F-d0b1935a9818",
+   "shelfmark": "Gaceta de Madrid, 1856/1358",
+   "type": "gazette",
+   "date": "1856-09-22",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1856/1358/A00003-00003.pdf",
+   "method": "image"
+  },
+  "gar": {
+   "id": "F-c40173738c2e",
+   "shelfmark": "AHN, Estado, 3082, Exp.10",
+   "type": "case_file",
+   "date": "1809-09-01..1809-10-13",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5062583",
+   "method": "image"
+  },
+  "ana": {
+   "id": "F-3c6e6fc0ccd3",
+   "shelfmark": "AGI, Arribadas, 440, N.91",
+   "type": "case_file",
+   "date": "1808-08-15..1808-08-18",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4104023",
+   "method": "image"
+  },
+  "ter": {
+   "id": "F-69559dfeff12",
+   "shelfmark": "AGI, Arribadas, 519, N.137",
+   "type": "case_file",
+   "date": "1801-09-23..1801-12-14",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3342477",
+   "method": "image"
+  },
+  "raf": {
+   "id": "F-cd7349099129",
+   "shelfmark": "AGI, Ultramar, 497, N.33",
+   "type": "case_file",
+   "date": "1830-10-16..1830-10-23",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4280593",
+   "method": "image"
+  },
+  "lin": {
+   "id": "F-64871f0767d2",
+   "shelfmark": "AGI, Ultramar, 328, N.76",
+   "type": "case_file",
+   "date": "1814-02-18..1814-02-25",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3595374",
+   "method": "image"
+  },
+  "dol": {
+   "id": "F-5712b6bdcf12",
+   "shelfmark": "AGI, Arribadas, 440, N.360",
+   "type": "case_file",
+   "date": "1809-03-14..1809-03-28",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4150989",
+   "method": "image"
+  },
+  "aso": {
+   "id": "F-f2e3cfa9068f",
+   "shelfmark": "AHN, Consejos, L.1406, Exp.60",
+   "type": "case_file",
+   "date": "1816-07-18..1816-07-27",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5182661",
+   "method": "image"
+  },
+  "vis": {
+   "id": "F-161af500a420",
+   "shelfmark": "AHN, Consejos, L.1405, Exp.158",
+   "type": "case_file",
+   "date": "1815-03-27..1815-03-29",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5166919",
+   "method": "image"
+  },
+  "val": {
+   "id": "F-f793d57cb3fc",
+   "shelfmark": "ARCHV, Gobierno de la Sala del Crimen, caja 11,1",
+   "type": "case_file",
+   "date": "1804-05-05..1804-06-18",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12958772",
+   "method": "image"
+  },
+  "ama": {
+   "id": "F-5e43aebb2287",
+   "shelfmark": "AHN, Consejos, L.1404, Exp.71",
+   "type": "case_file",
+   "date": "1814-12-02..1815-07-29",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5126336",
+   "method": "image"
+  }
+ },
+ "passages": [
+  {
+   "key": "oli_esc",
+   "source": "oli",
+   "page": "p. 5",
+   "text": "por Don Antonio Lobo Infante, Regidor decano del ilustre Ayuntamiento, y Regente de la Real jurisdicion ordinaria de la Villa de Olivenza, se dirigió al Señor Gobernador de las Salas en su oficio de 20 de junio un suplicatorio, manifestando se sigue en su juzgado causa criminal contra Juan Nogales, conocido por el Fino, Antonio Ramon Bocatorta, Antonio Joaquin Moreno, Antonio José, y José María Gitano, sobre la fuga ejecutada de la cárcel de dicha Villa la noche del 7 de noviembre último, cometiendo antes el horrendo crímen de asesinar al Alcaide Vicente Perez, la cual despues de haber practicado eficaces diligencias para su captura",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "oli_dat",
+   "source": "oli",
+   "page": "pp. 5-6",
+   "text": "se sigue en su juzgado causa criminal contra Juan Nogales, conocido por el Fino, Antonio Ramon Bocatorta, Antonio Joaquin Moreno, Antonio José, y José María Gitano, sobre la fuga ejecutada de la cárcel de dicha Villa la noche del 7 de noviembre último […] firmo la presente en Valladolid á 5 de agosto de 1827.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "arr_fug",
+   "source": "arr",
+   "page": "pp. 2-3",
+   "text": "Con fha 28. de Junio ultimo me da parte el Consejo de Guerra de Oficiales del Sesto Reg.to de Marina del Ferrol q.e el dia veinte y seis del mismo a cosa de las dos de la tarde cometio la fuga del Presidio de aquellos Arsenales el famoso Fran.co Arrontes Alias el Gitano nral de esta Villa, q.e estaba sufriendo la condena de seis años q.e le Impuso dho Consejo, por los delitos gravisimos q.e habia cometido: cuya noticia me daba porq.e combenia a la seguridad de mi vida, como a la de otros muchos de esta villa y sus cercanias, conociendo el modo de pensar de el tal Arrontes, y su conocida Inclinacion al desafuero, Robos, y demas vicios q.e le abrasaban. En efecto Señor en la noche del seis del corriente se corrio la noticia paso por esta villa, y q.e traya la Intencion mas deprabada, pero aunque hemos practicado eficaces dilig.s para prenderle no se ha podido conseguir, y si el q.e desde q.e vino esta esta tierra atemorizada […] Roa de Duero y Julio 15. de 1815. Man.l de Olabarria",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "arr_ind",
+   "source": "arr",
+   "page": "p. 4",
+   "text": "acompañando el adjunto parte original de d.n Manuel de Olavarria, residente en Roa de Duero. Este facineroso se presentó efectivamente á S.M. solicitando indulto, y en 11 de Octubre último se le dixo acuda por donde corresponde, como verá V.E. en el memorial que remito, y en el de Maria Romero que dice ser su muger, que anteriormente habia llegado á los R.s Pies con igual solicitud. Y sospechandose que ese hombre se halle en esta corte, lo digo á V.E. de R.l orden, para que noticiosa la Sala de Alcaldes se proceda á su captura, si posible fuese",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "arr_md",
+   "source": "arr",
+   "page": "p. 7",
+   "text": "El Famoso Fran.co Arrontes conocido p.r el Gitano se ha fugado del Presidio del Arsenal de Ferrol a donde fué destinado p.r seis años p.r el Consejo de Guerra de ofi.s del Sexto Regim.to de Marina del Ferrol: Sus señas son edad 32. años talla como dos varas cabello negro Barba poca poblada color cetrino, el dedo corazon de la mano izq.da corbado. En real orñ comunicada p.r el Exmo S.or Secret.o del Desp.o de Gracia y Just.a al S.or Gobern.or de la Sala con fha 29. de Fro ultimo en la q.e se inserta otra del Ministerio de Guerra, se manda se proceda a su captura si fuese posible p.r sospecharse se halle en esta Corte. Md 2. de Marzo de 1816",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "arr_dat",
+   "source": "arr",
+   "page": "pp. 2, 7",
+   "text": "Con fha 28. de Junio ultimo me da parte el Consejo de Guerra de Oficiales del Sesto Reg.to de Marina del Ferrol q.e el dia veinte y seis del mismo a cosa de las dos de la tarde cometio la fuga del Presidio de aquellos Arsenales el famoso Fran.co Arrontes Alias el Gitano nral de esta Villa, q.e estaba sufriendo la condena […] se manda se proceda a su captura si fuese posible p.r sospecharse se halle en esta Corte. Md 2. de Marzo de 1816",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "gan_car",
+   "source": "gan",
+   "page": "pp. 1-2",
+   "text": "Alas disposiciones de los fueros de este Reyno, que hê jurado obseruar se añadiô, el Real orden de su Mag.d de 25 de Henero de 1695 en que se preuiene, no se consienttan en este Reyno los Gittanos, y especialmentte, los de la familia de Maria Monttoya, Y siendo Yndispensable, en mi obligazion, dar entero Cumplimiento, à este Real despacho no puedo complazer à Vex.a en lo que se sirue mandarme, en cartta de 26 de Feb.o passado, que dexô ayer en mi S.ria Maria Monttoya quedando con la mortificaz.n de que mottiuo tan justo embaraze, el efecto de mi buen deseo, en seruir a Vex.a como lo acreditarè en las ocasiones que se ofrezieren para manifestarlo. Dios g.e a Vex.a m.s a.s como deseo y he m.r R.l de Valencia y Mayo 11 de 1700. Ex.mo Señor. B l m de V ex.a su mas verdadero servidor El M. de Villagarzia. Ex.mo s.or Duque de Gandia",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "gan_not",
+   "source": "gan",
+   "page": "p. 3",
+   "text": "Marq.s de Villagarcia. Reciuida en 15. No tiene respuesta. Al Duque mi s.r. Dize que por oponerse a los fueros y ordenes que tiene de su Mag.d no puede obedecer al D.e en lo que le pide por la Montoia",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "oct_727",
+   "source": "oct",
+   "page": "pp. 9-10",
+   "text": "por Real Provision, despachada por los de nuestro Consejo en quatro de Febrero del año passado de mil setecientos y veinte y siete, con motivo de acudir personalmente los Gitanos à solicitar Provisiones de vecindario, juntandose con este pretexto diferentes quadrillas en los caminos, se mandò, que ninguno saliesse, con ninguna causa, ni motivo, de los Lugares donde se hallassen, con licencia, ò sin ella, de las Justicias, y que por mano de estas se diesse noticia de las pretensiones que tuviessen los Gitanos, informando sobre ellas, para que sin dilacion se tomasse la providencia que conviniesse: sin privar por esto à los Gitanos de que acudiessen, por medio de Procurador, à deducir sus instancias",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "oct_717",
+   "source": "oct",
+   "page": "p. 4",
+   "text": "Bien sabeis, que por Pragmatica, publicada en catorce de Mayo del año de mil setecientos y diez y siete, por los justos motivos, que se tuvieron presentes, se mandò: Que todos los que se decian Gitanos, y Gitanas, compareciessen dentro de treinta dias ante las Justicias de los Lugares donde estuviessen, las quales hiciessen ante el Escrivano de su Concejo, sin costa, ni derechos algunos, registro de los tales Gitanos, sus mugeres, y hijos, con los nombres, señas, y edades de cada uno, sus oficios, ò modos de vivir que tuviessen",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "oct_731",
+   "source": "oct",
+   "page": "p. 10",
+   "text": "Tambien sabeis, que por otra Provision, despachada por los de el nuestro Consejo en catorce de Septiembre del año passado de mil setecientos y treinta y uno, dirigida como las antecedentes à todas las Justicias, Villas, y Lugares de estos Reynos, se les encargò, y mandò, que luego que las recibiessen, hiciessen registro de las casas de los Gitanos sin propalarlo antes à persona alguna, y executassen lo mismo todos los meses; y sin otra justificacion, que el testimonio de haver contravenido à alguno de los Capitulos de la Pragmatica, ù Ordenes posteriores, expedidas para su observancia",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "oct_dat",
+   "source": "oct",
+   "page": "p. 14",
+   "text": "Dada en Madrid à ocho dias del mes de Octubre de mil setecientos y treinta y ocho años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "oct_car",
+   "source": "oct",
+   "page": "p. 13",
+   "text": "Y porque ha mostrado la experiencia lo dificultoso, è inutil, que es practicar la pena de destierro de los Reynos con las Gitanas: mandamos, que en los casos en que se les impone esta pena, sea, y se entienda deteniendolas, interin que se dispone con toda seguridad su estrañamiento, en la Carcel, ò reclusion, que huviere mas immediata al Lugar donde se huvieren sentenciado sus causas",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "oct_hos",
+   "source": "oct",
+   "page": "p. 12",
+   "text": "registreis sus personas, casas, y habitaciones, y veais si viven de otros oficios que los que les estàn permitidos, y si tienen alguna de las cosas que les estàn vedadas: si usan trage diferente: si hablan la lengua gerigonza: si hospedan, ò tienen alguna comunicacion, ò trato con Gitanos forasteros",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "oct_dec",
+   "source": "oct",
+   "page": "pp. 12-13",
+   "text": "declaramos por decomisso, no solamente todo lo que les està prohibido, y se les aprehendiere, sino tambien las que se justificàre haver passado ellos à poder de otro por venta, cambio, ù otro contrato, en caso que no parezca el verdadero dueño à quien se huviere hecho el robo",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "oct_pap",
+   "source": "oct",
+   "page": "p. 12",
+   "text": "y se hallàre tener Provisiones del nuestro Consejo para poder vivir donde residen, se las recojan, aunque sean dadas con la expression de Castellanos Viejos, y las remitan sin dilacion al nuestro Fiscal, con informe puntual del modo de vivir que han tenido, sin hacerles en esto costa, ni vejacion alguna, ni privarlos del domicilio en que se hallàren, hasta que en vista de la noticia, è informe, por los del nuestro Consejo se tome la providencia conveniente",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "jta_fis",
+   "source": "jta",
+   "page": "pp. 4-5",
+   "text": "Don Francisco Ossorio de Castilla, Cavallero de el Orden de Calatrava, nuestro Fiscal […] solo venian à la solicitud las mugeres, los que con el motivo de la concurrencia à los Tribunales sirven de espias, avisando à sus maridos, parientes, y amigos las ocasiones que podian tener, y al mismo tiempo robaban de passo lo que podian, por la introducion que conseguian con los embustes de la Buenaventura, y otras engañosas artes",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "jta_709",
+   "source": "jta",
+   "page": "p. 5",
+   "text": "como se practicò en esta Corte el año de mil setecientos y nueve, mandandolas salir en el termino de quatro dias, no estando casadas con Gitanos avecindados en ella",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "jta_jus",
+   "source": "jta",
+   "page": "p. 5",
+   "text": "ayudaba la omission de vos las Justicias, permitiendoles salir de los Pueblos adonde estàn avecindados, admitiendolos en los Lugares adonde no debeis, y facilitandoles las informaciones que piden para recurrir à los Tribunales superiores, à fin de que se declare no ser comprehendidos en las Reales Pragmaticas, ò que se les mantengan los vecindarios que contra ellas tenian",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "jta_out",
+   "source": "jta",
+   "page": "p. 18",
+   "text": "mandamos, que dentro de quatro dias salgan de esta nuestra Corte, y de las Ciudades donde residen, las nuestras Audiencias, y Chancillerias, todas las Gitanas que huviere, baxo del Auto referido, y que de ninguna suerte puedan venir à esta nuestra Corte, ni solicitar sus instancias",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "jta_sen",
+   "source": "jta",
+   "page": "p. 19",
+   "text": "que todas las nuestras Cartas, y Provisiones, que tuvieren los Gitanos, y en las que en adelante obtuvieren, pongais al pie de ellas, estando yà dado el cumplimiento, ò al tiempo de darle las señas mas puntuales que tuvieren, con todo lo demàs que os pareciere conveniente proveer à este fin",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "jta_dat",
+   "source": "jta",
+   "page": "p. 20",
+   "text": "Dada en Madrid à primero de Octubre de mil setecientos y veinte y seis años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "ced_bur",
+   "source": "ced",
+   "page": "p. 8",
+   "text": "Haviendo entendido el Consejo, que esa chanzilleria, despacho Provision para q la Ciudad de Burgos diere Vezindad a dos Jitanos à echo gran novedad al Consejo esta Provision, y acordo q escriviese a VS para que prebenga a la Sala que el dar estos despachos toca al Consejo de cuia orden se lo prevengo a VS, D.s g.e a VS m.s a.s Como deseo M.d y Agosto 13 de 1710. D Luis Curiel.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "ced_rey",
+   "source": "ced",
+   "page": "p. 4",
+   "text": "no se despachen Provisiones Alguna a Instanzia de Jitanos para mudar Sus vezindades de Unos lugares a otros que asi Es mi Voluntad, Dada En Madrid a seis dias del mes de Diz.e de mill setecientos y quatro años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "prg_mul",
+   "source": "prg",
+   "page": "p. 7",
+   "text": "ò por que la multiplicidad de las mismas leyes embaraça la comprehension, y facil cumplimiento de lo que en ellas se ordena",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "prg_lab",
+   "source": "prg",
+   "page": "p. 9",
+   "text": "Que los Gitanos que permanecieren tolerados en estos Reynos, por estar avecindados, segun se previene en el capitulo antes de este, no puedan tener otro exercicio, ni modo de vivir mas que el de la labrança, y cultura de los campos, en que tambien podràn ayudarlos sus mugeres, y hijos de edad competente, sin que à vnos, ni à otros se les permita otro oficio, ni exercicio, trato, ni comercio, que expressamente les prohibimos",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "prg_bar",
+   "source": "prg",
+   "page": "p. 10",
+   "text": "no puedan habitar en barrios separados de los otros vezinos, ni vsar de trage diverso del que vsan comunmente todos, ni hablar la lengua que ellos llaman gerigonça, so pena à los hombres de seis años de Galeras, y à las mugeres de cien açotes, y destierro de el Reyno",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "prg_mue",
+   "source": "prg",
+   "page": "p. 11",
+   "text": "si fueren aprehendidos juntos en quadrilla algunos Gitanos, en el numero de tres, ò mas, con armas de fuego, cortas, ò largas, à pie, ò à cavallo, sean, ò no avecindados en estos Reynos, aunque no se les pruebe otro delito, incurran en la pena de muerte",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "prg_cin",
+   "source": "prg",
+   "page": "p. 12",
+   "text": "para que no pueda aver duda en quales devan tenerse por Gitanos, y Gitanas, para comprehenderse en la disposicion, y penas de esta Pragmatica, declaramos, que qualquiera hombre, ò muger, que se aprehendiere en el trage, y habito de que hasta aora ha vsado este genero de gente, ò contra quien se probare aver vsado de la lengua que ellos llaman gerigonça, sea tenido por Gitano para el efecto referido; y lo mismo se entienda en aquellos contra quienes se probare la fama, y opinion comun de aver sido tenidos, y reputados por tales Gitanos en los Lugares donde huvieren morado, y residido, deponiendolo assi à lo menos cinco testigos",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "prg_dos",
+   "source": "prg",
+   "page": "pp. 12-13",
+   "text": "la dificultad de la probança en los robos, y delitos que suele cometer esta gente, assi por suceder en despoblados, como por la malicia, y astucia con que los executan, no sea causa para que queden sin el devido castigo: ordenamos, que para convencer à los Gitanos en estos casos, sean bastantes las deposiciones de las mismas personas à quien se huvieren hecho los robos, ò otras ofensas en despoblado, siendo à lo menos dos contestes de vn mismo hecho, y de buena opinion, y fama",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "prg_bie",
+   "source": "prg",
+   "page": "p. 14",
+   "text": "todos los bienes que se hallaren à los dichos Gitanos al tiempo de su prision, y que sean suyos proprios, se aplican desde luego, para que por mano de la Justicia que huviere prevenido, y conociere de la causa, segun và dicho, se distribuyan entre las personas que huvieren assistido à executar la prision",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "prg_dat",
+   "source": "prg",
+   "page": "p. 17",
+   "text": "Dada en Madrid à doze dias del mes de Iunio de mil seiscientos y noventa y cinco años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "cor_525",
+   "source": "cor",
+   "page": "petición 58, p. 437",
+   "text": "58.— Iten: que vuestra Magestad mande executar la prematica rreal que dispone que los de Egito no anden por el rreyno, so las penas en ella contenidas, no enbargante qualesquier cédulas e facultades de vuestra Magestad que para ello tengan, y que de aqui adelante no se den las tales cédulas, porque roban los canpos e destruyen las heredades, e matan e hieren a quien se lo defiende, e en los poblados hurtan e engañan a los que con ellos tratan, e no tienen otra manera de bivienda, e con la dicha execucion se escusarian otros muchos dapnos e ynconvinientes que de la conseruacion de los dichos egiçianos se syguen en estos rreynos. A esto vos rrespondemos que no sabemos que contra la dicha prematica se aya dado prouisyon ni çedula, ni la mandaremos dar de aqui adelante, e sy alguna paresciere, mandamos que sea obedescida y no cunplida, y syn enbargo dellas se guarde la dicha prematica como en ella se contiene.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "cor_528",
+   "source": "cor",
+   "page": "petición 146, p. 515",
+   "text": "146.— Otrosí: hazen saber a V. M. que a cabsa de andar la gente de Egito por el rreyno, se rrecibe mucho danno e se recrecen hurtos y otros ynconvinientes, por ser la gente de la calidad que es, suplican a V. M. sea servido de mandar que se guarden y executen las prematicas destos rreynos que sobrello hablan. A esto vos rrespondemos, que mandamos que se guarden las leyes e prematicas destos rreynos que cerca dello hablan, de las quales mandamos a los del nuestro Consejo que den las cartas e provisyones necesarias.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "cor_534",
+   "source": "cor",
+   "page": "petición 122, pp. 618-619",
+   "text": "PETICIÓN CXXII. Otrosi, suplicamos a Vuestra Magestad sea seruido de mandar guardar la premática de los de Egypto, porque agora andan por el reyno, y que no se les den cédulas ni dispensaciones, y las dadas se reuoquen. A esto vos respondemos que mandamos que se guarde la premática sobre ellos hecha, y se den sobre cartas para que se execute y cumpla.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "cov_551",
+   "source": "cov",
+   "page": "petición 134, pp. 558-559",
+   "text": "Otro sí, visto los grandes robos e hurtos que gitanos hacían en estos reynos V. M. ordenó cómo no pudiesen andar por ellos con graves penas, y con licencias particulares andan muchos por el reyno haziendo grandes daños e insultos, e lo que peor es contra la pobre gente. Suplicamos a V. M. mande que se guarde lo proveydo contra ellos, e de aqui adelante sea servido que no se den semejantes licencias por el gran daño de la república. A esto vos respondemos, que en esto esta proveydo por la pragmática lo que se ha de hazer, y de ella se dan provisiones ordinarias en nuestro consejo, y en lo demás tenemos proveydo que no se den las tales licencias.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "cov_sal",
+   "source": "cov",
+   "page": "petición 86, p. 253",
+   "text": "por cuanto por leyes destos Reynos está mandado que no anden en ellos gitanos por los grandes daños e hurtos que en ellos fazen, suplicar a su magestad mande que se guarden las dichas leyes e que no se den las licencias que se les dan para que anden por estos Reynos e las que están dadas se reboquen.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "cov_542",
+   "source": "cov",
+   "page": "petición 86, p. 253",
+   "text": "Suplicamos a vuestra magestad mande que se guarde la pragmática que los gitanos no pueden andar ni entrar en estos reynos y que no se les dé licencia para ello y que si les diere que sea obedescida y no cumplida y la dicha ley sea ejecutada. A esto vos respondemos que mandamos que se den las provisiones necesarias para ello.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "mal_t",
+   "source": "mal",
+   "page": "p. 3",
+   "text": "Debe haber llegado ya á un pueblo de esta provincia un pobre anciano que durante largos años ha estado entre los moros como esclavo primero, y luego sirviendo. No es del caso referir las causas que le llevaron allí, adonde parece pasó desde Melilla. Cuando esto sucedió dejó en su pueblo á su esposa y dos hijos, uno de pecho y otro de cuatro años, quienes, como es de suponer, no conocian á su padre ni este á sus hijos. Ultimamente estaba en Tánger ú Oran: en los muchos años que ha vivido entre los africanos ha tenido vicisitudes notables, y bien podria componerse una novela de esta larga época de su vida. El año pasado dió la casualidad de que habiendo ido un sujeto de esta ciudad á uno de los referidos puntos, oyó casualmente al tal hablar el español: la curiosidad le movió á hacerle algunas preguntas, y el supuesto moro le dijo quién era. La casualidad hizo tambien que el tal sujeto conociese á los hijos de aquel, ya hombres y casados: y despues de oir de boca del viejo que deseaba morir en el seno de su familia, se vino á esta ciudad, y puso en conocimiento de los hijos cómo su padre vivia, dónde estaba y de qué modo. Desde entónces se buscaron medios y trazas para ponerse en comunicacion, y ultimamente hace pocos dias que dicho sujeto, acompañado de los referidos hijos, pasaron de nuevo á Africa. Allí se conocieron, y últimamente, de acuerdo con un patron, y valiéndose de diferentes medios, pudieron embarcar al viejo y volverlo al seno de su familia. Deberemos añadir, que cuando por primera vez cayó en poder de los moros fue vendido por 30 rs.; una segunda vez por 60; que se fugó del poder de su amo desde lo interior del pais, y pudo venirse al litoral, donde entró al servicio de otro moro, en el que ha permanecido hasta su feliz fuga. Tambien parece que tuvo que contraer matrimonio con una esclava ó sirvienta del amo con quien estaba. Despues de tantas vicisitudes tendrá al ménos el consuelo de acabar sus dias entre sus hijos, y con los auxilios de nuestra Santa Religion.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "gar_pet",
+   "source": "gar",
+   "page": "images 2-4 (ff. 2-4)",
+   "text": "Señor. Antonio Josef Garcin, Negro Esclavo de d.n Luis Garcin, vecino dela Ciudad de S.n Lucar de Barrameda puesto A. L. R. P. de V. M. Dice: Hace mas tiempo de 20 años está sugeto à la Esclavitud del Suso dho. en cuia dilatada epoca no le ha comprado Vestuario alguno, y haviendose arrestado al referido Su amo hace algunos meses en Virtud de R.l Orn. de V. M. su apoderado hà hecho à la calle al exponente, careciendo p.r esta razon delos alim.tos q.e deve subministrarle. En tal conflicto se vé precisado à ocurrir à V. M. p.a q.e le declare por libre, mediante à favorecerle las Leyes q.e tratan del asunto. La 6.a tit.o 21 Part. 4.a dice: Que sea quitado al Amo el Esclavo q.e fuere tratado con crueldad. Otras varias del mismo tit.o expresamente son terminantes en el particular, pues el Esclavo deve ser alimentado, y mantenido p.r su S.or segun sus facultades, y no haciendolo, consigue su livertad. La alta bondad de V. M. conocerá mui bien q.e el Suplicante se halla en el caso de obtenerla p.r las razones manifestadas, sugetandose à las mismas Leyes: En cuia consecuencia, y con el fin de que se le proporcione= A V. M. humildem.te suplica se digne declararle por libre, atendidos los justos motivos q.e para ello le impulsan. Favor q.e espera merecer de la Acreditada bondad de V. M. cuia Vida prospere el Cielo dilatados años p.a aumento desta monarquia. Cadiz y Sep.re 1.o de 1809. A. L. R. P. de V. M. Su mas humilde, y fiel Vasallo. Ant.o Josef Garcin",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "gar_ase",
+   "source": "gar",
+   "page": "images 7-9",
+   "text": "Desde 14 de Julio hizo instancia en mi Jusgado el Negro Antonio Gasin Siervo de D.n Luis Gasin el Menor para q.e contestandose por D.n Xptoval Muñoz en calidad de Apoderado de su Señor que le tenia abandonado sin permitirle ni aun el alvergue de su casa en su ausencia, tomase quatro mil r.s que en calidad le proporcionava un Tersero para rescatarse, y era el precio en que le havia comprado el primero, declarandose por este medio su livertad. Instruido Muñoz de la solisitud, expuso q.e solo representava à D.n Luis Gasin el mayor, P.e del otro D.n Luis en virtud de su poder, y no podia tratar de los negocios de este ultimo, relacionando de paso los embustes del Esclavo, y conviniendo unicam.te en haverlo separado de la Casa de su Principal, despues de trasladado à Sevilla con el hijo por prov.a del Tribunal de Seguridad Pu.ca, porque se havia negado à hin sirviendo à D.a Clara su hija y herm.a respetive, que los seguia en aquel destino, y no era regular mantenerle solo en dha Casa, à demas de desmentirle en el resto de sus relaciones; y en tales circunstancias provei auto en 27 del propio mes confiriendole traslado p.a q.e se entiese con P.te lex.a, resultando haverse le notificado en la misma fha. En tal estado parece haver ocurrido à S. M. en la Sup.a Junta de Gov.no con el Memorial de 1.o de Sep.re",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "ana_pas",
+   "source": "ana",
+   "page": "image 1 (f. 274)",
+   "text": "D.n Gaspar Marco Natural de la Ciudad de Puerto-Rico, para que pueda regresarse à dha. su Patria con un Esclavo y Esclava llamados Felix, y Ana, previniendo debe presentarse en la Contratacion de la Plaza de Cadiz",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "ana_let",
+   "source": "ana",
+   "page": "images 3-4 (f. 275)",
+   "text": "he de merecer à V.S. se sirva mandar se me expida la correspondiente licencia p.a mi embarco en la Barca Nra. Sra. de Regla (Alias la Reyna) proxima à hacer Viage à P.to Rico con solo la Esclava q.e expresa el pasaporte respecto haverseme fugado el Esclavo, y q.e atendiendo à mi total indigencia en la actualidad por cuyo motivo se me conduce en el espresado Buque, à pagar el importe de mi transporte à mi llegada al sitado P.to se sirva V.S. igualm.te mandar se extienda dha. Licencia en el papel comun.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "ana_lic",
+   "source": "ana",
+   "page": "image 3, margin",
+   "text": "En 18. de Ag.to de 1808 se expidio la Correspond.te liz.a à D. Gaspar Marco con la Esclava Ana Marco.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "ter_rey",
+   "source": "ter",
+   "page": "image 1 (f. 384)",
+   "text": "El Rey se ha servido conceder licencia a D.a Josepha Zarza muger de D.n Juan Joseph Martelo establecido en el comercio de la Havana, para que con una hija y una Negra Esclava pueda embarcarse desde ese a aquel Puerto, a fin de reunirse con su marido.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "ter_cad",
+   "source": "ter",
+   "page": "image 1 (f. 384)",
+   "text": "p.a q.e con su Hija D.a Catalina de edad de 5 años, y la Negra Esclava llamada Teresa natural de la Havana de estado honesto y de edad de 23 años se embarque en la Barca el S.to Cristo del Grao (alias) la Sevillana proxima á hacer viage á Veracruz",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "raf_pet",
+   "source": "raf",
+   "page": "image 1 (f. 304)",
+   "text": "D.a Rafaela Prieto Viuda, natural dela ciudad de Puerto Rico, y actualmente residente en esta Plaza; con el mas profundo respeto à V. A. expone, que habiendo pasado a esta en compañia de su marido D.n Juan Ramon Aguirre en el mes de Junio de este mismo año, con animo de establecerse al lado de unos parientes de aquel que tambien residen en la misma, resultó que en 21. de Septi.e prox.mo falleció de esta pres.te vida dejando ala esponente con su tierno hijo de pecho constituida en la maior orfandad, y sin recursos […] se digne conceder ala esponente su R.l licencia y permiso para poder trasladarse à dha Plaza de Puerto Rico con el referido su hijo, y una negritta esclaba de 10. años de hedad, que tiene en su compañia",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "lin_pet",
+   "source": "lin",
+   "page": "image 1 (f. 766)",
+   "text": "D.n Fran.co de Bustamante y Guerra, Caballero del Orden de Carlos 3.o, y del Comercio de esta Plaza: con el respeto que corresponde à V.A, espone, haber trahido su hija D.a Clara, en el Navio de Guerra Miño, procedente de Veracruz y la Havana en calidad de Criada-Esclava, à Maria Lina, Morena; y por haber cumplido este Servicio, no solo la ha dado libertad: si tambien desea vuelva à reunirse con su Marido en dho. Puerto dela Havana: para lo qual= A V.A. Suplica debidamente, se digne mandar que este Juez de Arribadas: ó quien corresponda, facilite el respectivo Pasaporte",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "dol_lis",
+   "source": "dol",
+   "page": "images 3, 7 (ff. 992, 994)",
+   "text": "ha servido conceder licencia á D.a Maria Concepcion Lopez para restituirse á la compañia de su Marido D.n Juan Luis de Vergara vecino y del Comercio de Guayana, embarcandose en ese Puerto en el Buque que le convenga con sus siete hijos, dos varones y cinco hembras; una Esclava y un hijo de esta de tres años. […] Una Esclava morena nombrada Dolores de edad de 40 años natural de la Guayana, con un hijo Mulato llamado Leandro natural de Cadiz",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "aso_let",
+   "source": "aso",
+   "page": "image 5 (f. 694)",
+   "text": "Exma Sra. La Sala de Corte queriendo en quanto est[á de s]u alcanse hacer que las presas rematadas, y que por falta [de] casa de correccion ó galera permanecen en la carcel, [est]én ocupadas, y separadas de las demas q.e cuyas causas [pe]nden aun, y que puedan tener al mismo tpo. algun ins[tr]uccion en la doctrina y deberes Cristianos, ha compuesto [un]a habitacion en la misma donde estando con [la] posible comodidad, y separadas enteram.te del resto [de] los demas presos, puedan conseguirse tan laudables fines, para poderlos verificar no puede menos de excitar [el] celo de V.E. y demas Srãs de la asociacion á quienes tendrá la bondad [de] hacer presente esto mismo, para si gustan como ante[r]iorm.te encargarse del cuidado de las labores [é] instruccion de las referidas rematadas, puedan concurrir quando lo tengan por mas oportuno y conv.te y como mas sea del agrado de V.E. Lo q.l como Decano de la Sala, y encargado á este efecto pongo en not.a de V.E. esperando tenga la bondad de comunicarme su determinacion, p.a hacerlo presente á la misma. D.s gue á V.E. m.s a.s M.d y Julio 18 de 1816. Exma Sra. Marquesa de Villafranca",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "aso_ans",
+   "source": "aso",
+   "page": "images 2-4 (ff. 692-693)",
+   "text": "He dado cuenta a la junta de Asociacion del oficio q.e V.S. pasó a la Marquesa de Villafranca, con fecha de 18 del actual relativo a querer la sala de Alcaldes q.e las S.ras de esta corporacion vuelvan a hacerse cargo del cuidado y asistencia delas presas de las carceles y galera, a pesar de que juzgo a la Sala bien enterada de que las S.ras estan dispuestas a contribuir al alivio de estas infelizes, pues se lo a ocho [so written] a V.S. presente vervalm.te la misma Marquesa. La junta no puede dexar de hacer presente a V.S. p.a q.e lo diga a la sala, q.e habiendo pedido permiso a S.M. para continuar en sus tareas y al mismo tiempo las asignaciones q.e tenian antes, se la contesto en 25 [corrected; it may be 28] de 7.bre p.p.o q.e q.do las circunstancias lo permitieran se atenderia a ese establecim.to con esta resolucion de S.M. la junta se encontro sin medio ninguno para cumplir sus deseos, y ahora confiada en q.e la sala podra por su parte hacer ver la necesidad q.e hay de atender a tanta desgraciada, vuelve a recurir de nuevo a S.M. pidiendo una pequeña cantidad, q.e unicam.te se imbertira en la compra de las primeras materias p.a las labores q.e han de hacer, vajo el plan q.e tenian antes, y la sala tratara de su manutencion y casa, pues sin el ausilio q.e se pide la junta nada puede hacer. Dios gue a V.S. m.s a.s Madrid 27 de Julio de 1816. P. La Condesa de Castroterreño Secretaria",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "aso_dat",
+   "source": "aso",
+   "page": "images 2-6 (ff. 692-694)",
+   "text": "D.s gue á V.E. m.s a.s M.d y Julio 18 de 1816. Exma Sra. Marquesa de Villafranca […] Dios gue a V.S. m.s a.s Madrid 27 de Julio de 1816. P. La Condesa de Castroterreño Secretaria",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "aso_sol",
+   "source": "aso",
+   "page": "images 2-6 (ff. 692-694)",
+   "text": "Lo q.l como Decano de la Sala […] tadeo Soler",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "vis_t",
+   "source": "vis",
+   "page": "images 2-4 (ff. 457-458)",
+   "text": "Haviendome constituido en la mañana de este dia en el R.l Hospital de la Pasion de esta Corte comprendido en la demarcacion del Quartel de Abapies que interinamente despacho con motibo de haverse dign.do S M asistir ala Solemne funcion de Administrar el Sagrado pan Eucaristico alas enfermas en cumplim.to del precepto anual y visitar la Sala de Presas; ha tenido abien indultar á Nicasia Ribera natur.l de esta Corte á disposicion del S.r Alcalde de Casa y Corte D.n Fran.co Alfonso Tuero, á Maria Garcia Concepcion que igualmente lo está ála del señor D. Vicente Fita, y su Es.no Rafael Maroto, y en el dia segun se me ha inform.do existe su causa en poder del S.r Fiscal; haviendo asi mismo indultado S.M. á Ant.a Martinez natur.l dela V.a de Campo R.l la q.e no ha savido dar razon del S.r Juez ni Es.no de su Causa; quedando á mi cargo aberiguar el que ha entendido en la forma.n dela misma y motibo por que sela destinó al R.l Hospicio de esta Corte; todo lo que pongo en noticia de V S p.a su intelig.a y ef.s combeni.es Dios gue á V S m.s a.s Madrid 27 de Marzo de 1815. Ramon Satué. S.r Governador dela Sala",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "val_mon",
+   "source": "val",
+   "page": "images 1, 3 (f. 2)",
+   "text": "Valladolid vagos. Govierno. Año de 1804. N.o 4 […] El Conde de Montarco […] El Yntendente interino de esa Ciudad me espone en papel de 2 de este mes que por razon de su empleo, no puede dedicarse â auxiliar â la Junta de Beneficencia en la distribucion de los socorros necesarios â los pobres enfermos, y demas necesitados de esa Ciudad, por la independencia del ramo de Yntendencia con el del Corregimiento; y deseando yo que por todos los medios posibles se verifiquen las intenciones de S.M. en beneficio de sus vasallos, le prevengo con esta fha, que por lo que hace al destino de los vagos y mendigos voluntarios ā la leva, como usurpadores del auxilio que pueden lograr los verdaderos indigentes, se ponga de acuerdo con los Alcaldes del Crimen, Juez de vagos, y Alcalde mayor de esa Chancilleria",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "val_ber",
+   "source": "val",
+   "page": "image 5 (f. 3)",
+   "text": "arreglar à ellas mis operaciones, q.e hasta el dia solo se han dirijido à destinar alas armas las personas utiles que he creido lo merecian, hacer salir del pueblo los mendigos que no son vecinos de el, y recoger en la casa de Misericordia los niños huerfanos que he hallado abandonados, y son naturales de este Ovispado= No he destinado â travajos publicos por que no los hai ni en esta Ciudad, ni en sus inmediaciones",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "ama_com",
+   "source": "ama",
+   "page": "images 2-3 (f. 1573)",
+   "text": "Enterado el Rey de los distinguidos meritos y servicios contraidos por D.n Antonio Amat y Tortosa, Maestrante de la Real de Caballeria de Ronda, Hermano de la Santa Hermandad Real y vieja de la Imperial Ciudad de Toledo, y Juez Comisario del Real Tribunal de la de Ciudad-Real, y del deseo de continuarlos en esta corte y su provincia: ha venido S.M. en conferirle comision con sujecion alas ordenes de V.E. para la persecucion y arresto de vandidos, salteadores, contrabandistas, bagos, y demas malhechores y personas sediciosas y perjudiciales del orden publico",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "ama_fin",
+   "source": "ama",
+   "page": "image 10 (f. 1579)",
+   "text": "se há servido resolver que la Sala de Alcaldes conozca de todas las causas pendientes contra sugetos que hayan sido procesados por D. Antonio Amat y Tortosa, y en todas las quejas dadas y que se dieren contra él, inhiviendose de su conocimiento asi el Corregidor de Toledo, como qualquiera otro tribunal que entendiese en ellas",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-0efa77df882f",
+   "passage": "oli_esc",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-3bdad2abfb5e",
+   "passage": "oli_esc",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-3dcb86141134",
+   "passage": "oli_esc",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-3f2f942e3ccb",
+   "passage": "oli_esc",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-4c345aea4110",
+   "passage": "oli_esc",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-635bb0fe8ffa",
+   "passage": "oli_esc",
+   "relation": "supports",
+   "reason": "He was in the jail of the town that night."
+  },
+  {
+   "claim": "H-6fac46f9cfc5",
+   "passage": "oli_esc",
+   "relation": "supports",
+   "reason": "He was in the jail of the town that night."
+  },
+  {
+   "claim": "H-7835d27fde0d",
+   "passage": "oli_esc",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-933d22f00e14",
+   "passage": "oli_esc",
+   "relation": "supports",
+   "reason": "He was in the jail of the town that night."
+  },
+  {
+   "claim": "H-a804055f33b8",
+   "passage": "oli_dat",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-aea465938dc0",
+   "passage": "oli_esc",
+   "relation": "supports",
+   "reason": "He was in the jail of the town that night."
+  },
+  {
+   "claim": "H-b1dd4da7d252",
+   "passage": "oli_esc",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-c67b8b5759f6",
+   "passage": "oli_esc",
+   "relation": "supports",
+   "reason": "He was in the jail of the town that night."
+  },
+  {
+   "claim": "H-e2fd2c1bae48",
+   "passage": "oli_esc",
+   "relation": "supports",
+   "reason": "The document names the one who judges it or is to judge it."
+  },
+  {
+   "claim": "H-03db07410f40",
+   "passage": "arr_fug",
+   "relation": "supports",
+   "reason": "The document names the one who complained."
+  },
+  {
+   "claim": "H-04eab62a877e",
+   "passage": "arr_ind",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-169d1cd91336",
+   "passage": "arr_ind",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-2df98e692898",
+   "passage": "arr_fug",
+   "relation": "supports",
+   "reason": "The news was sent to him because «combenia a la seguridad de mi vida»."
+  },
+  {
+   "claim": "H-3ca215f7bd41",
+   "passage": "arr_ind",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-646a5f229761",
+   "passage": "arr_ind",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-764dee618ad7",
+   "passage": "arr_md",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-76fea2f5edcb",
+   "passage": "arr_fug",
+   "relation": "supports",
+   "reason": "The writer gives it as news that ran through the town, not as something he saw."
+  },
+  {
+   "claim": "H-87329eff7e02",
+   "passage": "arr_fug",
+   "relation": "supports",
+   "reason": "The paper gives the sentence."
+  },
+  {
+   "claim": "H-8cf9dfae4057",
+   "passage": "arr_ind",
+   "relation": "supports",
+   "reason": "He came before the king, and they suspect that he is «en esta corte»."
+  },
+  {
+   "claim": "H-cc1d66f41f77",
+   "passage": "arr_fug",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-cf6eba7e6744",
+   "passage": "arr_fug",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-d77a1442a628",
+   "passage": "arr_md",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-e013bfc6ef8e",
+   "passage": "arr_dat",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-5d1c44f3f863",
+   "passage": "gan_car",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-5d3b765e0761",
+   "passage": "gan_car",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-7ac4853ea659",
+   "passage": "gan_car",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-87241ec11f5d",
+   "passage": "gan_car",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-8c8bff5e95e9",
+   "passage": "gan_car",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-945a98d08e73",
+   "passage": "gan_car",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-97e5bc849b4a",
+   "passage": "gan_car",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-b92e42673730",
+   "passage": "gan_car",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-c0a3501f2bc2",
+   "passage": "gan_car",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-d028c50245f7",
+   "passage": "gan_car",
+   "relation": "supports",
+   "reason": "On 10 May she left the letter in the office of the viceroy."
+  },
+  {
+   "claim": "H-d039350a286a",
+   "passage": "gan_car",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-e44e3ee3ba10",
+   "passage": "gan_not",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-f03cc91d5f32",
+   "passage": "gan_car",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-0c9dc8cec057",
+   "passage": "oct_731",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-2f3cec48bb42",
+   "passage": "oct_car",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-4a959b97ce2e",
+   "passage": "oct_hos",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-4d77401b2227",
+   "passage": "oct_dat",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-7e39e10d4ede",
+   "passage": "oct_727",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-7fcb6038ea12",
+   "passage": "oct_717",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-967fe8a8eb63",
+   "passage": "oct_dec",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-adb67b92bc75",
+   "passage": "oct_dat",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-c3fbf71c5f9d",
+   "passage": "oct_pap",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-daf92fdfda9e",
+   "passage": "oct_727",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-14510d551525",
+   "passage": "jta_fis",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-365e7346eee3",
+   "passage": "jta_jus",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-52ade720e3ea",
+   "passage": "jta_709",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-7204afd05c98",
+   "passage": "jta_709",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-7a281fa891cd",
+   "passage": "jta_dat",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-849974e09056",
+   "passage": "jta_dat",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-bdf0518d9be2",
+   "passage": "jta_709",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-c0b98fadb1f3",
+   "passage": "jta_sen",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-d13e1c475761",
+   "passage": "jta_fis",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-f79b19147663",
+   "passage": "jta_out",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-08822a870f01",
+   "passage": "ced_bur",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-1ebaffd885d3",
+   "passage": "ced_bur",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-416e9fd0fcdd",
+   "passage": "ced_bur",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-4608c5e54847",
+   "passage": "ced_bur",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-612caaa19c3a",
+   "passage": "ced_bur",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-99b230d29550",
+   "passage": "ced_bur",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-b2b01eb1ce55",
+   "passage": "ced_rey",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-bcd14450c811",
+   "passage": "ced_bur",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-073da37f8a17",
+   "passage": "prg_bie",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-1e316b5a1e06",
+   "passage": "prg_lab",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-3607f2605680",
+   "passage": "prg_dat",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-517b150c4ae6",
+   "passage": "prg_mul",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-93643fe03bb2",
+   "passage": "prg_cin",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-970e58999ee7",
+   "passage": "prg_mue",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-d4ff4a8a72ad",
+   "passage": "prg_dos",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-d8af9c1038ff",
+   "passage": "prg_bar",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-e66ce2202696",
+   "passage": "prg_dat",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-2fea5cf3c2fb",
+   "passage": "cor_528",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-ae0e3ebee9c2",
+   "passage": "cor_525",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-f5c4fa265a4e",
+   "passage": "cor_534",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-16788487199e",
+   "passage": "cov_sal",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-724c33d109f2",
+   "passage": "cov_542",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-bb85976f7dc1",
+   "passage": "cov_551",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-61074eb00883",
+   "passage": "mal_t",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-6ed65fe68413",
+   "passage": "mal_t",
+   "relation": "supports",
+   "reason": "The document tells what this person did for them."
+  },
+  {
+   "claim": "H-76a39a6587e9",
+   "passage": "mal_t",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-7ffb9806871d",
+   "passage": "mal_t",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-b842777e5c51",
+   "passage": "mal_t",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-c14e42c5a557",
+   "passage": "mal_t",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-d60068a6df6f",
+   "passage": "mal_t",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-d6261911cdb9",
+   "passage": "mal_t",
+   "relation": "supports",
+   "reason": "The document tells what this person did for them."
+  },
+  {
+   "claim": "H-e15954186009",
+   "passage": "mal_t",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-e5ebecb0a556",
+   "passage": "mal_t",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-f213ad789e77",
+   "passage": "mal_t",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-33569b3b42cd",
+   "passage": "gar_pet",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-49c17e9d3db2",
+   "passage": "gar_pet",
+   "relation": "supports",
+   "reason": "His master is «vecino dela Ciudad de S.n Lucar de Barrameda»."
+  },
+  {
+   "claim": "H-5fc7052cc69d",
+   "passage": "gar_pet",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-7516883273a9",
+   "passage": "gar_ase",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-9f5ce89cc6af",
+   "passage": "gar_ase",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-d6476e92166e",
+   "passage": "gar_pet",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-e2a4cb8aa567",
+   "passage": "gar_ase",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-e2e273239eaf",
+   "passage": "gar_ase",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-ea709e14fc78",
+   "passage": "gar_ase",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-f42ac0088f15",
+   "passage": "gar_pet",
+   "relation": "supports",
+   "reason": "The document names the one who goes to law, and for whom."
+  },
+  {
+   "claim": "H-fecff9252f7c",
+   "passage": "gar_ase",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-42a5159923f9",
+   "passage": "ana_lic",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-4f3cf0810784",
+   "passage": "ana_let",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-58e78cd8cc35",
+   "passage": "ana_let",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-64405c86a4aa",
+   "passage": "ana_pas",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-6714ca1128c1",
+   "passage": "ana_pas",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-e55ad9c2d18b",
+   "passage": "ana_let",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-f843886d13df",
+   "passage": "ana_pas",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-5aa3822b5c56",
+   "passage": "ter_rey",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-5cf4e25506c2",
+   "passage": "ter_rey",
+   "relation": "supports",
+   "reason": "The order calls her Josefa, and a later note of the same leaf says that her name is Luisa."
+  },
+  {
+   "claim": "H-605f9abd7457",
+   "passage": "ter_cad",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-68bf10a1317c",
+   "passage": "ter_cad",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-76ca3a07dcb8",
+   "passage": "ter_cad",
+   "relation": "supports",
+   "reason": "The licence says «de estado honesto»: unmarried."
+  },
+  {
+   "claim": "H-d83eecbcf24d",
+   "passage": "ter_rey",
+   "relation": "supports",
+   "reason": "The order calls her Josefa, and a later note of the same leaf says that her name is Luisa."
+  },
+  {
+   "claim": "H-94024d5d3c6c",
+   "passage": "raf_pet",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-c55fbddfa0be",
+   "passage": "raf_pet",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-dc7c416958af",
+   "passage": "raf_pet",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-f8433f6cd591",
+   "passage": "raf_pet",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-071ad303a54e",
+   "passage": "lin_pet",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-5b8ee7e888b6",
+   "passage": "lin_pet",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-b106c9348caa",
+   "passage": "lin_pet",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-f780decebff3",
+   "passage": "lin_pet",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-0519519b6268",
+   "passage": "dol_lis",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-1752764a510f",
+   "passage": "dol_lis",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-3d6ab15349e7",
+   "passage": "dol_lis",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-509e630ec4a7",
+   "passage": "dol_lis",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-7f4edca910b3",
+   "passage": "dol_lis",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-4a2dcc820264",
+   "passage": "aso_let",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-5eae1f40197f",
+   "passage": "aso_ans",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-80507dfdcfed",
+   "passage": "aso_ans",
+   "relation": "supports",
+   "reason": "The document ends with the signature."
+  },
+  {
+   "claim": "H-88ed117db0b5",
+   "passage": "aso_ans",
+   "relation": "supports",
+   "reason": "The document tells what this person did for them."
+  },
+  {
+   "claim": "H-904a1e5f7fa0",
+   "passage": "aso_sol",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-98e94f61f11c",
+   "passage": "aso_dat",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-b11aeb8892ac",
+   "passage": "aso_let",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-b60c19ceb513",
+   "passage": "aso_dat",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-c78c8cc6844c",
+   "passage": "aso_sol",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-da49572673df",
+   "passage": "aso_ans",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-ffa197e5afcc",
+   "passage": "aso_let",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-1befb7282233",
+   "passage": "vis_t",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-48583ae6041b",
+   "passage": "vis_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-4bb64af7bac8",
+   "passage": "vis_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-57fffd5cf14e",
+   "passage": "vis_t",
+   "relation": "supports",
+   "reason": "She had been sent to the Hospicio «de esta Corte», nobody knew why."
+  },
+  {
+   "claim": "H-93333b1228d8",
+   "passage": "vis_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-a2f72c27aeb8",
+   "passage": "vis_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-a8ae208268ca",
+   "passage": "vis_t",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-b68ed78770f4",
+   "passage": "vis_t",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-c2d8e1296311",
+   "passage": "vis_t",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-d7e2d09603c4",
+   "passage": "vis_t",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-ea49c9c4779c",
+   "passage": "vis_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-2480df2e0702",
+   "passage": "val_mon",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-394cc06a669b",
+   "passage": "val_mon",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-5d6dbf98b220",
+   "passage": "val_ber",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-7aeaedb5be35",
+   "passage": "val_ber",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-9e06408b872f",
+   "passage": "val_ber",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-cc92e43cdc59",
+   "passage": "val_mon",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-488a61658e80",
+   "passage": "ama_com",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-cf534ff3dd3a",
+   "passage": "ama_fin",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-f86bfea4c1ce",
+   "passage": "ama_com",
+   "relation": "supports",
+   "reason": "The commission is for «esta corte y su provincia»."
+  }
+ ]
+}
