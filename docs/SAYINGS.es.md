@@ -199,6 +199,16 @@ Quien lee nombra a quien habla como el papel le deja («whoever petitions for th
 
 Una voz sin fila sale sin nombre en la vista: nadie la ha mirado todavía. Primer archivo: [voces-de-la-red-01](../contributions/voces-de-la-red-01/report.md).
 
+### Bajo qué grupo se enseña una frase
+
+Muchas frases hablan de alguien y no nombran ningún grupo: «declaramos al dicho diego moreno por onbre libre». `subject_group` se queda vacío, porque es para lo que nombran las palabras. Para que la frase se pueda encontrar, un archivo puede llevar `placed`:
+
+`{"record": "SC-…", "words": "…", "group": "ORI.NEGRO", "about": "person"}`
+
+- `record` y `words` son los de una fila de `v_words_said`, letra por letra. La vista da el grupo en `shown_under`.
+- `about`: `group`, también para lo que está atado a él, como sus bienes o lo que se le hace; `these`, varias personas; `person`, una sola. **Lo que se dice de una persona no se dice del grupo.**
+- Sirve para enseñar y encontrar, y no pone a nadie en un grupo. Si no está claro dónde va una frase, se deja fuera. Primer archivo: [red-de-palabras-02](../contributions/red-de-palabras-02/report.md).
+
 ### Interpretaciones
 
 `says_en`, `why_en` y `sure`: 1 una conjetura, 2 probable, 3 casi seguro. Son propuestas hasta que una persona las acepta.
@@ -263,7 +273,7 @@ Cinco casos:
 
 ## En la base
 
-Doce tablas: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_records`, `stance_markers`, `idea_words`, `interpretations`, `question_replies`, `voices` y `unknowns`. Una clave pasa a ser un identificador. Ocho vistas:
+Trece tablas: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_records`, `stance_markers`, `idea_words`, `interpretations`, `question_replies`, `voices`, `phrase_groups` y `unknowns`. Una clave pasa a ser un identificador. Ocho vistas:
 
 - `v_stances`: la entrada más fácil. Quién, dentro del dicho de quién, dice sí o no a qué, con las palabras.
 - `v_statement_voices`: las declaraciones sobre las que hay más de una postura.

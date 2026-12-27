@@ -767,7 +767,7 @@ def compute(batches,today,known_ledger,public,av):
     now_.update({i:sha([q['shelfmark'],q['title'],q['type'],q['date'],q['url'],q['pares_id'],q['reuse']]) for i,q in srcs.items()}); now_.update({i:sha({k:x.get(k) for k in PS.CORE}) for i,x in list(disk[0].items())+[(x['id'],x) for x in new['passages']]}); now_.update({'R-'+os.path.basename(p)[:-3]:'-' for p in glob.glob(PS.FROZEN+'*.md')})
     now_.update({'W-'+i[2:]:'-' for i in disk[4]}); now_.update({'O-'+sha([o.get(k) for k in('passage_id',)+PS.PLACE]):'-' for o in list(disk[1])+list(new['locations'])})
     now_.update({'L-'+sha([x.get('claim_id') or x.get('event_id'),x['passage_id'],'supports' if x['relation']=='not_judged' else x['relation']]):'-' for x in plinks if x.get('claim_id')})
-    now_.update({x['id']:sha(x) for L_ in [*ARG.values(),*WORK.values(),*[SAY[t] for t in('saying_texts','sayings','stances','interpretations','question_replies','voices')]] for x in L_})   # not the statements: their identifiers are made from what they say, so a corrected one is another
+    now_.update({x['id']:sha(x) for L_ in [*ARG.values(),*WORK.values(),*[SAY[t] for t in('saying_texts','sayings','stances','interpretations','question_replies','voices','phrase_groups')]] for x in L_})   # not the statements: their identifiers are made from what they say, so a corrected one is another
     for i in list(known_ledger):
         if i in now_:
             if i[0]=='T' and known_ledger[i] not in('0',now_[i]): stop(f'passage {i} has been changed: passages are never edited (a better reading is another passage; a reader\'s decision goes in passages/words-by)')
