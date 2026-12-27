@@ -1,0 +1,291 @@
+{
+ "schema": 3,
+ "batch": "correcciones-citados-y-vaqueros-01",
+ "study": "itinerants",
+ "created_on": "2026-12-27",
+ "created_by": "claude",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "correcciones-citados-y-vaqueros-01/report.md"
+ ],
+ "sources": {
+  "s0": {
+   "id": "F-1ad3fc8f5e72",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 890,73",
+   "url": "https://pares.mcu.es/ParesBusquedas20/catalogo/description/496853",
+   "type": "case_file",
+   "method": "image"
+  },
+  "s1": {
+   "id": "F-6964fc3bd1f9",
+   "shelfmark": "ACA, Cancillería, reg. 3662",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2562449",
+   "type": "register",
+   "method": "catalogue"
+  },
+  "s2": {
+   "id": "F-d0a592f4f682",
+   "shelfmark": "ACA, Cancillería, reg. 3974",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2341197",
+   "type": "register",
+   "method": "image"
+  },
+  "s3": {
+   "id": "F-ef5c946c91fc",
+   "shelfmark": "ACA, Cancillería, reg. 3920",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2340416",
+   "type": "register",
+   "method": "catalogue"
+  },
+  "s4": {
+   "id": "F-1c66a6391dad",
+   "shelfmark": "Gaceta de Madrid, 1867/313",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1867/313/A00012-00014.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s5": {
+   "id": "F-a25c22ee082d",
+   "shelfmark": "Gaceta de Madrid, 1880/269",
+   "url": "https://www.boe.es/gazeta/dias/1880/09/25/pdfs/GMD-1880-269.pdf",
+   "type": "gazette",
+   "method": "image"
+  },
+  "s6": {
+   "id": "F-ec251d8e425b",
+   "shelfmark": "Gaceta de Madrid, 1905/227",
+   "url": "https://www.boe.es/gazeta/dias/1905/08/15/pdfs/GMD-1905-227.pdf",
+   "type": "gazette",
+   "method": "image"
+  },
+  "s7": {
+   "id": "F-ccf6dbf89000",
+   "shelfmark": "Gaceta de Madrid, 1903/356",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1903/356/A01038-01043.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s8": {
+   "id": "F-a72f6bca5ad0",
+   "shelfmark": "Gaceta de Madrid, 1894/216",
+   "url": "https://www.boe.es/gazeta/dias/1894/08/04/pdfs/GMD-1894-216.pdf",
+   "type": "gazette",
+   "method": "image"
+  }
+ },
+ "claims": [],
+ "corrections": [
+  {
+   "about": "H-8f303180372d",
+   "what": "value",
+   "before": "witness",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "El anuncio lo llama «para la práctica de cierta diligencia» y no dice en qué calidad."
+  },
+  {
+   "about": "H-b7152327066a",
+   "what": "value",
+   "before": "witness",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "El anuncio lo llama «para la práctica de cierta diligencia» y no dice en qué calidad."
+  },
+  {
+   "about": "H-c3cb1abc3379",
+   "what": "value",
+   "before": "witness",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "El anuncio lo llama «para la práctica de una diligencia» y no dice en qué calidad."
+  },
+  {
+   "about": "H-900eb2d87a96",
+   "what": "value",
+   "before": "witness",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "El anuncio la llama «para la práctica de varias diligencias» y no dice en qué calidad."
+  },
+  {
+   "about": "H-aa6d46beb426",
+   "what": "value",
+   "before": "witness",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "El anuncio lo llama «para la práctica de varias diligencias» y no dice en qué calidad."
+  },
+  {
+   "about": "H-ebc138466016",
+   "what": "value",
+   "before": "witness",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "El anuncio lo llama «para la práctica de una diligencia de reconocimiento» y no dice en qué calidad."
+  },
+  {
+   "about": "E-cdb58ac9d5b5",
+   "what": "title_es",
+   "before": "Requisitoria o edicto de Madrid, Audiencia: testigo",
+   "after": "Requisitoria o edicto de Madrid, Audiencia: citado para una diligencia, hurto de un bolsillo",
+   "cause": "wrong_inference",
+   "reason": "El anuncio cita para diligencias y no dice que sean testigos."
+  },
+  {
+   "about": "E-cdb58ac9d5b5",
+   "what": "description_es",
+   "before": "Gaceta de Madrid, 1867/313. Asuntos recogidos: testigo; víctima: hurto de un bolsillo",
+   "after": "Gaceta de Madrid, 1867/313. Asuntos recogidos: citado para una diligencia; víctima: hurto de un bolsillo",
+   "cause": "wrong_inference",
+   "reason": "El anuncio cita para diligencias y no dice que sean testigos."
+  },
+  {
+   "about": "E-68a83af297a8",
+   "what": "title_es",
+   "before": "Requisitoria o edicto de Salamanca: testigo, homicidio",
+   "after": "Requisitoria o edicto de Salamanca: citados para varias diligencias, homicidio",
+   "cause": "wrong_inference",
+   "reason": "El anuncio cita para diligencias y no dice que sean testigos."
+  },
+  {
+   "about": "E-68a83af297a8",
+   "what": "description_es",
+   "before": "Gaceta de Madrid, 1903/356. Asuntos recogidos: testigo, homicidio; diligencias en causa por homicidio contra Luis Rodríguez Sánchez; testigos de homicidio; diligencias en causa por homicidio",
+   "after": "Gaceta de Madrid, 1903/356. Asuntos recogidos: citados para varias diligencias en causa por homicidio contra Luis Rodríguez Sánchez y otro. Antes constaba «testigo, homicidio» y «testigos de homicidio», y el anuncio no dice en qué calidad los llama.",
+   "cause": "wrong_inference",
+   "reason": "El anuncio cita para diligencias y no dice que sean testigos."
+  },
+  {
+   "about": "E-f65f07ebc6ba",
+   "what": "title_es",
+   "before": "El juzgado de Murcia llama a declarar a José Campillo Vera",
+   "after": "El juzgado de Murcia llama a José Campillo Vera para una diligencia",
+   "cause": "wrong_inference",
+   "reason": "El anuncio cita para diligencias y no dice que sean testigos."
+  },
+  {
+   "about": "E-292fd88f737a",
+   "what": "title_es",
+   "before": "El juzgado de Jaén llama a declarar a José Vidal Benítez",
+   "after": "El juzgado de Jaén llama a José Vidal Benítez para una diligencia de reconocimiento",
+   "cause": "wrong_inference",
+   "reason": "El anuncio cita para diligencias y no dice que sean testigos."
+  },
+  {
+   "about": "P-fc85352b32a0",
+   "what": "summary_es",
+   "before": "Alejandro Lara, quinquillero. Testigo. Madrid, Audiencia, 1867-11-09.",
+   "after": "Alejandro Lara, quinquillero. Citado para una diligencia en causa por hurto; el anuncio no dice en qué calidad. Madrid, Audiencia, 1867-11-09.",
+   "cause": "wrong_inference",
+   "reason": "El anuncio cita para diligencias y no dice que sean testigos."
+  },
+  {
+   "about": "P-7e88e13e8998",
+   "what": "summary_es",
+   "before": "Clotilde García Duque, quinquillera ambulante, de 30 años. Testigo, homicidio. Salamanca, 1903-12-22.",
+   "after": "Clotilde García Duque, quinquillera ambulante, de 30 años. Citada para varias diligencias en causa por homicidio; el anuncio no dice en qué calidad. Salamanca, 1903-12-22.",
+   "cause": "wrong_inference",
+   "reason": "El anuncio cita para diligencias y no dice que sean testigos."
+  },
+  {
+   "about": "P-103c141cd71e",
+   "what": "summary_es",
+   "before": "José Virosta Altivérez, platero y perfumista ambulante, de 22 años. Testigo, homicidio. Salamanca, 1903-12-22.",
+   "after": "José Virosta Altivérez, platero y perfumista ambulante, de 22 años. Citado para varias diligencias en causa por homicidio; el anuncio no dice en qué calidad. Salamanca, 1903-12-22.",
+   "cause": "wrong_inference",
+   "reason": "El anuncio cita para diligencias y no dice que sean testigos."
+  },
+  {
+   "about": "P-e02c0c15f365",
+   "what": "summary_es",
+   "before": "Tratante, vecino de Molins. En septiembre de 1880 lo llamó a declarar el juzgado de Murcia, en una causa que el aviso no explica.",
+   "after": "Tratante, vecino de Molins. En septiembre de 1880 lo llamó el juzgado de Murcia para «cierta diligencia» en la causa contra Carlos España García, y el aviso no dice de qué era.",
+   "cause": "wrong_inference",
+   "reason": "El anuncio cita para diligencias y no dice que sean testigos."
+  },
+  {
+   "about": "P-e02c0c15f365",
+   "what": "life_story_es",
+   "before": "Tratante, vecino de Molins. En septiembre de 1880 lo llamó a declarar el juzgado de Murcia, en una causa que el aviso no explica.",
+   "after": "Tratante, vecino de Molins. En septiembre de 1880 lo llamó el juzgado de Murcia para «cierta diligencia» en la causa contra Carlos España García, y el aviso no dice de qué era.",
+   "cause": "wrong_inference",
+   "reason": "El anuncio cita para diligencias y no dice que sean testigos."
+  },
+  {
+   "about": "P-ff9f22ed7c59",
+   "what": "summary_es",
+   "before": "Vendedor ambulante, de 30 años, natural y vecino de Villafranca de los Barros. En julio de 1894 lo llamó a declarar el juzgado de Jaén, en una causa por homicidio.",
+   "after": "Vendedor ambulante, de 30 años, natural y vecino de Villafranca de los Barros. En julio de 1894 lo llamó el juzgado de Jaén para una diligencia de reconocimiento, en una causa por homicidio.",
+   "cause": "wrong_inference",
+   "reason": "El anuncio cita para diligencias y no dice que sean testigos."
+  },
+  {
+   "about": "P-ff9f22ed7c59",
+   "what": "life_story_es",
+   "before": "Era hijo de José y de Josefa. Vendedor ambulante, de 30 años, natural y vecino de Villafranca de los Barros. Estado civil: soltero. En julio de 1894 lo llamó a declarar el juzgado de Jaén, en una causa por homicidio. El año anterior lo habían procesado en Sevilla por expendición de monedas falsas.",
+   "after": "Era hijo de José y de Josefa. Vendedor ambulante, de 30 años, natural y vecino de Villafranca de los Barros. Estado civil: soltero. En julio de 1894 lo llamó el juzgado de Jaén para una diligencia de reconocimiento, en una causa por homicidio. El año anterior lo habían procesado en Sevilla por expendición de monedas falsas.",
+   "cause": "wrong_inference",
+   "reason": "El anuncio cita para diligencias y no dice que sean testigos."
+  },
+  {
+   "about": "H-eb73b869cca7",
+   "what": "value",
+   "before": "defendant",
+   "after": "claimant",
+   "cause": "wrong_inference",
+   "reason": "Los vaqueros demandaron al conde de Luna: la sentencia lo absuelve «de todo lo contra el pedido y demandado por parte de los dichos vaqueros»."
+  },
+  {
+   "about": "H-eb73b869cca7",
+   "what": "outcomes",
+   "before": "[{\"code\": \"claim_lost\", \"date\": \"1555-03-08\"}, {\"code\": \"lost_as_defendant\", \"derived\": true}]",
+   "after": "[{\"code\": \"claim_lost\", \"date\": \"1555-03-08\"}]",
+   "cause": "wrong_inference",
+   "reason": "Los vaqueros demandaron al conde de Luna: la sentencia lo absuelve «de todo lo contra el pedido y demandado por parte de los dichos vaqueros». Perdieron su reclamación, y no como demandados."
+  },
+  {
+   "about": "H-13906ae1e34d",
+   "what": "value",
+   "before": "defendant",
+   "after": "claimant",
+   "cause": "wrong_inference",
+   "reason": "Los vaqueros demandaron al conde de Luna: la sentencia lo absuelve «de todo lo contra el pedido y demandado por parte de los dichos vaqueros»."
+  },
+  {
+   "about": "H-13906ae1e34d",
+   "what": "outcomes",
+   "before": "[{\"code\": \"claim_lost\", \"date\": \"1556-07-28\"}, {\"code\": \"lost_as_defendant\", \"derived\": true}]",
+   "after": "[{\"code\": \"claim_lost\", \"date\": \"1556-07-28\"}]",
+   "cause": "wrong_inference",
+   "reason": "Los vaqueros demandaron al conde de Luna: la sentencia lo absuelve «de todo lo contra el pedido y demandado por parte de los dichos vaqueros». Perdieron su reclamación, y no como demandados."
+  },
+  {
+   "about": "H-e997ce26cb0f",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "La carta no lo llama padre: llama a Luis «heredero uniuersal del dicho mossen Gabriel Sanchez»."
+  },
+  {
+   "about": "H-4e6881beadfc",
+   "what": "alternative_reading",
+   "after": "«quidam frater suus presbiter et eius filius»: «eius filius» puede ser también el hijo del hermano sacerdote.",
+   "cause": "omitted_context",
+   "reason": "El latín admite las dos lecturas."
+  },
+  {
+   "about": "H-9a68f384ae34",
+   "what": "note",
+   "after": "La casa estaba «extra dictum locum», fuera del lugar de Almuñécar.",
+   "cause": "omitted_context",
+   "reason": "Lo dice la carta de 1533."
+  },
+  {
+   "about": "E-5afc75e37010",
+   "what": "note",
+   "after": "Los cautivaron en el camino, «versus el penon de velez». El sitio exacto no consta: el lugar que damos es el punto adonde iban.",
+   "cause": "omitted_context",
+   "reason": "El lugar del suceso es aproximado."
+  }
+ ]
+}

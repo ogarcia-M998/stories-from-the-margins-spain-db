@@ -359,3 +359,18 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [transcription-links-26](transcription-links-26/report.md) | 6.0.62 | Transcription links 26: notices of the Gaceta de Madrid |
 | [transcription-links-27](transcription-links-27/report.md) | 6.0.62 | Transcription links 27: the prison lists of 1820 and 1821, with their headings |
 | [transcription-links-28](transcription-links-28/report.md) | 6.0.62 | Transcription links 28: words that nobody had judged |
+| [instituciones-01](instituciones-01/report.md) | 6.0.63 | Institutions: what they were, whom they answered to, what they could do and what they did |
+| [viaja-con-citados-juntos-01](viaja-con-citados-juntos-01/report.md) | 6.0.63 | Pairs said to travel together because a judge summoned them together: 93 corrected |
+| [padre-no-acusado-01](padre-no-acusado-01/report.md) | 6.0.63 | A father listed as accused of the death of his son, whom the judge only called to testify |
+| [lecturas-corregidas-01](lecturas-corregidas-01/report.md) | 6.0.63 | Catalina Benaula, José Aguiló and Ángela Muñoz: what their trials say, corrected |
+| [rosellon-soberania-1493-1659-01](rosellon-soberania-1493-1659-01/report.md) | 6.0.63 | Who ruled Roussillon, from the treaty of 1659 and seven papers of 1493 to 1555 |
+| [transcription-links-29](transcription-links-29/report.md) | 6.0.63 | Transcription links 29: people in lists |
+| [transcription-links-30](transcription-links-30/report.md) | 6.0.63 | Transcription links 30: who did what, read one by one |
+| [transcription-links-31](transcription-links-31/report.md) | 6.0.63 | Transcription links 31: prisoners, people set free, mothers and children |
+| [transcription-links-32](transcription-links-32/report.md) | 6.0.63 | Transcription links 32: did it happen, and where |
+| [transcription-links-33](transcription-links-33/report.md) | 6.0.63 | Transcription links 33: who went with whom, and what each was called to court for |
+| [transcription-links-34](transcription-links-34/report.md) | 6.0.63 | Transcription links 34: José Aguiló, Ángela Muñoz and Catalina Benaula, in their own trials |
+| [transcription-links-35](transcription-links-35/report.md) | 6.0.63 | Transcription links 35: Quiteria Martí and the women in the houses of Mateo Roca |
+| [correcciones-procesos-01](correcciones-procesos-01/report.md) | 6.0.63 | Corrections to the trials of Quiteria Martí and Agustín Cortés de Alfonso |
+| [transcription-links-36](transcription-links-36/report.md) | 6.0.63 | Transcription links 36: the trial of Agustín Cortés de Alfonso |
+| [correcciones-citados-y-vaqueros-01](correcciones-citados-y-vaqueros-01/report.md) | 6.0.63 | People only summoned, the vaqueros who sued the count of Luna, and three letters |

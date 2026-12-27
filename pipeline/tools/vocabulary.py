@@ -1,12 +1,12 @@
 """Controlled vocabularies, version 3. VOCAB[list][code] = (label_en, label_es, definition_en or None).
-Line: code|label in Spanish|definition in English. The English label is the code without underscores.
+Line: code|label in Spanish|definition in English. The English label is the code without underscores, unless a fourth part gives another.
 A code may be added, with a definition. Renaming one needs a migration. Groups live in schema/groups.json."""
 import json,os
 GROUPS=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../schema/groups.json'),encoding='utf-8'))['groups']
 def _v(t):
     o={}
     for l in t.strip().split('\n'):
-        c,es,d=(x.strip() for x in l.split('|')); o[c]=(c.replace('_',' ').lower(),es,d or None)
+        c,es,d,*en=(x.strip() for x in l.split('|')); o[c]=(en[0] if en else c.replace('_',' ').lower(),es,d or None)
     return o
 LIFE="""birth|nacimiento|
 baptism|bautismo|
@@ -445,7 +445,7 @@ higher_order|orden superior|
 routine|rutina|visit, census, levy
 unknown|sin saber|"""),
 domain=_v("""liberty|libertad|
-life_body|vida y cuerpo|
+life_body|vida y cuerpo||life and body
 property|bienes|
 residence|residencia|
 occupation|oficio|
@@ -453,7 +453,7 @@ worship|culto|
 family|familia|
 honour|honor|
 institutional_access|acceso a instituciones|
-customs|modo de vida|How they may dress, speak, call themselves or live: an order to leave the dress of the egipcianos"""),
+customs|modo de vida|How they may dress, speak, call themselves or live: an order to leave the dress of the egipcianos|way of life"""),
 direction=_v("""worsens|agrava|
 eases|alivia|
 maintains|mantiene|

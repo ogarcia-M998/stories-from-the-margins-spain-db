@@ -1,0 +1,134 @@
+{
+ "schema": 3,
+ "batch": "correcciones-procesos-01",
+ "study": "xuetas",
+ "created_on": "2026-12-27",
+ "created_by": "claude",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "correcciones-procesos-01/report.md"
+ ],
+ "sources": {
+  "quiteria": {
+   "id": "F-20ad8a35a1ce",
+   "shelfmark": "AHN, Inquisición, 1705, Exp.26",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3565367",
+   "type": "case_file",
+   "method": "image"
+  },
+  "agustin": {
+   "id": "F-bb1c73ad1765",
+   "shelfmark": "AHN, Inquisición, 1708, Exp.21",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3567606",
+   "type": "case_file",
+   "method": "image"
+  }
+ },
+ "claims": [],
+ "corrections": [
+  {
+   "about": "H-87b6fe40f1be",
+   "what": "value",
+   "before": "no sabe leer ni escribir",
+   "after": "no sabe firmar",
+   "cause": "wrong_inference",
+   "reason": "La página dice «por no sauer, la rea, lo firmo» el inquisidor. De leer no dice nada."
+  },
+  {
+   "about": "H-6a884ecfb130",
+   "what": "date",
+   "before": "1690-05-02",
+   "after": "1689-10-05",
+   "cause": "misreading",
+   "reason": "La edad y la viudez se dicen en su primera audiencia, el 5 de octubre de 1689. El 2 de mayo de 1690 es la audiencia que ella pidió y en la que confesó."
+  },
+  {
+   "about": "H-6e8503cac6ac",
+   "what": "date",
+   "before": "1690",
+   "after": "1689-10-05",
+   "cause": "misreading",
+   "reason": "La edad y la viudez se dicen en su primera audiencia, el 5 de octubre de 1689. El 2 de mayo de 1690 es la audiencia que ella pidió y en la que confesó."
+  },
+  {
+   "about": "C-9ecb4b98228f",
+   "what": "sex",
+   "before": "female",
+   "after": "mixed",
+   "cause": "wrong_inference",
+   "reason": "En la lista de las casas de Mateo Roca está también Pedro Onofre Cortés, preso con su mujer Margarita Martí (img 106 y 107)."
+  },
+  {
+   "about": "C-9ecb4b98228f",
+   "what": "description_es",
+   "before": "Presas en unas casas de Mateo Roca que servían de cárceles secretas de la Inquisición de Mallorca",
+   "after": "Presas, y al menos un hombre preso, en unas casas de Mateo Roca que servían de cárceles secretas de la Inquisición de Mallorca",
+   "cause": "wrong_inference",
+   "reason": "En la lista está también Pedro Onofre Cortés, preso con su mujer Margarita Martí (img 106 y 107)."
+  },
+  {
+   "about": "H-9084b586248f",
+   "what": "date",
+   "before": "1672-06",
+   "after": "1673-06-10",
+   "cause": "misreading",
+   "reason": "Antonio Vanrell, notario, dijo ser de 32 años en la audiencia del 10 de junio de 1673, y no en junio de 1672."
+  },
+  {
+   "about": "H-d562c2a4033d",
+   "what": "date",
+   "before": "1672-06",
+   "after": "1673-06-10",
+   "cause": "misreading",
+   "reason": "Antonio Vanrell, notario, dijo ser de 32 años en la audiencia del 10 de junio de 1673, y no en junio de 1672."
+  },
+  {
+   "about": "H-ae040a43aa7a",
+   "what": "date",
+   "before": "1672-06",
+   "after": "1672-07",
+   "cause": "misreading",
+   "reason": "Rafael Mir, pelaire, declaró en julio de 1672. El día se lee «4[?]»."
+  },
+  {
+   "about": "H-1d00e5f6071f",
+   "what": "date",
+   "before": "1687-03..1687-09",
+   "after": "1687-09",
+   "cause": "wrong_inference",
+   "reason": "El 27 de septiembre de 1687 un testigo dice de él «haura unos quinse dias q(ue) murio»: hacia el 12 de septiembre (img 126)."
+  },
+  {
+   "about": "H-7d2113f4f12c",
+   "what": "value",
+   "before": "complainant",
+   "after": "witness",
+   "cause": "wrong_inference",
+   "reason": "No fue a denunciar: el inquisidor lo «mando venir», y dijo que no sabía la causa por la que lo llamaban (30 de mayo de 1672, img 23)."
+  },
+  {
+   "about": "H-ce81b4bd6944",
+   "what": "value",
+   "before": "complainant",
+   "after": "witness",
+   "cause": "wrong_inference",
+   "reason": "No fue al tribunal. Llamó al cura Antonio Riera para que mirase, y fue él quien lo denunció (img 67)."
+  },
+  {
+   "about": "P-61a6d1755342",
+   "what": "name",
+   "before": "José Barcó",
+   "after": "José Barceló",
+   "cause": "misreading",
+   "reason": "La página dice «D(octo)r Ioseph Barcelo Rector de la parrochial de S(an) Nicolas» (img 56 y 59)."
+  },
+  {
+   "about": "P-61a6d1755342",
+   "what": "note",
+   "before": "Apellido dudoso.",
+   "after": "Antes «José Barcó», apellido dudoso. La página dice «Ioseph Barcelo» (img 56 y 59).",
+   "cause": "misreading",
+   "reason": "Leído en la página."
+  }
+ ]
+}
