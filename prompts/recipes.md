@@ -265,3 +265,7 @@ A lawsuit or a petition may argue: she was born free, they have no trade, their 
 ## A novel, a tale, a play or a song
 
 What a literary work says about a group goes in `works.json`, in a folder with its report, and never in the batch: not as a person, an event, a claim or a source. It keeps the work, the edition that was opened, the characters, what happens to them and the exact words with who says them. [docs/WORKS.md](../docs/WORKS.md) explains it, and `python3 tools/check_works.py contributions/<folder>` checks it. If the work names a real person of the database, link the character with `real_person` and leave the record of the person as it is.
+
+## Who says what, and whether they say yes
+
+A petition tells what somebody else said, and a judge repeats it. To keep those voices apart, break the text down in `sayings.json`, in the same folder: who speaks inside whose words, what can be said, and whether they affirm it, deny it, put it in an "if" or order it. [docs/SAYINGS.md](../docs/SAYINGS.md) explains it, and `python3 tools/check_sayings.py --show contributions/<folder>` checks it. It never replaces the claims of the batch, and is not added to them.

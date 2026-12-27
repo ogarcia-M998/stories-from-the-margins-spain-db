@@ -1197,6 +1197,111 @@ MODERN={'cataloguer','scholar','researcher'}   # not voices of the period
 TIME_UNITS={'day','week','month','year'}; ASPECT_UNITS={'duration':TIME_UNITS,'repetition':{'occurrence'},'territory':{'place','league','authority'}}
 PARENT_KINDS={'birth','adoptive','foster','step'}
 VOCAB.update(MORE_VOCAB)
+VOCAB.update(   # sayings, statements and stances: docs/SAYINGS.md
+saying_force=_v("""tells|cuenta|Says how things are, were or will be. Answers and accusations too
+asks|pregunta|Wants to know
+orders|ordena|Has or claims the power to be obeyed
+requests|pide|Asks for something without that power
+promises|promete|Binds itself to something
+threatens|amenaza|Announces a harm if something is done or not done
+exclaims|exclama|A cry, a curse, an insult"""),
+saying_role=_v("""speaker|quien habla|Whose voice it is
+composer|quien compone|Made the words, for a voice that may be another's
+writer|quien escribe|Wrote them down
+for_whom|en nombre de quién|On whose behalf or in whose favour they are said
+addressee|a quién se dirige|To whom they are said"""),
+obtained=_v("""inquiry|averiguación|Witnesses, informers, visits
+examination|examen|Conduct measured against a norm
+confession|confesión|The person is made to speak of themself
+unasked|por iniciativa propia|A petition, plea or letter of their own
+not_stated|no consta|The words do not show it"""),
+grammatical_voice=_v("""yo|yo|First person singular
+we_group|nosotros, un grupo|The we of a group of people
+we_office|nosotros, un cargo|The we of a king, a bishop or a court
+nobody|nadie|No first person in the words"""),
+statement_kind=_v("""called|se le llama|IS. The words say what name somebody has, uses or is given: calls herself, is known as, «se dizen»
+classed|es de una clase|IS. Somebody is put in a kind of people: a people, a faith, an estate, a colour. Whoever says it puts them there
+becomes|pasa a ser|DOES. Turns into, starts or stops being or doing something
+undergoes|le ocurre|DOES. Something happens to the subject
+acts|hace|DOES. The subject does, says or behaves
+tied|está ligado|IS. A tie or a situation: son of, owes to, lives in, holds an office, is a member of a confraternity or a company
+like|es así|IS. A quality, a condition, a state of mind
+link|enlace|Joins two statements
+unclear|no está claro|None fits, or two fit equally"""),
+holds=_v("""once|una vez|HOW OFTEN. One deed or one occasion
+often|a menudo|HOW OFTEN. A habit, or something repeated. Never by itself a trait of birth
+for_now|por ahora|HOW LONG. Has begun and can end
+lasting|duradero|HOW LONG. Presented as stable, with no end in view
+by_nature|por naturaleza|WHY IT HOLDS. The words present it as born, inseparable or destined. It goes before the others
+not_said|no se dice|The words do not show it, or it would have to be argued"""),
+norm=_v("""none|ninguna|No rule, permission, power or capacity is told
+must|debe|A duty that the text tells. Denied: need not
+may|está permitido|A permission that the text tells. Denied: it is not allowed, and the words do not say whether a ban exists
+banned|está prohibido|An express ban that the text tells: prohibited, vedado, that nobody dare. Denied: there is no such ban
+power|tiene facultad|The legal power to do something so that it holds. Denied: it has no effect, which is not the same as forbidden
+can|es capaz|A capacity. Denied: is unable"""),
+statement_amount=_v("""none|no se dice|The words give no amount of the subject
+all|todos|Every one. Denied: not all
+some|algunos|At least one. Denied: nobody
+one|uno|One
+several|varios|More than one, many too"""),
+statement_stance=_v("""affirms|afirma|Says that it is so
+denies|niega|Says that it is not so
+conditional|en condicional|Stands inside an "if". The speaker says neither that it is so nor that it is not. Never a suspicion or an admission
+questions|pregunta|Asks whether, who or why
+leaves_open|deja abierto|Tells it without saying whether it is so
+calls_for|pide que sea|DIRECTS. Orders, asks for or wants it done. Says nothing about whether it is so
+forbids|prohíbe|DIRECTS. Orders or asks that it is not done. A ban that somebody only tells is norm = banned"""),
+statement_link=_v("""reason_for|es razón de|The first is given as the reason of the second
+even_if|aunque|The second holds although the first does
+instead_of|en lugar de|The first is put in the place of the second
+follows|viene después|The first comes after the second in time
+contradicts|contradice|They cannot both be so
+explains|explica|The first makes the second clear
+example_of|es ejemplo de|The first is one case of the second
+more_exact_than|es más exacto que|The first says the second with more detail
+compares|compara|The one is set beside the other as alike
+condition_for|es condición de|If the first, then the second. Whoever affirms it affirms the tie, and neither end
+purpose_of|es el fin de|The first is what the second is done for
+contrasts|contrasta|But: the one is set against the other
+fulfils|cumple|The first is done in fulfilment of the second"""),
+marker_effect=_v("""weakens|debilita|It seems, perhaps, hardly
+strengthens|refuerza|In truth, a hundred times
+hearsay|de oídas|Told by others, or a name only repeated
+contrary_to_fact|contrario al hecho|Said of a case that the speaker holds to be false"""),
+marker_reach=_v("""stated|seguro|It surely covers that stance
+open|abierto|The words allow that it does and that it does not"""),
+unknown_mark=_v("""not_stated|no consta|The document does not say it
+illegible|ilegible|It is there and cannot be read
+undecided|sin decidir|The words allow more than one answer
+not_read|no leído|It is in a part that was not read or copied"""),
+rule_response=_v("""accepts|la acepta|Leaves the rule standing: obeys it, says that it does not reach them, or begs for milder treatment. Ibáñez: conversa
+refuses|la rechaza|Does not comply, or turns its values round. Ibáñez: perversa
+questions_ground|cuestiona su fundamento|Attacks its reason, or the right to make it. Ibáñez: subversiva
+shows_impossible|muestra que no se puede cumplir|Shows that nobody can obey it, or that obeying leaves one guilty anyway. Ibáñez: reversiva
+cannot_tell|no se puede saber|There is an answer to a rule, and it is not clear which"""),
+idea=_v("""thief|ladrón|Steals, or is said to live by it
+liar|embustero|Deceives, pretends to be what they are not
+beggar|mendigo|Begs
+idle|ocioso|Does not work
+bad|malo|Morally bad, with no more said
+trustworthy|de fiar|Keeps secrets, tells the truth
+clever|listo|Sharp, cunning, ahead of their years
+dull|torpe|Foolish, slow
+fanatic|fanático|Blind in belief
+free|libre|Nobody's slave, or not bound
+enslaved|esclavo|Held as a slave
+poor|pobre|Lacks what is needed to live
+rich|rico|Has plenty
+wretched|desdichado|Unhappy, wretched, unlucky
+unprotected|desamparado|Without refuge or defence
+outcast|paria|Shut out, set apart
+noble|hidalgo|Of noble condition
+clean_blood|limpio de sangre|Without the descent that the speaker counts as a stain
+unworthy|indigno|Does not deserve something
+despised|tenido en poco|Held in contempt by others
+rustic|rústico|Coarse, of the country"""),
+)
 _M=VOCAB['stop_meaning']   # meanings that are put together from other codes
 for k,(en,es,d) in list(VOCAB['role'].items()): _M.setdefault('took_part_in_event_as_'+k,(f'took part in an event there, as {en}',f'intervino allí en un suceso, como {es}','Whether they were there in person is not known'))
 for k,(en,es,d) in list(VOCAB['reality'].items()): _M.setdefault('event_'+k,(f'place of an event that is {en}',f'lugar de un suceso {es}','Not an established event: it puts nobody there'))

@@ -1,0 +1,6718 @@
+{
+ "schema": 1,
+ "batch": "dichos-y-declaraciones-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-27",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "dichos-y-declaraciones-01/report.md"
+ ],
+ "notes": "Textos de la prueba del modelo, cada uno leído por separado por dos lectores (los dos, Claude) y acordado después con las reglas finales.",
+ "texts": [
+  {
+   "key": "mombeltran-1595",
+   "passages": [
+    "T-ad40f727897b"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-27",
+   "note_en": "The royal letter shows no voice of its own in these words: the heading of the document gives it. «No abia de ser castigado» is a permission denied: the punishment had already been given, and the lawyer says that it was not allowed. Decided by the owner of the project, 27 December 2026.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Crown, in the royal letter"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "words": "el d(ic)ho Francisco Hernandez no hera xitano",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Gómez de Oropesa",
+       "id": "P-121dc5b099d3"
+      },
+      {
+       "role": "addressee",
+       "who": "the alcalde mayor"
+      },
+      {
+       "role": "for_whom",
+       "who": "Francisco Hernandez",
+       "id": "P-5664656dff7e"
+      }
+     ],
+     "obtained": "unasked"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Francisco Hernandez",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "xitano",
+     "subject_ids": [
+      "P-5664656dff7e"
+     ],
+     "object_group": "COM.GITANO"
+    },
+    {
+     "key": "s2",
+     "subject": "Francisco Hernandez",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "castellano",
+     "subject_ids": [
+      "P-5664656dff7e"
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "Francisco Hernandez",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "español",
+     "subject_ids": [
+      "P-5664656dff7e"
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "Francisco Hernandez",
+     "relation": "is born in",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "estos rreynos de España",
+     "subject_ids": [
+      "P-5664656dff7e"
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "Francisco Hernandez",
+     "relation": "is punished",
+     "kind": "undergoes",
+     "holds": "once",
+     "norm": "may",
+     "subject_ids": [
+      "P-5664656dff7e"
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "Francisco Hernandez",
+     "relation": "commits",
+     "kind": "acts",
+     "holds": "once",
+     "object": "any delito",
+     "subject_ids": [
+      "P-5664656dff7e"
+     ]
+    },
+    {
+     "key": "s7",
+     "subject": "any person",
+     "relation": "walks about",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the kingdom",
+     "norm": "may",
+     "amount": "all",
+     "pieces": {
+      "how": "seeking to work and to earn their food"
+     }
+    },
+    {
+     "key": "s8",
+     "kind": "link",
+     "relation": "instead_of",
+     "from": "s2",
+     "to": "s1",
+     "to_denied": true
+    },
+    {
+     "key": "s9",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s1",
+     "to": "s5",
+     "to_denied": true
+    },
+    {
+     "key": "s10",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s1",
+     "to": "s5"
+    },
+    {
+     "key": "s11",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s6",
+     "from_denied": true,
+     "to": "s5",
+     "to_denied": true
+    },
+    {
+     "key": "s12",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s7",
+     "to": "s5",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no hera xitano",
+     "claim": "H-e581e2bb5fc2"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "conditional",
+     "words": "en caso negado que fuera xitano"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "sino castellano"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "[e español?]"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "nazido en estos rreynos de España"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "no por esso abia de ser castigado"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "no abia cometido delito alguno"
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "permitido hera a qualquiera persona el andar por el rreyno"
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "no hera xitano sino castellano"
+    },
+    {
+     "key": "c10",
+     "saying": "y2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "en caso negado que fuera xitano no por esso abia de ser castigado"
+    },
+    {
+     "key": "c11",
+     "saying": "y2",
+     "statement": "s10",
+     "stance": "denies",
+     "words": "no por esso abia de ser castigado"
+    },
+    {
+     "key": "c12",
+     "saying": "y2",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "no cometiendo como no abia cometido delito alguno"
+    },
+    {
+     "key": "c13",
+     "saying": "y2",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "e porque permitido hera a qualquiera persona"
+    }
+   ],
+   "markers": [
+    {
+     "words": "en caso negado",
+     "effect": "contrary_to_fact",
+     "reach": [
+      {
+       "stance": "c2",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "s7",
+     "says_en": "Francisco Hernandez was going about the kingdom seeking work",
+     "why_en": "the general permission is brought in to defend him",
+     "sure": 2
+    },
+    {
+     "key": "i2",
+     "about": "c1",
+     "says_en": "He says that he is not one of those whom the law speaks of, and leaves the law standing",
+     "why_en": "A gitano could be punished under the laws against gitanos. The plea does not attack those laws here",
+     "sure": 2,
+     "rule_en": "the laws that punish gitanos (pointed to, not named)",
+     "response": "accepts",
+     "words": "no hera xitano sino castellano"
+    },
+    {
+     "key": "i3",
+     "about": "c11",
+     "says_en": "Being a gitano is no reason for a punishment if there is no crime",
+     "why_en": "«no por esso abia de ser castigado» denies the step from the name to the punishment",
+     "sure": 3,
+     "rule_en": "the laws that punish gitanos (pointed to, not named)",
+     "response": "questions_ground",
+     "words": "en caso negado que fuera xitano no por esso abia de ser castigado"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s3",
+     "what_en": "whether it says español",
+     "mark": "undecided",
+     "note_en": "«[e español?]» is a doubtful reading of the transcriber"
+    },
+    {
+     "about": "s12",
+     "what_en": "what the permission is the reason for",
+     "mark": "not_read",
+     "note_en": "There is a gap before «e porque», so what the reason supports may be missing"
+    }
+   ]
+  },
+  {
+   "key": "vaqueros-asturias-1485",
+   "passages": [
+    "T-7250d0a0dd72",
+    "T-ee44706f4a5d"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-27",
+   "note_en": "The sentence of the order runs from image 1 to image 2, and what must not be taken stands at the top of image 2: the trial readers had only image 1, and that end was added afterwards. The rest of image 2 (to act against them as against robbers, the fine) is not broken down. «Muchas gentes» is several, also where they come back without a number.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "Sepades que los vaqueros",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Crown"
+      },
+      {
+       "role": "addressee",
+       "who": "the corregidor of Asturias"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "words": "ellos con sus ganados fasen vida",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "vaqueros",
+       "id": "C-d7b1f52c22ec"
+      },
+      {
+       "role": "addressee",
+       "who": "the Crown, in its council"
+      }
+     ],
+     "obtained": "unasked"
+    },
+    {
+     "key": "y3",
+     "inside": "y2",
+     "words": "demandándoles novillos",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "many people"
+      },
+      {
+       "role": "addressee",
+       "who": "vaqueros",
+       "id": "C-d7b1f52c22ec"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y1",
+     "words": "nos suplicaron e pidieron por merçed",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "vaqueros",
+       "id": "C-d7b1f52c22ec"
+      },
+      {
+       "role": "addressee",
+       "who": "the Crown"
+      }
+     ]
+    },
+    {
+     "key": "y5",
+     "inside": "y1",
+     "words": "vos mandamos",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Crown"
+      },
+      {
+       "role": "addressee",
+       "who": "the corregidor of Asturias"
+      },
+      {
+       "role": "for_whom",
+       "who": "vaqueros",
+       "id": "C-d7b1f52c22ec"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "vaqueros",
+     "relation": "guard",
+     "kind": "acts",
+     "holds": "often",
+     "object": "ganado",
+     "pieces": {
+      "where": "the principality of Asturias"
+     },
+     "subject_ids": [
+      "C-d7b1f52c22ec"
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "vaqueros",
+     "relation": "live in",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "the montes and brañas",
+     "pieces": {
+      "with whom": "their wives and children, with their cattle"
+     },
+     "subject_ids": [
+      "C-d7b1f52c22ec"
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "vaqueros",
+     "relation": "live in",
+     "kind": "tied",
+     "holds": "often",
+     "object": "the montes",
+     "pieces": {
+      "when": "[part] of the year"
+     },
+     "subject_ids": [
+      "C-d7b1f52c22ec"
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "vaqueros",
+     "relation": "pay for",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the brañas and grass that their cattle eat",
+     "pieces": {
+      "to whom": "their owners and the persons who are to have it"
+     },
+     "subject_ids": [
+      "C-d7b1f52c22ec"
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "vaqueros",
+     "relation": "take",
+     "kind": "acts",
+     "holds": "often",
+     "object": "what belongs to others",
+     "subject_ids": [
+      "C-d7b1f52c22ec"
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "vaqueros",
+     "relation": "do harm or wrong to",
+     "kind": "acts",
+     "holds": "often",
+     "object": "any person",
+     "subject_ids": [
+      "C-d7b1f52c22ec"
+     ]
+    },
+    {
+     "key": "s7",
+     "subject": "many people",
+     "relation": "harass (fatigan)",
+     "kind": "acts",
+     "holds": "often",
+     "object": "vaqueros",
+     "amount": "several",
+     "object_ids": [
+      "C-d7b1f52c22ec"
+     ]
+    },
+    {
+     "key": "s8",
+     "subject": "many people",
+     "relation": "destroy and despoil (despechan)",
+     "kind": "acts",
+     "holds": "often",
+     "object": "vaqueros",
+     "amount": "several",
+     "object_ids": [
+      "C-d7b1f52c22ec"
+     ]
+    },
+    {
+     "key": "s9",
+     "subject": "many people",
+     "relation": "eat of",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the cattle of the vaqueros",
+     "amount": "several"
+    },
+    {
+     "key": "s10",
+     "subject": "vaqueros",
+     "relation": "give",
+     "kind": "acts",
+     "holds": "often",
+     "object": "novillos, cows, calves, rams, cheeses and butter",
+     "pieces": {
+      "to whom": "those who demand it"
+     },
+     "subject_ids": [
+      "C-d7b1f52c22ec"
+     ]
+    },
+    {
+     "key": "s11",
+     "subject": "many people",
+     "relation": "threaten and defy",
+     "kind": "acts",
+     "holds": "often",
+     "object": "vaqueros",
+     "object_ids": [
+      "C-d7b1f52c22ec"
+     ],
+     "amount": "several"
+    },
+    {
+     "key": "s12",
+     "subject": "many people",
+     "relation": "take",
+     "kind": "acts",
+     "holds": "often",
+     "object": "what they demand from the vaqueros",
+     "pieces": {
+      "how": "by force and against their will"
+     },
+     "amount": "several"
+    },
+    {
+     "key": "s13",
+     "subject": "many people",
+     "relation": "do",
+     "kind": "acts",
+     "holds": "often",
+     "object": "many other synrazones and agravios to the vaqueros",
+     "amount": "several"
+    },
+    {
+     "key": "s14",
+     "subject": "this treatment of the vaqueros",
+     "relation": "goes on",
+     "kind": "unclear",
+     "holds": "often"
+    },
+    {
+     "key": "s15",
+     "subject": "vaqueros",
+     "relation": "receive",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "great agravio and harm",
+     "subject_ids": [
+      "C-d7b1f52c22ec"
+     ]
+    },
+    {
+     "key": "s16",
+     "subject": "vaqueros",
+     "relation": "cease to raise",
+     "kind": "becomes",
+     "holds": "not_said",
+     "object": "their cattle",
+     "norm": "must",
+     "subject_ids": [
+      "C-d7b1f52c22ec"
+     ]
+    },
+    {
+     "key": "s17",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s10",
+     "from_denied": true,
+     "to": "s11"
+    },
+    {
+     "key": "s18",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s10",
+     "from_denied": true,
+     "to": "s12"
+    },
+    {
+     "key": "s19",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s14",
+     "to": "s15"
+    },
+    {
+     "key": "s20",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s14",
+     "to": "s16"
+    },
+    {
+     "key": "s21",
+     "subject": "the Crown",
+     "relation": "provides and remedies",
+     "kind": "acts",
+     "holds": "once",
+     "object": "vaqueros",
+     "pieces": {
+      "how": "with remedy of justice, or as is its pleasure"
+     },
+     "object_ids": [
+      "C-d7b1f52c22ec"
+     ]
+    },
+    {
+     "key": "s22",
+     "subject": "the Crown",
+     "relation": "holds as good",
+     "kind": "acts",
+     "holds": "once",
+     "object_statement": "s21"
+    },
+    {
+     "key": "s23",
+     "subject": "the corregidor of Asturias",
+     "relation": "allows or gives room for",
+     "kind": "acts",
+     "holds": "often",
+     "object_statement": "s24",
+     "pieces": {
+      "when": "from now on"
+     }
+    },
+    {
+     "key": "s24",
+     "subject": "any persons",
+     "relation": "take from the vaqueros",
+     "kind": "acts",
+     "holds": "often",
+     "object": "their cattle or anything of theirs",
+     "amount": "some",
+     "pieces": {
+      "how": "by force and against their will"
+     }
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "los vaqueros que guardan ganado en el dicho prinçipado"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "fasen vida con sus mugeres e fijos en los montes e brañas"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "están e biven en los dichos montes"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "pagan las brañas e yervas"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "cosa de lo ajeno no toman"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "ni fazen daño ni agravio a persona alguna"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "son fatygados de muchas gentes"
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "los destruyen e despechan"
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "comen de los dichos sus ganados"
+    },
+    {
+     "key": "c10",
+     "saying": "y3",
+     "statement": "s10",
+     "stance": "calls_for",
+     "words": "demandándoles novillos vacas e terneras e carneros e quesos e manteca"
+    },
+    {
+     "key": "c11",
+     "saying": "y2",
+     "statement": "s10",
+     "stance": "conditional",
+     "words": "sy aquellos que gelo demandan no gelo dan"
+    },
+    {
+     "key": "c12",
+     "saying": "y2",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "amenazan e desafían"
+    },
+    {
+     "key": "c13",
+     "saying": "y2",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "gelo toman por fuerça e contra su voluntad"
+    },
+    {
+     "key": "c14",
+     "saying": "y2",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "les fazen otras muchas synrazones e agravios"
+    },
+    {
+     "key": "c15",
+     "saying": "y2",
+     "statement": "s14",
+     "stance": "conditional",
+     "words": "sy asy oviese de pasar"
+    },
+    {
+     "key": "c16",
+     "saying": "y2",
+     "statement": "s15",
+     "stance": "conditional",
+     "words": "ellos reçibirían en ello grand agravio e daño"
+    },
+    {
+     "key": "c17",
+     "saying": "y2",
+     "statement": "s16",
+     "stance": "conditional",
+     "words": "abrían de dexar de criar los dichos sus ganados"
+    },
+    {
+     "key": "c18",
+     "saying": "y2",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "sy aquellos que gelo demandan no gelo dan amenazan e desafían"
+    },
+    {
+     "key": "c19",
+     "saying": "y2",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "sy aquellos que gelo demandan no gelo dan amenazan e desafían e gelo toman por fuerça"
+    },
+    {
+     "key": "c20",
+     "saying": "y2",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "sy asy oviese de pasar que ellos reçibirían"
+    },
+    {
+     "key": "c21",
+     "saying": "y2",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "sy asy oviese de pasar que ellos reçibirían en ello grand agravio e daño e abrían de dexar de criar"
+    },
+    {
+     "key": "c22",
+     "saying": "y4",
+     "statement": "s21",
+     "stance": "calls_for",
+     "words": "les mandásemos proveer e remediar"
+    },
+    {
+     "key": "c23",
+     "saying": "y1",
+     "statement": "s22",
+     "stance": "affirms",
+     "words": "E nos tovímoslo por bien"
+    },
+    {
+     "key": "c24",
+     "saying": "y5",
+     "statement": "s23",
+     "stance": "forbids",
+     "words": "no consyntades ni dedes logar"
+    },
+    {
+     "key": "c25",
+     "saying": "y5",
+     "statement": "s24",
+     "stance": "forbids",
+     "words": "ningunas ni algunas personas les tomen a los dichos vaqueros"
+    }
+   ],
+   "markers": [
+    {
+     "words": "diz que",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c7",
+       "sure": "stated"
+      },
+      {
+       "stance": "c8",
+       "sure": "open"
+      },
+      {
+       "stance": "c9",
+       "sure": "open"
+      },
+      {
+       "stance": "c12",
+       "sure": "open"
+      },
+      {
+       "stance": "c13",
+       "sure": "open"
+      },
+      {
+       "stance": "c14",
+       "sure": "open"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "says_en": "the Crown accepts the account of the vaqueros as credible",
+     "why_en": "it grants the remedy, but no word says that the account is true",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s3",
+     "what_en": "for what part of the year they live there",
+     "mark": "undecided",
+     "note_en": "«[parte]» is supplied by the transcriber"
+    }
+   ]
+  },
+  {
+   "key": "viga-de-la-iglesia-1957",
+   "passages": [
+    "T-3b763d5a2e3a",
+    "T-a7dc28021c14"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-27",
+   "note_en": "Two loose fragments of one article. They are not next to each other in it.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "unidas, cortaban",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "M. Gómez Santos"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "women not named here",
+     "relation": "cut",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the skirts of the vaqueiras",
+     "pieces": {
+      "with": "knives",
+      "how": "together"
+     }
+    },
+    {
+     "key": "s2",
+     "subject": "something",
+     "relation": "is still written in",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "some church of Asturias"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "unidas, cortaban las sayas de las vaqueiras con navajas"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "En alguna iglesia asturiana permanece aún escrito"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s1",
+     "what_en": "who cut them",
+     "mark": "not_read",
+     "note_en": "The fragment has only «unidas», in the feminine"
+    },
+    {
+     "about": "s2",
+     "what_en": "what is written in the church",
+     "mark": "not_read",
+     "note_en": "The rest of the article was not copied"
+    }
+   ]
+  },
+  {
+   "key": "garces-pacto-1626",
+   "passages": [
+    "T-f9d40984188b"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-27",
+   "note_en": "His name is not in these words: it comes from the same document. He is himself a gitano, so «entre ellos» may include him or not.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the Inquisition"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "words": "El caso le sauen muchos",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Miguel Garcés",
+       "id": "P-67ea14c9f482"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition"
+      }
+     ],
+     "obtained": "inquiry"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "muchos jitanos y gitanas",
+     "relation": "know",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "the case",
+     "amount": "several"
+    },
+    {
+     "key": "s2",
+     "subject": "Miguel Garcés",
+     "relation": "dares to name",
+     "kind": "acts",
+     "holds": "once",
+     "object": "any witness",
+     "subject_ids": [
+      "P-67ea14c9f482"
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "muchos jitanos y gitanas",
+     "relation": "tell",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the truth"
+    },
+    {
+     "key": "s4",
+     "subject": "Miguel Garcés",
+     "relation": "discloses",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the case",
+     "subject_ids": [
+      "P-67ea14c9f482"
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "muchos jitanos y gitanas",
+     "relation": "know",
+     "kind": "like",
+     "holds": "not_said",
+     "object_statement": "s4"
+    },
+    {
+     "key": "s6",
+     "subject": "muchos jitanos y gitanas",
+     "relation": "kill",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Miguel Garcés",
+     "object_ids": [
+      "P-67ea14c9f482"
+     ]
+    },
+    {
+     "key": "s7",
+     "subject": "jitanos y gitanas",
+     "relation": "have among them",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "a pact not to disclose crimes",
+     "pieces": {
+      "how": "as reason of state and pact"
+     },
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s8",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s5",
+     "to": "s6"
+    },
+    {
+     "key": "s9",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "from_denied": true,
+     "to": "s2",
+     "to_denied": true
+    },
+    {
+     "key": "s10",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s8",
+     "to": "s2",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "El caso le sauen muchos jitanos y gitanas"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no se atreue a señalar ningún testigo"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no an de decir la verdad"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "conditional",
+     "words": "lo a descubierto"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "conditional",
+     "words": "si sauen que lo a descubierto"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "conditional",
+     "words": "le an de matar"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "tienen entre ellos por raçón de estado y pacto no descubrir los delitos"
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "si sauen que lo a descubierto le an de matar"
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "lo vno porque no an de decir la verdad"
+    },
+    {
+     "key": "c10",
+     "saying": "y2",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "lo otro porq(ue) si sauen que lo a descubierto le an de matar"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "s7",
+     "says_en": "the pact is why they would not tell the truth",
+     "why_en": "it is said after both, but no word links them in what is copied",
+     "sure": 2
+    },
+    {
+     "key": "i2",
+     "about": "c4",
+     "says_en": "Miguel Garcés has in fact disclosed it by speaking here",
+     "why_en": "they are giving information to the Inquisition",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "c7",
+     "what_en": "whether Garcés says it, or others do",
+     "mark": "undecided",
+     "note_en": "After a gap, «diciendo» may be Garcés, the gitanos themselves or another person"
+    },
+    {
+     "about": "s3",
+     "what_en": "who will not tell the truth",
+     "mark": "undecided",
+     "note_en": "It may be the gitanos who know, or the witnesses"
+    }
+   ]
+  },
+  {
+   "key": "agotes-cofradias-1737",
+   "passages": [
+    "T-1425ae0bf73c"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-27",
+   "note_en": "The French conditional is the way to tell what others have said. It is marked as hearsay and not as doubt. «Refuseroient» already denies by itself, so it stays inside the statement.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "Nous aurions aussi appris",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the authority who visits the parish"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "words": "que trois Confreries",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "people not named"
+      },
+      {
+       "role": "addressee",
+       "who": "the authority who visits the parish"
+      }
+     ],
+     "obtained": "inquiry"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "three confraternities",
+     "relation": "have",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "statutes",
+     "pieces": {
+      "where": "the parish"
+     }
+    },
+    {
+     "key": "s2",
+     "subject": "three confraternities",
+     "relation": "have",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "approval",
+     "pieces": {
+      "where": "the parish"
+     }
+    },
+    {
+     "key": "s3",
+     "subject": "some women",
+     "relation": "dispute and sue over",
+     "kind": "acts",
+     "holds": "often",
+     "object": "their places in the church",
+     "amount": "some"
+    },
+    {
+     "key": "s4",
+     "subject": "several people",
+     "relation": "treat with contempt",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the Agots",
+     "amount": "several",
+     "object_group": "COM.AGOTE"
+    },
+    {
+     "key": "s5",
+     "subject": "several people",
+     "relation": "refuse to admit to the confraternities",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the Agots",
+     "amount": "several",
+     "object_group": "COM.AGOTE"
+    },
+    {
+     "key": "s6",
+     "subject": "judgments",
+     "relation": "were given in favour of",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the Agots",
+     "object_group": "COM.AGOTE"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s6",
+     "to": "s4"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s6",
+     "to": "s5"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "n'auroient ny statuts ny approbation"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "n'auroient ny statuts ny approbation"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Qu'il y auroit des disputes Et même des procés Entre quelques femmes"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "plusieurs personnes continueroient de les traiter avec mepris"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "refuseroient de les admettre dans les differentes Confreries"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "des arrets rendus En faveur des Agots"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Qu'au mepris des arrets"
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "Qu'au mepris des arrets"
+    }
+   ],
+   "markers": [
+    {
+     "words": "n'auroient",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c1",
+       "sure": "stated"
+      },
+      {
+       "stance": "c2",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "auroit",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c3",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "continueroient",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c4",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "refuseroient",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c5",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "Those who go on treating the Agots with contempt do not comply with the judgments",
+     "why_en": "«Au mepris des arrets»: the text itself ties what they do to the judgments",
+     "sure": 3,
+     "rule_en": "the judgments (arrêts) given in favour of the Agots",
+     "response": "refuses",
+     "words": "au mepris des arrets rendus En faveur des Agots plusieurs personnes continueroient de les traiter avec mepris"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y2",
+     "what_en": "who told it to the authority",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "legorreta-agotes-1697",
+   "passages": [
+    "T-357499712629"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-27",
+   "note_en": "Only the grounds of the order are copied, so its outer force is tells. The text never calls Gabriel de Yturralde an Agote: see the interpretation. What he himself answered is not shown.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "Juan de Arçaiz y Legorretazarra",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de Arçaiz y Legorretazarra",
+       "id": "P-1b0286b3ae6e"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "words": "todos los Agotes que Viben",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Junta general of the province of Guipuzcoa"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Juan de Arçaiz y Legorretazarra",
+     "relation": "is alcalde and juez ordinario of",
+     "kind": "tied",
+     "holds": "for_now",
+     "object": "Legorretta",
+     "subject_ids": [
+      "P-1b0286b3ae6e"
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the Agotes who live in the district of Guipuzcoa",
+     "relation": "are expelled from",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the district of Guipuzcoa",
+     "amount": "all",
+     "pieces": {
+      "when": "within two months"
+     },
+     "subject_group": "COM.AGOTE"
+    },
+    {
+     "key": "s3",
+     "subject": "Agotes",
+     "relation": "live in",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "the district of Guipuzcoa",
+     "subject_group": "COM.AGOTE"
+    },
+    {
+     "key": "s4",
+     "subject": "Domingo de Yun",
+     "relation": "is alcalde of",
+     "kind": "tied",
+     "holds": "for_now",
+     "object": "Legorretta",
+     "pieces": {
+      "when": "that year (1696)"
+     },
+     "subject_ids": [
+      "P-04bae0037aa0"
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "Domingo de Yun",
+     "relation": "expels",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Gabriel de Yturralde",
+     "pieces": {
+      "with whom": "with his children",
+      "where": "from Legorretta"
+     },
+     "subject_ids": [
+      "P-04bae0037aa0"
+     ],
+     "object_ids": [
+      "P-03c4ab57e478"
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "Gabriel de Yturralde",
+     "relation": "goes to",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Ysasondo",
+     "subject_ids": [
+      "P-03c4ab57e478"
+     ]
+    },
+    {
+     "key": "s7",
+     "subject": "the alcalde of Ysasondo",
+     "relation": "expels",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Gabriel de Yturralde",
+     "pieces": {
+      "where": "from Ysasondo"
+     },
+     "object_ids": [
+      "P-03c4ab57e478"
+     ]
+    },
+    {
+     "key": "s8",
+     "kind": "link",
+     "relation": "fulfils",
+     "from": "s5",
+     "to": "s2"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Alcalde y Juez hor"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "todos los Agotes que Viben en su distrito fuesen echa"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "los Agotes que Viben en su distrito"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "que era dho año de esta"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "expelio y echo con sus hijos a Gabriel de Yturral"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "quien fue a la de Ysasondo"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "echado por el Alde. de ella"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "en su Cumpli"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "s5",
+     "says_en": "Gabriel de Yturralde and his children were held to be Agotes",
+     "why_en": "he is expelled in fulfilment of the order against all Agotes, but the text does not call him one",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "y1",
+     "says_en": "he has come back to Legorretta, or may do so, and an order about him follows",
+     "why_en": "'Por quanto' opens the reasons of an order that is not copied",
+     "sure": 2
+    },
+    {
+     "key": "i3",
+     "about": "c5",
+     "says_en": "The alcalde obeys the agreement of the Junta",
+     "why_en": "«en su Cumpli/mi.to»: the text ties the expulsion to the agreement",
+     "sure": 3,
+     "rule_en": "the agreement of the Junta general of Gipuzkoa, May 1696, to expel all Agotes",
+     "response": "accepts",
+     "words": "en su Cumpli/mi.to D.n Domingo de Yun Alde."
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y1",
+     "what_en": "what Juan de Arçaiz orders",
+     "mark": "not_read",
+     "note_en": "The copy stops before it"
+    },
+    {
+     "about": "y1",
+     "what_en": "to whom he speaks",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "roso-de-luna-1916",
+   "passages": [
+    "T-09f14ea38ca0"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-27",
+   "note_en": "«Raza» is entered as the name that the author gives, and not as a claim about birth. Each group that the author compares has its own statement.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "hasta llegar á las brañas",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "M. Roso de Luna"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the vaqueiros de alzada",
+     "relation": "live in",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "the brañas of San Esteban, Villar de Zuegos, el Quintanal and el Abedul",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s2",
+     "subject": "the vaqueiros de alzada",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a raza",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s3",
+     "subject": "the vaqueiros de alzada",
+     "relation": "are",
+     "kind": "like",
+     "holds": "for_now",
+     "object": "almost proscribed",
+     "pieces": {
+      "when": "still"
+     },
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "outcast",
+       "word": "proscrita"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "the vaqueiros de alzada",
+     "relation": "were",
+     "kind": "classed",
+     "holds": "for_now",
+     "object": "parias",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "outcast",
+       "word": "parias"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "the vaqueiros de alzada",
+     "relation": "went into",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the passes of Leitariegos, Somiedo, Pajares and Laviana",
+     "pieces": {
+      "from": "their winter brañas"
+     },
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s7",
+     "subject": "the vaqueiros de alzada",
+     "relation": "are in good company with",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "the herds of the Castilians",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s8",
+     "subject": "the Castilians with herds",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "the flower of the old hidalguía"
+    },
+    {
+     "key": "s51",
+     "subject": "the agotes of Navarre",
+     "subject_group": "COM.AGOTE",
+     "relation": "were",
+     "object": "parias",
+     "kind": "classed",
+     "holds": "for_now",
+     "ideas": [
+      {
+       "idea": "outcast",
+       "word": "parias"
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "compares",
+     "from": "s4",
+     "to": "s51"
+    },
+    {
+     "key": "s52",
+     "subject": "the chuetas of the Balearic Islands",
+     "subject_group": "COM.XUETA",
+     "relation": "were",
+     "object": "parias",
+     "kind": "classed",
+     "holds": "for_now",
+     "ideas": [
+      {
+       "idea": "outcast",
+       "word": "parias"
+      }
+     ]
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "compares",
+     "from": "s4",
+     "to": "s52"
+    },
+    {
+     "key": "s53",
+     "subject": "the cagots, auvergniac and others of France",
+     "relation": "were",
+     "object": "parias",
+     "kind": "classed",
+     "holds": "for_now",
+     "ideas": [
+      {
+       "idea": "outcast",
+       "word": "parias"
+      }
+     ]
+    },
+    {
+     "key": "l3",
+     "kind": "link",
+     "relation": "compares",
+     "from": "s4",
+     "to": "s53"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "habitados por una raza"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "una raza aún casi proscrita, la de los vaqueiros de alzada"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "aún casi proscrita"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "antiguos parias"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "desde sus brañas de invierno, se han internado"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "en buena compañía con los ganados de esos castellanos trashumantes"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "flor y nata de la vieja hidalguía española"
+    },
+    {
+     "key": "c51",
+     "saying": "y1",
+     "statement": "s51",
+     "stance": "affirms",
+     "words": "como los agotes navarros"
+    },
+    {
+     "key": "c91",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "como los agotes navarros"
+    },
+    {
+     "key": "c52",
+     "saying": "y1",
+     "statement": "s52",
+     "stance": "affirms",
+     "words": "los chuetas baleares"
+    },
+    {
+     "key": "c92",
+     "saying": "y1",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "los chuetas baleares"
+    },
+    {
+     "key": "c53",
+     "saying": "y1",
+     "statement": "s53",
+     "stance": "affirms",
+     "words": "los cagots, auvergniac, etc., franceses"
+    },
+    {
+     "key": "c93",
+     "saying": "y1",
+     "statement": "l3",
+     "stance": "affirms",
+     "words": "los cagots, auvergniac, etc., franceses"
+    }
+   ],
+   "markers": [
+    {
+     "words": "casi",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c3",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "s7",
+     "says_en": "He raises the vaqueiros by placing them beside hidalgos",
+     "why_en": "the praise after \"parias\"",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "egipcianas-1545",
+   "passages": [
+    "T-76c21ac6a85e"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-27",
+   "note_en": "The women tell the reason given for the arrest, and do not say that it was just.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "por p(ar)te de Graçia de Estepa",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Crown"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "words": "andando en el Prinçipado de Asturias",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Graçia de Estepa",
+       "id": "P-474f6078778f"
+      },
+      {
+       "role": "speaker",
+       "who": "Maria de Oliva",
+       "id": "P-ec2674f4a4ec"
+      },
+      {
+       "role": "speaker",
+       "who": "Elena de Ribera",
+       "id": "P-675508addbde"
+      },
+      {
+       "role": "addressee",
+       "who": "the Crown"
+      }
+     ],
+     "obtained": "unasked"
+    },
+    {
+     "key": "y3",
+     "inside": "y2",
+     "words": "diziendo q(ue) conforme a las leyes",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "those who arrested the husbands, not named"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Graçia de Estepa, Maria de Oliva and Elena de Ribera",
+     "relation": "call themselves or are called",
+     "kind": "called",
+     "holds": "not_said",
+     "object": "Egipçianas",
+     "subject_ids": [
+      "P-474f6078778f",
+      "P-ec2674f4a4ec",
+      "P-675508addbde"
+     ],
+     "object_group": "COM.GITANO"
+    },
+    {
+     "key": "s2",
+     "subject": "Heracles, Francisco and Bartolome",
+     "relation": "are husbands of",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "Graçia de Estepa, Maria de Oliva and Elena de Ribera",
+     "subject_ids": [
+      "P-ec437ef6fcc0",
+      "P-dd6c6350885f",
+      "P-3a734c6d886a"
+     ],
+     "object_ids": [
+      "P-474f6078778f",
+      "P-ec2674f4a4ec",
+      "P-675508addbde"
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the husbands of Graçia de Estepa, Maria de Oliva and Elena de Ribera",
+     "relation": "are called",
+     "kind": "called",
+     "holds": "not_said",
+     "object": "Heracles, Francisco and Bartolome",
+     "subject_ids": [
+      "P-ec437ef6fcc0",
+      "P-dd6c6350885f",
+      "P-3a734c6d886a"
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "Heracles, Francisco and Bartolome",
+     "relation": "walk about in",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the principality of Asturias",
+     "subject_ids": [
+      "P-ec437ef6fcc0",
+      "P-dd6c6350885f",
+      "P-3a734c6d886a"
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "Heracles, Francisco and Bartolome",
+     "relation": "are arrested",
+     "kind": "undergoes",
+     "holds": "once",
+     "pieces": {
+      "where": "the principality of Asturias"
+     },
+     "subject_ids": [
+      "P-ec437ef6fcc0",
+      "P-dd6c6350885f",
+      "P-3a734c6d886a"
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "Heracles, Francisco and Bartolome",
+     "relation": "walk about in",
+     "kind": "acts",
+     "holds": "often",
+     "object": "these kingdoms",
+     "norm": "may",
+     "pieces": {
+      "according to": "the laws and pragmatics of these kingdoms"
+     },
+     "subject_ids": [
+      "P-ec437ef6fcc0",
+      "P-dd6c6350885f",
+      "P-3a734c6d886a"
+     ]
+    },
+    {
+     "key": "s7",
+     "subject": "Heracles, Francisco and Bartolome",
+     "relation": "are taken to",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the galizabras",
+     "subject_ids": [
+      "P-ec437ef6fcc0",
+      "P-dd6c6350885f",
+      "P-3a734c6d886a"
+     ]
+    },
+    {
+     "key": "s8",
+     "subject": "Heracles, Francisco and Bartolome",
+     "relation": "are in",
+     "kind": "tied",
+     "holds": "for_now",
+     "object": "the galizabras",
+     "pieces": {
+      "how long": "many days"
+     },
+     "subject_ids": [
+      "P-ec437ef6fcc0",
+      "P-dd6c6350885f",
+      "P-3a734c6d886a"
+     ]
+    },
+    {
+     "key": "s9",
+     "subject": "Heracles, Francisco and Bartolome",
+     "relation": "suffer",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "much hardship",
+     "pieces": {
+      "when": "before and now"
+     },
+     "subject_ids": [
+      "P-ec437ef6fcc0",
+      "P-dd6c6350885f",
+      "P-3a734c6d886a"
+     ]
+    },
+    {
+     "key": "s10",
+     "subject": "Graçia de Estepa, Maria de Oliva and Elena de Ribera",
+     "relation": "go about",
+     "kind": "like",
+     "holds": "for_now",
+     "object": "worn out (fatigadas)",
+     "subject_ids": [
+      "P-474f6078778f",
+      "P-ec2674f4a4ec",
+      "P-675508addbde"
+     ]
+    },
+    {
+     "key": "s11",
+     "subject": "Graçia de Estepa, Maria de Oliva and Elena de Ribera",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "poor",
+     "subject_ids": [
+      "P-474f6078778f",
+      "P-ec2674f4a4ec",
+      "P-675508addbde"
+     ],
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "pobres"
+      }
+     ]
+    },
+    {
+     "key": "s12",
+     "subject": "Graçia de Estepa, Maria de Oliva and Elena de Ribera",
+     "relation": "are without",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "any refuge",
+     "subject_ids": [
+      "P-474f6078778f",
+      "P-ec2674f4a4ec",
+      "P-675508addbde"
+     ],
+     "ideas": [
+      {
+       "idea": "unprotected",
+       "word": "sin refugio"
+      }
+     ]
+    },
+    {
+     "key": "s13",
+     "subject": "Graçia de Estepa, Maria de Oliva and Elena de Ribera",
+     "relation": "are in danger of",
+     "kind": "like",
+     "holds": "for_now",
+     "object": "being lost (perderse)",
+     "subject_ids": [
+      "P-474f6078778f",
+      "P-ec2674f4a4ec",
+      "P-675508addbde"
+     ]
+    },
+    {
+     "key": "s14",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s6",
+     "from_denied": true,
+     "to": "s5"
+    },
+    {
+     "key": "s15",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s11",
+     "to": "s10"
+    },
+    {
+     "key": "s16",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s12",
+     "to": "s10"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "q(ue) se dizen Egipçianas"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "sus maridos"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "sus maridos q(ue) se dizen Heracles"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "andando en el Prinçipado de Asturias"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "fueron presos"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "no podian andar en ellos"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "llevados a essas galizabras"
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "donde ha muchos dyas q(ue) estan"
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "han passado y pasan mucho trabajo"
+    },
+    {
+     "key": "c10",
+     "saying": "y2",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "ellas tanbyen andan fatigadas"
+    },
+    {
+     "key": "c11",
+     "saying": "y2",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "por ser como son mugeres pobres"
+    },
+    {
+     "key": "c12",
+     "saying": "y2",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "sin refugio ning(un)o"
+    },
+    {
+     "key": "c13",
+     "saying": "y2",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "a peligro de perderse"
+    },
+    {
+     "key": "c14",
+     "saying": "y2",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "fueron presos diziendo q(ue) conforme a las leyes"
+    },
+    {
+     "key": "c15",
+     "saying": "y2",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "andan fatigadas por ser como son mugeres pobres"
+    },
+    {
+     "key": "c16",
+     "saying": "y2",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "andan fatigadas por ser como son mugeres pobres y sin refugio"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "s6",
+     "says_en": "the husbands were held to be Egipçianos",
+     "why_en": "the laws against walking about are applied to them and their wives are called Egipçianas",
+     "sure": 2
+    },
+    {
+     "key": "i2",
+     "about": "s13",
+     "says_en": "'perderse' may mean the loss of their honour",
+     "why_en": "it is said of poor women without refuge",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y3",
+     "what_en": "who arrested them",
+     "mark": "not_stated"
+    },
+    {
+     "about": "s1",
+     "what_en": "who gives them the name",
+     "mark": "undecided",
+     "note_en": "«Se dizen»: they call themselves so, or they are called so"
+    },
+    {
+     "about": "s3",
+     "what_en": "the name of the second husband",
+     "mark": "undecided",
+     "note_en": "«Francisco» had been read as «Fernando» before"
+    },
+    {
+     "about": "y1",
+     "what_en": "what the women ask, and what the Crown orders",
+     "mark": "not_read",
+     "note_en": "The start and the end are not in this passage"
+    }
+   ]
+  },
+  {
+   "key": "palma-inquisidores-1679",
+   "passages": [
+    "T-c727ff6b5d9e"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-27",
+   "note_en": "The names of the witness and of the speaker are not in these words: they come from the same document. An explanation in brackets belongs to whoever tells or writes it, so the clause on where Jews are burned is the witness's or the clerk's, and not hers. Both readers had given it to her. Decided by the owner of the project, 27 December 2026.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Onofre José Cortés",
+       "id": "P-a1ca282e6679"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Mallorca"
+      }
+     ],
+     "obtained": "inquiry"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "words": "ellos ya lo saben",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ana Cortés",
+       "id": "P-ffb936561f28"
+      }
+     ],
+     "voice": "we_group"
+    },
+    {
+     "key": "y3",
+     "inside": "y2",
+     "words": "quereys creher que Christo es dios",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitors"
+      },
+      {
+       "role": "addressee",
+       "who": "Ana Cortés and her people (nos)"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y2",
+     "words": "y sino vamos al valle",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitors"
+      },
+      {
+       "role": "addressee",
+       "who": "Ana Cortés and her people (nos)"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the inquisitors",
+     "relation": "know",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "it (lo)"
+    },
+    {
+     "key": "s2",
+     "subject": "the inquisitors",
+     "relation": "want to know",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "it (lo)"
+    },
+    {
+     "key": "s3",
+     "subject": "the inquisitors",
+     "relation": "have",
+     "kind": "tied",
+     "holds": "for_now",
+     "object": "their posts",
+     "pieces": {
+      "how": "in this way"
+     }
+    },
+    {
+     "key": "s4",
+     "subject": "the inquisitors",
+     "relation": "have under their feet",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "Ana Cortés and her people (nos)",
+     "pieces": {
+      "how": "in this way"
+     }
+    },
+    {
+     "key": "s5",
+     "subject": "Ana Cortés and her people (nos)",
+     "relation": "believe",
+     "kind": "like",
+     "holds": "not_said",
+     "object_statement": "s6"
+    },
+    {
+     "key": "s6",
+     "subject": "Christ",
+     "relation": "is",
+     "kind": "unclear",
+     "holds": "not_said",
+     "object": "God"
+    },
+    {
+     "key": "s7",
+     "subject": "Ana Cortés and her people (nos)",
+     "relation": "go to",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the valley of the gate of Jesus"
+    },
+    {
+     "key": "s8",
+     "subject": "los Judios",
+     "relation": "are burned at",
+     "kind": "undergoes",
+     "holds": "often",
+     "object": "the valley of the gate of Jesus",
+     "subject_group": "REL.JEW"
+    },
+    {
+     "key": "s9",
+     "subject": "the inquisitors",
+     "relation": "do",
+     "kind": "acts",
+     "holds": "often",
+     "object": "what they want"
+    },
+    {
+     "key": "s10",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s1",
+     "to": "s2",
+     "to_denied": true
+    },
+    {
+     "key": "s11",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s2",
+     "to_denied": true
+    },
+    {
+     "key": "s12",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s2",
+     "to_denied": true
+    },
+    {
+     "key": "s13",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s5",
+     "from_denied": true,
+     "to": "s7"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "ellos ya lo saben"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no lo quieren saber"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "tienen sus puestos"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "nos tienen debaxo de sus pies"
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "questions",
+     "words": "quereys creher que Christo es dios"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "leaves_open",
+     "words": "Christo es dios"
+    },
+    {
+     "key": "c7",
+     "saying": "y4",
+     "statement": "s7",
+     "stance": "conditional",
+     "words": "vamos al valle de la puerta de Jesus"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "que es donde queman los Judios"
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "al fin hazen lo que quieren"
+    },
+    {
+     "key": "c10",
+     "saying": "y2",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "ellos ya lo saben; pero no lo quieren saber"
+    },
+    {
+     "key": "c11",
+     "saying": "y2",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "no lo quieren saber, porque de esta manera tienen sus puestos"
+    },
+    {
+     "key": "c12",
+     "saying": "y2",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "porque de esta manera tienen sus puestos, y nos tienen debaxo de sus pies"
+    },
+    {
+     "key": "c13",
+     "saying": "y4",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "y sino vamos al valle de la puerta de Jesus"
+    },
+    {
+     "key": "c14",
+     "saying": "y4",
+     "statement": "s5",
+     "stance": "conditional",
+     "words": "y sino"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "s7",
+     "says_en": "they will be burned",
+     "why_en": "the place is explained as the one where Jews are burned",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "s6",
+     "says_en": "Ana Cortés does not believe it",
+     "why_en": "she tells the question as something forced on them",
+     "sure": 2
+    },
+    {
+     "key": "i3",
+     "about": "s5",
+     "says_en": "the question is a demand to believe",
+     "why_en": "a threat follows a refusal",
+     "sure": 3
+    },
+    {
+     "key": "i4",
+     "about": "c4",
+     "says_en": "The inquisitors judge to keep their posts and their power, and not because they do not know",
+     "why_en": "«no lo quieren saber, porque de esta manera tienen sus puestos»: she attacks the ground on which they ask for faith",
+     "sure": 2,
+     "rule_en": "the demand of the inquisitors to believe that Christ is God, under pain of burning",
+     "response": "questions_ground",
+     "words": "no lo quieren saber, porque de esta manera tienen sus puestos"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s1",
+     "what_en": "what «lo» is",
+     "mark": "not_stated"
+    },
+    {
+     "about": "c8",
+     "what_en": "whether the witness or the clerk explains the place",
+     "mark": "undecided"
+    }
+   ]
+  },
+  {
+   "key": "olarte-loydi-1598",
+   "passages": [
+    "T-b946fe1c3a0b"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-27",
+   "note_en": "What somebody is said not to have said: «the client said that Martin descends from them» is denied, and whether he descends from them is left open. The rule is a saying of its own: the ordinances call for it, and the client only tells it.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king (royal letter)"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "words": "el dicho su parte en el escripto",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the lawyer of the other side"
+      },
+      {
+       "role": "for_whom",
+       "who": "the client of the lawyer of the other side"
+      }
+     ],
+     "obtained": "unasked"
+    },
+    {
+     "key": "y3",
+     "inside": "y2",
+     "words": "lo que por hordenanzas e prebilexios",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the client of the lawyer of the other side"
+      },
+      {
+       "role": "addressee",
+       "who": "the junta general of guipuzcoa"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y3",
+     "words": "que no fueren de la dicha dezendenzia",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the hordenanzas e prebilexios of guipuzcoa"
+      },
+      {
+       "role": "addressee",
+       "who": "foreigners and people from outside who go to live in guipuzcoa"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the client of the lawyer of the other side",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "once",
+     "pieces": {
+      "where": "in the paper given to the junta general"
+     },
+     "object_statement": "s2"
+    },
+    {
+     "key": "s2",
+     "subject": "Martin de Olarte",
+     "relation": "descends from",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "moros, judios or agotes",
+     "subject_ids": [
+      "P-4d4388e8895b"
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the client of the lawyer of the other side",
+     "relation": "reported",
+     "kind": "acts",
+     "holds": "once",
+     "object": "what the hordenanzas e prebilexios provide on the qualities required of foreigners and people from outside who go to live in guipuzcoa",
+     "pieces": {
+      "except": "only this"
+     }
+    },
+    {
+     "key": "s4",
+     "kind": "link",
+     "relation": "instead_of",
+     "from": "s3",
+     "to": "s1",
+     "to_denied": true
+    },
+    {
+     "key": "s5",
+     "subject": "foreigners and people from outside who go to live in guipuzcoa",
+     "relation": "descend from",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "moros, judios or agotes"
+    },
+    {
+     "key": "s6",
+     "subject": "foreigners and people from outside who go to live in guipuzcoa",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "hixosdalgo",
+     "ideas": [
+      {
+       "idea": "noble",
+       "word": "hixosdalgo"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "subject": "foreigners and people from outside who go to live in guipuzcoa",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "limpios",
+     "ideas": [
+      {
+       "idea": "clean_blood",
+       "word": "limpios"
+      }
+     ]
+    },
+    {
+     "key": "s8",
+     "subject": "foreigners and people from outside who go to live in guipuzcoa",
+     "relation": "prove",
+     "kind": "acts",
+     "holds": "once",
+     "object": "their hidalguia",
+     "pieces": {
+      "how": "in the form declared by the hordenanza of the province"
+     }
+    },
+    {
+     "key": "s9",
+     "subject": "the kings",
+     "relation": "confirmed",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the hordenanza of the province"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no dixera que el dicho martin de olarte fuera dezendiente"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "leaves_open",
+     "words": "martin de olarte fuera dezendiente de moros ni judios ni agotes"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "sino solo rrefiriera lo que por hordenanzas"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "sino solo rrefiriera"
+    },
+    {
+     "key": "c5",
+     "saying": "y4",
+     "statement": "s5",
+     "stance": "forbids",
+     "words": "que no fueren de la dicha dezendenzia"
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "que fueran hombres hixosdalgo"
+    },
+    {
+     "key": "c7",
+     "saying": "y4",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "hixosdalgo limpios"
+    },
+    {
+     "key": "c8",
+     "saying": "y4",
+     "statement": "s8",
+     "stance": "calls_for",
+     "words": "que probaran la dicha su hidalguia"
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "confirmada por los señores [reyes]"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "By telling the rule in his case, the client may have hinted that Martin did not meet it",
+     "why_en": "The defence is needed only if the paper was taken as a charge.",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y2",
+     "what_en": "the names of the lawyer and of his client",
+     "mark": "not_stated",
+     "note_en": "Not in these words. The other side of this lawsuit is Andrés de Loydi, but nothing here says that he is the client who gave the paper"
+    }
+   ]
+  },
+  {
+   "key": "jovellanos-matrimonios",
+   "passages": [
+    "T-dda9a1e2e25d"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-27",
+   "note_en": "«Apenas… que no» is entered as all, weakened by «apenas». That the maidens have virtue, beauty and grace is taken for granted, and it is not entered as a statement.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "Los vaqueiros no tienen mas mujeres",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Gaspar Melchor de Jovellanos"
+      },
+      {
+       "role": "composer",
+       "who": "Gaspar Melchor de Jovellanos"
+      },
+      {
+       "role": "writer",
+       "who": "Gaspar Melchor de Jovellanos"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Ponz"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "vaqueiros",
+     "relation": "have, to aspire to,",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "women",
+     "pieces": {
+      "except": "those of their own brañas"
+     },
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s2",
+     "subject": "the virtue, beauty and graces of the best of the doncellas of the vaqueiros",
+     "relation": "deserve",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "the hand of a labriego",
+     "pieces": {
+      "when": "ever, in the future"
+     }
+    },
+    {
+     "key": "s3",
+     "subject": "labriego",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "rústico",
+     "ideas": [
+      {
+       "idea": "rustic",
+       "word": "rústico"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "marriage of vaqueiros",
+     "relation": "is preceded by",
+     "kind": "tied",
+     "holds": "often",
+     "object": "a dispensa",
+     "amount": "all"
+    },
+    {
+     "key": "s5",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s1",
+     "from_denied": true,
+     "to": "s4"
+    },
+    {
+     "key": "s6",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "from_denied": true,
+     "to": "s4"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no tienen mas mujeres á que aspirar que las de sus brañas"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no serán jamás merecedoras de la mano"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "rústico labriego"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "apenas haya matrimonio á que no preceda una dispensa"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Viene de aquí que"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Viene de aquí que apenas haya matrimonio"
+    }
+   ],
+   "markers": [
+    {
+     "words": "apenas",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c4",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "Irony: Jovellanos does not share the judgement and reproaches the labriegos for it.",
+     "why_en": "The highest praise of the maiden stands against the hand of a mere \"rústico labriego\".",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "s5",
+     "says_en": "The dispensas are for kinship, because they marry among themselves.",
+     "why_en": "Only women of the same brañas are open to them; the kind of dispensa is not said.",
+     "sure": 3
+    },
+    {
+     "key": "i3",
+     "about": "c4",
+     "says_en": "They ask for the dispensation, and so leave the ban standing",
+     "why_en": "A dispensation is asked from a rule that is not named",
+     "sure": 1,
+     "rule_en": "the ban of the Church on marriage between kin (pointed to by «dispensa», not named)",
+     "response": "accepts",
+     "words": "apenas haya matrimonio á que no preceda una dispensa"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s1",
+     "what_en": "who keeps the vaqueiros from other women",
+     "mark": "not_stated"
+    },
+    {
+     "about": "s5",
+     "what_en": "whether «de aquí» points to one or to both of the sentences before",
+     "mark": "undecided"
+    }
+   ]
+  },
+  {
+   "key": "gaspar-sanchez-caribes-1602",
+   "passages": [
+    "T-9e92b9a74fdc"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-27",
+   "note_en": "A thought is not a saying: what they thought is entered as a statement, and whether he was mulato is left open.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "los d(ic)hos caribes tomaron",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the teller of the paper (not named)"
+      }
+     ],
+     "obtained": "not_stated",
+     "voice": "we_group"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the caribes",
+     "relation": "took",
+     "kind": "acts",
+     "holds": "once",
+     "object": "three piraguas",
+     "subject_ids": [
+      "C-8e41758c97fc"
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "yndios",
+     "relation": "rowed",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the three piraguas",
+     "subject_group": "ORI.INDIGENOUS"
+    },
+    {
+     "key": "s3",
+     "subject": "the yndios who rowed the piraguas",
+     "relation": "are friends of",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "us (the side of the teller)"
+    },
+    {
+     "key": "s4",
+     "subject": "the caribes",
+     "relation": "killed",
+     "kind": "acts",
+     "holds": "once",
+     "object": "three españoles",
+     "subject_ids": [
+      "C-8e41758c97fc"
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "the caribes",
+     "relation": "captured",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Gaspar Sanches",
+     "subject_ids": [
+      "C-8e41758c97fc"
+     ],
+     "object_ids": [
+      "P-063067614d50"
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "the caribes",
+     "relation": "thought",
+     "kind": "like",
+     "holds": "once",
+     "subject_ids": [
+      "C-8e41758c97fc"
+     ],
+     "object_statement": "s7"
+    },
+    {
+     "key": "s7",
+     "subject": "Gaspar Sanches",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "mulato",
+     "subject_ids": [
+      "P-063067614d50"
+     ],
+     "object_group": "ORI.MULATO"
+    },
+    {
+     "key": "s8",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s6",
+     "to": "s5"
+    },
+    {
+     "key": "s9",
+     "subject": "the caribes",
+     "relation": "kill",
+     "kind": "acts",
+     "holds": "often",
+     "object": "mulatos and negros",
+     "subject_ids": [
+      "C-8e41758c97fc"
+     ]
+    },
+    {
+     "key": "s10",
+     "subject": "the caribes",
+     "relation": "take away",
+     "kind": "acts",
+     "holds": "often",
+     "object": "mulatos and negros",
+     "pieces": {
+      "for what": "to make them esclauos"
+     },
+     "subject_ids": [
+      "C-8e41758c97fc"
+     ],
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclauos"
+      }
+     ]
+    },
+    {
+     "key": "s11",
+     "kind": "link",
+     "relation": "instead_of",
+     "from": "s10",
+     "to": "s9",
+     "to_denied": true
+    },
+    {
+     "key": "s12",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s9",
+     "from_denied": true,
+     "to": "s8"
+    },
+    {
+     "key": "s13",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s10",
+     "to": "s8"
+    },
+    {
+     "key": "s14",
+     "subject": "Gaspar Sanches",
+     "relation": "fled from",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the caribes",
+     "pieces": {
+      "when": "afterwards",
+      "where": "in a port of this island"
+     },
+     "subject_ids": [
+      "P-063067614d50"
+     ],
+     "object_ids": [
+      "C-8e41758c97fc"
+     ]
+    },
+    {
+     "key": "s15",
+     "subject": "Gaspar Sanches",
+     "relation": "came to",
+     "kind": "acts",
+     "holds": "once",
+     "object": "this city",
+     "pieces": {
+      "for what": "to give the news of what had happened"
+     },
+     "subject_ids": [
+      "P-063067614d50"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "tomaron tres piraguas"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "las vogauan yndios"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "yndios nuestros amigos"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "mataron a tres españoles"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "prendieron y cautiuaron a Gaspar Sanches"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "pensando que era mulato"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "leaves_open",
+     "words": "era mulato"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "cautiuaron a Gaspar Sanches pensando que era mulato"
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "a los mulatos y a los negros no los matan los caribes"
+    },
+    {
+     "key": "c10",
+     "saying": "y1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "los lleuan para hazerlos esclauos"
+    },
+    {
+     "key": "c11",
+     "saying": "y1",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "sino que los lleuan"
+    },
+    {
+     "key": "c12",
+     "saying": "y1",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "porque a los mulatos y a los negros no los matan"
+    },
+    {
+     "key": "c13",
+     "saying": "y1",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "sino que los lleuan para hazerlos esclauos"
+    },
+    {
+     "key": "c14",
+     "saying": "y1",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "se huyo"
+    },
+    {
+     "key": "c15",
+     "saying": "y1",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "vino a esta ciudad"
+    }
+   ],
+   "markers": [
+    {
+     "words": "pensando",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c7",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c7",
+     "says_en": "Gaspar Sanches was not mulato.",
+     "why_en": "\"Pensando que\" tells it as the mistake of the caribes.",
+     "sure": 2
+    },
+    {
+     "key": "i2",
+     "about": "y1",
+     "says_en": "The story comes from Gaspar Sanches himself.",
+     "why_en": "He came to give the news of what had happened.",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y1",
+     "what_en": "who tells it",
+     "mark": "not_stated",
+     "note_en": "Several witnesses speak in these papers"
+    },
+    {
+     "about": "s14",
+     "what_en": "from whom he fled",
+     "mark": "not_stated",
+     "note_en": "Only «se huyo». The caribes are understood from what goes before"
+    },
+    {
+     "about": "y1",
+     "what_en": "whether there is another voice between",
+     "mark": "undecided",
+     "note_en": "«y que despues» hangs from a verb of saying that is not in the passage"
+    }
+   ]
+  },
+  {
+   "key": "descendientes-sagell-1778",
+   "passages": [
+    "T-2091248a920b"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-27",
+   "note_en": "«Costoso» stays inside the subject. The second thing that they are said to intend, to seize the posts, stands both in the exception and as a statement of its own.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "este costoso recurso",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the City of Mallorca"
+      },
+      {
+       "role": "speaker",
+       "who": "the University of Mallorca"
+      }
+     ],
+     "obtained": "unasked",
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "this costly recurso",
+     "relation": "is for",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "ociosos, pobres y abatidos",
+     "ideas": [
+      {
+       "idea": "idle",
+       "word": "ociosos"
+      },
+      {
+       "idea": "poor",
+       "word": "pobres"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the descendientes de Judios de Mallorca",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "very rich",
+     "subject_ids": [
+      "C-7e446943dfec"
+     ],
+     "ideas": [
+      {
+       "idea": "rich",
+       "word": "ricos"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the barrio del Sagell de Palma",
+     "relation": "holds",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "much gold"
+    },
+    {
+     "key": "s4",
+     "subject": "the descendientes de Judios de Mallorca",
+     "relation": "intend to occupy themselves with",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "anything",
+     "pieces": {
+      "except": "their comercio and seizing the posts"
+     },
+     "subject_ids": [
+      "C-7e446943dfec"
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "the descendientes de Judios de Mallorca",
+     "relation": "intend to seize",
+     "kind": "like",
+     "holds": "for_now",
+     "object": "posts",
+     "pieces": {
+      "when": "now"
+     },
+     "subject_ids": [
+      "C-7e446943dfec"
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "the posts",
+     "relation": "have been destined for",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "the ciudadanos who kept Religion and Patria",
+     "pieces": {
+      "except": "only for them"
+     }
+    },
+    {
+     "key": "s7",
+     "subject": "those ciudadanos",
+     "relation": "kept constant",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the Religion and the Patria"
+    },
+    {
+     "key": "s8",
+     "subject": "people not named",
+     "relation": "deprive the descendientes de Judios de Mallorca of",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "their industria",
+     "pieces": {
+      "where": "Mallorca"
+     }
+    },
+    {
+     "key": "s9",
+     "subject": "people not named",
+     "relation": "deprive the descendientes de Judios de Mallorca of",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "devoting themselves to bodily work in the fields",
+     "pieces": {
+      "where": "Mallorca"
+     }
+    },
+    {
+     "key": "s10",
+     "subject": "the descendientes de Judios de Mallorca",
+     "relation": "flee from",
+     "kind": "acts",
+     "holds": "often",
+     "object": "bodily work in the fields",
+     "subject_ids": [
+      "C-7e446943dfec"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no es en verdad para ociosos, pobres y abatidos"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Están muy ricos los descendientes de Judios"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "es mucho el oro que encierra el barrio del Sagell"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no piensan ellos ocuparse en otra cosa que en su comercio"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "apoderarse ahora de unos puestos"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "solo han estado destinados para aquellos ciudadanos"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "mantuvieron constantes la Religion y la Patria"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "no se les priva de su industria"
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "ni el que se destinen al trabajo corporal del campo"
+    },
+    {
+     "key": "c10",
+     "saying": "y1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "de que ellos huyen"
+    }
+   ],
+   "markers": [
+    {
+     "words": "en verdad",
+     "effect": "strengthens",
+     "reach": [
+      {
+       "stance": "c1",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "They are not among those who kept the Religion and the Patria.",
+     "why_en": "The posts are set apart for \"aquellos ciudadanos\" and the descendants \"seize\" them.",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c2",
+     "says_en": "Their wealth is given as proof that they are not oppressed, since they can pay for the recurso.",
+     "why_en": "The sentence follows the denial with no word that links them.",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y1",
+     "what_en": "the name of the lawyer",
+     "mark": "not_stated"
+    },
+    {
+     "about": "y1",
+     "what_en": "to whom it speaks",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "gitano-de-linares-ubeda-1915",
+   "passages": [
+    "T-5d4082fda0e6"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-27",
+   "note_en": "«No pareciendo gitano» denies the look and not the name, so it does not deny that he is one. «Parece serlo» affirms, weakly, what the same voice has just denied: that his face is marked by smallpox.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "Un gitano desconocido",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Juzgado de instrucción de Ubeda"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "words": "dijo ser de Linares",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the gitano desconocido",
+       "id": "P-c6126badcc17"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "words": "comparecerá ante el Juzgado",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Juzgado de instrucción de Ubeda"
+      },
+      {
+       "role": "addressee",
+       "who": "the gitano desconocido",
+       "id": "P-c6126badcc17"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y1",
+     "words": "bajo apercibimiento que",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Juzgado de instrucción de Ubeda"
+      },
+      {
+       "role": "addressee",
+       "who": "the gitano desconocido",
+       "id": "P-c6126badcc17"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the gitano desconocido",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "gitano",
+     "subject_ids": [
+      "P-c6126badcc17"
+     ],
+     "object_group": "COM.GITANO"
+    },
+    {
+     "key": "s2",
+     "subject": "the gitano desconocido",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "desconocido",
+     "subject_ids": [
+      "P-c6126badcc17"
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the gitano desconocido",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "pintado de viruelas",
+     "subject_ids": [
+      "P-c6126badcc17"
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "the gitano desconocido",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "tall",
+     "subject_ids": [
+      "P-c6126badcc17"
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "the gitano desconocido",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "stout",
+     "subject_ids": [
+      "P-c6126badcc17"
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "the gitano desconocido",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "black moustache",
+     "subject_ids": [
+      "P-c6126badcc17"
+     ]
+    },
+    {
+     "key": "s7",
+     "subject": "the gitano desconocido",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "beard",
+     "subject_ids": [
+      "P-c6126badcc17"
+     ]
+    },
+    {
+     "key": "s8",
+     "subject": "the aspect of the gitano desconocido",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "good"
+    },
+    {
+     "key": "s9",
+     "subject": "the gitano desconocido",
+     "relation": "looks like",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "gitano",
+     "subject_ids": [
+      "P-c6126badcc17"
+     ]
+    },
+    {
+     "key": "s10",
+     "subject": "the gitano desconocido",
+     "relation": "is from",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "Linares",
+     "subject_ids": [
+      "P-c6126badcc17"
+     ]
+    },
+    {
+     "key": "s11",
+     "subject": "the name, surnames and present home of the gitano desconocido",
+     "relation": "are",
+     "kind": "like",
+     "holds": "for_now",
+     "object": "unknown"
+    },
+    {
+     "key": "s13",
+     "subject": "a person not named",
+     "relation": "stole a mule from",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Santos Roa Redondo",
+     "object_ids": [
+      "P-36b86f9c7f0d"
+     ]
+    },
+    {
+     "key": "s14",
+     "subject": "Santos Roa Redondo",
+     "relation": "is vecino of",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "Torreperogil",
+     "subject_ids": [
+      "P-36b86f9c7f0d"
+     ]
+    },
+    {
+     "key": "s15",
+     "subject": "the gitano desconocido",
+     "relation": "appears before",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the Juzgado de instrucción de Ubeda",
+     "subject_ids": [
+      "P-c6126badcc17"
+     ],
+     "pieces": {
+      "for what": "to declare as a witness in the case of the theft of a mule"
+     }
+    },
+    {
+     "key": "s16",
+     "subject": "the legal perjuicio",
+     "relation": "falls on",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the gitano desconocido",
+     "object_ids": [
+      "P-c6126badcc17"
+     ]
+    },
+    {
+     "key": "s17",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s15",
+     "from_denied": true,
+     "to": "s16"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Un gitano desconocido",
+     "claim": "H-95a9ad30aabf"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "desconocido"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no es pintado de viruelas"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "de primera intención parece serlo"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "de estatura más bien alta"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "grueso"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "bigote negro"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "sin barba"
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "siendo su aspecto bueno"
+    },
+    {
+     "key": "c10",
+     "saying": "y1",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "no pareciendo gitano"
+    },
+    {
+     "key": "c11",
+     "saying": "y2",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "ser de Linares",
+     "claim": "H-cd5ecefa7297"
+    },
+    {
+     "key": "c12",
+     "saying": "y1",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "desconociéndose su nombre y apellidos y actual domicilio"
+    },
+    {
+     "key": "c13",
+     "saying": "y3",
+     "statement": "s15",
+     "stance": "calls_for",
+     "words": "comparecerá ante el Juzgado de instrucción de Ubeda"
+    },
+    {
+     "key": "c14",
+     "saying": "y3",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "hurto de una mula al vecino de Torreperogil"
+    },
+    {
+     "key": "c15",
+     "saying": "y3",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "vecino de Torreperogil, Santos Roa Redondo"
+    },
+    {
+     "key": "c16",
+     "saying": "y4",
+     "statement": "s15",
+     "stance": "conditional",
+     "words": "de no comparecer"
+    },
+    {
+     "key": "c17",
+     "saying": "y4",
+     "statement": "s16",
+     "stance": "conditional",
+     "words": "le parará el perjuicio legal procedente"
+    },
+    {
+     "key": "c18",
+     "saying": "y4",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "de no comparecer, le parará el perjuicio"
+    }
+   ],
+   "markers": [
+    {
+     "words": "parece",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c4",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "de primera intención",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c4",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "más bien",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c5",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c10",
+     "says_en": "For the writer, a good aspect and looking gitano do not go together.",
+     "why_en": "The two stand side by side in one phrase; no word links them.",
+     "sure": 2
+    },
+    {
+     "key": "i2",
+     "about": "c1",
+     "says_en": "Somebody told the court that he was gitano, or the court knew it by something other than his looks.",
+     "why_en": "He is called gitano and said not to look it; no ground is given.",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "c1",
+     "what_en": "on what ground he is called gitano",
+     "mark": "not_stated"
+    },
+    {
+     "about": "y2",
+     "what_en": "to whom he said that he was from Linares",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "joan-lombart-1505",
+   "passages": [
+    "T-552502f4bb11"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-27",
+   "note_en": "The king himself says «es tant pobre y mendicant». The name «negre» he only repeats. Decided by the owner of the project, 27 December 2026. Both readers had given the poverty to the petitioner.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "Veguer a nos ha recorregut",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king"
+      },
+      {
+       "role": "addressee",
+       "who": "the veguer"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "words": "exposant nos co(m) mossen rosanes",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Joan lombart",
+       "id": "P-4e8502dddd15"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ],
+     "obtained": "unasked"
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "words": "vos diem y manam",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king"
+      },
+      {
+       "role": "addressee",
+       "who": "the veguer"
+      },
+      {
+       "role": "for_whom",
+       "who": "Joan lombart",
+       "id": "P-4e8502dddd15"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Joan lombart",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "negre",
+     "subject_ids": [
+      "P-4e8502dddd15"
+     ],
+     "object_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s2",
+     "subject": "Joan lombart",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "poor",
+     "subject_ids": [
+      "P-4e8502dddd15"
+     ],
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "pobre"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "Joan lombart",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "miserable",
+     "subject_ids": [
+      "P-4e8502dddd15"
+     ],
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "mis(er)able"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "Joan lombart",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "mendicant",
+     "subject_ids": [
+      "P-4e8502dddd15"
+     ],
+     "ideas": [
+      {
+       "idea": "beggar",
+       "word": "mendicant"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "mossen rosanes",
+     "relation": "is debtor to",
+     "kind": "tied",
+     "holds": "for_now",
+     "object": "Joan lombart",
+     "pieces": {
+      "how much": "28 sous"
+     },
+     "subject_ids": [
+      "P-7f03cd1afaf0"
+     ],
+     "object_ids": [
+      "P-4e8502dddd15"
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "Joan lombart",
+     "relation": "does",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "fena and work for mossen rosanes",
+     "subject_ids": [
+      "P-4e8502dddd15"
+     ]
+    },
+    {
+     "key": "s7",
+     "subject": "Joan lombart",
+     "relation": "has means to",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "live (passar la vida)",
+     "subject_ids": [
+      "P-4e8502dddd15"
+     ]
+    },
+    {
+     "key": "s8",
+     "subject": "Joan lombart",
+     "relation": "has means to",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "litigate with mossen rosanes",
+     "subject_ids": [
+      "P-4e8502dddd15"
+     ]
+    },
+    {
+     "key": "s9",
+     "subject": "mossen rosanes",
+     "relation": "puts off",
+     "kind": "acts",
+     "holds": "often",
+     "object": "Joan lombart",
+     "pieces": {
+      "how": "with delays"
+     },
+     "subject_ids": [
+      "P-7f03cd1afaf0"
+     ],
+     "object_ids": [
+      "P-4e8502dddd15"
+     ]
+    },
+    {
+     "key": "s10",
+     "subject": "wages for work",
+     "relation": "have",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "prompt execution"
+    },
+    {
+     "key": "s11",
+     "subject": "somebody",
+     "relation": "does",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "summary justice about wages",
+     "norm": "must"
+    },
+    {
+     "key": "s12",
+     "subject": "the veguer",
+     "relation": "does prompt justice to",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Joan lombart",
+     "pieces": {
+      "when": "on seeing this letter",
+      "how": "setting aside all delays"
+     },
+     "object_ids": [
+      "P-4e8502dddd15"
+     ]
+    },
+    {
+     "key": "s13",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s6",
+     "to": "s5"
+    },
+    {
+     "key": "s14",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s7",
+     "to_denied": true
+    },
+    {
+     "key": "s15",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s8",
+     "to_denied": true
+    },
+    {
+     "key": "s16",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s7",
+     "to_denied": true
+    },
+    {
+     "key": "s17",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s8",
+     "to_denied": true
+    },
+    {
+     "key": "s18",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s12"
+    },
+    {
+     "key": "s19",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s10",
+     "to": "s12"
+    },
+    {
+     "key": "s20",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s11",
+     "to": "s12"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Joan lombart negre"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "molt pobre"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "lo dit negre es tant pobre",
+     "claim": "H-ecf9ed8afc79"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "al dit negre mis(er)able"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "es tant pobre y mendicant"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "mossen rosanes li seria debitor de xxviii sol(d)s"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "p(er) fena y traballs p(er) ell ha fets"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "no te forma de passar la vida"
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "ni pladejar ab dit rosanes"
+    },
+    {
+     "key": "c10",
+     "saying": "y2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "lo passa ab dilacions"
+    },
+    {
+     "key": "c11",
+     "saying": "y1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "los salaris de traballs han prompte execucio"
+    },
+    {
+     "key": "c12",
+     "saying": "y1",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "s'en deu fer Justicia summaria"
+    },
+    {
+     "key": "c13",
+     "saying": "y3",
+     "statement": "s12",
+     "stance": "calls_for",
+     "words": "façau prompte Justicia al dit negre mis(er)able"
+    },
+    {
+     "key": "c14",
+     "saying": "y2",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "debitor de xxviii sol(d)s p(er) fena y traballs"
+    },
+    {
+     "key": "c15",
+     "saying": "y1",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "es tant pobre y mendicant que no te forma de passar la vida"
+    },
+    {
+     "key": "c16",
+     "saying": "y1",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "es tant pobre y mendicant que no te forma de passar la vida ni pladejar"
+    },
+    {
+     "key": "c17",
+     "saying": "y1",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "tant pobre y mendicant que no te forma de passar la vida"
+    },
+    {
+     "key": "c18",
+     "saying": "y1",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "tant pobre y mendicant que no te forma de passar la vida ni pladejar"
+    },
+    {
+     "key": "c19",
+     "saying": "y3",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "p(er)tant vos diem y manam"
+    },
+    {
+     "key": "c20",
+     "saying": "y3",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "p(er)tant vos diem y manam que vista la present"
+    },
+    {
+     "key": "c21",
+     "saying": "y3",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "p(er)tant vos diem y manam que vista la present façau prompte Justicia"
+    },
+    {
+     "key": "c22",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "lo dit negre"
+    }
+   ],
+   "markers": [
+    {
+     "words": "seria",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c6",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "segons diu",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c10",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "lo dit",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c22",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "s5",
+     "says_en": "the king does not vouch for the debt",
+     "why_en": "'seria' and 'segons diu' keep it as the word of Joan lombart",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "c11",
+     "what_en": "whether the king gives this ground, or repeats the plea",
+     "mark": "undecided",
+     "note_en": "It is entered as the king's, with the rest of «per quant»"
+    },
+    {
+     "about": "s6",
+     "what_en": "what «fena» is beside «traballs»",
+     "mark": "undecided"
+    }
+   ]
+  },
+  {
+   "key": "ejecutoria-1580-pena",
+   "passages": [
+    "T-023883536e50"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-27",
+   "note_en": "Only the penalty, the date and the signatures. Nothing is said of people or groups, so there are no statements. An empty reading is a correct one.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "so pena de la nuestra merçed",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Crown"
+      }
+     ],
+     "voice": "we_office"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y1",
+     "what_en": "who must obey",
+     "mark": "not_stated"
+    },
+    {
+     "about": "y1",
+     "what_en": "in what role martin ruiz de mitarte signs",
+     "mark": "undecided",
+     "note_en": "The lords licenciados issued it: «libraronla»"
+    }
+   ]
+  },
+  {
+   "key": "fragmento-1751-cobros",
+   "passages": [
+    "T-3c15a73a947a"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-27",
+   "note_en": "A fragment kept to show what a broken text allows: little more than questions.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "cobrando y perciuiendo",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Crown, in the royal letter"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "?",
+     "relation": "collects and receives",
+     "kind": "acts",
+     "holds": "often",
+     "object": "sums of maravedis and other effects from 'ellos'"
+    },
+    {
+     "key": "s2",
+     "subject": "?",
+     "relation": "agree on",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the sums of maravedis and other effects"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "cobrando y perciuiendo de ellos las cantidades de maravedis y otros efectos"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "en que se ajustan y combienen"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s1",
+     "what_en": "who collects",
+     "mark": "not_read",
+     "note_en": "It is not in the fragment"
+    },
+    {
+     "about": "s1",
+     "what_en": "who «ellos» are",
+     "mark": "not_read",
+     "note_en": "It is not in the fragment"
+    },
+    {
+     "about": "s2",
+     "what_en": "who agrees",
+     "mark": "not_stated",
+     "note_en": "Perhaps both sides"
+    },
+    {
+     "about": "c1",
+     "what_en": "whether it is told, charged, ordered or forbidden",
+     "mark": "undecided",
+     "note_en": "A gerund without its main verb. Affirms is only the bare form of the words"
+    },
+    {
+     "about": "y1",
+     "what_en": "whether the letter repeats the words of a party",
+     "mark": "undecided"
+    }
+   ]
+  },
+  {
+   "key": "gitanilla-1r",
+   "work_passages": [
+    "WP-331e90491ad0"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-27",
+   "note_en": "Invented people. The narrator is a voice of the story, and not Miguel de Cervantes.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "PARECE Que los Gitanos",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Miguel de Cervantes"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Gitanos y Gitanas",
+     "relation": "are born to be",
+     "kind": "undergoes",
+     "holds": "by_nature",
+     "object": "ladrones",
+     "pieces": {
+      "except": "only for this"
+     },
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "ladrones"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "Gitanos y Gitanas",
+     "relation": "are born of",
+     "kind": "undergoes",
+     "holds": "by_nature",
+     "object": "their parents",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s3",
+     "subject": "the parents of the Gitanos",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "ladrones",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "ladrones"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "Gitanos y Gitanas",
+     "relation": "are brought up with",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "ladrones",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "ladrones"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "Gitanos y Gitanas",
+     "relation": "study to be",
+     "kind": "acts",
+     "holds": "often",
+     "object": "ladrones",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "ladrones"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "Gitanos y Gitanas",
+     "relation": "come out as",
+     "kind": "becomes",
+     "holds": "lasting",
+     "object": "ladrones corrientes y molientes",
+     "pieces": {
+      "when": "in the end",
+      "how": "à todo ruedo"
+     },
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "ladrones"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "subject": "the desire to steal",
+     "relation": "is like an inseparable accident in",
+     "kind": "tied",
+     "holds": "by_nature",
+     "object": "Gitanos y Gitanas",
+     "object_group": "COM.GITANO"
+    },
+    {
+     "key": "s8",
+     "subject": "stealing",
+     "relation": "is like an inseparable accident in",
+     "kind": "tied",
+     "holds": "by_nature",
+     "object": "Gitanos y Gitanas",
+     "object_group": "COM.GITANO"
+    },
+    {
+     "key": "s9",
+     "subject": "the desire to steal and stealing",
+     "relation": "are removed from",
+     "kind": "undergoes",
+     "holds": "by_nature",
+     "object": "Gitanos y Gitanas",
+     "pieces": {
+      "except": "with death"
+     },
+     "object_group": "COM.GITANO"
+    },
+    {
+     "key": "s10",
+     "subject": "the old Gitana",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "Gitana",
+     "subject_ids": [
+      "CH-fc1865ecf252"
+     ],
+     "object_group": "COM.GITANO"
+    },
+    {
+     "key": "s11",
+     "subject": "the old Gitana",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "old",
+     "subject_ids": [
+      "CH-fc1865ecf252"
+     ]
+    },
+    {
+     "key": "s12",
+     "subject": "the old Gitana",
+     "relation": "is retired with honour (jubilada) in",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "the science of Caco",
+     "norm": "can",
+     "subject_ids": [
+      "CH-fc1865ecf252"
+     ]
+    },
+    {
+     "key": "s13",
+     "subject": "the old Gitana",
+     "relation": "brings up",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "a girl",
+     "pieces": {
+      "how": "under the name of her granddaughter"
+     },
+     "subject_ids": [
+      "CH-fc1865ecf252"
+     ],
+     "object_ids": [
+      "CH-7a4b92a53cfb"
+     ]
+    },
+    {
+     "key": "s14",
+     "subject": "the old Gitana",
+     "relation": "gives a name to",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the girl",
+     "pieces": {
+      "what name": "Preciosa"
+     },
+     "subject_ids": [
+      "CH-fc1865ecf252"
+     ],
+     "object_ids": [
+      "CH-7a4b92a53cfb"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "solamente nacieron en el mundo para ser ladrones"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "nacen de padres ladrones"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "padres ladrones"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "crianse con ladrones"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "estudian para ladrones"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "salen con ser ladrones corrientes, y molientes"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "la gana del hurtar, y el hurtar son en ellos como acidentes inseparables"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "el hurtar son en ellos como acidentes inseparables"
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "no se quitan sino con la muerte"
+    },
+    {
+     "key": "c10",
+     "saying": "y1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "Vna pues desta nacion, Gitana vieja"
+    },
+    {
+     "key": "c11",
+     "saying": "y1",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "Gitana vieja"
+    },
+    {
+     "key": "c12",
+     "saying": "y1",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "podia ser jubilada en la ciencia de Caco"
+    },
+    {
+     "key": "c13",
+     "saying": "y1",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "criò vna muchacha en nombre de nieta suya"
+    },
+    {
+     "key": "c14",
+     "saying": "y1",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "a quien puso nombre Preciosa"
+    }
+   ],
+   "markers": [
+    {
+     "words": "PARECE",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c1",
+       "sure": "stated"
+      },
+      {
+       "stance": "c2",
+       "sure": "open"
+      },
+      {
+       "stance": "c3",
+       "sure": "open"
+      },
+      {
+       "stance": "c4",
+       "sure": "open"
+      },
+      {
+       "stance": "c5",
+       "sure": "open"
+      },
+      {
+       "stance": "c6",
+       "sure": "open"
+      },
+      {
+       "stance": "c7",
+       "sure": "open"
+      },
+      {
+       "stance": "c8",
+       "sure": "open"
+      },
+      {
+       "stance": "c9",
+       "sure": "open"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "the generalisation may be ironic, and need not be what Cervantes thinks",
+     "why_en": "'PARECE' opens it and the tone is piled up and playful",
+     "sure": 2
+    },
+    {
+     "key": "i2",
+     "about": "c12",
+     "says_en": "she is a great expert in stealing",
+     "why_en": "Caco is the thief of the ancient fable",
+     "sure": 3
+    },
+    {
+     "key": "i3",
+     "about": "c13",
+     "says_en": "the girl may not be her real granddaughter",
+     "why_en": "'en nombre de' says only the title under which she was raised",
+     "sure": 2
+    },
+    {
+     "key": "i4",
+     "about": "c10",
+     "says_en": "the old woman is brought in as an example of what was said of all",
+     "why_en": "'pues' leads from the group to her",
+     "sure": 2
+    },
+    {
+     "key": "i5",
+     "about": "text",
+     "says_en": "The narrator says the same in five ways, so that birth, upbringing and study all end in one name",
+     "why_en": "born for it, of parents who are, brought up with them, they study it, they come out as it",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "c2",
+     "what_en": "how far «PARECE» reaches",
+     "mark": "undecided",
+     "note_en": "It surely covers the first clause. The others may stand by themselves"
+    }
+   ]
+  },
+  {
+   "key": "gitanilla-16v",
+   "work_passages": [
+    "WP-441af257baf6"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-27",
+   "note_en": "Invented people. She denies the trait, thieves, and not the name, gitanas. «Vamonos abuela» is said to somebody else, so it is another saying.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "words": "respondio, Preciosa",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Miguel de Cervantes"
+      }
+     ]
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "words": "pero desdichada de aquella",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "a gentleman"
+      },
+      {
+       "role": "addressee",
+       "who": "Preciosa",
+       "id": "CH-7a4b92a53cfb"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "words": "No todas somos malas",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Preciosa",
+       "id": "CH-7a4b92a53cfb"
+      },
+      {
+       "role": "addressee",
+       "who": "the gentlemen"
+      }
+     ],
+     "voice": "we_group"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "words": "vamonos abuela",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Preciosa",
+       "id": "CH-7a4b92a53cfb"
+      },
+      {
+       "role": "addressee",
+       "who": "her grandmother",
+       "id": "CH-fc1865ecf252"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "a woman who trusts her secret and her honour to gitanas",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "unhappy",
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "desdichada"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "gitanas",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "bad",
+     "amount": "all",
+     "subject_group": "COM.GITANO",
+     "pieces": {
+      "who": "the women"
+     },
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "malas"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "gitanas",
+     "relation": "prides herself on being",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "secret and truthful",
+     "amount": "some",
+     "pieces": {
+      "who": "the women",
+      "how": "as much as the proudest man in the room"
+     },
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "trustworthy",
+       "word": "secreta"
+      },
+      {
+       "idea": "trustworthy",
+       "word": "verdadera"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "Preciosa and her grandmother",
+     "relation": "leave",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the room",
+     "subject_ids": [
+      "CH-7a4b92a53cfb",
+      "CH-fc1865ecf252"
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "the people of the room",
+     "relation": "despise",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "Preciosa and the others (nosotras)",
+     "ideas": [
+      {
+       "idea": "despised",
+       "word": "en poco"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "Preciosa and the others (nosotras)",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "thieves",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "ladronas"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "subject": "Preciosa and the others (nosotras)",
+     "relation": "beg from",
+     "kind": "acts",
+     "holds": "often",
+     "object": "anybody",
+     "ideas": [
+      {
+       "idea": "beggar",
+       "word": "rogamos"
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s5",
+     "to": "s4"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "desdichada de aquella que en vuestras lenguas deposita su secreto"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "No todas somos malas"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "ay alguna entre nosotras, que se precia de secreta, y de verdadera"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "vamonos abuela"
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "aqui nos tienen en poco"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "no somos ladronas"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "ni rogamos a nadie"
+    },
+    {
+     "key": "c8",
+     "saying": "y3",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "que aqui"
+    }
+   ],
+   "markers": [
+    {
+     "words": "quizà",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c3",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "en verdad",
+     "effect": "strengthens",
+     "reach": [
+      {
+       "stance": "c6",
+       "sure": "stated"
+      },
+      {
+       "stance": "c7",
+       "sure": "open"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "says_en": "The gentleman says that gitanas betray secrets",
+     "why_en": "\"desdichada\" who trusts them",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "s3",
+     "says_en": "Preciosa means herself",
+     "why_en": "she is the one who speaks",
+     "sure": 2
+    },
+    {
+     "key": "i3",
+     "about": "c3",
+     "says_en": "That there is one such is given as the reason why not all are bad",
+     "why_en": "Nothing joins the two sentences, but the second supports the first",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s6",
+     "what_en": "whether «no somos» speaks of all gitanas or of those in the room",
+     "mark": "undecided"
+    }
+   ]
+  },
+  {
+   "key": "gitanilla-7v",
+   "work_passages": [
+    "WP-217bf2c2f442"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-27",
+   "note_en": "Invented people. The praise of wit and the charge of lying stand in one sentence.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator of La gitanilla"
+      },
+      {
+       "role": "composer",
+       "who": "Miguel de Cervantes"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "words": "Los ingenios de las Gitanas van por otro Norte",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "a character (not said which)"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the ingenios of the Gitanas",
+     "relation": "go by",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "another Norte",
+     "pieces": {
+      "compared with": "those of other people"
+     }
+    },
+    {
+     "key": "s2",
+     "subject": "the ingenios of the Gitanas",
+     "relation": "run ahead of",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "their years",
+     "pieces": {
+      "when": "always"
+     },
+     "ideas": [
+      {
+       "idea": "clever",
+       "word": "se adelanta(n) a sus años"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "Gitanos",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "necio",
+     "amount": "some",
+     "subject_group": "COM.GITANO",
+     "pieces": {
+      "who": "the men"
+     },
+     "ideas": [
+      {
+       "idea": "dull",
+       "word": "necio"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "Gitanas",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "lerda",
+     "amount": "some",
+     "subject_group": "COM.GITANO",
+     "pieces": {
+      "who": "the women"
+     },
+     "ideas": [
+      {
+       "idea": "dull",
+       "word": "lerda"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "Gitanos and Gitanas",
+     "relation": "sustain their life by being",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "agudos and astutos",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "clever",
+       "word": "agudos"
+      },
+      {
+       "idea": "clever",
+       "word": "astutos"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "subject": "Gitanos and Gitanas",
+     "relation": "sustain their life by being",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "embusteros",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "embusteros"
+      }
+     ]
+    },
+    {
+     "key": "s8",
+     "subject": "Gitanos and Gitanas",
+     "relation": "sharpen",
+     "kind": "acts",
+     "holds": "often",
+     "object": "their ingenio",
+     "pieces": {
+      "when": "at every step"
+     },
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s9",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s5",
+     "to": "s8"
+    },
+    {
+     "key": "s11",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s7",
+     "to": "s8"
+    },
+    {
+     "key": "s12",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s8",
+     "to": "s3",
+     "to_denied": true
+    },
+    {
+     "key": "s13",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s8",
+     "to": "s4",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "van por otro Norte, que los de las demas gentes"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "siempre se adelanta(n) a sus años"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no ay Gitano necio"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "ni Gitana lerda"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "el sustentar su vida consiste en ser agudos, astutos"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "embusteros"
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "despauilan el ingenio a cada paso"
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "como el sustentar su vida consiste en ser agudos, astutos"
+    },
+    {
+     "key": "c11",
+     "saying": "y2",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "como el sustentar su vida consiste en ser agudos, astutos, y embusteros"
+    },
+    {
+     "key": "c12",
+     "saying": "y2",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "Que como el sustentar su vida"
+    },
+    {
+     "key": "c13",
+     "saying": "y2",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "Que como el sustentar su vida consiste"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y2",
+     "says_en": "Praise of wit and prejudice go together: lying is given as the trade of all Gitanos.",
+     "why_en": "\"Embusteros\" stands beside \"agudos\" with no exception.",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y2",
+     "what_en": "which character speaks",
+     "mark": "not_stated",
+     "note_en": "Not in these words"
+    },
+    {
+     "about": "s8",
+     "what_en": "whether it is the women only, or both",
+     "mark": "undecided"
+    },
+    {
+     "about": "c12",
+     "what_en": "what «Que» explains",
+     "mark": "undecided",
+     "note_en": "Only the two denials beside it, or everything before"
+    }
+   ]
+  },
+  {
+   "key": "gloria-244",
+   "work_passages": [
+    "WP-e12646cccbe1"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-27",
+   "note_en": "Invented people. The first person is in the words of both characters, and not in those of the narrator. «Por qué no…» denies the thing and asks for its reason: the reason is the open end of a link.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "dijo Daniel",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Benito Pérez Galdós"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "words": "¡A qué delirio te lleva tu fanatismo!",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Daniel",
+       "id": "CH-e146d55f597d"
+      },
+      {
+       "role": "addressee",
+       "who": "Gloria",
+       "id": "CH-4d6740e17a59"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "words": "Acúsame por haberte ocultado la verdad",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Daniel",
+       "id": "CH-e146d55f597d"
+      },
+      {
+       "role": "addressee",
+       "who": "Gloria",
+       "id": "CH-4d6740e17a59"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y1",
+     "words": "Si es verdad lo que me has dicho",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Gloria",
+       "id": "CH-4d6740e17a59"
+      },
+      {
+       "role": "addressee",
+       "who": "Daniel",
+       "id": "CH-e146d55f597d"
+      }
+     ]
+    },
+    {
+     "key": "y5",
+     "inside": "y1",
+     "words": "¡Impostor, cien veces impostor!",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Gloria",
+       "id": "CH-4d6740e17a59"
+      },
+      {
+       "role": "addressee",
+       "who": "Daniel",
+       "id": "CH-e146d55f597d"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Daniel",
+     "relation": "gazed at",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Gloria",
+     "pieces": {
+      "how": "with a compassionate expression"
+     },
+     "subject_ids": [
+      "CH-e146d55f597d"
+     ],
+     "object_ids": [
+      "CH-4d6740e17a59"
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the fanatismo of Gloria",
+     "relation": "leads Gloria to",
+     "kind": "acts",
+     "holds": "once",
+     "object": "delirio"
+    },
+    {
+     "key": "s3",
+     "subject": "Gloria",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "fanatismo",
+     "subject_ids": [
+      "CH-4d6740e17a59"
+     ],
+     "ideas": [
+      {
+       "idea": "fanatic",
+       "word": "fanatismo"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "Gloria",
+     "relation": "accuses",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Daniel",
+     "subject_ids": [
+      "CH-4d6740e17a59"
+     ],
+     "object_ids": [
+      "CH-e146d55f597d"
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "Daniel",
+     "relation": "hid the truth from",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Gloria",
+     "subject_ids": [
+      "CH-e146d55f597d"
+     ],
+     "object_ids": [
+      "CH-4d6740e17a59"
+     ]
+    },
+    {
+     "key": "s6",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s5",
+     "to": "s4"
+    },
+    {
+     "key": "s7",
+     "subject": "Gloria",
+     "relation": "insults",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the raza of Daniel",
+     "subject_ids": [
+      "CH-4d6740e17a59"
+     ]
+    },
+    {
+     "key": "s8",
+     "subject": "the raza of Daniel",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "desgraciada",
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "desgraciada"
+      }
+     ]
+    },
+    {
+     "key": "s9",
+     "subject": "Gloria",
+     "relation": "shares in",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "a vulgar hatred",
+     "subject_ids": [
+      "CH-4d6740e17a59"
+     ]
+    },
+    {
+     "key": "s10",
+     "subject": "the hatred of the raza of Daniel",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "vulgar"
+    },
+    {
+     "key": "s11",
+     "subject": "the hatred of the raza of Daniel",
+     "relation": "is unworthy of",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "Gloria",
+     "object_ids": [
+      "CH-4d6740e17a59"
+     ],
+     "ideas": [
+      {
+       "idea": "unworthy",
+       "word": "indigno"
+      }
+     ]
+    },
+    {
+     "key": "s12",
+     "subject": "what Daniel told Gloria",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "true"
+    },
+    {
+     "key": "s13",
+     "subject": "Daniel",
+     "relation": "had",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "bad appearance",
+     "subject_ids": [
+      "CH-e146d55f597d"
+     ]
+    },
+    {
+     "key": "s14",
+     "subject": "Daniel",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "bad religion",
+     "subject_ids": [
+      "CH-e146d55f597d"
+     ]
+    },
+    {
+     "key": "s15",
+     "kind": "link",
+     "relation": "compares",
+     "from": "s14",
+     "to": "s13"
+    },
+    {
+     "key": "s16",
+     "subject": "the actions, words and person of Daniel",
+     "relation": "were",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "horrible"
+    },
+    {
+     "key": "s17",
+     "subject": "the creencia of Daniel",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "horrible"
+    },
+    {
+     "key": "s18",
+     "kind": "link",
+     "relation": "compares",
+     "from": "s17",
+     "to": "s16"
+    },
+    {
+     "key": "s19",
+     "subject": "Daniel",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "impostor",
+     "subject_ids": [
+      "CH-e146d55f597d"
+     ],
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "impostor"
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "?",
+     "to": "s13",
+     "to_denied": true
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "?",
+     "to": "s16",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "contemplándola con expresión compasiva"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "A qué delirio te lleva tu fanatismo"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "tu fanatismo"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "Acúsame"
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "haberte ocultado la verdad"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Acúsame por haberte ocultado la verdad"
+    },
+    {
+     "key": "c7",
+     "saying": "y3",
+     "statement": "s7",
+     "stance": "forbids",
+     "words": "no injuries á mi desgraciada raza"
+    },
+    {
+     "key": "c8",
+     "saying": "y3",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "mi desgraciada raza"
+    },
+    {
+     "key": "c9",
+     "saying": "y3",
+     "statement": "s9",
+     "stance": "forbids",
+     "words": "ni participes de un odio vulgar"
+    },
+    {
+     "key": "c10",
+     "saying": "y3",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "odio vulgar"
+    },
+    {
+     "key": "c11",
+     "saying": "y3",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "indigno de tí"
+    },
+    {
+     "key": "c12",
+     "saying": "y4",
+     "statement": "s12",
+     "stance": "conditional",
+     "words": "Si es verdad lo que me has dicho"
+    },
+    {
+     "key": "c13",
+     "saying": "y4",
+     "statement": "s13",
+     "stance": "denies",
+     "words": "no tuviste mala apariencia"
+    },
+    {
+     "key": "c14",
+     "saying": "y4",
+     "statement": "l1",
+     "stance": "questions",
+     "words": "¿por qué no tuviste mala apariencia"
+    },
+    {
+     "key": "c15",
+     "saying": "y4",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "tienes mala religión"
+    },
+    {
+     "key": "c16",
+     "saying": "y4",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "como tienes mala religión"
+    },
+    {
+     "key": "c17",
+     "saying": "y4",
+     "statement": "s16",
+     "stance": "denies",
+     "words": "no fueron horribles tus acciones, tus palabras y tu persona"
+    },
+    {
+     "key": "c18",
+     "saying": "y4",
+     "statement": "l2",
+     "stance": "questions",
+     "words": "¿Por qué no fueron horribles tus acciones"
+    },
+    {
+     "key": "c19",
+     "saying": "y4",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "como lo es tu creencia"
+    },
+    {
+     "key": "c20",
+     "saying": "y4",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "como lo es tu creencia"
+    },
+    {
+     "key": "c21",
+     "saying": "y5",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "¡Impostor, cien veces impostor!"
+    }
+   ],
+   "markers": [
+    {
+     "words": "cien veces",
+     "effect": "strengthens",
+     "reach": [
+      {
+       "stance": "c21",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y4",
+     "says_en": "Gloria expects a bad religion to show in body and conduct, and Daniel did not fit it.",
+     "why_en": "Both questions compare his creed with his looks and deeds.",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "s12",
+     "says_en": "What Daniel told her is that he is a Jew.",
+     "why_en": "The heading and \"mi raza\"; the words do not say it.",
+     "sure": 3
+    },
+    {
+     "key": "i3",
+     "about": "y4",
+     "says_en": "The questions are reproaches and not requests for an answer.",
+     "why_en": "They end in \"¡Impostor…!\".",
+     "sure": 2
+    },
+    {
+     "key": "i4",
+     "about": "c7",
+     "says_en": "Daniel tells Gloria that she has insulted his raza and shares a common hatred.",
+     "why_en": "He asks her not to do it.",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "camborio-prendimiento",
+   "work_passages": [
+    "WP-bffd7dd3ef64"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-27",
+   "note_en": "Invented people. The name is refused because of a deed that he has not done: to be a Camborio is to have fought.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the voice of the poem"
+      },
+      {
+       "role": "composer",
+       "who": "Federico García Lorca"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "words": "Antonio, ¿quién eres tú?",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "not named"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio",
+       "id": "CH-745e9367cc23"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "words": "Si te llamaras Camborio",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "not named"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio",
+       "id": "CH-745e9367cc23"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "words": "¡Se acabaron los gitanos",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "not named"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Antonio",
+     "relation": "is",
+     "kind": "unclear",
+     "holds": "not_said",
+     "object": "?",
+     "subject_ids": [
+      "CH-745e9367cc23"
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "Antonio",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "not_said",
+     "object": "Camborio",
+     "subject_ids": [
+      "CH-745e9367cc23"
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "Antonio",
+     "relation": "makes",
+     "kind": "acts",
+     "holds": "once",
+     "object": "a fountain of blood with five jets",
+     "subject_ids": [
+      "CH-745e9367cc23"
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "Antonio",
+     "relation": "is son of",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "anybody",
+     "subject_ids": [
+      "CH-745e9367cc23"
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "Antonio",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "a legítimo Camborio",
+     "subject_ids": [
+      "CH-745e9367cc23"
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "gitanos",
+     "relation": "went alone through",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the hills",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s7",
+     "subject": "gitanos who went alone through the hills",
+     "relation": "come to an end",
+     "kind": "becomes",
+     "holds": "once",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s8",
+     "subject": "the old knives",
+     "relation": "shiver under",
+     "kind": "like",
+     "holds": "for_now",
+     "object": "the dust"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s2",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "¿quién eres tú?"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "conditional",
+     "words": "Si te llamaras Camborio"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "conditional",
+     "words": "hubieras hecho una fuente\nde sangre, con cinco chorros"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "Ni tú eres hijo de nadie"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "ni legítimo Camborio"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "que iban por el monte solos"
+    },
+    {
+     "key": "c7",
+     "saying": "y3",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "¡Se acabaron los gitanos"
+    },
+    {
+     "key": "c8",
+     "saying": "y3",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "Están los viejos cuchillos,\ntiritando bajo el polvo"
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Si te llamaras Camborio"
+    }
+   ],
+   "markers": [
+    {
+     "words": "hubieras hecho",
+     "effect": "contrary_to_fact",
+     "reach": [
+      {
+       "stance": "c2",
+       "sure": "stated"
+      },
+      {
+       "stance": "c3",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "s3",
+     "says_en": "A real Camborio would have fought and shed blood",
+     "why_en": "five jets are the wounds",
+     "sure": 2
+    },
+    {
+     "key": "i2",
+     "about": "s8",
+     "says_en": "Nobody fights any more",
+     "why_en": "the knives are unused",
+     "sure": 3
+    },
+    {
+     "key": "i3",
+     "about": "c5",
+     "says_en": "He is told that he does not deserve the name because he let himself be taken",
+     "why_en": "The poem tells his arrest, and «Si te llamaras Camborio, hubieras hecho…» makes the name hang on a deed",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y1",
+     "what_en": "who speaks to Antonio",
+     "mark": "not_stated"
+    },
+    {
+     "about": "y3",
+     "what_en": "whether it is said to him",
+     "mark": "not_stated"
+    }
+   ]
+  }
+ ]
+}

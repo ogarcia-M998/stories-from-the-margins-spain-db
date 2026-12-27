@@ -12,6 +12,7 @@ These are complete instructions for an AI model, or for a person, to find new ma
 | Enter an event, a person, a group, a place, a journey, a tie, a sum… | [recipes.md](recipes.md) |
 | Record the reasons that a document gives for or against a group, and who answers them | [How arguments are recorded](../docs/ARGUMENTS.md) |
 | Record a novel, a tale, a play or a song that speaks of a group, with its characters | [How literary works are recorded](../docs/WORKS.md) |
+| Break a text down into who says what, and whether they affirm it, deny it or order it | [How to record who says what](../docs/SAYINGS.md) |
 | Fill the gaps of a record that is already here | [complete-a-record.md](complete-a-record.md) |
 | Check what somebody else entered | [check-the-work.md](check-the-work.md) |
 
