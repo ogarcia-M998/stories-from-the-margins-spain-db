@@ -24,6 +24,13 @@ def check(folder):
     old['traits']=SY.traits([dict(r) for r in find.q('SELECT claim_id,event_id,argument_id,words FROM group_attributes')],[dict(r) for r in find.q('SELECT id,attributes FROM portrayals')])
     T,e,A=SY.rows_of(j,there,P,Q,there,old); E+=e
     if T['phrase_groups']: E+=SY.misplaced(T,{(a['id'],a['words']) for a in T['stances']}|{(r['id'],r['words']) for r in find.q('SELECT id,words FROM stances')},old['traits'])
+    if T['voice_people'] or T['profiles'] or T['judgements']:
+        key=lambda r:r.get('id') or (r['voice_id'],r['who_id'])
+        def has(t): own={key(r) for r in T[t]}; return [dict(r,batch='the database') for r in map(dict,find.q(f'SELECT * FROM {t}')) if key(r) not in own] if find.q(f"SELECT 1 FROM sqlite_master WHERE name='{t}'") else []   # a table may be newer than this copy, and this file may already be in it
+        V_={r['id']:r for r in has('voices')+T['voices']}; ties=has('voice_people')+T['voice_people']; two=lambda s:{r[0]:r[1] for r in find.q(s)}; ch=two('SELECT id,work_id FROM characters')
+        E+=SY.nobody(ties,{i:r['work_id'] for i,r in V_.items()},ch)
+        E+=SY.unfounded(T['profiles'],T['judgements'],dict(old,voices={i:r['source_id'] or r['work_id'] for i,r in V_.items()},joined={r['voice_id']:r['who_id'] for r in ties if r['how']=='is'},characters=ch,read=two('SELECT id,read FROM works'),sexes=two('SELECT id,sex FROM persons'),
+            said=SY.passages_of(P,Q,two('SELECT id,work_id FROM work_editions')),stances={r[0] for r in find.q('SELECT id FROM stances')}|{a['id'] for a in T['stances']},portrayals={r[0] for r in find.q('SELECT id FROM portrayals')}))
     if T['voices']:
         works={r[0]:r[1] for r in find.q('SELECT id,work_id FROM work_editions')}; rows=lambda t:[dict(r) for r in find.q(f'SELECT * FROM {t}')]
         known=SY.speakers(T,works)|SY.speakers({t:rows(t) for t in('saying_texts','sayings','saying_roles')},works)|SY.tellers(rows('group_attributes'),[dict(r) for r in find.q('SELECT p.*,h.name FROM portrayals p LEFT JOIN characters h ON h.id=p.speaker_id')])
