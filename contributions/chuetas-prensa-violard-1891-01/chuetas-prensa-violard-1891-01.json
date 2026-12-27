@@ -1,0 +1,725 @@
+{
+ "schema": 3,
+ "batch": "chuetas-prensa-violard-1891-01",
+ "study": "xuetas",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "chuetas-prensa-violard-1891-01/report.md"
+ ],
+ "sources": {
+  "bal": {
+   "shelfmark": "Las Baleares (Palma), núm. 134, 13 de octubre de 1891",
+   "type": "press",
+   "date": "1891-10-13",
+   "url": "https://archive.org/details/LasBaleares_Mallorca_0134_18911013",
+   "method": "ocr"
+  },
+  "bal2": {
+   "shelfmark": "Las Baleares (Palma), núm. 135, 14 de octubre de 1891",
+   "type": "press",
+   "date": "1891-10-14",
+   "url": "https://archive.org/details/LasBaleares_Mallorca_0135_18911014",
+   "method": "ocr"
+  },
+  "not_": {
+   "shelfmark": "El Noticiero Balear (Palma), núm. 187, 14 de octubre de 1891",
+   "type": "press",
+   "date": "1891-10-14",
+   "url": "https://archive.org/details/ElNoticieroBalear_Mallorca_0187_18911014",
+   "method": "ocr"
+  },
+  "n88": {
+   "shelfmark": "El Noticiero Balear (Palma), núm. 188, 15 de octubre de 1891",
+   "type": "press",
+   "date": "1891-10-15",
+   "url": "https://archive.org/details/ElNoticieroBalear_Mallorca_0188_18911015",
+   "method": "ocr"
+  },
+  "car": {
+   "shelfmark": "El Noticiero Balear (Palma), núm. 201, 28 de octubre de 1891",
+   "type": "press",
+   "date": "1891-10-28",
+   "url": "https://archive.org/details/ElNoticieroBalear_Mallorca_0201_18911028",
+   "method": "ocr"
+  },
+  "is1": {
+   "shelfmark": "El Isleño (Palma), año XXXV, núm. 11407, 13 de octubre de 1891",
+   "type": "press",
+   "date": "1891-10-13",
+   "url": "https://archive.org/details/ElIsleno_Mallorca_XXXV_11407_18911013",
+   "method": "ocr"
+  },
+  "is2": {
+   "shelfmark": "El Isleño (Palma), año XXXV, núm. 11412, 19 de octubre de 1891",
+   "type": "press",
+   "date": "1891-10-19",
+   "url": "https://archive.org/details/ElIsleno_Mallorca_XXXV_11412_18911019",
+   "method": "ocr"
+  },
+  "is4": {
+   "shelfmark": "El Isleño (Palma), año XXXV, núm. 11422, 30 de octubre de 1891",
+   "type": "press",
+   "date": "1891-10-30",
+   "url": "https://archive.org/details/ElIsleno_Mallorca_XXXV_11422_18911030",
+   "method": "ocr"
+  }
+ },
+ "persons": {
+  "vio": {
+   "name": "Émile Violard",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "xuetas"
+   ],
+   "spellings": [
+    "Emile Violard"
+   ],
+   "summary_es": "Periodista francés de Argel. Estuvo en Mallorca en agosto de 1891 y escribió nueve cartas en un diario argelino. En la primera insultó a los chuetas, y los diarios de Palma la tradujeron."
+  },
+  "obr": {
+   "name": "Mateo Obrador",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "xuetas"
+   ],
+   "aliases": [
+    "M. O. B."
+   ],
+   "summary_es": "Redactor en jefe del diario El Isleño, de Palma. En octubre de 1891 desmintió en cuatro artículos las cartas de Violard. Negó que los chuetas tuvieran una iglesia aparte, pero no contestó a los insultos."
+  },
+  "alz": {
+   "name": "Enrique Alzamora",
+   "sex": "male",
+   "level": "background",
+   "study": [
+    "xuetas"
+   ],
+   "summary_es": "Redactor en jefe del diario La Almudaina. Acompañó a Violard en agosto de 1891."
+  }
+ },
+ "collectives": {
+  "chu": {
+   "description_es": "Los chuetas de Palma, tal como los pinta el periodista Émile Violard en agosto de 1891",
+   "type": "other",
+   "sex": "mixed",
+   "place": "Palma (Mallorca)",
+   "date": "1891-08",
+   "level": "main",
+   "source": "bal",
+   "page": "sección «Crónica local»"
+  }
+ },
+ "events": {
+  "art": {
+   "title_es": "Un periodista de Argel insulta a los chuetas, y dos diarios de Palma lo traducen",
+   "type": "EVERYDAY",
+   "date": "1891-08-19..1891-10-14",
+   "date_kind": "several_dates",
+   "place": "Palma (Mallorca)",
+   "place_role": "published",
+   "places_affected": [
+    {
+     "place": "Palma (Mallorca)"
+    }
+   ],
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.XUETA"
+   ],
+   "description_es": "Émile Violard los llama judíos convertidos a la fuerza, dice que solo tratan entre ellos y que le robaron al comprar. Salió en el Moniteur de l’Algérie desde el 19 de agosto. Las Baleares lo tradujo el 13 de octubre y El Noticiero Balear el 14, para burlarse de sus mentiras.",
+   "source": "bal",
+   "page": "sección «Crónica local»",
+   "quote": "que, á pesar de su conversión no se mezclan ni rozan más que entre ellos mismos, lo que hace conserven el tipo semítico y, desgraciadamente, sus costumbres",
+   "impacts": [
+    {
+     "group_code": "COM.XUETA",
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "insult",
+     "basis": "text",
+     "agent": "Émile Violard",
+     "agent_kind": "other"
+    }
+   ],
+   "method": "ocr"
+  },
+  "res": {
+   "title_es": "La prensa de Palma desmiente a Violard, y de los chuetas solo discute la iglesia",
+   "type": "EVERYDAY",
+   "date": "1891-10-13..1891-10-30",
+   "date_kind": "duration",
+   "place": "Palma (Mallorca)",
+   "place_role": "published",
+   "places_affected": [
+    {
+     "place": "Palma (Mallorca)"
+    }
+   ],
+   "reality": "established",
+   "level": "connected",
+   "groups": [
+    "COM.XUETA"
+   ],
+   "description_es": "Mateo Obrador escribe cuatro artículos en El Isleño y un tal Cascabel una carta en El Noticiero Balear. Los dos niegan que haya una iglesia solo para ellos. En los artículos leídos, nadie contesta a que los llamara ladrones.",
+   "source": "is4",
+   "page": "«El gran farsante», IV y último, primera página",
+   "quote": "iglesias particulares de israelitas conversos",
+   "method": "ocr"
+  }
+ },
+ "claims": [
+  {
+   "key": "c0",
+   "subject": "chu",
+   "predicate": "group",
+   "source": "bal",
+   "page": "sección «Crónica local»",
+   "method": "ocr",
+   "quote": "el barrio de los «Chuetas» (chouettes) ó judíos conversos por fuerza",
+   "value": "COM.XUETA",
+   "term": "Chuetas",
+   "stance": "affirms",
+   "speaker": "press",
+   "speaker_id": "vio",
+   "modality": "alleged",
+   "date": "1891-08-09"
+  },
+  {
+   "key": "c1",
+   "subject": "chu",
+   "predicate": "resides_in",
+   "source": "bal",
+   "page": "sección «Crónica local»",
+   "method": "ocr",
+   "quote": "en el centro de la ciudad se encuentra el barrio de los «Chuetas»",
+   "value": "Palma (Mallorca)",
+   "speaker": "press",
+   "speaker_id": "vio",
+   "modality": "alleged",
+   "date": "1891-08-09"
+  },
+  {
+   "key": "c2",
+   "subject": "chu",
+   "predicate": "occupation",
+   "source": "bal",
+   "page": "sección «Crónica local»",
+   "method": "ocr",
+   "quote": "son en su mayoría mercaderes en artículos de novedades, quincallería y calzado",
+   "value": "Casi todos venden novedades, quincalla y calzado",
+   "term": "mercaderes en artículos de novedades, quincallería y calzado",
+   "speaker": "press",
+   "speaker_id": "vio",
+   "modality": "alleged",
+   "date": "1891-08-09"
+  },
+  {
+   "key": "c3",
+   "subject": "vio",
+   "predicate": "testimony",
+   "source": "bal",
+   "page": "sección «Crónica local»",
+   "method": "ocr",
+   "quote": "He sido robado como pudiera haberlo sido en la calle de la Lyre",
+   "value": "Dice que los chuetas le robaron al comprar en sus tiendas, como los judíos de Argel",
+   "speaker": "self",
+   "modality": "alleged",
+   "date": "1891-08-09"
+  },
+  {
+   "key": "c4",
+   "subject": "vio",
+   "predicate": "testimony",
+   "source": "bal",
+   "page": "sección «Crónica local»",
+   "method": "ocr",
+   "quote": "No alternan en modo alguno con los «chuetas»",
+   "value": "Dice que los nobles de Palma no tratan con los chuetas",
+   "speaker": "self",
+   "modality": "alleged",
+   "date": "1891-08-09"
+  },
+  {
+   "key": "c5",
+   "subject": "vio",
+   "predicate": "testimony",
+   "source": "bal",
+   "page": "sección «Crónica local»",
+   "method": "ocr",
+   "quote": "no se mezclan ni rozan más que entre ellos mismos, lo que hace conserven el tipo semítico y, desgraciadamente, sus costumbres",
+   "value": "Dice que los chuetas solo tratan entre ellos, y que por eso conservan un tipo y unas costumbres que desprecia",
+   "speaker": "self",
+   "modality": "alleged",
+   "date": "1891-08-09"
+  },
+  {
+   "key": "c6",
+   "subject": "vio",
+   "predicate": "testimony",
+   "source": "bal",
+   "page": "sección «Crónica local»",
+   "method": "ocr",
+   "quote": "Tienen una iglesia particular donde se les obliga á elevar sus preces, aun cuando clandestinamente capaces son de dirigirlas al único dios de Abraham",
+   "value": "Dice que tienen una iglesia aparte y que quizá rezan a escondidas como judíos",
+   "speaker": "self",
+   "modality": "alleged",
+   "date": "1891-08-09",
+   "note": "La prensa de Palma lo desmintió: no había tal iglesia."
+  },
+  {
+   "key": "c7",
+   "subject": "vio",
+   "predicate": "testimony",
+   "source": "bal2",
+   "page": "sección «Crónica local»",
+   "method": "ocr",
+   "quote": "es el país de la homogeneidad por excelencia, con la sola excepción de los chuetas",
+   "value": "Dice que en Mallorca todos se parecen, menos los chuetas",
+   "speaker": "self",
+   "modality": "alleged",
+   "date": "1891-08-12"
+  },
+  {
+   "key": "c8",
+   "subject": "obr",
+   "predicate": "testimony",
+   "source": "is4",
+   "page": "«El gran farsante», IV y último, primera página",
+   "method": "ocr",
+   "quote": "iglesias particulares de israelitas conversos",
+   "value": "Pone la iglesia aparte de los conversos entre los inventos de Violard",
+   "speaker": "self",
+   "modality": "alleged",
+   "date": "1891-10-30"
+  },
+  {
+   "key": "c9",
+   "subject": "obr",
+   "predicate": "testimony",
+   "source": "is2",
+   "page": "«El gran farsante», II, primera página",
+   "method": "ocr",
+   "quote": "datos históricos no menos que éste exactos sobre los descendientes de israelitas conversos",
+   "value": "Se burla de la historia que Violard cuenta de los chuetas, pero no la corrige",
+   "speaker": "self",
+   "modality": "alleged",
+   "date": "1891-10-19"
+  },
+  {
+   "key": "c10",
+   "subject": "vio",
+   "predicate": "takes_part_in",
+   "source": "is1",
+   "page": "«El gran farsante», I, primera página",
+   "method": "ocr",
+   "quote": "suscritas por el susodicho Emile Violard, vieron la luz nueve cartas",
+   "object": "art",
+   "value": "author",
+   "speaker": "press",
+   "speaker_id": "obr",
+   "modality": "recorded"
+  },
+  {
+   "key": "c11",
+   "subject": "chu",
+   "predicate": "takes_part_in",
+   "source": "bal",
+   "page": "sección «Crónica local»",
+   "method": "ocr",
+   "quote": "se encuentra el barrio de los «Chuetas»",
+   "object": "art",
+   "value": "affected",
+   "speaker": "press",
+   "speaker_id": "vio",
+   "modality": "recorded"
+  },
+  {
+   "key": "c12",
+   "subject": "obr",
+   "predicate": "takes_part_in",
+   "source": "not_",
+   "page": "«Sección Insular», «Un tartarin de guardarropia»",
+   "method": "ocr",
+   "quote": "Gran Farsante (como le llama Mateo Obrador en El Isleño)",
+   "object": "res",
+   "value": "author",
+   "speaker": "press",
+   "modality": "recorded"
+  },
+  {
+   "key": "c13",
+   "subject": "alz",
+   "predicate": "occupation",
+   "source": "not_",
+   "page": "«Sección Insular», «Un tartarin de guardarropia», carta primera",
+   "method": "ocr",
+   "quote": "D. Enrique Alzamora redactor en jefe de La Almudaina",
+   "value": "Redactor en jefe de La Almudaina, diario de Palma",
+   "term": "redactor en jefe",
+   "speaker": "press",
+   "speaker_id": "vio",
+   "modality": "recorded",
+   "date": "1891-08-09"
+  },
+  {
+   "key": "c14",
+   "subject": "obr",
+   "predicate": "occupation",
+   "source": "n88",
+   "page": "«Sección Insular», carta segunda",
+   "method": "ocr",
+   "quote": "el redactor en jefe de El Isleño, D. Mateo Obrador",
+   "value": "Redactor en jefe de El Isleño, diario de Palma",
+   "term": "redactor en jefe",
+   "speaker": "press",
+   "speaker_id": "vio",
+   "modality": "recorded",
+   "date": "1891-08-12"
+  },
+  {
+   "key": "c15",
+   "subject": "vio",
+   "predicate": "was_in",
+   "source": "is1",
+   "page": "«El gran farsante», I, primera página",
+   "method": "ocr",
+   "quote": "El dia 2 del pasado Agosto, á las cuatro de la mañana, saltaba á tierra en el muelle de Palma",
+   "value": "Palma (Mallorca)",
+   "presence": "arrived",
+   "date": "1891-08-02",
+   "speaker": "press",
+   "speaker_id": "obr",
+   "modality": "recorded"
+  },
+  {
+   "subject": "res",
+   "predicate": "responds_to",
+   "object": "art",
+   "source": "is4",
+   "page": "«El gran farsante», IV y último, primera página",
+   "method": "ocr"
+  }
+ ],
+ "passages": [
+  {
+   "key": "p_v1",
+   "source": "bal",
+   "page": "sección «Crónica local»",
+   "text": "De trecho en trecho se encuentran antiguas casas estilo «Renacimiento» curiosísimas moradas de los nobles mallorquines; en el centro de la ciudad se encuentra el barrio de los «Chuetas» (chouettes) ó judíos conversos por fuerza. La parte alta de la población la habitan los obreros, industriales, zapateros. Cerca del mar hay los cuarteles. Un paseo hermoso: la Rambla. Los «nobles» son cuasi todos comerciantes en vinos, ganaderos y armadores. No alternan en modo alguno con los «chuetas», que son en su mayoría mercaderes en artículos de novedades, quincallería y calzado, y que, á pesar de su conversión no se mezclan ni rozan más que entre ellos mismos, lo que hace conserven el tipo semítico y, desgraciadamente, sus costumbres. En otro tiempo, los mallorquines achicharraban pura y sencillamente estos hijos de Israel por creerlos usureros y dados á la hechicería; pero, un imbécil Inquisidor se propuso convertirles al catolicismo y les hizo saber: Que «si en el término de veinte días no habían adjurado su religión, serían quemados á fuego lento en plaza pública y desollados (ratissée) (sic) por la Santa Inquisición. Ya podéis imaginaros que los judíos no vacilaron un instante; trocaron súbitamente su pan ácimo por la hostia (pain à cacheter) católica apostólica romana y continuaron el «bedit goumirce» que os es conocido. Tienen una iglesia particular donde se les obliga á elevar sus preces, aun cuando clandestinamente capaces son de dirigirlas al único dios de Abraham, por más que por el tratado convenido con el ex-gran Inquisidor fuerza es dividir sus oraciones entre el Padre, el Hijo y el Espíritu Santo. —He querido observar si eran también tan..... mercantiles, como los «puros» como los que aún nada han abjurado de nada, y á este fin he ido á sus establecimientos á hacerles algunas compras. No es un error: kif kif. He sido robado como pudiera haberlo sido en la calle de la Lyre.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_v2",
+   "source": "bal2",
+   "page": "sección «Crónica local»",
+   "text": "En este dichoso país todo se enlaza maravillosamente; es el país de la homogeneidad por excelencia, con la sola excepción de los chuetas.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_n1",
+   "source": "not_",
+   "page": "«Sección Insular», «Un tartarin de guardarropia»",
+   "text": "Hace mas de quince dias que entre los del oficio, es principal tema de nuestra charla, el viaje del Gran Farsante (como le llama Mateo Obrador en El Isleño) Mr. Violard y las mentiras mil, metidas en sus cartas del Moniteur de l'Algerie.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_n2",
+   "source": "not_",
+   "page": "«Sección Insular», «Un tartarin de guardarropia», carta primera",
+   "text": "El Sr. Sitges tuvo la atención de darme una carta recomendación para D. Enrique Alzamora redactor en jefe de La Almudaina, joven sociable, distinguido, que posee una pluma que no se gasta. Inmediatamente este periodista se puso á mi entera disposición y creo que he abusado algo de su condescendencia y me presentó á todos sus colegas.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_n3",
+   "source": "n88",
+   "page": "«Sección Insular», carta segunda",
+   "text": "Palma carece de distracciones: ni un casino, ni un teatro, ni un café como Dios manda. Gracias que el redactor en jefe de El Isleño, D. Mateo Obrador, tuvo la amabilidad de proporcionarme una tarjeta para visitar el Círculo Mallorquín",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_c1",
+   "source": "car",
+   "page": "«Carta abierta», primera página",
+   "text": "Dice el bueno de Violard —despues ya de disparatar largo y tendido—he visitado las ruinas (¡buena ruina está usted monsieur) del convento de Santo ¿Domingo (¿De Santo qué), en donde estuvo establecida la Inquisicion (¡atiza!). Yo, la verdad amigo Enrique, confieso mi torpeza: no sabia una palabra de las tales ruinas; como no la sé tampoco exista, una iglesia particular (¿qué iglesia será esta?) dedicada, única y exclusivamente al culto de los chuetas.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_o1",
+   "source": "is1",
+   "page": "«El gran farsante», I, primera página",
+   "text": "El dia 2 del pasado Agosto, á las cuatro de la mañana, saltaba á tierra en el muelle de Palma, desembarcando del Bellver, un Monsieur Emile Violard, procedente de Alger y francés de nación, como va dicho. La Almudaina nos enteró de su llegada, presentándolo á título de corresponsal del periódico Le Gaulois.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_o1b",
+   "source": "is1",
+   "page": "«El gran farsante», I, primera página",
+   "text": "los nueve números del Moniteur de l'Algérie correspondientes á los dias 19, 20, 23 y 29 de Agosto y 2, 5, 9, 15 y 19 de Setiembre; números en los cuales, bajo el epígrafe de «Le Moniteur» aux Baléares y suscritas por el susodicho Emile Violard, vieron la luz nueve cartas que á este sujeto se le ocurrió escribir sobre su viaje á Mallorca.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_o2",
+   "source": "is2",
+   "page": "«El gran farsante», II, primera página",
+   "text": "escribe que ha visto y visitado, ahora, en 1891, «las ruinas del convento de Santo Domingo, donde estaba instalada la Inquisición»... Lo cual podría ser cierto, si no hubiese el pequeño inconveniente de que las tales ruinas no existen hace más de cincuenta años, y de que en el convento de Santo Domingo no estuvo instalada jamás la Inquisición que, como todos saben, junto á la actual Plaza Mayor tenía casa propia.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_o2b",
+   "source": "is2",
+   "page": "«El gran farsante», II, primera página",
+   "text": "después de adquirir datos históricos no menos que éste exactos sobre los descendientes de israelitas conversos",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_o4",
+   "source": "is4",
+   "page": "«El gran farsante», IV y último, primera página",
+   "text": "Mas, poco supone eso en quien acertó á ver ruinas de Santo Domingo en Palma, y toros indultados y curas bailando cachuchas, é iglesias particulares de israelitas conversos, y moros trapaceros en Alaró",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "c0",
+   "passage": "p_v1",
+   "relation": "supports",
+   "reason": "Violard gives them this name"
+  },
+  {
+   "claim": "c1",
+   "passage": "p_v1",
+   "relation": "supports",
+   "reason": "He places their quarter there"
+  },
+  {
+   "claim": "c2",
+   "passage": "p_v1",
+   "relation": "supports",
+   "reason": "He says it of most of them"
+  },
+  {
+   "claim": "c3",
+   "passage": "p_v1",
+   "relation": "supports",
+   "reason": "He writes it in his letter"
+  },
+  {
+   "claim": "c4",
+   "passage": "p_v1",
+   "relation": "supports",
+   "reason": "He writes it in his letter"
+  },
+  {
+   "claim": "c5",
+   "passage": "p_v1",
+   "relation": "supports",
+   "reason": "He writes it in his letter"
+  },
+  {
+   "claim": "c6",
+   "passage": "p_v1",
+   "relation": "supports",
+   "reason": "He writes it in his letter"
+  },
+  {
+   "claim": "c7",
+   "passage": "p_v2",
+   "relation": "supports",
+   "reason": "He writes it in his second letter"
+  },
+  {
+   "claim": "c8",
+   "passage": "p_o4",
+   "relation": "supports",
+   "reason": "He lists it among the things that Violard saw and that did not exist"
+  },
+  {
+   "claim": "c9",
+   "passage": "p_o2b",
+   "relation": "supports",
+   "reason": "The phrase is a mockery: he has just shown that the datum before is false"
+  },
+  {
+   "claim": "c10",
+   "passage": "p_o1b",
+   "relation": "supports",
+   "reason": "El Isleño says that he signed the letters"
+  },
+  {
+   "claim": "c11",
+   "passage": "p_v1",
+   "relation": "supports",
+   "reason": "They are the ones that the article speaks of"
+  },
+  {
+   "claim": "c12",
+   "passage": "p_n1",
+   "relation": "supports",
+   "reason": "Another newspaper names him as the author of the articles «El gran farsante»"
+  },
+  {
+   "claim": "c13",
+   "passage": "p_n2",
+   "relation": "supports",
+   "reason": "Violard gives his post"
+  },
+  {
+   "claim": "c14",
+   "passage": "p_n3",
+   "relation": "supports",
+   "reason": "Violard gives his post"
+  },
+  {
+   "claim": "c15",
+   "passage": "p_o1",
+   "relation": "supports",
+   "reason": "El Isleño gives the day of his landing"
+  }
+ ],
+ "readings": [
+  {
+   "source": "bal",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "report": "chuetas-prensa-violard-1891-01/report.md",
+   "not_copied": "El resto del número. Del artículo se leyó todo y se copió lo que toca a los chuetas y al viaje."
+  },
+  {
+   "source": "bal2",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "report": "chuetas-prensa-violard-1891-01/report.md",
+   "not_copied": "El resto del número. Del artículo se leyó todo y se copió lo que toca a los chuetas y al viaje."
+  },
+  {
+   "source": "not_",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "report": "chuetas-prensa-violard-1891-01/report.md",
+   "not_copied": "El resto del número. Del artículo se leyó todo y se copió lo que toca a los chuetas y al viaje."
+  },
+  {
+   "source": "n88",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "report": "chuetas-prensa-violard-1891-01/report.md",
+   "not_copied": "El resto del número. Del artículo se leyó todo y se copió lo que toca a los chuetas y al viaje."
+  },
+  {
+   "source": "car",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "report": "chuetas-prensa-violard-1891-01/report.md",
+   "not_copied": "El resto del número. Del artículo se leyó todo y se copió lo que toca a los chuetas y al viaje."
+  },
+  {
+   "source": "is1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "report": "chuetas-prensa-violard-1891-01/report.md",
+   "not_copied": "El resto del número. Del artículo se leyó todo y se copió lo que toca a los chuetas y al viaje."
+  },
+  {
+   "source": "is2",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "report": "chuetas-prensa-violard-1891-01/report.md",
+   "not_copied": "El resto del número. Del artículo se leyó todo y se copió lo que toca a los chuetas y al viaje."
+  },
+  {
+   "source": "is4",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "report": "chuetas-prensa-violard-1891-01/report.md",
+   "not_copied": "El resto del número. Del artículo se leyó todo y se copió lo que toca a los chuetas y al viaje."
+  }
+ ],
+ "leads": [
+  {
+   "what": "El original francés de las nueve cartas de Violard, «Le Moniteur aux Baléares»",
+   "seen_in": "El Isleño, núm. 11407, que da los días: 19, 20, 23 y 29 de agosto y 2, 5, 9, 15 y 19 de septiembre de 1891",
+   "date": "1891-08-19..1891-09-19",
+   "place": "Argel"
+  }
+ ]
+}
