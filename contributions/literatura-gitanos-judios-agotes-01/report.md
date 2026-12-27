@@ -1809,3 +1809,9 @@ Quedan 65 sin grupo, y el hueco sigue sin ser igual para todos:
 - **Un caso aparte.** Al marqués de San Dionisio lo adulan llamándolo «más gitano que todos ellos» (*La bodega*, p. 75). Está en su retrato, y no como grupo suyo.
 
 Quien cuente personajes por grupo no debe leer el hueco como «no pertenece».
+
+## La primera edición de «La bodega»: consulta del 27 de diciembre de 2026
+
+La cronología del portal de Vicente Blasco Ibáñez en la Biblioteca Virtual Miguel de Cervantes dice, en el año 1905: «Publicación de La bodega en febrero, y en junio de La horda.» ([abrir](https://www.cervantesvirtual.com/portales/vicente_blasco_ibanez/autor_cronologia/), consultada el 27 de diciembre de 2026). No lleva firma ni dice de dónde toma el dato. El libro acaba con «Madrid, Diciembre 1904-Febrero 1905», así que se habría impreso en cuanto se terminó.
+
+No se ha encontrado la portada de la primera edición ni un anuncio de prensa que lo confirme.

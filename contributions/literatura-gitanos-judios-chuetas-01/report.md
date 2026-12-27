@@ -2402,3 +2402,9 @@ Se revisaron los 73 personajes sin grupo de los cuatro lotes literarios. En este
 > —Quien los ha visto conversar más de una vez en esta misma calle, mientras tú asistes al oculto sanhedrin de nuestros rabinos, insistió el jóven hebreo admirado de que sus sospechas primero y despues sus afirmaciones, no hiciesen mella en el ánimo de Daniel.
 
 La explicación entera, con los que siguen sin grupo y por qué, está en el informe del lote `literatura-gitanos-judios-agotes-01`.
+
+## La primera edición de «Los muertos mandan»: consulta del 27 de diciembre de 2026
+
+La cronología del portal de Vicente Blasco Ibáñez en la Biblioteca Virtual Miguel de Cervantes dice, en el año 1909: «Aparece en febrero Los muertos mandan y en mayo Luna Benamor.» ([abrir](https://www.cervantesvirtual.com/portales/vicente_blasco_ibanez/autor_cronologia/), consultada el 27 de diciembre de 2026). No lleva firma ni dice de dónde toma el dato. Encaja con el final del libro, fechado en «Madrid. Mayo y Diciembre 1908»: escrito en 1908 y publicado en 1909. El ejemplar leído lleva «31.000» en la portada y ningún año. El 1909 de su ficha es de la biblioteca. Una ficha de archive.org hecha por un particular (`LosMuertosMandanVicenteBlascoIbanez`) y la base de datos *SheWrote* dan 1908, sin portada ni fuente.
+
+No se ha encontrado la portada de la primera edición ni un anuncio de prensa que lo confirme.
