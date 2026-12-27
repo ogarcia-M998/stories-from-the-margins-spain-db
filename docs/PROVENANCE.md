@@ -1,8 +1,8 @@
-# Where the data comes from: release 6.0.60
+# Where the data comes from: release 6.0.61
 
 *Made by `python3 tools/provenance.py`, which counts the public database and nothing else. Do not edit by hand. The same figures are in `releases/<release>/provenance.json`. [En español](PROVENANCE.es.md).*
 
-**In short.** AI models read the documents, entered them and summarised them, under human direction. **No person has compared this data with the documents as a whole.** Of the 117,146 statements entered from a reading, 59% were read on an image of the document. Of all 145,092 statements, 80,157 are linked to words copied from a source, and for 36,466 it has been judged that those words support them. For the rest you have the shelfmark, the page or image, and usually a link.
+**In short.** AI models read the documents, entered them and summarised them, under human direction. **No person has compared this data with the documents as a whole.** Of the 117,146 statements entered from a reading, 59% were read on an image of the document. Of all 145,092 statements, 86,124 are linked to words copied from a source, and for 38,357 it has been judged that those words support them. For the rest you have the shelfmark, the page or image, and usually a link.
 
 To follow one statement: `python3 tools/find.py show H-…` gives its source, its page, the words copied, who speaks and what was corrected.
 
@@ -34,24 +34,24 @@ Only statements entered from a reading. "Read on an image" means that a model lo
 
 | Code in `evidence` | Meaning | Statements | Share |
 |---|---|---|---|
-| `transcribed` | The words that support it are here and support it | 36,466 | 31% |
-| `no_transcription_yet` | No transcription yet: only the page or image | 34,775 | 30% |
+| `transcribed` | The words that support it are here and support it | 38,357 | 33% |
+| `no_transcription_yet` | No transcription yet: only the page or image | 32,841 | 28% |
 | `passage_not_judged` | Words of the document are linked, but nobody has judged whether they support it | 27,577 | 24% |
-| `described` | Words of a cataloguer, an index or a study, not of the document | 12,106 | 10% |
+| `described` | Words of a cataloguer, an index or a study, not of the document | 12,151 | 10% |
 | `inferred` | Our deduction, marked as such | 4,062 | 3% |
-| `quote_unverified` | A quotation was given, and no report at hand shows it word for word | 2,160 | 2% |
+| `quote_unverified` | A quotation was given, and no report at hand shows it word for word | 2,158 | 2% |
 
-2,761 quotations are listed in `unverified_quotes`, each with the reason.
+2,759 quotations are listed in `unverified_quotes`, each with the reason.
 
 ### Both together
 
 | Read | `transcribed` | `no_transcription_yet` | `passage_not_judged` | `described` | `inferred` | `quote_unverified` |
 |---|---|---|---|---|---|---|
-| `image` | 24,447 | 16,970 | 17,698 | 55 | 1,696 | 1,058 |
-| `ocr` | 9,602 | 8,931 | 4,127 | 965 | 625 | 15 |
-| `study` | 524 | 2,544 | 4,961 | 10,013 | 1,172 | 47 |
-| `blind_rereading` | 1,820 | 3,391 | 628 | 1 | 210 | 885 |
-| `catalogue` | 67 | 2,182 | 100 | 1,016 | 129 | 153 |
+| `image` | 25,291 | 16,126 | 17,698 | 55 | 1,696 | 1,058 |
+| `ocr` | 10,405 | 8,112 | 4,127 | 983 | 625 | 13 |
+| `study` | 524 | 2,535 | 4,961 | 10,022 | 1,172 | 47 |
+| `blind_rereading` | 2,064 | 3,147 | 628 | 1 | 210 | 885 |
+| `catalogue` | 67 | 2,164 | 100 | 1,034 | 129 | 153 |
 | `index` | 6 | 709 | 62 | 56 | 229 | 2 |
 | `search` | 0 | 41 | 1 | 0 | 1 | 0 |
 | `htr` | 0 | 7 | 0 | 0 | 0 | 0 |
@@ -70,7 +70,7 @@ Grouped by the first words of the shelfmark, by this program. The database has n
 | Archive or series | Sources | Statements | Of them, read on image |
 |---|---|---|---|
 | Gaceta de Madrid (BOE, historical collection) | 1,959 | 37,735 | 56% |
-| Everything else: books, articles, press and other archives | 1,356 | 26,736 | 8% |
+| Everything else: books, articles, press and other archives | 1,366 | 26,736 | 8% |
 | Archivo General de Simancas | 412 | 5,613 | 92% |
 | Archivo Histórico Nacional | 397 | 14,216 | 91% |
 | Real Chancillería de Valladolid | 327 | 9,541 | 81% |
@@ -96,23 +96,23 @@ Grouped by the first words of the shelfmark, by this program. The database has n
 | `parish_entry` | 246 |
 | `article` | 201 |
 | `press` | 182 |
-| `book` | 146 |
+| `book` | 148 |
 | `letter` | 127 |
 | `catalogue` | 78 |
 | `other` | 50 |
-| `early_print` | 36 |
+| `early_print` | 44 |
 | `not_stated` | 36 |
 | `database` | 15 |
 | `own_report` | 4 |
 
-4,815 of 5,425 have a link. 610 have only their reference. 920 documents are known only through somebody who cites them (`primary_sources`).
+4,825 of 5,435 have a link. 610 have only their reference. 920 documents are known only through somebody who cites them (`primary_sources`).
 
 ## Words copied from documents
 
 | Whose words | Taken from | Passages |
 |---|---|---|
-| `document` | `image` | 13,598 |
-| `document` | `ocr` | 4,966 |
+| `document` | `image` | 13,622 |
+| `document` | `ocr` | 6,877 |
 | `unclear` | `edition_or_study` | 4,184 |
 | `unclear` | `ocr` | 903 |
 | `archive_staff` | `catalogue` | 323 |
@@ -129,10 +129,10 @@ The words of a modern edition or study belong to somebody else: only the referen
 
 | Code in `persons.verification` | People |
 |---|---|
-| `image` | 14,208 |
+| `image` | 14,206 |
 | `indirect` | 7,169 |
 | `htr_ocr` | 4,362 |
-| `reread` | 55 |
+| `reread` | 57 |
 
 ## What has been checked, and by whom
 
@@ -144,12 +144,12 @@ The words of a modern edition or study belong to somebody else: only the referen
 
 ## Corrections
 
-3,224 corrections are kept in the table `corrections`, with the value before, the value after and the reason.
+3,226 corrections are kept in the table `corrections`, with the value before, the value after and the reason.
 
 | Cause | Corrections |
 |---|---|
 | `omitted_context` | 2,516 |
-| `misreading` | 295 |
+| `misreading` | 297 |
 | `wrong_inference` | 166 |
 | `entry` | 163 |
 | `catalogue` | 40 |
