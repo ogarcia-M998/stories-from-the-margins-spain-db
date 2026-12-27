@@ -1,0 +1,3617 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-101",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-101/report.md"
+ ],
+ "notes": "Edicts of the Gaceta copied from the machine-read text of the BOE: 268 claims are stated by them. No person, event or claim is new. See report.md.",
+ "sources": {
+  "s1": {
+   "id": "F-426db8b46a0e",
+   "shelfmark": "Gaceta de Madrid, 1723/034",
+   "type": "gazette",
+   "date": "1723-08-24",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1723/034/A00136-00136.pdf",
+   "method": "ocr"
+  },
+  "s2": {
+   "id": "F-f8f550ff6616",
+   "shelfmark": "Gaceta de Madrid, 1781/103",
+   "type": "gazette",
+   "date": "1781-12-25",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1781/103/A01019-01020.pdf",
+   "method": "ocr"
+  },
+  "s3": {
+   "id": "F-b9cb4d2aad7c",
+   "shelfmark": "Gaceta de Madrid, 1799/009",
+   "type": "gazette",
+   "date": "1799-01-29",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1799/009/A00088-00088.pdf",
+   "method": "ocr"
+  },
+  "s4": {
+   "id": "F-f22db4ea4a0b",
+   "shelfmark": "Gaceta de Madrid, 1845/3818",
+   "type": "gazette",
+   "date": "1845-02-26",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1845/3818/A00002-00002.pdf",
+   "method": "ocr"
+  },
+  "s5": {
+   "id": "F-34bd86882558",
+   "shelfmark": "Gaceta de Madrid, 1857/1709",
+   "type": "gazette",
+   "date": "1857-09-09",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1857/1709/A00003-00003.pdf",
+   "method": "ocr"
+  },
+  "s6": {
+   "id": "F-52c32fc4ef82",
+   "shelfmark": "Gaceta de Madrid, 1872/227",
+   "type": "gazette",
+   "date": "1872-08-14",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1872/227/A00465-00471.pdf",
+   "method": "ocr"
+  },
+  "s7": {
+   "id": "F-4fa5484e1fe1",
+   "shelfmark": "Gaceta de Madrid, 1872/255",
+   "type": "gazette",
+   "date": "1872-09-11",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1872/255/A00758-00760.pdf",
+   "method": "ocr"
+  },
+  "s8": {
+   "id": "F-aa13af645533",
+   "shelfmark": "Gaceta de Madrid, 1873/284",
+   "type": "gazette",
+   "date": "1873-10-11",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1873/284/A00098-00102.pdf",
+   "method": "ocr"
+  },
+  "s9": {
+   "id": "F-b7ccca2d36d2",
+   "shelfmark": "Gaceta de Madrid, 1873/311",
+   "type": "gazette",
+   "date": "1873-11-07",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1873/311/A00357-00359.pdf",
+   "method": "ocr"
+  },
+  "s10": {
+   "id": "F-9efc27746131",
+   "shelfmark": "Gaceta de Madrid, 1874/164",
+   "type": "gazette",
+   "date": "1874-06-13",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1874/164/A00700-00703.pdf",
+   "method": "ocr"
+  },
+  "s11": {
+   "id": "F-8ec44a8695a3",
+   "shelfmark": "Gaceta de Madrid, 1874/196",
+   "type": "gazette",
+   "date": "1874-07-15",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1874/196/A00131-00136.pdf",
+   "method": "ocr"
+  },
+  "s12": {
+   "id": "F-06a6df463445",
+   "shelfmark": "Gaceta de Madrid, 1874/332",
+   "type": "gazette",
+   "date": "1874-11-28",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1874/332/A00543-00546.pdf",
+   "method": "ocr"
+  },
+  "s13": {
+   "id": "F-bca83c9e63be",
+   "shelfmark": "Gaceta de Madrid, 1875/286",
+   "type": "gazette",
+   "date": "1875-10-13",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1875/286/A00108-00114.pdf",
+   "method": "ocr"
+  },
+  "s14": {
+   "id": "F-b396c4da34ba",
+   "shelfmark": "Gaceta de Madrid, 1876/233",
+   "type": "gazette",
+   "date": "1876-08-20",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1876/233/A00502-00508.pdf",
+   "method": "ocr"
+  },
+  "s15": {
+   "id": "F-78b0ec18e569",
+   "shelfmark": "Gaceta de Madrid, 1877/140",
+   "type": "gazette",
+   "date": "1877-05-20",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1877/140/A00542-00545.pdf",
+   "method": "ocr"
+  },
+  "s16": {
+   "id": "F-51f99805142b",
+   "shelfmark": "Gaceta de Madrid, 1877/288",
+   "type": "gazette",
+   "date": "1877-10-15",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1877/288/A00161-00166.pdf",
+   "method": "ocr"
+  },
+  "s17": {
+   "id": "F-a6fe9cb629f0",
+   "shelfmark": "Gaceta de Madrid, 1878/239",
+   "type": "gazette",
+   "date": "1878-08-27",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1878/239/A00587-00596.pdf",
+   "method": "ocr"
+  },
+  "s18": {
+   "id": "F-65f1a262107a",
+   "shelfmark": "Gaceta de Madrid, 1882/008",
+   "type": "gazette",
+   "date": "1882-01-08",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1882/008/A00135-00137.pdf",
+   "method": "ocr"
+  },
+  "s19": {
+   "id": "F-00d07fbd6d61",
+   "shelfmark": "Gaceta de Madrid, 1882/025",
+   "type": "gazette",
+   "date": "1882-01-25",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1882/025/A00361-00364.pdf",
+   "method": "ocr"
+  },
+  "s20": {
+   "id": "F-f181dc0f92ad",
+   "shelfmark": "Gaceta de Madrid, 1882/121",
+   "type": "gazette",
+   "date": "1882-05-01",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1882/121/A00331-00338.pdf",
+   "method": "ocr"
+  },
+  "s21": {
+   "id": "F-91c7c4fb7562",
+   "shelfmark": "Gaceta de Madrid, 1883/063",
+   "type": "gazette",
+   "date": "1883-03-04",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1883/063/A00483-00485.pdf",
+   "method": "ocr"
+  },
+  "s22": {
+   "id": "F-ca137b9265bb",
+   "shelfmark": "Gaceta de Madrid, 1884/092",
+   "type": "gazette",
+   "date": "1884-04-01",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1884/092/A00005-00008.pdf",
+   "method": "ocr"
+  },
+  "s23": {
+   "id": "F-4b6e4a6d7cb7",
+   "shelfmark": "Gaceta de Madrid, 1884/176",
+   "type": "gazette",
+   "date": "1884-06-24",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1884/176/A00823-00827.pdf",
+   "method": "ocr"
+  },
+  "s24": {
+   "id": "F-4f78e516e66d",
+   "shelfmark": "Gaceta de Madrid, 1884/223",
+   "type": "gazette",
+   "date": "1884-08-10",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1884/223/A00456-00464.pdf",
+   "method": "ocr"
+  },
+  "s25": {
+   "id": "F-b31a3eceab49",
+   "shelfmark": "Gaceta de Madrid, 1884/225",
+   "type": "gazette",
+   "date": "1884-08-12",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1884/225/A00488-00495.pdf",
+   "method": "ocr"
+  },
+  "s26": {
+   "id": "F-4c857288a2f3",
+   "shelfmark": "Gaceta de Madrid, 1885/277",
+   "type": "gazette",
+   "date": "1885-10-04",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1885/277/A00040-00041.pdf",
+   "method": "ocr"
+  },
+  "s27": {
+   "id": "F-7b40ef938b6f",
+   "shelfmark": "Gaceta de Madrid, 1886/347",
+   "type": "gazette",
+   "date": "1886-12-13",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1886/347/A00797-00800.pdf",
+   "method": "ocr"
+  },
+  "s28": {
+   "id": "F-732207d8abeb",
+   "shelfmark": "Gaceta de Madrid, 1887/228",
+   "type": "gazette",
+   "date": "1887-08-16",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1887/228/A00497-00500.pdf",
+   "method": "ocr"
+  },
+  "s29": {
+   "id": "F-e78064df5373",
+   "shelfmark": "Gaceta de Madrid, 1888/337",
+   "type": "gazette",
+   "date": "1888-12-02",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1888/337/A00691-00693.pdf",
+   "method": "ocr"
+  },
+  "s30": {
+   "id": "F-09a689bc67f6",
+   "shelfmark": "Gaceta de Madrid, 1889/121",
+   "type": "gazette",
+   "date": "1889-05-01",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1889/121/A00304-00307.pdf",
+   "method": "ocr"
+  },
+  "s31": {
+   "id": "F-c82fcfb20ea7",
+   "shelfmark": "Gaceta de Madrid, 1893/279",
+   "type": "gazette",
+   "date": "1893-10-06",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1893/279/A00064-00068.pdf",
+   "method": "ocr"
+  },
+  "s32": {
+   "id": "F-33215c604ffe",
+   "shelfmark": "Gaceta de Madrid, 1896/210",
+   "type": "gazette",
+   "date": "1896-07-28",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1896/210/A00388-00391.pdf",
+   "method": "ocr"
+  },
+  "s33": {
+   "id": "F-e4edda057fc0",
+   "shelfmark": "Gaceta de Madrid, 1897/336",
+   "type": "gazette",
+   "date": "1897-12-02",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1897/336/A00712-00716.pdf",
+   "method": "ocr"
+  },
+  "s34": {
+   "id": "F-44727eff1265",
+   "shelfmark": "Gaceta de Madrid, 1898/315",
+   "type": "gazette",
+   "date": "1898-11-11",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1898/315/A00612-00616.pdf",
+   "method": "ocr"
+  },
+  "s35": {
+   "id": "F-f0fdabfea688",
+   "shelfmark": "Gaceta de Madrid, 1899/010",
+   "type": "gazette",
+   "date": "1899-01-10",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1899/010/A00097-00101.pdf",
+   "method": "ocr"
+  },
+  "s36": {
+   "id": "F-fdbbcf8ba365",
+   "shelfmark": "Gaceta de Madrid, 1900/013",
+   "type": "gazette",
+   "date": "1900-01-13",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1900/013/A00149-00151.pdf",
+   "method": "ocr"
+  },
+  "s37": {
+   "id": "F-0c75b3f42634",
+   "shelfmark": "Gaceta de Madrid, 1901/289",
+   "type": "gazette",
+   "date": "1901-10-16",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1901/289/A00282-00285.pdf",
+   "method": "ocr"
+  },
+  "s38": {
+   "id": "F-a88880318fd5",
+   "shelfmark": "Gaceta de Madrid, 1902/097",
+   "type": "gazette",
+   "date": "1902-04-07",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1902/097/A00110-00116.pdf",
+   "method": "ocr"
+  },
+  "s39": {
+   "id": "F-66f0bb8fc23d",
+   "shelfmark": "Gaceta de Madrid, 1905/085",
+   "type": "gazette",
+   "date": "1905-03-26",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1905/085/A01162-01166.pdf",
+   "method": "ocr"
+  },
+  "s40": {
+   "id": "F-586f9c374a80",
+   "shelfmark": "Gaceta de Madrid, 1905/160",
+   "type": "gazette",
+   "date": "1905-06-09",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1905/160/A00974-00979.pdf",
+   "method": "ocr"
+  },
+  "s41": {
+   "id": "F-d3932ef1aba4",
+   "shelfmark": "Gaceta de Madrid, 1906/296",
+   "type": "gazette",
+   "date": "1906-10-23",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1906/296/A00299-00301.pdf",
+   "method": "ocr"
+  },
+  "s42": {
+   "id": "F-4e2688646335",
+   "shelfmark": "Gaceta de Madrid, 1908/285",
+   "type": "gazette",
+   "date": "1908-10-11",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1908/285/A00165-00169.pdf",
+   "method": "ocr"
+  },
+  "s43": {
+   "id": "F-38ad51f22f48",
+   "shelfmark": "Gaceta de Madrid, 1933/102",
+   "type": "gazette",
+   "date": "1933-04-12",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1933/102/A00278-00281.pdf",
+   "method": "ocr"
+  },
+  "s44": {
+   "id": "F-4fb4980329bd",
+   "shelfmark": "Gaceta de Madrid, 1752/012",
+   "type": "gazette",
+   "date": "1752-03-21",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1752/012/A00095-00096.pdf",
+   "method": "ocr"
+  },
+  "s45": {
+   "id": "F-e49996679a70",
+   "shelfmark": "Gaceta de Madrid, 1779/075",
+   "type": "gazette",
+   "date": "1779-09-14",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1779/075/A00660-00660.pdf",
+   "method": "ocr"
+  },
+  "s46": {
+   "id": "F-9a11743c757f",
+   "shelfmark": "Gaceta de Madrid, 1782/053",
+   "type": "gazette",
+   "date": "1782-07-02",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1782/053/A00534-00535.pdf",
+   "method": "ocr"
+  },
+  "s47": {
+   "id": "F-7c95e85429ce",
+   "shelfmark": "Gaceta de Madrid, 1789/019",
+   "type": "gazette",
+   "date": "1789-03-06",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1789/019/A00167-00171.pdf",
+   "method": "ocr"
+  },
+  "s48": {
+   "id": "F-d8041bb8f321",
+   "shelfmark": "Gaceta de Madrid, 1839/1612",
+   "type": "gazette",
+   "date": "1839-04-15",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1839/1612/A00001-00001.pdf",
+   "method": "ocr"
+  },
+  "s49": {
+   "id": "F-4f060e813c8f",
+   "shelfmark": "Gaceta de Madrid, 1845/3810",
+   "type": "gazette",
+   "date": "1845-02-18",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1845/3810/A00002-00002.pdf",
+   "method": "ocr"
+  },
+  "s50": {
+   "id": "F-0c522f9d80be",
+   "shelfmark": "Gaceta de Madrid, 1845/3933",
+   "type": "gazette",
+   "date": "1845-06-21",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1845/3933/A00002-00002.pdf",
+   "method": "ocr"
+  },
+  "s51": {
+   "id": "F-2f5ed3ce3b90",
+   "shelfmark": "Gaceta de Madrid, 1854/667",
+   "type": "gazette",
+   "date": "1854-10-30",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1854/667/A00004-00004.pdf",
+   "method": "ocr"
+  },
+  "s52": {
+   "id": "F-eb0b2350a053",
+   "shelfmark": "Gaceta de Madrid, 1859/306",
+   "type": "gazette",
+   "date": "1859-11-02",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1859/306/A00001-00001.pdf",
+   "method": "ocr"
+  },
+  "s53": {
+   "id": "F-5ab1ba376f76",
+   "shelfmark": "Gaceta de Madrid, 1860/194",
+   "type": "gazette",
+   "date": "1860-07-12",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1860/194/A00001-00001.pdf",
+   "method": "ocr"
+  },
+  "s54": {
+   "id": "F-d63c353e4bbf",
+   "shelfmark": "Gaceta de Madrid, 1871/224",
+   "type": "gazette",
+   "date": "1871-08-12",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1871/224/A00501-00502.pdf",
+   "method": "ocr"
+  },
+  "s55": {
+   "id": "F-dbb7748b29cd",
+   "shelfmark": "Gaceta de Madrid, 1876/149",
+   "type": "gazette",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1876/149/A00561-00563.pdf",
+   "method": "ocr"
+  },
+  "s56": {
+   "id": "F-21dce118a2c2",
+   "shelfmark": "Gaceta de Madrid, 1876/340",
+   "type": "gazette",
+   "date": "1876-12-05",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1876/340/A00588-00592.pdf",
+   "method": "ocr"
+  },
+  "s57": {
+   "id": "F-8d61346652e0",
+   "shelfmark": "Gaceta de Madrid, 1884/347",
+   "type": "gazette",
+   "date": "1884-12-12",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1884/347/A00664-00669.pdf",
+   "method": "ocr"
+  },
+  "s58": {
+   "id": "F-aa0841c31fd1",
+   "shelfmark": "Gaceta de Madrid, 1897/296",
+   "type": "gazette",
+   "date": "1897-10-23",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1897/296/A00267-00269.pdf",
+   "method": "ocr"
+  },
+  "s59": {
+   "id": "F-ed7ccac0ee3e",
+   "shelfmark": "Gaceta de Madrid, 1933/217",
+   "type": "gazette",
+   "date": "1933-08-05",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1933/217/A00874-00877.pdf",
+   "method": "ocr"
+  },
+  "s60": {
+   "id": "F-d2fb846a1d7a",
+   "shelfmark": "Gaceta de Madrid, 1721/019",
+   "type": "gazette",
+   "date": "1721-05-13",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1721/019/A00076-00076.pdf",
+   "method": "ocr"
+  },
+  "s61": {
+   "id": "F-61118c90b945",
+   "shelfmark": "Gaceta de Madrid, 1778/053",
+   "type": "gazette",
+   "date": "1778-11-06",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1778/053/A00523-00523.pdf",
+   "method": "ocr"
+  },
+  "s62": {
+   "id": "F-3061f8363436",
+   "shelfmark": "Gaceta de Madrid, 1783/070",
+   "type": "gazette",
+   "date": "1783-09-02",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1783/070/A00726-00726.pdf",
+   "method": "ocr"
+  },
+  "s63": {
+   "id": "F-5886c548c92d",
+   "shelfmark": "Gaceta de Madrid, 1791/016",
+   "type": "gazette",
+   "date": "1791-02-25",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1791/016/A00135-00135.pdf",
+   "method": "ocr"
+  },
+  "s64": {
+   "id": "F-b29de03aa9b6",
+   "shelfmark": "Gaceta de Madrid, 1791/021",
+   "type": "gazette",
+   "date": "1791-03-15",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1791/021/A00186-00187.pdf",
+   "method": "ocr"
+  },
+  "s65": {
+   "id": "F-c17d23e3d543",
+   "shelfmark": "Gaceta de Madrid, 1791/096",
+   "type": "gazette",
+   "date": "1791-12-02",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1791/096/A00877-00880.pdf",
+   "method": "ocr"
+  },
+  "s66": {
+   "id": "F-c5ddb3231f4a",
+   "shelfmark": "Gaceta de Madrid, 1800/006",
+   "type": "gazette",
+   "date": "1800-01-21",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1800/006/A00057-00057.pdf",
+   "method": "ocr"
+  },
+  "s67": {
+   "id": "F-a21e07e449e6",
+   "shelfmark": "Gaceta de Madrid, 1800/056",
+   "type": "gazette",
+   "date": "1800-07-15",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1800/056/A00632-00633.pdf",
+   "method": "ocr"
+  },
+  "s68": {
+   "id": "F-e29edcf64760",
+   "shelfmark": "Gazeta de Madrid, 27-1-1809",
+   "type": "gazette",
+   "date": "1809-01-27",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1809/027/A00157-00158.pdf",
+   "method": "ocr"
+  },
+  "s69": {
+   "id": "F-99e71eb0bde4",
+   "shelfmark": "Gazeta de Madrid, 23-10-1809",
+   "type": "gazette",
+   "date": "1809-10-23",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1809/297/A01299-01299.pdf",
+   "method": "ocr"
+  },
+  "s70": {
+   "id": "F-22155c3ff43c",
+   "shelfmark": "Gaceta de Madrid, 1816/113",
+   "type": "gazette",
+   "date": "1816-09-12",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1816/113/A00994-00995.pdf",
+   "method": "ocr"
+  },
+  "s71": {
+   "id": "F-9e746b71414b",
+   "shelfmark": "Gaceta de Madrid, 1824/037",
+   "type": "gazette",
+   "date": "1824-03-20",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1824/037/A00153-00153.pdf",
+   "method": "ocr"
+  },
+  "s72": {
+   "id": "F-c3abf08b3860",
+   "shelfmark": "Gaceta de Madrid, 1825/153",
+   "type": "gazette",
+   "date": "1825-12-20",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1825/153/A00612-00612.pdf",
+   "method": "ocr"
+  },
+  "s73": {
+   "id": "F-7d77279dc724",
+   "shelfmark": "Gaceta de Madrid, 1831/093",
+   "type": "gazette",
+   "date": "1831-07-30",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1831/093/A00404-00405.pdf",
+   "method": "ocr"
+  },
+  "s74": {
+   "id": "F-0852ddc0ea83",
+   "shelfmark": "Gaceta de Madrid, 1843/3137",
+   "type": "gazette",
+   "date": "1843-05-10",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1843/3137/A00002-00002.pdf",
+   "method": "ocr"
+  },
+  "s75": {
+   "id": "F-9f91009d0348",
+   "shelfmark": "Gaceta de Madrid, 1845/3846",
+   "type": "gazette",
+   "date": "1845-03-26",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1845/3846/A00002-00002.pdf",
+   "method": "ocr"
+  },
+  "s76": {
+   "id": "F-0f053c60c3b2",
+   "shelfmark": "Gaceta de Madrid, 1845/3964",
+   "type": "gazette",
+   "date": "1845-07-22",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1845/3964/A00002-00002.pdf",
+   "method": "ocr"
+  },
+  "s77": {
+   "id": "F-79a1d75efa93",
+   "shelfmark": "Gaceta de Madrid, 1846/4148",
+   "type": "gazette",
+   "date": "1846-01-22",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1846/4148/A00004-00004.pdf",
+   "method": "ocr"
+  },
+  "s78": {
+   "id": "F-f0f0e843509d",
+   "shelfmark": "Gaceta de Madrid, 1849/5628",
+   "type": "gazette",
+   "date": "1849-12-27",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1849/5628/A00002-00002.pdf",
+   "method": "ocr"
+  },
+  "s79": {
+   "id": "F-b26cea43bd3e",
+   "shelfmark": "Gaceta de Madrid, 1852/6575",
+   "type": "gazette",
+   "date": "1852-06-23",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1852/6575/A00002-00002.pdf",
+   "method": "ocr"
+  },
+  "s80": {
+   "id": "F-52ff6cd98610",
+   "shelfmark": "Gaceta de Madrid, 1856/1172",
+   "type": "gazette",
+   "date": "1856-03-20",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1856/1172/A00004-00004.pdf",
+   "method": "ocr"
+  },
+  "s81": {
+   "id": "F-e7f6c7bc5508",
+   "shelfmark": "Gaceta de Madrid, 1856/1327",
+   "type": "gazette",
+   "date": "1856-08-22",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1856/1327/A00003-00003.pdf",
+   "method": "ocr"
+  },
+  "s82": {
+   "id": "F-e98ff45de3a8",
+   "shelfmark": "Gaceta de Madrid, 1857/1681",
+   "type": "gazette",
+   "date": "1857-08-12",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1857/1681/A00003-00003.pdf",
+   "method": "ocr"
+  },
+  "s83": {
+   "id": "F-7d4538e42909",
+   "shelfmark": "Gaceta de Madrid, 1858/151",
+   "type": "gazette",
+   "date": "1858-05-31",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1858/151/A00003-00003.pdf",
+   "method": "ocr"
+  },
+  "s84": {
+   "id": "F-302e16ff5e69",
+   "shelfmark": "Gaceta de Madrid, 1859/232",
+   "type": "gazette",
+   "date": "1859-08-20",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1859/232/A00001-00001.pdf",
+   "method": "ocr"
+  },
+  "s85": {
+   "id": "F-63e12bce3c68",
+   "shelfmark": "Gaceta de Madrid, 1868/088",
+   "type": "gazette",
+   "date": "1868-03-28",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1868/088/A00001-00001.pdf",
+   "method": "ocr"
+  },
+  "s86": {
+   "id": "F-43f52232c128",
+   "shelfmark": "Gaceta de Madrid, 1869/200",
+   "type": "gazette",
+   "date": "1869-07-19",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1869/200/A00004-00004.pdf",
+   "method": "ocr"
+  },
+  "s87": {
+   "id": "F-2433a21ebc0a",
+   "shelfmark": "Gaceta de Madrid, 1870/223",
+   "type": "gazette",
+   "date": "1870-08-11",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1870/223/A00005-00005.pdf",
+   "method": "ocr"
+  },
+  "s88": {
+   "id": "F-261056f9aabe",
+   "shelfmark": "Gaceta de Madrid, 1878/064",
+   "type": "gazette",
+   "date": "1878-03-05",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1878/064/A00542-00544.pdf",
+   "method": "ocr"
+  },
+  "s89": {
+   "id": "F-ab9c30bb558d",
+   "shelfmark": "Gaceta de Madrid, 1878/110",
+   "type": "gazette",
+   "date": "1878-04-20",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1878/110/A00182-00184.pdf",
+   "method": "ocr"
+  },
+  "s90": {
+   "id": "F-4136bc63e63a",
+   "shelfmark": "Gaceta de Madrid, 1883/316",
+   "type": "gazette",
+   "date": "1883-11-12",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1883/316/A00461-00464.pdf",
+   "method": "ocr"
+  },
+  "s91": {
+   "id": "F-cacdccd04742",
+   "shelfmark": "Gaceta de Madrid, 1884/042",
+   "type": "gazette",
+   "date": "1884-02-11",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1884/042/A00412-00414.pdf",
+   "method": "ocr"
+  },
+  "s92": {
+   "id": "F-f7b077983d22",
+   "shelfmark": "Gaceta de Madrid, 1887/364",
+   "type": "gazette",
+   "date": "1887-12-30",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1887/364/A00884-00888.pdf",
+   "method": "ocr"
+  },
+  "s93": {
+   "id": "F-734c0ad60941",
+   "shelfmark": "Gaceta de Madrid, 1897/042",
+   "type": "gazette",
+   "date": "1897-02-11",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1897/042/A00652-00658.pdf",
+   "method": "ocr"
+  },
+  "s94": {
+   "id": "F-46f7c5d5793c",
+   "shelfmark": "Gaceta de Madrid, 1897/122",
+   "type": "gazette",
+   "date": "1897-05-02",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1897/122/A00413-00415.pdf",
+   "method": "ocr"
+  },
+  "s95": {
+   "id": "F-bfb1cdc2b8d0",
+   "shelfmark": "Gaceta de Madrid, 1897/227",
+   "type": "gazette",
+   "date": "1897-08-15",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1897/227/A00612-00613.pdf",
+   "method": "ocr"
+  },
+  "s96": {
+   "id": "F-a374d6458ade",
+   "shelfmark": "Gaceta de Madrid, 1899/248",
+   "type": "gazette",
+   "date": "1899-09-05",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1899/248/A00876-00877.pdf",
+   "method": "ocr"
+  },
+  "s97": {
+   "id": "F-7b8965a52620",
+   "shelfmark": "Gaceta de Madrid, 1908/335",
+   "type": "gazette",
+   "date": "1908-11-30",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1908/335/A00875-00879.pdf",
+   "method": "ocr"
+  },
+  "s98": {
+   "id": "F-450e96a268aa",
+   "shelfmark": "Gaceta de Madrid, 1928/319",
+   "type": "gazette",
+   "date": "1928-11-14",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1928/319/A01018-01018.pdf",
+   "method": "ocr"
+  },
+  "s99": {
+   "id": "F-d4d01a43e76e",
+   "shelfmark": "Gaceta de Madrid, 1931/142",
+   "type": "gazette",
+   "date": "1931-05-22",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1931/142/A00866-00866.pdf",
+   "method": "ocr"
+  }
+ },
+ "passages": [
+  {
+   "key": "s1_1",
+   "source": "s1",
+   "page": "p. 136",
+   "text": "El mifmo día 2 2 . por la tarde le bautizó en la Parroquial de la Villa del Efi Coria! vn Turco, efclavo de los íeñores Condes de Lemos , á que afsiftiéron to dos los íeñores Infantes, y la Grandeza que fe hallaba en aquelReal Monafterio deS.Loren^ojfueron fus padrinos el fcñorCardcnalBellíjgá, y lafeñoraCondefa dé ------ -------- - ------------- . --------------- — . Cardenal Borja, y fueron -fus padrinos los feñores Condes de Lemos..",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s2_2",
+   "source": "s2",
+   "page": "p. 1019",
+   "text": "Ldiante la caridad y zelo pastoral del Illmo. Sr. D. Tomas de Lorenzar.a Obispo de esta Diócesi se halla establecido en to das sus partes el Hospicio de esta Ciudad desde el mes de Junio último, y extinguida en toda ella la mendicidad según consta por las relaciones que han dado las Justicias en cumplimiento de la orden que las comunicó el Excmo. Sr. Gobernador D. Félix Onci- Ue. Quedan también socorridas las necesidades ocultas por medio de la Junta de Caridad que estableció su Illma. en esta Ciudad, y á su imitación en todo el Obispado ; y asistidos los pebres enfer mos en el Hospital general donde á costa dei mismo Sr. Obispo se ha construido una cómoda y capaz convalecencia. Aunque el Hospicio no podia contener la décima parte de los que an tes pedian limosnas, y de las: muge res de mala vida ó muchachas próximas a perderse ; ha puesto tal freno que de los primeros to dos los útiles se han aplicado al trabajo , y de las segundas la may or parte se ha contenido en sus relaxaciones.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s3_3",
+   "source": "s3",
+   "page": "p. 88",
+   "text": "a hiendo el Rey nuestro Señor aplicado el edificio que fué Colegio de los ex-Jesuítas en la ciudad de Plasencia para el establecimiento de un hospi cio y casa de expósitos , se verificó la colocación de estos el 8 de Seticm- *bre de 1797, y se continuó la diligencia de recogerlos de los varios pue blos donde se hallaban casi abandonados, especialmente de las Urdes, que' es uno de los territorios ménos civilizados de España, distante 11 leguas de la capital : y el diá 18 de Diciembre ultimo existían en d hospicio 50 ni ños de ? á 12 años, siendo muy raros los que excedían de esta edad , y 24 niñas de la misma.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s4_4",
+   "source": "s4",
+   "page": "p. 2",
+   "text": "Badajoz 10 de Febrero. Mañana debe ejecutarse la sentencia de garrote vil que la audiencia de Cáceres ha dictado á un presidiario que mató alevosamente á un cabo de vara de su escuadra, delante de su mismo cuartel j á presencia de todos sus compañeros. La vida de este desgraciado ha sido un tejido de crímenes; siendo notable un espectáculo tan triste en esta población, porque hace mas de 20 años que no ha visto caso semejente, y porrj-*.' dícese (pie boj se ha casado el reo en la capilla con una presa j encausada por delito de infanticidio.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s5_5",
+   "source": "s5",
+   "page": "p. 3",
+   "text": "Idem, id. — El número de individuos á quienes se ha inoculado el virus vacuno en esta villa en el pasado semestre ha ascendido á 200 , en esta forma: Blancos, 118. De color libres, 13. Esclavos, 69.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s5_6",
+   "source": "s5",
+   "page": "p. 3",
+   "text": "CIENYUEGOS, 15 de Julio .—El movimiento que ha tenido el ferro-carril entre Cienfuegos y Villaclara en el mes de Junio próximo pasado ha sido él siguiente : Por cargas, 7,105.88 pesos fuertes. Por pasajeros, 2,055,78 */¿ id. Por equipajes, 248.57 % id. Total general, 9,410.14 id. Según dice le Hoja económica , el domingo se le ex- travKMÍ la artista Mad. de Villiers un bolsillo de seda con 35 onzas de oro en el paradero del Ranchuelo, sin que hasta hoy le haya parecido. Parece que la distinguida pianista se apeó del coche en que de esta villa iba hácia aquel punto para en seguida dirigirte á Villaclara, cuando cerca de la fonda del Sr. Espinosa hubo de notar la falta de la bolsa: vuelve al coche y ya no se hallaba en éi. Algunos individuos, compadecidos de la pérdida de la Sra. Ydiiers, le reunieron 50 á 60 pesos al momento. Idem, 20.—Han llegado 100 negros pertenecientes al Crédito agrícola mercantil cubano, para ocuparse en los trabajos de prolongación de la línea férrea de esta villa.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s6_7",
+   "source": "s6",
+   "page": "p. 467",
+   "text": "D. Antonio Vergara Yagüe, Juez del partido de esta villa. Por el presente primero y único edicto, se cita, llama y emplaza á dos quinquilleros, cuyos nombres se ignoran, pero sus señas se expresan á continuación, para que en el término de 30 dias, á contar desde la inserción de este edicto mn la Gaceta de Madrid, comparezcan en este Juzgado á responder de los cargos que contra ellos resultan en la causa que instruyo sobre hurto de un portamonedas que contenia metálico ; pues de no hacerlo les parará el perjuicio que haya lugar. Lerma 7 de Agosto de 187^.= Antonio Vergara.= Por su mandado, Joaquin Martinez. ' Señas. El hombre como de 20 á 24 años, estatura baja, calor caldo, un poco romo, con un pañuelo de color de rosa á la cabeza, bombacho azul y una blusa de percal color de cielo. La mujer como de 18 á ^0 años, estatura regular, delgada, color moreno, afilada de cara; con saya de percal claro, chambra blanca.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s7_8",
+   "source": "s7",
+   "page": "p. 759",
+   "text": "D. Gárlos Morell y Gómez, Juez de primera instancia de Plasencia y su partido. Hago saber que en la causa criminal pendiente en este Juzgado por hurto de caballerías, cuyas señas se expresan á continuación, en la noche del 22 al ^3 de Julio último, de la propiedad de Bartolomé y Glemente Bueno, Pablo y Ensebio Domínguez, vecinos de Valdeobispo, he mandado se anuncien las señas de dichas caballerías en la Gaceta de Madrid, á fin de que por los Jueces municipales y Jefe de Guardia civil se procure la busca de las indicadas caballerías, así como de tres hombres desconocidos, cuyas señas también se indican, para que procedan á la captura de estos y remisión de aquellas; poniéndolos á disposición de este Juzgado con los actuales poseedores de las mismas si no justificasen su legítima adquisición. Dado en Plasencia á 4 de Setiembre de 187£.=Gárlos Morell y Gomez.=Por órden de S. S., Juan Manuel Galvo. Señas de los malliecliores. Tres hombres vestidos como quinquilleros, uno con pantalón rayado, blusa clara como blancuzca, sombrero calañés de los de punta muy aguda como llevan los gitanos; los otros dos vestidos con pantalones negros, chaquetas del mismo color, sombreros negros hongos con las alas caídas para abajo. Idem de las caballerías. Una potra negra de dos años y medio, de seis cuartas de alzada, cabeza acarnerada, oreja de muía con un tetón en el vientre; un burro pardo de siete á ocho años, picón y con una oreja hendida; una jumenta negra un poco partipanda, parida y herradas las manos; otra jumenta negra, talla regular, orejas grandes parradas, rozada de los ataharres en el anca izquierda y recocida en las dos paletas del aparejo; otra jumenta pelo castaño churro, edad de cinco á seis años con las tetas acinturadas y con señales en la paleta derecha de haber tenido sedales.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s8_9",
+   "source": "s8",
+   "page": "p. 101",
+   "text": "D. Juan Aragonés, Juez de primera instancia de esta eiudad y su partido. A los Sres. Jueces de primera instancia y funcionarios que constituyen la policía judicial de la Nación hago saber que en este Juzgado, por ante el actuario que suscribe, se ha incoado causa crimina) sobre haber robado dos yeguas y un caballo de la propiedad de D. Francisco Castrillo, D. \"Estéban Lúeas, Don Manuel Peinador, vecinos los primeros de Ampudia y el último de.Valoría del Alcor, y otros efectos, por cuatro hombres al parecer chalanes ó quinquilleros, cuyo suceso tuvo lugar el dia 4 de los corrientes, á las ocho de la noche, cuyas señas se expresan: tres como de 30 años, y el otro como de 40 á 50, llevaban dos escopetas de dos cañones, uno de ellos con patillas y bigote; vestian chaqueta corta y pantalón estrecho; uno llevaba canana bastante grande, zapatos blancos, y los cuatro con sombreros grandes anchos: por tanto encargo por la presente requisitoria á dichas Autoridades que puedan saber el paradero de los cuatro sujetos indicados procedan á la prisión y detención de ellos, remitiéndolos á la cárcel de este partido; bajo apercibimiento á los mismos que de no presentarse en esta cárcel dentro del término de 42 dias les parará el perjuicio que haya lugar. Dado en Paleneia á 3 de Octubre de 4873.=Juan Arago- nés.=Por mandado de S. S., Jerónimo Abad.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s9_10",
+   "source": "s9",
+   "page": "p. 358",
+   "text": "D. José María Ramírez de Aguilera, Juez de primera instancia de esta ciudad y su partido &c. Por la pro ente requisitoria hago saber que en la causa ¡pee estoy instruyendo en averiguación de quién sea un hombre corno de 50 á 5o años de edad , color regular, pelo canoso y escaso, cejas rubias, barba poca, corta y algo canosa, sin pa- tillí», nariz grve,:?, ojos azules, boca grande, de mediana estatuí*.., de oficio quinquillero y tañedor al parecer por los efectos que conducía, el cual se halló cadáver ci dia 43 del actual en el sitio de las Ventas, término de la villa de Puebla del Prior, á distancia de dos metros del camino que conduce desde la expresada villa á la de Hornachos, á la que parece se dirigía; y para que se begn público es.e suceso expido la presente, por la ore en nombre de la Nación exhorto y requiero á todas las Autoridades civiles y milnares, agentes de las mismas y fun- ciona.'cs de la ^'ic^a indague i quién pueda ser dicho liomi e, su norr' e apellido, vecindad y familia que tenga, y si fuere habida se haga comparecer en este Juzgado á su viuda é hijos si fuere casado y tuv.‘e*a, ó en su defecto á sus padres, kermanos ó personas á quienes corresponda sucederle á reconocer las ropas y demás efectos que fueion hallados á las inmediaciones y obran en poder del actuario, los que recogerán, así como las 46 ]v :etas que se encontraron á dicho cadáver y hí • sido .relamida* del Juzgado municipal de la citada villa de Puebla del Prior , identificadas que sean sus personas, y (derec qm reciJV'o. Dada en fi ‘mendralc'o á 28 de Octubre de 4873.=José María Rami.ez . AgUi]era.-=Por bU mandado, el actuario, Prudencio Sánchez Lop~z.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s10_11",
+   "source": "s10",
+   "page": "p. 702",
+   "text": "D. Francisco Moreno y Ladrón de Guevara, Juez de primera instancia de La Veciila. A las Autoridades judiciales y agentes de la policía judicial que la presente vieren saluda y hace saber que por cuantos medios les sugiera su celo procedan á la busca, captura y conducción en su caso á disposición de este Juzgado de los tres sujetos de ignorado paradero, y cuyas señas á continuación se expresan, por presumirles autores de robo de caballerías, dinero y efectos, que también se expresan, perpetrado al anochecer del dia 2 del presente mes en el camino que desde el pueblo de Lugan conduce á la ciudad de León; ignorándose las señas de dos de los delincuentes, puesto que estos fueron, cinco. Dado en La Veciila á 4 de Junio de 4874.=Franciseo Moreno y Ladrón de Guevara.=Por mandado de S. S., Leandro Matto. Señas de tres delincuentes. Parecían quinquilleros de los que andan por las ferias jugando á la ruleta. El uno era alto, como de 25 años, poca barba y recien afeitada, color algo moreno, y vestía chaleco , pantalón de corte fondo azul, calzado de becerro blanco y boina blanca sin borla, todo en buen uso. Otro era de estatura regular, corpulento, barba cerrada, negra y larga, color bueno, nariz afilada, y vestía blusa azul, camisa sin corbata, chaquetón de paño debajo de la blusa que era larga, pantalón á cuadros con rayas blancas y azules y sombrero negro de fieltro ordinario, siendo como de 50 años de edad. Y el otro era al parecer más viejo, bajo, delgado, barba cana y como de un mes sin afeitar, moreno y de nariz afilada, vistiendo pantalón azul, chaqueta, zapatos blancos y sombrero como el anterior. Efectos rodados. Un macho como de ‘seis cuartas, pelo castaño, de ocho años, rayado con una rozadura en las agujas , levantado del lomo, con lunares en los costillares y aparejado con albardilla, sudadero y jalma, aquella nueva y estos bastante usados, cubierta la jalma con dos pellejos de carnero y llevando cabezada buena gallega, con siete hebillas , negra y con clavos dorados en el frontis. Una yegua de siete cuartas ménos tres pulgadas, pelo negro, de ocho años y con lunares en las costillas, aparejada de albarda maragata, sudadero y una manta como la albarda muy viejos, cincha maestra de correa y cabezada mala de baqueta. Un cortaplumas. Una capa de paño pardo muy usada , con dos ó tres remiendos ex el paño del embozo derecho, embozos de tartan claro y cuello estrecho. Una cartera de badana roja muy usada, de tres senos y atada con hiladillo azul, en la que á más de dinero había dos patentes de tratante ambulante en vinos á favor del dueño Pedro Fernandez de la Fuente correspondientes al presente 'y anterior año económicos, una lanceta con cachas blancas de hueso y varios papeles con cuentas particulares del trato del citado dueño. Cuatrocientas cuarenta y nueve pesetas en metálico, en una media onza, tres centenes, una de á 80, siete de á 40, 447 pesetas en monedas de plata, 77 en calderilla y 50 en monedas indeterminadas, yendo parte del dinero en bolsillos de lienzo sin señal alguna particular.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s11_12",
+   "source": "s11",
+   "page": "p. 133",
+   "text": "Licenciado D. Juan Antonio Hidalgo , Juez de primera instancia del partido de La Bañeza. Por la presente requisitoria hago saber que en este Juzgado y á testimonio 'cíel actuario se viene siguiendo y pende causa criminal sobré'rObo de tres cabállérías mulares, un térj- cio de mantas móreIMnaó y btroS efectos,■'dé lá: própiédad' dé ' Francisco Alonso-, vecino de Peyque de Carballeda'; en cuyá causá y por auto de esta fecha se ha declarado procesado y ' : decretado la prisión provisional eóntrá tres sujetos desconocidos, apareciendo do los autos únicamente las señas que á con- tinúacion se insertan /ycomo ; rio se hubiesen presentado ni sido habidos, ignorándose SU paradero/he acordado igualmente proceder á la busca, detención, captura y conducción de los mismos con las debí das seguridades á este Juzgado ó cárceles del mismo, i para áñté él qlie SQ ]^s c[pa ywemplaza por término de 20 diás desderia [Aserción de ésta'bñ lá Gaceta de Madrid. > : ' Por tanto encargó y ruego' á las Autoridades civiles , militares y agentes de policía judícial sé sircan dar las órdenes oportunas y proceder respectivamente á la busca, aprehensión y: conducción á este dicho Juzgado de; los'referidos sujetos; Apercibidos' estos de que en otro caso les p'arárá él pérj UÍcio que haya lugar. ' \" ‘ ~ ; \";y Dada éh La Raheza á 4 do Julio dé: i 1874.=Juan Antonio Hidalgo.=Por su mandado, MáñueiM’i¿üéÍéz/ '1 Señas. de los sujetos Tres hombres montados en caballerías mulares y armados, vestían p^ntaip^yy chaqueta de .papo rojo ,r fajas moradas, y eran al parecer quinquilleros.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s12_13",
+   "source": "s12",
+   "page": "p. 544",
+   "text": "D. Vicente. Vieites y Pendro, Juez de primera instancia de la ciudad y partido de Barbastro &c. Por la presente requisitoria y término de 45 dias, cito llamo y emplazo á dos quinquilleros que han habitado de poco tiempo á esta parte en la casa llamada de Salas de Monzon, cuyo actual paradero se ignora, á fin de que dentro de dicho término se presenten en este Juzgado para declarar en causa criminal que me hallo instruyendo por robo de dinero á Pascual Araguas de esta ciudad. Y para que pueda llegar á su noticia se inserta la presente en la G aceta de M adrid . Dada en Barbastro á 24 de Noviembre ¿e 1874. = Vicente Vieites y Pereiro. = Por su mandado, Joaquín Salcedo Pallás.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s13_14",
+   "source": "s13",
+   "page": "p. 111",
+   "text": "D. Mariano Valcayo de Toro, Juez de primera instancia del partido de Huesca. Por la presente requisitoria llamo á dos hombres y dos mujeres que les acompañaban, cuyo domicilio no es conocido, al parecer gitanos ó quinquilleros, los cuales pernoctaron la noche del 89 al 30 de Setiembre próximo pasado en la caseta llamada de los Pobres del pueblo de Lupiñen; el uno de ellos .es alto, algo rubio, delgado, y vestía pañuelo en la cabeza, calzón corto y alpargatas; el otro vestía lo mismo, y es más - bajo y descolorido, y las dos mujeres llevaban cestas ó canastas; para que en el término de 12 dias se presenten en este Juzgado de mi cargo á responder de los que les resultan en la causa sobre robo de aves de la propiedad de Manuel Ereza, vecino de dicho pueblo; bajo apercibimiento de que en otro caso serán declarados rebeldes y les parará el perjuicio á que hubiere lugar. Al propio tiempo ruego y encargo á todas las Autoridades que constituyen la policía judicial procuren la detención y conducción á este Juzgado de los cuatro sujetos arriba expresados. Dada en Huesca á 9 de Octubre de 1875.=Mariano Valcayo : de Toro.=Pcr su mandado, Manuel Martínez.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s14_15",
+   "source": "s14",
+   "page": "p. 504",
+   "text": ". Valentín de Santiago Fuentes, Juez de primera instancia del distrito de la Izquierda de esta ciudad y su paitido. Por la presente requisitoria y término de£0 dias cito, llamo y emplazo á dos hombres, al parecer quinquilleros, ambos de cuerpo regular, el uno más alto, de más edad, cojo, sin barba; '-el más joven sin pelo de barba; que visten pantalón como azul á estilo de los jornaleros de esta capital, para que dentro de dicho término comparezcan en este Juzgado, calle de Mascarones, núm. 15, para recibirles declaración en causa criminal que estoy instruyendo por robo de una muía castaña, cerrada, dos ó tres dedos sobre la marca, lucera, los corvejones labrados, que cojea del pié izquierdo, con algunas manchas blancas en el lomo, y es de la pertenencia de D. Rafael Molina, de esta vecindad. i; Por tanto, en nombre de S. M. el Rey D. Alfonso XII (Q. D. G.), ruego á todas las Autoridades y agentes de la policía judicial se sirvan proceder á la busca de citados hombres y caballería, poniéndolos a disposición de este Juzgado. Dada en Córdoba á 30 de Julio de 4876.=Valentin de Santiago Fuentes.=El actuario, Angel Osuna García.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s15_16",
+   "source": "s15",
+   "page": "p. 542",
+   "text": "D. Salvador Sánchez y Martínez, Juez de primera instancia de esta villa y su partido. Por este primero y único edicto se cita, llama y emplaza á dos jóvenes desconocidos que en la noche del 21 de Enero último durmieron en casa del tabernero de Gajanejos Camilo Cuadrado, los que le maniñ-staron habían salido de la cárcel de esta villa y que iban á reunirse con sus padres, que eran quinquilleros, con dirección á Jadraque, de c iad de 14 y 17 años respectivamente, para que dentro del término de 10 dias, á contar desde la inserción del presenta en la G aceta de M adrid , comparezcan en la sala de audiencia de este Juzgado en causa criminal que se sigue de oficio sobre robo de dos mulos de la propiedad de Agustín Viejo y Sa.torio, tabernero, vecino de Fuer.tes, el día 23 de Enero último, por dos jóvenes desconocidos; bajo apercibimiento que de no verificarlo les parará el perjuicio que hubiere lugar. Dado en Bri buega á 16 de'Abril de 1877.—Salvador San- chez.=Por su orden, Juan Rodríguez",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s16_17",
+   "source": "s16",
+   "page": "p. 165",
+   "text": "D. Joaquin González de la Huebra , Juez do primera instancia oc esta ciudad y su partido. Hago saber que en la causa criminal que sé instruye en este Juzgado por robo de seis muías, á las dos de la tarde óe\\ día 9o ciel corriente, al sitio del arroyo de la Sal de la de];esa de Salinas, término cío pepino, por tres hombres desconocidos, al parecer quinquilleros, siendo aquellas de la propiedad de D. Tomás Yillarejo, vecino de esta ciudad, que fueron rescatadas por la Guardia civil en la noche del mismo día, lie acordado en providencia de este dia se anuncien en el Boletín oficial de esta provincia y G aceta de M adiiid las señas de dichos ladrones, con objeto de que por los Jueces municipales de la Nación, dependientes de la policía judicial y Jefes de la Guardia civil se procure la busca, captura y remisión á este Juzgado .de expresados sujetos, cuyas señas se insertan á continuación. Dado en Talavera de la Reina á 99 de Setiembre de 4877.= Joaquin González de la Iiuebra,=Por mandado de S. S., Antonio Recio. Señas de los ladrones. Uno como de 94 años, estatura regular, descolorido, cara delgada, con poca barba, pelo castaño, nariz larga y abultada; vestía con pantalón, chaqueta y chaleco de paño negro, faja idem, con canana y escopeta á Lofauclieux, de un canon, sombrero negro ancho, muy basto, camisa blanca y calzado con borceguíes de becerro negro. Otro como de 30 años, estatura regular, bien parecido, poblado de barba, pelo negro, boca-y nariz regulares, vestía pantalón, chaqueta, chaleco y foja como el anterior, sombrero negro de uso común en el artista, y camisa y borceguíes también como el anterior, con escopeta y canana iguales, montado en un caballo negro. Y el otro como de 40 años, estatura regular, recio, color moreno, mal encarado, nariz y boca regulares; con pantalón rayado de corte, chaquetón negro de igual clase que el del primero, y como los anteriores la camisa y calzado.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s17_18",
+   "source": "s17",
+   "page": "p. 592",
+   "text": "D. Lúcio Valenciano García, Juez municipal de esta villa, y como tal en funciones de primera instancia de la misma y su partido por traslación del Sr. Juez propietario. Al Sr. Juez Decano de los de primera instancia de Valladolid, y á los de esta clase de los partidos de Búrgos, Aranda de Duero, Lerma, Peñafiel, Valoría la Buena y Baltanás; á los Sres. Gobernadores civiles de las provincias de Valladolid y Búrgos y demás Autoridades que á su noticia llegue la presente requisitoria. Hago saber que en el sumario que de oficio pende en este Juzgado que regento y por la Escribania del que refrenda contra Estéban Miguel Alonso, de esta naturaleza y vecindad, y Juan Benavente Cuenca, que lo es de San Martin de Rubiales, sobre robo verificado por seis ó siete hombres armados que penetraron en las casas de D. Francisco Gómez de Bonilla, vecino de Fuentecen, sitas una en dicho Fuentecen y otras ! en el despoblado jurisdicción de Haza, en este partido judicial, sustrayendo de las mismas dinero, alhajas y efectos, entre los que lo fueron tres escopetas y una carabina con bayoneta, la noche del 28 al 29 de Mayo de 4872, he acordado en auto de ayer el procesamiento y prisión de dos quinquilleros ó gitanos que por la época de las mosterias del año de 4873 á 74 estuvieron en dicho pueblo de San Martin y vendieron al referido procesado Juan Benavente una escopeta de dos cañones y de pistón, y de cuyos dos sujetos se ignora quiénes sean, cuál sea su naturaleza, residencia ó paradero, ni se tiene más señas de los mismos que uno era alto, moreno, de unos 35 años de edad, y vestía pantalón de corte ajustado, chaqueta corta y gorra de pellejo; y al efecto de que sean capturados y remitidos á este Juzgado como tales presos, expedir la presente requisitoria á las Autoridades anteriormente expresadas para que con la mayor urgencia, actividad y celó practiquen diligencias á conseguir la busca y captura de repetidos dos quinquilleros ó gitanos, y caso de conseguirlo ponerles á disposición de este Juzgado, ¿ donde serán remitidos, y en el negativo para que mencionados dos quinquilleros ó gitanos comparezcan en este Juzgado que regento en el preciso término de 20 dias, á contar desde la inserción de esta requisitoria en la G aceta de M adrid , y la que ha de insertarse también en los Boletines oficiales de esta provincia y de la de Valladolid, citándoles y emplazándoles para que se presenten á responder de los cargos que contra ellos resultan en el sumario indicado; bajo apercibimiento de que no verificándolo les parará el perjuicio que haya lugar y serán declarados rebeldes. Encargando á los Sres. Jueces exhortados fijen copias literales de esta requisitoria en los sitios públicos de sus Juzgados, autorizadas en forma de edicto, y unida á la principal en tiempo oportuno la devolverán á este Juzgado á ios fines que haya lugar. Dada en Roa á 46 de Julio de 4878.^=Lúcio Valenciano García.=Por su mandado, Eleuterio Montes.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s18_19",
+   "source": "s18",
+   "page": "p. 137",
+   "text": "D. Vicente Rodríguez Junquera. Juez de primera instancia de esta ciudad y su partido. Hago saber que en este Juzgado y Escribanía del que autoriza pende causa criminal con motivo de la sustracción de una yegua perteneciente á Eustaquio Rodríguez Aran da, vecino de Velada, ejecutada la tarde del 11 del actual de la dehesa de Cornocosillo, término del mismo pueblo, por des hombres al parecer quinquilleros, uno de ellos bastante alto, que viste de pantalón de vero no y sombrero blanco, y el otro de es -atura corta y gorra en la cabeza; en cuya causa he acordado publicar el presente en la G rceta de Madrid y Boletín oficial de esta ; provincia, con el fin de que llegado el hecho á conocimiento de i la Guardia civil y demás Autoridades, se proceda á la busca de i indicada caballería, cuyas señas son: pelo castaño oscuro, al- i zada la marca y cuatro dedos, cerrada, calzada de las dos pa- | tas, con una estrella en la frente y un poco pobre do crin, remi- t riéndola á este Juzgado caso do ser habida, con las personas I en cuyo poder se encuentre si no justificas'v* su adquisición \\ legítima. Dado en Tai ave ra de la Reina á 46 de Noviembre de 4881.= Vicente Rodríguez Junquera.=Por mandado de S. S., Mariano Gil de Albornoz.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s19_20",
+   "source": "s19",
+   "page": "p. 363",
+   "text": "D. Alejandro Rodriguez del Valle, Juez de primera instancia de esta villa y su partido. A los Sres. Jueces de esta provincia y demás de la Nación, por la presente requisitoria hago saber que en la causa criminal que en este Juzgado pende sobre robo de dinero, efectos y un macho mular á Alejandro Redondo y Ruano, vecino de Mocejon, perpetrado la tarde del dia 17 délos corrientes en término de Añover de Tajo, de huyo delito resultan indicios de criminalidad contra dos hombres desconocidos y armados, tengo acordado proceder á la ocupación de los objetos robados y detención de los presuntos autores, caso de ser habidos, poniéndolos á disposición de este Juzgado á lós fines consiguientes. Y en nombre de S. M. el Rey, exhorto y requiero á los señores Jueces arriba mencionados y á las demás Autoridades y agentes de policía judicial para que, en el caso de ser habidos los objetos robados, que después se expresarán, y los presuntos autores de dicho robo, procedan á la ocupación de aquellos y detención de estos, poniéndolos á disposición de este Juzgado con las seguridades convenientes. Dado en Illescas á £4? de Noviembre de 188d.=Alejandro Rodriguez del Valle. = Por su mandado, Tomás Morales Diez. Señas de los reos . Uno bastante más alto que otro, escoteros, sin manta, capa ni capote, al parecer como de £5 á 30 años de edad ambos; vestidos al parecer como de paño de Nieva, con sombreros chambergos, que á juzgar por su aspecto y maneras parecen como de la clase de quinquilleros ó lañadores. Efectos robados. Once duros próximamente, como la mitad en plata en varias clases de monedas, y la otra mitad próximamente en calderilla dentro de una saquilla. Una saquilla de jerga de Fuenlabrada ó Getafe. Una manta igual. Una capa de paño pardo en mediano uso. Un macho mular de unas seis cuartas de alzada, pelo pardo, un poquito romo, con una especie de rodillera en el brazo derecho, un lunar blanco en la tejuela derecha como de haber sido sobado, y al andar se topaba con las manos.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s20_21",
+   "source": "s20",
+   "page": "p. 335",
+   "text": "D. Nicomedes Rogelio Page, Juez de primera instancia de esta villa y su partido. Por la presente requisitoria, y en virtud de auto dictado en el dia de ayer en la causa que me hallo instruyendo por robo de tres pollinas, de la propiedad de Gil López, la noche del 3 de Diciembre último, he acordado se proceda á la busca y captura . de los sujetos que con sus señas después se dirán y que suelen andar por los pueblos del partido de Tarancon, los cuales serán remitidos en clase de detenidos á disposición de este Juzgado á responder de los cargos que contra los mismos resultan en dicha causa, remitiendo igualmente las dos pollinas, cuyas señas también se insertarán á esta continuación. Asimismo ruego y encargo á todos los señores Jueces, Guardia civil y demás dependientes de la policía judicial, se sirvan proceder á la busca y captura referida, y caso de ser habidos sean conducidos á estas cárceles de partido en clase de detenidos con las debidas seguridades. Dado en Pastrana á 33 de Marzo de 1883.—Nicomedes Rogelio Page.=Por mandado de S. S., Agustín de Rueda. Señas de los dos sujetos y mujeres que les acompañan. Uno de ellos es de estatura baja, jorobado, de oficio quinquillero, como de unos 30 años de edad, conocido con el apodo de Jaula, vecino de Tarancon. Otro de estatura regular, hoyoso de viruelas, moreno, al que parece le llamaban unas veces Julián y otras Palacios, de oficio lañador y como de unos 37 años de edad, de la misma vecindad que el anterior. En compañía de estos van tres mujeres, una de ellas llamada Romana, otra Juliana Cajo, naturales del Horcajo de Santiago, madre é hija respectivamente, y que la Juliana va amancebada con el Julián, ó sea el hoyoso de viruelas, y la otra, suyo nombre no consta, es ó debe ser mujer del jorobado. Señas de las pollinas robadas. Una de nueve años, pelo de color de rata oscuro’, hociblanca; otra de dos años, pelo rucio, con un parche negro en el codillo derecho, y la otra ha sido hallada y entregada á su dueño.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s21_22",
+   "source": "s21",
+   "page": "p. 484",
+   "text": "D. José García Romero de Tejada, Doctor en Jurisprudencia, y Juez de Instrucción de este partido. Por la presente cito, llamo y emplazo a tres sujetos desconocidos, quinquilleros, y dos mujeres que les acompañaban, cuyos nombres, apellidos ó apodos se ignoran y cuyas señas se expresarán 4 continuación, los que 4 mediados del mes de Junio próximo pasado compraron ciertas caballerías en la posada del pueblo de Mirandilla (Badajoz), para que en el término de $0días se presenten, en la sala-audiencia de este Juzgado á responder 4 los cargos que les resultan en la causa criminal que en su contra se instruye por hurto de dos caballerías mayores, propias de D. Tomás García^Mirasierras, vecino que fué de-Cañamero. A la vez encargo á todas las Autoridades civiles y militares é individuos de la policía judicial procedan á la busca, captura y remisión á este Juzgado con las seguridades convenien-: tes de referidos sujetos. . .. Dada en Logrosán 4 $ de Enero de 4883.=Josó García Romero.^=Por su mandado, Celedonio Mora. Señas de los quinquilleros y de las mujeres . Tres hombres y dos mujeres al parecer castellanos, quinquilleros, vistiendo ellos chaqueta de paño fino corta, chaleco de lo mismo, pantalón de lana, zapato de becerrillo blanco y sombrero talaverano, como de $5, 47 y 43*años; y las mujeres, una de 50 años, que vestía enaguas de bayeta morada y pañuelo de lo mismo, y la joven, como de $5 años, vestía ¿e claro al estilo de las quinquilleras.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s22_23",
+   "source": "s22",
+   "page": "p. 7",
+   "text": "D, José Otees y Pérez, Juez de instrucción de esta villa de barandilla y suif artido. Por el presente edicto hago saber8 $ue en este Juzgado se si- ígue-causa contra4in desconocido, como de 40 años de edad, ^cuyotnombre y vellido se ignoran, quinquillero, de estatura • regular; vestido «esn sombrero calañós de ala ancha, chaqueta ^■ chaleco de paño5 pantalón de pana rayado y alpargatas, lleva ■iaña manta ray&dft; como de e&gujóa y con una especie de mo- ¿ohila^á la espalda, por lesiones & Domingo Blázquez Hernández, vecino del Losar, em la que h® acordada comparezca en este Juagado ©a el término de 40 dks á presten la oportuna declaración; y de así ne hacerlo le parará ei perjuicio que haya lugas. ¥ con el ñn de qm llegue á coaaocimient® del expresado sujeto, he acordado se Inserte el presente en Boletín oficial de la provincia y Gaceta ¡se Madrid* Dado en Jamudíllaé 40 de Mari de 4884.^= José Olleros.^ Por m mandad®, Simé®. Yivas.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s23_24",
+   "source": "s23",
+   "page": "p. 826",
+   "text": "D. Mariano del Maso y Reino ^o, Ca balero de 3a Real y distinguida Ordes de Carlos ííí, Juez de instrucción de esta-ciudad de Palencia y su partido. Por 3a presente -requiero á todos los K.r«f„ Jueces de igual clase y demás funcionarios ds-j&.poiteú judicial, para que pro- cedan ¿ la busca, captura y conduee'óa é este Juzgado de Mariano Máreos Va 11 acorte, natural.de Fmmo del Río, partido de Saldaba, como de 40 años de edad, casado con Magdalena IL! - gado, de oficio quinquillera ambulante, cuyas &sñas personales son: estatura regular, color bueno, rubio, úu barbs» ojos oscuros, y viste ropa de paño; Antonio González, de-©¿tetara' regular, pelo ebrioso, color pálido, .de lites de 60 «ños; usa zapato negro, bombacho-azuJ, chaquete y gorra de p*ño negro, cuyas demás ge ñus se. igaorai^y&vfcrQ- sujeto desconocido, amigo deGp® anteriores; víate da paño Astuaiho, boina azul, sin tener noticia de otras señas y se ignora ei. parada?o da loa ir», s, contra, los cuales se sigue causa criminal sobre robo de gallinas y otros efectos-en Vülaíobón 1& noche dei 23 de - Abril último, á los cuales se cite, llama y emplaza para que comparezcan en 1& audiencia de e.ue Jabado a responder á los e-srgos que .les xe.® 1 imitar;, dentro del término- de 10 días, que empezarán á contarse deaáe la inserción de la presente requisitoria, en 3a G aceta dís M adrid y Boletín de este provlocia; apercibidos que:de no rcomparecer ies parará el perjuicio que ha;?-a lugar. . * Dado m Pule ¡ *y»& ií 3 d© Mí$yo. da 4H84.«**Mariuo de! Mazo ' y itej.uoso.«=*De orden de B. S., Lorenzo P&z Guerra.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s24_25",
+   "source": "s24",
+   "page": "pp. 459-460",
+   "text": "D. Juan Antonio Elbal y Eium, Juez municipal do esta ciudad é interino de instrucción por enfermedad del señor pro* pistado. Hago saber que en el sumario que me hallo instruyendo sobre hurto de un macho y una muía á Cristóbal Sánchez Abril» vecino de la villa do Morat&lla y habitante en el cortijo del Be* b8dor en la noche del día Í2 al 18 del actual, he acordado IkjJ mar por edictos á los autores del referido hecho, cuyos nom« bres, apellidos y vecindad se ignora» si bien se indica como tales á dos hombres vestid-; s con trajes negros y sombreros hongos del mismo color uno de ellos, y con bigote, y el otro con gorra y pintado de viruelas, y un joven que les acompañaba también con traje negro, y un ojo pasmado, ios cuales llevaban un caballo rojo con mioscorbos, y se titulaban quinquilleros ambulantes,y manifestaron eran-vecinos de la ciudad de Murcia, para que en el térmico de 40 días comparezcan en este J uzgado. Al propio tiempo ruego y encargo á todas las Autoridades», tanto civiles como militaras, procedan A la busca de las expresadas caballerías, y caso de ser habidas las reteúgjftú A disposi- […] dión ele este Juzgado con las pegonas en cuyo poder se encuentren, si en el acto no justiñc&n su legítima procedencia. Dado en Cara vaca á 22 de Junio de 1884.»Juan Antonio Elbaí.=“Ds su orden, Benito Martin©* Carrasco..",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s25_26",
+   "source": "s25",
+   "page": "p. 494",
+   "text": "D Mariano Avilés y Pastor, Juez de instrucción de esta villa y su partido. . _ Por la presente requisitoria, se cita, llama yeu’pkza á H-rmbegildo Cárdenas Antón y Sergia Hornos San?, sin domicilio fijo, á fin de oue en | 1 término da 10 dW, ó contar desdo ; la inserción de la presente en la Gaceta de M adrid y Boletín 4fustal de esta provincia, se presenten en et-ie Juzgado con objeto de ampliarles sus respecti vas declaraciones e a i a cu-usa que se les sigue en este dicho Juzgado sobra robo do eabaik> l ■ f ías en el pueblo de EiTov&r en el mes de Mayo át :W,i; ó jo ¡ : apercibimiento que de no hacerlo soles declarará rebridea y 5 : las parará el perjuicio que haya lugar. í | Al propio tiempo exhorto 6 todas las Autoridades, así civi- | ^ W como militares 6 individuo* de la policía judteW, j&u | \" | ála busca de les referido* sujetos, pernén-* Jos á ;::.o 7 y f 3 «íón al fin indicado caso de ser habidos. j Dada en Priego de Cuenca á 88 de Junio de 1884=M&- - Simio Ayi!és.=Por mandado de S. g., Joaquín Comago. “■ Señas ie los procesados. Monnenegidd Cárdenas es de estatura alta, pelo negro, %arba poblada negra, ¿jos pardos, color moreno, nariz regular, «ej&s al peló, tiene una cicatriz en el carrillo derecho, y viste remisa Manca, ehakeo legro con botones de estaño blanco» j baqueta de pána negra, p&nt&lón de primavera á rayas, faja l x&grft, alpargatas blancas carradas y pañuelo de seda á U ea- j íeza; es de 32 años de edad, casado, ambulante y quinquillero. ! J LaSergm Ramw es de estatura regular, pelo r^ró. ojm j:J jgsrdcs,. edlor sano, de 28 años de ccuj,.caaado, ambuiabre,;y ¡ * Tiste vestido de percal oscuro, delantal de lanilla á rayas, pañuelo mantón al cuello, zapatos y pañuelo de percal á la cabeza.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s26_27",
+   "source": "s26",
+   "page": "p. 41",
+   "text": "D. Juan José de Iturriaga y Peralta, Juez de instrucción de este partido. Por la presente requisitoria se llama á los sujetos desconocidos de las señas que á continuación se expresan y cuyo actual paradero se ignora para que dentro del término de 15 días, á contar desde el siguiente del en que aparezca inserta en la Gaceta de Madrid, comparezcan en la audiencia de este Juzgado á responder de los cargos que contra los mismos resultan en la causa q*e se instruye por robo de caballerías á Consolación Pedrajas, vecina de Alcvracejos; previniéndoles que de no verificarlo en el término señalado les \"parará el perjuicio á que haya lugar. Al propio tiempo encargo á las Autoridades civiles y militares é individuos de la policía judicial procedan á la busca y captura de expresados desconocidos, conduciéndoles en su caso á la cárcel de este partido á mi disposición con los semovientes que en su poder hallaren si no dieren suficiente garantía de su legítima adquisición. Dada en Pozoblaneo á 7 de Setiembre de 1885.=Juan J. de Iturriaga.=Por mandado de S. S., Julio Pelliíero. Señas de los desconocidos . Dos sujetos de unos 40 años, de estatura regular, uno un poco más alto que otro; visten pantalón muselina con blusa azul y sombreros hongos anchos de ala. Una mujer de unos 30 á 35 años, de buena estatura y semblante, bien configurada, más bien gruesa, de color moreno grac:eio; lleva pañuelo al cuello con fondo encarnado y cenefa de colores, otro también de colores á la cabeza, y vestido de distinto color á los pañuelos. Y una niña cuyas señas personales no han podido suministrarse, más que era de 10 á 12 años, descalza y mal compuesta, pareciendo ser todos por su hábito exterior quinquilleros.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s27_28",
+   "source": "s27",
+   "page": "p. 798",
+   "text": "D. Miguel López y Ruiz de la Peña, Juez de instrucción de este partido de Madridejos. Por la presente requisitoria se cita, llama y emplaza á tres desconocidos, de oficio quinquilleros, cuyas circunstancias personales se ignoran, así como su domicilio, de los cuales dos de ellos son de estatura más bien alta que regular, de unos treinta y cinco años de edad, bien portados, con sombreros hongos pequeños á la cabeza, uno de los cuales se llama Francisco, y uno es pintado de viruelas, los que llevan en su compañía tres caballos y tres borricos, siendo uno de los primeros una yegua blanca, para que en el término de diez días, contados desde la inserción de la presente en la G aceta de M adrid y Boletín oficial de esta provincia y de la de Ciudad Real, se presenten en la cárcel de este partido; bajo apercibimiento de que, en otro caso, serán declarados rebeldes y les parará el perjuicio á que hubiere lugar con arreglo á la ley. Por tanto, encargo á todas las Autoridades, tanto civiles como militares y agentes de la policía judicial, procedan á la busca y captura de dichos procesados, los que, caso de ser habidos, serán conducidos á las cárceles de este partido y á disposición de este Juzgado, así como los objetos robados que más adelante se expresarán, pues así lo tengo acordado en sumario criminal que en este Juzgado se instruye contra dichos desconocidos y otros por robos cometidos en la Casa Ayuntamiento y Juzgado municipal de Villafranca de los Caballeros, iglesia parroquial de la misma villa, y casa donde en la misma reside D. Emilio Alvarado, vecino de Madrid, en cuyo sumario se ha decretado la prisión provisional de dichos procesados. Efectos rolados. Del arca de fondos municipales, 5.602 pesetas 52 céntimos. A D. Emilio Almrado. Dos capas de paño fino, negras, y nuevas; la una con embozos de terciopelo granate y contraembozos blancos con listas de raso amarillas; la otra con embozos de felpilla color ceniza y contraembozos escoceses á cuadros blancos y negros. Una bandurria de siete órdenes, incrustada en nácar, aros de mediacaña bronceada, y con las iniciales en el puente, sobre dos escudos de nácar, L. A., significado Luis Alvarado. Una cartera de bolsillo, que contiene por valor de 5 á 5.000 reales, incluida en esta cantidad una papeleta del Monte de Piedad de Madrid de 12 cubiertos de plata, recibos de débitos á favor de D. Emilio Alvarado, una cédula de vecindad, y anotaciones del mismo. Una caja de cartón con grabados de relojería, conteniendo una caja estuche, guateada de raso encarnado, con un reloj de acero empabonado, con asa botón, remontoir bisel y minutero de oro. Otra caja de estuche color café, bordada, de terciopelo azul por dentro, con un reloj de escape doble, de plata, usado. Un remontoir de plata sobre guardapolvo de cristal, 20 líneas, nuevo. Un reloj áncora remontoir de plata, usado. Un remontoir de níquel, de señora, nuevo. Un cilindro de plata, remontoir, también de señora, s©- minuevo. Dos áncoras de plata, tapas planas, usadas. Un áncora de níquel, de cristal cerrado. Otra áncora de plata, vieja. Un cilindro de níquel, usado. Una fotografía en tarjeta americana, tamaño grande, del fotógrafo Napoleón, representando á un niño en traje característico de torero en traje de calle. Un retrato de una joven, hija del interesado, y dos más del mismo. De la iglesia parroquial» Una crismera, unida con su mango, todo de plata. Una concha de metal blanco, para bautizar. Un rosario de plata, de la Virgen. Un copón de plata. […] Otro paño de hombros blanco, floreado en oro falso. Otra casulla blanca, floreada. La llave del Sagrario, de hierro, con un cordoncito de seda. Dada en Madridejos á 30 de Noviembre de 1886.=Miguel López*=Por mandado de S. S., Nicolás Sánchez.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s28_29",
+   "source": "s28",
+   "page": "p. 498",
+   "text": "D. Luis Vallejo Ruiz, Juez de instrucción del partido de Bermillo de Sayago, en la provincia de Zamora. Por la presente requisitoria se cita, llama y emplaza, para ^uefn j ^Dnino de diez días comparezca en este Juzgado á prestar declaración de inquirir Rosa Sánchez Rivas, natural de Macotera, de la provincia de Salamanca, de sesenta y dos años, viuda, de oficio quincallera y madre adoptiva de Ramónr de ladglesia y vecina de dicha ciudad, cujas demás, señas se ignoran, pues^ así lo tengo acordado en la causa que contra la misma y su dicho hijo me hallo instruyendo por suponerles autores del delito de robo de tres caballerías menores; aperci- jbtda que de no verificarlo le parará el perjuicio que haya A la vez encargo á todas las Autoridades, funcionarios y agentes de policía judicial procedan á la busca y captura de dicha Rosa Sánchez Rivas, y su conducción á las cárceles de este partido á disposición del Juzgado, caso de ser habida, fifi Dada en Bermillo de Sayago á 19 de Julio de 1887.=Luis Vállelo Ruiz.=Por su mandado, Hermenegildo Renán.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s29_30",
+   "source": "s29",
+   "page": "p. 692",
+   "text": "D. Francisco Librero García, Juez de instrucción de esta ciudad y su p irtido. Hago saber que en la causa criminal que de oficio instruyo sobre robo de dos crismeras de plata de pié redondo, formando figura de un jarroncito estrechando un poco por la boca de figura también redonda con tapas, figurando en ellas las ini„ ciales E. O., y una cruz unidas poruu pie en figura de trébedes de unos 15 á20 centímetros de largo y cinco de alto, concluyendo también en figura redonda; una cruz parroquial de metal blanco de 92 centímetros de alta, con el crucifijo y rayos dorados, de hechura lisa y en la bomba ovalada una estrella en realce del mismo metal con los remates figurando una con chita pequeña; otra cruz pequeña de metal blanco de 30 centímetros de altura, lisa, con crucifijo del mhmo metal y los remates en figura de bellota; cuyo robo se perpetró en la noche del día 10 al 11 de Octubre último anterior en la iglesia parroquial de Oimediila del Campo en este partido judicial; en cuja villa y noche y de la fragua de Mauricio Fernández Bonilla, fueron robados un martillo de hierro de peso de una libra, acerado por las dos bocas, la una redonda y la otra aplastada, con maBgo y el ojo donde entra este ovalado, un cortafrío de acero dulce, figura ochavada, de 14 á 16 centímetros de largo; un limatón redondo, sin punta, con puño de madera de pino, de 20 á 24 centímetros de largo, y seis líneas en redondo; y un formón de 14 á 16 centímetros de largo, con mango de madera de pino. He acordado se proceda á la busca y captura y remisión á este Juzgado de dichos objetos y de las personas en cuyo poder se hallen, buscando, capturando y remitiendo también ante este Tribunal á tres personas que se dice ser marido y mujer y un hijo, cuyos nombres y apellidos se igooran, siendo el matrimonio supuesto como de unos sesenta años cada uno y el hijo como de veintitrés ó veinticuatro, todos de oficio quinquilleros y lañadores, que en la tarde y noche del 9 de Octubre último anterior se nal aban en la mencionada villa de Olmedilla del Campo, llevando consigo tres perros galgos, uno de ellos al parecer acanelado, otro blanco y el otro negro; dos burros, el uno pelo cano y el otro rucio, de alzada regular y tres perdigones enjaulados, sobre cujos sujetos pueden recaer sospechas. Y para que tenga efecto lo acordado, encargo á todas las Autoridades, así civiles como militares, procedan á la busca, captura y remisión mencionadas, ante este Juzgado de instrucción; pues en ello se interesa la administración de justicia que en nombre de S. M. la Reina (Q. D. G.) ejerzo. Dado en Huete á 10 de Noviembre de 1888.=Francisco Li- brero.=Por su mandado, Gervasio Gómez.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s30_31",
+   "source": "s30",
+   "page": "p. 307",
+   "text": "D. Eduardo Carmena y Valdés, Juez de instrucción de esta villa y su partido. Por la presente requisitoria se cita, llama y emplaza á tres sujetos desconocidos, que se ignora su paradero y domicilio, y cuyas señas al final se expresan, para que en el término de diez días, contados desde el siguiente al en que aparezca inserta la presente en la G aceta de M adrid y Boletín oficial de la provincia, comparezcan en la audiencia de este Juzgado á responder de los cargos que les resultan en la causa que se les sigue por robo de dos caballerías de la propiedad de Ramón y Victoriano Martín Bermejo; apercibidos que de no verificarlo serán declarados rebeldes y les parará el perjuicio que haya lugar. A la vez ruego y encargo á los Sres. Jueces de la Nación, Guardia civil é individuos de la policía judicial practiquen las más eficaces diligencias para la busca y captura de expresados sujetos, y caso de ser habidos se pongan á disposición de este Juzgado con las debidas precauciones, pues en así hacerlo administrarán justicia. Dada en Navalmoral de la Mata á 20 de Abril de 1889,= Eduardo Carmena y Valdés. =Por su mandado, Estanislao Sánchez Luengo. Señas . Del primero: estatura baja, regordete, moreno, cara redonda, con una cicatriz en la nariz; vestía oscuro, sombrero fino negro, y con aire de quincallero ó tratante. Del segundo: estalura alta, delgado, de unos treinta á treinta y cuatro años, moreno, bizcó de ambos ojos; el cual viste como el anterior. Y tercero: estatura también alta, moreno, y con una cicatriz en uno de los carrillos, de unos treinta á treinta y cinco años; viste como los anteriores, y lleva un pañuelo moquero de seda negra; su porte es de quincallero.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s31_32",
+   "source": "s31",
+   "page": "p. 65",
+   "text": "D. Enrique Aguilera de Paz, Juez de instrucción de esta villa de Illeseas y su partido. Por el presente ruego y encargo á todas las Autoridades, civiles, administrativas y agentes de la policía judicial, que procedan á 3a busca de los efectos que después se expresarán, los cuales fueron robados la noche del 4 &1 5 del actual del comercio que en la villa de Borox tiene establecido Don Luis Lawissiere, vecino de esta de Illeseas, y en el caso de ser habidos procederán á la detención de los mismos y de las personas en cuyo poder se encuentren, poniéndolos á disposición de este Juzgado, en el que se sigue el oportuno sumario, si no justificasen su legítima procedencia. A la vez se cita y llama á un hombre alto, delgado y vestido como de oscuro, que sobre 3a una á una y media de dicha noche estuvo recostado en la esquina de la confluencia d@ las calles ds D. Segundo y de Sesena, en la villa de Borox, á fin de que dentro del término de diez días, á contar desde la inserción del presente en la G aceta de M adrid y Boletín oficial de la provincia de Toledo , comparezca ante este Juzgado á prestar la oportuna declaración. Y por último, también se cita y llama á dos quinquilleros ambulantes, cuyas señas no constan, que en dos días conse- | cutí vos anteriores al en que tuvo lugar el robo mencionado | estuvieron y compraron unas alpargatas en el comercio indi* ¡ cado, á fin de que dentro del término expresado de diez días j comparezcan asimismo ante este Juzgado á prestar la opor- j tuna declaración; apercibidos uno y otros con que de no com- | parecer les parará el perjuicio que haya lugar. | Dado en Illeseas á 9 de Septiembre de 189S.=Enrique f Aguilera de Paz. = Por su mandado, Licenciado Plácido ! Moya. \\ \\ Efectos rolados. | Nueve metros pana bordón, en tres trozos. ¡ Diez metros pana ídem bronce, en tres trozos. | Tres metros pana bordón real, negro. | Doce metros próximamente cretona encarnada para colcha. | Sesenta metros ídem cretona azul, vestido, en tres trozos. 1 Yeinte metros ídem percal azul. | Ocho metros ídem cretona negra lisa. | Veinticinco metros ídem cretona, vestido, oscuro. I Ochenta metros ídem cretona, camisa blanca, dibujo, en | seis ú ocho trozos. ¡ Ochenta metros ídem vichi, cuadro, en varios colores y | dibujos, ocho ó diez trozos. | Sesenta metros de indiana lila, cinco dibujos y trozos. I Yeinte metros ídem cutí, almohada, lista y cuadro rosa y 1 blanco, tres trozos. I Quince metros ídem tela para blusa, cuadros blancos. $ Quince metros ídem id. listado, asargado, azul, dos trozos. | Cuarenta metros ídem id. varios colores, cuatro ó cinco ¡ trozos. | Veinte metros ídem tala blanca especial, i Quince metros ídem id. id. favorita. | Ocho metros ídem escocés, algo cuadros. | Ocho metros ídem laneta verde, lista verde v negra. I Tres metros ídem paño lino negro. I Un metro ídem veludillo negro. | Cuatro metros ídem paño negro 6/4 ordinario. | Seis á siete metros ídem id. id 7/4. I Cinco metros ídem id. id. 7/4. | Veinticinco metros ídem merino algodón, negro. I Yeinte metros ídem satén algo negro, dos clases y trozos* | Cinco pañuelos^ algodón, cuello, colores varios. | Tres pañuelos ídem id , negros asargados. | Diez y seis ó diez y ocho fajas negras, de todos tamaños, | desde ocho listas hasta 20. jj Ocho docenas próximamente pañuelos algodón, asarga- | dos, negros, de percal, colores varios y hierbas. | Tres cortes de sábana de algodón, una fina y dos de Co- \\ ruña. | Dos pares alpargatas abiertas para hombre. | Doce ídem id. id. cerradas, blancas, para hombre. | Cuatro ídem id. tacón, da color, para hombre. | Tres ídem id. negras, para mujer. | Seis sombreros negros finos para hombre, jj Seis pares botas cabra negras, números 33 al 38. | Veinticuatro ídem próximamente botas cabra negras y l blancas, para niña, números 20 al 31. 1 Seis ídem zapatos caira, pespuntes blancos. ¡ Seis á ocho ídem id. tacón, lisos. i Ocho ídem botitas y zspatitos chicar ros. | Cincuenta reales en calderilla. | Diez metros retor de 26 pulgadas. | Yeinte ídem id. de 28 ídem. | Quince idem id. de 30 ídem. | Veinte ídem id. de 32 ídem. 1 Seis ídem id. de 34 ídem. ¡ Quince ídem id. de 38 ídem, i Veinte ídem id. de 40 ídem. I Nueve ídem percal de vestido, claro, con flores. | Una toquilla de verano. | Tres varas mahón para pantalón. ¡ Catorce ídem cretona para cholcha, encarnada. 1 Una y media ídem patencur. I Catorce metros cretona para colcha, encarnada. & Un corte de chaleco y sus forros. | Un par de botas cabra, núm. 20. | Una vara y tres cuartas patén fino. 1 Diez y medio metros cutí para colchón 8/4. ¡j Tres ídem mahón para pantalón. | Un par de zapatos cabra, pespuntas blancos. | Un gersey de verano, liso. I Una bufanda lana 6/4 X 12/4. I Veintiocho metros crepé para colcha. I Dos pañuelos de seda para la cabeza, oscuros. | Dos y medio metros bayefcá amarilla 7/4. Tres ídem pana bordón. Un par de zapatos tacón, lisos*",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s32_33",
+   "source": "s32",
+   "page": "p. 391",
+   "text": "D. Francisco Castillo Gónuz, Juez de instrucción de la villa y partido de Piedrahita. Por ©1 presente edicto se cita, llama y emplaza á tres sujetos desconocidos, el uno sobre cincuenta años de edad, y loe otros dos de uco» cuarenta años, los tree bien portados, con pantalón, chaqueta y chaleco de p»ño negro y sombrero* finos, con cadenas de reloj, al parecer gitano» ó quinquilleros. •1 uno un poco más alto que los otros dos, que son de una estatura regular, cuyos sujetos estuvieron en el pueblo d< Casa vieja, en esta provincia, los días 18 al 22 de Diciembre último pasado y vendieron una yegua á Fausto Sierra y cam biaron una potra por una burra con Vicente Fuente», parí que en el término de diez días, contados desde la publicaciói del presente en el Boletín oficial de esta provincia y G aoetí be M adrid , comparezcan en este Juzgado de instrucción i prestar declaración so bre la adquisición de dichas caballerías previniéndoles que si no lo verifican les parará el perjuicio i q[ue haya lugar. Al propio tiempo ruego y encargo á todas las Autor ida des, así civiles como militares y á los agentes de la polieíi judicial, procedan á la busca y detención de los referidos su jetos, poniéndolos á disposición de este Juzgado en la cárce del oartido. Dado en Piedra hita á 18 de Julio de 1896.=Francieeo Gas tillo.=Por su mandado, Vicente Isae.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s33_34",
+   "source": "s33",
+   "page": "p. 714",
+   "text": "D. Marcelino Núñez Báez, Juez de instrucción de este partido. En la madrugada del 6 del actual y de la aldea de los Romeros, término del Jabugo, fueron hurtadas las caballerías y efectos qm -,e pasan á reseñar: A PeVo Martínez Olivera un jumento rucio, cerrado y y medía o «, A M , mí Rodríguez Ramos un jumento careto con cinco años, m- • ■ no con un lunar negro en la rodilla izquierda. A Al u i *1 Romero Vázquez otro jumento rucio, mediano, cerrad* . -l, n una matadura en un corvejón. A V >'sael Vázquez Martín otro jumento rucio, mediano, eerr; ch«, z cien pelado y bravio de cascos. Lleva aparejo con albardór .nievo y cabezada con badana negra. Un ■ o «fin cíe sallar cosida con tramilla. Un r * forrado con un saco de harina. Un*» 1 un , con ataharre forrado de lona. , _ Una c torta ele mantón de trapos y otra de lona con tres añadidos. Una jáquima casi nueva. En su virtud, ruego á todas las Autoridades de la Nación y agentes de la policía judicial se sirvan proceder á la busca de las caballerías y arreos reseñados, poniéndolo todo á disposición dt este Juzgado, con las personas en cuyo poder se encuentren, si no justifican su legítima adquisición; haciéndose constar que existen sospechas de que puedan ser los autores del delito tres quinquilleros que van acompañados de algunos niños y dos mujeres, una de ellas chata, picada de viruelas, y de dos perros, uno de ellos de aguas. Dado en Aracena á 15 de Noviembre de 1897.=Mareelino Núñez. =Antonio Pardo y Corchero.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s34_35",
+   "source": "s34",
+   "page": "p. 615",
+   "text": "D. Francisco Guerrero Berdugo, Juez de instrucción de esta villa y su partido. Por la presente requisitoria se cita y llama á un quinquillero portugués,jmyo^nombre y residencia se ignora, pero que es de las señas siguientes: pequeño, moreno, como de cincuenta á cincuenta y cuatro años, delgado, gasta alpargatas, y viste al estilo del país, para que en el término de diez días, contados desde el siguiente al en que se inserte esta requisitoria en el Boletín oficial de esta provincia y Gaceta de Madrid, comparezca ante este Juzgado á responder de los cargos que le resultan en causa que contra el mismo se sigue por hurto de un caballo á Manuel Pizarro Iñiguez, vecino de Pasaron; bajo apercibimiento de que si no comparece será declarado rebelde, parándole el perjuicio á que hubiere lugar. Al propio tiempo ruego y encargo á todas las Autoridades, tanto civiles como militares de la Nación, Guardia civil y agentes de la policía judicial, que procedan á la busca y captura del sujeto de las senas expresadas, poniéndolo, caso de ser habido, á mi disposición en la cárcel de este partido. Dada en Jarandilla á 3 de Noviembre de 1898.=Franeisco Guerrero.=Simón Rivas.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s35_36",
+   "source": "s35",
+   "page": "p. 100",
+   "text": "D. Francisco González, Juez de instrucción accidental de esta villa y su partido, por licencia del propietario, Por el presente edicto se cita y llama á Pedro Maria Gómez Escribano, de cuarenta y tres años de edad, casado, barnizador, natural de Socuéllamos, partido de Alcázar de San Juan, provincia de Ciudad Real; á un sujeto que viste blusa azul y alpargatas blancas, redondo de cara, barbilampiño, como de unos veinte á veintitantos años de edad, y otro sujeto más alto, derecho, delgado, con bigote y de más edad que el anterior, cuyos tres sujetos estuvieron al anochecer del día v2 del actual en ia easa de pobres del pueblo de Nieva, estos dos últimos acompañados de otro hombre, tres mujeres y un niño, suponiendo sean de oficio quinquilleros u . hojalateros, para que dentro del término de diez días, desde la inserción de este edicto en la G aceta de M a rjd , comparezcan en la sala audiencia de este Juzgado á prestar declaración; apercibidos que de no verificarlo les parará el perjuicio que haya lugar; pues así lo tengo acordado en providencia de hoy en la causa que se instruye por lesiones á dicho Pedro María Gómez. Dado en Santa María de Nieva á 31 de Diciembre de 1898, Francisco González.=E1 actuario, Máximo Vélaseos.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s36_37",
+   "source": "s36",
+   "page": "p. 151",
+   "text": "D. Deogracias Guardia y Sanz, Juez de instrucción d este partido. Por la presente requisitoria, que se insertará en el Boleti, oficial de esta provincia y G aceta de M adrid , requiero á la Autoridades, así civiles como militares é individuos qu componen la policía judicial, á fin de que se practiquen actí vas diligencias en la busca, captura y conducción á este Jus S ado, y á mi disposición, dé la procesada dementa Herrái ebrián, quincallera ambulante, natural de San Esteban de Valle* y cuyas demás circunstancias y actual paradero se ig noran* por haberse sustraído á la acción de la justicia dejai do de presentarse cada quince días á que se obligó al se puesta en libertad bajo fianza en la causa que se la sigue pe robo. Dada en Puente del Arzobispo á 24 de Diciembre de 189! Deogracias Guardia.=De su orden, Manuel Quiroga.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s37_38",
+   "source": "s37",
+   "page": "p. 284",
+   "text": "D. Vicente García Martín, Juez de instrucción de esta villa de Alba de Tormes y su partido. Por el presente edicto se cita á dos sujetos desconocidos, de oficio quinquilleros, y que en días anteriores al 19 de Julio último estuvieron descansando á la sombra en el pueblo de Pedraza de Alba» para que dentro de los diez días siguientes de la aparición de este edicto en el Boletín oficial de la pro ■ viuda de Salamanca y Gaceta de Madrid, comparezcan ante esta Juzgado para recibirles una declaración en el sumario que instruyo per robo de tres caballerías. Al propio tiempo ruego y encargo á todos los agentes de la policía judieia] procedan á la busca de las tres caballerías ¿ menores cuyas señas á continuación se expresan, -y que tu ! la noche del 19 al 20 de Julio último fueron robadas de dos i corrales en el pueblo de Pedraza de Alba á Igs vecinos del I mismo Jerónimo Hernández» Nicolás Martín y Matías Alba- : rrén, deteniendo á Jas personas en cuyo poder se encuentren sí no acreditan su legítima procedencia, poniéndolos á disposición de este Juzgado. Dado en Alba de Tormes á 18 de Septiembre de 190L—V1- cente G. Martín. =Por su mandado» Jenaro J. Mateu. Señas de las caballerías. Un pollino cerrado» pelo rucio, con uaa S en el hocico. Una pollina de cinco años, de pelo castaño oscuro, de regular alzada y bien tratada. Otra pollina cerrada, muy vieja» sillona y bajas las orejas, palo castaño.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s38_39",
+   "source": "s38",
+   "page": "pp. 112-113",
+   "text": "D. Antonio Bergalí y Maig, Juez de instrucción de esta villa de Montalbán y su partido. Por el presente, y en méritos de causa criminal que instruyo sobre robo de géneros y metálico al comerciante de Hinojosa de Jarque, D. Manuel Domingo Aralmete, en la noche del 9 ó la madrugada del 10 de Enero último, cito, llamo y emplazo por término de;diez días á dos quinquilleros que se titulan marido y mujer, \"y que residían por aquel entonces accidentalmente, en Cuevas de Almadén, en compañía de cinco ó seis niños y una joven que se dice sobrina, dedicados á la venta de baratijas y algunas ropas, lós cuales llevaban consigo un caballo tordo y un mulo castaño, cuyo matrimonio entró en la mañana del 4 del referido mes en el establecimiento del precitado D. Manuel Domingo, y estuvo examinando varios elásticos, concluyendo por comprar sólo un palmo de tela, siendo el hombre como de treinta y cinco años ¿e edad, de estatura baja, algo moreno; vestía pantalón pana negra de cordón grueso, chaleco oscuro, chaqueta corta, también oscura, alpargatas negras cerradas y boina azul, y la mujer de unos treinta y tres años, alta, morena, con una herida pequeña en la nariz, sin cicatrizar; i levaba saya de lana á cuadros nácar y negros con ribetes de panilla, gabán de merino negro, pañuelo al cuello amarillo verdoso, otro por el estilo de aquél á la cabeza; calzando zapatos ó botas de color amarillo, cuyas demás circunstancias y actual paradero se ignoran, con el fin de que comparezcan ante la sala audiencia de este Juzgado dentro del predicho término á ser oídos en justicia en la expresada causa; bajo apercibimiento de que si no lo verifican les parará el perjuicio á que haya lugar. Al propio tiempo ruego y encargo á todas las Autorida^ des y agentes de policía judicial procedan á la busca y detención de ios enunciados quinquilleros, así como á averiguar el paradero de los géneros y metálico que se expresarán, disponiendo también la detención de la persona ó personas en cuyo poder se hallaren aquéllos ó parte de los mismos, caso de que no justificasen su legítima pertenencia, poniéndolos á todos en las cárceles de este partido á mi disposición. Dado en Montalbán á 7 de Febrero de 1902. ==Antonío Bergalí y Maig.=Por mandado de S. S., Dionisio Madroñero. Géneros y metálico sustraídos. Cincuenta metros de pana serpentina en tres trozos. Cuarenta ídem de ídem cadena en dos ídem. Cincuenta ídem de ídem cordón en tres ídem. Cincuenta ídem de ídem cordoncillo en tres, ídem. Doscientos ídem de tela vichi. Cuarenta ídem tartán doble ancho en dos ídem. Cuarenta y cinc® ídem semilana en tres ídem. Cincuenta ídem tartán semilana, estreno, en tres piezas* Sesenta ídem id. algodón fuerte en cuatro trozos. Sesenta ídem costurera en tres piezas. Cuarenta ídem cachemir imperial. Cincuenta ídem merino algodón en dos trozos. Cincuenta ídem lanilla en tres ídem. Tres toquillas afelpadas. Cinco ídem punto ordinario. Dos tapaboca» superiores. Tres ídem figuras. Cuatro ídem rusos. Ocho pañuelos ramos color y negros. Cuatro ídem labrados. Doce ídem merinos lisos. […] Tres ídem de ídem id., de 60 céntimos. ¡ Tres ídem de ídem id., de 50 céntimos. j Una ídem de ídem id., de hilo.^ Media ídem de camisetas interiores; y j Cien pesetas en monedas de plata y un billete del Banco de España de 50 pesetas, cuyo número y busto se",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s39_40",
+   "source": "s39",
+   "page": "p. 1163",
+   "text": "BALTANAS D. José López Arbizu, Juez de instrucción de esta villa de Baltanás y su partido. Por el presente edicto, que se insertará en el Boletín oficial de la provincia de Patencia y G aceta de M adrid , se cita, llama y emplaza á tres quinquilleros, uno bajo, viejo y ancho de narices, y los dos restantes muchachos jóvenes, el más alto casado; así como á una mujer joven con un niño, cuyos nombres y demás circunstancias se ignoran, los cuales estuvieron el día 5 de Diciembre del año último en el pueblo de Vi- llaviudas y posada de Petra Carazo, cuyo paradero se ignora, á fin de que comparezcan en la sala audiencia de este Juzgado, sita en la prisión preventiva, dentro del término de diez días, con objeto de prestar declaración en el sumario que se sigue sobre robo de géneros de comercio á D. Severíano Atienza Espina, de esta vecindad; bajo apercibimiento de que si no lo verifican les parará el perjuicio á que haya lugar en derecho. Dado en Baltanás á 10 de Marzo de 1905.=José López Ar- bizu.=Por su mandado, Carlos Rózpide.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s40_41",
+   "source": "s40",
+   "page": "p. 974",
+   "text": "D. Francisco Flórez de Quiñones, Juez de instrucción de la villa de Almazán y su partido. Por el presente cito, llamo y emplazo á los sujetos cuyas señas se expresan á continuación, y de los cuales se desconocen los nombres, á fin de que dentro del término de diez días, á contar desde el siguiente á la inserción en la G aceta de M adrid , comparezcan ante este Juzgado á rendir declaración en el sumario que instruyo por hurto de una cubierta para aparejo, sustraída en ia noche del 2 al 3 del actual al vecino de Serón, Ramón Morón Arenas, de su casa posada, previniéndoles que si no comparecen les parará el perjuicio á que hubiere lugar. Al mismo tiempo ruego y encargo á todas las Autoridades civiles y militares y á los individuos de la policía judicial procedan á la busca y captura de los indicados sujetos, poniéndolos, caso de ser habidos, á disposición de este Juzgado. Dado en Almazán á 10 de Mayo de Í905.z=Francisco Fló- rez.~Porsu mandado, Gabino Gutiérrez. Señas de los sujetos que se buscan. Un joyen quincallero, de unos veinte años, rubio, bastante alto, abierto de piernas por aparentar torcerlas; viste pantalón, chaleco y chaqueta de pana, una gorrilla con visera, calzado con alpargata abierta y calcetines rayados, y lleva una yegua roja, preñada, y un asno pequeño, negro, esquilado, con ataharre de correa negra, y en ambas caballerías cajones con géneros. Le acompaña una mujer que dicen ser su madre, de unos cincuenta y tantos años, cara muy flaca y fea. Ambos sujetos, con las caballerías y géneros, marcharon de la villa de Serón el día 3 del actual por la mañana con dirección á Zárabes ó Almazal, en esta provincia.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s41_42",
+   "source": "s41",
+   "page": "p. 299",
+   "text": "D. Juan Sanz y Sanz, Juez de instrucción del partido de Cuéllar, Por la presente se cita, llama y emplaza á dos quinquilleros de veintitrés y diez y ocho anos de edad, el primero de color claro y el segundo moreno, que acompañados de una mujer y una niña estuvieron en los primeros días del mes de Septiembre último en el pueblo de Fresneda de Cuéllar y casa de Vicente de la Fuente, para que en el término de diez días, por ignorarse su paradero, á contar desde la publicación de la presente en la G aceta de M adrid , comparezcan, en este Juzgado á prestar declaración en causa que instruyo por robo de géneros de comercio al expresado Vicente de la Fuente. Al propio tiempo ruego y encargo á todas las Autoridades, tanto civiies como militares y á los agentes de la policía ju«; dicial, procedan á su busca y captura, y caso de ser habidos los pongan á mi disposición en clase de detenidos en la cárcel pública de este partido. Dada en Cuéllar á 14 de Octubre de 1906.=Juan Sanz.=BI Secretario, Mariano Alvarez.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s42_43",
+   "source": "s42",
+   "page": "pp. 165-166",
+   "text": "D. Francisco García Massieu, Juez de instrucción de esta ciudad y su partido. ' En la noche del 19 del actual, y del sitio conocido por Huerta Sotana, término de esta ciudad, fué hurtada al vecino de la misma D. Fidel Tello Vázquez una jica pelo alazano cas taño, cerrada, pequeña, en el ojo derecno tiene una nuba, un poco calzada de las patas, corta de cuartillas y manos defec tinosas, pisando para adentro, chata, lanares blancos en los costillares y simula ser repelosa, creyéndose puedan ser los autores del delito dos sujetos como quincalleros ó laña lores que estuvieron en la feria de esta ciudad al frente de una mesa, en la cual se jugaban puros y cajetillas de tabaco, los cuales, al presentarse en esta población días antes de la feria, lo hicieron con dos cajas, que conducían en un jumento, que fué hallado en el día de ajer en las inmediaciones de Huerta Botana, y el cual es da pelo pardo tirando á colorado, careto, coa una raya negra que le coge de cabeza á rabo y otra en la cruz, con quemaduras en los costillares y ancas y un bulto en al menudillo de la pata derecha, en la oreja izquierda una cicatriz, entero, cerrado y pequeño, cuyo jumento fué aban • donado y ha sido puesto á disposición de este Juzgado. En su virtud, excito el celo de todas las Autoridades de la Nación, fuerza déla Guardia ciyil y demás agentes de la po Leía j udieial á fln de que se sirvan pruceder á la busca y rescate de la mencionada jaca sustraída, poniéndola, caso de ser habida, á disposición de este Juzgado, juntamente con la persona ó personas en cuyo poder se encuentre, si no justifican su legítima precedencia. A la vez se cita y llama á la persona que se crea dueña del jumento que se encontró abandonado en las inmediaciones de Huerta Sotana, y que ya consta reseñado, para que en «1 término de diez días, contados desde la publicación de esta requisitoria en la G aceta db M adbid » comparezca ante este Juzgado para recibirle declaración y acordar lo demás que proceda; bajo apercibimiento que de no comparecer le parará él perjuicio á que haya lagar en derecho. Dado en Aracena á 22 de Septiembre de 1908.=Franeisco G. Macjs!eu.“por Rodríguez, Francisco Javier González.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s43_44",
+   "source": "s43",
+   "page": "p. 278",
+   "text": "Solución análoga debe dar el Reg lamento al problema que plantea la existencia. de cementerios moros y hebreos en nuestras plazas africanas de Ceuta y Melilla.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s44_45",
+   "source": "s44",
+   "page": "p. 96",
+   "text": "i % de eftc mes fe bautizaron en laJglefia Parroquial de S.Gméj de efla Corte una> Mora, de edad de 12. anos,y un Moro de 10, ambos ££• «favos del Do&. D., Jofeph Garci^ Borundá , Medico del Numero de la Reyna nueílra Señora , quien íirvió de Padrino*",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s45_46",
+   "source": "s45",
+   "page": "p. 660",
+   "text": "Malaga 6 de Setiembre. L a 8 del pasado D. Pedro Nioto Arcipreste del Sagrario de esta Catedral administró el Sto. Bautismo á un Moro natural de Mequinéz llamado Godovan-Ben-Abdalid (después de haberle instruido competentemente en los Misterios de nuestra Sta. Fe) poniéndole los hombres de Antonio ~josepb Agustín. Fue su padri no el Limosnero de este limo. Sr. Obispo; por cuya mano exer- citó dicho Prelado su notoria caridad, vistiendo decentemente para dicha ceremonia al catecúmeno ; quien se había pasado á Melilla en Diciembre del año último, y se transfirió aquí; donde ha permanecido manteniéndose con una asignación de la piedad Real.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s46_47",
+   "source": "s46",
+   "page": "pp. 534-535",
+   "text": "Murcia 18 de Junio • JtiiL dia 1 5 del corriente se bautizó en la Iglesia Parroquial de S. Pedro de esta Ciudad una Mora llamada Maluca de 44 años, natural de Máscara. A la edad de 10 fue vendida en la Plaza de Oran por un tío suyo : desde allí pasó á Carcage*na , y luego á esta Ciudad , y en ambos pueblos sirvió de esclava hasta la edad de 40 años en que quedó libre por muerte de sus amos. A pocos dias de su libertad empezó á manifestar deseos de abrazar el cato licismo pidiendo el Sacramento del Bautismo. Noticioso de ello el limo. Sr. D. Manuel Rubín de Celis, Obispo de esta Diócesi, la 534 la encargó con zelo pastoral al Cura de Sta. María para que la instruyese en los Misterios de nuestra Sta. Religión , y habién dole advertido sa verdadera vocacipn , y estando competentemen te instruida en los dogmas y demas conocimientos necesarios , se le administró el sagrado Bautismo en dicha Iglesia de S. Pedro por el Dr. D- Martin Cañadas su Párroco , siendo Padrinos D. Gesualdo Riquelme y Fontes, y Doña Isabel María Abat sumu- ger, poniéndole los nombres de María Josepha Isabel. Esta Neo- fita edificó con su fervorosa devoción al numeroso concurso que asistió á tan tierno aéto.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s47_48",
+   "source": "s47",
+   "page": "p. 168",
+   "text": "concediendo libertad par* el comercio de Negros con las Islas de cuba 9 Sto. Domingo , Puerta- Rico y Provincia de Caracas d Españoles y extrangeros , basco las reglas que se expresan.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s48_49",
+   "source": "s48",
+   "page": "p. 1",
+   "text": "Convencida S. M. la Reina Gobernadora de la necesidad de abrir cuanto antes e,l importante camino proyectado desde la ciudad de Córdoba a la de Malaga, cuya ejecución, solicitada repetidas veces por las provincias mas interesadas en ello, habían ya recomendado las Cortes al Gobierno, tuvo á bien S. M. resolver por Real orden de 8 de Marzo último, accediendo á nuevas y reiteradas instancias de esa diputación provincial , que se procediese desde luego á la habilitación de los trozos principales entre Córdoba y Antequera , en el concepto de que la provincia de Malaga tendría después menos dificultades en hacer los sacrificios necesarios para continuar la carretera hasta su capital. Para ello se facilitó el auxilio de 1500 á 23 presidiarios, v se autorizó a la mencionada diputación para que vendiendo periódicamente y en plazos sucesivos una parte de los granos de los pósitos, atendiese con su producto á tan interesante objeto ,",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s49_50",
+   "source": "s49",
+   "page": "p. 2",
+   "text": "Cádiz 11 de Febrero . En el correo de la Habana han llegado á esta ciudad 39 negros, que vienen condenados á presidio por resultas de la última conspiración.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s50_51",
+   "source": "s50",
+   "page": "p. 2",
+   "text": "TITULO PRIMERO. Calificación y clarificación de los vagos. Artículo 1? Seníii considerador simplenvñte vagos para el objeto de esta ley: prini.To, los que no tienen oficio, profesión , renta, sueldo, ocupación ó medio lícito con que vivir: segundo, los (pie teniendo oficio ó ejercicio, profesión ó industria, no irdvsjun habitualmenle en ellos, y no se les conocen oíros in -u n lícitos de adquirir su. sub sis teñe ia : tercero, ios que con renta, p :ro insuficiente para subsistir, no se deuxau á alguna ocupación lícita, y concurren ordunriamen e á casas de juego ó tabernas ó parajes sospechosos: cuarto, loe que. podiendo no se dedican á ningún oficio ni industria, y se ocupan habitual- menie en mem! igar.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s51_52",
+   "source": "s51",
+   "page": "p. 4",
+   "text": "Valladolid 18. Poco há vinieron á esta casa de dementes 31 dé los de Leganés, y de ellos tres anteayer cayeron enfermos. Sea que el carácter de su dolencia sospechoso ú otro el motivo, después de una visita especial de médicos, y á consecuencia de junta de >auidad celebrada en aquella noche, los tres enfermos fueron trasladados ai hospital general.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s52_53",
+   "source": "s52",
+   "page": "p. 1",
+   "text": "D. Lorenzo Trujillo, Alcalde de Prado del Rey , por haber puesto en libertad á dos mujeres que estaban en la cárcel extinguiendo condena, han consultado lo siguiente: «Excmo. Sr.: Estas Secciones han examinado el expediente en virtud del que el Gobernador de la provincia de Cádiz negó al Juez de primera instancia de Arcos la autorización que solicitó para procesar al Alcalde de la villa de Prado del Rey D. Lorenzo Trujillo.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s53_54",
+   "source": "s53",
+   "page": "p. 1",
+   "text": "Art. 81. Se reserva el Gobierno suspender y prohibir en todo tiempo la introducción de trabajadores chinos en la isla de Cuba. La resolución que en este sentido adopte deberá publicarse en la Gacela de Madrid y en la de la Habana y desde la fecha de la inserción en esta última , empezará á contarse el plazo dentro del cual serán todavía admitidas las expediciones: este plazo no podrá ser más corto de ocho meses, y los buques llegados después serán considerados en el caso del art. 20. Las empresas que se dediquen á este tráfico se cn- . tiende que por el mismo hecho de emprenderlo reconocen que la suspensión ó prohibición no les da derecho á indemnización de ninguna especie. Art. 82. Queda derogado el Real decreto de 22 de Marzo de 1854 y todas las demás disposiciones anteriores relativas á esta materia. Dado en Palacio á seis de Julio de mil ochocientos sesenta. E stá rubricado de la R eal mano . E l Ministro de la Guerra y de Ultramar , LEOPOLDO O’DONNELL.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s54_55",
+   "source": "s54",
+   "page": "p. 501",
+   "text": ". Péhot Arias, Juez de primera instancia de esta ciudad de Arnedo y giiipafldido. ' ' O ■. .■ - . , Por el présente tercero y último edicto, cito, llámo y emplazo á Juan Per^z y Escribano, soltero, quinquillero ambulante; oe 19 años de edad.' naújrai dc ^hecá, partido judiciái de Molina, en la provincia de Guada- lajara, para que en elJérmino dé 30 dias se presente en este Juzgado d« mi cargo á prestar una declaración en, causa criminal pondienie en el mismo sobre h®micidio; y á fin además de que por las Autoridades de los pueblos en que fuere visto se le requiera paFa su pronta presentación, dando aviso de ello á este Tribunal para los ofectos oportunos ; pues así lo tengo aéordadó'por convénir á la reCta ádihinistracion de justicia. Dado en Arnedd á 40 de Agosto de 1874.=Félix Arias.^Por mandado de S. S., Andrés Maittnez.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s55_56",
+   "source": "s55",
+   "page": "p. 562",
+   "text": "D. Antonio Vergara, Juez de primera instancia de esta villa y su partido. v Por lá presente requisitoria cito, llamo y emplazo por término de'15 dias á Félix Moreno y Sanz,.álias. Navarro, natural de Boñiga, en la provincia de Cuenca, hijo de Cláudió; difunto, y de María; soltero, de oficio traficante, siendo su vida ambulante en unión de su hermana Juana, de su madre, de su padrastro Antonio Sánchez y de otros dos hermanitos pequeños, sin que tenga vecindad fija, y donde suele parar es en el Sotillo, pueblo del partido judicial de Oifuentes, pernoctando en un corral próximo al pueblo, donde se quedan los pobres; para que comparezca en este Juzgado á fin de hacerle saber la sentencia dictada en la causa que se le sigue en, unión de su referida hermana por tentativa de expendicion de moneda falsa. • • Asimismo cito, llamó y emplazo á Faustino Moreno López, vecino de Valtablado del Rio, provincia de Guadalajara, casado, traficante, de 38 años de edad, y fiador del referido Félix Moreno, á fin de que como á ello se obligó por medio de la oportuna fianza, presente en este Tribunal al predíeho Félix en el término de 10 dias para hacerle saber dicha sentencia; bajo apercibimiento á ambos que de no verificarlo les parará el perjuicio á que hubiere lugar. Dada en Pastrana á 10 de Mayo de 4876.=Antonio Ver- gara.=El actuario, Agustín de Rueda.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s56_57",
+   "source": "s56",
+   "page": "p. 590",
+   "text": "D. José Maria Castellano, Juan de primera instancia del distrito del Campillo ds esta capital F.or el presenro m cita, llama y emplaza por término de %0 días á Juh-rm Navarro Recuero, natural de Árganda, vecino de esta ciucasado, quinquillero, y de 27 años, para que se presente en esto Juzgado; en la inteligencia que ele no ha-eene íraseumiao que toa dicho término le parará el perjui» cío que haya lugar. Al propio tiempo ruego á las Autoridades civiles y mili- í . procedan á ;a busca, captara y remisión á este Juz- ’fo del susodicho. n í víx Dl 'do en Granada á 22 da Noviembre de 4876. = Castella- 0x¡ marjdaüo no S. A, Ricaroc Sánchez Ramos.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s57_58",
+   "source": "s57",
+   "page": "p. 668",
+   "text": "D: José Delgado y Calvo, Juez instructor de Salamanca jsm partido. Por la presente requisitoria se cita, llama y emplaza á cuatro sujetos cuyos nombres, apellidos y paradero se ignoran j son sus señas: de uno, estatura más bien alta, cara redonda* sin bigote; viste pantalón y blusa de tela, zapato ó bota blanca, de oficio quinquillero; oíro de estatura pequeña, sin bigote ni barba, pero ésta cerrada, pantalón de tela y al parecer blusa también, de 42 años de edad próximamente, quinquillero; otro de estatura regular, más bien bajo, de 24 años próximamente, sin pelo de barba, quinquillero; viste pantalón y chaqueta parda, más bien fina que basta y zapato ó bota, y el otro de.estatura regular, de unos 50 años, pantalón de tela vieja j remendado, que en la noche del 7 del actual concurrieron al. ventorro de Barbadillo, para que comparezcan ante este Juagado á prestar indagatoria y responder á los cargos que contra ellos resultan en la causa que se instruye con motivo & robo que se intentó verificar en dicho ventorrillo. En nombre de S. M. el Rey (Q. D. G.) encargo á todos loar individuos de la Guardia civil y demás de policía judicial procedan con el celo y actividad que la buena administración ñ%. justicia exige á la busca y captura de dichos sujetos, poniéndolos si fueren habidos á disposición de este Juzgado con las¿ seguridades convenientes. Salamanca 20 de Noviembre de 4884.=José Delgado =Poir su mandado, José Martínez.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s58_59",
+   "source": "s58",
+   "page": "p. 268",
+   "text": "D. Alberto Vela y López, Juez de instrucción del partido. Por la presente requisitoria hago saber á los de igual clase y municipales, Alcaldes, fuerza de la Guardia civil y demás agentes de policía judicial de la Nación, que en este Juzgado y actuación de I). Marcelino Rasero y Gen Ido se instruye sumario por el delito de robo de dinero y caballerías, en el que se ha acordado expedir la presente, por la que, en nombre de S. M. la Reina Regente (Q. D. G..-. ruego y encargo á has expresadas Autoridades y agentes proentan á la busca y captura de los sujetos que luego se expresarán, poniéndolos en su caso, con las seguridades conmentes, á disposición de este Juzgado en las cárceles de] 'partido. Y para que se persone en la sala audiencia de este Tribunal á responder de los cargos que contra los mismo resultan en dicha causa, se les concede el término de diez días, contados desde la inserción de esta requisitoria en los periódicos oficiales; apercibidos que de no verificarlo serán declarados rebeldes y les parará el perjuicio que hubiere lugar en derecho. Se interesa en esta requisitoria la busca y 'captura de dos hombres, cuyas señas al fin se expresan, los cuales robaron en la noche del 30 de Septiembre último al vecino de Montáncliez, Marcial Pérez Téllez, en el sitio titulado Fuente de las Mujeres, término municipal de Torrequemada, 1.142 reales y las caballerías que también se reseñan. Dada en Cáceres á 14 de Octubre de 1897.=Alberío Vela y López.=Por su mandado, Marcelino Rasero. Señas de los hombres. Uno alto, como de cuarenta años, un poco moreno; pantalón negro de paño, chaleco de paño fino y sombrero negro fino; y Otro más bajo, como de veinticinco á treinta ar os, mal encarado, moreno, con blusa azul y boina, á los que acompañaban cuatro mujeres jóvenes con trajes de rapones y tres niños de corta edad; eran como quinquilleros, y llevaban dos cajas y una jaca castaña. Señas de les calallerics robadas. Un mulo de seis años, castaño oscuro, buena abala, con raya blanca detrás de la oreja derecha. Oíro ídem bragado, pobre Te cola y sobrehueso en una mano.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s59_60",
+   "source": "s59",
+   "page": "p. 874",
+   "text": "Podrán ser declarados en estado peligroso y sometidos a las medidas de seguridad de la presente Ley: Primero. Los vagos habituales. Segundo. Los rufianes y proxenetas. Tercero. Los que no justifiquen, cuando legitímame ate fueren reau cridó s- para ello por las autoridades y sus agentes, la posesión o procedencia del dinero o efectos que se hallaren en su pGder o que hubieren entregado a otros para su inversión o custodia. Cuarto. Los mendigos profesionales y los que vivan de la mendicidad ajena o exploten a menores de edad, a enfermos mentales o a lisiados. Quinto. Los que exploten juegos prohibidos o cooperen con los explotadores a sabiendas de esta actividad i ilícita, en- cualquier forma. ; Sexto. Los ebrios y íoxicómanos : habituales. ; Séptimo. Los que para su c onsu- í mo inmediato suministren vino q be- i bidas espirituosas a menores de ca- j toree años en lagares y esíableeimicn- j tos públicos o tn instituciones de edu- | eaclón e instrucción y los que de ! cualquier manera promuevan o favo- j rezcan la embriaguez habitual. . j Octava. Los: que ocultaren su ver- 5 dadero nombre, disimularen su per- ;",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s60_61",
+   "source": "s60",
+   "page": "p. 76",
+   "text": "L Os Reyes > con d Prmcipenucftro feñor * yfeñores Infantes > gozan de pcr¿ fjé&i fallid ai.el Real Sitio de Aranjuéz, y con. fú acoftumbrada devoción,, y piedad afsiftcn fus Mageftades á Mifíacn fiiReal Capilla todos los dias; logran do por las tardes la divedion de la cata, y los pafieos ^^ie permite la eftacion del tiempo de Primavera*. * ^ Eldia feisdel corriente adminiftrb el Sacramento del Raitifiho, en la Real Ca billa de aquel RcalSitio, á vaTurco, D*JuamTeráñ,Capellán deHonor^y Predi- «ador de fu Magcftad , que Le avia cathequiaado^ avienda aprendido en breves dias las Oractones ,y Myftctios de nueftrá Sanca Fé ,, por elanfia con que eftaba de lograr efte beneficio ,fin embargo de la dificultad que le coftaba la pronuncia-* ¿ion ; y fue fu Padrino elfchor Duque de Abrame*Capellán Mayor de fu Mag,",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s61_62",
+   "source": "s61",
+   "page": "p. 523",
+   "text": "P alenda 15 de Octubre . L día 7 del mes próximo pasado se bautizó solemnemente en la Parroquia de esta Catedral un Negro Africano de edad de 2 1 años , habiendo sido antes catequizado por los 2 Curas de dicha Parroquia de orden de este Sr. Obispo , que con su acos tumbrada caridad costeó quanto fue necesario para la manuten ción y decencia de dicko catecúmeno ; á quien por su especial comisión administró aquel Sto. Sacramento el Doét. D. Baltasar Carrillo y Niebla Canónigo en esta Catedral Provisor y Vicario General de la Diócesi, siendo su Padrino D. joseph Espino y Arguelles Canónigo déla misma. Se le pusieron los nombres de Jo seph Baltasar de S. Antolin. Fue á la Iglesia vestido á usanza de su pays , y después se le puso el trage regular Europeo á expensas de dicho Sr. limo, concurriendo al bautismo varios sugetos de la primera distinción y multitud de pueblo.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s62_63",
+   "source": "s62",
+   "page": "p. 726",
+   "text": "Zeuta 17 de Agosto . rn 15 del corriente se bautizó en la Parroquia de Ntra, Sra. de los Remedios de esta Ciudad un Moro Marroquí de edad de 9 años. Se le pusieron los nombres de Joseph Juan María de la Asunción , y fué su padrino el Subteniente de estas Milicias Urbanas D. Juan Lorenzo Schiafino ; á cuya pia dosa función asistió numeroso concurso de personas distingui das de ambos sexos.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s63_64",
+   "source": "s63",
+   "page": "p. 135",
+   "text": "El Rey se lia servido ampliar la Real Cédula de s8 de ¡ Febrero, de .1789 en que ,se concede libertad: á Españoles, y iextrangeros para hacer el comercio de Negros con laj? islas de Cuba , Sto. Domingo, PnertoiRico y Provincia de Caracas al Re> no de Sta. Fe por el puerto de Cartagena ; y lia pro- rogado S. M. por otros dos años el permiso que por la mis* ma Real Cédula se concedió á los extrangeros para poder in* ; troducir Negros en los referidos dominios.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s64_65",
+   "source": "s64",
+   "page": "p. 187",
+   "text": "á los extranjeros para la introducion de Negros en los dominios de Iniiias, permitiendo que puedan conducir los re feridos Negros en buques hasta del porte de 500 toneladas en lugar de las 300 expresadas en él.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s65_66",
+   "source": "s65",
+   "page": "p. 877",
+   "text": "Fin de la Meal Cédula - de S. sobre el comercio de Negros. 10. Como los Negros se han hecho precisos en muchas partes de América para el servicio doméstico, vengo en dero gar la capitación-de dos p^sos anuales, que se impuso sobre cada uno, por ti artículo 8 de la citada Seal Cédula; y me diante á que la gratific te ion de quatro pesos que señala el ar tículo 7 porcada Negro que introduxesen los Españoles , sirve mas de gravámen á la Real Hacienda, que de estimulo al comercio, no se abonará.enlo sucesivo. 11. Los puertos por donde han de verificar, así Españoles como extrnngeros la introducción de Negros, serán los siguientes: en el Vireynato de $ta. Fe, Cartagena: en el de Buenos- Ayres , Montevideo : en la Capitanía General de Carácas, Puerto-Cabello, Guayra, Maracaybo, Cumaná y Nueva Barcelo na: en la Isla E pañola, Sto. Domingo: en la de Puerto-Rico, su puerto ; y en la de Cuba , el de la Havana : quedando habi litados para solos los E>pañoles, con exclusión de los éxtran- geros, los puertos dq la m.sma Isla, Nevitas, Batabanó, San tiago de Cuba y Trinidad ; y el rio de la Provincia de la Hacha en dicho Vireynato de Sta.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s66_67",
+   "source": "s66",
+   "page": "p. 57",
+   "text": "los días 28, \u0000~\u00009\u0000,\u0000 Y 3 0 de DiCiembre ,precedidas \u0000e\u0000~\u0000q\u0000'\u0000l\u00001\u0000e\u00001\u0000a\u0000s\u0000 de eonvítc, fuéron exanlinados públicanlcnte por espacio de 3 horas por la mañana de eádi dii los niños expósitos, que de todo el obispado de PI_senda se han recogido y etincan en la casa de \u0000e\u0000n\u0000o\u0000~\u0000,\u0000 \u0000d\u0000~\u0000a\u0000d\u0000a\u0000 po'r S. M. en esta capital, al cargo de su DircctorD. Felipe. Montoya, Canó'nigo lectoral de esta santa Iglesia; cuyo exlmen, segun las respectivas edades, desde 6 hasta 15 años, fu6 de \u0000l\u0000~\u0000e\u0000r\u0000 , escribir, doctrina christiana, geolnctría, dibuxo: sobre los oficios de zapatero, sastre, texedor, carpintero y cantero, y sobre las ope-' raciones de cardar', \u0000a\u0000~\u0000p\u0000a\u0000r\u0000,\u0000 hilar \u0000l\u0000~\u0000n\u0000a\u0000 y tino al torno. los mismos diasfuéTon exall1inadas por la t:.ude las niñas expósitas, de la Jnisma edad de 6 hasta 17 años, en la doctrina chdstia.na, leer, escribir, hilar, hacer calceta,. coser y lavar. I.os niños de' árnQ..os sexos son en número de 86, Y otros 10 de personas particulares que \u0000a\u0000s\u0000i\u0000s\u0000t\u0000~\u0000n\u0000 á la enseñanza que se da en la casa. El concurso tlH! muy lucido; asistiendo el Corr,egidor, Alcalde \u0000l\u0000;\u0000J\u0000~\u0000t\u0000y\u0000o\u0000r\u0000,\u0000 los indÍY iduos' de ámbos Cabildos, ,varios; eclesiásticos y religiosos, y otras })er\u0000!\u0000o\u0000n\u0000~\u0000s\u0000 de distincion.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s67_68",
+   "source": "s67",
+   "page": "p. 632",
+   "text": "os dias 28, 29 y 30 de Junio último se celebraron en la Real casa de expósitos de esta ciudad exámenes públicos de los 94 niños y niñas reco gidos sucesivamente desde fines de 1797» á cuyos actos fuérón convida dos el Corregidor y Alcalde mayor , los individuos del Ayuntamiento , los Prebendados de la santa iglesia, los Prelados y varios individuos de las comunidades religiosas, la oficialidad del regimiento de Provinciales, y mu chas personas de los cuerpos civil y político, siendo muy lucido y nume roso el concurso.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s68_69",
+   "source": "s68",
+   "page": "p. 157",
+   "text": "Don Josef Napoleón por la gracia de Dios y la constitución del esta do, REI de las Españas y de las Indias. Visto el informe de nuestros ministros de Guerra y Policía general: Hemos decretado y decretamos lo que sigue : articulo 1. Se formará un tribunal especial militar en todos los pue blos donde haya guarnición española , y se compondrá del presidente , que será el primer gete del cuerpo , el fiscal, 4 capitanes vocales , ó subalternos en su defecto. Este tribunal juzgará sin apelación ni consulta de todos fc)$ delitos que se expresen en este nuestro decreto, y contra qualesquiera que < sean las personas juzgadas por ellos. Las causas debería sustanciarse coa ar reglo á ordenanza dentro del término de 24 horas.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s69_70",
+   "source": "s69",
+   "page": "p. 1299",
+   "text": "Joséf Napoleón por la- gracia de Dios y por la constitución del estado ’ , .REI, de las Españas y ¡de las Indias. . t : Vista, la exposición demuestro ministro interino de la Justicia, y oído nuestro con sejo de Estado , Hemos decretado y decretamos Jo:si guiente.: ... aRticDLo 1. ,, La pena de hsrci.qc; da abolida en todos nuestros reinos. . A&T. 11. En so lugar se substituirá , y trsará. la de garrote para todo reo de muer te., sin distinción alguna de clase » estado, calidad , sexo ni delito.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s70_71",
+   "source": "s70",
+   "page": "p. 994",
+   "text": "El R ey nuestro Señor, en medí) de las gravísimas ocupaciones de su co rona , no pierde jamas de vista aquellos asilos sagrados donde la horfandad encuentra vida, amparo y educación, al paso que la indigencia se alimenta, trabajando con ventaja de la sociedad y de^a moral pública. Estas casas,cu ya existencia es indispensable en todo pueblo civilizado y dotado de senti mientos humanos, son conocidas en España desde tiempo antiguo, y rara es la ciudad ó villa algo considerable que no haya establecido su hospicio y ca sa de Expósitos, sooretodo durante el reinado del Sr. D Cirios 111, de gloriosa memoria, que multiplicó con una piedad verdaderamente augusta tan interesantes fundaciones. Pero las empresas é instituciones mas útiles experi mentan aveces los efectos del tiempo y de circunstancias extraordinarias , que por medio de una decadencia progresiva llegan á reducirlas á un esrado de ruina ó nulidad absoluta , siempre trascendental á las clases desvalidas. La guerra úlóma, sin igual en las d. vastaciones que la han acompañado , no po día menos de producir aquellos tristes efectos en los establecimientos piado sos del reino ;",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s71_72",
+   "source": "s71",
+   "page": "p. 153",
+   "text": "también las milicias provinciales rivalizaron con ellas en amor y lealtad, y los batallones de Pardos y Morenos, distinguiéndose en tan solemne coyuntura , se hicieron dignos de mi Real con fianza; y deseando Yo dar una señal de mi benevolencia que pa tentice y perpetúe lo gratos que me han sido sus servicios , he tenido á bien mandar: 1 ,° Queda declarado el timbre de leales á los mencionado» batallones de Pardos y Morenos , inscribiéndolo en sus banderas, y á sus Gefes y Oficiales el Don y nobleza personal.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s72_73",
+   "source": "s72",
+   "page": "p. 612",
+   "text": "El dia 12 del corriente mes'fue bautizado- en te-parroquia de S. Militen ¡de, esta corte un- joven de 1 5 años, naturaLde Tán ger, é hijo de padres hebreos ,:ltemadó Moisés Azancot, que vi- norpocós meses há en calidad de intérprete del comisionado para presentar á S. M. varios'regalos que se le hicieron de Marruecos, y malnifestó espontáneamente grandes deseos de abrazar la reli gión catqlida; El bautismo se celebró con chmismo,aparata yce- remenialicon que'ise-.celebra- el de Ios-hijo* de las cama-ríalas-', ha biendo. sido padrino en nombre dé.S» M;¡, su mayordómó- de se mana D. Joaqu ’ tiv Montenegro , y se-jmso por. nombre-al neófito Fernando Maná.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s73_74",
+   "source": "s73",
+   "page": "p. 405",
+   "text": "Como á las siete de esta mañana , el moreno libre Julián Po- . vea me dió aviso.de que inmediato 4 mi casa se hallaba el globo, sin persona alguna : al instante ocurrí al lugar.con ánimo de reco gerlo para remitirlo al Excmo. Sr. Capitán general; mas cuando llegué ya encontré allí á D. Domingo Blinó, el que se halla en mi casa , y me encarga le participe á V. lo ocurrido para que dé V. el ’ correspondiente aviso á dicho Excmo. Sr. Capitán general. Dios guarde á V. muchosaúos.=Potrcro S. Josef yMayo 31 de 1831.=: Pedro Menocal y Ramos«Sr. Capitán del partido de Quiebra- Hacha.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s74_75",
+   "source": "s74",
+   "page": "p. 2",
+   "text": "Según comunicaciones oficiales de Puerto-Rico que alcanzan hasta el 28 de Marzo último no había ocurrido en aquella isla otra novedad que la de haberse sublevado unos cuantos negros en una hacienda del pueblo de Toa—baja , los cuales fueron cogidos , habiendo sido un suceso aislado que no se extendió ni aun a las haciendas inmediatas.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s75_76",
+   "source": "s75",
+   "page": "p. 2",
+   "text": "Los dos negó* de Fernando Poó que en el año pasado fueron bautizados por el Excmo. Sr. patriarca de las ludias en la capilla Ileal, siendo madrinas S. M. la Reina y su augusta Madre, después de confesarse por primera vez con su maestro y director el presbítero D. GerónimoUsera, recibieron la sagrada comunión cumpliendo con el precepto pascual en la iglesia de las moa- jas capuchii as de esta corte. Los neófitos han edificado con su devoción religiosa á cuantos presenciaron un acto tan tierno.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s76_77",
+   "source": "s76",
+   "page": "p. 2",
+   "text": "Cádiz 15 de Julio . Se ha observado antes de ayer domingo que en la calle de San Juan de Dios, frecuentada siempre los dias festivos por los soldados de la guarnición, estaba un sargento que hacia salir de las tabernas y casas de las mugeres de mala vida á todos los que encontraba, con cuya acertada medida se han evitado ¿as riñas y disgustos que antes solían ocurrir.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s77_78",
+   "source": "s77",
+   "page": "p. 4",
+   "text": "Ceuta 10 de Enero. No ocurre cosa notable en esta plaza , en la cual se aguarda el relevo de las dos compañías de artillería que Ja guarnecen. A ver sufrió la ultima pena nn presidario por haber dado muerte violenta á un compañero suyo. Durante las 24 hojas que ha per ion n crido en capilla ha manifestado Ja mayor serenidad, acompañado de la mas grande compostura, conversando con cuantas personas le vieron del modo mas tranquilo, haciendo vislumbrar unos dotes que es lástima huyan tenido tan desastroso lio. Séale ligera la tierra.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s78_79",
+   "source": "s78",
+   "page": "p. 2",
+   "text": "Valencia 24 de Diciembre.—(Del Cid). Ayer en la metropolitana iglesia de esta ciudad fue bautizado solemnemente el joven catecúmeno Aaron Pardo. La ceremonia empezó á las once de la mañana, y en ella se observaron lodos los ritos que prescribe la liturgia romana.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s79_80",
+   "source": "s79",
+   "page": "p. 2",
+   "text": "Barcelona 19 de Junio. A la entrada de la procesión en la iglesia parroquial del Pino, presentaba esta un golpe de vista sorprendente, pues todo el interior de la misma se hallaba iluminado con gran profusión y enteramente cubierta de damascos. La referida procesión era, como dijimos, la que ha presentado mayor número de hachas, distinguiéndose varios pendonistas, por lo bien ordenado de su acompañamiento, y muy particularmente el de la cofradía de los Desamparados. Según se nos ha dicho, el Sr. Serra y Monclús ha conseguido durante estas últimas noches hacer una completa leva de vagos y de otras personas de dudosos antecedentes, de estas que careciendo de casa y hogar, y muchas de ellas con poca afición al trabajo, se albergan de noche en las barcas del puerto y puestos inmediatos.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s80_81",
+   "source": "s80",
+   "page": "p. 4",
+   "text": "MALAGA 15 de Marzo. — Siguen todavía albergados en las casas de Ayuntamiento unos cuantos hebreos y árabes que de resultas de un naufragio llegaron hace algunos dias á esta ciudad. El Sr. Gobernador, condolido de su situación, los socorrió, y posteriormente la municipalidad también los está socorriendo, hasta que puedan volverse á embarcar, que deberá ser pronto.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s81_82",
+   "source": "s81",
+   "page": "p. 3",
+   "text": "Todas las semanas sale de Madrid con su escolta correspondiente una cuerda de hombres y otra de mujeres que por delito de vagancia van destinados á los pueblos de su naturaleza.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s82_83",
+   "source": "s82",
+   "page": "p. 3",
+   "text": "MATANZAS.— El dia 10 ha tallecido en el ingenio Buen Amigo , del Sr. Coronel D. Cristóbal Sotolongo, una negra de nación, nombrada Carlota, que contaba 120 años de edad, sin que hasta los 115 años dejara de ser útil como en el último lustro de su notable vida, en que ya chocheaba y estaba encogida.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s83_84",
+   "source": "s83",
+   "page": "p. 3",
+   "text": "MÁLAGA 26 de Mayo .—Para dar el posible ensanche y holgura á los presos en esta cárcel pública está ya indicado el pensamiento de trasladar á las mujeres presas en el mismo establecimiento, al segundo piso del correccional de San Carlos, que al parecer reúne todas las condiciones necesarias de seguridad y comodidades convenientes.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s84_85",
+   "source": "s84",
+   "page": "p. 1",
+   "text": "He dado cuenta á la Reina (Q. D. G.) del contenido de la comunicación de V. S. en que manifiesta que el Comodoro Wise , de la marina inglesa, ha manifestado que diferentes habitantes de esa isla han obtenido en la costa del vecino continente, por medios ilegales, algunos negros, que después han tratado y tratan verdaderamente como á esclavos en esa misma isla. Enterada S. M. la Reina, ha tenido á bien disponer , que sin perjuicio de que se persiga y castigue por ese Juzgado al que se hiciese culpable de semejante crimen , consagre V. S. toda su vigilancia, celo y energía á prevenir actos como los denunciados por el referido Comodoro , haciendo comprender que en Fernando Póo y sus dependencias, no solamente no se admite , sino que, por el contrario, se trata de evitar ó se persigue con rigor todo trafico de esclavos. De Real orden lo digo á V. S. para su conocimiento y efectos correspondientes.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s85_86",
+   "source": "s85",
+   "page": "p. 1",
+   "text": "El art. 258 del Código penal será sustituido por el que sigue: Son vagos los varones, aun cuando estén casados y tengan domicilio fijo, que se hallen en cualquiera de los casos siguientes: Primero. Los que no poseen bienes ó rentas, no ejercen profesioiyni tienen destino, industria, arte ú oficio, ó algún otro medio legítimo y conocido de subsistencia. Segundo. Los que teniendo oficio, ejercicio, profesión ó industria y siendo estos los únicos medios de atender á su subsistencia, no trabajan habitualmente pudiendo hacerlo. Tercero. Los que con algún recurso, pero insuficiente para subsistir, concurren de ordinario á casas de juego ú otros lugares sospechosos, sin dedicarse habitualmente á ocupaciones lícitas,",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s86_87",
+   "source": "s86",
+   "page": "p. 4",
+   "text": "MADRID.—Hoy y mañana se verificaran los exámenes de fin de curso en la antigua Asociación para la propagación de la enseñanza popular, que lleva ya muchos años de existencia. El domingo próximo se hará la distribución de premios á los discípulos más aplicados. Ha llegado á esta capital, según anuncia un colega, una comisión de judíos que tratan de adquirir terrenos en la zona del Norte de esta capital, desde el antiguo depósito de aguas á la fábrica de papel pintado. Parece que tienen el proyecto de construir una gran barriada con su correspondiente sinagoga, bazares y mercado.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s87_88",
+   "source": "s87",
+   "page": "p. 5",
+   "text": "Para que este Ministerio pueda atender á los fines que le están encomendados respecto á los deportados p®líticos de la isla de Cuba, y con objeto también de dar á estos la protección y seguridad que les es debida, se ha dispuesto por el Sr. Ministro que á dichos deportados se entregue por los Gobiernos civiles de las provincias en que tengan su residencia un documento que, expedido por el Ministerio-, les sirva de garantía y de medio para acreditar su presencia y conducta y poder reclamar en su caso las pruebas que les fueran necesarias; y que al entregarles dicho documento se les entere de las disposiciones que respecto á ellos se han dictado.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s88_89",
+   "source": "s88",
+   "page": "p. 542",
+   "text": "D. Eduardo Gmrrss y IV quinada, Comendador de la Real y dbúiliquide On! u e-qcruM i de (Arlos DI y Juez de primera iiislaneL ;L osU aílls y su parí ido. íhq.o sa Vr < u * .* t n 1 ¡ '• mi c ago y Escribanía del que refrenda pon Jo censa mUUna! do oficio contra Domingo, alias el Quinquillero, conocido pm hermano do Galo Rodríguez, co-",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s89_90",
+   "source": "s89",
+   "page": "p. 182",
+   "text": "D. Eduardo Gómez y Mazparrota, Comendador de la Real y distinguida Orden española de Carlos III, y Juez de primera instancia de esta villa de Escalona y su partido. Por el presente so cita, llama y emplaza y término de 30 dias á Domingo, ¿lias el Quinquillero, conocido por hermano",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s90_91",
+   "source": "s90",
+   "page": "p. 463",
+   "text": "D. José María Boza y Vargas, Juez de iostracción de esta ciudad y su partido. Por el presente se cita, llama y emplaza ¿ Joré María Belén y Véhz para que dentro dsl término de 40 días, ¿ contar desde el siguiente al en que tenga lugar la inserción en la G aceta de M adrid , se presente en la sala audiencia de este Juzgado ¿ prestar la declaración que respecto al mismo está acordada en la causa que pende sobre hallazgo del cadáver de una mujer mutilada en término de la villa de Alcouchel; pues de no hacerlo le parará el perjuicio que haya lugar. Dado en OI i venza á 26 de Octubre de 4883.*=José María Boza.=*Por mandato de S* S.f Bonifacio Herrero. Senas. Je sé María Belén; y Vélez, es lañador de oficio» pero hace des ó tres años se dedica á quinquillero, perqué su falta de vista le impide dedicarse á su oficio.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s91_92",
+   "source": "s91",
+   "page": "p. 414",
+   "text": "D. Trinidad Lizana, Juez de instrucción del partido de Na- valmoral de la Mata. Por el presente cito, llamo y emplazo á dos sujetos quinquilleros, altos, el uno pecoso de viruelas y tuerto de un ojo, y e utro moreno, cuy ss demás señas y paradero se ignoran, para que en el término de 10 días, contados desde el siguiente al er que aparezca inserta esta requisitoria en la G aceta de M adrie y Boletín oficial de la provincia, comparezcan en este Juzgadc ¿ responder de los cargos que les resultan en causa que se ins« truye por robo de caballerías; apercibidos que ¿e no hacerlo les parará el perjuicio que haya lugar. Al propio tiempo ruego y encargo á todas las Autoridades civiles y militares de la Nación y á los agentes de la policía judicial procedan por cuantos medios estén á su alcance á la busca y captura de indicados sujetos, y su conducción á este Juzgado caso de ser habidos. Dado en Na valmoral de la Mata á 30 de Enero de 1884.== Trinidad Lizana. =»Por su mandado, Domingo González.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s92_93",
+   "source": "s92",
+   "page": "p. 885",
+   "text": "D. Mariano Alonso y Castillo, Juez de instrucción interino del distrito del Sagrario de esta capital. En virtud de la presente se cita, llama y emolaza al conocido por Malagueño, de oficio quincallero, cuyo nombre, apellidos, circunstancias y paradero se ignoran, para que en el término de quince días, que empezarán á contarse desde el siguiente á la publicación de la presente en la G aceta de Ma-",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s93_94",
+   "source": "s93",
+   "page": "p. 653",
+   "text": "D. Antonio Gelabert Quijada, primer Teniente de la Plana Mayor del noveno tercio de la Guardia civil y Jefe de la línea de Olmedo. Hallándome instruyendo causa contra el paisano Mari'ano Yelayos Pmd idos, con nombre supuesto dt Francisco Martín, de oficio quinquillero, de treinta y cuatro á treinta y cinco años de edad, estatura regular gru '-o. nra bigote negro, jboina color de café oscuro, chaqueta negra, pantalón de pana clara, botas unas veces de monta y otra; 'árnas, cuyo parade-",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s94_95",
+   "source": "s94",
+   "page": "p. 415",
+   "text": "D. Lope Lorenzo y Lorenzo, Juez de instrucción de Zamo- ra y su partido. Por el presente edicto se cita á dos suietos, cuyos nombres y apellidos se ignoran, uno de ellos de estatura baja, como de treinta a cuarenta anos de edad, y el otro más alto y más joven, al parecer g’itanos ó quinquilleros, únicas señas que se han podido adquirir, los cuales en la mañana del 4 al 5 de Agosto último caminaban en dirección á la Nava del Rey por el término de Alaejos, y cambiaron á Joaquín Villaescusa, vecino de este pueblo, un pollino en una huerta donde éste se encontraba, situada en término de dicho pueblo, por una pollina, cuyos sujetos iban acompañados de dos mujeres jóvenes, dos ninos pequeños de uno á dos años, y otro como de diez á doce, sin que se puedan suministrar otros antecedentes, para que en el término de diez días, contados desde la inserción del presente en la G aceta de M adrid y Boletines oficiales de esta provincia y de la de Valladolid, comparezcan en este Juzgado á prestar declaración en el sumario que se instruye sobre sustracción de un pollino de la pertenencia de Elias Carpintero Barragón, vecino de San Cebrián de Castro; con apercibimiento de que si no comparecen les parará eí perjuicio que haya lugar. Encargo á las Autoridades civiles y militares y demás funcionarios de la policía judicial procedan á su busca, y caso de ser habidos los pongan á disposición de este Jusgado. Zamora 3 de Abril de 1897.=Lope Lorenzo. ==Domingo M. Aragón.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s95_96",
+   "source": "s95",
+   "page": "p. 612",
+   "text": "D. Tomás Acero y Abad, Juez? de instrucción de esta villa de Benavente y su partido . Por la presente requisitoria se cita, llama y emplaza á tres sujetos, de profesión quinquilleros, que montaban tres caballerías mayores la’noche del 19 de Febrero último, pasando por el pueblo de Quinielas de Vidríales, y al ser sorprendidos por fe patrulla-se dieron á la fuga, dejando abandonado un caballo, cuya reseña se consigna por nota á contL núación, los cuales son desconocidos y en ignorado paradero, á fin de que en eh término de quince días, á contar desde que tenga lugar ladnserción de la presente en la Gaceta be Madrid y Boletín oficial de esta provincia, se presenten en este; Juzgado con objeto de notificárseles el auto, de procesamiento y prisión provisión il, sin fianza, dictado contra ellos y recibírseles la declaración de inquirir en la causa que se les; sigue por el delito de robo perpetrado en 1a noche del 18 de dicho Febrero en el comercio de la propiedad de D. Antonio Alonso y Alonso, vecino de Santíbañez deTera^y apercibidos que de no comparecer serán declarados rebeldes y les parará el perjuicio á que haya lugar. Al propio tiempo ruego y encargo á las Autoridades, así civiles como militares y agentes de la policía judicial, procedan á la busca y captura de los indicados tres sujetos, y caso de ser habidos, los pongan á mi disposición, con las seguridades debidas, en la cárcel de este partido. Dada en Benavente á 30 de Julio de 1897,=Tomás Acero,=Por su mandado, Deogracias Crespo. Id ota del caballo dejado en el acto de ■ la fuga por ¡m tres sujetos desconocidos,: Un caballo, edad-cerrada, pelo negro, herrado di© las cuatro extremidades, con algunos lunares: blancos producidos de rozaduras del aparejo, en el cuarto trasero tiene u;n bulto ó líbanco, cola larga, bastante vivo..",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s96_97",
+   "source": "s96",
+   "page": "p. 877",
+   "text": "D. Francisco Castillo Gómez, Juez de instrucción de la villa y partido de Piedrahita. Por el presente edicto se cita y llama á dos sujetos desconocidos, quinquilleros, que el día 19 de Julio, último estuvieron en Pascualcobo, y cuyas señas á continuación se expresan, y cuyo actual paradero se ignora, para que en el término de diez días comparezcan ante esté Juzgado, á fin de recibirles declaración en la causa criminal que se instruye por hurto de dos yeguas; bajo apercibimiento que de no comparecer les parará el perjuicio á que haya lugar en derecho. Dado en Piedrahita á 28 de Agosto de 1899.=Francisco Castillo.=Por su mandado, Vicente isac. Señas de los sujetos. Estatura alta el uno, de unos cincuenta años de edad, y viste pantaJón rayado oscuro, blusa negra, sombrero á la cabeza, y alpargatas negras. El otro, estatura regular, de unos veinticinco á treinta años, y viste pantalón y chaqueta de paño oscuro, sombrero y zapatos.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s97_98",
+   "source": "s97",
+   "page": "p. 876",
+   "text": "D. Eduardo Práda y Vaquero, Juez de instrucción de esta. üiudad de La Bañeza y su partido. Por la presente requisitoria, que se insertará en el Boletín* yficial da esta provincia y Gaceta de Madrid, fijándose otra m ios estrados de este Juagado, se cita al acusado Manuel ?ér?z García, quinquillero, vecino que fué, hasta 8l 20 ó 21 ie Septiembre próximo pagado, ©n el pueblo de San Félix de a Valderia, para que ehtal término de diez días, á contar lesds la inserción de la presente en los anuncios oficiales, jomparezea ante la sala audiencia de esta Juzgado á fin de- ser oído ea sumario que se sigue por robo en la iglesia de tan Félix áe la Valderia sn la noche del 7tal 8 de Octubre- xróximo pss&do, cuyos efectos robados son te» siguientes:, m copón de plata, siu señal alguna, bastante usado; un cá izf también bastante usado, que tiene en el pie unas ray&s-< abradas; una patena, también-u^ada y sin sai al alguna, y iha cucharilla, que tampoco ti?ne señal alguna, y bastante^ isada; todos estos efectos son de plata; bajo apercibimiento* ^ue de no coinparecer en dicho térüiino le parará «1 perjuíF fio consiguiente, Dada en La Bauez* á 19 de Noviembre de 1908.=Prada. ? íTaquaro—Pop su mandado*, Anesio García.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s98_99",
+   "source": "s98",
+   "page": "p. 1018",
+   "text": "S. M. el R ey (q., D. g.) se ha servido disponer que cuando se preíen- da trasladar algún enfermo de esta clase a cualquiera de las leproserías existentes en la ac tu aliad, o que en lo futuro puedan crearse, se dé cuanta inmediatamente a esta Superioridad del traslado, enviando a la vez una hoj.a. de las del padrón esta dística de 1.a lepra que oportunamente se remitieron a cada uno de los señores Inspectores provinciales de Sanidad,",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s99_100",
+   "source": "s99",
+   "page": "p. 866",
+   "text": "La lamentable incuria en que la Administración tuyo en otros tiempos a Las Hurdes, hasta haberlas dejado en una situación de oprobio nacional, empezó a ser tímidamente remediada ©n los últimos años, mediante la institución de un Patronato que, con personalidad jurídica autónoma y facultades delegadas de los correspondientes Ministerios civiles, montó servicios sanitarios, farmacéuticos, docentes, de beneficencia, de repoblación forestal y revalorización del suelo, dotando, además, a la comarca de los más indispensables medios de comunicación; servicios todos ellos establecidos como consecuencia de lo dispuesto en los Decretos de 18 de Julio de 1922 y 20 de Marzo de 1924.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-87171cd08b2b",
+   "passage": "s1_1",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-95085c6f0dce",
+   "passage": "s1_1",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-7dcdea5e7d9c",
+   "passage": "s2_2",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-bdbd1491a953",
+   "passage": "s3_3",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-002e6988bc8a",
+   "passage": "s4_4",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-14371ff5f616",
+   "passage": "s4_4",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-a005429bd5f6",
+   "passage": "s4_4",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-a7fba5a3e75e",
+   "passage": "s4_4",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-69b0fbf3294d",
+   "passage": "s5_5",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-adfc39e23f22",
+   "passage": "s5_6",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-216ce61485c5",
+   "passage": "s6_7",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-28949cfc62b4",
+   "passage": "s6_7",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-5b7e9fe34d57",
+   "passage": "s6_7",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-70e2b3ac8563",
+   "passage": "s6_7",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-258e35d885f9",
+   "passage": "s7_8",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-4789b9770790",
+   "passage": "s7_8",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-ea1538d63dd1",
+   "passage": "s7_8",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-437a973efb04",
+   "passage": "s7_8",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-85f627bd738f",
+   "passage": "s7_8",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-99283835d8c1",
+   "passage": "s7_8",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-0abe185e64fe",
+   "passage": "s8_9",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-8c34801ac323",
+   "passage": "s8_9",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-b73307315358",
+   "passage": "s8_9",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-115893674a75",
+   "passage": "s9_10",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-59fb55c500f2",
+   "passage": "s9_10",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-09c8e369250f",
+   "passage": "s10_11",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-0b8d88425ace",
+   "passage": "s10_11",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-4146c9c97b20",
+   "passage": "s10_11",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-374cd797471f",
+   "passage": "s11_12",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-a2b2b2142420",
+   "passage": "s11_12",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-b22a61bceafb",
+   "passage": "s11_12",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-1fe7d2548cc7",
+   "passage": "s12_13",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-9d1cd77a55db",
+   "passage": "s12_13",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-4cf892d3c0ad",
+   "passage": "s13_14",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-dcae1325839b",
+   "passage": "s13_14",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-e90d009a0987",
+   "passage": "s13_14",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-36c49ac5e1f7",
+   "passage": "s13_14",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-5af7814e8d1d",
+   "passage": "s13_14",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-952685517053",
+   "passage": "s13_14",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-9834fc030942",
+   "passage": "s13_14",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-08daa72a3759",
+   "passage": "s14_15",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-530ba8c81e01",
+   "passage": "s14_15",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-6ffc1c0f08e4",
+   "passage": "s14_15",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-84d2026af2e9",
+   "passage": "s14_15",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-12163545e89c",
+   "passage": "s15_16",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-150f79ef5610",
+   "passage": "s15_16",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-29df7a2c260d",
+   "passage": "s15_16",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-6956bac7c3e6",
+   "passage": "s15_16",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-982d777647a5",
+   "passage": "s15_16",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-f765270eef58",
+   "passage": "s15_16",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-0816a227efc3",
+   "passage": "s16_17",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-21a2b1d21ada",
+   "passage": "s16_17",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-2a66bdf6fc7f",
+   "passage": "s16_17",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-2c9eec950407",
+   "passage": "s16_17",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-35f7cf56872d",
+   "passage": "s16_17",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-455bae38c008",
+   "passage": "s16_17",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-6a208669c0eb",
+   "passage": "s16_17",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-6c0c74c0cb7c",
+   "passage": "s16_17",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-6ef10fa727f3",
+   "passage": "s16_17",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-77987cfb704b",
+   "passage": "s16_17",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-7c70e587ef31",
+   "passage": "s16_17",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-81934eef4f2e",
+   "passage": "s16_17",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-a3ac33805138",
+   "passage": "s16_17",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-bf5e53b0eb6f",
+   "passage": "s16_17",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-d23611170e2a",
+   "passage": "s16_17",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-e738184f3963",
+   "passage": "s16_17",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-e870a953e209",
+   "passage": "s16_17",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-2d8aae501826",
+   "passage": "s17_18",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-383e0a4ca086",
+   "passage": "s17_18",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-53d4f6395218",
+   "passage": "s17_18",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-835f7ab5ac2d",
+   "passage": "s17_18",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-871a29c963f0",
+   "passage": "s17_18",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-8e28269a8b34",
+   "passage": "s17_18",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-b6bf5cb0c806",
+   "passage": "s17_18",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-c8d176f41d99",
+   "passage": "s17_18",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-e4c9441c345a",
+   "passage": "s17_18",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-009c19e08e7d",
+   "passage": "s18_19",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-898cec855802",
+   "passage": "s18_19",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-b4f3ca0cca0f",
+   "passage": "s18_19",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-002e3693169b",
+   "passage": "s19_20",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-0b320563a58a",
+   "passage": "s19_20",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-85c053079b8e",
+   "passage": "s19_20",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-0bdc962296e2",
+   "passage": "s19_20",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-6dcbd4fe54c0",
+   "passage": "s19_20",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-9f81f9303c53",
+   "passage": "s19_20",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-08d057c8444f",
+   "passage": "s20_21",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-09d099790f7d",
+   "passage": "s21_22",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-287dca74e268",
+   "passage": "s21_22",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-2c274f17cb5a",
+   "passage": "s21_22",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-d78459db7225",
+   "passage": "s21_22",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-302f2ccbfc86",
+   "passage": "s21_22",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-817c611320b9",
+   "passage": "s21_22",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-c5745d1f797f",
+   "passage": "s21_22",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-f35c6b242e13",
+   "passage": "s21_22",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-40d851a05ab2",
+   "passage": "s22_23",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-427ca1e87e35",
+   "passage": "s22_23",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-612ef7604b71",
+   "passage": "s22_23",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-a060f9889632",
+   "passage": "s22_23",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-13a0d09f1c22",
+   "passage": "s23_24",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-1c64b400251e",
+   "passage": "s23_24",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-783c347a53f9",
+   "passage": "s23_24",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-89f626f30eba",
+   "passage": "s23_24",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-98080f6a26ec",
+   "passage": "s23_24",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-0a23723a04ca",
+   "passage": "s24_25",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-3bde284a329e",
+   "passage": "s24_25",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-73dbff6ee6ba",
+   "passage": "s24_25",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-e4e13a9c1a32",
+   "passage": "s24_25",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-155728b19045",
+   "passage": "s25_26",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-15da3e9a7210",
+   "passage": "s25_26",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-1c73048d4a4d",
+   "passage": "s25_26",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-1f9aa80240ab",
+   "passage": "s25_26",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-378560d03f46",
+   "passage": "s25_26",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-4f6839a96914",
+   "passage": "s25_26",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-4fcc16e6c3d0",
+   "passage": "s25_26",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-572022e9c80f",
+   "passage": "s25_26",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-9004f2fa79cf",
+   "passage": "s25_26",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-9155c1baae0c",
+   "passage": "s25_26",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-92002a93fa7f",
+   "passage": "s25_26",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-b8571893fc3f",
+   "passage": "s25_26",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-c4d7e6e37408",
+   "passage": "s25_26",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-fb9cf7bbae94",
+   "passage": "s25_26",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-194e879a4e31",
+   "passage": "s26_27",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-3e98c7741c45",
+   "passage": "s26_27",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-401c3b33ff41",
+   "passage": "s26_27",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-63a61f737188",
+   "passage": "s26_27",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-6d309bac5a90",
+   "passage": "s26_27",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-d5e7e1dd52a3",
+   "passage": "s26_27",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-df0bef9043e6",
+   "passage": "s26_27",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-e14c150ad976",
+   "passage": "s26_27",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-e73b4299bf70",
+   "passage": "s26_27",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-0f0d00ebdf65",
+   "passage": "s27_28",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-5cc51f3c90a8",
+   "passage": "s27_28",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-2375bf17b5db",
+   "passage": "s28_29",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-345c07eccc2c",
+   "passage": "s28_29",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-a62313390cc0",
+   "passage": "s28_29",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-05cb74d6476c",
+   "passage": "s29_30",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-12242b76c34c",
+   "passage": "s29_30",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-633eb9602cae",
+   "passage": "s29_30",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-9aab05d34221",
+   "passage": "s29_30",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-c99edf5f45ef",
+   "passage": "s29_30",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-ccb1eef81bba",
+   "passage": "s30_31",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-e5ed65840f32",
+   "passage": "s30_31",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-e9807b0819b4",
+   "passage": "s30_31",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-11564866936b",
+   "passage": "s31_32",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-88263e93e962",
+   "passage": "s31_32",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-98dc8b0e5b49",
+   "passage": "s31_32",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-fc0756634db7",
+   "passage": "s31_32",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-f64a255a2ef1",
+   "passage": "s32_33",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-f84f216e4a9c",
+   "passage": "s32_33",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-20c35d57b345",
+   "passage": "s33_34",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-7d4ecc6942ac",
+   "passage": "s33_34",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-b075ef09149c",
+   "passage": "s33_34",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-620d9de7460f",
+   "passage": "s34_35",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-80fcab0705a7",
+   "passage": "s34_35",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-f1cb3885c50d",
+   "passage": "s34_35",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-f3ab62369b3e",
+   "passage": "s34_35",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-444e9b5c2e2a",
+   "passage": "s35_36",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-5a5b78cbad27",
+   "passage": "s35_36",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-12a7e10c033f",
+   "passage": "s36_37",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-7aac29705ef4",
+   "passage": "s36_37",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-98c853fabd8d",
+   "passage": "s36_37",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-9de4df17e883",
+   "passage": "s36_37",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-d16ba2eb4394",
+   "passage": "s36_37",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-d6c71a4de4aa",
+   "passage": "s36_37",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-e33fd8db9ccd",
+   "passage": "s36_37",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-f1d2cb03269d",
+   "passage": "s36_37",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-1dfb8590a63a",
+   "passage": "s37_38",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-3c35cd6895df",
+   "passage": "s37_38",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-014b6e953580",
+   "passage": "s38_39",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-0d30013abd71",
+   "passage": "s38_39",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-69388403cb26",
+   "passage": "s38_39",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-bf5a60205502",
+   "passage": "s38_39",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-e084bf80ab9a",
+   "passage": "s38_39",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-3abb851a0cf9",
+   "passage": "s39_40",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-43baf6698877",
+   "passage": "s39_40",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-521e01201d06",
+   "passage": "s39_40",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-ac49fe5f0ac2",
+   "passage": "s39_40",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-d5dfe11a02ab",
+   "passage": "s39_40",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-5325a166d3e3",
+   "passage": "s40_41",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-82f5c1dcd897",
+   "passage": "s40_41",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-941f903b313a",
+   "passage": "s40_41",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-60290282ea4b",
+   "passage": "s41_42",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-d6ebd3371a5e",
+   "passage": "s41_42",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-d94fc8c9e7de",
+   "passage": "s41_42",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-395773a54d80",
+   "passage": "s42_43",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-f4fb32ec28ab",
+   "passage": "s42_43",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-764eed01512f",
+   "passage": "s43_44",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-16c5dd1d98e3",
+   "passage": "s44_45",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-660422bdb9f7",
+   "passage": "s44_45",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-9abdbec5691b",
+   "passage": "s44_45",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-a7c3d4fd4ae4",
+   "passage": "s44_45",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-c601292a228d",
+   "passage": "s45_46",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-a4b09a4cf8f9",
+   "passage": "s46_47",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-e43fc7c48af5",
+   "passage": "s46_47",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-3713be1ee304",
+   "passage": "s47_48",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-c40ee56d099e",
+   "passage": "s48_49",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-caeff2081360",
+   "passage": "s49_50",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-13aa0092404f",
+   "passage": "s50_51",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-578bd3855029",
+   "passage": "s51_52",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-babfe6a9ff77",
+   "passage": "s51_52",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-221e833f8d1e",
+   "passage": "s52_53",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-d23118e9120a",
+   "passage": "s53_54",
+   "relation": "supports",
+   "reason": "The document ends with the signature."
+  },
+  {
+   "claim": "H-6ea2ac3f7ba1",
+   "passage": "s54_55",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-80c1ce8b0b8a",
+   "passage": "s54_55",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-853985bc8018",
+   "passage": "s55_56",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-71686b289977",
+   "passage": "s56_57",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-fdb01dd91201",
+   "passage": "s56_57",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-95f8c33c7923",
+   "passage": "s57_58",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-aff8261ea61f",
+   "passage": "s57_58",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-dbb9417f450d",
+   "passage": "s57_58",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-03660b1e94e3",
+   "passage": "s58_59",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-6a1c7317eb93",
+   "passage": "s58_59",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-b31869e8dde4",
+   "passage": "s58_59",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-f4151f5bfc30",
+   "passage": "s58_59",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-792231318772",
+   "passage": "s59_60",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-fd9c8e69f3e9",
+   "passage": "s60_61",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-ec25858bb5ef",
+   "passage": "s61_62",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-145c8fc8d2d8",
+   "passage": "s62_63",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-3b745ae143cb",
+   "passage": "s62_63",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-f09e7926cb2f",
+   "passage": "s63_64",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-8ba5a7234727",
+   "passage": "s64_65",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-af84aa1f0495",
+   "passage": "s65_66",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-c6099bdc823b",
+   "passage": "s66_67",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-b882926bb2b3",
+   "passage": "s67_68",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-a62ff79c419b",
+   "passage": "s68_69",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-704d3d616b57",
+   "passage": "s69_70",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-e1ddcc07ee35",
+   "passage": "s70_71",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-e3b15c12d233",
+   "passage": "s71_72",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-d3f01e9fe2e3",
+   "passage": "s72_73",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-877d21c5b6ca",
+   "passage": "s73_74",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-ec6949f0fa59",
+   "passage": "s74_75",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-51abb259632d",
+   "passage": "s75_76",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-14ee1f044f92",
+   "passage": "s76_77",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-8c1be615cd13",
+   "passage": "s77_78",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-aa10e39fd95e",
+   "passage": "s77_78",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-d73d5a0b09b4",
+   "passage": "s78_79",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-2e042f2a9e05",
+   "passage": "s79_80",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-986e8a3ce74e",
+   "passage": "s80_81",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-15df0f05df8d",
+   "passage": "s81_82",
+   "relation": "supports",
+   "reason": "The paper tells the part that they had in it."
+  },
+  {
+   "claim": "H-ee8459e56000",
+   "passage": "s82_83",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-9edcf424d4d3",
+   "passage": "s83_84",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-1a94d71e15e0",
+   "passage": "s84_85",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-5cb0e8386ca4",
+   "passage": "s84_85",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-b80dff8e082a",
+   "passage": "s85_86",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-13e2e0440ebf",
+   "passage": "s86_87",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-6cf58aaa26c6",
+   "passage": "s87_88",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-39bff9d83d76",
+   "passage": "s88_89",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-da1258dd6292",
+   "passage": "s88_89",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-f5bbf1b15b1c",
+   "passage": "s88_89",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-1ddd42d92c5c",
+   "passage": "s89_90",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-5e8060b788de",
+   "passage": "s89_90",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-a8018393dcd0",
+   "passage": "s89_90",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-1f0549fb2aac",
+   "passage": "s90_91",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-c3ddfbc63bc0",
+   "passage": "s90_91",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-67a2102053ac",
+   "passage": "s91_92",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-7bd49344e44b",
+   "passage": "s91_92",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-170f902570d6",
+   "passage": "s92_93",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-1b6965e4bade",
+   "passage": "s92_93",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-e5b390e56cbf",
+   "passage": "s93_94",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-0505257309d0",
+   "passage": "s94_95",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-2080ecd1d683",
+   "passage": "s94_95",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-22c2654d325b",
+   "passage": "s95_96",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-eea2cb2d472e",
+   "passage": "s95_96",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-29b989d121d3",
+   "passage": "s96_97",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-ba7c701fb441",
+   "passage": "s97_98",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-f71229e832da",
+   "passage": "s97_98",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-41433bef8f1e",
+   "passage": "s98_99",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-0e399851f534",
+   "passage": "s99_100",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  }
+ ]
+}
