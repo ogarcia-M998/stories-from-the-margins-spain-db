@@ -2392,3 +2392,13 @@ La muestra es pequeña: cinco de 24 no sirve para calcular cuántas páginas fal
 - **gloria-2-69b** (segunda parte, p. 69, imagen 340): pronunciando palabrotas extranjeras que semejaban ladridos
 - **gloria-2-73** (segunda parte, p. 73, imagen 344): los grupos de gente que con aquellas diversas partes de la deshecha procesión iban entrando, decían con azoramiento y enojo:—«¡El judío, el judío!»
 - **gloria-2-74** (segunda parte, p. 74, imagen 345): Este hombre, que entre los suyos es de los primeros, ha de tener buenas relaciones en Madrid.
+
+## Quién lleva el nombre y quién no: revisión del 27 de diciembre de 2026
+
+Se revisaron los 73 personajes sin grupo de los cuatro lotes literarios. En este lote faltaba a dos a quienes el texto sí nombra: a Cristina y las otras gitanillas («estas Gitanas», dice el teniente, f. 10r) y al pretendiente rechazado de Sara. El pasaje nuevo, visto en imagen:
+
+**p. 245, imagen n282** ([abrir](https://archive.org/details/AU405/page/n282))
+
+> —Quien los ha visto conversar más de una vez en esta misma calle, mientras tú asistes al oculto sanhedrin de nuestros rabinos, insistió el jóven hebreo admirado de que sus sospechas primero y despues sus afirmaciones, no hiciesen mella en el ánimo de Daniel.
+
+La explicación entera, con los que siguen sin grupo y por qué, está en el informe del lote `literatura-gitanos-judios-agotes-01`.
