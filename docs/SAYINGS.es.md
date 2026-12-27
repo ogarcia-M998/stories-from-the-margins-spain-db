@@ -329,6 +329,8 @@ El personaje de una novela tiene un identificador que empieza por `CH-`, y no es
 
 Debe dar 0 errores. `--show` escribe cada texto en líneas sencillas: hay que leerlas junto a las palabras. El programa no sabe si una voz es la correcta, y ahí es donde más fallaron los lectores de la prueba: en dos textos los dos dieron palabras a quien no las dijo.
 
+**Un valor mal puesto se cambia donde está**, en el archivo que lo dio, y `corrections`, en el mismo archivo, guarda el anterior: `{"table": "voice", "id": "VO-…", "field": "stands", "before": "for_them", "after": "own", "reason_es": "…", "on": "2026-12-27"}`. Lo mismo vale para `profile` (`PF-…`) y `judgement` (`JD-…`).
+
 ## Lo que todavía no está
 
 - **La orden que es ella misma un hecho.** Una carta real no cuenta la orden: la da. Ningún campo une un dicho con el hecho que realiza.
