@@ -154,6 +154,12 @@ The same words may already be in another table. They are tied, and nothing is sa
 - **Two accounts of one deed stay two.** Each keeps its own statement, in its own words, and both tell the same event. Example: a priest buried a vaquero in La Espina in 1774. In the lawsuit of 1776 he acts "contraviniendo á esa costumbre". In an article of 1925 he "señaló […] sepultura de hidalgo". The deed is one, and one voice tells a fault and the other an honour ([dichos-relatos-01](../contributions/dichos-relatos-01/report.md)).
 - **If it is not sure that two texts tell the same deed**, tie them only if the event as described takes in both, and note the doubt as an unknown.
 
+### Ideas for traits that are kept elsewhere
+
+The database already keeps traits said of a group: `group_attributes`, and the attributes of `portrayals`. A file may put each one under an idea, in `trait_ideas`, beside `texts` or without it: `{"record": "AG-…", "words": "…", "idea": "honest", "against": true}`. `words` are those of the trait, as kept. `against` is for a trait that says the contrary of the idea: "non biven linpiamente", under `honest`. The trait stays where it is, and a trait that fits no idea is left without one.
+
+The view `v_words_said` puts these beside the words of the texts broken down: who says what of whom, under which idea, and whether they say yes or no. It is the network of words of each group.
+
 ### Interpretations
 
 `says_en`, `why_en`, and `sure`: 1 a guess, 2 likely, 3 almost sure. They are proposals until a person accepts them.

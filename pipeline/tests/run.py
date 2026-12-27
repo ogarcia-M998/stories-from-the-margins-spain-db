@@ -182,7 +182,7 @@ def a_literary_work_is_nobody_real():
     j['characters'][0]['real_person']='P-000000000000'; put('data/works/novel.json',j); assert build(ok=False).returncode
 @test
 def who_says_what_is_no_claim():
-    reset(); build(); a=dump(); src,pas=q("select source_id,id from passages where text=?",WORDS)[0]; p=I('one','ines'); nine={'saying_texts','sayings','saying_roles','statements','stances','stance_records','stance_markers','idea_words','interpretations','unknowns'}
+    reset(); build(); a=dump(); src,pas=q("select source_id,id from passages where text=?",WORDS)[0]; p=I('one','ines'); nine={'saying_texts','sayings','saying_roles','statements','stances','stance_records','stance_markers','idea_words','trait_ideas','interpretations','unknowns'}
     s=lambda k,**x:dict(dict(key=k,subject='Inés',subject_ids=[p],kind='acts',holds='once'),**x)
     j=dict(schema=1,batch='who',created_by='t',created_on='2026-12-27',reports=['t/r.md'],texts=[dict(key='t1',passages=[pas],readers=2,read_on='2026-12-27',
      sayings=[dict(key='y1',inside=None,force='tells',voice='nobody',roles=[dict(role='writer',who='the clerk')]),dict(key='y2',inside='y1',words='que venía huyendo',force='tells',obtained='confession',roles=[dict(role='speaker',who='Inés Prova',id=p)])],
@@ -192,6 +192,7 @@ def who_says_what_is_no_claim():
      interpretations=[dict(key='i1',about='c1',says_en='x',why_en='y',sure=2,rule_en='the law on runaways',response='refuses',words='venía huyendo')],unknowns=[dict(about='s1',what_en='who the master is',mark='not_stated')])])
     put('data/sayings/who.json',j); build(); b=dump(); assert {t for t in a if a[t]!=b[t]}<=nine|{'ledger'},[t for t in a if a[t]!=b[t]]
     assert q('select stance,does_or_is,told_by,markers from v_stances where words=?','no tenía casa')==[('denies','is','the clerk','hearsay: dijo (?)')] and q('select ibanez from v_answers_to_rules')==[('perversa',)] and q('select idea,word,stance from v_idea_words')==[('unprotected','no tenía casa','denies')]
+    assert q('select made_from,level,idea,stance,told_by from v_words_said')==[('text','documents','unprotected','denies','the clerk')]
     assert q('select o.id=s.object_statement_id from statements s join statements o on o.id=s.object_statement_id')==[(1,)]
     def bad(f): x=copy.deepcopy(j); f(x['texts'][0]); put('data/sayings/who.json',x); assert build(ok=False).returncode,'accepted'
     bad(lambda t:t['stances'][0].update(words='palabras que nadie dijo')); bad(lambda t:t['sayings'][1].update(inside=None)); bad(lambda t:t['stances'][3].update(statement='s9')); bad(lambda t:t['stances'].pop()); bad(lambda t:t['interpretations'][0].pop('rule_en')); bad(lambda t:t['interpretations'][0].update(state='accepted'))
@@ -205,6 +206,9 @@ def who_says_what_is_no_claim():
     assert SY.kept({pas:(src,WORDS)},{},[dict(id='AG-1',source_id=src,words='no ten(í)a, casa')],[])=={pas:[('AG-1','no ten(í)a, casa',[])]},'commas and brackets do not part two records'
     assert len(one(K('no tenía casa'))[2])==1 and not one(K('no tenía casa',[('no tenía casa','denied')]),tie)[2] and one(K('no tenía casa'),tie)[0]['stance_records'][0]['record_id']=='PO-1'
     assert one(K('venía huyendo'),tie)[1] and one(K('venía huyendo de su amo y que no tenía casa',[('venía huyendo','affirmed')]),tie)[2] and not one(K('no tenía casa'),lambda t:t.update(left_apart=[dict(id='PO-1',why_en='x')]))[2]
+    # an idea given to a trait that another table keeps
+    tr=dict(record='AG-1',words='no viven limpios',idea='honest',against=True); f=lambda known,**x:SY.rows_of(dict(schema=1,batch='who',created_by='t',created_on='2026-12-27',reports=['t/r.md'],trait_ideas=[dict(tr,**x)]),lambda i:i,{},{},lambda i:i,{'traits':known})
+    k={('AG-1',SY.letters('no viven, limpios'))}; assert not f(k)[1] and f(k)[0]['trait_ideas'][0]['against']==1 and f(set())[1] and f(k,idea='nothing')[1] and f(k,against='yes')[1] and SY.traits([dict(claim_id=None,event_id=None,argument_id='AG-1',words='no viven limpios')],[dict(id='PO-1',attributes=[dict(words='x')])])=={('AG-1','novivenlimpios'),('PO-1','x')}
     # what the program refuses, looked at one by one: once published, a file that lacks a text would stop the build whatever else it says
     assert not one({})[1]
     for f in(lambda t:t['stances'][0].update(tells=['E-000000000000']),lambda t:t['stances'][0].update(tells=['P-1']),lambda t:t['stances'][0].update(same_as=['AG-000000000000']),lambda t:t.update(left_apart=[dict(id='PO-000000000000',why_en='x')]),lambda t:t['sayings'][1].update(answers='y1'),lambda t:t['sayings'][1].update(answers='y9'),

@@ -706,7 +706,7 @@ def compute(batches,today,known_ledger,public,av):
     ARG,argcor,bad_=ARG_.rows(BASE+'data',lambda i:R(i) if R(i) in PP else None,lambda i:i if i in srcs else None,lambda s:geo(s),said_in_); [stop(m) for m in bad_]; known_a={x['id'] for t in list(ARG)[:2] for x in (ARG[t] if isinstance(ARG,dict) else t)}
     # --- sayings: texts broken down into who says what. Never counted with the claims
     char_={x['id'] for x in WORK['characters']}; p_={i:(x['source_id'],x['text']) for i,x in psg.items()}; w_={x['id']:(x['edition_id'],x['text']) for x in WORK['work_passages']}
-    SAY,saycor,bad_=SY_.rows(BASE+'data',lambda i:i if i in char_ else R(i) if exists(R(i)) else None,p_,w_,lambda i:i if i in claims else None,SY_.kept(p_,w_,ARG['arguments'],WORK['portrayals'])); [stop(m) for m in bad_]
+    SAY,saycor,bad_=SY_.rows(BASE+'data',lambda i:i if i in char_ else R(i) if exists(R(i)) else None,p_,w_,lambda i:i if i in claims else None,dict(SY_.kept(p_,w_,ARG['arguments'],WORK['portrayals']),traits=SY_.traits([dict(claim_id=o.get('claim_id'),event_id=o.get('event_id'),argument_id=o.get('argument_id'),words=o['words']) for o in gatt],WORK['portrayals']))); [stop(m) for m in bad_]
     [stop(f'correction in {c["batch"]} about {c["about"]}, and no argument or text has that identifier') for c in corr if ARG_ID.fullmatch(c['about']) and c['about'] not in known_a]; corr=list(corr)+argcor+saycor
     [stop(f'{o["batch"]}: group_bases, group_consequences, group_attributes or basis_readings names {o["argument_id"]}, and no argument has that identifier') for o in gbas+gcon+gatt+brea if o['argument_id'] and o['argument_id'] not in known_a]
     # --- ledger: nothing disappears in silence

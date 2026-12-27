@@ -21,6 +21,7 @@ def check(folder):
             if s: t=PS.clean(x['text']); P[hid('T',s,t)]=(s,t)
     ids=find.identifiers()|{r[0] for r in find.q('SELECT id FROM characters')}; there=lambda i:i if i in ids else None
     old=SY.kept(P,Q,find.q('SELECT id,source_id,words FROM arguments'),[dict(r) for r in find.q('SELECT id,passage_id,words,attributes FROM portrayals')])
+    old['traits']=SY.traits([dict(r) for r in find.q('SELECT claim_id,event_id,argument_id,words FROM group_attributes')],[dict(r) for r in find.q('SELECT id,attributes FROM portrayals')])
     T,e,A=SY.rows_of(j,there,P,Q,there,old); E+=e
     for r in j.get('reports') or []:
         if not os.path.isfile(os.path.join(BASE,'contributions',str(r))): E.append(f'the report {r} is not there')
