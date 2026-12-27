@@ -1,0 +1,2202 @@
+{
+ "schema": 1,
+ "batch": "dichos-oficios-ambulantes-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-27",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "dichos-oficios-ambulantes-01/report.md"
+ ],
+ "notes": "Lo que ocho leyes de 1562 a 1784 y dos libros de 1896 y 1898 dicen de quienes nombran. Un solo lector.",
+ "texts": [
+  {
+   "key": "buhoneros-1562",
+   "passages": [
+    "T-875ac16db78a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "It gives no reason and says nothing of what pedlars are like. How the fine is shared out is not broken down.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "Mandamos, que los buhoneros no puedan andar por las calles",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Felipe II"
+      },
+      {
+       "role": "addressee",
+       "who": "the pedlars"
+      }
+     ],
+     "voice": "we_office"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the buhoneros",
+     "relation": "walk the streets selling",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "their goods",
+     "subject_group": "OCC.PEDLAR"
+    },
+    {
+     "key": "s2",
+     "subject": "the buhoneros",
+     "relation": "enter houses to sell",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "their goods",
+     "subject_group": "OCC.PEDLAR"
+    },
+    {
+     "key": "s3",
+     "subject": "the buhoneros",
+     "relation": "set up their stalls in",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the squares and public streets",
+     "subject_group": "OCC.PEDLAR"
+    },
+    {
+     "key": "s4",
+     "subject": "a buhonero who sells in another way",
+     "relation": "loses",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "all the goods they carry"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "forbids",
+     "words": "los buhoneros no puedan andar por las calles"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "forbids",
+     "words": "ni entrar en las casas vendiendo sus mercaderías de buhonería"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "asienten sus tiendas en las plazas y calles públicas"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "haya perdido y pierda todas las dichas mercaderías que ansí traxere"
+    }
+   ]
+  },
+  {
+   "key": "caldereros-1566",
+   "passages": [
+    "T-f7cf20ee5604"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "The first part, on warnings before the sentence, and the rule on age are not broken down.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "por la presente declaramos y ordenamos",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Felipe II"
+      },
+      {
+       "role": "addressee",
+       "who": "the justices of the kingdom"
+      }
+     ],
+     "voice": "we_office"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the egipcianos",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "vagamundos",
+     "subject_group": "COM.GITANO",
+     "pieces": {
+      "for what": "for the penalty of the law of 1552"
+     },
+     "ideas": [
+      {
+       "idea": "vagrant",
+       "word": "vagamundos"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the foreign caldereros",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "vagamundos",
+     "subject_group": "OCC.COPPERSMITH",
+     "pieces": {
+      "for what": "for the penalty of the law of 1552"
+     },
+     "ideas": [
+      {
+       "idea": "vagrant",
+       "word": "vagamundos"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the egipcianos and foreign caldereros",
+     "relation": "are thrown out of",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "the kingdom",
+     "norm": "must"
+    },
+    {
+     "key": "s4",
+     "subject": "the healthy poor who beg against the rules",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "vagamundos",
+     "subject_group": "POV.POOR",
+     "pieces": {
+      "for what": "for the penalty of the law of 1552"
+     },
+     "ideas": [
+      {
+       "idea": "vagrant",
+       "word": "vagamundos"
+      },
+      {
+       "idea": "beggar",
+       "word": "mendigantes"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "many vagamundos",
+     "relation": "keep small stalls of food to",
+     "kind": "acts",
+     "holds": "often",
+     "object": "be let live in the towns",
+     "amount": "several",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "color"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "the justices of the kingdom",
+     "relation": "find out",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "who is truly a vagamundo behind a stall"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "declaramos ser vagamundos quanto á la dicha pena los egipcianos y caldereros extrangeros"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "declaramos ser vagamundos quanto á la dicha pena los egipcianos y caldereros extrangeros"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "que por leyes y pragmáticas destos Reynos estan mandados echar de él"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "los pobres mendigantes sanos que, contra la órden y forma dada en la nueva pragmática que cerca dello se ha hecho, piden y andan vagamundos"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "para se excusar, y tomar color de poder vivir en los lugares, siendo verdaderamente vagamundos, tienen algunas tendezuelas con cosas de comer"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "tengan particular cuidado de lo inquirir y averiguar"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "s2",
+     "says_en": "The coppersmith is a vagrant because the law says so, and not because of how he lives.",
+     "why_en": "«declaramos ser vagamundos quanto á la dicha pena» makes them so for one purpose, the galleys. A few lines later the law tells other vagrants apart by what they do.",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y1",
+     "what_en": "whether caldereros who are not foreigners are meant",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "buhoneros-1657",
+   "passages": [
+    "T-366db6d9fee8"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "How the fines are shared out is not broken down.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "Por quanto por diferentes leyes del Reyno está dispuesto",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Felipe IV"
+      },
+      {
+       "role": "addressee",
+       "who": "all the kingdom"
+      }
+     ],
+     "voice": "we_office"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the French and foreign buhoneros",
+     "relation": "sell under the pretext of their trade",
+     "kind": "acts",
+     "holds": "often",
+     "object": "things that are not lawful",
+     "subject_group": "OCC.PEDLAR",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "pretexto"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the French and foreign buhoneros",
+     "relation": "barter silver and gold to take money out of",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the kingdoms",
+     "subject_group": "OCC.PEDLAR"
+    },
+    {
+     "key": "s3",
+     "subject": "many French people",
+     "relation": "go about in",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the Court",
+     "amount": "several"
+    },
+    {
+     "key": "s4",
+     "subject": "the French and foreign buhoneros",
+     "relation": "do",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "harm",
+     "subject_group": "OCC.PEDLAR",
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "daños"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "the justices of the kingdom",
+     "relation": "neglect",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the laws on buhoneros"
+    },
+    {
+     "key": "s6",
+     "subject": "the French and foreign buhoneros",
+     "relation": "walk the streets selling",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "anything",
+     "subject_group": "OCC.PEDLAR"
+    },
+    {
+     "key": "s7",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s6",
+     "to_denied": true
+    },
+    {
+     "key": "s8",
+     "subject": "a buhonero who buys old gold or silver",
+     "relation": "is held to be",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "a smuggler of silver"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "con pretexto de este exercicio, y de vender cosas lícitas, expenden las que no lo son"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "permutan cosas de plata y oro para volverlo á revender, y poder sacarlo en reales de á ocho y doblones fuera de estos Reynos"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "el mayor es andar en esta Corte muchos Franceses"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "para obviar estos daños"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "por omision de las Justicias no tienen el cumplimiento debido"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "forbids",
+     "words": "no puedan andar ni anden buhoneros Franceses ni extrangeros por las calles á vender"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "para obviar estos daños mandamos"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "calls_for",
+     "words": "será tenido por sacador de plata"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s1",
+     "what_en": "whether pedlars who are not foreigners do the same",
+     "mark": "not_stated",
+     "note_en": "The heading of the older law speaks of all pedlars. This one speaks of «Franceses ni extrangeros»"
+    }
+   ]
+  },
+  {
+   "key": "caldereros-buhoneros-1781",
+   "passages": [
+    "T-9ae771746688"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "The orders to the judges on how to proceed are not broken down.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "Mando, que con ningun pretexto ni motivo se permita",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Carlos III"
+      },
+      {
+       "role": "addressee",
+       "who": "the justices of the kingdom"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the caldereros",
+     "relation": "go about",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the towns and all the fairs",
+     "subject_group": "OCC.COPPERSMITH"
+    },
+    {
+     "key": "s2",
+     "subject": "the caldereros",
+     "relation": "wander",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "from town to town and from fair to fair",
+     "subject_group": "OCC.COPPERSMITH",
+     "ideas": [
+      {
+       "idea": "vagrant",
+       "word": "vagando"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the caldereros",
+     "relation": "fix",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "their home and residence",
+     "subject_group": "OCC.COPPERSMITH"
+    },
+    {
+     "key": "s4",
+     "subject": "the caldereros",
+     "relation": "are held to be",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "vagrants",
+     "subject_group": "OCC.COPPERSMITH",
+     "ideas": [
+      {
+       "idea": "vagrant",
+       "word": "vagos"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "the buhoneros",
+     "relation": "go about",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the towns and all the fairs",
+     "subject_group": "OCC.PEDLAR"
+    },
+    {
+     "key": "s6",
+     "subject": "the buhoneros",
+     "relation": "wander",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "from town to town and from fair to fair",
+     "subject_group": "OCC.PEDLAR",
+     "ideas": [
+      {
+       "idea": "vagrant",
+       "word": "vagando"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "subject": "the buhoneros",
+     "relation": "fix",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "their home and residence",
+     "subject_group": "OCC.PEDLAR"
+    },
+    {
+     "key": "s8",
+     "subject": "the buhoneros",
+     "relation": "are held to be",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "vagrants",
+     "subject_group": "OCC.PEDLAR",
+     "ideas": [
+      {
+       "idea": "vagrant",
+       "word": "vagos"
+      }
+     ]
+    },
+    {
+     "key": "s9",
+     "subject": "those who sell plaster figures, scent, toothpick holders and spectacles in the streets",
+     "relation": "have no",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "fixed home"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "los caldereros y buhoneros que andan por los pueblos, y se hallan en todas las ferias"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "forbids",
+     "words": "los caldereros y buhoneros que andan por los pueblos, y se hallan en todas las ferias con cintas, cordones, hebillas y pañuelos, anden vagando de pueblo en pueblo ni de feria en feria"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "fixen su domicilio y residencia"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "conditional",
+     "words": "se les tendrá por vagos"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "los caldereros y buhoneros que andan por los pueblos, y se hallan en todas las ferias"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "forbids",
+     "words": "los caldereros y buhoneros que andan por los pueblos, y se hallan en todas las ferias con cintas, cordones, hebillas y pañuelos, anden vagando de pueblo en pueblo ni de feria en feria"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "fixen su domicilio y residencia"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "conditional",
+     "words": "se les tendrá por vagos"
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "los que sin domicilio fixo venden por las calles efigies de yeso, botes de olor, palilleros, anteojos"
+    }
+   ]
+  },
+  {
+   "key": "saludadores-1783",
+   "passages": [
+    "T-e46c02b8a439"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "What the law orders about foreign vagrants, pilgrims and students is broken down only where it says what they are. The three colons «:::» show that the editors of 1805 left something out.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "he tenido á bien mandar",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Carlos III"
+      },
+      {
+       "role": "addressee",
+       "who": "the captains general and justices"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "words": "Con motivo de varias representaciones y recursos que se han hecho al mi Consejo",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "not named: whoever complained to the Council"
+      },
+      {
+       "role": "addressee",
+       "who": "the Council"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "those who are called saludadores",
+     "relation": "wander through",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the kingdom",
+     "subject_group": "OCC.SALUDADOR",
+     "pieces": {
+      "how": "with no occupation or fixed home"
+     },
+     "ideas": [
+      {
+       "idea": "vagrant",
+       "word": "vagando"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "those who show dark chambers and trained animals",
+     "relation": "wander through",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the kingdom",
+     "pieces": {
+      "how": "with no occupation or fixed home"
+     }
+    },
+    {
+     "key": "s3",
+     "subject": "those who are called saludadores",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "idle people",
+     "subject_group": "OCC.SALUDADOR",
+     "ideas": [
+      {
+       "idea": "idle",
+       "word": "ociosos y holgazanes"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "those who are called saludadores",
+     "relation": "cause",
+     "kind": "acts",
+     "holds": "often",
+     "object": "harm",
+     "subject_group": "OCC.SALUDADOR",
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "perjuicios"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "some people",
+     "relation": "get passports on the pretext of being",
+     "kind": "acts",
+     "holds": "often",
+     "object": "students or pilgrims",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "pretexto"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "the buhoneros",
+     "relation": "wander through",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the kingdom",
+     "subject_group": "OCC.PEDLAR",
+     "ideas": [
+      {
+       "idea": "vagrant",
+       "word": "vagando"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "subject": "the buhoneros",
+     "relation": "are sent as vagrants to",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the army, the navy, the poorhouses and public works",
+     "subject_group": "OCC.PEDLAR",
+     "ideas": [
+      {
+       "idea": "vagrant",
+       "word": "vagos"
+      }
+     ]
+    },
+    {
+     "key": "s8",
+     "subject": "those who are called saludadores",
+     "relation": "are counted among",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "the vagrants",
+     "subject_group": "OCC.SALUDADOR",
+     "ideas": [
+      {
+       "idea": "vagrant",
+       "word": "vagos"
+      }
+     ]
+    },
+    {
+     "key": "s9",
+     "subject": "the loberos",
+     "relation": "are counted among",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "the vagrants"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "andan vagando por el Reyno sin destino ni domicilio fixo diferentes clases de gentes; como son los que se llaman saludadores"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "los que enseñan cámaras obscuras, marmotas, osos, caballos, perros y otros animales con algunas habilidades"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "tan crecido número de ociosos y holgazanes"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "atajar los perjuicios que ocasiona tan crecido número de ociosos y holgazanes"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "los que con pretexto de estudiantes, ó con el de romeros ó peregrinos, sacan pasaportes"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "forbids",
+     "words": "que los buhoneros, y los que traen cámaras obscuras, y animales domesticados con habilidades, anden vagando por el Reyno"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "se les recojan, y destine como vagos"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "calls_for",
+     "words": "sean comprehendidos en la clase de vagos, y tratados como tales"
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s9",
+     "stance": "calls_for",
+     "words": "sean comprehendidos en la clase de vagos, y tratados como tales"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "s8",
+     "says_en": "The saludador is punished as a vagrant, and not for healing.",
+     "why_en": "The law does not say what a saludador does, nor whether it is false. «los que se llaman saludadores» leaves room for doubt about the name, and «clase de vagos» is all it says of them.",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y2",
+     "what_en": "what the complaints said",
+     "mark": "not_read",
+     "note_en": "The law keeps only that they were made"
+    },
+    {
+     "about": "y1",
+     "what_en": "who makes up the «crecido número de ociosos y holgazanes»",
+     "mark": "undecided",
+     "note_en": "It closes a list of saludadores, people who show animals, and false students and pilgrims. It may be said of the last ones only"
+    }
+   ]
+  },
+  {
+   "key": "buhoneros-1783",
+   "passages": [
+    "T-67199c9bb1b1"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "The orders to the judges are not broken down.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "mando, que no se permita ni consienta",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Carlos III"
+      },
+      {
+       "role": "addressee",
+       "who": "the justices of the kingdom"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the Maltese, Piedmontese, Genoese and other buhoneros",
+     "relation": "cause",
+     "kind": "acts",
+     "holds": "often",
+     "object": "serious harm to the royal treasury and to trade",
+     "subject_group": "OCC.PEDLAR",
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "perjuicio"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the Maltese, Piedmontese, Genoese and other buhoneros",
+     "relation": "have",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "a fixed home",
+     "subject_group": "OCC.PEDLAR"
+    },
+    {
+     "key": "s3",
+     "subject": "the Maltese, Piedmontese, Genoese and other buhoneros",
+     "relation": "put down roots in",
+     "kind": "becomes",
+     "holds": "not_said",
+     "object": "the kingdoms",
+     "subject_group": "OCC.PEDLAR"
+    },
+    {
+     "key": "s4",
+     "subject": "the Maltese, Piedmontese, Genoese and other buhoneros",
+     "relation": "take out of the kingdoms",
+     "kind": "acts",
+     "holds": "often",
+     "object": "what they earn",
+     "subject_group": "OCC.PEDLAR"
+    },
+    {
+     "key": "s5",
+     "subject": "the Maltese, Piedmontese, Genoese and other buhoneros",
+     "relation": "pay",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the royal taxes",
+     "subject_group": "OCC.PEDLAR"
+    },
+    {
+     "key": "s6",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s1",
+     "from_denied": true
+    },
+    {
+     "key": "s7",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s1"
+    },
+    {
+     "key": "s8",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s5",
+     "to": "s1",
+     "from_denied": true
+    },
+    {
+     "key": "s9",
+     "subject": "the Maltese, Piedmontese, Genoese and other buhoneros",
+     "relation": "are more privileged than",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "the natives and settled people of the kingdom",
+     "subject_group": "OCC.PEDLAR"
+    },
+    {
+     "key": "s10",
+     "subject": "the Maltese, Piedmontese, Genoese and other buhoneros",
+     "relation": "sell in",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "streets, houses, orchards and fields",
+     "subject_group": "OCC.PEDLAR"
+    },
+    {
+     "key": "s11",
+     "subject": "the Maltese, Piedmontese, Genoese and other buhoneros",
+     "relation": "sell only in",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "shops and houses of trade",
+     "subject_group": "OCC.PEDLAR"
+    },
+    {
+     "key": "s12",
+     "subject": "the Maltese, Piedmontese, Genoese and other buhoneros",
+     "relation": "are treated as",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "vagrants",
+     "subject_group": "OCC.PEDLAR",
+     "ideas": [
+      {
+       "idea": "vagrant",
+       "word": "vagos"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "el grave perjuicio, que no obstante lo prevenido en la ley precedente ocasionan á mi Real Hacienda, y al fomento y progresos del comercio"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "sin domiciliarse ni establecerse"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no arraygarse en estos Reynos"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "extraen de ellos sus ganancias"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "no pagan mis Reales contribuciones"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "pues ademas de no arraygarse en estos Reynos, extraen de ellos sus ganancias, y no pagan mis Reales contribuciones"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "pues ademas de no arraygarse en estos Reynos, extraen de ellos sus ganancias, y no pagan mis Reales contribuciones"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "pues ademas de no arraygarse en estos Reynos, extraen de ellos sus ganancias, y no pagan mis Reales contribuciones"
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "vienen á ser mas privilegiados que los naturales y domiciliados en el Reyno"
+    },
+    {
+     "key": "c10",
+     "saying": "y1",
+     "statement": "s10",
+     "stance": "forbids",
+     "words": "vendan por las calles, casas, huertas y campos géneros algunos"
+    },
+    {
+     "key": "c11",
+     "saying": "y1",
+     "statement": "s11",
+     "stance": "calls_for",
+     "words": "lo hagan precisamente en tiendas y casas de comercio"
+    },
+    {
+     "key": "c12",
+     "saying": "y1",
+     "statement": "s12",
+     "stance": "conditional",
+     "words": "se les tratará como vagos por la mera aprehension justificada"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "s1",
+     "says_en": "Here the pedlar is called rich in advantages, while the first part of the same decree calls them idle vagrants.",
+     "why_en": "«mas privilegiados que los naturales», in the part on trade. «destine como vagos», in the part on vagrancy. The two parts were printed 180 pages apart, in different books.",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "curtidores-1783",
+   "passages": [
+    "T-4e6737142159",
+    "T-5e13473a5e6b",
+    "T-d13328b49cb4",
+    "T-a34e022219b8"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "The law speaks of tanners, smiths, tailors, shoemakers and carpenters together. Only what it says of the tanner, or of all of them, is broken down. The rewards for families of merchants are left out.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "Declaro, que no solo el oficio de curtidor",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Carlos III"
+      },
+      {
+       "role": "addressee",
+       "who": "the town councils, guilds and confraternities"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "words": "que tratan de los oficios baxos, viles y mecánicos",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the older laws that Carlos III repeals"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "words": "Por las dos citadas leyes se previno",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the older laws of the Recopilación, as the editors of 1805 tell them"
+      },
+      {
+       "role": "addressee",
+       "who": "the knights"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y1",
+     "words": "se previno, que la verdadera inteligencia de dicha cédula es",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king, in the royal order of 4 September 1803"
+      },
+      {
+       "role": "addressee",
+       "who": "the Council"
+      }
+     ]
+    },
+    {
+     "key": "y5",
+     "inside": "y4",
+     "words": "sentado la doctrina errónea",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the author of the Febrero reformado"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the trade of curtidor",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "decent and honourable",
+     "subject_group": "OCC.TANNER",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "honrados"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the trade of curtidor",
+     "relation": "debases",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the person who works at it and their family",
+     "subject_group": "OCC.TANNER",
+     "ideas": [
+      {
+       "idea": "infamous",
+       "word": "envilece"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the trade of curtidor",
+     "relation": "bars from",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the offices of the town",
+     "subject_group": "OCC.TANNER"
+    },
+    {
+     "key": "s4",
+     "subject": "the trade of curtidor",
+     "relation": "takes away",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the privileges of an hidalgo who has them",
+     "subject_group": "OCC.TANNER"
+    },
+    {
+     "key": "s5",
+     "subject": "craftsmen or their children who leave the trade and live idle",
+     "relation": "are still barred by",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "the statutes"
+    },
+    {
+     "key": "s6",
+     "subject": "the mechanical trades",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "low and vile",
+     "ideas": [
+      {
+       "idea": "infamous",
+       "word": "viles"
+      },
+      {
+       "idea": "despised",
+       "word": "baxos"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "subject": "the trade of pellejero",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "low",
+     "subject_group": "OCC.TANNER",
+     "ideas": [
+      {
+       "idea": "despised",
+       "word": "baxos"
+      }
+     ]
+    },
+    {
+     "key": "s8",
+     "subject": "the trade of pellejero",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "vile",
+     "subject_group": "OCC.TANNER",
+     "ideas": [
+      {
+       "idea": "infamous",
+       "word": "viles"
+      }
+     ]
+    },
+    {
+     "key": "s9",
+     "subject": "the knights",
+     "relation": "live by",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "low trades"
+    },
+    {
+     "key": "s10",
+     "subject": "the mechanical trades",
+     "relation": "bar from",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the military orders"
+    },
+    {
+     "key": "s11",
+     "subject": "the decree of 1783",
+     "relation": "repeals",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the statutes of the military orders"
+    },
+    {
+     "key": "s12",
+     "subject": "every trade",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "good"
+    },
+    {
+     "key": "s13",
+     "subject": "idleness, vagrancy and crime",
+     "relation": "are the only causes of",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "vileness"
+    },
+    {
+     "key": "s14",
+     "subject": "the decree of 1783",
+     "relation": "raised the trades to",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the highest degree of honour"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "no solo el oficio de curtidor, sino tambien los demas artes y oficios de herrero, sastre, zapatero, carpintero y otros á este modo son honestos y honrados"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "el uso de ellos no envilece la familia ni la persona del que los exerce"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "ni la inhabilita para obtener los empleos municipales de la República"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "tampoco han de perjudicar las artes y oficios para el goce y prerogativas de la hidalguía"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "viviendo ociosos y sin destino, quiero, les obsten los oficios y estatutos como hasta de presente"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "los oficios baxos, viles y mecánicos"
+    },
+    {
+     "key": "c7",
+     "saying": "y3",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "oficios baxos de sastres, pellejeros, carpinteros, pedreros, herreros, tundidores, barberos, especieros, regatones ni zapateros"
+    },
+    {
+     "key": "c8",
+     "saying": "y3",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "ni usen de otros oficios baxos y viles"
+    },
+    {
+     "key": "c9",
+     "saying": "y3",
+     "statement": "s9",
+     "stance": "forbids",
+     "words": "los caballeros para gozar de la caballería no vivan en oficios baxos"
+    },
+    {
+     "key": "c10",
+     "saying": "y5",
+     "statement": "s10",
+     "stance": "denies",
+     "words": "no sirve ya de impedimento su exercicio para condecorarse con qualquiera Hábito Militar"
+    },
+    {
+     "key": "c11",
+     "saying": "y4",
+     "statement": "s11",
+     "stance": "denies",
+     "words": "mucho ménos se debian entender derogadas por dicha cédula las constituciones y definiciones de las Ordenes Militares"
+    },
+    {
+     "key": "c12",
+     "saying": "y4",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "ningun oficio dexa de ser bueno"
+    },
+    {
+     "key": "c13",
+     "saying": "y4",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "solo la ociosidad, la vagancia y el delito causan la vileza"
+    },
+    {
+     "key": "c14",
+     "saying": "y4",
+     "statement": "s14",
+     "stance": "denies",
+     "words": "sin que por esto se les hubiese querido elevar al último grado de honor"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y4",
+     "says_en": "Twenty years later the king keeps the words of 1783 and takes back part of their effect.",
+     "why_en": "«ningun oficio dexa de ser bueno» stays, but the military orders may go on refusing those who work with their hands, and the book that said otherwise is to be collected.",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y1",
+     "what_en": "why the tanner comes first",
+     "mark": "not_stated",
+     "note_en": "The law names the tanner apart from the rest, as if the question had begun there"
+    }
+   ]
+  },
+  {
+   "key": "ilegitimos-1784",
+   "passages": [
+    "T-fc4f59c9778c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "What it says of other countries is not broken down.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "he tenido á bien declarar",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Carlos III"
+      },
+      {
+       "role": "addressee",
+       "who": "all the kingdom"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "words": "la inhabilitacion que contienen algunas leyes, y costumbre observada por estatutos y constituciones de Hermandades",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "some laws and statutes of confraternities"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "illegitimate children",
+     "relation": "may practise",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "some crafts",
+     "subject_group": "GEN.ILLEGITIMATE",
+     "norm": "may",
+     "ideas": [
+      {
+       "idea": "able",
+       "word": "capaces"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "shutting out illegitimate children from crafts",
+     "relation": "is against",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "the good of the State"
+    },
+    {
+     "key": "s3",
+     "subject": "many illegitimate children shut out from crafts",
+     "relation": "would be",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "good masters and workers",
+     "subject_group": "GEN.ILLEGITIMATE",
+     "amount": "several",
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "buenos maestros y operarios"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s2"
+    },
+    {
+     "key": "s5",
+     "subject": "illegitimate children shut out from crafts",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "a burden on the State",
+     "subject_group": "GEN.ILLEGITIMATE"
+    },
+    {
+     "key": "s6",
+     "subject": "illegitimate children shut out from crafts",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "a help to the State",
+     "subject_group": "GEN.ILLEGITIMATE",
+     "ideas": [
+      {
+       "idea": "useful",
+       "word": "auxîlio"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "subject": "being illegitimate",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "a defect"
+    },
+    {
+     "key": "s8",
+     "subject": "illegitimacy",
+     "relation": "bars from",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "any craft or trade"
+    },
+    {
+     "key": "s9",
+     "subject": "illegitimacy",
+     "relation": "bars from",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the offices of judge and clerk"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "que los hijos ilegítimos no sean capaces de profesar algunas artes"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "contraria á la prosperidad y bien del Estado"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "la pérdida de un gran número de buenos maestros y operarios"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "de que resulta la pérdida de un gran número de buenos maestros y operarios"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "por su incapacidad son carga y no auxîlio del Estado"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "por su incapacidad son carga y no auxîlio del Estado"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "por dicho defecto se hallan imposibilitados de exercer las artes y oficios"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "no ha de servir de impedimento la ilegitimidad"
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "subsistiendo para los empleos de Jueces y Escribanos lo dispuesto en ellas"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "says_en": "They are defended because they are useful, and not because the rule was unjust.",
+     "why_en": "Every reason given is the good of the State and of the crafts. The law still calls illegitimacy a «defecto», and keeps them from being judges or clerks.",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "quinaores-1896",
+   "passages": [
+    "T-3f0c45213357",
+    "T-cf8ade6114b2",
+    "T-38adabd51d47",
+    "T-452f2d37bb15",
+    "T-3a4d526f805c",
+    "T-95a735664120",
+    "T-ae941e489e38"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "Salillas gathers the slang of prisons. The song about the clothes is copied and not broken down. The rest of the songs of this collection are in the report.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "Siguen los siguientes cantares",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Rafael Salillas"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "words": "quinaor es mi marido",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the singer, whose husband is a quinaor"
+      },
+      {
+       "role": "writer",
+       "who": "a prisoner or offender of Madrid, not named"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y3",
+     "inside": "y2",
+     "words": "Dicen que los quinaores",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "people, not named"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the quinaores",
+     "relation": "carry",
+     "kind": "like",
+     "holds": "often",
+     "object": "their life on a thread",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "at_risk",
+       "word": "la vida en un hilo"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the husband of the singer",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a quinaor"
+    },
+    {
+     "key": "s3",
+     "subject": "the quinquilleros",
+     "relation": "are called",
+     "kind": "called",
+     "holds": "not_said",
+     "object": "quinaores de gumas y cacarelos",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s4",
+     "subject": "the caló of the andarios or quinquilleros",
+     "relation": "is one of",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "the slangs of offenders",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "criminal",
+       "word": "delincuentes"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "the garisma of the blind",
+     "relation": "is one of",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "the slangs of offenders"
+    },
+    {
+     "key": "s6",
+     "subject": "andarios",
+     "relation": "means",
+     "kind": "called",
+     "holds": "not_said",
+     "object": "a seller, a quinquillero"
+    },
+    {
+     "key": "s7",
+     "subject": "merchero",
+     "relation": "means",
+     "kind": "called",
+     "holds": "not_said",
+     "object": "a trader"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y3",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "los quinaores (2) llevan la vida en un hilo"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "leaves_open",
+     "words": "llevan la vida en un hilo; la lleven ó no la lleven"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "quinaor es mi marido"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Los quinquilleros se llaman quinaores de gumas y cacarelos"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Entre las jergas delincuentes se mencionan el «caló presidial», el «caló de los andarios ó quinquilleros»"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "Entre las jergas no delincuentes figuran la «Garisma (gerigonza, gringo) de los ciegos»"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Andarios. m. Vendedor. Quinquillero"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "Merchero. m. Comerciante"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y2",
+     "says_en": "She does not deny the danger. She answers that it changes nothing.",
+     "why_en": "«la lleven ó no la lleven» sets aside whether it is true, and «quinaor es mi marido» follows as a declaration.",
+     "sure": 2
+    },
+    {
+     "key": "i2",
+     "about": "y1",
+     "says_en": "In 1896 merchero is a word for a trader, and not yet, in this book, the name of a people.",
+     "why_en": "The vocabulary explains it only as «Comerciante», and gives other words, «andarios» and «quinaor», for the quinquillero.",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y2",
+     "what_en": "who made the song, and whether a quinquillero’s wife ever sang it",
+     "mark": "not_stated",
+     "note_en": "Salillas says only that an offender of Madrid wrote down the collection"
+    },
+    {
+     "about": "y1",
+     "what_en": "what «de gumas y cacarelos» means",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "quinquilleros-1898",
+   "passages": [
+    "T-f09da4e917e4",
+    "T-a75ab08d1507",
+    "T-24c789c593ae"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "From a chapter on the «psychology» of the gitanos. What it says of trade in general is not broken down.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "El quinquillero es también una variedad del buhonero",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Rafael Salillas"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "words": "creyéndose y justificándose en más de una ocasión por la policía y la justicia",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the police and the courts"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "words": "Las definiciones del Diccionario de la lengua son las siguientes",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the dictionary of the language"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y1",
+     "words": "se consideran actualmente como sospechosos",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "people, not named"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the quinquillero",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a kind of buhonero",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "subject": "the quinquillero",
+     "relation": "is called in slang",
+     "kind": "called",
+     "holds": "not_said",
+     "object": "anda ríos",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s3",
+     "subject": "the quinquilleros and others who still live by wandering trade",
+     "relation": "are held to be",
+     "kind": "undergoes",
+     "holds": "often",
+     "object": "suspect",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "suspect",
+       "word": "sospechosos"
+      },
+      {
+       "idea": "vagrant",
+       "word": "nomadismo"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "the quinquillero",
+     "relation": "is at times",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "one of the professional offenders",
+     "subject_group": "OCC.QUINCALLERO",
+     "pieces": {
+      "how often": "from time to time"
+     },
+     "ideas": [
+      {
+       "idea": "criminal",
+       "word": "los profesionales"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "the trade of quinquilleros and sellers of pins",
+     "relation": "only hides",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "begging and crime",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "disfraces"
+      },
+      {
+       "idea": "beggar",
+       "word": "mendicidad"
+      },
+      {
+       "idea": "criminal",
+       "word": "delincuencia"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "the word buhonero",
+     "relation": "comes from",
+     "kind": "called",
+     "holds": "not_said",
+     "object": "the Italian for deceiver",
+     "subject_group": "OCC.PEDLAR",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "embustero"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "subject": "the buhonero",
+     "relation": "was likened to",
+     "kind": "called",
+     "holds": "not_said",
+     "object": "a spy",
+     "subject_group": "OCC.PEDLAR",
+     "ideas": [
+      {
+       "idea": "suspect",
+       "word": "espía"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "El quinquillero es también una variedad del buhonero"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "se le llama jergalmente anda ríos"
+    },
+    {
+     "key": "c3",
+     "saying": "y4",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Los tipos supervivientes de ese nomadismo se consideran actualmente como sospechosos"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "el quinquillero y el anda ríos pertenecen de cuando en cuando á la categoría que la criminología moderna ha llamado de los profesionales"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "la industria y el comercio sólo constituyen encubrimientos y disfraces de la mendicidad y la delincuencia"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "questions",
+     "words": "¿Del italiano bugione, embaucador, embustero?"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "se podría colegir que el buhonero era equiparado al espía"
+    }
+   ],
+   "markers": [
+    {
+     "words": "se podría colegir",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c7",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y2",
+     "what_en": "which cases the police and the courts had in mind",
+     "mark": "not_stated"
+    }
+   ]
+  }
+ ]
+}
