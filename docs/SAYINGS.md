@@ -140,6 +140,30 @@ In an interrogation, whoever asks decides what is spoken of. So the question is 
 - **What a question takes for granted** is no stance of whoever asks. "How long did she hold the law of the moros to be good?" takes for granted that she did. If it matters, write an interpretation about the question.
 - **If the question is not in the text** ("a la primera pregunta dixo…"), leave `answers` out, and note as unknown what was asked, `not_read`.
 
+#### How a question was met
+
+Whoever asks holds power over what can be said, and people meet that in several ways. Juan, a French beggar tried in Toledo, three times gives the court no answer to what it asks: once it is taken for madness, once for disobedience and once for malice. So each question that you look at gets a row in `replies`, a field of the text:
+
+`{"question": "y3", "answer": "y4", "met": "beside", "told_by": "text", "words": "no respondio cosa a proposito"}`
+
+One row for each question and each answer to it. **A silence has a question and no answer.** Judge the main thing that was asked. `met` is the first of these that fits:
+
+| `met` | The text shows that… |
+| --- | --- |
+| `not_told` | there is no reply here, and nothing says that they stayed quiet. It is no silence of theirs |
+| `silent` | they said nothing, with no word of will or of ability |
+| `wont_say` | they do not want to answer |
+| `cannot_say` | they do not know, or are not able |
+| `beside` | they say something, and what was asked is still not given |
+| `answered` | what was asked is given, also if the judge does not believe it |
+
+- **If the paper never writes the question** («no quiso decir su nombre»), do not make a saying of it, because those words are the clerk's about the reply. Leave `question` out and write `asked_en`, what was asked as far as the words show ("her name"), and `asked`, who was asked, with `asked_id` if they are in the database. `asker` is for who asked, if the text says so.
+- `told_by`: `text` if the clerk, a witness, the judge or the person's own reported words say how it was met («calló», «no quiso», «no sabe»). Then `words` has those words. `reader` if only you see it, by setting the reply beside the question. That the clerk calls a reply beside the point, and that we do, are two things.
+- **What the judge made of it** goes in the stance of the judge, or in `note_en`, and never in `met`.
+- A question without a row has not been looked at. No one has yet found a reply that asks a question back, so there is no code for it: if you find one, say so.
+
+*Tried on 27 December 2026 on ten questions, by two readers apart: they gave the same `met` in all ten, and the same `told_by` in nine. Both readers were the same AI and the cases were chosen, so this is weak evidence. `not_told` had no case.*
+
 ### What is already kept elsewhere
 
 The same words may already be in another table. They are tied, and nothing is said twice:
@@ -164,15 +188,33 @@ The view `v_words_said` puts these beside the words of the texts broken down: wh
 
 `says_en`, `why_en`, and `sure`: 1 a guess, 2 likely, 3 almost sure. They are proposals until a person accepts them.
 
-If somebody answers a rule, add `rule_en` (which rule), `words` and `response`. The four answers come from Jesús Ibáñez, whose names are kept beside ours in `v_answers_to_rules`:
+If somebody answers a rule, add `rule_en` (which rule), `words` and `response`. Four of the answers come from Jesús Ibáñez, whose names are kept beside ours in `v_answers_to_rules`:
 
 | `response` | What they do | Ibáñez |
 | --- | --- | --- |
 | `accepts` | Leave the rule standing: obey, say that it does not reach them, beg for mercy | conversa |
-| `refuses` | Do not comply, or turn its values round | perversa |
+| `honours_not_applied` | Say that the order is respected, and that it is not to be carried out here, for whatever reason | no name |
+| `refuses` | Do not comply, or turn its values round, without honouring it | perversa |
 | `questions_ground` | Attack its reason, or the right to make it | subversiva |
 | `shows_impossible` | Show that nobody can obey it, or that obeying leaves one guilty anyway | reversiva |
 | `cannot_tell` | They answer, and it is not clear how | |
+
+The names are those of his text of 1994 (*Por una sociología de la vida cotidiana*, pp. 243-248), where the perverse answer turns upside down what the law dictates. **In 1979 he divides them otherwise** (*Más allá de la sociología*, p. 205, read on the scan): «subversión» tries to abolish the law, and can be «irónica», when it asks, or «humorística», when it binds itself wholly to the law to show that it cannot be applied. «Perversión» is there «un juego con la ley, haciéndola dar un rodeo, estirándola», and it needs the law to remain. So `refuses` is not his only «perversa», and the names in the view are a help for whoever reads him, not a verdict on an answer.
+
+**`accepts` joins positions that are not alike**, so `how` says which. It is a list, because one answer can do two things: «era pecado […] más que non era heregía» makes the fault small and says that the rule on heresy does not reach it.
+
+| `how` | What they do | Example |
+| --- | --- | --- |
+| `carries_out` | Do what the rule orders, or help to | The alcalde of Legorreta, who expels the agotes |
+| `asks_mercy` | Ask for mercy, permission or an exception, or make the fault small | «usaran con ella de mysericordia» |
+| `outside_it` | Say that the rule does not reach this person or this deed | «no hera xitano sino castellano» |
+| `other` | None of these | |
+
+Two readers gave the same `how` in 7 of 8, and the same `response` in all ten.
+
+**An order can be honoured and not carried out.** On 16 March 1651 the corregidor of Berlanga kisses a commission against gitanos, puts it on his head, and says that «en quanto a su cumplimiento no a lugar», because a certificate had narrowed the commission to Caracena. That is neither obeying nor refusing: `honours_not_applied`. He may be right about how far it reached: the value says nothing on that. If he denies that a body had the power, that is also a row of `institution_powers`, resting on the same words. It is one thing kept twice: count one of the two.
+
+"He is no gitano" is a stance on a name, and may also be an answer to a rule (`outside_it`). Those are the same words too, and never two denials.
 
 Using a rule in one's own favour is not an answer to it: that goes in `rules_invoked`, in the batch.
 
@@ -206,11 +248,12 @@ Five cases:
 
 ## In the database
 
-Ten tables: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_records`, `stance_markers`, `idea_words`, `interpretations` and `unknowns`. A key becomes an identifier. Seven views:
+Eleven tables: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_records`, `stance_markers`, `idea_words`, `interpretations`, `question_replies` and `unknowns`. A key becomes an identifier. Eight views:
 
 - `v_stances`: the easiest way in. Who, inside whose saying, says yes or no to what, with the words.
 - `v_statement_voices`: the statements on which there is more than one stance.
 - `v_questions_answers`: each thing said in an answer, beside its question. `brought_by_asker` is 1 if whoever asked had already said it.
+- `v_questions_met`: how each question was met, silences too, with who asks whom and the words of both.
 - `v_answers_to_rules`: how rules are answered.
 - `v_tellings`: each voice that tells an event, with its words. `texts` is how many texts tell it.
 - `v_kept_twice`: every argument and every portrayal, with the number of stances that rest on the same words. To count what is said, take these or the stances, never both.

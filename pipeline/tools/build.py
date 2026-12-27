@@ -603,7 +603,7 @@ def compute(batches,today,known_ledger,public,av):
     PASSING=lambda g:g[:4] in('LEG.','HEA.','POV.') or g in('REL.PENANCED','MOV.FUGITIVE')   # a state that begins and ends: it goes on an event only if the dates meet
     carry=DD(set); [carry[h['subject']].add(h['value']) for h in claims.values() if h['predicate']=='group' and h['standing'] and h['stance']=='affirms']
     for e in ev2:
-        c=e['id']; here=set().union(*[carry[h['subject']] for h in byP[c] if h['predicate']=='takes_part_in' and h['standing'] and h['value'] not in('judge','enforcer','witness','mentioned','protector')] or [set()])
+        c=e['id']; here=set().union(*[carry[h['subject']] for h in byP[c] if h['predicate']=='takes_part_in' and h['standing'] and h['value'] not in('judge','enforcer','witness','summoned','mentioned','protector')] or [set()])
         for i in e['_m']:
             for g in as_l(evs[i].get('absent_groups')): eg[c,g]='absence'
             for n,z in enumerate(evs[i].get('impacts') or []):
@@ -611,7 +611,7 @@ def compute(batches,today,known_ledger,public,av):
                 if z.get('group_code'): eg[c,z['group_code']]='impact'
             for g in as_l(evs[i].get('groups')): eg.setdefault((c,g),'participant' if g in here else 'our_reading')
         # what a paper of this event calls those it is about, when nobody had put the group on the event. In a wanted notice the witness is somebody it looks for
-        about={h['subject'] for h in byP[c] if h['predicate']=='takes_part_in' and h['standing'] and h.get('stance')!='denies' and h['value'] not in('judge','enforcer','mentioned','protector','signatory','countersigner')+(() if e.get('subtype')=='requisitoria' else ('witness',))}; own={evs[i].get('source_id') for i in e['_m']}|{h['source_id'] for h in byP[c]}
+        about={h['subject'] for h in byP[c] if h['predicate']=='takes_part_in' and h['standing'] and h.get('stance')!='denies' and h['value'] not in('judge','enforcer','mentioned','protector','signatory','countersigner')+(() if e.get('subtype')=='requisitoria' else ('witness','summoned'))}; own={evs[i].get('source_id') for i in e['_m']}|{h['source_id'] for h in byP[c]}
         for h in [h for s in sorted(about) for h in byP[s] if h['subject']==s and h['predicate']=='group' and h['standing'] and h['stance']=='affirms' and h.get('speaker') not in('researcher','scholar') and h.get('modality')!='deduced' and h.get('basis')!='inferred' and (h.get('said_in')==c or h['source_id'] and h['source_id'] in own and (not PASSING(h['value']) or h.get('date_from') and e.get('date_from') and h['date_from'][:4]<=(e.get('date_end_to') or e.get('date_to') or e['date_from'])[:4] and (h.get('date_end_to') or h.get('date_to') or h['date_from'])[:4]>=e['date_from'][:4]))]: eg.setdefault((c,h['value']),'named_in_its_papers')
         VO_=['period','period_as_reported','modern','not_recorded','ours']; who={h['subject'] for h in byP[c] if h['predicate']=='takes_part_in' and h['standing']}
         for (e_,g),b in [x for x in eg.items() if x[0][0]==c]:   # the best voice behind the name, in this event
@@ -767,7 +767,7 @@ def compute(batches,today,known_ledger,public,av):
     now_.update({i:sha([q['shelfmark'],q['title'],q['type'],q['date'],q['url'],q['pares_id'],q['reuse']]) for i,q in srcs.items()}); now_.update({i:sha({k:x.get(k) for k in PS.CORE}) for i,x in list(disk[0].items())+[(x['id'],x) for x in new['passages']]}); now_.update({'R-'+os.path.basename(p)[:-3]:'-' for p in glob.glob(PS.FROZEN+'*.md')})
     now_.update({'W-'+i[2:]:'-' for i in disk[4]}); now_.update({'O-'+sha([o.get(k) for k in('passage_id',)+PS.PLACE]):'-' for o in list(disk[1])+list(new['locations'])})
     now_.update({'L-'+sha([x.get('claim_id') or x.get('event_id'),x['passage_id'],'supports' if x['relation']=='not_judged' else x['relation']]):'-' for x in plinks if x.get('claim_id')})
-    now_.update({x['id']:sha(x) for L_ in [*ARG.values(),*WORK.values(),*[SAY[t] for t in('saying_texts','sayings','stances','interpretations')]] for x in L_})   # not the statements: their identifiers are made from what they say, so a corrected one is another
+    now_.update({x['id']:sha(x) for L_ in [*ARG.values(),*WORK.values(),*[SAY[t] for t in('saying_texts','sayings','stances','interpretations','question_replies')]] for x in L_})   # not the statements: their identifiers are made from what they say, so a corrected one is another
     for i in list(known_ledger):
         if i in now_:
             if i[0]=='T' and known_ledger[i] not in('0',now_[i]): stop(f'passage {i} has been changed: passages are never edited (a better reading is another passage; a reader\'s decision goes in passages/words-by)')

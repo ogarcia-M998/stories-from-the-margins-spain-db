@@ -5,11 +5,11 @@ Identifiers depend on the batch and the keys, except those of statements, which 
 import collections,glob,json,os,re
 from lib import hid
 import vocabulary as V
-TABLES=('saying_texts','sayings','saying_roles','statements','stances','stance_records','stance_markers','idea_words','trait_ideas','interpretations','unknowns')
+TABLES=('saying_texts','sayings','saying_roles','statements','stances','stance_records','stance_markers','idea_words','trait_ideas','interpretations','unknowns','question_replies')
 # (required, optional)
 FIELDS={
  'file':(('schema','batch','created_by','created_on','reports'),('texts','trait_ideas','model','notes','corrections')),
- 'text':(('key','readers','read_on','sayings'),('passages','work_passages','reader','note_en','statements','stances','markers','interpretations','unknowns','left_apart')),
+ 'text':(('key','readers','read_on','sayings'),('passages','work_passages','reader','note_en','statements','stances','markers','interpretations','unknowns','left_apart','replies')),
  'saying':(('key','inside','force','roles'),('words','obtained','voice','answers')),
  'role':(('role','who'),('id','group')),
  'statement':(('key','relation','kind','holds'),('subject','subject_ids','subject_group','subject_statement','object','object_ids','object_group','object_statement','norm','amount','pieces','ideas')),
@@ -20,10 +20,11 @@ FIELDS={
  'apart':(('id','why_en'),()),
  'marker':(('words','effect','reach'),()),
  'reach':(('stance','sure'),()),
- 'interpretation':(('key','about','says_en','why_en','sure'),('rule_en','response','words','reader','read_on','state','checked_by','checked_on')),
+ 'interpretation':(('key','about','says_en','why_en','sure'),('rule_en','response','how','words','reader','read_on','state','checked_by','checked_on')),
+ 'reply':(('met','told_by'),('question','asked_en','asker','asked','asked_id','answer','words','reader','read_on','note_en')),
  'unknown':(('about','what_en','mark'),('note_en',))}
 CODE={('saying','force'):'saying_force',('saying','obtained'):'obtained',('saying','voice'):'grammatical_voice',('role','role'):'saying_role',('role','group'):None,('statement','kind'):'statement_kind',('statement','holds'):'holds',('statement','norm'):'norm',
- ('link','relation'):'statement_link',('idea','idea'):'idea',('trait','idea'):'idea',('stance','stance'):'statement_stance',('marker','effect'):'marker_effect',('reach','sure'):'marker_reach',('interpretation','response'):'rule_response',('interpretation','state'):'reading_state',('unknown','mark'):'unknown_mark'}
+ ('link','relation'):'statement_link',('idea','idea'):'idea',('trait','idea'):'idea',('stance','stance'):'statement_stance',('marker','effect'):'marker_effect',('reach','sure'):'marker_reach',('interpretation','response'):'rule_response',('interpretation','state'):'reading_state',('unknown','mark'):'unknown_mark',('reply','met'):'question_met',('reply','told_by'):'met_told_by'}
 DAY=re.compile(r'\d{4}-\d\d-\d\d')
 def letters(t): return re.sub(r'[\W_]+','',str(t or '')).lower()   # two readers part words and write commas in their own way: "ning(un)o", "xitano, no por esso"
 def kept(passages,work_passages,arguments,portrayals):
@@ -229,11 +230,37 @@ def text(j,n,x,w,shape,T,E,A,entity,passages,work_passages,claim,kept):
         v=f'{w}, {k}'; there(o.get('words'),v); state=o.get('state') or 'proposal'
         if bool(o.get('response'))!=bool(o.get('rule_en')): E.append(f'{v}: an answer to a rule needs "response" and "rule_en", which says what rule')
         if o.get('response') and not o.get('words'): E.append(f'{v}: which words show the answer? "words"')
+        how=o.get('how') or []
+        if not isinstance(how,list) or len(set(how))!=len(how) or any(h not in V.VOCAB['rule_accepts'] for h in how): E.append(f'{v}: "how" is a list of {", ".join(V.VOCAB["rule_accepts"])}'); how=[]
+        if how and o.get('response')!='accepts': E.append(f'{v}: "how" is only for "accepts"')
+        if o.get('response')=='accepts' and not how: A.append(f'{v}: in what way do they accept the rule? "how": {", ".join(V.VOCAB["rule_accepts"])}')
         if state!='proposal' and not(o.get('checked_by') and o.get('checked_on')): E.append(f'{v}: only a person can accept or reject it. Say who and when')
-        T['interpretations'].append(dict(id=hid('SI',b,x['key'],k),text_id=tid,position=m,about_id=about(o['about'],v),state=state,reader=o.get('reader') or who_reads,read_on=o.get('read_on') or x['read_on'],**{f:o.get(f) for f in('says_en','why_en','sure','rule_en','response','words','checked_by','checked_on')}))
+        T['interpretations'].append(dict(id=hid('SI',b,x['key'],k),text_id=tid,position=m,about_id=about(o['about'],v),state=state,accepts_how=how or None,reader=o.get('reader') or who_reads,read_on=o.get('read_on') or x['read_on'],**{f:o.get(f) for f in('says_en','why_en','sure','rule_en','response','words','checked_by','checked_on')}))
     for m,o in enumerate(x.get('unknowns') or [],1):
         v=f'{w}, unknown {m}'
         if shape('unknown',o,v): T['unknowns'].append(dict(id=hid('SU',b,x['key'],o['about'],o['what_en']),text_id=tid,position=m,about_id=about(o['about'],v),**{f:o.get(f) for f in('what_en','mark','note_en')}))
+    # --- how each question was met. One row for each question and each answer to it: a silence has a question and no answer
+    once=set()
+    for m,o in enumerate(x.get('replies') or [],1):
+        v=f'{w}, reply {m}'
+        if not shape('reply',o,v): continue
+        there(o.get('words'),v); q,a=o.get('question'),o.get('answer')
+        if q:
+            if q not in Y or not Y[q]['inside']: E.append(f'{v}: the question "{q}" is no saying of this text'); continue
+            if o.get('asker') or o.get('asked') or o.get('asked_id'): E.append(f'{v}: who asks whom is already in the roles of the question "{q}"')
+        else:   # the paper tells how it was met and never writes the question
+            if not o.get('asked_en') or not o.get('asked'): E.append(f'{v}: the text does not write the question. Then say what was asked, as far as the words show ("asked_en"), and of whom ("asked")'); continue
+            if o['told_by']!='text': E.append(f'{v}: if the question is not written, only the text can say how it was met')
+        if a and (a not in Y or Y[a].get('answers')!=q): E.append(f'{v}: "{a}" does not say that it answers "{q}"' if q else f'{v}: "{a}" already says what it answers'); continue
+        if not a and o['met']=='answered': E.append(f'{v}: which saying answers it? "answer"')
+        if a and o['met'] in('silent','not_told'): E.append(f'{v}: "{o["met"]}" has no answer, and here is "{a}"')
+        if o['told_by']=='text' and not o.get('words'): E.append(f'{v}: which words of the text say how it was met? "words"')
+        if o['told_by']=='text' and o['met']=='not_told': E.append(f'{v}: "not_told" is always seen by the reader')
+        k=q or (o['asked_en'],o['asked'])
+        if (k,a) in once: E.append(f'{v}: this question and this answer are here twice')
+        once.add((k,a)); T['question_replies'].append(dict(id=hid('SQ',b,x['key'],*([q] if q else k),a or ''),text_id=tid,position=m,question_id=hid('SY',b,x['key'],q) if q else None,asked_en=o.get('asked_en'),asker=o.get('asker'),asked=o.get('asked'),asked_who_id=real(o['asked_id'],v) if o.get('asked_id') else None,answer_id=hid('SY',b,x['key'],a) if a else None,met=o['met'],told_by=o['told_by'],words=o.get('words'),reader=o.get('reader') or who_reads,read_on=o.get('read_on') or x['read_on'],note_en=o.get('note_en')))
+    for q in {q for q,_ in once}:
+        if (q,None) in once and len([1 for y,_ in once if y==q])>1: E.append(f'{w}: "{q}" has an answer and has none')
 def join(L):
     """Rows of several files -> one set. A statement that several texts share is one row, with the first of its labels in the alphabet"""
     T={t:[r for f in L for r in f[t]] for t in TABLES}; one={}

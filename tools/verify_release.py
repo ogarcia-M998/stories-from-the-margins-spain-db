@@ -48,7 +48,12 @@ def main(full):
             D_=export_public.D_; new={t for t in export_public.PUBLIC if t not in n}   # a view that reads a table or a column of the next release waits with it
             cols=[x.split('.') for x in later]; had={r[0] for r in c.execute("SELECT name FROM sqlite_master WHERE type='view'")}
             for W in(D_.VIEWS,D_.PUBLIC_VIEWS):
-                for v in [v for v,(_,q) in W.items() if any(re.search(rf'\b(?:FROM|JOIN)\s+{t}\b',q) for t in new) or v not in had and any(re.search(rf'\b(?:FROM|JOIN)\s+{t}\b',q) and re.search(rf'\b{k}\b',q) for t,k in cols)]: later.append(v); del W[v]
+                for v in [v for v,(_,q) in W.items() if any(re.search(rf'\b(?:FROM|JOIN)\s+{t}\b',q) for t in new) or any(re.search(rf'\b(?:FROM|JOIN)\s+{t}\b',q) and re.search(rf'\b{k}\b',q) for t,k in cols)]:
+                    later.append(v)
+                    if v in had:   # it was here before and has learned to read what is new: this release is compared with what it said then
+                        said=re.search(rf'^- `{v}`: (.*)$',read('data/DICTIONARY.md').decode(),re.M); was=c.execute("SELECT sql FROM sqlite_master WHERE type='view' AND name=?",(v,)).fetchone()[0]
+                        W[v]=(said.group(1) if said else W[v][0],re.sub(rf'^CREATE VIEW "?{v}"? AS ','',was))
+                    else: del W[v]
             if later: print('note  columns and views for the next release, not in this one: '+', '.join(later))
             text,*_=export_public.database(tmp+'/b.sqlite',F); say('the dictionary, made again',[] if text.encode()==read('data/DICTIONARY.md') else 'it differs','the same, byte for byte')
             def bare(l):   # a release made before a key or a join was declared holds the same rows: the keys are left out of the comparison, and the index that a key replaces

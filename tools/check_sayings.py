@@ -46,7 +46,9 @@ def show(T):
             for a in T['stances']:
                 if a['saying_id']==y['id']: s=S[a['statement_id']]; print(f'    {a["stance"]:<11} {plain(s["id"])}   '+' '.join(x for x in(s['kind'],s.get('holds'),s.get('amount') if s.get('amount')!='none' else '') if x)+f'   «{a["words"]}»'+(f'   {"; ".join(mark[a["id"]])}' if a['id'] in mark else '')+(f'   = {", ".join(also[a["id"]])}' if a['id'] in also else ''))
         for r in T['interpretations']:
-            if r['text_id']==t['id']: print(f'    READER ({r["sure"]}) {r["says_en"]}'+(f' [{r["response"]}: {r["rule_en"]}]' if r['response'] else ''))
+            if r['text_id']==t['id']: print(f'    READER ({r["sure"]}) {r["says_en"]}'+(f' [{r["response"]}{" ("+", ".join(r["accepts_how"])+")" if r["accepts_how"] else ""}: {r["rule_en"]}]' if r['response'] else ''))
+        for r in T['question_replies']:
+            if r['text_id']==t['id']: print(f'    QUESTION {"«"+(say[r["question_id"]]["words"] or "")[:60]+"»" if r["question_id"] else "not written: "+r["asked_en"]+", asked of "+r["asked"]}: {r["met"]}'+(f', by «{(say[r["answer_id"]]["words"] or "")[:60]}»' if r['answer_id'] else '')+(f' (the text: «{r["words"]}»)' if r['told_by']=='text' else ' (seen by the reader)'))
         for r in T['unknowns']:
             if r['text_id']==t['id']: print(f'    UNKNOWN ({r["mark"]}) {r["what_en"]}')
 if __name__=='__main__':
