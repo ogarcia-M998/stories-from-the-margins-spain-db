@@ -2366,3 +2366,29 @@ Añadido el 26 de diciembre de 2026, después de pedir Óscar que la base recoja
 **La base `race` sale mucho por cómo se buscó.** Los pasajes se eligieron en parte por la palabra «raza». Estos números no dicen cuánto pesaba la raza en la literatura de la época.
 
 En estas citas las palabras no dicen por qué se es del grupo: `gitanilla-p06`, `gitanilla-p07`, `gitanilla-p08`, `gitanilla-p09`, `gitanilla-p10`, `gitanilla-p11`, `gitanilla-p13`, `gitanilla-p16`, `gitanilla-p17`, `gitanilla-p18`, `gitanilla-p19`, `gitanilla-p20`, `gitanilla-p21`, `gitanilla-p22`, `rosa-p04`, `rosa-p06`, `muertos-p01`, `muertos-p14`, `muertos-p15`, `gloria-p06`, `gloria-p07`, `asamblea-p03`, `asamblea-p04`, `asamblea-p06`, `asamblea-p08`, `muertos-p18`, `gloria-p18`, `gloria-p19`, `gloria-p20`.
+
+## Tercera lectura de *Gloria*, 27 de diciembre de 2026: la escena que faltaba
+
+**Por qué.** *Gloria* se leyó en parte, buscando las palabras que nombran a los judíos. Para saber qué se pierde así, se cortó el texto de máquina en 505 trozos de una página. En 405 no sale ninguna de esas palabras. Se leyeron 24 de los 405, sacados al azar.
+
+**Qué salió.** En cinco de los 24 hay algo que toca a los personajes judíos:
+
+- segunda parte, p. 70: la pelea en la procesión. **Faltaba** y entra ahora.
+- segunda parte, p. 118: el cura quiere bautizar a Daniel y dice que habrá «pescado á un hombre». Leído en el texto de máquina.
+- segunda parte, p. 228: Esther dice a su hijo que «un renegado» no puede ser hijo suyo. La escena ya estaba.
+- segunda parte, p. 238 (la cabecera sale mal en el texto de máquina): Daniel no quiere dejar a su hijo «en manos de los católicos». Leído en el texto de máquina.
+- primera parte, p. 167: Gloria habla del muro que los separa, antes de saber que él es judío. Leído en el texto de máquina.
+
+La muestra es pequeña: cinco de 24 no sirve para calcular cuántas páginas faltan. Sí dice que faltan.
+
+**Lo que hay en las pp. 67-75, vistas en imagen.** Domingo de Ramos en Ficóbriga. La procesión entra en la encrucijada de las Monjas Claras. Aparece un hombre a caballo y luego otro, rubio y muy alto. El primer caballo hiere en la cabeza a una mujer. La gente los rodea, los insulta y les pega; el segundo jinete, boxeador, reparte golpes y sale sangrando. Las andas del Salvador se rompen. El alcalde, don Juan Amarillo, manda prenderlos. Serafinita oye en la iglesia: «¡El judío, el judío!». El capítulo siguiente se titula «El Maldito». Daniel pasa la tarde detenido en el Ayuntamiento, y el alcalde lo suelta de noche por miedo a la embajada. El criado queda en la cárcel. El dueño del Hôtel de France, un francés, no lo admite: «Prefiero tener la casa vacía tres años».
+
+**Cuidado.** La pelea empieza porque el caballo hiere a una mujer en medio de la procesión. El narrador no dice que peguen a Daniel por ser judío. El grito viene después.
+
+**Pasajes añadidos:**
+
+- **gloria-2-68** (segunda parte, p. 68, imagen 339): Entraba la procesión en la encrucijada, cuando por una de las boca-calles de en frente apareció un hombre á caballo.
+- **gloria-2-69** (segunda parte, p. 69, imagen 340): El primer caballo hirió con sus patas delanteras en la cabeza á una mujer. Espoleado briosamente, dió un salto en retirada, pero retrocedió de pronto, volviendo á quedar entre la muchedumbre, que le rodeó decidida á destrozar caballo y caballero, principiando por los insultos y siguiendo á los insultos las obras.
+- **gloria-2-69b** (segunda parte, p. 69, imagen 340): pronunciando palabrotas extranjeras que semejaban ladridos
+- **gloria-2-73** (segunda parte, p. 73, imagen 344): los grupos de gente que con aquellas diversas partes de la deshecha procesión iban entrando, decían con azoramiento y enojo:—«¡El judío, el judío!»
+- **gloria-2-74** (segunda parte, p. 74, imagen 345): Este hombre, que entre los suyos es de los primeros, ha de tener buenas relaciones en Madrid.
