@@ -452,7 +452,7 @@ def validate(d,path='',known=None,new=False):
                 if len(a)!=1: e(w,'a reading for the basis belongs to one claim, one event or one argument')
                 if not(o.get('group') or o.get('group_named')): e(w,'which group? group, group_named or both')
                 has=[g for g in d.get('group_bases') or [] if a and a[0] in(g.get('claim'),g.get('event'),g.get('argument')) and not(g.get('group') and o.get('group') and g['group']!=o['group'])]
-                if o['result']=='said' and not has and not o.get('same_words_as'): e(w,'result said, and no row of group_bases in this batch for it. Add the row, or name in same_words_as the claim that has it')
+                if o['result']=='said' and not has and not o.get('same_words_as') and not(a and (ANY_ID.fullmatch(a[0]) or ARG_ID.fullmatch(a[0]))): e(w,'result said, and no row of group_bases in this batch for it. Add the row, or name in same_words_as the claim that has it')   # for what is already in the database, the row may be in an earlier batch: build.py looks for it
                 if o['result']=='silent' and has: e(w,'result silent, and there is a basis for it. Which of the two?')
                 if o.get('same_words_as') and o['same_words_as'] in a: e(w,'same_words_as names another claim, not itself')
                 if o['result']=='unclear' and not o.get('note'): e(w,'result unclear: the note says what the doubt is')
