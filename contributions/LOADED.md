@@ -460,3 +460,11 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [literatura-calderon-mira-01](literatura-calderon-mira-01/report.md) | 6.0.70 | Los moriscos que hablan de su agravio, y el esclavo negro que llega a santo |
 | [expulsion-general-moriscos-1609-1615-01](expulsion-general-moriscos-1609-1615-01/report.md) | 6.0.70 | The general expulsion of the Moriscos, 1609-1622: the orders, kingdom by kingdom |
 | [correcciones-enlaces-05](correcciones-enlaces-05/report.md) | 6.0.70 | Corrections that came from reading batches 93 to 102: the day of 107 edicts, roles, family ties and names |
+| [gente-de-las-voces-01](gente-de-las-voces-01/report.md) | 6.0.71 | Who each voice of the network of words is, among the people and the characters that have a record |
+| [quien-habla-01](quien-habla-01/report.md) | 6.0.71 | Who speaks, and how people are shown: sex, rank and living of voices and characters |
+| [quien-habla-02](quien-habla-02/report.md) | 6.0.71 | Who speaks, and how people are shown: seven more works |
+| [ideas-de-rasgos-02](ideas-de-rasgos-02/report.md) | 6.0.71 | Under which idea each trait of the seven new works is put |
+| [literatura-agotes-chuetas-moros-01](literatura-agotes-chuetas-moros-01/report.md) | 6.0.71 | Agotes, maragatos, chuetas y un moro caballero |
+| [literatura-agotes-baroja-01](literatura-agotes-baroja-01/report.md) | 6.0.71 | Los agotes, por Pío Baroja (1918) |
+| [expulsion-general-moriscos-originales-1609-1626-01](expulsion-general-moriscos-originales-1609-1626-01/report.md) | 6.0.71 | The expulsion of the Moriscos, from the original papers, 1609-1626 |
+| [gente-de-las-voces-02](gente-de-las-voces-02/report.md) | 6.0.71 | The voices of the seven works of 6.0.70, and which character each one is |

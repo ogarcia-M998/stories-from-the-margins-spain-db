@@ -392,9 +392,10 @@ def rows(base,entity,passages,work_passages,claim,kept={}):
     L=[]; E=[]; C=[]; t=lambda v:v if v is None or isinstance(v,str) else json.dumps(v,ensure_ascii=False)
     for p in sorted(glob.glob(os.path.join(base,'sayings','*.json'))):
         j=json.load(open(p,encoding='utf-8')); T,e,_=rows_of(j,entity,passages,work_passages,claim,kept); L.append(T); E+=['sayings, '+m for m in e]
-        C+=[dict(about=hid({'saying':'SY','stance':'SC','interpretation':'SI','text':'ST'}[c['table']],j['batch'],*([c['text'],c['record']] if c['table']!='text' else [c['text']])),what=c['field'],before=t(c.get('before')),after=t(c.get('after')),cause=c.get('cause') or 'misreading',reason=c['reason_es'],corrected_on=c['on'],batch=j['batch']) for c in j.get('corrections') or []]
+        C+=[dict(about=c['id'] if c['table'] in('voice','profile','judgement') else hid({'saying':'SY','stance':'SC','interpretation':'SI','text':'ST'}[c['table']],j['batch'],*([c['text'],c['record']] if c['table']!='text' else [c['text']])),what=c['field'],before=t(c.get('before')),after=t(c.get('after')),cause=c.get('cause') or 'misreading',reason=c['reason_es'],corrected_on=c['on'],batch=j['batch']) for c in j.get('corrections') or []]
     T=join(L) if L else {t:[] for t in TABLES}; known=kept.get('tellers'); once=set()
     if known is not None: known=known|speakers(T,kept.get('work_of') or {})
+    of={r['id'] for t in('voices','profiles','judgements') for r in T[t]}; E+=[f'sayings, {c["batch"]}: a correction is about {c["about"]}, and no voice, profile or judgement has that identifier' for c in C if c['about'][:3] in('VO-','PF-','JD-') and c['about'] not in of]
     for r in T['voices']:
         if r['id'] in once: E.append(f'sayings, {r["batch"]}: the voice "{r["speaker"]}" of {r["source_id"] or r["work_id"]} is in two files. Change it where it is, with a correction')
         once.add(r['id'])

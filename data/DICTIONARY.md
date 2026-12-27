@@ -656,6 +656,22 @@ What a reader infers and the words do not say: irony, what is hinted at, how som
 - `checked_by`: The person who accepted or rejected it
 - `checked_on`: When
 
+## judgements
+
+What a reader judges of a phrase (the power of the speaker over those spoken of, and whether the words favour them) or of a character (how the work treats it). It is our judgement and not a fact of the text, so each matter has one value, the readings it comes from, and the reason if they differ. What other characters say of somebody is in the phrases, apart from how the work treats them.
+
+- `id`: Identifier JD-…
+- `record_id`: The stance (SC-…), portrayal (PO-…), claim, event or argument that keeps the phrase, or the character (CH-…)
+- `words`: The phrase, as v_words_said has it, if the record may keep several. Empty for a stance, a portrayal and a character
+- `matter`: What is judged
+- `value`: One code of the list of that matter: judgement_power, judgement_favour or judgement_treated
+- `reading_1`: What the first reader answered
+- `reading_2`: What the second answered, without seeing the first. Both are automatic readers so far
+- `covers`: Only for treated: whether the work was read whole
+- `why_en`: Why it was settled so, if they differ
+- `reader`: Who settles it
+- `read_on`: When
+
 ## life_clashes
 
 What does not fit between the persons of one joined life. Both statements stay in claims: neither is corrected.
@@ -1108,6 +1124,20 @@ The document behind what we read, when we read a study, a web page or a catalogu
 - `stated_by`: Who gives the reference: scholar, cataloguer, press, or researcher when it is us who found it
 - `note`: How far it was checked, or what is missing in the reference
 
+## profiles
+
+Sex, rank and living of a character or of a voice, as the text shows them: exactly one value for each, or two if it changes. A literary voice that is a character has none of its own: it shares that of the character. In a document it belongs to the voice in that document, because the same person may be enslaved in one paper and free in another. A name never gives a rank or a living.
+
+- `id`: Identifier PF-…
+- `about_id`: The character (CH-…) or the voice (VO-…)
+- `aspect`: Which of the three. The sex of a character is in characters
+- `phase`: Whether the value holds all through, when they first appear, or at the end
+- `value`: One code of the list of that aspect: profile_sex, profile_rank or profile_living
+- `words`: The exact words that show it. If it is empty and a value is given, it rests on our summary of the work or the document
+- `why_en`: Why, if it is not plain
+- `reader`: Who judges it
+- `read_on`: When
+
 ## question_replies
 
 How a question was met. One row for each question and each answer to it. A silence has a question and no answer, so it can be found here and nowhere else. A question without a row has not been looked at: it says nothing about the reply.
@@ -1459,6 +1489,17 @@ Every controlled code used in the tables, with its label in both languages.
 - `label_es`: Label in Spanish
 - `definition_en`: Definition, where the label is not enough
 
+## voice_people
+
+Who a voice is, among the persons, the bodies and the characters that have a record. What is true of somebody (sex, living, rank) is kept once, on that record, and all the voices joined to it share it: «Daniel» and «Daniel Morton» are two voices and one character. Without a row, nobody has joined the voice, or it is nobody in particular, such as a narrator.
+
+- `voice_id`: The voice
+- `who_id`: The person (P-…) or body (C-…), or the character of the same work (CH-…)
+- `how`: Whether it is they who speak, one of several, whoever carries the words, or the one they speak for
+- `why_en`: Why we hold them to be the same, if it is not plain
+- `reader`: Who decides it
+- `read_on`: When
+
 ## voices
 
 A name in both languages for each voice in the network of words, and where it stands: whether it is one of those whom the paper sets apart, somebody who speaks for them, or somebody else. It belongs to one speaker in one document or work. The name as the reader or the paper has it stays in its own table. Nothing here puts anybody in a group.
@@ -1590,7 +1631,9 @@ Novels, tales, plays, songs and the like that speak of a group. A work shows wha
 - `v_kept_twice`: Every argument and every passage about a group in a literary work, with the number of stances that rest on the same words. stances = 0: that text has not been broken down yet, or a reader left it apart. To count what is said, take these or the stances, never both.
 - `v_answers_to_rules`: How somebody answers a rule, as a reader infers it, with the plain name and that of Jesús Ibáñez in 1994, a help for whoever reads him and not a verdict. honours_not_applied has none, on purpose. It belongs to those words and never to the person.
 - `v_idea_words`: The words used for each idea, of whom they are said and with what stance.
-- `v_words_said`: THE NETWORK OF WORDS: who says what of whom, in the words of the paper, under one plain idea. One row for each idea in each quotation. made_from = text (broken down into who says what) or trait (kept in group_attributes or in a portrayal). level tells documents from literature: never add them. stance: affirms, denies, and also mocked, reported, calls_for, forbids and others. A trait against its idea has already been turned round. group_code is the group that the words name; if it is empty, they speak of the persons in subject_ids. told_by: inside whose saying the voice stands. voice_es and voice_en are the name to show, year when it spoke, and carried_by whose text brings the words to us: for a work of literature, its author. stands: own if one of those whom the paper sets apart speaks, for_them if somebody speaks on their behalf, other, or unclear. An own voice in a novel is still the work of its author. If voice_en is empty, nobody has looked at that voice yet. shown_under is the group to show it under: group_code, or if the words name none, the group where a reader put it (phrase_groups). It is empty if nobody has. about: whether the phrase speaks of the group, of these people or of one person. What is said of one person is not said of the group. A phrase put under two groups has two rows. The ideas are ours, the texts are chosen, and this is no count of anything.
+- `v_words_said`: THE NETWORK OF WORDS: who says what of whom, in the words of the paper, under one plain idea. One row for each idea in each quotation. made_from = text (broken down into who says what) or trait (kept in group_attributes or in a portrayal). level tells documents from literature: never add them. stance: affirms, denies, and also mocked, reported, calls_for, forbids and others. A trait against its idea has already been turned round. group_code is the group that the words name; if it is empty, they speak of the persons in subject_ids. told_by: inside whose saying the voice stands. voice_es and voice_en are the name to show, year when it spoke, and carried_by whose text brings the words to us: for a work of literature, its author. stands: own if one of those whom the paper sets apart speaks, for_them if somebody speaks on their behalf, other, or unclear. An own voice in a novel is still the work of its author. If voice_en is empty, nobody has looked at that voice yet. who_id is the person, body or character that the voice is (voice_people, how = is). It is empty if several speak, or if nobody has joined it. shown_under is the group to show it under: group_code, or if the words name none, the group where a reader put it (phrase_groups). It is empty if nobody has. about: whether the phrase speaks of the group, of these people or of one person. What is said of one person is not said of the group. A phrase put under two groups has two rows. power: what the speaker is to those spoken of. favour: whether these words favour them, as two readers judged it (judgements). Both are empty if nobody has judged the phrase. The ideas are ours, the texts are chosen, and this is no count of anything.
+- `v_voices`: Each voice of the network of words, with what is known of whoever speaks: one row for each. A voice that is a character takes the values of the character. rank_at_end and living_at_end are filled only if they change in the story. rank_words and living_words are the words that show it: if they are empty, the value rests on our summary. not_stated means that somebody looked and the text does not say. An empty value means that nobody has looked. level tells documents from literature: never add them. The voices were chosen, and this is no count of anything.
+- `v_characters_shown`: How each character of a work is shown: sex, rank and living, and how the work treats them. Apart from that, how others and they themselves speak of them: the number of phrases that favour them or not. The two may disagree, and that is worth looking at. treated_covers says whether the work was read whole. The characters are nobody real, and the works were chosen: this is no count of anything.
 - `v_life_stops`: SAVED also as the table life_stops. The stops of every joined life in one order: who_id is the life (V-…) and person_id says which of its persons each stop belongs to. The rest as in v_stops. Each person keeps the order of its own stops: one without a date stays right after the stop it follows there. On one same day, what had already happened by then (..date) comes before what happened on it. A person without a life is only in v_stops.
 - `v_life_route_steps`: SAVED also as the table life_route_steps. The steps between the stops of a joined life, worked out as in v_route_steps. rests_on_join = 1 where the step goes from one person of the life to another: no source tells that stretch, it rests on our joining, so draw it differently.
 - `v_evidence_profile`: What each claim rests on: one row for each claim and six questions, each with its own answer. source_access: how near the reader came to the document. transcription: whether its words are copied, and compared. relation: whether somebody judged that the words support it. statement: who says it and with what force (stated, reported, contested, our_inference, modern_author, force_not_noted). identity: whether the person is one record. coordinates: where its point on the map comes from. There is no single score, on purpose. It does not say whether the claim is right. Filter by standing = 1
