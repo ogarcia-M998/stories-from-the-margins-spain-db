@@ -19,6 +19,7 @@ THEME=dict(
  people=('#6b4c9a','People, collectives and joined lives','Personas, colectivos y vidas unidas','entities persons names redirects lives life_persons life_clashes collectives'),
  events=('#a33b4a','Events and what they did','Los hechos y lo que hicieron','events event_groups event_impacts event_sizes'),
  places=('#3d7a4a','Places and routes','Lugares y recorridos','places place_names place_relations stops route_steps life_stops life_route_steps'),
+ institutions=('#7a5230','Institutions: courts, councils, tribunals, parishes','Las instituciones: juzgados, consejos, tribunales, parroquias','institutions institution_names institution_relations institution_powers institution_acts institution_mentions source_makers'),
  groups=('#9a7a1c','Names of groups, and the reasons given for them','Los nombres de los grupos y las razones que se dan','groups group_bases basis_readings group_consequences group_attributes trait_ideas rules_invoked'),
  sayings=('#1f7a78','Who says what, and whether they affirm it','Quién dice qué, y si lo afirma','saying_texts sayings saying_roles statements stances stance_records stance_markers idea_words interpretations unknowns'),
  arguments=('#4a5fa5','Arguments','Los argumentos','argument_texts arguments argument_links argument_readings'),
@@ -27,7 +28,7 @@ THEME=dict(
  working=('#8d8d8d','Working files: described here, not published','Archivos de trabajo: se describen aquí y no se publican','records versions batches decisions withdrawn discarded novelty leads hypotheses hypothesis_evidence objections place_wordings'))
 # joins that no declaration holds: lists of identifiers, fields that may point to several tables, and the tables saved from a view
 E=['entities']; EC=['entities','characters']
-SOFT={'redirects.record_id':['records'],'redirects.person_id':['persons'],'claim_links.other_id':['claims'],'claims.on_behalf_of':E,'claims.decided_by':E,'claims.heard_from':E,'claims.subject_record':['records'],'claims.object_record':['records'],
+SOFT={'institution_mentions.record_id':['claims','event_impacts'],'redirects.record_id':['records'],'redirects.person_id':['persons'],'claim_links.other_id':['claims'],'claims.on_behalf_of':E,'claims.decided_by':E,'claims.heard_from':E,'claims.subject_record':['records'],'claims.object_record':['records'],
  'persons.groups':['groups'],'works.groups':['groups'],'characters.groups':['groups'],'portrayals.groups':['groups'],'searches.groups':['groups'],'leads.groups':['groups'],'event_impacts.version_id':['versions'],
  'argument_texts.speaker_persons':['persons'],'argument_texts.answers':['argument_texts'],'argument_readings.argument_ids':['arguments'],
  'episodes.by_ids':['characters'],'episodes.to_ids':['characters'],'episodes.passage_ids':['work_passages'],'portrayals.about_ids':['characters'],
