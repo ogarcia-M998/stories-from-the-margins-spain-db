@@ -441,3 +441,22 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [transcription-links-88](transcription-links-88/report.md) | 6.0.69 | Transcription links 88: a doctor of Madrid, a survey on the evil eye and a teacher of Oviedo (1902-1925) |
 | [correcciones-enlaces-03](correcciones-enlaces-03/report.md) | 6.0.69 | Corrections that came from reading batches 73 to 84, and two of 6.0.68 undone |
 | [correcciones-enlaces-04](correcciones-enlaces-04/report.md) | 6.0.69 | Notes that came from reading batches 85 to 88 |
+| [transcription-links-89](transcription-links-89/report.md) | 6.0.70 | Transcription links 89: words that were already beside the claim, read and judged (108 documents) |
+| [transcription-links-90](transcription-links-90/report.md) | 6.0.70 | Transcription links 90: words that were already beside the claim, read and judged (183 documents) |
+| [transcription-links-91](transcription-links-91/report.md) | 6.0.70 | Transcription links 91: words that were already beside the claim, read and judged (257 documents) |
+| [transcription-links-92](transcription-links-92/report.md) | 6.0.70 | Transcription links 92: words that were already beside the claim, read and judged (301 documents) |
+| [transcription-links-93](transcription-links-93/report.md) | 6.0.70 | Transcription links 93: edicts of the Gaceta read in full, and the claims that they state (85 issues) |
+| [transcription-links-94](transcription-links-94/report.md) | 6.0.70 | Transcription links 94: edicts of the Gaceta read in full, and the claims that they state (81 issues) |
+| [transcription-links-95](transcription-links-95/report.md) | 6.0.70 | Transcription links 95: edicts of the Gaceta read in full, and the claims that they state (76 issues) |
+| [transcription-links-96](transcription-links-96/report.md) | 6.0.70 | Transcription links 96: edicts of the Gaceta read in full, and the claims that they state (71 issues) |
+| [transcription-links-97](transcription-links-97/report.md) | 6.0.70 | Transcription links 97: edicts of the Gaceta read in full, and the claims that they state (60 issues) |
+| [transcription-links-98](transcription-links-98/report.md) | 6.0.70 | Transcription links 98: edicts of the Gaceta read in full, and the claims that they state (304 issues) |
+| [transcription-links-99](transcription-links-99/report.md) | 6.0.70 | Transcription links 99: claims whose words the database had already copied (606 links) |
+| [transcription-links-100](transcription-links-100/report.md) | 6.0.70 | Transcription links 100: edicts of the Gaceta read in full, and the claims that they state (227 issues) |
+| [transcription-links-101](transcription-links-101/report.md) | 6.0.70 | Transcription links 101: second look at the Gaceta, edicts and pieces of news read in full, and the claims that they state (99 issues) |
+| [transcription-links-102](transcription-links-102/report.md) | 6.0.70 | Transcription links 102: three images looked at again (Valladolid, 1573-1587) |
+| [literatura-moriscos-negros-01](literatura-moriscos-negros-01/report.md) | 6.0.70 | Un soldado negro, una familia morisca y dos perros que hablan |
+| [literatura-misericordia-canciones-01](literatura-misericordia-canciones-01/report.md) | 6.0.70 | Un ciego que dice que es hebreo, y las coplas que nombran a los otros |
+| [literatura-calderon-mira-01](literatura-calderon-mira-01/report.md) | 6.0.70 | Los moriscos que hablan de su agravio, y el esclavo negro que llega a santo |
+| [expulsion-general-moriscos-1609-1615-01](expulsion-general-moriscos-1609-1615-01/report.md) | 6.0.70 | The general expulsion of the Moriscos, 1609-1622: the orders, kingdom by kingdom |
+| [correcciones-enlaces-05](correcciones-enlaces-05/report.md) | 6.0.70 | Corrections that came from reading batches 93 to 102: the day of 107 edicts, roles, family ties and names |
