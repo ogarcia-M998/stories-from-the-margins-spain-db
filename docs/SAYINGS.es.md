@@ -22,9 +22,9 @@ Un papel puede decir «no era gitano». Alguien lo dice, a alguien, sobre alguie
 ## Ocho reglas
 
 1. **Nada de esto es una afirmación (`claims`) de la base.** Estas tablas vuelven a leer palabras que ya están en ella. Ninguna cifra las suma a `claims`. Si una postura y una afirmación dicen lo mismo con las mismas palabras, `claim` las une, y son una sola cosa dicha una vez.
-2. **Una declaración no es verdad por estar aquí.** Solo es algo que alguien puede afirmar, negar o suponer.
-3. **La negación principal va en la postura, y en ningún otro sitio.** «Nadie estaba» es *algunos estaban*, negado. «No todos» es *todos*, negado. Una prohibición que el texto cuenta es *puede* (`may`), negado. Las negaciones que van dentro de una palabra o de una expresión se quedan en la declaración: «sin licencia», «se niega», «dejó de».
-4. **Una orden no se afirma.** Lo que alguien ordena o pide es `calls_for`. Lo que ordena que no se haga es `forbids`.
+2. **Una declaración no es verdad por estar aquí.** Solo es algo que alguien puede afirmar, negar, preguntar u ordenar.
+3. **La negación principal va en la postura, y en ningún otro sitio.** «Nadie estaba» es *algunos estaban*, negado. «No todos» es *todos*, negado. Solo vale si la gente y el hecho son los mismos: «ninguno de los testigos» no niega «algunos de los acusados». Las negaciones que van dentro de una palabra o de una expresión se quedan en la declaración: «sin licencia», «se niega», «dejó de».
+4. **Una orden no se afirma.** Lo que alguien ordena o pide es `calls_for`. Lo que ordena que no se haga es `forbids`. Las dos dirigen a alguien: no dicen si la cosa es así. «Soltadlo, aunque es culpable» pide la libertad y afirma la culpa.
 5. **Nada deducido es una postura.** Ironías, insinuaciones, enlaces que ninguna palabra marca: `interpretations`.
 6. **Cada postura enseña sus palabras**, letra por letra, de un pasaje que está en la base.
 7. **Los huecos se anotan.** `not_stated` (no consta), `illegible` (ilegible), `undecided` (sin decidir) y `not_read` (no leído) son cuatro cosas distintas.
@@ -57,17 +57,32 @@ Empieza un dicho nuevo cuando cambia la voz, quien escucha o la fuerza. Exactame
 
 | `kind` | Prueba, en este orden | |
 | --- | --- | --- |
-| `called` | Se pone a alguien un nombre o la pertenencia a una clase de gente | es |
+| `called` | Las palabras dicen qué nombre tiene, usa o recibe alguien: «se dizen Egipçianas», «si te llamaras Camborio» | es |
+| `classed` | Se pone a alguien en una clase de gente: un pueblo, una fe, un estamento, un color. «No hera xitano», «ni legítimo Camborio» | es |
 | `becomes` | Pasa a ser, empieza o deja de | hace |
 | `undergoes` | Le ocurre algo al sujeto | hace |
 | `acts` | El sujeto hace, dice o se comporta | hace |
-| `tied` | Se le sitúa respecto a alguien o algo: hijo de, vive en, tiene un cargo | es |
+| `tied` | Se le sitúa respecto a alguien o algo: hijo de, vive en, tiene un cargo, es miembro de una cofradía | es |
 | `like` | Cómo es: una cualidad, una condición, un estado de ánimo | es |
 | `link` | Une dos declaraciones | |
 | `unclear` | Ninguna encaja, o encajan dos por igual | |
 
-- `holds`: `once` (una vez), `often` (a menudo), `for_now` (por ahora), `lasting` (duradero), `by_nature` (por naturaleza), `not_said` (no se dice). La descendencia es `tied` y `lasting`. `by_nature` es solo para un texto que presenta un rasgo o un hecho como nacido, inseparable o destinado: «nacieron en el mundo para ser ladrones».
-- `norm`: `must` (debe), `may` (está permitido) o `can` (es capaz), solo si el texto *cuenta* una regla o una capacidad. Una orden que alguien da no lleva ninguna.
+- `holds`: una sola respuesta, la primera que muestren las palabras, en este orden. Si muestran otra más, va en `pieces`.
+  1. `by_nature` (por naturaleza): un rasgo o un hecho presentado como nacido, inseparable o destinado: «nacieron en el mundo para ser ladrones».
+  2. Cuántas veces: `once` (una vez), `often` (a menudo). «Roban de noche» es `often`, y no `by_nature`: una costumbre no es un rasgo de nacimiento.
+  3. Cuánto dura: `for_now` (por ahora), `lasting` (duradero). La descendencia es `tied` y `lasting`.
+  4. `not_said` (no se dice): ninguna, o habría que argumentarla.
+- `norm`: solo si el texto *cuenta* una regla. Una orden que alguien da no lleva ninguna.
+
+| `norm` | El texto cuenta que… | Negado |
+| --- | --- | --- |
+| `must` | es un deber | no hace falta |
+| `may` | está permitido: «permitido hera a qualquiera persona el andar por el rreyno» | no está permitido, y nadie dice si hay una prohibición |
+| `banned` | hay una prohibición expresa: «prohibido», «vedado», «que ninguno sea osado» | no hay tal prohibición |
+| `power` | vale en derecho si lo hace | no tiene efecto: «el clerigo no podia declinar» |
+| `can` | es capaz | no es capaz |
+
+«No permitido» y «prohibido» son dos cosas, porque los papeles las separan: los jueces buscaban oficios fuera de los que «les estaban permitidos» a los gitanos, y cosas que «les estaban vedadas». Lo prohibido no está permitido. Lo no permitido no siempre está prohibido.
 - `amount`: `all`, `some`, `one`, `several` o un número, cuando las palabras cuentan el sujeto. «Muchas gentes» es `several`.
 - `pieces`: cuándo, dónde, cómo, con qué, para qué, excepto.
 - `subject_ids`, `subject_group` (y lo mismo para `object`): quiénes son en la base. El grupo es el que **nombran las palabras**. No mete a nadie en él.
@@ -81,13 +96,32 @@ Empieza un dicho nuevo cuando cambia la voz, quien escucha o la fuerza. Exactame
 Un enlace es una declaración con dos extremos, `from` y `to`, y necesita una postura como las demás. `from_denied` y `to_denied` dicen qué extremo se toma como negado. El extremo por el que pregunta el texto es `?`. Relaciones: `reason_for` (es razón de), `even_if` (aunque), `instead_of` (en lugar de), `follows` (viene después), `contradicts` (contradice), `explains` (explica), `example_of` (es ejemplo de), `more_exact_than` (es más exacto que), `compares` (compara), `condition_for` (es condición de), `purpose_of` (es el fin de), `contrasts` (contrasta), `fulfils` (cumple).
 
 - «No A sino B»: B `instead_of` A, con A negado.
-- «Si A, entonces B»: A y B son `supposes`, y el enlace se afirma.
+- «Si A, entonces B»: son tres cosas. El enlace `condition_for` se afirma. A es `conditional`, y B también: quien habla no les dice ni que sí ni que no. La condición se escribe sin su negación: «de no comparecer» es *comparece*, `conditional`, y `from_denied` en el enlace.
 
 ### Posturas y marcas
 
-`affirms` (afirma), `denies` (niega), `supposes` (supone), `questions` (pregunta), `leaves_open` (deja abierto), `calls_for` (pide que sea), `forbids` (prohíbe). La voz de fuera no toma postura sobre lo que dice otra, salvo que lo hagan sus palabras.
+`affirms` (afirma), `denies` (niega), `conditional` (en condicional), `questions` (pregunta), `leaves_open` (deja abierto), `calls_for` (pide que sea), `forbids` (prohíbe). La voz de fuera no toma postura sobre lo que dice otra, salvo que lo hagan sus palabras.
 
 Una marca tiene un `effect` (`weakens`, `strengthens`, `hearsay`, `contrary_to_fact`) y dice a qué posturas llega, con seguridad (`stated`) o quizá (`open`).
+
+**«Si» tiene varios usos**, y `conditional` nunca es una sospecha ni una confesión:
+
+| Palabras | Cómo se anota |
+| --- | --- |
+| Abierto: «si sauen que lo a descubierto le an de matar» | Los dos extremos `conditional`, el enlace afirmado |
+| Contra el hecho: «si te llamaras Camborio, hubieras hecho una fuente» | Lo mismo, con la marca `contrary_to_fact` |
+| Aunque: «en caso negado que fuera xitano no por esso abia de ser castigado» | Es xitano: `conditional`. El enlace es `even_if`. La segunda mitad no depende de la primera, así que lleva su propia postura: aquí, negada |
+| Ya ocurre: «sy aquellos que gelo demandan no gelo dan amenazan e desafían» | La condición, `conditional`. Las amenazas se cuentan como un hecho: afirmadas |
+
+**Una orden puede hacer tres cosas:**
+
+| Qué hace | Cómo se anota |
+| --- | --- |
+| Crea una regla: los que vengan a Guipúzcoa, «que fueran hombres hixosdalgo» | `calls_for`, sobre lo que deben ser o hacer |
+| Hace cumplir un deber ya contado: «s'en deu fer Justicia summaria», y después «façau prompte Justicia» | Dos declaraciones: el deber, `must` y afirmado; la orden, `calls_for` |
+| Dirige un solo acto: «comparecerá ante el Juzgado» | `calls_for`, `once`, sin `norm` |
+
+Si otro cuenta la orden y no la da, hay dos caminos. Con las palabras de quien ordenó, es un dicho dentro de otro. Sin ellas, es una regla contada: `must` o `banned`.
 
 **Un nombre usado de paso es una postura propia.** En «lo dit negre es tant pobre» el rey dice que el hombre es pobre, y solo repite que lo llaman negre: `hearsay`. **Una explicación entre paréntesis** es de quien lo cuenta o lo escribe. **«Se dizen», «llamado»**: quién da el nombre queda `undecided`.
 

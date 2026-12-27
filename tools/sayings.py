@@ -147,6 +147,9 @@ def text(j,n,x,w,shape,T,E,A,entity,passages,work_passages,claim):
     used={o['statement'] for o in C.values()}|{o.get(e) for o in S.values() for e in('from','to','subject_statement','object_statement')}
     E.extend(f'{w}, {k}: nobody takes a stance on this statement, and no other speaks of it' for k in S if k not in used)
     E.extend(f'{w}, {k}: nobody takes a stance on this link. A link that nobody says is an interpretation' for k,o in S.items() if o['kind']=='link' and k not in {c['statement'] for c in C.values()} and k not in used)
+    for k,o in S.items():   # "if A, then B": whoever says it does not say that A is so
+        for y in {c['saying'] for c in C.values() if c['statement']==k and c['stance']=='affirms'} if o['kind']=='link' and o['relation']=='condition_for' and o['from'] in S else ():
+            if not any(c['statement']==o['from'] and c['saying']==y and c['stance']=='conditional' for c in C.values()): E.append(f'{w}, {k}: in "if A, then B", the stance of {y} on A ({o["from"]}) is "conditional"')
     # --- markers
     for m,o in enumerate(x.get('markers') or [],1):
         v=f'{w}, marker {m}'

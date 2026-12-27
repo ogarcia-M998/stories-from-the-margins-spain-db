@@ -20,9 +20,9 @@ A paper may say "he is no gitano". Somebody says it, to somebody, about somebody
 ## Eight rules
 
 1. **None of this is a claim of the database.** These tables read again words that are already there. No figure adds them to `claims`. If a stance and a claim say the same from the same words, `claim` joins them, and they are one thing said once.
-2. **A statement is not true for being here.** It is only something that somebody can affirm, deny or suppose.
-3. **The main denial goes in the stance, and nowhere else.** "Nobody was there" is *some were there*, denied. "Not all" is *all*, denied. A ban that a text reports is *may*, denied. Denials inside a word or a phrase stay in the statement: "without a licence", "refuse", "ceased".
-4. **An order is not affirmed.** What a speaker orders or asks for is `calls_for`. What a speaker orders not to be done is `forbids`.
+2. **A statement is not true for being here.** It is only something that somebody can affirm, deny, ask or order.
+3. **The main denial goes in the stance, and nowhere else.** "Nobody was there" is *some were there*, denied. "Not all" is *all*, denied. This holds only if the people and the deed are the same: "none of the witnesses" does not deny "some of the accused". Denials inside a word or a phrase stay in the statement: "without a licence", "refuse", "ceased".
+4. **An order is not affirmed.** What a speaker orders or asks for is `calls_for`. What a speaker orders not to be done is `forbids`. These two direct somebody: they say nothing about whether it is so. "Release him, although he is guilty" calls for the release and affirms the guilt.
 5. **Nothing inferred is a stance.** Irony, a hint, a link that no word marks: `interpretations`.
 6. **Every stance shows its words**, letter by letter, from a passage that is in the database.
 7. **A gap is noted.** `not_stated`, `illegible`, `undecided` and `not_read` are four different things.
@@ -55,17 +55,32 @@ A new saying begins when the voice, the listener or the force changes. Exactly o
 
 | `kind` | Test, in this order | |
 | --- | --- | --- |
-| `called` | A name or membership of a kind of people is put on somebody | is |
+| `called` | The words say what name somebody has, uses or is given: "se dizen Egipçianas", "si te llamaras Camborio" | is |
+| `classed` | Somebody is put in a kind of people: a people, a faith, an estate, a colour. "No hera xitano", "ni legítimo Camborio" | is |
 | `becomes` | Turns into, starts or stops | does |
 | `undergoes` | Something happens to the subject | does |
 | `acts` | The subject does, says or behaves | does |
-| `tied` | Placed with respect to somebody or something: son of, lives in, holds an office | is |
+| `tied` | Placed with respect to somebody or something: son of, lives in, holds an office, is a member of a confraternity | is |
 | `like` | How the subject is: a quality, a condition, a state of mind | is |
 | `link` | Joins two statements | |
 | `unclear` | None fits, or two fit equally | |
 
-- `holds`: `once`, `often`, `for_now`, `lasting`, `by_nature`, `not_said`. Descent is `tied` and `lasting`. `by_nature` is only for a text that presents a trait or a deed as born, inseparable or destined: "nacieron en el mundo para ser ladrones".
-- `norm`: `must`, `may` or `can`, only if the text *tells* of a rule or a capacity. An order that somebody gives needs none.
+- `holds`: one answer, the first that the words show, in this order. If they show a second one, it goes in `pieces`.
+  1. `by_nature`: a trait or a deed presented as born, inseparable or destined: "nacieron en el mundo para ser ladrones".
+  2. How often: `once`, `often`. "They steal by night" is `often`, and not `by_nature`: a habit is not a trait of birth.
+  3. How long: `for_now`, `lasting`. Descent is `tied` and `lasting`.
+  4. `not_said`: none of them, or you would have to argue for it.
+- `norm`: only if the text *tells* of a rule. An order that somebody gives needs none.
+
+| `norm` | The text tells that… | Denied |
+| --- | --- | --- |
+| `must` | it is a duty | need not |
+| `may` | it is allowed: "permitido hera a qualquiera persona el andar por el rreyno" | not allowed, and nobody says whether there is a ban |
+| `banned` | there is an express ban: "prohibido", "vedado", "que ninguno sea osado" | there is no such ban |
+| `power` | it holds in law if they do it | it has no effect: "el clerigo no podia declinar" |
+| `can` | they are able to | unable |
+
+"Not allowed" and "banned" are two things, because the papers keep them apart: judges looked for trades outside those that "les estaban permitidos" to the gitanos, and for things that "les estaban vedadas". What is banned is not allowed. What is not allowed is not always banned.
 - `amount`: `all`, `some`, `one`, `several` or a number, when the words count the subject. "Many people" is `several`.
 - `pieces`: when, where, how, with what, for what, except.
 - `subject_ids`, `subject_group` (and the same for `object`): who they are in the database. The group is the one that **the words name**. It puts nobody in it.
@@ -79,13 +94,32 @@ A new saying begins when the voice, the listener or the force changes. Exactly o
 A link is a statement with two ends, `from` and `to`, and needs a stance like any other. `from_denied` and `to_denied` say which end is taken as denied. An end that the text asks for is `?`. Relations: `reason_for`, `even_if`, `instead_of`, `follows`, `contradicts`, `explains`, `example_of`, `more_exact_than`, `compares`, `condition_for`, `purpose_of`, `contrasts`, `fulfils`.
 
 - "Not A but B": B `instead_of` A, with A denied.
-- "If A, then B": A and B are `supposes`, and the link is affirmed.
+- "If A, then B": three things. The tie `condition_for` is affirmed. A is `conditional`, and so is B, which means that the speaker says neither yes nor no to them. The condition is written without its denial: "if he does not appear" is *he appears*, `conditional`, and `from_denied` in the link.
 
 ### Stances and markers
 
-`affirms`, `denies`, `supposes`, `questions`, `leaves_open`, `calls_for`, `forbids`. The outer voice takes no stance on what another says unless its words do.
+`affirms`, `denies`, `conditional`, `questions`, `leaves_open`, `calls_for`, `forbids`. The outer voice takes no stance on what another says unless its words do.
 
 A marker has an `effect` (`weakens`, `strengthens`, `hearsay`, `contrary_to_fact`) and says which stances it reaches, `stated` or `open`.
+
+**"If" has several uses**, and `conditional` is never a suspicion or an admission:
+
+| Words | How it is recorded |
+| --- | --- |
+| Open: "si sauen que lo a descubierto le an de matar" | Both ends `conditional`, the tie affirmed |
+| Against the fact: "si te llamaras Camborio, hubieras hecho una fuente" | The same, with the marker `contrary_to_fact` |
+| Even if: "en caso negado que fuera xitano no por esso abia de ser castigado" | He is xitano: `conditional`. The tie is `even_if`. The second half does not hang on the first, so it keeps its own stance: here, denied |
+| It already happens: "sy aquellos que gelo demandan no gelo dan amenazan e desafían" | The condition `conditional`. The threats are told as fact: affirmed |
+
+**An order can do three things:**
+
+| What it does | How it is recorded |
+| --- | --- |
+| Makes a rule: those who come to Guipúzcoa, "que fueran hombres hixosdalgo" | `calls_for`, on what they must be or do |
+| Enforces a duty already told: "s'en deu fer Justicia summaria", and then "façau prompte Justicia" | Two statements: the duty, `must` and affirmed; the order, `calls_for` |
+| Directs one act: "comparecerá ante el Juzgado" | `calls_for`, `once`, with no `norm` |
+
+If somebody else tells the order and does not give it, there are two ways. With the words of whoever ordered, it is a saying inside another. Without them, it is a rule that is told: `must` or `banned`.
 
 **A name used in passing is a stance of its own.** In «lo dit negre es tant pobre» the king says that the man is poor, and only repeats that he is called negre: `hearsay`. **An explanation in brackets** belongs to whoever tells or writes it. **"Se dizen", "llamado"**: who gives the name is `undecided`.
 

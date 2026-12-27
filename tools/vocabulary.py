@@ -1219,23 +1219,26 @@ grammatical_voice=_v("""yo|yo|First person singular
 we_group|nosotros, un grupo|The we of a group of people
 we_office|nosotros, un cargo|The we of a king, a bishop or a court
 nobody|nadie|No first person in the words"""),
-statement_kind=_v("""called|se le llama|IS. A name, or membership of a kind of people, is put on somebody
+statement_kind=_v("""called|se le llama|IS. The words say what name somebody has, uses or is given: calls herself, is known as, «se dizen»
+classed|es de una clase|IS. Somebody is put in a kind of people: a people, a faith, an estate, a colour. Whoever says it puts them there
 becomes|pasa a ser|DOES. Turns into, starts or stops being or doing something
 undergoes|le ocurre|DOES. Something happens to the subject
 acts|hace|DOES. The subject does, says or behaves
-tied|está ligado|IS. A tie or a situation: son of, owes to, lives in, holds an office
+tied|está ligado|IS. A tie or a situation: son of, owes to, lives in, holds an office, is a member of a confraternity or a company
 like|es así|IS. A quality, a condition, a state of mind
 link|enlace|Joins two statements
 unclear|no está claro|None fits, or two fit equally"""),
-holds=_v("""once|una vez|One deed or one occasion
-often|a menudo|A habit, or something repeated
-for_now|por ahora|Has begun and can end
-lasting|duradero|Presented as stable, with no end in view
-by_nature|por naturaleza|Presented as born, inseparable or destined
-not_said|no se dice|The words do not show it"""),
-norm=_v("""none|ninguna|No rule, permission or capacity is told
+holds=_v("""once|una vez|HOW OFTEN. One deed or one occasion
+often|a menudo|HOW OFTEN. A habit, or something repeated. Never by itself a trait of birth
+for_now|por ahora|HOW LONG. Has begun and can end
+lasting|duradero|HOW LONG. Presented as stable, with no end in view
+by_nature|por naturaleza|WHY IT HOLDS. The words present it as born, inseparable or destined. It goes before the others
+not_said|no se dice|The words do not show it, or it would have to be argued"""),
+norm=_v("""none|ninguna|No rule, permission, power or capacity is told
 must|debe|A duty that the text tells. Denied: need not
-may|está permitido|A permission that the text tells. Denied: it is forbidden
+may|está permitido|A permission that the text tells. Denied: it is not allowed, and the words do not say whether a ban exists
+banned|está prohibido|An express ban that the text tells: prohibited, vedado, that nobody dare. Denied: there is no such ban
+power|tiene facultad|The legal power to do something so that it holds. Denied: it has no effect, which is not the same as forbidden
 can|es capaz|A capacity. Denied: is unable"""),
 statement_amount=_v("""none|no se dice|The words give no amount of the subject
 all|todos|Every one. Denied: not all
@@ -1244,11 +1247,11 @@ one|uno|One
 several|varios|More than one, many too"""),
 statement_stance=_v("""affirms|afirma|Says that it is so
 denies|niega|Says that it is not so
-supposes|supone|Takes it as a case: if, in case
+conditional|en condicional|Stands inside an "if". The speaker says neither that it is so nor that it is not. Never a suspicion or an admission
 questions|pregunta|Asks whether, who or why
 leaves_open|deja abierto|Tells it without saying whether it is so
-calls_for|pide que sea|Orders, asks for or wants it done
-forbids|prohíbe|Orders or asks that it is not done"""),
+calls_for|pide que sea|DIRECTS. Orders, asks for or wants it done. Says nothing about whether it is so
+forbids|prohíbe|DIRECTS. Orders or asks that it is not done. A ban that somebody only tells is norm = banned"""),
 statement_link=_v("""reason_for|es razón de|The first is given as the reason of the second
 even_if|aunque|The second holds although the first does
 instead_of|en lugar de|The first is put in the place of the second
@@ -1258,7 +1261,7 @@ explains|explica|The first makes the second clear
 example_of|es ejemplo de|The first is one case of the second
 more_exact_than|es más exacto que|The first says the second with more detail
 compares|compara|The one is set beside the other as alike
-condition_for|es condición de|If the first, then the second
+condition_for|es condición de|If the first, then the second. Whoever affirms it affirms the tie, and neither end
 purpose_of|es el fin de|The first is what the second is done for
 contrasts|contrasta|But: the one is set against the other
 fulfils|cumple|The first is done in fulfilment of the second"""),

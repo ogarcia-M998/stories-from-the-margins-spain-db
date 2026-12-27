@@ -7,7 +7,7 @@
 
 ## Qué hay aquí
 
-Son los textos con los que se probó el modelo nuevo: diecisiete trozos de documentos y cinco de obras literarias. Cada uno está descompuesto en quién habla, qué dice y si lo afirma, lo niega, lo supone, lo pide o lo prohíbe.
+Son los textos con los que se probó el modelo nuevo: diecisiete trozos de documentos y cinco de obras literarias. Cada uno está descompuesto en quién habla, qué dice y si lo afirma, lo niega, lo pone en condicional, lo pide o lo prohíbe.
 
 **No añade ninguna afirmación a la base y no cambia ninguna.** Es otra lectura de palabras que ya estaban. Tampoco es una muestra: los textos se eligieron por difíciles y por distintos entre sí, así que sus cuentas no dicen nada del resto.
 
@@ -18,7 +18,7 @@ Cada texto lo leyeron por separado dos lectores, y después se acordó una sola 
 | Qué se comparó | Coincidencia |
 | --- | --- |
 | Posturas encontradas por los dos (tercera ronda, diez textos) | 90, de 94 que halló uno y 100 el otro |
-| Afirma, niega, supone… | 94 % |
+| Afirma, niega, en condicional… | 94 % |
 | Fuerza del dicho | 99 % |
 | Enlaces | 23, de 28 y 27 |
 | `kind` (145 declaraciones) | 141 |
@@ -32,6 +32,9 @@ Lo que cambió al acordar la lectura:
 - **Las dos lecturas daban a Joan Lombart la frase** «lo dit negre es tant pobre». El rey dice él mismo que es pobre, y solo repite «negre». Lo decidió la misma persona.
 - **«No abia de ser castigado»** es un permiso negado: ya lo habían castigado. Lo decidió la misma persona.
 - Las órdenes dejaron de contarse como afirmaciones, y los enlaces que ninguna palabra marca pasaron a interpretaciones.
+- **`classed` se separó de `called`** después de la prueba: decir que alguien *se llama* gitano no es decir que *lo es*. El primer valor era uno solo cuando se contaron las 145 coincidencias. El reparto lo hizo un solo lector, con las mismas palabras delante: 14 declaraciones pasaron a `classed` y 2 a `unclear` («Christo es dios», «¿quién eres tú?»).
+- **`supposes` pasó a llamarse `conditional`**: no es una sospecha. Quien dice «si lo saben, lo matarán» no dice que lo sepan ni que lo maten.
+- **En qué no coincidieron en `holds`** (18 de 145): en 13, un lector no veía nada dicho y el otro sí; en 2 dudaron entre `for_now` y `lasting`; en 3 mezclaron frecuencia, duración y naturaleza. El orden de las respuestas se escribió después, y no se ha vuelto a probar.
 - `kind` y `holds` de las declaraciones que no entraron en la prueba de 145 los puso un solo lector.
 
 ## Lo que se quedó fuera
@@ -63,10 +66,10 @@ The royal letter shows no voice of its own in these words: the heading of the do
 ```text
   the Crown, in the royal letter tells
   Juan Gómez de Oropesa tells to the alcalde mayor (told by the Crown, in the royal letter)
-    denies      Francisco Hernandez is xitano   called not_said   «no hera xitano»
-    supposes    Francisco Hernandez is xitano   called not_said   «en caso negado que fuera xitano»   contrary_to_fact «en caso negado»
-    affirms     Francisco Hernandez is castellano   called not_said   «sino castellano»
-    affirms     Francisco Hernandez is español   called not_said   «[e español?]»
+    denies      Francisco Hernandez is xitano   classed not_said   «no hera xitano»
+    conditional Francisco Hernandez is xitano   classed not_said   «en caso negado que fuera xitano»   contrary_to_fact «en caso negado»
+    affirms     Francisco Hernandez is castellano   classed not_said   «sino castellano»
+    affirms     Francisco Hernandez is español   classed not_said   «[e español?]»
     affirms     Francisco Hernandez is born in estos rreynos de España   undergoes once   «nazido en estos rreynos de España»
     denies      Francisco Hernandez may is punished   undergoes once   «no por esso abia de ser castigado»
     denies      Francisco Hernandez commits any delito   acts once   «no abia cometido delito alguno»
@@ -107,13 +110,13 @@ The sentence of the order runs from image 1 to image 2, and what must not be tak
     affirms     many people harass (fatigan) vaqueros   acts often several   «son fatygados de muchas gentes»   hearsay «diz que»
     affirms     many people destroy and despoil (despechan) vaqueros   acts often several   «los destruyen e despechan»   hearsay «diz que» (?)
     affirms     many people eat of the cattle of the vaqueros   acts often several   «comen de los dichos sus ganados»   hearsay «diz que» (?)
-    supposes    vaqueros give novillos, cows, calves, rams, cheeses and butter {to whom: those who demand it}   acts often   «sy aquellos que gelo demandan no gelo dan»
+    conditional vaqueros give novillos, cows, calves, rams, cheeses and butter {to whom: those who demand it}   acts often   «sy aquellos que gelo demandan no gelo dan»
     affirms     many people threaten and defy vaqueros   acts often several   «amenazan e desafían»   hearsay «diz que» (?)
     affirms     many people take what they demand from the vaqueros {how: by force and against their will}   acts often several   «gelo toman por fuerça e contra su voluntad»   hearsay «diz que» (?)
     affirms     many people do many other synrazones and agravios to the vaqueros   acts often several   «les fazen otras muchas synrazones e agravios»   hearsay «diz que» (?)
-    supposes    this treatment of the vaqueros goes on   unclear often   «sy asy oviese de pasar»
-    supposes    vaqueros receive great agravio and harm   undergoes not_said   «ellos reçibirían en ello grand agravio e daño»
-    supposes    vaqueros must cease to raise their cattle   becomes not_said   «abrían de dexar de criar los dichos sus ganados»
+    conditional this treatment of the vaqueros goes on   unclear often   «sy asy oviese de pasar»
+    conditional vaqueros receive great agravio and harm   undergoes not_said   «ellos reçibirían en ello grand agravio e daño»
+    conditional vaqueros must cease to raise their cattle   becomes not_said   «abrían de dexar de criar los dichos sus ganados»
     affirms     [NOT: vaqueros give novillos, cows, calves, rams, cheeses and butter {to whom: those who demand it}] condition_for [many people threaten and defy vaqueros]   link   «sy aquellos que gelo demandan no gelo dan amenazan e desafían»
     affirms     [NOT: vaqueros give novillos, cows, calves, rams, cheeses and butter {to whom: those who demand it}] condition_for [many people take what they demand from the vaqueros {how: by force and against their will}]   link   «sy aquellos que gelo demandan no gelo dan amenazan e desafían e gelo toman por fuerça»
     affirms     [this treatment of the vaqueros goes on] condition_for [vaqueros receive great agravio and harm]   link   «sy asy oviese de pasar que ellos reçibirían»
@@ -163,9 +166,9 @@ His name is not in these words: it comes from the same document. He is himself a
     affirms     muchos jitanos y gitanas know the case   like not_said several   «El caso le sauen muchos jitanos y gitanas»
     denies      Miguel Garcés dares to name any witness   acts once   «no se atreue a señalar ningún testigo»
     denies      muchos jitanos y gitanas tell the truth   acts once   «no an de decir la verdad»
-    supposes    Miguel Garcés discloses the case   acts once   «lo a descubierto»
-    supposes    muchos jitanos y gitanas know (Miguel Garcés discloses the case)   like not_said   «si sauen que lo a descubierto»
-    supposes    muchos jitanos y gitanas kill Miguel Garcés   acts once   «le an de matar»
+    conditional Miguel Garcés discloses the case   acts once   «lo a descubierto»
+    conditional muchos jitanos y gitanas know (Miguel Garcés discloses the case)   like not_said   «si sauen que lo a descubierto»
+    conditional muchos jitanos y gitanas kill Miguel Garcés   acts once   «le an de matar»
     affirms     jitanos y gitanas have among them a pact not to disclose crimes {how: as reason of state and pact}   tied lasting   «tienen entre ellos por raçón de estado y pacto no descubrir los delitos»
     affirms     [muchos jitanos y gitanas know (Miguel Garcés discloses the case)] condition_for [muchos jitanos y gitanas kill Miguel Garcés]   link   «si sauen que lo a descubierto le an de matar»
     affirms     [NOT: muchos jitanos y gitanas tell the truth] reason_for [NOT: Miguel Garcés dares to name any witness]   link   «lo vno porque no an de decir la verdad»
@@ -239,17 +242,17 @@ M. Roso de Luna, Por la Asturias tenebrosa. El concejo de Miranda (La Esfera, 13
 ```text
   M. Roso de Luna tells to the readers
     affirms     the vaqueiros de alzada live in the brañas of San Esteban, Villar de Zuegos, el Quintanal and el Abedul   tied not_said   «habitados por una raza»
-    affirms     the vaqueiros de alzada are a raza   called not_said   «una raza aún casi proscrita, la de los vaqueiros de alzada»
+    affirms     the vaqueiros de alzada are a raza   classed not_said   «una raza aún casi proscrita, la de los vaqueiros de alzada»
     affirms     the vaqueiros de alzada are almost proscribed {when: still}   like for_now   «aún casi proscrita»   weakens «casi»
-    affirms     the vaqueiros de alzada were parias   called for_now   «antiguos parias»
+    affirms     the vaqueiros de alzada were parias   classed for_now   «antiguos parias»
     affirms     the vaqueiros de alzada went into the passes of Leitariegos, Somiedo, Pajares and Laviana {from: their winter brañas}   acts often   «desde sus brañas de invierno, se han internado»
     affirms     the vaqueiros de alzada are in good company with the herds of the Castilians   tied not_said   «en buena compañía con los ganados de esos castellanos trashumantes»
     affirms     the Castilians with herds are the flower of the old hidalguía   like not_said   «flor y nata de la vieja hidalguía española»
-    affirms     the agotes of Navarre were parias   called for_now   «como los agotes navarros»
+    affirms     the agotes of Navarre were parias   classed for_now   «como los agotes navarros»
     affirms     [the vaqueiros de alzada were parias] compares [the agotes of Navarre were parias]   link   «como los agotes navarros»
-    affirms     the chuetas of the Balearic Islands were parias   called for_now   «los chuetas baleares»
+    affirms     the chuetas of the Balearic Islands were parias   classed for_now   «los chuetas baleares»
     affirms     [the vaqueiros de alzada were parias] compares [the chuetas of the Balearic Islands were parias]   link   «los chuetas baleares»
-    affirms     the cagots, auvergniac and others of France were parias   called for_now   «los cagots, auvergniac, etc., franceses»
+    affirms     the cagots, auvergniac and others of France were parias   classed for_now   «los cagots, auvergniac, etc., franceses»
     affirms     [the vaqueiros de alzada were parias] compares [the cagots, auvergniac and others of France were parias]   link   «los cagots, auvergniac, etc., franceses»
     READER (2) He raises the vaqueiros by placing them beside hidalgos
 
@@ -314,11 +317,11 @@ The names of the witness and of the speaker are not in these words: they come fr
     affirms     [the inquisitors have under their feet Ana Cortés and her people (nos) {how: in this way}] reason_for [NOT: the inquisitors want to know it (lo)]   link   «porque de esta manera tienen sus puestos, y nos tienen debaxo de sus pies»
   the inquisitors asks to Ana Cortés and her people (nos) (told by Ana Cortés)
     questions   Ana Cortés and her people (nos) believe (Christ is God)   like not_said   «quereys creher que Christo es dios»
-    leaves_open Christ is God   called not_said   «Christo es dios»
+    leaves_open Christ is God   unclear not_said   «Christo es dios»
   the inquisitors threatens to Ana Cortés and her people (nos) (told by Ana Cortés)
-    supposes    Ana Cortés and her people (nos) go to the valley of the gate of Jesus   acts once   «vamos al valle de la puerta de Jesus»
+    conditional Ana Cortés and her people (nos) go to the valley of the gate of Jesus   acts once   «vamos al valle de la puerta de Jesus»
     affirms     [NOT: Ana Cortés and her people (nos) believe (Christ is God)] condition_for [Ana Cortés and her people (nos) go to the valley of the gate of Jesus]   link   «y sino vamos al valle de la puerta de Jesus»
-    supposes    Ana Cortés and her people (nos) believe (Christ is God)   like not_said   «y sino»
+    conditional Ana Cortés and her people (nos) believe (Christ is God)   like not_said   «y sino»
     READER (3) they will be burned
     READER (2) Ana Cortés does not believe it
     READER (3) the question is a demand to believe
@@ -347,7 +350,7 @@ What somebody is said not to have said: «the client said that Martin descends f
   the client of the lawyer of the other side tells to the junta general of guipuzcoa (told by the lawyer of the other side)
   the hordenanzas e prebilexios of guipuzcoa orders to foreigners and people from outside who go to live in guipuzcoa (told by the client of the lawyer of the other side)
     forbids     foreigners and people from outside who go to live in guipuzcoa descend from moros, judios or agotes   tied lasting   «que no fueren de la dicha dezendenzia»
-    calls_for   foreigners and people from outside who go to live in guipuzcoa are hixosdalgo   called not_said   «que fueran hombres hixosdalgo»
+    calls_for   foreigners and people from outside who go to live in guipuzcoa are hixosdalgo   classed not_said   «que fueran hombres hixosdalgo»
     calls_for   foreigners and people from outside who go to live in guipuzcoa are limpios   like not_said   «hixosdalgo limpios»
     calls_for   foreigners and people from outside who go to live in guipuzcoa prove their hidalguia {how: in the form declared by the hordenanza of the province}   acts once   «que probaran la dicha su hidalguia»
     READER (2) By telling the rule in his case, the client may have hinted that Martin did not meet it
@@ -395,7 +398,7 @@ A thought is not a saying: what they thought is entered as a statement, and whet
     affirms     the caribes killed three españoles   acts once   «mataron a tres españoles»
     affirms     the caribes captured Gaspar Sanches   acts once   «prendieron y cautiuaron a Gaspar Sanches»
     affirms     the caribes thought (Gaspar Sanches is mulato)   like once   «pensando que era mulato»
-    leaves_open Gaspar Sanches is mulato   called not_said   «era mulato»   weakens «pensando»
+    leaves_open Gaspar Sanches is mulato   classed not_said   «era mulato»   weakens «pensando»
     affirms     [the caribes thought (Gaspar Sanches is mulato)] reason_for [the caribes captured Gaspar Sanches]   link   «cautiuaron a Gaspar Sanches pensando que era mulato»
     denies      the caribes kill mulatos and negros   acts often   «a los mulatos y a los negros no los matan los caribes»
     affirms     the caribes take away mulatos and negros {for what: to make them esclauos}   acts often   «los lleuan para hazerlos esclauos»
@@ -449,7 +452,7 @@ Gaceta de Madrid, 1915/81 (1915-03-22). <https://www.boe.es/gazeta/dias/1915/03/
 
 ```text
   the Juzgado de instrucción de Ubeda tells
-    affirms     the gitano desconocido is gitano   called not_said   «Un gitano desconocido»
+    affirms     the gitano desconocido is gitano   classed not_said   «Un gitano desconocido»
     affirms     the gitano desconocido is desconocido   like not_said   «desconocido»
     denies      the gitano desconocido is pintado de viruelas   like not_said   «no es pintado de viruelas»
     affirms     the gitano desconocido is pintado de viruelas   like not_said   «de primera intención parece serlo»   weakens «parece»; weakens «de primera intención»
@@ -467,8 +470,8 @@ Gaceta de Madrid, 1915/81 (1915-03-22). <https://www.boe.es/gazeta/dias/1915/03/
     affirms     a person not named stole a mule from Santos Roa Redondo   acts once   «hurto de una mula al vecino de Torreperogil»
     affirms     Santos Roa Redondo is vecino of Torreperogil   tied not_said   «vecino de Torreperogil, Santos Roa Redondo»
   the Juzgado de instrucción de Ubeda threatens to the gitano desconocido (told by the Juzgado de instrucción de Ubeda)
-    supposes    the gitano desconocido appears before the Juzgado de instrucción de Ubeda {for what: to declare as a witness in the case of the theft of a mule}   acts once   «de no comparecer»
-    supposes    the legal perjuicio falls on the gitano desconocido   undergoes once   «le parará el perjuicio legal procedente»
+    conditional the gitano desconocido appears before the Juzgado de instrucción de Ubeda {for what: to declare as a witness in the case of the theft of a mule}   acts once   «de no comparecer»
+    conditional the legal perjuicio falls on the gitano desconocido   undergoes once   «le parará el perjuicio legal procedente»
     affirms     [NOT: the gitano desconocido appears before the Juzgado de instrucción de Ubeda {for what: to declare as a witness in the case of the theft of a mule}] condition_for [the legal perjuicio falls on the gitano desconocido]   link   «de no comparecer, le parará el perjuicio»
     READER (2) For the writer, a good aspect and looking gitano do not go together.
     READER (2) Somebody told the court that he was gitano, or the court knew it by something other than his looks.
@@ -487,7 +490,7 @@ The king himself says «es tant pobre y mendicant». The name «negre» he only 
 
 ```text
   the king tells to the veguer
-    affirms     Joan lombart is negre   called not_said   «Joan lombart negre»
+    affirms     Joan lombart is negre   classed not_said   «Joan lombart negre»
     affirms     Joan lombart is poor   like not_said   «molt pobre»
     affirms     Joan lombart is poor   like not_said   «lo dit negre es tant pobre»
     affirms     Joan lombart is miserable   like not_said   «al dit negre mis(er)able»
@@ -500,7 +503,7 @@ The king himself says «es tant pobre y mendicant». The name «negre» he only 
     affirms     [Joan lombart is poor] reason_for [NOT: Joan lombart has means to litigate with mossen rosanes]   link   «es tant pobre y mendicant que no te forma de passar la vida ni pladejar»
     affirms     [Joan lombart is mendicant] reason_for [NOT: Joan lombart has means to live (passar la vida)]   link   «tant pobre y mendicant que no te forma de passar la vida»
     affirms     [Joan lombart is mendicant] reason_for [NOT: Joan lombart has means to litigate with mossen rosanes]   link   «tant pobre y mendicant que no te forma de passar la vida ni pladejar»
-    affirms     Joan lombart is negre   called not_said   «lo dit negre»   hearsay «lo dit»
+    affirms     Joan lombart is negre   classed not_said   «lo dit negre»   hearsay «lo dit»
   Joan lombart tells to the king (told by the king)
     affirms     mossen rosanes is debtor to Joan lombart {how much: 28 sous}   tied for_now   «mossen rosanes li seria debitor de xxviii sol(d)s»   weakens «seria»
     affirms     Joan lombart does fena and work for mossen rosanes   acts not_said   «p(er) fena y traballs p(er) ell ha fets»
@@ -571,7 +574,7 @@ Invented people. The narrator is a voice of the story, and not Miguel de Cervant
     affirms     the desire to steal is like an inseparable accident in Gitanos y Gitanas   tied by_nature   «la gana del hurtar, y el hurtar son en ellos como acidentes inseparables»   weakens «PARECE» (?)
     affirms     stealing is like an inseparable accident in Gitanos y Gitanas   tied by_nature   «el hurtar son en ellos como acidentes inseparables»   weakens «PARECE» (?)
     denies      the desire to steal and stealing are removed from Gitanos y Gitanas {except: with death}   undergoes by_nature   «no se quitan sino con la muerte»   weakens «PARECE» (?)
-    affirms     the old Gitana is Gitana   called not_said   «Vna pues desta nacion, Gitana vieja»
+    affirms     the old Gitana is Gitana   classed not_said   «Vna pues desta nacion, Gitana vieja»
     affirms     the old Gitana is old   like not_said   «Gitana vieja»
     affirms     the old Gitana can is retired with honour (jubilada) in the science of Caco   undergoes not_said   «podia ser jubilada en la ciencia de Caco»
     affirms     the old Gitana brings up a girl {how: under the name of her granddaughter}   acts not_said   «criò vna muchacha en nombre de nieta suya»
@@ -666,7 +669,7 @@ Invented people. The first person is in the words of both characters, and not in
     affirms     the hatred of the raza of Daniel is vulgar   like not_said   «odio vulgar»
     affirms     the hatred of the raza of Daniel is unworthy of Gloria   like not_said   «indigno de tí»
   Gloria asks to Daniel (told by the narrator)
-    supposes    what Daniel told Gloria is true   like not_said   «Si es verdad lo que me has dicho»
+    conditional what Daniel told Gloria is true   like not_said   «Si es verdad lo que me has dicho»
     denies      Daniel had bad appearance   like not_said   «no tuviste mala apariencia»
     questions   [?] reason_for [NOT: Daniel had bad appearance]   link   «¿por qué no tuviste mala apariencia»
     affirms     Daniel has bad religion   like not_said   «tienes mala religión»
@@ -695,13 +698,13 @@ Invented people. The name is refused because of a deed that he has not done: to 
 ```text
   the voice of the poem tells
   not named asks to Antonio (told by the voice of the poem)
-    questions   Antonio is ?   called not_said   «¿quién eres tú?»
+    questions   Antonio is ?   unclear not_said   «¿quién eres tú?»
   not named tells to Antonio (told by the voice of the poem)
-    supposes    Antonio is called Camborio   called not_said   «Si te llamaras Camborio»   contrary_to_fact «hubieras hecho»
-    supposes    Antonio makes a fountain of blood with five jets   acts once   «hubieras hecho una fuente
+    conditional Antonio is called Camborio   called not_said   «Si te llamaras Camborio»   contrary_to_fact «hubieras hecho»
+    conditional Antonio makes a fountain of blood with five jets   acts once   «hubieras hecho una fuente
 de sangre, con cinco chorros»   contrary_to_fact «hubieras hecho»
     denies      Antonio is son of anybody   tied lasting   «Ni tú eres hijo de nadie»
-    denies      Antonio is a legítimo Camborio   called lasting   «ni legítimo Camborio»
+    denies      Antonio is a legítimo Camborio   classed lasting   «ni legítimo Camborio»
     affirms     [Antonio is called Camborio] condition_for [Antonio makes a fountain of blood with five jets]   link   «Si te llamaras Camborio»
   not named exclaims (told by the voice of the poem)
     affirms     gitanos went alone through the hills   acts often   «que iban por el monte solos»
