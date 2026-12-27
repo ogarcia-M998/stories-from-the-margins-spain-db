@@ -1,0 +1,1039 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-72",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-72/report.md"
+ ],
+ "notes": "Joins claims already in the database to the words of three documents: the account book of the farm of La Silva (1609-1683), the band of José Cañete and the corregidor of Coín (1785-1786), and the vaqueros of Las Lindes and El Dibumal (1815-1831). No person, event or claim is new. See report.md.",
+ "sources": {
+  "s": {
+   "id": "F-7c02bb822bbe",
+   "shelfmark": "AHN, CLERO-SECULAR_REGULAR, L.10227",
+   "title": "Libro de cuentas de la granja de La Silva, monasterio de Oia",
+   "type": "register",
+   "date": "1609..1683",
+   "url": "https://pares.mcu.es/ParesBusquedas20/catalogo/description/3529062",
+   "method": "image"
+  },
+  "c": {
+   "id": "F-3458f10ed516",
+   "shelfmark": "AHN, CONSEJOS, 5552, Exp.33",
+   "type": "case_file",
+   "date": "1785..1786",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6049937",
+   "method": "image"
+  },
+  "l": {
+   "id": "F-503e7792a453",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 3914,24",
+   "type": "case_file",
+   "date": "1832-02-16",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5800204",
+   "method": "image"
+  }
+ },
+ "passages": [
+  {
+   "key": "s_por",
+   "source": "s",
+   "page": "images 108-109, ff. 106v-107v",
+   "text": "Fue el P. fr. Miguel de Mercado a la ciudad de Porto a seguir la apelación del pleyto de los Picotos […] Por ver el pleyto de los Picotos, y hazer relación dél en la Ciudad de Porto, se dieron treinta R(eale)s al Licen(cia)do Ju(an) Lopez",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "c_tit",
+   "source": "c",
+   "page": "image 5",
+   "text": "Breve Ralazion [sic] de la violenta Muerte que vna Quadrilla de catorce Facinorosos intentaron dàr entre vna y dos de la noche del viernes quince de Abril del año de mil setezientos ochenta y cinco à D.n Antonio de Anguiozar y Velasco, en la Villa de Alora, vna de las quatro de la Oya de Malaga, cuya capital es Coin, siendo actual Corregidor por S. M. de ellas: Y robo que le hicieron à las nuebe del siguiente dia los mismos vandidos estando en d(ic)ha villa de Alora arreglando las Arcas de sus Propios, los caudales extraidos del Posito",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "c_nin",
+   "source": "c",
+   "page": "images 5, 9",
+   "text": "D.n Antonio de Anguiozar y Velasco Corregidor de Coìn pasó à la villa de Alora, vna de su corregimiento, por vnos dias à establecer el devido gobierno, y arreglo de que tenia necesidad, y haviendose recogido en la Noche del viernes quinze de Abril de mil setecientos ochenta y cinco […] A las ocho y media de la mañana del mismo sabado diez, y seis, èstando el corregidor en su […] habìa catorce hombres con sus catorce cavallos, mirando al Lugar, sin permitir que nadie subiese, donde estavan, todos llenos de Armas Blancas, y de fuego, de cuyo sitio se desprendieron dos, cada vno con su trabuco montado, dos Pistolas, y dos cuchillos, y cojieron à vn Niño de corta edad para que les enseñase donde vivìa el corregidor, y el Ynocente les puso à la puerta de su casa",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "c_fra",
+   "source": "c",
+   "page": "images 5, 7",
+   "text": "D.n Antonio de Anguiozar y Velasco Corregidor de Coìn pasó à la villa de Alora, vna de su corregimiento, por vnos dias à establecer el devido gobierno, y arreglo de que tenia necesidad, y haviendose recogido en la Noche del viernes quinze de Abril de mil setecientos ochenta y cinco […] viendose el corregidor consternado, afligido, y combulso, tomó el medio de que el Ministro llamase à àvn Vecino que vivia enfrente nombrado Miguel Franco",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "c_gut",
+   "source": "c",
+   "page": "images 5-6",
+   "text": "llamó al Ministro de guardia Francis […] co Gutierrez, à fin de que viese quien llamava; y haviendolo egecutado advirtió havìa diez hombres à la puerta con sus diez Cavallos",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "c_cga",
+   "source": "c",
+   "page": "image 11",
+   "text": "dixeron ¿escriva vm. prontam.te vn Papel para que la Corregidora nos entregue en Coìn diez mil reales? […] Mas como el corregidor despachó à su Theniente pronto y ligero aviso, tomó este la providenzia de poner à la Corregidora en el seguro de vn Combento",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "c_lis",
+   "source": "c",
+   "page": "images 12-13",
+   "text": "Lista de la Quadrilla de Foragidos que tenia atemorizada à las Andalucìas, haciendose Dueños de vidas= ònras= Aciendas= Justicias= Carceles; y Vasallos. / 1.º El capitan, Josef Cañete, hijo del Colmenar, capitan de la Quadrilla, complicado en varios robos muertes, y homicidios= se halla profugo en Portugal y se están practicando vivas diligenzias para capturarle. / 2.º Salinas hijo de Alora, donde se egecutó el robo è insultos, y se halla herido de vn balazo, pesquisandose en el Pueblo donde existe. / 3.º Serrano, natural de Alaurinejo, se prenderá mui pronto, pues se sabe el Territorio donde circula. / 4.º El Chato, natural de Pruna que fue el que tenia el trabuco amartillado al corregidor quando le hicieron estender el Papel, para q.e la corregidora les diese los diezmil r.s = está ya acordonado el terreno por donde transita. / 5.º Francisco de Paula (Alias el Buytre) natural de Cartama, que fué el que robó al corregidor, le puso el cuchillo, y despues le amenazó con èl, mientras estava escriviendo el Papel para la entrega de los diezmil reales} Se halla preso en Luzena. / 6.º Miguel Enrique, natural de Cartama, muerto à balazos por la comision — Difunto. / 7.º Francisco Funaria [?], natural del Lugar del valle — Preso en Luzena. / 8.º Andres Diaz, natural de Cartama — Preso en Luzena. […] 9.º Francisco del Pozo, natural de la villa de la Alameda — Preso en Luzena. / 10 Antonio del Pozo, hermano del anterior — Preso en Luzena. / 11 El Pregonado de la Alameda [en la primera pasada a ciegas: “Pregonero [?]”; corregido al ampliar] — Preso en Luzena. / 12 El Manco de Comares — Preso en Luzena. / 13 Damian Bueno, de la Serrania de Ronda, que hacia de Secretario de Cañete — Preso en Luzena. / 14 Ranilla, hijo de Alora, que fue el que disparó el trabucazo al corregidor — Preso en Luzena. / Todo asi resulta de la causa que les está substanciando el Corregidor; à quienes Dios traiga a verdadero arrepentimiento conoziendo sus muchos delitos: Amen.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "c_esc",
+   "source": "c",
+   "page": "image 3",
+   "text": "Sant(iag)o Escacho [Escaaho?], en nombre de d.n Antonio de Anguiozar y Velasco Corregidor de la v.a de Coín ante V. A. como mas haya lugar Digo Que mi parte ha formado la relacion de los lances q.e le han acaecido en su Corregimiento",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "c_gra",
+   "source": "c",
+   "page": "image 16",
+   "text": "es de sentir que absolutam.te no conviene defiera el Consejo a permitir ni dar lisencia se imprima la expresada relacion […] Granada, y Marzo 17 de 1786. / Señor / Juan Ant.o Lopez Altamirano",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "c_neg",
+   "source": "c",
+   "page": "image 17",
+   "text": "M(adri)d v.te y quatro de Marzo de 1786. Escusese la impresion q.e solicita d.n Antonio de Anguiozar y Velasco",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "l_ari",
+   "source": "l",
+   "page": "images 12-13",
+   "text": "da y concede en arriendo a Pedro Lopez, a Domingo Arias, y a Juan Corral, vecinos de la Braña de las Lindes, de la Parroquia de Civea de este Concejo para si, y sus compañeros […] concurran pocos o mas Vaqueros",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "l_ren",
+   "source": "l",
+   "page": "images 14-15",
+   "text": "concede en arriendo a Manuel Berdasco vecino del Pueblo de Braña de Rioseco Parroquia de San Salbador de la Montaña de Rionegro Concejo de Valdes […] que hasta aqui tambien los llevavan […] a Juan Mayo vecino de la Braña de Folgueras del Rio Parroquia de Narabal Concejo de Tineo",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "l_ovi",
+   "source": "l",
+   "page": "images 27-28",
+   "text": "Fallamos que debemos de absolber y absolbemos a los vecinos de las Lindes y el Dibumal de la demanda que los de Llamera propusieron en esta Real Audiencia en diez de Agosto del año proximo pasado",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "l_ovf",
+   "source": "l",
+   "page": "images 32-33",
+   "text": "la Sent.a definitiva en este dho Pleito y causa dada y pronunciada por la Rl Aud.a de Asturias en veinte y ocho de Junio de el / [...] pasado de este año […] Dada y Pronunciada fue esta Sent.a por los Señores Presid.te Reg.te y oydores de esta / Rl Aud.a y chan.a de el Rey Nuestro Señor estando haciendo la publica en Vall.d a veinte y cuatro de Diciem.re de mil / ochocientos treinta y uno",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "l_ant",
+   "source": "l",
+   "page": "image 27",
+   "text": "en el que despues de haber recaido Sentencia ya en el año de mil seiscientos sesenta y uno se ha continuado aunque con alguna intermision dirigiendo sus convecinos todas sus miras a echar a mis principales de las Lindes y del Dibumal […] cuantas sentencias han recaido ya en el inferior ya en esta superioridad hasta el año de once fueron todas en favor de mis representados",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-007e066f2f6f",
+   "passage": "T-5236b5e8e5e9",
+   "relation": "supports",
+   "reason": "The paper names «Juan González y su padre», caseros who were at Goián. The reader doubts the word «padre»."
+  },
+  {
+   "claim": "H-0b1c78b71142",
+   "passage": "T-2ba09dc3db32",
+   "relation": "supports",
+   "reason": "A real and a half is fifty-one maravedís."
+  },
+  {
+   "claim": "H-0ff2182f3368",
+   "passage": "T-5236b5e8e5e9",
+   "relation": "supports",
+   "reason": "The paper names «Juan González y su padre», caseros who were at Goián. The reader doubts the word «padre»."
+  },
+  {
+   "claim": "H-1060065d1bb3",
+   "passage": "T-e230c557b168",
+   "relation": "supports",
+   "reason": "The paper says «la granja». The book is that of the farm of La Silva."
+  },
+  {
+   "claim": "H-16902a083549",
+   "passage": "T-f024cbf4a66b",
+   "relation": "supports",
+   "reason": "The paper says «la granja». The book is that of the farm of La Silva."
+  },
+  {
+   "claim": "H-1c1f3da1c6ac",
+   "passage": "T-a6372725fd99",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-1c7a43f6526c",
+   "passage": "T-a9dd5c0a9ccb",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-1fd96ebd7ca7",
+   "passage": "T-ccf561e3716a",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-258bb33c9653",
+   "passage": "T-4f7bc21c2453",
+   "relation": "supports",
+   "reason": "The paper gives the sum."
+  },
+  {
+   "claim": "H-2a4416ae7df3",
+   "passage": "T-04f1df70cfd1",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-2e719fa85d02",
+   "passage": "T-43256ed5a3a7",
+   "relation": "supports",
+   "reason": "The paper says «la granja». The book is that of the farm of La Silva."
+  },
+  {
+   "claim": "H-2f7957ae3135",
+   "passage": "T-ccf561e3716a",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-3076ddf6e8c2",
+   "passage": "T-9aa62c379ec1",
+   "relation": "supports",
+   "reason": "The paper gives the sum."
+  },
+  {
+   "claim": "H-335560714a60",
+   "passage": "T-4b4b798b19d6",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-38d44bc11acd",
+   "passage": "T-43256ed5a3a7",
+   "relation": "supports",
+   "reason": "The paper says that she «sirvió en la granja», and gives her wage."
+  },
+  {
+   "claim": "H-3c500939a717",
+   "passage": "T-ccf561e3716a",
+   "relation": "supports",
+   "reason": "The paper gives the sum."
+  },
+  {
+   "claim": "H-4091f144c896",
+   "passage": "T-3e768904e336",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-43248c93505a",
+   "passage": "T-15c8082daba2",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-4c0431a1b509",
+   "passage": "T-9aa62c379ec1",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-4e00c97affff",
+   "passage": "T-f39298757459",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-51e623d49bed",
+   "passage": "T-6c8a6ef565b4",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-53de0b4a972c",
+   "passage": "T-9195d4309d15",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-5904ee48a707",
+   "passage": "T-6d385e488b7b",
+   "relation": "supports",
+   "reason": "The paper gives the cost."
+  },
+  {
+   "claim": "H-5b099ede16f0",
+   "passage": "T-5236b5e8e5e9",
+   "relation": "supports",
+   "reason": "The paper names «Juan González y su padre», caseros who were at Goián. The reader doubts the word «padre»."
+  },
+  {
+   "claim": "H-5ea69e52bf77",
+   "passage": "T-60d0d85eeff4",
+   "relation": "supports",
+   "reason": "The paper pays him for crying them in the court."
+  },
+  {
+   "claim": "H-68501860b7d0",
+   "passage": "T-6c8a6ef565b4",
+   "relation": "supports",
+   "reason": "The paper gives the sum."
+  },
+  {
+   "claim": "H-6bd0d58a0f2b",
+   "passage": "T-f39298757459",
+   "relation": "supports",
+   "reason": "The paper gives the sum."
+  },
+  {
+   "claim": "H-6d6b2cb4b792",
+   "passage": "T-fe6e4acfa27e",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-724309179e23",
+   "passage": "T-60d0d85eeff4",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-7e2b74ebb946",
+   "passage": "T-a6372725fd99",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-8107b1786647",
+   "passage": "T-6c8a6ef565b4",
+   "relation": "supports",
+   "reason": "The paper calls him «Procurador de nuestra orden» in Oporto."
+  },
+  {
+   "claim": "H-88083a0e4a90",
+   "passage": "T-dce8f689c543",
+   "relation": "supports",
+   "reason": "The paper gives the sum."
+  },
+  {
+   "claim": "H-9830cf5bc2d7",
+   "passage": "T-ccf561e3716a",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-9f779d54439d",
+   "passage": "T-d56ab7dd989c",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-a2d520625ad8",
+   "passage": "T-8d05a9074573",
+   "relation": "supports",
+   "reason": "The paper gives the sum."
+  },
+  {
+   "claim": "H-a43094e33b84",
+   "passage": "T-6d385e488b7b",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-ab9abb2c767d",
+   "passage": "T-d0759d2f273d",
+   "relation": "supports",
+   "reason": "The paper says «la granja». The book is that of the farm of La Silva."
+  },
+  {
+   "claim": "H-b247b6666593",
+   "passage": "T-04f1df70cfd1",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-b67df2d0861f",
+   "passage": "s_por",
+   "relation": "supports",
+   "reason": "The paper says that the appeal was followed in Oporto, and that a lawyer was paid there to report on it."
+  },
+  {
+   "claim": "H-bbf6eec09209",
+   "passage": "T-6d385e488b7b",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-bee179fbacca",
+   "passage": "T-676109b348c9",
+   "relation": "supports",
+   "reason": "The paper says «la granja». The book is that of the farm of La Silva."
+  },
+  {
+   "claim": "H-c2858144bc28",
+   "passage": "T-8e9bdef7aeaf",
+   "relation": "supports",
+   "reason": "The paper says «la granja». The book is that of the farm of La Silva."
+  },
+  {
+   "claim": "H-cae2cbef799f",
+   "passage": "T-fe6e4acfa27e",
+   "relation": "supports",
+   "reason": "The paper gives the sum."
+  },
+  {
+   "claim": "H-d24ad4265e9e",
+   "passage": "T-2c481b50f581",
+   "relation": "supports",
+   "reason": "The paper says «la granja». The book is that of the farm of La Silva."
+  },
+  {
+   "claim": "H-d8a926a003af",
+   "passage": "T-725ed9958c32",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-da5680b6160c",
+   "passage": "T-ccf561e3716a",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-db8a76823e7b",
+   "passage": "T-04f1df70cfd1",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-e97d158305b0",
+   "passage": "s_por",
+   "relation": "supports",
+   "reason": "The paper calls him «Licenciado», and pays him for looking at the lawsuit and reporting on it."
+  },
+  {
+   "claim": "H-f219cc3d3c86",
+   "passage": "T-4f7bc21c2453",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-f247783035fc",
+   "passage": "T-04f1df70cfd1",
+   "relation": "supports",
+   "reason": "The paper gives the sum."
+  },
+  {
+   "claim": "H-f96f151ec525",
+   "passage": "T-8d05a9074573",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-0449b3769001",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-08f6fd45501b",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-0f958f245f4a",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-167ff3976d9d",
+   "passage": "T-9e8cd14efbca",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-17f050dc6cf8",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-1896c7338b4b",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-1a63f4f62129",
+   "passage": "c_neg",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-1becba577688",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-1c87b43625f0",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-1fc8fd7d1f92",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-21a385f868d4",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-25e671095c82",
+   "passage": "c_gra",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-26a9e1676c65",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-33226104c958",
+   "passage": "T-2e41bafad1ed",
+   "relation": "supports",
+   "reason": "The corregidor tells it, and he was not there."
+  },
+  {
+   "claim": "H-3707b0dd276b",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-3f9f6739c0c1",
+   "passage": "c_gra",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-410c9dc7e050",
+   "passage": "c_fra",
+   "relation": "supports",
+   "reason": "The corregidor tells it. He was the victim, the judge and the author."
+  },
+  {
+   "claim": "H-424b3f2cd834",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-43a606cfd352",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-451a77c060e8",
+   "passage": "c_esc",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-47921d8373c4",
+   "passage": "c_nin",
+   "relation": "supports",
+   "reason": "The corregidor tells it. He was the victim, the judge and the author."
+  },
+  {
+   "claim": "H-4aa7fa6a0371",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-4eed78d56347",
+   "passage": "T-b38a62e7639c",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-525222d2af33",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-590e82fe787b",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-59ca64b7fe27",
+   "passage": "c_esc",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-5aa4e00fc263",
+   "passage": "c_gra",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-5e3c2396942f",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-5e53d5f1e104",
+   "passage": "T-b38a62e7639c",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-5f3c56aa7a7f",
+   "passage": "c_gut",
+   "relation": "supports",
+   "reason": "The corregidor tells it. He was the victim, the judge and the author."
+  },
+  {
+   "claim": "H-62eaf6e7cb53",
+   "passage": "c_tit",
+   "relation": "supports",
+   "reason": "The corregidor tells it. He was the victim, the judge and the author."
+  },
+  {
+   "claim": "H-675d1e66be40",
+   "passage": "c_tit",
+   "relation": "supports",
+   "reason": "The corregidor tells it. He was the victim, the judge and the author."
+  },
+  {
+   "claim": "H-6b181ae5d642",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-6e090dab3036",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-6f71ad08f57f",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-713f5ed56557",
+   "passage": "T-2e41bafad1ed",
+   "relation": "supports",
+   "reason": "The corregidor tells it, and he was not there."
+  },
+  {
+   "claim": "H-7157a1a66a97",
+   "passage": "c_cga",
+   "relation": "supports",
+   "reason": "The corregidor tells it. He was the victim, the judge and the author."
+  },
+  {
+   "claim": "H-794196d713fa",
+   "passage": "c_nin",
+   "relation": "supports",
+   "reason": "The corregidor tells it. He was the victim, the judge and the author."
+  },
+  {
+   "claim": "H-7e84749f31df",
+   "passage": "c_tit",
+   "relation": "supports",
+   "reason": "The corregidor tells it. He was the victim, the judge and the author."
+  },
+  {
+   "claim": "H-8014b6aaed6a",
+   "passage": "c_neg",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-868d50908863",
+   "passage": "c_cga",
+   "relation": "supports",
+   "reason": "The corregidor tells it. He was the victim, the judge and the author."
+  },
+  {
+   "claim": "H-8727f81c76da",
+   "passage": "c_neg",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-a653e7f829e8",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-b7ab94b82fce",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-c26aae15e8ee",
+   "passage": "T-b38a62e7639c",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-c4425f27d8f0",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-c9d2e29195cc",
+   "passage": "c_tit",
+   "relation": "supports",
+   "reason": "The corregidor tells it. He was the victim, the judge and the author."
+  },
+  {
+   "claim": "H-c9da552e2abd",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-d210cab3fab6",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-d211206b5b17",
+   "passage": "c_tit",
+   "relation": "supports",
+   "reason": "The corregidor tells it. He was the victim, the judge and the author."
+  },
+  {
+   "claim": "H-d7712cca45f1",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-daba5984f8a7",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-dac1d6ad378c",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-e52c6cca4fb5",
+   "passage": "T-b38a62e7639c",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-eadda8c1b954",
+   "passage": "c_fra",
+   "relation": "supports",
+   "reason": "The corregidor tells it. He was the victim, the judge and the author."
+  },
+  {
+   "claim": "H-f2b4208513d5",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-fe62bb468914",
+   "passage": "c_lis",
+   "relation": "supports",
+   "reason": "It is the list that the corregidor made. He was also the victim, and the men had not yet been heard in their defence."
+  },
+  {
+   "claim": "H-06856fec5c4f",
+   "passage": "l_ari",
+   "relation": "supports",
+   "reason": "The lease calls those who hold the pasture «Vaqueros»."
+  },
+  {
+   "claim": "H-1c8dc8fcc85a",
+   "passage": "l_ari",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-3ee4621ac06f",
+   "passage": "l_ovi",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-473d65a4902a",
+   "passage": "T-978a3ef52c50",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-4fd60718250a",
+   "passage": "l_ari",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-54b00c56b04f",
+   "passage": "T-63211cba9b4e",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-56cc1ac6b226",
+   "passage": "l_ovf",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-634389561d99",
+   "passage": "l_ant",
+   "relation": "supports",
+   "reason": "The lawyer of the brañas says it."
+  },
+  {
+   "claim": "H-671cc7c336d5",
+   "passage": "T-d3863a4cc654",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-695d0af97831",
+   "passage": "l_ant",
+   "relation": "supports",
+   "reason": "The lawyer of the brañas says it."
+  },
+  {
+   "claim": "H-6af88c3cd026",
+   "passage": "l_ant",
+   "relation": "supports",
+   "reason": "The lawyer of the brañas says it."
+  },
+  {
+   "claim": "H-6e6c9588b37c",
+   "passage": "l_ren",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-74cab40106d0",
+   "passage": "l_ovi",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-82034b9809df",
+   "passage": "l_ant",
+   "relation": "supports",
+   "reason": "The lawyer of the brañas says it. He says «el año de once», and our reader takes it as 1811."
+  },
+  {
+   "claim": "H-85a968d90529",
+   "passage": "l_ovi",
+   "relation": "supports",
+   "reason": "The document names the one who goes to law, and for whom."
+  },
+  {
+   "claim": "H-890097bd8414",
+   "passage": "T-7baeeadf2da8",
+   "relation": "supports",
+   "reason": "The count gives their pastures to the people of Llamera for ever."
+  },
+  {
+   "claim": "H-8d0ed4f418c0",
+   "passage": "l_ren",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-983fafffd72a",
+   "passage": "T-63211cba9b4e",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-a36b025e4df0",
+   "passage": "T-3718dbb22852",
+   "relation": "supports",
+   "reason": "The lease of the same day to the man who acts for the vaqueros of El Dibumal."
+  },
+  {
+   "claim": "H-ae353955948e",
+   "passage": "l_ari",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-b0fcc2a6c685",
+   "passage": "l_ari",
+   "relation": "supports",
+   "reason": "The lease calls those who hold the pasture «Vaqueros»."
+  },
+  {
+   "claim": "H-c336eaefe3f2",
+   "passage": "l_ant",
+   "relation": "supports",
+   "reason": "The lawyer of the brañas says it."
+  },
+  {
+   "claim": "H-d13f5162accd",
+   "passage": "l_ovi",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-d14a2eef0080",
+   "passage": "l_ari",
+   "relation": "supports",
+   "reason": "The lease calls those who hold the pasture «Vaqueros»."
+  },
+  {
+   "claim": "H-df9983340e01",
+   "passage": "T-e6dfbe32ef64",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-e3cd750784c5",
+   "passage": "T-63211cba9b4e",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-ebb0d4ecf5f0",
+   "passage": "l_ren",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-f9c0afd1bc1e",
+   "passage": "l_ari",
+   "relation": "supports",
+   "reason": "The lease calls those who hold the pasture «Vaqueros»."
+  }
+ ]
+}

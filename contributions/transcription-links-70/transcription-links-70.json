@@ -1,0 +1,1561 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-70",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-70/report.md"
+ ],
+ "notes": "Claims already in the database joined to the words of four documents: the people brought in servitude from León to Trujillo (1529), the children taken in Joló (1655), Jorge de Soto (1595), and the Olarte brothers (1596-1598). No person, event or claim is new. See report.md.",
+ "sources": {
+  "tru": {
+   "id": "F-ebe5af1147fa",
+   "shelfmark": "AGI, PATRONATO, 20, N.4, R.4",
+   "type": "case_file",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/121669",
+   "method": "image"
+  },
+  "jol": {
+   "id": "F-e21b62e2ceeb",
+   "shelfmark": "AGI, FILIPINAS, 4, N.40",
+   "type": "case_file",
+   "date": "1655-10",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/419606",
+   "method": "image"
+  },
+  "sot": {
+   "id": "F-03c4a60fe5a4",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1794,35",
+   "type": "case_file",
+   "date": "1595-09-18",
+   "url": "https://pares.mcu.es/ParesBusquedas20/catalogo/description/6039424",
+   "method": "image"
+  },
+  "ola": {
+   "id": "F-57fd8265abc5",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1872,12",
+   "type": "case_file",
+   "date": "1598-10-26",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7146319",
+   "method": "image"
+  }
+ },
+ "passages": [
+  {
+   "key": "tru_per",
+   "source": "tru",
+   "page": "images 1-5",
+   "text": "En la villa de Trugyllo del Puerto e Cabo de Honduras, veynte e ocho dias del mes de hebrero, año del nasçimiento de nuestro salvador Ihesu Christo de mille e quinientos e veynte e nueve años […] E despues desto, este dicho dia, el dicho señor alcalde, por ante mi el dicho teniente, tomo e resçibio juramento en forma devida de derecho particularmente de las personas que de yuso seran declaradas, que vynieron con el dicho señor governador de la dicha çibdad de Leon, so cargo del qual, seyendo preguntados en rrazon de lo suso dicho, dixeron e declararon cada vno por sy que sacaron e traxeron de la dicha çibdad de Leon los yndios e yndias syguientes. […] Primeramente el padre Juan Havela declaro que traxo […] El liçençiado Diego de Molyna declaro que traxo […] Alonso de Herr[er]o declaro que traxo […] Juan de la Puebla declaro que traxo […] Bartolome Diaz declaro que traxo […] Françisco de Miñana declaro que traxo […] Dalmao declaro que traxo […] Diego Diaz de Herr[er]o declaro que traxo […] Alonso Barva declaro que traxo […] Françisco Garçia Mexia, el sordo, declaro que traxo […] Alonso de Bolaños declaro que traxo […] Diego de Bellena declaro que traxo […] Pedro Moryllo declaro que traxo […] Luysa Hernandez declaro que traxo […] Agostyn de Candia declaro que traxo […] Françisco Luys de Alcantara declaro que traxo […] Christoval de Llanos declaro que traxo […] Juan de Fihueroa declaro que traxo […] Antonyo de la Torre declaro que traxo […] Diego Nyeto declaro que traxo […] Alonso Ortyz declaro que traxo […] Andres de Vargas declaro que traxo […] El capitan Juan Cabrera declaro que traxo […] El capitan Juan Farfan de Gaona declaro que traxo […] Baltasar Gonçalez declaro que traxo",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "jol_ped",
+   "source": "jol",
+   "page": "images 1, 3",
+   "text": "Remito al Consejo de Indias el memorial que va aqui de Pedro de Mendoza, indio de nazion, y sobre su pretension se me consultara lo que se ofreciere y pareciere. En Madrid, a 4 de octubre 1655 […] De la posada, y otubre 13 de 1655",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "jol_con",
+   "source": "jol",
+   "page": "images 6, 8",
+   "text": "Sello quarto, diez maravedis, año de mil y seiscientos y cinquenta y cinco […] Aora parece que Pedro Jolo, que se llama Mendoça por aver sido su padrino don Pedro Dias de Mendoça quando le baupticaron […] es assi verdad, en que aviendole embiado aqui con unos cavallos, abra dos años, quando trajeron los de V.M. de su Real cavalleriça de Cordova, estando en cassa de el castellano don Matheo Varona, su deudo, hurto una fuente de plata y se huyo; con las diligencias que se hicieron fue presso, parecio la fuente, y el theniente de corregidor desta corte le sentencio a açotar y echar en una galera; y en visita de carcel el Consejo de Castilla se le mando entregar como su esclavo",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "jol_sev",
+   "source": "jol",
+   "page": "images 3, 11",
+   "text": "le tubo hasta el año de 51, que pasando por alli don Sebastian le trajo a estos rreynos; y que por darle mala vida se huyo y fue a Sivilla, donde le prendieron y herraron por orden de don Sebastian, y se le rremitieron […] De la posada, y otubre 13 de 1655",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "jol_hui",
+   "source": "jol",
+   "page": "images 6-7",
+   "text": "Y el año siguiente de 38 passo ansimismo a castigar el Rey de Jolo, que por estar tan fortificado en su cerro, no se pudo asaltar como el de Mindanao, y se le pusso sitio por hambre, que duro tres meses y diez y siete dias, a el cavo de los quales se rrindio, vajando devajo de seguro de las capitulaciones que se hicieron […] huyo con todos los moros y mugeres, dejando toda su rropa y los niños en aquella campaña, que pasaron de doscientos, desde tres meses a quatro años, los quales, por la priessa que los soldados de V.M. les dieron en su fuga por los montes y asperezas de la tierra, fueron recojidos todos los niños",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "jol_mex",
+   "source": "jol",
+   "page": "images 7, 11",
+   "text": "aviendolos embiado a la Nueva España el año de 42 con doña Maria de Francia, muger que fue de su sobrino don Pedro [?] Simon de Corcuera (a quien mataron en el asalto de el cerro de Mindanao), que despues casso segunda vez en la Nueva España con don Andres de Medina, y murio dentro de poco tiempo, començo a venderlos el dicho don Andres a el Arçobispo, el Maestro de campo don Antonio de Vergara, el Correo mayor y a el Fiscal de aquella Audiencia, y metido algunas indias en los combentos por sus esclavas […] doña Maria de Francia, la qual le trajo a Mexico, y le tubo hasta el año de 51, que pasando por alli don Sebastian le trajo a estos rreynos",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "jol_man",
+   "source": "jol",
+   "page": "images 3, 6, 8-9, 12",
+   "text": "Sello quarto, diez maravedis, año de mil y seiscientos y cinquenta y cinco […] Manuel de San Juan, de nacion Terrenate, y que siendo moro fue cautibo de la gente de guerra de V.M. en aquellas sus fuerças de las islas Malucas, y comprado por el general don Pedro de Mendiola por 130 pesos de plata, que es el precio asentado en que se venden los tales esclavos para las galeras de V.M., a puesto pleito de livertad, aviendo 19 años que sirve como esclavo que es […] un conpañero suyo llamado Manuel de San Juan letiga pleyto con el dicho don Sebastian sobre libertad […] De la posada, y otubre 13 de 1655",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "sot_ped",
+   "source": "sot",
+   "page": "images 22-23",
+   "text": "en la dicha villa de Monbeltran, a treynta dias del mes de mayo del año de mill e quinientos e noventa e cinco […] porque no abia mas de seys dias que el dicho su parte abia llegado al dicho lugar de los Mixares, e luego abia acudido a la dicha billa de Monbeltran a la justicia de la villa a pedir le diessen bezindad en el dicho lugar de […] los Mixares, por ser aldea de la dicha villa, y entonzes le abian prendido sin culpa alguna",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "sot_ofi",
+   "source": "sot",
+   "page": "images 4-5",
+   "text": "en la dicha villa de Monbeltran, a treynta dias del mes de mayo del año de mill e quinientos e noventa e cinco […] que a su notizia abia benido que ziertos xitanos andaban bagando en la dicha villa contra el tenor de las prematicas nuestras, y para que fuessen castigados mandosse pusiesen en la carzel e les secretasen sus bienes; e para ello mando hazer e hizo zierta ynformazion, de la qual resultaron culpados los dichos Francisco Hernandez e Jorze de Soto, los quales fueron pressos",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "sot_jun",
+   "source": "sot",
+   "page": "images 6-7",
+   "text": "acusaba criminalmente a los Francisco Hernandez e Xorze de Soto, xitanos […] al presente andaban e abian andado juntos e bagando juntos por estos rreynos, sin tener ni exerzer ofizio alguno ni serbir a señor ni tener trato ni ministerio de donde poder ganar de comer",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "sot_rev",
+   "source": "sot",
+   "page": "images 21, 29",
+   "text": "por la qual abia condenado al dicho su parte en berguenza publica, seys años de galeras e costas […] por ende debemos de rrebocar su juyzio e sentenzia del dicho alcalde mayor, e la damos por ninguna […] debemos de ansolber e ansolbemos al dicho Jorze de Soto de la ynstanzia deste juyzio, al qual le mandamos tome bezindad",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "sot_sol",
+   "source": "sot",
+   "page": "images 34-36",
+   "text": "por parte del dicho Jorze de Soto nos fue hecha rrelazion diziendo que en la dicha caussa se abia dado sentenzia por los dichos nuestros alcaldes en ffabor de su parte […] agays notificar e notificareys al susodicho Jorze de Soto tome la dicha bezindad […] e para el dicho efeto le areys soltar de la carzel e prision en que esta",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "ola_civ",
+   "source": "ola",
+   "page": "images 2, 15",
+   "text": "la nuestra audienzia que esta e rreside en la ciudad de valladolid […] declaraban y declararon este dicho pleyto e caussa ser zebil e como tal pertenezer el conozimiento e determinaçion del a los señores presidente e oydores",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "ola_vis",
+   "source": "ola",
+   "page": "images 2, 16",
+   "text": "la nuestra audienzia que esta e rreside en la ciudad de valladolid […] En el pleyto que es entre martin de olarte e martin de olarte hermanos plateros vecinos de la villa de san sebastian y françisco de la puente su procurador de la una parte e andres de loydi platero vecino de la dicha villa y bartolome de arbide su procurador de la otra ffallamos que el liçençiado diego fernandez de arteaga corregidor en la probinzia de guipuzcoa que de este pleyto conozio en la sentençia difinitiba que en el dio y pronunçio de que por parte de los dichos martin de olarte y su hermano fue apelado juzgo e pronunçio bien por ende debemos comfirmar y comfirmamos su juiçio y sentençia del dicho corregidor con que el destierro en que fue condenado el dicho andres de loydi sea y se entienda ser quatro años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "ola_rev",
+   "source": "ola",
+   "page": "images 2, 19",
+   "text": "la nuestra audienzia que esta e rreside en la ciudad de valladolid […] En el pleyto que es entre martin de olarte e martin de olarte su hermano vecinos de la villa de san sebastian y françisco de la puente su procurador de la una parte e andres de loydi platero vecino de la dicha villa y bartolome de arbide su procurador de la otra ffallamos que la sentençia difinitiba en este pleyto dada e pronunçiada por algunos de los oydores de esta rreal audiençia del rrey nuestro señor de que por las dichas partes fue suplicado en quanto por ella y la por ella comfirmada declaramos poder bibir los dichos martin de olarte y su hermano en la probinzia de guipuzcoa e concurrir en ellos las calidades que se rrequieren comforme a las hordenanzas en este proçeso presentadas",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "ola_eje",
+   "source": "ola",
+   "page": "image 2",
+   "text": "a pedimiento de martin de olarte y su hermano vecinos de la villa de san sabastian en el pleito que an tratado con andres de loydi platero vecino de la dicha villa […] la nuestra audienzia que esta e rreside en la ciudad de valladolid […] Otubre 1598 años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "ola_neg",
+   "source": "ola",
+   "page": "images 4, 9",
+   "text": "los judios moros agotes cristianos nuebos e a los nuevamente conbortidos a sus hixos e rraça […] entre otros estan abezindados agustin de stallea [?] e martin de olarte e biben e moran en esta dicha villa e probinzia […] declaro que no caben en ellos ninguna de las palabras contenidas en la petizion presentada por el dicho andres de loydi en la junta general",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "ola_pen",
+   "source": "ola",
+   "page": "images 9-10",
+   "text": "al dicho andres de loydi por la culpa que contra el rresulta le condeno en seis meses de destierro de la dicha villa de san sebastian y su juridicion […] so pena de quatro años de destierro preziso de la dicha probinzia de guipuzcoa e de çinquenta mill maravedis para la camara de su magestad",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "ola_pri",
+   "source": "ola",
+   "page": "images 5-6",
+   "text": "mandamiento de prision contra el dicho andres de loydi [...] por vertud del qual pareze fue preso el dicho andres de loydi […] en el dicho negocio no ubiera que ynculpar al dicho su parte y hera de las dichas calidades e maestre platero contraste e tenia en su tienda muchas obras e oficiales e de mucho balor y estimacion e hazia mucha falta por lo qual pidio al dicho nuestro corregidor le mandara soltar libremente",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "ola_jur",
+   "source": "ola",
+   "page": "images 16-18",
+   "text": "compelido e apremiado por la justiçia con juramento […] la opinion en que tubieran al dicho martin de olarte",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-0040e56f5a14",
+   "passage": "T-8f0c81822a1a",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-02142a97be4f",
+   "passage": "tru_per",
+   "relation": "supports",
+   "reason": "The people named swear in Trujillo, on the day and before the alcalde that the paper names."
+  },
+  {
+   "claim": "H-0243bb93bdc2",
+   "passage": "T-fc173cbe80b6",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-034858600774",
+   "passage": "T-a832dfeefe90",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-05d4cdeccfde",
+   "passage": "T-63bb417613d8",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-06cdabbeb961",
+   "passage": "T-da38c63590e0",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-08da4e42ed9a",
+   "passage": "tru_per",
+   "relation": "supports",
+   "reason": "The people named swear in Trujillo, on the day and before the alcalde that the paper names."
+  },
+  {
+   "claim": "H-0a4ad0eff977",
+   "passage": "T-1abde5a0743f",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-15e27dffa5bb",
+   "passage": "tru_per",
+   "relation": "supports",
+   "reason": "The people named swear in Trujillo, on the day and before the alcalde that the paper names."
+  },
+  {
+   "claim": "H-1646218d3f31",
+   "passage": "tru_per",
+   "relation": "supports",
+   "reason": "The people named swear in Trujillo, on the day and before the alcalde that the paper names."
+  },
+  {
+   "claim": "H-16ce5aa84ef1",
+   "passage": "tru_per",
+   "relation": "supports",
+   "reason": "The people named swear in Trujillo, on the day and before the alcalde that the paper names."
+  },
+  {
+   "claim": "H-17b34e099e63",
+   "passage": "T-d768b4245505",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-1d908ed6a660",
+   "passage": "T-68a1fb9caeec",
+   "relation": "supports",
+   "reason": "Diego de Bellena, servant of the governor, says it under oath."
+  },
+  {
+   "claim": "H-1e6b1e91b41f",
+   "passage": "T-3b78850de5c2",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-1e7a6cef1640",
+   "passage": "tru_per",
+   "relation": "supports",
+   "reason": "The people named swear in Trujillo, on the day and before the alcalde that the paper names."
+  },
+  {
+   "claim": "H-1f3d8084fe0f",
+   "passage": "tru_per",
+   "relation": "supports",
+   "reason": "The people named swear in Trujillo, on the day and before the alcalde that the paper names."
+  },
+  {
+   "claim": "H-1fecdd640a04",
+   "passage": "T-63bb417613d8",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-20272d858df5",
+   "passage": "T-fba5daa474de",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-205f95bc1810",
+   "passage": "tru_per",
+   "relation": "supports",
+   "reason": "The people named swear in Trujillo, on the day and before the alcalde that the paper names."
+  },
+  {
+   "claim": "H-240e20b576db",
+   "passage": "T-63bb417613d8",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-24b7bdbcce05",
+   "passage": "tru_per",
+   "relation": "supports",
+   "reason": "The people named swear in Trujillo, on the day and before the alcalde that the paper names."
+  },
+  {
+   "claim": "H-2e0a345428d7",
+   "passage": "T-f29298847788",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-306c23b92542",
+   "passage": "tru_per",
+   "relation": "supports",
+   "reason": "The people named swear in Trujillo, on the day and before the alcalde that the paper names."
+  },
+  {
+   "claim": "H-35a87ba5b546",
+   "passage": "T-06bd349aea4c",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-38390164e625",
+   "passage": "T-63bb417613d8",
+   "relation": "supports",
+   "reason": "The paper says that they were taken from León with his licence."
+  },
+  {
+   "claim": "H-3f272eee63b7",
+   "passage": "tru_per",
+   "relation": "supports",
+   "reason": "The people named swear in Trujillo, on the day and before the alcalde that the paper names."
+  },
+  {
+   "claim": "H-4044a3c77209",
+   "passage": "T-120b2c2596c1",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-4111fc96daaf",
+   "passage": "T-5964add5d0cb",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-41ed0b16741e",
+   "passage": "T-74746a882756",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-4824df78a1a2",
+   "passage": "T-0bddb5edc49e",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-4fd6bdc64860",
+   "passage": "tru_per",
+   "relation": "supports",
+   "reason": "The people named swear in Trujillo, on the day and before the alcalde that the paper names."
+  },
+  {
+   "claim": "H-50f6c6416323",
+   "passage": "T-68a1fb9caeec",
+   "relation": "supports",
+   "reason": "Diego de Bellena, servant of the governor, says it under oath."
+  },
+  {
+   "claim": "H-5798d3cf4922",
+   "passage": "T-4eef14ba2c25",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-59c4b90a3f33",
+   "passage": "T-63bb417613d8",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-5cf52860d4c0",
+   "passage": "T-30f5e7d1cf98",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-606b166f03dc",
+   "passage": "T-68a1fb9caeec",
+   "relation": "supports",
+   "reason": "Diego de Bellena, servant of the governor, says it under oath."
+  },
+  {
+   "claim": "H-631921d0d5a9",
+   "passage": "T-1abde5a0743f",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-691788a9b978",
+   "passage": "T-120b2c2596c1",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-6c8f59c4dbbf",
+   "passage": "T-74746a882756",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-6dd5fbb665a7",
+   "passage": "tru_per",
+   "relation": "supports",
+   "reason": "The people named swear in Trujillo, on the day and before the alcalde that the paper names."
+  },
+  {
+   "claim": "H-763db6b01d90",
+   "passage": "T-a86c5c314bf1",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-79b754e1d2bc",
+   "passage": "T-a86c5c314bf1",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-7b2ac821b522",
+   "passage": "T-74746a882756",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-7c1b145f16b3",
+   "passage": "T-9663504137f4",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-85b34f1123d1",
+   "passage": "T-a86c5c314bf1",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-88c3048cb6ac",
+   "passage": "T-da38c63590e0",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-8c8e188d972c",
+   "passage": "tru_per",
+   "relation": "supports",
+   "reason": "The people named swear in Trujillo, on the day and before the alcalde that the paper names."
+  },
+  {
+   "claim": "H-8e38ffb5a04d",
+   "passage": "T-3b78850de5c2",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-8e8fb307a610",
+   "passage": "tru_per",
+   "relation": "supports",
+   "reason": "The people named swear in Trujillo, on the day and before the alcalde that the paper names."
+  },
+  {
+   "claim": "H-91b465855098",
+   "passage": "T-fba5daa474de",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-939e9458202e",
+   "passage": "T-fba5daa474de",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-97c28a0ec4a5",
+   "passage": "tru_per",
+   "relation": "supports",
+   "reason": "The people named swear in Trujillo, on the day and before the alcalde that the paper names."
+  },
+  {
+   "claim": "H-9c8245db406c",
+   "passage": "T-12612c6b5f6c",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-a017e6937fae",
+   "passage": "T-e410b2b3b37a",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-a0b919e84e48",
+   "passage": "T-a832dfeefe90",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-a320c5d73fd6",
+   "passage": "T-72d69d0ade19",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-a36a01df7562",
+   "passage": "T-da38c63590e0",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-a3a41eee791b",
+   "passage": "T-a86c5c314bf1",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-a51b19b682e6",
+   "passage": "T-8f0c81822a1a",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-a62699ef8f7b",
+   "passage": "tru_per",
+   "relation": "supports",
+   "reason": "The people named swear in Trujillo, on the day and before the alcalde that the paper names."
+  },
+  {
+   "claim": "H-ada07ea9c5b2",
+   "passage": "T-68a1fb9caeec",
+   "relation": "supports",
+   "reason": "Diego de Bellena, servant of the governor, says it under oath."
+  },
+  {
+   "claim": "H-af2aefdb2cd3",
+   "passage": "tru_per",
+   "relation": "supports",
+   "reason": "The people named swear in Trujillo, on the day and before the alcalde that the paper names."
+  },
+  {
+   "claim": "H-b2503b9b47b2",
+   "passage": "T-30f5e7d1cf98",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-b332af711e18",
+   "passage": "tru_per",
+   "relation": "supports",
+   "reason": "The people named swear in Trujillo, on the day and before the alcalde that the paper names."
+  },
+  {
+   "claim": "H-b527d7932b69",
+   "passage": "tru_per",
+   "relation": "supports",
+   "reason": "The people named swear in Trujillo, on the day and before the alcalde that the paper names."
+  },
+  {
+   "claim": "H-b52d7b37f063",
+   "passage": "T-a832dfeefe90",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-b69c38a197d6",
+   "passage": "tru_per",
+   "relation": "supports",
+   "reason": "The people named swear in Trujillo, on the day and before the alcalde that the paper names."
+  },
+  {
+   "claim": "H-b88284dc0743",
+   "passage": "T-5cbd5c2f7b86",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-bc5042e98637",
+   "passage": "tru_per",
+   "relation": "supports",
+   "reason": "The people named swear in Trujillo, on the day and before the alcalde that the paper names."
+  },
+  {
+   "claim": "H-c266bb021e8e",
+   "passage": "T-5964add5d0cb",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-c327ac0c4eb3",
+   "passage": "T-fc173cbe80b6",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-c35a413890d5",
+   "passage": "T-bf9f77b7e4b1",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-c78eec905d2a",
+   "passage": "T-c70220cb3593",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-c80e23438b01",
+   "passage": "T-a832dfeefe90",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-c8660a32ee57",
+   "passage": "T-a832dfeefe90",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-ca9af404d8d5",
+   "passage": "T-3b78850de5c2",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-d4d40bad5711",
+   "passage": "tru_per",
+   "relation": "supports",
+   "reason": "The people named swear in Trujillo, on the day and before the alcalde that the paper names."
+  },
+  {
+   "claim": "H-da390f108d00",
+   "passage": "tru_per",
+   "relation": "supports",
+   "reason": "The people named swear in Trujillo, on the day and before the alcalde that the paper names."
+  },
+  {
+   "claim": "H-e22d0b20b404",
+   "passage": "T-fba5daa474de",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-e7415429b632",
+   "passage": "T-63bb417613d8",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-e946701d05ca",
+   "passage": "T-120b2c2596c1",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-ec9ba3f887cd",
+   "passage": "T-0bddb5edc49e",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-f0216aa34698",
+   "passage": "T-72d69d0ade19",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-f83f40a2fd69",
+   "passage": "T-fba5daa474de",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-fa1d5c829f65",
+   "passage": "tru_per",
+   "relation": "supports",
+   "reason": "The people named swear in Trujillo, on the day and before the alcalde that the paper names."
+  },
+  {
+   "claim": "H-ff8fce3462bd",
+   "passage": "T-a86c5c314bf1",
+   "relation": "supports",
+   "reason": "The person says it under oath to the alcalde."
+  },
+  {
+   "claim": "H-ffde8bc44e4f",
+   "passage": "T-68a1fb9caeec",
+   "relation": "supports",
+   "reason": "Diego de Bellena, servant of the governor, says it under oath."
+  },
+  {
+   "claim": "H-0675ccc1d55c",
+   "passage": "T-4896c9f469bf",
+   "relation": "supports",
+   "reason": "Pedro says it in his statement."
+  },
+  {
+   "claim": "H-0b29a6389faf",
+   "passage": "T-29df1b136b57",
+   "relation": "supports",
+   "reason": "Pedro tells the branding as the reason of his petition."
+  },
+  {
+   "claim": "H-0cbc53ac1d47",
+   "passage": "T-29df1b136b57",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-0ccd7b087074",
+   "passage": "T-76fd0f56199b",
+   "relation": "supports",
+   "reason": "The report to the Council says it, from what Corcuera answered."
+  },
+  {
+   "claim": "H-0dfe8372d5d6",
+   "passage": "T-eb667d5a573b",
+   "relation": "supports",
+   "reason": "Corcuera says that he was a year and a half old. Pedro says that he was six when he came into his power."
+  },
+  {
+   "claim": "H-0e142b49463b",
+   "passage": "T-47e5ab867599",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-0ff4151de06d",
+   "passage": "jol_hui",
+   "relation": "supports",
+   "reason": "Corcuera says it to the king, to defend himself."
+  },
+  {
+   "claim": "H-0ffb8f027a27",
+   "passage": "T-29df1b136b57",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-15a915a33404",
+   "passage": "T-3fc72cb60c40",
+   "relation": "supports",
+   "reason": "Corcuera says it to the king, to defend himself."
+  },
+  {
+   "claim": "H-2a0562adf92d",
+   "passage": "T-4896c9f469bf",
+   "relation": "supports",
+   "reason": "Pedro says it in his statement."
+  },
+  {
+   "claim": "H-335ced3d04c9",
+   "passage": "jol_con",
+   "relation": "supports",
+   "reason": "Corcuera says it to the king, to defend himself."
+  },
+  {
+   "claim": "H-38ef348f646c",
+   "passage": "T-47e5ab867599",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-3e804f6a3c7b",
+   "passage": "T-3fc72cb60c40",
+   "relation": "supports",
+   "reason": "Corcuera says it to the king, to defend himself."
+  },
+  {
+   "claim": "H-3f535d03ea13",
+   "passage": "T-3fc72cb60c40",
+   "relation": "supports",
+   "reason": "Corcuera says it to the king, to defend himself."
+  },
+  {
+   "claim": "H-46ab62644b47",
+   "passage": "T-e058c527ef56",
+   "relation": "supports",
+   "reason": "Corcuera says it to the king, to defend himself."
+  },
+  {
+   "claim": "H-4a68e69d1181",
+   "passage": "T-76fd0f56199b",
+   "relation": "supports",
+   "reason": "The report to the Council says what Mariana tells."
+  },
+  {
+   "claim": "H-4bcba7cebc93",
+   "passage": "T-3fc72cb60c40",
+   "relation": "supports",
+   "reason": "Corcuera says it to the king, to defend himself."
+  },
+  {
+   "claim": "H-4d48709100e6",
+   "passage": "T-3fc72cb60c40",
+   "relation": "supports",
+   "reason": "Corcuera says it to the king, to defend himself."
+  },
+  {
+   "claim": "H-50affd7c4444",
+   "passage": "T-e058c527ef56",
+   "relation": "supports",
+   "reason": "Corcuera says it to the king, to defend himself."
+  },
+  {
+   "claim": "H-54096f04ff44",
+   "passage": "T-4896c9f469bf",
+   "relation": "supports",
+   "reason": "Pedro says it in his statement."
+  },
+  {
+   "claim": "H-563e341b2d42",
+   "passage": "T-f550dce150b0",
+   "relation": "supports",
+   "reason": "Corcuera says it to the king, to defend himself."
+  },
+  {
+   "claim": "H-65dc65baaa02",
+   "passage": "T-3fc72cb60c40",
+   "relation": "supports",
+   "reason": "Corcuera says it to the king, to defend himself."
+  },
+  {
+   "claim": "H-6e7966d929c6",
+   "passage": "T-f550dce150b0",
+   "relation": "supports",
+   "reason": "Corcuera says it to the king, to defend himself."
+  },
+  {
+   "claim": "H-72c81bbb2371",
+   "passage": "T-4896c9f469bf",
+   "relation": "supports",
+   "reason": "Pedro says it in his statement."
+  },
+  {
+   "claim": "H-7efb55bf39f8",
+   "passage": "T-76fd0f56199b",
+   "relation": "supports",
+   "reason": "The report to the Council says it, from what Corcuera answered."
+  },
+  {
+   "claim": "H-84870e2e02aa",
+   "passage": "T-76fd0f56199b",
+   "relation": "supports",
+   "reason": "The report to the Council says it, from what Corcuera answered."
+  },
+  {
+   "claim": "H-86ef9f4639a0",
+   "passage": "jol_man",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-8a59d7602b64",
+   "passage": "T-e058c527ef56",
+   "relation": "supports",
+   "reason": "Corcuera says it to the king, to defend himself."
+  },
+  {
+   "claim": "H-8bb7d6cfa03f",
+   "passage": "T-4896c9f469bf",
+   "relation": "supports",
+   "reason": "Pedro says it in his statement."
+  },
+  {
+   "claim": "H-8f696c943def",
+   "passage": "T-f550dce150b0",
+   "relation": "supports",
+   "reason": "Corcuera says it to the king, to defend himself."
+  },
+  {
+   "claim": "H-93d77b15acd6",
+   "passage": "T-3433bb936a16",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-a05340ad5fbb",
+   "passage": "T-f550dce150b0",
+   "relation": "supports",
+   "reason": "Corcuera says it to the king, to defend himself."
+  },
+  {
+   "claim": "H-a5aa643d121f",
+   "passage": "T-29df1b136b57",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-aaad9f32509c",
+   "passage": "T-76fd0f56199b",
+   "relation": "supports",
+   "reason": "The report to the Council says what Mariana tells."
+  },
+  {
+   "claim": "H-ad5e7e4e09dc",
+   "passage": "T-29df1b136b57",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-b555421897a4",
+   "passage": "T-47e5ab867599",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-b66b6be8c1f4",
+   "passage": "jol_sev",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-b9715c747024",
+   "passage": "jol_ped",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-bad90f13d48c",
+   "passage": "T-76fd0f56199b",
+   "relation": "supports",
+   "reason": "«Esta corte» is Madrid."
+  },
+  {
+   "claim": "H-c1bd39d010b8",
+   "passage": "jol_man",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-c6d4ace4380b",
+   "passage": "jol_con",
+   "relation": "supports",
+   "reason": "«Esta corte» is Madrid. Corcuera says it to the king, to defend himself."
+  },
+  {
+   "claim": "H-d1e1959cd90d",
+   "passage": "T-3fc72cb60c40",
+   "relation": "supports",
+   "reason": "Corcuera says it to the king, to defend himself."
+  },
+  {
+   "claim": "H-d3a9d5b333c0",
+   "passage": "T-e058c527ef56",
+   "relation": "supports",
+   "reason": "Corcuera says it to the king, to defend himself."
+  },
+  {
+   "claim": "H-d94313dbc01c",
+   "passage": "T-3fc72cb60c40",
+   "relation": "supports",
+   "reason": "Corcuera says it to the king, to defend himself."
+  },
+  {
+   "claim": "H-da03a3a63530",
+   "passage": "T-e058c527ef56",
+   "relation": "supports",
+   "reason": "Corcuera says it to the king, to defend himself."
+  },
+  {
+   "claim": "H-e2e9ce1154c9",
+   "passage": "jol_mex",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-e919d0e6479e",
+   "passage": "jol_con",
+   "relation": "supports",
+   "reason": "Corcuera says it to the king, to defend himself."
+  },
+  {
+   "claim": "H-ebcba6e9a25f",
+   "passage": "T-4896c9f469bf",
+   "relation": "supports",
+   "reason": "Pedro says it in his statement."
+  },
+  {
+   "claim": "H-ed013e416c5a",
+   "passage": "T-76fd0f56199b",
+   "relation": "supports",
+   "reason": "The report to the Council says it, from what Corcuera answered."
+  },
+  {
+   "claim": "H-ed32c8ce21a9",
+   "passage": "jol_con",
+   "relation": "supports",
+   "reason": "Corcuera says it to the king, to defend himself."
+  },
+  {
+   "claim": "H-ed84e634a24a",
+   "passage": "T-29df1b136b57",
+   "relation": "supports",
+   "reason": "Pedro asks that Corcuera prove with papers that he is his slave."
+  },
+  {
+   "claim": "H-eddfb3d16be3",
+   "passage": "T-f550dce150b0",
+   "relation": "supports",
+   "reason": "Corcuera says it to the king, to defend himself."
+  },
+  {
+   "claim": "H-f0510dbb2cfd",
+   "passage": "T-eb667d5a573b",
+   "relation": "supports",
+   "reason": "The report to the Council says it, from what Corcuera answered."
+  },
+  {
+   "claim": "H-f59a48cff5b7",
+   "passage": "jol_con",
+   "relation": "supports",
+   "reason": "Corcuera says it to the king, to defend himself."
+  },
+  {
+   "claim": "H-f6a6b274724b",
+   "passage": "T-e058c527ef56",
+   "relation": "supports",
+   "reason": "Corcuera says it to the king, to defend himself."
+  },
+  {
+   "claim": "H-08444be7ca9d",
+   "passage": "T-fc56259f5c06",
+   "relation": "supports",
+   "reason": "His attorney says it in the appeal."
+  },
+  {
+   "claim": "H-0d1344157bd0",
+   "passage": "sot_ofi",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-12115acf2a08",
+   "passage": "T-982b94688dd5",
+   "relation": "supports",
+   "reason": "The document names the one who judges it or is to judge it."
+  },
+  {
+   "claim": "H-137e9df47d88",
+   "passage": "T-c38f3cf6468d",
+   "relation": "supports",
+   "reason": "The paper gives the day without a doubt."
+  },
+  {
+   "claim": "H-16b4a87b8881",
+   "passage": "sot_rev",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-18aad6e57619",
+   "passage": "T-3d399650b588",
+   "relation": "supports",
+   "reason": "His attorney says it in the appeal."
+  },
+  {
+   "claim": "H-1a0782167223",
+   "passage": "sot_ofi",
+   "relation": "supports",
+   "reason": "The document names the one who judges it or is to judge it."
+  },
+  {
+   "claim": "H-1d83933bd3ac",
+   "passage": "sot_ped",
+   "relation": "supports",
+   "reason": "His attorney says it in the appeal."
+  },
+  {
+   "claim": "H-223b5b48f7c5",
+   "passage": "T-127c996070bf",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-336ce11589ba",
+   "passage": "T-aec01492f9d4",
+   "relation": "supports",
+   "reason": "The paper gives the sentence."
+  },
+  {
+   "claim": "H-35925bd67a58",
+   "passage": "T-0cbde32d2f20",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-5e4be6ef9d92",
+   "passage": "T-fc56259f5c06",
+   "relation": "supports",
+   "reason": "His attorney says it in the appeal."
+  },
+  {
+   "claim": "H-5f65c5a1940e",
+   "passage": "T-c32ed72f32af",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-609d83d680fc",
+   "passage": "T-eb44e6fd48e9",
+   "relation": "supports",
+   "reason": "«La dicha villa» is Mombeltrán, named before in the paper."
+  },
+  {
+   "claim": "H-6f1e9b43da50",
+   "passage": "T-d73d54893048",
+   "relation": "supports",
+   "reason": "The prosecutor of the Chancillería says it."
+  },
+  {
+   "claim": "H-6fa8e0273d59",
+   "passage": "T-0cbde32d2f20",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-78a07a8b98ff",
+   "passage": "T-c3f137c193e0",
+   "relation": "supports",
+   "reason": "His attorney says it in the appeal."
+  },
+  {
+   "claim": "H-798104f6f623",
+   "passage": "T-982b94688dd5",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-7aac4fd1c533",
+   "passage": "T-982b94688dd5",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-7da31a053887",
+   "passage": "sot_ofi",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-839ecb4a7372",
+   "passage": "T-926ca53873c1",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-874bd958ef43",
+   "passage": "sot_ped",
+   "relation": "supports",
+   "reason": "His attorney says it in the appeal."
+  },
+  {
+   "claim": "H-8f212a7206c9",
+   "passage": "sot_ped",
+   "relation": "supports",
+   "reason": "His attorney says it in the appeal."
+  },
+  {
+   "claim": "H-9763f752b91f",
+   "passage": "T-cbe4288b1956",
+   "relation": "supports",
+   "reason": "His attorney says it in the appeal."
+  },
+  {
+   "claim": "H-9a1c8cbb3998",
+   "passage": "T-aec01492f9d4",
+   "relation": "supports",
+   "reason": "«Desta villa» is Mombeltrán, where the sentence is given."
+  },
+  {
+   "claim": "H-9a81425dd9ef",
+   "passage": "sot_rev",
+   "relation": "supports",
+   "reason": "The paper gives the sentence."
+  },
+  {
+   "claim": "H-9bdc680a5c9c",
+   "passage": "T-fc56259f5c06",
+   "relation": "supports",
+   "reason": "His attorney says it in the appeal."
+  },
+  {
+   "claim": "H-a2bdd8778d97",
+   "passage": "sot_sol",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-a4dde7d83dce",
+   "passage": "sot_ofi",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-a9da8ab84aa1",
+   "passage": "T-c38f3cf6468d",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-ae034ced7ac5",
+   "passage": "T-c0e3eecb64ed",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-ae7688b126d9",
+   "passage": "sot_jun",
+   "relation": "supports",
+   "reason": "The prosecutor says it."
+  },
+  {
+   "claim": "H-ae81bad7a979",
+   "passage": "T-c0e3eecb64ed",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-b11c270cbde8",
+   "passage": "T-c32ed72f32af",
+   "relation": "supports",
+   "reason": "He is their attorney and guardian in the case."
+  },
+  {
+   "claim": "H-bdfed48ba20a",
+   "passage": "T-c38f3cf6468d",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-db5d919b421e",
+   "passage": "sot_sol",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-ef5b0a4488e1",
+   "passage": "T-127c996070bf",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-f09034efacb9",
+   "passage": "T-eb44e6fd48e9",
+   "relation": "supports",
+   "reason": "The document names the one who complained."
+  },
+  {
+   "claim": "H-f3a49aca2b23",
+   "passage": "T-0cbde32d2f20",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-f48638af5775",
+   "passage": "T-514feb46ba90",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-fd1360df22d5",
+   "passage": "sot_ofi",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-fe2c6378147c",
+   "passage": "T-fc56259f5c06",
+   "relation": "supports",
+   "reason": "His attorney says it in the appeal."
+  },
+  {
+   "claim": "H-099ef83bce78",
+   "passage": "T-5cbe811c6f3e",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-0cd78fa13e31",
+   "passage": "ola_civ",
+   "relation": "supports",
+   "reason": "The court says of itself that it sits in Valladolid."
+  },
+  {
+   "claim": "H-2ecfa38cbf40",
+   "passage": "T-3f47486a2215",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-2fcd706c2d2d",
+   "passage": "ola_pri",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-3552311fa1db",
+   "passage": "ola_jur",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-388d39f113c5",
+   "passage": "T-48288051aaca",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-410e4ec4737a",
+   "passage": "T-358afb6f381f",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-420ae0c4b178",
+   "passage": "T-48288051aaca",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-5700be350d44",
+   "passage": "T-48288051aaca",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-573b9d5d86b5",
+   "passage": "T-5cbe811c6f3e",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-5c6c74276256",
+   "passage": "T-3f47486a2215",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-5d3bcda65edc",
+   "passage": "T-5cbe811c6f3e",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-632b5b4721f4",
+   "passage": "T-358afb6f381f",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-6ac7cc3ae1d0",
+   "passage": "ola_pen",
+   "relation": "supports",
+   "reason": "The paper gives the sentence."
+  },
+  {
+   "claim": "H-7ab1495fb317",
+   "passage": "ola_eje",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-86921b8bf6cd",
+   "passage": "T-5cbe811c6f3e",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-86ea6cec8938",
+   "passage": "ola_vis",
+   "relation": "supports",
+   "reason": "The court says of itself that it sits in Valladolid."
+  },
+  {
+   "claim": "H-878c72f5eb69",
+   "passage": "ola_rev",
+   "relation": "supports",
+   "reason": "The court says of itself that it sits in Valladolid."
+  },
+  {
+   "claim": "H-900dda6dfefa",
+   "passage": "T-3f47486a2215",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-ace2d4664714",
+   "passage": "T-7fb3fc2b83b4",
+   "relation": "supports",
+   "reason": "The attorney of Loydi says it. He adds that he does not mean to insult."
+  },
+  {
+   "claim": "H-b0b7a2a638bd",
+   "passage": "ola_neg",
+   "relation": "supports",
+   "reason": "The corregidor says that none of the words of the petition fits them."
+  },
+  {
+   "claim": "H-b54423f26bc5",
+   "passage": "T-3f47486a2215",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-b846cec7ae04",
+   "passage": "ola_eje",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-bb4ac473aa89",
+   "passage": "T-5cbe811c6f3e",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-d3cc1c9079ce",
+   "passage": "T-358afb6f381f",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-dd931b3e1bad",
+   "passage": "T-48288051aaca",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-e3b87f287892",
+   "passage": "T-21e2d8eab902",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-f5d7276b2cd2",
+   "passage": "ola_eje",
+   "relation": "supports",
+   "reason": "The court says of itself that it sits in Valladolid."
+  }
+ ]
+}

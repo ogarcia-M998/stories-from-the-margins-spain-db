@@ -1,0 +1,1058 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-66",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-66/report.md"
+ ],
+ "notes": "Claims already in the database joined to the words of two lawsuits of the vaqueros of Asturias in the Chancillería of Valladolid: Lavio (1761-1780) and Las Cerezales in Somiedo (1690-1773). No person, event or claim is new. See report.md.",
+ "sources": {
+  "lav": {
+   "id": "F-489c566d8a64",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 3458,23",
+   "type": "case_file",
+   "date": "1780-11-18",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5817842",
+   "method": "image"
+  }
+ },
+ "passages": [
+  {
+   "key": "lav_reg",
+   "source": "lav",
+   "page": "image 8",
+   "text": "Tomas alvarez fern.do fern.z y Juan Garcia rejidores de este coto […] lo son de Imbierno, porq.e de verano se mudan a otras parrochias de puerto a [...] / su hac.da donde tienen mediacion hasta aora no haviendo el huso y mera [...] / tenor voto acti.o ni dro en las elec.s de dho ofiz.o",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "lav_pod",
+   "source": "lav",
+   "page": "images 8-9",
+   "text": "En el lug.r de Pende(?) del coto y Jurisdicion de lauio inclus.o en / el concejo de sal.s a diez y nueve dias de el mes de Enero de mil setec.tos ses.ta y un a.s […] vecin.s de la Braña de faedo y tod.s de este coto por lo q.e les toca […] hallan exclusos de voz y voto",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "lav_fir",
+   "source": "lav",
+   "page": "image 9",
+   "text": "los otorgant.s a quien yo el ss.no conozco lo firm.o / el dho Ant.o Cuervo q.e los dem.s y los testig.s dijer.n no sav.r de q.e doi fee Ant.o Cuervo",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "lav_vaq",
+   "source": "lav",
+   "page": "image 36",
+   "text": "dha R.l emplazam.to a la mis/ma Just.a de dhos nob.s por los vec.s vaq.s de las brañas de las aldeas y lug.s de la q.e y [...] de el / Coto de lauio por quien se salio a la causa haz.do pres.n el poder",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "lav_sen",
+   "source": "lav",
+   "page": "image 51",
+   "text": "antonio cuerbo Juan Redruello / y mas consortes contenidos en el poder otorgado En la Braña de las Gallinas / coto de Lavio en diez de noviembre […] fran.co fernandez marinas y Pedro Rubio vez.s y de el estado noble de la pa/rrochia y coto de Lavio En el principado de asturias y antonio hern.z Bonilla su pror […] Fallamos q.e el Rejente y alcaldes maiores de la R.l audiencia de obiedo / q.e de este dho pleito conocieron en la sentencia y auto difinitivo q.e en el dieron / y pronunciaron en v.te y uno de Agosto de el año pasado de mil setez.s sesenta y cinco / y doce de septiembre de el de ses.ta y seis de q.e por parte de los vez.s de el estado no/ble de la dha Parrochia y coto de Lavio fue apelado, juzgaron y pronunciaron / vien por lo q.e devemos confirmar y confirmamos dha sent.a y auto",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-014f703f43ff",
+   "passage": "T-518726c540c4",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-02ab82318d62",
+   "passage": "T-015d1596823b",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-07a4111b8477",
+   "passage": "T-1c507f2aeb77",
+   "relation": "supports",
+   "reason": "The document names the one who goes to law, and for whom."
+  },
+  {
+   "claim": "H-0a57f9949d37",
+   "passage": "T-5b59440baa28",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-0b1e787c05ec",
+   "passage": "lav_sen",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-0cc4e2484315",
+   "passage": "T-1c507f2aeb77",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-0ede9269a9b7",
+   "passage": "T-5b59440baa28",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-104d70f7fad3",
+   "passage": "T-93af2765a05e",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-126ca863fbf2",
+   "passage": "lav_sen",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-1822a98bd37d",
+   "passage": "lav_sen",
+   "relation": "supports",
+   "reason": "The document names the one who goes to law, and for whom."
+  },
+  {
+   "claim": "H-1846ec013efd",
+   "passage": "T-7ac002bc948a",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-1894e64c2741",
+   "passage": "T-aeee46b66c13",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-18f1b5771f51",
+   "passage": "T-7ac002bc948a",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-1ef6a77a4b47",
+   "passage": "lav_reg",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-201219ab664a",
+   "passage": "T-1c507f2aeb77",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-22c326ff7051",
+   "passage": "T-1b6eaa4be4a9",
+   "relation": "supports",
+   "reason": "The paper speaks of the dress that tells them apart. That they also call themselves vaqueros stands elsewhere."
+  },
+  {
+   "claim": "H-2b45d0a7467c",
+   "passage": "T-4af9b2044d02",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-2b80050768fa",
+   "passage": "T-4af9b2044d02",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-2ba4badea291",
+   "passage": "T-3e8b46ec18ca",
+   "relation": "supports",
+   "reason": "The paper lists those who came to that election, village by village and braña by braña."
+  },
+  {
+   "claim": "H-2e77666e3ed2",
+   "passage": "T-5db0a4b55f14",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-3377f7147958",
+   "passage": "T-3e8b46ec18ca",
+   "relation": "supports",
+   "reason": "The paper lists those who came to that election, village by village and braña by braña."
+  },
+  {
+   "claim": "H-34b179b2bd90",
+   "passage": "T-3e8b46ec18ca",
+   "relation": "supports",
+   "reason": "The paper lists those who came to that election, village by village and braña by braña."
+  },
+  {
+   "claim": "H-3564b57ecfff",
+   "passage": "T-67ba8f858056",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-377b4446b8bf",
+   "passage": "T-3e4c614e0dc3",
+   "relation": "supports",
+   "reason": "The three are chosen together to carry the power."
+  },
+  {
+   "claim": "H-38a81efcc101",
+   "passage": "T-7ac002bc948a",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-422a9666bc59",
+   "passage": "T-06c81b157ec3",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-48b37431cea4",
+   "passage": "T-06c81b157ec3",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-48c17528e698",
+   "passage": "T-06c81b157ec3",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-4e1061d581b8",
+   "passage": "T-7ac002bc948a",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-4e4b9544aa81",
+   "passage": "T-67ba8f858056",
+   "relation": "supports",
+   "reason": "The document names the one who goes to law, and for whom."
+  },
+  {
+   "claim": "H-4f38b8a825f5",
+   "passage": "T-06c81b157ec3",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-51cfc4ed9040",
+   "passage": "T-e7b707170ae4",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-55e361380e3c",
+   "passage": "T-849fa2727bd5",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-56d4053ea650",
+   "passage": "T-1c507f2aeb77",
+   "relation": "supports",
+   "reason": "The document names the one who goes to law, and for whom."
+  },
+  {
+   "claim": "H-599299172364",
+   "passage": "T-3e4c614e0dc3",
+   "relation": "supports",
+   "reason": "The three are chosen together to carry the power."
+  },
+  {
+   "claim": "H-5d8b6bc0d1bf",
+   "passage": "T-5b59440baa28",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-5ddbfe61785b",
+   "passage": "T-3e8b46ec18ca",
+   "relation": "supports",
+   "reason": "The paper lists those who came to that election, village by village and braña by braña."
+  },
+  {
+   "claim": "H-5f1fdf362025",
+   "passage": "T-3e8b46ec18ca",
+   "relation": "supports",
+   "reason": "The paper lists those who came to that election, village by village and braña by braña."
+  },
+  {
+   "claim": "H-605821367ab7",
+   "passage": "lav_reg",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-622cdc96880f",
+   "passage": "T-93af2765a05e",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-64e487e168cf",
+   "passage": "lav_fir",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-6f711243a437",
+   "passage": "T-849fa2727bd5",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-70b04d1cf0ac",
+   "passage": "T-849fa2727bd5",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-867ebd764db4",
+   "passage": "T-899a3d822a75",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-8fe5ba2017d4",
+   "passage": "T-5b59440baa28",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-908ef63072e9",
+   "passage": "T-3e8b46ec18ca",
+   "relation": "supports",
+   "reason": "The paper lists those who came to that election, village by village and braña by braña."
+  },
+  {
+   "claim": "H-91d01ab6578c",
+   "passage": "T-1c507f2aeb77",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-95e940079527",
+   "passage": "T-1cb597a89de4",
+   "relation": "supports",
+   "reason": "The document names the one who goes to law, and for whom."
+  },
+  {
+   "claim": "H-98a94cbbaac9",
+   "passage": "T-93af2765a05e",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-9d3bbdff5be7",
+   "passage": "T-3e8b46ec18ca",
+   "relation": "supports",
+   "reason": "The paper lists those who came to that election, village by village and braña by braña."
+  },
+  {
+   "claim": "H-9fb9d8207991",
+   "passage": "lav_pod",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-a0029a26fb7a",
+   "passage": "T-3e4c614e0dc3",
+   "relation": "supports",
+   "reason": "The three are chosen together to carry the power."
+  },
+  {
+   "claim": "H-aa122445b921",
+   "passage": "T-849fa2727bd5",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-aa3821979d40",
+   "passage": "T-3e8b46ec18ca",
+   "relation": "supports",
+   "reason": "The paper lists those who came to that election, village by village and braña by braña."
+  },
+  {
+   "claim": "H-ab3a0b9ee3ee",
+   "passage": "T-3e8b46ec18ca",
+   "relation": "supports",
+   "reason": "The paper lists those who came to that election, village by village and braña by braña."
+  },
+  {
+   "claim": "H-ab811d0f35d2",
+   "passage": "T-3e8b46ec18ca",
+   "relation": "supports",
+   "reason": "The paper lists those who came to that election, village by village and braña by braña."
+  },
+  {
+   "claim": "H-ad53dc5812f8",
+   "passage": "T-7ac002bc948a",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-ad70dad9a7bb",
+   "passage": "T-3e4c614e0dc3",
+   "relation": "supports",
+   "reason": "The three are chosen together to carry the power."
+  },
+  {
+   "claim": "H-add70db951ea",
+   "passage": "T-06c81b157ec3",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-af63c3366929",
+   "passage": "lav_vaq",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-b057cd559d74",
+   "passage": "T-3e8b46ec18ca",
+   "relation": "supports",
+   "reason": "The paper lists those who came to that election, village by village and braña by braña."
+  },
+  {
+   "claim": "H-b83084e0b953",
+   "passage": "T-3e8b46ec18ca",
+   "relation": "supports",
+   "reason": "The paper lists those who came to that election, village by village and braña by braña."
+  },
+  {
+   "claim": "H-b922c5c91e26",
+   "passage": "T-3e8b46ec18ca",
+   "relation": "supports",
+   "reason": "The paper lists those who came to that election, village by village and braña by braña."
+  },
+  {
+   "claim": "H-ba102fbed531",
+   "passage": "T-5b59440baa28",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-bf6c56f484e1",
+   "passage": "T-849fa2727bd5",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-c5ef5e5622ec",
+   "passage": "T-da223aa3bf5c",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-c74cc0e29b4e",
+   "passage": "T-0220aab0b864",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-c8fccc1380aa",
+   "passage": "T-3e8b46ec18ca",
+   "relation": "supports",
+   "reason": "The paper lists those who came to that election, village by village and braña by braña."
+  },
+  {
+   "claim": "H-ccc158a2c3a7",
+   "passage": "T-06c81b157ec3",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-cf627b8b11c5",
+   "passage": "T-3e8b46ec18ca",
+   "relation": "supports",
+   "reason": "The paper lists those who came to that election, village by village and braña by braña."
+  },
+  {
+   "claim": "H-d113dec41062",
+   "passage": "T-3e8b46ec18ca",
+   "relation": "supports",
+   "reason": "The paper lists those who came to that election, village by village and braña by braña."
+  },
+  {
+   "claim": "H-d1e8697f3753",
+   "passage": "T-3e8b46ec18ca",
+   "relation": "supports",
+   "reason": "The paper lists those who came to that election, village by village and braña by braña."
+  },
+  {
+   "claim": "H-d21136dd3c22",
+   "passage": "T-5b59440baa28",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-d2b3d162c326",
+   "passage": "lav_sen",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-d319517ce443",
+   "passage": "T-7ac002bc948a",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-d367811a2fec",
+   "passage": "T-93af2765a05e",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-d7d814e9e769",
+   "passage": "T-d4f9fb2bcce2",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-d8e453985a8c",
+   "passage": "T-7ac002bc948a",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-da520fe0d11f",
+   "passage": "lav_sen",
+   "relation": "supports",
+   "reason": "The document names the one who goes to law, and for whom."
+  },
+  {
+   "claim": "H-da591feb499d",
+   "passage": "T-5b59440baa28",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-dd90f134051c",
+   "passage": "T-1c507f2aeb77",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-dd98ab10a9f6",
+   "passage": "T-3e8b46ec18ca",
+   "relation": "supports",
+   "reason": "The paper lists those who came to that election, village by village and braña by braña."
+  },
+  {
+   "claim": "H-ddc8f966af8c",
+   "passage": "T-06c81b157ec3",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-df4babd9b3d6",
+   "passage": "lav_reg",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-e05168c0f7c5",
+   "passage": "T-849fa2727bd5",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-e306585bafa6",
+   "passage": "T-079a52148730",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-e5e5097e4534",
+   "passage": "T-7ac002bc948a",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-e67c5a1f94ac",
+   "passage": "T-06c81b157ec3",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-e7e1380ec772",
+   "passage": "T-2d4621366525",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-e9041060f95d",
+   "passage": "lav_reg",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-ec27b3ad6922",
+   "passage": "T-3e4c614e0dc3",
+   "relation": "supports",
+   "reason": "The three are chosen together to carry the power."
+  },
+  {
+   "claim": "H-ef80923bdd46",
+   "passage": "T-4a1a9ccc563f",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-f0d5250742a5",
+   "passage": "lav_pod",
+   "relation": "supports",
+   "reason": "They give the power so that others may go to the Audiencia for them."
+  },
+  {
+   "claim": "H-f3d70700cca7",
+   "passage": "T-93af2765a05e",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-f415e223bc3e",
+   "passage": "T-5b59440baa28",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-f4946e64354e",
+   "passage": "T-3e8b46ec18ca",
+   "relation": "supports",
+   "reason": "The paper lists those who came to that election, village by village and braña by braña."
+  },
+  {
+   "claim": "H-f560df0adf6c",
+   "passage": "T-3e4c614e0dc3",
+   "relation": "supports",
+   "reason": "The three are chosen together to carry the power."
+  },
+  {
+   "claim": "H-f5f2c1cb1943",
+   "passage": "T-06c81b157ec3",
+   "relation": "supports",
+   "reason": "The paper names them among those who give the power for the lawsuit."
+  },
+  {
+   "claim": "H-fb405a910541",
+   "passage": "T-3e8b46ec18ca",
+   "relation": "supports",
+   "reason": "The paper lists those who came to that election, village by village and braña by braña."
+  },
+  {
+   "claim": "H-fdc677c35476",
+   "passage": "T-3e8b46ec18ca",
+   "relation": "supports",
+   "reason": "The paper lists those who came to that election, village by village and braña by braña."
+  },
+  {
+   "claim": "H-03ab2064d7b8",
+   "passage": "T-2a17cbac0aac",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-0f6df6126d9b",
+   "passage": "T-18c183070fec",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-10592c4014ee",
+   "passage": "T-18c183070fec",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-12e0072a2cbd",
+   "passage": "T-ee86e6b54bf6",
+   "relation": "supports",
+   "reason": "The document names the one who goes to law, and for whom."
+  },
+  {
+   "claim": "H-165afe9f0b9d",
+   "passage": "T-0eed82516dac",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-170448236431",
+   "passage": "T-0eed82516dac",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-21ee887393a7",
+   "passage": "T-eca9e8e38400",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-21eeefa8f536",
+   "passage": "T-18c183070fec",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-22afd7312a2b",
+   "passage": "T-8d3698341aa0",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-23b95039651b",
+   "passage": "T-18c183070fec",
+   "relation": "supports",
+   "reason": "He is one of those of the brañas who act together in this lawsuit."
+  },
+  {
+   "claim": "H-3085fb6347a7",
+   "passage": "T-eca9e8e38400",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-37f1827e134b",
+   "passage": "T-18c183070fec",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-3946adf02f24",
+   "passage": "T-2477898dbe7c",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-3c184556ef20",
+   "passage": "T-18c183070fec",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-3db25f7932bf",
+   "passage": "T-2a17cbac0aac",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-4bbe6b1ee71a",
+   "passage": "T-a9ce1516e6f4",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-4cdedbb574f5",
+   "passage": "T-18c183070fec",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-4d81b70acbdd",
+   "passage": "T-1ff303fb4a57",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-4dfe6f525973",
+   "passage": "T-18c183070fec",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-585ecc48e86a",
+   "passage": "T-b48834fb6485",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-5b44c3bcaaad",
+   "passage": "T-18c183070fec",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-5ea459b25895",
+   "passage": "T-eca9e8e38400",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-6040f429b4c0",
+   "passage": "T-18c183070fec",
+   "relation": "supports",
+   "reason": "He is one of those of the brañas who act together in this lawsuit."
+  },
+  {
+   "claim": "H-60ae550072ad",
+   "passage": "T-2a17cbac0aac",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-68c6184601a7",
+   "passage": "T-a9ce1516e6f4",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-6c5d7fcd8920",
+   "passage": "T-18c183070fec",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-6d2f3f1d63ac",
+   "passage": "T-f9c3ff6d5157",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-7a72daed403e",
+   "passage": "T-07e6baec71ac",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-7c1982bf0919",
+   "passage": "T-2a17cbac0aac",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-7f028ca08917",
+   "passage": "T-18c183070fec",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-81355b307682",
+   "passage": "T-b48e4266f4c6",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-84a29f8b9625",
+   "passage": "T-18c183070fec",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-84f76f951e0e",
+   "passage": "T-18c183070fec",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-88272ad5cc61",
+   "passage": "T-7ce335f3f94b",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-8ac356d664e3",
+   "passage": "T-f05f1f560e35",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-8b87faee4591",
+   "passage": "T-d940d3e6a56c",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-9c616091a5b7",
+   "passage": "T-2a17cbac0aac",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-a3d45239353f",
+   "passage": "T-eca9e8e38400",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-b2d69a47966e",
+   "passage": "T-3bc20153b323",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-b3a5b4028ba6",
+   "passage": "T-18c183070fec",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-b44b250246f4",
+   "passage": "T-d940d3e6a56c",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-bd839e8a81d9",
+   "passage": "T-2a17cbac0aac",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-be8fb90527af",
+   "passage": "T-e59befcaef31",
+   "relation": "supports",
+   "reason": "The document names the one who goes to law, and for whom."
+  },
+  {
+   "claim": "H-bf2eb2a704be",
+   "passage": "T-e59befcaef31",
+   "relation": "supports",
+   "reason": "The document names the one who goes to law, and for whom."
+  },
+  {
+   "claim": "H-c18e5fa0697e",
+   "passage": "T-18c183070fec",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-c3278babe73e",
+   "passage": "T-072fbad21929",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-c492901abae0",
+   "passage": "T-2a17cbac0aac",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-c5d312774c5b",
+   "passage": "T-0dd606ace4e0",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-c79f2ff8bcae",
+   "passage": "T-e59befcaef31",
+   "relation": "supports",
+   "reason": "The document names the one who goes to law, and for whom."
+  },
+  {
+   "claim": "H-cc4733d154b4",
+   "passage": "T-2a17cbac0aac",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-cf87b3a8137c",
+   "passage": "T-55dab977769e",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-d0482cbe1feb",
+   "passage": "T-18c183070fec",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-d1a13361ec2f",
+   "passage": "T-18c183070fec",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-d2ec7cae1eca",
+   "passage": "T-18c183070fec",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-d6b86ca246a7",
+   "passage": "T-d245c6453bd4",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-d8cae02dbd68",
+   "passage": "T-55dab977769e",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-dec9e683f5ea",
+   "passage": "T-e59befcaef31",
+   "relation": "supports",
+   "reason": "The document names the one who goes to law, and for whom."
+  },
+  {
+   "claim": "H-e73ffc96b133",
+   "passage": "T-18c183070fec",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-edcc0ea9a82d",
+   "passage": "T-18c183070fec",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-f48b7c3482b0",
+   "passage": "T-18c183070fec",
+   "relation": "supports",
+   "reason": "He is one of those of the brañas who act together in this lawsuit."
+  },
+  {
+   "claim": "H-f4e0520d070c",
+   "passage": "T-a9ce1516e6f4",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-faa080c60f88",
+   "passage": "T-2a17cbac0aac",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  }
+ ]
+}
