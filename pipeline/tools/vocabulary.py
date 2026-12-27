@@ -1438,11 +1438,24 @@ unknown_mark=_v("""not_stated|no consta|The document does not say it
 illegible|ilegible|It is there and cannot be read
 undecided|sin decidir|The words allow more than one answer
 not_read|no leído|It is in a part that was not read or copied"""),
-rule_response=_v("""accepts|la acepta|Leaves the rule standing: obeys it, says that it does not reach them, or begs for milder treatment. Ibáñez: conversa
-refuses|la rechaza|Does not comply, or turns its values round. Ibáñez: perversa
+rule_response=_v("""accepts|la acepta|Leaves the rule standing: obeys it, says that it does not reach them, or begs for milder treatment. accepts_how says which. Ibáñez: conversa
+honours_not_applied|la honra y no la aplica|Says that the order is respected or obeyed, and that it is not to be carried out here, for whatever reason. Neither obeying nor refusing. No name of Ibáñez is put on it
+refuses|la rechaza|Does not comply, or turns its values round, without honouring it. Ibáñez in 1994: perversa. In 1979 that word means a game that needs the rule
 questions_ground|cuestiona su fundamento|Attacks its reason, or the right to make it. Ibáñez: subversiva
 shows_impossible|muestra que no se puede cumplir|Shows that nobody can obey it, or that obeying leaves one guilty anyway. Ibáñez: reversiva
 cannot_tell|no se puede saber|There is an answer to a rule, and it is not clear which"""),
+rule_accepts=_v("""carries_out|la cumple|Does what the rule orders, or helps to
+asks_mercy|pide clemencia|Asks for mercy, permission or an exception, or makes the fault small
+outside_it|dice que no le alcanza|Says that the rule does not reach this person or this deed
+other|de otro modo|Leaves the rule standing in none of these ways"""),
+question_met=_v("""answered|respondida|What was asked is given, also if whoever asks does not believe it, or if more is added
+beside|respuesta que no viene al caso|Something is said, and what was asked is still not given
+cannot_say|no sabe o no puede|They say, or the text says, that they do not know or are not able
+wont_say|no quiere responder|They say, or the text says, that they do not want to answer
+silent|calla|The text says that they said nothing, and speaks neither of will nor of ability
+not_told|no se cuenta|The text gives no reply, and does not say that they stayed quiet. It is no silence of theirs"""),
+met_told_by=_v("""text|el texto|The clerk, a witness, the judge or the person's own reported words say how it was met
+reader|quien lee|Only we see it, by setting the reply beside the question"""),
 idea=_v("""thief|ladrón|Steals, or is said to live by it
 liar|embustero|Deceives, pretends to be what they are not
 beggar|mendigo|Begs

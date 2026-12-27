@@ -142,6 +142,30 @@ En un interrogatorio, quien pregunta decide de qué se habla. Por eso la pregunt
 - **Lo que una pregunta da por hecho** no es postura de quien pregunta. «Que tanto tiempo a que tubo por buena la ley de los moros» da por hecho que la tuvo. Si importa, se escribe una interpretación sobre la pregunta.
 - **Si la pregunta no está en el texto** («a la primera pregunta dixo…»), no se pone `answers`, y se anota como desconocido qué se preguntó, `not_read`.
 
+#### Cómo se responde a una pregunta
+
+Quien pregunta tiene poder sobre lo que se puede decir, y la gente le hace frente de varias maneras. Juan, un mendigo francés procesado en Toledo, deja tres veces al tribunal sin respuesta a lo que pregunta: una vez se toma por locura, otra por desobediencia y otra por malicia. Por eso cada pregunta que se mira lleva una fila en `replies`, un campo del texto:
+
+`{"question": "y3", "answer": "y4", "met": "beside", "told_by": "text", "words": "no respondio cosa a proposito"}`
+
+Una fila por cada pregunta y cada respuesta a ella. **Un silencio tiene pregunta y no tiene respuesta.** Se juzga lo principal que se preguntó. `met` es el primero de estos que encaje:
+
+| `met` | El texto muestra que… |
+| --- | --- |
+| `not_told` | aquí no hay respuesta, y nada dice que callaran. No es un silencio suyo |
+| `silent` | no dijeron nada, sin hablar de querer ni de poder |
+| `wont_say` | no quieren responder |
+| `cannot_say` | no lo saben, o no pueden |
+| `beside` | dicen algo, y lo que se preguntó sigue sin darse |
+| `answered` | se da lo que se preguntó, también si el juez no lo cree |
+
+- **Si el papel nunca escribe la pregunta** («no quiso decir su nombre»), no se hace un dicho con ella, porque esas palabras son del escribano y hablan de la respuesta. Se deja fuera `question` y se escribe `asked_en`, qué se preguntó hasta donde lo muestran las palabras («her name»), y `asked`, a quién, con `asked_id` si está en la base. `asker` es para quien preguntó, si el texto lo dice.
+- `told_by`: `text` si el escribano, un testigo, el juez o las propias palabras de la persona, contadas allí, dicen cómo se respondió («calló», «no quiso», «no sabe»). Entonces `words` lleva esas palabras. `reader` si solo lo ve quien lee, al poner la respuesta junto a la pregunta. Que el escribano diga que una respuesta no viene al caso, y que lo digamos nosotros, son dos cosas.
+- **Lo que el juez pensó de ello** va en la postura del juez, o en `note_en`, y nunca en `met`.
+- Una pregunta sin fila es una pregunta que nadie ha mirado. Todavía no se ha encontrado ninguna respuesta que devuelva la pregunta, y por eso no hay código para eso: si aparece una, hay que decirlo.
+
+*Se probó el 27 de diciembre de 2026 con diez preguntas y dos lectores por separado: dieron el mismo `met` en las diez, y el mismo `told_by` en nueve. Los dos lectores eran la misma IA y los casos estaban elegidos, así que es una prueba débil. De `not_told` no hubo ningún caso.*
+
 ### Lo que ya está guardado en otra parte
 
 Las mismas palabras pueden estar ya en otra tabla. Se unen, y nada se dice dos veces:
@@ -166,15 +190,33 @@ La vista `v_words_said` los pone al lado de las palabras de los textos descompue
 
 `says_en`, `why_en` y `sure`: 1 una conjetura, 2 probable, 3 casi seguro. Son propuestas hasta que una persona las acepta.
 
-Si alguien responde a una regla, se añaden `rule_en` (qué regla), `words` y `response`. Las cuatro respuestas vienen de Jesús Ibáñez, y sus nombres se guardan junto a los nuestros en `v_answers_to_rules`:
+Si alguien responde a una regla, se añaden `rule_en` (qué regla), `words` y `response`. Cuatro de las respuestas vienen de Jesús Ibáñez, y sus nombres se guardan junto a los nuestros en `v_answers_to_rules`:
 
 | `response` | Qué hacen | Ibáñez |
 | --- | --- | --- |
 | `accepts` | Dejan la regla en pie: obedecen, dicen que no les alcanza, piden clemencia | conversa |
-| `refuses` | No cumplen, o dan la vuelta a sus valores | perversa |
+| `honours_not_applied` | Dicen que la orden se respeta, y que aquí no se ha de cumplir, por la razón que sea | sin nombre |
+| `refuses` | No cumplen, o dan la vuelta a sus valores, sin honrarla | perversa |
 | `questions_ground` | Atacan su razón, o el derecho a dictarla | subversiva |
 | `shows_impossible` | Muestran que nadie puede cumplirla, o que cumplirla deja culpable de todos modos | reversiva |
 | `cannot_tell` | Responden, y no está claro cómo | |
+
+Los nombres son los de su texto de 1994 (*Por una sociología de la vida cotidiana*, pp. 243-248), donde la respuesta perversa da la vuelta a lo que dicta la ley. **En 1979 los reparte de otro modo** (*Más allá de la sociología*, p. 205, leída en el escaneo): la «subversión» intenta abolir la ley, y puede ser «irónica», cuando pregunta, o «humorística», cuando se liga totalmente a la ley para mostrar que no se puede aplicar. La «perversión» es allí «un juego con la ley, haciéndola dar un rodeo, estirándola», y necesita que la ley permanezca. Así que `refuses` no es su única «perversa», y los nombres de la vista ayudan a quien lo lea: no son un veredicto sobre una respuesta.
+
+**`accepts` junta posiciones que no se parecen**, y por eso `how` dice cuál es. Es una lista, porque una respuesta puede hacer dos cosas: «era pecado […] más que non era heregía» hace pequeña la falta y dice que la regla sobre la herejía no la alcanza.
+
+| `how` | Qué hacen | Ejemplo |
+| --- | --- | --- |
+| `carries_out` | Hacen lo que manda la regla, o ayudan a que se haga | El alcalde de Legorreta, que expulsa a los agotes |
+| `asks_mercy` | Piden clemencia, permiso o una excepción, o hacen pequeña la falta | «usaran con ella de mysericordia» |
+| `outside_it` | Dicen que la regla no alcanza a esta persona o a este acto | «no hera xitano sino castellano» |
+| `other` | Nada de esto | |
+
+Dos lectores dieron el mismo `how` en 7 de 8, y la misma `response` en las diez.
+
+**Una orden se puede honrar y no cumplir.** El 16 de marzo de 1651 el corregidor de Berlanga besa una comisión contra gitanos, la pone sobre su cabeza y dice que «en quanto a su cumplimiento no a lugar», porque una certificación había reducido la comisión a Caracena. Eso no es obedecer ni negarse: `honours_not_applied`. Puede que tuviera razón sobre su alcance: el valor no dice nada de eso. Si niega que un cuerpo tuviera el poder, eso es también una fila de `institution_powers`, que descansa en las mismas palabras. Es una cosa guardada dos veces: se cuenta una de las dos.
+
+«No es gitano» es una postura sobre un nombre, y puede ser también la respuesta a una regla (`outside_it`). Son también las mismas palabras, y nunca dos negaciones.
 
 Usar una regla en favor propio no es responderle: eso va en `rules_invoked`, en el lote.
 
@@ -208,11 +250,12 @@ Cinco casos:
 
 ## En la base
 
-Diez tablas: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_records`, `stance_markers`, `idea_words`, `interpretations` y `unknowns`. Una clave pasa a ser un identificador. Siete vistas:
+Once tablas: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_records`, `stance_markers`, `idea_words`, `interpretations`, `question_replies` y `unknowns`. Una clave pasa a ser un identificador. Ocho vistas:
 
 - `v_stances`: la entrada más fácil. Quién, dentro del dicho de quién, dice sí o no a qué, con las palabras.
 - `v_statement_voices`: las declaraciones sobre las que hay más de una postura.
 - `v_questions_answers`: cada cosa dicha en una respuesta, junto a su pregunta. `brought_by_asker` es 1 si quien preguntó ya la había dicho.
+- `v_questions_met`: cómo se respondió a cada pregunta, también con silencio, con quién pregunta a quién y las palabras de los dos.
 - `v_answers_to_rules`: cómo se responde a las reglas.
 - `v_tellings`: cada voz que cuenta un hecho, con sus palabras. `texts` dice cuántos textos lo cuentan.
 - `v_kept_twice`: todos los argumentos y todos los retratos, con el número de posturas que se apoyan en las mismas palabras. Para contar lo que se dice se usan estos o las posturas, nunca los dos.
