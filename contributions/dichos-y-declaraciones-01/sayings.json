@@ -1063,7 +1063,7 @@
     },
     {
      "key": "s3",
-     "subject": "muchos jitanos y gitanas",
+     "subject": "those who will not tell the truth (the words do not settle who)",
      "relation": "tell",
      "kind": "acts",
      "holds": "once",
@@ -1222,6 +1222,13 @@
      "says_en": "Miguel Garcés has in fact disclosed it by speaking here",
      "why_en": "they are giving information to the Inquisition",
      "sure": 3
+    },
+    {
+     "key": "i3",
+     "about": "s3",
+     "says_en": "Those who will not tell the truth are the gitanos who know the case",
+     "why_en": "They are the plural named before, and the next reason, «si sauen que lo a descubierto», is about them. But «ningún testigo» stands between",
+     "sure": 2
     }
    ],
    "unknowns": [
@@ -3186,7 +3193,7 @@
     {
      "key": "i1",
      "about": "c2",
-     "says_en": "Irony: Jovellanos does not share the judgement and reproaches the labriegos for it.",
+     "says_en": "Irony: Jovellanos does not share the judgement.",
      "why_en": "The highest praise of the maiden stands against the hand of a mere \"rústico labriego\".",
      "sure": 3
     },
@@ -3206,6 +3213,13 @@
      "rule_en": "the ban of the Church on marriage between kin (pointed to by «dispensa», not named)",
      "response": "accepts",
      "words": "apenas haya matrimonio á que no preceda una dispensa"
+    },
+    {
+     "key": "i4",
+     "about": "c2",
+     "says_en": "The irony is aimed at the labriegos, whom he blames for looking down on the vaqueiros.",
+     "why_en": "«Rústico» makes the labriego small beside her. But these words do not say who judges her unworthy.",
+     "sure": 2
     }
    ],
    "unknowns": [
@@ -3540,7 +3554,7 @@
      "key": "i1",
      "about": "c7",
      "says_en": "Gaspar Sanches was not mulato.",
-     "why_en": "\"Pensando que\" tells it as the mistake of the caribes.",
+     "why_en": "These words alone leave it open. Another passage of the same papers says that they left him alive for being very dark, taking him for a mulato: «que por ser muy moreno le dexaron entendiendo ser mulato» (T-5bcd4594dc83). It tells his colour as the reason of their belief, and nowhere says that he was one.",
      "sure": 2
     },
     {
@@ -4247,8 +4261,8 @@
     {
      "key": "i1",
      "about": "c10",
-     "says_en": "For the writer, a good aspect and looking gitano do not go together.",
-     "why_en": "The two stand side by side in one phrase; no word links them.",
+     "says_en": "The court seems to link his good aspect with not looking gitano.",
+     "why_en": "The two stand side by side in one phrase, and no word links them: they may be two separate details. One notice does not show how a court thinks.",
      "sure": 2
     },
     {
@@ -6713,6 +6727,63 @@
      "mark": "not_stated"
     }
    ]
+  }
+ ],
+ "corrections": [
+  {
+   "table": "text",
+   "text": "garces-pacto-1626",
+   "record": "garces-pacto-1626",
+   "field": "statements.s3.subject",
+   "before": "muchos jitanos y gitanas",
+   "after": "those who will not tell the truth (the words do not settle who)",
+   "cause": "wrong_inference",
+   "reason_es": "Las palabras no dejan claro quién no dirá la verdad, y la declaración ya lo decidía. La lectura más probable pasa a interpretación.",
+   "on": "2026-12-27"
+  },
+  {
+   "table": "interpretation",
+   "text": "jovellanos-matrimonios",
+   "record": "i1",
+   "field": "says_en",
+   "before": "Irony: Jovellanos does not share the judgement and reproaches the labriegos for it.",
+   "after": "Irony: Jovellanos does not share the judgement.",
+   "cause": "wrong_inference",
+   "reason_es": "Que haya ironía y a quién se dirige son dos preguntas. La segunda pasa a otra interpretación.",
+   "on": "2026-12-27"
+  },
+  {
+   "table": "interpretation",
+   "text": "gitano-de-linares-ubeda-1915",
+   "record": "i1",
+   "field": "says_en",
+   "before": "For the writer, a good aspect and looking gitano do not go together.",
+   "after": "The court seems to link his good aspect with not looking gitano.",
+   "cause": "wrong_inference",
+   "reason_es": "Decía que las dos cosas «no van juntas», como si fuera una regla general. Las palabras solo las ponen una al lado de la otra.",
+   "on": "2026-12-27"
+  },
+  {
+   "table": "interpretation",
+   "text": "gitano-de-linares-ubeda-1915",
+   "record": "i1",
+   "field": "why_en",
+   "before": "The two stand side by side in one phrase; no word links them.",
+   "after": "The two stand side by side in one phrase, and no word links them: they may be two separate details. One notice does not show how a court thinks.",
+   "cause": "omitted_context",
+   "reason_es": "La razón dice ahora qué habla en contra.",
+   "on": "2026-12-27"
+  },
+  {
+   "table": "interpretation",
+   "text": "gaspar-sanchez-caribes-1602",
+   "record": "i1",
+   "field": "why_en",
+   "before": "\"Pensando que\" tells it as the mistake of the caribes.",
+   "after": "These words alone leave it open. Another passage of the same papers says that they left him alive for being very dark, taking him for a mulato: «que por ser muy moreno le dexaron entendiendo ser mulato» (T-5bcd4594dc83). It tells his colour as the reason of their belief, and nowhere says that he was one.",
+   "cause": "omitted_context",
+   "reason_es": "Faltaba decir que estas palabras solas lo dejan abierto, y que lo que apoya la lectura está en otro pasaje del mismo expediente.",
+   "on": "2026-12-27"
   }
  ]
 }

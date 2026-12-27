@@ -141,6 +141,34 @@ Si alguien responde a una regla, se añaden `rule_en` (qué regla), `words` y `r
 
 Usar una regla en favor propio no es responderle: eso va en `rules_invoked`, en el lote.
 
+## Cuando un texto deja algo abierto
+
+**La base nunca decide lo que la fuente deja en duda.** Que alguien dijera o pensara una cosa no la hace cierta, y lo que un pasaje insinúa no es algo que diga. Hay que hacerse cuatro preguntas, en este orden:
+
+| Pregunta | Dónde va |
+| --- | --- |
+| ¿Qué dicen las palabras? | Una declaración y una postura |
+| ¿Quién lo dice, lo piensa o lo cuenta? | El dicho, sus papeles y `hearsay` |
+| ¿Qué creemos que significa? | Una interpretación, firmada, con su seguridad y su porqué |
+| ¿Qué no puede resolver nadie desde aquí? | Un `unknowns`, `undecided` |
+
+- **Un pasaje dudoso es una sola prueba.** Nunca se escribe una postura por cada lectura posible. Se escribe la que comparten todas, se anota lo que queda abierto, y la mejor lectura va en una interpretación.
+- **Si no está claro de quién se habla**, el sujeto lo dice, y no se rellena ningún grupo ni identificador.
+- **La seguridad es de nuestra lectura, nunca de la fuente.** `why_en` dice también qué habla en contra.
+- **Antes de dejar algo abierto se mira el resto del documento**, y se cita el pasaje que ayude.
+
+Cinco casos:
+
+| Palabras | Qué se anota |
+| --- | --- |
+| Garcés, 1626: «[…] diciendo tienen entre ellos por raçón de estado y pacto no descubrir los delitos» | Garcés afirma que hay un pacto. Si repite palabras de otros queda `undecided`: hay un hueco antes de «diciendo». No se anota como dicho por los gitanos |
+| El mismo: «no an de decir la verdad» | Una declaración, cuyo sujeto es «quienes no dirán la verdad». Quiénes son queda `undecided`. Que sean los gitanos que saben el caso es una interpretación (2) |
+| Jovellanos: «no serán jamás merecedoras de la mano de un rústico labriego» | El juicio, como lo dan sus palabras. Dos interpretaciones: habla con ironía (3), y apunta a los labriegos (2). Se puede aceptar la primera y no la segunda |
+| Úbeda, 1915: «siendo su aspecto bueno y no pareciendo gitano» | Dos declaraciones. Que el juzgado las relacione es una interpretación (2). Un solo anuncio no enseña cómo piensa un juzgado |
+| Los caribes, 1602: «pensando que era mulato» | Lo pensaban: afirmado. Lo era: `leaves_open`. Que no lo fuera es una interpretación (2), que descansa en otro pasaje: «por ser muy moreno le dexaron entendiendo ser mulato» |
+
+**No todas las dudas merecen el mismo trabajo.** Si las palabras y la voz están claras, se anotan y se sigue. Si una duda cambia lo que significa el pasaje, se añaden lo que no se sabe y la mejor lectura. Si cambia el grupo de alguien, su situación legal, una acusación o lo que pasó, se dice en el informe, para que lo mire alguien que conozca la época.
+
 ## En la base
 
 Nueve tablas: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_markers`, `idea_words`, `interpretations` y `unknowns`. Una clave pasa a ser un identificador. Cuatro vistas:

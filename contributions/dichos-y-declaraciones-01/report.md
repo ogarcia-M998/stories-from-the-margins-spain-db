@@ -37,6 +37,17 @@ Lo que cambió al acordar la lectura:
 - **En qué no coincidieron en `holds`** (18 de 145): en 13, un lector no veía nada dicho y el otro sí; en 2 dudaron entre `for_now` y `lasting`; en 3 mezclaron frecuencia, duración y naturaleza. El orden de las respuestas se escribió después, y no se ha vuelto a probar.
 - `kind` y `holds` de las declaraciones que no entraron en la prueba de 145 los puso un solo lector.
 
+## Correcciones del 27 de diciembre, después de publicar la 6.0.59
+
+La persona dueña del proyecto respondió a cinco preguntas sobre los textos dudosos. Los valores de antes están en `corrections`, dentro de `sayings.json`.
+
+- **Garcés, 1626:** quiénes no dirán la verdad ya no se decide en la declaración. Que sean los gitanos que saben el caso es ahora una interpretación. El pacto sigue como dicho por Garcés, con la duda anotada.
+- **Jovellanos:** la ironía y a quién apunta son dos interpretaciones.
+- **Úbeda, 1915:** la interpretación ya no habla de una regla general.
+- **Gaspar Sánchez, 1602:** estas palabras dejan abierto si era mulato. La interpretación cita el pasaje que la apoya, `T-5bcd4594dc83`, y dice qué no se sabe.
+
+La regla que sale de los cinco está en [docs/SAYINGS.es.md](../../docs/SAYINGS.es.md#cuando-un-texto-deja-algo-abierto).
+
 ## Lo que se quedó fuera
 
 - Lo que pasa de unas manos a otras (bienes, personas, mensajes): los lectores solo coincidieron en 6 de 20 textos.
@@ -165,16 +176,17 @@ His name is not in these words: it comes from the same document. He is himself a
   Miguel Garcés tells to the Inquisition (told by the clerk of the Inquisition)
     affirms     muchos jitanos y gitanas know the case   like not_said several   «El caso le sauen muchos jitanos y gitanas»
     denies      Miguel Garcés dares to name any witness   acts once   «no se atreue a señalar ningún testigo»
-    denies      muchos jitanos y gitanas tell the truth   acts once   «no an de decir la verdad»
+    denies      those who will not tell the truth (the words do not settle who) tell the truth   acts once   «no an de decir la verdad»
     conditional Miguel Garcés discloses the case   acts once   «lo a descubierto»
     conditional muchos jitanos y gitanas know (Miguel Garcés discloses the case)   like not_said   «si sauen que lo a descubierto»
     conditional muchos jitanos y gitanas kill Miguel Garcés   acts once   «le an de matar»
     affirms     jitanos y gitanas have among them a pact not to disclose crimes {how: as reason of state and pact}   tied lasting   «tienen entre ellos por raçón de estado y pacto no descubrir los delitos»
     affirms     [muchos jitanos y gitanas know (Miguel Garcés discloses the case)] condition_for [muchos jitanos y gitanas kill Miguel Garcés]   link   «si sauen que lo a descubierto le an de matar»
-    affirms     [NOT: muchos jitanos y gitanas tell the truth] reason_for [NOT: Miguel Garcés dares to name any witness]   link   «lo vno porque no an de decir la verdad»
+    affirms     [NOT: those who will not tell the truth (the words do not settle who) tell the truth] reason_for [NOT: Miguel Garcés dares to name any witness]   link   «lo vno porque no an de decir la verdad»
     affirms     [[muchos jitanos y gitanas know (Miguel Garcés discloses the case)] condition_for [muchos jitanos y gitanas kill Miguel Garcés]] reason_for [NOT: Miguel Garcés dares to name any witness]   link   «lo otro porq(ue) si sauen que lo a descubierto le an de matar»
     READER (2) the pact is why they would not tell the truth
     READER (3) Miguel Garcés has in fact disclosed it by speaking here
+    READER (2) Those who will not tell the truth are the gitanos who know the case
     UNKNOWN (undecided) whether Garcés says it, or others do
     UNKNOWN (undecided) who will not tell the truth
 
@@ -374,9 +386,10 @@ Jovellanos, Carta novena a Antonio Ponz, sobre los vaqueros de alzada (Obras pub
     affirms     marriage of vaqueiros is preceded by a dispensa   tied often all   «apenas haya matrimonio á que no preceda una dispensa»   weakens «apenas»
     affirms     [NOT: vaqueiros have, to aspire to, women {except: those of their own brañas}] reason_for [marriage of vaqueiros is preceded by a dispensa]   link   «Viene de aquí que»
     affirms     [NOT: the virtue, beauty and graces of the best of the doncellas of the vaqueiros deserve the hand of a labriego {when: ever, in the future}] reason_for [marriage of vaqueiros is preceded by a dispensa]   link   «Viene de aquí que apenas haya matrimonio»
-    READER (3) Irony: Jovellanos does not share the judgement and reproaches the labriegos for it.
+    READER (3) Irony: Jovellanos does not share the judgement.
     READER (3) The dispensas are for kinship, because they marry among themselves.
     READER (1) They ask for the dispensation, and so leave the ban standing [accepts: the ban of the Church on marriage between kin (pointed to by «dispensa», not named)]
+    READER (2) The irony is aimed at the labriegos, whom he blames for looking down on the vaqueiros.
     UNKNOWN (not_stated) who keeps the vaqueiros from other women
     UNKNOWN (undecided) whether «de aquí» points to one or to both of the sentences before
 
@@ -473,7 +486,7 @@ Gaceta de Madrid, 1915/81 (1915-03-22). <https://www.boe.es/gazeta/dias/1915/03/
     conditional the gitano desconocido appears before the Juzgado de instrucción de Ubeda {for what: to declare as a witness in the case of the theft of a mule}   acts once   «de no comparecer»
     conditional the legal perjuicio falls on the gitano desconocido   undergoes once   «le parará el perjuicio legal procedente»
     affirms     [NOT: the gitano desconocido appears before the Juzgado de instrucción de Ubeda {for what: to declare as a witness in the case of the theft of a mule}] condition_for [the legal perjuicio falls on the gitano desconocido]   link   «de no comparecer, le parará el perjuicio»
-    READER (2) For the writer, a good aspect and looking gitano do not go together.
+    READER (2) The court seems to link his good aspect with not looking gitano.
     READER (2) Somebody told the court that he was gitano, or the court knew it by something other than his looks.
     UNKNOWN (not_stated) on what ground he is called gitano
     UNKNOWN (not_stated) to whom he said that he was from Linares

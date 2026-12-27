@@ -139,6 +139,34 @@ If somebody answers a rule, add `rule_en` (which rule), `words` and `response`. 
 
 Using a rule in one's own favour is not an answer to it: that goes in `rules_invoked`, in the batch.
 
+## When a text leaves something open
+
+**The database never decides what the source leaves uncertain.** That somebody said or thought a thing does not make it so, and what a passage hints at is not something that it says. Ask four questions, in this order:
+
+| Question | Where it goes |
+| --- | --- |
+| What do the words say? | A statement and a stance |
+| Who says, thinks or reports it? | The saying, its roles, and `hearsay` |
+| What do we think that it means? | An interpretation, signed, with how sure and why |
+| What can nobody settle from here? | An unknown, `undecided` |
+
+- **One doubtful passage is one piece of evidence.** Never write a stance for each possible reading. Write one that all the readings share, note what is open, and put the best reading in an interpretation.
+- **If it is not clear who is meant**, the subject says so, and no group or identifier is filled.
+- **"How sure" is about our reading, never about the source.** `why_en` also says what speaks against it.
+- **Look at the rest of the document before leaving something open**, and cite the passage that helps.
+
+Five cases:
+
+| Words | What is recorded |
+| --- | --- |
+| Garcés, 1626: «[…] diciendo tienen entre ellos por raçón de estado y pacto no descubrir los delitos» | Garcés affirms that there is a pact. Whether he passes on the words of others is `undecided`: there is a gap before «diciendo». It is not entered as a statement of the gitanos |
+| The same: «no an de decir la verdad» | One statement, whose subject is "those who will not tell the truth". Who they are is `undecided`. That they are the gitanos who know the case is an interpretation (2) |
+| Jovellanos: «no serán jamás merecedoras de la mano de un rústico labriego» | The judgement, as his words give it. Two interpretations: he is being ironic (3), and he aims at the farmers (2). One can accept the first and not the second |
+| Úbeda, 1915: «siendo su aspecto bueno y no pareciendo gitano» | Two statements. That the court links them is an interpretation (2). One notice does not show how a court thinks |
+| The Caribs, 1602: «pensando que era mulato» | They thought it: affirmed. He was one: `leaves_open`. That he was not is an interpretation (2), which rests on another passage: «por ser muy moreno le dexaron entendiendo ser mulato» |
+
+**Not every doubt deserves the same work.** If the words and the voice are clear, record them and go on. If a doubt changes what the passage means, add the unknown and the best reading. If it changes somebody's group, their legal standing, an accusation or what happened, say so in the report, so that a person who knows the period can look at it.
+
 ## In the database
 
 Nine tables: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_markers`, `idea_words`, `interpretations` and `unknowns`. A key becomes an identifier. Four views:
