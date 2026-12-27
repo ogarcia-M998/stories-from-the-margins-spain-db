@@ -392,3 +392,8 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [transcription-links-48](transcription-links-48/report.md) | 6.0.65 | Transcription links 48: converts and Jews in 29 registers of the chancery of Aragon |
 | [correcciones-cartas-reales-03](correcciones-cartas-reales-03/report.md) | 6.0.65 | Corrections: royal letters of Aragon and Valencia, third part |
 | [correcciones-cartas-reales-04](correcciones-cartas-reales-04/report.md) | 6.0.65 | Corrections: royal letters on converts and Jews |
+| [red-de-palabras-02](red-de-palabras-02/report.md) | 6.0.66 | The network of words: 255 phrases with the group they are shown under, and fifteen traits that were lacking |
+| [transcription-links-49](transcription-links-49/report.md) | 6.0.66 | Transcription links 49: Greeks, Gitanos, Jews and Moors in the chancery of Aragon |
+| [transcription-links-50](transcription-links-50/report.md) | 6.0.66 | Transcription links 50: the king's orders on the Moriscos of Granada, 1571-1572 |
+| [correcciones-cartas-reales-05](correcciones-cartas-reales-05/report.md) | 6.0.66 | Corrections: the letters on the Greeks of 1488 |
+| [correcciones-cedulas-moriscos-01](correcciones-cedulas-moriscos-01/report.md) | 6.0.66 | Corrections: the king's orders on the Moriscos of Granada, 1571-1572 |
