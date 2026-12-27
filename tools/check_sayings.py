@@ -39,7 +39,7 @@ def show(T):
         print(f'\n{t["id"]}  {t["source_id"] or t["edition_id"]}')
         for y in T['sayings']:
             if y['text_id']!=t['id']: continue
-            to=who(y['id'],'addressee'); up=y['inside_id']; print(f'  {who(y["id"]) or who(y["id"],"writer") or who(y["id"],"composer")} {y["force"]}'+(f' to {to}' if to else '')+(f' (told by {who(up) or who(up,"writer")})' if up else ''))
+            to=who(y['id'],'addressee'); up=y['inside_id']; print(f'  {who(y["id"]) or who(y["id"],"writer") or who(y["id"],"composer")} {y["force"]}'+(f' to {to}' if to else '')+(f' (told by {who(up) or who(up,"writer")})' if up else '')+(f'   answers «{(say[y["answers_id"]]["words"] or "")[:60]}»' if y['answers_id'] else ''))
             for a in T['stances']:
                 if a['saying_id']==y['id']: s=S[a['statement_id']]; print(f'    {a["stance"]:<11} {plain(s["id"])}   '+' '.join(x for x in(s['kind'],s.get('holds'),s.get('amount') if s.get('amount')!='none' else '') if x)+f'   «{a["words"]}»'+(f'   {"; ".join(mark[a["id"]])}' if a['id'] in mark else ''))
         for r in T['interpretations']:

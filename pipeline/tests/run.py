@@ -195,10 +195,12 @@ def who_says_what_is_no_claim():
     assert q('select o.id=s.object_statement_id from statements s join statements o on o.id=s.object_statement_id')==[(1,)]
     def bad(f): x=copy.deepcopy(j); f(x['texts'][0]); put('data/sayings/who.json',x); assert build(ok=False).returncode,'accepted'
     bad(lambda t:t['stances'][0].update(words='palabras que nadie dijo')); bad(lambda t:t['sayings'][1].update(inside=None)); bad(lambda t:t['stances'][3].update(statement='s9')); bad(lambda t:t['stances'].pop()); bad(lambda t:t['interpretations'][0].pop('rule_en')); bad(lambda t:t['interpretations'][0].update(state='accepted'))
-    bad(lambda t:t['statements'][3].update(relation='condition_for'));   # an "if" whose condition has no conditional stance
     bad(lambda t:t['statements'][0].update(norm='must_not')); bad(lambda t:t['statements'][0].update(subject_ids=['P-000000000000'])); bad(lambda t:t.update(passages=['T-000000000000'])); bad(lambda t:t['statements'].append(dict(t['statements'][0],key='s5'))); bad(lambda t:t['statements'][2].update(object_statement='s3')); bad(lambda t:t['stances'][0].update(claim='H-000000000000'))
     x=copy.deepcopy(j); y=copy.deepcopy(j['texts'][0]); y['key']='t2'; x['texts'].append(y); put('data/sayings/who.json',x); build(); assert q('select count(*),count(distinct statement_id) from stances')==[(8,4)],'equal parts make one statement'; assert q('select count(*) from statements')==[(4,)] and len(q('select * from v_statement_voices'))==8
     r,_=export(); assert not r.returncode,r.stderr[-400:]; d=sqlite3.connect(M+'/pub/marginalia-public.sqlite'); assert d.execute('select count(*) from v_stances').fetchone()==(8,)
+    z=copy.deepcopy(x); t=z['texts'][0]; t['sayings'].insert(1,dict(key='q1',inside='y1',words='casa',force='asks',roles=[dict(role='speaker',who='the judge')])); t['sayings'][2]['answers']='q1'; t['stances'].append(dict(key='c5',saying='q1',statement='s2',stance='questions',words='casa')); put('data/sayings/who.json',z); build(); assert q("select stance,asker,brought_by_asker from v_questions_answers where stance='denies'")==[('denies','the judge',1)] and q('select sum(brought_by_asker),count(*) from v_questions_answers')==[(1,3)]
+    bad(lambda t:t['sayings'][1].update(answers='y1')); bad(lambda t:t['sayings'][1].update(answers='y9'))
+    bad(lambda t:t['statements'][3].update(relation='condition_for'));   # an "if" whose condition has no conditional stance
 @test
 def the_route_of_a_person():
     reset(); build(); p=I('one','ines'); L=q('select place_text,meaning,was_there from v_stops where who_id=?',p); D={(x[0],x[2]) for x in L}
