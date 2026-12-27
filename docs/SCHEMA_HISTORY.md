@@ -75,7 +75,6 @@ So that nobody has to think them through again from the start. Any of them can b
 - **A table of its own for institutions, families and norms.** The first two are `collectives`, with a type, and a norm is an event of type `RULE`. A new table would give the same body two identifiers. What is missing is not a table but data: which office judged, and which stood above it.
 - **To turn `vocabulary` into four tables with their own versions.** Each list already has its name, each code its labels and definition, and each release says which codes are new. The word of the document is kept apart from our code in `term`, so a word of Mallorca and one of Navarre are never made equal by a table of equivalences.
 - **A single table for all dates.** The fields mean the same everywhere: `date_from` and `date_to` for the limits, `date_kind` for how to read them, and in a claim `date_said` for when it was said. `verify_release.py` refuses a release where a range ends before it begins.
-- **A layer of projects and collections.** There is one project. The studies through which a person was reached are in `persons.study`, and what was searched in `searches`.
 
 **Made after the same review**: the published SQLite file declares its keys and its joins, as the working one always did, so any program that opens it can see how the tables connect; and `place_wordings`, the names that the papers give to each place, is published. Both come with the next release.
 
