@@ -198,7 +198,7 @@ def a_literary_work_is_nobody_real():
     j['characters'][0]['real_person']='P-000000000000'; put('data/works/novel.json',j); assert build(ok=False).returncode
 @test
 def who_says_what_is_no_claim():
-    reset(); build(); a=dump(); src,pas=q("select source_id,id from passages where text=?",WORDS)[0]; p=I('one','ines'); nine={'saying_texts','sayings','saying_roles','statements','stances','stance_records','stance_markers','idea_words','trait_ideas','interpretations','unknowns','question_replies'}
+    reset(); build(); a=dump(); src,pas=q("select source_id,id from passages where text=?",WORDS)[0]; p=I('one','ines'); nine={'saying_texts','sayings','saying_roles','statements','stances','stance_records','stance_markers','idea_words','trait_ideas','interpretations','unknowns','question_replies','voices'}
     s=lambda k,**x:dict(dict(key=k,subject='Inés',subject_ids=[p],kind='acts',holds='once'),**x)
     j=dict(schema=1,batch='who',created_by='t',created_on='2026-12-27',reports=['t/r.md'],texts=[dict(key='t1',passages=[pas],readers=2,read_on='2026-12-27',
      sayings=[dict(key='y1',inside=None,force='tells',voice='nobody',roles=[dict(role='writer',who='the clerk')]),dict(key='y2',inside='y1',words='que venía huyendo',force='tells',obtained='confession',roles=[dict(role='speaker',who='Inés Prova',id=p)])],
@@ -241,6 +241,12 @@ def who_says_what_is_no_claim():
         lambda t:t['replies'][2].pop('asked_en'),lambda t:t['replies'][2].pop('asked'),lambda t:t['replies'][2].update(told_by='reader'),lambda t:t['replies'][2].update(answer='y2'),lambda t:t['replies'][2].update(asked_id='P-000000000000'),lambda t:t['replies'][0].update(asked='Inés'),
         lambda t:t['interpretations'][0].update(response='refuses'),lambda t:t['interpretations'][0].update(how='asks_mercy'),lambda t:t['interpretations'][0].update(how=['begs'])):
         assert len(one({},f)[1])==1,one({},f)[1]
+    # the name of a voice in both languages, and where it stands. A speaker whom no table knows stops the build
+    v=dict(source=src,speaker='the clerk',name_es='El escribano',name_en='The clerk',stands='other',year=1583); who=q('select distinct speaker from v_words_said'); assert who and not q('select 1 from v_words_said where voice_en is not null')
+    v['speaker']=who[0][0]; put('data/sayings/voices.json',dict(schema=1,batch='voices',created_by='t',created_on='2026-12-27',reports=['t/r.md'],voices=[v])); build(); assert q('select distinct voice_es,voice_en,stands,year,carried_by_en from v_words_said where speaker=?',v['speaker'])==[('El escribano','The clerk','other',1583,None)]
+    r,_=export(); assert not r.returncode,r.stderr[-400:]
+    for g in(dict(speaker='somebody else'),dict(stands='ours'),dict(work='WK-1'),dict(source=None),dict(through_es='x'),dict(year='1583')):
+        put('data/sayings/voices.json',dict(schema=1,batch='voices',created_by='t',created_on='2026-12-27',reports=['t/r.md'],voices=[dict(v,**g)])); assert build(ok=False).returncode,g
 @test
 def a_date_with_one_limit_does_not_borrow_the_other_from_the_event():
     reset(); build(); again(lambda d:d['claims'].append(c('ines','takes_part_in','witness','trial',date='..1500-11-30',key='early')))

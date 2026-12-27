@@ -186,6 +186,19 @@ La base ya guarda rasgos que se dicen de un grupo: `group_attributes`, y los `at
 
 La vista `v_words_said` los pone al lado de las palabras de los textos descompuestos: quién dice qué de quién, bajo qué idea, y si lo afirma o lo niega. Es la red de palabras de cada grupo.
 
+### El nombre de cada voz
+
+Quien lee nombra a quien habla como el papel le deja («whoever petitions for the man who bought Catalina»), y otras tablas lo nombran en español. Para que una lista o una página lo pueda enseñar, un archivo puede llevar `voices`, junto a `texts` o sin él:
+
+`{"source": "F-…", "speaker": "Catalina", "name_es": "Catalina González", "name_en": "Catalina González", "stands": "own", "year": 1632, "through_es": "en el escrito de quien la compró", "through_en": "in the petition of the man who bought her"}`
+
+- `speaker` es el nombre tal como está en `v_words_said`, letra por letra, en un documento (`source`) o en una obra literaria (`work`). Se queda donde está. **Nunca se enseña un nombre más vago que el que da el papel.**
+- `stands`: `own` si habla una de las personas a las que el papel o la obra aparta, o su marido, su mujer o su hijo; `for_them` si alguien habla por ellas porque es su tarea, como un procurador; `other`; `unclear`. Dice quién habla, y no pone a nadie en un grupo: quien responde que no es gitano es también una voz propia.
+- `through`: de quién es el texto que nos trae las palabras, si no es suyo. En una obra literaria no se pone: la vista da el autor, porque toda voz de una novela es obra de quien la escribió.
+- `year` es el de las palabras. No se pone si el pasaje no lo da.
+
+Una voz sin fila sale sin nombre en la vista: nadie la ha mirado todavía. Primer archivo: [voces-de-la-red-01](../contributions/voces-de-la-red-01/report.md).
+
 ### Interpretaciones
 
 `says_en`, `why_en` y `sure`: 1 una conjetura, 2 probable, 3 casi seguro. Son propuestas hasta que una persona las acepta.
@@ -250,7 +263,7 @@ Cinco casos:
 
 ## En la base
 
-Once tablas: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_records`, `stance_markers`, `idea_words`, `interpretations`, `question_replies` y `unknowns`. Una clave pasa a ser un identificador. Ocho vistas:
+Doce tablas: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_records`, `stance_markers`, `idea_words`, `interpretations`, `question_replies`, `voices` y `unknowns`. Una clave pasa a ser un identificador. Ocho vistas:
 
 - `v_stances`: la entrada más fácil. Quién, dentro del dicho de quién, dice sí o no a qué, con las palabras.
 - `v_statement_voices`: las declaraciones sobre las que hay más de una postura.
