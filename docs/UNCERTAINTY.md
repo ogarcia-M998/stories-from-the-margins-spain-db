@@ -1,4 +1,4 @@
-# How sure this is: release 6.0.58
+# How sure this is: release 6.0.59
 
 *Made by `python3 tools/uncertainty.py` from the public database. Do not edit by hand. The same figures, and every case found, are in `releases/<release>/uncertainty.json`. [En español](UNCERTAINTY.es.md).*
 
@@ -15,7 +15,7 @@
 
 ## What the claims rest on
 
-The 116,838 claims that stand and were entered from a reading. 80% were read in the document itself, on its image or in machine text. 21% were read on the image and also have words judged to say it. Each claim has one answer to each of six questions. There is no single score, because a good reading of a doubtful statement and a doubtful reading of a good one are different things.
+The 116,861 claims that stand and were entered from a reading. 80% were read in the document itself, on its image or in machine text. 21% were read on the image and also have words judged to say it. Each claim has one answer to each of six questions. There is no single score, because a good reading of a doubtful statement and a doubtful reading of a good one are different things.
 
 For one claim, person or event: `python3 tools/uncertainty.py show H-…`.
 
@@ -23,7 +23,7 @@ For one claim, person or event: `python3 tools/uncertainty.py show H-…`.
 
 | Answer | Code | Claims | Share |
 |---|---|---|---|
-| A model looked at the image of the page | `image` | 68,735 | 59% |
+| A model looked at the image of the page | `image` | 68,758 | 59% |
 | Text that a machine recognised, with its errors | `machine_text` | 24,165 | 21% |
 | A modern study or edition. The database does not tell them apart yet | `study` | 19,235 | 16% |
 | The archive's own description | `catalogue` | 3,634 | 3% |
@@ -36,7 +36,7 @@ For one claim, person or event: `python3 tools/uncertainty.py show H-…`.
 | Answer | Code | Claims | Share |
 |---|---|---|---|
 | Copied, and compared with a second reading | `copied_and_compared` | 186 | under 1% |
-| Copied once | `copied` | 74,182 | 63% |
+| Copied once | `copied` | 74,205 | 63% |
 | Read twice according to the report, but the words are not here | `read_twice_not_copied` | 3,812 | 3% |
 | A quotation that our report does not show word for word | `quotation_not_confirmed` | 2,156 | 2% |
 | Not copied: go to the page | `not_copied` | 36,502 | 31% |
@@ -45,9 +45,9 @@ For one claim, person or event: `python3 tools/uncertainty.py show H-…`.
 
 | Answer | Code | Claims | Share |
 |---|---|---|---|
-| Judged to say it, by a model or because the words of the claim stand in them | `supports` | 46,173 | 40% |
+| Judged to say it, by a model or because the words of the claim stand in them | `supports` | 46,182 | 40% |
 | They say otherwise | `contradicts` | 1 | under 1% |
-| Linked, and nobody has judged it | `not_judged` | 28,194 | 24% |
+| Linked, and nobody has judged it | `not_judged` | 28,208 | 24% |
 | There are no words to judge | `no_words` | 42,470 | 36% |
 
 ### What kind of statement it is (`statement`)
@@ -57,7 +57,7 @@ For one claim, person or event: `python3 tools/uncertainty.py show H-…`.
 | The source, or an authority in it, states, rules or orders it | `stated` | 24,946 | 21% |
 | Somebody alleges it, charges it or repeats it | `reported` | 22,754 | 19% |
 | A modern author or cataloguer says it | `modern_author` | 11,275 | 10% |
-| We deduce it | `our_inference` | 3,947 | 3% |
+| We deduce it | `our_inference` | 3,970 | 3% |
 | It is disputed, doubted or denied | `contested` | 713 | under 1% |
 | Nobody noted with what force it was said: the program took it as recorded | `force_not_noted` | 53,203 | 46% |
 
@@ -65,7 +65,7 @@ For one claim, person or event: `python3 tools/uncertainty.py show H-…`.
 
 | Answer | Code | Claims | Share |
 |---|---|---|---|
-| One record, under the name the source gives | `one_record` | 83,270 | 71% |
+| One record, under the name the source gives | `one_record` | 83,293 | 71% |
 | Somebody whose name the source does not give | `without_a_name` | 4,676 | 4% |
 | We joined several records into one person | `joined_by_us` | 8,997 | 8% |
 | Another record may be the same person, and it is not settled | `perhaps_also_another_record` | 11,784 | 10% |
@@ -75,22 +75,22 @@ For one claim, person or event: `python3 tools/uncertainty.py show H-…`.
 
 | Answer | Code | Claims | Share |
 |---|---|---|---|
-| Compared with a gazetteer | `gazetteer` | 12,411 | 11% |
+| Compared with a gazetteer | `gazetteer` | 12,415 | 11% |
 | From the memory of an AI model | `estimated` | 5,508 | 5% |
-| It has no place | `no_place` | 98,919 | 85% |
+| It has no place | `no_place` | 98,938 | 85% |
 
 ## People, families, places and dates
 
-- **People:** 25,794. For 6,609 nobody here has read the document: only a catalogue, an index or a study. 8,612 have no claim with words judged to support it. 974 are several records that we joined, and 2,059 may be the same as another record.
+- **People:** 25,794. For 6,606 nobody here has read the document: only a catalogue, an index or a study. 8,612 have no claim with words judged to support it. 974 are several records that we joined, and 2,059 may be the same as another record.
 - **Names of groups:** of 20,641 times that somebody is given one, 1,601 are our deduction, 2,789 come from a modern author or cataloguer and 444 are contested.
-- **Family ties:** 9,992 entered as written in a source and 1,264 proposed by us. For 5,443 the reader did not say which, and the program took them as written. The percentages on proposed ties are estimates that nobody has tested. They serve to order and to choose, and are not probabilities to calculate with.
+- **Family ties:** 9,992 entered as written in a source and 1,266 proposed by us. For 5,443 the reader did not say which, and the program took them as written. The percentages on proposed ties are estimates that nobody has tested. They serve to order and to choose, and are not probabilities to calculate with.
 - **Places:** 1,634 of 2,798 were compared with a gazetteer. The rest are where an AI model remembers them.
 
 How exact the dates of the events are:
 
 | Date | Events | Share |
 |---|---|---|
-| To the day | 4,537 | 62% |
+| To the day | 4,542 | 62% |
 | Within one year | 1,424 | 19% |
 | Within ten years | 666 | 9% |
 | Wider than ten years | 87 | 1% |
@@ -104,7 +104,7 @@ Why one stop of a life is joined to the next. No line is the road that somebody 
 | A source tells the journey | 27 | 0 |
 | The speaker gives the order of the places | 48 | 0 |
 | We join the birthplace or home to the next stop | 882 | 66 |
-| We join two stops because one date is earlier | 384 | 3 |
+| We join two stops because one date is earlier | 385 | 3 |
 | Joined to a place that may not come first | 0 | 118 |
 | The order is not known | 0 | 735 |
 
@@ -149,7 +149,7 @@ A program goes over the whole database looking for them. **A case here is not an
 | Somebody gives a person or a collective the name of a group, and somebody else denies it | `name_given_and_denied` | 88 | 0 |
 | The sources give more than one date, place or kind for an event | `event_versions_differ` | 18 | 0 |
 
-### Something stands on less than it seems to: 2,222
+### Something stands on less than it seems to: 2,224
 
 | What was looked for | Kind | Cases | Looked at |
 |---|---|---|---|
@@ -158,7 +158,7 @@ A program goes over the whole database looking for them. **A case here is not an
 | A figure of probability with no reason written beside it | `estimate_without_reasons` | 150 | 0 |
 | A person has the name of a group only because we deduced it | `group_only_from_us` | 908 | 0 |
 | An event is given as established, and nobody here has read its document: only a catalogue, an index or a study | `established_second_hand` | 919 | 0 |
-| The death of a person is given, and the only ground is a charge, an order, a sentence, a rumour or a deduction | `death_not_stated` | 196 | 0 |
+| The death of a person is given, and the only ground is a charge, an order, a sentence, a rumour or a deduction | `death_not_stated` | 198 | 0 |
 | A claim that rests only on what a search engine showed | `only_a_search_result` | 5 | 0 |
 | A claim marked as supported by the words of its document, and those words are not marked as the document's | `words_not_of_the_document` | 19 | 0 |
 | A quotation that our report shows under the reference of another document | `quotation_of_another_document` | 0 | 0 |

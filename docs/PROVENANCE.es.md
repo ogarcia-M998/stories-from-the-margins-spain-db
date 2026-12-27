@@ -1,8 +1,8 @@
-# De dónde vienen los datos: versión 6.0.58
+# De dónde vienen los datos: versión 6.0.59
 
 *Lo hace `python3 tools/provenance.py --es`, que cuenta la base pública y nada más. No se edita a mano. [In English](PROVENANCE.md).*
 
-**En breve.** Modelos de IA leyeron los documentos, los introdujeron y los resumieron, bajo dirección humana. **Ninguna persona ha comparado estos datos con los documentos en su conjunto.** De las 117.123 afirmaciones introducidas desde una lectura, el 59 % se leyó en una imagen del documento. De las 145.048 afirmaciones que hay en total, 74.661 están enlazadas con palabras copiadas de una fuente, y en 33.837 se ha juzgado que esas palabras las apoyan. De las demás tienes la signatura, la página o la imagen, y casi siempre un enlace.
+**En breve.** Modelos de IA leyeron los documentos, los introdujeron y los resumieron, bajo dirección humana. **Ninguna persona ha comparado estos datos con los documentos en su conjunto.** De las 117.146 afirmaciones introducidas desde una lectura, el 59 % se leyó en una imagen del documento. De las 145.092 afirmaciones que hay en total, 74.684 están enlazadas con palabras copiadas de una fuente, y en 33.837 se ha juzgado que esas palabras las apoyan. De las demás tienes la signatura, la página o la imagen, y casi siempre un enlace.
 
 Para seguir una afirmación: `python3 tools/find.py show H-…` da su fuente, su página, las palabras copiadas, quién habla y qué se corrigió.
 
@@ -10,9 +10,9 @@ Para seguir una afirmación: `python3 tools/find.py show H-…` da su fuente, su
 
 | Afirmaciones | Cuántas |
 |---|---|
-| todas | 145.048 |
-| introducidas desde una lectura | 117.123 |
-| calculadas por el programa a partir de otros campos | 27.620 |
+| todas | 145.092 |
+| introducidas desde una lectura | 117.146 |
+| calculadas por el programa a partir de otros campos | 27.641 |
 | de una decisión, con su razón | 305 |
 
 ## Cómo se leyó
@@ -21,7 +21,7 @@ Solo las afirmaciones introducidas desde una lectura. «Leído en una imagen» q
 
 | Código en `method` | Significado | Afirmaciones | Parte |
 |---|---|---|---|
-| `image` | Leído en una imagen del documento | 61.901 | 53 % |
+| `image` | Leído en una imagen del documento | 61.924 | 53 % |
 | `ocr` | Leído en texto que una máquina reconoció en un impreso (OCR) | 24.265 | 21 % |
 | `study` | Solo un estudio o una edición modernos | 19.261 | 16 % |
 | `blind_rereading` | Leído dos veces en la imagen, la segunda sin ver la primera, según dice el informe | 6.935 | 6 % |
@@ -38,7 +38,7 @@ Solo las afirmaciones introducidas desde una lectura. «Leído en una imagen» q
 | `transcribed` | Las palabras que la apoyan están aquí y la apoyan | 33.837 | 29 % |
 | `passage_not_judged` | Hay palabras del documento enlazadas, pero nadie ha juzgado si la apoyan | 27.576 | 24 % |
 | `described` | Palabras de quien catalogó, de un índice o de un estudio, no del documento | 11.470 | 10 % |
-| `inferred` | Deducción nuestra, marcada como tal | 4.039 | 3 % |
+| `inferred` | Deducción nuestra, marcada como tal | 4.062 | 3 % |
 | `quote_unverified` | Se dio una cita, y ningún informe a mano la muestra palabra por palabra | 2.161 | 2 % |
 
 2.763 citas están en la lista `unverified_quotes`, cada una con su razón.
@@ -47,7 +47,7 @@ Solo las afirmaciones introducidas desde una lectura. «Leído en una imagen» q
 
 | Lectura | `no_transcription_yet` | `transcribed` | `passage_not_judged` | `described` | `inferred` | `quote_unverified` |
 |---|---|---|---|---|---|---|
-| `image` | 18.978 | 22.442 | 17.697 | 52 | 1.673 | 1.059 |
+| `image` | 18.978 | 22.442 | 17.697 | 52 | 1.696 | 1.059 |
 | `ocr` | 9.276 | 9.312 | 4.127 | 910 | 625 | 15 |
 | `study` | 2.548 | 521 | 4.961 | 10.012 | 1.172 | 47 |
 | `blind_rereading` | 3.675 | 1.536 | 628 | 1 | 210 | 885 |
@@ -60,7 +60,7 @@ Solo las afirmaciones introducidas desde una lectura. «Leído en una imagen» q
 
 | Hablante | Afirmaciones |
 |---|---|
-| consta, por su nombre o por su clase | 75.171 |
+| consta, por su nombre o por su clase | 75.194 |
 | nadie anotó quién lo dice | 41.952 |
 
 ## De qué archivos
@@ -70,7 +70,7 @@ Este programa los agrupa por las primeras palabras de la signatura. La base no t
 | Archivo o serie | Fuentes | Afirmaciones | De ellas, leídas en imagen |
 |---|---|---|---|
 | Gaceta de Madrid (BOE, colección histórica) | 1.959 | 37.735 | 56 % |
-| Todo lo demás: libros, artículos, prensa y otros archivos | 1.349 | 26.726 | 8 % |
+| Todo lo demás: libros, artículos, prensa y otros archivos | 1.356 | 26.736 | 8 % |
 | Archivo General de Simancas | 412 | 5.613 | 92 % |
 | Archivo Histórico Nacional | 397 | 14.216 | 91 % |
 | Real Chancillería de Valladolid | 327 | 9.541 | 81 % |
@@ -80,8 +80,8 @@ Este programa los agrupa por las primeras palabras de la signatura. La base no t
 | Archivos históricos provinciales | 117 | 1.066 | 4 % |
 | Archivo Histórico Diocesano de San Sebastián e índice sacramental de Euskadi | 81 | 651 | 0 % |
 | Archivos departamentales de Francia | 54 | 587 | 84 % |
+| Boletines Oficiales de provincia | 44 | 349 | 58 % |
 | Archivo diocesano de Palencia | 43 | 275 | 0 % |
-| Boletines Oficiales de provincia | 37 | 336 | 56 % |
 | Archivo Histórico de la Nobleza | 30 | 995 | 97 % |
 | Archivo Municipal de Errenteria | 23 | 219 | 97 % |
 
@@ -89,13 +89,13 @@ Este programa los agrupa por las primeras palabras de la signatura. La base no t
 
 | Clase | Fuentes |
 |---|---|
-| `gazette` | 1.992 |
+| `gazette` | 1.999 |
 | `case_file` | 1.153 |
-| `register` | 860 |
+| `register` | 861 |
 | `royal_order` | 291 |
-| `parish_entry` | 244 |
+| `parish_entry` | 246 |
 | `article` | 201 |
-| `press` | 178 |
+| `press` | 182 |
 | `book` | 146 |
 | `letter` | 127 |
 | `catalogue` | 78 |
@@ -105,13 +105,13 @@ Este programa los agrupa por las primeras palabras de la signatura. La base no t
 | `database` | 15 |
 | `own_report` | 4 |
 
-4.801 de 5.411 tienen enlace. 610 tienen solo su referencia. 920 documentos se conocen solo por alguien que los cita (`primary_sources`).
+4.815 de 5.425 tienen enlace. 610 tienen solo su referencia. 920 documentos se conocen solo por alguien que los cita (`primary_sources`).
 
 ## Palabras copiadas de documentos
 
 | De quién son | De dónde se tomaron | Pasajes |
 |---|---|---|
-| `document` | `image` | 13.112 |
+| `document` | `image` | 13.131 |
 | `document` | `ocr` | 4.953 |
 | `unclear` | `edition_or_study` | 4.184 |
 | `unclear` | `ocr` | 902 |
@@ -128,8 +128,8 @@ Las palabras de una edición o un estudio modernos son de otra persona: aquí es
 
 | Código en `persons.verification` | Personas |
 |---|---|
-| `image` | 14.201 |
-| `indirect` | 7.174 |
+| `image` | 14.206 |
+| `indirect` | 7.169 |
 | `htr_ocr` | 4.362 |
 | `reread` | 57 |
 
@@ -143,11 +143,11 @@ Las palabras de una edición o un estudio modernos son de otra persona: aquí es
 
 ## Correcciones
 
-La tabla `corrections` guarda 3.213 correcciones, con el valor de antes, el de después y la razón.
+La tabla `corrections` guarda 3.219 correcciones, con el valor de antes, el de después y la razón.
 
 | Causa | Correcciones |
 |---|---|
-| `omitted_context` | 2.508 |
+| `omitted_context` | 2.514 |
 | `misreading` | 295 |
 | `wrong_inference` | 163 |
 | `entry` | 163 |
@@ -157,7 +157,7 @@ La tabla `corrections` guarda 3.213 correcciones, con el valor de antes, el de d
 
 | Estado de las afirmaciones (`status`) | Afirmaciones |
 |---|---|
-| `current` | 143.011 |
+| `current` | 143.055 |
 | `provisional` | 1.645 |
 | `disputed` | 173 |
 | `corrected` | 167 |
