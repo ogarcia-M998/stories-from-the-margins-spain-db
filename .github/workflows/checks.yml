@@ -38,6 +38,7 @@ jobs:
             out=$(python3 tools/check_batch.py "contributions/$n") || { printf 'FAILS %s\n%s\n' "$n" "$(head -20 <<<"$out")"; return 1; }
           }
           export -f check
+          python3 -c 'import sys; sys.path.insert(0, "tools"); import find; find.identifiers()'   # opens the database once, before the checks share it
           printf '%s\0' contributions/*/ | xargs -0 -P "$(nproc)" -I{} bash -c 'check "$1"' _ {}
       - name: Every record of literary works
         run: python3 tools/check_works.py contributions/*/works.json
