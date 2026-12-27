@@ -1302,7 +1302,19 @@ noble|hidalgo|Of noble condition
 clean_blood|limpio de sangre|Without the descent that the speaker counts as a stain
 unworthy|indigno|Does not deserve something
 despised|tenido en poco|Held in contempt by others
-rustic|rústico|Coarse, of the country"""),
+rustic|rústico|Coarse, of the country
+vagrant|vagabundo|Goes from place to place with no home
+criminal|delincuente|Commits crimes, with no more said
+bandit|bandolero|Robs on the roads, or is outside the law
+harmful|dañino|Hurts others or the kingdom
+rebel|rebelde|Does not obey, defies the law
+infamous|infame|Without honour
+tainted|contagiado|Spoken of as a disease, an infection or a stain that passes on
+sorcerer|hechicero|Works magic or tells the future
+honest|honrado|Lives decently and keeps the law
+innocent|inocente|Has done nothing to be punished for
+able|capaz|Fit for something, such as work
+worker|trabajador|Lives by their own work"""),
 )
 _M=VOCAB['stop_meaning']   # meanings that are put together from other codes
 for k,(en,es,d) in list(VOCAB['role'].items()): _M.setdefault('took_part_in_event_as_'+k,(f'took part in an event there, as {en}',f'intervino allí en un suceso, como {es}','Whether they were there in person is not known'))

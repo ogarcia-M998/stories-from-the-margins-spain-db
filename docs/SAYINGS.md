@@ -86,7 +86,7 @@ A new saying begins when the voice, the listener or the force changes. Exactly o
 - `pieces`: when, where, how, with what, for what, except.
 - `subject_ids`, `subject_group` (and the same for `object`): who they are in the database. The group is the one that **the words name**. It puts nobody in it.
 - `subject_statement`, `object_statement`: another statement. "She never said that he is a baker."
-- `ideas`: a short list of ideas (`thief`, `poor`, `outcast`…), each with the word as written. For finding how the same idea is said in many ways.
+- `ideas`: a short list of ideas (`thief`, `poor`, `outcast`…), each with the word as written. For finding how the same idea is said in many ways. The words are the document's, and the idea is ours: «gente tan perniciosa» is `harmful`. Example: [ten laws on the gitanos, 1499-1783](../contributions/dichos-leyes-gitanos-01/report.md).
 
 **Equal parts make one statement**, so whoever affirms it and whoever denies it meet there. A statement belongs to its document, unless it speaks of somebody identified and says something that can be compared. Statements that are nearly alike are not joined: a reader decides that.
 

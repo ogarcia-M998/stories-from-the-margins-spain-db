@@ -88,7 +88,7 @@ Empieza un dicho nuevo cuando cambia la voz, quien escucha o la fuerza. Exactame
 - `pieces`: cuándo, dónde, cómo, con qué, para qué, excepto.
 - `subject_ids`, `subject_group` (y lo mismo para `object`): quiénes son en la base. El grupo es el que **nombran las palabras**. No mete a nadie en él.
 - `subject_statement`, `object_statement`: otra declaración. «Ella nunca dijo que él fuera panadero.»
-- `ideas`: una lista corta de ideas (`thief`, `poor`, `outcast`…), cada una con la palabra como está escrita. Sirve para ver de cuántas maneras se dice la misma idea.
+- `ideas`: una lista corta de ideas (`thief`, `poor`, `outcast`…), cada una con la palabra como está escrita. Sirve para ver de cuántas maneras se dice la misma idea. Las palabras son del documento, y la idea es nuestra: «gente tan perniciosa» es `harmful`. Ejemplo: [diez leyes sobre los gitanos, 1499-1783](../contributions/dichos-leyes-gitanos-01/report.md).
 
 **Partes iguales hacen una sola declaración**, así que quien la afirma y quien la niega se encuentran en ella. Una declaración es de su documento, salvo que hable de alguien identificado y diga algo que se pueda comparar. Las que se parecen mucho no se unen: eso lo decide un lector.
 
