@@ -13,6 +13,8 @@
 - **212 filas dicen de quién habla la frase:** 88 del grupo, 18 de varias personas y 106 de una sola. Una frase con dos grupos tiene dos filas.
 - **Tres frases sobre Almudena no nombran ningún grupo** y se ponen bajo los musulmanes, porque así lo llaman en la novela. Él se dice hebreo, y lo bautizaron. Ponerlas ahí no dice lo que era.
 
+**Corregido el 27 de diciembre de 2026.** Se quitan dos filas de `placed`, porque la ficha del pasaje ya no es de ese grupo. «No es ser perro» (`PO-eebbde4f6479`) estaba también bajo los musulmanes, y Juan dice de ellos lo contrario: eso va ahora en su propia ficha, con su idea, en [quien-habla-03](../quien-habla-03/report.md). «No he sido esclavo» (`PO-60b27ab23329`) estaba también bajo los esclavos, y Juan dice que no lo fue. Quedan 210 filas de las 212.
+
 ## Cinco ideas nuevas
 
 Las anteriores salieron de leyes y pleitos. En las comedias y las novelas se dicen otras cosas, y varias veces:
