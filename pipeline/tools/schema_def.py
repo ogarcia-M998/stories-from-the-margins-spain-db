@@ -536,8 +536,8 @@ page T | Page
 text T! | The text
 why T! #unverified | Why it was not accepted
 @withdrawn | Everything taken out, with the reason. The identifiers stay here for ever, so that nothing disappears in silence. | pk id
-id T! | Identifier of what was withdrawn: H-, P-, E-, C-, F- or T-
-kind T! | claim, person, event, collective, source or passage
+id T! | Identifier of what was withdrawn: H-, P-, E-, C-, F- or T-, or the two letters of a reading (SC-, PG-, VO- and the like)
+kind T! | claim, person, event, collective, source, passage, or reading (a row that says how a text or a work was read, such as the group under which a phrase was put)
 code T #withdrawal | Kind of reason, for passages
 reason T! | Why
 text T | The words, for passages
