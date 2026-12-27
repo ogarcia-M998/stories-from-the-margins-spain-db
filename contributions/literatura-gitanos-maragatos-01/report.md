@@ -41,6 +41,11 @@ De los maragatos solo había en la base una obra de defensa, la de Sarmiento. Aq
 - **La abuela Dolores:** labra la tierra, no sabe escribir y tiene la hacienda empeñada (p. 228).
 - **Mariflor:** criada con holgura, ahora pobre. Va vendiendo su ropa. **Olalla y Ramona:** van a jornal. **Marinela:** no tiene la dote para ser monja, mil duros (p. 252).
 - **Antonio:** rico, con tienda en Valladolid (`esf-21b`, `esf-228b`). **Don Miguel:** cura, le deben cuatro mil pesetas.
+- **Ascensión Crespo y Fidalgo:** maestra elemental, novia de un comerciante rico y sobrina del cura (`esf-179`, `esf-179b`).
+
+## ¿Es maragato don Miguel?
+
+La novela no lo llama así en ninguna página de las buscadas. Pero dice que él y un tío de Mariflor, seminarista muerto joven, eran «ambos nacidos de la misma tierra castellana» (`esf-77`), y que su sobrina Ascensión, hija de su hermana mayor, «es una maragata» (`esf-179`). De niños, a él y a su hermana los protegió un tío, que le pagó la carrera (p. 179). En cambio, él habla de los maragatos como «ellos»: «Ellos se consideran una casta aparte» (`esf-210`). Por eso no se le pone grupo y tampoco se le cuenta entre los forasteros. Añadido después de publicar el lote: se vieron en imagen las pp. 77 y 179.
 - **Rogelio:** hidalgo con «poco dinero y hartas ilusiones» (pp. 5-6). Viaja en segunda.
 
 ## Las fichas de los ejemplares
@@ -235,6 +240,9 @@ del gremio de las quebradas.
 - **esf-282** (p. 282, imagen 288 de esf-1920): influída por el espíritu mercantil de la raza
 - **esf-300** (p. 300, imagen 306 de esf-1920): Es una pobre maragata de Valdecruces: la señorita le ha dado limosna.
 - **esf-352** (p. 352, imagen 358 de esf-1920): Puede usted escribirle a mi padre que me caso con Antonio.
+- **esf-77** (p. 77, imagen 83 de esf-1920): siendo ambos nacidos de la misma tierra castellana
+- **esf-179** (p. 179, imagen 185 de esf-1920): Ascensión Crespo y Fidalgo es una maragata sonriente y graciosa a quien un leve roce con gentes extrañas a la suya ha dejado suave matiz de alegría en las palabras y en los pensamientos
+- **esf-179b** (p. 179, imagen 185 de esf-1920): posee un título de maestra elemental que no logra encumbrarla mucho ni distanciarla moralmente de su país
 
 ## El sainete, entero
 
