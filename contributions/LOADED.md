@@ -403,3 +403,23 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [transcription-links-54](transcription-links-54/report.md) | 6.0.67 | Transcription links 54: Taronjí on the chuetas (1877) and the farm inquiry of 1904 |
 | [correcciones-cedulas-moriscos-02](correcciones-cedulas-moriscos-02/report.md) | 6.0.67 | Corrections: the king's orders on the Moriscos, 1575-1579 |
 | [correcciones-impresos-01](correcciones-impresos-01/report.md) | 6.0.67 | Corrections: Borrow, Yucé Franco, Taronjí and the farm inquiry of 1904 |
+| [transcription-links-55](transcription-links-55/report.md) | 6.0.68 | Transcription links 55: Garau's *La fee triunfante* (1691) and the sambenitos of Palma (1755) |
+| [transcription-links-56](transcription-links-56/report.md) | 6.0.68 | Transcription links 56: agotes of 1519, gitano families of 1746, cigar makers of 1845, children of Plasencia of 1802 |
+| [transcription-links-57](transcription-links-57/report.md) | 6.0.68 | Transcription links 57: eight lawsuits for freedom, 1558-1611 |
+| [transcription-links-58](transcription-links-58/report.md) | 6.0.68 | Transcription links 58: ten gazettes, 1766-1894 |
+| [transcription-links-59](transcription-links-59/report.md) | 6.0.68 | Transcription links 59: six papers on gitanos, 1638-1784 |
+| [transcription-links-60](transcription-links-60/report.md) | 6.0.68 | Transcription links 60: round-ups, women prisoners and a pedlar, 1784-1833 |
+| [transcription-links-61](transcription-links-61/report.md) | 6.0.68 | Transcription links 61: the witch trials of Burgui, 1535-1570, and short notices of the Gaceta, 1736-1903 |
+| [transcription-links-62](transcription-links-62/report.md) | 6.0.68 | Transcription links 62: gitanos, enslaved people in the ports, prisoners and vagrants, 1525-1856 |
+| [transcription-links-63](transcription-links-63/report.md) | 6.0.68 | Transcription links 63: forty-three papers, almost all from the Gaceta de Madrid, 1467-1938 |
+| [transcription-links-64](transcription-links-64/report.md) | 6.0.68 | Transcription links 64: the vaqueros of Somiedo and the family Enciso Medrano, two lawsuits of Valladolid, 1510-1613 |
+| [transcription-links-65](transcription-links-65/report.md) | 6.0.68 | Transcription links 65: a prisoner, a healer, a farrier and a day labourer before the Inquisition, 1704-1763 |
+| [transcription-links-66](transcription-links-66/report.md) | 6.0.68 | Transcription links 66: the vaqueros of Lavio and of Las Cerezales before the Chancillería of Valladolid, 1690-1780 |
+| [transcription-links-67](transcription-links-67/report.md) | 6.0.68 | Transcription links 67: a pedlar, two sisters, a wife and a healer before the Inquisition, 1749-1765 |
+| [transcription-links-68](transcription-links-68/report.md) | 6.0.68 | Transcription links 68: five lawsuits for freedom, 1511-1584 |
+| [transcription-links-69](transcription-links-69/report.md) | 6.0.68 | Transcription links 69: four more lawsuits over freedom, 1494-1586 |
+| [transcription-links-70](transcription-links-70/report.md) | 6.0.68 | Transcription links 70: León to Trujillo (1529), Joló (1655), Jorge de Soto (1595), the Olarte brothers (1596-1598) |
+| [transcription-links-71](transcription-links-71/report.md) | 6.0.68 | Transcription links 71: two brañas of Asturias, two brotherhoods, and a robbery in Requena de Campos (1549-1612) |
+| [transcription-links-72](transcription-links-72/report.md) | 6.0.68 | Transcription links 72: the farm of La Silva, the band of José Cañete, and two brañas of Cangas (1609-1831) |
+| [correcciones-enlaces-01](correcciones-enlaces-01/report.md) | 6.0.68 | Corrections that came from reading batches 55 to 63 |
+| [correcciones-enlaces-02](correcciones-enlaces-02/report.md) | 6.0.68 | Corrections that came from reading batches 64 to 72 |

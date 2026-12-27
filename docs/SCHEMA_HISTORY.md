@@ -63,7 +63,7 @@ Made from the public files themselves: each release is compared with the one bef
 | 6.0.64 | 2026-12-27 | 81 | 1065 | Nothing |
 | 6.0.65 | 2026-12-27 | 82 | 1078 | new tables: `voices`; new codes: `voice_stands:for_them`, `voice_stands:other`, `voice_stands:own`, `voice_stands:unclear` |
 | 6.0.66 | 2026-12-27 | 83 | 1086 | new tables: `phrase_groups`; new codes: `phrase_about:group`, `phrase_about:person`, `phrase_about:these` |
-| 6.0.67 | 2026-12-27 | 83 | 1086 | Nothing |
+| 6.0.67 to 6.0.68 | 2026-12-27 | 83 | 1086 | Nothing |
 <!-- end -->
 
 The file of release 6.0.6 says inside that it is 6.0.5. That was a mistake. Since then the export refuses to write when the two numbers differ.
