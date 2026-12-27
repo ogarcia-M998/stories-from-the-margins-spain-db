@@ -23,7 +23,7 @@ measures='id claim_id aspect amount quantity_min quantity_max unit uncertain ori
 collectives='id description_es description_en type sex place place_id date_text date_from date_to level source_id standing',event_groups='event_id group_code basis named_by',
 event_impacts='id event_id group_code applies_to_sex compared_with domain direction mechanism grounds speaker scope_ordered scope_documented basis target agent agent_kind',
 sources='id shelfmark title type date url pares_id variants reuse credit found_by',primary_sources='claim_id event_id source_id primary_source_id reference page url stated_by note',passages='id source_id read_in_source_id text languages words_by read_from',passage_locations='passage_id page folio image_from image_to position hand transcription_rules reader read_on',
-passage_links='passage_id claim_id event_id impact relation words words_en page',passage_checks='passage_id second_passage_id blind result differing_words preferred_passage_id checked_on',places='id name type province region country lat lon radius_km checked',cases='measure code amount quantity_min quantity_max unit detail joint derived words our_words who_id who_kind sex event_id event_found_by_us date_from date_to office office_basis papers_of claim_id source_id page status standing modality speaker voice stance',
+passage_links='passage_id claim_id event_id impact relation words words_en page',passage_checks='passage_id second_passage_id blind result differing_words preferred_passage_id checked_on',place_wordings='wording n place_id confidence reason',places='id name type province region country lat lon radius_km checked',cases='measure code amount quantity_min quantity_max unit detail joint derived words our_words who_id who_kind sex event_id event_found_by_us date_from date_to office office_basis papers_of claim_id source_id page status standing modality speaker voice stance',
 event_sizes='event_id aspect unit per sex reach lowest highest open_below open_above approximate different_figures speakers sources origins state',
 vocabulary='vocabulary code label_en label_es definition_en',
 groups='code name_en name_es definition_en definition_es not_included_en not_included_es who_uses_the_word_en who_uses_the_word_es reviewed',searches='id question where_searched series territory date_from date_to route terms units_total units_read units_with_findings chosen_by unit count_note status limits',
@@ -76,6 +76,10 @@ def make(db):
     F['graph/edges.csv']=sheet(['source','type','target','value','kind','basis','probability','status','standing','speaker','claim_id','source_id'],[[x['subject'],x['predicate'],x['object'],x.get('value'),x.get('tie_kind'),x.get('basis'),x.get('probability'),x['status'],x['standing'],x.get('speaker'),x['id'],x.get('source_id')] for x in rows['claims'] if x.get('object')])
     n['people']=len(rows['persons']); n['people with a name']=sum('name' in x for x in rows['persons']); return F,n
 EXTRA=dict(passages=['text_state'])   # said by this program, not by the database
+def declared(t,cols):
+    """The key of a table and its joins, for the SQLite file: any program that opens it can then see how the tables connect. Only what is published: a key with a hidden column, or a join to a table that stays inside, is not declared."""
+    d=D_.TABLES.get(t) or dict(pk=['record_id'] if t=='redirects' else [],columns=[dict(name='person_id',fk=('persons','id'))] if t=='redirects' else [])
+    return ([] if not d['pk'] or set(d['pk'])-set(cols) else ['PRIMARY KEY ('+','.join(f'"{k}"' for k in d['pk'])+')'])+[f'FOREIGN KEY ("{x["name"]}") REFERENCES "{x["fk"][0]}"("{x["fk"][1]}")' for x in d['columns'] if x['fk'] and x['name'] in cols and (x['fk'][0]=='entities' or x['fk'][1] in PUBLIC.get(x['fk'][0],'').split())]
 def database(path,F):
     """The same rows as the files, in one SQLite file, with every view and example query that still works without the hidden columns, and a dictionary of what is here. Nothing enters that is not already in the files."""
     import queries
@@ -83,10 +87,10 @@ def database(path,F):
     for f,b in sorted(F.items()):
         if not f.endswith('.jsonl'): continue
         t=f.split('/')[-1][:-6]; R=[json.loads(l) for l in b.splitlines()]; cols=PUBLIC[t].split()+EXTRA.get(t,[]); ty={x['name']:D_.SQLTYPE[x['type']] for x in D_.TABLES.get(t,{}).get('columns',[])}
-        c.execute(f'CREATE TABLE "{t}" ('+','.join(f'"{k}" {ty.get(k,"")}'.strip() for k in cols)+')'); T[t]=cols
+        c.execute(f'CREATE TABLE "{t}" ('+','.join(f'"{k}" {ty.get(k,"")}'.strip() for k in cols)+''.join(','+x for x in declared(t,cols))+')'); T[t]=cols
         c.executemany(f'INSERT INTO "{t}" VALUES ('+','.join('?'*len(cols))+')',[[json.dumps(x.get(k),ensure_ascii=False) if isinstance(x.get(k),(list,dict)) else x.get(k) for k in cols] for x in R])
-    c.execute("CREATE TABLE entities AS SELECT id,'person' kind,label FROM persons UNION ALL SELECT id,'event',title_es FROM events UNION ALL SELECT id,'collective',description_es FROM collectives"); T['entities']=['id','kind','label']
-    for t,k in [(t,'id') for t in T if 'id' in T[t]]+[(t,'claim_id') for t in T if 'claim_id' in T[t]]+[('claims','subject'),('claims','object'),('claims','source_id'),('stops','who_id'),('life_stops','who_id'),('life_route_steps','who_id'),('stops','place_id'),('route_steps','who_id'),('names','person_id'),('passage_locations','passage_id'),('passage_links','passage_id'),('event_groups','group_code'),('cases','who_id'),('claim_trades','code')]: c.execute(f'CREATE INDEX "{t}_{k}" ON "{t}"("{k}")')
+    c.execute('CREATE TABLE entities ("id" TEXT,"kind" TEXT,"label" TEXT,PRIMARY KEY ("id"))'); c.execute("INSERT INTO entities SELECT id,'person' kind,label FROM persons UNION ALL SELECT id,'event',title_es FROM events UNION ALL SELECT id,'collective',description_es FROM collectives"); T['entities']=['id','kind','label']
+    for t,k in [(t,'id') for t in T if 'id' in T[t] and declared(t,T[t])[:1]!=['PRIMARY KEY ("id")']]+[(t,'claim_id') for t in T if 'claim_id' in T[t]]+[('claims','subject'),('claims','object'),('claims','source_id'),('stops','who_id'),('life_stops','who_id'),('life_route_steps','who_id'),('stops','place_id'),('route_steps','who_id'),('names','person_id'),('passage_locations','passage_id'),('passage_links','passage_id'),('event_groups','group_code'),('cases','who_id'),('claim_trades','code')]: c.execute(f'CREATE INDEX "{t}_{k}" ON "{t}"("{k}")')
     saved={v:t for v,(t,_) in D_.SAVED.items()}; left=[]; V={}
     for v,(d,s) in {**D_.VIEWS,**D_.PUBLIC_VIEWS}.items():
         try:
@@ -98,6 +102,8 @@ def database(path,F):
     for part,title,why,s in queries.Q:
         try: c.execute('EXPLAIN '+s,{k:'' for k in re.findall(r':(\w+)',s)}); works.append((part,title,why,s))
         except sqlite3.OperationalError as x: left.append((title,str(x)))
+    lost=collections.Counter((r[0],r[2]) for r in c.execute('PRAGMA foreign_key_check'))
+    if lost: raise SystemExit(f'the public copy has joins that lead nowhere: {dict(lost)}')
     c.commit(); c.execute('ANALYZE'); c.commit(); c.execute('VACUUM'); c.close()
     o=['# What is in this public copy','','`marginalia-public.sqlite` holds the same rows as `tables/*.jsonl`, with views and indexes. Every person appears with the names that the papers give. `text_state` says whether the text of a passage is here, or was left out because it belongs to a modern edition or study.','','Two cautions before counting: this is what we have read, not a sample of the past; and a name in `groups` or `v_group_claims` is what somebody called somebody.','',
      '## Identifiers','','The same thing has the same identifier in every copy, also when its texts change. When two records are found to be one person, the old identifier leads to the new one in `redirects`. What is withdrawn as a mistake disappears.','',

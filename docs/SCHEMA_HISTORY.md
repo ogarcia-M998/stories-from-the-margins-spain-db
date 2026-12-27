@@ -66,6 +66,20 @@ Two changes of meaning without a change of shape:
 - **6.0.32**: when no reader had written whether a speaker affirms a group name, the database said *affirms*. It now says *not stated*, and *our filing* where the name is only ours. The value stored before is kept in the working files.
 - **6.0.36**: an event counts as `marginalisation` also when the name of a group stands only in its own papers. Decided by the owner of the project.
 
+## Changes that were considered and not made
+
+So that nobody has to think them through again from the start. Any of them can be opened again with a question that the present tables cannot answer and a document as example.
+
+- **To split `claims` into assertion, attribution, context, evidence and assessment** (27 December 2026). A claim is one source saying one thing once, so the five parts would have one row each for every claim, and every question would have to join them again. What can repeat is already apart: words in `passage_links`, money, measures, charges, endings, punishments and harms in their own tables, second readings in `passage_checks`. Where the same thing is said by several voices, `statements` and `stances` do make the split.
+- **A table of its own for institutions, families and norms.** The first two are `collectives`, with a type, and a norm is an event of type `RULE`. A new table would give the same body two identifiers. What is missing is not a table but data: which office judged, and which stood above it.
+- **To turn `vocabulary` into four tables with their own versions.** Each list already has its name, each code its labels and definition, and each release says which codes are new. The word of the document is kept apart from our code in `term`, so a word of Mallorca and one of Navarre are never made equal by a table of equivalences.
+- **A single table for all dates.** The fields mean the same everywhere: `date_from` and `date_to` for the limits, `date_kind` for how to read them, and in a claim `date_said` for when it was said. `verify_release.py` refuses a release where a range ends before it begins.
+- **A layer of projects and collections.** There is one project. The studies through which a person was reached are in `persons.study`, and what was searched in `searches`.
+
+**Made after the same review**: the published SQLite file declares its keys and its joins, as the working one always did, so any program that opens it can see how the tables connect; and `place_wordings`, the names that the papers give to each place, is published. Both come with the next release.
+
+Waiting for a document that asks for it: **who ruled a place, and from when to when**. Perpignan before and after 1659 is the case at hand.
+
 ## How a change is made from now on
 
 1. Propose it in an issue or a pull request: the question that cannot be answered today, the field, and an example from a document.

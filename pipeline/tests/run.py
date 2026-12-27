@@ -223,6 +223,10 @@ def who_says_what_is_no_claim():
         lambda t:t['statements'][3].update(relation='condition_for')):   # the last: an "if" whose condition has no conditional stance
         assert len(one({},f)[1])==1,one({},f)[1]
 @test
+def a_date_with_one_limit_does_not_borrow_the_other_from_the_event():
+    reset(); build(); again(lambda d:d['claims'].append(c('ines','takes_part_in','witness','trial',date='..1500-11-30',key='early')))
+    build(); r=q("select s.date_from,s.date_to from v_stops s join claims c on c.id=s.claim_id where c.date_text='..1500-11-30'"); assert r and set(r)=={(None,'1500-11-30')},r
+@test
 def the_route_of_a_person():
     reset(); build(); p=I('one','ines'); L=q('select place_text,meaning,was_there from v_stops where who_id=?',p); D={(x[0],x[2]) for x in L}
     assert ('Jaén','stated') in D and ('Toledo','stated') in D and ('Toledo','no') in D and ('Granada','origin') in D,L
@@ -254,6 +258,9 @@ def the_public_copy_is_a_database_and_names_everybody():
     assert set(d.execute('select id,name from persons'))==set(q('select id,name from persons')),'somebody lost their name'
     for x in('claims','events','stops','route_steps','names','cases'): assert d.execute(f'select count(*) from {x}').fetchone()==q(f'select count(*) from {x}')[0],x
     assert d.execute("select title_es,description_es from events where title_es like '%Lucía Escondida%'").fetchall(); assert os.path.getsize(o+'/DICTIONARY.md')>5000
+    joins={(t,r[3],r[2]) for t, in d.execute("select name from sqlite_master where type='table'").fetchall() for r in d.execute(f'pragma foreign_key_list("{t}")')}   # whoever opens the file sees how the tables connect
+    assert {('claims','subject','entities'),('claims','source_id','sources'),('names','person_id','persons'),('stances','saying_id','sayings')}<=joins and not d.execute('pragma foreign_key_check').fetchall(),joins
+    assert not [x for x in joins if x[2]=='records'],'a join to a table that is not published'
     r,a=export(); r,b=export(); assert a==b,'two copies of one database differ'
 @test
 def an_event_says_who_names_and_what_it_is_about():

@@ -134,7 +134,7 @@ An argument is always somebody's. It is never a fact, it gives nobody a group, a
 Every table and every join is drawn in the diagram. These have not been named yet on this page:
 
 - `entities` lists persons, events and collectives together, so that a claim can point to any of them. `redirects` leads from every old identifier of a person to the one in use.
-- `claim_links` says how one claim depends on another. `place_readings` holds the possible places of a claim that could be in more than one.
+- `claim_links` says how one claim depends on another. `place_readings` holds the possible places of a claim that could be in more than one, and `place_wordings` every name that the claims give to a place, with how many times, where we put it and why we could not when we could not.
 - `primary_sources` names the document behind a study or a catalogue entry that we read instead of it. It is a reference, not a reading. `source_remarks` holds what somebody says about a document: that it is forged, misdated or a copy.
 - `corrections` keeps every error found in the data, with the value before, the value after and the reason.
 - `saying_roles` says who takes part in a saying, and how. `stance_records` joins a stance to what another table already keeps of it: an argument, a passage of a work or an event.
@@ -143,6 +143,18 @@ Every table and every join is drawn in the diagram. These have not been named ye
 - `vocabulary` holds every code with its labels, and `meta` the release, the licence and the warnings.
 
 `claims.voice` is worked out when the public copy is made: whether the word is of the period, of the period but told by a modern study, of a modern scholar, ours, or not recorded.
+
+## What is general and what belongs to Spain
+
+The database is about Spain and its empire. Most of its structure is not:
+
+| Part | Would it serve for another country? |
+|---|---|
+| Sources, passages, claims and their details, people and joined lives, events, places and routes, sayings, arguments, literary works | Yes, as it is |
+| Names of groups, their grounds and consequences, and the impact of events | Yes. They describe how somebody is set apart, wherever it happens. The list in `groups` is the one of these papers |
+| Codes of money (`CAS`, `MALL`, `BCN`…), and predicates such as `vecino_of` | No. They name institutions of these kingdoms. Others would be added beside them |
+| `sources.pares_id`, and the rules of `names.loose_key` for old spellings | No. They serve the Spanish archives and the languages of these papers |
+| `places.province`, `region` and `country` | They are those of today, for any country. None says who ruled there at the time |
 
 ## Identifiers
 
@@ -219,6 +231,7 @@ Some questions of the framework have no field. An empty answer to them means tha
 | Compared with whom? | `event_impacts.compared_with`, new and empty so far. A name used as a comparison is `stance: compares` on the claim `group` (one row today) |
 | How did we find the document? | `sources.found_by`, filled only for the gazette notices |
 | Under which crown was a place at that date? | Nothing. `places` gives today's province and country. Perpignan before and after 1659 is the same place |
+| Which court or office stood above which, and over what territory? | An institution is a row in `collectives`, and `part_of` can join two of them. Hardly any is joined. `cases.office` gives the court in words for two cases in five, most of them deduced from the judge of the case, or knowing only the town of the court |
 | Why did they move, stay or leave? | `why` on a place, with its speaker. New and empty |
 | Was the ordinary law applied or set aside? | The claim `law_applied`, with its speaker. New and empty |
 | Who gained? | `agent` says who did it. `collected_by`, who took the money. Nothing else |
