@@ -43,6 +43,8 @@ Goes in: the file itself.
 | `group_consequences` | block, see below |  |
 | `group_attributes` | block, see below |  |
 | `basis_readings` | block, see below |  |
+| `place_names` | block, see below |  |
+| `place_relations` | block, see below |  |
 
 ## source
 
@@ -139,6 +141,7 @@ Goes in: `events`, an object.
 | `date_kind` | code [date_kind](data-dictionary.md#codes-date_kind) |  |
 | `date_as_written` | text |  |
 | `calendar` | code [calendar](data-dictionary.md#codes-calendar) |  |
+| `date_basis` | code [date_basis](data-dictionary.md#codes-date_basis) |  |
 | `place` | text |  |
 | `place_role` | code [place_role](data-dictionary.md#codes-place_role) |  |
 | `place_words` | text |  |
@@ -216,6 +219,7 @@ Goes in: `claims`, a list.
 | `date_said` | date |  |
 | `date_as_written` | text |  |
 | `calendar` | code [calendar](data-dictionary.md#codes-calendar) |  |
+| `date_basis` | code [date_basis](data-dictionary.md#codes-date_basis) |  |
 | `sequence` | number |  |
 | `duration` | text |  |
 | `why` | text |  |
@@ -622,6 +626,47 @@ Goes in: `basis_readings`, a list.
 | `words_seen` | code [words_seen](data-dictionary.md#codes-words_seen) | yes |
 | `same_words_as` | text |  |
 | `found_by` | number |  |
+| `note` | text |  |
+
+## place_name
+
+Goes in: `place_names`, a list: how a place was called at a date.
+
+| Key | Type | Required |
+|---|---|---|
+| `key` | text |  |
+| `place` | text | yes |
+| `name` | text | yes |
+| `language` | text |  |
+| `kind` | code [place_name_kind](data-dictionary.md#codes-place_name_kind) | yes |
+| `date` | date |  |
+| `date_end` | date |  |
+| `date_kind` | code [date_kind](data-dictionary.md#codes-date_kind) |  |
+| `source` | key or identifier | yes |
+| `page` | text |  |
+| `words` | text |  |
+| `note` | text |  |
+
+## place_relation
+
+Goes in: `place_relations`, a list: what a place was part of, and who ruled it, at a date.
+
+| Key | Type | Required |
+|---|---|---|
+| `key` | text |  |
+| `place` | text | yes |
+| `relation` | code [place_relation](data-dictionary.md#codes-place_relation) | yes |
+| `other_place` | text |  |
+| `collective` | key or identifier |  |
+| `date` | date |  |
+| `date_end` | date |  |
+| `date_kind` | code [date_kind](data-dictionary.md#codes-date_kind) |  |
+| `event` | key or identifier |  |
+| `source` | key or identifier | yes |
+| `page` | text |  |
+| `words` | text |  |
+| `our_words` | text |  |
+| `sure` | number | yes |
 | `note` | text |  |
 
 ## primary_source

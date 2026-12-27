@@ -239,8 +239,11 @@ The centre of the database. One row = one source says one thing about a person, 
 - `date_end`: End, as entered
 - `date_end_to`: Latest end
 - `date_said`: When it was said, if that is not the date of the fact
+- `said_from`: Earliest date on which it was said
+- `said_to`: Latest date
 - `date_as_written`: The date as the document gives it, when it counts the year or the days otherwise. date is then the same day in OUR reckoning (year from 1 January)
 - `calendar`: How the document counts, when it is not the ordinary way. It explains date_as_written: date is already converted
+- `date_basis`: How the date is known. Empty = whoever entered it did not say
 - `sequence`: Order in the speaker's own account, when the stays have no dates, or of the stops of a journey
 - `presence`: On was_in, resides_in and stays_in: what the source says about being there. Empty = simply that they were, or lived, there
 - `journey`: Name shared by the stops of ONE journey that the source tells. Without it, two places are joined only by us, in order of date
@@ -796,6 +799,7 @@ Which passage each statement rests on. The link is our judgement; the passage is
 - `words`: The part of the passage that matters here
 - `words_en`: English translation of that part, ours
 - `page`: Page as cited with the claim
+- `names_person`: Whether those words name the person the claim is about: in_words, in_passage (they do not, but the rest of the passage does) or not_named (the name stands elsewhere in the document, or only in our report). Worked out by a program from the names we know, so an odd spelling can pass for not_named. Empty if the claim is not about a person. It is no judgement on the claim
 
 ## passage_locations
 
@@ -873,6 +877,27 @@ One row per person, after joining the records judged to be the same person. A su
 - `disputed`: 1 if some claim about the person is disputed
 - `life_id`: The joined life this record belongs to, if any. To count human beings, count COALESCE(life_id, id): the records of one life are then one
 
+## place_names
+
+The names that a place has had, each with the document that gives it and the date. The name of today is in places.
+
+- `id`: Identifier PN-…
+- `place_id`: Place. Empty if it is not located yet
+- `place_text`: The place, as entered
+- `name`: The name, letter by letter as the source gives it
+- `language`: Language of the name (ISO 639-3)
+- `kind`: What kind of name it is
+- `date_text`: When it was used, as entered. 1512 = it is found in 1512, and says nothing of the years around it
+- `date_from`: Earliest date
+- `date_to`: Latest date
+- `date_kind`: What a range means
+- `date_end`: End, as entered
+- `date_end_to`: Latest end
+- `source_id`: Who says so
+- `page`: Where in the source
+- `words`: The words of the source
+- `note`: Note
+
 ## place_readings
 
 Several possible places for one claim, or a place that goes against the shared list of wordings.
@@ -882,6 +907,41 @@ Several possible places for one claim, or a place that goes against the shared l
 - `place_id`: Place located
 - `confidence`: 0 to 100
 - `reason`: Why
+
+## place_relations
+
+What a place was part of, who ruled it, and which court or bishopric it belonged to, each with its source and its dates. province, region and country in the table places are those of today: these are those of the time.
+
+- `id`: Identifier PR-…
+- `place_id`: Place. Empty if it is not located yet
+- `place_text`: The place, as entered
+- `relation`: What it is to the other
+- `other_place_id`: The larger territory, the earlier site, the other place
+- `other_text`: The other place, as entered
+- `collective_id`: Or the court, lord, chapter or other body
+- `date_text`: When it was so, as entered. 1659-11-07.. = from that day on; 1512 = it was so in 1512, and nothing more
+- `date_from`: Earliest date
+- `date_to`: Latest date. Empty with a date_from = nothing here says when it ended
+- `date_kind`: What a range means
+- `date_end`: End, as entered
+- `date_end_to`: Latest end
+- `event_id`: The event that brought it about: a treaty, a sale, a division
+- `source_id`: Who says so
+- `page`: Where in the source
+- `words`: The words of the source
+- `our_words`: What the source says, in our words, if they cannot be copied
+- `sure`: 3 the source says it outright, 2 it follows from what it says, 1 doubtful
+- `note`: Note
+
+## place_wordings
+
+Each name of a place used in the claims, and where it was located, unless a claim says otherwise in place_readings.
+
+- `wording`: As entered
+- `n`: Times used
+- `place_id`: Place
+- `confidence`: 0 to 100; empty = no doubt was recorded
+- `reason`: Why it could not be located, or why there is doubt
 
 ## places
 
@@ -1095,6 +1155,8 @@ One document, book or notice, by its reference. Nothing here is a judgement of o
 - `title`: Title. Often a description given by the archive or by us, not the document's own
 - `type`: Kind of source
 - `date`: Date; if readers date it differently, the range that holds them all
+- `date_from`: Earliest date that the date allows. Worked out from it
+- `date_to`: Latest date
 - `url`: Web address
 - `pares_id`: Identifier in PARES, the portal of the Spanish archives
 - `variants`: Other ways its reference has been written in our reports
@@ -1350,6 +1412,9 @@ Novels, tales, plays, songs and the like that speak of a group. A work shows wha
 - `v_untranslated`: Free Spanish texts that a page would show and that have no English yet, by field. n = different texts.
 - `v_six_questions`: One row for each event, question and answer: 1 set_apart_by_institution, 2 set_apart_by_community, 3 own_name (a participant accepts a name, in the paper that puts them in the event), 4 name_refused (the same, denying it or its grounds), 5 took_part_or_let_in (admitted, recognised, exempted, or a wage, trade, loan, rent, dowry or annuity), 6 neither. Every event has at least six rows, so count events with COUNT(DISTINCT event_id), never rows. not_stated means that nothing here answers the question, and never no. In 1 and 2, either (a guild or confraternity), other_author (an owner, an employer, other) and author_not_stated stand under both questions: do not add 1 and 2. yes_under_constraint: coercion is filled. In 6 there is no yes, because a program cannot tell: nothing_recorded (concerns = life) or only_a_name (only a name and no effect: somebody has to read it). found_in and ref_id lead to the row that answers
 - `v_group_reading`: For each group and each voice that gives the name (named_by): how many sources give it, how each was read at best (on image, in automatic text, or sources_not_opened = known only through a study, a catalogue, an index or a search), and how many people and collectives carry it. NEVER add rows: one source and one person can stand under several voices. Sources, passages, people and collectives are four measures. passages_in_those_sources counts all their copied passages, not only those with the name. first_date and last_date are the dates of the names, not the span of the group. More sources for one group may only mean that more was kept, put online or read. Always show named_by
+- `v_place_history`: What is recorded of each place through time: its names, and what it was part of, who ruled it, which court or bishopric it belonged to. One row for each name or relation, each with its source. Where nothing is recorded there is no row, and that says nothing about the place.
+- `v_place_at`: For each dated place in the record of somebody, a collective or an event: what that place was part of, who ruled it, which court or bishopric it belonged to AT THAT DATE. A village takes what is recorded of the county that it was part of: steps says how many relations were followed, and relation_ids which. holds is the weakest of them all. Two rows with the same relation and different others are two rulers, or two sources that disagree. No row = nothing recorded for that date, never that nobody ruled there.
+- `v_times`: EVERY DATE of the database in one shape. time_of keeps apart three times that must never be mixed: when the thing happened (historical), when it was said or written down (documentary), and when we read or corrected it (research). what says what the date is of; record_id is the row it comes from and about_id who or what it dates. precision is worked out from the two limits. Claims without a date are not here. A claim that does not stand is here, with standing = 0. NEVER count rows as facts: one event can have several dated claims.
 - `v_stances`: One row for each stance: the words, who speaks, inside whose saying, what is said and whether they affirm it, deny it, put it in an if, call for or forbid it. who and what are in English, words as written. does_or_is is worked out from kind. These are not claims: never add them to claims.
 - `v_statement_voices`: Statements on which more than one stance is taken: who affirms and who denies the same thing. One row for each stance.
 - `v_questions_answers`: Each thing said in an answer, beside the question or the words that it answers. brought_by_asker is 1 if whoever asked had already put the same statement: the idea is theirs, and the answer only takes it or refuses it.

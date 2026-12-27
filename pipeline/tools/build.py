@@ -622,6 +622,8 @@ def compute(batches,today,known_ledger,public,av):
         t=pid(o['batch'],o['passage']); c=KEYS[o['batch']].get(o.get('claim'),o.get('claim')); e=o.get('event') and (ST_.refs(batches[o['batch']])(o['event']) or o['event'])
         if t not in psg or c and c not in claims or e and e not in evs: stop(f'{o["batch"]}: a link joins {o["passage"]} and {c or e}, and one of them does not exist (or the passage was not accepted)'); continue
         plinks.append(dict(passage_id=t,claim_id=c,event_id=e and emap[e],impact=0,relation=o['relation'],words=o.get('words'),words_en=o.get('words_en'),page=o.get('page'),decided_by='reader',reason=o['reason']))
+    low={(x['passage_id'],x['claim_id'],x['event_id']) for x in plinks if x['decided_by']=='reader' and x['relation']!='supports'}   # a reader who says that these words do not say it prevails over the rule, and over an earlier link
+    plinks=[x for x in plinks if x['decided_by']=='reader' and x['relation']!='supports' or (x['passage_id'],x.get('claim_id'),x.get('event_id')) not in low]
     for o in prim:
         c=KEYS[o['batch']].get(o.get('claim'),o.get('claim')); e=o.get('event') and (ST_.refs(batches[o['batch']])(o['event']) or o['event'])
         if c and c not in claims or e and e not in emap or any(o.get(k) and o[k] not in srcs for k in('source_id','primary_source_id')): stop(f'{o["batch"]}: primary_sources names {c or e or o["source_id"]}, which does not exist'); continue
@@ -650,6 +652,8 @@ def compute(batches,today,known_ledger,public,av):
     for x in plinks:
         if x.get('decided_by')=='rule' and x.get('claim_id') and x['claim_id'] in claims and not SU.said(x['words'],dict(claims[x['claim_id']],offences=claims[x['claim_id']].get('offences')),lb): x['relation']='not_judged'
     unver=[dict({k:v for k,v in x.items() if k!='where'},claim_id=x['where'].get('claim_id'),event_id=x['where'].get('event_id')) for x in unver]; plinks=[json.loads(x) for x in sorted({json.dumps({k:v for k,v in x.items() if k!='_v'},sort_keys=True,ensure_ascii=False) for x in plinks})]
+    NW=DD(list); [NW[x['person_id']].append(x['wording']) for x in names]; pn={p['id']:p['name'] for p in pers}
+    for x in plinks: g=x.get('claim_id') and claims[x['claim_id']]['subject'] if x.get('claim_id') in claims else None; x['names_person']=SU.names_whom(x['words'],psg[x['passage_id']]['text'],[pn[g],*NW[g]]) if g in pn else None
     LK=DD(list); LE=DD(list); LN=DD(list); [LK[x['claim_id']].append(x['passage_id']) if x.get('claim_id') else LE[x['event_id']].append((x['passage_id'],x['words'])) for x in plinks if x['relation']=='supports']; [LN[x['claim_id']].append(x['passage_id']) for x in plinks if x['relation']=='not_judged']; UN={x['claim_id'] for x in unver}; UE={x['event_id'] for x in unver}
     for h in claims.values():
         EV_=LE[h['subject']] if h['made_by']=='builder' else []; L=LK[h['id']] or [p for p,w in EV_ if SU.said(w,h,lb) or h['predicate']=='occurred_on' and h['date_from'] and int(h['date_from'][:4]) in SU.numbers(w)]; near=LN[h['id']] or EV_; un=h['id'] in UN or h['made_by']=='builder' and h['subject'] in UE

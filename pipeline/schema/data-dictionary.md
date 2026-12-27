@@ -2,7 +2,7 @@
 
 *Generated from the code by `tools/document.py`. Do not edit by hand.*
 
-75 tables and 49 views, in `generated/marginalia.sqlite`. The same tables are in `generated/tables/` as JSON Lines.
+77 tables and 52 views, in `generated/marginalia.sqlite`. The same tables are in `generated/tables/` as JSON Lines.
 
 ## How to read it
 
@@ -48,6 +48,8 @@
 - [`group_attributes`](#group_attributes): A trait or a deed that a speaker ties to those who bear the name of a group: that they steal, that they are clean, that they dance.
 - [`rules_invoked`](#rules_invoked): A rule that somebody leans on in a document: a law, a privilege, a statute, a custom.
 - [`unverified_quotes`](#unverified_quotes): Text that a batch offered as a quotation and that could not be confirmed as the words of a source.
+- [`place_names`](#place_names): The names that a place has had, each with the document that gives it and the date.
+- [`place_relations`](#place_relations): What a place was part of, who ruled it, and which court or bishopric it belonged to, each with its source and its dates.
 - [`argument_texts`](#argument_texts): One occasion on which somebody gives reasons: a claim, an answer, a ruling, a petition.
 - [`arguments`](#arguments): One reason, claim, denial, request or order that turns on somebody belonging to a group, with the exact words.
 - [`argument_links`](#argument_links): Which argument answers, settles or repeats which other.
@@ -127,6 +129,8 @@ Layer: sources. One document, book or notice, by its reference. Nothing here is 
 | `url` | text |  | Web address |  | 89% | https://dialnet.unirioja.es/descarga/articulo/3319446.pdf |
 | `pares_id` | text |  | Identifier in PARES, the portal of the Spanish archives |  | 23% | 2566466 |
 | `variants` | JSON text |  | Other ways its reference has been written in our reports |  | <1% | ["AHN, Inquisición, 3725,Exp.208"] |
+| `date_from` | date |  | Earliest date that the date allows. Worked out from it |  | 93% | 1662-07-07 |
+| `date_to` | date |  | Latest date |  | 93% | 1668-12-31 |
 | `reuse` | text | yes | On what terms its words may be published | codes: [reuse](#codes-reuse) | 100% | unknown |
 | `credit` | text |  | The credit line the archive or publisher asks for |  | — | — |
 | `found_by` | text |  | The search that led to it. Empty = nobody noted it | → [`searches`](#searches).`id` | 24% | quincalleros-gaceta-madrid |
@@ -150,38 +154,38 @@ Layer: sources. Which images of a source were read, which were not, and what was
 
 ### passages
 
-Layer: passages. Words copied from a source, and nothing else: no summary, no score, no judgement. Never changed. A better reading is another passage; one that turns out to hold words of ours is withdrawn, with a reason, to the table withdrawn. Rows today: 26,126.
+Layer: passages. Words copied from a source, and nothing else: no summary, no score, no judgement. Never changed. A better reading is another passage; one that turns out to hold words of ours is withdrawn, with a reason, to the table withdrawn. Rows today: 29,843.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `id` 🔑 | text | yes | Identifier T-…; depends on the source and the words, so any change of a letter would give another |  | 100% | T-53fc9b808e3c |
-| `source_id` | text | yes | The document the words belong to | → [`sources`](#sources).`id` | 100% | F-58a048737678 |
+| `id` 🔑 | text | yes | Identifier T-…; depends on the source and the words, so any change of a letter would give another |  | 100% | T-53fab4dec53f |
+| `source_id` | text | yes | The document the words belong to | → [`sources`](#sources).`id` | 100% | F-58d6128c1e9d |
 | `read_in_source_id` | text |  | The edition, study, catalogue or later file where we read them, if it was not the document itself | → [`sources`](#sources).`id` | <1% | F-8fba358d53e7 |
-| `text` | text | yes | The words, exactly as the reader wrote them down, with the reader's signs |  | 100% | Jayme cabrero olim ali de richa |
-| `languages` | JSON text |  | Languages (ISO codes); empty = not recorded |  | 4% | ["es"] |
+| `text` | text | yes | The words, exactly as the reader wrote them down, with the reader's signs |  | 100% | In eius domo commorantem |
+| `languages` | JSON text |  | Languages (ISO codes); empty = not recorded |  | 3% | ["es"] |
 | `words_by` | text | yes | Whose words they are | codes: [words_by](#codes-words_by) | 100% | document |
 | `words_by_basis` | text | yes | Whether a rule or a reader decided whose words they are | codes: [decided_how](#codes-decided_how) | 100% | rule |
 | `read_from` | text |  | What was looked at to read them | codes: [read_from](#codes-read_from) | 100% | image |
-| `report` | text |  | Report in which the reading was first written down |  | 100% | gitanos-requena-1586-1811-01/report.md |
-| `report_hash` | text | yes | Frozen copy of that report in data/frozen-reports/ |  | 100% | 46a30e71356a3966 |
+| `report` | text |  | Report in which the reading was first written down |  | 100% | inquisicion-barcelona-09/report.md |
+| `report_hash` | text | yes | Frozen copy of that report in data/frozen-reports/ |  | 100% | 435de782c17d4512 |
 | `recorded_on` | text |  | Date on which it entered this table |  | 100% | 2026-12-25 |
 
 ### passage_locations
 
-Layer: passages. Where in the document the words stand. The same words on two folios have two rows. Rows are only added. Rows today: 27,405.
+Layer: passages. Where in the document the words stand. The same words on two folios have two rows. Rows are only added. Rows today: 31,170.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `passage_id` | text | yes | Passage | → [`passages`](#passages).`id` | 100% | T-536187a88b84 |
-| `page` | text |  | Place as cited by the reader |  | 96% | img. 4 |
-| `folio` | text |  | Folio or page, taken from it |  | 68% | 222-224 |
-| `image_from` | whole number |  | First image, taken from it |  | 19% | 5 |
-| `image_to` | whole number |  | Last image |  | 19% | 5 |
+| `passage_id` | text | yes | Passage | → [`passages`](#passages).`id` | 100% | T-534cbe5b8e7c |
+| `page` | text |  | Place as cited by the reader |  | 97% | img. 57 |
+| `folio` | text |  | Folio or page, taken from it |  | 69% | 218-229 |
+| `image_from` | whole number |  | First image, taken from it |  | 17% | 5 |
+| `image_to` | whole number |  | Last image |  | 17% | 5 |
 | `position` | text |  | Where on the page: body, margin… | codes: [position](#codes-position) | 1% | body |
 | `hand` | text |  | A different hand, as described by the reader |  | — | — |
 | `image_hash` | text |  | Fingerprint of the image, to find it again |  | — | — |
-| `transcription_rules` | JSON text | yes | How the words were copied, and what [...] stands for | codes: [transcription_rule](#codes-transcription_rule) | 83% | ["not_stated"] |
-| `reader` | text |  | What kind of reader wrote them down | codes: [reader](#codes-reader) | 85% | ai_model |
+| `transcription_rules` | JSON text | yes | How the words were copied, and what [...] stands for | codes: [transcription_rule](#codes-transcription_rule) | 80% | ["not_stated"] |
+| `reader` | text |  | What kind of reader wrote them down | codes: [reader](#codes-reader) | 87% | ai_model |
 | `read_on` | text |  | Date of the reading, if recorded |  | 3% | 2026-12-26 |
 | `added_on` | text |  | Date on which this row was added |  | 100% | 2026-12-25 |
 
@@ -215,7 +219,7 @@ Layer: statements. Every form of a name, for searching. Rows today: 33,457.
 | `person_id` | text | yes | Person | → [`persons`](#persons).`id` | 100% | P-5333eaa866f8 |
 | `wording` | text | yes | A form of the name. As the document writes it only when source_basis is stated or found_in_passage |  | 100% | María Miró |
 | `type` | text | yes | What kind of name it is | codes: [name_type](#codes-name_type) | 100% | main |
-| `source_id` | text |  | The document the form is taken from. Read it with source_basis: only with stated or found_in_passage is it known that the document writes it so | → [`sources`](#sources).`id` | 93% | F-51ab79d557ca |
+| `source_id` | text |  | The document the form is taken from. Read it with source_basis: only with stated or found_in_passage is it known that the document writes it so | → [`sources`](#sources).`id` | 93% | F-513fc47c4660 |
 | `source_basis` | text | yes | How we know the source: stated, found_in_passage, only_source (the record rests on one document, but nobody has checked that it spells the name this way: the form may be ours) or not_recorded | codes: [name_basis](#codes-name_basis) | 100% | found_in_passage |
 | `speaker` | text |  | Who calls the person so, if the reading says it; empty = not noted | codes: [speaker](#codes-speaker) | <1% | administration |
 | `date_text` | text |  | When it was used, if the source says |  | <1% | ..1504-04-01 |
@@ -272,12 +276,12 @@ Layer: statements. What an event changed, for whom, and by what means. Rows toda
 
 ### claims
 
-Layer: statements. The centre of the database. One row = one source says one thing about a person, an event or a collective. Claims that turn out false stay, marked. Rows today: 145,092.
+Layer: statements. The centre of the database. One row = one source says one thing about a person, an event or a collective. Claims that turn out false stay, marked. Rows today: 145,093.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
 | `id` 🔑 | text | yes | Identifier H-…. Given once and never changed, even if the claim is corrected |  | 100% | H-552118792b08 |
-| `subject` | text | yes | Who or what the claim is about | → [`entities`](#entities).`id` | 100% | P-1b79c3d8c122 |
+| `subject` | text | yes | Who or what the claim is about | → [`entities`](#entities).`id` | 100% | P-1b77ac448a74 |
 | `predicate` | text | yes | What is said: a property (age, occupation), a tie (mother_of), a part in an event, or a statement about an event or collective. Read it as: subject IS predicate object | codes: [predicate](#codes-predicate) | 100% | native_of |
 | `object` | text |  | The other person, event or collective, if any | → [`entities`](#entities).`id` | 32% | E-85ef87e86d54 |
 | `value` | text |  | The content: free text in Spanish, in our words, or a code (see each predicate) |  | 80% | Palma (Mallorca) |
@@ -292,8 +296,11 @@ Layer: statements. The centre of the database. One row = one source says one thi
 | `date_end` | text |  | End, as entered |  | <1% | 1616-03-10 |
 | `date_end_to` | date |  | Latest end |  | <1% | 1617-01-17 |
 | `date_said` | text |  | When it was said, if that is not the date of the fact |  | 1% | 1830 |
+| `said_from` | date |  | Earliest date on which it was said |  | 1% | 1833-01-01 |
+| `said_to` | date |  | Latest date |  | 1% | 1830-12-31 |
 | `date_as_written` | text |  | The date as the document gives it, when it counts the year or the days otherwise. date is then the same day in OUR reckoning (year from 1 January) |  | <1% | 18/6/1692 |
 | `calendar` | text |  | How the document counts, when it is not the ordinary way. It explains date_as_written: date is already converted | codes: [calendar](#codes-calendar) | — | — |
+| `date_basis` | text |  | How the date is known. Empty = whoever entered it did not say | codes: [date_basis](#codes-date_basis) | — | — |
 | `sequence` | whole number |  | Order in the speaker's own account, when the stays have no dates, or of the stops of a journey |  | <1% | 1 |
 | `presence` | text |  | On was_in, resides_in and stays_in: what the source says about being there. Empty = simply that they were, or lived, there | codes: [presence](#codes-presence) | 4% | present |
 | `journey` | text |  | Name shared by the stops of ONE journey that the source tells. Without it, two places are joined only by us, in order of date |  | <1% | fuga-1575 |
@@ -334,7 +341,7 @@ Layer: statements. The centre of the database. One row = one source says one thi
 | `note` | text |  | Free note, ours |  | 12% | El nombre está en la lista de presos de la visita. |
 | `made_by` | text | yes | Reader, builder (from the block of an event or collective) or decision | codes: [made_by](#codes-made_by) | 100% | reader |
 | `batch` | text | yes | Batch, or decision:… |  | 100% | gaceta-1870 |
-| `subject_record` | text | yes | Record or version the claim was first attached to |  | 100% | P-1c9104f8b737 |
+| `subject_record` | text | yes | Record or version the claim was first attached to |  | 100% | P-1c90a4433351 |
 | `object_record` | text |  | The same for the object |  | 32% | E-874ed47fc60d |
 
 ### claim_links
@@ -611,16 +618,68 @@ Layer: statements. A rule that somebody leans on in a document: a law, a privile
 
 ### unverified_quotes
 
-Layer: statements. Text that a batch offered as a quotation and that could not be confirmed as the words of a source. Not evidence until a reader confirms it. Rows today: 2,759.
+Layer: statements. Text that a batch offered as a quotation and that could not be confirmed as the words of a source. Not evidence until a reader confirms it. Rows today: 2,708.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `claim_id` | text |  | Claim | → [`claims`](#claims).`id` | 80% | H-56bd66c479a5 |
-| `event_id` | text |  | Event | → [`events`](#events).`id` | 20% | E-58c45fd3e79f |
-| `source_id` | text | yes | Source it is attributed to | → [`sources`](#sources).`id` | 100% | F-57c1da52a2ea |
-| `page` | text |  | Page |  | 75% | img 1 |
-| `text` | text | yes | The text |  | 100% | de Var]a Juan Moreno |
+| `claim_id` | text |  | Claim | → [`claims`](#claims).`id` | 80% | H-567e30a6304f |
+| `event_id` | text |  | Event | → [`events`](#events).`id` | 20% | E-58497abd5cc7 |
+| `source_id` | text | yes | Source it is attributed to | → [`sources`](#sources).`id` | 100% | F-5819049d4bcc |
+| `page` | text |  | Page |  | 74% | img 1 |
+| `text` | text | yes | The text |  | 100% | de edad de 65 años |
 | `why` | text | yes | Why it was not accepted | codes: [unverified](#codes-unverified) | 100% | not_literal |
+
+### place_names
+
+Layer: statements. The names that a place has had, each with the document that gives it and the date. The name of today is in places. Rows today: 0.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `id` 🔑 | text | yes | Identifier PN-… |  | — | — |
+| `place_id` | text |  | Place. Empty if it is not located yet | → [`places`](#places).`id` | — | — |
+| `place_text` | text | yes | The place, as entered |  | — | — |
+| `name` | text | yes | The name, letter by letter as the source gives it |  | — | — |
+| `language` | text |  | Language of the name (ISO 639-3) |  | — | — |
+| `kind` | text | yes | What kind of name it is | codes: [place_name_kind](#codes-place_name_kind) | — | — |
+| `date_text` | text |  | When it was used, as entered. 1512 = it is found in 1512, and says nothing of the years around it |  | — | — |
+| `date_from` | date |  | Earliest date |  | — | — |
+| `date_to` | date |  | Latest date |  | — | — |
+| `date_kind` | text |  | What a range means | codes: [date_kind](#codes-date_kind) | — | — |
+| `date_end` | text |  | End, as entered |  | — | — |
+| `date_end_to` | date |  | Latest end |  | — | — |
+| `source_id` | text | yes | Who says so | → [`sources`](#sources).`id` | — | — |
+| `page` | text |  | Where in the source |  | — | — |
+| `words` | text |  | The words of the source |  | — | — |
+| `note` | text |  | Note |  | — | — |
+| `batch` | text | yes | Batch | → [`batches`](#batches).`batch` | — | — |
+
+### place_relations
+
+Layer: statements. What a place was part of, who ruled it, and which court or bishopric it belonged to, each with its source and its dates. province, region and country in the table places are those of today: these are those of the time. Rows today: 0.
+
+| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
+|---|---|---|---|---|---|---|
+| `id` 🔑 | text | yes | Identifier PR-… |  | — | — |
+| `place_id` | text |  | Place. Empty if it is not located yet | → [`places`](#places).`id` | — | — |
+| `place_text` | text | yes | The place, as entered |  | — | — |
+| `relation` | text | yes | What it is to the other | codes: [place_relation](#codes-place_relation) | — | — |
+| `other_place_id` | text |  | The larger territory, the earlier site, the other place | → [`places`](#places).`id` | — | — |
+| `other_text` | text |  | The other place, as entered |  | — | — |
+| `collective_id` | text |  | Or the court, lord, chapter or other body | → [`collectives`](#collectives).`id` | — | — |
+| `date_text` | text |  | When it was so, as entered. 1659-11-07.. = from that day on; 1512 = it was so in 1512, and nothing more |  | — | — |
+| `date_from` | date |  | Earliest date |  | — | — |
+| `date_to` | date |  | Latest date. Empty with a date_from = nothing here says when it ended |  | — | — |
+| `date_kind` | text |  | What a range means | codes: [date_kind](#codes-date_kind) | — | — |
+| `date_end` | text |  | End, as entered |  | — | — |
+| `date_end_to` | date |  | Latest end |  | — | — |
+| `event_id` | text |  | The event that brought it about: a treaty, a sale, a division | → [`events`](#events).`id` | — | — |
+| `source_id` | text | yes | Who says so | → [`sources`](#sources).`id` | — | — |
+| `page` | text |  | Where in the source |  | — | — |
+| `words` | text |  | The words of the source |  | — | — |
+| `our_words` | text |  | What the source says, in our words, if they cannot be copied |  | — | — |
+| `sure` | whole number | yes | 3 the source says it outright, 2 it follows from what it says, 1 doubtful |  | — | — |
+| `note` | text |  | Note |  | — | — |
+| `batch` | text | yes | Batch | → [`batches`](#batches).`batch` | — | — |
 
 ### argument_texts
 
@@ -1196,20 +1255,21 @@ Layer: analysis. Each time a passage was read again AND the two readings were co
 
 ### passage_links
 
-Layer: analysis. Which passage each statement rests on. The link is our judgement; the passage is not. Rows today: 91,363.
+Layer: analysis. Which passage each statement rests on. The link is our judgement; the passage is not. Rows today: 106,016.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `passage_id` | text | yes | Passage | → [`passages`](#passages).`id` | 100% | T-5314376f47f0 |
-| `claim_id` | text |  | Claim that rests on it | → [`claims`](#claims).`id` | 98% | H-55c1038f3c5f |
+| `passage_id` | text | yes | Passage | → [`passages`](#passages).`id` | 100% | T-52e1ce52eca0 |
+| `claim_id` | text |  | Claim that rests on it | → [`claims`](#claims).`id` | 98% | H-55c3e3d98450 |
 | `event_id` | text |  | Event that rests on it, if it is not a claim | → [`events`](#events).`id` | 2% | E-53b1be8075d9 |
 | `impact` | 0 or 1 | yes | 1 if it supports an impact of the event |  | 100% | 0 |
-| `relation` | text | yes | Supports or contradicts | codes: [relation](#codes-relation) | 100% | not_judged |
-| `words` | text |  | The part of the passage that matters here |  | 69% | Miguel (morisco-español) |
+| `relation` | text | yes | Supports or contradicts | codes: [relation](#codes-relation) | 100% | supports |
+| `words` | text |  | The part of the passage that matters here |  | 60% | Miguel Aguiló (Forteza) |
 | `words_en` | text |  | English translation of that part, ours |  | — | — |
-| `page` | text |  | Page as cited with the claim |  | 67% | journal pp. 224 and 230-231 |
-| `decided_by` | text | yes | rule: a program matched the quotation of the claim; reader: somebody made the link | codes: [decided_how](#codes-decided_how) | 100% | rule |
-| `reason` | text |  | Why, if a reader made it |  | 31% | The document names this person in what it tells about this. |
+| `page` | text |  | Page as cited with the claim |  | 57% | journal pp. 224 and 230-231 |
+| `names_person` | text |  | Whether those words name the person the claim is about: in_words, in_passage (they do not, but the rest of the passage does) or not_named (the name stands elsewhere in the document, or only in our report). Worked out by a program from the names we know, so an odd spelling can pass for not_named. Empty if the claim is not about a person. It is no judgement on the claim | codes: [names_person](#codes-names_person) | 84% | in_words |
+| `decided_by` | text | yes | rule: a program matched the quotation of the claim; reader: somebody made the link | codes: [decided_how](#codes-decided_how) | 100% | reader |
+| `reason` | text |  | Why, if a reader made it |  | 40% | The document gives the trade or office in these words. |
 
 ### withdrawn
 
@@ -1237,7 +1297,7 @@ Layer: analysis. Trades that can be counted. The wording of the source stays in 
 
 ### corrections
 
-Layer: analysis. Errors found and corrected, with their cause. Rows today: 3,226.
+Layer: analysis. Errors found and corrected, with their cause. Rows today: 3,227.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
@@ -1459,15 +1519,15 @@ Layer: book-keeping. Names that sources apply to people. A name applied, never a
 
 ### vocabulary
 
-Layer: book-keeping. Every controlled code used in the tables, with its label in both languages. Rows today: 1,516.
+Layer: book-keeping. Every controlled code used in the tables, with its label in both languages. Rows today: 1,576.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `vocabulary` 🔑 | text | yes | Name of the list |  | 100% | measure_unit |
-| `code` 🔑 | text | yes | Code |  | 100% | escape |
-| `label_en` | text | yes | Label in English |  | 100% | housing.none |
-| `label_es` | text | yes | Label in Spanish |  | 100% | difiere |
-| `definition_en` | text |  | Definition, where the label is not enough |  | 56% | Nobody noted which paper writes it so |
+| `vocabulary` 🔑 | text | yes | Name of the list |  | 100% | mechanism |
+| `code` 🔑 | text | yes | Code |  | 100% | essay |
+| `label_en` | text | yes | Label in English |  | 100% | household.in masters house |
+| `label_es` | text | yes | Label in Spanish |  | 100% | dinero y joyas |
+| `definition_en` | text |  | Definition, where the label is not enough |  | 56% | Nobody noted how they were chosen |
 
 ### places
 
@@ -1501,17 +1561,17 @@ Layer: book-keeping. Each name of a place used in the claims, and where it was l
 
 ### batches
 
-Layer: book-keeping. Each file of extraction, with who made it and when. Rows today: 550.
+Layer: book-keeping. Each file of extraction, with who made it and when. Rows today: 558.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `batch` 🔑 | text | yes | Name of the batch |  | 100% | esclavizados-cadiz-turcos-familias-1675-1739-01 |
-| `study` | text |  | What was being read | codes: [study](#codes-study) | 100% | inquisition |
+| `batch` 🔑 | text | yes | Name of the batch |  | 100% | esclavizados-canarias-ventas-1510-1822-02 |
+| `study` | text |  | What was being read | codes: [study](#codes-study) | 100% | itinerants |
 | `created_on` | text | yes | Date it was made |  | 100% | 2026-12-23 |
 | `created_by` | text | yes | Who made it |  | 100% | Claude, coordinating session |
 | `model` | text |  | Model, if a program read the reports |  | 99% | Claude (Anthropic), as of December 2026 |
-| `reports` | JSON text |  | Project reports it comes from |  | 100% | ["gitanos-consejo-y-censo-1633-1785-01/report.md"] |
-| `notes` | text |  | Notes |  | 52% | Importado de origen-quinquis/fichas/parejas.csv |
+| `reports` | JSON text |  | Project reports it comes from |  | 100% | ["gitanos-el-puerto-1745-1749-01/report.md"] |
+| `notes` | text |  | Notes |  | 53% | Importado de origen-quinquis/fichas/parejas.csv |
 
 ### meta
 
@@ -1520,7 +1580,7 @@ Layer: book-keeping. About this build: release, licence, how to cite, and what t
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
 | `key` 🔑 | text | yes | Key |  | 100% | release |
-| `value` | text |  | Value |  | 100% | 3 |
+| `value` | text |  | Value |  | 100% | 6.0.62 |
 
 ## Views
 
@@ -1728,7 +1788,7 @@ Fields: `source_id`, `shelfmark`, `title`, `type`, `url`, `claims`, `without_wor
 
 Each document with how close we have come to it, whether somebody contests it, and what rests on it. A source with no claims was read and gave nothing.
 
-Fields: `id`, `shelfmark`, `title`, `type`, `date`, `url`, `pares_id`, `variants`, `reuse`, `credit`, `found_by`, `access`, `contested`, `copy_of`, `claims`, `passages`.
+Fields: `id`, `shelfmark`, `title`, `type`, `date`, `url`, `pares_id`, `variants`, `date_from`, `date_to`, `reuse`, `credit`, `found_by`, `access`, `contested`, `copy_of`, `claims`, `passages`.
 
 ### v_untranslated
 
@@ -1753,6 +1813,24 @@ Fields: `event_id`, `title_es`, `question`, `asks`, `answer`, `found_in`, `ref_i
 For each group and each voice that gives the name (named_by): how many sources give it, how each was read at best (on image, in automatic text, or sources_not_opened = known only through a study, a catalogue, an index or a search), and how many people and collectives carry it. NEVER add rows: one source and one person can stand under several voices. Sources, passages, people and collectives are four measures. passages_in_those_sources counts all their copied passages, not only those with the name. first_date and last_date are the dates of the names, not the span of the group. More sources for one group may only mean that more was kept, put online or read. Always show named_by
 
 Fields: `group_code`, `named_by`, `sources`, `sources_read_on_image`, `sources_read_in_automatic_text`, `sources_not_opened`, `passages_in_those_sources`, `people`, `collectives`, `first_date`, `last_date`, `names_without_date`.
+
+### v_place_history
+
+What is recorded of each place through time: its names, and what it was part of, who ruled it, which court or bishopric it belonged to. One row for each name or relation, each with its source. Where nothing is recorded there is no row, and that says nothing about the place.
+
+Fields: `place_id`, `place`, `what`, `kind`, `other`, `other_place_id`, `collective_id`, `language`, `date_text`, `date_from`, `date_to`, `date_end`, `date_end_to`, `event_id`, `sure`, `words`, `source_id`, `page`, `record_id`.
+
+### v_place_at
+
+For each dated place in the record of somebody, a collective or an event: what that place was part of, who ruled it, which court or bishopric it belonged to AT THAT DATE. A village takes what is recorded of the county that it was part of: steps says how many relations were followed, and relation_ids which. holds is the weakest of them all. Two rows with the same relation and different others are two rulers, or two sources that disagree. No row = nothing recorded for that date, never that nobody ruled there.
+
+Fields: `who_id`, `who_kind`, `claim_id`, `place_id`, `place`, `date_text`, `date_from`, `date_to`, `relation`, `other`, `other_place_id`, `collective_id`, `holds`, `steps`, `sure`, `source_id`, `relation_ids`.
+
+### v_times
+
+EVERY DATE of the database in one shape. time_of keeps apart three times that must never be mixed: when the thing happened (historical), when it was said or written down (documentary), and when we read or corrected it (research). what says what the date is of; record_id is the row it comes from and about_id who or what it dates. precision is worked out from the two limits. Claims without a date are not here. A claim that does not stand is here, with standing = 0. NEVER count rows as facts: one event can have several dated claims.
+
+Fields: `time_of`, `what`, `record_id`, `about_id`, `date_text`, `date_from`, `date_to`, `date_end`, `date_end_to`, `precision`, `date_kind`, `date_basis`, `calendar`, `date_as_written`, `source_id`, `standing`.
 
 ### v_stances
 
@@ -2145,7 +2223,88 @@ Every code has a label in English and in Spanish; the table `vocabulary` holds t
 | `julian` | juliano | Old calendar in a place or at a date where the new one was already used elsewhere |
 | `year_from_christmas` | año de la Natividad | The year begins on 25 December |
 | `year_from_incarnation` | año de la Encarnación | The year begins on 25 March |
+| `year_from_easter` | año desde Pascua | The year begins at Easter, as in most of France until the 1560s |
+| `gregorian` | gregoriano | The new calendar, said where it is not to be expected: "new style" |
+| `spanish_era` | era hispánica | Counted from 38 BC: the year of the document is ours plus 38 |
+| `islamic` | calendario islámico | Years of the Hegira |
+| `hebrew` | calendario hebreo | Years from the Creation |
+| `republican` | calendario republicano francés | France, 1793 to 1805 |
 | `other` | otro | See date_as_written |
+
+### codes date_basis
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `stated` | la dice el documento | The document gives the date of the fact |
+| `from_the_paper` | es la del documento | The document tells the fact without a date, and we took the date of the document |
+| `from_an_age` | sale de una edad | Worked out from an age or a number of years |
+| `from_other_facts` | sale de otros hechos | Placed before or after something else that has a date |
+| `from_a_study` | la da un estudio | A modern study gives it, and we have not seen on what grounds |
+
+### codes time_of
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `historical` | del hecho | When the thing happened or was so |
+| `documentary` | del documento | When it was said or written down |
+| `research` | de la investigación | When we read it or corrected it |
+
+### codes time_what
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `happened` | ocurrió | An event |
+| `was_so` | era así | Something said of a person, a collective or an event |
+| `born` | nació | Birth or baptism |
+| `died` | murió | Death or burial |
+| `name_used` | se usaba el nombre | The name of a place |
+| `held` | estuvo en vigor | A tie of a place with a territory, a power, a court or a bishopric |
+| `said` | se dijo |  |
+| `written` | se escribió | A document, or a text inside it |
+| `printed` | se imprimió | The edition of a work |
+| `read` | se leyó | We, a document |
+| `corrected` | se corrigió | We, an error of ours |
+
+### codes time_precision
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `day` | día |  |
+| `month` | mes |  |
+| `year` | año |  |
+| `range` | entre dos fechas |  |
+| `open` | solo un límite | Before a date, or from a date on |
+| `none` | sin fecha |  |
+
+### codes place_name_kind
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `in_a_document` | como la escribe un documento |  |
+| `official` | nombre oficial | The one that the authority used at that date |
+| `local` | como la llaman allí | In the language of the place |
+| `other_language` | en otra lengua |  |
+| `former` | nombre antiguo | No longer in use |
+
+### codes place_relation
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `part_of` | es parte de | Lies inside a larger territory: a village in a county, a county in a kingdom |
+| `ruled_by` | bajo el dominio de | The crown, state or lord that ruled there |
+| `court_district_of` | distrito de | The court whose district it was in |
+| `diocese_of` | diócesis de | The bishopric it belonged to |
+| `continues` | continúa a | The same community, on another site or under another name |
+| `split_from` | se separó de |  |
+| `same_as` | quizá el mismo que | Two entries of ours that may be one place |
+
+### codes holds_at
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `yes` | sí | The date of the fact falls whole inside the time of the relation |
+| `since` | desde entonces | It began before the fact, and nothing here says when it ended |
+| `perhaps` | quizá | They overlap only in part, or one of the two has no sure limits |
 
 ### codes starter
 
@@ -2415,6 +2574,9 @@ Every code has a label in English and in Spanish; the table `vocabulary` holds t
 | `NAV` | Navarra |  |
 | `POR` | Portugal |  |
 | `PESO` | Indias (pesos) |  |
+| `TOURNOIS` | Francia, tornesa | France, livres tournois: 1 livre = 20 sous = 240 deniers |
+| `PARISIS` | Francia, parisina | France, livres parisis: 1 livre = 20 sous = 240 deniers |
+| `FRANC` | Francia, francos | France since 1795: 1 franc = 100 centimes |
 
 ### codes per
 
@@ -2967,6 +3129,14 @@ Every code has a label in English and in Spanish; the table `vocabulary` holds t
 | `supports` | apoya | The words say what the claim says: a reader judged it, or the words of the claim stand in them |
 | `not_judged` | sin comprobar | The words come from the same place in the document. Nobody has checked that they say what the claim says |
 | `contradicts` | contradice |  |
+
+### codes names_person
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `in_words` | en las palabras | The quoted words name the person |
+| `in_passage` | en el pasaje | The quoted words do not name the person, but the rest of the copied passage does |
+| `not_named` | sin nombrar | Neither the words nor the passage name the person. Who it is comes from elsewhere in the document, or only from our report |
 
 ### codes claim_relation
 
@@ -3534,6 +3704,14 @@ Every code has a label in English and in Spanish; the table `vocabulary` holds t
 | `building` | edificio |  |
 | `mountain` | monte |  |
 | `river` | río |  |
+| `county` | condado |  |
+| `duchy` | ducado |  |
+| `lordship` | señorío |  |
+| `parish` | parroquia |  |
+| `department` | departamento |  |
+| `diocese` | diócesis |  |
+| `empire` | imperio |  |
+| `colony` | colonia |  |
 
 ### codes voice
 
