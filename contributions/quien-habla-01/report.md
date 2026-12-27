@@ -11,9 +11,9 @@ Cada caso recibe un solo valor en cada lista, y cada lista tiene un valor para c
 
 | Lista | De qué se dice | Cuántos | Lecturas |
 | --- | --- | --- | --- |
-| Rango (`rank`) | Personajes y voces | 376 | dos en los personajes, una en las demás voces |
-| De qué vive (`living`) | Personajes y voces | 376 | igual |
-| Sexo (`sex`) | Voces sin ficha de personaje | 187 | una |
+| Rango (`rank`) | Personajes y voces | 375 | dos en los personajes, una en las demás voces |
+| De qué vive (`living`) | Personajes y voces | 375 | igual |
+| Sexo (`sex`) | Voces sin ficha de personaje | 186 | una |
 | Poder sobre quienes nombra (`power`) | Cada frase | 860 | dos |
 | Favor (`favour`): cómo los muestra quien habla | Cada frase | 860 | dos |
 | Trato (`treated`): cómo los trata la obra entera | Cada personaje | 189 | dos |
