@@ -1,0 +1,1434 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-65",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-65/report.md"
+ ],
+ "notes": "Claims already in the database joined to the words of four cases of the Inquisition: a prisoner who blasphemed, a healer with a false licence, a farrier who married twice and a day labourer who fled from hunger (1704-1763). No person, event or claim is new. See report.md.",
+ "sources": {
+  "rei": {
+   "id": "F-10c35f29526b",
+   "shelfmark": "AHN, Inquisición, 3735, Exp. 82",
+   "type": "case_file",
+   "date": "1763..",
+   "url": "https://pares.mcu.es/ParesBusquedas20/catalogo/description/3615292",
+   "method": "image"
+  },
+  "val": {
+   "id": "F-58babf493ab7",
+   "shelfmark": "AHN, Inquisición, 97, Exp.1",
+   "type": "case_file",
+   "date": "1704",
+   "url": "https://pares.mcu.es/ParesBusquedas20/catalogo/description/4443719",
+   "method": "image"
+  },
+  "lar": {
+   "id": "F-1d0c1b65f243",
+   "shelfmark": "AHN, Inquisición, 3732, Exp.365",
+   "type": "case_file",
+   "date": "1749-12-22..1752-10-17",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/1681921",
+   "method": "image"
+  }
+ },
+ "passages": [
+  {
+   "key": "rei_pen",
+   "source": "rei",
+   "page": "images 1-2",
+   "text": "se le siguió causa en la Inq(uisici)on de Zaragoza ^en el año 1763.^ […] fué sentenciado à q(ue) en auto publico de fé si le huviese de proximo, y sino en una Igl(esi)a estando en forma de penitente con sanbenito de media aspa, mordaza en la boca, y demas insignias de blasfemo se le lea su sentencia con meritos, abjure de vehementi sea […] absuelto ad cautelam, q(ue) al otro dia del Auto se le diessen cien azotes por las calles publicas acostumbradas en atencion à su menor edad; con perdimiento de la mitad de sus bienes, y condenado à cinco años de presidio cerrado de Africa […] Fue confirmada esta sentencia por el Consejo; y executada en todas sus partes",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "val_sus",
+   "source": "val",
+   "page": "image 33",
+   "text": "En el S(an)to off(ici)o de la Ynq(uisici)on de T(ole)do a veinte y dos dias del mes de Julio de mil setecientos y quatro estando en su aud(ienci)a de la mañana los SS(eñores) Ynq(uisidores) l(icencia)dos D(o)n Esteban Fran(cis)co de Espadaña y D(o)n Pablo del Moral y texada aviendo visto […] c(ontr)a Andres Valdes saludador sobre falsedad de tit(ul)o del trib(una)l p(ar)a poder usar de su exercicio y las declaraciones de q(ue) se ynfiere allarse culpados en esta suposicion Manuel de Valdivieso y Bizente segura residentes en esta Ciu(da)d = Digeron q(ue) por aora suspendian y suspendieron d(ic)ha causa por lo q(ue) toca a Andres de Valdes ratificandole ad perpetuan en sus declaraciones y q(ue) en quanto a los d(ic)hos Manuel de Valdivieso y Bizente seg(ur)a se siga encargando a los ministros los traigan al trib(una)l como se les tiene mandado y lo rubricaron",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "lar_pen",
+   "source": "lar",
+   "page": "images 3-4",
+   "text": "En este estado à 17 de Julio comparecio por si el reo, y presento en el tribunal un memorial […] El tribunal en vista de d(ic)hos motivos alegados en su espontanea, y el reconocim(ien)to q(ue) manifestaba = Dijo q(ue) usando de toda equidad le condenaba à tres años […] de presidio en Jaca, y concluidos, otros tres en servicio del hospital de d(ic)ha ciudad sin salario, y desterrado por d(ic)ho t(iem)po de Zaragoza, Ababuj, Escucha, y Madrid… Ofrecio el reo su cumplim(ien)to y se presento alli en 21[?] de Julio",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-06b8f471b78b",
+   "passage": "T-76cc55c50e3e",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-08b9e0c87a78",
+   "passage": "T-76cc55c50e3e",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-0ecee2f5cf2e",
+   "passage": "T-08b8157f35e3",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-1039da939a13",
+   "passage": "T-3ad798d46eb6",
+   "relation": "supports",
+   "reason": "The document names the one who judges it or is to judge it."
+  },
+  {
+   "claim": "H-238f3628e963",
+   "passage": "rei_pen",
+   "relation": "supports",
+   "reason": "The paper gives the sentence."
+  },
+  {
+   "claim": "H-2835178fd092",
+   "passage": "T-76cc55c50e3e",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-2a5b7e45fc37",
+   "passage": "T-76cc55c50e3e",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-2b48227084f8",
+   "passage": "T-76cc55c50e3e",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-30c571f7b5a6",
+   "passage": "T-08b8157f35e3",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-3125458277d6",
+   "passage": "T-3ad798d46eb6",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-317035b46332",
+   "passage": "T-76cc55c50e3e",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-38287b1f8952",
+   "passage": "T-08b8157f35e3",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-3b37f2055ed7",
+   "passage": "T-9d616955e348",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-3bd39a78363b",
+   "passage": "T-76cc55c50e3e",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-45b10af25838",
+   "passage": "T-9d616955e348",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-4764bc551bc4",
+   "passage": "T-3ad798d46eb6",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-4ad34f9691c9",
+   "passage": "T-76cc55c50e3e",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-4adb29086097",
+   "passage": "T-76cc55c50e3e",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-4f72192ecdf2",
+   "passage": "T-76cc55c50e3e",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-502239664d57",
+   "passage": "T-3ad798d46eb6",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-52ccabb35187",
+   "passage": "T-76cc55c50e3e",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-5c80a083c44a",
+   "passage": "T-76cc55c50e3e",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-60c71d8a6375",
+   "passage": "T-76cc55c50e3e",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-60efca6db7fd",
+   "passage": "T-9d616955e348",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-698c0c0b05ed",
+   "passage": "T-08b8157f35e3",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-6d014e419e44",
+   "passage": "T-76cc55c50e3e",
+   "relation": "supports",
+   "reason": "The witness says that he has not heard him blaspheme, and that others told him of it."
+  },
+  {
+   "claim": "H-7448c1d7f4ff",
+   "passage": "T-9d616955e348",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-7829bb0a9e7c",
+   "passage": "T-9d616955e348",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-7a4b7c23ca70",
+   "passage": "T-9d616955e348",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-7ba935f2364c",
+   "passage": "T-08b8157f35e3",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-7cf56789d2a3",
+   "passage": "T-76cc55c50e3e",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-7e261b2e2d2c",
+   "passage": "T-08b8157f35e3",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-7f80a97e6b3d",
+   "passage": "T-9d616955e348",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-81413402b650",
+   "passage": "rei_pen",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-85c8c09ef269",
+   "passage": "T-76cc55c50e3e",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-88ef5ad20d6d",
+   "passage": "T-08b8157f35e3",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-9569a693fa14",
+   "passage": "T-76cc55c50e3e",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-9829f52b762e",
+   "passage": "T-07ff8e02c444",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-9c426ffe2846",
+   "passage": "T-76cc55c50e3e",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-9d1314a574d6",
+   "passage": "T-9d616955e348",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-a36e7d0ad550",
+   "passage": "T-9d616955e348",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-a466ca106cc9",
+   "passage": "T-08b8157f35e3",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-a5a69245fc9a",
+   "passage": "T-76cc55c50e3e",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-a76fad912bd0",
+   "passage": "T-76cc55c50e3e",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-a9bde9ecefdb",
+   "passage": "T-9d616955e348",
+   "relation": "supports",
+   "reason": "The paper says «esta Corte», which is Madrid."
+  },
+  {
+   "claim": "H-aa678f9bc521",
+   "passage": "T-07ff8e02c444",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-aefb93592ac2",
+   "passage": "T-3ad798d46eb6",
+   "relation": "supports",
+   "reason": "The document names the one who judges it or is to judge it."
+  },
+  {
+   "claim": "H-afb7767468c6",
+   "passage": "T-76cc55c50e3e",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-b02e092e2757",
+   "passage": "T-9d616955e348",
+   "relation": "supports",
+   "reason": "The document names the one who complained."
+  },
+  {
+   "claim": "H-b0b2f0c2798d",
+   "passage": "T-9d616955e348",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-b10179efa6c1",
+   "passage": "T-08b8157f35e3",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-b579ce20b8f7",
+   "passage": "T-08b8157f35e3",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-b7e16a60c3a8",
+   "passage": "T-9d616955e348",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-ba78f416f50c",
+   "passage": "T-08b8157f35e3",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-bac9a556bc22",
+   "passage": "T-76cc55c50e3e",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-bb9bc106f9a5",
+   "passage": "T-9d616955e348",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-bec5ea41d714",
+   "passage": "T-08b8157f35e3",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-befcd3f00822",
+   "passage": "T-08b8157f35e3",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-c5009563e993",
+   "passage": "T-76cc55c50e3e",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-d422d5520138",
+   "passage": "T-08b8157f35e3",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-d4c1f2ee2d0d",
+   "passage": "rei_pen",
+   "relation": "supports",
+   "reason": "The paper gives the year of the case that ended in this sentence."
+  },
+  {
+   "claim": "H-d7dcf86113d9",
+   "passage": "T-76cc55c50e3e",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-db8f9259b32c",
+   "passage": "T-08b8157f35e3",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-de0400399f79",
+   "passage": "T-07ff8e02c444",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-e432af7d9001",
+   "passage": "T-76cc55c50e3e",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-e74521adcebd",
+   "passage": "T-9d616955e348",
+   "relation": "supports",
+   "reason": "The paper says «esta Corte», which is Madrid."
+  },
+  {
+   "claim": "H-eb1890c9deb1",
+   "passage": "T-08b8157f35e3",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-ede869c90b44",
+   "passage": "T-9d616955e348",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-ef38422817b7",
+   "passage": "T-76cc55c50e3e",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-f8908aa6876b",
+   "passage": "T-76cc55c50e3e",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-0325ba350ad6",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-03d6f35042c1",
+   "passage": "T-73302dd91981",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-043889f6d534",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "The document names the one who complained."
+  },
+  {
+   "claim": "H-0864bbd4c2ac",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-0c4dce2e896b",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "Valdés calls him Manuel de Valdivieso."
+  },
+  {
+   "claim": "H-0d7eba3c673b",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "Valdés does not know the name of the clerk whom he describes."
+  },
+  {
+   "claim": "H-0eed6cf6eed4",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-0f26f600983e",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-0fe1bf6db59c",
+   "passage": "T-cb24a97be31e",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-137e04a8991c",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "Valdés does not know the name of the clerk whom he describes."
+  },
+  {
+   "claim": "H-138c5d985440",
+   "passage": "T-44783674357e",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-14830782050b",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-1948649a60de",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-1b47430adcae",
+   "passage": "T-44783674357e",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-244e83cf362a",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-2e98fa0e6a1a",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-49dcd5716b71",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-4a8447a9171d",
+   "passage": "T-85544db8b0d0",
+   "relation": "supports",
+   "reason": "The false licence says so. Valdés himself says that he is a neighbour of no place for certain."
+  },
+  {
+   "claim": "H-4b38d0ea3f20",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-4d8d00e43345",
+   "passage": "T-cb24a97be31e",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-4dd6a7feb340",
+   "passage": "T-2691513c11bd",
+   "relation": "supports",
+   "reason": "The paper gives the sentence."
+  },
+  {
+   "claim": "H-501a39e6b49f",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-50f54c661f0b",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-5b45245c2295",
+   "passage": "T-6ecf14b718bc",
+   "relation": "supports",
+   "reason": "Valdés tells of the surgeon and does not know his name."
+  },
+  {
+   "claim": "H-5dc2a27e13d8",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-5eae4227ffb1",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-63a1a6c16966",
+   "passage": "val_sus",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-6a63cbcdfe93",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-7525f08daaec",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "Valdés calls him Manuel de Valdivieso."
+  },
+  {
+   "claim": "H-75d1c4e421f9",
+   "passage": "val_sus",
+   "relation": "supports",
+   "reason": "The document names the one who judges it or is to judge it."
+  },
+  {
+   "claim": "H-7d287f503774",
+   "passage": "T-44783674357e",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-87919bf61eba",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "The document names the one who judges it or is to judge it."
+  },
+  {
+   "claim": "H-8a14f0160ddd",
+   "passage": "T-44f2ab74e522",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-8b73ff3496d9",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "Valdés says that the man «saludaba»; the man denied it."
+  },
+  {
+   "claim": "H-9225d307f16a",
+   "passage": "T-6ecf14b718bc",
+   "relation": "supports",
+   "reason": "Valdés tells of the surgeon and does not know his name."
+  },
+  {
+   "claim": "H-92d10a991993",
+   "passage": "T-1411565c9842",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-986298c475de",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "Valdés does not know the name of the clerk whom he describes."
+  },
+  {
+   "claim": "H-9a4caf89f981",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-9d45ed7bac83",
+   "passage": "T-1411565c9842",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-a417179d0ddd",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-a676e5007df4",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-ad16b05421c4",
+   "passage": "T-1411565c9842",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-be42b8c40e1a",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-c00ec5a30977",
+   "passage": "val_sus",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-c357ef4b813d",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "The document names the one who complained."
+  },
+  {
+   "claim": "H-cae30b899aa4",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-cb857d8e6fc9",
+   "passage": "T-1030df5d7bb6",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-de4fa55a81c0",
+   "passage": "T-1c77e66bdedb",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-f1c07d745163",
+   "passage": "val_sus",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-fd8ab21f2504",
+   "passage": "T-44783674357e",
+   "relation": "supports",
+   "reason": "The document names the one who complained."
+  },
+  {
+   "claim": "H-fdd5337c2df3",
+   "passage": "T-6ecf14b718bc",
+   "relation": "supports",
+   "reason": "Valdés tells of the surgeon and does not know his name."
+  },
+  {
+   "claim": "H-0637f9160fc7",
+   "passage": "T-3d77acc20230",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-14a8063e856e",
+   "passage": "T-6a9e746fa49b",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-1602db252383",
+   "passage": "T-6a9e746fa49b",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-1ab44ca11cac",
+   "passage": "T-6a9e746fa49b",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-1d484c49c42d",
+   "passage": "T-6a9e746fa49b",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-1eb30463182c",
+   "passage": "T-16cd62e3d7ff",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-253872026c69",
+   "passage": "lar_pen",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-2732e1f769b6",
+   "passage": "T-6a9e746fa49b",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-29ae978c21e0",
+   "passage": "T-ba15bcd6cd3a",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-3518f7e48abc",
+   "passage": "lar_pen",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-3812213c5f77",
+   "passage": "T-6a9e746fa49b",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-434a22238b31",
+   "passage": "T-3d77acc20230",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-50f154367b47",
+   "passage": "T-6a9e746fa49b",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-58466e607101",
+   "passage": "T-16cd62e3d7ff",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-5f5f5f1bd096",
+   "passage": "T-3d77acc20230",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-61f33c60106f",
+   "passage": "T-3d77acc20230",
+   "relation": "supports",
+   "reason": "The document names the one who judges it or is to judge it."
+  },
+  {
+   "claim": "H-706090071218",
+   "passage": "T-6a9e746fa49b",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-83214360a1c3",
+   "passage": "T-5878930393e8",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-870821a0ffce",
+   "passage": "T-3d77acc20230",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-88b67d32f948",
+   "passage": "T-3d77acc20230",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-97db046e9598",
+   "passage": "T-16cd62e3d7ff",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-982978862593",
+   "passage": "T-3d77acc20230",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-9b39789436b4",
+   "passage": "T-5878930393e8",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-a016298b63db",
+   "passage": "T-16cd62e3d7ff",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-a08bc6098d0f",
+   "passage": "T-3d77acc20230",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-a9cba83cf937",
+   "passage": "lar_pen",
+   "relation": "supports",
+   "reason": "The paper tells the part that they had in it."
+  },
+  {
+   "claim": "H-ba9cd7bcad26",
+   "passage": "T-6a9e746fa49b",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-bff1b9fe6558",
+   "passage": "T-6a9e746fa49b",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-c9cb11b5664c",
+   "passage": "T-3d77acc20230",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-cf0d0a13b1ef",
+   "passage": "T-be69c8c6f4f8",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-d0558b91491b",
+   "passage": "T-3d77acc20230",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-d62ff91b41a4",
+   "passage": "T-3d77acc20230",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-d79a7b78ed18",
+   "passage": "T-be69c8c6f4f8",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-e55ed817d051",
+   "passage": "T-16cd62e3d7ff",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-f19909090a2c",
+   "passage": "T-3d77acc20230",
+   "relation": "supports",
+   "reason": "The document names the one who complained."
+  },
+  {
+   "claim": "H-f28409e9c7a7",
+   "passage": "T-ba15bcd6cd3a",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-f6ba36b197e7",
+   "passage": "lar_pen",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-f73d77d27869",
+   "passage": "T-6a9e746fa49b",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-f8857e9e77f1",
+   "passage": "T-16cd62e3d7ff",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-036702a3a389",
+   "passage": "T-3ee94d46fb9b",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-05eb888a7502",
+   "passage": "T-17a79ad4af57",
+   "relation": "supports",
+   "reason": "The entry of his marriage says so, under the false name."
+  },
+  {
+   "claim": "H-0ccf5c3df894",
+   "passage": "T-dbdb4015eb26",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-1010cc16196d",
+   "passage": "T-3345c2d26174",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-1191fe4ba36d",
+   "passage": "T-7ec29157a140",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-157836a2257b",
+   "passage": "T-7ec29157a140",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-1bb943bdac5a",
+   "passage": "T-7ec29157a140",
+   "relation": "supports",
+   "reason": "The document tells what this person did for them."
+  },
+  {
+   "claim": "H-2327651cf587",
+   "passage": "T-97d3819c5a18",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-23f21f8951b9",
+   "passage": "T-3345c2d26174",
+   "relation": "supports",
+   "reason": "The second wife says how many children she has had."
+  },
+  {
+   "claim": "H-28872f25b9aa",
+   "passage": "T-3345c2d26174",
+   "relation": "supports",
+   "reason": "He answers the charge: he never used the prayer nor taught it."
+  },
+  {
+   "claim": "H-2ae5b756ba1a",
+   "passage": "T-3345c2d26174",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-302d33c3d0ba",
+   "passage": "T-7ec29157a140",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-32b1dea7e4d9",
+   "passage": "T-3ee94d46fb9b",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-34d1f5e2af11",
+   "passage": "T-7ec29157a140",
+   "relation": "supports",
+   "reason": "The document names the one who judges it or is to judge it."
+  },
+  {
+   "claim": "H-34d2a63d9433",
+   "passage": "T-ba6dec5a1746",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-35ca93be7d6a",
+   "passage": "T-3345c2d26174",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-3a3aaec7eb5b",
+   "passage": "T-3ee94d46fb9b",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-3b25c3ee1d14",
+   "passage": "T-dbdb4015eb26",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-3d3af1949285",
+   "passage": "T-ba6dec5a1746",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-3ef619918f37",
+   "passage": "T-3ee94d46fb9b",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-57727c077164",
+   "passage": "T-7ec29157a140",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-593ab7167a80",
+   "passage": "T-a7faac5e5df5",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-5a579ca2e0bc",
+   "passage": "T-7ec29157a140",
+   "relation": "supports",
+   "reason": "The document names the one who judges it or is to judge it."
+  },
+  {
+   "claim": "H-5bc7c94e4fd7",
+   "passage": "T-ba6dec5a1746",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-5df5c2fba86e",
+   "passage": "T-223d03a00076",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-6049a8200da0",
+   "passage": "T-ba6dec5a1746",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-626bfa18ee88",
+   "passage": "T-7ec29157a140",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-6b9604e576a4",
+   "passage": "T-a7faac5e5df5",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-6d052b1e69d1",
+   "passage": "T-ba6dec5a1746",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-76e6a1f4be2f",
+   "passage": "T-7ec29157a140",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-779a2f5cb008",
+   "passage": "T-3ee94d46fb9b",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-79f7b79f78e8",
+   "passage": "T-a7faac5e5df5",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-7f0dad4131f5",
+   "passage": "T-ba6dec5a1746",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-80b7c5cb60c1",
+   "passage": "T-7ec29157a140",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-82b5c9840a20",
+   "passage": "T-ba6dec5a1746",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-8468ea374540",
+   "passage": "T-dbdb4015eb26",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-8a464e74f27a",
+   "passage": "T-3345c2d26174",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-8af7923e800c",
+   "passage": "T-223d03a00076",
+   "relation": "supports",
+   "reason": "The paper calls her the mother-in-law of the accused."
+  },
+  {
+   "claim": "H-8d2da1a50cc9",
+   "passage": "T-3ee94d46fb9b",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-9a01e01c8142",
+   "passage": "T-223d03a00076",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-9a50156b6585",
+   "passage": "T-7ec29157a140",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-9b5a6890dfbd",
+   "passage": "T-ba6dec5a1746",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-a277b26e4f71",
+   "passage": "T-a7faac5e5df5",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-a325384e0a8d",
+   "passage": "T-3345c2d26174",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-a4059b9f870c",
+   "passage": "T-17a79ad4af57",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-a56447060b9c",
+   "passage": "T-ba6dec5a1746",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-a7bb4664a303",
+   "passage": "T-3345c2d26174",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-aa9057dcf70d",
+   "passage": "T-ba6dec5a1746",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-aeeb25dc4b7e",
+   "passage": "T-a7faac5e5df5",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-b7d6130fe321",
+   "passage": "T-3345c2d26174",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-ba67f2182341",
+   "passage": "T-a7faac5e5df5",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-c1ae1a8b133d",
+   "passage": "T-dbdb4015eb26",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-c3dc5395ff79",
+   "passage": "T-7ec29157a140",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-cb4c3bf2db5f",
+   "passage": "T-a7faac5e5df5",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-d15953a0efd1",
+   "passage": "T-3ee94d46fb9b",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-d20e8e5b2e1e",
+   "passage": "T-ba6dec5a1746",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-dd4b504a64bc",
+   "passage": "T-ba6dec5a1746",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-dfb8988f98c9",
+   "passage": "T-ba6dec5a1746",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-eabb5561d8ea",
+   "passage": "T-3ee94d46fb9b",
+   "relation": "supports",
+   "reason": "He answers the charge: he was told twice that his first wife had died."
+  },
+  {
+   "claim": "H-eb55de98e9f9",
+   "passage": "T-3ee94d46fb9b",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-ee097264d88e",
+   "passage": "T-7ec29157a140",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-f8a87a390fdb",
+   "passage": "T-3345c2d26174",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-f9f01258b203",
+   "passage": "T-3ee94d46fb9b",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-fcbf52bb0cb5",
+   "passage": "T-3345c2d26174",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-fdfd6eeb46e4",
+   "passage": "T-3345c2d26174",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-ff853276324e",
+   "passage": "T-17a79ad4af57",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  }
+ ]
+}

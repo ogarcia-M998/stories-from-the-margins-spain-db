@@ -1,0 +1,1082 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-71",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-71/report.md"
+ ],
+ "notes": "Claims already in the database joined to the words of five documents: two brañas of Asturias (1549-1587), the brotherhoods of Cebreros (1610-1612) and of the Misericordia of Seville (1590-1592), and four «xitanos» accused in Requena de Campos (1568-1572). No person, event or claim is new. See report.md.",
+ "sources": {
+  "dor": {
+   "id": "F-e1adca4093dd",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 940,22",
+   "type": "case_file",
+   "date": "1559-03-04",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3597023",
+   "method": "image"
+  },
+  "arr": {
+   "id": "F-da4078da9c7a",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 2119,94",
+   "type": "case_file",
+   "date": "1612-10-01",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5731738",
+   "method": "image"
+  },
+  "cer": {
+   "id": "F-cfd8defea519",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1599,12",
+   "type": "case_file",
+   "date": "1587-12-19",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5406632",
+   "method": "image"
+  },
+  "req": {
+   "id": "F-e73f0ab4e1e6",
+   "shelfmark": "Valladolid, Archivo de la Real Chancillería, REGISTRO DE EJECUTORIAS, CAJA 1246, 38",
+   "type": "case_file",
+   "date": "1572-08-13",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4619140",
+   "method": "image"
+  }
+ },
+ "passages": [
+  {
+   "key": "dor_pus",
+   "source": "dor",
+   "page": "image 10",
+   "text": "ansi que la dicha braña de las Fuentes hera suya espeçialmente los tres quartos della por dote y herençia de su muger y ansi avia muchos años que llevava e poseya la dicha braña, y avia mas de çiento y aun mas años que la llevava y abian llevado sus predezesores de donde pretendia su titulo y posesion […] el tanbien avia llevado y llevaron y gozaron los montalgos y pusieron baqueros de su mano como ellos avia puesto e ponia",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "dor_per",
+   "source": "dor",
+   "page": "image 7",
+   "text": "Y caso que la muger del dicho parte contraria por quien el pretendia pertenezer la dicha braña ubiese usado aber en ella algun baquero y ganado aquello avia sido con permysion de los dichos pueblos paçiendoles por ellos en rreconoçimiento del señorio de la dicha braña e termyno algunos rredictos cada un año",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "dor_ren",
+   "source": "dor",
+   "page": "images 3-4",
+   "text": "poniendo moradores y baqueros en las dichas casas arrendando la dicha braña pastos y prados y montes […] le pagasen la rrenta que le avia de pagar los baqueros a quien tenyan arrendado la dicha braña",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "dor_nun",
+   "source": "dor",
+   "page": "image 13",
+   "text": "ny los llebaran ny poseyeran como dezian ny ellos el ny sus avtores metieron los baqueros que dezian segun quen su petiçion proponya",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "dor_vic",
+   "source": "dor",
+   "page": "images 3-4, 28",
+   "text": "en çiertos dias del mes de otubre proximo pasado del año pasado de mill e […] quinientos e çinquenta e seis años […] derrocaran y acabaron de derrocar las dichas casas y cabañas y hecharan el hedefiçio por el suelo y llevaran mucha de la madera a sus casas y adonde quisieran […] lo de los baqueros que por causa de las cavañas se le fueron",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "dor_ult",
+   "source": "dor",
+   "page": "images 2, 38-39",
+   "text": "entre Hernan Garçia de Doriga vezino del conçejo de Salas e su procurador de la una parte y Hernand Alvarez del Teral e Diego Martinez e Pedro Lopez de la Mortera y los otros sus consortes […] la devemos rrebocar y rrebocamos ... devemos anparar y por esta nuestra sentençia anparamos y defendemos a las dichas partes y a cada una dellas en la posesion en que an estado y estan de se aprobechar de la braña de las Fuentes sobre que a sydo este dicho pleito, y les mandamos no se perturben ny molesten en la dicha posesion",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "dor_pue",
+   "source": "dor",
+   "page": "image 4",
+   "text": "despojandolo forçosamente de la dicha costumbre y posesion que thenya de montalgar y aver de diez puercos uno por razon de los dichos pastos de grana de los dichos montes. En que en aquel dicho año se avian apaçentado de que le venian de su montalgo treinta puercos que valian treynta ducados",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "dor_seh",
+   "source": "dor",
+   "page": "image 28",
+   "text": "mando que los dichos Fernand Alvarez e sus consortes a su mysma costa hedi […] ficar las dichas cabañas tales y tan buenas como las tenya el dicho Fernan Garçia […] lo de los baqueros que por causa de las cavañas se le fueron",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "arr_pid",
+   "source": "arr",
+   "page": "images 2-3",
+   "text": "a beinte e nueve dias del mes de setienbre del año pasado de mill y seis çientos y diez años […] ser y entrar por cofrade […] quel dicho P[edr]o de ariva el moço depositase duçientos r[eale]s y diese memoria de padres y aguelos",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "arr_rec",
+   "source": "arr",
+   "page": "images 2-3",
+   "text": "ser y entrar por cofrade […] declaravan y declararon no concurrir en el dicho pedro de ariva el moço las calidades e requisitos que conforme a las dichas hordenanças son neçesarias en las personas que se an de admitir por cofrades de la dicha cofradia en consequençia de lo qual mandaron quel dicho Pedro de ariva no se admita por tal cofrade e desde luego le escluyan y escluyeron de ser admitido a la dicha cofradia",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "arr_seg",
+   "source": "arr",
+   "page": "images 4, 9",
+   "text": "quella dicha ynformaçion no se reçiva ni admita […] la declaraçion del dicho negoçio prinçipal se haga solam[en]te por la ynformaçion quellos comisarios sacados por el dicho cavildo an hecho sobre la linpieça del dicho pedro de ariva y las demas requisitos neçesarios para entrar en la dicha cofradia […] ju[an] grande y fran[cis]co vela y los demas ofiçiales y cofrades de la dicha cofradia de la sangre de xpo que deste pleito conoçieron en el auto que en el dieron e pronunçiaron en beinte y nueve dias del mes de mayo del año pasado de mill y seisçientos y onçe",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "arr_vis",
+   "source": "arr",
+   "page": "images 9-10",
+   "text": "declaramos al dicho p[edr]o de arrivas por persona capaz para ser admitido por cofrade en la dicha cofradia de la sangre de xpo […] a diez dias del mes de jullio de mill y seisçientos y doçe años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "arr_gri",
+   "source": "arr",
+   "page": "images 13, 15",
+   "text": "el dicho graviel de lunar avia cometido grave y atroz delito en aber d[ic]ho p[ublica]m[en]te en la calle y grandes boçes con animo de ynjuriar a su p[ar]te que las piedras savian que su p[ar]te hera desçendiente de judios […] Dada en Vallad[olid] a primero dias del mes de otubre de mill y seisçientos y doçe años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "arr_des",
+   "source": "arr",
+   "page": "image 13",
+   "text": "el dicho graviel de lunar avia cometido grave y atroz delito en aber d[ic]ho p[ublica]m[en]te en la calle y grandes boçes con animo de ynjuriar a su p[ar]te que las piedras savian que su p[ar]te hera desçendiente de judios […] a desdeçirse de las dichas palabras conforme a la ley",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "arr_ord",
+   "source": "arr",
+   "page": "images 3, 9",
+   "text": "las hordenanças que la cofradia tiene aprovadas por los provisores del ovispado de avila […] ju[an] grande y fran[cis]co vela y los demas ofiçiales y cofrades de la dicha cofradia de la sangre de xpo que deste pleito conoçieron en el auto que en el dieron e pronunçiaron en beinte y nueve dias del mes de mayo del año pasado de mill y seisçientos y onçe",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "cer_den",
+   "source": "cer",
+   "page": "image 5",
+   "text": "si algunas yerbas le debian de pagar serian los que heran baqueros de alçada que solian pagar yerbas y atiempas […] no el ni sus partes porque heran pobladores y estantes y vecinos ordinarios e como tales bivian en la dicha aldea",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "cer_mon",
+   "source": "cer",
+   "page": "image 4",
+   "text": "la mitad enteramente de la dicha viana y terminos y montes de cerecedo era de el monasterio de nuestra señora de obona e por tal sabido y conocido y llevado e posseido por si e por los que ante dellos avian tenido caussa e titulo del dicho monasterio […] con titulo y fuero de el dicho monasterio",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "cer_sen",
+   "source": "cer",
+   "page": "image 5",
+   "text": "visto este processo que ante mi pende entre partes de la una garcia menendez de paredes e diego garcia de tremado actores querellantes, de la otra maria rruvia de cerecedo e mayor que fue de pedro cerecedo y juan martinez de cerecedo por si e maria rrubia e mayor muger que fue de pedro cerecedo e de alonso feito estantes e habitantes en la brana de cerecedo, rreos acusados […] dentro de seis dias paguen a los dichos garcia menendez de paredes de yerbo y a diego garcia de tremado todo lo que se averiguare rrentar",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "cer_vis",
+   "source": "cer",
+   "page": "image 6",
+   "text": "en el pleito que es entre garcia menendez de paredes vecino de yerbo e diego garcia de muradas vecino de tremado y alonso menendez de yerbo todos vecinos de el concejo de tineo y alvar perez de espinaredo su procurador de la una parte y joan martinez vaquero estante en la brana de cerecedo e gaspar de balcaçar su procurador de la otra: fallamos que el licenciado rribadeneira alcalde mayor... en quanto confirmo la sentencia en primera ynstançia dada por juan de tineo... fue y es buena justa e derechamente dada... se la confirmamos y en todo lo demas en ella contenido la rrevocamos y la damos por ninguna […] en la dicha villa de valladolid a doce[?] dias del mes de setienbre de el año pasado de mill e quinientos e ochenta e seis años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "cer_her",
+   "source": "cer",
+   "page": "image 4",
+   "text": "el dicho joan martinez de cerecedo por si y en nonbre de la dicha mayor su hermana",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "req_rob",
+   "source": "req",
+   "page": "image 3",
+   "text": "Vernaldino, xitano, y Valtasar, xitano, y Pedro[?], gitano, y Jorge de Arroza[?] abian entrado en casa de Juana de Andres […] en casa de Juana de Andres, viuda[?], que hera de la dicha villa de Rrequena […] abian deszerrajado las puertas y las arcas, y la abian rrobado un manto y sayuelo",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "req_sol",
+   "source": "req",
+   "page": "images 3-4",
+   "text": "Vernaldino, xitano, y Valtasar, xitano, y Pedro[?], gitano, y Jorge de Arroza[?] abian entrado en casa de Juana de Andres […] teniendo presos a los dichos gitanos en la dicha villa de Ytero de la Vega […] la dicha noche, por dadibas e cosas que se dezia y presumia averle dado, los abia soltado",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "req_pre",
+   "source": "req",
+   "page": "images 3-4",
+   "text": "Vernaldino, xitano, y Valtasar, xitano, y Pedro[?], gitano, y Jorge de Arroza[?] abian entrado en casa de Juana de Andres […] E despues fueron presos los dichos jitanos, e les fueron tomadas sus confisiones […] e fueron condenados en çiertas penas, e fueron executadas en sus personas e bienes",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-007cb0385b44",
+   "passage": "T-515cc64a3caa",
+   "relation": "supports",
+   "reason": "The owner says it."
+  },
+  {
+   "claim": "H-00f1b64898a4",
+   "passage": "T-b771500d6dab",
+   "relation": "supports",
+   "reason": "The document names the one who goes to law, and for whom."
+  },
+  {
+   "claim": "H-03db30c873f2",
+   "passage": "dor_vic",
+   "relation": "supports",
+   "reason": "The owner says it."
+  },
+  {
+   "claim": "H-04851a531049",
+   "passage": "T-c7e66a44dfad",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-0a5c8386866a",
+   "passage": "dor_vic",
+   "relation": "supports",
+   "reason": "The owner says it."
+  },
+  {
+   "claim": "H-0f360d8b1982",
+   "passage": "dor_seh",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-11808501f9a2",
+   "passage": "dor_pus",
+   "relation": "supports",
+   "reason": "The owner says it."
+  },
+  {
+   "claim": "H-15a5f8ebdc18",
+   "passage": "T-faebc778c14c",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-173de55dac12",
+   "passage": "T-515cc64a3caa",
+   "relation": "supports",
+   "reason": "The owner says it."
+  },
+  {
+   "claim": "H-27354579702c",
+   "passage": "dor_ult",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-2e69a3f90fd7",
+   "passage": "dor_pue",
+   "relation": "supports",
+   "reason": "The owner says it."
+  },
+  {
+   "claim": "H-30320e94b529",
+   "passage": "dor_ren",
+   "relation": "supports",
+   "reason": "The owner says it."
+  },
+  {
+   "claim": "H-3fca6e2399c4",
+   "passage": "dor_ult",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-40ccaefcf071",
+   "passage": "T-c25df796ab3b",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-43d96ff8d69f",
+   "passage": "T-515cc64a3caa",
+   "relation": "supports",
+   "reason": "The owner says it."
+  },
+  {
+   "claim": "H-4662a308358b",
+   "passage": "dor_per",
+   "relation": "supports",
+   "reason": "The villages say it."
+  },
+  {
+   "claim": "H-482de5859f33",
+   "passage": "T-c7e66a44dfad",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-5b9d2744dbd0",
+   "passage": "T-b771500d6dab",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-5e8cedb2fd87",
+   "passage": "T-c25df796ab3b",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-87d4680a87f9",
+   "passage": "dor_ren",
+   "relation": "supports",
+   "reason": "The owner says it."
+  },
+  {
+   "claim": "H-8a1bec9338f6",
+   "passage": "T-b771500d6dab",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-9c342cce68fd",
+   "passage": "dor_ult",
+   "relation": "supports",
+   "reason": "The document names the one who goes to law, and for whom."
+  },
+  {
+   "claim": "H-a026da3b172c",
+   "passage": "dor_ren",
+   "relation": "supports",
+   "reason": "The owner says it."
+  },
+  {
+   "claim": "H-bed90fa2a518",
+   "passage": "T-b771500d6dab",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-bf93d6eb60a9",
+   "passage": "dor_nun",
+   "relation": "supports",
+   "reason": "The villages say it."
+  },
+  {
+   "claim": "H-c061a8c9d0e4",
+   "passage": "dor_vic",
+   "relation": "supports",
+   "reason": "The owner says it."
+  },
+  {
+   "claim": "H-c5e5c6718f8a",
+   "passage": "T-f4471f07c1ba",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-d1f67dfc5a8d",
+   "passage": "dor_ult",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-e4c01aabe1f5",
+   "passage": "T-c25df796ab3b",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-f8afc81185b2",
+   "passage": "T-faebc778c14c",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-0abeb9032b41",
+   "passage": "arr_seg",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-0d5294b7caa2",
+   "passage": "arr_seg",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-105cd9e4965c",
+   "passage": "arr_seg",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-2351a1b58bf3",
+   "passage": "arr_seg",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-246c9289c7bd",
+   "passage": "T-2505ce1e43d6",
+   "relation": "supports",
+   "reason": "He says that all his forebears were Old Christians, and she was one of them."
+  },
+  {
+   "claim": "H-24e55313f556",
+   "passage": "arr_vis",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-2ce02ed6b565",
+   "passage": "arr_pid",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-3c4d767f66fc",
+   "passage": "T-04cc0066082f",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-3c75e3765748",
+   "passage": "arr_des",
+   "relation": "supports",
+   "reason": "Pedro de Arriba says it, through his attorney."
+  },
+  {
+   "claim": "H-4294e96d5a16",
+   "passage": "arr_ord",
+   "relation": "supports",
+   "reason": "The paper of 1611 speaks of them as already approved."
+  },
+  {
+   "claim": "H-478c1c706250",
+   "passage": "T-d405bec2b0f3",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-4d20cb1099b7",
+   "passage": "T-d405bec2b0f3",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-59309e0166b0",
+   "passage": "T-0bfb7de722c6",
+   "relation": "supports",
+   "reason": "Pedro de Arriba says it, through his attorney."
+  },
+  {
+   "claim": "H-60bf69c14913",
+   "passage": "arr_seg",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-65de989ad512",
+   "passage": "T-e52fc02041ce",
+   "relation": "supports",
+   "reason": "The words are said of Pedro de Arriba."
+  },
+  {
+   "claim": "H-6db40e415b18",
+   "passage": "T-b35a4e5ad9eb",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-753420cac907",
+   "passage": "T-d405bec2b0f3",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-755691a28231",
+   "passage": "T-d5f13838490f",
+   "relation": "supports",
+   "reason": "Pedro de Arriba says it, through his attorney."
+  },
+  {
+   "claim": "H-ac0ed45a4431",
+   "passage": "arr_gri",
+   "relation": "supports",
+   "reason": "Pedro de Arriba says it, through his attorney."
+  },
+  {
+   "claim": "H-b18c1ea3bd0b",
+   "passage": "arr_pid",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-b1aed562c3bf",
+   "passage": "T-458739f7b866",
+   "relation": "supports",
+   "reason": "Pedro de Arriba says it. The brotherhood denies that she had that name."
+  },
+  {
+   "claim": "H-b7aa151d76c0",
+   "passage": "T-d405bec2b0f3",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-b924e93fd00b",
+   "passage": "T-04cc0066082f",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-be7e55474327",
+   "passage": "T-04cc0066082f",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-c35e946862a9",
+   "passage": "T-1a34294b71c2",
+   "relation": "supports",
+   "reason": "The brotherhood says it. The judges found for Pedro."
+  },
+  {
+   "claim": "H-c53c5274fb7c",
+   "passage": "T-d405bec2b0f3",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-c83d181f82f6",
+   "passage": "T-2f33028b1adc",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-cad1f6e94732",
+   "passage": "arr_rec",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-ce812b69ee29",
+   "passage": "arr_pid",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-de5e35e7b33f",
+   "passage": "T-a5e3c11af2d5",
+   "relation": "supports",
+   "reason": "The brotherhood says it. The judges found for Pedro."
+  },
+  {
+   "claim": "H-df75a3fc84e2",
+   "passage": "T-04cc0066082f",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-efa9deea7ed9",
+   "passage": "T-b35a4e5ad9eb",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-069d978deac1",
+   "passage": "T-b6ed3da91c33",
+   "relation": "supports",
+   "reason": "The document names the one who judges it or is to judge it."
+  },
+  {
+   "claim": "H-4eda85bc29bf",
+   "passage": "T-fed6a3ae87ef",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-52937e09c463",
+   "passage": "T-67173e5c9e88",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-53362c0b06a7",
+   "passage": "T-e266d1163e4a",
+   "relation": "supports",
+   "reason": "The document names the one who judges it or is to judge it."
+  },
+  {
+   "claim": "H-563f77350cdb",
+   "passage": "T-fed6a3ae87ef",
+   "relation": "supports",
+   "reason": "The paper names the meeting of 11 June, where he made his proposal."
+  },
+  {
+   "claim": "H-56ff98971d49",
+   "passage": "T-b0022e3b70e0",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-5cc72692ac2d",
+   "passage": "T-b0022e3b70e0",
+   "relation": "supports",
+   "reason": "The document names the one who judges it or is to judge it."
+  },
+  {
+   "claim": "H-5e42d636816e",
+   "passage": "T-ea64bdeb2a0d",
+   "relation": "supports",
+   "reason": "The document names the one who judges it or is to judge it."
+  },
+  {
+   "claim": "H-69a0b66ee6d6",
+   "passage": "T-b6ed3da91c33",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-69b00d101223",
+   "passage": "T-b2ac0796d5ed",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-6ad3e25a77af",
+   "passage": "T-24374e922c01",
+   "relation": "supports",
+   "reason": "The document names the one who judges it or is to judge it."
+  },
+  {
+   "claim": "H-82b11449dceb",
+   "passage": "T-67173e5c9e88",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-8ebc4e8da5f2",
+   "passage": "T-53e284be1832",
+   "relation": "supports",
+   "reason": "The document names the one who judges it or is to judge it."
+  },
+  {
+   "claim": "H-9ecc3bf6e9aa",
+   "passage": "T-fed6a3ae87ef",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-aa5dbe9753d8",
+   "passage": "T-67173e5c9e88",
+   "relation": "supports",
+   "reason": "He says that he told the secretary to send it to each brother on the first Sunday of April."
+  },
+  {
+   "claim": "H-abe37c9a3a91",
+   "passage": "T-1ff04d7dbaec",
+   "relation": "supports",
+   "reason": "The document names the one who judges it or is to judge it."
+  },
+  {
+   "claim": "H-b1b12605fac9",
+   "passage": "T-67173e5c9e88",
+   "relation": "supports",
+   "reason": "The paper names the general meeting of 3 June, where they had voted."
+  },
+  {
+   "claim": "H-caa88e5f1856",
+   "passage": "T-f546b35d8801",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-cdc18ca0423e",
+   "passage": "T-fed6a3ae87ef",
+   "relation": "supports",
+   "reason": "The paper gives the day."
+  },
+  {
+   "claim": "H-e568b2a4fb43",
+   "passage": "T-b2ac0796d5ed",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-10635b984681",
+   "passage": "cer_vis",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-1614308d13d7",
+   "passage": "cer_den",
+   "relation": "supports",
+   "reason": "Juan Martínez says that he and his sister are not. They live there all the year."
+  },
+  {
+   "claim": "H-178ded1e872b",
+   "passage": "T-b449552b6536",
+   "relation": "supports",
+   "reason": "Juan Martínez says it of himself and of his sister."
+  },
+  {
+   "claim": "H-1ae2c7983d3f",
+   "passage": "T-6f2bd11d5366",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-1b1bc47f0419",
+   "passage": "cer_mon",
+   "relation": "supports",
+   "reason": "Juan Martínez says it."
+  },
+  {
+   "claim": "H-472dc89ea554",
+   "passage": "cer_sen",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-4f96cc1463a9",
+   "passage": "T-6f2bd11d5366",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-4ff15f738e71",
+   "passage": "T-ebe6a577c718",
+   "relation": "supports",
+   "reason": "The document names the one who judges it or is to judge it."
+  },
+  {
+   "claim": "H-59636f6dc9d2",
+   "passage": "cer_den",
+   "relation": "supports",
+   "reason": "Juan Martínez says that he and his sister are not. They live there all the year."
+  },
+  {
+   "claim": "H-65551ae763e0",
+   "passage": "T-922b708734c2",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-8f3917f4d396",
+   "passage": "T-6f2bd11d5366",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-923e7364bb42",
+   "passage": "cer_sen",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-b1ff5d465d4a",
+   "passage": "cer_vis",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-b345a85fd518",
+   "passage": "T-922b708734c2",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-b460f67872b6",
+   "passage": "T-922b708734c2",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-b4ded38afccf",
+   "passage": "T-b14a5c01b0d7",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-b79afb7b8bdb",
+   "passage": "cer_her",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-cf31371dca27",
+   "passage": "T-b14a5c01b0d7",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-d58118b6a78e",
+   "passage": "cer_sen",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-d6439b9f4009",
+   "passage": "cer_mon",
+   "relation": "supports",
+   "reason": "Juan Martínez says it."
+  },
+  {
+   "claim": "H-e449d4176099",
+   "passage": "T-922b708734c2",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-4016e72b279a",
+   "passage": "req_pre",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-4ab8f9a38b2d",
+   "passage": "req_rob",
+   "relation": "supports",
+   "reason": "The accuser, Hernán Martínez, says it."
+  },
+  {
+   "claim": "H-4d88495e5a0c",
+   "passage": "T-03722ef53011",
+   "relation": "supports",
+   "reason": "The accuser, Hernán Martínez, says it."
+  },
+  {
+   "claim": "H-5c65e4217d2c",
+   "passage": "req_rob",
+   "relation": "supports",
+   "reason": "The accuser, Hernán Martínez, says it."
+  },
+  {
+   "claim": "H-73e7aa137ef3",
+   "passage": "req_sol",
+   "relation": "supports",
+   "reason": "The accuser, Hernán Martínez, says it."
+  },
+  {
+   "claim": "H-79300f094c33",
+   "passage": "req_rob",
+   "relation": "supports",
+   "reason": "The accuser, Hernán Martínez, says it."
+  },
+  {
+   "claim": "H-79345c63d504",
+   "passage": "T-9fe6595c8fbf",
+   "relation": "supports",
+   "reason": "The document names the one who goes to law, and for whom."
+  },
+  {
+   "claim": "H-7d0fd09f4674",
+   "passage": "req_rob",
+   "relation": "supports",
+   "reason": "The accuser, Hernán Martínez, says it."
+  },
+  {
+   "claim": "H-81c298c6f87a",
+   "passage": "req_rob",
+   "relation": "supports",
+   "reason": "The accuser, Hernán Martínez, says it."
+  },
+  {
+   "claim": "H-822fdc18c0ef",
+   "passage": "req_pre",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-9d6f7207b589",
+   "passage": "req_sol",
+   "relation": "supports",
+   "reason": "The accuser, Hernán Martínez, says it."
+  },
+  {
+   "claim": "H-acfd58171dee",
+   "passage": "req_rob",
+   "relation": "supports",
+   "reason": "The accuser, Hernán Martínez, says it."
+  },
+  {
+   "claim": "H-af9a0cc7e098",
+   "passage": "req_sol",
+   "relation": "supports",
+   "reason": "The accuser, Hernán Martínez, says it."
+  },
+  {
+   "claim": "H-b682e02aef20",
+   "passage": "req_pre",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-c0fa72a125ea",
+   "passage": "T-64a6ae520dc2",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-cf0f8bca9d7c",
+   "passage": "T-7509d1e266d1",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-d08bbf1a8404",
+   "passage": "T-2bbca3195a7a",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-d22272df6803",
+   "passage": "req_pre",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-d323e7ee3778",
+   "passage": "T-9fe6595c8fbf",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-e204e187e57f",
+   "passage": "req_sol",
+   "relation": "supports",
+   "reason": "The accuser, Hernán Martínez, says it."
+  },
+  {
+   "claim": "H-e5f04c18a270",
+   "passage": "req_sol",
+   "relation": "supports",
+   "reason": "The accuser, Hernán Martínez, says it."
+  },
+  {
+   "claim": "H-ec1cb1c4285e",
+   "passage": "req_sol",
+   "relation": "supports",
+   "reason": "The accuser, Hernán Martínez, says it."
+  },
+  {
+   "claim": "H-f83006f9e7c5",
+   "passage": "req_sol",
+   "relation": "supports",
+   "reason": "The accuser, Hernán Martínez, says it."
+  }
+ ]
+}

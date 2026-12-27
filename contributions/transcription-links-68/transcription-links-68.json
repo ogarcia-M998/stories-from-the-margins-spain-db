@@ -1,0 +1,1160 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-68",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-68/report.md"
+ ],
+ "notes": "Claims already in the database joined to the words of five lawsuits for freedom: Isabel de Salamanca and her children (1511), and four Morisco captives of the war of Granada (1573-1584). No person, event or claim is new. See report.md.",
+ "sources": {
+  "die": {
+   "id": "F-a5e41b9b264e",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1487,22",
+   "type": "case_file",
+   "date": "1583-05-05",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5143796",
+   "method": "image"
+  },
+  "lui": {
+   "id": "F-072f6ee08789",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1505,43",
+   "type": "case_file",
+   "date": "1584-04-19",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5200912",
+   "method": "image"
+  },
+  "and": {
+   "id": "F-8cc6a1eae456",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1466,47",
+   "type": "case_file",
+   "date": "1582-06-16",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5068296",
+   "method": "image"
+  },
+  "gar": {
+   "id": "F-58927274c3f9",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1309,42",
+   "type": "case_file",
+   "date": "1575-03-12",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6114872",
+   "method": "image"
+  }
+ },
+ "passages": [
+  {
+   "key": "die_dur",
+   "source": "die",
+   "page": "images 2-4",
+   "text": "en la dicha çiudad de toledo a diez y seis dias del mes de abril del año pasado de mil y quinientos y setenta y ocho años ante juan gutierrez tello alferez mayor de sebilla nuestro corregidor en la dicha çiudad de toledo paresçio el dicho diego garzia morisco […] estando açiendo audiençia publica en la dicha billa de ballado llid a quatro[?] dias del mes de mayo deste presente año de mil y quinientos y ochenta y tres años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "lui_dur",
+   "source": "lui",
+   "page": "images 2, 8",
+   "text": "en la dicha çiudad de avila a nueve dias del mes de otubre del año pasado de mill y quinientos y ochenta y un años ante el dicho antonio de balderas lorençana corregidor en la dicha çiudad el dicho luis garçia morisco presento un escripto […] en audiençia publica en la dicha villa de vallid a veinte[?] y tres dias del mes de [tachado: abril; entre líneas:] março de mill y quinientos y ochenta y quatro años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "and_dur",
+   "source": "and",
+   "page": "images 2, 4",
+   "text": "en la dicha villa de valladolid a veinte e quatro dias del mes de henero del año pasado de mill e quinientos e setenta y çinco años ante don juan[?] pareja de peralta mi corregidor de la dicha villa pareçio galaz de burgos vezino della administrador de los moriscos del rreyno de granada […] estando aziendo audiençia publica en la dicha villa de valladolid a primero dia del mes de junio de mill e quinientos y ochenta y dos años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "gar_dur",
+   "source": "gar",
+   "page": "images 2, 5",
+   "text": "en la dicha çibdad de çibdad rrodrigo a quatro dias del mes de enero de mill e quinientos e setenta e tres años el [ante el] dicho dotor quirova alcalde mayor en la dicha çibdad paresçio presente el dicho juan rroman en nonbre e como curador ad liten de garçia menor morisco […] estando en audiençia publica en la villa de valladolid a diez y ocho dias del mes de hebrero de mill y quinientos y setenta y çinco años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-09f33200eb94",
+   "passage": "T-c55601d80198",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-1860dc09f262",
+   "passage": "T-c55601d80198",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-259768987f7c",
+   "passage": "T-c55601d80198",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-270a8f2d8956",
+   "passage": "T-90e21f89330a",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-302631feb31e",
+   "passage": "T-4712f7561558",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-42e3b13dcb4b",
+   "passage": "T-8953c3a6dd12",
+   "relation": "supports",
+   "reason": "The judge saw him with his own eyes, and heard the witnesses of both sides."
+  },
+  {
+   "claim": "H-51d703106ec2",
+   "passage": "T-8953c3a6dd12",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-60a3a685f034",
+   "passage": "T-4712f7561558",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-71e2e8139f26",
+   "passage": "T-8953c3a6dd12",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-750ddb8bebaa",
+   "passage": "T-8953c3a6dd12",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-8acd29af0f6f",
+   "passage": "T-4712f7561558",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-8e04dc5fa76d",
+   "passage": "T-c55601d80198",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-a08623f06eac",
+   "passage": "T-c55601d80198",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-ad5666e04232",
+   "passage": "T-4712f7561558",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-adba0bb65c5d",
+   "passage": "T-8953c3a6dd12",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-af40892fd31e",
+   "passage": "T-8953c3a6dd12",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-b590b29d27e2",
+   "passage": "T-4712f7561558",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-b59942c4f85b",
+   "passage": "die_dur",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-bd2467360075",
+   "passage": "T-c55601d80198",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-c4acbf4982c9",
+   "passage": "T-c55601d80198",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-c4cd4fdccbe2",
+   "passage": "T-8953c3a6dd12",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-ce5fad7881a9",
+   "passage": "T-8953c3a6dd12",
+   "relation": "supports",
+   "reason": "The document names the one who judges it or is to judge it."
+  },
+  {
+   "claim": "H-d86acbb89597",
+   "passage": "T-c55601d80198",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-ddf61ee82985",
+   "passage": "T-8953c3a6dd12",
+   "relation": "supports",
+   "reason": "«La dicha çiudad» is Toledo, named at the start of the paper."
+  },
+  {
+   "claim": "H-f061cd772294",
+   "passage": "T-4712f7561558",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-f6066ce88e55",
+   "passage": "T-8953c3a6dd12",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-083cd53de749",
+   "passage": "T-35d14d2bd8a7",
+   "relation": "supports",
+   "reason": "She says who held each of them as a slave, against the law."
+  },
+  {
+   "claim": "H-11a2237556ae",
+   "passage": "T-35d14d2bd8a7",
+   "relation": "supports",
+   "reason": "She says who held each of them as a slave, against the law."
+  },
+  {
+   "claim": "H-1b2513b28351",
+   "passage": "T-35d14d2bd8a7",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-27be303d8d10",
+   "passage": "T-35d14d2bd8a7",
+   "relation": "supports",
+   "reason": "She says who held each of them as a slave, against the law."
+  },
+  {
+   "claim": "H-2844cec9e691",
+   "passage": "T-f772cd2b53cd",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-2a0e4fc15b83",
+   "passage": "T-979efa7fa9bd",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-2b5ad657a438",
+   "passage": "T-b54f7a80beda",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-2c47382420cb",
+   "passage": "T-b54f7a80beda",
+   "relation": "supports",
+   "reason": "The sentence says that they are free and have never been subject to servitude."
+  },
+  {
+   "claim": "H-329380749156",
+   "passage": "T-35d14d2bd8a7",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-32e9c871c92d",
+   "passage": "T-35d14d2bd8a7",
+   "relation": "supports",
+   "reason": "She says who held each of them as a slave, against the law."
+  },
+  {
+   "claim": "H-33512c03b368",
+   "passage": "T-b54f7a80beda",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-3e506570aec0",
+   "passage": "T-b54f7a80beda",
+   "relation": "supports",
+   "reason": "The sentence says that they are free and have never been subject to servitude."
+  },
+  {
+   "claim": "H-3f462f29759e",
+   "passage": "T-b54f7a80beda",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-50c977e0e258",
+   "passage": "T-979efa7fa9bd",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-647a3532093b",
+   "passage": "T-b54f7a80beda",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-65311054b2b1",
+   "passage": "T-23c8a2fe56c2",
+   "relation": "supports",
+   "reason": "The heirs of Pedro de Chaves say it, and not Isabel."
+  },
+  {
+   "claim": "H-6bf98fc2cd14",
+   "passage": "T-35d14d2bd8a7",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-6e09bb89e664",
+   "passage": "T-35d14d2bd8a7",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-6ed3c5801b8e",
+   "passage": "T-23c8a2fe56c2",
+   "relation": "supports",
+   "reason": "The heirs of Pedro de Chaves say it, and not Isabel."
+  },
+  {
+   "claim": "H-6f5692331570",
+   "passage": "T-b54f7a80beda",
+   "relation": "supports",
+   "reason": "The sentence says that they are free and have never been subject to servitude."
+  },
+  {
+   "claim": "H-73d365fc9c30",
+   "passage": "T-35d14d2bd8a7",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-7e0e8dfa9cb8",
+   "passage": "T-b54f7a80beda",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-805c5880f055",
+   "passage": "T-b54f7a80beda",
+   "relation": "supports",
+   "reason": "The sentence says that they are free and have never been subject to servitude."
+  },
+  {
+   "claim": "H-808eda97572c",
+   "passage": "T-35d14d2bd8a7",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-811e41358003",
+   "passage": "T-b54f7a80beda",
+   "relation": "supports",
+   "reason": "The sentence says that they are free and have never been subject to servitude."
+  },
+  {
+   "claim": "H-8c0f4e3d836f",
+   "passage": "T-23c8a2fe56c2",
+   "relation": "supports",
+   "reason": "The heirs of Pedro de Chaves say it, and not Isabel."
+  },
+  {
+   "claim": "H-99270ff80654",
+   "passage": "T-b54f7a80beda",
+   "relation": "supports",
+   "reason": "The sentence says that they are free and have never been subject to servitude."
+  },
+  {
+   "claim": "H-996b72d60cff",
+   "passage": "T-35d14d2bd8a7",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-9e92c5f3d876",
+   "passage": "T-979efa7fa9bd",
+   "relation": "supports",
+   "reason": "The paper says that he died some fifteen months before."
+  },
+  {
+   "claim": "H-a47691f09c45",
+   "passage": "T-35d14d2bd8a7",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-a93a2fd13c36",
+   "passage": "T-35d14d2bd8a7",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-ab648f4180fa",
+   "passage": "T-35d14d2bd8a7",
+   "relation": "supports",
+   "reason": "She says who held each of them as a slave, against the law."
+  },
+  {
+   "claim": "H-bc4620be59f4",
+   "passage": "T-23c8a2fe56c2",
+   "relation": "supports",
+   "reason": "The heirs of Pedro de Chaves say it, and not Isabel."
+  },
+  {
+   "claim": "H-c494032c34b2",
+   "passage": "T-23c8a2fe56c2",
+   "relation": "supports",
+   "reason": "The heirs of Pedro de Chaves say it, and not Isabel."
+  },
+  {
+   "claim": "H-c8a3f6725b2c",
+   "passage": "T-b54f7a80beda",
+   "relation": "supports",
+   "reason": "The sentence says that they are free and have never been subject to servitude."
+  },
+  {
+   "claim": "H-ce0a6ef2f3f7",
+   "passage": "T-f772cd2b53cd",
+   "relation": "supports",
+   "reason": "The document names the one who judges it or is to judge it."
+  },
+  {
+   "claim": "H-cf017a406e5e",
+   "passage": "T-35d14d2bd8a7",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-e02cc7df74dd",
+   "passage": "T-35d14d2bd8a7",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-e03b93988a28",
+   "passage": "T-35d14d2bd8a7",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-e235febdf4c3",
+   "passage": "T-f772cd2b53cd",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-e99676c247c2",
+   "passage": "T-b54f7a80beda",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-ec631cfbfb4d",
+   "passage": "T-979efa7fa9bd",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-efd8994ede42",
+   "passage": "T-979efa7fa9bd",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-fd28134c3670",
+   "passage": "T-35d14d2bd8a7",
+   "relation": "supports",
+   "reason": "She says who held each of them as a slave, against the law."
+  },
+  {
+   "claim": "H-00ba20ec2871",
+   "passage": "T-7ad64b9901d8",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-00fefc02cabd",
+   "passage": "lui_dur",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-013c964ffa0f",
+   "passage": "T-bcf77fd29439",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-059bec8d8a68",
+   "passage": "T-337ddb19352e",
+   "relation": "supports",
+   "reason": "Luis García says it, through his attorney."
+  },
+  {
+   "claim": "H-111c23db270c",
+   "passage": "T-7b104d211f34",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-1390e2ae0d3e",
+   "passage": "T-7ad64b9901d8",
+   "relation": "supports",
+   "reason": "«La dicha çiudad» is Ávila, named at the start of the paper."
+  },
+  {
+   "claim": "H-15c07c48f117",
+   "passage": "T-7ad64b9901d8",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-1cfc702bd972",
+   "passage": "T-7ad64b9901d8",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-1fb0554e9c0b",
+   "passage": "T-c9dc5cd27470",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-2767933d44cb",
+   "passage": "T-7ad64b9901d8",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-2d43873e7368",
+   "passage": "T-32a75e52638f",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-2e538073bd69",
+   "passage": "T-337ddb19352e",
+   "relation": "supports",
+   "reason": "«La dicha çiudad» is Ávila, named at the start of the paper."
+  },
+  {
+   "claim": "H-2e824cde65dd",
+   "passage": "T-bcf77fd29439",
+   "relation": "supports",
+   "reason": "His guardian gives this age."
+  },
+  {
+   "claim": "H-381659056f6b",
+   "passage": "T-7ad64b9901d8",
+   "relation": "supports",
+   "reason": "«La dicha çiudad» is Ávila, named at the start of the paper."
+  },
+  {
+   "claim": "H-3b6043895d7c",
+   "passage": "T-7b104d211f34",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-5040a35d0c2e",
+   "passage": "T-bcf77fd29439",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-517c97a374fd",
+   "passage": "T-7ad64b9901d8",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-65161daaa8d4",
+   "passage": "T-337ddb19352e",
+   "relation": "supports",
+   "reason": "Luis García says it, through his attorney."
+  },
+  {
+   "claim": "H-65421178b617",
+   "passage": "T-cbfd523d8cd2",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-65879586dcb8",
+   "passage": "T-7ad64b9901d8",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-737e2430badc",
+   "passage": "T-88aaebf807df",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-76717f7bb049",
+   "passage": "T-7ad64b9901d8",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-7e7308ae5c93",
+   "passage": "T-c9dc5cd27470",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-871b1d78c17c",
+   "passage": "T-88aaebf807df",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-9215fdb684a0",
+   "passage": "T-c9dc5cd27470",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-946617fcc451",
+   "passage": "T-7ad64b9901d8",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-965c3fc8f9b2",
+   "passage": "T-fa148230a20b",
+   "relation": "supports",
+   "reason": "The other side says it, to keep him a slave. The judges did not believe it."
+  },
+  {
+   "claim": "H-9aa07dc4a112",
+   "passage": "T-88aaebf807df",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-9fc7cffcca5c",
+   "passage": "T-337ddb19352e",
+   "relation": "supports",
+   "reason": "«La dicha çiudad» is Ávila, named at the start of the paper."
+  },
+  {
+   "claim": "H-a0738bfc34ad",
+   "passage": "T-88aaebf807df",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-a2e408bf9351",
+   "passage": "T-72b830f21aac",
+   "relation": "supports",
+   "reason": "The document tells what this person did for them."
+  },
+  {
+   "claim": "H-a5ef804df52b",
+   "passage": "T-1699f584e7b2",
+   "relation": "supports",
+   "reason": "The other side says it, to keep him a slave. The judges did not believe it."
+  },
+  {
+   "claim": "H-a953bcb25740",
+   "passage": "T-bcf77fd29439",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-acdc8acb2333",
+   "passage": "T-7ad64b9901d8",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-b8c88c9cf85c",
+   "passage": "T-7ad64b9901d8",
+   "relation": "supports",
+   "reason": "«La dicha çiudad» is Ávila, named at the start of the paper."
+  },
+  {
+   "claim": "H-c1434a80ee9f",
+   "passage": "T-cbfd523d8cd2",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-c908b7a1de04",
+   "passage": "T-337ddb19352e",
+   "relation": "supports",
+   "reason": "«La dicha çiudad» is Ávila, named at the start of the paper."
+  },
+  {
+   "claim": "H-cfd99d0e06e8",
+   "passage": "T-bcf77fd29439",
+   "relation": "supports",
+   "reason": "«La dicha çiudad» is Ávila, named at the start of the paper."
+  },
+  {
+   "claim": "H-e0d0ef03f827",
+   "passage": "T-337ddb19352e",
+   "relation": "supports",
+   "reason": "Luis García says it, through his attorney."
+  },
+  {
+   "claim": "H-f0a0f2bcfcdb",
+   "passage": "T-337ddb19352e",
+   "relation": "supports",
+   "reason": "Luis García says it, through his attorney."
+  },
+  {
+   "claim": "H-f6ae826b3ba1",
+   "passage": "T-d45a447907aa",
+   "relation": "supports",
+   "reason": "The document names the one who judges it or is to judge it."
+  },
+  {
+   "claim": "H-05b2c8a8d6d3",
+   "passage": "T-224ec250334c",
+   "relation": "supports",
+   "reason": "The other side says it, to keep him a slave. The judges did not believe it."
+  },
+  {
+   "claim": "H-0b275e320152",
+   "passage": "T-ab75dbf5e68f",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-161cb1fa9d5d",
+   "passage": "T-a711f0de5eba",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-186a138a0844",
+   "passage": "T-ab75dbf5e68f",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-1caf901d6e9e",
+   "passage": "T-ab75dbf5e68f",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-20e04de19744",
+   "passage": "T-224ec250334c",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-320b8aafed06",
+   "passage": "T-ab75dbf5e68f",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-38267b07e7c3",
+   "passage": "T-a711f0de5eba",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-3d9272923b8b",
+   "passage": "T-ab75dbf5e68f",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-439ed9422126",
+   "passage": "T-a711f0de5eba",
+   "relation": "supports",
+   "reason": "The other side says it, to keep him a slave. The judges did not believe it."
+  },
+  {
+   "claim": "H-5620edd1817a",
+   "passage": "and_dur",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-5d8d7baffac2",
+   "passage": "T-224ec250334c",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-607f621e462b",
+   "passage": "T-ab75dbf5e68f",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-6a9aa0fb5ac7",
+   "passage": "T-224ec250334c",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-72716872009a",
+   "passage": "T-5bedf7957bd7",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-79ad6b18e75c",
+   "passage": "T-ab75dbf5e68f",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-7bf3dcd02b9e",
+   "passage": "T-ab75dbf5e68f",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-83522f2f4f9c",
+   "passage": "T-ab75dbf5e68f",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-866efd7e9efd",
+   "passage": "T-ab75dbf5e68f",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-86dd697405f2",
+   "passage": "T-a711f0de5eba",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-8aa468b945b9",
+   "passage": "T-ab75dbf5e68f",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-90c91b2da8ba",
+   "passage": "T-ab75dbf5e68f",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-9101bcf33306",
+   "passage": "T-d8e2093e682b",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-97daced80477",
+   "passage": "T-ab75dbf5e68f",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-9f50eab40428",
+   "passage": "T-ab75dbf5e68f",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-a2481ba37364",
+   "passage": "T-5bedf7957bd7",
+   "relation": "supports",
+   "reason": "The document names the one who judges it or is to judge it."
+  },
+  {
+   "claim": "H-abb5aa0647a5",
+   "passage": "T-ab75dbf5e68f",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-b194f3dd8828",
+   "passage": "T-a711f0de5eba",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-c5e86d95ef5b",
+   "passage": "T-ab75dbf5e68f",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-ce1b71bdc83d",
+   "passage": "T-d8e2093e682b",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-d957c5bb89b0",
+   "passage": "T-d8e2093e682b",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-ff581c94427a",
+   "passage": "T-224ec250334c",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-08f8841e4800",
+   "passage": "T-63503a690719",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-0b1aa69e7069",
+   "passage": "T-0ab108324e4f",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-0b1d3c0fcf68",
+   "passage": "T-63503a690719",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-134aba55e3a0",
+   "passage": "T-63503a690719",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-1bc04d875563",
+   "passage": "T-0ab108324e4f",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-2280de66e748",
+   "passage": "T-77b1f7501daa",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-22a563ba2578",
+   "passage": "T-63503a690719",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-26b78e2f15b3",
+   "passage": "T-77b1f7501daa",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-273a6e26190d",
+   "passage": "T-b8385723e1c2",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-29bf7096da98",
+   "passage": "T-63503a690719",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-2aebfcc52fe3",
+   "passage": "T-0ab108324e4f",
+   "relation": "supports",
+   "reason": "The other side says it, to keep him a slave. The judges did not believe it."
+  },
+  {
+   "claim": "H-347ac19c6296",
+   "passage": "T-0ab108324e4f",
+   "relation": "supports",
+   "reason": "The document names the one who judges it or is to judge it."
+  },
+  {
+   "claim": "H-38cf34b518d1",
+   "passage": "T-0ab108324e4f",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-3b5332cf2c98",
+   "passage": "T-79c9485247ba",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-3d96a07675e8",
+   "passage": "T-79c9485247ba",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-4316d7093697",
+   "passage": "T-0b2911de63c5",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-45b2d57cad0b",
+   "passage": "T-77b1f7501daa",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-48b478698e60",
+   "passage": "gar_dur",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-517c1ecf49af",
+   "passage": "T-63503a690719",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-56c697511834",
+   "passage": "T-63503a690719",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-59ceabd25f49",
+   "passage": "T-79c9485247ba",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-7068c4809a32",
+   "passage": "T-79c9485247ba",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-7802bac1925a",
+   "passage": "T-63503a690719",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-7a5b26a08a5e",
+   "passage": "T-79c9485247ba",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-968a1e134050",
+   "passage": "T-63503a690719",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-a0d5383436e3",
+   "passage": "T-77b1f7501daa",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-a7778424c6d6",
+   "passage": "T-0ab108324e4f",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-b4781f314abd",
+   "passage": "T-b8385723e1c2",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-c217ba194658",
+   "passage": "T-77b1f7501daa",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-c5be38b541e6",
+   "passage": "T-63503a690719",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-cc62a2bfa5c2",
+   "passage": "T-f790a8627c94",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-dbc735bb914a",
+   "passage": "T-77b1f7501daa",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-f803be6c8ba5",
+   "passage": "T-0ab108324e4f",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-fc4f6dfe50c4",
+   "passage": "T-77b1f7501daa",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  }
+ ]
+}
