@@ -21,7 +21,7 @@ Dos obras. **Nadie de aquí es una persona de la base** ([docs/WORKS.es.md](../.
 - **Pedir es delito en la novela:** «¡Está usted pidiendo!». La llevan como a los ladrones.
 - **En las coplas «gitano» vale para lo mejor y lo peor.** «Ese cuerpo tan gitano» es un piropo; «¡Esto sí qu’ está gitano!» es un engaño.
 - **Hay voces que se dicen gitanas con orgullo** (1894, 2709, 3875) y una que lo niega: canta a lo gitano porque «un año bibí con eyos» (8157).
-- **«Judío» casi nunca habla de un judío.** Es la suegra que no saluda, el que paga mal un amor, el niño que escupe.
+- **«Judío» sirve de insulto a quien no lo es** (147, 4119, 4488 y el cuento de san Cristóbal). Es la suegra que no saluda, el que paga mal un amor, el niño que escupe.
 - **El recopilador no es el pueblo.** Achaca las coplas de odio a «la raza gitana» y salva a «la verdadera raza andaluza». Del odio al judío dice, en cambio, que es herencia de «los siglos negros».
 
 ## Lo que hay que saber antes de usarlas
@@ -288,7 +288,11 @@ Ullah de Bergel, en el Sus; Fez y Mequínez, donde llevaba mercancías y se qued
 
 ## Lo que no tiene campo todavía
 
-- **El nombre que los demás no oyen.** Almudena dice quién es y nadie contesta. La base puede decir «reclamado» y «aplicado», pero no que el nombre reclamado no se entendió.
+- **El nombre que los demás no oyen.** Almudena dice quién es cuatro veces y nadie lo recoge. La base puede decir «reclamado» y «aplicado», pero no que el nombre reclamado no se entendió. Los cuatro sitios, con lo que le contestan:
+  1. **P. 112.** Él: «Ser eibrío». Benina: «Vaya por Dios», y pasa a preguntar si el rey del conjuro viene cuando lo llama. El narrador dice que «no había entendido el término».
+  2. **P. 115.** Él: «Semá Israel Adonai Elohino Adonai Ishat...». Benina: «Calla, calla: en la vida digo yo eso sin equivocarme. Como no sea castellano neto yo no atino...». La oración le parece cosa de brujería.
+  3. **P. 124.** Petra lo acaba de llamar «morito». Él: «Nombre mío Mordejai», y sigue con su pueblo del Sus. Nadie contesta al nombre. El narrador pasa a contar cómo pintaba su tierra.
+  4. **P. 269.** Él: «Mí ser d’Israel...», y cuenta que lo bautizaron. Benina: «José María de la Almudena. Si eres cristiano, no me hables á mí de otras arreligiones malas». Recoge el nombre de bautismo y no el otro.
 - **La lengua inventada del personaje.** «Mí ser», «mocha», «tudas», «b’rracha». No es prueba de cómo hablaba un judío marroquí.
 - **Qué pide una copla.** Unas alaban, otras maldicen o acunan. La sección del libro lo dice: rimas infantiles, requiebros, ternezas, celos, odio, penas, religiosos, carcelarios, históricos, varios.
 - **Palabras del caló** que explican las notas: camelar, diñar, gachó, undebé, manró (pan), bale-bale (tocino), cangrí (iglesia), estaribé (cárcel), currelar (trabajar), jundanales (soldados), chorreles (muchachos).
