@@ -199,32 +199,32 @@ El sexo de los personajes ya estaba en su ficha, y los lectores lo veían en el 
 
 ## Lo que dicen los libros
 
-Lo buscó el hilo de literatura en el texto de máquina de las copias citadas. **No se miró cada línea en la imagen.** Este valor sustituye al de los dos lectores. Estas palabras aún no son pasajes de la base, así que en el archivo de datos no van y el valor figura como sacado de la ficha.
+Lo buscó el hilo de literatura en los libros, y leyó las líneas en la imagen el 27 de diciembre de 2026. Este valor sustituye al de los dos lectores. Estas palabras entran como pasajes con la PR 379 y aún no están en la versión publicada, así que en el archivo de datos no van y el valor figura como sacado de la ficha.
 
 | Personaje | Antes | Ahora | Palabras | Dónde |
 | --- | --- | --- | --- | --- |
-| doña Clara Malec, después Maleca | not_stated, not_stated | noble, not_stated | «en quien sangre ilustre dura de los Reyes de Granada, tiene una hija» | p. 11 |
-| doña Isabel Tuzaní, después Lidora | not_stated, not_stated → ruler, not_stated | noble, not_stated → ruler, not_stated | «haciendo a su hermana Reina» | por su hermano, «otro hombre de igual nobleza» |
-| el señor don Juan de Austria | commoner, arms | ruler, arms | «hijo de Carlos Quinto» | sin página |
-| doña Estrella | not_stated, not_stated | noble, not_stated | «De mi hermana Estrella» | por su hermano, «Portocarrero ilustre» |
-| Samuel Leví | not_stated, not_stated | commoner, trade → commoner, not_stated | «para negocios de mercadería» | pp. 151-152; al final, enfermo en una choza |
-| mosén Pierres de Peralta | not_stated, not_stated | noble, office | «al frente de los caballeros navarros» / «Condestable» | p. 14 y después |
-| Preciosa | commoner, show → not_stated, not_stated | commoner, show → noble, kept | «hija de tan gran cauallero» | p. 119 y el final |
-| Don Fernando de Azevedo | not_stated, office | noble, office | «don Fernando de Azeuedo, cauallero del habito de Calatraua» | p. 119 |
-| Doña Guiomar de Meneses | not_stated, not_stated | noble, not_stated | - | p. 119, por la casa: su marido es caballero de Calatrava |
+| doña Clara Malec, después Maleca | not_stated, not_stated | noble, not_stated | «en quien sangre ilustre dura de los Reyes de Granada, tiene una hija» | p. 6; lo dice don Fernando de Válor |
+| doña Isabel Tuzaní, después Lidora | not_stated, not_stated → ruler, not_stated | noble, not_stated → ruler, not_stated | «otro hombre de igual nobleza, Don Alvaro Tuzani» | p. 14, por su hermano; el plan es «que Don Fernando reyne, casandose con la bella Doña Isabèl Tuzani su hermana» |
+| el señor don Juan de Austria | commoner, arms | ruler, arms | «hijo de Carlos Quinto» | p. 19; en la p. 30 llama al rey «Mi hermano» |
+| doña Estrella | not_stated, not_stated | noble, not_stated | «De mi hermana Estrella» | p. 6, por su hermano, «Portocarrero ilustre» (p. 3) |
+| Samuel Leví | not_stated, not_stated | commoner, trade → commoner, not_stated | «para negocios de mercadería» | p. 151; al final, enfermo en una choza |
+| mosén Pierres de Peralta | not_stated, not_stated | noble, office | «al frente de los caballeros navarros» / «Condestable» | pp. 75 y 14 |
+| Preciosa | commoner, show → not_stated, not_stated | commoner, show → noble, kept | «su padre don Fernando de Azeuedo, Cauallero del Habito de Calatraua» | f. 33v de 1613 (p. 119) |
+| Don Fernando de Azevedo | not_stated, office | noble, office | «don Fernando de Azeuedo, Cauallero del Habito de Calatraua» | f. 33v de 1613 (p. 119) |
+| Doña Guiomar de Meneses | not_stated, not_stated | noble, not_stated | «su madre doña Guiomar de Menesses, y su padre don Fernando de Azeuedo, Cauallero del Habito de Calatraua» | f. 33v de 1613 (p. 119), por la casa: su marido es caballero de Calatrava |
 | Don Benito Valls | commoner, not_stated | commoner, trade | «al cobrar unos créditos» | p. 103; presta dinero, y el libro no da nombre a su negocio |
 | Catalina Valls | not_stated, not_stated | commoner, kept | «vivía como una enfermera junto al padre» | p. 120 |
 | Gloria de Lantigua | not_stated, not_stated | commoner, kept | «única hija» | primera parte, p. 24; vive en casa de su padre |
-| Don Buenaventura de Lantigua | not_stated, not_stated | commoner, trade | «Dedicado á los negocios de banca, había sabido acrecentar su fortuna» | segunda parte, hacia las pp. 8-10 |
-| Serafinita de Lantigua | not_stated, not_stated | commoner, property | - | segunda parte, hacia la p. 8; hereda de su tío, primera parte, p. 20 |
+| Don Buenaventura de Lantigua | not_stated, not_stated | commoner, trade | «Dedicado á los negocios de banca, había sabido acrecentar su fortuna» | segunda parte, p. 9 |
+| Serafinita de Lantigua | not_stated, not_stated | commoner, property | - | primera parte, p. 20: hereda de su tío; segunda parte, p. 7: «era viuda» |
 | Don Juan de Lantigua | not_stated, not_stated | commoner, learning | «abogado de mucha fama» | primera parte, p. 20 |
-| doña Paca (Francisca Juárez de Zapata) | not_stated, not_stated → not_stated, property | commoner, not_stated → commoner, property | - | p. 61: mujer de un intendente de ejército, con bienes; arruinada al empezar |
-| Petra o Pedra | not_stated, not_stated | commoner, not_stated | «empleado en el Matadero» | pp. 119-120; es el oficio de su padre |
-| don Frasquito Ponte Delgado | not_stated, not_stated | commoner, not_stated → commoner, property | «tenía un buen empleo» | pp. 89 y 209; el empleo es pasado, y al final hereda |
-| Sancho Panza | not_stated, not_stated | commoner, service | «me señale salario conocido de lo que me ha de dar cada mes» | f. 24 |
-| don Antonio Moreno | not_stated, not_stated | noble, not_stated | «Cauallero rico, y discreto» | capítulo 62 |
-| Luisa | commoner, craft → not_stated, not_stated | commoner, craft → noble, not_stated | «la señora marquesa» | pp. 14-15; así llaman a su madre |
-| Felipe, «el Zurdo» | not_stated, not_stated | not_stated, taking | - | hacia la p. 9: un vecino le achaca los robos del camino |
+| doña Paca (Francisca Juárez de Zapata) | not_stated, not_stated → not_stated, property | commoner, begging → commoner, property | «viviendo inconscientemente de limosna» | p. 60: la mantiene Benina, que pide, y ella no lo sabe; de su pensión de viuda, los prestamistas retienen dos tercios (p. 67); al final hereda |
+| Petra o Pedra | not_stated, not_stated | commoner, begging | «su padre fué empleado en el Matadero de cerdos» / «Á veces pedía por el camino de Carabanchel» | p. 119; antes vendió churros |
+| don Frasquito Ponte Delgado | not_stated, not_stated | commoner, not_stated → commoner, property | - | p. 89: «Tenía un buen empleo», en pasado; p. 209: al final hereda |
+| Sancho Panza | not_stated, not_stated | commoner, service | «me señale salario conocido de lo que me ha de dar cada mes» | f. 24r |
+| don Antonio Moreno | not_stated, not_stated | noble, not_stated | «Cauallero rico, y discreto» | f. 237r, capítulo 62 |
+| Luisa | commoner, craft → not_stated, not_stated | commoner, craft → noble, not_stated | «señora marquesa» | p. 31; así llaman a su madre |
+| Felipe, «el Zurdo» | not_stated, not_stated | not_stated, taking | - | p. 7: un vecino le achaca los robos del camino |
 
 No se halló nada del rango del teniente de Madrid, ni de la Diega, Eugenia Pérez y el renegado español.
 
@@ -253,7 +253,7 @@ You read each item alone. Give **exactly one code in every list**. Judge from wh
 A wife or child has the rank of the house **if the text gives that rank**. "Wife of the corregidor" gives none: `not_stated`. An official or author whose own standing is untold: an official is `commoner` only if the office is a lesser one (clerk, constable, guard); otherwise `not_stated`.
 
 **living**: what they live from. If several, the one the text shows them doing most; if equal, the one named first.
-`office` (rules, judges, governs, is paid by the crown or a town, lawyers and prosecutors acting for it) · `arms` (soldier, captain, guard) · `church` · `learning` (writer, poet, doctor, notary, advocate for a client, scholar) · `trade` (buys and sells, shop, smuggling, inn, lending or speculating) · `carrying` (boat, mules, carts, messages) · `craft` (makes or repairs) · `land` (field, herd) · `service` (serves in a house or for a master, foreman too) · `show` (dances, sings, tells fortunes) · `property` (rents, estate, inherited money) · `begging` · `taking` (robbery, theft, piracy) · `slave_work` (enslaved, no other work shown) · `kept` (the text shows them living in the house of family or husband; being named as a wife or mother is not enough) · `mixed` (a group living from different things, none above the others) · `not_stated` · `no_living` (same cases as `no_rank`)
+`office` (rules, judges, governs, is paid by the crown or a town, lawyers and prosecutors acting for it) · `arms` (soldier, captain, guard) · `church` · `learning` (writer, poet, doctor, notary, advocate for a client, scholar) · `trade` (buys and sells, shop, smuggling, inn, lending or speculating) · `carrying` (boat, mules, carts, messages) · `craft` (makes or repairs) · `land` (field, herd) · `service` (serves in a house or for a master, foreman too) · `show` (dances, sings, tells fortunes) · `property` (rents, estate, inherited money) · `begging` (lives from alms, also when somebody else asks for them) · `taking` (robbery, theft, piracy) · `slave_work` (enslaved, no other work shown) · `kept` (the text shows them living in the house of family or husband; being named as a wife or mother is not enough) · `mixed` (a group living from different things, none above the others) · `not_stated` · `no_living` (same cases as `no_rank`)
 
 **phase**: `all_through`, or `changes` if rank or living is different at the end or when the truth comes out. If `changes`, the codes above are for **how they first appear in the work**, and you add rank2 and living2 for the end. A trade left before the story starts does not count. Being taken for something else (a disguise, a stolen child) counts as `changes`.
 
@@ -427,8 +427,8 @@ Leave out rank2 and living2 when `phase=all_through`. Leave out the doubt when t
 | cuatro guardias civiles (`poemacj`) | commoner | arms | - | badly |
 | Almudena (`misericordia`) | commoner | begging | - | well |
 | Benina (Benigna de Casia) (`misericordia`) | commoner | service | - | well |
-| doña Paca (Francisca Juárez de Zapata) (`misericordia`) | commoner | not_stated | commoner, property | badly |
-| Petra o Pedra (`misericordia`) | commoner | not_stated | - | neither |
+| doña Paca (Francisca Juárez de Zapata) (`misericordia`) | commoner | begging | commoner, property | badly |
+| Petra o Pedra (`misericordia`) | commoner | begging | - | neither |
 | la Diega (`misericordia`) | not_stated | not_stated | - | neither |
 | don Frasquito Ponte Delgado (`misericordia`) | commoner | not_stated | commoner, property | badly |
 | don Romualdo Cedrón (`misericordia`) | clergy | church | - | neither |
