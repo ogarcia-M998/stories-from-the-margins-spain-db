@@ -1314,7 +1314,30 @@ sorcerer|hechicero|Works magic or tells the future
 honest|honrado|Lives decently and keeps the law
 innocent|inocente|Has done nothing to be punished for
 able|capaz|Fit for something, such as work
-worker|trabajador|Lives by their own work"""),
+worker|trabajador|Lives by their own work
+armed|armado|Carries weapons
+ill|enfermo|Spoken of as sick
+cursed|maldito|Under a curse, damned
+persecuted|perseguido|Hunted or oppressed
+christian|buen cristiano|A good Christian
+fearful|temeroso|Lives in fear
+artist|artista|Sings, plays or creates
+outsider|forastero|From elsewhere, or with no homeland
+loyal|leal|Faithful, grateful or true to their own
+devilish|endiablado|Of the devil
+apart|vive aparte|Keeps to their own, or is kept apart
+murderer|asesino|Kills, or is said to
+generous|generoso|Gives freely
+greedy|codicioso|Wants too much
+useful|útil|Brings profit to others or to the land
+dirty|sucio|Dirty
+suspect|sospechoso|Not trusted
+drunk|bebedor|Drinks too much
+fugitive|fugitivo|Has run away
+impious|impío|Against God or the Church
+godkiller|deicida|Killed Christ
+vengeful|vengativo|Bears grudges
+good|bueno|Morally good, with no more said"""),
 )
 _M=VOCAB['stop_meaning']   # meanings that are put together from other codes
 for k,(en,es,d) in list(VOCAB['role'].items()): _M.setdefault('took_part_in_event_as_'+k,(f'took part in an event there, as {en}',f'intervino allí en un suceso, como {es}','Whether they were there in person is not known'))

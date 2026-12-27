@@ -5,16 +5,17 @@ Identifiers depend on the batch and the keys, except those of statements, which 
 import collections,glob,json,os,re
 from lib import hid
 import vocabulary as V
-TABLES=('saying_texts','sayings','saying_roles','statements','stances','stance_records','stance_markers','idea_words','interpretations','unknowns')
+TABLES=('saying_texts','sayings','saying_roles','statements','stances','stance_records','stance_markers','idea_words','trait_ideas','interpretations','unknowns')
 # (required, optional)
 FIELDS={
- 'file':(('schema','batch','created_by','created_on','reports','texts'),('model','notes','corrections')),
+ 'file':(('schema','batch','created_by','created_on','reports'),('texts','trait_ideas','model','notes','corrections')),
  'text':(('key','readers','read_on','sayings'),('passages','work_passages','reader','note_en','statements','stances','markers','interpretations','unknowns','left_apart')),
  'saying':(('key','inside','force','roles'),('words','obtained','voice','answers')),
  'role':(('role','who'),('id','group')),
  'statement':(('key','relation','kind','holds'),('subject','subject_ids','subject_group','subject_statement','object','object_ids','object_group','object_statement','norm','amount','pieces','ideas')),
  'link':(('key','kind','relation','from','to'),('from_denied','to_denied')),
  'idea':(('idea','word'),()),
+ 'trait':(('record','words','idea'),('against','reader','read_on')),
  'stance':(('key','saying','statement','stance','words'),('claim','same_as','tells')),
  'apart':(('id','why_en'),()),
  'marker':(('words','effect','reach'),()),
@@ -22,7 +23,7 @@ FIELDS={
  'interpretation':(('key','about','says_en','why_en','sure'),('rule_en','response','words','reader','read_on','state','checked_by','checked_on')),
  'unknown':(('about','what_en','mark'),('note_en',))}
 CODE={('saying','force'):'saying_force',('saying','obtained'):'obtained',('saying','voice'):'grammatical_voice',('role','role'):'saying_role',('role','group'):None,('statement','kind'):'statement_kind',('statement','holds'):'holds',('statement','norm'):'norm',
- ('link','relation'):'statement_link',('idea','idea'):'idea',('stance','stance'):'statement_stance',('marker','effect'):'marker_effect',('reach','sure'):'marker_reach',('interpretation','response'):'rule_response',('interpretation','state'):'reading_state',('unknown','mark'):'unknown_mark'}
+ ('link','relation'):'statement_link',('idea','idea'):'idea',('trait','idea'):'idea',('stance','stance'):'statement_stance',('marker','effect'):'marker_effect',('reach','sure'):'marker_reach',('interpretation','response'):'rule_response',('interpretation','state'):'reading_state',('unknown','mark'):'unknown_mark'}
 DAY=re.compile(r'\d{4}-\d\d-\d\d')
 def letters(t): return re.sub(r'[\W_]+','',str(t or '')).lower()   # two readers part words and write commas in their own way: "ning(un)o", "xitano, no por esso"
 def kept(passages,work_passages,arguments,portrayals):
@@ -32,6 +33,12 @@ def kept(passages,work_passages,arguments,portrayals):
     for a in portrayals:
         L=a.get('attributes') or []; L=json.loads(L) if isinstance(L,str) else L
         K[a['passage_id']].append((a['id'],a['words'],[(x.get('words'),x.get('stance')) for x in L]))
+    return K
+def traits(attributes,portrayals):
+    """Every trait said of a group that another table keeps, as (record, letters of its words). attributes: rows of group_attributes"""
+    K={(i,letters(a['words'])) for a in attributes for i in(a['claim_id'],a['event_id'],a['argument_id']) if i}
+    for a in portrayals:
+        L=a.get('attributes') or []; K|={(a['id'],letters(x.get('words'))) for x in(json.loads(L) if isinstance(L,str) else L)}
     return K
 def meet(a,b,texts):
     """Do two quotations share a stretch of the same passage?"""
@@ -54,8 +61,19 @@ def rows_of(j,entity,passages,work_passages,claim,kept={}):
             if k in('read_on','checked_on') and not DAY.fullmatch(str(v)): E.append(f'{w}: {k} is a day, such as 2026-12-27')
         return n==len(E)
     if not shape('file',j,'the file'): return T,E,A
+    if not j.get('texts') and not j.get('trait_ideas'): E.append('the file: neither "texts" nor "trait_ideas"')
+    seen=set(); known=kept.get('traits')   # the ideas of traits that other tables already keep: (record, letters of its words)
+    for n,x in enumerate(j.get('trait_ideas') or [],1):
+        w=f'{b}, trait idea {n}'
+        if not shape('trait',x,w): continue
+        if x.get('against') not in(None,True,False): E.append(f'{w}: "against" is true or false')
+        if known is None: A.append(f'{w}: this copy was not asked for the traits, so {x["record"]} was not looked for')
+        elif (x['record'],letters(x['words'])) not in known: E.append(f'{w}: {x["record"]} keeps no trait with the words «{x["words"][:80]}»')
+        q=(x['record'],letters(x['words']),x['idea'])
+        if q in seen: E.append(f'{w}: this idea is given twice to the same words')
+        seen.add(q); T['trait_ideas'].append(dict(record_id=x['record'],words=x['words'],idea=x['idea'],against=int(bool(x.get('against'))),reader=x.get('reader') or j['created_by'],read_on=x.get('read_on') or j['created_on'],batch=b))
     seen=set()
-    for n,x in enumerate(j['texts'],1):
+    for n,x in enumerate(j.get('texts') or [],1):
         w=f'{b}, {x.get("key",n) if isinstance(x,dict) else n}'
         if not shape('text',x,w): continue
         if x['key'] in seen: E.append(f'{w}: this key is used twice')
@@ -224,7 +242,7 @@ def join(L):
         if r['id'] not in one or k<one[r['id']][0]: one[r['id']]=(k,r)
     T['statements']=[r for _,r in one.values()]; return T
 def rows(base,entity,passages,work_passages,claim,kept={}):
-    """-> (the ten tables, corrections, errors)"""
+    """-> (the tables, corrections, errors)"""
     L=[]; E=[]; C=[]; t=lambda v:v if v is None or isinstance(v,str) else json.dumps(v,ensure_ascii=False)
     for p in sorted(glob.glob(os.path.join(base,'sayings','*.json'))):
         j=json.load(open(p,encoding='utf-8')); T,e,_=rows_of(j,entity,passages,work_passages,claim,kept); L.append(T); E+=['sayings, '+m for m in e]

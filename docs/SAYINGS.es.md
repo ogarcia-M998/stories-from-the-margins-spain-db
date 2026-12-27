@@ -156,6 +156,12 @@ Las mismas palabras pueden estar ya en otra tabla. Se unen, y nada se dice dos v
 - **Dos relatos de un hecho siguen siendo dos.** Cada uno tiene su declaración, con sus palabras, y los dos cuentan el mismo hecho. Ejemplo: un cura enterró a un vaquero en La Espina en 1774. En el pleito de 1776 lo hace «contraviniendo á esa costumbre». En un artículo de 1925 «señaló […] sepultura de hidalgo». El hecho es uno, y una voz cuenta una falta y la otra un honor ([dichos-relatos-01](../contributions/dichos-relatos-01/report.md)).
 - **Si no es seguro que dos textos cuenten el mismo hecho**, se unen solo si el hecho, tal como está descrito, abarca los dos, y la duda se anota como desconocido.
 
+### Ideas para rasgos que están en otra tabla
+
+La base ya guarda rasgos que se dicen de un grupo: `group_attributes`, y los `attributes` de `portrayals`. Un archivo puede poner cada uno bajo una idea, en `trait_ideas`, junto a `texts` o sin él: `{"record": "AG-…", "words": "…", "idea": "honest", "against": true}`. `words` son las del rasgo, tal como están guardadas. `against` es para el rasgo que dice lo contrario de la idea: «non biven linpiamente», bajo `honest`. El rasgo se queda donde está, y el que no va con ninguna idea se queda sin ella.
+
+La vista `v_words_said` los pone al lado de las palabras de los textos descompuestos: quién dice qué de quién, bajo qué idea, y si lo afirma o lo niega. Es la red de palabras de cada grupo.
+
 ### Interpretaciones
 
 `says_en`, `why_en` y `sure`: 1 una conjetura, 2 probable, 3 casi seguro. Son propuestas hasta que una persona las acepta.
