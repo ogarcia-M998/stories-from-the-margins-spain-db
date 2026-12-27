@@ -1,0 +1,951 @@
+# Transcription links 29: people in lists
+
+1556 claims had words of their document beside them, but nobody had said whether those words carry the claim. Most are about people in a list, whose entry gives only a name. **No person, event or claim is new, and nothing is changed or removed.**
+
+| Group | Claims |
+|---|---:|
+| Lists of the Inquisition of Barcelona, 1487 to 1504 (Carbonell) | 509 |
+| The round-up of Madrid, October 1811 | 333 |
+| Pupils of the schools for the deaf and the blind, 1820 to 1844 | 201 |
+| Pardos rewarded by Morillo in Venezuela, 1818 | 150 |
+| The crestiaas of Béarn before the count, 1379 and 1383 or 1384 | 107 |
+| The converted Muslims of Teruel, 1504 | 106 |
+| Petitions of the deported of 1848, printed in 1856 | 104 |
+| People of Ibiza taken by Moors, 1536 | 46 |
+
+## How
+
+Each passage holds the heading of the list, […] and the entry of the person. Where the book says something beside the names or at the end of the list, that is there too. All the words were copied before, in the reports of the batches that the claims come from. No image was opened for this batch.
+
+- **Barcelona.** Whether people confessed within the time of grace or after it stands over each list («tempore gratie», «post gratiam»). That the streets are those of Barcelona stands at the end of each list («huius Urbis Barcinonis»). The sentences of 1500 to 1504 stand beside the names. A woman was joined as a widow only when her entry says «vidua», «que fuit uxor» or that the husband was «quondam».
+- **Madrid, 1811.** «S.» and «solt.o» are soltero, «C.» and «cas.do» casado, as the report of the first batch explains. The list of the Cárcel de Corte has a heading only in the copy of the ministry, in the same file, and that one was used.
+- **Ibiza.** The letter calls the place «la dita illa». That it is Ibiza is known because the letter goes to its governor. The claims that say only that these people lived in Ibiza were left alone for that reason.
+- **Teruel.** The document says «los nueuos xpistianos olim moros». It gives no day of baptism.
+- **The crestiaas of Béarn.** The words are those that Fay prints.
+
+## What was left as not judged
+
+- The people of the ten statues of 9 February 1489 in Barcelona: the page names the streets and not the city.
+- People who «lived in the same street» as the entry before.
+- Residents of Barcelona in the lists of 1497 to 1503 with no note of their city beside the name.
+- Those who confessed according to the list of 13 March 1489, which says «post gratiam fuerunt reconsiliati» and not that they confessed then.
+- That the blind pupils of 1844 were in Barcelona: the notice does not name the city.
+
+## The words
+
+
+### Archivo de los Bajos Pirineos (Pau), E 304, f.º 9 (6-12-1379): trato de los cagotes de Béarn con Gaston Phœbus para el castillo de Montaner, 1379-12-06
+
+[Open it](https://archive.org/stream/b24877736/b24877736_djvu.txt)
+
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Berdolet, Crestiaa d’Arance»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Ramonet, Crestiaa de Caübios»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Berdot, Crestiaa de Lanecaube»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Monicoo, Crestiaa de Begloc»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Berdolet, Crestiaa de Brudges»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Berdolet, Crestiaa de Feaas»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Peyrot, Crestiaa de Sedze»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Johanet, Crestiaa de Peyrelonque»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Guilhaume, Crestiaa de Siroo»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Berdolo, Crestiaa de Borgarber»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Peyrolet, Crestiaa de Monenh»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Bertran, Crestiaa de Castegboo»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Ramonet, Crestiaa de Miussencz»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Peyrot, Crestiaa d’Acos»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Johan, Crestiaa de Sus»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Monicolo, Crestiaa de Montaner»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Berdoloo, Crestiaa de Nabalhes»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Ramonet, Crestiaa d’Aüberty»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Arnaütoo, Crestiaa de Buros»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Johan, Crestiaa de Leduxs»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Guilharnaüd, Crestiaa de Semuhagieg»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Berdoloo, Crestiaa de Cardesse»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Johanet, Crestiaa d’Atsaüt»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Johanot, Crestiaa deü Leu»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Arnaütoo, Crestiaa de Tadaosse»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Peyrot. Crestiaa de Saübaterre»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Ayonet, Crestiaa de Leme»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Berdoc, Crestiaa de Doasoo»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Peyrot, Crestiaa de Berenx»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Berdolet, Crestiaa de Cadelhoo»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Arnaüdet, Crestiaa de Prechac»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Johan, Crestiaa de Sevignhac»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Antonio, Crestiaa de Maübec»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Johanet, Crestiaa de la Bastide»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Johanot, Crestiaa d’Aüdeyos»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Ramonet, Crestiaa de Meratenh»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Monico, Crestiaa de Sesquaü»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Peyrot, Crestiaa d’Arros»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Johanet, Crestiaa de Gant»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Johan, Crestiaa de Morencx»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] P., Crestiaa de Clarac»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] P., Crestiaa de Juransoo»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Guilhaume, Crestiaa de Nostii»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Menjolet, Crestiaa de Boelh»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Arnaüldet, Crestiaa d’Audaus»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Peyrot, Crestiaa de Melhoo»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Guilhaume, Crestiaa d’Aramitz»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Ramonet, Crestiaa d’Arbus»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Peyrolet, Crestiaa de Montmor»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Perarnaüd, Crestiaa de Revenac»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] R., Crestiaa de Fayet-Aübi»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Johan, Crestiaa de Mont»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Peyrolet, Crestiaa de Pardies»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Arnaütoo, Crestiaa de These»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Domenjon, Crestiaa de Lalonquere»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Berdolet, Crestiaa de Momii»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Ramolo, Crestiaa de Castaede»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Arnaüld, Crestiaa de Lagor»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Peyrot, Crestiaa de Salies»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Bertran, Crestiaa d’Artigueloptaa»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Guilhaüme, Crestiaa d’Angays»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Tolet, Crestiaa de Busi»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Domenjon, Crestiaa de Bielesegure»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Bidaü, Crestiaa deü Casterar»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Peyrucoo, Crestiaa de Carresse»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Arnaüd, Crestiaa de Simecorbe»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Berdolan, Crestiaa de Yeüs»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] P., Crestiaa de Saubanhoo»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Arnaüd, Crestiaa de Larreüle»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Berdolet, Crestiaa d’Oloron»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Johanot, Crestiaa d’Articz»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Peyrot, Crestiaa de Laspiele»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] R., Crestiaa de Navarrenx»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Guilhaume, Crestiaa de Riupeyroos»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] P.. Crestiaa de Serserest»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Guilhaume, Crestiaa de Bentayoo»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Johanet, Crestiaa d’Espies»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Guilhem, Crestiaa d’Arriquau»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Peyrot, Crestiaa de Lembeye»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Peyrot Crestiaa d’Estielest»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Domenjon, Crestiaa d’Artiguelobe»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Johanet, Crestiaa d’Assat»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Arnaütoo, Crestiaa de Lalonque»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Peyrot, Crestiaa d’Abos»
+- book p. 352-354: «en laglisie de Paü fo aütreyat per losdytz Crestiaas […] Seguiense los nomis deüs Crestiaas […] Ramonet, Crestiaa de Aydie»
+
+### Archivo de los Bajos Pirineos (Pau), E 304, f.º 92 (1383..1384): obligación de los crestiaas en la iglesia de Pau, 1383..1384
+
+[Open it](https://archive.org/stream/b24877736/b24877736_djvu.txt)
+
+- book p. 363-364: «Los crestiaas qui dejuus se seguin prometon e s’obligan cascun per lo tôt e l’un per l’autre […] Seguiense los crestiaas obligatz en la carte dessus dite […] Arnaütoo, crestiaa de Buros»
+- book p. 363-364: «Los crestiaas qui dejuus se seguin prometon e s’obligan cascun per lo tôt e l’un per l’autre […] Seguiense los crestiaas obligatz en la carte dessus dite […] Peyrot, crestiaa de Nay»
+- book p. 363-364: «Los crestiaas qui dejuus se seguin prometon e s’obligan cascun per lo tôt e l’un per l’autre […] Seguiense los crestiaas obligatz en la carte dessus dite […] Bidaü, crestiaa de Gasterar»
+- book p. 363-364: «Los crestiaas qui dejuus se seguin prometon e s’obligan cascun per lo tôt e l’un per l’autre […] Seguiense los crestiaas obligatz en la carte dessus dite […] Johanet, crestiaa d’Aüsaüt»
+- book p. 363-364: «Los crestiaas qui dejuus se seguin prometon e s’obligan cascun per lo tôt e l’un per l’autre […] Seguiense los crestiaas obligatz en la carte dessus dite […] Bernadoo, crestiaa de Navalhes»
+- book p. 363-364: «Los crestiaas qui dejuus se seguin prometon e s’obligan cascun per lo tôt e l’un per l’autre […] Seguiense los crestiaas obligatz en la carte dessus dite […] Tolet, crestiaa de Busi»
+- book p. 363-364: «Los crestiaas qui dejuus se seguin prometon e s’obligan cascun per lo tôt e l’un per l’autre […] Seguiense los crestiaas obligatz en la carte dessus dite […] Guilhamoet, crestiaa de Sevinhac»
+- book p. 363-364: «Los crestiaas qui dejuus se seguin prometon e s’obligan cascun per lo tôt e l’un per l’autre […] Seguiense los crestiaas obligatz en la carte dessus dite […] Peyrot, crestiaa de Lespiele»
+- book p. 363-364: «Los crestiaas qui dejuus se seguin prometon e s’obligan cascun per lo tôt e l’un per l’autre […] Seguiense los crestiaas obligatz en la carte dessus dite […] Peyrot, crestiaa de Gergerest»
+- book p. 363-364: «Los crestiaas qui dejuus se seguin prometon e s’obligan cascun per lo tôt e l’un per l’autre […] Seguiense los crestiaas obligatz en la carte dessus dite […] Guilharnaüd, d’Arrinques, crestiaa»
+- book p. 363-364: «Los crestiaas qui dejuus se seguin prometon e s’obligan cascun per lo tôt e l’un per l’autre […] Seguiense los crestiaas obligatz en la carte dessus dite […] Johanet, crestiaa de la Bastide»
+- book p. 363-364: «Los crestiaas qui dejuus se seguin prometon e s’obligan cascun per lo tôt e l’un per l’autre […] Seguiense los crestiaas obligatz en la carte dessus dite […] Berdolo, de Bogarber, crestiaa»
+- book p. 363-364: «Los crestiaas qui dejuus se seguin prometon e s’obligan cascun per lo tôt e l’un per l’autre […] Seguiense los crestiaas obligatz en la carte dessus dite […] Johanët crestiaa de lac»
+- book p. 363-364: «Los crestiaas qui dejuus se seguin prometon e s’obligan cascun per lo tôt e l’un per l’autre […] Seguiense los crestiaas obligatz en la carte dessus dite […] Ramonet, crestiaa d’Arros»
+- book p. 363-364: «Los crestiaas qui dejuus se seguin prometon e s’obligan cascun per lo tôt e l’un per l’autre […] Seguiense los crestiaas obligatz en la carte dessus dite […] berdolet crestiaa, e peyrot crestiaa de narcastet, cascun per lo tôt e l’un per l’autre»
+- book p. 363-364: «Los crestiaas qui dejuus se seguin prometon e s’obligan cascun per lo tôt e l’un per l’autre […] Seguiense los crestiaas obligatz en la carte dessus dite […] Johanet crestiaa de monenh»
+- book p. 363-364: «Los crestiaas qui dejuus se seguin prometon e s’obligan cascun per lo tôt e l’un per l’autre […] Seguiense los crestiaas obligatz en la carte dessus dite […] Peyrot, crestiaa de Sedze»
+- book p. 363-364: «Los crestiaas qui dejuus se seguin prometon e s’obligan cascun per lo tôt e l’un per l’autre […] Seguiense los crestiaas obligatz en la carte dessus dite […] Peyrot, crestiaa de Garos»
+- book p. 363-364: «Los crestiaas qui dejuus se seguin prometon e s’obligan cascun per lo tôt e l’un per l’autre […] Seguiense los crestiaas obligatz en la carte dessus dite […] Berdolet, crestiaa de Montaner»
+- book p. 363-364: «Los crestiaas qui dejuus se seguin prometon e s’obligan cascun per lo tôt e l’un per l’autre […] Seguiense los crestiaas obligatz en la carte dessus dite […] Johanet, crestiaa de Taroo»
+- book p. 363-364: «Los crestiaas qui dejuus se seguin prometon e s’obligan cascun per lo tôt e l’un per l’autre […] Seguiense los crestiaas obligatz en la carte dessus dite […] Ramonet, crestiaa de Saübaterre»
+
+### ACA, Cancillería, reg. 3684, 1482..1504
+
+[Open it](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2561294)
+
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Elionor uxor Pauli Olivarii mercatoris»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Isabel uxor Lodovici de Sivilla Juponarii»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] franciscus Requesens drogarius»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Gaspar vilanova Juponarius»
+- pág. 261: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Joanna uxor Joannis Castello pallarii»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Eulalia uxor Bernardi beget de Scribania domini Regis»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Narcissa vidua uxor Laurentii Costa quondam»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Ramundus Scales»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Bernardus rabacer Revenditor»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Isabel uxor Galcerandi Colomer pellarius»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Blanquina uxor Jacobi de Casafranca Regii Scribe»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Violans Amorosa uxor Joannis Cabrit Juponarii (?)»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Lodovicus de Sivilla Juponarius»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Balthasar foguet barbitonsor»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Isabel vidua uxor Stephani valls quondam veteramentarii»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Clara uxor francisci requesens drogarii»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Chatherina uxor Pauli falco»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Violans vidua uxor Raphaelis Avinyo quondam curritoris auris»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Joannes valls pellarius sive veteramentarius»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Paulus Aymericus textor velorum»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Lodovicus baldufer birretarius»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Gaspar badia mercator»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Angelina uxor Gabrielis Montbru barbitonsoris»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Brianda uxor Manuelis Olivarii mercatoris»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Elionor uxor francisci Guardiola textoris velorum»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] francina uxor Petri Sart Juponarii»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Isabel uxor Joannis Rodrigues mercatoris»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Joannes Malarts tintorarius»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Paulus falco pellarius»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Violans uxor Petri Maestres pellarii»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Brigida uxor Bartholomei requesens drogarii»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Alduncia uxor Jacobi Castello quondam pellarii»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Gabriel Lunes pellarius sive»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Thomas Sanctus Georgius pelliparius»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Elionor uxor Arnaldi huguet Regii portarii»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Eulalia uxor Galcerandi de Tagamanet»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Clara uxor Bernardi Bernich coralarii»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Antonius far sartor sive caligarius»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Manuel Olivarius»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Joanna Costa uxor Laurentii Costa tintorarii»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Elionor uxor Bernardi Cardona revenditoris»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Elionor uxor Joannis valls pellarii»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Laurentius Costa Juponarius»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Euphrosyna Malarts uxor Joannis Malarts tintorerii»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Blanquina uxor Petri Serria pellarii»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Elionor uxor Gabrielis Lunes pellarii»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Petrus Mestres pellarius sive veteramentarius»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] franciscus Guordiola textor velorum»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Andreas amoros pellarius sive veteramentarius»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Arnaldus huguet portarius»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Galcerandus Tagamanet»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] francina Rossell uxor francisci Rossell pellarii»
+- págs. 224-227: «hi qui sequuntur fuerunt reconsiliati gremio sancte matris Ecclesie eo quia confessi fuerant tempore gratie […] Galcerandus Colomer pellarius»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Galcerandus palou variopola»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Nicolaus Gomis Coraliarius»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Joannes palau variopola»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Galcerandus dez far caligarius»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Petrus Molins textor velorum»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Guillermus ballester textor velorum»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Dominicus Clemens textor velorum»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Hieronymus Rosas caligarius»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Augustinus bonanatus Amoros variopola vulgo tender o paller»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Gabriel Sartre Sobonarius»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Philippus Queralt coraliarius»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Bartholomeus Sartre bibliopola vulgo Librater»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Raphael deuder drogarius»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Jacobus Menescal [t]ornarius»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Ramon sancta fe Caligarius»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Guillermus Claver»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Joannes Cirera veteramentarius»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Gabriel foguet textor velorum»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Petrus Sanç Juponarius»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Guillermus Nicolaus textor velorum»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Joannes taravau M[..]atarius (?)»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Narcissus Michael»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] franciscus ballester textor velorum»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Baltasar Amoros variopola»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Gaspar Mir veteramentarius»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Antonius Marcus veteramentarius seu variopola vel revenditor vulgo revenador»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Joannes de Conques minor natu Juponarius»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Gabriel Castell variopola»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Dalmatius Cirera variopola»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Joannes Roger variopola»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Philippus Rodes curritor auris»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Manuel fagoll textor velorum»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Petrus Casasages coraliarius»
+- págs. 229-231: «Sequuntur homines reconsiliati gremio sancte matris Ecclesie quia confessi fuerant post gratiam […] Petrus Morell Cotamaleri[us]»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Elionor uxor Petri Ribelles»
+- pág. 231: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Angelina uxor Antonii far variopole»
+- pág. 231: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Clara uxor Stephani Xercano»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Damiata uxor den Sanç Juponarii»
+- pág. 231: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Columba uxor francisci Ribelles»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Elionor uxor Jacobi Manescal»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Clara uxor Joannis Morell Cotamalarii»
+- pág. 231: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Benedicta uxor Gasparis Mir»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Euphrosina uxor que fuit Pauli Monpeller quondam»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Eulalia burguera uxor que fuit Petri burguera quondam»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Constancia uxor Gasparis de Mur»
+- pág. 231: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Columba uxor Joannis Roger»
+- pág. 231: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Constancia castanyera vidue uxor que fuit benedicti Castenyer quondam bibliopole»
+- pág. 231: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Agnes uxor Joannis tranxet»
+- pág. 231: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Blanquina uxor Joannis Cirera»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Eulalia uxor Michaelis Soquerrats»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Elionor uxor que fuit Raphaelis tranxet quondam»
+- pág. 231: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Angelina uxor Joannis taravau»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Euphrosina uxor Bartholomei pinos Cerdonis»
+- pág. 231: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Amata vidua uxor que fuit Pauli Claver»
+- pág. 231: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Bartholomeua uxor Gabrielis Rabacet sartoris»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Francina uxor que fuit Antonii Ollers quondam»
+- pág. 231: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Beatrix olers uxor Joannis olers»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Eulalia uxor Petri Morell minoris natu»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Coloma uxor que fuit Gabrielis Siurana quondam»
+- pág. 231: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Angelina uxor Petri Çaragoça botigarii»
+- pág. 231: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Agnes vidua uxor que fuit Pauli Salvat»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Eulalia uxor francisci Soquerrats»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Eulalia uxor que fuit Raphaelis bages»
+- pág. 231: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Constancia uxor den Santos vidua»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Elionor Gomis uxor Nicolai gomis»
+- pág. 231: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Angelina uxor Gabrielis Castell variopole sive veteramentarii»
+- pág. 231: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Angelina uxor Petri Çabria barbitonsoris»
+- pág. 231: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Angelina vidua uxor que fuit Manuelis Maler»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Elionor uxor Raimundi Sanctafe caligarii»
+- pág. 231: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Alduncia vidua uxor que fuit Joannis dez far»
+- pág. 231: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Angelina far uxor Galcerandi dez far caligarii»
+- pág. 231: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Alduncia uxor Danielis Olers»
+- pág. 231: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Benedicta uxor Joannis conques natu minoris»
+- pág. 231: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Brigida vidua uxor que fuit Petri domenech»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Clara uxor francisci ballester»
+- pág. 231: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Angelina uxor philippi Rodes»
+- pág. 231: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Chattherina Siurana vidua que fuit uxor francisci Siurana»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Francina uxor Gabrielis foguet»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Francina uxor Joannis Cabrera»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Francina uxor Philippi Queralt»
+- pág. 231: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Antonia uxor Joannis descocia»
+- pág. 231: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Blanquina uxor que fuit magistri Petri Calom quondam magistri In artibus et medicina»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Francina uxor Narcissi Michaelis»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Francina uxor Joannis fabre botigarii»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Elionor uxor Joannis palau»
+- pág. 231: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Angelina uxor Raimundi Sanctafe»
+- pág. 231: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Beatrix uxor Raphaelis deuder»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Elionor uxor hieronymi Rosas Caligarii»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Isabel uxor Baltasaris de fontclara»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Griselda uxor que fuit francisci dez far»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Joanna uxor que fuit Manuelis Coll quondam»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Raphaela uxor petri trullols»
+- pág. 233: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Violans fabra vidua uxor que fuit francisci fabra quondam»
+- pág. 233: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Isabel uxor Manuelis fagoll»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Michaela uxor francisci pou sartoris»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Salestina uxor Guillermi ballester quondam»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Francina Cabatera vidua»
+- pág. 233: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Isabel uxor Gabrielis portapa textoris velorum»
+- pág. 233: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Violans Coll que fuit uxor Antonii Coll quondam»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Marquesia uxor Dalmatii Cabrit»
+- pág. 233: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Isabel sala que fuit uxor Andree sala quondam»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Serena uxor que primo fuit Gabrielis parada quondam nunc autem est uxor Gabrielis sartre»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Violans besaluna uxor petri besalu alias bugarell»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Joanna uxor Baltasaris amoros»
+- pág. 233: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Isabel uxor que fuit Benedicti Maler quondam»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Joanna uxor francisci dosa coraliarii»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Mandina uxor Petri Casasage»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Joanna uxor Joannis Sartre Coraliarii»
+- pág. 233: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Violans uxor Petri Molins textoris velorum»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Raphaela que fuit uxor bernardi Cabrit quondam»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Serena uxor Raimundi bages textoris»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Francina uxor Joannis ballester»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Francina Sentcliment vidua»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Violans uxor Guillermi Nicolai textoris velorum»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Joanna uxor que fuit Joannis Gord quondam»
+- pág. 233: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Violans uxor Bernardi baro Coraliarii»
+- pág. 232: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Joanna buçota que fuit uxor Antonii buçot»
+- pág. 233: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Isabel Vilafranca que fuit uxor que fuit Joannis Vilafranca quondam»
+- pág. 233: «Sequuntur femine reconsiliate gremio sancte matris Ecclesie que confesse fuerunt post gratiam […] Isabel vidua uxor que fuit Joannis Squella quondam»
+- págs. 243-244: «Die Mercurii Vigilia annuntiationis sacratissime semper virginis Marie dei matris: qua computabatur xxiiii Mensis Martii Anno predicto Mo cccco Lxxxxo. Apud plateam Regis Urbis Barcinone factis serimoniis & actibus assuetis fuerunt Brachio sive Curie seculari traditi pro hereticis condemnatis hi duo sequentes, qui ipso quidem die fuerunt combusti […] Isabel uxor Antonii Ferrarii curritoris auris: filia que fuit Jacobi de Sos quondam mercatoris»
+- pág. 244: «Bernardus Benet Curritor auris. Morabatur prope palatium Archiepiscopi […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 246: «Laurentius Benet. Morabatur in vico de Montcada […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 244: «Gabriel Petrus mercator. Morabatur In vico de beseya […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 246: «Isabel uxor Baltasaris foguet barbitonsoris. Morabatur In vico vulgo dicto dels Banys nous […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 246: «Antonius Serra. Morabatur in vico de mari […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 244: «Bernardus Morvedre Curritor auris Morabatur In platea vulgo dicta den Camprodo […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- págs. 243-244: «Die Mercurii Vigilia annuntiationis sacratissime semper virginis Marie dei matris: qua computabatur xxiiii Mensis Martii Anno predicto Mo cccco Lxxxxo. Apud plateam Regis Urbis Barcinone factis serimoniis & actibus assuetis fuerunt Brachio sive Curie seculari traditi pro hereticis condemnatis hi duo sequentes, qui ipso quidem die fuerunt combusti […] Petrus Ballester Coralarius»
+- pág. 244: «Alduntia uxor Joannis Valls botigarii. Morabatur In vico dela Tapineria […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 244: «Violans uxor den Colomer mercatoris Morabatur In Callo: vulgo dicto Lo Call […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 247: «Francina Tençes uxor den Tençes. Morabatur in vico den Carabaça […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 246: «Franciscus Requesens Magister In artibus et medicina. Morabatur in vico de Beseya […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 247: «Gabriel Jacobus botigarius, et Isabel eius uxor. Morabatur In vico dels Cambis […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 247: «Gaspar Bronto Jener Michaelis Font Morabatur In vico dela Carniceria den Sos […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 246: «Lodovicus Ripoll Juponarius. Morabatur in vico dels Spaciers prope sanctum Jacobum […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 247: «Elionor uxor Ferrandi Caxado quondam Morabatur In vico dela Bocaria […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 246: «Maria uxor Marci Macip. Morabatur in vico de Bonayre […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 247: «Franciscus Pau Caligarius. Morabatur In compito sancti Justi. et Beneta eius uxor […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 247: «Michael domenech textor vellorum et Blanquina eius uxor Morabatur In vico del Regomir […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 246: «Lodovicus Çalom sartor et Michaela eius uxor Morabatur apud plateam Trinitatis […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 247: «Francina soror germana Michaelis domenech textoris velorum: et est uxor den Salvat. Morabatur in vico del Regomir […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 246: «Mater Dalmatii Cartella, et Joanna uxor predicti Dalmatii. Morabantur in vico de mari […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 246: «Quidam cognomento Paladar botigarius Morabatur al trench dela Seu, et Florentina eius uxor Et na Paladara la vella ipsius Florentine Mater. Et Clara filia predicti paladar. Morabatur a la Tepineria […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 247: «Francina uxor Joannis Fortia pro heretico condemnato Et Joanna, Et Francina eorum filie. Morabantur In vico lato […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 247: «Antonia uxor Bartholomei limona quondam Coralarii, & Angelina eorum filia. Morabantur prope plateam Trinitatis […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 247: «Garriga filius den Garriga balancarii Morabatur prope Capellam den Mercus […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 249: «Michael Font Coralarius Morabatur: In vico dela Carniceria den Sos […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 247: «Gabriel Sartre filius Gabriel Sartre quondam Senioris. Morabatur prope vicum del Regomir […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 247: «Isabel uxor Francisci Vitalis. Morabatur In vico lato […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 246: «Paulus Vinyes mercator Conversus. Morabatur prope plateam de Camprodo […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 248: «Eulalia Paladara. Morabatur In Callo […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 248: «Jaufridus Queralt, et Elionor eius uxor: In vico den Serra morabatur […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 248: «Violans Fabra, & Eulalia eius uxor den Montbru curritoris auris Morabantur in platea den Camprodo […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 248: «Francina uxor Danielis Jorda Sedarii. Morabatur In platea Trinitatis […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 249: «Marquesia uxor Petri benet quondam. Morabatur In vico lato […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 249: «Rhothlandus de sancto martino Jurisperitus. Morabatur In vico vulgo dicto dela palla […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 249: «Jacobus Uguet frumentarius Morabatur prope plateam divi Jacobi […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 248: «Euphrosina uxor Francisci Benet Curritoris. Morabatur ante hortum Archiepiscopi […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 248: «Agnes vidua que fuit uxor Laurentii Benet quondam mater Petri Leonardi benet. Morabatur In vico de mari […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 248: «Joannes Badia Coralarius. Morabatur ante fontem de mari […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 249: «& Isabel eius uxor Morabatur In vico vulgo dicto La devallada del pou nou […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 248: «Franciscus Vitalis nepos: sive net Francisci Vitalis senioris Morabatur In vico den Gimnas […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 249: «Isabel uxor Raphaelis Cadarona, et mater ipsius Isabelis. Morabantur In vico dela Trinitat […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 248: «Joannes Cervello: qui morabatur In domo dels Besaluns […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 248: «Berengarius Valls et Clara eius uxor Morabatur In Callo […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 248: «Jacobus Benet, & Alduncia eius uxor. Morabatur In vico lato […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 249: «Margarita uxor Bernardi benet, soror germana Bernardi de Marco Andrea. Morabatur in vico de Beseya […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 248: «Angelus conversus. Morabatur in Callo […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 248: «Francina uxor Laurentii Catrilla quondam Morabatur In vico dela Bocaria et Constantia eius filia uxor cuiusdam cognomento Jonques argentarii […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 248: «Franciscus Puigmija: qui morabatur In vico dela Bocaria […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 248: «Elionor Paladara. Morabatur In Callo prope Los Torners […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 249: «Margarita uxor Raimundi Baro mercatoris: et Alduntia eius filia Morabantur In vico dela palla […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 248: «Petrus de Leonart benet et Clara eius uxor. Morabatur In vico de mari […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 248: «Daniel Jorda textoris vellorum Morabatur In platea Trinitatis […] Quequidem persone suprascripte pro hereticis condemnate & earum Statue: ut predicitur combuste sunt converse seu neophite: que ob Inquisitionis timorem, ab hac, Urbe Barcinona fugam arripuere tanquam perfuge.»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Blanquina uxor petri SantJordi variopole»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Serena domicella filia Michaelis Aguilo curritoris auris»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Francina vidua que fuit uxor Gabrielis Xameno»
+- pág. 257: «die veneris xxviiio mensis Octobris Anno predicto a natali Christiano Mo cccco Lxxxxio apud ecclesiam huius Urbis Barcinonis subscripte Tredecim persone In heretica pravitate deprehense pro reconsiliatis publicate fuere […] Franciscus badia texillarius»
+- pág. 258: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Bernardus Janer veteramentarius»
+- pág. 257: «die veneris xxviiio mensis Octobris Anno predicto a natali Christiano Mo cccco Lxxxxio apud ecclesiam huius Urbis Barcinonis subscripte Tredecim persone In heretica pravitate deprehense pro reconsiliatis publicate fuere […] Baltasar Raimat Corallarius»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Michaela uxor Lodovici Avinyo Merçarii»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Sperantia uxor Francisci Salvatoris Sartoris»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Margarita uxor Benedicti bellarbre Corallarii»
+- pág. 258: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Benedictus bellarbre corallarius»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Alduncia uxor Joannis bardaxi Scriptoris»
+- pág. 258: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Paulus Canto Tornarius»
+- pág. 257: «die veneris xxviiio mensis Octobris Anno predicto a natali Christiano Mo cccco Lxxxxio apud ecclesiam huius Urbis Barcinonis subscripte Tredecim persone In heretica pravitate deprehense pro reconsiliatis publicate fuere […] Petrus Joannes Sanant Scriptor, nepos sive nebot Bernardi Beget Scribe regestri»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Paula Oliva vidua que fuit uxor Gasparis oliva quondam»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Margarita filia Benedicti Sancti Jac. Corallarii»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Florentia uxor Petri Lodovici funes variopole»
+- pág. 258: «die veneris xxviiio mensis Octobris Anno predicto a natali Christiano Mo cccco Lxxxxio apud ecclesiam huius Urbis Barcinonis subscripte Tredecim persone In heretica pravitate deprehense pro reconsiliatis publicate fuere […] Clara uxor Gabrielis Mir botigarii»
+- pág. 258: «die veneris xxviiio mensis Octobris Anno predicto a natali Christiano Mo cccco Lxxxxio apud ecclesiam huius Urbis Barcinonis subscripte Tredecim persone In heretica pravitate deprehense pro reconsiliatis publicate fuere […] Blanquina vidua uxor que fuit petri Calom quondam Magistri In artibus et medicina et que fuit filia Antonii ferrer quondam Curritoris auris: ipsa enim Jam prius unam ex processionibus predictis secuta fuerat cum Guarnaxia cruce signata»
+- pág. 258: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Guillelmus Vincentius textor lini»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Eulalia domicella filia Benedicti Sancti Jac.»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Alduncia vidua que fuit uxor Joannis Rodo quondam»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Eulalia balestera uxor Petri ballester corallarii»
+- pág. 257: «die veneris xxviiio mensis Octobris Anno predicto a natali Christiano Mo cccco Lxxxxio apud ecclesiam huius Urbis Barcinonis subscripte Tredecim persone In heretica pravitate deprehense pro reconsiliatis publicate fuere […] Franciscus Salvator sartor sive veteramentarius»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Euphrosina uxor Pauli Canto pictoris»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Isabel Tamerida vidua que fuit uxor Baltasaris Tamarit»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Eulalia Guillelmi duran Merçarii»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Joanna Cabrit uxor Joannis Cabrit Sartoris»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Matiana sponsa Gasparis borrell filia Gabrielis Salvatoris Sartoris»
+- pág. 257: «die veneris xxviiio mensis Octobris Anno predicto a natali Christiano Mo cccco Lxxxxio apud ecclesiam huius Urbis Barcinonis subscripte Tredecim persone In heretica pravitate deprehense pro reconsiliatis publicate fuere […] Petrus Lodovicus funes variopola»
+- pág. 258: «die veneris xxviiio mensis Octobris Anno predicto a natali Christiano Mo cccco Lxxxxio apud ecclesiam huius Urbis Barcinonis subscripte Tredecim persone In heretica pravitate deprehense pro reconsiliatis publicate fuere […] Beatrix uxor Martini Magallo»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Eulalia Rovira vidua que fuit uxor quondam Jac. Rovira Aurifabri sive Argentarii»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Mandina vidua mater Joannis fabra pertusa»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Euphrosyna s. domicella uxor Francisci badia texillarii»
+- pág. 258: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Mattheus bellarbre Corallarius»
+- pág. 257: «die veneris xxviiio mensis Octobris Anno predicto a natali Christiano Mo cccco Lxxxxio apud ecclesiam huius Urbis Barcinonis subscripte Tredecim persone In heretica pravitate deprehense pro reconsiliatis publicate fuere […] Joannes fabra pertusa mercator»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Alduncia uxor Francisci bosch textoris lini»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Agnes uxor Gabrielis Salvatoris predicti»
+- pág. 257: «die veneris xxviiio mensis Octobris Anno predicto a natali Christiano Mo cccco Lxxxxio apud ecclesiam huius Urbis Barcinonis subscripte Tredecim persone In heretica pravitate deprehense pro reconsiliatis publicate fuere […] Gabriel Salvator Sartor, sive veteramentarius predicti Francisci Salvatoris frater & ambo prius fuerant Judei in etate adulescentie»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Blanquina uxor Petri Joannis Sanant Scriptoris»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Bonanata Torrelles uxor Raimundi Torrelles mercatoris»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Elionor uxor Simonis Falco Sabonarii»
+- pág. 257: «die veneris xxviiio mensis Octobris Anno predicto a natali Christiano Mo cccco Lxxxxio apud ecclesiam huius Urbis Barcinonis subscripte Tredecim persone In heretica pravitate deprehense pro reconsiliatis publicate fuere […] Isabel Aguilona vidua uxor que fuit Michaelis Aguillo quondam Jupponarii»
+- pág. 257: «die veneris xxviiio mensis Octobris Anno predicto a natali Christiano Mo cccco Lxxxxio apud ecclesiam huius Urbis Barcinonis subscripte Tredecim persone In heretica pravitate deprehense pro reconsiliatis publicate fuere […] Gabriel Monço curritor auris»
+- pág. 258: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Joannes Salvator sartor filius Gabrielis Salvatoris»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Francina uxor Matthei bellarbre Corallarii»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Elionor uxor Bernardi Janer variopole»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Violans uxor Pauli Aymerich»
+- pág. 259: «una cum Infrascriptis xxxviiii personis gremio ecclesie reconsiliatis & post gratiam confessis […] Angelina uxor Guillelmi vincentii textoris lini»
+- pág. 253: «Elionor Argues morabatur in platea den Camprodo […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 254: «Joannes Bertrandus mercator. morabatur In vico vulgo nuncupato dela Merce […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 254: «Petrus Palou. morabatur iuxta fontem beate Marie de mari […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 254: «Maria uxor Marci Macip. morabatur in vico de Bonayre […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 254: «Laurentius Andreas et Joannes Andreas mercator ipsius Laurentii pater Morabantur In vico den Correger […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 253: «Joannes Bonanatus Curritor Jocalium, morabatur In Callo […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 253: «Jacobus pau & eius uxor morabantur in plano Monasterii fratrum minorum Barcinone […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 253: «Galcerandus Sunyer larem foventi In vico lato Civitatis Barcinone […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 233: «Die veneris Decimo mensis Junii Anno a nativitate domini Mo cccco Lxxxxio In Civitate Barcinona prefato Reverendo Inquisitore cum sua Curia personaliter existente et apud plateam domini Regis fuerunt sententialiter pro hereticis condemnati & Brachio seculari traditi hi tres sequentes […] Euphrosyna uxor Gabrielis Montço campsoris Civis Barcinone»
+- pág. 253: «Gabriel Dalmau morabatur In vico del Carme […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 254: «Joannes de heredia Sartor: morabatur In vico dela Bocaria […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 253: «Gaspar Cartala morabatur in vico de Beseya […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 253: «franciscus Rodo botigarius. morabatur in vico dela Tapineria […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- págs. 252-253: «Die veneris Decimo mensis Junii Anno a nativitate domini Mo cccco Lxxxxio In Civitate Barcinona prefato Reverendo Inquisitore cum sua Curia personaliter existente et apud plateam domini Regis fuerunt sententialiter pro hereticis condemnati & Brachio seculari traditi hi tres sequentes […] Joannes Morell Cotamallarius»
+- pág. 254: «Joannes Leo filius Joannis Leo: Morabatur in vico Lato […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 254: «Joannes Bosch, morabatur iuxta fontem sancte Marie de mari […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- págs. 252-253: «Die veneris Decimo mensis Junii Anno a nativitate domini Mo cccco Lxxxxio In Civitate Barcinona prefato Reverendo Inquisitore cum sua Curia personaliter existente et apud plateam domini Regis fuerunt sententialiter pro hereticis condemnati & Brachio seculari traditi hi tres sequentes […] Bernardus pla Cursor»
+- pág. 253: «Jacobus Costa morabatur In platea Trinitatis eiusdem Urbis […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 254: «Benedictus Gordiola sedarius vulgo seder eiusque uxor: morabantur in platea Trinitatis […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 255: «Benedictus Guordiola. morabatur in vico dela Bocaria […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 255: «Melchior Badia: morabatur in compito vici dela freneria […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 254: «Magister franciscus becols barbitonsor. morabatur iuxta domum Civitatis […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 255: «franciscus bosch: morabatur in platea Trinitatis […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 254: «Alduntia filia den Cabrera que est uxor Bonanati Sever: morabatur a la boria […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 254: «francina uxor Stephani Oliver Capellarii de feltre. morabatur In vico dels Cambis […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 254: «Joan Rodrigo diplonarius sive Giponer Isabel eius uxor et franciscus Joannes eorum coniugum filius. Morabantur In vico dels Spaciers […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 225: «franciscus Scales Botigarius et francina eius uxor. Morabantur In vico den Sos […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 255: «Constantia uxor Joannis falco botigarii telarum. morabatur als Cambis vells […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 255: «Guillelmus Rodo et eius uxor. morabantur in vico dela Tapineria […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 255: «Joannes Guimera curritor auris morabatur in vico maris […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 255: «Chatherina uxor cuiusdam cognomenti Angel. morabatur In Callo […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 255: «Euphrosyna uxor Alfonsi vanover que morabatur ante Januas portalis ecclesie sancti Michaelis […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 255: «Chatherina uxor Bartholomei Gaya. morabatur in vico dels Caldares […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 254: «Balerna veteramentarius: morabatur al Call […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 255: «Gabriel Oliver filius Manuelis Oliver. Morabatur In vico den Gemnas […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 255: «Jacobus benet mercator: morabatur In vico lato […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 254: «Bernardus fabregues mercator telarius sive botiguer de teles: & francina eius uxor. In vico dela tapineria morabantur […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 255: «Joanna soror uxoris Bernardi de ferreres curritoris. morabatur in vico macelli den Sos […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 254: «Blanquina filia francisci paladar que est uxor den far caligarii: Morabantur In platea divi Jacobi Barcinone […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 256: «Joanna ipsius Benedicti Soror: morabatur In vico dela carneceria den Sos […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 257: «Isabel uxor cuiusdam cognomento Mercader. morabatur In platea campi rotundi […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 256: «Elionor uxor Gabrielis bonanat mercatoris. morabatur Juxta plateam vini […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 256: «Joannes Costa filius den Costa curritoris. morabatur prope vicum del vidre […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 256: «Melchior Badia Botigarius eiusque uxor nomine Columba. morabantur In vico de mari […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 257: «Isabel filia Jacobi darguens morabatur in vico de Sant domingo […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 256: «Euphrosyna uxor Petri Moles botigarii. morabatur in vico dels Spaciers […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 257: «Isabel uxor cuiusdam cognomento bosch fugitivi: morabatur In plano Lullii […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 256: «Benedictus Mos & eius uxor morabantur In Callo […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- pág. 256: «Magister funes Cerdo eiusque uxor. morabantur in vico dels Speciers […] Omnes supra nominati sub proxdicto Kalendario sunt neophyti fugitivi huius Urbis Barcinonis.»
+- págs. 282-285: «Die xxiii mensis Marcii tempore Quadragesime Anno a nativitate domini Mo CCCCo Nonagesimo Sexto In Sede Barcinon. […] Marquesia uxor Pauli badia mercatoris / Chatherina uxor Galcerandi Bertrandi [above: Scriptoris] Regii / Joanna Labiana vidua: omnes tres [above: sorores] germane / Gabriel Rabacer sartor / Isabel uxor francisci pallares reconciliati / Alduncia uxor Gabrielis Comte.»
+- pág. 275: «Franciscus piera Corallarius, morabatur In domo Joannis fortia in vico lato […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 275: «Chatherina filia Gabrielis bonanati mercatoris, morabatur in platea vini […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 274: «Blanquina uxor Bernardi Morvedre morabatur In platea campi rotundi vulgo Campredo […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 275: «Coloma uxor Gabrielis Servent, morabatur in platea sancti Justi […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 274: «Angelina uxor Michaelis Badia morabatur versus fontem Angelorum ad mare […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 275: «Francina uxor Berengarii gual, morabatur In vico dela Tapineria […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 275: «Joannes far filius francisci sive francoy far, morabatur In vico dels speciers […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 274: «Aduardus badia morabatur in callo Judeorum […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 275: «Francina uxor Joannis viacamps barbitonsoris filia danielis Mallorqui, Morabatur versus plateam Trinitatis […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 247: «Francina uxor Joannis far, Morabatur In vico dels Spaciers […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 275: «Elionor uxor francisci Orts Caligarii, morabatur In Callo […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 275: «Chatherina que fuit uxor Joannis de Conques Juponarii, morabatur in callo […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 275: «Joannes Cacoma libratarius sive bibliopola, morabatur In vico sancti dominici […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 275: «Elionor Bernardi Alamany, morabatur In vico den Sos […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 275: «Clara vidua que fuit uxor Barth. Limona quondam Corallarii filius Danielis Malorqui, morabatur versus plateam Trinitatis […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 275: «Francina uxor Petri valls, morabatur In platea den Campredo […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 275: «Florença uxor Petri Libia filii Nicolai Libia, Morabatur in vico den Gimna[s] […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 246: «Bernardus Geraldus textor velorum. Morabatur apud plateam Trinitatis […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 274: «Bernardus Vilamari botigarius seu mercator pannarius morabatur In vico vulgo dicto dels Spaciers […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 274: «Bernardus porta textor morabatur Juxta plateam Trinitatis […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 275: «Guillelmus fabra Curritor auris, morabatur In vico de beseya […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- págs. 276-277: «Isabel uxor den vilamari, morabatur In vico dels speciers […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 275: «Francina uxor den Sirera, morabatur In Callo […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 275: «Eulalia uxor den pou filia Euphrosine uxoris den Navarro Curritoris, Morabantur In vico dela Boqueria […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 248: «Na Garcia que morabatur In Callo […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 276: «Margarita Maestres uxor Guillelmi Maestres, morabatur In Callo […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 276: «Mandina balle uxor Jac. balle, morabatur In platea Trinitatis […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 276: «Marcus Sobirats mercator, morabatur In domo Marci de parets in burno […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 276: «Isabel uxor francisci Malarts, morabatur In vico dels Speciers […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 276: «Michael vitalis filius Raimundi vitalis, morabatur In vico de Bonayre […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 276: «Joannes balle mercator, morabatur Juxta plateam Trinitatis […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 275: «Margarita uxor Petri Antonii, morabatur In vico de beseya […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 276: «Joannes Crexells veteramentarius vulgo peyer, morabatur In Callo […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 254: «Joannes valls, morabatur In vico dela Tapineria […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 277: «Isabel uxor Joannis valls, morabatur In vico dela Tapineria […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 276: «Violans uxor Jac. uguet frumentarii, morabatur In platea Trinitatis […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 276: «Petrus piera qui morabatur in domo francine de pau […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 255: «Joannes Leo mercatoris, morabatur In vico lato […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 276: «Violans uxor Lodovici benet drogarii, morabatur In vico dels Speciers […] Omnes enim predicti sunt habitatores huius Urbis Barcinone»
+- pág. 327: «Die secunda Maii Anno a nat. domini Mo CCCC LXXXXIX. […] Eadem die fuerunt condemnati defuncti sequentes […] Antonius mayans pater uxoris Jacobi de Casafranca»
+- pág. 327: «Die secunda Maii Anno a nat. domini Mo CCCC LXXXXIX. […] Eadem die fuerunt condemnati defuncti sequentes […] Violans eius uxor mater dicte uxoris Jacobi de Casafranca»
+- pág. 327: «Die secunda Maii Anno a nat. domini Mo CCCC LXXXXIX. […] Eadem die fuerunt condemnati defuncti sequentes […] francina uxor Joannis Ballester quondam gremio sancte matris ecclesie [struck: nec] reconciliata soror Jacobi Taravau quondam Jurisperiti»
+- pág. 323: «Blanquina Tolosa […] Barcinone»
+- pág. 327: «Die secunda Maii Anno a nat. domini Mo CCCC LXXXXIX. […] Eadem die fuerunt condemnati defuncti sequentes […] Blanquina alias blanca uxor francisci Benet quondam Barcin.»
+- pág. 323: «Constança muller del dit Gaspar de Mur […] Barcinone»
+- pág. 323: «Joanes ballester pinctor […] Barcinone»
+- pág. 327: «Die secunda Maii Anno a nat. domini Mo CCCC LXXXXIX. […] Eadem die fuerunt condemnati defuncti sequentes […] Isabel uxor Dalmatii ferrer Barcin. mater uxoris Joannis ferrarii Dala perpiniani»
+- pág. 327: «Die secunda Maii Anno a nat. domini Mo CCCC LXXXXIX. […] Eadem die fuerunt condemnati defuncti sequentes […] Alduncia Monfort uxor Jacobi Monfort quondam Locumtenentis Thesaurarii Catalonie»
+- pág. 323: «Pau ponç ferroveller […] Barcinone»
+- pág. 327: «Die secunda Maii Anno a nat. domini Mo CCCC LXXXXIX. […] Eadem die fuerunt condemnati defuncti sequentes […] Bernardus de ferreres presbyter»
+- pág. 323: «Isabel Montalbana […] Barcinone»
+- pág. 327: «Die secunda Maii Anno a nat. domini Mo CCCC LXXXXIX. […] Eadem die fuerunt condemnati defuncti sequentes […] Joannes Mayans frater dicti Antonii Mayans»
+- pág. 326: «Die xviiii mensis Septembris Anno a nat. domini Mo Quingentesimo […] Mestre Raphel Cavaller […] fuerunt absoluti cum penitentia»
+- pág. 331: «Joannes Nicolaus de Muntblanch […] fuerat iam alias reconciliatus»
+- pág. 328: «Die xviiii mensis Septembris Anno a nat. domini Mo Quingentesimo […] Joan Salvat quondam […] foren condemnats com a defuncts en ses statues»
+- págs. 331-332: «Bernardus Roig quondam minor dierum […] ville de vallibus dioecesis Tarracon.»
+- pág. 328: «Die xviiii mensis Septembris Anno a nat. domini Mo Quingentesimo […] Costança Marqueta quondam […] foren condemnats com a defuncts en ses statues»
+- pág. 240: «Andreas Colom […] fuerant iam alias omnes isti reconciliati»
+- pág. 331: «Lodovicus Morato alias Gordiola […] hi duo coniuges fuerunt iam alias reconciliati»
+- pág. 228: «Elionor Cabrera […] ab his duabus sive a sententia illarum appellavit fiscus»
+- pág. 328: «Die xviiii mensis Septembris Anno a nat. domini Mo Quingentesimo […] Melchior Cavaller quondam […] foren condemnats com a defuncts en ses statues»
+- pág. 326: «Violant Cardona […] ab his duabus sive a sententia illarum appellavit fiscus»
+- pág. 331: «Lodovicus Morato alias Gordiola […] ville de Muntblanch»
+- págs. 331-332: «Beatrix eius uxor quondam […] ville de vallibus dioecesis Tarracon.»
+- pág. 331: «Beatrix eius uxor […] Tarracone»
+- pág. 240: «Andreas Colom […] Tarracone»
+- pág. 326: «Die xviiii mensis Septembris Anno a nat. domini Mo Quingentesimo […] Guillem Nicolau […] fuerunt absoluti cum penitentia»
+- pág. 331: «Beatrix eius uxor […] fuerant iam alias omnes isti reconciliati»
+- pág. 326: «Die xviiii mensis Septembris Anno a nat. domini Mo Quingentesimo […] Violant Cardona […] ab his duabus sive a sententia illarum appellavit fiscus»
+- pág. 326: «Die xviiii mensis Septembris Anno a nat. domini Mo Quingentesimo […] Serena Alcovera […] abjurament tanquam leviter suspecti»
+- pág. 326: «Die xviiii mensis Septembris Anno a nat. domini Mo Quingentesimo […] Luissa Catrilles […] fuerunt absolute simpliciter»
+- pág. 331: «franciscus vilagut […] fuerant iam alias omnes isti reconciliati»
+- pág. 228: «Die xviiii mensis Septembris Anno a nat. domini Mo Quingentesimo […] Elionor Cabrera […] ab his duabus sive a sententia illarum appellavit fiscus»
+- pág. 328: «Die xviiii mensis Septembris Anno a nat. domini Mo Quingentesimo […] Misser Jacme Taravau quondam olim Regens Cancellariam domini Regis In Catalonia, heresiarcha […] foren condemnats com a defuncts en ses statues»
+- pág. 326: «Die xviiii mensis Septembris Anno a nat. domini Mo Quingentesimo […] Bernardus Alcover […] abjurament tanquam leviter suspecti»
+- pág. 326: «Die xviiii mensis Septembris Anno a nat. domini Mo Quingentesimo […] Beatrix alias Maria de Alarcon […] abjurament tanquam leviter suspecti»
+- págs. 331-332: «Bernardus Roig maior dierum […] ville de vallibus dioecesis Tarracon.»
+- pág. 331: «franciscus vilagut […] Tarracone»
+- pág. 328: «Die xviiii mensis Septembris Anno a nat. domini Mo Quingentesimo […] Blanquina quondam muller den Bernat dala […] foren condemnats com a defuncts en ses statues»
+- pág. 333: «Violant Aymerica […] Barcinone»
+- pág. 333: «Die x mensis Augusti Anno predicto M D iii In Civitate Barcin. […] fuerunt condemnati et sequentes defuncti […] Magister Laurentius Badoz quondam Medicus»
+- pág. 333: «Clara Castanyera […] Barcinone»
+- pág. 333: «Angelina Alamay […] Barcinone»
+- pág. 333: «Catharina Siurana […] Barcinone»
+- pág. 333: «Die x mensis Augusti Anno predicto M D iii In Civitate Barcin. […] fuerunt condemnati et sequentes defuncti […] Bernardus dala quondam Mercator»
+- pág. 333: «Michael Valls botiguerius […] Barcinone»
+- pág. 333: «Joanna uxor Michaelis Cervera Çabaterii […] Barcinone»
+- pág. 333: «Die x mensis Augusti Anno predicto M D iii In Civitate Barcin. […] fuerunt condemnati et sequentes defuncti […] Stephanus Valls quondam pellerius»
+- pág. 333: «Raphaela Çabuda […] Barcinone»
+- pág. 333: «Bartholomeva Rabacera […] Barcinone»
+- pág. 333: «Euphrosyna uxor Bartholomei pinos […] Barcinone»
+- pág. 333: «Narcissa sunyent […] Barcinone»
+
+### ACA, Cancillería, reg. 3657, 1504..1506
+
+[Open it](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2562444)
+
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] Joan rostuilla olim Juçe de rostuilla»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] lazaro belluys olim audalla belluys»
+- pág. 189: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] Joan dela mata olim mahomat rostuilla»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] bernat darcos olim azan darcos»
+- pág. 189: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] Joan grabiel que se llamaua olim mialayzar»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] martin ferrero al(ia)s mahomat ferrela luya»
+- pág. 189: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] martin martinez olim amet zeyde»
+- pág. 189: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] Joan de maycas olim mahomat de aye»
+- pág. 189: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] Joan romero olim mahomat rostuilla»
+- pág. 189: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] Joan de viguesca azan alorguj»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] sebastian al(ia)s hamet aJeguesodengayna»
+- pág. 189: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] francisco sadornil olim brahem dolcayna»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] andrea la roya»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] Joan perez rogero olim ali roget»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] Joan perez olim rahe de rostuilla»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] Joan perez belluys olim brahem belluys»
+- pág. 189: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] Joan lopez olim audalla rostuilla»
+- pág. 189: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] miguel beluys olim audalla beluys»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] diego de viguesca olim azan menizi»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] loys sadornil al(ia)s Caldero fijo de Joan lopez olim ezon rostuilla»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] Joan martinez fijo dela roya al(ia)s aeçan menizi»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] Jeronimo perez olim Colofar»
+- pág. 189: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] garcia garcez olim farache madaguar»
+- pág. 189: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] Joan nadal olim brahim madaguar»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] Catholina olim axa olarfar»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] guillem cauer olimuel cauer»
+- pág. 189: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] Joan beluys olim ali beluys»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] Joan dela mata al(ia)s muça»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] loys martinez olim brahem rostuilla»
+- pág. 189: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] luis sebastian olim hamet d(e) rostuilla»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] Joan duras olim mahomat abaymez»
+- pág. 189: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] Joan de vera olim Juçe de vera»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] martin salla aliaye»
+- pág. 189: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] francisco de vera olim zaildi»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] gil sanchez gamyr olim mahomat mudagar»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] gil sanchez olim mahomat cauer»
+- pág. 189: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] p(er)o sanchez aeça menizi»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] pedro sadornil olim yuçe el zeyde al(ia)s chantre»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] Joan dalanes olim mahomat madaguar»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] bernat grabiel olim qumyr»
+- pág. 189: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] anthon perez olim ali cauer cabeça»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] diego de calamocha olim brahem alorguj»
+- pág. 189: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] francisco sebastian olim mahomat»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] bernat darago(n) olim mahomat de luya sparteñyero»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] Joan de torres al(ia)s reymers»
+- pág. 189: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] Jayme cabrero olim ali de richa»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] mari anna la madre de anthon perez»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] Joan garcez fereruelo olim hamet de luya»
+- pág. 189: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] p(er)o sanchez gamir olim mahomat alfaquj»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] Joan nauarro fijo de sebastia(n) olim mahomat dorguos»
+- pág. 189: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] Joan dela mata olim Juçe de rostuilla»
+- pág. 190: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] luys de ferreruela olim mahomat alfaquj»
+- pág. 189: «en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados […] los nueuos xp(ist)ianos olim moros videl(icet) […] Joan perez olim brahem rostuilla»
+
+### ACA, Cancillería, reg. 3906, 1530..1537
+
+[Open it](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2311125)
+
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] andreu serra […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] Joanot castello […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] gabriel auella […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] Joffre bona part […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] francesch bofill de franci […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] Joan rossello son fill […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] Thomas calefat […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] Joan tur squerrer […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] Joan colomar […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] simon cardona […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] Jaume rossello […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] Thoni rossello, pere rossello […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] Thoni rossello, Miquell rossello de miquel […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] Perot tur de Joan […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] Toni soldeuila […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] francesch rossello son fill […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] franc(esc)h portas […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] Joan pineda […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] Berenguer camero […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] Joan voltor […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] Toni lobet […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] berthomeu siruent […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] perot palau […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] Pere camps […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] thoni Joan de perot […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] perot costa […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] Miquel serra de romeu […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] andreu ferrer […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] Joan sedacer […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] nofre gras […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] Toni vengut […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] Jac(me) monserrat […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] gaspar subirats […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] Jayme castello […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] Balthesar Puig […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] Lucia bonet […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] francesch saluany […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] miquell Rossello […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] pere gual […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] guillem bonet de guillem […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] Joaneta riera […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] beneyto damia […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] toni cardona de g(uille)m […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+- pág. 710: «Per part del feel n(ost)re Joan pineda en nom y per part sua y de […] Toni tur de gabriel […] tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros»
+
+### AHN, Consejos, L.1402, Exp.55, 1811-10-06
+
+[Open it](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4995121)
+
+- imagen 8: «Habiendo dado las ordenes necesarias para la execucion de una leba general en virtud de éllas fueron arrestadas en las Carceles de ésta Corte diferentes personas […] Lista delos Presos que existen en la R.l Carcel de Corte […] Mateo Cristoval: 33.a.s solt.o en Yd. Yd.»
+- imagen 6: «Habiendo dado las ordenes necesarias para la execucion de una leba general en virtud de éllas fueron arrestadas en las Carceles de ésta Corte diferentes personas […] Lista delos Presos que existen en la R.l Carcel de Corte […] Juan Bueno 19.a.s S.ro vive C.e dela Paloma n.o 3. S.n Fran.co»
+- imagen 8: «Habiendo dado las ordenes necesarias para la execucion de una leba general en virtud de éllas fueron arrestadas en las Carceles de ésta Corte diferentes personas […] Lista delos Presos que existen en la R.l Carcel de Corte […] Pedro Ximenez: 53 a.s viudo: C.e de Chopa C.a Posada S.n Ysidro»
+- imagen 8: «Habiendo dado las ordenes necesarias para la execucion de una leba general en virtud de éllas fueron arrestadas en las Carceles de ésta Corte diferentes personas […] Lista delos Presos que existen en la R.l Carcel de Corte […] Rafael Gutierrez: 18 a.s solt.o C.e de Zurita n.o 33 Avapies»
+- imagen 6: «Habiendo dado las ordenes necesarias para la execucion de una leba general en virtud de éllas fueron arrestadas en las Carceles de ésta Corte diferentes personas […] Lista delos Presos que existen en la R.l Carcel de Corte […] Bruno Ortega 22.a.s solt.o C.e de Juanelo n.o 17. S.n Ysidro»
+- imagen 6: «Habiendo dado las ordenes necesarias para la execucion de una leba general en virtud de éllas fueron arrestadas en las Carceles de ésta Corte diferentes personas […] Lista delos Presos que existen en la R.l Carcel de Corte […] Julian Millan 20.a.s solt.o C.e Regeros n.o 7. Barquillo»
+- imagen 8: «Habiendo dado las ordenes necesarias para la execucion de una leba general en virtud de éllas fueron arrestadas en las Carceles de ésta Corte diferentes personas […] Lista delos Presos que existen en la R.l Carcel de Corte […] Pedro Escudero: 49.a.s viudo: C.e S.ta Brigida n.o 5. Maravillas»
+- imagen 8: «Habiendo dado las ordenes necesarias para la execucion de una leba general en virtud de éllas fueron arrestadas en las Carceles de ésta Corte diferentes personas […] Lista delos Presos que existen en la R.l Carcel de Corte […] D. José Bustam.te 31.a.s cas.do C.e del Olivo alto n.o 1. S.n Mart.n»
+- imagen 8: «Habiendo dado las ordenes necesarias para la execucion de una leba general en virtud de éllas fueron arrestadas en las Carceles de ésta Corte diferentes personas […] Lista delos Presos que existen en la R.l Carcel de Corte […] José Moren: 30.a.s casado Plaza mayor Escalera contigua ala Lonja de D.n José. la Plaza»
+- imagen 11: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Gaspar Bornet de 22. a.s de edad. S. n.l de francia, inmediaciones del Retiro en una taberna […] Madrid 8 de Octu.e de 1811»
+- imagen 6: «Habiendo dado las ordenes necesarias para la execucion de una leba general en virtud de éllas fueron arrestadas en las Carceles de ésta Corte diferentes personas […] Lista delos Presos que existen en la R.l Carcel de Corte […] Luis Barrero 16.a.s solt.o C.e dela Magdalena frente ala Cochera de Portazgo.»
+- imagen 6: «Habiendo dado las ordenes necesarias para la execucion de una leba general en virtud de éllas fueron arrestadas en las Carceles de ésta Corte diferentes personas […] Lista delos Presos que existen en la R.l Carcel de Corte […] Juan Posada 22 a.s solt.o Posada dela Gallega Red de S.n Luis»
+- imagen 7: «Habiendo dado las ordenes necesarias para la execucion de una leba general en virtud de éllas fueron arrestadas en las Carceles de ésta Corte diferentes personas […] Lista delos Presos que existen en la R.l Carcel de Corte […] Miguel Suarez. 30.a.s solt.o C.e dela Zarza sin salida n.o 19 Maravillas.»
+- imagen 7: «Habiendo dado las ordenes necesarias para la execucion de una leba general en virtud de éllas fueron arrestadas en las Carceles de ésta Corte diferentes personas […] Lista delos Presos que existen en la R.l Carcel de Corte […] Ramon Tordura: 20.a.s solt.o C.e dela Palma C.a de […] monta Maravillas»
+- imagen 7: «Habiendo dado las ordenes necesarias para la execucion de una leba general en virtud de éllas fueron arrestadas en las Carceles de ésta Corte diferentes personas […] Lista delos Presos que existen en la R.l Carcel de Corte […] Gavino Martinez 34 a.s cas.do Cruz del Espiritu S.to n.o 2[…] Maravillas.»
+- imagen 6: «Habiendo dado las ordenes necesarias para la execucion de una leba general en virtud de éllas fueron arrestadas en las Carceles de ésta Corte diferentes personas […] Lista delos Presos que existen en la R.l Carcel de Corte […] Nicolas Brabo. 35 a.s solt.o C.e de los dos Mancebos al alamillo»
+- imagen 8: «Habiendo dado las ordenes necesarias para la execucion de una leba general en virtud de éllas fueron arrestadas en las Carceles de ésta Corte diferentes personas […] Lista delos Presos que existen en la R.l Carcel de Corte […] Bentura Velada 28 a.s cas.do C.e del Prado frente al Quartel. S.n Geronimo»
+- imagen 6: «Habiendo dado las ordenes necesarias para la execucion de una leba general en virtud de éllas fueron arrestadas en las Carceles de ésta Corte diferentes personas […] Lista delos Presos que existen en la R.l Carcel de Corte […] Bernardo Serrano: 24.a.s cas.do Cruz del Espiritu S.to frente ala dela Madera»
+- imagen 7: «Habiendo dado las ordenes necesarias para la execucion de una leba general en virtud de éllas fueron arrestadas en las Carceles de ésta Corte diferentes personas […] Lista delos Presos que existen en la R.l Carcel de Corte […] Pedro Suarez 40.a.s solt.o Cruz del Espiritu S.to n.o […] Maravillas»
+- imagen 11: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Nicolas Velas, de edad de 32 a.s S. n.l de francia, vive Yd. […] Madrid 8 de Octu.e de 1811»
+- imagen 7: «Habiendo dado las ordenes necesarias para la execucion de una leba general en virtud de éllas fueron arrestadas en las Carceles de ésta Corte diferentes personas […] Lista delos Presos que existen en la R.l Carcel de Corte […] Agustin Rodrig.z 30.a.s solt.o Plazuela del Carmen en la Prenderia S.n Martin»
+- imagen 6: «Habiendo dado las ordenes necesarias para la execucion de una leba general en virtud de éllas fueron arrestadas en las Carceles de ésta Corte diferentes personas […] Lista delos Presos que existen en la R.l Carcel de Corte […] José Ceira 18 a.s solt.o vive Cruz del Espiritu S.to frente ala del Rubio Maravillas»
+- imagen 6: «Habiendo dado las ordenes necesarias para la execucion de una leba general en virtud de éllas fueron arrestadas en las Carceles de ésta Corte diferentes personas […] Lista delos Presos que existen en la R.l Carcel de Corte […] Ramon Valveri. 20 a.s solt.o vive C.e la Paloma n.o 3 S.n Fran.co»
+- imagen 7: «Habiendo dado las ordenes necesarias para la execucion de una leba general en virtud de éllas fueron arrestadas en las Carceles de ésta Corte diferentes personas […] Lista delos Presos que existen en la R.l Carcel de Corte […] Faustino Biloria 22.a.s cas.do C.e Atocha n.o 10. Avap[…]»
+- imagen 7: «Habiendo dado las ordenes necesarias para la execucion de una leba general en virtud de éllas fueron arrestadas en las Carceles de ésta Corte diferentes personas […] Lista delos Presos que existen en la R.l Carcel de Corte […] José Villa: 19 a.s solt.o C.e dela fé frente la tienda Avapies»
+- imagen 8: «Habiendo dado las ordenes necesarias para la execucion de una leba general en virtud de éllas fueron arrestadas en las Carceles de ésta Corte diferentes personas […] Lista delos Presos que existen en la R.l Carcel de Corte […] Ramon Aparicio 40.a.s viudo C.e S.n Damaso n.o 4 S.n Ysidro»
+- imagen 7: «Habiendo dado las ordenes necesarias para la execucion de una leba general en virtud de éllas fueron arrestadas en las Carceles de ésta Corte diferentes personas […] Lista delos Presos que existen en la R.l Carcel de Corte […] Fran.co Campa 17.a.s solt.o Plazuela S.to Domingo q.to delos Aguadores Barquillo»
+- imagen 6: «Habiendo dado las ordenes necesarias para la execucion de una leba general en virtud de éllas fueron arrestadas en las Carceles de ésta Corte diferentes personas […] Lista delos Presos que existen en la R.l Carcel de Corte […] José Pinto 24.a.s solt.o vive C.e dela Arganzuela n.o 3. Quartel de S.n Fran.co»
+- imagen 9: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Juan Ferrz, de edad de 38 a.s S n.l de Madrid, vive Calle Real delos Guardias casa sin n.o a el lado dela Barberia de D.n Blas, à puerta de Calle. […] Madrid 8 de Octu.e de 1811»
+- imagen 6: «Habiendo dado las ordenes necesarias para la execucion de una leba general en virtud de éllas fueron arrestadas en las Carceles de ésta Corte diferentes personas […] Lista delos Presos que existen en la R.l Carcel de Corte […] Pedro Lobo. 12.a.s vive C.e de Toledo n.o 6. S.n Fran.co»
+- imagen 7: «Habiendo dado las ordenes necesarias para la execucion de una leba general en virtud de éllas fueron arrestadas en las Carceles de ésta Corte diferentes personas […] Lista delos Presos que existen en la R.l Carcel de Corte […] Ysidro Reyes. 32.a.s solt.o C.e de Buena vista n.o 10 Avapies»
+- imagen 7: «Habiendo dado las ordenes necesarias para la execucion de una leba general en virtud de éllas fueron arrestadas en las Carceles de ésta Corte diferentes personas […] Lista delos Presos que existen en la R.l Carcel de Corte […] Antonio del Tronco 43.a.s solt.o C.e del Relox ala del humilladero n.o 22. S.n Fran.co»
+- imagen 10: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Ramon Bena, de edad de 16 a.s S n.l de Madrid, vive Calle Rea[…] frente al quartel de Guardias en la tienda […] Madrid 8 de Octu.e de 1811»
+- imagen 10: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Juan Arboledas, de edad. 37 a.s C. n.l dela Ciudad de baeza, viv[…] calle ancha del Avapies, n.o 9 y 10. q.to bajo interior […] Madrid 8 de Octu.e de 1811»
+- imagen 9: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Josef Alonso, de edad 29. a.s C. n.l del Concejo de Piloña, vive Calle del Norte à las Comendadoras n.o 9. q.to en el patio […] Madrid 8 de Octu.e de 1811»
+- imagen 10: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Baltasar Baldes de edad 43 a.s S. n.l del Concejo de Gozon en As[…]rias, vive Calle y Casa delas negras q.to 2. n.o 25. […] Madrid 8 de Octu.e de 1811»
+- imagen 11: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Pedro Mera de edad de 19. S. n.l de Galicia de S.ta Maria de Mari vive calle delas Hileras en un sotano. […] Madrid 8 de Octu.e de 1811»
+- imagen 10: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Faustino Pila, de edad de 16. S a.s n.l de Madrid, vive Calle de S.n […] Casa de Cabañas q.to principal. […] Madrid 8 de Octu.e de 1811»
+- imagen 11: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Man.l del Real de edad de 50 a.s C. N.l de fuencarral vive calle dela Palma à las marabillas junto al Cuchillero dela obejita […] Madrid 8 de Octu.e de 1811»
+- imagen 11: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Man.l Real de edad de 40 a.s C. n.l de S.ta Cruz del Retamar, sirbe a D.n Luis Lucelai, en la Plaz.a de Anton Martin, y es pastor de Ganado Moreno, en la Huerta de D.n Juan de Soria portillo embajad.s […] Madrid 8 de Octu.e de 1811»
+- imagen 10: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Man.l de Agustin Valdivieso, de edad 36 a.s C. n.l dela Rioja […] Santo Domingo dela Calzada vive Cababaja n.o 23. q.to 2. […] Madrid 8 de Octu.e de 1811»
+- imagen 11: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Miguel Mercader de edad de 30 a.s C. n.l de Madrid vive en el Puente de Segovia en el labadero dela Cruz […] Madrid 8 de Octu.e de 1811»
+- imagen 9: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Manuel Lopez de edad 20 a.s C. n.l de Madrid vive Calle del norte n.o 14 q.to Ynterior n.o 7. […] Madrid 8 de Octu.e de 1811»
+- imagen 10: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Pascual tortes de edad de […]0 a.s C. n.l de Allariz en Galicia […] calle del Sacramento, casa dela Duquesa de Arion. […] Madrid 8 de Octu.e de 1811»
+- imagen 9: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Miguel Miranda, de edad de 33. a.s C. n.l dela Bañeza) vive Calle dela Ruda, barbero en el portal […] Madrid 8 de Octu.e de 1811»
+- imagen 10: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Juan Herrera de edad 18 a.s S n.l de Sevilla vive Calle de los […] n.o 3. q.to bajo […] Madrid 8 de Octu.e de 1811»
+- imagen 11: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Josef Rivera de edad de 45. a.s C n.l de Alcozer vive Calle dela Cruz de Espiritu Santo Casa n.o 10 q.to Guard.a […] Madrid 8 de Octu.e de 1811»
+- imagen 11: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Ramon Domingo de edad de 29 a.s S. n.l del Rio Eva, en Aragon vive Yd. […] Madrid 8 de Octu.e de 1811»
+- imagen 10: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Reymundo ferrz, de edad de 20 a.s S. n.l del Vierzo, vive calle de[…] Humilladero, junto à la fuentecilla, posada de pobres. […] Madrid 8 de Octu.e de 1811»
+- imagen 10: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Domingo de oyos de edad de 50 a.s C. n.l de Ocendo en Vi[…] calle dela Arganzuela favrica dela Rubia […] Madrid 8 de Octu.e de 1811»
+- imagen 11: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Juan Baldes de edad 36 a.s S. n.l dela Benta del Caldero en Asturias vive Calle del Rosario casa sin n.o a S.n Fran.co […] Madrid 8 de Octu.e de 1811»
+- imagen 11: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Vicente Chocano de edad de 44 a.s C. n.l de alcazar de S.n Juan vive Calle del Limon n.o 4 q.to 2.o Ynterior […] Madrid 8 de Octu.e de 1811»
+- imagen 9: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Dionisio Mechero, de edad 29. a.s S. n.l de Almagro vive Calle de silba n.o 8. q.to 2.o Ynterior. […] Madrid 8 de Octu.e de 1811»
+- imagen 9: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Martin Montes de edad de 19 a.s S. n.l de toledo, vive Calle de S.n Justo, a S.n Cayetano, n.o 34 q.to bajo […] Madrid 8 de Octu.e de 1811»
+- imagen 9: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Ygnacio Morales de edad de 28, a.s C. n.l del Escorial C.e del Aguardiente n.o 2. q.to bajo barrio dela Moreria […] Madrid 8 de Octu.e de 1811»
+- imagen 10: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Juan Casales de edad de 32. a.s S. n.l de tarancon vive Calle del […]te, n.o 8. q.to 3. […] Madrid 8 de Octu.e de 1811»
+- imagen 9: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Pedro Cora, de edad de 50 a.s S. n.l del obispado de Mondoñedo, vive Calle dela Comadre n.o 28 q.to 3.o […] Madrid 8 de Octu.e de 1811»
+- imagen 11: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Agustin Otero de 27. a.s S. n.l del Vierzo, vive Calle de S.n Gregorio à las Maravillas. n.o 9 q.to n.o 20. […] Madrid 8 de Octu.e de 1811»
+- imagen 10: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Pedro Alcantara de edad de 25 a.s S. n.l de talabera dela Rey[…] vive Calle delas Huertas casa dela Merced q.to bajo […] Madrid 8 de Octu.e de 1811»
+- imagen 9: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Ramon Albarez de edad 30 a.s C. n.l de Madrid vive Calle del Relox junto ala Ynquisicion, entrando por la de torija amano dra primer portal quarto bajo Ynterior […] Madrid 8 de Octu.e de 1811»
+- imagen 10: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Mateo Calderon de edad 37. a.s C. n.l de torrejon de Velasco, vive Carrera de S.n Geronimo, n.o 7 q.to Guardilla […] Madrid 8 de Octu.e de 1811»
+- imagen 10: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Balentin Garcia de edad 24 a.s S. n.l dela Villa de Modino, vive c[…] de noblejas, Casa Yd. à Palacio. […] Madrid 8 de Octu.e de 1811»
+- imagen 10: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Diego Lisa de edad de 15 a.s S. n.l de Madrid vive Calle del Horno […] la Mata n.o 20, Guardilla […] Madrid 8 de Octu.e de 1811»
+- imagen 9: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Elias Guiot de edad 29 a.s C. n.l de Madrid, vive Calle del Sacram.to ala de Juanelo quarto Guardilla […] Madrid 8 de Octu.e de 1811»
+- imagen 10: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Antonio Martin de edad de 45. a.s S. n.l de Escalona dorm[…] en el quartel de Guardias de Corps. con un mozo de Caballos. […] Madrid 8 de Octu.e de 1811»
+- imagen 11: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Simon Cabarrubias de edad de 26 a.s C. n.l de toledo, vive en la Huerta del toledano, en la orilla del Puente de toledo […] Madrid 8 de Octu.e de 1811»
+- imagen 11: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Deogracias Mrnz. de edad de 30 a.s C. n.l de Villaviciosa, vive C.e de S.n Gregorio n.o 9 q.to n.o 19 Corredor […] Madrid 8 de Octu.e de 1811»
+- imagen 10: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Pedro Gomez de edad de 15. a.s S n.l de Madrid vive Calle de los tres[…]ces, entrando por la del Ave-Maria, primera puerta. […] Madrid 8 de Octu.e de 1811»
+- imagen 10: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Ramon Yñigo, de edad de 30 a.s S n.l de Madrid, vive calle dela Quadra n.o 14 q.to bajo […] Madrid 8 de Octu.e de 1811»
+- imagen 11: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Miguel ferrz de edad de 22 a.s S. n.l del Concejo de Baldes dormia calle dela Cruz, en Compania de un Cochero, que asiste ala fonda del Angel […] Madrid 8 de Octu.e de 1811»
+- imagen 11: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Theodoro Perez de 30 a.s C n.l de S.n Vicente de onis en Galicia vive pasadizo del Rastro q.to n.o 8. en el corredor […] Madrid 8 de Octu.e de 1811»
+- imagen 11: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Juan Garcia de edad de 27. a.s C n.l de Madrid, vive calle ancha del Avapies mas abajo dela Plaz.a de Lodones q.to bajo […] Madrid 8 de Octu.e de 1811»
+- imagen 11: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Thomas Latanze de edad de 21 a.s C. n.l de Madrid, vive calle de San Dimas ala puerta de fuencarral C.a dela Virgen […] Madrid 8 de Octu.e de 1811»
+- imagen 9: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Cipriano Mendez, de edad, 19 a.s S. n.l de Madrid, vive Calle del Estudio, Moreria bieja Casa dela Thaona […] Madrid 8 de Octu.e de 1811»
+- imagen 9: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Juaquin Balles, de edad de 18 a.s n.l de Madrid, vive Calle de Segovia n.o 3. q.to tienda. […] Madrid 8 de Octu.e de 1811»
+- imagen 9: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Nicolas Cañiz, de edad de 18 a.s S. n.l de Madrid vive Calle de Toledo n.o 6. entrando a la Caba alta q.to 2.o […] Madrid 8 de Octu.e de 1811»
+- imagen 9: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Lorenzo Ortega de edad de 17 a.s n.l de Madrid, vive Calle de Juanelo n.o 12. q.to 2. […] Madrid 8 de Octu.e de 1811»
+- imagen 9: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Felipe Sancho 32. a.s n.l de Villa Lumbroso vive Calle dela Arganzuela portal mas abajo dela Thaona q.to 2. Ynterior […] Madrid 8 de Octu.e de 1811»
+- imagen 10: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Manuel Albarez de edad de 18 a.s S n.l de Madrid, vive Caba alta n.o 1. q.to 2. […] Madrid 8 de Octu.e de 1811»
+- imagen 11: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Josef Perez de 30 a.s S. n.l de Madrid, vive Calle de S.n Gregorio c.a Yd. q.to en el Corredor […] Madrid 8 de Octu.e de 1811»
+- imagen 10: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Sebastian Soriano, de edad de 16 a.s S n.l de Madrid, vive Calle […] Rosario a S.n Fran.co n.o 16, q.to bajo […] Madrid 8 de Octu.e de 1811»
+- imagen 10: «Lista delos Presos que se hallan, presos en esta R.l Carcel de Villa por la leva hoy dia dela fecha […] Josef Monpean, de edad 22, a.s S n.l de Madrid, vive en la Plaza mayor Casa dela panaderia q.to Guard.a […] Madrid 8 de Octu.e de 1811»
+
+### Gaceta de Madrid, 1818/106, 1818-09-03
+
+[Open it](https://www.boe.es/datos/pdfs/BOE//1818/106/A00896-00897.pdf)
+
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] D. Juan Rodriguez la nobleza personal: D. Francisco Ortega idem y D. Ramon Rodriguez idem»
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] D. Julian Nieves, natural de S. Francisco de Tisnados, fue confirmado en su empleo de capitan, obtuvo la nobleza personal, y ascendió al grado de teniente coronel de caballería»
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] D. Raimundo Marques fue confirmado en su empleo de capitan, y se le concedió el Don personal»
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] D. Francisco Nuñez, natural de Barbacoas, fue confirmado en su empleo de capitan, se le confirió la nobleza personal, y ascendió á comandante del escuadron del Sombrero y Barbacoas. D.»
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] Escuadrones de guias del general que han sido aprobados en sus empleos. Capitanes: Pedro Villasana y Maximiliano Gonzalez. Tenientes: Fabian Figueredo y Josef Moron. Alféreces: Ramon Sanchez, Francisco Cuesta y Cárlos Segura»
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] Capitanes: D. Ramon Hidalgo, D. Casimiro Colon, D. Fermin Pedraza y D. Pedro María. Tenientes: D. Hilario Nogueras, D. Antonio Rodriguez y D. Josef Amador han sido confirmados en sus empleos, y obtenido la nobleza personal.»
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] D. Felipe Ramos, hermano del anterior, fue confirmado en el empleo de capitan de caballería, se le dió la nobleza personal, la medalla de oro, y ascendió al grado de teniente coronel»
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] D. Apolinario Alberto la nobleza personal»
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] D. Francisco Coronado, natural de S. Francisco de Tisnados, aprobado en el empleo de teniente, el Don personal, y ascendió á capitan de caballería»
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] D. Juan Basilio Castillo, natural de Guardatinajas, confirmado de capitan, Don personal y medalla de oro»
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] Don Teodoro García fue confirmado en su empleo, y condecorado con la nobleza personal»
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] Mayordomo del hato de Palacios. D. Josef María Gomez, Idem del de Belén. D. Josef Elías Megías, Idem del de S. Miguel. D. Hermenegildo Daza, vecinos del Sombrero y Barbacoas, y han obtenido la nobleza personal»
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] Dragones leales á Fernando VII. Teniente Antonio Naranjo»
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] D. Tomas Carrillo la nobleza personal»
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] Capitanes: Don Josef Antonio Ochoa, D. Manuel Felipe Ochoa y D. Acario Ramos, naturales de la villa del Pao, aprobados en sus empleos de capitanes de milicias, la nobleza personal, y la medalla de oro á ambos Ochoas»
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] Alféreces: Gregorio Rivas y Pablo Salazar»
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] D. Raimundo Flores se le confirmó en su empleo, y se le concedió el Don personal»
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] D. Manuel Ramirez confirmacion de capitan, Don personal y medalla de oro»
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] D. Josef Benedicto Brache, natural del Pao, aprobado en su empleo de capitan, y obtuvo el Don personal»
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] D. Estéban Prado aprobado en su empleo de teniente y Don personal»
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] D. Josef Antonio Ramirez y D. Domingo Tason confirmados en sus empleos de capitanes, y la nobleza personal»
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] D. Francisco Polanco se le confirmó en el empleo de capitan, y obtuvo la medalla de oro y la nobleza personal»
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] D. Antonio Ramos, natural del Guayabal, fue confirmado en su empleo de capitan de caballería, se le concedió la nobleza personal, la medalla de oro coronada con el busto de S. M., y ha sido ascendido á comandante del escuadron del Guayabal»
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] D. Josef María Requena, natural de S. Juan de los Morros, aprobado de capitan y el Don personal»
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] Doña Juliana Liendo, natural del Guayabal, la nobleza personal, atendiendo al mérito de sus dos hijos los tenientes coroneles D. Antonio y Don Felipe Ramos»
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] Capitan de milicias de artillería de Puerto-Cabello. D. Faustino Garcés la nobleza personal»
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] D. Juan Josef Cruces, natural del Pao, se le concedió la nobleza personal, la medalla de oro, y el grado de teniente coronel»
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] D. Josef Alvarez, natural de S. Cárlos, la nobleza personal»
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] D. Calixto Ramirez, natural de Maracaibo, fue confirmado en su empleo de capitan, se le dió la nobleza personal, y el grado de teniente coronel en el batallon de Barinas donde sirve»
+- pp. 896-897: «Relacion de varios individuos de la clase de pardos que desde la llegada del egército expedicionario han sido recompensados en diversas épocas por su fidelidad al Rey nuestro Señor […] Capitan de milicias de Cumaná. D. Josef Leon Gomez la nobleza personal»
+
+### Gaceta de Madrid, 1840/1882, 1840-01-04
+
+[Open it](https://www.boe.es/datos/pdfs/BOE//1840/1882/A00001-00003.pdf)
+
+- pp. 1-3: «En los dias 28 y 29 de Diciembre hemos visto con la mayor satisfaccion celebrarse los exámenes públicos de los alumnos sordo-mudos del colegio de Madrid. […] La distribucion de premios se verificó del modo siguiente […] niños D. Ceferino Casado y Goicoechea y á D. Pedro Cuesta»
+- pp. 1-3: «En los dias 28 y 29 de Diciembre hemos visto con la mayor satisfaccion celebrarse los exámenes públicos de los alumnos sordo-mudos del colegio de Madrid. […] La distribucion de premios se verificó del modo siguiente […] Unas pizarritas con su estuche á las niñas Doña Vicenta García y Doña Mercedes Barbe, y á los niños D. Ramon Represa y Palmero, D. Francisco Sanchez Martin, D. Roque Santa María, D. Leon Ron y D. Gregorio Molinero»
+- pp. 1-3: «En los dias 28 y 29 de Diciembre hemos visto con la mayor satisfaccion celebrarse los exámenes públicos de los alumnos sordo-mudos del colegio de Madrid. […] La distribucion de premios se verificó del modo siguiente […] los pendolistas D. Manuel Silvestre Lopez y D. Vicente del Castillo»
+- pp. 1-3: «En los dias 28 y 29 de Diciembre hemos visto con la mayor satisfaccion celebrarse los exámenes públicos de los alumnos sordo-mudos del colegio de Madrid. […] La distribucion de premios se verificó del modo siguiente […] dieron al sordo-mudo D. Antonio Orozco»
+- pp. 1-3: «En los dias 28 y 29 de Diciembre hemos visto con la mayor satisfaccion celebrarse los exámenes públicos de los alumnos sordo-mudos del colegio de Madrid. […] La distribucion de premios se verificó del modo siguiente […] Libros de los Niños á las señoritas Doña Manuela Aguirre, Doña Baltasara de Gracia, Doña Escolástica Marugan, Doña María Barragan, Doña Obdulia Balduque y D. Pedro Quesada de Quesada»
+- pp. 1-3: «En los dias 28 y 29 de Diciembre hemos visto con la mayor satisfaccion celebrarse los exámenes públicos de los alumnos sordo-mudos del colegio de Madrid. […] La distribucion de premios se verificó del modo siguiente […] y á D. Fernando Puig, D. Vicente Delgado y D. Manuel Montada, que tanto se distinguieron en la lectura, especialmente los dos últimos que tambien se ocuparon de la doctrina cristiana, se les dieron Manuales de sordo-mudos»
+- pp. 1-3: «En los dias 28 y 29 de Diciembre hemos visto con la mayor satisfaccion celebrarse los exámenes públicos de los alumnos sordo-mudos del colegio de Madrid. […] La distribucion de premios se verificó del modo siguiente […] de D. Miguel Medina por el singular mérito que presentaban la cómoda y secreter que en aquellos dias y aun en la actualidad ostentan su habilidad en el salon del colegio»
+
+### Gaceta de Madrid, 1841/2287, 1841-01-22
+
+[Open it](https://www.boe.es/datos/pdfs/BOE//1841/2287/A00003-00004.pdf)
+
+- pp. 3-4: «La sociedad económica de Amigos del Pais de Madrid ha celebrado en los dias 27 y 28 de Diciembre del año último el exámen general público que previene el reglamento del colegio nacional de Sordo-mudos […] D. Pedro Cuesta y D. Vicente Delgado, ademas de manifestar los mismos conocimientos generales de la nomenclatura»
+- pp. 3-4: «La sociedad económica de Amigos del Pais de Madrid ha celebrado en los dias 27 y 28 de Diciembre del año último el exámen general público que previene el reglamento del colegio nacional de Sordo-mudos […] D. Casimiro de la Asuncion, D. Clemente Muriel, Doña Gertrudis Pombo, Doña Obdulia Balduque y Doña Tomasa Rodriguez, de los cuales algunos estan recien entrados en el colegio»
+- pp. 3-4: «La sociedad económica de Amigos del Pais de Madrid ha celebrado en los dias 27 y 28 de Diciembre del año último el exámen general público que previene el reglamento del colegio nacional de Sordo-mudos […] Doña Manuela Aguirre, Doña Melchora Baltasara de Gracia, Doña Escolástica Marugan, Doña María Candelas García de Barragan, Doña Vicenta García y Doña Mercedes Gomez Barbé»
+- pp. 3-4: «La sociedad económica de Amigos del Pais de Madrid ha celebrado en los dias 27 y 28 de Diciembre del año último el exámen general público que previene el reglamento del colegio nacional de Sordo-mudos […] D. José Gregorio Molinero, D. Tomas Perez y D. Antonino Costa en el conocimiento de las partes del cuerpo humano, de alimentos y bebidas, de muebles y objetos de casa»
+- pp. 3-4: «La sociedad económica de Amigos del Pais de Madrid ha celebrado en los dias 27 y 28 de Diciembre del año último el exámen general público que previene el reglamento del colegio nacional de Sordo-mudos […] D. Miguel Alaminos, D. Leon Alvarez Ron y D. Anacleto Cajal en la nomenclatura de las partes de un edificio»
+- pp. 3-4: «La sociedad económica de Amigos del Pais de Madrid ha celebrado en los dias 27 y 28 de Diciembre del año último el exámen general público que previene el reglamento del colegio nacional de Sordo-mudos […] D. Miguel Catalá y Roig, D. Francisco Sanchez Martin y D. Roque Santa María en la expresion de artes y oficios mecánicos»
+- pp. 3-4: «La sociedad económica de Amigos del Pais de Madrid ha celebrado en los dias 27 y 28 de Diciembre del año último el exámen general público que previene el reglamento del colegio nacional de Sordo-mudos […] D. Pedro Quesada de Quesada y D. Ceferino Casado y Goicoechea en todo el conocimiento de la nomenclatura»
+- pp. 3-4: «La sociedad económica de Amigos del Pais de Madrid ha celebrado en los dias 27 y 28 de Diciembre del año último el exámen general público que previene el reglamento del colegio nacional de Sordo-mudos […] D. Antonio Orozco y D. Manuel Silvestre Lopez manifestaron»
+- pp. 3-4: «La sociedad económica de Amigos del Pais de Madrid ha celebrado en los dias 27 y 28 de Diciembre del año último el exámen general público que previene el reglamento del colegio nacional de Sordo-mudos […] D. Ramon Sotero de Represa y D. Manuel Muntada»
+
+### Gaceta de Madrid, 1844/3736, 1844-12-06
+
+[Open it](https://www.boe.es/datos/pdfs/BOE//1844/3736/A00001-00002.pdf)
+
+- pp. 1-2: «Hoy hemos asistido á los exámenes de niños ciegos que, conforme estaba anunciado, se han verificado en San Cayetano […] desempeñadas por las alumnas Isabel Montes y Francisca Borrell»
+- pp. 1-2: «Hoy hemos asistido á los exámenes de niños ciegos que, conforme estaba anunciado, se han verificado en San Cayetano […] ejecutadas por el alumno Raimundo Ortal»
+- pp. 1-2: «Hoy hemos asistido á los exámenes de niños ciegos que, conforme estaba anunciado, se han verificado en San Cayetano […] ejecutadas por el alumno Cayetano Pullés»
+- pp. 1-2: «Hoy hemos asistido á los exámenes de niños ciegos que, conforme estaba anunciado, se han verificado en San Cayetano […] Variaciones de violin por el alumno Federico Jebelli»
+- pp. 1-2: «Hoy hemos asistido á los exámenes de niños ciegos que, conforme estaba anunciado, se han verificado en San Cayetano […] recitado por la alumna Mercedes Llausás»
+- pp. 1-2: «Hoy hemos asistido á los exámenes de niños ciegos que, conforme estaba anunciado, se han verificado en San Cayetano […] Los alumnos Miguel Vila y Mercedes Lansas»
+
+### Gaceta de Madrid, 1856/1260, 1856-06-16
+
+[Open it](https://www.boe.es/datos/pdfs/BOE//1856/1260/A00002-00002.pdf)
+
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Anastasio Rodriguez Capon»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Francisco Baurre»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Juan Alvarez Chola»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Antonio Rius y Rosell»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Joaquin Antonio Sendra»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Luis Vazquez Lopez»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Manuel Rufas»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Roque Rodriguez»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. José Antonio Albelda»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Felipe Laroche»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Santiago Arias»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Romualdo Escamilla»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Manuel Fernandez Marcote»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Alberto Salon y Albelda»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Manuel La Peña»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Valentin Perez»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Eduardo Ruiz Pons»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Juan Bonel Villavicencio»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Luis Perez del Aya»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Prudencio Gimeno»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Sebastian Mincholet»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Benito Torres»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Joaquin Oto»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Camilo Ortiz»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Francisco Corona»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Alberto Fontanalls»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Elías Lopez»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Pacífico Ortiz»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Simon Pruimedo»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Francisco Ibarra»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Vicente María Gomez Sancho»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Bernardo Rosa y Capdevila»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Jorge Bitrian»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Ildefonso Codins»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Manuel Vera»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Angel Palacin»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Luis Molia»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Francisco de Jáuregui»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Juan Barroso y Gallo»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Miguel Aragon»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Francisco Gonzalez Sanchez»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Vicente Blasco»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Camilo Boix»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] Doña Josefa Lopez»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Antonio Gomez de Laserna»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Mateo Valera»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Leandro Hevia»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Francisco Simon García»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Mariano Saenz de Santa María»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Juan José Cabrera»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Felicísimo Dominguez.»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Francisco Sepúlveda Ramos»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Francisco Los Santos»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. José Carbó. D. Gerónimo Sendra»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Mariano Tosans»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Tomas Bara»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. José Balbier»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Manuel Mas»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Juan Abad»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Antonio Senarega»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Manuel Uzangui»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Evaristo La Cambra»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Julian Gonzalez»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. José Antonio Inclan»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Juan Bautista Ferrer»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Antonio Fernandez Toledo»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Narciso Carretero»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Cayetano Hernandez»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Manuel Montero»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Juan Ranero»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Vicente Aparicio»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Mariano Anguiano»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Clemente Celestino»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Ramon Robira»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Ramon Fernandez»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Juan Mortell»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Eduardo Ubiña y Piñeiro»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. José Ramirez Arellano»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. José Novillo»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Rafael Avizanda»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Pablo Ortubia»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Eusebio Codins»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Jacobo María Perez»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Saturnino Claver»
+- p. 2: «Junta calificadora de deportados en 1848. Habiendo sido calificados por esta Junta los individuos que se expresan á continuacion, se les avisa para su gobierno […] D. Juan Fontana»
+
+### Gaceta de Madrid, 1856/1279, 1856-07-05
+
+[Open it](https://www.boe.es/datos/pdfs/BOE//1856/1279/A00001-00002.pdf)
+
+- pp. 1-2: «Junta calificadora de deportados en 1848. Los individuos que han solicitado ser comprendidos en la ley de 2 de Agosto de 1855, y cuyos nombres se expresan á continuacion, se servirán presentarse en la Secretaría de esta Junta […] Doña Francisca María Carreras.»
+- pp. 1-2: «Junta calificadora de deportados en 1848. Los individuos que han solicitado ser comprendidos en la ley de 2 de Agosto de 1855, y cuyos nombres se expresan á continuacion, se servirán presentarse en la Secretaría de esta Junta […] Doña Rosa Sureda y Ferrades.»
+- pp. 1-2: «Junta calificadora de deportados en 1848. Los individuos que han solicitado ser comprendidos en la ley de 2 de Agosto de 1855, y cuyos nombres se expresan á continuacion, se servirán presentarse en la Secretaría de esta Junta […] Doña Felisa García.»
+- pp. 1-2: «Junta calificadora de deportados en 1848. Los individuos que han solicitado ser comprendidos en la ley de 2 de Agosto de 1855, y cuyos nombres se expresan á continuacion, se servirán presentarse en la Secretaría de esta Junta […] Doña Blasa Sarasa.»
+- pp. 1-2: «Junta calificadora de deportados en 1848. Los individuos que han solicitado ser comprendidos en la ley de 2 de Agosto de 1855, y cuyos nombres se expresan á continuacion, se servirán presentarse en la Secretaría de esta Junta […] Doña Josefa María Carreras.»
+- pp. 1-2: «Junta calificadora de deportados en 1848. Los individuos que han solicitado ser comprendidos en la ley de 2 de Agosto de 1855, y cuyos nombres se expresan á continuacion, se servirán presentarse en la Secretaría de esta Junta […] Doña Teodora Torres.»
+- pp. 1-2: «Junta calificadora de deportados en 1848. Los individuos que han solicitado ser comprendidos en la ley de 2 de Agosto de 1855, y cuyos nombres se expresan á continuacion, se servirán presentarse en la Secretaría de esta Junta […] Doña María Serra.»
+- pp. 1-2: «Junta calificadora de deportados en 1848. Los individuos que han solicitado ser comprendidos en la ley de 2 de Agosto de 1855, y cuyos nombres se expresan á continuacion, se servirán presentarse en la Secretaría de esta Junta […] Doña Rita Labe.»
+- pp. 1-2: «Junta calificadora de deportados en 1848. Los individuos que han solicitado ser comprendidos en la ley de 2 de Agosto de 1855, y cuyos nombres se expresan á continuacion, se servirán presentarse en la Secretaría de esta Junta […] Doña Josefa Baldrich.»
+- pp. 1-2: «Junta calificadora de deportados en 1848. Los individuos que han solicitado ser comprendidos en la ley de 2 de Agosto de 1855, y cuyos nombres se expresan á continuacion, se servirán presentarse en la Secretaría de esta Junta […] Doña Silvestra Bonilla.»
+- pp. 1-2: «Junta calificadora de deportados en 1848. Los individuos que han solicitado ser comprendidos en la ley de 2 de Agosto de 1855, y cuyos nombres se expresan á continuacion, se servirán presentarse en la Secretaría de esta Junta […] Doña Luisa Marta [?].»
+- pp. 1-2: «Junta calificadora de deportados en 1848. Los individuos que han solicitado ser comprendidos en la ley de 2 de Agosto de 1855, y cuyos nombres se expresan á continuacion, se servirán presentarse en la Secretaría de esta Junta […] Doña Rosa Peró.»
+- pp. 1-2: «Junta calificadora de deportados en 1848. Los individuos que han solicitado ser comprendidos en la ley de 2 de Agosto de 1855, y cuyos nombres se expresan á continuacion, se servirán presentarse en la Secretaría de esta Junta […] Doña Joaquina Guardiola.»
+- pp. 1-2: «Junta calificadora de deportados en 1848. Los individuos que han solicitado ser comprendidos en la ley de 2 de Agosto de 1855, y cuyos nombres se expresan á continuacion, se servirán presentarse en la Secretaría de esta Junta […] Doña María Moragas.»
+- pp. 1-2: «Junta calificadora de deportados en 1848. Los individuos que han solicitado ser comprendidos en la ley de 2 de Agosto de 1855, y cuyos nombres se expresan á continuacion, se servirán presentarse en la Secretaría de esta Junta […] Doña Vicenta Cifre.»
+- pp. 1-2: «Junta calificadora de deportados en 1848. Los individuos que han solicitado ser comprendidos en la ley de 2 de Agosto de 1855, y cuyos nombres se expresan á continuacion, se servirán presentarse en la Secretaría de esta Junta […] Doña María Ripoll.»
+- pp. 1-2: «Junta calificadora de deportados en 1848. Los individuos que han solicitado ser comprendidos en la ley de 2 de Agosto de 1855, y cuyos nombres se expresan á continuacion, se servirán presentarse en la Secretaría de esta Junta […] Doña Teresa Bofil.»
+- pp. 1-2: «Junta calificadora de deportados en 1848. Los individuos que han solicitado ser comprendidos en la ley de 2 de Agosto de 1855, y cuyos nombres se expresan á continuacion, se servirán presentarse en la Secretaría de esta Junta […] Doña María Teresa Carreras.»
