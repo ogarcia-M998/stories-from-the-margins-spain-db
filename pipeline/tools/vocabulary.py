@@ -1585,7 +1585,12 @@ impious|impío|Against God or the Church
 godkiller|deicida|Killed Christ|killer of Christ
 vengeful|vengativo|Bears grudges
 good|bueno|Morally good, with no more said
-at_risk|en peligro|Lives in danger, or with their life at stake"""),
+at_risk|en peligro|Lives in danger, or with their life at stake
+beast_or_thing|animal o cosa|Called a dog, another animal or a thing, or likened to one|beast or thing
+equal|igual|As much a person as anybody, or of the same worth
+beautiful|hermoso|Fair of body or face
+brave|valiente|Has courage
+admired|admirado|Held up for admiration or envy"""),
 )
 _M=VOCAB['stop_meaning']   # meanings that are put together from other codes
 for k,(en,es,d) in list(VOCAB['role'].items()): _M.setdefault('took_part_in_event_as_'+k,(f'took part in an event there, as {en}',f'intervino allí en un suceso, como {es}','Whether they were there in person is not known'))
