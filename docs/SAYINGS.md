@@ -197,6 +197,16 @@ A reader names a speaker as the paper lets them ("whoever petitions for the man 
 
 A voice without a row has an empty name in the view: nobody has looked at it yet. First file: [voces-de-la-red-01](../contributions/voces-de-la-red-01/report.md).
 
+### Under which group a phrase is shown
+
+Many phrases speak of somebody and name no group: «declaramos al dicho diego moreno por onbre libre». `subject_group` stays empty, because it is for what the words name. So that the phrase can still be found, a file may have `placed`:
+
+`{"record": "SC-…", "words": "…", "group": "ORI.NEGRO", "about": "person"}`
+
+- `record` and `words` are those of a row of `v_words_said`, letter by letter. The view gives the group in `shown_under`.
+- `about`: `group`, also for what is tied to it, such as its goods or what is done to it; `these`, several people; `person`. **What is said of one person is not said of the group.**
+- It is for showing and finding, and puts nobody in a group. If it is not clear where a phrase goes, leave it out. First file: [red-de-palabras-02](../contributions/red-de-palabras-02/report.md).
+
 ### Interpretations
 
 `says_en`, `why_en`, and `sure`: 1 a guess, 2 likely, 3 almost sure. They are proposals until a person accepts them.
@@ -261,7 +271,7 @@ Five cases:
 
 ## In the database
 
-Twelve tables: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_records`, `stance_markers`, `idea_words`, `interpretations`, `question_replies`, `voices` and `unknowns`. A key becomes an identifier. Eight views:
+Thirteen tables: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_records`, `stance_markers`, `idea_words`, `interpretations`, `question_replies`, `voices`, `phrase_groups` and `unknowns`. A key becomes an identifier. Eight views:
 
 - `v_stances`: the easiest way in. Who, inside whose saying, says yes or no to what, with the words.
 - `v_statement_voices`: the statements on which there is more than one stance.

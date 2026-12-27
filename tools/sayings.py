@@ -5,10 +5,10 @@ Identifiers depend on the batch and the keys, except those of statements, which 
 import collections,glob,json,os,re
 from lib import hid
 import vocabulary as V
-TABLES=('saying_texts','sayings','saying_roles','statements','stances','stance_records','stance_markers','idea_words','trait_ideas','interpretations','unknowns','question_replies','voices')
+TABLES=('saying_texts','sayings','saying_roles','statements','stances','stance_records','stance_markers','idea_words','trait_ideas','interpretations','unknowns','question_replies','voices','phrase_groups')
 # (required, optional)
 FIELDS={
- 'file':(('schema','batch','created_by','created_on','reports'),('texts','trait_ideas','voices','model','notes','corrections')),
+ 'file':(('schema','batch','created_by','created_on','reports'),('texts','trait_ideas','voices','placed','model','notes','corrections')),
  'text':(('key','readers','read_on','sayings'),('passages','work_passages','reader','note_en','statements','stances','markers','interpretations','unknowns','left_apart','replies')),
  'saying':(('key','inside','force','roles'),('words','obtained','voice','answers')),
  'role':(('role','who'),('id','group')),
@@ -17,6 +17,7 @@ FIELDS={
  'idea':(('idea','word'),()),
  'trait':(('record','words','idea'),('against','reader','read_on')),
  'voice':(('speaker','name_es','name_en','stands'),('source','work','year','through_es','through_en','why_en','reader','read_on')),
+ 'placed':(('record','words','group','about'),('why_en','reader','read_on')),
  'stance':(('key','saying','statement','stance','words'),('claim','same_as','tells')),
  'apart':(('id','why_en'),()),
  'marker':(('words','effect','reach'),()),
@@ -25,7 +26,7 @@ FIELDS={
  'reply':(('met','told_by'),('question','asked_en','asker','asked','asked_id','answer','words','reader','read_on','note_en')),
  'unknown':(('about','what_en','mark'),('note_en',))}
 CODE={('saying','force'):'saying_force',('saying','obtained'):'obtained',('saying','voice'):'grammatical_voice',('role','role'):'saying_role',('role','group'):None,('statement','kind'):'statement_kind',('statement','holds'):'holds',('statement','norm'):'norm',
- ('link','relation'):'statement_link',('idea','idea'):'idea',('trait','idea'):'idea',('stance','stance'):'statement_stance',('marker','effect'):'marker_effect',('reach','sure'):'marker_reach',('interpretation','response'):'rule_response',('interpretation','state'):'reading_state',('unknown','mark'):'unknown_mark',('reply','met'):'question_met',('reply','told_by'):'met_told_by',('voice','stands'):'voice_stands'}
+ ('link','relation'):'statement_link',('idea','idea'):'idea',('trait','idea'):'idea',('stance','stance'):'statement_stance',('marker','effect'):'marker_effect',('reach','sure'):'marker_reach',('interpretation','response'):'rule_response',('interpretation','state'):'reading_state',('unknown','mark'):'unknown_mark',('reply','met'):'question_met',('reply','told_by'):'met_told_by',('voice','stands'):'voice_stands',('placed','about'):'phrase_about'}
 DAY=re.compile(r'\d{4}-\d\d-\d\d')
 def letters(t): return re.sub(r'[\W_]+','',str(t or '')).lower()   # two readers part words and write commas in their own way: "ning(un)o", "xitano, no por esso"
 def kept(passages,work_passages,arguments,portrayals):
@@ -63,7 +64,7 @@ def rows_of(j,entity,passages,work_passages,claim,kept={}):
             if k in('read_on','checked_on') and not DAY.fullmatch(str(v)): E.append(f'{w}: {k} is a day, such as 2026-12-27')
         return n==len(E)
     if not shape('file',j,'the file'): return T,E,A
-    if not j.get('texts') and not j.get('trait_ideas') and not j.get('voices'): E.append('the file: neither "texts" nor "trait_ideas" nor "voices"')
+    if not j.get('texts') and not j.get('trait_ideas') and not j.get('voices') and not j.get('placed'): E.append('the file: none of "texts", "trait_ideas", "voices" and "placed"')
     seen=set(); known=kept.get('traits')   # the ideas of traits that other tables already keep: (record, letters of its words)
     for n,x in enumerate(j.get('trait_ideas') or [],1):
         w=f'{b}, trait idea {n}'
@@ -84,6 +85,13 @@ def rows_of(j,entity,passages,work_passages,claim,kept={}):
         home=x.get('source') or x['work']; q=(home,x['speaker'])
         if q in seen: E.append(f'{w}: this speaker of {home} is here twice')
         seen.add(q); T['voices'].append(dict(id=hid('VO',home,x['speaker']),source_id=x.get('source'),work_id=x.get('work'),speaker=x['speaker'],name_es=x['name_es'],name_en=x['name_en'],stands=x['stands'],year=x.get('year'),through_es=x.get('through_es'),through_en=x.get('through_en'),why_en=x.get('why_en'),reader=x.get('reader') or j['created_by'],read_on=x.get('read_on') or j['created_on'],batch=b))
+    seen=set()
+    for n,x in enumerate(j.get('placed') or [],1):   # a phrase of the network of words: under which group it is shown, and whether it speaks of the group or of a person
+        w=f'{b}, phrase {n}'
+        if not shape('placed',x,w): continue
+        q=(x['record'],letters(x['words']),x['group'])
+        if q in seen: E.append(f'{w}: this phrase is put twice under {x["group"]}')
+        seen.add(q); T['phrase_groups'].append(dict(id=hid('PG',*q),record_id=x['record'],words=x['words'],group_code=x['group'],about=x['about'],why_en=x.get('why_en'),reader=x.get('reader') or j['created_by'],read_on=x.get('read_on') or j['created_on'],batch=b))
     seen=set()
     for n,x in enumerate(j.get('texts') or [],1):
         w=f'{b}, {x.get("key",n) if isinstance(x,dict) else n}'
@@ -280,6 +288,9 @@ def speakers(T,work_of):
 def tellers(attributes,portrayals):
     """The same for the traits that other tables keep, as v_group_attributes names them. portrayals: with "name", that of the character"""
     return {(a['source_id'],a['speaker_name'] or a['speaker']) for a in attributes}|{(a['work_id'],a.get('name') or a.get('speaker_es') or a['voice_in_work']) for a in portrayals}
+def misplaced(T,stances,traits):
+    """Phrases put under a group that no table keeps with those words. stances: {(identifier, words)}, traits: what traits() gives"""
+    return [f'phrase of {r["record_id"]}: it keeps none with exactly the words «{r["words"][:80]}»' for r in T['phrase_groups'] if (r['record_id'],r['words']) not in stances and (r['record_id'],letters(r['words'])) not in traits]
 def join(L):
     """Rows of several files -> one set. A statement that several texts share is one row, with the first of its labels in the alphabet"""
     T={t:[r for f in L for r in f[t]] for t in TABLES}; one={}
@@ -299,4 +310,9 @@ def rows(base,entity,passages,work_passages,claim,kept={}):
         if r['id'] in once: E.append(f'sayings, {r["batch"]}: the voice "{r["speaker"]}" of {r["source_id"] or r["work_id"]} is in two files. Change it where it is, with a correction')
         once.add(r['id'])
         if known is not None and (r['source_id'] or r['work_id'],r['speaker']) not in known: E.append(f'sayings, {r["batch"]}: nobody called "{r["speaker"]}" speaks in {r["source_id"] or r["work_id"]}')
+    once=set()
+    for r in T['phrase_groups']:
+        if r['id'] in once: E.append(f'sayings, {r["batch"]}: a phrase of {r["record_id"]} is put under {r["group_code"]} in two files')
+        once.add(r['id'])
+    if 'traits' in kept: E+=['sayings, '+m for m in misplaced(T,{(a['id'],a['words']) for a in T['stances']},kept['traits'])]
     return T,C,E

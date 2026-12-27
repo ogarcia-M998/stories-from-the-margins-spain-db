@@ -1455,6 +1455,9 @@ cannot_say|no sabe o no puede|They say, or the text says, that they do not know 
 wont_say|no quiere responder|They say, or the text says, that they do not want to answer
 silent|calla|The text says that they said nothing, and speaks neither of will nor of ability
 not_told|no se cuenta|The text gives no reply, and does not say that they stayed quiet. It is no silence of theirs"""),
+phrase_about=_v("""group|del grupo|Of the group: of all or some of those who bear the name, or of something tied to them, such as their goods or what is done to them
+these|de estas personas|Of several people, and not of the group
+person|de una persona|Of one person, and not of the group"""),
 voice_stands=_v("""own|voz propia|One of those whom that paper or work sets apart speaks, or their husband, wife or child. It says who speaks and puts nobody in a group: whoever answers "we are no gitanos" is an own voice too
 for_them|en su favor|Somebody else speaks for them because it is their task: an attorney, a protector
 other|voz ajena|Somebody else speaks of them
@@ -1498,23 +1501,23 @@ armed|armado|Carries weapons
 ill|enfermo|Spoken of as sick
 cursed|maldito|Under a curse, damned
 persecuted|perseguido|Hunted or oppressed
-christian|buen cristiano|A good Christian
+christian|buen cristiano|A good Christian|good Christian
 fearful|temeroso|Lives in fear
 artist|artista|Sings, plays or creates
 outsider|forastero|From elsewhere, or with no homeland
 loyal|leal|Faithful, grateful or true to their own
 devilish|endiablado|Of the devil
-apart|vive aparte|Keeps to their own, or is kept apart
+apart|vive aparte|Keeps to their own, or is kept apart|keeps apart
 murderer|asesino|Kills, or is said to
 generous|generoso|Gives freely
 greedy|codicioso|Wants too much
 useful|útil|Brings profit to others or to the land
 dirty|sucio|Dirty
 suspect|sospechoso|Not trusted
-drunk|bebedor|Drinks too much
-fugitive|fugitivo|Has run away
+drunk|bebedor|Drinks too much|drunkard
+fugitive|fugitivo|Has run away|runaway
 impious|impío|Against God or the Church
-godkiller|deicida|Killed Christ
+godkiller|deicida|Killed Christ|killer of Christ
 vengeful|vengativo|Bears grudges
 good|bueno|Morally good, with no more said
 at_risk|en peligro|Lives in danger, or with their life at stake"""),

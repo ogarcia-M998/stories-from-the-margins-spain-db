@@ -2,7 +2,7 @@
 
 *Lo escribe `tools/diagram.py` a partir de la definición de las tablas. No se edita a mano.* [In English](DIAGRAM.md).
 
-Tiene 93 tablas, 1222 campos y 283 uniones. De las tablas, 82 están publicadas en [`data/`](../data/README.md). Las otras 11 son de los archivos de trabajo: se describen aquí para que cualquiera vea cómo se hace la base, pero sus filas no se publican.
+Tiene 94 tablas, 1231 campos y 289 uniones. De las tablas, 83 están publicadas en [`data/`](../data/README.md). Las otras 11 son de los archivos de trabajo: se describen aquí para que cualquiera vea cómo se hace la base, pero sus filas no se publican.
 
 Qué significa cada campo está en el [diccionario de datos](data-dictionary.md), y por qué la base está hecha así, en [SCHEMA.md](SCHEMA.md) (los dos, en inglés). Si un campo se añadió después de la última versión, aquí ya sale dibujado y sus datos llegan con la siguiente.
 
@@ -25,7 +25,7 @@ flowchart TB
   places["<b>Lugares y recorridos</b><br/>7 tablas"]
   institutions["<b>Las instituciones: juzgados, consejos, tribunales, parroquias</b><br/>7 tablas"]
   groups["<b>Los nombres de los grupos y las razones que se dan</b><br/>7 tablas"]
-  sayings["<b>Quién dice qué, y si lo afirma</b><br/>12 tablas"]
+  sayings["<b>Quién dice qué, y si lo afirma</b><br/>13 tablas"]
   arguments["<b>Los argumentos</b><br/>4 tablas"]
   works["<b>Las obras literarias, aparte de la gente real</b><br/>6 tablas"]
   codes["<b>Códigos, traducciones y datos de la versión</b><br/>3 tablas"]
@@ -62,12 +62,12 @@ flowchart TB
   groups -->|6| sources
   groups -->|1| works
   sayings -->|3| sources
-  sayings -->|8| works
+  sayings -->|9| works
   sayings -->|4| people
-  sayings -->|3| groups
-  sayings -->|1| claims
-  sayings -->|1| arguments
-  sayings -->|1| events
+  sayings -->|4| groups
+  sayings -->|2| claims
+  sayings -->|2| arguments
+  sayings -->|2| events
   arguments -->|2| sources
   arguments -->|1| people
   arguments -->|1| places
@@ -1282,7 +1282,7 @@ erDiagram
 
 ### Quién dice qué, y si lo afirma
 
-- [`saying_texts`](data-dictionary.md#saying_texts), [`sayings`](data-dictionary.md#sayings), [`saying_roles`](data-dictionary.md#saying_roles), [`statements`](data-dictionary.md#statements), [`stances`](data-dictionary.md#stances), [`stance_records`](data-dictionary.md#stance_records), [`stance_markers`](data-dictionary.md#stance_markers), [`idea_words`](data-dictionary.md#idea_words), [`interpretations`](data-dictionary.md#interpretations), [`question_replies`](data-dictionary.md#question_replies), [`voices`](data-dictionary.md#voices), [`unknowns`](data-dictionary.md#unknowns).
+- [`saying_texts`](data-dictionary.md#saying_texts), [`sayings`](data-dictionary.md#sayings), [`saying_roles`](data-dictionary.md#saying_roles), [`statements`](data-dictionary.md#statements), [`stances`](data-dictionary.md#stances), [`stance_records`](data-dictionary.md#stance_records), [`stance_markers`](data-dictionary.md#stance_markers), [`idea_words`](data-dictionary.md#idea_words), [`interpretations`](data-dictionary.md#interpretations), [`question_replies`](data-dictionary.md#question_replies), [`voices`](data-dictionary.md#voices), [`phrase_groups`](data-dictionary.md#phrase_groups), [`unknowns`](data-dictionary.md#unknowns).
 
 ```mermaid
 erDiagram
@@ -1332,6 +1332,12 @@ erDiagram
   sayings |o--o{ question_replies : "answer_id"
   sources |o--o{ voices : "source_id"
   works |o--o{ voices : "work_id"
+  stances |o..o{ phrase_groups : "record_id"
+  claims |o..o{ phrase_groups : "record_id"
+  events |o..o{ phrase_groups : "record_id"
+  arguments |o..o{ phrase_groups : "record_id"
+  portrayals |o..o{ phrase_groups : "record_id"
+  groups ||--o{ phrase_groups : "group_code"
   saying_texts ||--o{ unknowns : "text_id"
   saying_texts |o..o{ unknowns : "about_id"
   sayings |o..o{ unknowns : "about_id"
@@ -1468,6 +1474,17 @@ erDiagram
     int year
     text through_es
     text through_en
+    text why_en
+    text reader "required"
+    date read_on "required"
+    text batch "not published, required"
+  }
+  phrase_groups {
+    text id PK
+    text record_id FK "required"
+    text words "required"
+    text group_code FK "required"
+    text about "required"
     text why_en
     text reader "required"
     date read_on "required"
@@ -1917,6 +1934,7 @@ No se pueden declarar un campo con una lista de identificadores, uno que puede l
 | `interpretations.about_id` | `saying_texts`, `sayings`, `statements`, `stances` |
 | `unknowns.about_id` | `saying_texts`, `sayings`, `statements`, `stances` |
 | `trait_ideas.record_id` | `claims`, `events`, `arguments`, `portrayals` |
+| `phrase_groups.record_id` | `stances`, `claims`, `events`, `arguments`, `portrayals` |
 | `corrections.about` | `entities`, `sources`, `claims`, `passages`, `argument_texts`, `arguments`, `works`, `characters`, `portrayals`, `saying_texts`, `interpretations`, o cualquier otra ficha con identificador |
 | `objections.about` | `entities` |
 | `hypothesis_evidence.target_id` | `claims`, `events` |

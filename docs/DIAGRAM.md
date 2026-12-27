@@ -2,7 +2,7 @@
 
 *Written by `tools/diagram.py` from the definition of the tables. Do not edit by hand.* [En español](DIAGRAM.es.md).
 
-It has 93 tables, 1222 fields and 283 joins. 82 of the tables are published in [`data/`](../data/README.md). The other 11 belong to the working files: they are described here so that anybody can see how the database is made, but their rows are not published.
+It has 94 tables, 1231 fields and 289 joins. 83 of the tables are published in [`data/`](../data/README.md). The other 11 belong to the working files: they are described here so that anybody can see how the database is made, but their rows are not published.
 
 What each field means is in the [data dictionary](data-dictionary.md), and why the database is built this way in [SCHEMA.md](SCHEMA.md). If a field was added after the last release, it is drawn here already and its data come with the next one.
 
@@ -25,7 +25,7 @@ flowchart TB
   places["<b>Places and routes</b><br/>7 tables"]
   institutions["<b>Institutions: courts, councils, tribunals, parishes</b><br/>7 tables"]
   groups["<b>Names of groups, and the reasons given for them</b><br/>7 tables"]
-  sayings["<b>Who says what, and whether they affirm it</b><br/>12 tables"]
+  sayings["<b>Who says what, and whether they affirm it</b><br/>13 tables"]
   arguments["<b>Arguments</b><br/>4 tables"]
   works["<b>Literary works, apart from real people</b><br/>6 tables"]
   codes["<b>Codes, translations and data of the release</b><br/>3 tables"]
@@ -62,12 +62,12 @@ flowchart TB
   groups -->|6| sources
   groups -->|1| works
   sayings -->|3| sources
-  sayings -->|8| works
+  sayings -->|9| works
   sayings -->|4| people
-  sayings -->|3| groups
-  sayings -->|1| claims
-  sayings -->|1| arguments
-  sayings -->|1| events
+  sayings -->|4| groups
+  sayings -->|2| claims
+  sayings -->|2| arguments
+  sayings -->|2| events
   arguments -->|2| sources
   arguments -->|1| people
   arguments -->|1| places
@@ -1282,7 +1282,7 @@ erDiagram
 
 ### Who says what, and whether they affirm it
 
-- [`saying_texts`](data-dictionary.md#saying_texts), [`sayings`](data-dictionary.md#sayings), [`saying_roles`](data-dictionary.md#saying_roles), [`statements`](data-dictionary.md#statements), [`stances`](data-dictionary.md#stances), [`stance_records`](data-dictionary.md#stance_records), [`stance_markers`](data-dictionary.md#stance_markers), [`idea_words`](data-dictionary.md#idea_words), [`interpretations`](data-dictionary.md#interpretations), [`question_replies`](data-dictionary.md#question_replies), [`voices`](data-dictionary.md#voices), [`unknowns`](data-dictionary.md#unknowns).
+- [`saying_texts`](data-dictionary.md#saying_texts), [`sayings`](data-dictionary.md#sayings), [`saying_roles`](data-dictionary.md#saying_roles), [`statements`](data-dictionary.md#statements), [`stances`](data-dictionary.md#stances), [`stance_records`](data-dictionary.md#stance_records), [`stance_markers`](data-dictionary.md#stance_markers), [`idea_words`](data-dictionary.md#idea_words), [`interpretations`](data-dictionary.md#interpretations), [`question_replies`](data-dictionary.md#question_replies), [`voices`](data-dictionary.md#voices), [`phrase_groups`](data-dictionary.md#phrase_groups), [`unknowns`](data-dictionary.md#unknowns).
 
 ```mermaid
 erDiagram
@@ -1332,6 +1332,12 @@ erDiagram
   sayings |o--o{ question_replies : "answer_id"
   sources |o--o{ voices : "source_id"
   works |o--o{ voices : "work_id"
+  stances |o..o{ phrase_groups : "record_id"
+  claims |o..o{ phrase_groups : "record_id"
+  events |o..o{ phrase_groups : "record_id"
+  arguments |o..o{ phrase_groups : "record_id"
+  portrayals |o..o{ phrase_groups : "record_id"
+  groups ||--o{ phrase_groups : "group_code"
   saying_texts ||--o{ unknowns : "text_id"
   saying_texts |o..o{ unknowns : "about_id"
   sayings |o..o{ unknowns : "about_id"
@@ -1468,6 +1474,17 @@ erDiagram
     int year
     text through_es
     text through_en
+    text why_en
+    text reader "required"
+    date read_on "required"
+    text batch "not published, required"
+  }
+  phrase_groups {
+    text id PK
+    text record_id FK "required"
+    text words "required"
+    text group_code FK "required"
+    text about "required"
     text why_en
     text reader "required"
     date read_on "required"
@@ -1917,6 +1934,7 @@ A field with a list of identifiers, a field that may lead to several tables, and
 | `interpretations.about_id` | `saying_texts`, `sayings`, `statements`, `stances` |
 | `unknowns.about_id` | `saying_texts`, `sayings`, `statements`, `stances` |
 | `trait_ideas.record_id` | `claims`, `events`, `arguments`, `portrayals` |
+| `phrase_groups.record_id` | `stances`, `claims`, `events`, `arguments`, `portrayals` |
 | `corrections.about` | `entities`, `sources`, `claims`, `passages`, `argument_texts`, `arguments`, `works`, `characters`, `portrayals`, `saying_texts`, `interpretations`, or any other record with an identifier |
 | `objections.about` | `entities` |
 | `hypothesis_evidence.target_id` | `claims`, `events` |
