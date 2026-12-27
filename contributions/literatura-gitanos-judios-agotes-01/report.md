@@ -1748,3 +1748,64 @@ Añadido el 26 de diciembre de 2026, después de pedir Óscar que la base recoja
 **La base `race` sale mucho por cómo se buscó.** Las obras se encontraron buscando «raza gitana» y expresiones parecidas. Estos números no dicen cuánto pesaba la raza en la literatura de la época.
 
 En estas citas las palabras no dicen por qué se es del grupo: `loco-p01`, `loco-p05`, `loco-p11`, `blanca-p08`, `blanca-p10`, `blanca-p11`, `blanca-p12`, `blanca-p15`, `blanca-p16`, `blanca-p17`, `blanca-p18`, `blanca-p19`, `blanca-p20`, `blanca-p24`, `bodega-p03`, `bodega-p05`, `bodega-p07`, `bodega-p10`, `bodega-p12`, `examen-p02`, `examen-p03`.
+
+## Quién lleva el nombre y quién no: revisión del 27 de diciembre de 2026
+
+De los 106 personajes de los cuatro lotes literarios (este, el de gitanos, judíos y chuetas, el de Lorca y el de quinquilleros), 73 no tenían grupo. Ese hueco mezclaba dos cosas: gente a quien el texto no pone ningún nombre de grupo y gente a quien sí se lo pone, y no estaba apuntado. Se revisaron los 73. A ocho les faltaba: aquí la madre de Ramón, la tribu de Ramón, Aurora, Raquel, las Alcaparronas y la tía Alcaparrona; en el otro lote, las gitanillas y el pretendiente rechazado de Sara. Se ponen con las palabras del texto. Estos son los pasajes nuevos de este lote, vistos en imagen:
+
+**p. 11, imagen n16** ([abrir](https://archive.org/details/cuentosdeunlocoe00zorr/page/n16))
+
+> Pasaba yo mis miradas
+> de la gitana al gitano,
+> y un recuerdo muy lejano
+> pugnaba por aclarar
+> en mi memoria
+
+**p. 12, imagen n17** ([abrir](https://archive.org/details/cuentosdeunlocoe00zorr/page/n17))
+
+> Coloraba el monte apenas
+> el albor de la mañana,
+> cuando la tribu gitana
+> se dispuso el campo á alzar.
+
+**p. 16, imagen n21** ([abrir](https://archive.org/details/cuentosdeunlocoe00zorr/page/n21))
+
+> Quien no ha visto nunca á Aurora,
+> la gitana de Sevilla,
+> no ha visto la maravilla
+> mayor del Guadalquivir;
+> es la flor de las morenas,
+> es la perla de Triana,
+> con un alma, aunque gitana,
+> pura cual oro de Ofir.
+
+**p. 21, imagen n26** ([abrir](https://archive.org/details/cuentosdeunlocoe00zorr/page/n26))
+
+> Yo soy Aurora—la gitanilla
+> A quien adora—toda Sevilla;
+> Yo, con mi oculta—ciencia gitana,
+> Soy pájaro en Sevilla,
+> Flor en Triana.
+> […]
+> ¿Quien es Aurora?—Nadie lo sabe.
+> Yo de mí sola—tengo la llave.
+
+**p. 45, imagen n54** ([abrir](https://archive.org/details/doablancadenavar00nava/page/n54))
+
+> —La pobre Raquel, respondió la jóven, tomando súbitamente un aire compasivo, y un acento algo mas trémulo y penetrante; la pobre Raquel es una anciana judia ludibrio y escárnio de sus semejantes. En su vida errante y pordiosera, ha sufrido insultos, privaciones y martirios; y solo para buscar un escudo contra los malos tratamientos, ha podido dejarse tener por hechicera. Así la temian algunos; pero nadie la amaba.
+
+**p. 154, imagen n157** ([abrir](https://archive.org/details/labodeganovela00blas/page/n157))
+
+> Y hablaba de las Alcaparronas, unas gitanas bailadoras que daban golpe en París y en muchas ciudades de Rusia, cuyos nombres no podía recordar el aperador.
+> […]
+> —Y á too esto, don Fernando, unas monas sabias, tan feas y negras como su primo aquí presente; unas desgalichás, á las que he visto de pequeñas en los cortijos robando garbanzos y otras semillas; unas ratas vivarachas, sin más que el aquel gitano y unas desvergüenzas que ponen coloraos á los hombres.
+
+Los versos de la p. 21 siguen con cuatro estrofas que no se copian enteras. En la p. 45, quien habla de Raquel es Inés, y se sabe por la p. 46 y siguientes («Inés, me dijo la anciana»).
+
+Quedan 65 sin grupo, y el hueco sigue sin ser igual para todos:
+
+- **Nadie los nombra por un grupo en lo leído.** Son casi todos: el corregidor, el alcalde, el teniente coronel, los guardias, los marqueses, los vecinos. No quiere decir que no tengan ninguno. Quiere decir que el texto no siente la necesidad de decirlo.
+- **La obra los trata como del grupo, pero no hay una palabra que se lo diga a ellos en lo leído.** El Planeta, el Fillo, Carmela («es de los nuestros») y la asamblea de Triana, en Estébanez Calderón. Soledad Montoya, Antoñito el Camborio, sus primos, Rosa la de los Camborios y Anunciación de los Reyes, en Lorca. Rafael Valls, en Blasco Ibáñez. No se les pone grupo: sería deducirlo del apellido, del barrio o del argumento.
+- **Un caso aparte.** Al marqués de San Dionisio lo adulan llamándolo «más gitano que todos ellos» (*La bodega*, p. 75). Está en su retrato, y no como grupo suyo.
+
+Quien cuente personajes por grupo no debe leer el hueco como «no pertenece».
