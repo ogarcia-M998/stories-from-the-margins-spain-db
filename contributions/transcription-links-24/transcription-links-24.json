@@ -1,0 +1,2611 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-24",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-24/report.md"
+ ],
+ "notes": "Claims joined to passages: lists under one heading, and names in their old spelling. The new passages come from our own earlier reports.",
+ "sources": {
+  "s1753db": {
+   "id": "F-1753db75becc",
+   "shelfmark": "ACA, Cancillería, reg. 3610",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2561772",
+   "type": "letter",
+   "date": "1479..1493",
+   "pares_id": "2561772",
+   "method": "image"
+  },
+  "s972702": {
+   "id": "F-9727026573eb",
+   "shelfmark": "ACA, Cancillería, reg. 3674",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2566462",
+   "type": "letter",
+   "date": "1508..1510",
+   "pares_id": "2566462",
+   "method": "image"
+  },
+  "s707b79": {
+   "id": "F-707b79f59925",
+   "shelfmark": "ACA, Cancillería, reg. 3803",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2566588",
+   "type": "register",
+   "date": "1487~",
+   "pares_id": "2566588",
+   "method": "image"
+  },
+  "s7102a5": {
+   "id": "F-7102a5715425",
+   "shelfmark": "ACA, Cancillería, reg. 3906",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2311125",
+   "type": "letter",
+   "date": "1530..1537",
+   "pares_id": "2311125",
+   "method": "image"
+  },
+  "sb50799": {
+   "id": "F-b507990907c6",
+   "shelfmark": "ACA, Cancillería, reg. 3909",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2329561",
+   "type": "register",
+   "date": "1517-03-15",
+   "pares_id": "2329561",
+   "method": "image"
+  },
+  "sb0289f": {
+   "id": "F-b0289f916959",
+   "shelfmark": "ACA, REAL AUDIENCIA, Registros, 143",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3284168",
+   "type": "register",
+   "date": "1729-07-29",
+   "pares_id": "3284168",
+   "method": "image"
+  },
+  "s96ca21": {
+   "id": "F-96ca218ff383",
+   "shelfmark": "AHN, CONSEJOS,L.1406,Exp.169",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5249169",
+   "type": "case_file",
+   "date": "1815-07-15..1816-03-02",
+   "pares_id": "5249169",
+   "method": "image"
+  },
+  "s1cdb2d": {
+   "id": "F-1cdb2d8fba4d",
+   "shelfmark": "AHN, Consejos, L.1402, Exp.29",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4987665",
+   "type": "case_file",
+   "date": "1811-12-07..1811-12-09",
+   "method": "image"
+  },
+  "s5e43ae": {
+   "id": "F-5e43aebb2287",
+   "shelfmark": "AHN, Consejos, L.1404, Exp.71",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5126336",
+   "type": "case_file",
+   "date": "1814-12-02..1815-07-29",
+   "method": "image"
+  },
+  "s32a04a": {
+   "id": "F-32a04ac4c3a5",
+   "shelfmark": "AHN, Consejos, L.1409, Exp.73",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5317628",
+   "type": "case_file",
+   "date": "1817-03-05..1817-03-13",
+   "method": "image"
+  },
+  "s530652": {
+   "id": "F-5306522c4cd1",
+   "shelfmark": "AHN, Inquisición, 3725, Exp.208",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3581324",
+   "type": "case_file",
+   "date": "1701..1800",
+   "pares_id": "3581324",
+   "method": "image"
+  },
+  "sda30c0": {
+   "id": "F-da30c0bb5c92",
+   "shelfmark": "ARCHV, Causas secretas, caja 33,21",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/545082",
+   "type": "case_file",
+   "date": "1784-12-31..1807-11-23",
+   "method": "image"
+  },
+  "s4220b3": {
+   "id": "F-4220b3e20c72",
+   "shelfmark": "ARCHV, Gobierno de la Sala del Crimen, caja 37,11",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12960759",
+   "type": "case_file",
+   "date": "1833-08-11..1833-09-02",
+   "method": "image"
+  },
+  "s489c56": {
+   "id": "F-489c566d8a64",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 3458,23",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5817842",
+   "type": "case_file",
+   "date": "1780-11-18",
+   "method": "image"
+  },
+  "s503e77": {
+   "id": "F-503e7792a453",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 3914,24",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5800204",
+   "type": "case_file",
+   "date": "1832-02-16",
+   "method": "image"
+  },
+  "s34ddea": {
+   "id": "F-34ddea800c48",
+   "shelfmark": "ARChV, CAUSAS SECRETAS, CAJA 19,15",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/544853",
+   "type": "case_file",
+   "date": "1778-10-30..1779-01-09",
+   "pares_id": "544853",
+   "method": "image"
+  },
+  "sad5f44": {
+   "id": "F-ad5f444fd2c2",
+   "shelfmark": "ARChV, GOBIERNO DE LA SALA DEL CRIMEN,CAJA 53,1",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12963506",
+   "type": "case_file",
+   "date": "1827-08-02..1827-10-24",
+   "pares_id": "12963506",
+   "method": "image"
+  },
+  "scc2f33": {
+   "id": "F-cc2f3309b1bd",
+   "shelfmark": "C. Cabal, El enigma «vaqueiro» (Diario de la Marina, La Habana, 13 de agosto de 1924)",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=2001046593&idImagen=2008623721",
+   "type": "press",
+   "date": "1924-08-13",
+   "method": "image"
+  }
+ },
+ "passages": [
+  {
+   "key": "pbd3456",
+   "source": "s1753db",
+   "page": "pág. 560",
+   "text": "Instructio e memorial del que vosaltres batle gen(er)al e aduoquat fiscal haueu a Interrogar los testimonis [...] p(er) saber com regi la Scriuania dela batlia general en pere de Anglesola en lo temps q(ue) viuia e apres Jaume de Anglesola son fill [...] E primerament haueu a rebre Informacio si en pe(re) d anglesola amagadament en la casa sua o en la cort dela batlia gen(er)al o en altra part prenia lo dret del quint p(er)tanyent al S(enyo)r Rey dels catius axi negres com blanchs q(ue) en aqueix Regne se hauien a vendre del qual dret no(n) faya raho al batle gen(er)al ni a son tenllager. Item mes si dels moros q(ue) en aqueix Regne venien franchs p(er)a passar sen en barberia si ls demanaua amagadament els donaua guiatges en virtut dels quals sen passauen en terra de moros sens donar raho al S(enyo)r Rey [...] Item q(ue) del dret de xx e xxxx si n ha rebut ell algunes de amagat [...] dels moros e Juheus q(ue) venien de barbarja e de altres p(ar)ts",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "pf04c3b",
+   "source": "s972702",
+   "page": "pág. 234",
+   "text": "desijants per obligacio de n(ost)re offici prouehir en tot lo districte dela Inquisicio a nos comanada [...] q(ue) los hereges fugitius y arribats en aquestes Illes mallorca menorca y euiça ab diuersos nauillis no stapen ni passen a barb(ari)a [...] Instituym feu e crea(m) a vos mosse bernot fill de bernot nicholau loctinent de alguazir dela dita sancta Inquisicio en la Illa de yuiça",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "pcaa10f",
+   "source": "s707b79",
+   "page": "f. 69v-70",
+   "text": "p(er) nobilem Johannem de costa de Imperio grecorum aut alios grecos",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "p6e9f2e",
+   "source": "s707b79",
+   "page": "f. 119r",
+   "text": "Infans Enricus etc. Ill(ust)ribus egregiis Spectabilibus quibuscu(m)q(ue) ducibus Marchionibus Comitibus Vicecomitibus Necno(n) Nobilibus magnificis dilectisq(ue) dicti domini regis et nostris Baronibus terrar(um) strenuis quoq(ue) gencium armor(um) Capitaneis et peditum Conestabulis armigeris etiam et peditibus in seruicio dicti domini regis militantibus Capitaneis etia(m) patronis nauiu(m) aliisq(ue) etiam officialibus et personis quocu(m)q(ue) nomine auct(orita)te officio preheminencia Jurisdictione et potestate fungentibus ad quos presentes peruenerint et fuerint quomodolibet presentate dictorumq(ue) officialiu(m) locumt(enentibus) p(rese)ntibus et futuris salutem et dilectione(m). Cum dilectus dicti domini regis et noster magister franciscus de grecia et de nacione illor(um) cum eius comitiua producenda eor(um) vita(m) catolice inter xp(ist)ifideles partes has hyspanie discurrere hea(n)t [habeant]\n[255] peroptem(us) itaq(ue) eumdem cum eius comitiua qui num(er)o sunt triginta Int(er) mares et feminas tam equester q(uam) pedester ambulantes Vna cu(m) rebus et bonis eor(um) equis armis bugiis raupis auro et arge(n)to et Jocalibus eundo stando et redeundo bene et amicabiliter tractari et receptari. Ideo vos om(n)es eo ordine quo supra vsi fuimus rogamus officialibus vero et subditis regiis predictis Jurisdictioni nostre submissis dicimus et districte precipiendo mandamus ad penam duor(um) miliu(m) florenor(um) auri regio inferendor(um) erario quat(enus) eumde(m) franciscum de grecia cum suis comitatiua familiaribus et bonis cu(m) p(er) terras iurisdicionu(m) vobis comissar(um) transieri(n)t libere et absq(ue) impedimento etia(m) et absq(ue) solucione alicuius pasagii portus passus vel gabelle aut alterius cuiusuis Juris solucione et exaccione pertransire sinatis et p(er)mitatis nec ip(su)m ac eius comitiuam per Joanne(m) de costa aut alios grecos aut egipcianos vel alios quospiam vexari aut maletractari sinatis Nec vnu(m) ducatu(m) pro foco p(er) ip(su)m de costa petitu(m) in vim prouisionu(m) nostrar(um) peti sinatis habitis pro reuocatis ip(s)is prouisionibus Sed de consilio opeq(ue) quocie(n)s requisiti fueritis prouideatis et prouidere curetis taliter q(uod) ab om(n)i grauamine et molestia preseruentur v(est)risq(ue) elemosinis atq(ue) charitatiuis op(er)ibus recomissos habeatis vt intentu(m) eor(um) predictum prosequi [p(ro)]sequi valeant p(ro)ut decet. [...] Datum barch(ino)ne die vicesimo octauo mensis septembris Anno a nat(iuitate) domini M° CCCC Lxxx viiii° El Infante",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "p96bb5e",
+   "source": "s7102a5",
+   "page": "pág. 714",
+   "text": "los moros enemichs de n(ost)ra sancta fe catholica que en lo mes de Juny mes prop passat del any Mil Cinch cents trenta y sis eren desembarcats y exits en terra en la dita illa y tenian circuhides y sitiades algunes torres y cases y fehien molts danys en los bens y gent dels poblats en ella los quals foren desbaratats presos y captiuats per los dits moros y q(ue) la maior part per deliurarse y exir de subiectio y catiueri de poder de infels se rescataren en dos Mil y Cinch cents vint y huyt ducats y los altres per no tenir bens ni persones qui pagassen los rescats dexaren de fer ho y resten catius",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "pd0b092",
+   "source": "sb50799",
+   "page": "pág. 105",
+   "text": "Por parte de ti abdurrazme(n) mongay moro vezino d(e)la villa de xatiua en el n(uest)ro reyno de valentia nos ha sido fecha relacio(n) q(ue) tu tienes y possees en la dicha villa el officio de sotalcayde d(e)la moreria",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "p36b316",
+   "source": "sb0289f",
+   "page": "img 246, hoja plegada",
+   "text": "Estado de los Gitanos que existen en el Principado de Cathaluña con distinccion de los nombres y apellidos de los que son Cabezas de familia, el numero de los que cada uno tiene (incluso la cabeza) y parages en que estan avezindados en conformidad de lo ordenado por S. M. con su R.l Provision de 26 de febrero de 1729.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "p42e1b5",
+   "source": "s96ca21",
+   "page": "pág. 4",
+   "text": "Gracia y Justicia, Mad.d 2 March 1816, Sala plena (Gobern.r, Soler, Cabanilles, Lopez del Pan, Fuero, Oller, Torre, Paz, Gamboa, Etabizu(?)). El Señor Secretario de Estado y del Despacho de la Guerra en R.l orden de 20 del actual me dice lo que sigue. Exmo Señor = El Capitan General de esta provincia avisó á este Ministerio en 18(?) de Julio ultimo, de la fuga del famoso Francisco Arrontes, conocido por el Gitano, que se hallaba en el presidio del Arsenal del Ferrol, acompañando el adjunto parte original de d.n Manuel de Olavarria, residente en Roa de Duero. Este facineroso se presentó efectivamente á S.M. solicitando indulto, y en 11 de Octubre último se le dixo acuda por donde corresponde, como verá V.E. en el memorial que remito, y en el de Maria Romero que dice ser su muger, que anteriormente habia llegado á los R.s Pies con igual solicitud. Y sospechandose que ese hombre se halle en esta corte, lo digo á V.E. de R.l orden, para que noticiosa la Sala de Alcaldes se proceda á su captura, si posible fuese, mediante á que se expresan sus señales. De la misma Real orden lo traslado á V.S. á fin de que la citada Sala de Alcaldes disponga lo necesario á su cumplimiento; á cuyo efecto acompaño á V.S. el mencionado parte original del D.n Manuel de Olavarria, en el que se hallan las señas",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "p1f5c6b",
+   "source": "s1cdb2d",
+   "page": "img 3",
+   "text": "DON MANUEL GARCÍA DE LA PRADA, Caballero de la Orden Real de España, y Corregidor de Madrid, &c. Siendo excesivo el número de vagos que con título de pobres necesitados se presentan en las calles de Madrid, en los pórticos de los Templos, en los paseos públicos, en las escaleras y portales de muchas casas particulares; de los quales algunos por su odio y aversion al trabajo, aunque robustos para él, se hallan entregados á este género de vida, molestando al Público no solo de dia sino á horas altas de la noche: y siendo tambien muy crecido el número de forasteros que á título de mendígos se vienen á establecer, y se hallan establecidos en esta Capital, en contravencion de las reiteradas órdenes y providencias que con arreglo á las leyes se han tomado para cortar los males y perjuicios que se siguen en las grandes Capitales de tolerar esta clase de gentes; ORDENO y MANDO lo siguiente:",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "p08ec08",
+   "source": "s5e43ae",
+   "page": "img 2-3",
+   "text": "Enterado el Rey de los distinguidos meritos y servicios contraidos por D.n Antonio Amat y Tortosa, Maestrante de la Real de Caballeria de Ronda, Hermano de la Santa Hermandad Real y vieja de la Imperial Ciudad de Toledo, y Juez Comisario del Real Tribunal de la de Ciudad-Real, y del deseo de continuarlos en esta corte y su provincia: ha venido S.M. en conferirle comision con sujecion alas ordenes de V.E. para la persecucion y arresto de vandidos, salteadores, contrabandistas, bagos, y demas malhechores y personas sediciosas y perjudiciales del orden publico",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "p359f1f",
+   "source": "s32a04a",
+   "page": "img 3",
+   "text": "Siendo necesario que las trece reclusas de este Departam.to de mi cargo (que refiere la nota adjunta) pasen al hospital de la Pasion para curarse de sus males; espero que V.E. se dignará dar la orden correspond.te para su admision en él y colocacion en sala de presas.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "pf0084b",
+   "source": "s32a04a",
+   "page": "img 2",
+   "text": "Faustina Cercenada: ésta echa sangre por la boca.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "pb2d60b",
+   "source": "s530652",
+   "page": "f. 15",
+   "text": "El segundo testigo es Matheo Molina de oficio quinquillero de 38 años quien contesta en un todo con el antec(eden)te diciendo, q(ue) jamas ha visto embriagado à este reo. Este no se ratifico en plenario, aunq(ue) esta ad perpetuam: el antec(eden)te se ratifico ad perpetuam, y en plenario.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "p6a8e39",
+   "source": "sda30c0",
+   "page": "img 128-131",
+   "text": "ocupadas con Mugeres Enfermas […] Espresaron Eugenia Sangrador, y Vicenta dela Peña enfermas Combalecientes, que era la en que dormia la dha Eugenia, que hacia de Madre delas Enfermas, por estarlo la propietaria […] y que la aiudaba p.a este fin la Vicenta",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "p366e8d",
+   "source": "sda30c0",
+   "page": "img 98",
+   "text": "el medio racionero de su S.ta Iglesia D.n Antonio Muñoz",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "pcdc835",
+   "source": "s4220b3",
+   "page": "imágenes 5-6 (f. 3)",
+   "text": "Arroniz en Navarra. Serafina Larregui Año de 1831. En 25 de Junio de 1831 entró en esta Rl Casa Galera Serafina Larregui de cuarenta años, viuda nat.l de la Villa de Arróniz en Navarra procesada por el Correg.or de Segobia, sobre las vehementes sospechas y Presuncion en la muerte de su marido D.n Fran.co Perez Carrion, sentenciada a esta Casa a 10 años con retencion por Rl auto dela Sala de 26 de Mayo de este año.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "p644460",
+   "source": "s4220b3",
+   "page": "img 3-6",
+   "text": "Peñaranda de Bracam.te Maria de la Cruz. Año de 1829. En 1.o de Junio de 1829. entró en esta Rl Casa Carcel Galera Maria de la Cruz, de 46 años estado Casada, nat.l de Peñaranda de Bracamonte, fue procesada por el Alcalde mayor de dha Villa p.r la muerte violenta dada a Teresa Dosuna [ink faded; it may be Dosura], por lo q.e se la sentenció a Diez años con retencion á esta R.l Casa por R.l auto de la Sala veinte de febrero de dho año.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "pd980eb",
+   "source": "s4220b3",
+   "page": "imágenes 4-5 (ff. 2v-3)",
+   "text": "Leon Concejo de Luna de abajo. Agustina Alvarez Año de 1829. En 9 de Julio de 1829. entró en esta R.l Casa Carcel Galera Agustina Alvarez de 36 años estado viuda, natural de Callejo de Ordas, residente en Villapodambre, concejo de Luna de Abajo en las Montañas de Leon, procesada por la Just.a de aquella sobre robos e incendios de Casas por lo q.e se la sentenció a Diez años con retencion en esta Rl Casa G.a por Rl auto de la Sala de Dos de Junio de dho año de 1829.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "p0a22f6",
+   "source": "s489c56",
+   "page": "img 33",
+   "text": "por ser de los que llaman en el pais vaqueros de alzada que solo residen en dho coto en tiempo de invierno",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "p94d270",
+   "source": "s503e77",
+   "page": "img. 13",
+   "text": "a Jose Berdasco natural de Busmargalin del Concejo de Nabia y Brañero en la del Libunal en este Concejo … como apoderado de sus vecinos y compañeros",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "p605a10",
+   "source": "s34ddea",
+   "page": "pág. 18",
+   "text": "buelbo a repetir a vm q.e me hallo tan acobardado que no me atrebo a salir a la dehesa donde tengo mis ganad.s cuios pastores de el me an adbertido que lo suspenda por q.e los ocho montados le han dho q.e como me cojan me han de quitar el pellexo q.e es quanto ocurre decir a vm a cuia disposiz.on quedo pidiendo a nro S.r gue a vm m.s a.s Mancera de Abaxo y Enero 9 de 1779. B L M a vm su mas seg.o serv.r Joachin Gutierrez del Castillo. S.or D.n Lorenzo del Pozo",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "p267030",
+   "source": "sad5f44",
+   "page": "pág. 7",
+   "text": "Señas de los reos fugados. Juan Nogales, conocido por el Fino, edad 46 años, flaco, descolorido, un ojo como vizco, boca grande, chaqueta color de castaña, y pantalon corto de paño negro. Antonio Ramon, la boca torcida, de 25 años, quemado el pescuezo, y vestido de barbutina azul. José María Gitano, edad 36 años, color moreno, manco de la mano derecha, cicatrices en la misma, y bastante alto. Antonio Joaquin Moreno, (aliàs Cribado), edad 34 años, de dos varas y tres pulgadas, ojos pardos, nariz regular, cara redonda, color moreno, barba poblada, patillas negras, dos lunares en el carrillo izquierdo, calzon de tripe azul, chaleco de barbutina azul, remendado, natural de la Aldea de S. Ramon, en Portugal. Antonio José, edad 26 años, mas de dos varas, delgado, alto, ojos pardos, cerrado de barba, nariz grande, un lunar en el carrillo izquierdo, enfermo de cuartanas, calzon de barbutina azul, chaleco idem, con botones dorados, natural de Ebora, en Portugal.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  },
+  {
+   "key": "p7dfdfa",
+   "source": "scc2f33",
+   "page": "pág. 3",
+   "text": "don Cástor Llanio López, médico de Cudillero",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model"
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-04a583167f94",
+   "passage": "T-490fda8a2356",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «mercador»."
+  },
+  {
+   "claim": "H-04f83993f74f",
+   "passage": "T-5174b5864d9e",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «Grabiel de Benefique»."
+  },
+  {
+   "claim": "H-08dbc9a3ea40",
+   "passage": "T-8e9b24a314fa",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «alcalde hordinario»."
+  },
+  {
+   "claim": "H-0bec76cc4987",
+   "passage": "T-951201d663b8",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «Exposito»."
+  },
+  {
+   "claim": "H-0db5d14a915f",
+   "passage": "T-eb10a7c2b7ac",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «A ruego de las esponentes»."
+  },
+  {
+   "claim": "H-1341c1cab35e",
+   "passage": "T-d1724db805f2",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «José María Gitano»."
+  },
+  {
+   "claim": "H-16bcc4b49acc",
+   "passage": "T-55d8166be89a",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «procurador»."
+  },
+  {
+   "claim": "H-17f2835e9ced",
+   "passage": "T-a745afa2f3af",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «arcediano de truxillo»."
+  },
+  {
+   "claim": "H-1f246ce7e807",
+   "passage": "T-3f712ae94fc9",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «presos en Lisboa»."
+  },
+  {
+   "claim": "H-20a9713da5d5",
+   "passage": "T-63503a690719",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «lanero»."
+  },
+  {
+   "claim": "H-21a9706ee85c",
+   "passage": "T-bea283c116d4",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «vaqueros vecinos deste conçejo de Somyedo»."
+  },
+  {
+   "claim": "H-26b35e8b8f8b",
+   "passage": "T-60a0ac7bf495",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «catredatico de prima de la universidad de Salamanca»."
+  },
+  {
+   "claim": "H-2b2754725e82",
+   "passage": "T-7fdeb3db7f6b",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «menor»."
+  },
+  {
+   "claim": "H-312159d61eb2",
+   "passage": "T-ff6211554d10",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «de Grecia»."
+  },
+  {
+   "claim": "H-3eeeb5020fd8",
+   "passage": "T-b26898d9be97",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «Manuel Lópsz García y otros, quincalleros ambulantes»."
+  },
+  {
+   "claim": "H-42d6fc170f94",
+   "passage": "T-1b2bacf80720",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «viuda»."
+  },
+  {
+   "claim": "H-45c7f1ee518b",
+   "passage": "T-a3b89abe2c42",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «tanta pobreça»."
+  },
+  {
+   "claim": "H-46157fee8f75",
+   "passage": "pd980eb",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «estado viuda»."
+  },
+  {
+   "claim": "H-485ac0f3dc0d",
+   "passage": "T-5f24d65dd629",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «fusileros de montaña»."
+  },
+  {
+   "claim": "H-48a4590dfe5c",
+   "passage": "T-8fd84ed9f935",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «loctinent de Alcadi general»."
+  },
+  {
+   "claim": "H-4c46d061f7be",
+   "passage": "T-3df4b224e92f",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «presa»."
+  },
+  {
+   "claim": "H-4d1b81b70e58",
+   "passage": "p7dfdfa",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «médico de Cudillero»."
+  },
+  {
+   "claim": "H-4da7278abec5",
+   "passage": "T-5f24d65dd629",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «fusileros de montaña»."
+  },
+  {
+   "claim": "H-4e33c530306e",
+   "passage": "T-a3b89abe2c42",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «mi extrema pobreça»."
+  },
+  {
+   "claim": "H-4eb16ce9e6ca",
+   "passage": "T-59d95e5254e4",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «judio»."
+  },
+  {
+   "claim": "H-53ec1f9ab273",
+   "passage": "pbd3456",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «Scriuania dela batlia general»."
+  },
+  {
+   "claim": "H-56e4baa2a79b",
+   "passage": "T-ed719fdfaf05",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «procurador»."
+  },
+  {
+   "claim": "H-5992b7335657",
+   "passage": "T-ad645d913192",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «conocido por el Fino»."
+  },
+  {
+   "claim": "H-599e605b880d",
+   "passage": "T-a19406bae23b",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «libre e forra»."
+  },
+  {
+   "claim": "H-5a8062b280b3",
+   "passage": "T-bea283c116d4",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «vaqueros vecinos deste conçejo de Somyedo»."
+  },
+  {
+   "claim": "H-620ef7cac92b",
+   "passage": "T-ba40732394c2",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «canario»."
+  },
+  {
+   "claim": "H-640b7a830691",
+   "passage": "T-b22e0a6be7e9",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «de Grecia»."
+  },
+  {
+   "claim": "H-65e1b32bd956",
+   "passage": "T-5718ca220cd5",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «procurador»."
+  },
+  {
+   "claim": "H-6cd767081ca1",
+   "passage": "T-2bdd808d1c1d",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «viuda»."
+  },
+  {
+   "claim": "H-6ffbbe03855f",
+   "passage": "T-078c7207222e",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «mercatoris»."
+  },
+  {
+   "claim": "H-71694ff9d7c0",
+   "passage": "p08ec08",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «Hermano de la Santa Hermandad Real y vieja»."
+  },
+  {
+   "claim": "H-71c8737700b8",
+   "passage": "T-750cf1096b32",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «alld.e mayor de la villa de caracena»."
+  },
+  {
+   "claim": "H-780d8a609b7c",
+   "passage": "T-32c7112425bb",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «judío»."
+  },
+  {
+   "claim": "H-794b089994ac",
+   "passage": "T-a711f0de5eba",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «procurador»."
+  },
+  {
+   "claim": "H-795046cd3cff",
+   "passage": "T-a1549ca8a947",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «libre»."
+  },
+  {
+   "claim": "H-79853fd7a82b",
+   "passage": "pcdc835",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «viuda»."
+  },
+  {
+   "claim": "H-7d147f113b7f",
+   "passage": "T-eefe056bcdb4",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «tornadizos»."
+  },
+  {
+   "claim": "H-80f5de9846cc",
+   "passage": "T-7213b4e68bec",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «quinquillero ambulante»."
+  },
+  {
+   "claim": "H-820136fd6490",
+   "passage": "T-af038ac14ac4",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «Juheu»."
+  },
+  {
+   "claim": "H-88272e9f334c",
+   "passage": "T-ff6211554d10",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «de Grecia»."
+  },
+  {
+   "claim": "H-93c34e279aa5",
+   "passage": "T-8970c040d789",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «mercatoris»."
+  },
+  {
+   "claim": "H-95ec6cf6c9c0",
+   "passage": "T-a98e0fde9a15",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «bauili Civitatis nostre xative»."
+  },
+  {
+   "claim": "H-9822af17d262",
+   "passage": "p366e8d",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «medio racionero»."
+  },
+  {
+   "claim": "H-98d4da0253d9",
+   "passage": "p1f5c6b",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «Corregidor de Madrid»."
+  },
+  {
+   "claim": "H-9b2714dc96ad",
+   "passage": "p644460",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «estado Casada»."
+  },
+  {
+   "claim": "H-ab0cb2d2120d",
+   "passage": "p94d270",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «Brañero»."
+  },
+  {
+   "claim": "H-b2d6ffa0e815",
+   "passage": "T-bb265f0bee3e",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «procurador del numero»."
+  },
+  {
+   "claim": "H-b33526086eaf",
+   "passage": "pd0b092",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «officio de sotalcayde»."
+  },
+  {
+   "claim": "H-b4fef19ab7db",
+   "passage": "T-55f218133298",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «valentinus»."
+  },
+  {
+   "claim": "H-b5373ecb9aec",
+   "passage": "T-c0720eeef84a",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «esclavo»."
+  },
+  {
+   "claim": "H-b6531143c9a7",
+   "passage": "pf0084b",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «echa sangre por la boca»."
+  },
+  {
+   "claim": "H-bd4808c0153d",
+   "passage": "p6e9f2e",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «magister franciscus de grecia et de nacione illor(um)»."
+  },
+  {
+   "claim": "H-c165509cddf6",
+   "passage": "p605a10",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «ganad.s cuios pastores»."
+  },
+  {
+   "claim": "H-c2677c77402d",
+   "passage": "T-171c8c3b7fae",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «Rabí peres físico, vesino de toledo»."
+  },
+  {
+   "claim": "H-c6bc0d9bab3a",
+   "passage": "T-6fd29075b379",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «varias familias de Gitanos»."
+  },
+  {
+   "claim": "H-c99fbc50e339",
+   "passage": "T-b22e0a6be7e9",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «de Grecia»."
+  },
+  {
+   "claim": "H-cb5769eca3d9",
+   "passage": "T-ec51a10a1ed2",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «vaquero»."
+  },
+  {
+   "claim": "H-cbe297e87d5a",
+   "passage": "p6a8e39",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «hacia de Madre delas Enfermas»."
+  },
+  {
+   "claim": "H-d307a4cde42a",
+   "passage": "T-3df4b224e92f",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «reconciliada»."
+  },
+  {
+   "claim": "H-d3194776a53c",
+   "passage": "T-691ddd931712",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «acompañado»."
+  },
+  {
+   "claim": "H-d66e775cce75",
+   "passage": "p42e1b5",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «conocido por el Gitano»."
+  },
+  {
+   "claim": "H-d77fb5a742d6",
+   "passage": "T-d285e3d22a89",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «Anguelita Capitana de toda esta perbersa Gente»."
+  },
+  {
+   "claim": "H-e10fa3b90606",
+   "passage": "T-bca29282ebd7",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «quinquillero»."
+  },
+  {
+   "claim": "H-e2c0053b1f1c",
+   "passage": "T-c5b341b273d7",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «quinquillero ambulante»."
+  },
+  {
+   "claim": "H-e35ce5c3300b",
+   "passage": "pf04c3b",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «loctinent de alguazir»."
+  },
+  {
+   "claim": "H-e3d223d27b64",
+   "passage": "pcaa10f",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «grecorum»."
+  },
+  {
+   "claim": "H-e5bfaacf06f2",
+   "passage": "T-2a98c7ed86b8",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «griego»."
+  },
+  {
+   "claim": "H-e98fe0eacd71",
+   "passage": "T-59d95e5254e4",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «judío»."
+  },
+  {
+   "claim": "H-f4c8f3117335",
+   "passage": "p267030",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «aliàs Cribado»."
+  },
+  {
+   "claim": "H-f8eda08f5e8d",
+   "passage": "T-ed719fdfaf05",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «procurador»."
+  },
+  {
+   "claim": "H-fb3dfd433d3d",
+   "passage": "T-6a73638521c5",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «Bajulo civitatis xative»."
+  },
+  {
+   "claim": "H-ff3a28e6a8db",
+   "passage": "T-3030d87e35fe",
+   "relation": "supports",
+   "reason": "The passage of the same page names the person and uses the words that the claim gives: «alguazil mayor»."
+  },
+  {
+   "claim": "H-4535ce32b86c",
+   "passage": "T-22917a9c667b",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-200634b87a16",
+   "passage": "T-fd9591c366f4",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-1215dc40caac",
+   "passage": "T-a842e4a0528b",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-d05075064195",
+   "passage": "T-48ba8966d991",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-f2b1735eec77",
+   "passage": "T-10dbf1ebf178",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-c27c3631003b",
+   "passage": "pd980eb",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-354c760e8ae5",
+   "passage": "pb2d60b",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-ab898ded3371",
+   "passage": "p644460",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-48a035ff83de",
+   "passage": "T-1e58bd5fa939",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-6e82aa15a6bc",
+   "passage": "T-a3b89abe2c42",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-763585790b7d",
+   "passage": "T-0e64ef8bbd1c",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-da4bf2597441",
+   "passage": "T-3e843055b40e",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-0e56bb4300b7",
+   "passage": "T-cd03c9d10adc",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-4ed5b8c4d929",
+   "passage": "T-14e23c7576f2",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-5e6de455dc73",
+   "passage": "T-835fbbf2a5df",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-7d8b10e46650",
+   "passage": "T-3b0a9eeba4e1",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-03130f610258",
+   "passage": "T-d17169397523",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-047931ade6ad",
+   "passage": "T-df072118e6b9",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-2038c9a671e5",
+   "passage": "T-7d26af947466",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-33bfb8e0f305",
+   "passage": "T-a79502b8ddea",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-765ad6ff4637",
+   "passage": "T-ec5501c18eb1",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-8c793e13bdfc",
+   "passage": "T-cd03c9d10adc",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-8d28064d8d17",
+   "passage": "T-19c65b0656b5",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-af7a7e1aed04",
+   "passage": "T-f7a3371785f9",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-bab7834d6e28",
+   "passage": "T-a79502b8ddea",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-c52b38098e29",
+   "passage": "T-010e60fcb69f",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-82419d05050b",
+   "passage": "T-bae5573360f0",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-f0de9dcd6f66",
+   "passage": "T-0e64ef8bbd1c",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-d813ec9060ab",
+   "passage": "T-aaf75e5ceab5",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-62a7e2f242aa",
+   "passage": "T-7213b4e68bec",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-c6515e3707c4",
+   "passage": "T-585ccdef1c31",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-aceb35457d03",
+   "passage": "T-d51d040ab789",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-ea4006280946",
+   "passage": "T-bf674f4d2ae5",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-d297df649202",
+   "passage": "T-4054e23bacc7",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-0bc849fb411e",
+   "passage": "T-0e0fea2caa95",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-663892ae4387",
+   "passage": "T-0e64ef8bbd1c",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-7211de157b36",
+   "passage": "T-5ec38117593e",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-abcea31c7071",
+   "passage": "T-d4366dd638e3",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-c1084b1503dd",
+   "passage": "T-0915bc6068c7",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-db6930540217",
+   "passage": "T-1ffca6cf3fd2",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-fc3873853cc0",
+   "passage": "T-99637f8d24bc",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-1cf95269a367",
+   "passage": "T-7e9b0de9853c",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-b6e149095d37",
+   "passage": "T-5f93c89afdbd",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-a027d1d258bb",
+   "passage": "T-bc3ec99c6281",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-4d76425c4d05",
+   "passage": "T-5a83794cc8bc",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-bac4226aacba",
+   "passage": "T-bb8bbead12a9",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-fb200ddd36c2",
+   "passage": "T-bb8bbead12a9",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-f4224d10f595",
+   "passage": "T-c62090a5d101",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-5b22b2f9dd8c",
+   "passage": "T-5481bd277e1d",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-f22b414fddb4",
+   "passage": "T-d49425d3c8d5",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-bd3e98c666c9",
+   "passage": "T-b26898d9be97",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-9d11836302b2",
+   "passage": "T-92e476b61b78",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-02767b668415",
+   "passage": "T-8b7ce2390445",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-02e407f96f57",
+   "passage": "T-d0572f13bf97",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-04e683dd7520",
+   "passage": "T-947535f6fca5",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-05e0cc0f8370",
+   "passage": "T-5c39aea4f4e7",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-31f44a5f90ea",
+   "passage": "T-6fd4aed7e111",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-546997010f3c",
+   "passage": "pb2d60b",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-7101362858bb",
+   "passage": "T-ce2098000ea5",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-97785a7d2384",
+   "passage": "T-d1ffc1406429",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-bbafd15d3eaf",
+   "passage": "T-45210b703b17",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-2786493e12a1",
+   "passage": "T-3c7cc3a35abc",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-c8411de3193c",
+   "passage": "T-ca740adff8db",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-8e07b6d577ce",
+   "passage": "T-0d19fbc0f332",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-d3ee4b851515",
+   "passage": "T-072305108f14",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-1f9ed5641749",
+   "passage": "T-beec5bece244",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-476a902c454b",
+   "passage": "T-072305108f14",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-e65a7e0a0a0c",
+   "passage": "T-072305108f14",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-1869e53c896f",
+   "passage": "T-04f1df70cfd1",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-6526ee60e3dd",
+   "passage": "T-bae5573360f0",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-df5b3a224cd2",
+   "passage": "T-19d3d5d653e1",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-6d3365ca0a75",
+   "passage": "T-05be75bf9c14",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-3d24e4186d7c",
+   "passage": "T-8a7cbca59f5e",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-a9a365cd4ae8",
+   "passage": "T-8a7cbca59f5e",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-ae088f60df21",
+   "passage": "T-8a7cbca59f5e",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-f7ae1f0b0278",
+   "passage": "T-1c11a0f6e597",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-1a64dfe4e33f",
+   "passage": "T-1e58bd5fa939",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-97cea9684828",
+   "passage": "T-3f47486a2215",
+   "relation": "supports",
+   "reason": "The passage names the person and says it in the words beside the name."
+  },
+  {
+   "claim": "H-05b9e469d24d",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-06ab73945f8c",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-0c983adbddb5",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-1038d9eb9223",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-1065edc11574",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-171fadd8fe1e",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-176ea407f144",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-17bad57a6f12",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-18610b3f02bf",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-18a9d2ecc831",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-18d5454acebd",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-1b33974324f2",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-1cb640414db1",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-20c030e82ad7",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-211bf56ccf56",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-21d6f16481f6",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-223813b61beb",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-23bd3f9dbaf8",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-26449e441de4",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-267347609379",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-27494a51cb9f",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-2cedbf1ff906",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-2fcc060f23e9",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-3299667c5991",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-34f44bddffe7",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-35fbfb691aec",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-387f3932c9d4",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-3934dfd651e8",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-39407f458c95",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-3ceba119e0f8",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-401bbb53c8c7",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-433682ea18eb",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-441d9ec99d3a",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-45e002fb4102",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-4644b270d7bb",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-48a4fe3aa5dc",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-49a5f831fb79",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-4d89aeb3fb09",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-4ffb02af1c35",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-57aa7703d741",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-5987ca96e522",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-5a9588ee8df0",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-5dd91f81fa47",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-5e0ca9f99de7",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-66b197f28b15",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-6725eefb0dfc",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-673176a328a6",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-67dd4daad782",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-6b143c9db723",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-70c0c0eb5f00",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-727ceeced588",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-7327f12854a3",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-76cd58e3d373",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-803c72bfae6b",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-811b67d0b93e",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-83c7c7b30d04",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-84e0c98652ca",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-85f2a83d7286",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-88fc595a4d14",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-8b264f378e7c",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-8c4d5000f690",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-8dd98e9d8639",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-8e73055b3964",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-8f34b4b3f8ea",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-93fda58f583a",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-94488b530184",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-96a9265e081c",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-99cb0eee76be",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-9a665f4e89f3",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-a115f3f58c8f",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-a1885d4ac2f9",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-a4d2919c6b50",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-a9076aa4c9ac",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-ac856266fbbc",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-ac920f00526d",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-acd4043c0915",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-ae25fbc20ace",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-b021b286a690",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-b0fbf681dfc8",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-b13d9209353e",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-b2847bd50545",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-b87bfbb4a5ea",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-bfd1deddac15",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-c195b57c90d2",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-c29c43820278",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-c5fbda54edf5",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-c7bd87f2f0ac",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-c9a0649e6779",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-c9af58f7af5c",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-ca8fdcda7b96",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-cdcabb65e861",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-d438092e1b79",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-d49ec9d1648d",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-dbdf65d18572",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-dda77249ae89",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-ddc509e9ff73",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-e2ccf186dd12",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-e7bc80f1a369",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-e9f1d0b8fc16",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-eb0fd634468c",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-ec90df6d1c4d",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-f40946737a18",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-f6c2276a9c87",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-fc6411acacd1",
+   "passage": "p36b316",
+   "relation": "supports",
+   "reason": "The person stands in this sheet as head of a family, and the title of the sheet calls all of them Gitanos."
+  },
+  {
+   "claim": "H-127c5ec17e71",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-1342f6deabb4",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-160aa663a1e7",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-171c44d97570",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-19bcb0d7e03f",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-22dae01bde54",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-22e3b1af399f",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-238a978b6768",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-26ca91abbb65",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-2817a80d9726",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-2b3f7ae17f28",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-314f2e352fd5",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-3ac6aae78af9",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-3b0b50201413",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-3b2436c67c41",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-3da16f638094",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-44e9029d12a3",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-45db02694bb0",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-545cb8a224d1",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-56cf729c8080",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-5bd30833b82f",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-6098791af6a9",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-6965fc7f74c6",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-7b4b2ccae1f5",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-8bde9c8db6b7",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-8f0cb8a37b9b",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-8fd897f16957",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-a057e64cc910",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-a183c90aa966",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-a41f43663292",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-a5b06dd0bc14",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-a6d0b0aae438",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-a857d38ee501",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-a90642c638fe",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-ab8c7839f851",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-c0fcf314f876",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-c43b9a858453",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-cd3bc47763ce",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-cfab7c46081c",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-d053ed7769c4",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-d43a08fb9258",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-d460258cda9f",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-d478a7fea3b0",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-d573d3c4c50f",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-e5fdc7d3114f",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-e8cd57e1376d",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-eb9a468215e6",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-f12bbffc93ae",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-fed40a0ce81b",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-fff5b7d4bd4b",
+   "passage": "p96bb5e",
+   "relation": "supports",
+   "reason": "The person stands in the list of those captured in Ciutadella or Maó that this sentence introduces."
+  },
+  {
+   "claim": "H-0b7d4c0bccce",
+   "passage": "p0a22f6",
+   "relation": "supports",
+   "reason": "The sentence says it of the people named on this image."
+  },
+  {
+   "claim": "H-167e8e480f6f",
+   "passage": "p0a22f6",
+   "relation": "supports",
+   "reason": "The sentence says it of the people named on this image."
+  },
+  {
+   "claim": "H-1f9fef45e9e9",
+   "passage": "p0a22f6",
+   "relation": "supports",
+   "reason": "The sentence says it of the people named on this image."
+  },
+  {
+   "claim": "H-2ddc159babf5",
+   "passage": "p0a22f6",
+   "relation": "supports",
+   "reason": "The sentence says it of the people named on this image."
+  },
+  {
+   "claim": "H-38d253274c6d",
+   "passage": "p0a22f6",
+   "relation": "supports",
+   "reason": "The sentence says it of the people named on this image."
+  },
+  {
+   "claim": "H-3a6a7037a0ce",
+   "passage": "p0a22f6",
+   "relation": "supports",
+   "reason": "The sentence says it of the people named on this image."
+  },
+  {
+   "claim": "H-3bb402a8b961",
+   "passage": "p0a22f6",
+   "relation": "supports",
+   "reason": "The sentence says it of the people named on this image."
+  },
+  {
+   "claim": "H-4583e7dbe288",
+   "passage": "p0a22f6",
+   "relation": "supports",
+   "reason": "The sentence says it of the people named on this image."
+  },
+  {
+   "claim": "H-5f883e156537",
+   "passage": "p0a22f6",
+   "relation": "supports",
+   "reason": "The sentence says it of the people named on this image."
+  },
+  {
+   "claim": "H-6524def452c0",
+   "passage": "p0a22f6",
+   "relation": "supports",
+   "reason": "The sentence says it of the people named on this image."
+  },
+  {
+   "claim": "H-714ebd810337",
+   "passage": "p0a22f6",
+   "relation": "supports",
+   "reason": "The sentence says it of the people named on this image."
+  },
+  {
+   "claim": "H-76773448ecb1",
+   "passage": "p0a22f6",
+   "relation": "supports",
+   "reason": "The sentence says it of the people named on this image."
+  },
+  {
+   "claim": "H-7add71f2757d",
+   "passage": "p0a22f6",
+   "relation": "supports",
+   "reason": "The sentence says it of the people named on this image."
+  },
+  {
+   "claim": "H-7d75ab5cf30e",
+   "passage": "p0a22f6",
+   "relation": "supports",
+   "reason": "The sentence says it of the people named on this image."
+  },
+  {
+   "claim": "H-8f42b452c2cb",
+   "passage": "p0a22f6",
+   "relation": "supports",
+   "reason": "The sentence says it of the people named on this image."
+  },
+  {
+   "claim": "H-8f85ef3e3d2c",
+   "passage": "p0a22f6",
+   "relation": "supports",
+   "reason": "The sentence says it of the people named on this image."
+  },
+  {
+   "claim": "H-9768df894233",
+   "passage": "p0a22f6",
+   "relation": "supports",
+   "reason": "The sentence says it of the people named on this image."
+  },
+  {
+   "claim": "H-991a61b866a6",
+   "passage": "p0a22f6",
+   "relation": "supports",
+   "reason": "The sentence says it of the people named on this image."
+  },
+  {
+   "claim": "H-bfd45c50e796",
+   "passage": "p0a22f6",
+   "relation": "supports",
+   "reason": "The sentence says it of the people named on this image."
+  },
+  {
+   "claim": "H-d5510db48db8",
+   "passage": "p0a22f6",
+   "relation": "supports",
+   "reason": "The sentence says it of the people named on this image."
+  },
+  {
+   "claim": "H-ed4b2812aa89",
+   "passage": "p0a22f6",
+   "relation": "supports",
+   "reason": "The sentence says it of the people named on this image."
+  },
+  {
+   "claim": "H-11b5a4b1e631",
+   "passage": "p359f1f",
+   "relation": "supports",
+   "reason": "The note attached to this letter, f. 716, is the list in which the person stands; the letter calls its thirteen women reclusas."
+  },
+  {
+   "claim": "H-1d57de85ce1a",
+   "passage": "p359f1f",
+   "relation": "supports",
+   "reason": "The note attached to this letter, f. 716, is the list in which the person stands; the letter calls its thirteen women reclusas."
+  },
+  {
+   "claim": "H-41ab17c7f040",
+   "passage": "p359f1f",
+   "relation": "supports",
+   "reason": "The note attached to this letter, f. 716, is the list in which the person stands; the letter calls its thirteen women reclusas."
+  },
+  {
+   "claim": "H-42bfe8c1ad7f",
+   "passage": "p359f1f",
+   "relation": "supports",
+   "reason": "The note attached to this letter, f. 716, is the list in which the person stands; the letter calls its thirteen women reclusas."
+  },
+  {
+   "claim": "H-49c0ee1ac502",
+   "passage": "p359f1f",
+   "relation": "supports",
+   "reason": "The note attached to this letter, f. 716, is the list in which the person stands; the letter calls its thirteen women reclusas."
+  },
+  {
+   "claim": "H-4a804dd19c45",
+   "passage": "p359f1f",
+   "relation": "supports",
+   "reason": "The note attached to this letter, f. 716, is the list in which the person stands; the letter calls its thirteen women reclusas."
+  },
+  {
+   "claim": "H-5f862c541b80",
+   "passage": "p359f1f",
+   "relation": "supports",
+   "reason": "The note attached to this letter, f. 716, is the list in which the person stands; the letter calls its thirteen women reclusas."
+  },
+  {
+   "claim": "H-8930bb5d7b9a",
+   "passage": "p359f1f",
+   "relation": "supports",
+   "reason": "The note attached to this letter, f. 716, is the list in which the person stands; the letter calls its thirteen women reclusas."
+  },
+  {
+   "claim": "H-91121fd09aad",
+   "passage": "p359f1f",
+   "relation": "supports",
+   "reason": "The note attached to this letter, f. 716, is the list in which the person stands; the letter calls its thirteen women reclusas."
+  },
+  {
+   "claim": "H-a76d51eeed7a",
+   "passage": "p359f1f",
+   "relation": "supports",
+   "reason": "The note attached to this letter, f. 716, is the list in which the person stands; the letter calls its thirteen women reclusas."
+  },
+  {
+   "claim": "H-bd50be491d85",
+   "passage": "p359f1f",
+   "relation": "supports",
+   "reason": "The note attached to this letter, f. 716, is the list in which the person stands; the letter calls its thirteen women reclusas."
+  },
+  {
+   "claim": "H-d0d3fd41a874",
+   "passage": "p359f1f",
+   "relation": "supports",
+   "reason": "The note attached to this letter, f. 716, is the list in which the person stands; the letter calls its thirteen women reclusas."
+  },
+  {
+   "claim": "H-f69f3f843d25",
+   "passage": "p359f1f",
+   "relation": "supports",
+   "reason": "The note attached to this letter, f. 716, is the list in which the person stands; the letter calls its thirteen women reclusas."
+  },
+  {
+   "claim": "H-0ee8135c7886",
+   "passage": "T-9e469f82c2fe",
+   "relation": "supports",
+   "reason": "The words open the list in which the person stands: «los nueuos xp(ist)ianos olim moros videl(icet)…»."
+  },
+  {
+   "claim": "H-1c4e720d3a6e",
+   "passage": "T-9e469f82c2fe",
+   "relation": "supports",
+   "reason": "The words open the list in which the person stands: «los nueuos xp(ist)ianos olim moros videl(icet)…»."
+  },
+  {
+   "claim": "H-1e4aa71a6a8f",
+   "passage": "T-9e469f82c2fe",
+   "relation": "supports",
+   "reason": "The words open the list in which the person stands: «los nueuos xp(ist)ianos olim moros videl(icet)…»."
+  },
+  {
+   "claim": "H-33c651a5761a",
+   "passage": "T-9e469f82c2fe",
+   "relation": "supports",
+   "reason": "The words open the list in which the person stands: «los nueuos xp(ist)ianos olim moros videl(icet)…»."
+  },
+  {
+   "claim": "H-3c9301debdf9",
+   "passage": "T-9e469f82c2fe",
+   "relation": "supports",
+   "reason": "The words open the list in which the person stands: «los nueuos xp(ist)ianos olim moros videl(icet)…»."
+  },
+  {
+   "claim": "H-55c3cdafcd50",
+   "passage": "T-9e469f82c2fe",
+   "relation": "supports",
+   "reason": "The words open the list in which the person stands: «los nueuos xp(ist)ianos olim moros videl(icet)…»."
+  },
+  {
+   "claim": "H-587f7dbd16b0",
+   "passage": "T-9e469f82c2fe",
+   "relation": "supports",
+   "reason": "The words open the list in which the person stands: «los nueuos xp(ist)ianos olim moros videl(icet)…»."
+  },
+  {
+   "claim": "H-5bfa28804abd",
+   "passage": "T-9e469f82c2fe",
+   "relation": "supports",
+   "reason": "The words open the list in which the person stands: «los nueuos xp(ist)ianos olim moros videl(icet)…»."
+  },
+  {
+   "claim": "H-5cf6557b0e25",
+   "passage": "T-9e469f82c2fe",
+   "relation": "supports",
+   "reason": "The words open the list in which the person stands: «los nueuos xp(ist)ianos olim moros videl(icet)…»."
+  },
+  {
+   "claim": "H-74fc3016e259",
+   "passage": "T-9e469f82c2fe",
+   "relation": "supports",
+   "reason": "The words open the list in which the person stands: «los nueuos xp(ist)ianos olim moros videl(icet)…»."
+  },
+  {
+   "claim": "H-7a0042cffc0b",
+   "passage": "T-9e469f82c2fe",
+   "relation": "supports",
+   "reason": "The words open the list in which the person stands: «los nueuos xp(ist)ianos olim moros videl(icet)…»."
+  },
+  {
+   "claim": "H-7d6e0228acaf",
+   "passage": "T-9e469f82c2fe",
+   "relation": "supports",
+   "reason": "The words open the list in which the person stands: «los nueuos xp(ist)ianos olim moros videl(icet)…»."
+  },
+  {
+   "claim": "H-8871cb443303",
+   "passage": "T-9e469f82c2fe",
+   "relation": "supports",
+   "reason": "The words open the list in which the person stands: «los nueuos xp(ist)ianos olim moros videl(icet)…»."
+  },
+  {
+   "claim": "H-8d0d29857679",
+   "passage": "T-9e469f82c2fe",
+   "relation": "supports",
+   "reason": "The words open the list in which the person stands: «los nueuos xp(ist)ianos olim moros videl(icet)…»."
+  },
+  {
+   "claim": "H-90e234e0309e",
+   "passage": "T-9e469f82c2fe",
+   "relation": "supports",
+   "reason": "The words open the list in which the person stands: «los nueuos xp(ist)ianos olim moros videl(icet)…»."
+  },
+  {
+   "claim": "H-99995bf0112a",
+   "passage": "T-9e469f82c2fe",
+   "relation": "supports",
+   "reason": "The words open the list in which the person stands: «los nueuos xp(ist)ianos olim moros videl(icet)…»."
+  },
+  {
+   "claim": "H-a3331852c2b2",
+   "passage": "T-9e469f82c2fe",
+   "relation": "supports",
+   "reason": "The words open the list in which the person stands: «los nueuos xp(ist)ianos olim moros videl(icet)…»."
+  },
+  {
+   "claim": "H-aea26ff7cbac",
+   "passage": "T-9e469f82c2fe",
+   "relation": "supports",
+   "reason": "The words open the list in which the person stands: «los nueuos xp(ist)ianos olim moros videl(icet)…»."
+  },
+  {
+   "claim": "H-be51647693d3",
+   "passage": "T-9e469f82c2fe",
+   "relation": "supports",
+   "reason": "The words open the list in which the person stands: «los nueuos xp(ist)ianos olim moros videl(icet)…»."
+  },
+  {
+   "claim": "H-bf5bf26bf8db",
+   "passage": "T-9e469f82c2fe",
+   "relation": "supports",
+   "reason": "The words open the list in which the person stands: «los nueuos xp(ist)ianos olim moros videl(icet)…»."
+  },
+  {
+   "claim": "H-cf4abca6f108",
+   "passage": "T-9e469f82c2fe",
+   "relation": "supports",
+   "reason": "The words open the list in which the person stands: «los nueuos xp(ist)ianos olim moros videl(icet)…»."
+  },
+  {
+   "claim": "H-e61cb6ea8634",
+   "passage": "T-9e469f82c2fe",
+   "relation": "supports",
+   "reason": "The words open the list in which the person stands: «los nueuos xp(ist)ianos olim moros videl(icet)…»."
+  },
+  {
+   "claim": "H-e8ccca438506",
+   "passage": "T-9e469f82c2fe",
+   "relation": "supports",
+   "reason": "The words open the list in which the person stands: «los nueuos xp(ist)ianos olim moros videl(icet)…»."
+  },
+  {
+   "claim": "H-f548ff0492c5",
+   "passage": "T-9e469f82c2fe",
+   "relation": "supports",
+   "reason": "The words open the list in which the person stands: «los nueuos xp(ist)ianos olim moros videl(icet)…»."
+  },
+  {
+   "claim": "H-fc056de8fca6",
+   "passage": "T-9e469f82c2fe",
+   "relation": "supports",
+   "reason": "The words open the list in which the person stands: «los nueuos xp(ist)ianos olim moros videl(icet)…»."
+  },
+  {
+   "claim": "H-fca562fcbe59",
+   "passage": "T-9e469f82c2fe",
+   "relation": "supports",
+   "reason": "The words open the list in which the person stands: «los nueuos xp(ist)ianos olim moros videl(icet)…»."
+  },
+  {
+   "claim": "H-fd41c9d0e229",
+   "passage": "T-9e469f82c2fe",
+   "relation": "supports",
+   "reason": "The words open the list in which the person stands: «los nueuos xp(ist)ianos olim moros videl(icet)…»."
+  }
+ ]
+}
