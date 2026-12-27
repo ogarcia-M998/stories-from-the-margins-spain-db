@@ -539,6 +539,102 @@ The word with which a text says an idea, as written.
 - `idea`: The idea
 - `word`: The word, as written
 
+## institution_acts
+
+Which institution, through which office and which person, did what in an event or a claim. basis says how we know that it was that body: its words, the case, only the town, or a guess from the shelfmark.
+
+- `id`: Identifier IA-…
+- `claim_id`: The claim it is about
+- `event_id`: Or the event
+- `institution_id`: The institution. Empty if only its officer is named
+- `body_named`: The body, as the source writes it
+- `office`: The office of whoever acted, as written: juez de instrucción interino
+- `person_id`: Whoever acted for it, if in persons
+- `person_named`: Or the name, as written
+- `role`: What it did
+- `basis`: How we know that it was this body
+- `source_id`: Source
+- `page`: Where in the source
+- `words`: The words of the source
+- `our_words`: What the source says, in our words
+- `sure`: 3 the source says it outright, 2 it follows, 1 doubtful
+- `note`: Note
+
+## institution_mentions
+
+Where our records already named an institution in words or by its identifier: the speaker of a claim, who decided, who caused an effect. The program writes it, by comparing those words with institution_names, letter by letter without accents.
+
+- `institution_id`: The institution
+- `field`: In which field
+- `record_id`: The claim, or the effect (event_impacts)
+- `words`: The words that named it. Empty if it was the identifier
+
+## institution_names
+
+The names under which our records mention an institution, so that the same body is found under all of them.
+
+- `collective_id`: The institution
+- `name`: The name, as written
+- `search_key`: The name without accents or capitals
+
+## institution_powers
+
+What an institution could do to somebody, claimed that it could, or was told that it could not, each with its source. It is not a list of what it did: that is in v_institution_effects.
+
+- `id`: Identifier IP-…
+- `institution_id`: The institution
+- `power`: What it could do
+- `stance`: Whether it has it, claims it or is denied it
+- `over_whom`: To whom
+- `limits`: With what limit
+- `date_text`: When, as entered
+- `date_from`: Earliest date
+- `date_to`: Latest date
+- `date_kind`: What a range means
+- `date_end`: End, as entered
+- `date_end_to`: Latest end
+- `rule_event_id`: The rule that it rests on
+- `source_id`: Who says so
+- `page`: Where in the source
+- `words`: The words of the source
+- `our_words`: What the source says, in our words
+- `sure`: 3 the source says it outright, 2 it follows, 1 doubtful
+- `note`: Note
+
+## institution_relations
+
+Whom an institution answered to, where its appeals went, what it was a section of, where it sat, over what territory and in what matters it could act. Each with its source and its dates.
+
+- `id`: Identifier IR-…
+- `institution_id`: The institution
+- `relation`: What it is to the other
+- `other_id`: The other institution
+- `place_id`: The town of its seat, or its territory
+- `place_text`: The place, as entered
+- `matter`: The matters or persons it could act on
+- `date_text`: When it was so, as entered
+- `date_from`: Earliest date
+- `date_to`: Latest date
+- `date_kind`: What a range means
+- `date_end`: End, as entered
+- `date_end_to`: Latest end
+- `event_id`: The event that brought it about
+- `source_id`: Who says so
+- `page`: Where in the source
+- `words`: The words of the source
+- `our_words`: What the source says, in our words
+- `sure`: 3 the source says it outright, 2 it follows from what it says, 1 doubtful
+- `note`: Note
+
+## institutions
+
+What a collective is as an institution: a court, a council, a tribunal, a parish. It adds to the row of collectives and has the same identifier, so a body never has two. Whom it answered to, where it sat and what it could do are in institution_relations and institution_powers, each with its source.
+
+- `collective_id`: The body, in collectives
+- `kind`: What kind of institution
+- `unit`: One body, or a whole that we cannot tell apart
+- `note`: Note
+
 ## interpretations
 
 What a reader infers and the words do not say: irony, what is hinted at, how somebody answers a rule. It is signed, it is never a stance, and another reader may say the opposite in another row.
@@ -552,6 +648,7 @@ What a reader infers and the words do not say: irony, what is hinted at, how som
 - `sure`: 1 a guess, 2 likely, 3 almost sure
 - `rule_en`: If it says how somebody answers a rule: which rule
 - `response`: How they answer it. It belongs to these words and never to the person
+- `accepts_how`: Only if response is accepts: in what way they leave the rule standing. One answer can do two of them. Empty if nobody has looked
 - `words`: The exact words that show the answer
 - `reader`: Who infers it
 - `read_on`: When
@@ -998,6 +1095,26 @@ The document behind what we read, when we read a study, a web page or a catalogu
 - `stated_by`: Who gives the reference: scholar, cataloguer, press, or researcher when it is us who found it
 - `note`: How far it was checked, or what is missing in the reference
 
+## question_replies
+
+How a question was met. One row for each question and each answer to it. A silence has a question and no answer, so it can be found here and nowhere else. A question without a row has not been looked at: it says nothing about the reply.
+
+- `id`: Identifier SQ-…
+- `text_id`: The text
+- `position`: Order in the text
+- `question_id`: The question, or the words with which somebody is pressed to speak. Empty if the paper tells how a question was met and never writes the question: then asked_en says what was asked
+- `asked_en`: What was asked, in English and as far as the words show. Never empty if question_id is
+- `asker`: Who asked, if the text says so. Only if question_id is empty: otherwise the roles of the question say it
+- `asked`: Who was asked. As asker, and never empty if question_id is
+- `asked_who_id`: The person or collective of the database who was asked, or a character of a work (CH-…). As asker
+- `answer_id`: The saying that answers it. Empty if no words of an answer are in the text
+- `met`: How it was met, about the main thing asked
+- `told_by`: Whether the text says how it was met, or only the reader sees it
+- `words`: The exact words that say how it was met. Never empty if told_by is text
+- `reader`: Who judges it
+- `read_on`: When
+- `note_en`: Any doubt, and what the judge made of the reply
+
 ## readings
 
 Which images of a source were read, which were not, and what was not found there. With this, a silence can count.
@@ -1133,6 +1250,19 @@ Searches made, also those that found nothing, and how much was read. Without the
 - `count_note`: What is not known of the counts, and why
 - `status`: How it ended
 - `limits`: Limits of the search
+
+## source_makers
+
+Which institution made a paper, asked for it, published it or keeps it. It is not who speaks in it: the writ of a court carries the words of both sides.
+
+- `source_id`: The paper
+- `institution_id`: The institution
+- `kind`: Only its kind, if we do not know which one
+- `role`: What it had to do with the paper
+- `basis`: How we know
+- `words`: The words that say it
+- `sure`: 3 the paper says it, 2 it follows, 1 doubtful
+- `note`: Note
 
 ## source_remarks
 
@@ -1415,13 +1545,19 @@ Novels, tales, plays, songs and the like that speak of a group. A work shows wha
 - `v_place_history`: What is recorded of each place through time: its names, and what it was part of, who ruled it, which court or bishopric it belonged to. One row for each name or relation, each with its source. Where nothing is recorded there is no row, and that says nothing about the place.
 - `v_place_at`: For each dated place in the record of somebody, a collective or an event: what that place was part of, who ruled it, which court or bishopric it belonged to AT THAT DATE. A village takes what is recorded of the county that it was part of: steps says how many relations were followed, and relation_ids which. holds is the weakest of them all. Two rows with the same relation and different others are two rulers, or two sources that disagree. No row = nothing recorded for that date, never that nobody ruled there.
 - `v_times`: EVERY DATE of the database in one shape. time_of keeps apart three times that must never be mixed: when the thing happened (historical), when it was said or written down (documentary), and when we read or corrected it (research). what says what the date is of; record_id is the row it comes from and about_id who or what it dates. precision is worked out from the two limits. Claims without a date are not here. A claim that does not stand is here, with standing = 0. NEVER count rows as facts: one event can have several dated claims.
+- `v_institutions`: Each institution in one row: its kind, its place, whom it answered to and where it sat as far as a source here says so, and how much of the database rests on it. papers_made_sure counts only papers that say who made them; papers_made_guess, those that we assign by their shelfmark. Never add the counts: one act can be told by several sources.
+- `v_source_institution`: The institution that made each paper: one row for each paper and body. basis = from_the_shelfmark is a guess and must be shown as one. It is not who speaks in the paper. A paper without a row has no maker entered.
+- `v_institution_acts`: Everything that an institution is recorded as doing, in one shape: the acts read for this purpose (institution_acts) and the mentions found in the fields of claims and effects (institution_mentions). record_id is the act, the claim or the effect. A claim with voice of an institution is something it said, and never proof that it is true.
+- `v_institution_effects`: From the institution to whom it touched: which body took part in an event, by which rule if one was invoked, and what is recorded there of each person (charge, ending, punishment, harm) or of a group (effect). It says that both are recorded in one event. Whether the body itself decided the punishment is said by role: summoned and spoke do not mean that it did.
+- `v_naming_and_power`: For each time that somebody of the period names a person or a collective, what the voice that names could do and what is recorded as happening to the one who is named, in the same paper. institution is known only where a record names it. charged and suffered are what the same source tells of the same person: they came together, and nothing here says that the name was the cause. nothing_recorded never means that nothing happened.
 - `v_stances`: One row for each stance: the words, who speaks, inside whose saying, what is said and whether they affirm it, deny it, put it in an if, call for or forbid it. who and what are in English, words as written. does_or_is is worked out from kind. These are not claims: never add them to claims.
 - `v_statement_voices`: Statements on which more than one stance is taken: who affirms and who denies the same thing. One row for each stance.
-- `v_questions_answers`: Each thing said in an answer, beside the question or the words that it answers. brought_by_asker is 1 if whoever asked had already put the same statement: the idea is theirs, and the answer only takes it or refuses it.
+- `v_questions_answers`: Each thing said in an answer, beside the question or the words that it answers. brought_by_asker is 1 if whoever asked had already put the same statement: the idea is theirs, and the answer only takes it or refuses it. met: how the question was met, if somebody has looked. A silence has no answer, so it is only in v_questions_met.
+- `v_questions_met`: How each question was met, silences too: who asks whom, the words of both, and how the text or the reader says that it was met. question_id is empty if the paper never writes the question. To count questions, use DISTINCT COALESCE(question_id,id): one question can have several answers. Only questions that somebody has looked at are here.
 - `v_tellings`: Each voice that tells an event, with its words: two rows of one event are two accounts of one deed. reality is that of the event, and stance is what this voice says. Only texts that have been broken down are here.
 - `v_name_beside_own_words`: The name that somebody else gives a person, beside each thing that the person says of themselves in the same document. It only puts them side by side: it does not say that one answers the other. own_is_a_name is 1 if what they say of themselves is a name or a group too. If a person has only 0, that is what we recorded, and not proof that they said nothing about the name. speaker = self says whose words they are and not who wrote them down. words and passage are empty where no words have been joined to the claim yet. Each name is repeated for each thing said: count claims with DISTINCT.
 - `v_kept_twice`: Every argument and every passage about a group in a literary work, with the number of stances that rest on the same words. stances = 0: that text has not been broken down yet, or a reader left it apart. To count what is said, take these or the stances, never both.
-- `v_answers_to_rules`: How somebody answers a rule, as a reader infers it, with the plain name and that of Jesús Ibáñez. It belongs to those words and never to the person.
+- `v_answers_to_rules`: How somebody answers a rule, as a reader infers it, with the plain name and that of Jesús Ibáñez in 1994, a help for whoever reads him and not a verdict. honours_not_applied has none, on purpose. It belongs to those words and never to the person.
 - `v_idea_words`: The words used for each idea, of whom they are said and with what stance.
 - `v_words_said`: THE NETWORK OF WORDS: who says what of whom, in the words of the paper, under one plain idea. One row for each idea in each quotation. made_from = text (broken down into who says what) or trait (kept in group_attributes or in a portrayal). level tells documents from literature: never add them. stance: affirms, denies, and also mocked, reported, calls_for, forbids and others. A trait against its idea has already been turned round. group_code is the group that the words name; if it is empty, they speak of the persons in subject_ids. told_by: inside whose saying the voice stands. The ideas are ours, the texts are chosen, and this is no count of anything.
 - `v_life_stops`: SAVED also as the table life_stops. The stops of every joined life in one order: who_id is the life (V-…) and person_id says which of its persons each stop belongs to. The rest as in v_stops. Each person keeps the order of its own stops: one without a date stays right after the stop it follows there. On one same day, what had already happened by then (..date) comes before what happened on it. A person without a life is only in v_stops.

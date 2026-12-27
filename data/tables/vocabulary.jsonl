@@ -2,6 +2,10 @@
 {"vocabulary": "access", "code": "image", "label_en": "image", "label_es": "imagen", "definition_en": "We read the image of at least part of it"}
 {"vocabulary": "access", "code": "text", "label_en": "text", "label_es": "texto", "definition_en": "We read an automatic transcription or OCR"}
 {"vocabulary": "access", "code": "through_study", "label_en": "through study", "label_es": "a través de un estudio", "definition_en": "We know it from an edition or study"}
+{"vocabulary": "act_basis", "code": "from_the_case", "label_en": "from the case", "label_es": "por la causa", "definition_en": "The source does not say it there: it is the body that was dealing with the case"}
+{"vocabulary": "act_basis", "code": "from_the_seat", "label_en": "from the seat", "label_es": "por la sede", "definition_en": "We know only the town where it was decided"}
+{"vocabulary": "act_basis", "code": "from_the_shelfmark", "label_en": "from the shelfmark", "label_es": "por la signatura", "definition_en": "A guess from the series that keeps the paper, without the paper saying so"}
+{"vocabulary": "act_basis", "code": "in_the_words", "label_en": "in the words", "label_es": "está en las palabras", "definition_en": "The words of the source name the body or its officer"}
 {"vocabulary": "agent_kind", "code": "army_or_police", "label_en": "army or police", "label_es": "ejército o policía"}
 {"vocabulary": "agent_kind", "code": "church", "label_en": "church", "label_es": "Iglesia"}
 {"vocabulary": "agent_kind", "code": "court", "label_en": "court", "label_es": "tribunal"}
@@ -292,12 +296,12 @@
 {"vocabulary": "discourse", "code": "private", "label_en": "private", "label_es": "privado", "definition_en": "Letters and papers not meant for others"}
 {"vocabulary": "discourse", "code": "religious", "label_en": "religious", "label_es": "religioso", "definition_en": "Sermons, catechisms, letters and writings of the Church"}
 {"vocabulary": "discourse", "code": "scholarly", "label_en": "scholarly", "label_es": "erudito", "definition_en": "Studies and treatises"}
-{"vocabulary": "domain", "code": "customs", "label_en": "customs", "label_es": "modo de vida", "definition_en": "How they may dress, speak, call themselves or live: an order to leave the dress of the egipcianos"}
+{"vocabulary": "domain", "code": "customs", "label_en": "way of life", "label_es": "modo de vida", "definition_en": "How they may dress, speak, call themselves or live: an order to leave the dress of the egipcianos"}
 {"vocabulary": "domain", "code": "family", "label_en": "family", "label_es": "familia"}
 {"vocabulary": "domain", "code": "honour", "label_en": "honour", "label_es": "honor"}
 {"vocabulary": "domain", "code": "institutional_access", "label_en": "institutional access", "label_es": "acceso a instituciones"}
 {"vocabulary": "domain", "code": "liberty", "label_en": "liberty", "label_es": "libertad"}
-{"vocabulary": "domain", "code": "life_body", "label_en": "life body", "label_es": "vida y cuerpo"}
+{"vocabulary": "domain", "code": "life_body", "label_en": "life and body", "label_es": "vida y cuerpo"}
 {"vocabulary": "domain", "code": "occupation", "label_en": "occupation", "label_es": "oficio"}
 {"vocabulary": "domain", "code": "property", "label_en": "property", "label_es": "bienes"}
 {"vocabulary": "domain", "code": "residence", "label_en": "residence", "label_es": "residencia"}
@@ -485,6 +489,65 @@
 {"vocabulary": "impact_basis", "code": "documented_consequence", "label_en": "documented consequence", "label_es": "consecuencia documentada"}
 {"vocabulary": "impact_basis", "code": "inference", "label_en": "inference", "label_es": "inferencia"}
 {"vocabulary": "impact_basis", "code": "text", "label_en": "text", "label_es": "texto"}
+{"vocabulary": "institution_kind", "code": "association", "label_en": "association", "label_es": "asociación"}
+{"vocabulary": "institution_kind", "code": "bishopric", "label_en": "bishopric", "label_es": "obispado", "definition_en": "The bishop, his chapter and his offices, when not judging"}
+{"vocabulary": "institution_kind", "code": "chancery", "label_en": "chancery", "label_es": "cancillería o registro", "definition_en": "The office that wrote, sealed or registered the king's letters"}
+{"vocabulary": "institution_kind", "code": "church_court", "label_en": "church court", "label_es": "tribunal eclesiástico", "definition_en": "The court of a bishop or his vicar"}
+{"vocabulary": "institution_kind", "code": "company", "label_en": "company", "label_es": "empresa", "definition_en": "An employer, a mine, a theatre"}
+{"vocabulary": "institution_kind", "code": "confraternity", "label_en": "confraternity", "label_es": "cofradía"}
+{"vocabulary": "institution_kind", "code": "estates", "label_en": "estates", "label_es": "Cortes o juntas", "definition_en": "An assembly of estates, valleys or provinces, and its standing committee"}
+{"vocabulary": "institution_kind", "code": "government", "label_en": "government", "label_es": "Gobierno"}
+{"vocabulary": "institution_kind", "code": "guild", "label_en": "guild", "label_es": "gremio"}
+{"vocabulary": "institution_kind", "code": "high_court", "label_en": "high court", "label_es": "chancillería o audiencia", "definition_en": "A court of appeal"}
+{"vocabulary": "institution_kind", "code": "hospital", "label_en": "hospital", "label_es": "hospital"}
+{"vocabulary": "institution_kind", "code": "house_of_trade", "label_en": "house of trade", "label_es": "casa de contratación"}
+{"vocabulary": "institution_kind", "code": "inquisition_council", "label_en": "inquisition council", "label_es": "Consejo de la Inquisición", "definition_en": "The Suprema, above the tribunals"}
+{"vocabulary": "institution_kind", "code": "inquisition_tribunal", "label_en": "inquisition tribunal", "label_es": "tribunal de la Inquisición", "definition_en": "One of its district courts"}
+{"vocabulary": "institution_kind", "code": "local_justice", "label_en": "local justice", "label_es": "justicia local", "definition_en": "A corregidor, alcalde, veguer, baile or other officer who judged in a town"}
+{"vocabulary": "institution_kind", "code": "lordship", "label_en": "lordship", "label_es": "señorío", "definition_en": "A lord and his officers"}
+{"vocabulary": "institution_kind", "code": "military_court", "label_en": "military court", "label_es": "tribunal militar"}
+{"vocabulary": "institution_kind", "code": "notary", "label_en": "notary", "label_es": "escribano o notario"}
+{"vocabulary": "institution_kind", "code": "other", "label_en": "other", "label_es": "otra"}
+{"vocabulary": "institution_kind", "code": "parish", "label_en": "parish", "label_es": "parroquia"}
+{"vocabulary": "institution_kind", "code": "police", "label_en": "police", "label_es": "policía o Guardia Civil"}
+{"vocabulary": "institution_kind", "code": "press", "label_en": "press", "label_es": "prensa"}
+{"vocabulary": "institution_kind", "code": "prison", "label_en": "prison", "label_es": "cárcel"}
+{"vocabulary": "institution_kind", "code": "provincial_body", "label_en": "provincial body", "label_es": "autoridad provincial"}
+{"vocabulary": "institution_kind", "code": "religious_house", "label_en": "religious house", "label_es": "convento u orden"}
+{"vocabulary": "institution_kind", "code": "royal_council", "label_en": "royal council", "label_es": "consejo real", "definition_en": "A council that advised, judged or governed for the king: of Castile, of Aragon, of the Indies, of War"}
+{"vocabulary": "institution_kind", "code": "school", "label_en": "school", "label_es": "colegio o seminario"}
+{"vocabulary": "institution_kind", "code": "town_council", "label_en": "town council", "label_es": "concejo o ayuntamiento"}
+{"vocabulary": "institution_kind", "code": "treasury", "label_en": "treasury", "label_es": "hacienda", "definition_en": "Whoever counted or collected for the crown, a town or a tribunal"}
+{"vocabulary": "institution_kind", "code": "trial_court", "label_en": "trial court", "label_es": "juzgado", "definition_en": "The court of a town or district that tried a case first"}
+{"vocabulary": "institution_relation", "code": "answers_to", "label_en": "answers to", "label_es": "responde ante", "definition_en": "The body above it, which could order it or ask it for accounts"}
+{"vocabulary": "institution_relation", "code": "appeals_go_to", "label_en": "appeals go to", "label_es": "se apela ante", "definition_en": "Whoever hears the appeals against it"}
+{"vocabulary": "institution_relation", "code": "continues", "label_en": "continues", "label_es": "continúa a", "definition_en": "The same office under another name or after a reform"}
+{"vocabulary": "institution_relation", "code": "jurisdiction_in", "label_en": "jurisdiction in", "label_es": "entiende de", "definition_en": "The matters or persons it could act on: matters of faith, thefts, the clergy"}
+{"vocabulary": "institution_relation", "code": "jurisdiction_over", "label_en": "jurisdiction over", "label_es": "tiene jurisdicción sobre", "definition_en": "The territory it could act in"}
+{"vocabulary": "institution_relation", "code": "seat_at", "label_en": "seat at", "label_es": "tiene su sede en", "definition_en": "The town where it sat. A relation, because a court moves, and because its own papers often do not say where it sits"}
+{"vocabulary": "institution_relation", "code": "section_of", "label_en": "section of", "label_es": "es parte de", "definition_en": "A chamber, office or prison of a larger body"}
+{"vocabulary": "institution_relation", "code": "split_from", "label_en": "split from", "label_es": "se separó de"}
+{"vocabulary": "institution_relation", "code": "works_with", "label_en": "works with", "label_es": "actúa con", "definition_en": "Two bodies that do a thing together, neither above the other"}
+{"vocabulary": "institution_role", "code": "asked", "label_en": "asked", "label_es": "pidió", "definition_en": "The body is the one that asks, complains or goes to law"}
+{"vocabulary": "institution_role", "code": "carried_out", "label_en": "carried out", "label_es": "ejecutó"}
+{"vocabulary": "institution_role", "code": "charged", "label_en": "charged", "label_es": "acusó"}
+{"vocabulary": "institution_role", "code": "confirmed", "label_en": "confirmed", "label_es": "confirmó", "definition_en": "A higher body that upheld it"}
+{"vocabulary": "institution_role", "code": "decided", "label_en": "decided", "label_es": "decidió", "definition_en": "Gave the sentence, order or ruling"}
+{"vocabulary": "institution_role", "code": "granted", "label_en": "granted", "label_es": "concedió"}
+{"vocabulary": "institution_role", "code": "investigated", "label_en": "investigated", "label_es": "investigó"}
+{"vocabulary": "institution_role", "code": "judged", "label_en": "judged", "label_es": "juzgó", "definition_en": "Tried the case. It says nothing of the end"}
+{"vocabulary": "institution_role", "code": "ordered", "label_en": "ordered", "label_es": "ordenó"}
+{"vocabulary": "institution_role", "code": "other", "label_en": "other", "label_es": "otro"}
+{"vocabulary": "institution_role", "code": "overturned", "label_en": "overturned", "label_es": "revocó"}
+{"vocabulary": "institution_role", "code": "protected", "label_en": "protected", "label_es": "protegió"}
+{"vocabulary": "institution_role", "code": "refused", "label_en": "refused", "label_es": "denegó"}
+{"vocabulary": "institution_role", "code": "spoke", "label_en": "spoke", "label_es": "habló", "definition_en": "The words of the claim are its own"}
+{"vocabulary": "institution_role", "code": "summoned", "label_en": "summoned", "label_es": "citó", "definition_en": "Called or looked for somebody"}
+{"vocabulary": "institution_role", "code": "was_asked", "label_en": "was asked", "label_es": "recibió la petición"}
+{"vocabulary": "institution_role", "code": "wrote_down", "label_en": "wrote down", "label_es": "lo puso por escrito"}
+{"vocabulary": "institution_unit", "code": "one_body", "label_en": "one body", "label_es": "una sola", "definition_en": "One body that can be pointed to: the tribunal of Toledo, the council of Rentería"}
+{"vocabulary": "institution_unit", "code": "system", "label_en": "system", "label_es": "un conjunto", "definition_en": "Several bodies that acted as one, when the paper does not say which: the Inquisition as a whole"}
+{"vocabulary": "institution_unit", "code": "unsure", "label_en": "unsure", "label_es": "sin saber"}
 {"vocabulary": "law_use", "code": "applied", "label_en": "applied", "label_es": "aplicada"}
 {"vocabulary": "law_use", "code": "dispensed", "label_en": "dispensed", "label_es": "dispensada", "definition_en": "Somebody with authority made an exception in their favour"}
 {"vocabulary": "law_use", "code": "disputed", "label_en": "disputed", "label_es": "discutida", "definition_en": "The parties argue about which law applies"}
@@ -500,6 +563,10 @@
 {"vocabulary": "made_by", "code": "builder", "label_en": "builder", "label_es": "programa", "definition_en": "Taken by the builder from the block of an event or a collective"}
 {"vocabulary": "made_by", "code": "decision", "label_en": "decision", "label_es": "decisión", "definition_en": "Entered by a decision"}
 {"vocabulary": "made_by", "code": "reader", "label_en": "reader", "label_es": "lector", "definition_en": "Written by whoever read the document"}
+{"vocabulary": "maker_role", "code": "keeps", "label_en": "keeps", "label_es": "lo guarda", "definition_en": "The archive that has it today"}
+{"vocabulary": "maker_role", "code": "made", "label_en": "made", "label_es": "hizo el papel", "definition_en": "The body whose office wrote it"}
+{"vocabulary": "maker_role", "code": "made_for", "label_en": "made for", "label_es": "se hizo para", "definition_en": "The body that asked for it or received it"}
+{"vocabulary": "maker_role", "code": "published", "label_en": "published", "label_es": "lo publicó"}
 {"vocabulary": "marker_effect", "code": "contrary_to_fact", "label_en": "contrary to fact", "label_es": "contrario al hecho", "definition_en": "Said of a case that the speaker holds to be false"}
 {"vocabulary": "marker_effect", "code": "hearsay", "label_en": "hearsay", "label_es": "de oídas", "definition_en": "Told by others, or a name only repeated"}
 {"vocabulary": "marker_effect", "code": "strengthens", "label_en": "strengthens", "label_es": "refuerza", "definition_en": "In truth, a hundred times"}
@@ -547,6 +614,11 @@
 {"vocabulary": "mechanism", "code": "settle", "label_en": "settle", "label_es": "asentar", "definition_en": "Obliges them to live fixed in a place under the eye of an authority, or forbids them to leave it"}
 {"vocabulary": "mechanism", "code": "split_family", "label_en": "split family", "label_es": "romper una familia", "definition_en": "Parts a couple or a family by sale, captivity, prison or expulsion, when it is not only the children who are taken"}
 {"vocabulary": "mechanism", "code": "tax", "label_en": "tax", "label_es": "gravar", "definition_en": "Charges them a tribute, a duty or a contribution because of who they are. A fine is punish; goods seized are dispossess; money taken by threats is dispossess"}
+{"vocabulary": "mention_field", "code": "decided_by", "label_en": "decided by", "label_es": "quien decide"}
+{"vocabulary": "mention_field", "code": "effect_agent", "label_en": "effect agent", "label_es": "quien causa el efecto"}
+{"vocabulary": "mention_field", "code": "speaker", "label_en": "speaker", "label_es": "quien habla"}
+{"vocabulary": "met_told_by", "code": "reader", "label_en": "reader", "label_es": "quien lee", "definition_en": "Only we see it, by setting the reply beside the question"}
+{"vocabulary": "met_told_by", "code": "text", "label_en": "text", "label_es": "el texto", "definition_en": "The clerk, a witness, the judge or the person's own reported words say how it was met"}
 {"vocabulary": "method", "code": "blind_rereading", "label_en": "blind rereading", "label_es": "relectura ciega", "definition_en": "The report says that it was read twice, the second time without seeing the first. What the comparison gave is in passage_checks, if anybody recorded it"}
 {"vocabulary": "method", "code": "catalogue", "label_en": "catalogue", "label_es": "catálogo", "definition_en": "Known only from an archive catalogue entry"}
 {"vocabulary": "method", "code": "htr", "label_en": "htr", "label_es": "HTR", "definition_en": "Automatic reading of handwriting"}
@@ -842,6 +914,37 @@
 {"vocabulary": "position", "code": "heading", "label_en": "heading", "label_es": "encabezamiento"}
 {"vocabulary": "position", "code": "margin", "label_en": "margin", "label_es": "margen"}
 {"vocabulary": "position", "code": "table_row", "label_en": "table row", "label_es": "fila de tabla"}
+{"vocabulary": "power", "code": "absolve", "label_en": "absolve", "label_es": "absolver", "definition_en": "Of a charge, or of a sin"}
+{"vocabulary": "power", "code": "admit_or_exclude", "label_en": "admit or exclude", "label_es": "admitir o excluir", "definition_en": "From a town, office, trade, church or brotherhood"}
+{"vocabulary": "power", "code": "banish", "label_en": "banish", "label_es": "desterrar"}
+{"vocabulary": "power", "code": "confiscate", "label_en": "confiscate", "label_es": "confiscar bienes"}
+{"vocabulary": "power", "code": "declare_who_somebody_is", "label_en": "declare who somebody is", "label_es": "declarar qué es alguien", "definition_en": "Its word made somebody an Old Christian, a neighbour, a gitano or a slave before the law"}
+{"vocabulary": "power", "code": "fine", "label_en": "fine", "label_es": "multar"}
+{"vocabulary": "power", "code": "flog_or_shame", "label_en": "flog or shame", "label_es": "azotar o avergonzar en público"}
+{"vocabulary": "power", "code": "forbid_a_way_of_life", "label_en": "forbid a way of life", "label_es": "prohibir un modo de vida", "definition_en": "Dress, language, trade, roaming, living together"}
+{"vocabulary": "power", "code": "free", "label_en": "free", "label_es": "dejar libre", "definition_en": "From prison or slavery"}
+{"vocabulary": "power", "code": "hear_appeals", "label_en": "hear appeals", "label_es": "ver apelaciones"}
+{"vocabulary": "power", "code": "hold_in_prison", "label_en": "hold in prison", "label_es": "tener preso"}
+{"vocabulary": "power", "code": "inspect", "label_en": "inspect", "label_es": "visitar e inspeccionar"}
+{"vocabulary": "power", "code": "judge", "label_en": "judge", "label_es": "juzgar"}
+{"vocabulary": "power", "code": "license", "label_en": "license", "label_es": "dar licencia"}
+{"vocabulary": "power", "code": "make_rules", "label_en": "make rules", "label_es": "dictar normas"}
+{"vocabulary": "power", "code": "other", "label_en": "other", "label_es": "otro"}
+{"vocabulary": "power", "code": "pardon", "label_en": "pardon", "label_es": "perdonar"}
+{"vocabulary": "power", "code": "question", "label_en": "question", "label_es": "interrogar"}
+{"vocabulary": "power", "code": "register_people", "label_en": "register people", "label_es": "hacer listas de personas"}
+{"vocabulary": "power", "code": "relieve", "label_en": "relieve", "label_es": "socorrer"}
+{"vocabulary": "power", "code": "search_and_arrest", "label_en": "search and arrest", "label_es": "buscar y prender"}
+{"vocabulary": "power", "code": "sentence_to_death", "label_en": "sentence to death", "label_es": "condenar a muerte"}
+{"vocabulary": "power", "code": "sentence_to_galleys_or_labour", "label_en": "sentence to galleys or labour", "label_es": "condenar a galeras o trabajos"}
+{"vocabulary": "power", "code": "summon", "label_en": "summon", "label_es": "citar"}
+{"vocabulary": "power", "code": "take_children", "label_en": "take children", "label_es": "quitar los hijos"}
+{"vocabulary": "power", "code": "tax", "label_en": "tax", "label_es": "cobrar impuestos"}
+{"vocabulary": "power", "code": "torture", "label_en": "torture", "label_es": "dar tormento"}
+{"vocabulary": "power_stance", "code": "claims", "label_en": "claims", "label_es": "lo pretende", "definition_en": "The body says that it may, and nobody else says so here"}
+{"vocabulary": "power_stance", "code": "denied", "label_en": "denied", "label_es": "se lo niegan", "definition_en": "A party, a rule or a higher body says that it may not"}
+{"vocabulary": "power_stance", "code": "has", "label_en": "has", "label_es": "lo tiene", "definition_en": "The source gives it this power, or shows it being used without dispute"}
+{"vocabulary": "power_stance", "code": "taken_away", "label_en": "taken away", "label_es": "se lo quitan", "definition_en": "It had it until then"}
 {"vocabulary": "predicate", "code": "accuses", "label_en": "accuses", "label_es": "acusa a", "definition_en": "Either side can be a collective"}
 {"vocabulary": "predicate", "code": "age", "label_en": "age", "label_es": "edad", "definition_en": "A figure in value"}
 {"vocabulary": "predicate", "code": "appearance", "label_en": "appearance", "label_es": "aspecto"}
@@ -920,6 +1023,12 @@
 {"vocabulary": "presence", "code": "present", "label_en": "present", "label_es": "estuvo allí", "definition_en": "The source places them there and says nothing about arriving or leaving"}
 {"vocabulary": "presence", "code": "sent_to", "label_en": "sent to", "label_es": "enviado allí", "definition_en": "By an order. Nobody says that they arrived"}
 {"vocabulary": "presence", "code": "sought_in", "label_en": "sought in", "label_es": "buscado allí", "definition_en": "An authority looked for them there. It does not place them there"}
+{"vocabulary": "question_met", "code": "answered", "label_en": "answered", "label_es": "respondida", "definition_en": "What was asked is given, also if whoever asks does not believe it, or if more is added"}
+{"vocabulary": "question_met", "code": "beside", "label_en": "beside", "label_es": "respuesta que no viene al caso", "definition_en": "Something is said, and what was asked is still not given"}
+{"vocabulary": "question_met", "code": "cannot_say", "label_en": "cannot say", "label_es": "no sabe o no puede", "definition_en": "They say, or the text says, that they do not know or are not able"}
+{"vocabulary": "question_met", "code": "not_told", "label_en": "not told", "label_es": "no se cuenta", "definition_en": "The text gives no reply, and does not say that they stayed quiet. It is no silence of theirs"}
+{"vocabulary": "question_met", "code": "silent", "label_en": "silent", "label_es": "calla", "definition_en": "The text says that they said nothing, and speaks neither of will nor of ability"}
+{"vocabulary": "question_met", "code": "wont_say", "label_en": "wont say", "label_es": "no quiere responder", "definition_en": "They say, or the text says, that they do not want to answer"}
 {"vocabulary": "reaches_us", "code": "copied", "label_en": "copied", "label_es": "copiado", "definition_en": "The text itself is there"}
 {"vocabulary": "reaches_us", "code": "not_stated", "label_en": "not stated", "label_es": "no consta"}
 {"vocabulary": "reaches_us", "code": "retold", "label_en": "retold", "label_es": "contado por otro", "definition_en": "Somebody else reports it: \"he said that…\""}
@@ -991,18 +1100,24 @@
 {"vocabulary": "role", "code": "petitioner", "label_en": "petitioner", "label_es": "solicitante"}
 {"vocabulary": "role", "code": "protector", "label_en": "protector", "label_es": "protector"}
 {"vocabulary": "role", "code": "signatory", "label_en": "signatory", "label_es": "firmante", "definition_en": "Party to a contract"}
+{"vocabulary": "role", "code": "summoned", "label_en": "summoned", "label_es": "citado", "definition_en": "Called by a court or an authority, and the paper does not say in what capacity: «para la práctica de cierta diligencia». They may be a witness, a party, a relative or under suspicion, and nobody has said which"}
 {"vocabulary": "role", "code": "victim", "label_en": "victim", "label_es": "víctima", "definition_en": "A coded harm, or harm_not_stated, is required"}
 {"vocabulary": "role", "code": "witness", "label_en": "witness", "label_es": "testigo"}
+{"vocabulary": "rule_accepts", "code": "asks_mercy", "label_en": "asks mercy", "label_es": "pide clemencia", "definition_en": "Asks for mercy, permission or an exception, or makes the fault small"}
+{"vocabulary": "rule_accepts", "code": "carries_out", "label_en": "carries out", "label_es": "la cumple", "definition_en": "Does what the rule orders, or helps to"}
+{"vocabulary": "rule_accepts", "code": "other", "label_en": "other", "label_es": "de otro modo", "definition_en": "Leaves the rule standing in none of these ways"}
+{"vocabulary": "rule_accepts", "code": "outside_it", "label_en": "outside it", "label_es": "dice que no le alcanza", "definition_en": "Says that the rule does not reach this person or this deed"}
 {"vocabulary": "rule_given", "code": "copied", "label_en": "copied", "label_es": "copiada", "definition_en": "The document that invokes it copies it, whole or in part"}
 {"vocabulary": "rule_given", "code": "named_only", "label_en": "named only", "label_es": "solo nombrada", "definition_en": "It names the rule and does not say what it orders"}
 {"vocabulary": "rule_given", "code": "summarised", "label_en": "summarised", "label_es": "resumida", "definition_en": "It says in its own words what the rule orders"}
 {"vocabulary": "rule_read", "code": "not_found", "label_en": "not found", "label_es": "buscada y no hallada", "definition_en": "We looked for the rule itself and did not find it"}
 {"vocabulary": "rule_read", "code": "not_read", "label_en": "not read", "label_es": "no leída", "definition_en": "We know it only through whoever invokes it"}
 {"vocabulary": "rule_read", "code": "read", "label_en": "read", "label_es": "leída", "definition_en": "We have read the rule itself, in another document or in an edition"}
-{"vocabulary": "rule_response", "code": "accepts", "label_en": "accepts", "label_es": "la acepta", "definition_en": "Leaves the rule standing: obeys it, says that it does not reach them, or begs for milder treatment. Ibáñez: conversa"}
+{"vocabulary": "rule_response", "code": "accepts", "label_en": "accepts", "label_es": "la acepta", "definition_en": "Leaves the rule standing: obeys it, says that it does not reach them, or begs for milder treatment. accepts_how says which. Ibáñez: conversa"}
 {"vocabulary": "rule_response", "code": "cannot_tell", "label_en": "cannot tell", "label_es": "no se puede saber", "definition_en": "There is an answer to a rule, and it is not clear which"}
+{"vocabulary": "rule_response", "code": "honours_not_applied", "label_en": "honours not applied", "label_es": "la honra y no la aplica", "definition_en": "Says that the order is respected or obeyed, and that it is not to be carried out here, for whatever reason. Neither obeying nor refusing. No name of Ibáñez is put on it"}
 {"vocabulary": "rule_response", "code": "questions_ground", "label_en": "questions ground", "label_es": "cuestiona su fundamento", "definition_en": "Attacks its reason, or the right to make it. Ibáñez: subversiva"}
-{"vocabulary": "rule_response", "code": "refuses", "label_en": "refuses", "label_es": "la rechaza", "definition_en": "Does not comply, or turns its values round. Ibáñez: perversa"}
+{"vocabulary": "rule_response", "code": "refuses", "label_en": "refuses", "label_es": "la rechaza", "definition_en": "Does not comply, or turns its values round, without honouring it. Ibáñez in 1994: perversa. In 1979 that word means a game that needs the rule"}
 {"vocabulary": "rule_response", "code": "shows_impossible", "label_en": "shows impossible", "label_es": "muestra que no se puede cumplir", "definition_en": "Shows that nobody can obey it, or that obeying leaves one guilty anyway. Ibáñez: reversiva"}
 {"vocabulary": "saying_force", "code": "asks", "label_en": "asks", "label_es": "pregunta", "definition_en": "Wants to know"}
 {"vocabulary": "saying_force", "code": "exclaims", "label_en": "exclaims", "label_es": "exclama", "definition_en": "A cry, a curse, an insult"}
@@ -1273,6 +1388,7 @@
 {"vocabulary": "stop_meaning", "code": "denied_took_part_in_event_as_petitioner", "label_en": "somebody denies: took part in an event there, as petitioner", "label_es": "alguien niega: intervino allí en un suceso, como solicitante"}
 {"vocabulary": "stop_meaning", "code": "denied_took_part_in_event_as_protector", "label_en": "somebody denies: took part in an event there, as protector", "label_es": "alguien niega: intervino allí en un suceso, como protector"}
 {"vocabulary": "stop_meaning", "code": "denied_took_part_in_event_as_signatory", "label_en": "somebody denies: took part in an event there, as signatory", "label_es": "alguien niega: intervino allí en un suceso, como firmante"}
+{"vocabulary": "stop_meaning", "code": "denied_took_part_in_event_as_summoned", "label_en": "somebody denies: took part in an event there, as summoned", "label_es": "alguien niega: intervino allí en un suceso, como citado"}
 {"vocabulary": "stop_meaning", "code": "denied_took_part_in_event_as_victim", "label_en": "somebody denies: took part in an event there, as victim", "label_es": "alguien niega: intervino allí en un suceso, como víctima"}
 {"vocabulary": "stop_meaning", "code": "denied_took_part_in_event_as_witness", "label_en": "somebody denies: took part in an event there, as witness", "label_es": "alguien niega: intervino allí en un suceso, como testigo"}
 {"vocabulary": "stop_meaning", "code": "denied_tried_by_an_authority_seated_there", "label_en": "somebody denies: tried by an authority seated there", "label_es": "alguien niega: juzgado por una autoridad con sede allí"}
@@ -1391,6 +1507,7 @@
 {"vocabulary": "stop_meaning", "code": "took_part_in_event_as_petitioner", "label_en": "took part in an event there, as petitioner", "label_es": "intervino allí en un suceso, como solicitante", "definition_en": "Whether they were there in person is not known"}
 {"vocabulary": "stop_meaning", "code": "took_part_in_event_as_protector", "label_en": "took part in an event there, as protector", "label_es": "intervino allí en un suceso, como protector", "definition_en": "Whether they were there in person is not known"}
 {"vocabulary": "stop_meaning", "code": "took_part_in_event_as_signatory", "label_en": "took part in an event there, as signatory", "label_es": "intervino allí en un suceso, como firmante", "definition_en": "Whether they were there in person is not known"}
+{"vocabulary": "stop_meaning", "code": "took_part_in_event_as_summoned", "label_en": "took part in an event there, as summoned", "label_es": "intervino allí en un suceso, como citado", "definition_en": "Whether they were there in person is not known"}
 {"vocabulary": "stop_meaning", "code": "took_part_in_event_as_victim", "label_en": "took part in an event there, as victim", "label_es": "intervino allí en un suceso, como víctima", "definition_en": "Whether they were there in person is not known"}
 {"vocabulary": "stop_meaning", "code": "took_part_in_event_as_witness", "label_en": "took part in an event there, as witness", "label_es": "intervino allí en un suceso, como testigo", "definition_en": "Whether they were there in person is not known"}
 {"vocabulary": "stop_meaning", "code": "tried_by_an_authority_seated_there", "label_en": "tried by an authority seated there", "label_es": "juzgado por una autoridad con sede allí"}

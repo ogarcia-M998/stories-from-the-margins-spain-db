@@ -45,6 +45,11 @@ Goes in: the file itself.
 | `basis_readings` | block, see below |  |
 | `place_names` | block, see below |  |
 | `place_relations` | block, see below |  |
+| `institutions` | block, see below |  |
+| `institution_relations` | block, see below |  |
+| `institution_powers` | block, see below |  |
+| `institution_acts` | block, see below |  |
+| `source_makers` | block, see below |  |
 
 ## source
 
@@ -666,6 +671,102 @@ Goes in: `place_relations`, a list: what a place was part of, and who ruled it, 
 | `page` | text |  |
 | `words` | text |  |
 | `our_words` | text |  |
+| `sure` | number | yes |
+| `note` | text |  |
+
+## institution
+
+Goes in: `institutions`, a list: what a collective is as an institution, and its names.
+
+| Key | Type | Required |
+|---|---|---|
+| `collective` | key or identifier | yes |
+| `kind` | code [institution_kind](data-dictionary.md#codes-institution_kind) | yes |
+| `unit` | code [institution_unit](data-dictionary.md#codes-institution_unit) | yes |
+| `names` | list of texts |  |
+| `note` | text |  |
+
+## institution_relation
+
+Goes in: `institution_relations`, a list: whom it answered to, where it sat, over what.
+
+| Key | Type | Required |
+|---|---|---|
+| `key` | text |  |
+| `institution` | key or identifier | yes |
+| `relation` | code [institution_relation](data-dictionary.md#codes-institution_relation) | yes |
+| `other` | key or identifier |  |
+| `place` | text |  |
+| `matter` | text |  |
+| `date` | date |  |
+| `date_end` | date |  |
+| `date_kind` | code [date_kind](data-dictionary.md#codes-date_kind) |  |
+| `event` | key or identifier |  |
+| `source` | key or identifier | yes |
+| `page` | text |  |
+| `words` | text |  |
+| `our_words` | text |  |
+| `sure` | number | yes |
+| `note` | text |  |
+
+## institution_power
+
+Goes in: `institution_powers`, a list: what it could do.
+
+| Key | Type | Required |
+|---|---|---|
+| `key` | text |  |
+| `institution` | key or identifier | yes |
+| `power` | code [power](data-dictionary.md#codes-power) | yes |
+| `stance` | code [power_stance](data-dictionary.md#codes-power_stance) | yes |
+| `over` | text |  |
+| `limits` | text |  |
+| `date` | date |  |
+| `date_end` | date |  |
+| `date_kind` | code [date_kind](data-dictionary.md#codes-date_kind) |  |
+| `rule_event` | key or identifier |  |
+| `source` | key or identifier | yes |
+| `page` | text |  |
+| `words` | text |  |
+| `our_words` | text |  |
+| `sure` | number | yes |
+| `note` | text |  |
+
+## institution_act
+
+Goes in: `institution_acts`, a list: what it did in a claim or an event, through whom.
+
+| Key | Type | Required |
+|---|---|---|
+| `key` | text |  |
+| `claim` | text |  |
+| `event` | text |  |
+| `institution` | key or identifier |  |
+| `body_named` | text |  |
+| `office` | text |  |
+| `person` | key or identifier |  |
+| `person_named` | text |  |
+| `role` | code [institution_role](data-dictionary.md#codes-institution_role) | yes |
+| `basis` | code [act_basis](data-dictionary.md#codes-act_basis) | yes |
+| `source` | key or identifier | yes |
+| `page` | text |  |
+| `words` | text |  |
+| `our_words` | text |  |
+| `sure` | number | yes |
+| `note` | text |  |
+
+## source_maker
+
+Goes in: `source_makers`, a list: who made a paper.
+
+| Key | Type | Required |
+|---|---|---|
+| `source` | key or identifier | yes |
+| `institution` | key or identifier |  |
+| `kind` | code [institution_kind](data-dictionary.md#codes-institution_kind) |  |
+| `role` | code [maker_role](data-dictionary.md#codes-maker_role) | yes |
+| `basis` | code [act_basis](data-dictionary.md#codes-act_basis) | yes |
+| `words` | text |  |
 | `sure` | number | yes |
 | `note` | text |  |
 
