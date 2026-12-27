@@ -1,8 +1,8 @@
-# Where the data comes from: release 6.0.59
+# Where the data comes from: release 6.0.60
 
 *Made by `python3 tools/provenance.py`, which counts the public database and nothing else. Do not edit by hand. The same figures are in `releases/<release>/provenance.json`. [En español](PROVENANCE.es.md).*
 
-**In short.** AI models read the documents, entered them and summarised them, under human direction. **No person has compared this data with the documents as a whole.** Of the 117,146 statements entered from a reading, 59% were read on an image of the document. Of all 145,092 statements, 74,684 are linked to words copied from a source, and for 33,837 it has been judged that those words support them. For the rest you have the shelfmark, the page or image, and usually a link.
+**In short.** AI models read the documents, entered them and summarised them, under human direction. **No person has compared this data with the documents as a whole.** Of the 117,146 statements entered from a reading, 59% were read on an image of the document. Of all 145,092 statements, 80,157 are linked to words copied from a source, and for 36,466 it has been judged that those words support them. For the rest you have the shelfmark, the page or image, and usually a link.
 
 To follow one statement: `python3 tools/find.py show H-…` gives its source, its page, the words copied, who speaks and what was corrected.
 
@@ -34,27 +34,27 @@ Only statements entered from a reading. "Read on an image" means that a model lo
 
 | Code in `evidence` | Meaning | Statements | Share |
 |---|---|---|---|
-| `no_transcription_yet` | No transcription yet: only the page or image | 38,040 | 32% |
-| `transcribed` | The words that support it are here and support it | 33,837 | 29% |
-| `passage_not_judged` | Words of the document are linked, but nobody has judged whether they support it | 27,576 | 24% |
-| `described` | Words of a cataloguer, an index or a study, not of the document | 11,470 | 10% |
+| `transcribed` | The words that support it are here and support it | 36,466 | 31% |
+| `no_transcription_yet` | No transcription yet: only the page or image | 34,775 | 30% |
+| `passage_not_judged` | Words of the document are linked, but nobody has judged whether they support it | 27,577 | 24% |
+| `described` | Words of a cataloguer, an index or a study, not of the document | 12,106 | 10% |
 | `inferred` | Our deduction, marked as such | 4,062 | 3% |
-| `quote_unverified` | A quotation was given, and no report at hand shows it word for word | 2,161 | 2% |
+| `quote_unverified` | A quotation was given, and no report at hand shows it word for word | 2,160 | 2% |
 
-2,763 quotations are listed in `unverified_quotes`, each with the reason.
+2,761 quotations are listed in `unverified_quotes`, each with the reason.
 
 ### Both together
 
-| Read | `no_transcription_yet` | `transcribed` | `passage_not_judged` | `described` | `inferred` | `quote_unverified` |
+| Read | `transcribed` | `no_transcription_yet` | `passage_not_judged` | `described` | `inferred` | `quote_unverified` |
 |---|---|---|---|---|---|---|
-| `image` | 18,978 | 22,442 | 17,697 | 52 | 1,696 | 1,059 |
-| `ocr` | 9,276 | 9,312 | 4,127 | 910 | 625 | 15 |
-| `study` | 2,548 | 521 | 4,961 | 10,012 | 1,172 | 47 |
-| `blind_rereading` | 3,675 | 1,536 | 628 | 1 | 210 | 885 |
-| `catalogue` | 2,806 | 20 | 100 | 439 | 129 | 153 |
-| `index` | 709 | 6 | 62 | 56 | 229 | 2 |
-| `search` | 41 | 0 | 1 | 0 | 1 | 0 |
-| `htr` | 7 | 0 | 0 | 0 | 0 | 0 |
+| `image` | 24,447 | 16,970 | 17,698 | 55 | 1,696 | 1,058 |
+| `ocr` | 9,602 | 8,931 | 4,127 | 965 | 625 | 15 |
+| `study` | 524 | 2,544 | 4,961 | 10,013 | 1,172 | 47 |
+| `blind_rereading` | 1,820 | 3,391 | 628 | 1 | 210 | 885 |
+| `catalogue` | 67 | 2,182 | 100 | 1,016 | 129 | 153 |
+| `index` | 6 | 709 | 62 | 56 | 229 | 2 |
+| `search` | 0 | 41 | 1 | 0 | 1 | 0 |
+| `htr` | 0 | 7 | 0 | 0 | 0 | 0 |
 
 ## Who says it
 
@@ -111,15 +111,16 @@ Grouped by the first words of the shelfmark, by this program. The database has n
 
 | Whose words | Taken from | Passages |
 |---|---|---|
-| `document` | `image` | 13,131 |
-| `document` | `ocr` | 4,953 |
+| `document` | `image` | 13,598 |
+| `document` | `ocr` | 4,966 |
 | `unclear` | `edition_or_study` | 4,184 |
-| `unclear` | `ocr` | 902 |
+| `unclear` | `ocr` | 903 |
 | `archive_staff` | `catalogue` | 323 |
-| `document` | `edition_or_study` | 66 |
+| `document` | `edition_or_study` | 70 |
 | `unclear` | `image` | 53 |
+| `scholar` | `ocr` | 48 |
 | `archive_staff` | `index` | 41 |
-| `scholar` | `ocr` | 40 |
+| `scholar` | `edition_or_study` | 3 |
 | `archive_staff` | `search_result` | 2 |
 
 The words of a modern edition or study belong to somebody else: only the reference is here (`text_state`).
@@ -128,10 +129,10 @@ The words of a modern edition or study belong to somebody else: only the referen
 
 | Code in `persons.verification` | People |
 |---|---|
-| `image` | 14,206 |
+| `image` | 14,208 |
 | `indirect` | 7,169 |
 | `htr_ocr` | 4,362 |
-| `reread` | 57 |
+| `reread` | 55 |
 
 ## What has been checked, and by whom
 
@@ -143,13 +144,13 @@ The words of a modern edition or study belong to somebody else: only the referen
 
 ## Corrections
 
-3,219 corrections are kept in the table `corrections`, with the value before, the value after and the reason.
+3,224 corrections are kept in the table `corrections`, with the value before, the value after and the reason.
 
 | Cause | Corrections |
 |---|---|
-| `omitted_context` | 2,514 |
+| `omitted_context` | 2,516 |
 | `misreading` | 295 |
-| `wrong_inference` | 163 |
+| `wrong_inference` | 166 |
 | `entry` | 163 |
 | `catalogue` | 40 |
 | `already_published` | 27 |

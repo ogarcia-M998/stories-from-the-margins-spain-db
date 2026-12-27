@@ -326,6 +326,7 @@ erDiagram
   work_editions |o--o{ saying_texts : "edition_id"
   saying_texts ||--o{ sayings : "text_id"
   sayings |o--o{ sayings : "inside_id"
+  sayings |o--o{ sayings : "answers_id"
   sayings ||--o{ saying_roles : "saying_id"
   groups |o--o{ saying_roles : "who_group"
   groups |o--o{ statements : "subject_group"
@@ -338,6 +339,8 @@ erDiagram
   sayings ||--o{ stances : "saying_id"
   statements ||--o{ stances : "statement_id"
   claims |o--o{ stances : "claim_id"
+  stances ||--o{ stance_records : "stance_id"
+  saying_texts ||--o{ stance_records : "text_id"
   saying_texts ||--o{ stance_markers : "text_id"
   stances ||--o{ stance_markers : "stance_id"
   saying_texts ||--o{ idea_words : "text_id"
@@ -346,7 +349,7 @@ erDiagram
   saying_texts ||--o{ unknowns : "text_id"
 ```
 
-No declared links: `withdrawn`, `translations`, `vocabulary`, `corrections`, `searches`, `argument_readings`, `works`, `hypotheses`, `objections`, `decisions`, `meta`. `decisions` keeps identifiers inside its field `data`. `corrections.about`, `withdrawn.id` and `hypothesis_evidence.target_id` hold identifiers of several kinds, also of things that are no longer there.
+No declared links: `withdrawn`, `translations`, `vocabulary`, `corrections`, `searches`, `argument_readings`, `works`, `trait_ideas`, `hypotheses`, `objections`, `decisions`, `meta`. `decisions` keeps identifiers inside its field `data`. `corrections.about`, `withdrawn.id` and `hypothesis_evidence.target_id` hold identifiers of several kinds, also of things that are no longer there.
 
 ## Reading a claim
 

@@ -1050,6 +1050,7 @@ Somebody says something to somebody. A new saying begins when the voice, the lis
 - `force`: What the speaker does by saying it
 - `obtained`: How these words were got from the speaker. On the main saying only
 - `grammatical_voice`: Who says I or we. On the outermost saying only
+- `answers_id`: The question, or the words, that this saying answers. Empty if it answers nothing, or if what it answers is not in the text
 
 ## searches
 
@@ -1111,6 +1112,15 @@ A word such as "it seems" that weakens or strengthens a stance.
 - `effect`: What it does
 - `stance_id`: The stance that it touches
 - `reach`: Whether it surely touches it
+
+## stance_records
+
+What another table of the database already keeps of a stance: an argument, a passage of a literary work, or the event that it tells. Nothing is said twice: it is one thing, kept twice.
+
+- `stance_id`: The stance
+- `record_id`: Identifier of the other record: AG-… (arguments), PO-… (portrayals) or E-… (events)
+- `how`: same: the two rest on the same words, so never add them. tells: this voice tells that event, and other voices may tell it otherwise
+- `text_id`: The text
 
 ## stances
 
@@ -1192,6 +1202,17 @@ The places of each person, group and event: the view v_stops, saved.
 - `speaker_label`
 - `voice`
 - `stands`
+
+## trait_ideas
+
+The idea under which a reader puts a trait that another table keeps (group_attributes, or the attributes of portrayals), so that it can be set beside the words of the texts broken down. The trait stays where it is.
+
+- `record_id`: The claim, event, argument or portrayal that keeps the trait
+- `words`: The exact words of the trait, as kept there. Together with record_id they say which trait
+- `idea`: The idea. Ours
+- `against`: 1 if the trait says the contrary of the idea: "they do not live cleanly", under honest
+- `reader`: Who chose the idea
+- `read_on`: When
 
 ## translations
 
@@ -1331,8 +1352,13 @@ Novels, tales, plays, songs and the like that speak of a group. A work shows wha
 - `v_group_reading`: For each group and each voice that gives the name (named_by): how many sources give it, how each was read at best (on image, in automatic text, or sources_not_opened = known only through a study, a catalogue, an index or a search), and how many people and collectives carry it. NEVER add rows: one source and one person can stand under several voices. Sources, passages, people and collectives are four measures. passages_in_those_sources counts all their copied passages, not only those with the name. first_date and last_date are the dates of the names, not the span of the group. More sources for one group may only mean that more was kept, put online or read. Always show named_by
 - `v_stances`: One row for each stance: the words, who speaks, inside whose saying, what is said and whether they affirm it, deny it, put it in an if, call for or forbid it. who and what are in English, words as written. does_or_is is worked out from kind. These are not claims: never add them to claims.
 - `v_statement_voices`: Statements on which more than one stance is taken: who affirms and who denies the same thing. One row for each stance.
+- `v_questions_answers`: Each thing said in an answer, beside the question or the words that it answers. brought_by_asker is 1 if whoever asked had already put the same statement: the idea is theirs, and the answer only takes it or refuses it.
+- `v_tellings`: Each voice that tells an event, with its words: two rows of one event are two accounts of one deed. reality is that of the event, and stance is what this voice says. Only texts that have been broken down are here.
+- `v_name_beside_own_words`: The name that somebody else gives a person, beside each thing that the person says of themselves in the same document. It only puts them side by side: it does not say that one answers the other. own_is_a_name is 1 if what they say of themselves is a name or a group too. If a person has only 0, that is what we recorded, and not proof that they said nothing about the name. speaker = self says whose words they are and not who wrote them down. words and passage are empty where no words have been joined to the claim yet. Each name is repeated for each thing said: count claims with DISTINCT.
+- `v_kept_twice`: Every argument and every passage about a group in a literary work, with the number of stances that rest on the same words. stances = 0: that text has not been broken down yet, or a reader left it apart. To count what is said, take these or the stances, never both.
 - `v_answers_to_rules`: How somebody answers a rule, as a reader infers it, with the plain name and that of Jesús Ibáñez. It belongs to those words and never to the person.
 - `v_idea_words`: The words used for each idea, of whom they are said and with what stance.
+- `v_words_said`: THE NETWORK OF WORDS: who says what of whom, in the words of the paper, under one plain idea. One row for each idea in each quotation. made_from = text (broken down into who says what) or trait (kept in group_attributes or in a portrayal). level tells documents from literature: never add them. stance: affirms, denies, and also mocked, reported, calls_for, forbids and others. A trait against its idea has already been turned round. group_code is the group that the words name; if it is empty, they speak of the persons in subject_ids. told_by: inside whose saying the voice stands. The ideas are ours, the texts are chosen, and this is no count of anything.
 - `v_life_stops`: SAVED also as the table life_stops. The stops of every joined life in one order: who_id is the life (V-…) and person_id says which of its persons each stop belongs to. The rest as in v_stops. Each person keeps the order of its own stops: one without a date stays right after the stop it follows there. On one same day, what had already happened by then (..date) comes before what happened on it. A person without a life is only in v_stops.
 - `v_life_route_steps`: SAVED also as the table life_route_steps. The steps between the stops of a joined life, worked out as in v_route_steps. rests_on_join = 1 where the step goes from one person of the life to another: no source tells that stretch, it rests on our joining, so draw it differently.
 - `v_evidence_profile`: What each claim rests on: one row for each claim and six questions, each with its own answer. source_access: how near the reader came to the document. transcription: whether its words are copied, and compared. relation: whether somebody judged that the words support it. statement: who says it and with what force (stated, reported, contested, our_inference, modern_author, force_not_noted). identity: whether the person is one record. coordinates: where its point on the map comes from. There is no single score, on purpose. It does not say whether the claim is right. Filter by standing = 1
