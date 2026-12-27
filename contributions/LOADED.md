@@ -468,3 +468,13 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [literatura-agotes-baroja-01](literatura-agotes-baroja-01/report.md) | 6.0.71 | Los agotes, por Pío Baroja (1918) |
 | [expulsion-general-moriscos-originales-1609-1626-01](expulsion-general-moriscos-originales-1609-1626-01/report.md) | 6.0.71 | The expulsion of the Moriscos, from the original papers, 1609-1626 |
 | [gente-de-las-voces-02](gente-de-las-voces-02/report.md) | 6.0.71 | The voices of the seven works of 6.0.70, and which character each one is |
+| [gertrudis-escardo-galera-barcelona-01](gertrudis-escardo-galera-barcelona-01/report.md) | 6.0.72 | Gertrudis Escardó, who would not confess in the women's prison of Barcelona (1770-1782) |
+| [chuetas-prensa-violard-1891-01](chuetas-prensa-violard-1891-01/report.md) | 6.0.72 | A traveller insults the Chuetas, and Palma answers about the bull (1891) |
+| [transcription-links-103](transcription-links-103/report.md) | 6.0.72 | Transcription links 103: dates and places of the general expulsion of the Moriscos (144 links) |
+| [transcription-links-104](transcription-links-104/report.md) | 6.0.72 | Transcription links 104: two edicts of the Gaceta read in their images (1873 and 1874) |
+| [literatura-judia-toledo-01](literatura-judia-toledo-01/report.md) | 6.0.72 | La judía de Toledo, por Juan Bautista Diamante |
+| [literatura-judia-toledo-asquerino-01](literatura-judia-toledo-asquerino-01/report.md) | 6.0.72 | La judía de Toledo, o Alfonso VIII, por Eusebio Asquerino (1842) |
+| [literatura-verdugos-01](literatura-verdugos-01/report.md) | 6.0.72 | Verdugos e hijos de verdugos: dos romances y una comedia |
+| [quien-habla-03](quien-habla-03/report.md) | 6.0.72 | Who speaks, and how people are shown: Sarmiento, Castelar, El Abencerraje and Baroja |
+| [quien-habla-04](quien-habla-04/report.md) | 6.0.72 | Who speaks, and how people are shown: the two plays of La judía de Toledo |
+| [correcciones-enlaces-06](correcciones-enlaces-06/report.md) | 6.0.72 | Corrections from two edicts read again in their images: Dénia (1874) and Almendralejo (1873) |

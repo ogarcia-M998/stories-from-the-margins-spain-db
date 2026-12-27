@@ -199,7 +199,7 @@ El sexo de los personajes ya estaba en su ficha, y los lectores lo veían en el 
 
 ## Lo que dicen los libros
 
-Lo buscó el hilo de literatura en los libros, y leyó las líneas en la imagen el 27 de diciembre de 2026. Este valor sustituye al de los dos lectores. Estas palabras entran como pasajes con la PR 379 y aún no están en la versión publicada, así que en el archivo de datos no van y el valor figura como sacado de la ficha. En Preciosa y Luisa, las palabras son del rango final.
+Lo buscó el hilo de literatura en los libros, y leyó las líneas en la imagen el 27 de diciembre de 2026. Este valor sustituye al de los dos lectores. Las palabras están en el archivo de datos desde la versión 6.0.72, porque sus pasajes entraron con la 6.0.71. En Preciosa y Luisa, las palabras son del rango final.
 
 | Personaje | Antes | Ahora | Palabras | Dónde |
 | --- | --- | --- | --- | --- |

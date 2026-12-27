@@ -252,6 +252,8 @@ def who_says_what_is_no_claim():
     r,_=export(); assert not r.returncode,r.stderr[-400:]
     for L in([dict(pl_,words='nunca dicho')],[dict(pl_,about='somebody')],[dict(pl_,group='NO.GROUP')],[pl_,pl_],[dict(pl_,record='SC-000000000000')]): pf(*L); assert build(ok=False).returncode,L
     pf(pl_)
+    # a phrase that was put under a group by mistake can be taken out, with the reason, and never in silence
+    build(); pg=q('select id from phrase_groups')[0][0]; os.remove(B+'/data/sayings/placed.json'); assert build(ok=False).returncode; dec(dict(id='w',type='withdraw',targets=[pg])); build(); assert q('select kind from withdrawn where id=?',pg)==[('reading',)]; dec(); pf(pl_)
     # who a voice is: joined to a person who has a record. Two of them cannot be the voice, and neither can a character of another work
     wp=lambda *L:put('data/sayings/voice_people.json',dict(schema=1,batch='voice_people',created_by='t',created_on='2026-12-27',reports=['t/r.md'],voice_people=list(L))); vp=dict(source=src,speaker=v['speaker'],id=p,how='is')
     for L in([dict(vp,id='P-000000000000')],[dict(vp,speaker='nobody')],[dict(vp,how='looks_like')],[dict(vp,work='WK-1')],[vp,vp],[vp,dict(vp,id=I('one','judge'))],[vp,dict(vp,id=I('one','judge'),how='one_of')]): wp(*L); assert build(ok=False).returncode,L

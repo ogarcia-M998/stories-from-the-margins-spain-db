@@ -13,6 +13,8 @@
 - **5 voces** de *Tomás el quinquillero*.
 - **Cinco frases que la página no tenía** y cuyas palabras sí dicen de quién hablan: cuatro de la carta de 1505 sobre Joan Lombart, «negre», y «Están muy ricos los descendientes de Judios», de 1778.
 
+**Corregido el 27 de diciembre de 2026.** Se quitan dos filas de `placed`, porque la ficha del pasaje ya no es de ese grupo. «Tan ecsecrados, tan envilecidos, tan abyectos» (`PO-1a43ee6f7f2d`) y «un judio? Menos... ¡un agote!» (`PO-7e9b1a68bc92`) estaban también bajo los judíos, y las dos frases dicen que los agotes son los más despreciados. Quedan 253 filas de las 255.
+
 ## Con qué cuidado hay que leerlo
 
 - **Lo que se dice de una persona no se dice del grupo.** Que un boticario llame borracha a una mujer a la que compró no dice nada de nadie más. Por eso está `about`.
