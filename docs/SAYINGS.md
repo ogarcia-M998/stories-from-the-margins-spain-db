@@ -46,7 +46,8 @@ A new saying begins when the voice, the listener or the force changes. Exactly o
 
 - `force`: `tells`, `asks`, `orders`, `requests`, `promises`, `threatens`, `exclaims`. An accusation or an answer is `tells`.
 - `roles`: `speaker`, `composer` (made the words), `writer` (wrote them down), `for_whom`, `addressee`. `id` leads to a person or a character. If nobody is named, write "not named".
-- `obtained`: how the words were got: `inquiry`, `examination`, `confession`, `unasked`, `not_stated`. Once in each text, on the main saying.
+- `obtained`: how the words were got: `confession` (somebody accused is made to speak of themself), `inquiry` (a witness), `examination` (what somebody knows or does is tested), `unasked`, `not_stated`. Once in each text, on the first saying of the person whose words were got. An order or a poem has none.
+- `answers`: the key of the saying that this one answers. See [Questions and answers](#questions-and-answers).
 - `voice`: `yo`, `we_group`, `we_office` (the we of a king or a court), `nobody`.
 
 ### Statements
@@ -68,8 +69,8 @@ A new saying begins when the voice, the listener or the force changes. Exactly o
 - `holds`: one answer, the first that the words show, in this order. If they show a second one, it goes in `pieces`.
   1. `by_nature`: a trait or a deed presented as born, inseparable or destined: "nacieron en el mundo para ser ladrones".
   2. How often: `once`, `often`. "They steal by night" is `often`, and not `by_nature`: a habit is not a trait of birth.
-  3. How long: `for_now`, `lasting`. Descent is `tied` and `lasting`.
-  4. `not_said`: none of them, or you would have to argue for it.
+  3. How long: `for_now`, `lasting`. If the text gives an end ("until today, when she confesses it"), it is `for_now`. Descent is `lasting`: from a person or a family it is `tied`, and from a people ("de raza de agotes") it is `classed`.
+  4. `not_said`: none of them, or you would have to argue for it. "Never" belongs to the denial, and says nothing here.
 - `norm`: only if the text *tells* of a rule. An order that somebody gives needs none.
 
 | `norm` | The text tells that… | Denied |
@@ -94,6 +95,7 @@ A new saying begins when the voice, the listener or the force changes. Exactly o
 A link is a statement with two ends, `from` and `to`, and needs a stance like any other. `from_denied` and `to_denied` say which end is taken as denied. An end that the text asks for is `?`. Relations: `reason_for`, `even_if`, `instead_of`, `follows`, `contradicts`, `explains`, `example_of`, `more_exact_than`, `compares`, `condition_for`, `purpose_of`, `contrasts`, `fulfils`.
 
 - "Not A but B": B `instead_of` A, with A denied.
+- "They did nothing wrong, except that…": the first is denied, what is excepted is affirmed, and `contrasts` joins them.
 - "If A, then B": three things. The tie `condition_for` is affirmed. A is `conditional`, and so is B, which means that the speaker says neither yes nor no to them. The condition is written without its denial: "if he does not appear" is *he appears*, `conditional`, and `from_denied` in the link.
 
 ### Stances and markers
@@ -107,6 +109,8 @@ A marker has an `effect` (`weakens`, `strengthens`, `hearsay`, `contrary_to_fact
 | Words | How it is recorded |
 | --- | --- |
 | Open: "si sauen que lo a descubierto le an de matar" | Both ends `conditional`, the tie affirmed |
+| An order that hangs on an "if": «hallandoles transgressores […] les impusiessen las penas» | The condition is `conditional`, the order keeps `calls_for`, and the tie is affirmed |
+| In form an order, in sense an "if": "haced á uno un beneficio, y teneis á su tribu" | Like the open one |
 | Against the fact: "si te llamaras Camborio, hubieras hecho una fuente" | The same, with the marker `contrary_to_fact` |
 | Even if: "en caso negado que fuera xitano no por esso abia de ser castigado" | He is xitano: `conditional`. The tie is `even_if`. The second half does not hang on the first, so it keeps its own stance: here, denied |
 | It already happens: "sy aquellos que gelo demandan no gelo dan amenazan e desafían" | The condition `conditional`. The threats are told as fact: affirmed |
@@ -122,6 +126,19 @@ A marker has an `effect` (`weakens`, `strengthens`, `hearsay`, `contrary_to_fact
 If somebody else tells the order and does not give it, there are two ways. With the words of whoever ordered, it is a saying inside another. Without them, it is a rule that is told: `must` or `banned`.
 
 **A name used in passing is a stance of its own.** In «lo dit negre es tant pobre» the king says that the man is poor, and only repeats that he is called negre: `hearsay`. **An explanation in brackets** belongs to whoever tells or writes it. **"Se dizen", "llamado"**: who gives the name is `undecided`.
+
+### Questions and answers
+
+In an interrogation, whoever asks decides what is spoken of. So the question is kept apart from the answer:
+
+- **Each question is a saying** (`asks`), and each answer is another (`tells`), both inside the voice of the clerk. The answer says in `answers` which question it answers. Several questions in a row, with one answer after them, are one saying. Pressing somebody ("fuele dicho que no es verisimil…") is `tells`, and what they say to it also `answers` it.
+- **Yes or no: one statement, with two stances.** «Preguntado si es christiano. Dixo que es christiano»: *he is christiano* is `questions` for the judge and `affirms` for him. «Dixo que non»: `denies`, with those words. So it shows that the judge brought the idea, and not he.
+- **An open question** ("how long", "who") has `?` in the place asked for. The answer is a statement of its own, with that place filled.
+- **A short yes with more behind it** ("he is baptised, and it was twelve years ago in Seville"): one statement for the yes, which meets the question, and another for what is added.
+- **An order to find out** ("let them see whether they speak gerigonza") asks too: `calls_for` on the finding out, and `questions` on each thing. Nobody has said that it is so.
+- **"It is not likely that…"** is `denies`, with a marker that `weakens`.
+- **What a question takes for granted** is no stance of whoever asks. "How long did she hold the law of the moros to be good?" takes for granted that she did. If it matters, write an interpretation about the question.
+- **If the question is not in the text** ("a la primera pregunta dixo…"), leave `answers` out, and note as unknown what was asked, `not_read`.
 
 ### Interpretations
 
@@ -169,10 +186,11 @@ Five cases:
 
 ## In the database
 
-Nine tables: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_markers`, `idea_words`, `interpretations` and `unknowns`. A key becomes an identifier. Four views:
+Nine tables: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_markers`, `idea_words`, `interpretations` and `unknowns`. A key becomes an identifier. Five views:
 
 - `v_stances`: the easiest way in. Who, inside whose saying, says yes or no to what, with the words.
 - `v_statement_voices`: the statements on which there is more than one stance.
+- `v_questions_answers`: each thing said in an answer, beside its question. `brought_by_asker` is 1 if whoever asked had already said it.
 - `v_answers_to_rules`: how rules are answered.
 - `v_idea_words`: the words used for each idea, and of whom.
 
@@ -186,6 +204,6 @@ It must report 0 errors. `--show` prints each text in plain lines: read them bes
 
 ## What is not here yet
 
-- **Who asked.** In an interrogation the question shapes the answer. This has not been tried on one.
+- **More interrogations.** Who asked has been tried on five texts, in [dichos-interrogatorios-01](../contributions/dichos-interrogatorios-01/report.md). Two readers tied the same 14 answers to the same questions.
 - **What moves between people** (goods, people, messages). Two readers agreed in 6 texts of 20, so the rule has to be written again.
 - **Most of the database.** Only the trial texts are broken down. Counts from these tables say nothing about the rest.

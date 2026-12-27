@@ -48,7 +48,8 @@ Empieza un dicho nuevo cuando cambia la voz, quien escucha o la fuerza. Exactame
 
 - `force`: `tells` (cuenta), `asks` (pregunta), `orders` (ordena), `requests` (pide), `promises` (promete), `threatens` (amenaza), `exclaims` (exclama). Una acusación o una respuesta es `tells`.
 - `roles`: `speaker` (habla), `composer` (compuso las palabras), `writer` (las escribió), `for_whom` (en nombre de quién), `addressee` (a quién). `id` lleva a una persona o a un personaje. Si no se nombra a nadie, se escribe "not named".
-- `obtained`: cómo se obtuvieron las palabras: `inquiry` (averiguación), `examination` (examen), `confession` (confesión), `unasked` (por iniciativa propia), `not_stated`. Una vez en cada texto, en el dicho principal.
+- `obtained`: cómo se obtuvieron las palabras: `confession` (confesión: a un acusado le hacen hablar de sí mismo), `inquiry` (averiguación: un testigo), `examination` (examen: se pone a prueba lo que alguien sabe o hace), `unasked` (por iniciativa propia), `not_stated`. Una vez en cada texto, en el primer dicho de la persona de quien se obtuvieron. Una orden o un poema no llevan ninguno.
+- `answers`: la clave del dicho al que este responde. Véase [Preguntas y respuestas](#preguntas-y-respuestas).
 - `voice`: `yo`, `we_group` (nosotros, un grupo), `we_office` (el nos de un rey o de un tribunal), `nobody` (nadie).
 
 ### Declaraciones
@@ -70,8 +71,8 @@ Empieza un dicho nuevo cuando cambia la voz, quien escucha o la fuerza. Exactame
 - `holds`: una sola respuesta, la primera que muestren las palabras, en este orden. Si muestran otra más, va en `pieces`.
   1. `by_nature` (por naturaleza): un rasgo o un hecho presentado como nacido, inseparable o destinado: «nacieron en el mundo para ser ladrones».
   2. Cuántas veces: `once` (una vez), `often` (a menudo). «Roban de noche» es `often`, y no `by_nature`: una costumbre no es un rasgo de nacimiento.
-  3. Cuánto dura: `for_now` (por ahora), `lasting` (duradero). La descendencia es `tied` y `lasting`.
-  4. `not_said` (no se dice): ninguna, o habría que argumentarla.
+  3. Cuánto dura: `for_now` (por ahora), `lasting` (duradero). Si el texto da un final («hasta oy que lo confiesa»), es `for_now`. La descendencia es `lasting`: de una persona o una familia es `tied`, y de un pueblo («de raza de agotes») es `classed`.
+  4. `not_said` (no se dice): ninguna, o habría que argumentarla. «Nunca» es de la negación, y aquí no dice nada.
 - `norm`: solo si el texto *cuenta* una regla. Una orden que alguien da no lleva ninguna.
 
 | `norm` | El texto cuenta que… | Negado |
@@ -96,6 +97,7 @@ Empieza un dicho nuevo cuando cambia la voz, quien escucha o la fuerza. Exactame
 Un enlace es una declaración con dos extremos, `from` y `to`, y necesita una postura como las demás. `from_denied` y `to_denied` dicen qué extremo se toma como negado. El extremo por el que pregunta el texto es `?`. Relaciones: `reason_for` (es razón de), `even_if` (aunque), `instead_of` (en lugar de), `follows` (viene después), `contradicts` (contradice), `explains` (explica), `example_of` (es ejemplo de), `more_exact_than` (es más exacto que), `compares` (compara), `condition_for` (es condición de), `purpose_of` (es el fin de), `contrasts` (contrasta), `fulfils` (cumple).
 
 - «No A sino B»: B `instead_of` A, con A negado.
+- «No hicieron nada malo, sino es que…»: lo primero se niega, la excepción se afirma, y las une `contrasts`.
 - «Si A, entonces B»: son tres cosas. El enlace `condition_for` se afirma. A es `conditional`, y B también: quien habla no les dice ni que sí ni que no. La condición se escribe sin su negación: «de no comparecer» es *comparece*, `conditional`, y `from_denied` en el enlace.
 
 ### Posturas y marcas
@@ -109,6 +111,8 @@ Una marca tiene un `effect` (`weakens`, `strengthens`, `hearsay`, `contrary_to_f
 | Palabras | Cómo se anota |
 | --- | --- |
 | Abierto: «si sauen que lo a descubierto le an de matar» | Los dos extremos `conditional`, el enlace afirmado |
+| Una orden que depende de un «si»: «hallandoles transgressores […] les impusiessen las penas» | La condición es `conditional`, la orden sigue siendo `calls_for`, y el enlace se afirma |
+| Orden en la forma y «si» en el sentido: «haced á uno un beneficio, y teneis á su tribu» | Como el abierto |
 | Contra el hecho: «si te llamaras Camborio, hubieras hecho una fuente» | Lo mismo, con la marca `contrary_to_fact` |
 | Aunque: «en caso negado que fuera xitano no por esso abia de ser castigado» | Es xitano: `conditional`. El enlace es `even_if`. La segunda mitad no depende de la primera, así que lleva su propia postura: aquí, negada |
 | Ya ocurre: «sy aquellos que gelo demandan no gelo dan amenazan e desafían» | La condición, `conditional`. Las amenazas se cuentan como un hecho: afirmadas |
@@ -124,6 +128,19 @@ Una marca tiene un `effect` (`weakens`, `strengthens`, `hearsay`, `contrary_to_f
 Si otro cuenta la orden y no la da, hay dos caminos. Con las palabras de quien ordenó, es un dicho dentro de otro. Sin ellas, es una regla contada: `must` o `banned`.
 
 **Un nombre usado de paso es una postura propia.** En «lo dit negre es tant pobre» el rey dice que el hombre es pobre, y solo repite que lo llaman negre: `hearsay`. **Una explicación entre paréntesis** es de quien lo cuenta o lo escribe. **«Se dizen», «llamado»**: quién da el nombre queda `undecided`.
+
+### Preguntas y respuestas
+
+En un interrogatorio, quien pregunta decide de qué se habla. Por eso la pregunta va separada de la respuesta:
+
+- **Cada pregunta es un dicho** (`asks`) y cada respuesta es otro (`tells`), los dos dentro de la voz del escribano. La respuesta dice en `answers` a qué pregunta responde. Varias preguntas seguidas, con una sola respuesta detrás, son un dicho. Apretar a alguien («fuele dicho que no es verisimil…») es `tells`, y lo que contesta también lleva `answers`.
+- **Sí o no: una declaración, con dos posturas.** «Preguntado si es christiano. Dixo que es christiano»: *es christiano* es `questions` en boca del juez y `affirms` en la del preso. «Dixo que non»: `denies`, con esas palabras. Así se ve que la idea la trajo el juez, y no él.
+- **Una pregunta abierta** («cuánto tiempo», «quién») lleva `?` en el hueco por el que pregunta. La respuesta es una declaración propia, con el hueco lleno.
+- **Un sí corto con más detrás** («está bautizado, y fue hace doce años en Sevilla»): una declaración para el sí, que se encuentra con la pregunta, y otra para lo que añade.
+- **Una orden de averiguar** («viessen si hablaban la lengua gerigonza») también pregunta: `calls_for` sobre la averiguación, y `questions` sobre cada cosa. Nadie ha dicho que fuera así.
+- **«No es verisimil que…»** es `denies`, con una marca que `weakens`.
+- **Lo que una pregunta da por hecho** no es postura de quien pregunta. «Que tanto tiempo a que tubo por buena la ley de los moros» da por hecho que la tuvo. Si importa, se escribe una interpretación sobre la pregunta.
+- **Si la pregunta no está en el texto** («a la primera pregunta dixo…»), no se pone `answers`, y se anota como desconocido qué se preguntó, `not_read`.
 
 ### Interpretaciones
 
@@ -171,10 +188,11 @@ Cinco casos:
 
 ## En la base
 
-Nueve tablas: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_markers`, `idea_words`, `interpretations` y `unknowns`. Una clave pasa a ser un identificador. Cuatro vistas:
+Nueve tablas: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_markers`, `idea_words`, `interpretations` y `unknowns`. Una clave pasa a ser un identificador. Cinco vistas:
 
 - `v_stances`: la entrada más fácil. Quién, dentro del dicho de quién, dice sí o no a qué, con las palabras.
 - `v_statement_voices`: las declaraciones sobre las que hay más de una postura.
+- `v_questions_answers`: cada cosa dicha en una respuesta, junto a su pregunta. `brought_by_asker` es 1 si quien preguntó ya la había dicho.
 - `v_answers_to_rules`: cómo se responde a las reglas.
 - `v_idea_words`: las palabras que se usan para cada idea, y de quién.
 
@@ -188,6 +206,6 @@ Debe dar 0 errores. `--show` escribe cada texto en líneas sencillas: hay que le
 
 ## Lo que todavía no está
 
-- **Quién preguntó.** En un interrogatorio la pregunta da forma a la respuesta. No se ha probado con ninguno.
+- **Más interrogatorios.** Quién preguntó se ha probado con cinco textos, en [dichos-interrogatorios-01](../contributions/dichos-interrogatorios-01/report.md). Dos lectores unieron las mismas 14 respuestas a las mismas preguntas.
 - **Lo que pasa de unas manos a otras** (bienes, personas, mensajes). Dos lectores coincidieron en 6 textos de 20, así que hay que volver a escribir la regla.
 - **Casi toda la base.** Solo están descompuestos los textos de la prueba. Las cuentas de estas tablas no dicen nada del resto.

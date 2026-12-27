@@ -42,9 +42,10 @@ def main(full):
             for t in n:
                 if t not in export_public.PUBLIC: continue
                 have={r[1] for r in c.execute(f'PRAGMA table_info("{t}")')}; later+=[f'{t}.{k}' for k in export_public.PUBLIC[t].split() if k not in have]; export_public.PUBLIC[t]=' '.join(k for k in export_public.PUBLIC[t].split() if k in have)
-            D_=export_public.D_; new={t for t in export_public.PUBLIC if t not in n}   # a view that reads a table of the next release waits with it
+            D_=export_public.D_; new={t for t in export_public.PUBLIC if t not in n}   # a view that reads a table or a column of the next release waits with it
+            cols=[x.split('.') for x in later]; had={r[0] for r in c.execute("SELECT name FROM sqlite_master WHERE type='view'")}
             for W in(D_.VIEWS,D_.PUBLIC_VIEWS):
-                for v in [v for v,(_,q) in W.items() if any(re.search(rf'\b(?:FROM|JOIN)\s+{t}\b',q) for t in new)]: later.append(v); del W[v]
+                for v in [v for v,(_,q) in W.items() if any(re.search(rf'\b(?:FROM|JOIN)\s+{t}\b',q) for t in new) or v not in had and any(re.search(rf'\b(?:FROM|JOIN)\s+{t}\b',q) and re.search(rf'\b{k}\b',q) for t,k in cols)]: later.append(v); del W[v]
             if later: print('note  columns and views for the next release, not in this one: '+', '.join(later))
             text,*_=export_public.database(tmp+'/b.sqlite',F); say('the dictionary, made again',[] if text.encode()==read('data/DICTIONARY.md') else 'it differs','the same, byte for byte')
             same=sha(open(tmp+'/b.sqlite','rb').read())==m['sqlite_sha256']; a,b=[[l for l in sqlite3.connect(tmp+x).iterdump() if 'sqlite_stat' not in l] for x in('/a.sqlite','/b.sqlite')]   # sqlite_stat1 holds the notes of SQLite on its own indexes, and each version writes others

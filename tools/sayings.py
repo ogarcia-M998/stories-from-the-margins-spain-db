@@ -10,7 +10,7 @@ TABLES=('saying_texts','sayings','saying_roles','statements','stances','stance_m
 FIELDS={
  'file':(('schema','batch','created_by','created_on','reports','texts'),('model','notes','corrections')),
  'text':(('key','readers','read_on','sayings'),('passages','work_passages','reader','note_en','statements','stances','markers','interpretations','unknowns')),
- 'saying':(('key','inside','force','roles'),('words','obtained','voice')),
+ 'saying':(('key','inside','force','roles'),('words','obtained','voice','answers')),
  'role':(('role','who'),('id','group')),
  'statement':(('key','relation','kind','holds'),('subject','subject_ids','subject_group','subject_statement','object','object_ids','object_group','object_statement','norm','amount','pieces','ideas')),
  'link':(('key','kind','relation','from','to'),('from_denied','to_denied')),
@@ -83,9 +83,11 @@ def text(j,n,x,w,shape,T,E,A,entity,passages,work_passages,claim):
             if up not in Y: E.append(f'{v}: inside "{up}", which is not here'); break
             if up in path: E.append(f'{v}: it stands inside itself'); break
             path.add(up); up=Y[up]['inside']
+        q=o.get('answers')
+        if q is not None and (q not in Y or q==k or q==o['inside'] or list(Y).index(q)>list(Y).index(k)): E.append(f'{v}: it answers "{q}", which is no saying written before it')
         there(o.get('words'),v); yid=hid('SY',b,x['key'],k)
         if o['inside'] and not o.get('words'): E.append(f'{v}: only the outermost voice may have no words of its own')
-        T['sayings'].append(dict(id=yid,text_id=tid,position=list(Y).index(k)+1,inside_id=hid('SY',b,x['key'],o['inside']) if o['inside'] else None,words=o.get('words'),force=o['force'],obtained=o.get('obtained'),grammatical_voice=o.get('voice')))
+        T['sayings'].append(dict(id=yid,text_id=tid,position=list(Y).index(k)+1,inside_id=hid('SY',b,x['key'],o['inside']) if o['inside'] else None,words=o.get('words'),force=o['force'],obtained=o.get('obtained'),grammatical_voice=o.get('voice'),answers_id=hid('SY',b,x['key'],q) if q in Y else None))
         m=collections.Counter()
         for r in o['roles']:
             if not shape('role',r,v): continue
