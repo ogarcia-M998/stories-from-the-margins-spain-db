@@ -1337,7 +1337,8 @@ fugitive|fugitivo|Has run away
 impious|impío|Against God or the Church
 godkiller|deicida|Killed Christ
 vengeful|vengativo|Bears grudges
-good|bueno|Morally good, with no more said"""),
+good|bueno|Morally good, with no more said
+at_risk|en peligro|Lives in danger, or with their life at stake"""),
 )
 _M=VOCAB['stop_meaning']   # meanings that are put together from other codes
 for k,(en,es,d) in list(VOCAB['role'].items()): _M.setdefault('took_part_in_event_as_'+k,(f'took part in an event there, as {en}',f'intervino allí en un suceso, como {es}','Whether they were there in person is not known'))

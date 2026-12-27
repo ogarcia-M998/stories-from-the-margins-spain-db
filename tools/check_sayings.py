@@ -5,7 +5,7 @@ by letter in its passage, and whether everything it points to is in the database
 A passage may also come in a batch of the same folder. --show prints each text in plain lines, to compare it with the words."""
 import sys,os,json,glob
 HERE=os.path.dirname(os.path.abspath(__file__)); BASE=os.path.dirname(HERE); sys.path.insert(0,HERE)
-from lib import hid
+from lib import hid,source_key
 import find,sayings as SY,passages as PS
 def check(folder):
     """-> (errors, notes, tables, the file)"""
@@ -17,7 +17,7 @@ def check(folder):
         d=json.load(open(f,encoding='utf-8'))
         if not isinstance(d,dict) or not isinstance(d.get('sources'),dict): continue
         for x in d.get('passages') or []:
-            s=(d['sources'].get(x.get('source')) or {}).get('id')
+            o=d['sources'].get(x.get('source')) or {}; s=o.get('id') or (o and hid('F',source_key(o)))   # a new document has no identifier yet: this is the one it will be given
             if s: t=PS.clean(x['text']); P[hid('T',s,t)]=(s,t)
     ids=find.identifiers()|{r[0] for r in find.q('SELECT id FROM characters')}; there=lambda i:i if i in ids else None
     old=SY.kept(P,Q,find.q('SELECT id,source_id,words FROM arguments'),[dict(r) for r in find.q('SELECT id,passage_id,words,attributes FROM portrayals')])
