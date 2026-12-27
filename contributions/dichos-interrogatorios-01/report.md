@@ -407,3 +407,7 @@ The sick man changes between begging to be heard, telling and asking, so his spe
     READER (3) He puts the three names in rising order of disgrace, with agote as the worst.
     UNKNOWN (undecided) to whom he speaks when he holds the hand of Inés
 ```
+
+## Unión con lo que ya estaba en la base (27 de diciembre)
+
+Se añadió `same_as` a seis posturas de los textos de Zorrilla y de Navarro Villoslada: sus cuatro retratos descansan en las mismas palabras. No cambió nada más.

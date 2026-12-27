@@ -140,6 +140,20 @@ In an interrogation, whoever asks decides what is spoken of. So the question is 
 - **What a question takes for granted** is no stance of whoever asks. "How long did she hold the law of the moros to be good?" takes for granted that she did. If it matters, write an interpretation about the question.
 - **If the question is not in the text** ("a la primera pregunta dixo…"), leave `answers` out, and note as unknown what was asked, `not_read`.
 
+### What is already kept elsewhere
+
+The same words may already be in another table. They are tied, and nothing is said twice:
+
+| Field of a stance | What it names | When |
+| --- | --- | --- |
+| `claim` | A claim, `H-…` | It rests on the same words and says the same |
+| `same_as` | Arguments (`AG-…`) and portrayals in literary works (`PO-…`) | They rest on the same words. One of them often has several stances, because it was kept as one sentence |
+| `tells` | Events, `E-…` | This voice tells that event: its deed, or a part of it. Not for an order that is itself the event |
+
+- **The program looks for what is already there.** For each argument or portrayal with words in the passages, it prints a note until a stance is tied to it, or `left_apart` names it with the reason (`{"id": "AG-…", "why_en": "…"}`). It also prints a note if a trait of the portrayal is in none of the stances, or if a trait that was kept as denied is denied by none.
+- **Two accounts of one deed stay two.** Each keeps its own statement, in its own words, and both tell the same event. Example: a priest buried a vaquero in La Espina in 1774. In the lawsuit of 1776 he acts "contraviniendo á esa costumbre". In an article of 1925 he "señaló […] sepultura de hidalgo". The deed is one, and one voice tells a fault and the other an honour ([dichos-relatos-01](../contributions/dichos-relatos-01/report.md)).
+- **If it is not sure that two texts tell the same deed**, tie them only if the event as described takes in both, and note the doubt as an unknown.
+
 ### Interpretations
 
 `says_en`, `why_en`, and `sure`: 1 a guess, 2 likely, 3 almost sure. They are proposals until a person accepts them.
@@ -186,12 +200,14 @@ Five cases:
 
 ## In the database
 
-Nine tables: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_markers`, `idea_words`, `interpretations` and `unknowns`. A key becomes an identifier. Five views:
+Ten tables: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_records`, `stance_markers`, `idea_words`, `interpretations` and `unknowns`. A key becomes an identifier. Seven views:
 
 - `v_stances`: the easiest way in. Who, inside whose saying, says yes or no to what, with the words.
 - `v_statement_voices`: the statements on which there is more than one stance.
 - `v_questions_answers`: each thing said in an answer, beside its question. `brought_by_asker` is 1 if whoever asked had already said it.
 - `v_answers_to_rules`: how rules are answered.
+- `v_tellings`: each voice that tells an event, with its words. `texts` is how many texts tell it.
+- `v_kept_twice`: every argument and every portrayal, with the number of stances that rest on the same words. To count what is said, take these or the stances, never both.
 - `v_idea_words`: the words used for each idea, and of whom.
 
 A character of a novel has an identifier that begins with `CH-`, and is nobody real. Keep them apart in any figure: `edition_id` is filled for works and `source_id` for documents.
@@ -204,6 +220,7 @@ It must report 0 errors. `--show` prints each text in plain lines: read them bes
 
 ## What is not here yet
 
+- **The order that is itself an event.** A royal letter does not tell the order: it gives it. No field ties a saying to the event that it carries out.
 - **More interrogations.** Who asked has been tried on five texts, in [dichos-interrogatorios-01](../contributions/dichos-interrogatorios-01/report.md). Two readers tied the same 14 answers to the same questions.
 - **What moves between people** (goods, people, messages). Two readers agreed in 6 texts of 20, so the rule has to be written again.
 - **Most of the database.** Only the trial texts are broken down. Counts from these tables say nothing about the rest.

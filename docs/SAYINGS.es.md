@@ -142,6 +142,20 @@ En un interrogatorio, quien pregunta decide de qué se habla. Por eso la pregunt
 - **Lo que una pregunta da por hecho** no es postura de quien pregunta. «Que tanto tiempo a que tubo por buena la ley de los moros» da por hecho que la tuvo. Si importa, se escribe una interpretación sobre la pregunta.
 - **Si la pregunta no está en el texto** («a la primera pregunta dixo…»), no se pone `answers`, y se anota como desconocido qué se preguntó, `not_read`.
 
+### Lo que ya está guardado en otra parte
+
+Las mismas palabras pueden estar ya en otra tabla. Se unen, y nada se dice dos veces:
+
+| Campo de una postura | Qué nombra | Cuándo |
+| --- | --- | --- |
+| `claim` | Una afirmación de la base, `H-…` | Se apoya en las mismas palabras y dice lo mismo |
+| `same_as` | Argumentos (`AG-…`) y retratos de obras literarias (`PO-…`) | Se apoyan en las mismas palabras. A uno solo le tocan a menudo varias posturas, porque se guardó como una frase |
+| `tells` | Hechos, `E-…` | Esta voz cuenta ese hecho, entero o en parte. No vale para una orden que es ella misma el hecho |
+
+- **El programa busca lo que ya hay.** Por cada argumento o retrato con palabras en los pasajes, avisa hasta que una postura quede unida a él, o hasta que `left_apart` lo nombre con el motivo (`{"id": "AG-…", "why_en": "…"}`). También avisa si un rasgo del retrato no está en ninguna de las posturas, o si un rasgo guardado como negado no lo niega ninguna.
+- **Dos relatos de un hecho siguen siendo dos.** Cada uno tiene su declaración, con sus palabras, y los dos cuentan el mismo hecho. Ejemplo: un cura enterró a un vaquero en La Espina en 1774. En el pleito de 1776 lo hace «contraviniendo á esa costumbre». En un artículo de 1925 «señaló […] sepultura de hidalgo». El hecho es uno, y una voz cuenta una falta y la otra un honor ([dichos-relatos-01](../contributions/dichos-relatos-01/report.md)).
+- **Si no es seguro que dos textos cuenten el mismo hecho**, se unen solo si el hecho, tal como está descrito, abarca los dos, y la duda se anota como desconocido.
+
 ### Interpretaciones
 
 `says_en`, `why_en` y `sure`: 1 una conjetura, 2 probable, 3 casi seguro. Son propuestas hasta que una persona las acepta.
@@ -188,12 +202,14 @@ Cinco casos:
 
 ## En la base
 
-Nueve tablas: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_markers`, `idea_words`, `interpretations` y `unknowns`. Una clave pasa a ser un identificador. Cinco vistas:
+Diez tablas: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_records`, `stance_markers`, `idea_words`, `interpretations` y `unknowns`. Una clave pasa a ser un identificador. Siete vistas:
 
 - `v_stances`: la entrada más fácil. Quién, dentro del dicho de quién, dice sí o no a qué, con las palabras.
 - `v_statement_voices`: las declaraciones sobre las que hay más de una postura.
 - `v_questions_answers`: cada cosa dicha en una respuesta, junto a su pregunta. `brought_by_asker` es 1 si quien preguntó ya la había dicho.
 - `v_answers_to_rules`: cómo se responde a las reglas.
+- `v_tellings`: cada voz que cuenta un hecho, con sus palabras. `texts` dice cuántos textos lo cuentan.
+- `v_kept_twice`: todos los argumentos y todos los retratos, con el número de posturas que se apoyan en las mismas palabras. Para contar lo que se dice se usan estos o las posturas, nunca los dos.
 - `v_idea_words`: las palabras que se usan para cada idea, y de quién.
 
 El personaje de una novela tiene un identificador que empieza por `CH-`, y no es nadie real. Hay que separarlos en cualquier cifra: `edition_id` está lleno en las obras y `source_id` en los documentos.
@@ -206,6 +222,7 @@ Debe dar 0 errores. `--show` escribe cada texto en líneas sencillas: hay que le
 
 ## Lo que todavía no está
 
+- **La orden que es ella misma un hecho.** Una carta real no cuenta la orden: la da. Ningún campo une un dicho con el hecho que realiza.
 - **Más interrogatorios.** Quién preguntó se ha probado con cinco textos, en [dichos-interrogatorios-01](../contributions/dichos-interrogatorios-01/report.md). Dos lectores unieron las mismas 14 respuestas a las mismas preguntas.
 - **Lo que pasa de unas manos a otras** (bienes, personas, mensajes). Dos lectores coincidieron en 6 textos de 20, así que hay que volver a escribir la regla.
 - **Casi toda la base.** Solo están descompuestos los textos de la prueba. Las cuentas de estas tablas no dicen nada del resto.

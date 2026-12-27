@@ -182,7 +182,7 @@ def a_literary_work_is_nobody_real():
     j['characters'][0]['real_person']='P-000000000000'; put('data/works/novel.json',j); assert build(ok=False).returncode
 @test
 def who_says_what_is_no_claim():
-    reset(); build(); a=dump(); src,pas=q("select source_id,id from passages where text=?",WORDS)[0]; p=I('one','ines'); nine={'saying_texts','sayings','saying_roles','statements','stances','stance_markers','idea_words','interpretations','unknowns'}
+    reset(); build(); a=dump(); src,pas=q("select source_id,id from passages where text=?",WORDS)[0]; p=I('one','ines'); nine={'saying_texts','sayings','saying_roles','statements','stances','stance_records','stance_markers','idea_words','interpretations','unknowns'}
     s=lambda k,**x:dict(dict(key=k,subject='Inés',subject_ids=[p],kind='acts',holds='once'),**x)
     j=dict(schema=1,batch='who',created_by='t',created_on='2026-12-27',reports=['t/r.md'],texts=[dict(key='t1',passages=[pas],readers=2,read_on='2026-12-27',
      sayings=[dict(key='y1',inside=None,force='tells',voice='nobody',roles=[dict(role='writer',who='the clerk')]),dict(key='y2',inside='y1',words='que venía huyendo',force='tells',obtained='confession',roles=[dict(role='speaker',who='Inés Prova',id=p)])],
@@ -199,8 +199,17 @@ def who_says_what_is_no_claim():
     x=copy.deepcopy(j); y=copy.deepcopy(j['texts'][0]); y['key']='t2'; x['texts'].append(y); put('data/sayings/who.json',x); build(); assert q('select count(*),count(distinct statement_id) from stances')==[(8,4)],'equal parts make one statement'; assert q('select count(*) from statements')==[(4,)] and len(q('select * from v_statement_voices'))==8
     r,_=export(); assert not r.returncode,r.stderr[-400:]; d=sqlite3.connect(M+'/pub/marginalia-public.sqlite'); assert d.execute('select count(*) from v_stances').fetchone()==(8,)
     z=copy.deepcopy(x); t=z['texts'][0]; t['sayings'].insert(1,dict(key='q1',inside='y1',words='casa',force='asks',roles=[dict(role='speaker',who='the judge')])); t['sayings'][2]['answers']='q1'; t['stances'].append(dict(key='c5',saying='q1',statement='s2',stance='questions',words='casa')); put('data/sayings/who.json',z); build(); assert q("select stance,asker,brought_by_asker from v_questions_answers where stance='denies'")==[('denies','the judge',1)] and q('select sum(brought_by_asker),count(*) from v_questions_answers')==[(1,3)]
-    bad(lambda t:t['sayings'][1].update(answers='y1')); bad(lambda t:t['sayings'][1].update(answers='y9'))
-    bad(lambda t:t['statements'][3].update(relation='condition_for'));   # an "if" whose condition has no conditional stance
+    # the same thing kept twice, and an event with more than one account
+    e=I('one','trial','E'); [t['stances'][0].update(tells=[e]) for t in z['texts']]; put('data/sayings/who.json',z); build(); assert q('select texts,count(*) from v_tellings where event_id=?',e)==[(2,2)] and not q('select 1 from v_kept_twice where stances>0'); r,_=export(); assert not r.returncode,r.stderr[-400:]
+    sys.path.insert(0,B+'/tools'); import sayings as SY; K=lambda w,tr=[]:{pas:[('PO-1',w,tr)]}; one=lambda K,f=lambda t:0:(lambda y:(f(y['texts'][0]),SY.rows_of(y,lambda i:None if i[-3:]=='000' else i,{pas:(src,WORDS)},{},lambda i:i,K))[1])(copy.deepcopy(j)); tie=lambda t:t['stances'][1].update(same_as=['PO-1'])
+    assert SY.kept({pas:(src,WORDS)},{},[dict(id='AG-1',source_id=src,words='no ten(í)a, casa')],[])=={pas:[('AG-1','no ten(í)a, casa',[])]},'commas and brackets do not part two records'
+    assert len(one(K('no tenía casa'))[2])==1 and not one(K('no tenía casa',[('no tenía casa','denied')]),tie)[2] and one(K('no tenía casa'),tie)[0]['stance_records'][0]['record_id']=='PO-1'
+    assert one(K('venía huyendo'),tie)[1] and one(K('venía huyendo de su amo y que no tenía casa',[('venía huyendo','affirmed')]),tie)[2] and not one(K('no tenía casa'),lambda t:t.update(left_apart=[dict(id='PO-1',why_en='x')]))[2]
+    # what the program refuses, looked at one by one: once published, a file that lacks a text would stop the build whatever else it says
+    assert not one({})[1]
+    for f in(lambda t:t['stances'][0].update(tells=['E-000000000000']),lambda t:t['stances'][0].update(tells=['P-1']),lambda t:t['stances'][0].update(same_as=['AG-000000000000']),lambda t:t.update(left_apart=[dict(id='PO-000000000000',why_en='x')]),lambda t:t['sayings'][1].update(answers='y1'),lambda t:t['sayings'][1].update(answers='y9'),
+        lambda t:t['statements'][3].update(relation='condition_for')):   # the last: an "if" whose condition has no conditional stance
+        assert len(one({},f)[1])==1,one({},f)[1]
 @test
 def the_route_of_a_person():
     reset(); build(); p=I('one','ines'); L=q('select place_text,meaning,was_there from v_stops where who_id=?',p); D={(x[0],x[2]) for x in L}

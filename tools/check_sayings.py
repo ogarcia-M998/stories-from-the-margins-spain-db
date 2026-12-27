@@ -20,13 +20,15 @@ def check(folder):
             s=(d['sources'].get(x.get('source')) or {}).get('id')
             if s: t=PS.clean(x['text']); P[hid('T',s,t)]=(s,t)
     ids=find.identifiers()|{r[0] for r in find.q('SELECT id FROM characters')}; there=lambda i:i if i in ids else None
-    T,e,A=SY.rows_of(j,there,P,Q,there); E+=e
+    old=SY.kept(P,Q,find.q('SELECT id,source_id,words FROM arguments'),[dict(r) for r in find.q('SELECT id,passage_id,words,attributes FROM portrayals')])
+    T,e,A=SY.rows_of(j,there,P,Q,there,old); E+=e
     for r in j.get('reports') or []:
         if not os.path.isfile(os.path.join(BASE,'contributions',str(r))): E.append(f'the report {r} is not there')
     if os.path.basename(p)=='sayings.json' and j.get('batch')!=os.path.basename(os.path.dirname(os.path.abspath(p))): E.append('"batch" is the name of the folder')
     return E,A,T,j
 def show(T):
-    S={s['id']:s for s in SY.join([T])['statements']}; say={y['id']:y for y in T['sayings']}; mark={}
+    S={s['id']:s for s in SY.join([T])['statements']}; say={y['id']:y for y in T['sayings']}; mark={}; also={}
+    for r in T['stance_records']: also.setdefault(r['stance_id'],[]).append(f'{r["how"]} {r["record_id"]}')
     for m in T['stance_markers']: mark.setdefault(m['stance_id'],[]).append(f'{m["effect"]} «{m["words"]}»'+(' (?)' if m['reach']=='open' else ''))
     who=lambda y,r='speaker':', '.join(x['who'] for x in T['saying_roles'] if x['saying_id']==y and x['role']==r)
     def plain(i,no=False):
@@ -41,7 +43,7 @@ def show(T):
             if y['text_id']!=t['id']: continue
             to=who(y['id'],'addressee'); up=y['inside_id']; print(f'  {who(y["id"]) or who(y["id"],"writer") or who(y["id"],"composer")} {y["force"]}'+(f' to {to}' if to else '')+(f' (told by {who(up) or who(up,"writer")})' if up else '')+(f'   answers «{(say[y["answers_id"]]["words"] or "")[:60]}»' if y['answers_id'] else ''))
             for a in T['stances']:
-                if a['saying_id']==y['id']: s=S[a['statement_id']]; print(f'    {a["stance"]:<11} {plain(s["id"])}   '+' '.join(x for x in(s['kind'],s.get('holds'),s.get('amount') if s.get('amount')!='none' else '') if x)+f'   «{a["words"]}»'+(f'   {"; ".join(mark[a["id"]])}' if a['id'] in mark else ''))
+                if a['saying_id']==y['id']: s=S[a['statement_id']]; print(f'    {a["stance"]:<11} {plain(s["id"])}   '+' '.join(x for x in(s['kind'],s.get('holds'),s.get('amount') if s.get('amount')!='none' else '') if x)+f'   «{a["words"]}»'+(f'   {"; ".join(mark[a["id"]])}' if a['id'] in mark else '')+(f'   = {", ".join(also[a["id"]])}' if a['id'] in also else ''))
         for r in T['interpretations']:
             if r['text_id']==t['id']: print(f'    READER ({r["sure"]}) {r["says_en"]}'+(f' [{r["response"]}: {r["rule_en"]}]' if r['response'] else ''))
         for r in T['unknowns']:

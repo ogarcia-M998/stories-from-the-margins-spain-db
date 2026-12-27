@@ -1252,6 +1252,8 @@ questions|pregunta|Asks whether, who or why
 leaves_open|deja abierto|Tells it without saying whether it is so
 calls_for|pide que sea|DIRECTS. Orders, asks for or wants it done. Says nothing about whether it is so
 forbids|prohíbe|DIRECTS. Orders or asks that it is not done. A ban that somebody only tells is norm = banned"""),
+stance_record_how=_v("""same|lo mismo|The other record rests on the same words: one thing, kept twice
+tells|cuenta|This voice tells that event"""),
 statement_link=_v("""reason_for|es razón de|The first is given as the reason of the second
 even_if|aunque|The second holds although the first does
 instead_of|en lugar de|The first is put in the place of the second

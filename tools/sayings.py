@@ -5,17 +5,18 @@ Identifiers depend on the batch and the keys, except those of statements, which 
 import collections,glob,json,os,re
 from lib import hid
 import vocabulary as V
-TABLES=('saying_texts','sayings','saying_roles','statements','stances','stance_markers','idea_words','interpretations','unknowns')
+TABLES=('saying_texts','sayings','saying_roles','statements','stances','stance_records','stance_markers','idea_words','interpretations','unknowns')
 # (required, optional)
 FIELDS={
  'file':(('schema','batch','created_by','created_on','reports','texts'),('model','notes','corrections')),
- 'text':(('key','readers','read_on','sayings'),('passages','work_passages','reader','note_en','statements','stances','markers','interpretations','unknowns')),
+ 'text':(('key','readers','read_on','sayings'),('passages','work_passages','reader','note_en','statements','stances','markers','interpretations','unknowns','left_apart')),
  'saying':(('key','inside','force','roles'),('words','obtained','voice','answers')),
  'role':(('role','who'),('id','group')),
  'statement':(('key','relation','kind','holds'),('subject','subject_ids','subject_group','subject_statement','object','object_ids','object_group','object_statement','norm','amount','pieces','ideas')),
  'link':(('key','kind','relation','from','to'),('from_denied','to_denied')),
  'idea':(('idea','word'),()),
- 'stance':(('key','saying','statement','stance','words'),('claim',)),
+ 'stance':(('key','saying','statement','stance','words'),('claim','same_as','tells')),
+ 'apart':(('id','why_en'),()),
  'marker':(('words','effect','reach'),()),
  'reach':(('stance','sure'),()),
  'interpretation':(('key','about','says_en','why_en','sure'),('rule_en','response','words','reader','read_on','state','checked_by','checked_on')),
@@ -23,7 +24,20 @@ FIELDS={
 CODE={('saying','force'):'saying_force',('saying','obtained'):'obtained',('saying','voice'):'grammatical_voice',('role','role'):'saying_role',('role','group'):None,('statement','kind'):'statement_kind',('statement','holds'):'holds',('statement','norm'):'norm',
  ('link','relation'):'statement_link',('idea','idea'):'idea',('stance','stance'):'statement_stance',('marker','effect'):'marker_effect',('reach','sure'):'marker_reach',('interpretation','response'):'rule_response',('interpretation','state'):'reading_state',('unknown','mark'):'unknown_mark'}
 DAY=re.compile(r'\d{4}-\d\d-\d\d')
-def rows_of(j,entity,passages,work_passages,claim):
+def letters(t): return re.sub(r'[\W_]+','',str(t or '')).lower()   # two readers part words and write commas in their own way: "ning(un)o", "xitano, no por esso"
+def kept(passages,work_passages,arguments,portrayals):
+    """What the database already keeps of each passage in another table: {passage: [(identifier, words, [(words, stance) of each trait])]}"""
+    K=collections.defaultdict(list); of=collections.defaultdict(list); ours={a['source_id'] for a in arguments}; [of[s].append((i,letters(t))) for i,(s,t) in passages.items() if t and s in ours]
+    for a in arguments: [K[i].append((a['id'],a['words'],[])) for i,t in of[a['source_id']] if letters(a['words']) and letters(a['words']) in t]
+    for a in portrayals:
+        L=a.get('attributes') or []; L=json.loads(L) if isinstance(L,str) else L
+        K[a['passage_id']].append((a['id'],a['words'],[(x.get('words'),x.get('stance')) for x in L]))
+    return K
+def meet(a,b,texts):
+    """Do two quotations share a stretch of the same passage?"""
+    at=lambda w,t:[(m.start(),m.end()) for m in re.finditer(re.escape(letters(w)),t)] if letters(w) else []
+    return any(x<v and u<y for t in map(letters,texts) for x,y in at(a,t) for u,v in at(b,t))
+def rows_of(j,entity,passages,work_passages,claim,kept={}):
     """One file -> ({table: rows}, errors, notes). entity, claim: turn an identifier into the one of today, or None. passages: {id: (source, text)}.
     work_passages: {id: (edition, text)}. The text is None if this copy does not have it: then its words cannot be compared, and a note says so"""
     T={t:[] for t in TABLES}; E=[]; A=[]; b=j.get('batch')
@@ -45,9 +59,9 @@ def rows_of(j,entity,passages,work_passages,claim):
         w=f'{b}, {x.get("key",n) if isinstance(x,dict) else n}'
         if not shape('text',x,w): continue
         if x['key'] in seen: E.append(f'{w}: this key is used twice')
-        seen.add(x['key']); text(j,n,x,w,shape,T,E,A,entity,passages,work_passages,claim)
+        seen.add(x['key']); text(j,n,x,w,shape,T,E,A,entity,passages,work_passages,claim,kept)
     return T,E,A
-def text(j,n,x,w,shape,T,E,A,entity,passages,work_passages,claim):
+def text(j,n,x,w,shape,T,E,A,entity,passages,work_passages,claim,kept):
     b=j['batch']; tid=hid('ST',b,x['key']); parts={}
     P=x.get('passages') or []; Q=x.get('work_passages') or []
     if bool(P)==bool(Q): E.append(f'{w}: "passages" of a document or "work_passages" of a literary work: one of the two'); return
@@ -136,7 +150,7 @@ def text(j,n,x,w,shape,T,E,A,entity,passages,work_passages,claim):
     for k,o in S.items():
         for i in (o.get('ideas') or []) if k in made else []: T['idea_words'].append(dict(text_id=tid,statement_id=made[k]['id'],idea=i.get('idea'),word=i.get('word')))
     # --- stances
-    once=set()
+    once=set(); old={r[0]:r for i in P or Q for r in kept.get(i,[])}; tied=collections.defaultdict(list); read=lambda a,b:bool(blind) or meet(a,b,given)
     for m,(k,o) in enumerate(C.items(),1):
         v=f'{w}, {k}'; there(o['words'],v)
         if o['saying'] not in Y: E.append(f'{v}: the saying "{o["saying"]}" is not here')
@@ -146,6 +160,31 @@ def text(j,n,x,w,shape,T,E,A,entity,passages,work_passages,claim):
         once.add(q); h=o.get('claim')
         if h and not claim(h): E.append(f'{v}: the claim {h} does not exist')
         T['stances'].append(dict(id=hid('SC',b,x['key'],k),text_id=tid,position=m,saying_id=hid('SY',b,x['key'],o['saying']),statement_id=(made.get(o['statement']) or {}).get('id'),stance=o['stance'],words=o['words'],claim_id=claim(h) if h else None))
+        for how,L in(('same',o.get('same_as') or []),('tells',o.get('tells') or [])):
+            for i in L if isinstance(L,list) else [L]:
+                if how=='tells':
+                    r=entity(i) if str(i)[:2]=='E-' else None
+                    if not r: E.append(f'{v}: "tells" names an event, and {i} is none'); continue
+                else:
+                    r=i
+                    if i not in old: E.append(f'{v}: "same_as" names an argument (AG-…) or a portrayal (PO-…) with words in this passage, and {i} is none. A claim goes in "claim"'); continue
+                    if not read(o['words'],old[i][1]): E.append(f'{v}: {i} rests on other words: «{old[i][1][:80]}»')
+                    tied[i].append(o)
+                T['stance_records'].append(dict(stance_id=hid('SC',b,x['key'],k),record_id=r,how=how,text_id=tid))
+    # --- what the database already keeps of the same words: tied, or left apart with a reason. A note and never an error, because it may have come later
+    apart={}
+    for o in x.get('left_apart') or []:
+        if not shape('apart',o,f'{w}, left_apart'): continue
+        apart[o['id']]=o
+        if o['id'] not in old: E.append(f'{w}: "left_apart" names {o["id"]}, which has no words in this passage')
+        if o['id'] in tied: E.append(f'{w}: {o["id"]} is tied and left apart')
+    for i,(_,q,traits) in old.items():
+        if i in tied:
+            for a,s in traits:
+                L=[c for c in tied[i] if a and read(c['words'],a)]
+                if a and not L: A.append(f'{w}: {i} also says «{a[:80]}», and no stance tied to it has those words')
+                elif s=='denied' and L and not any(c['stance'] in('denies','forbids') for c in L): A.append(f'{w}: {i} has «{a[:80]}» as denied, and no stance tied to it denies')
+        elif i not in apart: A.append(f'{w}: the database already keeps {i} from this passage, «{q[:80]}». Tie it with "same_as", or name it in "left_apart" with the reason')
     used={o['statement'] for o in C.values()}|{o.get(e) for o in S.values() for e in('from','to','subject_statement','object_statement')}
     E.extend(f'{w}, {k}: nobody takes a stance on this statement, and no other speaks of it' for k in S if k not in used)
     E.extend(f'{w}, {k}: nobody takes a stance on this link. A link that nobody says is an interpretation' for k,o in S.items() if o['kind']=='link' and k not in {c['statement'] for c in C.values()} and k not in used)
@@ -184,10 +223,10 @@ def join(L):
         k=json.dumps(r,sort_keys=True,ensure_ascii=False)
         if r['id'] not in one or k<one[r['id']][0]: one[r['id']]=(k,r)
     T['statements']=[r for _,r in one.values()]; return T
-def rows(base,entity,passages,work_passages,claim):
-    """-> (the nine tables, corrections, errors)"""
+def rows(base,entity,passages,work_passages,claim,kept={}):
+    """-> (the ten tables, corrections, errors)"""
     L=[]; E=[]; C=[]; t=lambda v:v if v is None or isinstance(v,str) else json.dumps(v,ensure_ascii=False)
     for p in sorted(glob.glob(os.path.join(base,'sayings','*.json'))):
-        j=json.load(open(p,encoding='utf-8')); T,e,_=rows_of(j,entity,passages,work_passages,claim); L.append(T); E+=['sayings, '+m for m in e]
+        j=json.load(open(p,encoding='utf-8')); T,e,_=rows_of(j,entity,passages,work_passages,claim,kept); L.append(T); E+=['sayings, '+m for m in e]
         C+=[dict(about=hid({'saying':'SY','stance':'SC','interpretation':'SI','text':'ST'}[c['table']],j['batch'],*([c['text'],c['record']] if c['table']!='text' else [c['text']])),what=c['field'],before=t(c.get('before')),after=t(c.get('after')),cause=c.get('cause') or 'misreading',reason=c['reason_es'],corrected_on=c['on'],batch=j['batch']) for c in j.get('corrections') or []]
     return join(L) if L else {t:[] for t in TABLES},C,E

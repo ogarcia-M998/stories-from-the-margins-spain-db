@@ -43,7 +43,7 @@ episodes='id batch position work_id story_order title_es title_en what_es what_e
 portrayals='id batch position work_id passage_id words voice_in_work speaker_id speaker_es about_ids groups group_named race_word name_use attributes bases gist_es gist_en sure found_by note_es',
 saying_texts='id batch position source_id edition_id passage_ids work_passage_ids readers reader read_on note_en',sayings='id text_id position inside_id words force obtained grammatical_voice answers_id',saying_roles='saying_id role position who who_id who_group',
 statements='id scope subject subject_ids subject_group subject_statement_id relation object object_ids object_group object_statement_id kind holds norm amount pieces ideas from_id from_denied to_id to_denied',
-stances='id text_id position saying_id statement_id stance words claim_id',stance_markers='id text_id words effect stance_id reach',idea_words='text_id statement_id idea word',
+stances='id text_id position saying_id statement_id stance words claim_id',stance_records='stance_id record_id how text_id',stance_markers='id text_id words effect stance_id reach',idea_words='text_id statement_id idea word',
 interpretations='id text_id position about_id says_en why_en sure rule_en response words reader read_on state checked_by checked_on',unknowns='id text_id position about_id what_en mark note_en',   # who says what: apart from the claims. Before them, literary works: apart from persons, events and sources
 meta='key value')
 FROM=dict(claims='(SELECT claims.*,'+D_.voice('claims')+' voice FROM claims)',event_sizes='v_event_size_range',redirects='(SELECT id record_id,person_id FROM records)',stops='stops',route_steps='route_steps',life_stops='life_stops',life_route_steps='life_route_steps')
