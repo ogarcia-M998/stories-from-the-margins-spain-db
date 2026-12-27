@@ -2,7 +2,7 @@
 
 - **Hecho por:** claude-opus-5-6, 27 de diciembre de 2026
 - **Pedido por:** Óscar, el 27 de diciembre de 2026. Preguntó si se recogen rasgos de las voces y los personajes, como la clase social, y si se los muestra bien o mal. Después pidió construirlo todo
-- **De dónde sale:** de los registros de la base y de los archivos de obras literarias de `contributions/`. No se volvieron a abrir los libros ni las imágenes
+- **De dónde sale:** de los registros de la base y de los archivos de obras literarias de `contributions/`. No se volvieron a abrir las imágenes. Para 22 personajes, el rango y el modo de vida se buscaron después en el texto de los libros
 - **Qué no añade:** ninguna afirmación, ninguna persona y ningún pasaje
 
 ## Qué hay aquí
@@ -11,11 +11,11 @@ Cada caso recibe un solo valor en cada lista, y cada lista tiene un valor para c
 
 | Lista | De qué se dice | Cuántos | Lecturas |
 | --- | --- | --- | --- |
-| Rango (`rank`) | Personajes y voces | 363 | dos en los personajes, una en las demás voces |
-| De qué vive (`living`) | Personajes y voces | 363 | igual |
-| Sexo (`sex`) | Voces sin ficha de personaje | 174 | una |
-| Poder sobre quienes nombra (`power`) | Cada frase | 840 | dos |
-| Favor (`favour`): cómo los muestra quien habla | Cada frase | 840 | dos |
+| Rango (`rank`) | Personajes y voces | 376 | dos en los personajes, una en las demás voces |
+| De qué vive (`living`) | Personajes y voces | 376 | igual |
+| Sexo (`sex`) | Voces sin ficha de personaje | 187 | una |
+| Poder sobre quienes nombra (`power`) | Cada frase | 860 | dos |
+| Favor (`favour`): cómo los muestra quien habla | Cada frase | 860 | dos |
 | Trato (`treated`): cómo los trata la obra entera | Cada personaje | 189 | dos |
 
 **El favor no es la verdad.** Dice cómo muestra una voz a otras personas con esas palabras. Negar un delito cuenta como favor, y una ley que castiga cuenta en contra, aunque no insulte.
@@ -52,10 +52,10 @@ Cada caso recibe un solo valor en cada lista, y cada lista tiene un valor para c
 
 | | Frases | Voces | Bien | Mal | Ninguna | Mixto o no se sabe |
 | --- | --- | --- | --- | --- | --- | --- |
-| Nobles | 43 | 14 | 17 | 18 | 8 | 0 |
+| Nobles | 49 | 19 | 20 | 20 | 8 | 1 |
 | Clero | 9 | 5 | 2 | 6 | 1 | 0 |
-| Gente común | 73 | 31 | 15 | 48 | 7 | 3 |
-| No se dice | 43 | 29 | 7 | 27 | 7 | 2 |
+| Gente común | 88 | 38 | 16 | 60 | 9 | 3 |
+| No se dice | 20 | 17 | 2 | 12 | 5 | 1 |
 | Narradores, canciones y otros sin rango | 228 | 67 | 47 | 77 | 99 | 5 |
 
 Los nobles muestran bien a otros más a menudo que la gente común. Son pocas voces y casi todas de cuatro obras de teatro, así que **es un indicio y no un resultado**.
@@ -66,9 +66,10 @@ Bien 58, mal 45, de las dos maneras 29, sin juicio 55, no se sabe 2. Donde la ob
 
 ### Cuidado al leer estas cuentas
 
+- Las tablas cuentan 840 frases. Las otras 20 son de *La gitanilla* y *Gloria*, están desglosadas en `dichos-y-declaraciones-01` y repiten pasajes ya contados.
 - Los textos no son una muestra. Las leyes contra gitanos se leyeron más y se copian unas a otras.
 - Se cuentan frases y no personas. Una voz que habla mucho pesa más: por eso la tabla da también las voces.
-- «No se dice» es frecuente en el rango. Los lectores solo tenían la ficha, y el libro puede decir más.
+- «No se dice» es frecuente en el rango. Los lectores solo tenían la ficha. Se buscaron 22 personajes en los libros, y los demás pueden decir más.
 - «Judío» se dice a veces como insulto de alguien que no lo es. Ese favor se dirige a la persona insultada.
 
 ## La prueba y el acuerdo
@@ -82,8 +83,8 @@ Leyeron dos lectores, sin ver uno lo que puso el otro. **Los dos eran Claude**, 
 | De qué vive | 38 de 40 | 183 de 189 |
 | Si cambia (`phase`) | 40 de 40 | 182 de 189 |
 | Trato de la obra | 27 de 28 | 177 de 189 |
-| Poder | 48 de 50 | 811 de 840 |
-| Favor | 47 de 50 | 811 de 840 |
+| Poder | 48 de 50 | 831 de 860 |
+| Favor | 47 de 50 | 830 de 860 |
 
 Después de la prueba se aclararon las reglas, y todo se volvió a leer con las nuevas. Casi sin probar quedan `under`, `freed` y los cambios de rango: salieron muy pocos casos.
 
@@ -101,14 +102,6 @@ El sexo de los personajes ya estaba en su ficha, y los lectores lo veían en el 
 
 | Registro | Lista | Lector 1 | Lector 2 | Queda | Por qué (en inglés, como en el archivo) |
 | --- | --- | --- | --- | --- | --- |
-| `PO-3c26ce9158a4` | favour | good | neither | good | He calls his people together to keep their day, in the face of the ban. |
-| `PO-9351a160f98f` | favour | mixed | cannot_tell | cannot_tell | We cannot tell whose word "ash" is. |
-| `PO-66c905e70ee8` | power | asks_power | decides | asks_power | He argues for pardon. |
-| `PO-f06dfec058fc` | power | self | decides | self | He speaks of his own people; the first that fits. |
-| `PO-f0d2ba70f307` | favour | bad | good | bad | The words grant that he is a blot; the boast comes after. |
-| `PO-c1c80e6e0627` | favour | good | cannot_tell | mixed | It praises the baptised and jokes about his colour. |
-| `PO-3b9c39ab24f0` | favour | neither | bad | neither | He states the rule that bars him, without blame. |
-| `PO-4a36cc69966a` | power | asks_power | decides | asks_power | He comes to ask why he was refused, and to buy him. |
 | `PO-e37cf39d5164` | favour | neither | good | good | He praises purity of type. |
 | `PO-57915735cebe` | favour | good | mixed | mixed | Gratitude is praised, by likening him to a dog. |
 | `PO-ad9820d4a040` | favour | good | neither | neither | The words tell the killing without judging it. |
@@ -126,6 +119,32 @@ El sexo de los personajes ya estaba en su ficha, y los lectores lo veían en el 
 | `PO-9ea7e59f6497` | favour | good | neither | good | He sets the merit of the singing on the side of "ours". |
 | `PO-ce95f9d1b408` | favour | bad | neither | bad | The name alone is the ground of the arrest. |
 | `PO-870162671b47` | favour | good | neither | neither | He only asks for water. |
+| `PO-e0499d210f17` | favour | good | neither | good | He says "poor" to defend his shop. |
+| `PO-3f1f9317b19d` | favour | mixed | bad | mixed | A good heart is granted among the scorn. |
+| `PO-a763e54a5454` | favour | neither | good | good | He gives his poverty as the ground of his choice. |
+| `AG-c0718a891d77` | power | asks_power | owner | asks_power | The item does not say that he holds him. |
+| `H-08455173aa0a` | power | beside | asks_power | asks_power | He testifies for them; nothing says that he is one of them. |
+| `SC-80a9073783d5` | power | asks_power | owner | owner | The attorney speaks for her owner. |
+| `SC-8dae91916ded` | power | not_stated | decides | decides | A town certifies; who signs is not told. |
+| `SC-e76cc2f5f6cd` | power | asks_power | owner | owner | The attorney speaks for her owner. |
+| `SC-f764a8be7108` | power | asks_power | owner | owner | The attorney speaks for her owner. |
+| `SC-1957ec43dd69` | favour | mixed | good | mixed | Sharp wit is praised beside "embusteros". |
+| `CH-0ee58191ac85` | treated | mixed | well | mixed | He mocks Alcaparrón, and saves Mari-Cruz and stands up to the master. |
+| `CH-e59d1f2342c0` | treated | neither | badly | badly | The joke laughs at their fear and the narrator approves of the compulsion. |
+| `CH-c075ed2d8d9b` | treated | badly | mixed | mixed | The narrator calls them born thieves, and the tale gives them laws, friendship and good company. |
+| `CH-c9b8cac51ab4` | treated | neither | badly | neither | He only carries the news. |
+| `CH-bdb62e59dbf6` | treated | neither | well | neither | A friend who speaks his mind; nothing shows a judgement. |
+| `CH-1602ed29c414` | treated | mixed | badly | mixed | He drives Daniel out, and later wants to baptise him himself. |
+| `CH-ecbd41915a0f` | treated | badly | mixed | badly | He is there to be laughed at. |
+| `CH-da6519b322b2` | treated | mixed | neither | mixed | He is helped in secret, and laughs at Tomás. |
+| `PO-3c26ce9158a4` | favour | good | neither | good | He calls his people together to keep their day, in the face of the ban. |
+| `PO-9351a160f98f` | favour | mixed | cannot_tell | cannot_tell | We cannot tell whose word "ash" is. |
+| `PO-66c905e70ee8` | power | asks_power | decides | asks_power | He argues for pardon. |
+| `PO-f06dfec058fc` | power | self | decides | self | He speaks of his own people; the first that fits. |
+| `PO-f0d2ba70f307` | favour | bad | good | bad | The words grant that he is a blot; the boast comes after. |
+| `PO-c1c80e6e0627` | favour | good | cannot_tell | mixed | It praises the baptised and jokes about his colour. |
+| `PO-3b9c39ab24f0` | favour | neither | bad | neither | He states the rule that bars him, without blame. |
+| `PO-4a36cc69966a` | power | asks_power | decides | asks_power | He comes to ask why he was refused, and to buy him. |
 | `PO-05bf6500dcb5` | favour | bad | neither | bad | It houses them with their donkeys, as a joke. |
 | `PO-5a413aa1077d` | favour | good | neither | good | Affection. |
 | `PO-1076ea9c7904` | power | owner | beside | owner | Benina was her servant. |
@@ -150,29 +169,11 @@ El sexo de los personajes ya estaba en su ficha, y los lectores lo veían en el 
 | `PO-ab40c2e7cca7` | favour | mixed | good | mixed | It praises Juan by lowering the name. |
 | `PO-b26238f3e1e8` | power | owner | beside | owner | She was his mistress and speaks from there. |
 | `PO-2f2bf220f9c4` | power | asks_power | beside | asks_power | He testifies before the viceroy. |
-| `PO-e0499d210f17` | favour | good | neither | good | He says "poor" to defend his shop. |
-| `PO-3f1f9317b19d` | favour | mixed | bad | mixed | A good heart is granted among the scorn. |
-| `PO-a763e54a5454` | favour | neither | good | good | He gives his poverty as the ground of his choice. |
-| `AG-c0718a891d77` | power | asks_power | owner | asks_power | The item does not say that he holds him. |
-| `H-08455173aa0a` | power | beside | asks_power | asks_power | He testifies for them; nothing says that he is one of them. |
-| `SC-80a9073783d5` | power | asks_power | owner | owner | The attorney speaks for her owner. |
-| `SC-8dae91916ded` | power | not_stated | decides | decides | A town certifies; who signs is not told. |
-| `SC-e76cc2f5f6cd` | power | asks_power | owner | owner | The attorney speaks for her owner. |
-| `SC-f764a8be7108` | power | asks_power | owner | owner | The attorney speaks for her owner. |
 | `CH-90a3afe3ae31` | treated | mixed | well | mixed | He orders the war and finds no glory in it, and pardons at the end. |
-| `CH-0ee58191ac85` | treated | mixed | well | mixed | He mocks Alcaparrón, and saves Mari-Cruz and stands up to the master. |
-| `CH-e59d1f2342c0` | treated | neither | badly | badly | The joke laughs at their fear and the narrator approves of the compulsion. |
-| `CH-c075ed2d8d9b` | treated | badly | mixed | mixed | The narrator calls them born thieves, and the tale gives them laws, friendship and good company. |
-| `CH-c9b8cac51ab4` | treated | neither | badly | neither | He only carries the news. |
-| `CH-bdb62e59dbf6` | treated | neither | well | neither | A friend who speaks his mind; nothing shows a judgement. |
-| `CH-1602ed29c414` | treated | mixed | badly | mixed | He drives Daniel out, and later wants to baptise him himself. |
-| `CH-ecbd41915a0f` | treated | badly | mixed | badly | He is there to be laughed at. |
 | `CH-b97c5d202f6b` | treated | neither | mixed | mixed | Rags and dirt, and also grace and good cheer. |
 | `CH-781f5c415f4c` | treated | well | cannot_tell | mixed | He judges others rightly, and both readers noted that he speaks ill himself. |
 | `CH-ccfba23c68d5` | treated | well | mixed | well | He feeds the dog and is quiet; the abuse of moriscos is Berganza’s. |
-| `CH-da6519b322b2` | treated | mixed | neither | mixed | He is helped in secret, and laughs at Tomás. |
 | don Álvaro Tuzaní | phase | all_through | changes | all_through | A disguise or a mistake about who they are changes neither rank nor living. |
-| el señor don Juan de Austria | rank | commoner | not_stated | not_stated | High command gives no rank by itself. |
 | Rosambuco, después fray Benito | rank2 | clergy | freed | freed | Freed comes before clergy in the order of the list; the church is in his living. |
 | el narrador, «un loco» | phase | all_through | changes | all_through | A disguise or a mistake about who they are changes neither rank nor living. |
 | Jimeno | living2 | arms | not_stated | arms | He comes back a captain. |
@@ -188,7 +189,6 @@ El sexo de los personajes ya estaba en su ficha, y los lectores lo veían en el 
 | Caifás, el guarda del cementerio | living | service | office | office | He keeps the cemetery; the work stands in his name. |
 | Preciosa | rank | commoner | not_stated | not_stated | A tambourine by the sea is no trade. |
 | Preciosa | living | show | not_stated | not_stated | She plays, and nothing says that she lives from it. |
-| doña Paca (Francisca Juárez de Zapata) | rank2 | not_stated | commoner | not_stated | An inheritance gives no rank. |
 | doña Leonor | phase | all_through | changes | all_through | A disguise or a mistake about who they are changes neither rank nor living. |
 | Mons de Vila | rank | commoner | not_stated | not_stated | High command gives no rank by itself. |
 | Ricote | phase | all_through | changes | all_through | A disguise or a mistake about who they are changes neither rank nor living. |
@@ -196,6 +196,37 @@ El sexo de los personajes ya estaba en su ficha, y los lectores lo veían en el 
 | el gitano del asno | rank | commoner | not_stated | not_stated | Theft gives no rank. |
 | el gitano del asno | living | trade | taking | taking | He steals the donkey and sells it again. |
 | Juanillo | living | service | trade | service | An apprentice works for a master. |
+
+## Lo que dicen los libros
+
+Lo buscó el hilo de literatura en el texto de máquina de las copias citadas. **No se miró cada línea en la imagen.** Este valor sustituye al de los dos lectores. Estas palabras aún no son pasajes de la base, así que en el archivo de datos no van y el valor figura como sacado de la ficha.
+
+| Personaje | Antes | Ahora | Palabras | Dónde |
+| --- | --- | --- | --- | --- |
+| doña Clara Malec, después Maleca | not_stated, not_stated | noble, not_stated | «en quien sangre ilustre dura de los Reyes de Granada, tiene una hija» | p. 11 |
+| doña Isabel Tuzaní, después Lidora | not_stated, not_stated → ruler, not_stated | noble, not_stated → ruler, not_stated | «haciendo a su hermana Reina» | por su hermano, «otro hombre de igual nobleza» |
+| el señor don Juan de Austria | commoner, arms | ruler, arms | «hijo de Carlos Quinto» | sin página |
+| doña Estrella | not_stated, not_stated | noble, not_stated | «De mi hermana Estrella» | por su hermano, «Portocarrero ilustre» |
+| Samuel Leví | not_stated, not_stated | commoner, trade → commoner, not_stated | «para negocios de mercadería» | pp. 151-152; al final, enfermo en una choza |
+| mosén Pierres de Peralta | not_stated, not_stated | noble, office | «al frente de los caballeros navarros» / «Condestable» | p. 14 y después |
+| Preciosa | commoner, show → not_stated, not_stated | commoner, show → noble, kept | «hija de tan gran cauallero» | p. 119 y el final |
+| Don Fernando de Azevedo | not_stated, office | noble, office | «don Fernando de Azeuedo, cauallero del habito de Calatraua» | p. 119 |
+| Doña Guiomar de Meneses | not_stated, not_stated | noble, not_stated | - | p. 119, por la casa: su marido es caballero de Calatrava |
+| Don Benito Valls | commoner, not_stated | commoner, trade | «al cobrar unos créditos» | p. 103; presta dinero, y el libro no da nombre a su negocio |
+| Catalina Valls | not_stated, not_stated | commoner, kept | «vivía como una enfermera junto al padre» | p. 120 |
+| Gloria de Lantigua | not_stated, not_stated | commoner, kept | «única hija» | primera parte, p. 24; vive en casa de su padre |
+| Don Buenaventura de Lantigua | not_stated, not_stated | commoner, trade | «Dedicado á los negocios de banca, había sabido acrecentar su fortuna» | segunda parte, hacia las pp. 8-10 |
+| Serafinita de Lantigua | not_stated, not_stated | commoner, property | - | segunda parte, hacia la p. 8; hereda de su tío, primera parte, p. 20 |
+| Don Juan de Lantigua | not_stated, not_stated | commoner, learning | «abogado de mucha fama» | primera parte, p. 20 |
+| doña Paca (Francisca Juárez de Zapata) | not_stated, not_stated → not_stated, property | commoner, not_stated → commoner, property | - | p. 61: mujer de un intendente de ejército, con bienes; arruinada al empezar |
+| Petra o Pedra | not_stated, not_stated | commoner, not_stated | «empleado en el Matadero» | pp. 119-120; es el oficio de su padre |
+| don Frasquito Ponte Delgado | not_stated, not_stated | commoner, not_stated → commoner, property | «tenía un buen empleo» | pp. 89 y 209; el empleo es pasado, y al final hereda |
+| Sancho Panza | not_stated, not_stated | commoner, service | «me señale salario conocido de lo que me ha de dar cada mes» | f. 24 |
+| don Antonio Moreno | not_stated, not_stated | noble, not_stated | «Cauallero rico, y discreto» | capítulo 62 |
+| Luisa | commoner, craft → not_stated, not_stated | commoner, craft → noble, not_stated | «la señora marquesa» | pp. 14-15; así llaman a su madre |
+| Felipe, «el Zurdo» | not_stated, not_stated | not_stated, taking | - | hacia la p. 9: un vecino le achaca los robos del camino |
+
+No se halló nada del rango del teniente de Madrid, ni de la Diega, Eugenia Pérez y el renegado español.
 
 ## Las reglas, como las tuvieron los lectores
 
@@ -274,10 +305,10 @@ Leave out rank2 and living2 when `phase=all_through`. Leave out the doubt when t
 | Personaje | Rango | De qué vive | Al final | Trato |
 | --- | --- | --- | --- | --- |
 | don Álvaro Tuzaní (`amar`) | noble | not_stated | - | well |
-| doña Clara Malec, después Maleca (`amar`) | not_stated | not_stated | - | well |
+| doña Clara Malec, después Maleca (`amar`) | noble | not_stated | - | well |
 | don Juan Malec, después Ladín (`amar`) | noble | office | - | well |
 | don Fernando de Válor, después Abenhumeya (`amar`) | noble | not_stated | ruler, office | mixed |
-| doña Isabel Tuzaní, después Lidora (`amar`) | not_stated | not_stated | ruler, not_stated | well |
+| doña Isabel Tuzaní, después Lidora (`amar`) | noble | not_stated | ruler, not_stated | well |
 | Alcuzcuz (`amar`) | commoner | trade | commoner, service | mixed |
 | Cadí (`amar`) | not_stated | not_stated | - | neither |
 | Beatriz, después Zara (`amar`) | commoner | service | - | neither |
@@ -285,7 +316,7 @@ Leave out rank2 and living2 when `phase=all_through`. Leave out the doubt when t
 | los moriscos de la Alpujarra (`amar`) | commoner | land | - | mixed |
 | don Juan de Mendoza (`amar`) | noble | office | - | mixed |
 | Garcés (`amar`) | commoner | arms | - | badly |
-| el señor don Juan de Austria (`amar`) | not_stated | arms | - | mixed |
+| el señor don Juan de Austria (`amar`) | ruler | arms | - | mixed |
 | don Lope de Figueroa (`amar`) | commoner | arms | - | mixed |
 | Rosambuco, después fray Benito (`amo`) | enslaved | slave_work | freed, church | well |
 | Catalina (`amo`) | enslaved | slave_work | - | mixed |
@@ -296,7 +327,7 @@ Leave out rank2 and living2 when `phase=all_through`. Leave out the doubt when t
 | el Niño Jesús (`amo`) | no_rank | no_living | - | well |
 | el conde César (`amo`) | noble | not_stated | - | badly |
 | Bilán (`amo`) | commoner | service | - | badly |
-| doña Estrella (`amo`) | not_stated | not_stated | - | neither |
+| doña Estrella (`amo`) | noble | not_stated | - | neither |
 | el demonio (`amo`) | no_rank | no_living | - | badly |
 | un soldado de los piratas turcos (`amo`) | commoner | arms | - | neither |
 | el narrador, «un loco» (`loco`) | not_stated | not_stated | - | well |
@@ -307,13 +338,13 @@ Leave out rank2 and living2 when `phase=all_through`. Leave out the doubt when t
 | Maese Adán (`loco`) | commoner | office | - | badly |
 | don Félix (`loco`) | noble | not_stated | - | neither |
 | Jimeno (`blanca`) | not_stated | not_stated | ruler, arms | well |
-| Samuel Leví (`blanca`) | not_stated | not_stated | - | well |
+| Samuel Leví (`blanca`) | commoner | trade | commoner, not_stated | well |
 | Raquel (`blanca`) | not_stated | not_stated | - | well |
 | doña Leonor (`blanca`) | noble | not_stated | ruler, office | badly |
 | doña Blanca, princesa de Viana (`blanca`) | commoner | not_stated | ruler, not_stated | well |
 | Inés, la penitente (`blanca`) | not_stated | not_stated | - | well |
 | el padre Abarca (`blanca`) | clergy | church | - | badly |
-| mosén Pierres de Peralta (`blanca`) | not_stated | not_stated | - | neither |
+| mosén Pierres de Peralta (`blanca`) | noble | office | - | neither |
 | la gente de las afueras de Estella (`blanca`) | not_stated | not_stated | - | badly |
 | Alcaparrón (`bodega`) | commoner | land | - | well |
 | la tía Alcaparrona (`bodega`) | commoner | show | - | well |
@@ -326,7 +357,7 @@ Leave out rank2 and living2 when `phase=all_through`. Leave out the doubt when t
 | el joven gitano (`examen`) | not_stated | not_stated | - | badly |
 | el sacerdote (`examen`) | clergy | church | - | neither |
 | los gitanos de Triana (`examen`) | not_stated | not_stated | - | badly |
-| Preciosa (`gitanilla`) | commoner | show | not_stated, not_stated | well |
+| Preciosa (`gitanilla`) | commoner | show | noble, kept | well |
 | La gitana vieja (`gitanilla`) | commoner | show | commoner, kept | mixed |
 | Andrés Caballero (`gitanilla`) | noble | not_stated | - | well |
 | Clemente (`gitanilla`) | commoner | service | - | neither |
@@ -338,8 +369,8 @@ Leave out rank2 and living2 when `phase=all_through`. Leave out the doubt when t
 | Juana Carducha (`gitanilla`) | commoner | not_stated | - | badly |
 | El alcalde (`gitanilla`) | not_stated | office | - | badly |
 | El soldado, sobrino del alcalde (`gitanilla`) | commoner | arms | - | badly |
-| Don Fernando de Azevedo (`gitanilla`) | not_stated | office | - | mixed |
-| Doña Guiomar de Meneses (`gitanilla`) | not_stated | not_stated | - | neither |
+| Don Fernando de Azevedo (`gitanilla`) | noble | office | - | mixed |
+| Doña Guiomar de Meneses (`gitanilla`) | noble | not_stated | - | neither |
 | Daniel Leví (`rosa`) | commoner | craft | - | badly |
 | Sara (`rosa`) | not_stated | not_stated | - | well |
 | El amante cristiano de Sara (`rosa`) | not_stated | not_stated | - | neither |
@@ -349,16 +380,16 @@ Leave out rank2 and living2 when `phase=all_through`. Leave out the doubt when t
 | Los vecinos de Toledo (`rosa`) | mixed | mixed | - | cannot_tell |
 | Jaime Febrer (`muertos`) | noble | not_stated | - | mixed |
 | Pablo Valls (`muertos`) | commoner | not_stated | - | well |
-| Don Benito Valls (`muertos`) | commoner | not_stated | - | mixed |
-| Catalina Valls (`muertos`) | not_stated | not_stated | - | well |
+| Don Benito Valls (`muertos`) | commoner | trade | - | mixed |
+| Catalina Valls (`muertos`) | commoner | kept | - | well |
 | Tòni Clapés (`muertos`) | commoner | trade | - | neither |
 | Los chuetas de Palma (`muertos`) | not_stated | not_stated | - | well |
 | Rafael Valls (`muertos`) | not_stated | not_stated | - | well |
-| Gloria de Lantigua (`gloria`) | not_stated | not_stated | - | well |
+| Gloria de Lantigua (`gloria`) | commoner | kept | - | well |
 | Daniel Morton (`gloria`) | commoner | not_stated | - | well |
 | Esther (`gloria`) | commoner | not_stated | - | mixed |
-| Don Buenaventura de Lantigua (`gloria`) | not_stated | not_stated | - | badly |
-| Serafinita de Lantigua (`gloria`) | not_stated | not_stated | - | badly |
+| Don Buenaventura de Lantigua (`gloria`) | commoner | trade | - | badly |
+| Serafinita de Lantigua (`gloria`) | commoner | property | - | badly |
 | Don Ángel de Lantigua (`gloria`) | clergy | church | - | mixed |
 | Sansón (`gloria`) | commoner | service | - | badly |
 | La Dolores (`asamblea`) | commoner | show | - | well |
@@ -371,7 +402,7 @@ Leave out rank2 and living2 when `phase=all_through`. Leave out the doubt when t
 | el comendador don Príamo Febrer (`muertos`) | noble | property | - | mixed |
 | el regidor Febrer (`muertos`) | not_stated | office | - | badly |
 | la Papisa Juana (`muertos`) | not_stated | not_stated | - | badly |
-| Don Juan de Lantigua (`gloria`) | not_stated | not_stated | - | neither |
+| Don Juan de Lantigua (`gloria`) | commoner | learning | - | neither |
 | la gente de Ficóbriga (`gloria`) | not_stated | not_stated | - | badly |
 | Caifás, el guarda del cementerio (`gloria`) | commoner | office | - | well |
 | el hijo de Gloria y Daniel (`gloria`) | not_stated | not_stated | - | neither |
@@ -396,10 +427,10 @@ Leave out rank2 and living2 when `phase=all_through`. Leave out the doubt when t
 | cuatro guardias civiles (`poemacj`) | commoner | arms | - | badly |
 | Almudena (`misericordia`) | commoner | begging | - | well |
 | Benina (Benigna de Casia) (`misericordia`) | commoner | service | - | well |
-| doña Paca (Francisca Juárez de Zapata) (`misericordia`) | not_stated | not_stated | not_stated, property | badly |
-| Petra o Pedra (`misericordia`) | not_stated | not_stated | - | neither |
+| doña Paca (Francisca Juárez de Zapata) (`misericordia`) | commoner | not_stated | commoner, property | badly |
+| Petra o Pedra (`misericordia`) | commoner | not_stated | - | neither |
 | la Diega (`misericordia`) | not_stated | not_stated | - | neither |
-| don Frasquito Ponte Delgado (`misericordia`) | not_stated | not_stated | - | badly |
+| don Frasquito Ponte Delgado (`misericordia`) | commoner | not_stated | commoner, property | badly |
 | don Romualdo Cedrón (`misericordia`) | clergy | church | - | neither |
 | el señor de Mayoral (`misericordia`) | clergy | church | - | neither |
 | Juliana (`misericordia`) | commoner | craft | - | mixed |
@@ -437,10 +468,10 @@ Leave out rank2 and living2 when `phase=all_through`. Leave out the doubt when t
 | Ana Félix, la Ricota (`quijote2`) | commoner | arms | not_stated, not_stated | well |
 | Francisca Ricota (`quijote2`) | not_stated | not_stated | - | neither |
 | Juan Tiopieyo (`quijote2`) | not_stated | not_stated | - | neither |
-| Sancho Panza (`quijote2`) | not_stated | not_stated | - | mixed |
+| Sancho Panza (`quijote2`) | commoner | service | - | mixed |
 | don Gaspar Gregorio (`quijote2`) | commoner | property | - | well |
 | el virrey (`quijote2`) | not_stated | office | - | well |
-| don Antonio Moreno (`quijote2`) | not_stated | not_stated | - | well |
+| don Antonio Moreno (`quijote2`) | noble | not_stated | - | well |
 | el renegado español (`quijote2`) | not_stated | not_stated | - | well |
 | Berganza (`coloquio`) | no_rank | no_living | - | mixed |
 | Cipión (`coloquio`) | no_rank | no_living | - | neither |
@@ -452,8 +483,8 @@ Leave out rank2 and living2 when `phase=all_through`. Leave out the doubt when t
 | la gitana del paje (`coloquio`) | not_stated | not_stated | - | neither |
 | el morisco de la huerta (`coloquio`) | commoner | land | - | well |
 | Tomás el quinquillero (`tomasq`) | commoner | trade | - | well |
-| Luisa (`tomasq`) | commoner | craft | not_stated, not_stated | well |
-| Felipe, «el Zurdo» (`tomasq`) | not_stated | not_stated | - | badly |
+| Luisa (`tomasq`) | commoner | craft | noble, not_stated | well |
+| Felipe, «el Zurdo» (`tomasq`) | not_stated | taking | - | badly |
 | Eugenia Pérez (`tomasq`) | not_stated | not_stated | - | well |
 | Magdalena de Ponzoa (`tomasq`) | noble | property | - | well |
 | el Conde de la Oliva (`tomasq`) | noble | not_stated | - | badly |
