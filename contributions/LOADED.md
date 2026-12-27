@@ -337,3 +337,5 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [argumentos-libertad-moriscos-03](argumentos-libertad-moriscos-03/report.md) | 6.0.58 | The arguments of ten more lawsuits for the freedom of moriscos, 1573-1590 |
 | [bases-y-lecturas-argumentos-02](bases-y-lecturas-argumentos-02/report.md) | 6.0.58 | On what ground somebody is said to be a slave, or not to be one, in the freedom lawsuits |
 | [olarte-loydi-principio-01](olarte-loydi-principio-01/report.md) | 6.0.58 | Martín de Olarte and his brother against Andrés de Loydi: the first images of the lawsuit |
+| [dichos-y-declaraciones-01](dichos-y-declaraciones-01/report.md) | 6.0.59 | Twenty-two texts broken down into who says what, to whom, and whether they affirm it or deny it |
+| [xuetes-comercio-embargos-mallorca-1886-1913-01](xuetes-comercio-embargos-mallorca-1886-1913-01/report.md) | 6.0.59 | Shops, seized houses and a death notice: six people of Mallorca, 1886-1913 |
