@@ -333,6 +333,7 @@ complainant|denunciante|
 claimant|demandante|Sues or claims in a civil suit
 defendant|demandado|Is sued in a civil suit
 witness|testigo|
+summoned|citado|Called by a court or an authority, and the paper does not say in what capacity: «para la práctica de cierta diligencia». They may be a witness, a party, a relative or under suspicion, and nobody has said which
 judge|juez|A person or an office
 enforcer|ejecutor|
 protector|protector|
