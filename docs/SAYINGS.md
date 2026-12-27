@@ -327,6 +327,8 @@ A character of a novel has an identifier that begins with `CH-`, and is nobody r
 
 It must report 0 errors. `--show` prints each text in plain lines: read them beside the words. The program cannot tell whether a voice is right, and that is where the trial readers failed most: in two texts both gave words to the wrong person.
 
+**A value that was put wrong is changed where it is**, in the file that gave it, and `corrections` in the same file keeps the earlier one: `{"table": "voice", "id": "VO-…", "field": "stands", "before": "for_them", "after": "own", "reason_es": "…", "on": "2026-12-27"}`. The same goes for `profile` (`PF-…`) and `judgement` (`JD-…`).
+
 ## What is not here yet
 
 - **The order that is itself an event.** A royal letter does not tell the order: it gives it. No field ties a saying to the event that it carries out.

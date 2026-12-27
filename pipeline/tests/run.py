@@ -265,6 +265,9 @@ def who_says_what_is_no_claim():
     wf([dict(pro,end=dict(rank='freed',living='service'))],[ju,dict(record=w[0][0],matter='power',reading_1='asks_power')]); build()
     assert q('select who_id,sex,rank,rank_at_end,living,living_at_end from v_voices')==[(p,'female','enslaved','freed','slave_work','service')],q('select * from v_voices'); assert set(q('select power,favour from v_words_said where record_id=?',w[0][0]))=={('asks_power','good')}
     r,_=export(); assert not r.returncode,r.stderr[-400:]
+    # a voice that was put wrong is changed where it is, and the earlier value stays on record
+    vo=q('select id from voices')[0][0]; vc=lambda i:put('data/sayings/voices.json',dict(schema=1,batch='voices',created_by='t',created_on='2026-12-27',reports=['t/r.md'],voices=[v],corrections=[dict(table='voice',id=i,field='stands',before='for_them',after=v['stands'],reason_es='x',on='2026-12-27')]))
+    vc('VO-000000000000'); assert build(ok=False).returncode; vc(vo); build(); assert q('select before,after from corrections where about=?',vo)==[('for_them',v['stands'])]
     for g in(dict(speaker='somebody else'),dict(stands='ours'),dict(work='WK-1'),dict(source=None),dict(through_es='x'),dict(year='1583')):
         put('data/sayings/voices.json',dict(schema=1,batch='voices',created_by='t',created_on='2026-12-27',reports=['t/r.md'],voices=[dict(v,**g)])); assert build(ok=False).returncode,g
 @test
