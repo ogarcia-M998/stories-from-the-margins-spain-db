@@ -387,3 +387,8 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [transcription-links-44](transcription-links-44/report.md) | 6.0.64 | Transcription links 44: more letters about Muslims in 53 registers of the chancery of Aragon |
 | [transcription-links-45](transcription-links-45/report.md) | 6.0.64 | Transcription links 45: captives, enslaved people and Jews in 19 registers of the chancery of Aragon |
 | [transcription-links-46](transcription-links-46/report.md) | 6.0.64 | Transcription links 46: poor people, brothels, Muslims, Jews and servants in 43 registers of the chancery of Aragon |
+| [voces-de-la-red-01](voces-de-la-red-01/report.md) | 6.0.65 | Whose voice each word is: the names of 157 voices of the network of words |
+| [transcription-links-47](transcription-links-47/report.md) | 6.0.65 | Transcription links 47: enslaved people and women in 40 registers of the chancery of Aragon |
+| [transcription-links-48](transcription-links-48/report.md) | 6.0.65 | Transcription links 48: converts and Jews in 29 registers of the chancery of Aragon |
+| [correcciones-cartas-reales-03](correcciones-cartas-reales-03/report.md) | 6.0.65 | Corrections: royal letters of Aragon and Valencia, third part |
+| [correcciones-cartas-reales-04](correcciones-cartas-reales-04/report.md) | 6.0.65 | Corrections: royal letters on converts and Jews |
