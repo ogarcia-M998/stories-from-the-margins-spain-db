@@ -2227,9 +2227,6 @@
    "sure": 3,
    "found_by": 1,
    "speaker": "jt-raquel",
-   "groups": [
-    "REL.JEW"
-   ],
    "attributes": [
     {
      "words": "sobervios",
@@ -2587,6 +2584,19 @@
    "what": "La reina, los nobles y la judía de Toledo en las crónicas de Castilla",
    "why_es": "La obra cuenta una leyenda sobre un rey real. Aquí no se ha buscado qué crónica la trae primero. Es trabajo para quien lee los archivos.",
    "seen_in": "la propia obra"
+  }
+ ],
+ "corrections": [
+  {
+   "table": "portrayals",
+   "record": "judia-toledo-p46",
+   "field": "groups",
+   "before": [
+    "REL.JEW"
+   ],
+   "after": null,
+   "reason_es": "Los rasgos se dan al grupo de la lectura, y «sobervios» lo dice Raquel de los cristianos, no de los judíos. Lo señaló Discourse el 27 de diciembre de 2026.",
+   "on": "2026-12-27"
   }
  ]
 }
