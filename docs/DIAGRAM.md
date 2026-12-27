@@ -2,7 +2,7 @@
 
 *Written by `tools/diagram.py` from the definition of the tables. Do not edit by hand.* [En español](DIAGRAM.es.md).
 
-It has 84 tables, 1112 fields and 250 joins. 73 of the tables are published in [`data/`](../data/README.md). The other 11 belong to the working files: they are described here so that anybody can see how the database is made, but their rows are not published.
+It has 91 tables, 1192 fields and 276 joins. 80 of the tables are published in [`data/`](../data/README.md). The other 11 belong to the working files: they are described here so that anybody can see how the database is made, but their rows are not published.
 
 What each field means is in the [data dictionary](data-dictionary.md), and why the database is built this way in [SCHEMA.md](SCHEMA.md). If a field was added after the last release, it is drawn here already and its data come with the next one.
 
@@ -23,6 +23,7 @@ flowchart TB
   people["<b>People, collectives and joined lives</b><br/>8 tables"]
   events["<b>Events and what they did</b><br/>4 tables"]
   places["<b>Places and routes</b><br/>7 tables"]
+  institutions["<b>Institutions: courts, councils, tribunals, parishes</b><br/>7 tables"]
   groups["<b>Names of groups, and the reasons given for them</b><br/>7 tables"]
   sayings["<b>Who says what, and whether they affirm it</b><br/>10 tables"]
   arguments["<b>Arguments</b><br/>4 tables"]
@@ -50,6 +51,11 @@ flowchart TB
   places -->|8| people
   places -->|3| events
   places -->|6| claims
+  institutions -->|2| people
+  institutions -->|1| places
+  institutions -->|4| events
+  institutions -->|4| sources
+  institutions -->|2| claims
   groups -->|7| claims
   groups -->|7| events
   groups -->|5| arguments
@@ -73,6 +79,7 @@ flowchart TB
   style people fill:#6b4c9a,color:#fff,stroke:#6b4c9a
   style events fill:#a33b4a,color:#fff,stroke:#a33b4a
   style places fill:#3d7a4a,color:#fff,stroke:#3d7a4a
+  style institutions fill:#7a5230,color:#fff,stroke:#7a5230
   style groups fill:#9a7a1c,color:#fff,stroke:#9a7a1c
   style sayings fill:#1f7a78,color:#fff,stroke:#1f7a78
   style arguments fill:#4a5fa5,color:#fff,stroke:#4a5fa5
@@ -487,7 +494,7 @@ erDiagram
     value event_found_by_us
     date date_from
     date date_to
-    value office
+    text office
     value office_basis
     value papers_of
     text claim_id FK
@@ -979,6 +986,134 @@ erDiagram
     value from_person_id FK
     value to_person_id FK
     value rests_on_join
+  }
+```
+
+### Institutions: courts, councils, tribunals, parishes
+
+- [`institutions`](data-dictionary.md#institutions), [`institution_names`](data-dictionary.md#institution_names), [`institution_relations`](data-dictionary.md#institution_relations), [`institution_powers`](data-dictionary.md#institution_powers), [`institution_acts`](data-dictionary.md#institution_acts), [`institution_mentions`](data-dictionary.md#institution_mentions), [`source_makers`](data-dictionary.md#source_makers).
+
+```mermaid
+erDiagram
+  collectives ||--o{ institutions : "collective_id"
+  batches ||--o{ institutions : "batch"
+  institutions ||--o{ institution_names : "collective_id"
+  batches ||--o{ institution_names : "batch"
+  institutions ||--o{ institution_relations : "institution_id"
+  institutions |o--o{ institution_relations : "other_id"
+  places |o--o{ institution_relations : "place_id"
+  events |o--o{ institution_relations : "event_id"
+  sources ||--o{ institution_relations : "source_id"
+  batches ||--o{ institution_relations : "batch"
+  institutions ||--o{ institution_powers : "institution_id"
+  events |o--o{ institution_powers : "rule_event_id"
+  sources ||--o{ institution_powers : "source_id"
+  batches ||--o{ institution_powers : "batch"
+  claims |o--o{ institution_acts : "claim_id"
+  events |o--o{ institution_acts : "event_id"
+  institutions |o--o{ institution_acts : "institution_id"
+  persons |o--o{ institution_acts : "person_id"
+  sources ||--o{ institution_acts : "source_id"
+  batches ||--o{ institution_acts : "batch"
+  institutions ||--o{ institution_mentions : "institution_id"
+  claims |o..o{ institution_mentions : "record_id"
+  event_impacts |o..o{ institution_mentions : "record_id"
+  sources ||--o{ source_makers : "source_id"
+  institutions |o--o{ source_makers : "institution_id"
+  batches ||--o{ source_makers : "batch"
+  institutions {
+    text collective_id PK, FK
+    text kind "required"
+    text unit "required"
+    text note
+    text batch FK "not published, required"
+  }
+  institution_names {
+    text collective_id PK, FK
+    text name PK
+    text search_key "required"
+    text batch FK "not published, required"
+  }
+  institution_relations {
+    text id PK
+    text institution_id FK "required"
+    text relation "required"
+    text other_id FK
+    text place_id FK
+    text place_text
+    text matter
+    text date_text
+    date date_from
+    date date_to
+    text date_kind
+    text date_end
+    date date_end_to
+    text event_id FK
+    text source_id FK "required"
+    text page
+    text words
+    text our_words
+    int sure "required"
+    text note
+    text batch FK "not published, required"
+  }
+  institution_powers {
+    text id PK
+    text institution_id FK "required"
+    text power "required"
+    text stance "required"
+    text over_whom
+    text limits
+    text date_text
+    date date_from
+    date date_to
+    text date_kind
+    text date_end
+    date date_end_to
+    text rule_event_id FK
+    text source_id FK "required"
+    text page
+    text words
+    text our_words
+    int sure "required"
+    text note
+    text batch FK "not published, required"
+  }
+  institution_acts {
+    text id PK
+    text claim_id FK
+    text event_id FK
+    text institution_id FK
+    text body_named
+    text office
+    text person_id FK
+    text person_named
+    text role "required"
+    text basis "required"
+    text source_id FK "required"
+    text page
+    text words
+    text our_words
+    int sure "required"
+    text note
+    text batch FK "not published, required"
+  }
+  institution_mentions {
+    text institution_id PK, FK
+    text field PK
+    text record_id PK, FK
+    text words
+  }
+  source_makers {
+    text source_id FK "required"
+    text institution_id FK
+    text kind
+    text role "required"
+    text basis "required"
+    text words
+    int sure "required"
+    text note
+    text batch FK "not published, required"
   }
 ```
 
@@ -1708,6 +1843,7 @@ A field with a list of identifiers, a field that may lead to several tables, and
 
 | Field | Leads to |
 |---|---|
+| `institution_mentions.record_id` | `claims`, `event_impacts` |
 | `redirects.record_id` | `records` |
 | `redirects.person_id` | `persons` |
 | `claim_links.other_id` | `claims` |
@@ -1784,4 +1920,4 @@ Two more joins go by text and not by identifier. A field whose values are codes 
 - `life_stops`: the view `v_life_stops`, saved.
 - `life_route_steps`: the view `v_life_route_steps`, saved.
 
-The 53 views hold no data of their own and are not drawn. They are in the [data dictionary](data-dictionary.md#views).
+The 58 views hold no data of their own and are not drawn. They are in the [data dictionary](data-dictionary.md#views).

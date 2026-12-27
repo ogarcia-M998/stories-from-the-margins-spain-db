@@ -443,6 +443,30 @@ def what_was_read_and_not_found_is_published():
     reset(); build(); again(lambda d:d.update(readings=[dict(source='s1',images_read='1-3',images_not_read='4-9',not_found='not copied: the sentence',reader='ai_model',read_on='2026-12-26')],source_remarks=[dict(source='s1',kind='misdated',value='El catálogo da otro año',speaker='researcher')])); build()
     r=subprocess.run([sys.executable,'-c','import sys;sys.path.insert(0,sys.argv[1]);import export_public as X;F,n=X.make(sys.argv[2]);print(F["tables/readings.jsonl"]+F["tables/source_remarks.jsonl"])',B+'/tools',B+'/generated/marginalia.sqlite'],capture_output=True,text=True); assert '4-9' in r.stdout and 'not copied' in r.stdout and 'misdated' in r.stdout and '"batch"' not in r.stdout,r.stdout+r.stderr[-300:]
 @test
+def an_institution_is_its_collective_and_has_no_second_identity():
+    open(M+'/t/in.md','w').write('# Report\n\nPRUEBA, Inquisición 7, f. 1: «gitana» «los inquisidores de Toledo mandamos prender a la dicha gitana María» «el Consejo mandó que se le diese tormento»\n')
+    reset(); batch('inst',reports=['t/in.md'],sources=dict(s1=S('PRUEBA, Inquisición 7','case_file','1600')),
+     collectives=dict(tol=dict(description_es='Tribunal de la Inquisición de Toledo',type='office',level='background',source='s1'),sup=dict(description_es='Consejo de la Suprema',type='office',level='background',source='s1')),
+     persons=dict(m=P('María la Prueba'),j=P('Juan Juez','male')),
+     events=dict(ar=dict(title_es='Causa contra María',date='1600',description_es='d',type='PROSECUTION',reality='established',level='main',source='s1',impacts=[dict(domain='liberty',direction='worsens',basis='text',agent='la Inquisición de Toledo')])),
+     claims=[c('m','takes_part_in','accused','ar',modality='charged',speaker='inquisition',speaker_id='Inquisición de Toledo',offences=[dict(code='theft')]),
+      c('m','group','COM.GITANO',speaker='inquisition',speaker_id='tol',stance='affirms',term='gitana',modality='alleged')],
+     institutions=[dict(collective='tol',kind='inquisition_tribunal',unit='one_body',names=['Inquisición de Toledo']),dict(collective='sup',kind='inquisition_council',unit='one_body',names=['Consejo de la Inquisición'])],
+     institution_relations=[dict(institution='tol',relation='answers_to',other='sup',date='1600',source='s1',words='el Consejo mandó que se le diese tormento',sure=2),dict(institution='tol',relation='seat_at',place='Toledo',date='1600',source='s1',our_words='x',sure=2)],
+     institution_powers=[dict(institution='sup',power='torture',stance='has',date='1600',source='s1',words='el Consejo mandó que se le diese tormento',sure=3)],
+     institution_acts=[dict(event='ar',institution='tol',person='j',office='inquisidor',role='ordered',basis='in_the_words',words='los inquisidores de Toledo mandamos prender a la dicha gitana María',source='s1',sure=3)],
+     source_makers=[dict(source='s1',institution='tol',role='made',basis='from_the_shelfmark',sure=2)])
+    d=json.load(open(B+'/incoming/inst.json')); E,A=VA.validate(d); assert not E,E
+    build(); n=lambda k:I('inst',k,'C' if k in('tol','sup') else 'P')
+    assert q('select institution_id,field from institution_mentions order by 2,1')==[(n('tol'),'effect_agent'),(n('tol'),'speaker'),(n('tol'),'speaker')],q('select * from institution_mentions')
+    assert q("select answers_to,seats,mentions,papers_made_sure,papers_made_guess from v_institutions where kind='inquisition_tribunal'")==[('Consejo de la Suprema','Toledo',3,0,1)],q('select * from v_institutions')
+    assert q("select distinct role,touched_id,code from v_institution_effects where touched='person'")==[('ordered',n('m'),'theft')]; assert q("select touched_id from v_institution_effects where touched='group'")
+    assert q('select speaking_institution_id,institutions_of_the_case from v_naming_and_power')==[(n('tol'),n('tol'))],q('select * from v_naming_and_power')
+    assert q('select person,office from v_institution_acts where found_in="act"')==[('Juan Juez','inquisidor')]; assert q('select kind from v_source_institution')==[('inquisition_tribunal',)]
+    G=dump(); build(); assert dump()==G
+    d['institution_acts'][0].pop('words'); d['source_makers'][0]['sure']=3; d['institution_relations'][0].pop('other'); d['institution_powers'][0]['institution']='m'; E=' '.join(VA.validate(d)[0]); assert all(x in E for x in('copy them','is a guess','goes with "other"','does not exist in collectives')),E
+
+@test
 def a_case_from_france_enters_like_any_other():
     """Invented, and dated so that it meets what differs: a year that begins at Easter, livres of Tours, a province that changed crown in 1659, a tribunal of the faith older than that of Castile"""
     open(M+'/t/fr.md','w').write('# Report\n\nPRUEBA, Archives départementales, 1 B 1, f. 1: «Jehanne la Bohémienne, vagabonde» «le douziesme fevrier mil cinq cens quarante cinq avant Pasques»\n\nPRUEBA, traité, 1660, p. 26: «le Comté de Roussillon demeurera au Roy»\n')

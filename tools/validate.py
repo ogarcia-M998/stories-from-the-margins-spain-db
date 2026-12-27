@@ -7,7 +7,7 @@ from lib import *; import vocabulary as V, passages as PS, sense as SE
 VO=V.VOCAB; ENTER={k:[c for c in v if c not in V.ONLY_SUMMARY.get(k,())] for k,v in VO.items()}
 # key: type. t text, n number, % 0 to 100, b true or false, d date, L list of texts, r reference to a key or identifier, w reference or plain words, #list code, #list* list of codes, @kind list of objects. ! = required
 SPEC=dict(
-root='schema:n! batch:t! study:#study! created_on:t! created_by:t! model:t reports:L! notes:t sources:x persons:x collectives:x events:x claims:x corrections:x novelty:x discarded:x not_same:x passages:x links:x checks:x readings:x source_remarks:x primary_sources:x leads:x objections:x searches:x rules_invoked:x group_bases:x group_consequences:x group_attributes:x basis_readings:x place_names:x place_relations:x',
+root='schema:n! batch:t! study:#study! created_on:t! created_by:t! model:t reports:L! notes:t sources:x persons:x collectives:x events:x claims:x corrections:x novelty:x discarded:x not_same:x passages:x links:x checks:x readings:x source_remarks:x primary_sources:x leads:x objections:x searches:x rules_invoked:x group_bases:x group_consequences:x group_attributes:x basis_readings:x place_names:x place_relations:x institutions:x institution_relations:x institution_powers:x institution_acts:x source_makers:x',
 source='id:t shelfmark:t title:t type:#source_type date:d url:t pares_id:t method:#method! page:t note:t copy_of:r reuse:#reuse credit:t found_by:t',
 person='id:t name:t descriptor:t sex:#sex level:#level! reason:t study:#study* spellings:L aliases:L names:@name summary_es:t summary_en:t life_story_es:t life_story_en:t translation_status:t not_to_confuse_with:t note:t',
 name='wording:t! type:#name_type! source:r speaker:#speaker date:d doubtful:b',
@@ -33,6 +33,11 @@ group_attribute='claim:t event:t argument:t source:r! page:t group:#group group_
 basis_reading='claim:t event:t argument:t source:r! group:#group group_named:t result:#basis_reading! words_seen:#words_seen! same_words_as:t found_by:n note:t',
 place_name='key:t place:t! name:t! language:t kind:#place_name_kind! date:d date_end:d date_kind:#date_kind source:r! page:t words:t note:t',
 place_relation='key:t place:t! relation:#place_relation! other_place:t collective:r date:d date_end:d date_kind:#date_kind event:r source:r! page:t words:t our_words:t sure:n! note:t',
+institution='collective:r! kind:#institution_kind! unit:#institution_unit! names:L note:t',
+institution_relation='key:t institution:r! relation:#institution_relation! other:r place:t matter:t date:d date_end:d date_kind:#date_kind event:r source:r! page:t words:t our_words:t sure:n! note:t',
+institution_power='key:t institution:r! power:#power! stance:#power_stance! over:t limits:t date:d date_end:d date_kind:#date_kind rule_event:r source:r! page:t words:t our_words:t sure:n! note:t',
+institution_act='key:t claim:t event:t institution:r body_named:t office:t person:r person_named:t role:#institution_role! basis:#act_basis! source:r! page:t words:t our_words:t sure:n! note:t',
+source_maker='source:r! institution:r kind:#institution_kind role:#maker_role! basis:#act_basis! words:t sure:n! note:t',
 primary_source='claim:t event:t source:r! primary_source:r reference:t page:t url:t stated_by:#speaker! note:t',
 correction='about:r! what:t! before:t after:t cause:#correction_cause! reason:t file:t corrected_on:t', novelty='about:r! probability:% scope:t note:t published_in:t', discarded='what:t! reason:t',
 objection='about:t! kind:#objection! raised_by:t raised_on:t! text:t! answer:t state:#objection_state!', not_same='ids:L! reason:t!')
@@ -86,7 +91,7 @@ def validate(d,path='',known=None,new=False):
     new: the batch is not in the database yet. What we now ask of everybody, and old batches do not have, is an error only here."""
     if not isinstance(d,dict): return ['root: not an object'],[]
     E,A=[],[]; e=lambda w,m:E.append(f'{w}: {m}'); a=lambda w,m:A.append(f'{w}: {m}')
-    DD=('sources','persons','collectives','events'); LL={'claims':'claim','corrections':'correction','novelty':'novelty','discarded':'discarded','not_same':'not_same','passages':'passage','links':'link','checks':'check','readings':'reading','source_remarks':'source_remark','primary_sources':'primary_source','leads':'lead','objections':'objection','searches':'search','rules_invoked':'rule_invoked','group_bases':'group_basis','group_consequences':'group_consequence','group_attributes':'group_attribute','basis_readings':'basis_reading','place_names':'place_name','place_relations':'place_relation'}
+    DD=('sources','persons','collectives','events'); LL={'claims':'claim','corrections':'correction','novelty':'novelty','discarded':'discarded','not_same':'not_same','passages':'passage','links':'link','checks':'check','readings':'reading','source_remarks':'source_remark','primary_sources':'primary_source','leads':'lead','objections':'objection','searches':'search','rules_invoked':'rule_invoked','group_bases':'group_basis','group_consequences':'group_consequence','group_attributes':'group_attribute','basis_readings':'basis_reading','place_names':'place_name','place_relations':'place_relation','institutions':'institution','institution_relations':'institution_relation','institution_powers':'institution_power','institution_acts':'institution_act','source_makers':'source_maker'}
     for k in DD:
         if not isinstance(d.get(k) or {},dict): e(k,'must be an object {key: …}')
         else: [e(f'{k}.{i}','not an object') for i,x in (d.get(k) or {}).items() if not isinstance(x,dict)]
@@ -415,7 +420,7 @@ def validate(d,path='',known=None,new=False):
             w=f'{n}[{i}]'
             if not check(o,t,w): continue
             for z in('source','read_in_source','other_source','primary_source','rule_source'):
-                if o.get(z) and o[z] not in F and not(t in('primary_source','rule_invoked','group_basis','group_consequence','group_attribute','basis_reading','place_name','place_relation') and re.fullmatch(r'F-[0-9a-f]{12}',o[z]) and (known is None or o[z] in known)): e(w,z+' does not exist: '+o[z])
+                if o.get(z) and o[z] not in F and not(t in('primary_source','rule_invoked','group_basis','group_consequence','group_attribute','basis_reading','place_name','place_relation','institution_relation','institution_power','institution_act','source_maker') and re.fullmatch(r'F-[0-9a-f]{12}',o[z]) and (known is None or o[z] in known)): e(w,z+' does not exist: '+o[z])
             if t in('correction','novelty') and not kind(o['about']) and not(t=='correction' and (ANY_ID.fullmatch(o['about']) or ARG_ID.fullmatch(o['about']))): e(w,f'"about" does not exist: {o["about"]}')
             if t=='not_same' and (len(o['ids'])<2 or any(not kind(x) or kind(x)=='events' for x in o['ids'])): e(w,'ids: two or more persons, or two or more collectives, that exist')
             if t=='passage':
@@ -438,6 +443,26 @@ def validate(d,path='',known=None,new=False):
             if t in('place_name','place_relation'):
                 if o.get('date_end') and not o.get('date'): e(w,'date_end without date')
                 words(o,w,src=o.get('source'))
+            if t in('institution','institution_relation','institution_power','institution_act','source_maker'):
+                for z,k_ in(('collective','collectives'),('institution','collectives'),('other','collectives'),('event','events'),('rule_event','events'),('person','persons')):
+                    if o.get(z) and kind(o[z])!=k_: e(w,f'{z} does not exist in {k_}: {o[z]}')
+                if 'sure' in S[t] and o['sure'] not in(1,2,3): e(w,'sure is 1, 2 or 3')
+                if o.get('date_end') and not o.get('date'): e(w,'date_end without date')
+                if t in('institution_relation','institution_power') and not(o.get('words') or o.get('our_words')): e(w,'what does the source say? "words", or "our_words" if they cannot be copied')
+                if t!='institution': words(o,w,src=o.get('source'))
+            if t=='institution_relation':
+                r=o['relation']; need='place' if r in('seat_at','jurisdiction_over') else 'matter' if r=='jurisdiction_in' else 'other'
+                if not o.get(need) or sum(bool(o.get(z)) for z in('other','place','matter'))!=1: e(w,f'{r} goes with "{need}", and with nothing else')
+                if o.get('other')==o['institution']: e(w,'a body has no relation with itself')
+                if not o.get('date'): a(w,'without date: when was it so?')
+            if t=='institution_act':
+                if bool(o.get('claim'))==bool(o.get('event')): e(w,'what it did: a claim or an event, one of the two')
+                if not any(o.get(z) for z in('institution','body_named','person','person_named','office')): e(w,'who? institution, or body_named with the words of the paper, or whoever acted for it')
+                if o['basis']=='in_the_words' and not o.get('words'): e(w,'in_the_words: copy them in "words"')
+                if o['basis']!='in_the_words' and o['sure']==3: e(w,'sure 3 is only for what the words say')
+            if t=='source_maker':
+                if bool(o.get('institution'))==bool(o.get('kind')): e(w,'institution, or only its kind if we do not know which one: one of the two')
+                if o['basis']=='from_the_shelfmark' and o['sure']==3: e(w,'from_the_shelfmark is a guess: sure is 1 or 2')
             if t=='rule_invoked':
                 if o.get('claim') and o.get('event'): e(w,'it is invoked in a claim or in an event: one row for each')
                 if o['given_as']=='copied' and not o.get('words'): e(w,'the document copies the rule: put what it orders in "words", as it stands there')

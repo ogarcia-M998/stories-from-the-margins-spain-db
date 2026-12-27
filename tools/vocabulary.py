@@ -1144,6 +1144,107 @@ concerns_because=_v("""charge|un cargo|One of the 17 charges for what people bel
 measure|una medida|An effect aimed at a group
 name_in_source|un nombre que da una fuente|A paper, a scholar or a catalogue gives a group name to somebody the event is about, or the words copied from its document have it
 name_our_reading|un nombre que ponemos nosotros|The group name is there only by our own reading"""),
+institution_kind=_v("""inquisition_council|Consejo de la Inquisición|The Suprema, above the tribunals
+inquisition_tribunal|tribunal de la Inquisición|One of its district courts
+royal_council|consejo real|A council that advised, judged or governed for the king: of Castile, of Aragon, of the Indies, of War
+high_court|chancillería o audiencia|A court of appeal
+trial_court|juzgado|The court of a town or district that tried a case first
+local_justice|justicia local|A corregidor, alcalde, veguer, baile or other officer who judged in a town
+military_court|tribunal militar|
+church_court|tribunal eclesiástico|The court of a bishop or his vicar
+bishopric|obispado|The bishop, his chapter and his offices, when not judging
+parish|parroquia|
+religious_house|convento u orden|
+town_council|concejo o ayuntamiento|
+provincial_body|autoridad provincial|
+estates|Cortes o juntas|An assembly of estates, valleys or provinces, and its standing committee
+chancery|cancillería o registro|The office that wrote, sealed or registered the king's letters
+treasury|hacienda|Whoever counted or collected for the crown, a town or a tribunal
+house_of_trade|casa de contratación|
+government|Gobierno|
+police|policía o Guardia Civil|
+prison|cárcel|
+hospital|hospital|
+school|colegio o seminario|
+guild|gremio|
+confraternity|cofradía|
+notary|escribano o notario|
+lordship|señorío|A lord and his officers
+press|prensa|
+company|empresa|An employer, a mine, a theatre
+association|asociación|
+other|otra|"""),
+institution_unit=_v("""one_body|una sola|One body that can be pointed to: the tribunal of Toledo, the council of Rentería
+system|un conjunto|Several bodies that acted as one, when the paper does not say which: the Inquisition as a whole
+unsure|sin saber|"""),
+institution_relation=_v("""answers_to|responde ante|The body above it, which could order it or ask it for accounts
+appeals_go_to|se apela ante|Whoever hears the appeals against it
+section_of|es parte de|A chamber, office or prison of a larger body
+seat_at|tiene su sede en|The town where it sat. A relation, because a court moves, and because its own papers often do not say where it sits
+jurisdiction_over|tiene jurisdicción sobre|The territory it could act in
+jurisdiction_in|entiende de|The matters or persons it could act on: matters of faith, thefts, the clergy
+continues|continúa a|The same office under another name or after a reform
+split_from|se separó de|
+works_with|actúa con|Two bodies that do a thing together, neither above the other"""),
+power=_v("""summon|citar|
+search_and_arrest|buscar y prender|
+hold_in_prison|tener preso|
+question|interrogar|
+torture|dar tormento|
+judge|juzgar|
+hear_appeals|ver apelaciones|
+sentence_to_death|condenar a muerte|
+sentence_to_galleys_or_labour|condenar a galeras o trabajos|
+flog_or_shame|azotar o avergonzar en público|
+banish|desterrar|
+fine|multar|
+confiscate|confiscar bienes|
+tax|cobrar impuestos|
+register_people|hacer listas de personas|
+inspect|visitar e inspeccionar|
+make_rules|dictar normas|
+forbid_a_way_of_life|prohibir un modo de vida|Dress, language, trade, roaming, living together
+admit_or_exclude|admitir o excluir|From a town, office, trade, church or brotherhood
+license|dar licencia|
+declare_who_somebody_is|declarar qué es alguien|Its word made somebody an Old Christian, a neighbour, a gitano or a slave before the law
+free|dejar libre|From prison or slavery
+pardon|perdonar|
+absolve|absolver|Of a charge, or of a sin
+relieve|socorrer|
+take_children|quitar los hijos|
+other|otro|"""),
+power_stance=_v("""has|lo tiene|The source gives it this power, or shows it being used without dispute
+claims|lo pretende|The body says that it may, and nobody else says so here
+denied|se lo niegan|A party, a rule or a higher body says that it may not
+taken_away|se lo quitan|It had it until then"""),
+institution_role=_v("""summoned|citó|Called or looked for somebody
+charged|acusó|
+investigated|investigó|
+judged|juzgó|Tried the case. It says nothing of the end
+decided|decidió|Gave the sentence, order or ruling
+confirmed|confirmó|A higher body that upheld it
+overturned|revocó|
+ordered|ordenó|
+carried_out|ejecutó|
+granted|concedió|
+refused|denegó|
+asked|pidió|The body is the one that asks, complains or goes to law
+was_asked|recibió la petición|
+protected|protegió|
+spoke|habló|The words of the claim are its own
+wrote_down|lo puso por escrito|
+other|otro|"""),
+act_basis=_v("""in_the_words|está en las palabras|The words of the source name the body or its officer
+from_the_case|por la causa|The source does not say it there: it is the body that was dealing with the case
+from_the_seat|por la sede|We know only the town where it was decided
+from_the_shelfmark|por la signatura|A guess from the series that keeps the paper, without the paper saying so"""),
+maker_role=_v("""made|hizo el papel|The body whose office wrote it
+made_for|se hizo para|The body that asked for it or received it
+published|lo publicó|
+keeps|lo guarda|The archive that has it today"""),
+mention_field=_v("""speaker|quien habla|
+decided_by|quien decide|
+effect_agent|quien causa el efecto|"""),
 agent_kind=_v("""crown|corona|
 court|tribunal|
 inquisition|Inquisición|

@@ -48,6 +48,20 @@ With a name, without a name, and one who only passes through the papers.
  {"subject":"lavanderas","predicate":"size","source":"juicio","page":"img 7","speaker":"witness","speaker_id":"vecina","modality":"alleged","measures":[{"aspect":"present","amount":"20~ person","origin":"stated"}]}]}
 ```
 
+## An institution, its officers and what it did
+
+```json
+{"collectives":{"justicia":{"description_es":"Justicia de Toledo: su corregidor, su alcalde mayor y sus tenientes","type":"office","place":"Toledo","source":"juicio"},
+ "audiencia":{"description_es":"Real Audiencia y Chancillería de Valladolid","type":"office","place":"Valladolid","source":"juicio"}},
+"institutions":[{"collective":"justicia","kind":"local_justice","unit":"system"},{"collective":"audiencia","kind":"high_court","unit":"one_body","names":["Chancillería de Valladolid"]}],
+"institution_relations":[{"institution":"justicia","relation":"appeals_go_to","other":"audiencia","date":"1625","source":"juicio","page":"f. 12r","words":"vino en grado de apelacion de ante el alcalde mayor en la ciudad de Toledo","sure":3}],
+"institution_powers":[{"institution":"audiencia","power":"free","stance":"has","over":"Una mujer tenida por esclava","date":"1625","source":"juicio","page":"f. 12r","words":"declaramos por libre a la dicha Catalina","sure":3}],
+"institution_acts":[{"event":"causa","institution":"justicia","office":"alcalde mayor","person_named":"el doctor Gago","role":"judged","basis":"in_the_words","source":"juicio","page":"f. 12r","words":"el doctor Gago, alcalde mayor en la ciudad de Toledo","sure":3}],
+"source_makers":[{"source":"juicio","institution":"audiencia","role":"made","basis":"from_the_shelfmark","sure":2}]}
+```
+
+Look first whether the body is here (`find.py`), and use its `C-…`. The institution is that same collective: do not enter a second one. In a city with several courts, if the paper does not say which, enter `"unit":"unsure"`. The words of the example are invented: copy those of your document.
+
 ## An event
 
 One for each act. The place always with its role. `reality` says if it is established or only alleged.

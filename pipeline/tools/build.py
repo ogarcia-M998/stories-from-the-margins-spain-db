@@ -152,7 +152,7 @@ def compute(batches,today,known_ledger,public,av):
         if x['type']=='withdraw':
             for i in x.get('targets') or []: gone[i]=x
     # --- read the blocks
-    records,evs,cols,srcs,raw,remarks={}, {}, {}, {}, DD(list), []; corr,nov,disc,leads,readings,given,links_,checks_,objs,prim,sea_,ruls,gbas,gcon,gatt,brea,plnm,plrl=[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[]; REP={}; KEYS={}; left=DD(list)
+    records,evs,cols,srcs,raw,remarks={}, {}, {}, {}, DD(list), []; corr,nov,disc,leads,readings,given,links_,checks_,objs,prim,sea_,ruls,gbas,gcon,gatt,brea,plnm,plrl,inst,irel,ipow,iact,smak=[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[]; REP={}; KEYS={}; left=DD(list)
     for l in names_:
         d=batches[l]; F=d.get('sources') or {}; ref=ST_.refs(d); src=ST_.sources(d); inf=d['reports']; REP[l]=inf; out=wb.get(l)
         for z in('sources',)+tuple(IDS.values()):
@@ -191,6 +191,12 @@ def compute(batches,today,known_ledger,public,av):
         for k_,L_ in(('place_names',plnm),('place_relations',plrl)):
             for n,o in enumerate(d.get(k_) or []):
                 f1,f2=parse_date(o.get('date')); _,g2=parse_date(o.get('date_end')); L_.append(dict(o,id=hid('PN' if k_=='place_names' else 'PR',l,o.get('key') or n),source_id=src(o['source']),date_text=o.get('date'),date_from=f1,date_to=f2,date_end_to=g2,batch=l))
+        for k_,L_,p_ in(('institutions',inst,None),('institution_relations',irel,'IR'),('institution_powers',ipow,'IP'),('institution_acts',iact,'IA'),('source_makers',smak,None)):
+            for n,o in enumerate(d.get(k_) or []):
+                x=dict(o,batch=l)
+                if p_: f1,f2=parse_date(o.get('date')); _,g2=parse_date(o.get('date_end')); x.update(id=hid(p_,l,o.get('key') or n),date_text=o.get('date'),date_from=f1,date_to=f2,date_end_to=g2)
+                if o.get('source'): x['source_id']=src(o['source'])
+                L_.append(x)
         gbas+=[dict(o,source_id=src(o['source']),group_code=o.get('group'),argument_id=o.get('argument'),found_by=o.get('found_by') or 1,batch=l) for o in d.get('group_bases') or []]
         gatt+=[dict(o,source_id=src(o['source']),group_code=o.get('group'),argument_id=o.get('argument'),found_by=o.get('found_by') or 1,batch=l) for o in d.get('group_attributes') or []]
         brea+=[dict(o,source_id=src(o['source']),group_code=o.get('group'),argument_id=o.get('argument'),found_by=o.get('found_by') or 1,batch=l) for o in d.get('basis_readings') or []]
@@ -381,6 +387,31 @@ def compute(batches,today,known_ledger,public,av):
                 j=RF(o[k]) or o[k]
                 if j not in m: stop(f'{o["batch"]}: place_relations names something that does not exist: {o[k]}'); continue
                 o[k+'_id']=m[j]
+    inst_={}; iname={}; inames=[]
+    for t_,L_ in(('institutions',inst),('institution_relations',irel),('institution_powers',ipow),('institution_acts',iact),('source_makers',smak)):
+        for o in L_:
+            RF=ST_.refs(batches[o['batch']])
+            if o.get('source_id') and o['source_id'] not in srcs: stop(f'{o["batch"]}: {t_} names a source that does not exist: {o["source_id"]}')
+            for k,c_,m in(('collective','collective_id',cmap),('institution','institution_id',cmap),('other','other_id',cmap),('event','event_id',emap),('rule_event','rule_event_id',emap),('person','person_id',None)):
+                if o.get(k):
+                    j=RF(o[k]) or o[k]; j=R(j) if m is None else m.get(j)
+                    if not j or m is None and not exists(j): stop(f'{o["batch"]}: {t_} names something that does not exist: {o[k]}'); continue
+                    o[c_]=j
+            if o.get('claim'): o['claim_id']=KEYS[o['batch']].get(o['claim'],o['claim'])
+            if o.get('place'): o['place_id'],o['place_text']=(o['place'],LG[o['place']]['name']) if o['place'] in LG else (geo(o['place']),o['place'])
+            if o.get('over'): o['over_whom']=o['over']
+            if o.get('claim_id') and o['claim_id'] not in claims: stop(f'{o["batch"]}: {t_} names a claim that does not exist: {o["claim_id"]}')
+            if t_=='institutions':
+                z=inst_.setdefault(o['collective_id'],o)
+                if z is not o and(z['kind'],z['unit'])!=(o['kind'],o['unit']): stop(f'{o["batch"]}: {o["collective_id"]} is already {z["kind"]}, {z["unit"]} in {z["batch"]}, and here {o["kind"]}, {o["unit"]}')
+                for s in o.get('names') or []:
+                    q=norm(s); who=iname.setdefault(q,o['collective_id'])
+                    if who!=o['collective_id']: stop(f'{o["batch"]}: the name "{s}" belongs to two institutions, {who} and {o["collective_id"]}')
+                    elif not any(y['collective_id']==who and y['name']==s for y in inames): inames.append(dict(collective_id=who,name=s,search_key=q,batch=o['batch']))
+            else:
+                for c_ in('institution_id','other_id'):
+                    if o.get(c_) and o[c_] not in inst_: stop(f'{o["batch"]}: {t_}: {o[c_]} is not in institutions: say there what kind of body it is')
+    inst=list(inst_.values())
     # --- does it stand?
     clinks=sorted({(a,k,R(b) if ID.fullmatch(b) else b) for a,k,b in seen_links}); rests=DD(list); [rests[a].append(b) for a,k,b in clinks if k=='rests_on']
     ok_ver=lambda T,i:T[i].get('status','current') not in V.OUR_ERROR;   # a first trial that a second one replaced, or a law later revoked, did happen
@@ -753,11 +784,18 @@ def compute(batches,today,known_ledger,public,av):
     sp=lambda e:PP[e]['label'] if e in PP else next((c['description_es'] for c in col2 if c['id']==e),e)
     for e in ev2: e['speaker_name']=sp(e['_sp']) if e['_sp'] and ID.fullmatch(str(e['_sp'])) else e['_sp']
     lit=collections.Counter(h['place_text'] for h in claims.values() if h.get('place_text')); lit.update(c['place'] for c in cols.values() if c.get('place')); lit.update(x['place_text'] for x in preads)
+    def called_(v):   # the institution that a field names: by its identifier, or by one of its names, letter by letter without accents or a first article
+        q=norm(v or ''); return v if v in inst_ else iname.get(q) or iname.get(re.sub('^(la|el|los|las) ','',q))
+    imen=[]
+    for f_,L_,k_,i_ in(('speaker',claims.values(),'speaker',None),('decided_by',claims.values(),'decided_by',None),('effect_agent',imp,'agent',None)):
+        for h in L_:
+            v=(h.get('speaker_id') or h.get('speaker_name')) if f_=='speaker' else h.get(k_); j=called_(v) if v else None
+            if j: imen.append(dict(institution_id=j,field=f_,record_id=str(h['id']),words=None if v==j else v))
     ROWS=dict(entities=[dict(id=p['id'],kind='person',label=p['label']) for p in pers]+[dict(id=e['id'],kind='event',label=e['title_es']) for e in ev2]+[dict(id=c['id'],kind='collective',label=c['description_es']) for c in col2],
      persons=pers,**ARG,**WORK,**SAY,lives=lives,life_persons=lpers,life_clashes=lcl,records=[dict(f,id=i,person_id=pmap[i]) for i,f in records.items()],names=names,events=ev2,
      versions=[dict(o,id=i,entity_id=emap[i],speaker_name=o.get('speaker_id'),status=o.get('status','current')) for i,o in evs.items()]+[dict(o,id=i,entity_id=cmap[i],title_es=o['description_es'],description_es=None,speaker_name=o.get('speaker_id'),status=o.get('status','current')) for i,o in cols.items()],
      event_groups=[dict(event_id=e,group_code=g,basis=b,named_by=en_[e,g]) for (e,g),b in eg.items()],event_impacts=imp,collectives=col2,claims=list(claims.values()),claim_links=[dict(claim_id=a,relation=k,other_id=b) for a,k,b in clinks if a in claims],place_readings=preads,
-     money=money,measures=meas,claim_codes=codes,claim_trades=trd,translations=list(tra.values()),offences=offs,outcomes=outs,penalties=pens,harms=harms,sources=list(srcs.values()),source_remarks=remarks,primary_sources=prim,rules_invoked=ruls,place_names=plnm,place_relations=plrl,group_bases=gbas,group_consequences=gcon,group_attributes=gatt,basis_readings=brea,passages=list(psg.values()),passage_locations=locs,passage_checks=checks,readings=readings,passage_links=plinks,unverified_quotes=unver,
+     money=money,measures=meas,claim_codes=codes,claim_trades=trd,translations=list(tra.values()),offences=offs,outcomes=outs,penalties=pens,harms=harms,sources=list(srcs.values()),source_remarks=remarks,primary_sources=prim,rules_invoked=ruls,place_names=plnm,place_relations=plrl,institutions=inst,institution_names=inames,institution_relations=irel,institution_powers=ipow,institution_acts=iact,institution_mentions=imen,source_makers=smak,group_bases=gbas,group_consequences=gcon,group_attributes=gatt,basis_readings=brea,passages=list(psg.values()),passage_locations=locs,passage_checks=checks,readings=readings,passage_links=plinks,unverified_quotes=unver,
      withdrawn=[dict(id=i,kind=left[i][0][0] if left.get(i) else {'P':'person','E':'event','C':'collective','H':'claim','F':'source','T':'passage'}[i[0]],reason=x['reason'],by_decision=x['id'],withdrawn_on=x['decided_on']) for i,x in gone.items()]+[dict(id=i,kind='passage',code=x['code'],reason=x['reason'],text=disk[0][i]['text'],withdrawn_on=x['withdrawn_on']) for i,x in wd.items() if i not in gone],
      groups=[dict(g,code=k) for k,g in V.GROUPS.items()],vocabulary=[dict(vocabulary=v,code=c,label_en=x[0],label_es=x[1],definition_en=x[2]) for v,L_ in V.VOCAB.items() for c,x in L_.items()],places=pl['places'],place_wordings=[dict(wording=k,n=n,place_id=geo(k),confidence=entry(k).get('confidence'),reason=entry(k).get('reason') or (pl.get('not_located') or {}).get(k)) for k,n in lit.items()],
      corrections=corr,novelty=nov,discarded=disc,searches=sea,leads=leads,hypotheses=hyp,hypothesis_evidence=hev,objections=objs,batches=[{k:v for k,v in batches[l].items() if k in('batch','study','created_on','created_by','model','reports','notes')} for l in names_],
