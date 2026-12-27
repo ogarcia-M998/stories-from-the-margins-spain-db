@@ -115,7 +115,7 @@ def main(args):
         F=files(arg)
         if os.path.exists(os.path.join(arg,'arguments.json')): print(f'{arg}: '+('only arguments here' if not F else 'there are arguments too')+f'. Check them with: python3 tools/check_arguments.py {arg}')
         if os.path.exists(os.path.join(arg,'works.json')): print(f'{arg}: '+('only literary works here' if not F else 'there are literary works too')+f'. Check them with: python3 tools/check_works.py {arg}')
-        if not F and not any(os.path.exists(os.path.join(arg,x)) for x in('arguments.json','works.json','places-corrections.json')): print(arg+': no batch here (a .json file)'); wrong=1
+        if not F and not any(os.path.exists(os.path.join(arg,x)) for x in('arguments.json','works.json','places.json','places-corrections.json')): print(arg+': no batch here (a .json file)'); wrong=1
         if os.path.isdir(arg) and os.path.exists(os.path.join(arg,'places-corrections.json')): q=os.path.join(arg,'places-corrections.json'); b=corrected_places(q); print(f'{q}: {len(b)} errors'); [print('  ERROR',x) for x in b]; wrong|=bool(b)
         for p in F:
             try: d=json.load(open(p,encoding='utf-8'))
