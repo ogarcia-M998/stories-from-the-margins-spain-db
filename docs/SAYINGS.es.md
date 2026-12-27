@@ -1,0 +1,131 @@
+# Cómo se anota quién dice qué
+
+*[In English](SAYINGS.md)*
+
+*Traducción del original inglés, `SAYINGS.md`, hecha por un sistema de IA y sin revisar por una persona. Si las dos versiones no coinciden, vale la inglesa.*
+
+Un papel puede decir «no era gitano». Alguien lo dice, a alguien, sobre alguien, y lo niega. Esta página explica cómo se descompone un texto para que esas cuatro cosas queden separadas.
+
+*Óscar, dueño del proyecto, lo pidió y lo aprobó el 27 de diciembre de 2026, después de tres pruebas con 22 textos. El primer archivo es [dichos-y-declaraciones-01](../contributions/dichos-y-declaraciones-01/report.md).*
+
+## Las partes
+
+| Parte | Qué es | En «el dicho Francisco Hernandez no hera xitano» |
+| --- | --- | --- |
+| **Dicho** (`sayings`) | Alguien dice algo a alguien. Puede estar dentro de otro | El abogado habla al juez, dentro de una carta real |
+| **Declaración** (`statements`) | Una cosa que se puede decir, aparte de quién la dice y de si dice sí o no | Francisco Hernandez / es / xitano |
+| **Postura** (`stances`) | Qué hace un dicho con una declaración, con las palabras exactas | El abogado lo **niega**: «no hera xitano» |
+| **Marca** (`stance_markers`) | Una palabra que debilita o refuerza una postura | «en caso negado»: contrario al hecho |
+| **Interpretación** (`interpretations`) | Lo que un lector deduce y las palabras no dicen. Va firmada | Deja la ley en pie: dice que no le alcanza |
+| **Lo que no se sabe** (`unknowns`) | Lo que el texto deja sin respuesta, y por qué | Si dice también «español»: sin decidir |
+
+## Ocho reglas
+
+1. **Nada de esto es una afirmación (`claims`) de la base.** Estas tablas vuelven a leer palabras que ya están en ella. Ninguna cifra las suma a `claims`. Si una postura y una afirmación dicen lo mismo con las mismas palabras, `claim` las une, y son una sola cosa dicha una vez.
+2. **Una declaración no es verdad por estar aquí.** Solo es algo que alguien puede afirmar, negar o suponer.
+3. **La negación principal va en la postura, y en ningún otro sitio.** «Nadie estaba» es *algunos estaban*, negado. «No todos» es *todos*, negado. Una prohibición que el texto cuenta es *puede* (`may`), negado. Las negaciones que van dentro de una palabra o de una expresión se quedan en la declaración: «sin licencia», «se niega», «dejó de».
+4. **Una orden no se afirma.** Lo que alguien ordena o pide es `calls_for`. Lo que ordena que no se haga es `forbids`.
+5. **Nada deducido es una postura.** Ironías, insinuaciones, enlaces que ninguna palabra marca: `interpretations`.
+6. **Cada postura enseña sus palabras**, letra por letra, de un pasaje que está en la base.
+7. **Los huecos se anotan.** `not_stated` (no consta), `illegible` (ilegible), `undecided` (sin decidir) y `not_read` (no leído) son cuatro cosas distintas.
+8. **Cómo responde alguien a una regla es de esas palabras, y nunca de la persona.**
+
+## `sayings.json`
+
+Va en la carpeta de la contribución, con su informe. Si un pasaje no está en la base, va en un lote de la misma carpeta.
+
+| Campo de un texto | Qué significa |
+| --- | --- |
+| `key` | No se usa nunca más para otro texto |
+| `passages` o `work_passages` | Los pasajes de un documento, o de una edición de una obra |
+| `readers` | Cuántos lectores lo descompusieron por separado antes de acordarlo. 1 es una respuesta honrada |
+| `reader`, `read_on`, `note_en` | Quién firma, cuándo, y qué fue difícil o se dejó fuera |
+| `sayings`, `statements`, `stances`, `markers`, `interpretations`, `unknowns` | Las partes |
+
+### Dichos
+
+Empieza un dicho nuevo cuando cambia la voz, quien escucha o la fuerza. Exactamente uno no está dentro de ningún otro: la voz del papel o del narrador, también cuando solo la muestra el encabezamiento (entonces no lleva `words`). Un dicho necesita contenido. «Los amenazan», sin una palabra de la amenaza, es un hecho contado.
+
+- `force`: `tells` (cuenta), `asks` (pregunta), `orders` (ordena), `requests` (pide), `promises` (promete), `threatens` (amenaza), `exclaims` (exclama). Una acusación o una respuesta es `tells`.
+- `roles`: `speaker` (habla), `composer` (compuso las palabras), `writer` (las escribió), `for_whom` (en nombre de quién), `addressee` (a quién). `id` lleva a una persona o a un personaje. Si no se nombra a nadie, se escribe "not named".
+- `obtained`: cómo se obtuvieron las palabras: `inquiry` (averiguación), `examination` (examen), `confession` (confesión), `unasked` (por iniciativa propia), `not_stated`. Una vez en cada texto, en el dicho principal.
+- `voice`: `yo`, `we_group` (nosotros, un grupo), `we_office` (el nos de un rey o de un tribunal), `nobody` (nadie).
+
+### Declaraciones
+
+`subject`, `relation` y `object`, en inglés. Los nombres, y las palabras que clasifican a la gente (gitano, agote, negre), se quedan como están escritos. Una declaración por cada verbo o cualidad. Dos palabras para un hecho hacen una; dos hechos hacen dos.
+
+| `kind` | Prueba, en este orden | |
+| --- | --- | --- |
+| `called` | Se pone a alguien un nombre o la pertenencia a una clase de gente | es |
+| `becomes` | Pasa a ser, empieza o deja de | hace |
+| `undergoes` | Le ocurre algo al sujeto | hace |
+| `acts` | El sujeto hace, dice o se comporta | hace |
+| `tied` | Se le sitúa respecto a alguien o algo: hijo de, vive en, tiene un cargo | es |
+| `like` | Cómo es: una cualidad, una condición, un estado de ánimo | es |
+| `link` | Une dos declaraciones | |
+| `unclear` | Ninguna encaja, o encajan dos por igual | |
+
+- `holds`: `once` (una vez), `often` (a menudo), `for_now` (por ahora), `lasting` (duradero), `by_nature` (por naturaleza), `not_said` (no se dice). La descendencia es `tied` y `lasting`. `by_nature` es solo para un texto que presenta un rasgo o un hecho como nacido, inseparable o destinado: «nacieron en el mundo para ser ladrones».
+- `norm`: `must` (debe), `may` (está permitido) o `can` (es capaz), solo si el texto *cuenta* una regla o una capacidad. Una orden que alguien da no lleva ninguna.
+- `amount`: `all`, `some`, `one`, `several` o un número, cuando las palabras cuentan el sujeto. «Muchas gentes» es `several`.
+- `pieces`: cuándo, dónde, cómo, con qué, para qué, excepto.
+- `subject_ids`, `subject_group` (y lo mismo para `object`): quiénes son en la base. El grupo es el que **nombran las palabras**. No mete a nadie en él.
+- `subject_statement`, `object_statement`: otra declaración. «Ella nunca dijo que él fuera panadero.»
+- `ideas`: una lista corta de ideas (`thief`, `poor`, `outcast`…), cada una con la palabra como está escrita. Sirve para ver de cuántas maneras se dice la misma idea.
+
+**Partes iguales hacen una sola declaración**, así que quien la afirma y quien la niega se encuentran en ella. Una declaración es de su documento, salvo que hable de alguien identificado y diga algo que se pueda comparar. Las que se parecen mucho no se unen: eso lo decide un lector.
+
+### Enlaces
+
+Un enlace es una declaración con dos extremos, `from` y `to`, y necesita una postura como las demás. `from_denied` y `to_denied` dicen qué extremo se toma como negado. El extremo por el que pregunta el texto es `?`. Relaciones: `reason_for` (es razón de), `even_if` (aunque), `instead_of` (en lugar de), `follows` (viene después), `contradicts` (contradice), `explains` (explica), `example_of` (es ejemplo de), `more_exact_than` (es más exacto que), `compares` (compara), `condition_for` (es condición de), `purpose_of` (es el fin de), `contrasts` (contrasta), `fulfils` (cumple).
+
+- «No A sino B»: B `instead_of` A, con A negado.
+- «Si A, entonces B»: A y B son `supposes`, y el enlace se afirma.
+
+### Posturas y marcas
+
+`affirms` (afirma), `denies` (niega), `supposes` (supone), `questions` (pregunta), `leaves_open` (deja abierto), `calls_for` (pide que sea), `forbids` (prohíbe). La voz de fuera no toma postura sobre lo que dice otra, salvo que lo hagan sus palabras.
+
+Una marca tiene un `effect` (`weakens`, `strengthens`, `hearsay`, `contrary_to_fact`) y dice a qué posturas llega, con seguridad (`stated`) o quizá (`open`).
+
+**Un nombre usado de paso es una postura propia.** En «lo dit negre es tant pobre» el rey dice que el hombre es pobre, y solo repite que lo llaman negre: `hearsay`. **Una explicación entre paréntesis** es de quien lo cuenta o lo escribe. **«Se dizen», «llamado»**: quién da el nombre queda `undecided`.
+
+### Interpretaciones
+
+`says_en`, `why_en` y `sure`: 1 una conjetura, 2 probable, 3 casi seguro. Son propuestas hasta que una persona las acepta.
+
+Si alguien responde a una regla, se añaden `rule_en` (qué regla), `words` y `response`. Las cuatro respuestas vienen de Jesús Ibáñez, y sus nombres se guardan junto a los nuestros en `v_answers_to_rules`:
+
+| `response` | Qué hacen | Ibáñez |
+| --- | --- | --- |
+| `accepts` | Dejan la regla en pie: obedecen, dicen que no les alcanza, piden clemencia | conversa |
+| `refuses` | No cumplen, o dan la vuelta a sus valores | perversa |
+| `questions_ground` | Atacan su razón, o el derecho a dictarla | subversiva |
+| `shows_impossible` | Muestran que nadie puede cumplirla, o que cumplirla deja culpable de todos modos | reversiva |
+| `cannot_tell` | Responden, y no está claro cómo | |
+
+Usar una regla en favor propio no es responderle: eso va en `rules_invoked`, en el lote.
+
+## En la base
+
+Nueve tablas: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_markers`, `idea_words`, `interpretations` y `unknowns`. Una clave pasa a ser un identificador. Cuatro vistas:
+
+- `v_stances`: la entrada más fácil. Quién, dentro del dicho de quién, dice sí o no a qué, con las palabras.
+- `v_statement_voices`: las declaraciones sobre las que hay más de una postura.
+- `v_answers_to_rules`: cómo se responde a las reglas.
+- `v_idea_words`: las palabras que se usan para cada idea, y de quién.
+
+El personaje de una novela tiene un identificador que empieza por `CH-`, y no es nadie real. Hay que separarlos en cualquier cifra: `edition_id` está lleno en las obras y `source_id` en los documentos.
+
+## Cómo se añade un archivo
+
+    python3 tools/check_sayings.py --show contributions/<area>-<tema>-NN
+
+Debe dar 0 errores. `--show` escribe cada texto en líneas sencillas: hay que leerlas junto a las palabras. El programa no sabe si una voz es la correcta, y ahí es donde más fallaron los lectores de la prueba: en dos textos los dos dieron palabras a quien no las dijo.
+
+## Lo que todavía no está
+
+- **Quién preguntó.** En un interrogatorio la pregunta da forma a la respuesta. No se ha probado con ninguno.
+- **Lo que pasa de unas manos a otras** (bienes, personas, mensajes). Dos lectores coincidieron en 6 textos de 20, así que hay que volver a escribir la regla.
+- **Casi toda la base.** Solo están descompuestos los textos de la prueba. Las cuentas de estas tablas no dicen nada del resto.

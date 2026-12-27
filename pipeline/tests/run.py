@@ -181,6 +181,24 @@ def a_literary_work_is_nobody_real():
     assert {t for t in A_ if A_[t]!=Z[t]}<=six|{'ledger','corrections'} and all(len(Z[t])==1 for t in six),[t for t in A_ if A_[t]!=Z[t]]; assert q('select real_person_id from characters')==[(p,)]; assert q('select about,before,after from corrections where batch="novel"')==[(q('select id from portrayals')[0][0],'denied','claimed')]; assert q('select level,denied from v_denials where level="literature" order by 2')==[('literature','ground'),('literature','trait')]
     j['characters'][0]['real_person']='P-000000000000'; put('data/works/novel.json',j); assert build(ok=False).returncode
 @test
+def who_says_what_is_no_claim():
+    reset(); build(); a=dump(); src,pas=q("select source_id,id from passages where text=?",WORDS)[0]; p=I('one','ines'); nine={'saying_texts','sayings','saying_roles','statements','stances','stance_markers','idea_words','interpretations','unknowns'}
+    s=lambda k,**x:dict(dict(key=k,subject='Inés',subject_ids=[p],kind='acts',holds='once'),**x)
+    j=dict(schema=1,batch='who',created_by='t',created_on='2026-12-27',reports=['t/r.md'],texts=[dict(key='t1',passages=[pas],readers=2,read_on='2026-12-27',
+     sayings=[dict(key='y1',inside=None,force='tells',voice='nobody',roles=[dict(role='writer',who='the clerk')]),dict(key='y2',inside='y1',words='que venía huyendo',force='tells',obtained='confession',roles=[dict(role='speaker',who='Inés Prova',id=p)])],
+     statements=[s('s1',relation='flees from',object='a master'),s('s2',relation='has',object='a house',kind='tied',holds='not_said',ideas=[dict(idea='unprotected',word='no tenía casa')]),s('s3',relation='said',object_statement='s1'),{'key':'s4','kind':'link','relation':'reason_for','from':'s2','from_denied':True,'to':'s1'}],
+     stances=[dict(key='c1',saying='y2',statement='s1',stance='affirms',words='venía huyendo de su amo',claim=q("select id from claims where predicate='testimony'")[0][0]),dict(key='c2',saying='y2',statement='s2',stance='denies',words='no tenía casa'),dict(key='c3',saying='y1',statement='s3',stance='affirms',words='dijo que venía huyendo'),dict(key='c4',saying='y2',statement='s4',stance='affirms',words='y que no tenía casa')],
+     markers=[dict(words='dijo',effect='hearsay',reach=[dict(stance='c1',sure='stated'),dict(stance='c2',sure='open')])],
+     interpretations=[dict(key='i1',about='c1',says_en='x',why_en='y',sure=2,rule_en='the law on runaways',response='refuses',words='venía huyendo')],unknowns=[dict(about='s1',what_en='who the master is',mark='not_stated')])])
+    put('data/sayings/who.json',j); build(); b=dump(); assert {t for t in a if a[t]!=b[t]}<=nine|{'ledger'},[t for t in a if a[t]!=b[t]]
+    assert q('select stance,does_or_is,told_by,markers from v_stances where words=?','no tenía casa')==[('denies','is','the clerk','hearsay: dijo (?)')] and q('select ibanez from v_answers_to_rules')==[('perversa',)] and q('select idea,word,stance from v_idea_words')==[('unprotected','no tenía casa','denies')]
+    assert q('select o.id=s.object_statement_id from statements s join statements o on o.id=s.object_statement_id')==[(1,)]
+    def bad(f): x=copy.deepcopy(j); f(x['texts'][0]); put('data/sayings/who.json',x); assert build(ok=False).returncode,'accepted'
+    bad(lambda t:t['stances'][0].update(words='palabras que nadie dijo')); bad(lambda t:t['sayings'][1].update(inside=None)); bad(lambda t:t['stances'][3].update(statement='s9')); bad(lambda t:t['stances'].pop()); bad(lambda t:t['interpretations'][0].pop('rule_en')); bad(lambda t:t['interpretations'][0].update(state='accepted'))
+    bad(lambda t:t['statements'][0].update(norm='must_not')); bad(lambda t:t['statements'][0].update(subject_ids=['P-000000000000'])); bad(lambda t:t.update(passages=['T-000000000000'])); bad(lambda t:t['statements'].append(dict(t['statements'][0],key='s5'))); bad(lambda t:t['statements'][2].update(object_statement='s3')); bad(lambda t:t['stances'][0].update(claim='H-000000000000'))
+    x=copy.deepcopy(j); y=copy.deepcopy(j['texts'][0]); y['key']='t2'; x['texts'].append(y); put('data/sayings/who.json',x); build(); assert q('select count(*),count(distinct statement_id) from stances')==[(8,4)],'equal parts make one statement'; assert q('select count(*) from statements')==[(4,)] and len(q('select * from v_statement_voices'))==8
+    r,_=export(); assert not r.returncode,r.stderr[-400:]; d=sqlite3.connect(M+'/pub/marginalia-public.sqlite'); assert d.execute('select count(*) from v_stances').fetchone()==(8,)
+@test
 def the_route_of_a_person():
     reset(); build(); p=I('one','ines'); L=q('select place_text,meaning,was_there from v_stops where who_id=?',p); D={(x[0],x[2]) for x in L}
     assert ('Jaén','stated') in D and ('Toledo','stated') in D and ('Toledo','no') in D and ('Granada','origin') in D,L

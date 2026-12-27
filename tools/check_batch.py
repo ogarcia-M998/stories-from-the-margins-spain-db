@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Checks a contribution.   python3 tools/check_batch.py contributions/<folder> [another folder…]
-It reads every batch (*.json, except places.json, places-corrections.json, lives.json, arguments.json and works.json) of the folder, with the reports that the batch names, which are looked for inside contributions/.
+It reads every batch (*.json, except places.json, places-corrections.json, lives.json, arguments.json, works.json and sayings.json) of the folder, with the reports that the batch names, which are looked for inside contributions/.
 It says whether the batch is well formed and warns of what is unlikely. It cannot say whether it is true."""
 import sys,os,glob,json,re
 HERE=os.path.dirname(os.path.abspath(__file__)); BASE=os.path.dirname(HERE)
@@ -9,7 +9,7 @@ import validate as VA, find, passages as PS, vocabulary as V_
 from lib import source_key
 def files(arg):
     if os.path.isfile(arg): return [arg]
-    return sorted(p for p in glob.glob(os.path.join(arg,'*.json')) if os.path.basename(p)not in('places.json','places-corrections.json','lives.json','arguments.json','works.json'))
+    return sorted(p for p in glob.glob(os.path.join(arg,'*.json')) if os.path.basename(p)not in('places.json','places-corrections.json','lives.json','arguments.json','works.json','sayings.json'))
 def places(p):
     """The coordinates of new places"""
     d=json.load(open(p,encoding='utf-8')); L=d.get('places') or []; bad=[]
@@ -115,7 +115,8 @@ def main(args):
         F=files(arg)
         if os.path.exists(os.path.join(arg,'arguments.json')): print(f'{arg}: '+('only arguments here' if not F else 'there are arguments too')+f'. Check them with: python3 tools/check_arguments.py {arg}')
         if os.path.exists(os.path.join(arg,'works.json')): print(f'{arg}: '+('only literary works here' if not F else 'there are literary works too')+f'. Check them with: python3 tools/check_works.py {arg}')
-        if not F and not any(os.path.exists(os.path.join(arg,x)) for x in('arguments.json','works.json','places.json','places-corrections.json')): print(arg+': no batch here (a .json file)'); wrong=1
+        if os.path.exists(os.path.join(arg,'sayings.json')): print(f'{arg}: '+('only texts broken down into who says what here' if not F else 'there are texts broken down into who says what too')+f'. Check them with: python3 tools/check_sayings.py {arg}')
+        if not F and not any(os.path.exists(os.path.join(arg,x)) for x in('arguments.json','works.json','sayings.json','places.json','places-corrections.json')): print(arg+': no batch here (a .json file)'); wrong=1
         if os.path.isdir(arg) and os.path.exists(os.path.join(arg,'places-corrections.json')): q=os.path.join(arg,'places-corrections.json'); b=corrected_places(q); print(f'{q}: {len(b)} errors'); [print('  ERROR',x) for x in b]; wrong|=bool(b)
         for p in F:
             try: d=json.load(open(p,encoding='utf-8'))

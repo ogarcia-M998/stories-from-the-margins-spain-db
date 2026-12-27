@@ -40,7 +40,11 @@ work_editions='id batch position work_id title place printer year edition_kind u
 work_passages='id batch position edition_id page image text read_from',
 characters='id batch position work_id name other_names kind sex age groups summary_es summary_en pages turns_out_es turns_out_en real_person_id real_person_basis_es',
 episodes='id batch position work_id story_order title_es title_en what_es what_en by_ids to_ids acts place place_kind place_role place_id story_time pages passage_ids',
-portrayals='id batch position work_id passage_id words voice_in_work speaker_id speaker_es about_ids groups group_named race_word name_use attributes bases gist_es gist_en sure found_by note_es',   # literary works: apart from persons, events and sources
+portrayals='id batch position work_id passage_id words voice_in_work speaker_id speaker_es about_ids groups group_named race_word name_use attributes bases gist_es gist_en sure found_by note_es',
+saying_texts='id batch position source_id edition_id passage_ids work_passage_ids readers reader read_on note_en',sayings='id text_id position inside_id words force obtained grammatical_voice',saying_roles='saying_id role position who who_id who_group',
+statements='id scope subject subject_ids subject_group subject_statement_id relation object object_ids object_group object_statement_id kind holds norm amount pieces ideas from_id from_denied to_id to_denied',
+stances='id text_id position saying_id statement_id stance words claim_id',stance_markers='id text_id words effect stance_id reach',idea_words='text_id statement_id idea word',
+interpretations='id text_id position about_id says_en why_en sure rule_en response words reader read_on state checked_by checked_on',unknowns='id text_id position about_id what_en mark note_en',   # who says what: apart from the claims. Before them, literary works: apart from persons, events and sources
 meta='key value')
 FROM=dict(claims='(SELECT claims.*,'+D_.voice('claims')+' voice FROM claims)',event_sizes='v_event_size_range',redirects='(SELECT id record_id,person_id FROM records)',stops='stops',route_steps='route_steps',life_stops='life_stops',life_route_steps='life_route_steps')
 PUBLIC['life_stops']=PUBLIC['stops']+' person_id'; PUBLIC['life_route_steps']=PUBLIC['route_steps']+' from_person_id to_person_id rests_on_join'
@@ -50,6 +54,7 @@ def make(db):
     barred={r[0] for r in q("SELECT p.id FROM passages p JOIN sources s ON s.id=p.source_id WHERE s.reuse='link_only' OR p.read_from='edition_or_study'")}   # somebody else's edition: only the reference
     shut={r[0] for r in q("SELECT id FROM sources WHERE reuse='link_only'")}
     shut_works={r[0] for r in q("SELECT id FROM work_editions WHERE reuse='link_only'")}
+    shut_texts={i for i,s,e,p in q('SELECT id,source_id,edition_id,passage_ids FROM saying_texts') if s in shut or e in shut_works or barred&set(json.loads(p or '[]'))}   # broken down from somebody else's edition: what is said stays, its words do not
     for t,cols in PUBLIC.items():
         rows[t]=[]
         for r in q(f'SELECT {",".join(chr(34)+x+chr(34) for x in cols.split())} FROM {FROM.get(t,t)}'):
@@ -59,6 +64,7 @@ def make(db):
                 if x['id'] in barred: x.pop('text',None); n["passages without their text: the edition is somebody else's"]+=1
             if t in('arguments','source_remarks','rules_invoked','group_bases','group_consequences','group_attributes') and x['source_id'] in shut: x.pop('words',None); x.pop('basis_words',None)
             if t=='work_passages' and x['edition_id'] in shut_works: x.pop('text',None)
+            if t in('sayings','stances','stance_markers','interpretations','idea_words') and x['text_id'] in shut_texts: x.pop('words',None); x.pop('word',None)
             if t=='passage_links' and x['passage_id'] in barred: x.pop('words',None); x.pop('words_en',None)
             rows[t].append(x)
     line=lambda x:json.dumps(x,ensure_ascii=False)+'\n'

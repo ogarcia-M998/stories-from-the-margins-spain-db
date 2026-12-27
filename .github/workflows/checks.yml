@@ -38,3 +38,5 @@ jobs:
           exit $bad
       - name: Every record of literary works
         run: python3 tools/check_works.py contributions/*/works.json
+      - name: Every text broken down into who says what
+        run: python3 tools/check_sayings.py contributions/*/sayings.json
