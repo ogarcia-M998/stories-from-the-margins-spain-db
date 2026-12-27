@@ -1,12 +1,12 @@
 {
  "schema": 3,
- "batch": "xuetes-embargos-palma-1886-1902-01",
+ "batch": "xuetes-comercio-embargos-mallorca-1886-1913-01",
  "study": "xuetas",
  "created_on": "2026-12-27",
  "created_by": "Claude, for the project Stories from the margins",
  "model": "claude-opus-5-6",
  "reports": [
-  "xuetes-embargos-palma-1886-1902-01/report.md"
+  "xuetes-comercio-embargos-mallorca-1886-1913-01/report.md"
  ],
  "sources": {
   "b86": {
@@ -65,6 +65,43 @@
    "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=2231892&idImagen=21261099",
    "method": "image",
    "note": "El periódico dice que copia la lista del Boletín Oficial Eclesiástico."
+  },
+  "b93": {
+   "shelfmark": "Boletín oficial de la provincia de las Baleares, núm. 4170, 19 de octubre de 1893",
+   "type": "gazette",
+   "date": "1893-10-19",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=8183&idImagen=2009034400",
+   "method": "image"
+  },
+  "tar": {
+   "shelfmark": "La Tarde (Palma), año III, núm. 737, 5 de julio de 1905",
+   "type": "press",
+   "date": "1905-07-05",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=1101506&idImagen=10430946",
+   "method": "image"
+  },
+  "ult": {
+   "shelfmark": "La Última Hora (Palma), 18 de febrero de 1913",
+   "type": "press",
+   "date": "1913-02-18",
+   "url": "https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=419741&idImagen=2010879785",
+   "method": "image"
+  },
+  "pad": {
+   "shelfmark": "Archivo Municipal de Llucmajor, Sig. 2294.2, padrones de habitantes, relación alfabética de habitantes de la villa",
+   "type": "register",
+   "date": "1887..1950",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-P3NK-49VY-M",
+   "method": "image",
+   "note": "FamilySearch, película 107184066, imágenes 88 y 261 de 315. La 88 está en https://www.familysearch.org/ark:/61903/3:1:3QHV-L3NK-49X5-R. Las hojas no llevan fecha, y las del catálogo son las de toda la serie. Hace falta una cuenta gratuita."
+  },
+  "ar2": {
+   "shelfmark": "Archivo Diocesano de Mallorca, I07B30, Artà, libro de bautismos de 1821-1831, índice alfabético",
+   "type": "parish_entry",
+   "date": "1821..1831",
+   "url": "https://arxiudigital.maioricasacra.org/documento.php?ID=369&IDIOMA=es",
+   "method": "image",
+   "note": "La web solo enseña el índice del libro, no las partidas."
   },
   "art": {
    "shelfmark": "Archivo Diocesano de Mallorca, I07B32, Artà, libro de bautismos de 1831-1838, índice alfabético",
@@ -431,6 +468,158 @@
    ]
   },
   {
+   "subject": "P-1953019677ac",
+   "predicate": "resides_in",
+   "source": "pad",
+   "page": "img. 261",
+   "quote": "Segura Forteza Francisco Fuente 11",
+   "place": "Llucmajor (Mallorca)",
+   "date": "1887..1950",
+   "date_kind": "scope_only",
+   "note": "Calle de la Fuente, 11. La lista no lleva fecha: el catálogo solo da la de toda la serie.",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 84,
+   "arguments": [
+    "+ el padrón de Llucmajor pone en la misma casa a Francisco Segura Forteza y a Isabel María Fuster Forteza",
+    "+ la de 1857 es la única licencia del índice, de 1815 a 1903, de un Francesc Segura con una Fuster",
+    "+ el padrón da también, en esa casa, a personas apellidadas Segura Fuster",
+    "- la licencia se dio en Artà, y ellos vivían en Llucmajor",
+    "- el padrón no dice que fueran marido y mujer"
+   ]
+  },
+  {
+   "subject": "P-474242db978d",
+   "predicate": "resides_in",
+   "source": "pad",
+   "page": "img. 88",
+   "quote": "Fuster Forteza Isabel M.ª Fuente 11",
+   "place": "Llucmajor (Mallorca)",
+   "date": "1887..1950",
+   "date_kind": "scope_only",
+   "note": "Calle de la Fuente, 11. La lista no lleva fecha: el catálogo solo da la de toda la serie.",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 84,
+   "arguments": [
+    "+ el padrón de Llucmajor pone en la misma casa a Francisco Segura Forteza y a Isabel María Fuster Forteza",
+    "+ la de 1857 es la única licencia del índice, de 1815 a 1903, de un Francesc Segura con una Fuster",
+    "+ el padrón da también, en esa casa, a personas apellidadas Segura Fuster",
+    "- la licencia se dio en Artà, y ellos vivían en Llucmajor",
+    "- el padrón no dice que fueran marido y mujer"
+   ]
+  },
+  {
+   "subject": "P-1953019677ac",
+   "predicate": "occupation",
+   "source": "b93",
+   "page": "p. 2",
+   "quote": "15 Segura Forteza Francisco.—Id. 11.—Idem-14",
+   "value": "vendedor de jerga, una tela basta de lana",
+   "term": "Vendedor de gerga",
+   "date": "1893-10-19",
+   "note": "«Id.» es la calle de la Fuente, e «Idem» el oficio, que se dice dos líneas antes. Pagaba 52 pesetas al año por el negocio.",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 84,
+   "arguments": [
+    "+ el padrón de Llucmajor pone en la misma casa a Francisco Segura Forteza y a Isabel María Fuster Forteza",
+    "+ la de 1857 es la única licencia del índice, de 1815 a 1903, de un Francesc Segura con una Fuster",
+    "+ el padrón da también, en esa casa, a personas apellidadas Segura Fuster",
+    "- la licencia se dio en Artà, y ellos vivían en Llucmajor",
+    "- el padrón no dice que fueran marido y mujer",
+    "+ la tienda de 1893 estaba en la misma casa, calle de la Fuente, 11"
+   ]
+  },
+  {
+   "subject": "P-1953019677ac",
+   "predicate": "property",
+   "source": "tar",
+   "page": "p. 3",
+   "quote": "un predio propiedad del vecino de Lluchmayor Francisco Segura Forteza se incendiaron doscientos haces de trigo",
+   "value": "Tenía una finca con era, donde se quemaron doscientos haces de trigo",
+   "date": "..1905-07-05",
+   "money": [
+    {
+     "kind": "loss",
+     "amount": "570 peseta",
+     "direction": "out"
+    }
+   ],
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 78,
+   "arguments": [
+    "+ el padrón de Llucmajor pone en la misma casa a Francisco Segura Forteza y a Isabel María Fuster Forteza",
+    "+ la de 1857 es la única licencia del índice, de 1815 a 1903, de un Francesc Segura con una Fuster",
+    "+ el padrón da también, en esa casa, a personas apellidadas Segura Fuster",
+    "- la licencia se dio en Artà, y ellos vivían en Llucmajor",
+    "- el padrón no dice que fueran marido y mujer",
+    "- la noticia no dice dónde vivía, y podía haber otro del mismo nombre"
+   ]
+  },
+  {
+   "subject": "P-1953019677ac",
+   "predicate": "vecino_of",
+   "source": "tar",
+   "page": "p. 3",
+   "quote": "vecino de Lluchmayor Francisco Segura Forteza",
+   "value": "Llucmajor (Baleares)",
+   "date": "1905-07-05",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 78,
+   "arguments": [
+    "+ el padrón de Llucmajor pone en la misma casa a Francisco Segura Forteza y a Isabel María Fuster Forteza",
+    "+ la de 1857 es la única licencia del índice, de 1815 a 1903, de un Francesc Segura con una Fuster",
+    "+ el padrón da también, en esa casa, a personas apellidadas Segura Fuster",
+    "- la licencia se dio en Artà, y ellos vivían en Llucmajor",
+    "- el padrón no dice que fueran marido y mujer",
+    "- la noticia no dice dónde vivía, y podía haber otro del mismo nombre"
+   ]
+  },
+  {
+   "subject": "P-2ecaa6d5456c",
+   "predicate": "death",
+   "source": "ult",
+   "page": "p. 2",
+   "quote": "don Antonio Miró Segura, casado, 78 años",
+   "date": "1913-02-16",
+   "note": "Sale en una lista de defunciones por días. No dice el lugar.",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 70,
+   "arguments": [
+    "+ el nombre completo es el mismo",
+    "+ con 78 años habría nacido hacia 1835, edad que encaja con la licencia de 1873",
+    "- la lista no da la casa ni la familia",
+    "- los apellidos se repiten mucho en Palma"
+   ]
+  },
+  {
+   "subject": "P-2ecaa6d5456c",
+   "predicate": "age",
+   "source": "ult",
+   "page": "p. 2",
+   "quote": "don Antonio Miró Segura, casado, 78 años",
+   "value": "78",
+   "date": "1913-02-16",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 70,
+   "arguments": [
+    "+ el nombre completo es el mismo",
+    "- la lista no da la casa ni la familia"
+   ]
+  },
+  {
    "subject": "P-60a4b19a643e",
    "predicate": "father_of",
    "source": "art",
@@ -440,14 +629,13 @@
    "basis": "inferred",
    "modality": "deduced",
    "speaker": "researcher",
-   "probability": 76,
+   "probability": 70,
    "arguments": [
-    "+ el índice llama a su padre Aloysio, el mismo nombre poco común del Aloisi Fuster que tuvo licencia en Artà en 1821",
-    "+ es la única Isabel Fuster del índice de Artà de 1831 a 1838",
-    "+ tendría entre diecinueve y veintiséis años en 1857, cuando Elisabet Fuster tuvo licencia en Artà",
-    "- el índice no nombra a la madre",
-    "- la licencia de 1857 no nombra a los padres",
-    "- pudo nacer antes de 1831, y ese libro no se ha mirado"
+    "+ el índice llama a su padre Aloysio, el nombre poco común del Aloisi Fuster que tuvo licencia en Artà en 1821 con una Forteza",
+    "+ una Isabel María Fuster Forteza vivía en Llucmajor con un Francisco Segura: su madre se apellidaba Forteza",
+    "+ la de 1821 es la única licencia de Artà entre un Fuster y una Forteza de 1800 a 1862",
+    "- el índice de 1821 a 1831 trae en Artà otra Isabel María Fuster, hija de José, y un Josep Fuster tuvo licencia con una Forteza en Manacor en 1823",
+    "- el índice no nombra a la madre, ni la licencia de 1857 a los padres"
    ]
   },
   {
@@ -462,13 +650,11 @@
    "speaker": "researcher",
    "probability": 68,
    "arguments": [
-    "+ el índice llama a su padre Aloysio, el mismo nombre poco común del Aloisi Fuster que tuvo licencia en Artà en 1821",
-    "+ es la única Isabel Fuster del índice de Artà de 1831 a 1838",
-    "+ tendría entre diecinueve y veintiséis años en 1857, cuando Elisabet Fuster tuvo licencia en Artà",
-    "- el índice no nombra a la madre",
-    "- la licencia de 1857 no nombra a los padres",
-    "- pudo nacer antes de 1831, y ese libro no se ha mirado",
-    "- sale solo de que en 1821 Aloisi tuvo licencia para casarse con ella: pudo haber otra mujer después"
+    "+ el índice llama a su padre Aloysio, el nombre poco común del Aloisi Fuster que tuvo licencia en Artà en 1821 con una Forteza",
+    "+ una Isabel María Fuster Forteza vivía en Llucmajor con un Francisco Segura: su madre se apellidaba Forteza",
+    "+ la de 1821 es la única licencia de Artà entre un Fuster y una Forteza de 1800 a 1862",
+    "- el índice de 1821 a 1831 trae en Artà otra Isabel María Fuster, hija de José, y un Josep Fuster tuvo licencia con una Forteza en Manacor en 1823",
+    "- el índice no nombra a la madre, ni la licencia de 1857 a los padres"
    ]
   },
   {
@@ -484,23 +670,30 @@
    "basis": "inferred",
    "modality": "deduced",
    "speaker": "researcher",
-   "probability": 76,
+   "probability": 70,
    "arguments": [
-    "+ el índice llama a su padre Aloysio, el mismo nombre poco común del Aloisi Fuster que tuvo licencia en Artà en 1821",
-    "+ es la única Isabel Fuster del índice de Artà de 1831 a 1838",
-    "+ tendría entre diecinueve y veintiséis años en 1857, cuando Elisabet Fuster tuvo licencia en Artà",
-    "- el índice no nombra a la madre",
-    "- la licencia de 1857 no nombra a los padres",
-    "- pudo nacer antes de 1831, y ese libro no se ha mirado"
+    "+ el índice llama a su padre Aloysio, el nombre poco común del Aloisi Fuster que tuvo licencia en Artà en 1821 con una Forteza",
+    "+ una Isabel María Fuster Forteza vivía en Llucmajor con un Francisco Segura: su madre se apellidaba Forteza",
+    "+ la de 1821 es la única licencia de Artà entre un Fuster y una Forteza de 1800 a 1862",
+    "- el índice de 1821 a 1831 trae en Artà otra Isabel María Fuster, hija de José, y un Josep Fuster tuvo licencia con una Forteza en Manacor en 1823",
+    "- el índice no nombra a la madre, ni la licencia de 1857 a los padres"
    ]
   }
  ],
  "corrections": [
   {
+   "about": "P-1953019677ac",
+   "what": "summary_es",
+   "before": "En septiembre de 1857 tuvo licencia para casarse en Artà con Elisabet Fuster.",
+   "after": "En septiembre de 1857 tuvo licencia para casarse en Artà con Elisabet Fuster. Es probable que sea el Francisco Segura Forteza que vendía telas en Llucmajor en 1893 y tenía una finca en 1905.",
+   "cause": "omitted_context",
+   "reason": "Se añaden un padrón de Llucmajor, la matrícula de 1893 y una noticia de 1905. Lo de antes sigue igual."
+  },
+  {
    "about": "P-2ecaa6d5456c",
    "what": "summary_es",
    "before": "Marido de Mariana Taronjí, con licencia de junio de 1873. Un tribunal lo había declarado rico. En 1878 ella pidió ser pobre ante la ley para pleitear contra él.",
-   "after": "Marido de Mariana Taronjí, con licencia de junio de 1873. Un tribunal lo había declarado rico. En 1878 ella pidió ser pobre ante la ley para pleitear contra él. Es muy probable que fuera el dueño de varias casas de Palma que embargaron por impuestos entre 1886 y 1897. En 1902 estaba incapacitado.",
+   "after": "Marido de Mariana Taronjí, con licencia de junio de 1873. Un tribunal lo había declarado rico. En 1878 ella pidió ser pobre ante la ley para pleitear contra él. Es muy probable que fuera el dueño de varias casas de Palma que embargaron por impuestos entre 1886 y 1897. En 1902 estaba incapacitado. Quizá murió en febrero de 1913.",
    "cause": "omitted_context",
    "reason": "Se añade lo que dicen seis números del Boletín oficial. Lo de antes sigue igual."
   },
@@ -532,9 +725,9 @@
    "about": "P-474242db978d",
    "what": "summary_es",
    "before": "En septiembre de 1857 tuvo licencia para casarse en Artà con Francesc Segura.",
-   "after": "En septiembre de 1857 tuvo licencia para casarse en Artà con Francesc Segura. Es probable que sea la Isabel María Fuster, hija de Aloysio, bautizada en Artà entre 1831 y 1838.",
+   "after": "En septiembre de 1857 tuvo licencia para casarse en Artà con Francesc Segura. Es probable que sea la Isabel María Fuster, hija de Aloysio, bautizada en Artà entre 1831 y 1838, y la Isabel María Fuster Forteza que vivía después en Llucmajor.",
    "cause": "omitted_context",
-   "reason": "Se añade el índice de bautismos de Artà. Lo de antes sigue igual."
+   "reason": "Se añaden el índice de bautismos de Artà y un padrón de Llucmajor. Lo de antes sigue igual."
   }
  ],
  "passages": [
@@ -619,6 +812,54 @@
    "read_from": "image"
   },
   {
+   "key": "t-b93",
+   "source": "b93",
+   "page": "p. 2",
+   "text": "PUEBLO DE LLUCHMAYOR Año económico de 1893 á 1894. Clase 9.ª 13 Sastre Mut Antelmo —Convento 80.—Vendedor de gerga-14. 14 Pomar Bonnin Miguel.—Fuente 5.—Idem-14. 15 Segura Forteza Francisco.—Id. 11.—Idem-14. 52",
+   "words_by": "document",
+   "read_from": "image"
+  },
+  {
+   "key": "t-tar",
+   "source": "tar",
+   "page": "p. 3",
+   "text": "En la era de un predio propiedad del vecino de Lluchmayor Francisco Segura Forteza se incendiaron doscientos haces de trigo que en la misma se hallaban amontonados. El siniestro fué casual, debido á la imprudencia de unos chiquillos y acudieron á sofocarlo las autoridades de aquella villa. Las pérdidas materiales ocasionadas por el mismo ascienden á 570 pesetas.",
+   "words_by": "document",
+   "read_from": "image"
+  },
+  {
+   "key": "t-ult",
+   "source": "ult",
+   "page": "p. 2",
+   "text": "Dia 16.— Doña Francisca Garau, soltera, 83 años; el niño Miguel Gual Mandilego, un año; don Antonio Miró Segura, casado, 78 años; ron Ramón Morey Palou.",
+   "words_by": "document",
+   "read_from": "image"
+  },
+  {
+   "key": "t-pad",
+   "source": "pad",
+   "page": "img. 261",
+   "text": "Segura Forteza Francisco Fuente 11",
+   "words_by": "document",
+   "read_from": "image"
+  },
+  {
+   "key": "t-pa2",
+   "source": "pad",
+   "page": "img. 88",
+   "text": "Fuster Forteza Isabel M.ª Fuente 11",
+   "words_by": "document",
+   "read_from": "image"
+  },
+  {
+   "key": "t-ar2",
+   "source": "ar2",
+   "page": "índice, letra I, imagen 20 de 39, f. 118",
+   "text": "Ysabel Maria Fuster de José. 118",
+   "words_by": "document",
+   "read_from": "image"
+  },
+  {
    "key": "t-art",
    "source": "art",
    "page": "índice, letra I, imagen 13 de 26, f. 20",
@@ -634,7 +875,7 @@
    "images_not_read": "el resto del número",
    "reader": "ai_model",
    "read_on": "2026-12-27",
-   "report": "xuetes-embargos-palma-1886-1902-01/report.md"
+   "report": "xuetes-comercio-embargos-mallorca-1886-1913-01/report.md"
   },
   {
    "source": "b89",
@@ -642,7 +883,7 @@
    "images_not_read": "el resto del número",
    "reader": "ai_model",
    "read_on": "2026-12-27",
-   "report": "xuetes-embargos-palma-1886-1902-01/report.md"
+   "report": "xuetes-comercio-embargos-mallorca-1886-1913-01/report.md"
   },
   {
    "source": "b96a",
@@ -650,7 +891,7 @@
    "images_not_read": "el resto del número",
    "reader": "ai_model",
    "read_on": "2026-12-27",
-   "report": "xuetes-embargos-palma-1886-1902-01/report.md"
+   "report": "xuetes-comercio-embargos-mallorca-1886-1913-01/report.md"
   },
   {
    "source": "b96b",
@@ -658,7 +899,7 @@
    "images_not_read": "el resto del número",
    "reader": "ai_model",
    "read_on": "2026-12-27",
-   "report": "xuetes-embargos-palma-1886-1902-01/report.md"
+   "report": "xuetes-comercio-embargos-mallorca-1886-1913-01/report.md"
   },
   {
    "source": "b97",
@@ -666,7 +907,7 @@
    "images_not_read": "el resto del número",
    "reader": "ai_model",
    "read_on": "2026-12-27",
-   "report": "xuetes-embargos-palma-1886-1902-01/report.md"
+   "report": "xuetes-comercio-embargos-mallorca-1886-1913-01/report.md"
   },
   {
    "source": "b02",
@@ -674,7 +915,7 @@
    "images_not_read": "el resto del número",
    "reader": "ai_model",
    "read_on": "2026-12-27",
-   "report": "xuetes-embargos-palma-1886-1902-01/report.md"
+   "report": "xuetes-comercio-embargos-mallorca-1886-1913-01/report.md"
   },
   {
    "source": "isl",
@@ -682,7 +923,7 @@
    "images_not_read": "el resto del número",
    "reader": "ai_model",
    "read_on": "2026-12-27",
-   "report": "xuetes-embargos-palma-1886-1902-01/report.md"
+   "report": "xuetes-comercio-embargos-mallorca-1886-1913-01/report.md"
   },
   {
    "source": "anc",
@@ -690,7 +931,47 @@
    "images_not_read": "el resto del número",
    "reader": "ai_model",
    "read_on": "2026-12-27",
-   "report": "xuetes-embargos-palma-1886-1902-01/report.md"
+   "report": "xuetes-comercio-embargos-mallorca-1886-1913-01/report.md"
+  },
+  {
+   "source": "b93",
+   "images_read": "el título y la clase 9.ª de Llucmajor, p. 2",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "report": "xuetes-comercio-embargos-mallorca-1886-1913-01/report.md"
+  },
+  {
+   "source": "tar",
+   "images_read": "la noticia del incendio, p. 3",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "report": "xuetes-comercio-embargos-mallorca-1886-1913-01/report.md"
+  },
+  {
+   "source": "ult",
+   "images_read": "las defunciones del 13 al 17 de febrero, p. 2",
+   "images_not_read": "el resto del número",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "report": "xuetes-comercio-embargos-mallorca-1886-1913-01/report.md"
+  },
+  {
+   "source": "pad",
+   "images_read": "las dos hojas con los apellidos Segura y Fuster, imágenes 88 y 261",
+   "images_not_read": "el resto del padrón",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "report": "xuetes-comercio-embargos-mallorca-1886-1913-01/report.md"
+  },
+  {
+   "source": "ar2",
+   "images_read": "la letra I y J, imágenes 19 a 22",
+   "images_not_read": "las partidas, que la web no enseña",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "report": "xuetes-comercio-embargos-mallorca-1886-1913-01/report.md"
   },
   {
    "source": "art",
@@ -698,7 +979,7 @@
    "images_not_read": "las partidas, que la web no enseña",
    "reader": "ai_model",
    "read_on": "2026-12-27",
-   "report": "xuetes-embargos-palma-1886-1902-01/report.md"
+   "report": "xuetes-comercio-embargos-mallorca-1886-1913-01/report.md"
   }
  ],
  "notes": "Completa a personas de xuetes-licencias-matrimonio-1799-1873-01. Ningún documento leído las llama chuetas."

@@ -1,8 +1,8 @@
-# Embargos, una subasta y una esquela en la prensa de Palma, 1886-1902, y un bautismo de Artà
+# Tiendas, embargos y una esquela en la prensa de Mallorca, 1886-1913, con un padrón de Llucmajor y dos índices de Artà
 
 - **Leído por:** Claude (claude-opus-5-6), 27 de diciembre de 2026.
-- **Qué es:** seis números del Boletín oficial de las Baleares, dos periódicos de Palma y el índice de un libro de bautismos de Artà.
-- **Qué añade:** más vida de cinco personas de [las licencias de matrimonio de 1799-1873](../xuetes-licencias-matrimonio-1799-1873-01/report.md). No entra nadie nuevo.
+- **Qué es:** siete números del Boletín oficial de las Baleares, cuatro periódicos de Palma, un padrón de Llucmajor y los índices de dos libros de bautismos de Artà.
+- **Qué añade:** más vida de seis personas de [las licencias de matrimonio de 1799-1873](../xuetes-licencias-matrimonio-1799-1873-01/report.md). No entra nadie nuevo.
 
 ## Nadie los llama chuetas
 
@@ -106,14 +106,72 @@ Muy probablemente (88 %). La esquela no nombra a la mujer, pero sí a un hijo sa
 
 El índice da el nombre del niño, el de su padre y el folio. No da el día ni la madre. En las letras E, I y J no hay otra Isabel Fuster. En la M, f. 72, está también «Maria Antonia Fuster de Aloysio».
 
-**Qué se deduce.** Que Isabel María sea la Elisabet Fuster de 1857, y Aloysio el Aloisi Fuster de 1821 (76 %). Que la madre fuera Elisabet Forteza es menos seguro (68 %), porque solo sale de la licencia de 1821.
+## 10. Índice de bautismos de Artà, 1821-1831
+
+- **Signatura en la base:** Archivo Diocesano de Mallorca, I07B30, Artà, libro de bautismos de 1821-1831, índice alfabético
+- **En el archivo:** Archivo Diocesano de Mallorca, «I07B30 (1821-1831)», 39 imágenes.
+- **Enlace:** https://arxiudigital.maioricasacra.org/documento.php?ID=369&IDIOMA=es, abierto el 27-12-2026.
+
+«Ysabel Maria Fuster de José. 118»
+
+Es la única Isabel Fuster de este índice, y no es hija de Aloysio.
+
+## 11. Padrón de Llucmajor, sin fecha
+
+- **Signatura en la base:** Archivo Municipal de Llucmajor, Sig. 2294.2, padrones de habitantes, relación alfabética de habitantes de la villa
+- **En el archivo:** FamilySearch, «Padrones de habitantes-Relacion alfabetica de habitantes de la villa, Sig.2294.2, 1 ene. 1887–31 dic. 1950», película 107184066, imagen 261 de 315. La segunda línea está en la imagen 88: https://www.familysearch.org/ark:/61903/3:1:3QHV-L3NK-49X5-R
+- **Enlace:** https://www.familysearch.org/ark:/61903/3:1:3QHV-P3NK-49VY-M, abierto el 27-12-2026.
+
+«Segura Forteza Francisco Fuente 11»
+
+«Fuster Forteza Isabel M.ª Fuente 11»
+
+Las columnas son apellidos y nombres, edad, domicilio, profesión y si sabe leer y escribir. En estas dos líneas solo están el nombre, la calle y el número. En la misma casa hay además personas apellidadas Segura Fuster, que no entran en la base.
+
+## 12. Matrícula industrial de Llucmajor, octubre de 1893
+
+- **Signatura en la base:** Boletín oficial de la provincia de las Baleares, núm. 4170, 19 de octubre de 1893
+- **En el archivo:** Biblioteca Virtual de Prensa Histórica, imagen 2009034400. Anuncio núm. 665, p. 2.
+- **Enlace:** https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=8183&idImagen=2009034400, abierto el 27-12-2026.
+
+«PUEBLO DE LLUCHMAYOR Año económico de 1893 á 1894. Clase 9.ª 13 Sastre Mut Antelmo —Convento 80.—Vendedor de gerga-14. 14 Pomar Bonnin Miguel.—Fuente 5.—Idem-14. 15 Segura Forteza Francisco.—Id. 11.—Idem-14. 52»
+
+Se copian el título, la clase 9.ª y tres líneas. «Id. 11» es la calle de la Fuente, 11, e «Idem» es vendedor de jerga. La cuota para el Tesoro era de 52 pesetas.
+
+## 13. Un incendio en una era de Llucmajor, julio de 1905
+
+- **Signatura en la base:** La Tarde (Palma), año III, núm. 737, 5 de julio de 1905
+- **En el archivo:** Biblioteca Virtual de Prensa Histórica, imagen 10430946, p. 3, «Gaceta del día».
+- **Enlace:** https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=1101506&idImagen=10430946, abierto el 27-12-2026.
+
+«En la era de un predio propiedad del vecino de Lluchmayor Francisco Segura Forteza se incendiaron doscientos haces de trigo que en la misma se hallaban amontonados. El siniestro fué casual, debido á la imprudencia de unos chiquillos y acudieron á sofocarlo las autoridades de aquella villa. Las pérdidas materiales ocasionadas por el mismo ascienden á 570 pesetas.»
+
+## 14. Defunciones de febrero de 1913
+
+- **Signatura en la base:** La Última Hora (Palma), 18 de febrero de 1913
+- **En el archivo:** Biblioteca Virtual de Prensa Histórica, imagen 2010879785, p. 2.
+- **Enlace:** https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=419741&idImagen=2010879785, abierto el 27-12-2026.
+
+«Dia 16.— Doña Francisca Garau, soltera, 83 años; el niño Miguel Gual Mandilego, un año; don Antonio Miró Segura, casado, 78 años; ron Ramón Morey Palou.»
+
+Es una lista de defunciones por días. «Ron» es una errata por «don».
+
+### ¿Quiénes eran Francesc Segura y Elisabet Fuster?
+
+Probablemente (84 %) son el Francisco Segura Forteza y la Isabel María Fuster Forteza que el padrón pone en la misma casa de Llucmajor. En el índice de licencias, la suya de 1857 es la única de un Francesc Segura con una Fuster entre 1815 y 1903. En esa casa, calle de la Fuente, 11, estaba la tienda de 1893. La finca de 1905 es algo menos segura (78 %).
+
+Los padres de ella serían Aloisi Fuster (70 %) y Elisabet Forteza (68 %). A favor: el índice de Artà da una Isabel María hija de Aloysio, y su segundo apellido era Forteza. En contra: había en Artà otra Isabel María Fuster, hija de José, nacida antes de 1831, y un Josep Fuster tuvo licencia con Josepa Forteza en Manacor el 13 de marzo de 1823.
+
+### ¿Murió Antonio Miró en 1913?
+
+Quizá (70 %). El nombre completo es el mismo y la edad encaja, pero la lista no da ni casa ni familia.
 
 ## Qué no se ha encontrado o leído
 
 - Si las casas se vendieron en aquellas subastas.
-- La partida de bautismo de Artà, que la web no enseña, y el libro anterior a 1831.
+- La partida de bautismo de Artà, que la web no enseña, ni la del libro anterior.
 - Quién era Cayetano Miró.
-- Un anuncio del Boletín del 30 de octubre de 1913 sobre Antonio Miró: se buscó en ese número y no apareció.
+- La fecha del padrón de Llucmajor.
 
 ## Leads
 
