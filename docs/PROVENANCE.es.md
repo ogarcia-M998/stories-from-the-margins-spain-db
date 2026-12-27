@@ -1,8 +1,8 @@
-# De dónde vienen los datos: versión 6.0.59
+# De dónde vienen los datos: versión 6.0.60
 
 *Lo hace `python3 tools/provenance.py --es`, que cuenta la base pública y nada más. No se edita a mano. [In English](PROVENANCE.md).*
 
-**En breve.** Modelos de IA leyeron los documentos, los introdujeron y los resumieron, bajo dirección humana. **Ninguna persona ha comparado estos datos con los documentos en su conjunto.** De las 117.146 afirmaciones introducidas desde una lectura, el 59 % se leyó en una imagen del documento. De las 145.092 afirmaciones que hay en total, 74.684 están enlazadas con palabras copiadas de una fuente, y en 33.837 se ha juzgado que esas palabras las apoyan. De las demás tienes la signatura, la página o la imagen, y casi siempre un enlace.
+**En breve.** Modelos de IA leyeron los documentos, los introdujeron y los resumieron, bajo dirección humana. **Ninguna persona ha comparado estos datos con los documentos en su conjunto.** De las 117.146 afirmaciones introducidas desde una lectura, el 59 % se leyó en una imagen del documento. De las 145.092 afirmaciones que hay en total, 80.157 están enlazadas con palabras copiadas de una fuente, y en 36.466 se ha juzgado que esas palabras las apoyan. De las demás tienes la signatura, la página o la imagen, y casi siempre un enlace.
 
 Para seguir una afirmación: `python3 tools/find.py show H-…` da su fuente, su página, las palabras copiadas, quién habla y qué se corrigió.
 
@@ -34,27 +34,27 @@ Solo las afirmaciones introducidas desde una lectura. «Leído en una imagen» q
 
 | Código en `evidence` | Significado | Afirmaciones | Parte |
 |---|---|---|---|
-| `no_transcription_yet` | Todavía sin transcripción: solo la página o la imagen | 38.040 | 32 % |
-| `transcribed` | Las palabras que la apoyan están aquí y la apoyan | 33.837 | 29 % |
-| `passage_not_judged` | Hay palabras del documento enlazadas, pero nadie ha juzgado si la apoyan | 27.576 | 24 % |
-| `described` | Palabras de quien catalogó, de un índice o de un estudio, no del documento | 11.470 | 10 % |
+| `transcribed` | Las palabras que la apoyan están aquí y la apoyan | 36.466 | 31 % |
+| `no_transcription_yet` | Todavía sin transcripción: solo la página o la imagen | 34.775 | 30 % |
+| `passage_not_judged` | Hay palabras del documento enlazadas, pero nadie ha juzgado si la apoyan | 27.577 | 24 % |
+| `described` | Palabras de quien catalogó, de un índice o de un estudio, no del documento | 12.106 | 10 % |
 | `inferred` | Deducción nuestra, marcada como tal | 4.062 | 3 % |
-| `quote_unverified` | Se dio una cita, y ningún informe a mano la muestra palabra por palabra | 2.161 | 2 % |
+| `quote_unverified` | Se dio una cita, y ningún informe a mano la muestra palabra por palabra | 2.160 | 2 % |
 
-2.763 citas están en la lista `unverified_quotes`, cada una con su razón.
+2.761 citas están en la lista `unverified_quotes`, cada una con su razón.
 
 ### Las dos cosas juntas
 
-| Lectura | `no_transcription_yet` | `transcribed` | `passage_not_judged` | `described` | `inferred` | `quote_unverified` |
+| Lectura | `transcribed` | `no_transcription_yet` | `passage_not_judged` | `described` | `inferred` | `quote_unverified` |
 |---|---|---|---|---|---|---|
-| `image` | 18.978 | 22.442 | 17.697 | 52 | 1.696 | 1.059 |
-| `ocr` | 9.276 | 9.312 | 4.127 | 910 | 625 | 15 |
-| `study` | 2.548 | 521 | 4.961 | 10.012 | 1.172 | 47 |
-| `blind_rereading` | 3.675 | 1.536 | 628 | 1 | 210 | 885 |
-| `catalogue` | 2.806 | 20 | 100 | 439 | 129 | 153 |
-| `index` | 709 | 6 | 62 | 56 | 229 | 2 |
-| `search` | 41 | 0 | 1 | 0 | 1 | 0 |
-| `htr` | 7 | 0 | 0 | 0 | 0 | 0 |
+| `image` | 24.447 | 16.970 | 17.698 | 55 | 1.696 | 1.058 |
+| `ocr` | 9.602 | 8.931 | 4.127 | 965 | 625 | 15 |
+| `study` | 524 | 2.544 | 4.961 | 10.013 | 1.172 | 47 |
+| `blind_rereading` | 1.820 | 3.391 | 628 | 1 | 210 | 885 |
+| `catalogue` | 67 | 2.182 | 100 | 1.016 | 129 | 153 |
+| `index` | 6 | 709 | 62 | 56 | 229 | 2 |
+| `search` | 0 | 41 | 1 | 0 | 1 | 0 |
+| `htr` | 0 | 7 | 0 | 0 | 0 | 0 |
 
 ## Quién lo dice
 
@@ -111,15 +111,16 @@ Este programa los agrupa por las primeras palabras de la signatura. La base no t
 
 | De quién son | De dónde se tomaron | Pasajes |
 |---|---|---|
-| `document` | `image` | 13.131 |
-| `document` | `ocr` | 4.953 |
+| `document` | `image` | 13.598 |
+| `document` | `ocr` | 4.966 |
 | `unclear` | `edition_or_study` | 4.184 |
-| `unclear` | `ocr` | 902 |
+| `unclear` | `ocr` | 903 |
 | `archive_staff` | `catalogue` | 323 |
-| `document` | `edition_or_study` | 66 |
+| `document` | `edition_or_study` | 70 |
 | `unclear` | `image` | 53 |
+| `scholar` | `ocr` | 48 |
 | `archive_staff` | `index` | 41 |
-| `scholar` | `ocr` | 40 |
+| `scholar` | `edition_or_study` | 3 |
 | `archive_staff` | `search_result` | 2 |
 
 Las palabras de una edición o un estudio modernos son de otra persona: aquí está solo la referencia (`text_state`).
@@ -128,10 +129,10 @@ Las palabras de una edición o un estudio modernos son de otra persona: aquí es
 
 | Código en `persons.verification` | Personas |
 |---|---|
-| `image` | 14.206 |
+| `image` | 14.208 |
 | `indirect` | 7.169 |
 | `htr_ocr` | 4.362 |
-| `reread` | 57 |
+| `reread` | 55 |
 
 ## Qué se ha comprobado, y quién
 
@@ -143,13 +144,13 @@ Las palabras de una edición o un estudio modernos son de otra persona: aquí es
 
 ## Correcciones
 
-La tabla `corrections` guarda 3.219 correcciones, con el valor de antes, el de después y la razón.
+La tabla `corrections` guarda 3.224 correcciones, con el valor de antes, el de después y la razón.
 
 | Causa | Correcciones |
 |---|---|
-| `omitted_context` | 2.514 |
+| `omitted_context` | 2.516 |
 | `misreading` | 295 |
-| `wrong_inference` | 163 |
+| `wrong_inference` | 166 |
 | `entry` | 163 |
 | `catalogue` | 40 |
 | `already_published` | 27 |

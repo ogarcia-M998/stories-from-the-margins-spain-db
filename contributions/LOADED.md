@@ -339,3 +339,11 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [olarte-loydi-principio-01](olarte-loydi-principio-01/report.md) | 6.0.58 | Martín de Olarte and his brother against Andrés de Loydi: the first images of the lawsuit |
 | [dichos-y-declaraciones-01](dichos-y-declaraciones-01/report.md) | 6.0.59 | Twenty-two texts broken down into who says what, to whom, and whether they affirm it or deny it |
 | [xuetes-comercio-embargos-mallorca-1886-1913-01](xuetes-comercio-embargos-mallorca-1886-1913-01/report.md) | 6.0.59 | Shops, seized houses and a death notice: six people of Mallorca, 1886-1913 |
+| [dichos-interrogatorios-01](dichos-interrogatorios-01/report.md) | 6.0.60 | Who asks and who answers, in nine texts |
+| [dichos-leyes-gitanos-01](dichos-leyes-gitanos-01/report.md) | 6.0.60 | Who says what in ten laws on the gitanos, 1499-1783 |
+| [dichos-relatos-01](dichos-relatos-01/report.md) | 6.0.60 | One deed told by more than one voice: two cases of the vaqueiros |
+| [transcription-links-17](transcription-links-17/report.md) | 6.0.60 | Claims joined to words that the database already held: days, places, parts taken, people |
+| [transcription-links-18](transcription-links-18/report.md) | 6.0.60 | Words that our own reports held and the database did not: 496 passages, and 1,198 claims joined to words |
+| [transcription-links-19](transcription-links-19/report.md) | 6.0.60 | Claims without a page, joined to words that the database already held |
+| [dichos-libertad-01](dichos-libertad-01/report.md) | 6.0.60 | Free or enslaved? Who says it in nine lawsuits, and one certificate |
+| [ideas-de-rasgos-01](ideas-de-rasgos-01/report.md) | 6.0.60 | Under which idea each trait that was already here is put |

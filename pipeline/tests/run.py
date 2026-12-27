@@ -133,6 +133,14 @@ def a_joined_life_moves_nothing():
     dec(L,dict(id='n',type='not_same',ids=[A,C_],reason='dos personas')); assert build(ok=False).returncode
     dec(L,dict(id='x',type='cancel',cancels='j')); build(); b=dump(); assert {t for t in a if a[t]!=b[t]}<={'ledger'},[t for t in a if a[t]!=b[t]]
 @test
+def a_name_stands_beside_the_persons_own_words():
+    reset(); build()
+    again(lambda d:d['claims'].extend([c('ines','group','COM.GITANO',key='n1',speaker='judge',stance='affirms',term_unconfirmed='gitana'),c('ines','group','COM.GITANO',key='n2',speaker='scholar',stance='affirms',term_unconfirmed='gitana'),c('ines','called','la fugada',key='n3',speaker='judge',term_unconfirmed='la fugada',src='s2')])); build()
+    V="select group_code,given_by,own_predicate,own_is_a_name from v_name_beside_own_words"
+    assert q(V)==[('COM.GITANO','judge','testimony',0)],q(V)   # not a scholar's name, and not words from another document
+    again(lambda d:d['claims'].append(c('ines','group','COM.GITANO',key='n4',speaker='self',stance='denies',term_unconfirmed='gitana'))); build()
+    assert sorted(q(V+" where own_stance='denies' or own_predicate='testimony'"))==[('COM.GITANO','judge','group',1),('COM.GITANO','judge','testimony',0)],q(V)
+@test
 def an_argument_is_somebodys_and_labels_nobody():
     reset(); build(); a=dump(); s=q("select id from sources where shelfmark like '%Inquisición%'")[0][0]
     one=dict(schema=1,batch='why',created_by='t',created_on='2026-12-24',reports=[],texts=[dict(key='t1',source=s,images=[1],speaker='Inés Prova',speaker_persons=[I('one','ines')],composed_by='party',reaches_us='retold',kind='claim',date='1604',discourse='legal',discourse_sure=3,discourse_why_es='en un pleito'),dict(key='t2',source=s,images=[1],speaker='el juez',composed_by='authority',reaches_us='copied',kind='ruling',reasons='none_given',answers=['t1'])],
