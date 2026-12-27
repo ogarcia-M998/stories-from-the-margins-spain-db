@@ -2,7 +2,7 @@
 
 *Written by `tools/diagram.py` from the definition of the tables. Do not edit by hand.* [En español](DIAGRAM.es.md).
 
-It has 94 tables, 1231 fields and 289 joins. 83 of the tables are published in [`data/`](../data/README.md). The other 11 belong to the working files: they are described here so that anybody can see how the database is made, but their rows are not published.
+It has 97 tables, 1260 fields and 300 joins. 86 of the tables are published in [`data/`](../data/README.md). The other 11 belong to the working files: they are described here so that anybody can see how the database is made, but their rows are not published.
 
 What each field means is in the [data dictionary](data-dictionary.md), and why the database is built this way in [SCHEMA.md](SCHEMA.md). If a field was added after the last release, it is drawn here already and its data come with the next one.
 
@@ -25,7 +25,7 @@ flowchart TB
   places["<b>Places and routes</b><br/>7 tables"]
   institutions["<b>Institutions: courts, councils, tribunals, parishes</b><br/>7 tables"]
   groups["<b>Names of groups, and the reasons given for them</b><br/>7 tables"]
-  sayings["<b>Who says what, and whether they affirm it</b><br/>13 tables"]
+  sayings["<b>Who says what, and whether they affirm it</b><br/>16 tables"]
   arguments["<b>Arguments</b><br/>4 tables"]
   works["<b>Literary works, apart from real people</b><br/>6 tables"]
   codes["<b>Codes, translations and data of the release</b><br/>3 tables"]
@@ -62,12 +62,12 @@ flowchart TB
   groups -->|6| sources
   groups -->|1| works
   sayings -->|3| sources
-  sayings -->|9| works
-  sayings -->|4| people
+  sayings -->|13| works
+  sayings -->|5| people
   sayings -->|4| groups
-  sayings -->|2| claims
-  sayings -->|2| arguments
-  sayings -->|2| events
+  sayings -->|3| claims
+  sayings -->|3| arguments
+  sayings -->|3| events
   arguments -->|2| sources
   arguments -->|1| people
   arguments -->|1| places
@@ -1282,7 +1282,7 @@ erDiagram
 
 ### Who says what, and whether they affirm it
 
-- [`saying_texts`](data-dictionary.md#saying_texts), [`sayings`](data-dictionary.md#sayings), [`saying_roles`](data-dictionary.md#saying_roles), [`statements`](data-dictionary.md#statements), [`stances`](data-dictionary.md#stances), [`stance_records`](data-dictionary.md#stance_records), [`stance_markers`](data-dictionary.md#stance_markers), [`idea_words`](data-dictionary.md#idea_words), [`interpretations`](data-dictionary.md#interpretations), [`question_replies`](data-dictionary.md#question_replies), [`voices`](data-dictionary.md#voices), [`phrase_groups`](data-dictionary.md#phrase_groups), [`unknowns`](data-dictionary.md#unknowns).
+- [`saying_texts`](data-dictionary.md#saying_texts), [`sayings`](data-dictionary.md#sayings), [`saying_roles`](data-dictionary.md#saying_roles), [`statements`](data-dictionary.md#statements), [`stances`](data-dictionary.md#stances), [`stance_records`](data-dictionary.md#stance_records), [`stance_markers`](data-dictionary.md#stance_markers), [`idea_words`](data-dictionary.md#idea_words), [`interpretations`](data-dictionary.md#interpretations), [`question_replies`](data-dictionary.md#question_replies), [`voices`](data-dictionary.md#voices), [`voice_people`](data-dictionary.md#voice_people), [`profiles`](data-dictionary.md#profiles), [`judgements`](data-dictionary.md#judgements), [`phrase_groups`](data-dictionary.md#phrase_groups), [`unknowns`](data-dictionary.md#unknowns).
 
 ```mermaid
 erDiagram
@@ -1332,6 +1332,17 @@ erDiagram
   sayings |o--o{ question_replies : "answer_id"
   sources |o--o{ voices : "source_id"
   works |o--o{ voices : "work_id"
+  voices ||--o{ voice_people : "voice_id"
+  entities |o..o{ voice_people : "who_id"
+  characters |o..o{ voice_people : "who_id"
+  characters |o..o{ profiles : "about_id"
+  voices |o..o{ profiles : "about_id"
+  stances |o..o{ judgements : "record_id"
+  portrayals |o..o{ judgements : "record_id"
+  claims |o..o{ judgements : "record_id"
+  events |o..o{ judgements : "record_id"
+  arguments |o..o{ judgements : "record_id"
+  characters |o..o{ judgements : "record_id"
   stances |o..o{ phrase_groups : "record_id"
   claims |o..o{ phrase_groups : "record_id"
   events |o..o{ phrase_groups : "record_id"
@@ -1474,6 +1485,41 @@ erDiagram
     int year
     text through_es
     text through_en
+    text why_en
+    text reader "required"
+    date read_on "required"
+    text batch "not published, required"
+  }
+  voice_people {
+    text voice_id PK, FK
+    text who_id PK, FK
+    text how "required"
+    text why_en
+    text reader "required"
+    date read_on "required"
+    text batch "not published, required"
+  }
+  profiles {
+    text id PK
+    text about_id FK "required"
+    text aspect "required"
+    text phase "required"
+    text value "required"
+    text words
+    text why_en
+    text reader "required"
+    date read_on "required"
+    text batch "not published, required"
+  }
+  judgements {
+    text id PK
+    text record_id FK "required"
+    text words
+    text matter "required"
+    text value "required"
+    text reading_1 "required"
+    text reading_2
+    text covers
     text why_en
     text reader "required"
     date read_on "required"
@@ -1927,6 +1973,9 @@ A field with a list of identifiers, a field that may lead to several tables, and
 | `saying_texts.passage_ids` | `passages` |
 | `saying_texts.work_passage_ids` | `work_passages` |
 | `saying_roles.who_id` | `entities`, `characters` |
+| `voice_people.who_id` | `entities`, `characters` |
+| `profiles.about_id` | `characters`, `voices` |
+| `judgements.record_id` | `stances`, `portrayals`, `claims`, `events`, `arguments`, `characters` |
 | `question_replies.asked_who_id` | `entities`, `characters` |
 | `statements.subject_ids` | `entities`, `characters` |
 | `statements.object_ids` | `entities`, `characters` |
@@ -1980,4 +2029,4 @@ Two more joins go by text and not by identifier. A field whose values are codes 
 - `life_stops`: the view `v_life_stops`, saved.
 - `life_route_steps`: the view `v_life_route_steps`, saved.
 
-The 59 views hold no data of their own and are not drawn. They are in the [data dictionary](data-dictionary.md#views).
+The 61 views hold no data of their own and are not drawn. They are in the [data dictionary](data-dictionary.md#views).

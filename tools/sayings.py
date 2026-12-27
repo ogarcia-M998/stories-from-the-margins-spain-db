@@ -5,10 +5,10 @@ Identifiers depend on the batch and the keys, except those of statements, which 
 import collections,glob,json,os,re
 from lib import hid
 import vocabulary as V
-TABLES=('saying_texts','sayings','saying_roles','statements','stances','stance_records','stance_markers','idea_words','trait_ideas','interpretations','unknowns','question_replies','voices','phrase_groups')
+TABLES=('saying_texts','sayings','saying_roles','statements','stances','stance_records','stance_markers','idea_words','trait_ideas','interpretations','unknowns','question_replies','voices','voice_people','profiles','judgements','phrase_groups')
 # (required, optional)
 FIELDS={
- 'file':(('schema','batch','created_by','created_on','reports'),('texts','trait_ideas','voices','placed','model','notes','corrections')),
+ 'file':(('schema','batch','created_by','created_on','reports'),('texts','trait_ideas','voices','voice_people','profiles','judgements','placed','model','notes','corrections')),
  'text':(('key','readers','read_on','sayings'),('passages','work_passages','reader','note_en','statements','stances','markers','interpretations','unknowns','left_apart','replies')),
  'saying':(('key','inside','force','roles'),('words','obtained','voice','answers')),
  'role':(('role','who'),('id','group')),
@@ -17,6 +17,9 @@ FIELDS={
  'idea':(('idea','word'),()),
  'trait':(('record','words','idea'),('against','reader','read_on')),
  'voice':(('speaker','name_es','name_en','stands'),('source','work','year','through_es','through_en','why_en','reader','read_on')),
+ 'voice_person':(('speaker','id','how'),('source','work','why_en','reader','read_on')),
+ 'profile':(('rank','living'),('character','source','work','speaker','sex','end','words','why_en','reader','read_on')),
+ 'judgement':(('record','matter','reading_1'),('words','reading_2','settled','covers','why_en','reader','read_on')),
  'placed':(('record','words','group','about'),('why_en','reader','read_on')),
  'stance':(('key','saying','statement','stance','words'),('claim','same_as','tells')),
  'apart':(('id','why_en'),()),
@@ -26,7 +29,8 @@ FIELDS={
  'reply':(('met','told_by'),('question','asked_en','asker','asked','asked_id','answer','words','reader','read_on','note_en')),
  'unknown':(('about','what_en','mark'),('note_en',))}
 CODE={('saying','force'):'saying_force',('saying','obtained'):'obtained',('saying','voice'):'grammatical_voice',('role','role'):'saying_role',('role','group'):None,('statement','kind'):'statement_kind',('statement','holds'):'holds',('statement','norm'):'norm',
- ('link','relation'):'statement_link',('idea','idea'):'idea',('trait','idea'):'idea',('stance','stance'):'statement_stance',('marker','effect'):'marker_effect',('reach','sure'):'marker_reach',('interpretation','response'):'rule_response',('interpretation','state'):'reading_state',('unknown','mark'):'unknown_mark',('reply','met'):'question_met',('reply','told_by'):'met_told_by',('voice','stands'):'voice_stands',('placed','about'):'phrase_about'}
+ ('link','relation'):'statement_link',('idea','idea'):'idea',('trait','idea'):'idea',('stance','stance'):'statement_stance',('marker','effect'):'marker_effect',('reach','sure'):'marker_reach',('interpretation','response'):'rule_response',('interpretation','state'):'reading_state',('unknown','mark'):'unknown_mark',('reply','met'):'question_met',('reply','told_by'):'met_told_by',('voice','stands'):'voice_stands',('voice_person','how'):'voice_person',('profile','rank'):'profile_rank',('profile','living'):'profile_living',('profile','sex'):'profile_sex',('judgement','matter'):'judgement_matter',('judgement','covers'):'judgement_covers',('placed','about'):'phrase_about'}
+PARTS=('texts','trait_ideas','voices','voice_people','profiles','judgements','placed')   # a file has one of them at least
 DAY=re.compile(r'\d{4}-\d\d-\d\d')
 def letters(t): return re.sub(r'[\W_]+','',str(t or '')).lower()   # two readers part words and write commas in their own way: "ning(un)o", "xitano, no por esso"
 def kept(passages,work_passages,arguments,portrayals):
@@ -64,7 +68,7 @@ def rows_of(j,entity,passages,work_passages,claim,kept={}):
             if k in('read_on','checked_on') and not DAY.fullmatch(str(v)): E.append(f'{w}: {k} is a day, such as 2026-12-27')
         return n==len(E)
     if not shape('file',j,'the file'): return T,E,A
-    if not j.get('texts') and not j.get('trait_ideas') and not j.get('voices') and not j.get('placed'): E.append('the file: none of "texts", "trait_ideas", "voices" and "placed"')
+    if not any(j.get(k) for k in PARTS): E.append('the file: none of '+', '.join(f'"{k}"' for k in PARTS))
     seen=set(); known=kept.get('traits')   # the ideas of traits that other tables already keep: (record, letters of its words)
     for n,x in enumerate(j.get('trait_ideas') or [],1):
         w=f'{b}, trait idea {n}'
@@ -85,6 +89,54 @@ def rows_of(j,entity,passages,work_passages,claim,kept={}):
         home=x.get('source') or x['work']; q=(home,x['speaker'])
         if q in seen: E.append(f'{w}: this speaker of {home} is here twice')
         seen.add(q); T['voices'].append(dict(id=hid('VO',home,x['speaker']),source_id=x.get('source'),work_id=x.get('work'),speaker=x['speaker'],name_es=x['name_es'],name_en=x['name_en'],stands=x['stands'],year=x.get('year'),through_es=x.get('through_es'),through_en=x.get('through_en'),why_en=x.get('why_en'),reader=x.get('reader') or j['created_by'],read_on=x.get('read_on') or j['created_on'],batch=b))
+    seen=set()
+    for n,x in enumerate(j.get('voice_people') or [],1):   # who a voice is, among the people or the characters that have a record. The voice may be in another file
+        w=f'{b}, person {n} of a voice'
+        if not shape('voice_person',x,w): continue
+        if bool(x.get('source'))==bool(x.get('work')): E.append(f'{w}: "source", a document, or "work", a literary work: one of the two'); continue
+        who=entity(x['id'])
+        if not who or str(who)[:2] not in('P-','C-','CH'): E.append(f'{w}: {x["id"]} is no person, body or character of the database'); continue
+        home=x.get('source') or x['work']; q=(home,x['speaker'],who)
+        if q in seen: E.append(f'{w}: {who} is joined twice to this voice')
+        seen.add(q); T['voice_people'].append(dict(voice_id=hid('VO',home,x['speaker']),who_id=who,how=x['how'],why_en=x.get('why_en'),reader=x.get('reader') or j['created_by'],read_on=x.get('read_on') or j['created_on'],batch=b))
+    seen=set()
+    for n,x in enumerate(j.get('profiles') or [],1):   # sex, rank and living of a character or of a voice, as the text gives them: one value each, or two if they change
+        w=f'{b}, profile {n}'
+        if not shape('profile',x,w): continue
+        ch=x.get('character'); home=x.get('source') or x.get('work')
+        if bool(ch)==bool(x.get('speaker')) or bool(x.get('source'))+bool(x.get('work'))!=(0 if ch else 1): E.append(f'{w}: "character", or else "speaker" with "source" or "work"'); continue
+        if ch and entity(ch)!=ch: E.append(f'{w}: {ch} is no character of the database'); continue
+        if ch and x.get('sex'): E.append(f'{w}: the sex of a character is on its record. Leave it out here'); continue
+        who=ch or hid('VO',home,x['speaker']); end=x.get('end'); words=x.get('words') or {}; last=(end or {}).get('words') or {}
+        if who in seen: E.append(f'{w}: {ch or x["speaker"]} is here twice')
+        seen.add(who)
+        if end is not None and (not isinstance(end,dict) or set(end)-{'rank','living','words'} or end.get('rank') not in V.VOCAB['profile_rank'] or end.get('living') not in V.VOCAB['profile_living']): E.append(f'{w}: "end" has "rank" and "living", and may have "words"'); continue
+        if any(not isinstance(d,dict) or set(d)-{'sex','rank','living'} or any(not isinstance(s,str) or not s.strip() for s in d.values()) for d in(words,last)): E.append(f'{w}: "words" gives the exact words for "sex", "rank" or "living"'); continue
+        if end and (end['rank'],end['living'])==(x['rank'],x['living']): E.append(f'{w}: "end" changes nothing. Leave it out')
+        for o in(x,end or x):
+            if (o['rank']=='no_rank')!=(o['living']=='no_living'): E.append(f'{w}: whoever is no person has "no_rank" and "no_living", both')
+            if o['living']=='slave_work' and o['rank'] not in('enslaved','mixed'): E.append(f'{w}: "slave_work" is for whoever is "enslaved"')
+        for a in('sex','rank','living'):
+            if x.get(a) is None: continue
+            two=bool(end) and a!='sex' and end[a]!=x[a]
+            for phase,v,s in [('at_first',x[a],words.get(a)),('at_end',end[a],last.get(a))] if two else [('all_through',x[a],words.get(a))]:
+                if s and v in('not_stated','no_'+a): E.append(f'{w}: {a} is "{v}", so no words show it')
+                T['profiles'].append(dict(id=hid('PF',who,a,phase),about_id=who,aspect=a,phase=phase,value=v,words=s,why_en=x.get('why_en'),reader=x.get('reader') or j['created_by'],read_on=x.get('read_on') or j['created_on'],batch=b))
+    seen=set()
+    for n,x in enumerate(j.get('judgements') or [],1):   # what a reader judges of a phrase or of a character: one value each
+        w=f'{b}, judgement {n}'
+        if not shape('judgement',x,w): continue
+        m,one,two,end=x['matter'],x['reading_1'],x.get('reading_2'),x.get('settled'); codes=V.VOCAB['judgement_'+m]; i=x['record']; bad=[c for c in(one,two,end) if c is not None and c not in codes]
+        if bad: E.append(f'{w}: {", ".join(map(str,bad))} is no code of {m}: {", ".join(codes)}'); continue
+        if (m=='treated')!=(i[:3]=='CH-'): E.append(f'{w}: "treated" is for a character, and "power" and "favour" for a phrase'); continue
+        if (m=='treated')!=bool(x.get('covers')): E.append(f'{w}: "covers" goes with "treated", and only with it')
+        if m!='power' and two is None: E.append(f'{w}: {m} needs two readings')
+        if (two not in(None,one))!=(end is not None): E.append(f'{w}: "settled" is for two readings that differ, and only for them')
+        if end is not None and not x.get('why_en'): E.append(f'{w}: the two readings differ, so say in "why_en" why it was settled so')
+        if bool(x.get('words'))!=(i[:3] not in('SC-','PO-','CH-')): E.append(f'{w}: "words" is for a claim, an event or an argument, which may keep several phrases. A stance, a portrayal and a character have none here')
+        q=(i,letters(x.get('words')),m)
+        if q in seen: E.append(f'{w}: {m} is judged twice for {i}')
+        seen.add(q); T['judgements'].append(dict(id=hid('JD',*q),record_id=i,words=x.get('words'),matter=m,value=end or one,reading_1=one,reading_2=two,covers=x.get('covers'),why_en=x.get('why_en'),reader=x.get('reader') or j['created_by'],read_on=x.get('read_on') or j['created_on'],batch=b))
     seen=set()
     for n,x in enumerate(j.get('placed') or [],1):   # a phrase of the network of words: under which group it is shown, and whether it speaks of the group or of a person
         w=f'{b}, phrase {n}'
@@ -291,6 +343,43 @@ def tellers(attributes,portrayals):
 def misplaced(T,stances,traits):
     """Phrases put under a group that no table keeps with those words. stances: {(identifier, words)}, traits: what traits() gives"""
     return [f'phrase of {r["record_id"]}: it keeps none with exactly the words «{r["words"][:80]}»' for r in T['phrase_groups'] if (r['record_id'],r['words']) not in stances and (r['record_id'],letters(r['words'])) not in traits]
+def nobody(L,voices,work_of_character):
+    """What is wrong between the voices and who they are. L: rows of voice_people. voices: {identifier: its work, or None for a document}. work_of_character: {CH-…: work}"""
+    E=[]; seen=set(); how=collections.defaultdict(list)
+    for r in L:
+        v,w=r['voice_id'],r['who_id']; at=f'{r["batch"]}, {w}'
+        if v not in voices: E.append(f'{at}: this voice is not in "voices" with exactly that name'); continue
+        if (v,w) in seen: E.append(f'{at}: it is joined to the same voice in two files')
+        seen.add((v,w)); how[v].append(r['how'])
+        if w[:2]=='CH' and work_of_character.get(w)!=voices[v]: E.append(f'{at}: this character is not of the work where the voice speaks')
+    return E+[f'the voice {v} is one person ("is"), or several ("one_of"): not both, and "is" only once' for v,h in how.items() if h.count('is')>1 or ('is' in h and 'one_of' in h)]
+def passages_of(passages,work_passages,work_of):
+    """{document or work: the text of each of its passages}. passages, work_passages: {id: (document or edition, text)}"""
+    L=collections.defaultdict(list)
+    for s,t in passages.values(): L[s].append(t)
+    for e,t in work_passages.values(): L[work_of.get(e)].append(t)
+    return L
+def unfounded(profiles,judgements,know):
+    """What is wrong between these rows and the rest of the database. know: voices {VO-…: (document or work, its name)}, joined {VO-…: who it is}, characters {CH-…: work},
+    read {work: how much of it was read}, sexes {P-…: sex}, said {document or work: its passages; None for one that this copy does not have}, stances, portrayals: identifiers, traits: what traits() gives"""
+    E=[]; once=set()
+    for r in profiles:
+        i=r['about_id']; at=f'{r["batch"]}, {i}'
+        if r['id'] in once: E.append(f'{at}: its {r["aspect"]} is in two files')
+        once.add(r['id'])
+        if i[:3]=='VO-' and i not in know['voices']: E.append(f'{at}: this voice is not in "voices" with exactly that name'); continue
+        who=know['joined'].get(i) or ''
+        if who[:3]=='CH-': E.append(f'{at}: this voice is the character {who}. Give the profile to the character, and all its voices share it'); continue
+        if r['aspect']=='sex' and {r['value'],know['sexes'].get(who)}=={'male','female'}: E.append(f'{at}: the sex is "{r["value"]}", and that of {who} is "{know["sexes"][who]}"')
+        home=know['characters'].get(i) or know['voices'].get(i); L=know['said'].get(home) or []
+        if r['words'] and None not in L and not any(r['words'] in t for t in L): E.append(f'{at}: these words are in no passage of {home}: «{r["words"][:80]}»')
+    for r in judgements:
+        i=r['record_id']; at=f'{r["batch"]}, {r["matter"]} of {i}'
+        if r['id'] in once: E.append(f'{at}: it is in two files')
+        once.add(r['id'])
+        if i not in know[{'SC-':'stances','PO-':'portrayals','CH-':'characters'}[i[:3]]] if not r['words'] else (i,letters(r['words'])) not in know['traits']: E.append(f'{at}: the database keeps no such phrase or character')
+        elif r['covers']=='whole' and know['read'].get(know['characters'][i])!='whole': E.append(f'{at}: this work was not read whole, so "covers" is "part"')
+    return E
 def join(L):
     """Rows of several files -> one set. A statement that several texts share is one row, with the first of its labels in the alphabet"""
     T={t:[r for f in L for r in f[t]] for t in TABLES}; one={}
@@ -310,6 +399,9 @@ def rows(base,entity,passages,work_passages,claim,kept={}):
         if r['id'] in once: E.append(f'sayings, {r["batch"]}: the voice "{r["speaker"]}" of {r["source_id"] or r["work_id"]} is in two files. Change it where it is, with a correction')
         once.add(r['id'])
         if known is not None and (r['source_id'] or r['work_id'],r['speaker']) not in known: E.append(f'sayings, {r["batch"]}: nobody called "{r["speaker"]}" speaks in {r["source_id"] or r["work_id"]}')
+    if 'characters' in kept:
+        E+=['sayings, '+m for m in nobody(T['voice_people'],{r['id']:r['work_id'] for r in T['voices']},kept['characters'])]
+        E+=['sayings, '+m for m in unfounded(T['profiles'],T['judgements'],dict(kept,voices={r['id']:r['source_id'] or r['work_id'] for r in T['voices']},joined={r['voice_id']:r['who_id'] for r in T['voice_people'] if r['how']=='is'},said=passages_of(passages,work_passages,kept['work_of']),stances={a['id'] for a in T['stances']}))]
     once=set()
     for r in T['phrase_groups']:
         if r['id'] in once: E.append(f'sayings, {r["batch"]}: a phrase of {r["record_id"]} is put under {r["group_code"]} in two files')
