@@ -5,7 +5,7 @@
 Marginalia records lives, communities and events at the margins of society in Spain and its empire. This page explains the choices behind the design.
 
 - Every table and field: [data dictionary](data-dictionary.md).
-- How the tables connect: diagram (in the working files, not published).
+- How the tables connect: [diagram of every table, field and join](DIAGRAM.md), also [in Spanish](DIAGRAM.es.md).
 - Working examples: [queries](../data/DICTIONARY.md).
 - How to enter data: [extraction guide](EXTRACTION_GUIDE.md), [decision rules](DECISION_RULES.md) and [allowed keys](batch-keys.md).
 - How to join, refute or withdraw: [decisions](decisions.md).
@@ -128,6 +128,21 @@ The view `v_name_beside_own_words` puts the name that somebody else gives a pers
 **Who says what, and whether they say yes or no to it**, has tables of its own. `sayings` holds each time that somebody speaks, one inside another. `statements` holds what can be said, apart from who says it. `stances` joins the two: this saying affirms or denies that statement, puts it in an "if", asks it, leaves it open, calls for it or forbids it, in these words. `stance_markers` holds words such as "it seems", `idea_words` the word used for an idea, `interpretations` what a signed reader infers, and `unknowns` what the text leaves open. `saying_texts` says which passages were read, and by how many readers. They read again passages that are already here, so they are never counted with `claims`; `stances.claim_id` joins the two where they say the same. [SAYINGS.md](SAYINGS.md) gives the rules.
 
 An argument is always somebody's. It is never a fact, it gives nobody a group, and no count of people or events looks at it. Their number measures nothing: a long lawsuit has many and a short letter has few. The build refuses an argument whose words are not, letter by letter, in a passage of its document. In the files that contributions bring, the fields are called `source`, `text`, `from`, `to`, `on` and `speaker`: here they are `source_id`, `text_id`, `from_id`, `to_id`, `argument_ids` and `speaker_label`. [ARGUMENTS.md](ARGUMENTS.md) gives the rules.
+
+## The tables not told above
+
+Every table and every join is drawn in the diagram. These have not been named yet on this page:
+
+- `entities` lists persons, events and collectives together, so that a claim can point to any of them. `redirects` leads from every old identifier of a person to the one in use.
+- `claim_links` says how one claim depends on another. `place_readings` holds the possible places of a claim that could be in more than one.
+- `primary_sources` names the document behind a study or a catalogue entry that we read instead of it. It is a reference, not a reading. `source_remarks` holds what somebody says about a document: that it is forged, misdated or a copy.
+- `corrections` keeps every error found in the data, with the value before, the value after and the reason.
+- `saying_roles` says who takes part in a saying, and how. `stance_records` joins a stance to what another table already keeps of it: an argument, a passage of a work or an event.
+- `trait_ideas` puts a trait kept in `group_attributes`, or in a portrayal, under one plain idea. The view `v_words_said` then sets those traits beside the words of the texts broken down: who says what of whom, in which words, and whether they affirm it. The ideas are ours and the texts are chosen, so it counts nothing.
+- `cases` puts charges, endings, punishments and harms in one list, and `event_sizes` gives the lowest and the highest figure for each event. They are the views `v_cases` and `v_event_size_range`, saved.
+- `vocabulary` holds every code with its labels, and `meta` the release, the licence and the warnings.
+
+`claims.voice` is worked out when the public copy is made: whether the word is of the period, of the period but told by a modern study, of a modern scholar, ours, or not recorded.
 
 ## Identifiers
 

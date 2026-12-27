@@ -8,6 +8,7 @@
 | Make the SQLite file and the dictionary again from `data/tables/` | Yes, and it compares the result | `python3 tools/verify_release.py --full` |
 | Make the provenance report again | Yes | `python3 tools/provenance.py` |
 | Make the report on uncertainty again | Yes, and it compares the result | `python3 tools/uncertainty.py check` |
+| Draw the diagram of every table and join again | Yes, and it compares the result | `python3 tools/diagram.py check` |
 | Test the program that builds the database | Yes | `python3 pipeline/tests/run.py` |
 | Go from a contribution to a public copy, twice, and compare the bytes | Yes, with a batch that stands alone | `python3 pipeline/tools/demo.py` |
 | Check every contribution | Yes | `python3 tools/check_batch.py contributions/<folder>` |
@@ -41,7 +42,7 @@ The same folder is the program that makes the releases, copied without changes.
 8. **Export.** `python3 tools/export_public.py <new folder>`. The SQLite file is compressed with `gzip -9n`, which leaves out name and date, so that the same data gives the same bytes.
 9. **Build and export a second time**, and compare the checksum. The manifest says whether it was the same (`built_twice_with_the_same_bytes`).
 10. **Fill the repository**, check every link between documents, look for private data, and run `no_worse.py` against `origin/main` and `check_batch.py` on every contribution.
-11. **Write** the manifest, the provenance report, the history of the schema and the results of the checks.
+11. **Write** the manifest, the provenance report, the history of the schema, the diagram (`python3 tools/diagram.py`) and the results of the checks.
 12. **Publish** by a pull request, and check a fresh copy of the repository.
 
 Other versions of SQLite may write the same content with other bytes. The manifest says which version was used, and `verify_release.py --full` compares the content as well as the bytes.

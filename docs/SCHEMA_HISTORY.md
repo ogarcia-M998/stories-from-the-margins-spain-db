@@ -69,7 +69,7 @@ Two changes of meaning without a change of shape:
 ## How a change is made from now on
 
 1. Propose it in an issue or a pull request: the question that cannot be answered today, the field, and an example from a document.
-2. The table or column goes in `pipeline/tools/schema_def.py`, its codes in `pipeline/tools/vocabulary.py`, the check of what is entered in `validate.py`, and the way it is worked out in `build.py`. A test that fails without it goes in `pipeline/tests/`.
+2. The table or column goes in `pipeline/tools/schema_def.py`, its codes in `pipeline/tools/vocabulary.py`, the check of what is entered in `validate.py`, and the way it is worked out in `build.py`. A test that fails without it goes in `pipeline/tests/`. Then `python3 tools/diagram.py` draws it: a new table needs a theme there, and [SCHEMA.md](SCHEMA.md) must name it.
 3. A new column starts empty where nobody has read the answer. It is never filled by guessing from other fields, unless it is marked as derived.
 4. `tools/no_worse.py` must report 0 losses against the release before.
 5. The next release writes the change in the table above by itself. If a meaning changes, a sentence is added by hand.
