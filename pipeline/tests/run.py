@@ -198,7 +198,7 @@ def a_literary_work_is_nobody_real():
     j['characters'][0]['real_person']='P-000000000000'; put('data/works/novel.json',j); assert build(ok=False).returncode
 @test
 def who_says_what_is_no_claim():
-    reset(); build(); a=dump(); src,pas=q("select source_id,id from passages where text=?",WORDS)[0]; p=I('one','ines'); nine={'saying_texts','sayings','saying_roles','statements','stances','stance_records','stance_markers','idea_words','trait_ideas','interpretations','unknowns','question_replies','voices','phrase_groups'}
+    reset(); build(); a=dump(); src,pas=q("select source_id,id from passages where text=?",WORDS)[0]; p=I('one','ines'); nine={'saying_texts','sayings','saying_roles','statements','stances','stance_records','stance_markers','idea_words','trait_ideas','interpretations','unknowns','question_replies','voices','voice_people','profiles','judgements','phrase_groups'}
     s=lambda k,**x:dict(dict(key=k,subject='Inés',subject_ids=[p],kind='acts',holds='once'),**x)
     j=dict(schema=1,batch='who',created_by='t',created_on='2026-12-27',reports=['t/r.md'],texts=[dict(key='t1',passages=[pas],readers=2,read_on='2026-12-27',
      sayings=[dict(key='y1',inside=None,force='tells',voice='nobody',roles=[dict(role='writer',who='the clerk')]),dict(key='y2',inside='y1',words='que venía huyendo',force='tells',obtained='confession',roles=[dict(role='speaker',who='Inés Prova',id=p)])],
@@ -252,6 +252,19 @@ def who_says_what_is_no_claim():
     r,_=export(); assert not r.returncode,r.stderr[-400:]
     for L in([dict(pl_,words='nunca dicho')],[dict(pl_,about='somebody')],[dict(pl_,group='NO.GROUP')],[pl_,pl_],[dict(pl_,record='SC-000000000000')]): pf(*L); assert build(ok=False).returncode,L
     pf(pl_)
+    # who a voice is: joined to a person who has a record. Two of them cannot be the voice, and neither can a character of another work
+    wp=lambda *L:put('data/sayings/voice_people.json',dict(schema=1,batch='voice_people',created_by='t',created_on='2026-12-27',reports=['t/r.md'],voice_people=list(L))); vp=dict(source=src,speaker=v['speaker'],id=p,how='is')
+    for L in([dict(vp,id='P-000000000000')],[dict(vp,speaker='nobody')],[dict(vp,how='looks_like')],[dict(vp,work='WK-1')],[vp,vp],[vp,dict(vp,id=I('one','judge'))],[vp,dict(vp,id=I('one','judge'),how='one_of')]): wp(*L); assert build(ok=False).returncode,L
+    wp(vp,dict(vp,id=I('one','judge'),how='for')); build(); assert q('select distinct who_id from v_words_said where speaker=?',v['speaker'])==[(p,)] and len(q('select 1 from voice_people'))==2
+    assert len(SY.nobody([dict(voice_id='VO-1',who_id='CH-1',how='is',batch='b')],{'VO-1':'WK-1'},{'CH-1':'WK-2'}))==1
+    r,_=export(); assert not r.returncode,r.stderr[-400:]
+    # sex, rank and living as the text shows them, and what a reader judges of a phrase: one value each
+    wf=lambda P=(),J=():put('data/sayings/shown.json',dict(schema=1,batch='shown',created_by='t',created_on='2026-12-27',reports=['t/r.md'],profiles=list(P),judgements=list(J))); pro=dict(source=src,speaker=v['speaker'],sex='female',rank='enslaved',living='slave_work',end=dict(rank='freed',living='slave_work')); ju=dict(record=w[0][0],matter='favour',reading_1='good',reading_2='bad',settled='good',why_en='She is defended')
+    for g in(dict(rank='rich'),dict(sex='male'),dict(speaker='nobody'),dict(end=dict(rank='enslaved',living='slave_work')),dict(living='no_living',end=None),dict(words=dict(rank='nunca dicho')),dict(character='CH-000000000000')): wf([{k:x for k,x in dict(pro,**g).items() if x is not None}]); assert build(ok=False).returncode,g
+    for g in(dict(reading_1='well'),dict(reading_2='good'),dict(why_en=None),dict(reading_2=None,settled=None,why_en=None),dict(matter='treated'),dict(record='SC-000000000000'),dict(words='casa'),dict(covers='whole')): wf([],[{k:x for k,x in dict(ju,**g).items() if x is not None}]); assert build(ok=False).returncode,g
+    wf([dict(pro,end=dict(rank='freed',living='service'))],[ju,dict(record=w[0][0],matter='power',reading_1='asks_power')]); build()
+    assert q('select who_id,sex,rank,rank_at_end,living,living_at_end from v_voices')==[(p,'female','enslaved','freed','slave_work','service')],q('select * from v_voices'); assert set(q('select power,favour from v_words_said where record_id=?',w[0][0]))=={('asks_power','good')}
+    r,_=export(); assert not r.returncode,r.stderr[-400:]
     for g in(dict(speaker='somebody else'),dict(stands='ours'),dict(work='WK-1'),dict(source=None),dict(through_es='x'),dict(year='1583')):
         put('data/sayings/voices.json',dict(schema=1,batch='voices',created_by='t',created_on='2026-12-27',reports=['t/r.md'],voices=[dict(v,**g)])); assert build(ok=False).returncode,g
 @test
