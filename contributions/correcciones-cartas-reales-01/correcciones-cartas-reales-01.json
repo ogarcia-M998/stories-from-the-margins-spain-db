@@ -1,0 +1,3344 @@
+{
+ "schema": 3,
+ "batch": "correcciones-cartas-reales-01",
+ "study": "itinerants",
+ "created_on": "2026-12-27",
+ "created_by": "claude",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "correcciones-cartas-reales-01/report.md"
+ ],
+ "sources": {
+  "g1903": {
+   "id": "F-236fc3f99d51",
+   "shelfmark": "Gaceta de Madrid, 1903/207",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1903/207/A01654-01658.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "r3684": {
+   "id": "F-62a9cb70090c",
+   "shelfmark": "ACA, Cancillería, reg. 3684",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2561294",
+   "type": "register",
+   "method": "image"
+  },
+  "r3900b": {
+   "id": "F-f9055d14a796",
+   "shelfmark": "ACA, Cancillería, reg. 3900 bis",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2329467",
+   "type": "register",
+   "method": "image"
+  },
+  "r3983": {
+   "id": "F-8b172afacaea",
+   "shelfmark": "ACA, Cancillería, reg. 3983",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2356772",
+   "type": "register",
+   "method": "image"
+  },
+  "r3982": {
+   "id": "F-e857a010b750",
+   "shelfmark": "ACA, Cancillería, reg. 3982",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2341205",
+   "type": "register",
+   "method": "image"
+  },
+  "r4016": {
+   "id": "F-1f51eb1f8c3c",
+   "shelfmark": "ACA, Cancillería, reg. 4016",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2358522",
+   "type": "register",
+   "method": "image"
+  },
+  "r3618": {
+   "id": "F-e983424f2413",
+   "shelfmark": "ACA, Cancillería, reg. 3618",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2561305",
+   "type": "register",
+   "method": "image"
+  },
+  "r3887": {
+   "id": "F-471fbb0907ba",
+   "shelfmark": "ACA, Cancillería, reg. 3887",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2341271",
+   "type": "register",
+   "method": "image"
+  },
+  "r3923": {
+   "id": "F-80434f271dcf",
+   "shelfmark": "ACA, Cancillería, reg. 3923",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2297055",
+   "type": "register",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "mujer-de-rioseco": {
+   "sex": "female",
+   "level": "main",
+   "study": [
+    "itinerants"
+   ],
+   "descriptor": "mujer vendedora de quincalla que iba con José Virosta Altivérez, citada en Medina de Rioseco, 1903",
+   "summary_es": "Vendedora de quincalla. En julio de 1903 el juzgado de Medina de Rioseco la citó a declarar con José Virosta Altivérez, a quien solía acompañar, en una causa contra otros por robo de dos machos. El anuncio no da su nombre."
+  }
+ },
+ "passages": [
+  {
+   "key": "p1903",
+   "source": "g1903",
+   "page": "p. 11",
+   "text": "Por la presente, y en virtud de providencia del Sr. Juez de instrucción, se cita y llama á José Visorta Altivérez, cuyo paradero y domicilio se ignora, de veintidós años de edad, natural de Ardón, Ayuntamiento de Valdevimbre, provincia de León; estatura, regular; ojos y pelo, negros; sin barba; usa alpargatas en los pies, boina azul en la cabeza, viste traje de pana oscura, faja negra y camisa de color; y á una mujer que suele ir en su compañía, de las señas siguientes: gruesa, más bien baja que alta, bastante marcados los ojos de haber tenido viruelas en la cara, pelo negro, vistiendo falda azul, chambra clara, todo ello de percal, vendedora de quincalla, y residiendo con alguna frecuencia en Valladolid; á fin de que dentro del término de seis días se presenten en este Juzgado para recibirles declaración en causa que me hallo instruyendo por robo de dos machos de labranza en el pueblo de Palacios de Campos, contra Manuel Martínez González y otros; bajo apercibimiento de que, si no lo verifican, les parará el perjuicio consiguiente. Rioseco 14 de Julio de 1903.=El Juez de instrucción, Antonio Abella y Rodríguez.=El Escribano, Sergio Martí. JO—315",
+   "words_by": "document",
+   "read_from": "ocr"
+  }
+ ],
+ "claims": [
+  {
+   "source": "g1903",
+   "page": "p. 11",
+   "speaker": "judge",
+   "date": "1903-07-14",
+   "method": "ocr",
+   "key": "f_call",
+   "subject": "mujer-de-rioseco",
+   "predicate": "takes_part_in",
+   "quote": "á una mujer que suele ir en su compañía",
+   "object": "E-23d28a1d3a24",
+   "value": "summoned"
+  },
+  {
+   "source": "g1903",
+   "page": "p. 11",
+   "speaker": "judge",
+   "date": "1903-07-14",
+   "method": "ocr",
+   "key": "f_occ",
+   "subject": "mujer-de-rioseco",
+   "predicate": "occupation",
+   "quote": "vendedora de quincalla",
+   "value": "vendedora de quincalla",
+   "term": "vendedora de quincalla"
+  },
+  {
+   "source": "g1903",
+   "page": "p. 11",
+   "speaker": "judge",
+   "date": "1903-07-14",
+   "method": "ocr",
+   "key": "f_with",
+   "subject": "mujer-de-rioseco",
+   "predicate": "travels_with",
+   "quote": "á una mujer que suele ir en su compañía",
+   "object": "P-5c0f219bd092"
+  },
+  {
+   "source": "g1903",
+   "page": "p. 11",
+   "speaker": "judge",
+   "date": "1903-07-14",
+   "method": "ocr",
+   "key": "f_res",
+   "subject": "mujer-de-rioseco",
+   "predicate": "resides_in",
+   "quote": "residiendo con alguna frecuencia en Valladolid",
+   "value": "Valladolid",
+   "note": "«con alguna frecuencia»: no siempre."
+  },
+  {
+   "source": "g1903",
+   "page": "p. 11",
+   "speaker": "judge",
+   "date": "1903-07-14",
+   "method": "ocr",
+   "key": "f_app",
+   "subject": "mujer-de-rioseco",
+   "predicate": "appearance",
+   "quote": "gruesa, más bien baja que alta, bastante marcados los ojos de haber tenido viruelas en la cara, pelo negro",
+   "value": "Gruesa, más bien baja que alta, con marcas de viruela en la cara, pelo negro"
+  },
+  {
+   "source": "g1903",
+   "page": "p. 11",
+   "speaker": "judge",
+   "date": "1903-07-14",
+   "method": "ocr",
+   "key": "f_dress",
+   "subject": "mujer-de-rioseco",
+   "predicate": "dress",
+   "quote": "vistiendo falda azul, chambra clara, todo ello de percal",
+   "value": "Falda azul y chambra clara, de percal"
+  },
+  {
+   "source": "g1903",
+   "page": "p. 11",
+   "speaker": "judge",
+   "date": "1903-07-14",
+   "method": "ocr",
+   "key": "j_app",
+   "subject": "P-5c0f219bd092",
+   "predicate": "appearance",
+   "quote": "estatura, regular; ojos y pelo, negros; sin barba",
+   "value": "Estatura regular, ojos y pelo negros, sin barba"
+  },
+  {
+   "source": "g1903",
+   "page": "p. 11",
+   "speaker": "judge",
+   "date": "1903-07-14",
+   "method": "ocr",
+   "key": "j_dress",
+   "subject": "P-5c0f219bd092",
+   "predicate": "dress",
+   "quote": "usa alpargatas en los pies, boina azul en la cabeza, viste traje de pana oscura, faja negra y camisa de color",
+   "value": "Alpargatas, boina azul, traje de pana oscura, faja negra y camisa de color"
+  }
+ ],
+ "links": [
+  {
+   "claim": "f_call",
+   "passage": "p1903",
+   "words": "á una mujer que suele ir en su compañía",
+   "relation": "supports",
+   "reason": "Lo dice el anuncio de ella."
+  },
+  {
+   "claim": "f_occ",
+   "passage": "p1903",
+   "words": "vendedora de quincalla",
+   "relation": "supports",
+   "reason": "Lo dice el anuncio de ella."
+  },
+  {
+   "claim": "f_with",
+   "passage": "p1903",
+   "words": "á una mujer que suele ir en su compañía",
+   "relation": "supports",
+   "reason": "Lo dice el anuncio de ella."
+  },
+  {
+   "claim": "f_res",
+   "passage": "p1903",
+   "words": "residiendo con alguna frecuencia en Valladolid",
+   "relation": "supports",
+   "reason": "Lo dice el anuncio de ella."
+  },
+  {
+   "claim": "f_app",
+   "passage": "p1903",
+   "words": "gruesa, más bien baja que alta, bastante marcados los ojos de haber tenido viruelas en la cara, pelo negro",
+   "relation": "supports",
+   "reason": "Lo dice el anuncio de ella."
+  },
+  {
+   "claim": "f_dress",
+   "passage": "p1903",
+   "words": "vistiendo falda azul, chambra clara, todo ello de percal",
+   "relation": "supports",
+   "reason": "Lo dice el anuncio de ella."
+  },
+  {
+   "claim": "j_app",
+   "passage": "p1903",
+   "words": "estatura, regular; ojos y pelo, negros; sin barba",
+   "relation": "supports",
+   "reason": "Lo dice el anuncio de él."
+  },
+  {
+   "claim": "j_dress",
+   "passage": "p1903",
+   "words": "usa alpargatas en los pies, boina azul en la cabeza, viste traje de pana oscura, faja negra y camisa de color",
+   "relation": "supports",
+   "reason": "Lo dice el anuncio de él."
+  },
+  {
+   "claim": "H-a3a489f8caeb",
+   "passage": "p1903",
+   "words": "se cita y llama á José Visorta Altivérez",
+   "relation": "supports",
+   "reason": "El juez lo cita y no dice en qué calidad."
+  }
+ ],
+ "corrections": [
+  {
+   "about": "E-f6696fe5b7fa",
+   "what": "date",
+   "after": "1539-03-26",
+   "cause": "omitted_context",
+   "reason": "La carta tiene el día: «Dat(um) en toledo a xxvj dias de março de 1539».",
+   "before": "1539-03"
+  },
+  {
+   "about": "E-731ffe1e9715",
+   "what": "date",
+   "after": "1546-02-14",
+   "cause": "omitted_context",
+   "reason": "La carta tiene el día: «a xiiij dias del mes de hebrero».",
+   "before": "1546-02"
+  },
+  {
+   "about": "E-6bf8b034fcc1",
+   "what": "page",
+   "after": "pág. 637",
+   "cause": "misreading",
+   "reason": "La carta sobre Mascarell está en las imágenes 637 y 638 del registro 3982.",
+   "before": "pág. 638"
+  },
+  {
+   "about": "E-f5e3f8fa20ca",
+   "what": "page",
+   "after": "págs. 637-638",
+   "cause": "misreading",
+   "reason": "La carta sobre Mascarell está en las imágenes 637 y 638 del registro 3982.",
+   "before": "págs. 638-639"
+  },
+  {
+   "about": "H-a440b0bcad0b",
+   "what": "page",
+   "after": "págs. 637-638",
+   "cause": "misreading",
+   "reason": "La carta sobre Mascarell está en las imágenes 637 y 638 del registro 3982.",
+   "before": "pág. 638"
+  },
+  {
+   "about": "H-d467bdd2a0e5",
+   "what": "page",
+   "after": "págs. 637-638",
+   "cause": "misreading",
+   "reason": "La carta sobre Mascarell está en las imágenes 637 y 638 del registro 3982.",
+   "before": "pág. 638"
+  },
+  {
+   "about": "H-bad72b9757eb",
+   "what": "page",
+   "after": "págs. 637-638",
+   "cause": "misreading",
+   "reason": "La carta sobre Mascarell está en las imágenes 637 y 638 del registro 3982.",
+   "before": "pág. 638"
+  },
+  {
+   "about": "H-3e0c95767459",
+   "what": "page",
+   "after": "págs. 637-638",
+   "cause": "misreading",
+   "reason": "La carta sobre Mascarell está en las imágenes 637 y 638 del registro 3982.",
+   "before": "pág. 638"
+  },
+  {
+   "about": "H-5c8ed4adc902",
+   "what": "page",
+   "after": "págs. 637-638",
+   "cause": "misreading",
+   "reason": "La carta sobre Mascarell está en las imágenes 637 y 638 del registro 3982.",
+   "before": "pág. 638"
+  },
+  {
+   "about": "E-edc5afa1d243",
+   "what": "description_es",
+   "after": "La princesa no decide todavía: pide al gobernador que le informe por carta de lo que ha pasado. No se sabe qué fue de él. El último número del año está dañado; el registro es de 1554 y 1555. La carta anterior del registro es del mismo día y su año está en letra: «mill Cinch cents Cinquanta y Cinch». Eso hace más probable 1555, y no lo prueba.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen 333.",
+   "before": "La princesa no decide todavía: pide al gobernador que le informe por carta de lo que ha pasado. No se sabe qué fue de él. El último número del año está dañado; el registro es de 1554 y 1555."
+  },
+  {
+   "about": "E-14572b2fc3de",
+   "what": "description_es",
+   "after": "Miquel de Pacs compró en 1479 el derecho que se paga por ellos, y no podía cobrarlo porque los notarios callaban muchos contratos. Deben declararlos bajo juramento, los hechos y los que se hagan. No se dice cuánto se pagaba por persona. El día se lee 18 o 19: la primera copia tenía «xviiij de Juliol», y la imagen no lo decide.",
+   "cause": "omitted_context",
+   "reason": "Los trazos que siguen a la v pueden ser tres o cuatro.",
+   "before": "Miquel de Pacs compró en 1479 el derecho que se paga por ellos, y no podía cobrarlo porque los notarios callaban muchos contratos. Deben declararlos bajo juramento, los hechos y los que se hagan. No se dice cuánto se pagaba por persona."
+  },
+  {
+   "about": "E-6e1684f37507",
+   "what": "description_es",
+   "after": "Solo se conocen por una nota al pie de la otra carta. No dice a quién quería rescatar. La nota nombra también a su mujer, y una segunda carta para un Joan, de apellido ilegible, y su hijo: «et eius vxore et alia p(ro) Joanne a[...](?) et eius filio».",
+   "cause": "omitted_context",
+   "reason": "La primera copia se paró después del nombre de Diego.",
+   "before": "Solo se conocen por una nota al pie de la otra carta. No dice a quién quería rescatar."
+  },
+  {
+   "about": "E-6fbc0ec54b28",
+   "what": "place_affected",
+   "after": "Reino de Valencia",
+   "cause": "wrong_inference",
+   "reason": "La carta lo llama «don hieronimo benamir de benaguazil» y le paga de la bailía general del reino. No dice que la orden tuviera efecto en Benaguasil.",
+   "before": "Benaguasil (Valencia)"
+  },
+  {
+   "about": "H-9f4206606d52",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "La carta dice que «tiene alli vna tendezuela donde labra de madera», y no que viva en Calatayud.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-64ff3f645461",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "La página 243 llama a Elionor viuda de Gabriel Funes, de Riudoms (1490), y la 329 llama a Tecla «filla den Gabriel funes de Riudolms» (1501). Ninguna dice que Elionor fuera su madre.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-64ff3f645461",
+   "what": "alternative_reading",
+   "after": "Puede ser su madrastra: una es la viuda y la otra la hija de un Gabriel Funes de Riudoms.",
+   "cause": "omitted_context",
+   "reason": "Ninguna página dice que fuera su madre."
+  },
+  {
+   "about": "H-089402cfd9a5",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-0b780e8203df",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-0d09ea721afa",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-1483981377b4",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-15698da9a837",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-16b0b1b8e643",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-191765e075b9",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-19468b8eab58",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-1b22731b2471",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-1cbc9496a141",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-1de35d338cbc",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-1f71d08960f0",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-299c4f0073cb",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-2ced4d86d787",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-2e34083fcd01",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-30b6a7764cc5",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-408f51bbb108",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-472426822cce",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-4aa7c9927e89",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-4ed81499bd3a",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-516e156a7bb5",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-5578ff4c4fe1",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-668d66e425ed",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-6c2efb1ae625",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-77368a345296",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-7a89ddf16a8d",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-81c1c947623f",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-97e55bb1ac74",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-99d35cac12ee",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-9a793bf7059e",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-9da1a0f38862",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-9f31bff42ae8",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-a0878acc0ccc",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-a28dd4af725f",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-a301c9fcd6e7",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-a7db7de9c7a3",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-b8037a2a416b",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-b8072c06b642",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-bd5d393b7354",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-c00b15012b0f",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-c6f8df82c870",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-cbad6908b10e",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-d312eb06b096",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-d8260eb38dbd",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-e19e25cb2808",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-ec4e9c282f87",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-ecec80465ce9",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-ef406a6ca9df",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-f07010ce0867",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-f3222d33e8a0",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-f73491640385",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-fa0e0f43ecf2",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-105b9a17624b",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-15d06e95bf5e",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-1beb92a7f672",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-3e0e013d7346",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-4167cfb0aabc",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-44176e5a4b25",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-461c2cd6df08",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-891487e5283f",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-94bfb9f24c89",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-af76a4e82743",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-b0647fccadee",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-b30b22583b2b",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-b7da6b19eed7",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-c8e8af2400b0",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-d9777094aa95",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-f6047c9ee66d",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-22ac542518bf",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-4985690f88b2",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-c9dbccc2bbb3",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-05c24c3758a1",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-2c20a048ba31",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-3bcb7c50c865",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-43f9c7e477fc",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-460f6454f803",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-4763e8802d4b",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-4ab129595bd0",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-4ac135b244dd",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-4e3dd760616e",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-4f83906b6d0b",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-5335a0d43e8f",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-580023c9573b",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-584e8a4fd6d3",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-585c3d642d63",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-6d621bd2b171",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-6f25631cacdb",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-814aec4791d1",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-9434ee8c688c",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-94e83aa00818",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-9d89e3c05f2e",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-a05492cdce1e",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-a1468fb6dd72",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-a42bf9d13fea",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-ae55afee4984",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-b414659be7d1",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-b61d76f2ccc8",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-ba2db2b930b8",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-d11eb407ef22",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-d2bc6bd499a8",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-d5471af5d187",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-d613f499d2f0",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-d8c4d1bec6b6",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-d92867ea444c",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-dedbfde92438",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-e2de432ad4cc",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-e48e4fc56c6d",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-e92f62fc45c0",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-f24ba47c73c9",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-f3dd91f2be5e",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-4c53936dfa77",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-419b6592848b",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-48b5a763a4bb",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-5adca7e4cd90",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-5eedabc7db0d",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-8369192904b2",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-8f3131c9b9a6",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-d00940209d5b",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-e3d090029b6a",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-066740ee3e3c",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-0fa9edba2518",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-12a75c326c80",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-193e20f9e708",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-1a8800f55c5a",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-1b515470b9d7",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-3a6422081a1c",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-3dd7ae99f156",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-4d24cb127799",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-62f6c1d5c744",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-6ae0cf1f9dec",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-7101e25878db",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-77d29aabfc40",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-7b20a92adf91",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-82acc8e21f0d",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-82e3fcdec269",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-9ffaed321c19",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-a1fb2fe7706a",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-aa9e638d80c8",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-ad9209e3713e",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-aea73f1aff69",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-b0dbcd960f86",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-b86f5d686633",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-c457cf9763ab",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-c86fb0977d2c",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-ce1263e99d5d",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-cf92744b85dd",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-d661d8770f3b",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-da1a93497f64",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-dec6dbc15914",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-effeb98e88d2",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-f558b9253bb5",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-fdfb42aa714c",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-1d1f031abede",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-6d1eb978bf0e",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-87fe2dcb1706",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-9e8223da4b61",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-dffa4419c275",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-11647882d822",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-19513f3e669e",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-1f0622459d73",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-221c795d56e1",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-25cce8450203",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-2ab1cbe8fb5f",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-32723ac31dc9",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-3f7c60dfa0cd",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-46ca113a35b8",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-4efeb39e30b4",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-4fc43199be27",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-59aca99a0f5a",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-5b4f1891d785",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-5ba7d73256fd",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-6272c4c260b5",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-62b4e93aba80",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-6e7226fc118f",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-71446652092d",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-72aab4a0762e",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-8fd4a2364ce1",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-93d6e09b6f88",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-a399ecf35514",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-a51ae3280f30",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-a78df21c6f4c",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-ad40b394727f",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-ae4f1f5637cc",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-b6b0547e7506",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-ba9cce40fa9c",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-c93f3d3c4b0f",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-d51389321102",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-d82c97536fdf",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-d94de5644206",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-df105a24a79d",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-ead5427b74c3",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-ec9b2ff262a4",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-f9871c18cb45",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-561e381563bf",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-7e123672a1a1",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-ad557116559c",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-b6ebde8ae4fe",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-c431b8a0ab02",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-d3d256f29bb7",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-07b39f8c06f3",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-3724f9be619b",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-54e9134b5fba",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-75b9a31c6c0e",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-b9a8bf025780",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-e6bd22131f81",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-077f659386e8",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-0af30a7fc1e9",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-0c4d58d02382",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-0e409e7314be",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-0eddd7b1093b",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-0ff1f8ebbe73",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-1093567cbf02",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-189bd25505a0",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-3a919f661483",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-3fa402a99ab1",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-41a1546079f0",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-41c298fb61c6",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-4d626838b682",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-568f3d647811",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-5e92df2b2d68",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-68ad8ac1ddee",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-6b7514f38968",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-74cd48ac55fb",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-7b94079f2219",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-7bae275930ee",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-8eaeeab94a59",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-b825aeaa3337",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-c224827dd001",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-de0c9d851935",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-f0f094d8c474",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-f7b39b4f7099",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-fa444dd00dac",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-fc548d8ea6e0",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-059c0b21f716",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-05c38cec65a7",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-18e4820b0625",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-1f8e37959f9b",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-323773ae1abb",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-3290d0011590",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-6578d677f22e",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-66993fbd2bbe",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-6b21176096e6",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-743df72552f0",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-7a63af399962",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-8039556f1603",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-853902df9820",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-8569cd4594ec",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-99e7834d2b61",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-a575b5177343",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-ab9db9401304",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-b1e18bb18b44",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-c4b0c3683ea6",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-d0c7309b9f9c",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-dcc9e3909095",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-e0bd5cc90ffc",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-fa984af1a5c2",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-0c60f39d953e",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-0d195cc02a8e",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-0e9c92adcd22",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-10100db6c486",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-161bc47c8bb8",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-17bc2a1ddf75",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-28be9c6fba9b",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-4f8a41e8bfe6",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-71c7db4f1f78",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-85bfa6751e7d",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-a0121c2ff395",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-a15280fadbfe",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-b8e59b59224e",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-ca47985622db",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-cfcdbb443635",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-d432c70cc47b",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-decf37784627",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-e459331bc758",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-e62c1a08976e",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-f9fd1dc00d0e",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-fa6d5c0c680f",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-5edf5ac70b0f",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-83c316ba15fd",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-b9f6a153f55e",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-c37e4ade399f",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-d71f795703d9",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-dc3188decd43",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-dce13ab7e829",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-e271fb1c0d55",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-e869bc165d68",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-284656e4d52c",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-473415a58be9",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-55a3b783d24a",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-78e55ad7ee99",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-7dba94e97bb9",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-bc9319b710dc",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-d63491bcd054",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-e15707e5fd67",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-0e245f05d6f2",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-80da266cfef8",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-13c667015680",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-f60b0cdb4476",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-0050f71864bc",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-01d1922e4b4f",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-4490fd2c5e0f",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-a863894772f5",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-b7e48b08d6aa",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-db31ab1af0a7",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-f310420f7dcb",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-110e7f728d88",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-13423f8006d9",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-5f504843385e",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-8f07fae2737a",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-93bcc9d510a6",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-e3f258e0fdda",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-18e1abc8983e",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-95e24d83f8a2",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-61a5c7e4fce8",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-6fcb36aafdda",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-877fa7d72713",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-a37258b50ba9",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-b4f97ff46cb4",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-c74caa42a1ce",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-41171b19fe80",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-49c3acb0b329",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-60283d092c78",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-743a831de0c8",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-78879eb84b1d",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-9887cdc3ae64",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-99b05b6400a7",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-f871dc82e413",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-25e9943774a6",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-27507e9e2601",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-7576541c5b83",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-bacc734b40ec",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-e0d3e1c3431e",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-ea42a291eaed",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-1ec166a3d291",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-6ab30edaacd8",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-721be5468482",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-a5f7b6b5ba68",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-a62d9a51daab",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-37b97291994d",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-878931a9331b",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-c4a2aa72cc46",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-e77ede01736c",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-e1aa617d422a",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-30ded97c8e02",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-38094a595c92",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-3ab70579e161",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-481a28a9b0d8",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-495ef588b215",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-7b52f1e91569",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-8c0e5a9867d9",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-a1883315bd24",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-a2f49a7eb006",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-d658da4cb859",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-d85b89cbfa32",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-26e2aea0ccf2",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-d3043f76484d",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-ec9d2b66ac90",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-887eb5619e29",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-fa6e01a42c82",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-14df44c71635",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-03504ea24296",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-4a714b5f4cc8",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-98b9f4e393e4",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-1543cb2d738f",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Las palabras copiadas de su línea no dicen dónde vivía. Barcelona se tomó de la sede del tribunal y de la lista en que está.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-a3a489f8caeb",
+   "what": "value",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "«se cita y llama á José Visorta Altivérez […] para recibirles declaración en causa que me hallo instruyendo por robo de dos machos». No dice en qué calidad.",
+   "before": "witness"
+  },
+  {
+   "about": "E-23d28a1d3a24",
+   "what": "title_es",
+   "after": "Requisitoria o edicto de Medina de Rioseco: citados a declarar, robo de dos machos",
+   "cause": "wrong_inference",
+   "reason": "«se cita y llama á José Visorta Altivérez […] para recibirles declaración en causa que me hallo instruyendo por robo de dos machos». No dice en qué calidad.",
+   "before": "Requisitoria o edicto de Medina de Rioseco: testigo, robo de dos machos"
+  },
+  {
+   "about": "E-23d28a1d3a24",
+   "what": "description_es",
+   "after": "Gaceta de Madrid, 1903/207. Asuntos recogidos: citados a declarar en causa por robo de dos machos de labranza en Palacios de Campos, contra Manuel Martínez González y otros",
+   "cause": "wrong_inference",
+   "reason": "«se cita y llama á José Visorta Altivérez […] para recibirles declaración en causa que me hallo instruyendo por robo de dos machos». No dice en qué calidad.",
+   "before": "Gaceta de Madrid, 1903/207. Asuntos recogidos: testigo, robo de dos machos"
+  },
+  {
+   "about": "P-5c0f219bd092",
+   "what": "summary_es",
+   "after": "José Virosta Altivérez, de 22 años, natural de Ardón (León). Citado a declarar en causa contra otros por robo de dos machos; el anuncio no dice en qué calidad. Medina de Rioseco, 1903-07-26.",
+   "cause": "wrong_inference",
+   "reason": "«se cita y llama á José Visorta Altivérez […] para recibirles declaración en causa que me hallo instruyendo por robo de dos machos». No dice en qué calidad.",
+   "before": "José Virosta Altivérez, de 22 años, natural de Ardón (León). Testigo, robo de dos machos. Medina de Rioseco, 1903-07-26."
+  },
+  {
+   "about": "P-5c0f219bd092",
+   "what": "note",
+   "after": "procedencia OCR; ampliación (fuera del término «quinquillero» del anexo) El anuncio imprime «José Visorta Altivérez».",
+   "cause": "omitted_context",
+   "reason": "Comparado con la imagen por quien copia los documentos.",
+   "before": "procedencia OCR; ampliación (fuera del término «quinquillero» del anexo)"
+  }
+ ]
+}
