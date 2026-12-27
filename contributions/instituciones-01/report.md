@@ -1,0 +1,1071 @@
+# Instituciones: qué eran, ante quién respondían, qué podían y qué hicieron
+
+27 de diciembre de 2026. Primer material para las tablas de instituciones. **No cambia ninguna afirmación anterior**: añade.
+
+No se ha abierto aquí ningún documento nuevo. Todo sale de pasajes que la base ya tenía copiados de su página, y de los títulos y fuentes de sucesos ya leídos. Donde solo hay eso último, se dice (`from_the_case`, seguridad 2).
+
+## Qué se ha entrado
+
+- **Cuerpos.** Los que ya estaban como colectivos conservan su identificador: los tribunales de la Inquisición, la Suprema, concejos, cárceles, hospitales. Nuevos: la Chancillería de Valladolid y su Sala del Crimen, los consejos, las justicias locales cuyas sentencias se apelaron y los juzgados que citan en la *Gaceta*.
+- **Juzgados de la *Gaceta*.** Se ha tomado el juzgado solo cuando el anuncio copiado nombra al juez y el pueblo. Seguridad 3 si el pueblo está junto al juez («Juez de instrucción de la ciudad de Astorga y su partido»). Seguridad 2 si dice «de esta ciudad» y el pueblo está al pie («Dada en Murcia á 18 de Febrero de 1902»).
+- **Apelaciones.** Cada una con la frase de la ejecutoria: «vino en grado de apelacion de ante…».
+- **Poderes.** Solo los que se ven usar, pretender o negar en unas palabras copiadas. Uno es negado: los de Benauxan y Montexaca dicen a la reina que el corregidor de Ronda se mete en su jurisdicción sin tenerla.
+- **Quién hizo cada papel.** Sale de la tabla del hilo del observatorio, que lo deduce de la signatura. Va marcado como suposición (`from_the_shelfmark`), nunca con seguridad 3. De parroquias, notarios, concejos, casas nobles, periódicos y autoridades provinciales se entra solo la clase, porque la signatura no dice cuál.
+
+## Lo que no se ha entrado, y por qué
+
+- **893 anuncios** en los que lo copiado no trae al juez. Es un hueco de lo que copiamos, no de la *Gaceta*: en todas las páginas de la *Gaceta* que he abierto, el juez está.
+- **275 anuncios** sin sede registrada, **97** en los que el pueblo registrado no aparece en lo copiado, y otros 116 en los que no aparece junto a la frase del juez ni al pie.
+- Los juzgados militares y los municipales se entran con el cargo y el nombre del juez, sin cuerpo: no sabemos bastante de cada uno.
+- 1.377 fuentes sin institución en la tabla de partida, 9 de «corporaciones» (mezcla cofradías, colegios y monasterios) y 8 de «órganos centrales de Estado» (mezcla varios).
+- «El Consejo», a secas, en los títulos de sucesos: puede ser el de Castilla, el de Navarra, el de Aragón o el de la Inquisición. Hay que leer cada papel.
+- «La Chancillería», a secas, solo se ha tomado por la de Valladolid cuando el papel es de su archivo.
+- Las fechas de fundación y fin de cada institución que da la tabla del observatorio no traen fuente. No se entran.
+
+## Dudas que quedan
+
+- En una ciudad con varios juzgados, si el anuncio no dice el distrito, el cuerpo queda como `unsure`. No se sabe si es uno de los que tienen distrito.
+- «Justicia de Toledo» reúne al corregidor, al alcalde mayor, al alcalde de las alzadas y a los tenientes. Son oficios distintos, y cada acto guarda cuál fue.
+- La sala que dictó una sentencia de la Chancillería se ha distinguido (Sala del Crimen) solo en los poderes, donde hablan los alcaldes. En los actos se pone la Chancillería.
+- El juez que cita no siempre es el que lleva la causa: a veces cumple una carta orden de otro tribunal.
+- Los jueces quedan con su nombre escrito y sin unir a una persona de la base. Un mismo nombre puede ser de dos.
+
+## Lo que aún no tiene campo
+
+- El escribano o actuario que firma con el juez.
+- La cadena entre tribunales cuando uno cumple la orden de otro.
+
+## Las palabras, una por una
+
+Cada línea: signatura, pasaje copiado en la base y palabras que dicen quién actúa.
+
+- Boletín de la Real Academia de la Historia, 11 (1887), ed. Fita, núms. 1-65: proceso de Yucé Franco (T-be74d1e3dab2): «Inquisidores de la herética pravidad en la dicha cibdad é obispado de ávila»
+- ARCHV, Registro de Ejecutorias, caja 1123,69 (T-05cbeae1a99d): «la nuestra audiencia que está e reside en la noble villa de Valladolid»
+- ARCHV, Registro de Ejecutorias, caja 1123,69 (T-05cbeae1a99d): «el dotor Gago de Castro, alcalde mayor en la ciudad de Toledo»
+- ARCHV, Registro de Ejecutorias, caja 1123,69 (T-05cbeae1a99d): «ante ellos vino en grado de apelacion»
+- Valladolid, Archivo de la Real Chancillería, REGISTRO DE EJECUTORIAS, CAJA 1859, 44 (T-35fcf3dc6b95): «la nuestra audiencia que esta y reside en la noble y leal ciudad de Valladolid»
+- Valladolid, Archivo de la Real Chancillería, REGISTRO DE EJECUTORIAS, CAJA 1859, 44 (T-35fcf3dc6b95): «el licenciado Torres de Abila, alcalde mayor de la delantamiento del reyno de Leon»
+- ARChV, GOBIERNO DE LA SALA DEL CRIMEN,CAJA 53,1 (T-2365eac473fe): «rímen de esta Real Chancillería»
+- ARCHV, Registro de Ejecutorias, caja 307,41 (T-0a102a89799d): «el liçençiado Antonio Ruiz de Medina, alcalde en la çibdad de Salamanca»
+- ARCHV, Registro de Ejecutorias, caja 1679,6 (T-1b2bacf80720): «el liçençiado grande de la vanera teniente de corregidor de la çiudad de logroño»
+- Valladolid, Archivo de la Real Chancillería, REGISTRO DE EJECUTORIAS, CAJA 2257, 22 (T-26653b00844c): «la justicia y reximiento de la villa de Coca»
+- ARCHV, Registro de Ejecutorias, caja 1404,23 (T-27d2c6baaecb): «el liçençiado geronimo de rueda alcalde mayor en la çiudad de toledo»
+- ARCHV, Registro de Ejecutorias, caja 1116,35 (T-2b0ef62983e1): «martin saez de biana[?] alcalde hordinario de la villa de salvatierra»
+- ARCHV, Registro de Ejecutorias, caja 1571,40 (T-2bdd808d1c1d): «el liçençiado galarça teniente en esta villa de valladolid»
+- ARCHV, Registro de Ejecutorias, caja 1331,70 (T-3030d87e35fe): «el doctor pareja corregidor en la dicha villa de valladolid»
+- Valladolid, Archivo de la Real Chancillería, REGISTRO DE EJECUTORIAS, CAJA 1650, 35 (T-419aa9c0bd6c): «el licenciado Valdes Pino, nuestro corregidor de la villa de Aranda de Duero»
+- Valladolid, Archivo de la Real Chancillería, REGISTRO DE EJECUTORIAS, CAJA 1650, 35 (T-268872352729): «en tres mill maravedis de pena, aplicados en la forma susodicha»
+- Valladolid, Archivo de la Real Chancillería, REGISTRO DE EJECUTORIAS, CAJA 1650, 35 (T-268872352729): «en dos años de destierro de la dicha villa de Çaçuar e desta de Aranda»
+- ARCHV, Registro de Ejecutorias, caja 1468,30 (T-45eaf1c58a8e): «el liçençiado hernando de paz theniente de nuestro corregidor en la çiudad de salamanca»
+- ARCHV, Registro de Ejecutorias, caja 1487,22 (T-4712f7561558): «el liçençiado baldespino nuestro alcalde mayor en la çiudad de toledo»
+- ARCHV, Registro de Ejecutorias, caja 1404,27 (T-60a0ac7bf495): «el licenciado Carlos de Yanguas, nuestro corregidor en la ciudad de Toro»
+- ARCHV, Registro de Ejecutorias, caja 1309,42 (T-63503a690719): «el dotor quirova alcalde mayor en la çibdad de çibdad rrodrigo»
+- ARCHV, Registro de Ejecutorias, caja 1440,14 (T-73bf1e9ee07a): «el liçençiado briçuela alcalde mayor de la çiudad de avila»
+- ARCHV, Registro de Ejecutorias, caja 1425,30 (T-797a1722d7f5): «el liçençiado sierra teniente de corregidor en la çiudad de çamora»
+- ARCHV, Registro de Ejecutorias, caja 1015,1 (T-7ae3c785cb48): «el licenciado Aguilar, nuestro corregidor de Vizcaya»
+- ARCHV, Registro de Ejecutorias, caja 1078,10 (T-7deeed88bafd): «francisco maldonado alcalde mayor en la villa de colmenar de oreja»
+- ARCHV, Registro de Ejecutorias, caja 1086,5 (T-80f851a5ec4c): «el liçençiado puente[?] lugarteniente de corregidor en la çiudad de segovia»
+- ARCHV, Registro de Ejecutorias, caja 903,20 (T-83000d2d8164): «el licenciado Velazquez, teniente de corregidor en la dicha ciudad de Burgos»
+- ARCHV, Registro de Ejecutorias, caja 899,57 (T-8402d2da2dcc): «el liçençiado San Esteban, teniente de corregidor de la dicha çiudad de Segobia»
+- ARCHV, Registro de Ejecutorias, caja 1484,24 (T-8be2c0d9cae4): «el liçençiado armenteros nuestro corregidor en la dicha villa de ballado llid»
+- ARCHV, Registro de Ejecutorias, caja 1338,44 (T-96e1109a667e): «el liçençiado casasimarro[?] corregidor en la çiudad de avila»
+- Valladolid, Archivo de la Real Chancillería, REGISTRO DE EJECUTORIAS, CAJA 869, 17 (T-9edf7b306d23): «corregidor de la dicha çibdad de Guadalajara»
+- ARCHV, Registro de Ejecutorias, caja 1565,11 (T-b3fd7779f1f2): «el liçençiado martin alonso de herrera alcalde de las alçadas de la çiudad de toledo»
+- Valladolid, Archivo de la Real Chancillería, REGISTRO DE EJECUTORIAS, CAJA 1435, 67 (T-b50ef78a7414): «el licenciado Francisco Palomino, alcalde mayor en el adelantamiento del reyno de Leon»
+- ARCHV, Registro de Ejecutorias, caja 1505,43 (T-c9dc5cd27470): «antonio de balderas lorençana corregidor en la çiudad de avila»
+- Valladolid, Archivo de la Real Chancillería, REGISTRO DE EJECUTORIAS, CAJA 1800, 4 (T-cffd8f012658): «el licenciado Sotomayor de Peralta, alcalde mayor en la villa de Medinaceli, y el doctor Barrientos, juez de apelaciones del duque de Medinaceli»
+- ARCHV, Registro de Ejecutorias, caja 1286,29 (T-d681ff6a6113): «el liçençiado espinosa[?] alcalde mayor en la çiudad de avila»
+- ARCHV, Registro de Ejecutorias, caja 940,22 (T-f4471f07c1ba): «el liçençiado Gumyel theniente de corregidor en el prinçipado de las Asturias de Obiedo»
+- ARCHV, Registro de Ejecutorias, caja 1536,40 (T-f847d5052928): «el liçençiado de castro teniente de nuestro corregidor en la çiudad de segovia»
+- Gaceta de Madrid, 1900/058 (T-cd16240abd36): «D. Eduardo Galván López, Juez de instrucción de la Coruña y su partido»
+- Gaceta de Madrid, 1900/232 (T-115ccb3a2ec8): «Dada en Alba de Tormes á 1»
+- Gaceta de Madrid, 1900/232 (T-115ccb3a2ec8): «D. Alvaro Villapecellín Linaje, Juez interino d»
+- Gaceta de Madrid, 1932/338 (T-2db95d3bd6bc): «Dado en Alba de Tormes a 17 de Noviembre de 1932»
+- Gaceta de Madrid, 1932/338 (T-2db95d3bd6bc): «Don Juan Higueras Sabater, Juez de instrucción de este partido»
+- Gaceta de Madrid, 1879/202 (T-391f677f3787): «D. Celso Romano, Juez de primera instancia de Alba de Tormes»
+- Gaceta de Madrid, 1906/279 (T-40c97192dfbe): «D. Vicente García Martín, Juez de instrucción de esta villa de Alba de Tormes y su partido»
+- Gaceta de Madrid, 1906/279 (T-3f39958c0b8d): «Dada en Cazorla á 28 de Septiembre de 1906»
+- Gaceta de Madrid, 1906/279 (T-3f39958c0b8d): «D. Miguel Polanco Gil, Juez interino de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1905/243 (T-4e1d8c9d4c58): «Dada en Alba de Tormes á 3 de Agosto de 1905»
+- Gaceta de Madrid, 1905/243 (T-4e1d8c9d4c58): «D. Manuel Campos Sánchez, Juez municipal en funciones de instrucción de esta villa y su partido por ausencia del propietario en uso de licencia»
+- Gaceta de Madrid, 1899/306 (T-d8565cb6049a): «D. Alejando Gutiérrez Barrios, Juez de instrucción de esta villa de Alba de Tormes y su partido»
+- Gaceta de Madrid, 1904/190 (T-f8709fa5a335): «D. Vicente Garcia Martín, Juez de instrncción de esla villa de Alba de Tormes y su partido»
+- Gaceta de Madrid, 1898/203 (T-60e439989bfb): «Dada en Albarracín á23 de Junio de 1898»
+- Gaceta de Madrid, 1898/203 (T-60e439989bfb): «D. Gonzalo de Castro y Artacho, Juez de instrucción de»
+- Gaceta de Madrid, 1888/133 (T-e68232d1c0dd): «D. Domingo Guzmán Martínez y Martínez, Juez de ing= trucción de esta villa de Alberique y su»
+- Gaceta de Madrid, 1900/062 (T-03e877591f06): «Juez de instrucción del partido de Albocácer»
+- Gaceta de Madrid, 1887/005 (T-0426d2d0c1b3): «D. Buenaventura Tamarón y Fernández de Soria, Juez de instrucción del partido de Alcaraz»
+- Gaceta de Madrid, 1900/039 (T-a4234f489649): «D. Francisco Cano Roncero, Juez de instrucción de este partido de Alcaraz»
+- Gaceta de Madrid, 1887/224 (T-d651ddf7168d): «Dado en Alcaraz 4 11 de Julio de 1887»
+- Gaceta de Madrid, 1887/224 (T-d651ddf7168d): «D. Buenaventura Tamarón y Fernández de Soria, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1887/074 (T-e9092cb69b97): «Dado en Alcaraz á 7 de Marzo de 1887»
+- Gaceta de Madrid, 1887/074 (T-e9092cb69b97): «D. Antonio Mendiri Tomadejo, Juez de instrucción interino, Letrado, de esta ciudad y su partido, provincia de Albacete»
+- Gaceta de Madrid, 1896/155 (T-a8b2e9c62a78): «Dada en Alcaraz á 25 de Mayo de 1896»
+- Gaceta de Madrid, 1896/155 (T-a8b2e9c62a78): «D. Joaquín Sagaseta de Iturdoz, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1886/293 (T-d5861a2dcfc0): «D. Antonio Mendiri y Tornadijo, Abcgado, Juez interino de instrucción de esta ciudad de Alcaraz»
+- Gaceta de Madrid, 1886/293 (T-9139eef7ef84): «Dada en Villanueva de la Serena 48 de Octubre de 1886»
+- Gaceta de Madrid, 1886/293 (T-9139eef7ef84): «D. Rigoberto García Blanco y Romero, Juez de instruc= ción de esta ciudad y su partido»
+- Gaceta de Madrid, 1894/145 (T-f5b10c436f56): «Dado en Alcaraz á 11 de Mayo de 1894»
+- Gaceta de Madrid, 1894/145 (T-f5b10c436f56): «D. Joaquín Sagaseta de Ilurdoz, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1894/145 (T-4d8af6d23f84): «D. Enrique Roig y Barreros, Juez de instrucción del distrito del Pilar de Zaragoza»
+- Gaceta de Madrid, 1878/065 (T-b130dd49cdec): «Dado en la ciudad de Algeciras á 1»
+- Gaceta de Madrid, 1878/065 (T-b130dd49cdec): «D. Rafael Lopez Prieto, Juez de primera instancia de este partido»
+- Gaceta de Madrid, 1889/194 (T-0fbdffb1dfed): «D. Vicente Rodríguez Valdés y Campoamor, Juez de instrucción de Alicante y su partido»
+- Gaceta de Madrid, 1900/259 (T-5fb29635db7c): «Dada en Alicante á 10 de Septiembre de 1900»
+- Gaceta de Madrid, 1900/259 (T-5fb29635db7c): «D. José Vallés Fortuño, interinamente Juez de instrucción de este partido»
+- Gaceta de Madrid, 1874/325 (T-f21b337edd25): «D. Miguel Pascual de Bonanza y Soler de Cordallat, Juez municipal, Regente del Juzgado de primera instancia de esta ciudad de Alicante y su partido por indisposicion del propietario»
+- Gaceta de Madrid, 1870/249 (T-924125c3d9ce): «D. Francisco Pinós y Quintana, Juez de primera instancia de Almaden y su partido»
+- Gaceta de Madrid, 1936/10 (T-c596abab110a): «Dado en Almadén a 2 de Enero de 1936»
+- Gaceta de Madrid, 1936/10 (T-c596abab110a): «Don Ventura Arias Vivancos, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1936/10 (T-b46d050c3537): «Dado en Cariñena a 4 de Enero de 1936»
+- Gaceta de Madrid, 1936/10 (T-b46d050c3537): «Don Pedro Cebrián Burillo, Juez municipal de esta ciudad, en funciones del de instrucción de la misma y su partido por licencia autorizada del propietario»
+- Gaceta de Madrid, 1888/240 (T-e5a5751b3b46): «Dado en Almadén á 22 de Agosto de 1888»
+- Gaceta de Madrid, 1888/240 (T-e5a5751b3b46): «D. Diego Lorente y Rodríguez, Juez de primera instancia y de instrucción de este partido»
+- Gaceta de Madrid, 1874/051 (T-66902db4fb67): «D. Antonio Lopez Barthe, Juez de primera instancia Cde esta ciudad de Almagro y su partido, Por el presente cito, llamo y emplazo por término de 10 dias de comparecencia ante este Juzgado, con objeto de recibirles la oportuna dec»
+- Gaceta de Madrid, 1870/101 (T-26c30d1d0044): «D. Luis María Diaz Martin, Auditor de Guerra honorario y Juez de primera instancia de esta ciudad de Almagro y su partido»
+- Gaceta de Madrid, 1935/245 (T-3bb6ec8fbfac): «Dado en Almagro a 27 de Agosto de 1935»
+- Gaceta de Madrid, 1935/245 (T-3bb6ec8fbfac): «Juez de instrucción interino de esta ciudad y su partido en el sumario que por el procedimiento de la ley de Orden Público se instruye con el número 78 de los del corriente año, por atraco cometido a mano armada en la noche»
+- Gaceta de Madrid, 1873/067 (T-3f3a678c9844): «Dado en Almagro á 25 de Febrero de 1873»
+- Gaceta de Madrid, 1873/067 (T-3f3a678c9844): «D. Antonio Lopez Barthe, Juez de primera instancia de esta ciudad y su partido»
+- Gaceta de Madrid, 1905/189 (T-4a10e0068415): «D. Antonio de Cáceres y Cáceres, Juez de instrucción de esta ciudad de Almagro y su partido»
+- Gaceta de Madrid, 1870/033 (T-f4b92396cdee): «Dado en Almagro á 26 de Enero de 1870»
+- Gaceta de Madrid, 1870/033 (T-f4b92396cdee): «D. Luis María Diaz Martin, Juez de primera instancia de esta ciudad y su partido»
+- Gaceta de Madrid, 1864/148 (T-aa27766e7d1e): «Sr. D. Abdon Sanchez Cordovés, Juez de primera instancia de la ciudad de Almagro, refrendada del Escribano D, Juan José Gil, se llama á Maximiana Cerro, de oficio quinquillera y vecina»
+- Gaceta de Madrid, 1899/336 (T-daec95dc5b0d): «D. Matías Molina y Ramón, Juez de primera instancia é instrucción de esta villa de Almazán y su partido»
+- Gaceta de Madrid, 1872/022 (T-c121381f1f08): «D. Narciso Riaza, Juez municipal Letrado de esta villa de Almazan, y como tal ejerciendo funciones del de primera instancia de la misma y su partido por vacante»
+- Gaceta de Madrid, 1904/286 (T-251880f23425): «Dado en Almendralejo á 10 de Octubre de 1904»
+- Gaceta de Madrid, 1904/286 (T-251880f23425): «D. Manuel del Río y Toledano, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1875/115 (T-277a45818605): «Dada en Almendralejo á 16 de Abril de 4875»
+- Gaceta de Madrid, 1875/115 (T-277a45818605): «D. José María Ramirez de Aguilera, Juez de primera instancia de esta ciudad y su partido, dc»
+- Gaceta de Madrid, 1888/114 (T-39151a34c999): «Dado en Almendralejo á 12 de Abril de 1888»
+- Gaceta de Madrid, 1888/114 (T-39151a34c999): «D. Julio Bayo y Aurell, Juez de instrucción del partido de esta ciudad»
+- Gaceta de Madrid, 1879/192 (T-1cd085be3710): «Dado en Almería 423 de Mayo de 1879»
+- Gaceta de Madrid, 1879/192 (T-1cd085be3710): «D. Mariano Martin Carrasco, Juez de primera instancia de esta capital y su partido, ete»
+- Gaceta de Madrid, 1877/284 (T-24b5e91c08ec): «Dada en Almería á 22 de Setiembre de 1877»
+- Gaceta de Madrid, 1877/284 (T-24b5e91c08ec): «D. Mariano Martinez Carrasco, Juez de primera instancia de esta ciudad y su partido por S»
+- Gaceta de Madrid, 1867/218 (T-58c30b2ebacf): «Dado en Almodóvar del Campo á 3 de Agosto de 1867»
+- Gaceta de Madrid, 1867/218 (T-58c30b2ebacf): «D. Gregorio María Couceyro, Juez de primera instancia de esta villa y su partido»
+- Gaceta de Madrid, 1866/078 (T-302a1be76aaf): «Dado en Almodóvar del Campo á 17 de Febrero de 1866»
+- Gaceta de Madrid, 1866/078 (T-302a1be76aaf): «D. José María García Navarro, Juez de primera instancia de este partido»
+- Gaceta de Madrid, 1864/085 (T-ed0ffd51fd3e): «Dado en Almodóvar del Campo á 4 de Marzo de 1864»
+- Gaceta de Madrid, 1864/085 (T-ed0ffd51fd3e): «D. José María García Navarro, Juez de primera instancia de esta villa y su partido»
+- Gaceta de Madrid, 1910/072 (T-2aa60ce2e9c0): «Juez de instrucción de Almodóvar del Campo»
+- Gaceta de Madrid, 1873/357 (T-75ab83b649dc): «Dado en Almodóvar del Campo á 19 de Diciembre de 1873»
+- Gaceta de Madrid, 1873/357 (T-75ab83b649dc): «D. Miguel Lopez Molina, Juez de primera instancia de esta villa y su partido»
+- Gaceta de Madrid, 1873/357 (T-eae253eea024): «D. José María Lopez, Juez de esta ciudad de Castellon de la Plana y su partido»
+- Gaceta de Madrid, 1902/260 (T-952a4198a37a): «Dada en Almodóvar del Campo á 13 de Septiembre de 1902»
+- Gaceta de Madrid, 1902/260 (T-952a4198a37a): «D. Juan Bonilla y Goizueta, Juez de instrucción de este partido»
+- Gaceta de Madrid, 1894/119 (T-084dacfd6de6): «Dada en Andújar á 20 de Abril de 1894»
+- Gaceta de Madrid, 1894/119 (T-084dacfd6de6): «D. Angel León Fernández, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1931/225 (T-26328e304a19): «Dado en Andújar a 23 de Julio de 1931»
+- Gaceta de Madrid, 1931/225 (T-26328e304a19): «Don Manuel Cabezudo Astrain, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1931/225 (T-cc357b67dff3): «Don Ricardo Sanz del Campo, Juez de instrucción de la ciudad de Plasencia y su partido»
+- Gaceta de Madrid, 1906/053 (T-366e68a3f84f): «Dada en Andújar 3 5 de Febrero de 1906»
+- Gaceta de Madrid, 1906/053 (T-366e68a3f84f): «D. Ramón Esteva Rodríguez, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1915/121 (T-394d265821e0): «Dado en Andújar á 5 de Abril de 1915»
+- Gaceta de Madrid, 1915/121 (T-394d265821e0): «D. Manuel Barroso y Losada, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1902/353 (T-6ac51c998aee): «Dado en Andújar á 5 de Diciembre de 1902»
+- Gaceta de Madrid, 1902/353 (T-6ac51c998aee): «D. Enrique Castellano y Jiménez, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1907/295 (T-96852af6d319): «Dada en Andújar á 30 de Septiembre de 1907»
+- Gaceta de Madrid, 1907/295 (T-96852af6d319): «D. Ramón Esteva Rodríguez, Juez de instrucción de [»
+- Gaceta de Madrid, 1870/309 (T-321f4cee154c): «D. Rafael Alcaráz y Ramos, Juez de primera instancia de esta ciudad de Antequera y su parlido dc»
+- Gaceta de Madrid, 1931/248 (T-7aba018a3713): «Dado en Antequera a 24 de Agosto de 1931»
+- Gaceta de Madrid, 1931/248 (T-7aba018a3713): «Don Antonio García Talavera, accidental Juez de primera instancia de esta ciudad y su partido, por usar de licencia el propietario»
+- Gaceta de Madrid, 1908/208 (T-1c45c7890a19): «Dada en Aracena í 26 de Mayo de 1908»
+- Gaceta de Madrid, 1908/208 (T-1c45c7890a19): «D. Francisco García Massieu, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1887/248 (T-7507b205f78d): «Dada en Aracena á 31 de Agosto de 1887»
+- Gaceta de Madrid, 1887/248 (T-7507b205f78d): «D. Millán Díaz y Medina, Juez de instrucción de este partido»
+- Gaceta de Madrid, 1887/248 (T-32c9d25b3f2b): «Dada en Cáceres á 30 de Agosto de 1887»
+- Gaceta de Madrid, 1887/248 (T-32c9d25b3f2b): «D. Manuel Serna Higuero, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1887/248 (T-3187e402fe50): «D. Lucas Miguel Descalzo, Juez municipal, é interino de primera instancia de esta ciudad de Llerena y su partido»
+- Gaceta de Madrid, 1889/276 (T-d2df788125a0): «Dada en Aracena á 23 de Septiembre de 1889»
+- Gaceta de Madrid, 1889/276 (T-d2df788125a0): «D. Millán Díaz Medina, Juez de instrucción de esta villa y su partido»
+- Gaceta de Madrid, 1907/328 (T-701bf7a32512): «Dada en Aracena á 13 de Noviembre de 1907»
+- Gaceta de Madrid, 1887/231 (T-a591f5a4f979): «Dado en Aracena y Julio 23 de 1887»
+- Gaceta de Madrid, 1887/231 (T-a591f5a4f979): «D. Millán Díaz Medina, Juez de instrucción de este parido»
+- Gaceta de Madrid, 1889/221 (T-199a49dd40a0): «Dada en Arenas de San Pedro á 6 de Agosto de 1889»
+- Gaceta de Madrid, 1889/221 (T-199a49dd40a0): «D. Carlos Hernández Martín, Juez de instrucción de esta»
+- Gaceta de Madrid, 1878/303 (T-736165c605bd): «Dada en Arenas de San Pedro á 6 de Octubre de 1878»
+- Gaceta de Madrid, 1878/303 (T-736165c605bd): «D. Emilio Escudero y Escudero, Juez de primera instancia de esta villa y su partido»
+- Gaceta de Madrid, 1886/327 (T-74630a581f87): «D. Carlos Hernández Martín, Juez de primera instancia de Arenas de San Pedro»
+- Gaceta de Madrid, 1901/197 (T-5039022a1a27): «D. Enrique de Loyva y Oliver, Juez de instrucción de esta villa de Arenas de San Pedro y su partido»
+- Gaceta de Madrid, 1882/118 (T-fa5174fbcec0): «D. Cárlos Martin Gomez, Juez de primera instancia de esta villa de Arenas de San Pedro y su partido»
+- Gaceta de Madrid, 1897/027 (T-72e4bff446e5): «Dado en Arenas de San Pedro á 15 de Enero de 1897»
+- Gaceta de Madrid, 1897/027 (T-72e4bff446e5): «D. Francisco Muñoz Rodríguez, Juez de instrucción de esta villa y su partido»
+- Gaceta de Madrid, 1897/308 (T-afda6d5b4013): «Dada en Arenys de Mar á 22 de Octubre de 1897»
+- Gaceta de Madrid, 1897/308 (T-afda6d5b4013): «D. Pelagio Azpelicueta Molinos, Juez de instrucción de»
+- Gaceta de Madrid, 1890/141 (T-f7df21e2d401): «D. Marceliao Eduardo García de Juan, Juez de instrucción de esta ciudad y partido de Arnedo»
+- Gaceta de Madrid, 1905/222 (T-b6ea5c856190): «Dada en Arnedo 4»
+- Gaceta de Madrid, 1905/222 (T-b6ea5c856190): «Juez de instrucción de este partido»
+- Gaceta de Madrid, 1871/187 (T-a0ad2fdbeb42): «D. Félix Arias, Juez de primera instancia de esta ciudad de Arnedo y su partido»
+- Gaceta de Madrid, 1903/144 (T-06f60a6a7865): «D. Antonio de Lara Derqui, Juez de instrucción de esta ciudad de Arévalo y su partido»
+- Gaceta de Madrid, 1903/144 (T-9068d8292765): «D. Felipe Rey Gutiérrez, Juez de instrucción de la villa de Ateca y su partido»
+- Gaceta de Madrid, 1892/069 (T-460f7ba7340b): «D. Gumersindo Buján y Buján, Juez de instrucción de la ciudad de Astorga y su partido»
+- Gaceta de Madrid, 1874/208 (T-7498dfe23b3c): «D. Federico Leal y Marrugan, Juez de primera instancia de la ciudad de Astorga y su partido»
+- Gaceta de Madrid, 1901/108 (T-5e81f98ee9ce): «D. Víctor García Alonso, Juez de instrucción de la ciudad de Astorga y su partido»
+- Gaceta de Madrid, 1889/158 (T-380f459f09de): «D. Tomás Acero y Abad, Juez de instrucción de la ciudad de Astorga y su partido»
+- Gaceta de Madrid, 1869/270 (T-47d763d0034b): «Dado en Astorga 15 de Setiembre de 1869»
+- Gaceta de Madrid, 1869/270 (T-47d763d0034b): «D. Pedro Gutierrez Buey, Juez de primera instancia de esta cindad y su partido»
+- Gaceta de Madrid, 1882/114 (T-66348772c83b): «D. Luis Veira Fernandez, Juez de primera instancia de Astorga y su partido»
+- Gaceta de Madrid, 1882/114 (T-733dc1f656ab): «D. Venancio del Valle, Juez de primera instancia de esta villa de Bilbao y su partido»
+- Gaceta de Madrid, 1906/224 (T-e92adae29ace): «Juez de instrucción áe la ciudad de Astorga y su partido»
+- Gaceta de Madrid, 1900/105 (T-128762959283): «D. Nilo García Paredes, Juez de instrucción de este partido de Astudillo»
+- Gaceta de Madrid, 1873/013 (T-7c2b087c5d02): «D. Francisco Garcia, Caballero de la Real y distinguida Orden española de Cárlos 11I, Juez de primera instancia de Astudillo y su partido, Por el presente cito, llamo y emplazo á D»
+- Gaceta de Madrid, 1870/176 (T-22535c04fc9c): «Dado en Ateca á 6 de Junio de 1870»
+- Gaceta de Madrid, 1870/176 (T-22535c04fc9c): «D. Nicolás Pascual, primer suplente del Juzzado de paz de esta villa, ejerciente las funciones de Juez de primera instancia del partido»
+- Gaceta de Madrid, 1870/109 (T-28620c8face1): «D. Antonio Perez Cantalapiedra, Juez de primera instancia del partido de Ateca»
+- Gaceta de Madrid, 1882/219 (T-ba3ef11a7dd0): «Dada en Ateca á 2 de Agosto de 1882»
+- Gaceta de Madrid, 1882/219 (T-ba3ef11a7dd0): «D. Joaquin Ariza, Juez de primera instancia del par»
+- Gaceta de Madrid, 1901/027 (T-b7f47c1135a2): «D. Ignacio Docavo y Alberte, Juez de instrucción de esta villa de Atienza y su partido»
+- Gaceta de Madrid, 1863/298 (T-b9d128ea5a96): «D. Manuel Benito Argaña, Juez de primera instancia de esta villa de Atienza y su partido»
+- Gaceta de Madrid, 1892/361 (T-a714c43f7a23): «Dada en Badajoz á 15 de Diciembre de 1892»
+- Gaceta de Madrid, 1892/361 (T-a714c43f7a23): «D. Francisco Mifsut y Macón, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1892/361 (T-1c0cdf83e386): «D. José María Ozcariz, Juez de instrucción de Huesca y su partido»
+- Gaceta de Madrid, 1892/361 (T-c5e5ec88a11e): «Dada en Madrid á 7 de Diciembre de 1892»
+- Gaceta de Madrid, 1892/361 (T-c5e5ec88a11e): «D. Emilio Méndez y Muñoz, Juez de instrucción del distrito del Hospital de esta Corte»
+- Gaceta de Madrid, 1934/71 (T-a44d2ed920bc): «Don Juan López García, accidental Juez de instrucción del partido de Baeza»
+- Gaceta de Madrid, 1934/71 (T-238e884e718a): «Don Luciano de Sande López, Juez de instrucción de la ciudad de Torrelavega y su partido»
+- Gaceta de Madrid, 1903/182 (T-a3db9b9f7736): «D. Pedro María de Castro y Fernández, Juez de instrucción de esta villa de Baltanás y su partido»
+- Gaceta de Madrid, 1905/070 (T-9cbc550ae9af): «D. José López Arbizu, Juez de instrucción de esta villa de Baltanás y su partido»
+- Gaceta de Madrid, 1896/046 (T-fd778d8bb212): «Juez de instrucción del distrito del Hospital de Barcelona»
+- Gaceta de Madrid, 1905/287 (T-76d2adaf0e6f): «D. José Eduardo Tormo Martí, Juez de instrucción del distrito de la Lonja de Barcelona»
+- Gaceta de Madrid, 1905/287 (T-93dca0c1a4d9): «Dada en Barcelona á 29 de Septiembre de 1905»
+- Gaceta de Madrid, 1905/287 (T-93dca0c1a4d9): «D. José Eduardo Tormo y Martí, Caballero de la Sagrada y militar Orden del Santo Sepulcro, Juez de instrucción del distrito de la Lonja de Barrelona»
+- Gaceta de Madrid, 1898/036 (T-405a9d87175f): «D. Mariano Pascual Español, Juez de instrucción del distrito del Parque de Barcelona»
+- Gaceta de Madrid, 1907/217 (T-fd7a829cee7e): «D. José Torent y Piferrer, Juez de instrucción accidental del distrito de la Universidad de Barcelona»
+- Gaceta de Madrid, 1907/217 (T-fbae4b9641ed): «D. Teótimo Lacalle Gómez, Juez de instrucción de esta ciudad de Burgos y su partido»
+- Gaceta de Madrid, 1875/148 (T-1f320ef4b212): «D. Fernando Gonzalez, Juez municipal, que accidentalmente desempeña el Juzgado de primera instancia de esta villa del Barco de Avila»
+- Gaceta de Madrid, 1873/044 (T-d99102b0f4ed): «D. Laureano Martinez Blanco, Juez del partido de Becerreá»
+- Gaceta de Madrid, 1891/204 (T-3b5a5179dffe): «Dada en Belchite á 14 de Julio de 1891»
+- Gaceta de Madrid, 1891/204 (T-3b5a5179dffe): «D. Enrique Naval Garcés, Juez municipal de esta villa, ejerciendo la jurisdicción del de instrucción de este partido»
+- Gaceta de Madrid, 1858/164 (T-9fba22a4c328): «D. Josó de Linares, Juez de primera instancia de esta villa de Belmonte y su partido, que de ser asi, el infrascrito Escribano da fe ke, Por el presente anuncio se cita, Hama y emplaza á Juan Antonio Piqueras y su mujer Ramo»
+- Gaceta de Madrid, 1850/5968 (T-b46bc8271d31): «Juez de primera instancia de esta villa de Belmonte y su partido, que de ser asi y hallarse en actual uso y ejercicio el infrascrito escribano da fe»
+- Gaceta de Madrid, 1892/064 (T-881ad1de554f): «D. Indalecio Fernández López, Juez de instruceión de esta villa de Belmonte y su partido, en la provincia de Oviedo»
+- Gaceta de Madrid, 1892/081 (T-5967d14bf233): «D. Indalecio Fernández López, Juez de instrucción del partido de Belmonte, en la provincia de Oviedo, Por la presente requisitoria se cita, llama y emplaza á log procesados Ramón Vega, vecino de Tamón en Carreño, partido de»
+- Gaceta de Madrid, 1899/114 (T-eed6b785aad0): «D. Antonio López Varela, Juez de instrucción de esta villa de Belmonte y su partido, en la provincia de Oviedo»
+- Gaceta de Madrid, 1861/221 (T-255a5c0995d3): «D. Bernabé de Bustamante y Suso, Juez de primera instancia de Belorado»
+- Gaceta de Madrid, 1899/362 (T-f60763648e5c): «Dada en Benavente á 16 de Diciembre de 1899»
+- Gaceta de Madrid, 1899/362 (T-f60763648e5c): «D. Sergio Delgado y Ruiz, Juez municipal de esta villa y accidental de instrucción de la misma y su partido por ascenso del propietario»
+- Gaceta de Madrid, 1875/169 (T-625617bb9b66): «D. Ignacio Bartolomé, Juez de primera instancia de esta villa de Benavente y su partido, ko»
+- Gaceta de Madrid, 1875/031 (T-63b76ae3cddc): «Licenciado D. Nicolás Antonio Suarez, Juez de primera instancia de esta villa de Benavente y su partido»
+- Gaceta de Madrid, 1899/283 (T-e9aab776089a): «D. Sergio Delgado y Ruiz, Juez municipal de esta villa de Benavente y accidental de instrucción de la misma y su partido por hallarse el propietario haciendo uso de licencia»
+- Gaceta de Madrid, 1867/246 (T-5612378bf00a): «D. José Alonso Gomez, Juez de primera instancia de esta villa de Benavente y su partido»
+- Gaceta de Madrid, 1906/156 (T-87c9dbe7416e): «Dada en Bermillo de Sayago á 12 de Mayo de 1906»
+- Gaceta de Madrid, 1906/156 (T-87c9dbe7416e): «D. Mariano Cuesta Carrión, Juez de instrucción de Bermi- Yo de Sayago y su partido»
+- Gaceta de Madrid, 1879/184 (T-7d927e37179b): «Dada en Bermillo de Sayago 4 49 de Mayo de 1879»
+- Gaceta de Madrid, 1879/184 (T-7d927e37179b): «D. Manuel Peñamearia Menendez, Juez de primera instancia de esta villa y su partido»
+- Gaceta de Madrid, 1903/237 (T-1a7ee9b28526): «Dado en Bermillo de Sayago á 10 de Agosto de 1903»
+- Gaceta de Madrid, 1903/237 (T-1a7ee9b28526): «D. José Viéitez Penedo, Juez de instrueción de Bermillo y su partido»
+- Gaceta de Madrid, 1890/006 (T-b5c3901de9fe): «Dada en Bermillo de Sayago á 14 de Diciembre de 1889»
+- Gaceta de Madrid, 1890/006 (T-b5c3901de9fe): «D. Alberto Hernández Galán, Juez de instrucción de esta villa y su partido»
+- Gaceta de Madrid, 1904/219 (T-81c807fec29a): «D. Francisco Hernández Esteban, Juez municipal suplente en funciones del de instrucción por enfermedad del propietario y municipal de esta villa de Bermillo de Sayago y su partido»
+- Gaceta de Madrid, 1879/239 (T-884af06a7808): «D. Manuel Peñamaria Menendez, Juez de primera instancia de Bermillo de Sayago y su partido»
+- Gaceta de Madrid, 1907/134 (T-38dc9b7771e5): «D. Pedro Martínez Muñoz, Juez de instrucción de Bilbao y su partido»
+- Gaceta de Madrid, 1898/230 (T-6594bf714615): «D. Miguel Bobadilla y Samaniego, Juez de instrucción de Bilbao y su partido»
+- Gaceta de Madrid, 1894/130 (T-e68896449dce): «D. Manuel Dacal y Ambrosio, Juez de instrucción de Boltaña y su partido»
+- Gaceta de Madrid, 1894/130 (T-1af7c2b70a30): «D. Manuel María Sanz Ansorena, Juez de instrucción del partido de Castuera»
+- Gaceta de Madrid, 1897/244 (T-abfb8f6b3f77): «D. Teodoro Martín Morales, Juez de instrucción de la ciudad y partido de Borja»
+- Gaceta de Madrid, 1873/025 (T-3e4629eebec1): «D. Félix Herrero Sicilia, Juez de primera instancia del partido de Borja»
+- Gaceta de Madrid, 1880/262 (T-77b0e8fc0152): «D. Pablo Reverter, Juez de primera instancia de Borja y su partido»
+- Gaceta de Madrid, 1875/276 (T-a2eed2d74885): «D. José Brihuega Zamorano, Juez municipal de esta villa de Brihuega, y encargado del Juzgado de primera instancia de la misma y su partido»
+- Gaceta de Madrid, 1922/17 (T-32a7b3a94d9b): «D. Evaristo Graiño Noriega, Juez de instrucción del partido de Brihuega»
+- Gaceta de Madrid, 1922/17 (T-a3a74d06df45): «D. Bernardo Rives López, Juez de instrucción de esta ciudad de Huete y su partido»
+- Gaceta de Madrid, 1882/099 (T-b9d374897768): «Dada en Brihuega á 8 de Febrero de 1882»
+- Gaceta de Madrid, 1882/099 (T-b9d374897768): «Juez de primera instancia»
+- Gaceta de Madrid, 1897/306 (T-da0d78988468): «Dado en Brihuega á 25 de Octubre de 1897»
+- Gaceta de Madrid, 1897/306 (T-da0d78988468): «D. José Pajares Puigsegur, Juez municipal Letrado de esta villa, y encargado del de instrucción por jubilación del propietario»
+- Gaceta de Madrid, 1873/038 (T-561f30fca6dc): «Dado en la ciudad de Bujalance á 29 de Enero de 1873»
+- Gaceta de Madrid, 1873/038 (T-561f30fca6dc): «D. Roman Rodriguez y Delgado, Juez de primera instancia de esta ciudad»
+- Gaceta de Madrid, 1878/161 (T-d0973b8894d9): «Dado en Bujalance á 18 de Mayo de 1878»
+- Gaceta de Madrid, 1878/161 (T-d0973b8894d9): «D. Manuel Izquierdo Díez, Juez de primera instancia de esta ciudad y su partido»
+- Gaceta de Madrid, 1878/161 (T-7288a8720106): «Dado en Cañete á 20 [the end was read only in the machine text]»
+- Gaceta de Madrid, 1878/161 (T-7288a8720106): «D. Julian Sanz Martinez, Juez de primera instancia de esta villa y su partido»
+- Gaceta de Madrid, 1887/119 (T-8145da75e52a): «Dada en el Burgo de Osma á 29 de Marzo de 1887»
+- Gaceta de Madrid, 1887/119 (T-8145da75e52a): «Juez de instrucción de esta villa y su partido»
+- Gaceta de Madrid, 1868/010 (T-ba28e9ec232c): «D. José Agustin Magdalena, Juez de primera instancia de la ciudad de Búrgos y su partido»
+- Gaceta de Madrid, 1880/269 (T-7de5c02ad0d9): «D. Faustino García Sarriá, Juez de primera instancia de esta ciudad de Búrgos y su partido»
+- Gaceta de Madrid, 1880/269 (T-8863ee85a153): «Dado en Murcia á 8 de Setiembre de 1880»
+- Gaceta de Madrid, 1880/269 (T-8863ee85a153): «D. Miguel Lopez Molina, Juez de primera instancia del distrito de la catedral de esta ciudad»
+- Gaceta de Madrid, 1880/269 (T-173b5c63585d): «Dado en Sevilla á 30 de Agosto de 1880»
+- Gaceta de Madrid, 1880/269 (T-173b5c63585d): «D. Silvestre Manuel García, Juez municipal, é interino de primera instancia del distrito del Salvador de esta capital»
+- Gaceta de Madrid, 1896/044 (T-e549c7ae5f37): «Juez de instrucción de esta ciudad de Burgos y su partido, por providencia dictada en el día de la fecha, ha acordado se cite á Deogracias Carrascal, soltero, como de diez y seis años de edad, quincallero, domiciliado en el»
+- Gaceta de Madrid, 1907/033 (T-039a28c60955): «Juez de instrucción de este partido'en el sumario seguido contra Francisco Sánchez Gomey, vecino de Béjar, por»
+- Gaceta de Madrid, 1875/249 (T-17755b887abf): «Dado en Béjar á 4»
+- Gaceta de Madrid, 1875/249 (T-17755b887abf): «D. Jcaquín Gonzalez de la Huebra, Juez de ¡rimera instancia de Féjar»
+- Gaceta de Madrid, 1901/236 (T-a5d8f48ef32b): «D. Carlos Hernández Martín, Juez de instrucción de esta ciudad de Béjar y su partido»
+- Gaceta de Madrid, 1891/165 (T-26aafdad452e): «Dada en Cabra á 2 de Junio de 1891»
+- Gaceta de Madrid, 1891/165 (T-26aafdad452e): «D. Federico Baudín y Capelo, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1871/196 (T-59fc79176a97): «D. José Alvarez Cid, Juez de priméra instancia de Calamocha y su artido»
+- Gaceta de Madrid, 1879/035 (T-16486fa01cac): «D. Eduardo Torres, Juez de primera instancia de Calatayud y su partido»
+- Gaceta de Madrid, 1888/275 (T-467c4f469378): «Dada en Calatayud 420 de Septiembre de 1888»
+- Gaceta de Madrid, 1888/275 (T-467c4f469378): «D. Francisco García Hidalgo, Juez de instrucción de Ca-- layud y su partido»
+- Gaceta de Madrid, 1871/328 (T-2fec72ab1d94): «D. Pablo Reverter, Juez de primera instancia de la ciudad y partido de Calatayud»
+- Gaceta de Madrid, 1876/038 (T-3566e2d3c25d): «D. José de Trabien, Juez de primera instancia de Calatayud y su partido»
+- Gaceta de Madrid, 1879/059 (T-92e5a69ec4a9): «Dado en Calatayud á 3 de Febrero de 1879»
+- Gaceta de Madrid, 1879/059 (T-92e5a69ec4a9): «D. Eduardo Torres, Juez de primera instancia de Calata»
+- Gaceta de Madrid, 1886/342 (T-dff9690409de): «D. Francisco García Hidalgo, Juez de instrucción de Calatayud y su partido»
+- Gaceta de Madrid, 1904/056 (T-7e9af24fa3b2): «D. Ricardo Cobos Sánchez, Juez de instrucción de Calatayud y su partido»
+- Gaceta de Madrid, 1866/049 (T-dba227d41242): «D. Jacinto de la Peña, Juez de primera instancia de la ciudad de Calatayud y su partido»
+- Gaceta de Madrid, 1882/066 (T-368b62094147): «D. José Sebastian Mendez, Juez de primera instancia de la villa de Cambados y su partido»
+- Gaceta de Madrid, 1902/249 (T-e03c87b8cbc3): «D. Benigno Sánchez Andrade, Juez de instrucción de Cambados»
+- Gaceta de Madrid, 1888/063 (T-cccec36fba8a): «Juez de instrucción de este partido de Cangas de Onís, en la causa que instruye sobre hurto de una tralla y collar con campanillas, acordó en proveído de ayer, se cite al conocido por Periquito el del despoblado de las Rozas»
+- Gaceta de Madrid, 1880/086 (T-477a280cae26): «D. Pedro Cárlos Loysele y Martinez, Juez de primera ins= tencia de esta ciudad de Carmona y su partido»
+- Gaceta de Madrid, 1906/321 (T-5405c66aa911): «Dada en Carrión de los Condes 4 7 de Noviembre de 1906»
+- Gaceta de Madrid, 1906/321 (T-5405c66aa911): «D. Joaquin López Menach, Juez de instrucción de Carrión»
+- Gaceta de Madrid, 1889/117 (T-47a2d20ba125): «D. Enrique Daniel Ruiz de Castillo, Juez de instrucción de esta ciudad de Cartagena, Por la presente requisitoria se cita, llama y emplaza á Bernabé García Millán, natural de Coronil, hijo de Pedro y María, de veintiséis años de»
+- Gaceta de Madrid, 1890/343 (T-2669f726f615): «Dada en Cartagena á 1»
+- Gaceta de Madrid, 1890/343 (T-2669f726f615): «D. Joaquín Alonso y Ruiz, Juez de instrucción de este partido»
+- Gaceta de Madrid, 1890/343 (T-cb0a1c743430): «Dada en Sevilla á 28 de Noviembre de 1890»
+- Gaceta de Madrid, 1890/343 (T-cb0a1c743430): «D. José de Lezameta y Gutiérrez, Juez de instrucción de distrito de San Vicente de esta ciudad»
+- Gaceta de Madrid, 1876/109 (T-27c455d27825): «D. Rafael Pajaron y Cervera, Juez de primera instancia de Cartagena y su partido»
+- Gaceta de Madrid, 1876/109 (T-14998c1222dc): «Dado en Colmenar Viejo á 23 de Marzo de 41876»
+- Gaceta de Madrid, 1876/109 (T-14998c1222dc): «D. Pedro Aquilino Dávila, Juez de primera instancia de esta villa y su partido»
+- Gaceta de Madrid, 1876/109 (T-1872905409a9): «D. Manuel Vicente y Corso, Juez de primera instancia del distrito de San Vicente de la ciudad de Valencia»
+- Gaceta de Madrid, 1876/176 (T-2d1a9bb09c6c): «Dada en Cartagena á 13 de Junio de 1876»
+- Gaceta de Madrid, 1876/176 (T-2d1a9bb09c6c): «D. Rafael Pajaron y Cervera, Juez de primera instancia de esta ciudad y su partido»
+- Gaceta de Madrid, 1876/176 (T-4e51a72681ca): «D. Rafael Pajaron y Cervera, Juez de primera instancia de la ciudad de Cartagena y su partido»
+- Gaceta de Madrid, 1876/176 (T-cf8cdd73d7b5): «D. Evaristo Montañés, Juez de primera instancia de Huesca»
+- Gaceta de Madrid, 1903/119 (T-93c5cc6527a5): «Dada en Cartagena á 16 de Abril de 1903»
+- Gaceta de Madrid, 1903/119 (T-93c5cc6527a5): «D. Ricardo Salustiano Portal y Cantón, Juez de instruc= ción de»
+- Gaceta de Madrid, 1894/138 (T-b64e4bf7ab5c): «D. Jorge Coca y Salcedo, Juez de instrucción de Cartagena»
+- Gaceta de Madrid, 1880/272 (T-6e3cc1007a2a): «D. José Donoso Coronado, Juez de primera instancia de esta “villa de Casas-Ibañez y su partido, Por el presente cito y Hlamo á»
+- Gaceta de Madrid, 1854/699 (T-5c52fd980f38): «Dado en Casas-Ibañez á 15 de Octubre de 1854»
+- Gaceta de Madrid, 1854/699 (T-5c52fd980f38): «D. Juan Conde y Abascal, Auditor de Guerra honorario y Juez de primera instancia de esta villa y su partido»
+- Gaceta de Madrid, 1890/157 (T-78ddf02cd9a2): «D. Antonio Real y Casabuena, Juez de instrucción de esta villa de Casas Ibáñez y su partido»
+- Gaceta de Madrid, 1890/157 (T-a445816c9313): «Dada en Huelva á 9 de Mayo de 1890»
+- Gaceta de Madrid, 1903/145 (T-a8e971b20e00): «D. Pascual Casajranca Gueral, Juez de instrucción del partido de Castellote»
+- Gaceta de Madrid, 1872/252 (T-9b64994343ff): «Dado en Castellon de la Plana á 4 de Setiembre de 1872»
+- Gaceta de Madrid, 1872/252 (T-9b64994343ff): «D. José María Lopez, Juez del partido de Castellon»
+- Gaceta de Madrid, 1872/274 (T-b6ed069f5083): «Dado en Castellon dela Plana á 24 de Setiembre de 1872»
+- Gaceta de Madrid, 1872/274 (T-b6ed069f5083): «D. José Maria Lopez, Juez de este partido de Castellon»
+- Gaceta de Madrid, 1876/039 (T-051d989638f1): «D. Primitivo Gonzalez del Alba, Juez de primera instencia de esta villa y su partido de Castrojeriz»
+- Gaceta de Madrid, 1860/249 (T-927d75bd8194): «D. Juan Nepomuceno Alonso, Juez de primera instancia de la villa de Castuera y su partido»
+- Gaceta de Madrid, 1903/204 (T-c0e8801f835d): «Dada en Cazalla á 9 de Julio de 1903»
+- Gaceta de Madrid, 1903/204 (T-c0e8801f835d): «D. Antonio Cotta y Barea, Juez de instrucción de este partido»
+- Gaceta de Madrid, 1864/265 (T-b4c1a76b13fc): «D. Juan Jimenez Ochando, Juez de paz letrado, regente del Juzgado de primera instancia de esta villa de Cañete y su partido por estar disfrutando de Real licencia el Sr»
+- Gaceta de Madrid, 1880/226 (T-052aea79f394): «D. Juan Toledo, Juez de primera instancia del partido de Cebreros»
+- Gaceta de Madrid, 1880/226 (T-22e329ccba19): «Dada en Puente del Arzobispo á 22 de Mayo de 1880»
+- Gaceta de Madrid, 1880/226 (T-22e329ccba19): «D. Emilio Acevedo y Samitier, Juez municipal de esta villa, é interino de primera instancia de la misma ' y su partido»
+- Gaceta de Madrid, 1907/111 (T-1bd553446d65): «D. Carlos de Entrambasaguas y Corsini, Juez de instrueción de esta villa y partido de Cebreros»
+- Gaceta de Madrid, 1907/314 (T-dd627bf9f507): «Dado en Cebreros 4 29 de Octubre de 1907»
+- Gaceta de Madrid, 1907/314 (T-dd627bf9f507): «D. José Gómez Angel, Juez de instrucción de esta villa y su partido de»
+- Gaceta de Madrid, 1898/172 (T-b7df1741f1b7): «Dado en Cebreros á 26 de Mayo de 1898»
+- Gaceta de Madrid, 1898/172 (T-b7df1741f1b7): «D. Muriano García Rodríguez, Juez de instruceión de esta villa y eu partido»
+- Gaceta de Madrid, 1907/084 (T-82207a5707f4): «D. Félix Bragado Estella, Juez municipal de esta villa, interino de instrucción por indisposición del propietario de este partido de Cebreros»
+- Gaceta de Madrid, 1907/084 (T-d4b79fe85747): «Dada en Cáceres á 25 de Febrero de 1907»
+- Gaceta de Madrid, 1907/084 (T-d4b79fe85747): «D. Gonzalo Cardenal Ugarte, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1867/195 (T-ae312971217d): «D. Antonio Vosio y Martin, Juez de primera instancia del partido de Cebreros»
+- Gaceta de Madrid, 1880/198 (T-f6de9bb626c3): «D. Ramon Portela Vidal, Juez de primera instancia de Celanova»
+- Gaceta de Madrid, 1880/198 (T-8ef42e825862): «D. Galo Sanz y Peña, Juez de primera instancia de este partido de Laguardia, provincia de Alava»
+- Gaceta de Madrid, 1889/044 (T-af164822512b): «D. Demetrio de Motos y García, Juez de instrucción de la, ciudad de Chinchilla y su partido»
+- Gaceta de Madrid, 1904/044 (T-7a766eccd672): «D. Daniel Chulvi Ramírez, Juez de instrucción de esta ciu- -dad de Chinchilla y su partido»
+- Gaceta de Madrid, 1902/096 (T-9f7f27d58f2c): «D. Benito López del Castillo, Juez accidental de instrueción de Chinchilla y su partido»
+- Gaceta de Madrid, 1902/093 (T-d318cf4d2acc): «D. Daniel Chulví y Ramírez, Juez de instrucción de la ciudad de Chinchilla y su partido»
+- Gaceta de Madrid, 1902/093 (T-ac6925860784): «Dada en Fuente de Cantos á 30 de Enero de 1902»
+- Gaceta de Madrid, 1902/093 (T-ac6925860784): «D. José de Solís y Vigne, Juez de instrucción de esta villa y su partido»
+- Gaceta de Madrid, 1878/219 (T-713a11056e92): «Dada en Chinchon á 24 de Junio de 1878»
+- Gaceta de Madrid, 1878/219 (T-713a11056e92): «D. José Gonzalez Cabeza, Juez de primera instancia de esta villa de €hinchon y su partido»
+- Gaceta de Madrid, 1872/110 (T-1128f6dbcfa6): «D. Vicente Gil y Pastor, Juez de primera instancia de esta villa de Chinchon»
+- Gaceta de Madrid, 1876/113 (T-1c0118ebc2af): «D. José Gonzalez Cabeza, Juez de primera instancia de la villa de Chinchon y su partido»
+- Gaceta de Madrid, 1875/274 (T-fc9c244ef760): «D. José Gonzalez Cabeza, Juez de primera instancia de la villa de Chinchon y»
+- Gaceta de Madrid, 1877/286 (T-a592d7f9653a): «D. Francisco Escutia y Greus, Juez de primera instancia del partido de Chiva»
+- Gaceta de Madrid, 1877/286 (T-433a7b3af671): «Dado en Talavera de la Reina á 4»
+- Gaceta de Madrid, 1877/286 (T-433a7b3af671): «D. Joaquin Gonzalez de la Huebra, Juez de primera instancia de esta ciudad y su partido»
+- Gaceta de Madrid, 1900/160 (T-0fb0537cbbde): «Dada en Cifuentes á 3 de Mayo de 1900»
+- Gaceta de Madrid, 1900/160 (T-0fb0537cbbde): «D. Francisco Page y Torrecilla, Juez»
+- Gaceta de Madrid, 1855/877 (T-56042fd23ab4): «D. Narciso Riaza , Juez de primera instancia de esta villa de Cifuentes y su partido, de que el infras= crito escribano da fe»
+- Gaceta de Madrid, 1877/330 (T-3a8260384916): «D. Ramon Revert y Martinez, Jefe de segunda clase de Administracion civil, y Juez de primera instancia de esta villa de Cifuentes y su partido»
+- Gaceta de Madrid, 1886/346 (T-86ae3b13f7c4): «D. Leopoldo Ballestero y Pérez, Juez de instrucción de esta villa de Cifuentes y su partido»
+- Gaceta de Madrid, 1888/290 (T-fef49f7028da): «D. Juan Crespo y García, Juez municipal de esta villa de Cifuentes, y como tal regentando el de instrucción de la misma y su partido por traslación del propietario»
+- Gaceta de Madrid, 1886/246 (T-b9ab972ee463): «D. Guillermo Raigón y Velázquez, Juez de instrucción de Ciudad Real y su partido»
+- Gaceta de Madrid, 1894/092 (T-41c078f73edd): «D. Bartolomé Gutiérrez García, Juez de instrucción de Ciudad Real»
+- Gaceta de Madrid, 1870/277 (T-a4fe93bdc196): «D. Diego Montero de Espinosa, Juez de primera instancia de Ciudad- Real y su partido»
+- Gaceta de Madrid, 1875/019 (T-fb91d7685327): «D. Federico Stern Enebra, Juez de primera instancia del partido de Cocentaina»
+- Gaceta de Madrid, 1854/602 (T-27c2a10d5a77): «D. Valeriano Arranz, Juez de primera instancia de esta vitla de Cogolludo y su partido dc»
+- Gaceta de Madrid, 1902/114 (T-2fec38117b99): «Dada en Cogolludo á 18 de Marzo de 1902»
+- Gaceta de Madrid, 1902/114 (T-2fec38117b99): «D. Antonio Hernández de Santamaría, Juez de instrucción de este partido»
+- Gaceta de Madrid, 1878/053 (T-6b34c0a2b3ae): «D. Cándido Maroto y Esteps, Juez de primera instancia dol partido de Cogolludo»
+- Gaceta de Madrid, 1878/053 (T-75b2c50e9272): «Dado en Colmenar Viejo á 141 de Yobrero de 1878»
+- Gaceta de Madrid, 1878/053 (T-75b2c50e9272): «D. Pedro Aquilino Davila, Juez de primera esta villa y su partido»
+- Gaceta de Madrid, 1888/356 (T-f3fbce0c47f2): «Dado en Colmenar de Málaga á 1»
+- Gaceta de Madrid, 1888/356 (T-f3fbce0c47f2): «D. Enrique Gómez de la Tía y Padilla, Juez de instrucción de esta villa y su partido»
+- Gaceta de Madrid, 1888/356 (T-a4732e0cad77): «D. Francisco de Paula Ayala y Guardabrazo, Juez de instrucción de esta ciudad de Sigüenza y su partido»
+- Gaceta de Madrid, 1877/232 (T-088038525615): «D. Pedro Aquilino Dávila, Juez de primera instancia de esta villa de Colmenar Viejo y su partido»
+- Gaceta de Madrid, 1863/307 (T-0c0010b47b71): «D. Benigno Alvarez, Juez de primera instancia de esta villa de Colmenar Viejo y su partido»
+- Gaceta de Madrid, 1877/176 (T-cdaa57d524ef): «Dado en Colmenar Viejo á 44 de Mayo de 1877»
+- Gaceta de Madrid, 1877/176 (T-cdaa57d524ef): «D. Pedro Aquilino Dávila, Juez de primera instancia de esta villa y su partido, - Por el presente se cita y llama á Juana García Piquer, Ni- | colasa Lopez Vega y Teresa Florez Abellan, quinquilleras ambulantes, y cuyo actual para»
+- Gaceta de Madrid, 1885/124 (T-39b26a112334): «D. Félix Rodrigo y Dufourcq, Juez interino de instrucción de esta villa de Colmenar Viejo y su partido»
+- Gaceta de Madrid, 1902/089 (T-5dca00a31a1a): «D. Leonardo Recuenco y Moya, Juez de instrucción de esta ciudad de Coria y su partido, Por el presente se cita á Narciso Viera Martín, quinquillero ambulante, natural de Descargamaría, partido de Hoyos, provincia de Cáceres»
+- Gaceta de Madrid, 1874/242 (T-e6e2e1a6254d): «Dado en Coria á 21 de Agosto de 1874»
+- Gaceta de Madrid, 1874/242 (T-e6e2e1a6254d): «D. Bonifacio Pato y Soto, Juez de primera instancia de Coin y su partido»
+- Gaceta de Madrid, 1882/191 (T-433854af03ab): «D. Gregorio Quintero y Arnau, Juez de primera instancia de la ciudad de Cuenca»
+- Gaceta de Madrid, 1882/098 (T-5c4dc179258b): «Dado en Cuenca á 14 de Febrero de 1882»
+- Gaceta de Madrid, 1882/098 (T-5c4dc179258b): «D. Gregorio Quintero y Arnaiz, Juez de primera instancia de la ciudad de Cuenoa»
+- Gaceta de Madrid, 1906/184 (T-712fb2235c74): «Dada en Cuenca á 5 de Junio de 1906»
+- Gaceta de Madrid, 1906/184 (T-712fb2235c74): «D. Eúsebio Nestar Robles, Juez de instrucción de esta»
+- Gaceta de Madrid, 1906/184 (T-154824f279a8): «Juez de instrucción de este partido, dictada en el dia de hoy en el sumario que en este Juzgado se sigue por robo de géneros de comercio á Pedro de Dios Cardaba, vecino de Sacramenia, se cita á Eufemia Gilmartín, ambulante»
+- Gaceta de Madrid, 1882/125 (T-bd2b80d44d87): «D. Gregorio Quintero y Arnaiz, Juez de primera instancia de la ciudad de Cuenca»
+- Gaceta de Madrid, 1883/113 (T-dff79b9b9f68): «Dado en Cuenca á 9 de Marzo de 1883»
+- Gaceta de Madrid, 1883/113 (T-dff79b9b9f68): «D. Joaquin Ariza y Cabeza, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1900/072 (T-e1cd51e39453): «D. Estanislao Sala del Castillo, Juez de instrucción del partido de Cuéllar»
+- Gaceta de Madrid, 1900/032 (T-a2889a5d9438): «Dada en Cuéllar á 15 de Enero de 1900»
+- Gaceta de Madrid, 1900/032 (T-a2889a5d9438): «D. Estanislao Sala del Castillo, Juez de instrucción del partido de Cuéligr»
+- Gaceta de Madrid, 1890/138 (T-a8a48bdb2c7a): «Dada en Cáceres á 4 de Mayo de 1890»
+- Gaceta de Madrid, 1890/138 (T-a8a48bdb2c7a): «D. Pío Navarro Jiménez, Juez de instrucción de esta cita dad y su partido»
+- Gaceta de Madrid, 1875/178 (T-2efd1a5d8897): «Dada en Cáceres á 11 de Junio de 1875»
+- Gaceta de Madrid, 1875/178 (T-2efd1a5d8897): «Juez de primera instancia de esta capital y su partido»
+- Gaceta de Madrid, 1874/054 (T-88a0182d3e5f): «Dado en Cáceres á 14 de Febrero de 1874»
+- Gaceta de Madrid, 1874/054 (T-88a0182d3e5f): «D. Tomás García Pelayo, Juez municipal de esta villa é interino de primera instancia de este partido»
+- Gaceta de Madrid, 1892/278 (T-0727b107ab0d): «Dada en Cádiz á 23 de Septiembre de 1892»
+- Gaceta de Madrid, 1892/278 (T-0727b107ab0d): «D. Juan Gordillo Villalón, Juez de instrucción del distrito de San Antonio de esta ciudad»
+- Gaceta de Madrid, 1932/346 (T-cff1090fc098): «Don Joaquín Pérez Romero, Juez de instrucción del distrito de la Izquierda, de Córdoba»
+- Gaceta de Madrid, 1879/065 (T-c139b76273b6): «D. Exmilio Fleury de la Calle, Juez municipal é interino de primera instancia del distrito de la Derecha de Córdoba y su partido»
+- Gaceta de Madrid, 1852/6615 (T-5cffd9bd11cd): «D. Juan Montero de Espinosa, ahogado de los Tribunales nacionales y Juez de pri= mera instancia de esta villa de Daimiel y su partido»
+- Gaceta de Madrid, 1852/6529 (T-27a60bf88ebe): «D. Juan Montero de Espinosa, abogado de los Tribunales nacionales y Juez de primera instancia de esta villa de Daimiel y su parlido»
+- Gaceta de Madrid, 1853/226 (T-29a8c8e11d58): «Dado en Daimiel á 26 de Julio de 4833»
+- Gaceta de Madrid, 1853/226 (T-29a8c8e11d58): «D. Mariano Torrente y Roldan, Juez de primera instancia de esta villa y su partido»
+- Gaceta de Madrid, 1852/6553 (T-a5ee4c1c6e03): «Licenciado D. Juan Montero de Espinosa, abogado de los Tribunales nacionales y Juez de primera instancia de esta villa de Daimiel y su partido»
+- Gaceta de Madrid, 1852/6539 (T-7c6d6c8e6852): «D. Juan Montero de Espinosa, abogado de los tribunales nacionales y Juez de primera instancia de esta villa de Daimiel y su partido»
+- Gaceta de Madrid, 1851/6228 (T-a9e1b36b0a49): «D. José María Coca, abogado de los Tribunales nacionales, Alcalde constitucional de esta villa de Daimiel y Juez de primera instancia interino de ella y su partido por enfermedad del propietario»
+- Gaceta de Madrid, 1864/210 (T-3623b11f6361): «D. Mariano Valcayo de Toro, Juez de primera instancia de la Ciudad de Daroca y su partido»
+- Gaceta de Madrid, 1865/098 (T-f96075dd80a4): «D. Mariano Valcayo de Toro, Juez de primera instancia de la ciudad de Daroca y su partido»
+- Gaceta de Madrid, 1871/252 (T-8e0e7c09f5d9): «D. Diego de Olzina Montero de Espinosa, Juez de primera instancia de la ciudad y partido de Daroca»
+- Gaceta de Madrid, 1887/314 (T-eebc72bce18e): «D. Agustín Sánchez “Arcilla, Juez de instrucción de la ciudad de Daroca y su partido»
+- Gaceta de Madrid, 1904/120 (T-3f035c40fd60): «D. Enrique Lassala é Izquierdo, Juez de instrucción de Daroca y su partido»
+- Gaceta de Madrid, 1876/232 (T-f3720621e896): «D. Vicente Astor y Segura, Juez de primera instancia de Dénia y su partido»
+- Gaceta de Madrid, 1886/263 (T-679349e85287): «Dada en Elche á 3 de Septiembre de 1886»
+- Gaceta de Madrid, 1886/263 (T-679349e85287): «D. José Sampere Jiménez, Abogado, Juez municipal de esta ciudad, Regente del Juzgado de instrucción de este partido»
+- Gaceta de Madrid, 1860/203 (T-c404bec6e772): «Dado en Escalona Julio 44 de 1860»
+- Gaceta de Madrid, 1860/203 (T-c404bec6e772): «D. Norberto Romero, Juez de primera instancia de esta villa y su partido, Por el presente cito, llamo y emplazo por término de 30 dias, que por tres en uno le señalo, á Manuel Castilio Cerro, quinquillero ambulante, para que»
+- Gaceta de Madrid, 1857/1472 (T-26617364e2e9): «D. Felipe Begas y la Cámara, Juez de primera instancia de esta villa y partido de Escalona»
+- Gaceta de Madrid, 1861/364 (T-21b8b0cd011d): «Dado en Escalona á 7 de Diciembre de 4861»
+- Gaceta de Madrid, 1861/364 (T-21b8b0cd011d): «D. Norberto Romero, Caballero de la Real y distinguida Orden americana de Isabel la Católica y Juez de primera instancia de esta villa y su partido»
+- Gaceta de Madrid, 1881/143 (T-9129ff0e82cd): «Dado en Escalona á 14 de Mayo de 1881»
+- Gaceta de Madrid, 1881/143 (T-9129ff0e82cd): «D. José María Moraleda de Espinosa, Juez de primera instancia de esta villa y su partido»
+- Gaceta de Madrid, 1883/050 (T-265c522ce66c): «Dada en Estella á 27 de Diciembre de 4882»
+- Gaceta de Madrid, 1883/050 (T-265c522ce66c): «D. Isidoro Santa Cruz, Juez municipal de esta ciudad, y encargado de la Judicatura de primera instancia de la misma y gu partido por traslación del propietario»
+- Gaceta de Madrid, 1892/053 (T-39bb75dd007a): «D. Víctor García Alonso, Juez de instrucción de Frechilla y su partido»
+- Gaceta de Madrid, 1884/352 (T-dcca8d842afc): «Dado en Fregenal de la Sierra á 19 de Noviembre de 1884»
+- Gaceta de Madrid, 1884/352 (T-dcca8d842afc): «D. Baldomero Rojas Salinero, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1906/208 (T-5d7e0aac1ac3): «Dado en Fuente de Cantos á 26 de Junio de 1906»
+- Gaceta de Madrid, 1906/208 (T-5d7e0aac1ac3): «D. Felipe Márquez Tejada, Juez municipal de esta villa, en funciones del de instrucción del partido por traslado del propietario»
+- Gaceta de Madrid, 1875/119 (T-79641e107902): «D. Vicente Gil y Pastor, Juez de primera instancia de Gandía y su partido»
+- Gaceta de Madrid, 1917/143 (T-970b15e2233a): «D. Clemente del Pino y Sáinz, Juez de instrucción del partido de Gandía»
+- Gaceta de Madrid, 1925/37 (T-4568fe6adb44): «Dado en Gaucín a 15 de Enero de 1925»
+- Gaceta de Madrid, 1925/37 (T-4568fe6adb44): «D. Prudencio de Molina Añón, Juez municipal de esta villa e interino de instrucción del partido por disfrutar de licencia el propietario»
+- Gaceta de Madrid, 1905/264 (T-08de17205ae8): «D. Aquilino Muñiz y Arellano, Juez de instrucción del partido de Getafe»
+- Gaceta de Madrid, 1861/205 (T-feb3059167ae): «Dado en Getafe á 48 de Julio de 4861»
+- Gaceta de Madrid, 1861/205 (T-feb3059167ae): «D. Joaquin Pedro de Olcina, Juez de primera instancia de Jetafe y su partido»
+- Gaceta de Madrid, 1880/087 (T-47dc948a6124): «D. Víctor Covian y Junco, Juez de primera instancia del partido de Getafe»
+- Gaceta de Madrid, 1880/087 (T-f6b7e2b20ad5): «D. José Millan y Carnicer, Juez de primera instancia del partido de Reus»
+- Gaceta de Madrid, 1883/142 (T-6785684fd370): «D. Tomás Minguez Ranz, Juez de instrucción del partido de Getafe»
+- Gaceta de Madrid, 1904/337 (T-c69eb878c1b3): «D. Fernando Bernáldez y Romero de Tejada, Juez de instrucción del distrito de Occidente de Gijón»
+- Gaceta de Madrid, 1888/291 (T-30199503277c): «Dada en Granada á 6 de Octubre de 1885»
+- Gaceta de Madrid, 1888/291 (T-30199503277c): «D. Mavuel Palao y Moreiro, Juez de instrucción del distrito del Sagrario de esta ciudad»
+- Gaceta de Madrid, 1903/350 (T-2c0f869b06ca): «Dada en Granada á 10 de Diciembre de 1903»
+- Gaceta de Madrid, 1903/350 (T-2c0f869b06ca): «D. Juan Antonio Betes y Gómez, Juez de instrucción del distrito del Sagrario de esta capital»
+- Gaceta de Madrid, 1882/161 (T-a0dc2b864591): «Dada en Granada á 26 de Mayo de 1882»
+- Gaceta de Madrid, 1882/161 (T-a0dc2b864591): «D. Fernando Ruiz y Ruiz, Juez de primera instancia del distrito del Sagrario de esta ciudad»
+- Gaceta de Madrid, 1882/201 (T-02b85dcfbe29): «Dada en Granada á 27 de Junio de 1882»
+- Gaceta de Madrid, 1882/201 (T-02b85dcfbe29): «D. Emilio Miranda Godoy, Juez de primera instancia del distrito del Campillo de esta ciudad»
+- Gaceta de Madrid, 1879/007 (T-b22ac43a352c): «D. José Maria Castellano, Juez de primera instancia del distrito del Campillo de esta cindad de Granada»
+- Gaceta de Madrid, 1888/229 (T-b112f0f3f5fe): «Dada en Granada á 4 de Agosto de 1888»
+- Gaceta de Madrid, 1888/229 (T-b112f0f3f5fe): «D. Fravcisco de Angulo Durán, Juez municipal é interino de instrucción del distrito del Salvador de esta ciudad»
+- Gaceta de Madrid, 1860/081 (T-dc9490becaab): «D. Melchor Bermejo y Escalona, Auditor honorario de Guerra y Juez de primera instancia de esta cindad de Guadalajara y su partido dic»
+- Gaceta de Madrid, 1874/119 (T-c6d9b8f47d5e): «D. Baldomero Blanco y Hove, Juez de ' primera instancia de este partido de Guadalajara»
+- Gaceta de Madrid, 1882/193 (T-7db37713bbd7): «D. Francisco de Paula Mellado y Morales, Juez de primera instancia de esta ciudad de Guadix, Por el presente' se cita, llama y emplaza al reo Estéban Ruiz Gomez, natural y vecino de esta ciudad, hijo de Antonio y de Rosa»
+- Gaceta de Madrid, 1892/237 (T-10ae2328f5ed): «Dada en Hellín 419 de Agosto de 1892»
+- Gaceta de Madrid, 1892/237 (T-10ae2328f5ed): «D. Diego López Moya, Juez de instrucción de esta villa y su partido»
+- Gaceta de Madrid, 1878/322 (T-b440222b5849): «Dado en Hellin á 24 de Octubre de 1878»
+- Gaceta de Madrid, 1878/322 (T-b440222b5849): «D. Juan Bautista Valcárcel, Juez municipal de esta villa, é interino de primera instancia por enfermedad del propietario»
+- Gaceta de Madrid, 1878/322 (T-1e643ae3506d): «Dado en Torrox á 2 de Noviembre de 1878»
+- Gaceta de Madrid, 1878/322 (T-1e643ae3506d): «Juez de primera instancia de esta villa y su partido»
+- Gaceta de Madrid, 1878/322 (T-749c9ca01fb3): «D. Pedro Saenz de Russío, Juez de primera instancia de la ciudad de Tudela y su partido»
+- Gaceta de Madrid, 1873/226 (T-0ae848da8c7d): «Dado en Hervás á 8 de Agosto de 1873»
+- Gaceta de Madrid, 1873/226 (T-0ae848da8c7d): «D. José Piñero y Miralles, Juez de primera instancia de esta villa y su partido»
+- Gaceta de Madrid, 1893/133 (T-0da385789b44): «D. José Muñoz Uzal, Juez municipal de la villa de Hervás, é interino de instrucción de la misma y su partido»
+- Gaceta de Madrid, 1875/166 (T-f14044e56583): «D. Alejandro Rodriguez del Valle, Juez de primera instencia del partido de Hervás»
+- Gaceta de Madrid, 1888/212 (T-d301736de545): «Dada en Hinojosa del Duque á 15 de Julio de 1888»
+- Gaceta de Madrid, 1888/212 (T-d301736de545): «D. Antonio de Nicolás Fernández Fontecha, Juez de instrucción de esta villa y su partido»
+- Gaceta de Madrid, 1894/135 (T-a4d2cd617d9c): «Dado en Hinojosa del Duque á 5 de Mayo de 1894»
+- Gaceta de Madrid, 1894/135 (T-a4d2cd617d9c): «D. José Muñoz Bocanegra, Doctor en Derecho civil y canónico, y Juez de instrucción de este partido»
+- Gaceta de Madrid, 1906/276 (T-fd88b1ab319c): «Dado en Hinojosa del Duque á 24 de Septiembre de 1906»
+- Gaceta de Madrid, 1906/276 (T-fd88b1ab319c): «D. Antonio Alvarez Feria, Juez de instrucción de esta villa y su partido»
+- Gaceta de Madrid, 1889/262 (T-aafad59f9a8d): «Dada en Huelva 430 de Agosto de 1889»
+- Gaceta de Madrid, 1889/262 (T-aafad59f9a8d): «D. Francisco Fernández Amaya, Juez de instrucción de esta capital y su partido»
+- Gaceta de Madrid, 1876/169 (T-cb1653a50535): «Dada en Huelva á 3 de Junio de 4876»
+- Gaceta de Madrid, 1876/169 (T-cb1653a50535): «D. Antonio María Camps, Juez de primera instancia del partido»
+- Gaceta de Madrid, 1891/033 (T-a33c22a442b5): «Dada en Huelva á 22 de Enero de 1891»
+- Gaceta de Madrid, 1865/044 (T-27e1f346c11b): «Dado en Huesca á 9 de Febrero de 1865»
+- Gaceta de Madrid, 1865/044 (T-27e1f346c11b): «D. Pedro Félix Medrano, Juez de primera instancia de esta capital y su partido»
+- Gaceta de Madrid, 1872/299 (T-36891aa61930): «D. Vicente de Piniés, Juez de primera instancia de Huesca»
+- Gaceta de Madrid, 1879/324 (T-2ee5dcce904b): «Dado en Huete á 18 de Octubre de 1879»
+- Gaceta de Madrid, 1879/324 (T-2ee5dcce904b): «D. Mariano del Pozo, Juez de primera instancia del partido á que da nombre esta ciudad»
+- Gaceta de Madrid, 1876/014 (T-5423f69ea65b): «D. Mariano del Pozo, Juez de primera instancia de esta ciudad de Huete y su partido»
+- Gaceta de Madrid, 1893/255 (T-738e052f7dee): «Dada en Huete á 4 de Agosto de 1893»
+- Gaceta de Madrid, 1893/255 (T-738e052f7dee): «D. Vicente Cano Manuel Sánchez Covisa, Juez municipal de esta ciudad en funciones de primera instancia de la misma y su partido»
+- Gaceta de Madrid, 1851/6107 (T-7870c58b202f): «D. Ramon Salinas y Góngora, Juez de primera instancia de esta ciudad de Huete y su partido»
+- Gaceta de Madrid, 1887/247 (T-234941c2cda8): «Dado en Huércal Overa á 29 de Agosto de 1887»
+- Gaceta de Madrid, 1887/247 (T-234941c2cda8): «Juez de instrucción de esta vila y su partido»
+- Gaceta de Madrid, 1873/179 (T-d475f3519872): «Dado en Huéscar á 16 de Junio de 1873»
+- Gaceta de Madrid, 1873/179 (T-d475f3519872): «D. José de Torres Requena, Juez de primera instancia de este partido»
+- Gaceta de Madrid, 1897/087 (T-05d7f825ea03): «D. Enrique Aguilera de Paz, Juez de instrucción de esta villa de Illescas y su partido»
+- Gaceta de Madrid, 1897/087 (T-f9557e93b785): «Dada en San Sebastián á 15 de Marzo de 1897»
+- Gaceta de Madrid, 1897/087 (T-a16424f69cea): «D. Lope Lorenzo y Lorenzo, Juez de instrucción de Zamora y su partido»
+- Gaceta de Madrid, 1886/349 (T-07e5897ca8c6): «D. Manuel Correa y Carralero, Juez de instrucción de la villa de Illescas y su partido»
+- Gaceta de Madrid, 1868/196 (T-40a89d0942f7): «D. Francisco Muñoz, Juez de primera instancia de Illescas y su partido»
+- Gaceta de Madrid, 1865/251 (T-1a5a7b974c08): «Dado en Illescas á 34 de Agosto de 1865»
+- Gaceta de Madrid, 1865/251 (T-1a5a7b974c08): «D. Francisco Muñoz, Juez de primera instancia de esta villa de Mlescas y su partido»
+- Gaceta de Madrid, 1918/46 (T-7337d88c9d6a): «D. José María Hernández Sampelayo, Juez de instrucción de esta villa de Illescas y su partido»
+- Gaceta de Madrid, 1888/281 (T-5be853517dce): «D. Manuel Feijoo y Viso, Juez de iustrueción de la villa de Infiesto y su partido»
+- Gaceta de Madrid, 1887/017 (T-105d81b3b957): «Dado en Jarandilla á 51 de Diciembre de 1886»
+- Gaceta de Madrid, 1887/017 (T-105d81b3b957): «D. Francisco Muñoz Rodríguez, Juez de instrucción de este partido»
+- Gaceta de Madrid, 1886/331 (T-ec99719e2f36): «Dada en Jaén á 15 de Noviembre de 1886»
+- Gaceta de Madrid, 1886/331 (T-ec99719e2f36): «D. Jorge Coca y Salcedo, Juez de instrucción de esta capital y su partido»
+- Gaceta de Madrid, 1886/331 (T-cee1d88c3c0e): «D. Mariano del Mazo y Reinoso, Juez instructor de esta ciudad de Palencia y su partido»
+- Gaceta de Madrid, 1900/115 (T-e587d0b75f0d): «Dada en Jerez de la Frontera á 4 de Marzo de 1900»
+- Gaceta de Madrid, 1900/115 (T-e587d0b75f0d): «D. Tomás Morales Díaz, Juez de instrucción del distrito de San Miguel de esta ciudad»
+- Gaceta de Madrid, 1878/019 (T-08344442562d): «Dada en la ciudad de Jerez de los Caballeros á 4 de Enero de 1878»
+- Gaceta de Madrid, 1878/019 (T-08344442562d): «D. Bartolomé Gutierrez y García, Juez de primera instancia de esta ciudad y su partido»
+- Gaceta de Madrid, 1902/286 (T-12e18e1278be): «Dada en Jerez de los Caballeros á 2 de Octubre de 1902»
+- Gaceta de Madrid, 1902/286 (T-12e18e1278be): «D. Fernando Gamero y Calvo, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1879/364 (T-aefabe0995bc): «Dado en Jerez de los Caballeros 420 de Noviembre de 1879»
+- Gaceta de Madrid, 1879/364 (T-aefabe0995bc): «D. Bartolomé Gutierrez García, Juez de primera iastancia de esta ciudad y su partido»
+- Gaceta de Madrid, 1879/254 (T-75b6b1e0f2a1): «D. Pedro Aquilino Dávila, Juez de primera instancia de La Almunia y su partido»
+- Gaceta de Madrid, 1894/081 (T-27c347637727): «Dado en La Almunia de Doña Godina á 9 de Marzo de 1894»
+- Gaceta de Madrid, 1894/081 (T-27c347637727): «D. Francisco Heliodoro Salvá y Pont, Juez de instrucción de La Almunia»
+- Gaceta de Madrid, 1894/081 (T-759bfacee067): «D. Baldomero Sáez Sánchez, Juez de instrucción de la villa de Laredo y su partido»
+- Gaceta de Madrid, 1899/162 (T-4af4829ac43e): «D. Francisco Heliodoro Salvá y Pont, Juez de instrucción de La Almunia Por la presente se llama por segunda vez á José Antonio Martínez, de treinta y siete años de edad, hijo de padre desconocido y de Bárbara Martínez, casado con»
+- Gaceta de Madrid, 1885/331 (T-403f00ffd788): «Dada en La Carolina á 2 de Noviembre de 1885»
+- Gaceta de Madrid, 1885/331 (T-403f00ffd788): «D. Luis Gonzaga de Fuentes, Abogado del ilustre Colegio de Granada, y Juez de primera instancia de esta ciudad y su partido»
+- Gaceta de Madrid, 1885/331 (T-2e7d57d04788): «Dada en Lorca á 3 de Noviembre de 1885»
+- Gaceta de Madrid, 1885/331 (T-2e7d57d04788): «D. José Severo Olmedilla, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1885/331 (T-8909a6f381bd): «Dado en Valladolid á 31 de Octubre de 1885»
+- Gaceta de Madrid, 1885/331 (T-8909a6f381bd): «D. José Sebastián Méndez y Martín, Juez de instrucción del distrito de la Audiencia de esta ciudad y su partido, etc»
+- Gaceta de Madrid, 1901/086 (T-7a7b83ece378): «Dada en La Carolina á 9 de Marzo de 1901»
+- Gaceta de Madrid, 1901/086 (T-7a7b83ece378): «D. Pablo Garzón y Martín, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1895/159 (T-dbb3808ef245): «Dado en La Carolina á 22 de Mayo de 1895»
+- Gaceta de Madrid, 1895/159 (T-dbb3808ef245): «D. Antonio Rodríguez Martín, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1902/283 (T-bad563283853): «Dada en La Palma á 2 de Octubre de 1902»
+- Gaceta de Madrid, 1902/283 (T-bad563283853): «D. Francisco Summers y de la Cavada, Juez de instrueción de este partido»
+- Gaceta de Madrid, 1881/218 (T-a405f7280cf3): «D. Víctor Feijóo y Santalla, Juez de primera instancia del partido de esta villa de la Rambla etc»
+- Gaceta de Madrid, 1881/218 (T-e7325be54cbf): «D. Fernando del Rio y Abásolo, Juez de primera instancia de esta villa de Ocaña y su partido»
+- Gaceta de Madrid, 1881/218 (T-f31448ca3f08): «Dada en Pozoblanco á 4 de Julio de 1881»
+- Gaceta de Madrid, 1881/218 (T-f31448ca3f08): «D. Manuel Gallardo y Diaz, Juez municipal é interino de primera instancia de esta villa y su partido por traslacion del propietario»
+- Gaceta de Madrid, 1908/248 (T-72b76c7afac9): «Dada en La Vecilla á 12 de Julio de 1908»
+- Gaceta de Madrid, 1908/248 (T-72b76c7afac9): «D. Epifanio Diez Martínez, Juez de instrucción de La Veeilla y su»
+- Gaceta de Madrid, 1897/161 (T-e6cb2080b01a): «D. Vicente Rodríguez Fueyo, Juez de instrucción de La Vecilla y su partido»
+- Gaceta de Madrid, 1907/115 (T-a24b18802434): «Dada en La Vecilla á 10 de Marzo de 1907»
+- Gaceta de Madrid, 1907/115 (T-a24b18802434): «D. Epifanio Díez Martinez, Juez de instrucción de La Veci- Ma y su partido»
+- Gaceta de Madrid, 1891/174 (T-83e1dc60f37e): «Dado en Laguardia á 12 de Junio de 1891»
+- Gaceta de Madrid, 1891/174 (T-83e1dc60f37e): «D. Bruno González Saravia, Juez de instrucción de este partido»
+- Gaceta de Madrid, 1860/075 (T-f3a2b15d780a): «D. Joaquin Castaño y Bartolomé, Juez de primera instancia del partido de Ledesma»
+- Gaceta de Madrid, 1889/224 (T-1d1162956d68): «D. Lorenzo de las Heras Diebra, Juez de instrucción de Ledesma y su partido»
+- Gaceta de Madrid, 1889/224 (T-df105868db7c): «D. Francisco del Aguila Burgos, Juez de instrucción de esta villa de Quintanar de la Orden y su partido»
+- Gaceta de Madrid, 1887/128 (T-e94e4f0ee465): «D. Lorenzo de las Heras Diebra, Juez de instrucción de la villa de Ledesma y su partido»
+- Gaceta de Madrid, 1868/197 (T-5233f1d72256): «D. José Torres y Torres, Juez de paz de esta villa de Ledesma y regente de la jurisdiccion ordinaria de la misma y su partido»
+- Gaceta de Madrid, 1875/256 (T-aedea0be3408): «D. Nemesio Almuzara y Andino, Juez de primera instancia de Ledesma y su partido»
+- Gaceta de Madrid, 1919/138 (T-93a9f68cf081): «D. Romualdo Hernández Serrano, Juez de instrucción de esta villa de Ledesma y su partido»
+- Gaceta de Madrid, 1919/138 (T-fa5e668d321d): «Juez de instrucción de Logroño»
+- Gaceta de Madrid, 1908/195 (T-b223aa082a45): «D. José de Junna Velasco, Juez de instrucción de esta villa de Lerma y su partido»
+- Gaceta de Madrid, 1886/186 (T-8df6655baaeb): «Dado en Lerma á 18 de Junio de 1886»
+- Gaceta de Madrid, 1886/186 (T-8df6655baaeb): «D. José Chinchón Valladar, Juez municipal de esta villa, en funciones de instrucción por ausencia del propietario»
+- Gaceta de Madrid, 1874/295 (T-b4cb13ce68db): «D. Alejandro Martin, Juez de primera instancia de ésta villa de Lerma y su partido»
+- Gaceta de Madrid, 1883/136 (T-45e8d67ac597): «Dada en León á 10 de Abril de 1883»
+- Gaceta de Madrid, 1883/136 (T-45e8d67ac597): «D. Celestino de los Ríos y Córdoba, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1894/139 (T-6ed5934a52bc): «Sr. D. Nicanor Siso Goyanes, Juez accidental de instrucción de este partido, en providencia de esta fecha, dictada en cumplimiento de carta orden de la Audiencia provincial de León, expedida en causa sobre homicidio por»
+- Gaceta de Madrid, 1883/156 (T-94e9759789eb): «D. Celestino de los Rios y Córdova, Juez de instrueción de esta ciudad de León y su partido, en providencia de hoy dictada en virtud de un testimonio mandado»
+- Gaceta de Madrid, 1894/216 (T-58a768a64646): «D. Crisanto Posada y Galván, Juez de instrucción de este partido de Lillo»
+- Gaceta de Madrid, 1883/253 (T-7568c6c32203): «Dado en Linares á 2 de Agosto de 1883»
+- Gaceta de Madrid, 1883/253 (T-7568c6c32203): «D. Angel Terradillos y Brea, Juez de instrucción de esta ciudad»
+- Gaceta de Madrid, 1883/253 (T-0c181454ae23): «Dada en Málaga á 1»
+- Gaceta de Madrid, 1883/253 (T-0c181454ae23): «D. Enrique Llovet Ramírez, Juez de primera instancia accidental del distrito de la Alameda de esta ciudad»
+- Gaceta de Madrid, 1884/321 (T-a0c267035052): «Dada en Linares á 15 de Octubre de 1884»
+- Gaceta de Madrid, 1884/321 (T-a0c267035052): «D. Angel Terradillos y Brea, Juez de instrucción de este partido»
+- Gaceta de Madrid, 1888/308 (T-955b3fa19075): «Dado en Logroño á 19 de Octubre de 1888»
+- Gaceta de Madrid, 1888/308 (T-955b3fa19075): «D. Zacarías Ayala, Juez municipal, en funciones de primera instancia»
+- Gaceta de Madrid, 1888/358 (T-d40a8a687ab8): «D. Gabriel Martín, Juez de instrucción de Logroño»
+- Gaceta de Madrid, 1906/362 (T-62490ccde31f): «Dada en Logroño á 17 de Diciembre de 1906»
+- Gaceta de Madrid, 1906/362 (T-62490ccde31f): «D. Anselmo Sanz de Tena, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1906/362 (T-ec127dc611c1): «Dado en Moguer á 13 de Diciembre de 1906»
+- Gaceta de Madrid, 1906/362 (T-ec127dc611c1): «D. Angel de Gorostidi y Guelbenzu, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1902/110 (T-c26f0f4ee8a6): «Dada en Logroño 48 de Marzo de 1902»
+- Gaceta de Madrid, 1902/110 (T-c26f0f4ee8a6): «Juez de instrucción de esta ciudad y su partido en el sumario que se instruye por mi testimonio sobre robo de dinero y efectos á Pedro Rusáenz Romero, vecino de esta ciudad, se cita en forma por medio de la presente á Miguel»
+- Gaceta de Madrid, 1900/178 (T-820e64e1addb): «Dada en Logroño á 31 de Mayo de 1900»
+- Gaceta de Madrid, 1900/178 (T-820e64e1addb): «D. Marcelino Eduardo García de Juan, Juez de instrucción de Legroño y su partido»
+- Gaceta de Madrid, 1897/134 (T-0d783267ba32): «Dada en Loja á 28 de Abril de 1897»
+- Gaceta de Madrid, 1897/134 (T-0d783267ba32): «D. Luis Villarrazo González, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1883/343 (T-cf2fedad989e): «Dada en Lorca á 29 de Noviembre de 1883»
+- Gaceta de Madrid, 1883/343 (T-cf2fedad989e): «Juez de insirucoción de esta ciudad y su partido»
+- Gaceta de Madrid, 1883/145 (T-237b5d24af40): «D. Juán Puig Vilomars, Juez de instrucción de la ciudad de Lugo y su partido»
+- Gaceta de Madrid, 1883/038 (T-d546bffb41c2): «Juez de primera instancia del distrito de la Audiencia de esta capital, se cita, llama y emplaza á Juan Antonio López Sánchez, natural y vecino de Madrid, de 34 á 36 años de edad, soltero, vendedor ambulante, hijo de Manuel»
+- Gaceta de Madrid, 1894/094 (T-24b3c7385bc1): «Dada en Madrid á 24 de Marzo de 1894»
+- Gaceta de Madrid, 1894/094 (T-24b3c7385bc1): «D. Juan Carlos y Alix, Juez de primera instancia y de instrucción del distrito de la Latina de esta capital»
+- Gaceta de Madrid, 1876/208 (T-c4ed546fc90c): «Dada en Madrid 44»
+- Gaceta de Madrid, 1876/208 (T-c4ed546fc90c): «D. Joaquin de Quero y- Cobos, Juez de primera instancia del distrito de la Latina de esta capital»
+- Gaceta de Madrid, 1875/093 (T-d42e603ef702): «Dada en Madrid á 18 de Marzo de 1875»
+- Gaceta de Madrid, 1875/093 (T-d42e603ef702): «D. Alfredo Goicoerrotea, Juez interino de primera instancia del distrito de la Latina de esta capital»
+- Gaceta de Madrid, 1890/090 (T-92bf6025b77b): «Dada en Madrid á 24 de Marzo de 1890»
+- Gaceta de Madrid, 1890/090 (T-92bf6025b77b): «D. Laurentino Ocampo y Castillo, Juez de instrucción del distrito del Oeste de esta capital»
+- Gaceta de Madrid, 1878/288 (T-d867551a638c): «D. Sebastian Carrasco y Calvente, Magistrado de Audiencia de fuera de Madrid, y Juez de primera instancia del distrito de la de esta»
+- Gaceta de Madrid, 1890/048 (T-8947ba9679c3): «Dada en Madrid á 10 de Febrero de 1890»
+- Gaceta de Madrid, 1890/048 (T-8947ba9679c3): «D. Laurentino Ocampo y Castrillo, Juez de instrucción del Oeste»
+- Gaceta de Madrid, 1886/004 (T-a3b1b720da18): «Dada en Madrid á 31 de Diciembre de 18838»
+- Gaceta de Madrid, 1886/004 (T-a3b1b720da18): «D. Cárlos María Bru y González, Juez de instrucción del distrito de Buenavista ce esta Corte»
+- Gaceta de Madrid, 1882/289 (T-ad5dfcbbbd4d): «Dada en Madrid á 30 de Setiembre de 1882»
+- Gaceta de Madrid, 1882/289 (T-ad5dfcbbbd4d): «D. Julian Gomez y García, Magistrado de Audiencia fuera de esta Corte, y Juez de primera instancia del distrito del Centro de la misma»
+- Gaceta de Madrid, 1886/268 (T-29e62a0f9634): «Dada en Madrid á 20 de Septiembre de 1886»
+- Gaceta de Madrid, 1886/268 (T-29e62a0f9634): «Juez de instrucción del distrito del Hospicio»
+- Gaceta de Madrid, 1880/321 (T-5f1596fd4e8b): «Dada en Madrid á 6 de Noviembre de 1880»
+- Gaceta de Madrid, 1880/321 (T-5f1596fd4e8b): «D. José Rodriguez Roda, Magistrado de Audiencia de fuera de esta Corte, y Juez de primera instancia del distrito de la Inclusa de la misma»
+- Gaceta de Madrid, 1868/181 (T-93d5fd421928): «Sr. D. Pablo Cases, Magistrado de Audiencia de fuera de Madrid y Juez de primera instancia del distrito de la Inclusa en esta corte, se cita, llama y emplaza por un solo término de nueve dias á los gitanos Francisco Montoya y»
+- Gaceta de Madrid, 1906/318 (T-f6841cae4aba): «Dada en Mancha Real á 3 de Noviembre de 1906»
+- Gaceta de Madrid, 1906/318 (T-f6841cae4aba): «D. Alonso Coello y Pérez del Pulgar, Juez de instrucción de esta villa y su partido»
+- Gaceta de Madrid, 1873/195 (T-bf693c8ec5e6): «D. Francisco de la Peña, Juez de primera instancia de la ciudad y partido de Manresa»
+- Gaceta de Madrid, 1873/290 (T-d2f27afece3a): «Dada en Marchena á 3 de Octubre de 4873»
+- Gaceta de Madrid, 1873/290 (T-d2f27afece3a): «D. Pedro Advincula de Anoria, Juez municipal de'esta villa é interino de primera instancia de este partido»
+- Gaceta de Madrid, 1874/048 (T-f8b90fa6e3c4): «Dada en Marchena 43 de Febrero de 1874»
+- Gaceta de Madrid, 1874/048 (T-f8b90fa6e3c4): «D. José Francisco Gonzalez, Juez de primera instancia de esta villa y su partido dc»
+- Gaceta de Madrid, 1900/028 (T-893e7751c669): «D. Modesto Purón Sánchez, Juez de instrucción de Mar- ' quina y su partido»
+- Gaceta de Madrid, 1900/042 (T-cd43e6d96b48): «Dada en Marquina á 16 de Enero de 1900»
+- Gaceta de Madrid, 1900/042 (T-cd43e6d96b48): «D. Luis Longa y Elordi, Juez municipal letrado de esta villa, en funciones del de instrucción del partido por enfermedad del propietario»
+- Gaceta de Madrid, 1900/042 (T-19b4fea320ca): «Dada en Villadiego á 11 de Enero de 1900»
+- Gaceta de Madrid, 1900/042 (T-19b4fea320ca): «D. Máximo de Arredondo y Fernández Sanjurjo, Juez»
+- Gaceta de Madrid, 1912/332 (T-3067f9472ebb): «Dado en Martos á 21 de Noviembre de 1912»
+- Gaceta de Madrid, 1912/332 (T-3067f9472ebb): «D. Eufrasio Bonilla y Bonilla, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1901/249 (T-8bb947cd1406): «Dada en Martos á 1»
+- Gaceta de Madrid, 1901/249 (T-8bb947cd1406): «D. Rafael de la Haba y Trujillo, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1900/009 (T-dcdeb70fb0d2): «Dada en Martos á 29 de Diciembre de 1899»
+- Gaceta de Madrid, 1902/214 (T-c1cd1a9f131d): «D. Antonio Abella y Rodríguez, Juez de instrucci esta ciudad de Medina de Rioseco y sa partido, tracción de Por la presente se cita, Dama y tmplaza al procesado Francisco Torres López, domiciliado que estuvo sn León, plazuela de»
+- Gaceta de Madrid, 1883/351 (T-01028df29ca0): «D. Antonio Gullón del Río, Juez de instrucción de esta villa de Medina del Campo y su partido»
+- Gaceta de Madrid, 1902/113 (T-4a2465136cbd): «Dado en Medina del Campo á 18 de Marzo de 1902»
+- Gaceta de Madrid, 1902/113 (T-4a2465136cbd): «D. Diego López Moya, Juez de instrucción de esta villa de Medinaceli y su partido»
+- Gaceta de Madrid, 1901/137 (T-67bd5bc9f6dd): «D. Diego López Moya, Juez de instrucción de esta villa de Medina del Campo y su partido»
+- Gaceta de Madrid, 1882/091 (T-80c80644ac04): «D. Francisco Bello y Bayle, Juez de primera instancia de Medinaceli y su partido»
+- Gaceta de Madrid, 1880/267 (T-477b7d41206a): «Dada en Medinaceli á 27 de Agosto de 4880»
+- Gaceta de Madrid, 1880/267 (T-477b7d41206a): «D. Julio Monreal, Juez de primera instancia de esta villa de»
+- Gaceta de Madrid, 1904/186 (T-84a76a2de08e): «D. Manuel Barros é Ibarra, Juez de instrucción de esta villa de Miranda de Ebro y su partido»
+- Gaceta de Madrid, 1904/186 (T-d01952814a45): «Dado en Mérida á 23 de Junio de 1904»
+- Gaceta de Madrid, 1904/186 (T-d01952814a45): «D. Teótimo Lacalle y Gómez, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1905/227 (T-daddbbf2af64): «Dada en Moguer á 14 de Julio de 1905»
+- Gaceta de Madrid, 1905/227 (T-daddbbf2af64): «D. Joaquín González Mariño y Guerrero, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1905/227 (T-767b0628d7a8): «D. Vicente Martín Gutiérrez, Juez de instrucción de esta villa de Roa y su partido»
+- Gaceta de Madrid, 1870/076 (T-7081977c80b8): «D. Valentin Fuentes Lopez, Juez de primera instancia de esta ciudad de Molina y su partido»
+- Gaceta de Madrid, 1904/179 (T-f5abf2ebcade): «Dado en Molina de Aragón á 20 de Junio de 1904»
+- Gaceta de Madrid, 1904/179 (T-f5abf2ebcade): «D. Carlos Montesoro y Chavarri, Juez municipal Letrado de esta ciudad, é interino de instrucción de este partido, por excedencia voluntaria del propietario»
+- Gaceta de Madrid, 1898/223 (T-7a560dffe1de): «D. Félix Jarabo García, Juez de instrucción de la ciudad de Monforte de Lemos»
+- Gaceta de Madrid, 1906/138 (T-234311ef44e3): «D. Miguel Hernández Fernández, Juez de insteueción de esta ciudad de Monforte y su partido»
+- Gaceta de Madrid, 1897/259 (T-3aa8da4919fd): «D. Ramón Ferrer y Forés, Juez de instrucción de Montalbán»
+- Gaceta de Madrid, 1857/1677 (T-a0c86f5f9b2a): «Dado en Montilla á 28 de Julio de 1857»
+- Gaceta de Madrid, 1857/1677 (T-a0c86f5f9b2a): «Juez de primera instancia de este partido ác»
+- Gaceta de Madrid, 1876/318 (T-234a87080cf5): «Dado en Montanchez á 31 de Octubre de 1876»
+- Gaceta de Madrid, 1876/318 (T-234a87080cf5): «Juez municipal Letrado de esia ciudad, Regente del Juzgado de primera instancia de la misma y su partido por indisposicion del propietario, en providencia de hoy en méritos de la causo que sobre muerte violenta de Vicente Es»
+- Gaceta de Madrid, 1876/309 (T-46b4b3785da6): «D. Pedro Jimenez y Perales, Juez de primera instancia de esta villa de Montanchez y su partido»
+- Gaceta de Madrid, 1897/097 (T-300bd550313f): «Dada en Mora de Rubielos á 29 de Marzo de 1897»
+- Gaceta de Madrid, 1897/097 (T-300bd550313f): «D. Manuel María Vicente, Juez municipal encargado del Juzgado de instrucción de esta villa, Por la presente requisitoria se cita, llama y emplaza á Juan Martínez García, alias Quinquillero, que “viste pantalón»
+- Gaceta de Madrid, 1890/114 (T-2b37e290ae24): «D. Mariano Prieto y Prieto, Juez de instrucción interino de esta villa de la Mota del Marqués y su partido»
+- Gaceta de Madrid, 1879/054 (T-5d216a1a24be): «Dado en Motilla del Palancar á 19 de Enero de 1879»
+- Gaceta de Madrid, 1879/054 (T-5d216a1a24be): «D. Francisco Alted y Sanchez, Juez de primera instancia de esta villa y su partido»
+- Gaceta de Madrid, 1879/225 (T-833bd03cbeb4): «Dado en Motilla del Palancar á 29 de Junio de 1879»
+- Gaceta de Madrid, 1879/225 (T-a3ee809b82c0): «Dada en Sevilla á 21 de Junio de 1879»
+- Gaceta de Madrid, 1879/225 (T-a3ee809b82c0): «D. Salvador Romero y Valera, Juez de primera instancia del distrito de San Vicente de esta ciudad»
+- Gaceta de Madrid, 1878/292 (T-aed5d9736855): «D. Eduardo de Urrecha y Torre, Juez de primera instancia de esta villa de Mula y su partido ete»
+- Gaceta de Madrid, 1882/156 (T-749bdf4ad312): «D. Manuel Yaquero y Viana, Juez de primera instancia de esta villa de Mula y su partido, Por la presente requisitoria y término de 10 dias se cita, llama y emplaza á Felipe de San Miguel, entendido por el Quinquillero, eon»
+- Gaceta de Madrid, 1874/138 (T-12490c9cc5cd): «Dada en Murcia á 6 de Mayo de 4874»
+- Gaceta de Madrid, 1874/138 (T-12490c9cc5cd): «D. Manuel Navarro y Catalá, Juez de primera instancia del distrito de San Juan de esta ciudad»
+- Gaceta de Madrid, 1902/099 (T-efb256a5cce1): «Dada en Murcia á 18 de Febrero de 1902»
+- Gaceta de Madrid, 1902/099 (T-efb256a5cce1): «D. José Aroca Muñoz, Juez de instrucción del distrito de San Juan de esta ciudad»
+- Gaceta de Madrid, 1877/183 (T-eede4265f924): «Dado en Málaga á 47 de Mayo de 1877»
+- Gaceta de Madrid, 1877/183 (T-eede4265f924): «D. José Lopez de Azcutia, Juez de primera instancia del distrito de las Afueras de esta ciudad»
+- Gaceta de Madrid, 1876/220 (T-01fcee075f77): «Dada en la ciudad de Málaga á 22 de Junio de 4876»
+- Gaceta de Madrid, 1876/220 (T-01fcee075f77): «D. Ildefonso Miguel Romero, Juez de primera instancia del distrito de la Alameda de esta ciudad»
+- Gaceta de Madrid, 1878/333 (T-8350e54fb13f): «Dada en Málaga á 14 de Noviembre de 4878»
+- Gaceta de Madrid, 1878/333 (T-8350e54fb13f): «D. José Lopez de Azcutis, Juez de primera instancia del»
+- Gaceta de Madrid, 1905/321 (T-5accdca73e4e): «Dada en Mérida á 7 de Noviembre de 1905»
+- Gaceta de Madrid, 1905/321 (T-5accdca73e4e): «D. Alberto Hernández Galán, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1891/352 (T-16c8585b9076): «Dado en Mérida á 10 de Diciembre de 1891»
+- Gaceta de Madrid, 1891/352 (T-16c8585b9076): «D. Ricardo Salustiano Portal y Cantón, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1906/052 (T-95a92540531a): «Dado en Mérida á 24 de Enero de 1906»
+- Gaceta de Madrid, 1880/122 (T-c13aa6a15c55): «Dado en Mérida á 8 de Marzo de 1880»
+- Gaceta de Madrid, 1880/122 (T-c13aa6a15c55): «D. Rafael Martinez de Tejada, Juez de primera instancia de esta ciudad y su partido»
+- Gaceta de Madrid, 1908/048 (T-3b972404c9de): «Dado en Navahermosa á 21 de Enero de 1908»
+- Gaceta de Madrid, 1908/048 (T-3b972404c9de): «D. Diego de la Concha Hidalgo, Juez de isstrucción de este partido»
+- Gaceta de Madrid, 1907/355 (T-6abfc6ef65e3): «Dado en Navahermosa á Y de Diciembre de 1907»
+- Gaceta de Madrid, 1907/355 (T-6abfc6ef65e3): «D. Jorge Miguel y González, Juez de instrucción accidental de esta villa y su partido por promoción del propietario»
+- Gaceta de Madrid, 1881/093 (T-52a38a479d77): «D. Mariano Cabeza y Maestro, Juez de primera, instancia de Navalcarnero y su partido»
+- Gaceta de Madrid, 1872/003 (T-bf6c9130d3b6): «D. Julian Maorad y Calmache, Juez de primera instancia de Naval - carnero y su partido»
+- Gaceta de Madrid, 1851/6342 (T-5c398658e8b8): «D. Manuel de Robles, Juez de primera instancia de Navalcarnero y su partido»
+- Gaceta de Madrid, 1880/236 (T-4d13f5812276): «D. Mariano Cubeza y Maestro, Juez de primera instancia de esta villa de Navalcarnero y su partido»
+- Gaceta de Madrid, 1859/279 (T-be28092045a8): «Dado en Navalcarnero á 3 de Octubre de 1859»
+- Gaceta de Madrid, 1859/279 (T-be28092045a8): «D. Antonio María Ortega, Juez»
+- Gaceta de Madrid, 1901/061 (T-c1219216d4a0): «D. Eladio Arnáiz de la Bodega, Juez de instrucción de Navalcarnero y su partido»
+- Gaceta de Madrid, 1898/308 (T-7729c224452a): «Dado en Navalmoral de la Mata á 27 de Octubre de 1898»
+- Gaceta de Madrid, 1898/308 (T-7729c224452a): «D. Francisco Buisen y Barleta, Juez de instrucción de este partido»
+- Gaceta de Madrid, 1936/2 (T-0cb8bef603ee): «Don Vidal García Rodríguez, Juez municipal, en funciones de instrucción, del partido de Navalmoral de la Mata»
+- Gaceta de Madrid, 1884/076 (T-f0316af94da3): «D. Trinidad Lizana y Sáez, Juez de instrucción del partido de Navalmoral! de la Mata»
+- Gaceta de Madrid, 1852/6708 (T-df75399df5ff): «D. Manuel Gomez Costilla, Juez de primera instancia de esta villa de Ocaña y su partido, con categoria de término, como que de ser asi y estar en actual ejercicio de sus funciones el infrascrito €scribano dá fé, Por el presente se»
+- Gaceta de Madrid, 1875/250 (T-2cb6a7b317dc): «D. Romualdo de la Pisa Pajares, Juez de primera istencia de esta villa de Ocaña y su partido»
+- Gaceta de Madrid, 1877/134 (T-4854cb2c5378): «Dado en Ocaña á 16 de Abril de 1877»
+- Gaceta de Madrid, 1877/134 (T-4854cb2c5378): «D. Romualdo de la Pisa Pajares, Juez de primera instancia de esta y su partido»
+- Gaceta de Madrid, 1894/132 (T-3051376cd8e3): «Dada en Olivenza á 28 de Abril de 1894»
+- Gaceta de Madrid, 1894/132 (T-3051376cd8e3): «D. Julián Huerta y Pobes, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1893/270 (T-582c9c145c46): «Dada en Olivenza á 24 de Agosto de 1893»
+- Gaceta de Madrid, 1893/270 (T-582c9c145c46): «D. Julián Huerta Pobes, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1906/209 (T-9f61c5d29191): «D. Camilo Cronzález Golpe, Juez de instrucción del partido de Orense»
+- Gaceta de Madrid, 1906/274 (T-a650a967c6cf): «D. Enrique Frera y Alvarez, Juez de instrucción de esta villa de Orgaz y su partido»
+- Gaceta de Madrid, 1894/114 (T-b4319d33ce8e): «Dada en Orgaz á 14 de Abril de 1894»
+- Gaceta de Madrid, 1894/114 (T-b4319d33ce8e): «D. José Pardo y Crespo, Juez de instrucción de este partido»
+- Gaceta de Madrid, 1901/361 (T-dfeb58a265bc): «Dada en Orihuela á 14 de Noviembre de 1901»
+- Gaceta de Madrid, 1901/361 (T-dfeb58a265bc): «D. Joaquín Sagaseta de llurdoz, Juez de instrucción de -este partido»
+- Gaceta de Madrid, 1887/288 (T-f1de9eab4078): «Dada en Orihuela á 4 de Octubre de 1887»
+- Gaceta de Madrid, 1887/288 (T-f1de9eab4078): «D. José Manuel Serrabona Fernández, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1877/234 (T-a2486c117594): «Dada en Ortigueira á 17 de Julio de 4877»
+- Gaceta de Madrid, 1877/234 (T-a2486c117594): «D. Ricardo Labzca, Juez de primera instancia de este pártido»
+- Gaceta de Madrid, 1884/347 (T-6737eb82fc2c): «Dado en Osuna á 48 de Noviembre de 4884»
+- Gaceta de Madrid, 1884/347 (T-6737eb82fc2c): «D. Diego Montes y Gordillo, Juez municipal de esta villa, 6 interino de instrucción de la misma y su partido por promoción del propietario»
+- Gaceta de Madrid, 1889/207 (T-4d689e9996f2): «Dado en Osuna de 18 de Julio de 1889»
+- Gaceta de Madrid, 1889/207 (T-4d689e9996f2): «D. Ramón Ruiz Janer, Juez de Instrucción de esta villa y su partido»
+- Gaceta de Madrid, 1889/207 (T-91daa8a6e057): «Dado en Valoria la Buena á 22 de Julio de 1889»
+- Gaceta de Madrid, 1889/207 (T-91daa8a6e057): «D. Manuel Dacal y Ambrosio, Juez de instrucción de esta villa y su partido»
+- Gaceta de Madrid, 1901/246 (T-88cf63676942): «D. Antonio Sáenz de Miera, Juez de instrucción de la ciudad de Oviedo y su partido»
+- Gaceta de Madrid, 1905/162 (T-4d7a802660bf): «Dada en Oviedo á 4 de Mayo de 1905»
+- Gaceta de Madrid, 1905/162 (T-4d7a802660bf): «D. Francisco Martínez Garrido, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1899/224 (T-d723ba22538f): «Dada en Oviedo á 17 de Julio de 1899»
+- Gaceta de Madrid, 1899/224 (T-d723ba22538f): «D. José Rueda Peláez, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1894/101 (T-0f3ffe0b2ef0): «D. Ramón Villar Cagide, Juez de instrucción de Padrón»
+- Gaceta de Madrid, 1889/023 (T-5684a753bb32): «D. Eduardo González Gómez, Juez de instrucción de la ciudad de Palencia y su partido»
+- Gaceta de Madrid, 1873/019 (T-a35825a33056): «Dado en Palencia á 40 de Encro de 4873»
+- Gaceta de Madrid, 1873/019 (T-a35825a33056): «D. Ildefonso Alonso Escribano, Juez municipal de esta ciudad, en funciones del de primera instancia de la misma y su partido»
+- Gaceta de Madrid, 1894/133 (T-4639e1527f4e): «D. Mariano García Bajo, Juez de instrucción de Palencia y su partido»
+- Gaceta de Madrid, 1908/017 (T-631c680ddf8e): «Dada en Palencia á 28 de Diciembre de 1907»
+- Gaceta de Madrid, 1908/017 (T-631c680ddf8e): «D. Víctor García Alonso, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1893/094 (T-5de05ffcd21a): «D. Mariano García Bajo, Juez de instrucción de la ciudad de Palencia y su partido»
+- Gaceta de Madrid, 1893/094 (T-da115f6d02c7): «D. Miguel López y Ruiz de la Peña, Juez de instrucción de esta villa de Santoña y su partido»
+- Gaceta de Madrid, 1868/34 (T-f13dda833824): «Dado en Palencia á 24 de Enero de 1868»
+- Gaceta de Madrid, 1868/34 (T-f13dda833824): «D. Tomás Maroto Salado, Juez de primera instancia de esta ciudad y su partido»
+- Gaceta de Madrid, 1909/241 (T-142509379fe9): «Juez de instrucción del distrito de la Catedral, de Palma de Mallorca»
+- Gaceta de Madrid, 1882/291 (T-144c63a30bef): «Dada en Pamplona á 40 de Octubre de 4882»
+- Gaceta de Madrid, 1882/291 (T-144c63a30bef): «D. Javier de Orive, Juez de primera instancia de esta ciudad y su partido»
+- Gaceta de Madrid, 1877/221 (T-cc55b5672c11): «D. Vicente Rodriguez Junquera, Juez de primera instancia de Pamplona y su partido»
+- Gaceta de Madrid, 1905/187 (T-48a4cb2bfd56): «D. Fermín Garbayo Moreno, Juez de instrucción de Pamplona y su partido»
+- Gaceta de Madrid, 1889/164 (T-9f33d92b4c8b): «D. José Porcel y Soler, Juez de instrucción del partido de Pastrana»
+- Gaceta de Madrid, 1875/189 (T-69eb88c43a5d): «Dada en Pastrana á 23 de Junio de 1873»
+- Gaceta de Madrid, 1875/189 (T-69eb88c43a5d): «D. Antonio Vergara, Juez de primera instancia de esta villa y su partido»
+- Gaceta de Madrid, 1885/005 (T-a7a8285f07a3): «Dada en Pastrana á 5 de Diciembre de 4884»
+- Gaceta de Madrid, 1885/005 (T-a7a8285f07a3): «Juez de instrucción de csta villa y su partido»
+- Gaceta de Madrid, 1883/291 (T-afa8bf77db0b): «D. Tomás García Martín, Juez de instrucción dei partido de Pastrana, Por la presente requisitoria se llama y emplaza á Sermár Diaz Pintado, conocido por Evaristo, hijo de Nicolás y de Maris, natural y vecino de Tresjuneos, parti»
+- Gaceta de Madrid, 1871/160 (T-8ab0f1d9a997): «Dado en Pastrana á 2 de Junio de 4871»
+- Gaceta de Madrid, 1871/160 (T-8ab0f1d9a997): «D. Toríbio de la Mata, Juez»
+- Gaceta de Madrid, 1871/160 (T-fef65c235e52): «D. Cárlos Morell y Gomez, Juez de primera instancia de esta ciudad de Plasencia y»
+- Gaceta de Madrid, 1898/066 (T-2671b00b0bbd): «D. Leopoldo Castro Saravia, Juez de instrucción accidental de Peñaranda de Bracamonte y su partido»
+- Gaceta de Madrid, 1895/345 (T-5d3b0941536d): «D. José Margarida y Rodríguez, Juez de instrucción de esta villa de Peñaranda de Bracamonte y su partido»
+- Gaceta de Madrid, 1895/345 (T-5f87ab14a289): «Dado en Torrelavega á 29 de Noviembre de 1895»
+- Gaceta de Madrid, 1895/345 (T-5f87ab14a289): «D. Santiago de la Escalera y Amblard, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1910/155 (T-668d36152b37): «Juez de Piedrabuena, para declarar en causa por hurto de caballerías»
+- Gaceta de Madrid, 1902/323 (T-79eab3996da0): «Dada en Piedrahita á 9 de Noviembre de 1902»
+- Gaceta de Madrid, 1902/323 (T-79eab3996da0): «Juez de instrucción de esta capital, en providencia de este día, dictada en causa sobre hurto de caballerías sontra Juan Franciaco Echepare Berrio, Micasla Echevarría Barrio, Manuel Valdés Echevarría y Guillermo Eshepare Ech»
+- Gaceta de Madrid, 1902/323 (T-49ae2ce921d6): «D. Eduardo de León y Ramos, Juez de instrucción de Avila y su partido»
+- Gaceta de Madrid, 1885/159 (T-b6530b10c2ae): «D. Florencio Ballarín, Juez de primera instancia de la villa y partido de Pina»
+- Gaceta de Madrid, 1907/118 (T-38687b49d74b): «Dada en Plasencia 2 de Abril de 1907»
+- Gaceta de Madrid, 1907/118 (T-38687b49d74b): «D. Julio López de Pando, Juez de instrucción de esta ciudad»
+- Gaceta de Madrid, 1892/083 (T-38b51fa9af66): «Dada en Plasencia á 16 de Marzo de 1892»
+- Gaceta de Madrid, 1892/083 (T-38b51fa9af66): «D. Adolfo Suárez Gutiérrez, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1908/255 (T-3ebfe8221496): «Dado en Plasencia á 25 de Agosto de 1908»
+- Gaceta de Madrid, 1908/255 (T-3ebfe8221496): «D. José Margarida y Rodríguez, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1901/307 (T-f5c315d742bb): «Dada en Plasencia á 2 de Octubre de 1901»
+- Gaceta de Madrid, 1901/307 (T-f5c315d742bb): «D. Anselmo García Olleros, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1880/256 (T-780fced6c9a9): «D. Estéban Perez y Torres, Juez de primera instancia dee esta ciudad de Plasencia y su partido»
+- Gaceta de Madrid, 1874/078 (T-d7e85ded2381): «D. José Millan y Carnicer, Juez de primera instancia de Plasencia»
+- Gaceta de Madrid, 1878/241 (T-d1fd9fa274aa): «D. Anastasio de Mendoza, Juez de primera instancia de esta ciudad de Plasencia»
+- Gaceta de Madrid, 1879/004 (T-d185fc44c7d4): «D. Anastasio de Mendoza y Ordoñez, Juez de primera instancia de esta ciudad de Plasencia y su partido»
+- Gaceta de Madrid, 1900/005 (T-dc3cc7ae7611): «Dado en Ponferrada á 20 de Diciembre de 1899»
+- Gaceta de Madrid, 1900/005 (T-dc3cc7ae7611): «D. Vicente Menéndez Conde, Juez de instrucción de esta villa y su partido»
+- Gaceta de Madrid, 1906/038 (T-1361cc11b380): «Dada en Pontevedra á 20 de Enero de 1906»
+- Gaceta de Madrid, 1906/038 (T-1361cc11b380): «D. Ricardo Salustiano Portal Cantón, Juez de instrucción de-esta capital»
+- Gaceta de Madrid, 1907/196 (T-9e4e78810bc5): «D. Adolfo Riaza Grimaud, Juez de instrucción de la ciudad de Pontevedra y su partido»
+- Gaceta de Madrid, 1907/092 (T-039f4dac509d): «Dada en Posadas á 26 de Febrero de 1907»
+- Gaceta de Madrid, 1907/092 (T-039f4dac509d): «D. Alfonso Palma y Blázquez, Juez de instrucción de esta villa y su partido»
+- Gaceta de Madrid, 1892/359 (T-0e3be97e4cca): «Dado en Posadas á Y de Diciembre de 1892»
+- Gaceta de Madrid, 1892/359 (T-0e3be97e4cca): «D. José García Valdecasas, Juez de instrucción de este partido»
+- Gaceta de Madrid, 1859/311 (T-9a5651fa3ff3): «D. Miguel Moreno, Juez de primera instancia de esta villa de Priego y su partido, en la provincia de Cuenca»
+- Gaceta de Madrid, 1859/311 (T-02efd3e3d85f): «Dado en Villanueva de los Infantes á 29 de Octubre de 1859»
+- Gaceta de Madrid, 1859/311 (T-02efd3e3d85f): «D. Estéban Sandoval, Juez de primera instancia de cste partido»
+- Gaceta de Madrid, 1900/190 (T-0db3eddcb2d0): «Dada en Priego á 9 de Junio de 1900»
+- Gaceta de Madrid, 1900/190 (T-0db3eddcb2d0): «D. Pablo Santos Pobo, Juez de instrucción accidental de esya ciudad y su partido»
+- Gaceta de Madrid, 1883/344 (T-db5717ccdd84): «Dado en Priego de Cuenca á 21 de Novieíbre dé 1883,»
+- Gaceta de Madrid, 1883/344 (T-db5717ccdd84): «D. Gustavo de Castro y Valdivia, Juez de instrucción de esta villa y su partido»
+- Gaceta de Madrid, 1901/226 (T-24d612195852): «Dada en Priego 4 28 de Junio ds 1901»
+- Gaceta de Madrid, 1901/226 (T-24d612195852): «D. Eusebio Carbó y Pinós, Juez municipal de esta ciudad, y en funciones de instrucción del partido por enfermeñad del Sr»
+- Gaceta de Madrid, 1850/5710 (T-6739f11d25bc): «D. José Balbino Maestre, Juez de primera instancia de esta villa de Priego y su partido, que de ser asi el infrascrito escribano da fe»
+- Gaceta de Madrid, 1852/6753 (T-69b298536523): «D. Pio Tudela y Sanz, Juez de primera instancia de esta villa de Priego y su partido &c»
+- Gaceta de Madrid, 1852/6757 (T-7f280d4408cc): «Dado en Priego á 15 de Diciembre de 1852»
+- Gaceta de Madrid, 1852/6757 (T-7f280d4408cc): «D. Pedro Alcántara Abril, Juez de primera instancia de este partido, autorizado por el infras»
+- Gaceta de Madrid, 1854/458 (T-7fe1cbe08e62): «Dado en Priego á 25 de Marzo de 1854»
+- Gaceta de Madrid, 1854/458 (T-7fe1cbe08e62): «D. Tomás Moya, Juez de primera instancia de esta villa y su partido dc»
+- Gaceta de Madrid, 1882/104 (T-2a5310fb4705): «Dado en-Priego de Córdoba á 25 de Febrero de 1882»
+- Gaceta de Madrid, 1882/104 (T-2a5310fb4705): «D. Gregorio Escribano Canal, Juez de primera instancia de esta ciudad y su partido»
+- Gaceta de Madrid, 1905/117 (T-c5ac3b957cf3): «D. Rafael Lozano Barbero, Juez de instrucción de Puebla de Alcocer y su partido»
+- Gaceta de Madrid, 1872/177 (T-7c235e7fa209): «Dado en Puente del Arzobispo á 18 de Junio de 1872»
+- Gaceta de Madrid, 1872/177 (T-7c235e7fa209): «D. José Hermosilla de Latorre, Juez de primera instancia de esta villa y su partido»
+- Gaceta de Madrid, 1902/107 (T-ea8df0138214): «Dada en Puente del Arzobispo á 12 de Marzo de 1902»
+- Gaceta de Madrid, 1902/107 (T-ea8df0138214): «D. Manuel Romero González, Juez de instrucción de este partido»
+- Gaceta de Madrid, 1898/024 (T-3f46faf6560a): «Dada en Puente del Arzobispo á 4 de Enero de 1898»
+- Gaceta de Madrid, 1898/024 (T-3f46faf6560a): «D. Isidoro Coloma Quevedo, Juez de instrucción de este partido»
+- Gaceta de Madrid, 1899/082 (T-a04b5fdd1302): «Dada en Puente del Arzobispo á 4 de Marzo de 1899»
+- Gaceta de Madrid, 1899/082 (T-a04b5fdd1302): «D. Deogracias Guardia y Sanz, Juez de instrucción de este partido»
+- Gaceta de Madrid, 1871/081 (T-e2231604ee54): «Dado en Quintanar dela Orden á 47 de Marzo de 1874»
+- Gaceta de Madrid, 1871/081 (T-e2231604ee54): «D. Diego Gonzalez Villar, Juez de primera instancia de esta villa y partido de Quint+nar de la Orden»
+- Gaceta de Madrid, 1878/231 (T-5643e6105a3b): «Dada en Quintanar de la Orden á 43 de Julio de 4878»
+- Gaceta de Madrid, 1878/231 (T-5643e6105a3b): «D. Francisco de Paula Jornet y Barcala, Juez de primera instancia de esta villa y su partido»
+- Gaceta de Madrid, 1882/326 (T-8d079ccdefa9): «Dado en Quintanar de la Orden á 14 de Noviembre de 1882»
+- Gaceta de Madrid, 1882/326 (T-8d079ccdefa9): «D. Evaristo Culderon, Juez de instruccion en este partido, Por el presente y término de ocho días siguientes á su publicacion en el Boletin oficial de esta provincia y GACETA DE Mabrin, se cita y emplaza á Juan Frencisco Alvar»
+- Gaceta de Madrid, 1905/127 (T-e0fccf496497): «D. Rafael González Besaday Valdés, Juez de instrucción de la villa y partido de Redondela»
+- Gaceta de Madrid, 1906/308 (T-2797084134ca): «Dada en Reinosa á 17 de Octubre de 1906»
+- Gaceta de Madrid, 1906/308 (T-2797084134ca): «D. Pablo Callejo de la Cuesta, Juez de instrucción de esta villa y su partido»
+- Gaceta de Madrid, 1906/308 (T-69ade1079381): «D. Francisco Agramunt López Cuevas, Abogado, Juez accidental del Juzgado de instrucción del partido de Sagunto»
+- Gaceta de Madrid, 1873/177 (T-3e0c1c9e738c): «D. Benigno Linares y La Madriz, Juez de primera instancia de esta villa de Reinosa y su partido»
+- Gaceta de Madrid, 1893/360 (T-ff8b0c8f83f0): «Dado en Reinosa á 15 de las Heras»
+- Gaceta de Madrid, 1893/360 (T-ff8b0c8f83f0): «D. Agapito de la Heras y Herrero, Juez de primera instancia é instrucción»
+- Gaceta de Madrid, 1905/188 (T-68b0d6518f60): «D. Luis Zapatero González, Juez de instrucción de esta villa de Riaza y su partido»
+- Gaceta de Madrid, 1877/294 (T-c246c91b5a04): «Dado en Riaza á 9 de Octubre de 4877»
+- Gaceta de Madrid, 1877/294 (T-c246c91b5a04): «D. Pedro del Castillo Perez, Juez de primera instancia de esta villa de Biaza y su partido»
+- Gaceta de Madrid, 1906/059 (T-4a472c721827): «D. Manuel Martínez Sueiro, Juez de instrucción de esta villa de Riaño y su partido»
+- Gaceta de Madrid, 1905/340 (T-d8ac8bd1527b): «Dado en Riaño á 23 de Noviembre de 1905»
+- Gaceta de Madrid, 1905/340 (T-d8ac8bd1527b): «D. Jesús Rodríguez Marquina, Juez de instrucción de esta villa y su partido»
+- Gaceta de Madrid, 1900/047 (T-480f28c284ae): «D. José Margarida, Juez de instrucción de esta villa de Roa y su partido»
+- Gaceta de Madrid, 1915/81 (T-6035618f2bda): «D. Mariano Torres Roldán, Juez municipal de esta villa é interino de instrucción del partido de Rute, por ausencia del propietario en uso de licencia»
+- Gaceta de Madrid, 1873/043 (T-1337be3524b5): «D. Julian Gil, Juez municipal de esta villa de Sacedon, é interino de primera instancia de la misma y su partido por traslacion del propietario»
+- Gaceta de Madrid, 1886/223 (T-a3e3caefe3fb): «D. Tomás Morales y Díaz, Juez de instrucción de esta villa de Sacedón y su partido»
+- Gaceta de Madrid, 1894/126 (T-46e587bcfd37): «Dada en Sagunto á 24 de Abril de 1894»
+- Gaceta de Madrid, 1894/126 (T-46e587bcfd37): «D. Federico Javaloy Martínez, Juez de instrucción de este partido»
+- Gaceta de Madrid, 1903/238 (T-7ceee22eef7c): «D. Salvador Guillén Asensi, Juez de instrucción de la ciudad y partido de Sagunto»
+- Gaceta de Madrid, 1894/305 (T-a0da9eec3729): «Dado en Sagunto á 22 de Octubre: de 1894,»
+- Gaceta de Madrid, 1894/305 (T-a0da9eec3729): «D. Federico Javaloy Martínez, Juez ds instrucción de ente artido»
+- Gaceta de Madrid, 1903/356 (T-e560ca914cfd): «D. Diego López Moya, Juez de instrucción de Salamanca y su partido»
+- Gaceta de Madrid, 1903/356 (T-2c6a1212dc19): «Dada en Tafalla á 14 de Diciembre de 1903»
+- Gaceta de Madrid, 1903/356 (T-2c6a1212dc19): «D. Sebastián Arechavala y Fuentes, Juez de instrucción de Tafalia y su partido»
+- Gaceta de Madrid, 1903/356 (T-17fc73a993a6): «D. Solutor Barrientos Hernández, Juez de instrucción de esta villa de Villarcayo y su partido»
+- Gaceta de Madrid, 1900/176 (T-4db41455b6a6): «D. Lops Lorenzo y Lorenzo, Juez de instrucción de Salamanca y su partido»
+- Gaceta de Madrid, 1861/131 (T-228199ace52f): «Dado en Salamanca á 9 de Abril de 4864»
+- Gaceta de Madrid, 1861/131 (T-228199ace52f): «D. Atanasio Tuñon, Juez de primera instancia Es Salamánéa y su partido, ? Por el presente cito, llamo y emplazo á Julian Moreño y su mujer Rosa Sanchez, vecinos del arrabal del puente de esta ciudad, sin residencia tija, su»
+- Gaceta de Madrid, 1907/307 (T-a74bcc7a116c): «D. Eugenio Carrera Bermúdez, Juez de instrucción de Salamanca y su partido»
+- Gaceta de Madrid, 1907/119 (T-86e9695048aa): «Dado en Salamanca á 12 de Marzo de 1907»
+- Gaceta de Madrid, 1907/119 (T-86e9695048aa): «D. Eugenio Carrera Bermúdez, Juez»
+- Gaceta de Madrid, 1876/225 (T-f10283cd11c7): «D. Mariano García Puente Abellan, Juez municipal de esta ciudad de Salamanca, en funciones de Juez de primera instancia y su partido por enfermedad del propietario D»
+- Gaceta de Madrid, 1874/021 (T-31d907861d3a): «D. Evaristo Calderon, Juez de primera instancia del partido de Salas de los Infantes»
+- Gaceta de Madrid, 1897/123 (T-5a36dc41463b): «Dada en Salas de los Infantes á 23 de Abril de 1897»
+- Gaceta de Madrid, 1897/123 (T-5a36dc41463b): «D. Fernando Gil Guerrero, Juez de instrucción de esta villa y su partido»
+- Gaceta de Madrid, 1905/239 (T-e5de9cb033f3): «D. Cándido Peláez Vera, Juez de instrucción de Salas de los Infantes y su partido»
+- Gaceta de Madrid, 1905/239 (T-a7560b4a381e): «Dado en Tarancón á 28 de Julio de 1905»
+- Gaceta de Madrid, 1905/239 (T-a7560b4a381e): «D. José Antonio de Parada y Mejía, Juez de instrucción interino de este partido por indisposición del propietario»
+- Gaceta de Madrid, 1905/239 (T-493ea86bd7f2): «Dada en Valladolid á 22 de Julio de 1905»
+- Gaceta de Madrid, 1905/239 (T-493ea86bd7f2): «D. Adolfo Suárez Gutiérrez, Juez de instrucción del distrito de la Plaza de esta ciudad»
+- Gaceta de Madrid, 1906/115 (T-2199a0a0233f): «D. Luis de la Serna y Ruiz, Juez de instrucción de Saldaña y su partido»
+- Gaceta de Madrid, 1882/021 (T-dc3665d3861e): «Dada en San Fernando á 23 de Noviembre de 1881»
+- Gaceta de Madrid, 1882/021 (T-dc3665d3861e): «D. José Mil y Carnicer, Juez de primera instancia de esta ciudad y su partido»
+- Gaceta de Madrid, 1859/286 (T-c529a9bcba7f): «D. Facundo Díez, Juez de primera instancia de San Mateo y su partido»
+- Gaceta de Madrid, 1897/59 (T-c639bb9d907c): «Dada en San Sebastián á 13 de Febrero de 1897»
+- Gaceta de Madrid, 1897/59 (T-c639bb9d907c): «D. Luis Rodríguez Martí, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1900/074 (T-a51d27cdcb76): «D. Manuel García Alvarez, Juez de instrucción del partido de San Vicente de la Barquera»
+- Gaceta de Madrid, 1905/244 (T-5e4630c149a5): «D. Luis Gutiérrez de la Higuera, Juez de instrucción del partido de San Vicente de la Barquera»
+- Gaceta de Madrid, 1899/031 (T-cb4e7199be38): «Dada en la ciudad de Sanlúcar la Mayor á 16 de Enero de 1899»
+- Gaceta de Madrid, 1899/031 (T-cb4e7199be38): «D. José Oppelt y García, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1899/031 (T-5c6d922b5c21): «Dado en Ecija á 20 de Enero de 1899»
+- Gaceta de Madrid, 1899/031 (T-5c6d922b5c21): «D. Manuel Gómez Quintana, Juez de instrucción de este partido»
+- Gaceta de Madrid, 1902/014 (T-cff8491e246a): «Dada en la ciudad de Sanlúcar la Mayor á 27 de Noviembre de 1901»
+- Gaceta de Madrid, 1902/014 (T-cff8491e246a): «D. Rafael Medina Huete, Juez de instrucción de este partido»
+- Gaceta de Madrid, 1907/156 (T-3235e6388764): «Dada en Santa María de Nieva á 4 de Mayo de 1907»
+- Gaceta de Madrid, 1907/156 (T-3235e6388764): «D. José Zaragoza y Guijarro, Juez de instrucción de este artido»
+- Gaceta de Madrid, 1900/356 (T-7936f020c965): «Dado en Santa María de Nieva á 6 de Diciembre de 1900»
+- Gaceta de Madrid, 1900/356 (T-7936f020c965): «D. Miguel Hernández y Fernández, Juez de instrucción de esta villa y su partido»
+- Gaceta de Madrid, 1877/296 (T-191c84100072): «Dada en Santander á 14 de Octubre de 1877»
+- Gaceta de Madrid, 1877/296 (T-191c84100072): «D. Nicolás Antonio Suarez, Juez de primera instancia de esta ciudad y su partido»
+- Gaceta de Madrid, 1898/039 (T-a859508c0da4): «D. Gonzalo de la Torre de Trassierra y Fernández de Castro, Juez de instrucción de Santander y su partido»
+- Gaceta de Madrid, 1888/271 (T-88dc1ce10e99): «D. Rafael González de Cosío, Juez de instrucción del partido de Santander, en providencia de este día, dictada en el sumario instruido por lesiones iuferidas á Bovifacio Ortega, tiene acordado se cite por la presente, como se»
+- Gaceta de Madrid, 1904/093 (T-26ad15953119): «Juez de instrucción del distrito del Este de la ciudad de Santander, en providencia dictada en causa por hurto de botellas de vino, tiene acordado que se cite en forma legal á la sujeto que luego se dirá, para que dentro de»
+- Gaceta de Madrid, 1904/093 (T-422e4b0a96c8): «D. Benito Salgués Álvarez, Juez de instrucción de Túy»
+- Gaceta de Madrid, 1907/283 (T-a5b608ad7c44): «D. José Mosquera Montes, Juez de instrucción del distrito del Este de la ciudad de Santander»
+- Gaceta de Madrid, 1907/283 (T-478c1fa05f65): «D. Juan Pla Sampedro, Juez de instrucción de la ciudad y partido de Toro»
+- Gaceta de Madrid, 1889/172 (T-f6fe69d351aa): «D. Sebastián Aguilar y Fernández, Juez de instrucción de Sariñena y su partido»
+- Gaceta de Madrid, 1906/101 (T-e9b720aa4f01): «D. Vicente Enrique Llopis y Miralles, Juez de instrueción del partido de Segorbe»
+- Gaceta de Madrid, 1899/291 (T-3188d855fa75): «D. Pedro Díez Villalobos, Juez de instrucción de Segovia»
+- Gaceta de Madrid, 1900/075 (T-63dd3954c0c4): «D. Pedro Díez Villalobos, Juez de instrucción de Segovia y su partido»
+- Gaceta de Madrid, 1883/078 (T-7747135a8a28): «D. Mariano Cabeza y Maestro, Juez de instrucción del partido de Segovia»
+- Gaceta de Madrid, 1862/329 (T-d1cbcdf6816a): «Dado en Segura de la Sierra á 20 de Noviembre de 1863»
+- Gaceta de Madrid, 1862/329 (T-d1cbcdf6816a): «D. José Ramon de Linares, Abogado de los Tribunales nacionales y Juez de primera instancia de este partido dc»
+- Gaceta de Madrid, 1872/185 (T-e52bde13fb28): «Dado en Sepúlveda á 21 de Junio de 1872»
+- Gaceta de Madrid, 1872/185 (T-e52bde13fb28): «D. Fermin Abejon y Calvo, Juez de primera instancia de esta villa y su partido»
+- Gaceta de Madrid, 1883/146 (T-8751aae69380): «Dado en Sequeros á 6 de Abril de 1883»
+- Gaceta de Madrid, 1883/146 (T-8751aae69380): «D. Isidoro Martín y Mendoza, Juez accidental de instrucción de este partido, Por el presente edicto hago saber que en este Juzgado se instruye causa criminal de oficio contra Antonio Flores Sánchez, Francisco de la Iglesia»
+- Gaceta de Madrid, 1868/200 (T-1bf1d80b1498): «D. Francisco Estella, Juez de paz de Sequeros y Regente del de primera instancia del mismo y su partido»
+- Gaceta de Madrid, 1873/094 (T-ab59b5d51bf8): «D. Manuel Gomez Yagie, Juez de primera instancia del partido de Sequeros»
+- Gaceta de Madrid, 1883/040 (T-1b769de854ef): «Dado en Sevilla á 22 de Diciembre de 1882»
+- Gaceta de Madrid, 1883/040 (T-1b769de854ef): «D. Juan Sánchez Lozano, Juez de primera instancia accidentalmente del distrito del Salvador de esta ciudad»
+- Gaceta de Madrid, 1905/184 (T-e760115dd7ae): «Dado en Sevilla á 30 de Mayo de 1905»
+- Gaceta de Madrid, 1905/184 (T-e760115dd7ae): «D. Facundo de la Cruz Moro, Juez de instrucción del distrito del Salvador de esta capital»
+- Gaceta de Madrid, 1888/072 (T-1488e648060e): «Dado en Sevilla 4 3 de Marzo de 1888»
+- Gaceta de Madrid, 1888/072 (T-1488e648060e): «D. Fermín Abejón y Calvo, Juez de primera instancia y de instrucción del distrito de San Vicente de esta ciudad y su partido»
+- Gaceta de Madrid, 1876/354 (T-dcbceaf4b2eb): «Dada en Sevilla á 29 de Noviembre de 1876»
+- Gaceta de Madrid, 1876/354 (T-dcbceaf4b2eb): «D. Enrique Iñiguez Pinzon, Juez de primera instancia del distrite de San Roman de esta ciudad»
+- Gaceta de Madrid, 1878/113 (T-19f73a54713c): «Dada en Sevilla á 12 de Abril de 1878»
+- Gaceta de Madrid, 1878/113 (T-19f73a54713c): «D. Enrique Miguez Pinzon, Juez de primera instancia del distrito de San Roman de esta ciudad»
+- Gaceta de Madrid, 1887/242 (T-3312b66c9f47): «Dada en la ciudad de Sevilla á 20 de Agosto de 1887»
+- Gaceta de Madrid, 1887/242 (T-3312b66c9f47): «D. Manuel Campos y Simón, Juez de instrucción del distrito de San Román en esta ciudad y su partido, etc»
+- Gaceta de Madrid, 1879/156 (T-990aebdeff8c): «Dada en Sevilla á 42 de Abril de 1879»
+- Gaceta de Madrid, 1879/156 (T-990aebdeff8c): «D. Roque Gallo y Rodriguez, Juez de primera instancia del distrito de San Roman de esta ciudad y su partido»
+- Gaceta de Madrid, 1873/015 (T-36de31dea280): «D. Pedro Moreno, Juez de primera instancia de esta ciudad y partido de Sigüenza»
+- Gaceta de Madrid, 1873/143 (T-2962deac8364): «Dado en Sigúenza á 14 de Mayo de 1873»
+- Gaceta de Madrid, 1873/143 (T-2962deac8364): «D. Pedro Moreno, Juez de primera instancia de esta ciudad y partido de Sigienza»
+- Gaceta de Madrid, 1882/327 (T-64c8970804fa): «D. Alberto Blanco Bohigss, Juez de primera instancia de esta ciudad y partido de Sigúenza»
+- Gaceta de Madrid, 1873/188 (T-ec1bc667aa8b): «D. Pedro Moreno, Juez de primera instancia de esta ciudad y partido de Sigúenza»
+- Gaceta de Madrid, 1894/321 (T-399e09f9a814): «Dada en Soria á 10 de Noviembre de 1894»
+- Gaceta de Madrid, 1894/321 (T-399e09f9a814): «D. Francisco Alcalde y Gómez, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1904/074 (T-50beece95fcb): «D. Isidro Liesa y Puyuelo, Juez de instrucción de esta ciudad de Soria y su partido»
+- Gaceta de Madrid, 1858/284 (T-88dc34dac878): «D. Martin Alvarez de Zárate, Juez de primera instancia de esta ciudad de Soria y su partido»
+- Gaceta de Madrid, 1858/042 (T-f1d10ca8cf1a): «D. Melchor Bermejo y Escalona, Auditor honorario de Guerra y Juez de primera instancia de esta ciudad de Soria y su partido»
+- Gaceta de Madrid, 1885/105 (T-1539321c16de): «D. Pablo Campos, Juez de primera instancia del partido de Sos, en la provincia de Zaragoza»
+- Gaceta de Madrid, 1880/297 (T-7f4f2e621789): «Dado en Tafalla á 46 de Octubre de 1880»
+- Gaceta de Madrid, 1880/297 (T-7f4f2e621789): «D. José de Igúzgquiza y Hermoso de Mendeza, Juez de primera instancia de esta ciudad y su partido»
+- Gaceta de Madrid, 1867/014 (T-5bce80fe3a10): «Dado en Talavera de la Reina á 30 de Diciembre de 1866»
+- Gaceta de Madrid, 1867/014 (T-5bce80fe3a10): «D. Manuel de Sandoval, Juez de primera instancia por S»
+- Gaceta de Madrid, 1867/009 (T-7e967e2c3c74): «Dado en Talavera de la Reina á 20 de Diciembre de 1866»
+- Gaceta de Madrid, 1882/198 (T-73fea55388c2): «Dada en Talavera de la Reina á 26 de Junio de 1882»
+- Gaceta de Madrid, 1882/198 (T-73fea55388c2): «D. Eugenio Salgado y Lopez, Juez de primera instancia de esta ciudad y su partido»
+- Gaceta de Madrid, 1875/021 (T-4fac2d05fd15): «Dado en Talavera de la Reina á 7 de Diciembre de 4874»
+- Gaceta de Madrid, 1875/021 (T-4fac2d05fd15): «D. Bernardo Carril García, Juez de primera instancia de Por el presente cito, llamo y emplazo á¿ Cipriano Fuentes y Huertas, quinquillero ambulante, para que se presente in- _ mediatamente en este Juzgado á la práctica de una»
+- Gaceta de Madrid, 1866/356 (T-e15ad575a3fc): «Dado en Talavera de la Reina á 40 de Diciembre de 1866»
+- Gaceta de Madrid, 1861/290 (T-74b107692baf): «D Julian Gutierrez del Olmo, Juez de primera instancia de esta villa de Talavera de la Reina y su partido»
+- Gaceta de Madrid, 1853/231 (T-f91fc4e18711): «Don Valeriano Arranz, Juez de primera instancia de esta villa de Tamajon y su partido dc»
+- Gaceta de Madrid, 1869/139 (T-4fc8448dd6f6): «D. Vicente Cano Manuel, Juez de primera instancia de esta villa y partido de Tarancon, que de ser así el infrascrito Esctibano da fe»
+- Gaceta de Madrid, 1888/129 (T-aa43ecc7b976): «Dada en Tarancón á 20 de Abril de 1888»
+- Gaceta de Madrid, 1888/129 (T-aa43ecc7b976): «D. Eugenio Carrera Bermúdez, Juez de instracción de esta villa de Taraacón»
+- Gaceta de Madrid, 1895/305 (T-514ad0d58405): «Dada en Tarancón á 28 de Octubre de 1895»
+- Gaceta de Madrid, 1895/305 (T-514ad0d58405): «D. Miguel Sáiz Gómez, Caballero de la Real Orden de Isabel la Católica y Juez de instrucción de este partido»
+- Gaceta de Madrid, 1854/661 (T-c6dd255ad293): «D. Ignacio Castell, Alcalde primero constitucional de esta villa de Tarancon y Juez interino de primera instancia de la misma y su partido, que de ser asi el infrascrito escribano da fe, Por el presente cito, llamo y emplazo á»
+- Gaceta de Madrid, 1908/206 (T-9f61b61deb4e): «D. Maximiano Bravo y Pérez, Juez de instrucción de la ciudad y partido de Tarragona»
+- Gaceta de Madrid, 1904/025 (T-5c591eb17881): «D. Pelagi - Azpelicueta Molinos, Juez de instrucción de la ciudad y partido de Tarrasa»
+- Gaceta de Madrid, 1894/149 (T-9e260805c658): «D. Fermín Garbayo y Moreno, Juez de instrucción del partido de la villa de Tolosa»
+- Gaceta de Madrid, 1885/052 (T-42b3f07964af): «D. José Maria Espuñes y Aldanesi, Juez de instrucción de Torrelaguna y su partido»
+- Gaceta de Madrid, 1861/040 (T-3ef34b410036): «Dado en Torrelaguna á 22 de Enero de 1861»
+- Gaceta de Madrid, 1861/040 (T-3ef34b410036): «D. Juan Sangrador, Juez de paz de esta villa, y como tal encargado de la jurisdiccion del Juzgado de primera instancia por ausencia del propietario á la instruccion de una causa»
+- Gaceta de Madrid, 1873/167 (T-948f1756ac7a): «D. Juan García y Gonzalez, Juez de primera instancia de esta villa de Torrente y su partido»
+- Gaceta de Madrid, 1886/063 (T-60fa24caac2b): «Dado en Torrox á 18 de Enero de 1886»
+- Gaceta de Madrid, 1896/285 (T-a3d9cdce887d): «D. José Ricardo Romero, Juez de instrucción de la ciudad de Tortosa y su partido»
+- Gaceta de Madrid, 1877/233 (T-4b79c8f65d50): «Dado en Trujillo á 48 de Julio' de 1877»
+- Gaceta de Madrid, 1877/233 (T-4b79c8f65d50): «El Sr. D. Manuel Pascual y Calvo, Juez de primera instancia de esta ciudad y su partido»
+- Gaceta de Madrid, 1885/054 (T-a85546b68225): «D. Antonio Vergara, Juez de primera instancia y de instrucción de esta ciudad de Tudela y su partido»
+- Gaceta de Madrid, 1880/304 (T-5dc72e4c86c9): «D. Antonio María Camps, Juez de primera instancia de la ciudad de Tudela y su partido»
+- Gaceta de Madrid, 1906/130 (T-25a9000e6b06): «D. Antonio Fente y Fernández, Juez de instrucción de la ciudad y partido de Túy»
+- Gaceta de Madrid, 1880/315 (T-5a0a3527ddf4): «Dada en Utrera á 24 de Octubre de 1880»
+- Gaceta de Madrid, 1880/315 (T-5a0a3527ddf4): «D. Miguel de Vega y Gonzalez, Juez accidental de primera instancia de esta ciudad y su partido»
+- Gaceta de Madrid, 1880/225 (T-a04afe3be233): «Dada en Utrera á 17 de Mayo de 1880»
+- Gaceta de Madrid, 1880/225 (T-a04afe3be233): «D. Antonio de Montes Sierra, Juez de primera instancia de esta ciudad y su partido»
+- Gaceta de Madrid, 1901/020 (T-f671b88f7f2a): «Dado en Valdepeñas á 20 de Diciembre de 1990»
+- Gaceta de Madrid, 1901/020 (T-f671b88f7f2a): «D. Juan Saval y Sacristán, Juez de instrucción de este partido»
+- Gaceta de Madrid, 1888/087 (T-4c65cdb0cce3): «Dado en Valdepeñas á»
+- Gaceta de Madrid, 1888/087 (T-4c65cdb0cce3): «D. Jogé Camacho y Molinero, Abogado, Juez municipal en '|-funciones de instrucción por indisposición del propietario de»
+- Gaceta de Madrid, 1884/019 (T-e877c4994299): «D. Lorenzo Rebadán y Abogado de los Tribunales nacionales, Juez municipal, é interino de instrucción por traslación del propietario de esta villa de Valdepeñas y su partido»
+- Gaceta de Madrid, 1890/193 (T-f526fd6af7c8): «Dada en Valdepeñas á 30 de Mayo de 1890»
+- Gaceta de Madrid, 1890/193 (T-f526fd6af7c8): «D. Enrique Gotarredona y Marco, Juez de instrucción de este partido»
+- Gaceta de Madrid, 1888/270 (T-045bee9c2a12): «Dado en Valencia á 19 de Septiembre de 1888»
+- Gaceta de Madrid, 1888/270 (T-045bee9c2a12): «D. Bernardo García Mustieles, Juez municipal suplente, encargado del Juzgado de instrucción del distrito del Mar de esta ciudad»
+- Gaceta de Madrid, 1889/022 (T-a4beb1a9dd7d): «D. Manuel Beltrán Diego, Juez de instrucción del distrito del Mar de Valencia, Por el presente llamo á D»
+- Gaceta de Madrid, 1883/105 (T-8b4e08d39629): «Dado en Valencia á 47 de Febrero de 1883»
+- Gaceta de Madrid, 1883/105 (T-8b4e08d39629): «D. Rafael de Iranzo Benedito, Juez de instrucción del digtrito del Mar de esta ciudad y Decane de log de la misma»
+- Gaceta de Madrid, 1854/448 (T-4b1f7cc648fc): «Juez de primera instancia de esta viila de Valencia de Alcántara y su partido»
+- Gaceta de Madrid, 1889/153 (T-b84dd9eca732): «Dado en Valencia de Don Juan á 17 de Mayo de 1889»
+- Gaceta de Madrid, 1889/153 (T-b84dd9eca732): «D. Fidel Cevallos y Fernández Lomana, Caballero de la Real y distinguida Orden de Carlos III, Juez de instrucción de este partido»
+- Gaceta de Madrid, 1900/174 (T-36f9e6923dd9): «D. Pedro de Uzquiano y López, Juez de instrucción del partido de Valencia de Don Juan»
+- Gaceta de Madrid, 1903/285 (T-05aa6ff03217): «Dado en Valladolid á 5 de Octubre de 1993»
+- Gaceta de Madrid, 1903/285 (T-05aa6ff03217): «D. José Pardo y Crespo, Juez de instrucción del distrito de la Audiencia de esta capital»
+- Gaceta de Madrid, 1906/255 (T-dff05e1aeea0): «D. Adolfo Sorantes Feijoó, Juez de instrucción del distrito de la Audiencia de Valladolid»
+- Gaceta de Madrid, 1879/359 (T-e0e84fb23c2f): «D. José Maria Noriega y Labra, Juez de primera instancia del distrito de la Plaza de esta ciudad de Valladolid»
+- Gaceta de Madrid, 1898/099 (T-6b017ac863e4): «D. Eduardo González Gómez, Juez de instrucción del distrito de la Plaza de Valladolid»
+- Gaceta de Madrid, 1906/347 (T-84aba91ef9cd): «D. José Temes Nieto, Juez de instrucción de este partido de Valoria la Buena»
+- Gaceta de Madrid, 1888/232 (T-04583a6748de): «D. Manuel Alonso López, Juez de instrucción de la villa de Vergara y su partido»
+- Gaceta de Madrid, 1905/364 (T-6bf32957a277): «D. Galo Ponte y Escartín, Juez de instrucción de la ciudad de Vich y su partido»
+- Gaceta de Madrid, 1906/061 (T-05ccc175859e): «D. Francisco Alcón Robles, Juez de instrucción del partido de Vigo»
+- Gaceta de Madrid, 1889/295 (T-a72ed63df55c): «Dado en Villacarrillo á 9 de Octubre de 1889»
+- Gaceta de Madrid, 1889/295 (T-a72ed63df55c): «D. Julián Callejas López, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1900/008 (T-3ff5a4a61107): «D. Máximo de Arredondo y Fernández Sanjurjo, Juez de instrucción de esta villa de Villadiego y su partido»
+- Gaceta de Madrid, 1885/328 (T-7c458d87e303): «Dada en Villalpando á 24 de Octubre de 1885»
+- Gaceta de Madrid, 1885/328 (T-7c458d87e303): «D. Monserrate García Sánchez, Juez de instrucción de Vi-»
+- Gaceta de Madrid, 1898/131 (T-cd1fa7e6fea6): «Dada en Villalón á 97 de Abril de 1898»
+- Gaceta de Madrid, 1898/131 (T-cd1fa7e6fea6): «D. Demetrio Calvo y Mantilla, Juez municipal de esta villa en funciones de instrucción del partido por hallarse en uso de licencia el propietario»
+- Gaceta de Madrid, 1860/054 (T-072305108f14): «Licenciado D. Tomás Ramiro y Requejo, Juez de primera instancia de esta villa de Villarcayo y su partido»
+- Gaceta de Madrid, 1889/267 (T-236b7fd24d6b): «Dada en Villarcayo á 17 de Septiembre de 1889»
+- Gaceta de Madrid, 1889/267 (T-236b7fd24d6b): «D. Eustasio Fernández Villarán, Licenciado en Derecho civil y canónico, Juez municipal de esta villa, en funciones del de instrucción, por ausencia en uso de licencia»
+- Gaceta de Madrid, 1872/238 (T-10c9cbf90368): «D. Romualdo Catalá y Catalá, Juez de primera instancia de la ciudad de Villena y su partido»
+- Gaceta de Madrid, 1872/134 (T-d0d185653cb8): «Dado y firmado en Villena á 4 de Mayo de 4872»
+- Gaceta de Madrid, 1872/134 (T-d0d185653cb8): «D. Romualdo Catalá y Catalá, Juez de primera instancia úc esta ciudad y su partido Ác»
+- Gaceta de Madrid, 1899/235 (T-18b8312f872d): «D. Santiago Martín Negrete, Juez de instrucción de Vitigudino y su partido»
+- Gaceta de Madrid, 1876/054 (T-37ea56489d87): «D. Eugenio Cañibano, Juez de primera instancia do Vitigudino y su partido»
+- Gaceta de Madrid, 1905/260 (T-b53d0e22103b): «Dada en Vitoria á 24 de Agosto de 1905»
+- Gaceta de Madrid, 1905/260 (T-b53d0e22103b): «D. José Sabas Izaguirre é Irure, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1885/336 (T-276a58834865): «D. Martín Pérez y Pércz, Juez de instrucción de Vitoria y su partido»
+- Gaceta de Madrid, 1885/363 (T-dfdc60c49a4d): «D. Martín Pérez y Pérez, Juez de instrucción de Vitoria y su partido»
+- Gaceta de Madrid, 1907/287 (T-3635dae05e7b): «D. Emilio Viñals y Estellés, Juez de instrucción del partido de Viver, Por la presente requisitoria, y como comprendido en los números 1»
+- Gaceta de Madrid, 1908/293 (T-50951917bb6c): «Dado en Zafra á 2 de Octubre de 1908»
+- Gaceta de Madrid, 1897/178 (T-e51431449dfe): «D. Manuel de Torres Requena, Juez de instrucción de Zamora y su partido»
+- Gaceta de Madrid, 1905/250 (T-a2b5a1e9a578): «Dado en Zamora á 4 de Agosto de 1905»
+- Gaceta de Madrid, 1905/250 (T-a2b5a1e9a578): «D. Ramiro Valcarce Priéto, Juez de instrucción de Zamo-»
+- Gaceta de Madrid, 1897/137 (T-7f01dc2d1b72): «D. Enrique Roig y Barreros, Juez de instrucción del distrito del Pilar de la ciudad de Zaragoza»
+- Gaceta de Madrid, 1887/007 (T-f8eb4d78c8a6): «Dada en Zaragoza á 17 de Diciembre de 1886»
+- Gaceta de Madrid, 1887/007 (T-f8eb4d78c8a6): «D. Eustaquio de Echave Sustaeta, Juez de instrucción del distrito de San Pablo de esta ciudad»
+- Gaceta de Madrid, 1882/085 (T-444554a90631): «Dado en Zaragoza á 7 de Enero de 1882»
+- Gaceta de Madrid, 1882/085 (T-444554a90631): «D. Francisco de Orellana y Fernandez, Juez de primera instancia del distrito de San Pablo de esta ciudad»
+- Gaceta de Madrid, 1901/092 (T-b7e8cf725d3d): «Dada en la villa de Alora á 4 de Marzo de 1901»
+- Gaceta de Madrid, 1901/092 (T-b7e8cf725d3d): «D. Juan Antonio Delgado y Martín, Juez de instrucción de esta villa y su partido»
+- Gaceta de Madrid, 1875/254 (T-56b8a30a8629): «D. José Antonio de Parada y Mejía, Juez de primera instancia de esta ciudad de Avila y su partido»
+- Gaceta de Madrid, 1887/022 (T-4b5f64cca377): «Dada en Ávila á 13 de Enero de 1887»
+- Gaceta de Madrid, 1887/022 (T-4b5f64cca377): «D. Bonifacio Mata Mazariegos, Juez de instrucción de esta ciudad y su partido»
+- Gaceta de Madrid, 1863/304 (T-e1bcbfef3c44): «D. Ulpiano Gregorio de Frias, Auditor honorario de Marína, Caballero de la Real y distinguida Orden española de Cárlos yl y Juez de primera instancia de Avila y su partido, Por el presente se cita, llama y emplaza á Ignacio»
+- Gaceta de Madrid, 1865/204 (T-6dcbce027bf2): «D. Ulpiano Gregorio de Frias, Auditor honorario de Marjna, Caballero de la Real y distinguida Orden española de Cárlos 1! y Juez de primera instancia de Avila y Su partido»
+- Gaceta de Madrid, 1891/126 (T-ba96f4d1a938): «D. Ramón Carramolino, Juez de instrucción interino del partido de Avila»
+- Gaceta de Madrid, 1889/040 (T-a3d4db8d7094): «D. Eustaquio Barbero González, Juez municipal, é interino instructor de esta villa y partido de Cebreros por imposibilidad del propietario»
+- Gaceta de Madrid, 1896/109 (T-0954c1d98d46): «Dada en Albacete 4 13 de Abril de 1896»
+- Gaceta de Madrid, 1896/109 (T-0954c1d98d46): «D. Miguel García Albero, Juez de instrucción de esta Capital y su partido»
+- Gaceta de Madrid, 1902/204 (T-0d6b542e29e3): «D. Leopoldo Garrido, Juez municipal y regente del de Enstrucción de Cuenca»
+- Gaceta de Madrid, 1889/106 (T-2d2afebb319c): «D. Alberto Ríos, Juez instructor de la ciudad de Oviedo y su partido»
+- Gaceta de Madrid, 1859/143 (T-2d8a0f66ef12): «Dado en Baeza á 22 de Abril de 1859»
+- Gaceta de Madrid, 1859/143 (T-2d8a0f66ef12): «D. Luis Gonzaga Leal, Auditor cesante de Marina y Juez de primera instancia de esta ciudad»
+- Gaceta de Madrid, 1886/296 (T-efb014e73d5e): «Dada en Jerez de la Frontera á 15 de Octubre de 1888»
+- Gaceta de Madrid, 1886/296 (T-efb014e73d5e): «D. José María Zaldívar y Tapia, Juez instructor interino del distrito de San Miguel de esta ciudad»
+- Gaceta de Madrid, 1875/215 (T-d204089dde25): «D. Rafael Torres Arnaiz, Juez municipal de la villa de Arévalo, én providencia de esta misma fecha se cita, lama y emplaza á Benito Estéban Sanchez, álias Per- _neto, tendero ambulante, natural de Valdelacasa, en el Juzgado de Bé»
+- Gaceta de Madrid, 1861/076 (T-f089d5dd2dad): «D. Ulpiano Gregorio de Frias, Auditor honorario de Marina, Caballero de la Real y distinguida Orden española de Cárlos II, y Juez de primera instancia de esta ciudad y partido de Avila»
+- Gaceta de Madrid, 1893/078 (T-3b7f1b0be6e8): «Dado en Soria á 1»
+- Gaceta de Madrid, 1893/078 (T-3b7f1b0be6e8): «Juez instructor del expediente seguido de orden del Sr»
+- Gaceta de Madrid, 1892/091 (T-3efb98a228f8): «D. Pedro Pardo Lastra, Juez instructor del partido de Ledesma»
+- Gaceta de Madrid, 1877/018 (T-5d95934811d3): «Dada en Cuenca á 4 de Enero de 1877»
+- Gaceta de Madrid, 1877/018 (T-5d95934811d3): «D. Martin Aguirre, Juez de primera instancia de esta Capital y partido»
+- Gaceta de Madrid, 1887/273 (T-6a474211df19): «D. Martín Pérez y Pérez, Juez instructor de Vitoria y su partido»
+- Gaceta de Madrid, 1878/069 (T-aa21b606d6c6): «D. Nicomedes de Urdangarin, condecorado con la Cruz de segunda clase del Mérito militar, Juez de primera instancia de Calatayud y su partido»
+- Gaceta de Madrid, 1916/098 (T-9723cb704a6d): «D. Ricardo Fajardo Aliende, Capitán de Infantería, Juez permanente de la Comandancia general de Melilla é instructor de la causa instruída en averiguación de quién pueda ser el autor del robo de varias prendas y efectos al»
+- Gaceta de Madrid, 1908/171 (T-d2c67a11802c): «Dada en Cangas de Onís á 18 de Abril de 1908»
+- Gaceta de Madrid, 1908/171 (T-d2c67a11802c): «Juez municipal, en funciones del de insirucción por indisposición del propietario»
+- Gaceta de Madrid, 1896/284 (T-e421740cba5b): «Dada en Pamplona á 23 de Septiembre de 1896»
+- Gaceta de Madrid, 1896/284 (T-e421740cba5b): «Juez instructor de la misma y del expediente seguido de orden del Sr»
+- ARCHV, Registro de Ejecutorias, caja 1373,80 (T-75b0e91aa742): «a donde le condenamos que sirva al remo sin sueldo por tienpo y espaçio de seis años»
+- Valladolid, Archivo de la Real Chancillería, REGISTRO DE EJECUTORIAS, CAJA 2732, 12 (T-ac764394c357): «ejecutado en ellos la dicha sentencia de muerte, sean desquartiçados»
+- Valladolid, Archivo de la Real Chancillería, REGISTRO DE EJECUTORIAS, CAJA 2732, 12 (T-a63cebf3ab5b): «debemos de rrebocar y rrebocamos su juicio y sentencia del dicho alcalde mayor»
+- Valladolid, Archivo de la Real Chancillería, REGISTRO DE EJECUTORIAS, CAJA 1232, 35 (T-22fc4c02236a): «que no traygan abito de gitanos ny se junten con ellos»
+- Valladolid, Archivo de la Real Chancillería, REGISTRO DE EJECUTORIAS, CAJA 1232, 35 (T-22fc4c02236a): «so pena de cada çien açotes»
+- Valladolid, Archivo de la Real Chancillería, REGISTRO DE EJECUTORIAS, CAJA 1232, 35 (T-06ba1a21156d): «sean dados çien açotes a cada uno, con boz de pregonero que manifieste sus culpas y delitos»
+- Valladolid, Archivo de la Real Chancillería, REGISTRO DE EJECUTORIAS, CAJA 1232, 35 (T-06ba1a21156d): «sirban en las galeras de su magestad al rremo por galeotes y sin sueldo»
+- ARCHV, Registro de Ejecutorias, caja 2574,20 (T-2b4a90443af5): «declaramos por libre a la dha Catalina Goncalez morena»
+- Archivo Municipal de Errenteria, A/1, Lib. 9, 0149V-0150R (T-109c24150a02): «mandaban e mandaron que dentro del terçero dia primeros seguientes salgan de la jurisdiçion desta dicha villa»
+- Archivo Municipal de Errenteria, A/1, Lib. 9, 0149V-0150R (T-109c24150a02): «so pena [?] cada tres mill maravedis cada vno dellos»
+- Francisco Garau, La fee triunfante (Palma, Viuda Guasp, 1691) (T-ae1199203e0e): «siete años de Galeras»
+- Francisco Garau, La fee triunfante (Palma, Viuda Guasp, 1691) (T-965e9da71ec4): «condenada en doscientos azotes»
+- Francisco Garau, La fee triunfante (Palma, Viuda Guasp, 1691) (T-9cc18c5ba056): «condenado en destierro de la Ciudad, confinación en la Isla a arbitrio del Tribunal»
+- Francisco Garau, La fee triunfante (Palma, Viuda Guasp, 1691) (T-ae1199203e0e): «con confiscación de sus bienes»
+- Francisco Garau, La fee triunfante (Palma, Viuda Guasp, 1691) (T-9cc18c5ba056): «en doscientas libras»
+- Francisco Garau, La fee triunfante (Palma, Viuda Guasp, 1691) (T-965e9da71ec4): «hábito y cárcel por dos años»
+- Francisco Garau, La fee triunfante (Palma, Viuda Guasp, 1691) (T-965e9da71ec4): «fue admitida a reconciliación, con abjuración formal»
+- ACA, Cancillería, reg. 4015 (T-09f50f78ead4): «la prouisio(n) que hizisteis para que en çaragoça no entrassen nuebos conuertidos armados»
+- AGI, Indiferente, 422, L.15 (T-eb65176ebf09): «vengáys a n(uest)ra corte a esta villa de Madrid»
+- ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 24,1 (T-35c0d9cbf047): «se pondrà en noticia del nuestro Consejo de la Camara, para que en ella conste el no cumplimiento con la obligacion de vuestro cargo»
+- AGS, RGS, 1511-06, 202 (T-0a2079b8eacb): «os entremeteys en las cosas de su juridyçion»
+- AHN, INQUISICIÓN,3735,Exp.69 (ficha del catálogo): «seguido en el Tribunal de la Inquisición de Córdoba»
+- AHN, Inquisición, 3727, Exp.32 (ficha del catálogo): «seguido en el Tribunal de la Inquisición de Corte»
+- AHN, Inquisición, 3733, Exp.113 (ficha del catálogo): «seguido en el Tribunal de la Inquisición de Logroño»

@@ -1,0 +1,5136 @@
+{
+ "schema": 3,
+ "batch": "viaja-con-citados-juntos-01",
+ "study": "quinquis",
+ "created_on": "2026-12-27",
+ "created_by": "claude",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "viaja-con-citados-juntos-01/report.md"
+ ],
+ "notes": "Correcciones: personas dadas por compañeras de viaje solo porque un juez las citó en el mismo anuncio.",
+ "sources": {
+  "s1": {
+   "id": "F-b10db0b90edd",
+   "shelfmark": "Gaceta de Madrid, 1880/092",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1880/092/A00006-00007.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s2": {
+   "id": "F-a29dba87aa1f",
+   "shelfmark": "Gaceta de Madrid, 1874/243",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1874/243/A00543-00546.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s3": {
+   "id": "F-6c60688bbf3f",
+   "shelfmark": "Gaceta de Madrid, 1875/178",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1875/178/A00865-00870.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s4": {
+   "id": "F-366a14a1a511",
+   "shelfmark": "Gaceta de Madrid, 1867/356",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1867/356/A00012-00015.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s5": {
+   "id": "F-f52927b08163",
+   "shelfmark": "Gaceta de Madrid, 1879/254",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1879/254/A00836-00842.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s6": {
+   "id": "F-99a4d622866d",
+   "shelfmark": "Gaceta de Madrid, 1899/293",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1899/293/A00217-00221.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s7": {
+   "id": "F-7377d1e37ef1",
+   "shelfmark": "Gaceta de Madrid, 1872/022",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1872/022/A00231-00233.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s8": {
+   "id": "F-13c8ad6bc15b",
+   "shelfmark": "Gaceta de Madrid, 1899/241",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1899/241/A00784-00789.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s9": {
+   "id": "F-335ae53ccdd7",
+   "shelfmark": "Gaceta de Madrid, 1874/108",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1874/108/A00154-00156.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s10": {
+   "id": "F-457a617fedb2",
+   "shelfmark": "Gaceta de Madrid, 1900/006",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1900/006/A00074-00075.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s11": {
+   "id": "F-18d88c412ce0",
+   "shelfmark": "Gaceta de Madrid, 1875/052",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1875/052/A00470-00477.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s12": {
+   "id": "F-2b7d257e1668",
+   "shelfmark": "Gaceta de Madrid, 1894/352",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1894/352/A00938-00941.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s13": {
+   "id": "F-edb2ab39787c",
+   "shelfmark": "Gaceta de Madrid, 1907/118",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1907/118/A00395-00401.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s14": {
+   "id": "F-de21dc470129",
+   "shelfmark": "Gaceta de Madrid, 1888/290",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1888/290/A00165-00168.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s15": {
+   "id": "F-32a1b4d34328",
+   "shelfmark": "Gaceta de Madrid, 1903/078",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1903/078/A01183-01187.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s16": {
+   "id": "F-ac2b523b050b",
+   "shelfmark": "Gaceta de Madrid, 1873/055",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1873/055/A00648-00650.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s17": {
+   "id": "F-dc374aca726c",
+   "shelfmark": "Gaceta de Madrid, 1884/079",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1884/079/A00717-00723.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s18": {
+   "id": "F-bae176000523",
+   "shelfmark": "Gaceta de Madrid, 1899/362",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1899/362/A01015-01017.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s20": {
+   "id": "F-b2e519b51c7e",
+   "shelfmark": "Gaceta de Madrid, 1900/042",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1900/042/A00523-00527.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s22": {
+   "id": "F-e7b4eb0b4012",
+   "shelfmark": "Gaceta de Madrid, 1906/248",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1906/248/A00946-00951.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s25": {
+   "id": "F-9314a8d8a51f",
+   "shelfmark": "Gaceta de Madrid, 1906/362",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1906/362/A01164-01169.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s26": {
+   "id": "F-319a8ad40b33",
+   "shelfmark": "Gaceta de Madrid, 1904/184",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1904/184/A00020-00023.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s29": {
+   "id": "F-b7b394fc2aee",
+   "shelfmark": "Gaceta de Madrid, 1889/040",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1889/040/A00369-00371.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s30": {
+   "id": "F-c3abfb028f3a",
+   "shelfmark": "Gaceta de Madrid, 1875/148",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1875/148/A00563-00569.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s31": {
+   "id": "F-bbd297c464ff",
+   "shelfmark": "Gaceta de Madrid, 1877/183",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1877/183/A00011-00016.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s34": {
+   "id": "F-f0d6a4afa8ee",
+   "shelfmark": "Gaceta de Madrid, 1872/003",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1872/003/A00023-00024.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s35": {
+   "id": "F-5f5b6d03c6d1",
+   "shelfmark": "Gaceta de Madrid, 1892/081",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1892/081/A00870-00872.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s36": {
+   "id": "F-5e0f7f6b1c08",
+   "shelfmark": "Gaceta de Madrid, 1875/215",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1875/215/A00323-00329.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s37": {
+   "id": "F-66ba81b6f7a1",
+   "shelfmark": "Gaceta de Madrid, 1899/224",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1899/224/A00558-00560.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s38": {
+   "id": "F-8dbe9d2f8994",
+   "shelfmark": "Gaceta de Madrid, 1882/191",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1882/191/A00099-00101.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s41": {
+   "id": "F-0b52fa9be94e",
+   "shelfmark": "Gaceta de Madrid, 1878/241",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1878/241/A00613-00619.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s42": {
+   "id": "F-1759431f399e",
+   "shelfmark": "Gaceta de Madrid, 1875/256",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1875/256/A00720-00725.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s43": {
+   "id": "F-a72dc1a07d33",
+   "shelfmark": "Gaceta de Madrid, 1900/312",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1900/312/A00498-00503.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s46": {
+   "id": "F-a5fd560f8b0d",
+   "shelfmark": "Gaceta de Madrid, 1888/281",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1888/281/A00066-00067.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s47": {
+   "id": "F-f1b6cde9d249",
+   "shelfmark": "Gaceta de Madrid, 1873/094",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1873/094/A00030-00032.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s48": {
+   "id": "F-7079ac598774",
+   "shelfmark": "Gaceta de Madrid, 1861/076",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1861/076/A00002-00003.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s49": {
+   "id": "F-49d2d08eeedd",
+   "shelfmark": "Gaceta de Madrid, 1873/143",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1873/143/A00493-00494.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s50": {
+   "id": "F-6c23295a8256",
+   "shelfmark": "Gaceta de Madrid, 1883/291",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1883/291/A00191-00194.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s52": {
+   "id": "F-0ad5fc3b407a",
+   "shelfmark": "Gaceta de Madrid, 1899/336",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1899/336/A00752-00755.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s53": {
+   "id": "F-33e4ee7eca6a",
+   "shelfmark": "Gaceta de Madrid, 1900/072",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1900/072/A00870-00873.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s54": {
+   "id": "F-e47d0bab4d92",
+   "shelfmark": "Gaceta de Madrid, 1886/263",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1886/263/A00860-00864.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s55": {
+   "id": "F-bd24e9be2ca2",
+   "shelfmark": "Gaceta de Madrid, 1877/176",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1877/176/A00854-00856.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s56": {
+   "id": "F-16710b895db8",
+   "shelfmark": "Gaceta de Madrid, 1874/051",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1874/051/A00436-00440.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s58": {
+   "id": "F-d495aa64f0eb",
+   "shelfmark": "Gaceta de Madrid, 1886/349",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1886/349/A00818-00822.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s59": {
+   "id": "F-40dd3c22a549",
+   "shelfmark": "Gaceta de Madrid, 1907/119",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1907/119/A00408-00409.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s60": {
+   "id": "F-b05c2f725837",
+   "shelfmark": "Gaceta de Madrid, 1908/171",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1908/171/A01328-01334.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s61": {
+   "id": "F-528cf94cad51",
+   "shelfmark": "Gaceta de Madrid, 1882/091",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1882/091/A00007-00011.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s62": {
+   "id": "F-9a7b3d54fa87",
+   "shelfmark": "Gaceta de Madrid, 1903/180",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1903/180/A01287-01292.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s63": {
+   "id": "F-0ee6eaf68203",
+   "shelfmark": "Gaceta de Madrid, 1900/074",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1900/074/A00914-00919.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s64": {
+   "id": "F-6812805d004a",
+   "shelfmark": "Gaceta de Madrid, 1903/204",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1903/204/A01618-01621.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s65": {
+   "id": "F-8d61346652e0",
+   "shelfmark": "Gaceta de Madrid, 1884/347",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1884/347/A00664-00669.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s66": {
+   "id": "F-7ef59dd9873f",
+   "shelfmark": "Gaceta de Madrid, 1889/179",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1889/179/A00963-00967.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s67": {
+   "id": "F-f4588eb91834",
+   "shelfmark": "Gaceta de Madrid, 1907/283",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1907/283/A00140-00145.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s69": {
+   "id": "F-beb2ec7cd792",
+   "shelfmark": "Gaceta de Madrid, 1900/356",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1900/356/A01091-01093.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s70": {
+   "id": "F-97b7f1596d8a",
+   "shelfmark": "Gaceta de Madrid, 1887/248",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1887/248/A00716-00720.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s71": {
+   "id": "F-9d896eaff3ed",
+   "shelfmark": "Gaceta de Madrid, 1900/190",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1900/190/A00142-00144.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s74": {
+   "id": "F-dffc719b20e4",
+   "shelfmark": "Gaceta de Madrid, 1908/248",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1908/248/A00984-00993.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s75": {
+   "id": "F-5382131a8997",
+   "shelfmark": "Gaceta de Madrid, 1907/111",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1907/111/A00291-00297.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s77": {
+   "id": "F-54825d25af71",
+   "shelfmark": "Gaceta de Madrid, 1905/244",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1905/244/A00838-00843.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s78": {
+   "id": "F-9fb80793a81d",
+   "shelfmark": "Gaceta de Madrid, 1895/297",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1895/297/A00264-00269.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s79": {
+   "id": "F-a48277622f2c",
+   "shelfmark": "Gaceta de Madrid, 1872/037",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1872/037/A00397-00397.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s83": {
+   "id": "F-ccf6dbf89000",
+   "shelfmark": "Gaceta de Madrid, 1903/356",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1903/356/A01038-01043.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s84": {
+   "id": "F-6a3b2f36a947",
+   "shelfmark": "Gaceta de Madrid, 1886/223",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1886/223/A00448-00455.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s86": {
+   "id": "F-962e3f8d42a9",
+   "shelfmark": "Gaceta de Madrid, 1861/290",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1861/290/A00003-00004.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s87": {
+   "id": "F-d48eebb07ce3",
+   "shelfmark": "Gaceta de Madrid, 1907/115",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1907/115/A00344-00349.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s88": {
+   "id": "F-c1f4369916d2",
+   "shelfmark": "Gaceta de Madrid, 1903/237",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1903/237/A02073-02075.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s89": {
+   "id": "F-da62cb38f910",
+   "shelfmark": "Gaceta de Madrid, 1897/306",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1897/306/A00379-00380.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s90": {
+   "id": "F-6cc2f62a13eb",
+   "shelfmark": "Gaceta de Madrid, 1902/204",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1902/204/A00362-00365.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s92": {
+   "id": "F-83b17b221a26",
+   "shelfmark": "Gaceta de Madrid, 1875/020",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1875/020/A00166-00168.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s96": {
+   "id": "F-0c62488c0ab1",
+   "shelfmark": "Gaceta de Madrid, 1900/032",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1900/032/A00398-00401.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s99": {
+   "id": "F-e0afb3c91974",
+   "shelfmark": "Gaceta de Madrid, 1874/344",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1874/344/A00648-00653.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s100": {
+   "id": "F-e5711a155b6e",
+   "shelfmark": "Gaceta de Madrid, 1873/167",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1873/167/A00745-00750.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s101": {
+   "id": "F-d6498f46b8ab",
+   "shelfmark": "Gaceta de Madrid, 1888/212",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1888/212/A00315-00318.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  },
+  "s102": {
+   "id": "F-4712c2d77135",
+   "shelfmark": "Gaceta de Madrid, 1901/268",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1901/268/A01585-01588.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  }
+ },
+ "claims": [
+  {
+   "key": "junto_1",
+   "subject": "P-51856120b140",
+   "predicate": "tied_to",
+   "object": "P-1e5db3af97ae",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto de 22 pesetas a Genoveva Bermejo Flores y tentativa de otros hurtos",
+   "source": "s18",
+   "page": "1015",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_2",
+   "subject": "P-ccfd82e0150c",
+   "predicate": "tied_to",
+   "object": "P-51856120b140",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto de 22 pesetas a Genoveva Bermejo Flores y tentativa de otros hurtos",
+   "source": "s18",
+   "page": "1015",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_3",
+   "subject": "P-3a629aed1616",
+   "predicate": "tied_to",
+   "object": "P-51856120b140",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto de 22 pesetas a Genoveva Bermejo Flores y tentativa de otros hurtos",
+   "source": "s18",
+   "page": "1015",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_4",
+   "subject": "P-51856120b140",
+   "predicate": "tied_to",
+   "object": "P-4c4d2d38f3ad",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto de 22 pesetas a Genoveva Bermejo Flores y tentativa de otros hurtos",
+   "source": "s18",
+   "page": "1015",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_5",
+   "subject": "P-7206ce794cd9",
+   "predicate": "tied_to",
+   "object": "P-2e717717340b",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por haberse fugado de la cárcel del partido de Villadiego",
+   "source": "s20",
+   "page": "5",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_6",
+   "subject": "P-d3cb2f91b002",
+   "predicate": "tied_to",
+   "object": "P-2e0e72f44a12",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por tentativa de expendición de moneda falsa",
+   "source": "s22",
+   "page": "3",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_7",
+   "subject": "P-04be1b45d52f",
+   "predicate": "tied_to",
+   "object": "P-141158e90c07",
+   "tie_kind": "other",
+   "value": "Citados a declarar en la misma causa, por sustracción de vino de la bodega de Trifón Gálvez Machuca",
+   "source": "s1",
+   "page": "6",
+   "speaker": "judge",
+   "modality": "recorded",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_8",
+   "subject": "P-04be1b45d52f",
+   "predicate": "tied_to",
+   "object": "P-403ab9733a41",
+   "tie_kind": "other",
+   "value": "Citados a declarar en la misma causa, por sustracción de vino de la bodega de Trifón Gálvez Machuca",
+   "source": "s1",
+   "page": "6",
+   "speaker": "judge",
+   "modality": "recorded",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_9",
+   "subject": "P-686458fd742c",
+   "predicate": "tied_to",
+   "object": "P-157d40e83a2f",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por disparo y lesiones",
+   "source": "s25",
+   "page": "2",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_10",
+   "subject": "P-549c6446aad9",
+   "predicate": "tied_to",
+   "object": "P-b152316be978",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto",
+   "source": "s26",
+   "page": "20",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_11",
+   "subject": "P-549c6446aad9",
+   "predicate": "tied_to",
+   "object": "P-643061f838ce",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto",
+   "source": "s26",
+   "page": "20",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_12",
+   "subject": "P-fe2b914ac22f",
+   "predicate": "tied_to",
+   "object": "P-da9fbe1fe994",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por robo de cuatro caballerías de Vicenta Amo",
+   "source": "s29",
+   "page": "370",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_13",
+   "subject": "P-fe2b914ac22f",
+   "predicate": "tied_to",
+   "object": "P-90cb895698a2",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por robo de cuatro caballerías de Vicenta Amo",
+   "source": "s29",
+   "page": "370",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_14",
+   "subject": "P-da9fbe1fe994",
+   "predicate": "tied_to",
+   "object": "P-90cb895698a2",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por robo de cuatro caballerías de Vicenta Amo",
+   "source": "s29",
+   "page": "370",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_15",
+   "subject": "P-1f0c2f3e33b9",
+   "predicate": "tied_to",
+   "object": "P-860f1aa78db5",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto de tres pollinas",
+   "source": "s30",
+   "page": null,
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_16",
+   "subject": "P-aa29a007ee18",
+   "predicate": "tied_to",
+   "object": "P-860f1aa78db5",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto de tres pollinas",
+   "source": "s30",
+   "page": null,
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_17",
+   "subject": "P-518ff746fb73",
+   "predicate": "tied_to",
+   "object": "P-97fb65335214",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por robo de una yegua, un muleto y una jaca",
+   "source": "s31",
+   "page": "15",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_18",
+   "subject": "P-2bd0c2c26c8b",
+   "predicate": "tied_to",
+   "object": "P-f02ae53a88c1",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por robo de dos mulas de Manuel Lozano y Díaz",
+   "source": "s34",
+   "page": "24",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_19",
+   "subject": "P-4f387e365372",
+   "predicate": "tied_to",
+   "object": "P-b20a37accb2f",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por lesiones",
+   "source": "s35",
+   "page": "2",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_20",
+   "subject": "P-25e13939a65b",
+   "predicate": "tied_to",
+   "object": "P-2dbe37fb7f5b",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por juego de azar en un establecimiento público",
+   "source": "s36",
+   "page": null,
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_21",
+   "subject": "P-325e7a29854f",
+   "predicate": "tied_to",
+   "object": "P-2dbe37fb7f5b",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por juego de azar en un establecimiento público",
+   "source": "s36",
+   "page": null,
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_22",
+   "subject": "P-c6dc36f3d9dd",
+   "predicate": "tied_to",
+   "object": "P-920deb01368c",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto",
+   "source": "s37",
+   "page": "559",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_23",
+   "subject": "P-d52f5d73caca",
+   "predicate": "tied_to",
+   "object": "P-32cca5545d04",
+   "tie_kind": "other",
+   "value": "Citados a declarar en la misma causa, por aprehensión de tabaco, seguida contra Dionisio Ortega",
+   "source": "s38",
+   "page": null,
+   "speaker": "judge",
+   "modality": "recorded",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_24",
+   "subject": "P-72840466c899",
+   "predicate": "tied_to",
+   "object": "P-d52f5d73caca",
+   "tie_kind": "other",
+   "value": "Citados a declarar en la misma causa, por aprehensión de tabaco, seguida contra Dionisio Ortega",
+   "source": "s38",
+   "page": null,
+   "speaker": "judge",
+   "modality": "recorded",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_25",
+   "subject": "P-72840466c899",
+   "predicate": "tied_to",
+   "object": "P-32cca5545d04",
+   "tie_kind": "other",
+   "value": "Citados a declarar en la misma causa, por aprehensión de tabaco, seguida contra Dionisio Ortega",
+   "source": "s38",
+   "page": null,
+   "speaker": "judge",
+   "modality": "recorded",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_26",
+   "subject": "P-36c66c0568ca",
+   "predicate": "tied_to",
+   "object": "P-390241b91c83",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto de caballerías",
+   "source": "s41",
+   "page": "618",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_27",
+   "subject": "P-07f2b0299254",
+   "predicate": "tied_to",
+   "object": "P-27cace8978d4",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto de caballerías",
+   "source": "s2",
+   "page": "545",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_28",
+   "subject": "P-9179a04fbb67",
+   "predicate": "tied_to",
+   "object": "P-dff27d5df0c3",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto de 21 pesetas y 80 céntimos",
+   "source": "s42",
+   "page": "722",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_29",
+   "subject": "P-1b0242ff31fc",
+   "predicate": "tied_to",
+   "object": "P-72a67130a671",
+   "tie_kind": "other",
+   "value": "Citados a declarar en la misma causa, por resistencia a la autoridad",
+   "source": "s43",
+   "page": "3",
+   "speaker": "judge",
+   "modality": "recorded",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_30",
+   "subject": "P-f88ad53e81a9",
+   "predicate": "tied_to",
+   "object": "P-180ac939baba",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por estafa",
+   "source": "s46",
+   "page": null,
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_31",
+   "subject": "P-f88ad53e81a9",
+   "predicate": "tied_to",
+   "object": "P-64c3e6a688a1",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por estafa",
+   "source": "s46",
+   "page": null,
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_32",
+   "subject": "P-7ab3a9e1a43e",
+   "predicate": "tied_to",
+   "object": "P-ceb28b9d135b",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por robo en la casa comercio de Manuel Guzmán Hus, vecino de Alberca",
+   "source": "s47",
+   "page": "31",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_33",
+   "subject": "P-c7e074035bbd",
+   "predicate": "tied_to",
+   "object": "P-83f5eebf280a",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por robo en despoblado a más de 20 personas en la cuesta de Cardiel",
+   "source": "s48",
+   "page": null,
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_34",
+   "subject": "P-082b0a84feb0",
+   "predicate": "tied_to",
+   "object": "P-360183128b29",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto de una pieza de indiana en Jadraque",
+   "source": "s49",
+   "page": "493",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_36",
+   "subject": "P-1c1f85fde1e0",
+   "predicate": "tied_to",
+   "object": "P-c0d2d1e5624b",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por deterioro de estatuas",
+   "source": "s50",
+   "page": "193",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_37",
+   "subject": "P-642b3bf1f2e4",
+   "predicate": "tied_to",
+   "object": "P-c960d46a488e",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por robo en casa de Juan Loranca, vecino de Alentisque",
+   "source": "s52",
+   "page": "2",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_38",
+   "subject": "P-179d8756446d",
+   "predicate": "tied_to",
+   "object": "P-3afe9e551f9c",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por expendición de moneda falsa",
+   "source": "s53",
+   "page": "2",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_39",
+   "subject": "P-5cb38069a12e",
+   "predicate": "tied_to",
+   "object": "P-bef6c4b3db33",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto de cinco piezas de tela; las dos se fugaron de la cárcel de Elche",
+   "source": "s54",
+   "page": "860 ó 861",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_40",
+   "subject": "P-b495fceef1be",
+   "predicate": "tied_to",
+   "object": "P-9dec0e98a638",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto de gallinas",
+   "source": "s55",
+   "page": "854",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_41",
+   "subject": "P-8e4cc64b7e39",
+   "predicate": "tied_to",
+   "object": "P-b495fceef1be",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto de gallinas",
+   "source": "s55",
+   "page": "854",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_42",
+   "subject": "P-8e4cc64b7e39",
+   "predicate": "tied_to",
+   "object": "P-9dec0e98a638",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto de gallinas",
+   "source": "s55",
+   "page": "854",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_43",
+   "subject": "P-1d91a55eff32",
+   "predicate": "tied_to",
+   "object": "P-107ae62ff925",
+   "tie_kind": "complicity",
+   "value": "Buscados por el mismo juez para recibirles declaración de inquirir; el anuncio no dice por qué delito",
+   "source": "s56",
+   "page": "436",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_44",
+   "subject": "P-760ede05a366",
+   "predicate": "tied_to",
+   "object": "P-e03975d355ea",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto",
+   "source": "s58",
+   "page": "819",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_45",
+   "subject": "P-a79f62d62e7a",
+   "predicate": "tied_to",
+   "object": "P-e03975d355ea",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto",
+   "source": "s58",
+   "page": "819",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_46",
+   "subject": "P-075df35c7598",
+   "predicate": "tied_to",
+   "object": "P-91f7a7404339",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto",
+   "source": "s59",
+   "page": "409",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_47",
+   "subject": "P-6cac8e5fb81e",
+   "predicate": "tied_to",
+   "object": "P-01f1bb2b0007",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto",
+   "source": "s60",
+   "page": "1",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_48",
+   "subject": "P-9967d868e729",
+   "predicate": "tied_to",
+   "object": "P-3ac8208bbc59",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por robo de géneros en un tren de mercancías de la línea de Madrid a Zaragoza",
+   "source": "s61",
+   "page": "9 ó 10",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_49",
+   "subject": "P-38fe014bbdbf",
+   "predicate": "tied_to",
+   "object": "P-7453a6d75f6e",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa militar; el anuncio, que está copiado sin su principio, no deja ver el delito",
+   "source": "s62",
+   "page": "2",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_50",
+   "subject": "P-418fcaf81f5d",
+   "predicate": "tied_to",
+   "object": "P-f031a83b2a5a",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por falso testimonio",
+   "source": "s5",
+   "page": "837",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_51",
+   "subject": "P-9d65e7f51f42",
+   "predicate": "tied_to",
+   "object": "P-fdc31bc3a7eb",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto de dinero",
+   "source": "s63",
+   "page": "5",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_52",
+   "subject": "P-0c151476f13d",
+   "predicate": "tied_to",
+   "object": "P-d0390ed8c6cb",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por expendición de monedas falsas",
+   "source": "s64",
+   "page": "2",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_53",
+   "subject": "P-3fc77d67c5d9",
+   "predicate": "tied_to",
+   "object": "P-061c9d06cc54",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por robo",
+   "source": "s65",
+   "page": "667 ó 668",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_54",
+   "subject": "P-bfc4f998bd74",
+   "predicate": "tied_to",
+   "object": "P-9c1a62725fb7",
+   "tie_kind": "complicity",
+   "value": "Procesados y presos en las cárceles de Villena, de las que se fugaron la misma madrugada",
+   "source": "s66",
+   "page": "967",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_55",
+   "subject": "P-183634aea1ad",
+   "predicate": "tied_to",
+   "object": "P-210f9f254cbd",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por robo y disparo de arma de fuego",
+   "source": "s67",
+   "page": null,
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_56",
+   "subject": "P-60553c62088f",
+   "predicate": "tied_to",
+   "object": "P-183634aea1ad",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por robo y disparo de arma de fuego",
+   "source": "s67",
+   "page": null,
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_57",
+   "subject": "P-d71b5d99acd5",
+   "predicate": "tied_to",
+   "object": "P-91fa929bf74f",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto de dos caballerías mayores",
+   "source": "s69",
+   "page": "2",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_58",
+   "subject": "P-7ed28963e385",
+   "predicate": "tied_to",
+   "object": "P-0014e7db79e4",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto de caballerías a Miguel Tejeiro",
+   "source": "s70",
+   "page": "718 ó 719",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_59",
+   "subject": "P-eabef2b8d4bb",
+   "predicate": "tied_to",
+   "object": "P-e241659e6deb",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto de caballerías a Miguel Tejeiro",
+   "source": "s70",
+   "page": "718 ó 719",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_60",
+   "subject": "P-1d0975a717db",
+   "predicate": "tied_to",
+   "object": "P-6956a03e933d",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hallazgo de dos fardos de telas que se suponen robados",
+   "source": "s71",
+   "page": "2",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_61",
+   "subject": "P-378283b34770",
+   "predicate": "tied_to",
+   "object": "P-51856120b140",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por robo de géneros a Lázaro Rodríguez, de Boñar",
+   "source": "s74",
+   "page": "986",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_62",
+   "subject": "P-51856120b140",
+   "predicate": "tied_to",
+   "object": "P-d494df76132b",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por robo de géneros a Lázaro Rodríguez, de Boñar",
+   "source": "s74",
+   "page": "986",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_63",
+   "subject": "P-51856120b140",
+   "predicate": "tied_to",
+   "object": "P-c1f5393c14d5",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por robo de géneros a Lázaro Rodríguez, de Boñar",
+   "source": "s74",
+   "page": "986",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_64",
+   "subject": "P-04cd0de88aaf",
+   "predicate": "tied_to",
+   "object": "P-2c9f54b1d1e9",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por robo",
+   "source": "s75",
+   "page": "292",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_65",
+   "subject": "P-51f4021756f5",
+   "predicate": "tied_to",
+   "object": "P-f0f46bfd6215",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto de dinero",
+   "source": "s6",
+   "page": "219",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_66",
+   "subject": "P-fce83bd5b111",
+   "predicate": "tied_to",
+   "object": "P-4abbb7800c98",
+   "tie_kind": "complicity",
+   "value": "Procesados por el mismo juez, que manda llevar a efecto su prisión; el anuncio no dice por qué delito",
+   "source": "s77",
+   "page": "5",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_67",
+   "subject": "P-6ff23ddd6e39",
+   "predicate": "tied_to",
+   "object": "P-954e5d90fd82",
+   "tie_kind": "other",
+   "value": "Citados a declarar en la misma causa, por hurto de caballerías",
+   "source": "s78",
+   "page": "4",
+   "speaker": "judge",
+   "modality": "recorded",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_68",
+   "subject": "P-2bd0c2c26c8b",
+   "predicate": "tied_to",
+   "object": "P-dc0fcd4ce561",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por robo de dos mulas de Manuel Lozano y Díaz",
+   "source": "s79",
+   "page": "397",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_69",
+   "subject": "P-2bd0c2c26c8b",
+   "predicate": "tied_to",
+   "object": "P-02224aa589c8",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por robo de dos mulas de Manuel Lozano y Díaz",
+   "source": "s7",
+   "page": "232",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_70",
+   "subject": "P-103c141cd71e",
+   "predicate": "tied_to",
+   "object": "P-7e88e13e8998",
+   "tie_kind": "other",
+   "value": "Citados a declarar en la misma causa, por homicidio, seguida contra Luis Rodríguez Sánchez y otro",
+   "source": "s83",
+   "page": null,
+   "speaker": "judge",
+   "modality": "recorded",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_71",
+   "subject": "P-facfa0bb5a7b",
+   "predicate": "tied_to",
+   "object": "P-91b06523ea3b",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto de 10 gallinas y otros efectos",
+   "source": "s84",
+   "page": "453",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_72",
+   "subject": "P-e2d8e0e433e4",
+   "predicate": "tied_to",
+   "object": "P-176a68cac31c",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto",
+   "source": "s10",
+   "page": "74",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_73",
+   "subject": "P-6ee032cb752c",
+   "predicate": "tied_to",
+   "object": "P-2164f6db0ccf",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto de relojes",
+   "source": "s86",
+   "page": null,
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_74",
+   "subject": "P-c1f5393c14d5",
+   "predicate": "tied_to",
+   "object": "P-51856120b140",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por robo de géneros a Lázaro Rodríguez, de Boñar",
+   "source": "s87",
+   "page": "345",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_75",
+   "subject": "P-88287e7bd046",
+   "predicate": "tied_to",
+   "object": "P-bbf3e7e92e77",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto de cuatro caballerías menores en Fresno",
+   "source": "s88",
+   "page": "1",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_76",
+   "subject": "P-7bf9a29ad5d2",
+   "predicate": "tied_to",
+   "object": "P-fedd1246a6f3",
+   "tie_kind": "other",
+   "value": "Citados a declarar en la misma causa, por expendición de moneda falsa y uso de nombre supuesto, seguida contra Nicanora Collado Cruz",
+   "source": "s89",
+   "page": "1",
+   "speaker": "judge",
+   "modality": "recorded",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_77",
+   "subject": "P-5f1ae73dd00a",
+   "predicate": "tied_to",
+   "object": "P-a79e6c1207d9",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por robo de dinero y efectos a Bernabé del Río",
+   "source": "s90",
+   "page": "3",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_78",
+   "subject": "P-d786dad6a076",
+   "predicate": "tied_to",
+   "object": "P-eac3ee2b51fa",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por robo frustrado",
+   "source": "s11",
+   "page": "476",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_79",
+   "subject": "P-c3d5ff88d9e4",
+   "predicate": "tied_to",
+   "object": "P-d2207be901f8",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por estafa",
+   "source": "s92",
+   "page": "167",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_80",
+   "subject": "P-82b87051a10c",
+   "predicate": "tied_to",
+   "object": "P-cd60f49b0d4c",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por robo de géneros de comercio a Miguel Revuelta",
+   "source": "s12",
+   "page": "940",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_81",
+   "subject": "P-1fcf6ababa43",
+   "predicate": "tied_to",
+   "object": "P-3afe9e551f9c",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por expendición de moneda falsa",
+   "source": "s96",
+   "page": "3",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_82",
+   "subject": "P-b55f75fb632c",
+   "predicate": "tied_to",
+   "object": "P-c727d3977c89",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto de un pavo y una gallina (juicio de faltas)",
+   "source": "s13",
+   "page": "3",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_83",
+   "subject": "P-070757b686bd",
+   "predicate": "tied_to",
+   "object": "P-481d89709eeb",
+   "tie_kind": "complicity",
+   "value": "Citados por el mismo juez en la misma causa, uno para ampliar su inquisitiva y otro para que lo reconozcan los facultativos; el anuncio no dice por qué delito",
+   "source": "s99",
+   "page": "651",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_84",
+   "subject": "P-18497fc58ede",
+   "predicate": "tied_to",
+   "object": "P-e07c88aa9190",
+   "tie_kind": "other",
+   "value": "Citados a declarar en la misma causa, por disparo de arma de fuego y lesiones en Trillo",
+   "source": "s14",
+   "page": "167",
+   "speaker": "judge",
+   "modality": "recorded",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_85",
+   "subject": "P-18497fc58ede",
+   "predicate": "tied_to",
+   "object": "P-2be0da561a15",
+   "tie_kind": "other",
+   "value": "Citados a declarar en la misma causa, por disparo de arma de fuego y lesiones en Trillo",
+   "source": "s14",
+   "page": "167",
+   "speaker": "judge",
+   "modality": "recorded",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_86",
+   "subject": "P-1d0975a717db",
+   "predicate": "tied_to",
+   "object": "P-8ad3a23b48e3",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hallazgo de dos fardos de telas que se suponen robados",
+   "source": "s71",
+   "page": "2",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_87",
+   "subject": "P-fbb9973d116b",
+   "predicate": "tied_to",
+   "object": "P-2dbe37fb7f5b",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por robo de un reloj y dinero",
+   "source": "s16",
+   "page": "649",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_88",
+   "subject": "P-082b0a84feb0",
+   "predicate": "tied_to",
+   "object": "P-360183128b29",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto de una pieza de indiana en Jadraque",
+   "source": "s100",
+   "page": "749",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_89",
+   "subject": "P-aea5a4ac9a91",
+   "predicate": "tied_to",
+   "object": "P-98ec740156ea",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por hurto de tres caballerías mulares de Josefa Galán",
+   "source": "s101",
+   "page": "315",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_90",
+   "subject": "P-cec6f969a04c",
+   "predicate": "tied_to",
+   "object": "P-6beb9acfe9f5",
+   "tie_kind": "complicity",
+   "value": "Procesados en la misma causa, por lesiones a Remigia Aragón y Manuela Acebedo",
+   "source": "s17",
+   "page": "720 ó 722",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "junto_91",
+   "subject": "P-e8f1723fd9aa",
+   "predicate": "tied_to",
+   "object": "P-f680b09b1ddb",
+   "tie_kind": "complicity",
+   "value": "Procesados por el mismo delito, robo de reses lanares, y fugados de la misma cárcel la misma noche",
+   "source": "s102",
+   "page": "3",
+   "speaker": "judge",
+   "modality": "charged",
+   "method": "ocr"
+  },
+  {
+   "key": "amo_felix",
+   "subject": "P-b2a5fcc8d678",
+   "predicate": "employer_of",
+   "object": "P-198bc1388738",
+   "value": "«al servicio del quinquillero», en septiembre de 1873, según el edicto",
+   "source": "s9",
+   "page": "155",
+   "speaker": "judge",
+   "modality": "recorded",
+   "method": "ocr",
+   "date": "1873-09"
+  },
+  {
+   "key": "vecinos_5",
+   "subject": "P-d3cb2f91b002",
+   "predicate": "tied_to",
+   "object": "P-2e0e72f44a12",
+   "tie_kind": "neighbourhood",
+   "value": "Los dos, domiciliados en León, calle de Santa Ana, núm. 17",
+   "source": "s22",
+   "page": "3",
+   "speaker": "judge",
+   "modality": "recorded",
+   "method": "ocr"
+  },
+  {
+   "key": "vecinos_18",
+   "subject": "P-2bd0c2c26c8b",
+   "predicate": "tied_to",
+   "object": "P-f02ae53a88c1",
+   "tie_kind": "neighbourhood",
+   "value": "Vivían en Madrid, calle de San José, en Chamberí, núm. 7, en un mismo patio, y los dos vendían en la plazuela del Carmen",
+   "source": "s34",
+   "page": "24",
+   "speaker": "judge",
+   "modality": "recorded",
+   "method": "ocr"
+  },
+  {
+   "key": "vecinos_69",
+   "subject": "P-2bd0c2c26c8b",
+   "predicate": "tied_to",
+   "object": "P-dc0fcd4ce561",
+   "tie_kind": "neighbourhood",
+   "value": "Vivían en Madrid, calle de San José, en Chamberí, núm. 7, en un mismo patio, y los dos vendían en la plazuela del Carmen",
+   "source": "s79",
+   "page": "397",
+   "speaker": "judge",
+   "modality": "recorded",
+   "method": "ocr"
+  },
+  {
+   "key": "vecinos_72",
+   "subject": "P-2bd0c2c26c8b",
+   "predicate": "tied_to",
+   "object": "P-02224aa589c8",
+   "tie_kind": "neighbourhood",
+   "value": "Vivían en Madrid, calle de San José, en Chamberí, núm. 7, en un mismo patio, y los dos vendían en la plazuela del Carmen",
+   "source": "s7",
+   "page": "232",
+   "speaker": "judge",
+   "modality": "recorded",
+   "method": "ocr"
+  },
+  {
+   "key": "vecinos_52",
+   "subject": "P-0c151476f13d",
+   "predicate": "tied_to",
+   "object": "P-d0390ed8c6cb",
+   "tie_kind": "neighbourhood",
+   "value": "Los dos señalaron como residencia la villa de Nerva, mina de Riotinto, calle Sevilla, Pozo Nuevo, corral de Juan Ancho",
+   "source": "s64",
+   "page": "2",
+   "speaker": "judge",
+   "modality": "recorded",
+   "method": "ocr"
+  },
+  {
+   "key": "vecinos_103",
+   "subject": "P-cec6f969a04c",
+   "predicate": "tied_to",
+   "object": "P-6beb9acfe9f5",
+   "tie_kind": "neighbourhood",
+   "value": "Las dos estuvieron domiciliadas en Logroño, calle del Coso",
+   "source": "s17",
+   "page": "720 ó 722",
+   "speaker": "judge",
+   "modality": "recorded",
+   "method": "ocr"
+  },
+  {
+   "key": "frecuenta_jose_córc",
+   "subject": "P-4efb2dd66366",
+   "predicate": "was_in",
+   "value": "Córcoles (Guadalajara)",
+   "place": "Córcoles (Guadalajara)",
+   "presence": "present",
+   "source": "s8",
+   "page": "6",
+   "speaker": "judge",
+   "modality": "recorded",
+   "method": "ocr",
+   "note": "«suelen frecuentar los pueblos de Córcoles, El Recuenco y Tinajas»: una costumbre, no un día."
+  },
+  {
+   "key": "frecuenta_jose_elre",
+   "subject": "P-4efb2dd66366",
+   "predicate": "was_in",
+   "value": "El Recuenco (Guadalajara)",
+   "place": "El Recuenco (Guadalajara)",
+   "presence": "present",
+   "source": "s8",
+   "page": "6",
+   "speaker": "judge",
+   "modality": "recorded",
+   "method": "ocr",
+   "note": "«suelen frecuentar los pueblos de Córcoles, El Recuenco y Tinajas»: una costumbre, no un día."
+  },
+  {
+   "key": "frecuenta_jose_tina",
+   "subject": "P-4efb2dd66366",
+   "predicate": "was_in",
+   "value": "Tinajas (Cuenca)",
+   "place": "Tinajas (Cuenca)",
+   "presence": "present",
+   "source": "s8",
+   "page": "6",
+   "speaker": "judge",
+   "modality": "recorded",
+   "method": "ocr",
+   "note": "«suelen frecuentar los pueblos de Córcoles, El Recuenco y Tinajas»: una costumbre, no un día."
+  },
+  {
+   "key": "frecuenta_felix_córc",
+   "subject": "P-09bdba1a8e76",
+   "predicate": "was_in",
+   "value": "Córcoles (Guadalajara)",
+   "place": "Córcoles (Guadalajara)",
+   "presence": "present",
+   "source": "s8",
+   "page": "6",
+   "speaker": "judge",
+   "modality": "recorded",
+   "method": "ocr",
+   "note": "«suelen frecuentar los pueblos de Córcoles, El Recuenco y Tinajas»: una costumbre, no un día."
+  },
+  {
+   "key": "frecuenta_felix_elre",
+   "subject": "P-09bdba1a8e76",
+   "predicate": "was_in",
+   "value": "El Recuenco (Guadalajara)",
+   "place": "El Recuenco (Guadalajara)",
+   "presence": "present",
+   "source": "s8",
+   "page": "6",
+   "speaker": "judge",
+   "modality": "recorded",
+   "method": "ocr",
+   "note": "«suelen frecuentar los pueblos de Córcoles, El Recuenco y Tinajas»: una costumbre, no un día."
+  },
+  {
+   "key": "frecuenta_felix_tina",
+   "subject": "P-09bdba1a8e76",
+   "predicate": "was_in",
+   "value": "Tinajas (Cuenca)",
+   "place": "Tinajas (Cuenca)",
+   "presence": "present",
+   "source": "s8",
+   "page": "6",
+   "speaker": "judge",
+   "modality": "recorded",
+   "method": "ocr",
+   "note": "«suelen frecuentar los pueblos de Córcoles, El Recuenco y Tinajas»: una costumbre, no un día."
+  }
+ ],
+ "corrections": [
+  {
+   "about": "H-022d43318af1",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_1."
+  },
+  {
+   "about": "H-23ca2cba178f",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_2."
+  },
+  {
+   "about": "H-56bd43e2953d",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_3."
+  },
+  {
+   "about": "H-df41bbe4f0f3",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_4."
+  },
+  {
+   "about": "H-0c8105173ec8",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_5."
+  },
+  {
+   "about": "H-15dbf93fb297",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_6."
+  },
+  {
+   "about": "H-1b3420012216",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_7."
+  },
+  {
+   "about": "H-6c91b12a3a68",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_8."
+  },
+  {
+   "about": "H-1bf0b20cb3ef",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_9."
+  },
+  {
+   "about": "H-1c919ca6d0e9",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_10."
+  },
+  {
+   "about": "H-e554e31d5761",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_11."
+  },
+  {
+   "about": "H-2f5b2994f7dc",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_12."
+  },
+  {
+   "about": "H-ced574ba2545",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_13."
+  },
+  {
+   "about": "H-d8768f5e58a3",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_14."
+  },
+  {
+   "about": "H-3090b74f0229",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_15."
+  },
+  {
+   "about": "H-b7086033438b",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_16."
+  },
+  {
+   "about": "H-30e9124eec6c",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_17."
+  },
+  {
+   "about": "H-3417e0bcd36f",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_18."
+  },
+  {
+   "about": "H-36b4c9a55c2e",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_19."
+  },
+  {
+   "about": "H-37c45df32280",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_20."
+  },
+  {
+   "about": "H-f3525c05b3a2",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_21."
+  },
+  {
+   "about": "H-388b4622e729",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_22."
+  },
+  {
+   "about": "H-3b1466bb923c",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_23."
+  },
+  {
+   "about": "H-82c7dc510936",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_24."
+  },
+  {
+   "about": "H-94b65c3fc4a1",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_25."
+  },
+  {
+   "about": "H-42a8dee5544d",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_26."
+  },
+  {
+   "about": "H-4345f9303dc7",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_27."
+  },
+  {
+   "about": "H-47ed2700a0c5",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_28."
+  },
+  {
+   "about": "H-4805a3d0c02c",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_29."
+  },
+  {
+   "about": "H-524c6b1470b6",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_30."
+  },
+  {
+   "about": "H-c6eb624a538d",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_31."
+  },
+  {
+   "about": "H-5380ef8988d4",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_32."
+  },
+  {
+   "about": "H-539968512757",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_33."
+  },
+  {
+   "about": "H-55ecd0d01c52",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_34."
+  },
+  {
+   "about": "H-94eef1f60fb1",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_34."
+  },
+  {
+   "about": "H-5a6b7865e727",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_36."
+  },
+  {
+   "about": "H-5c50bd3e2be6",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_37."
+  },
+  {
+   "about": "H-5fe6564abb06",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_38."
+  },
+  {
+   "about": "H-60ff40c94b60",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_39."
+  },
+  {
+   "about": "H-64f5369e44c6",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_40."
+  },
+  {
+   "about": "H-9784a83c49c3",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_41."
+  },
+  {
+   "about": "H-caead797d333",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_42."
+  },
+  {
+   "about": "H-6500897e738b",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_43."
+  },
+  {
+   "about": "H-670d23b5dac4",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_44."
+  },
+  {
+   "about": "H-a6c11c0be035",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_45."
+  },
+  {
+   "about": "H-6883dcacc840",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_46."
+  },
+  {
+   "about": "H-694d7da7104e",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_47."
+  },
+  {
+   "about": "H-6ac986fa75a0",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_48."
+  },
+  {
+   "about": "H-6acbef9f7013",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_49."
+  },
+  {
+   "about": "H-6b7646fa1c25",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_50."
+  },
+  {
+   "about": "H-6b939d3cf5a5",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_51."
+  },
+  {
+   "about": "H-6c306474457f",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_52."
+  },
+  {
+   "about": "H-6df317518a9b",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_53."
+  },
+  {
+   "about": "H-6e25f067aa53",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_54."
+  },
+  {
+   "about": "H-6e32533a2932",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_55."
+  },
+  {
+   "about": "H-c48cb73302e1",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_56."
+  },
+  {
+   "about": "H-7103943bdd78",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_57."
+  },
+  {
+   "about": "H-72aa92dff691",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_58."
+  },
+  {
+   "about": "H-8c2ad0cc8574",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_59."
+  },
+  {
+   "about": "H-79705cadabac",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_60."
+  },
+  {
+   "about": "H-7cde5851315d",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_61."
+  },
+  {
+   "about": "H-a75ac7addc83",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_62."
+  },
+  {
+   "about": "H-d58ccc98e0d4",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_63."
+  },
+  {
+   "about": "H-838c3de388c4",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_64."
+  },
+  {
+   "about": "H-8bc0c074df92",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_65."
+  },
+  {
+   "about": "H-9428f7580508",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_66."
+  },
+  {
+   "about": "H-99f348e9138b",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_67."
+  },
+  {
+   "about": "H-9da613cfab17",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_68."
+  },
+  {
+   "about": "H-a906b8f7fba3",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_69."
+  },
+  {
+   "about": "H-abf9fb0f0977",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_70."
+  },
+  {
+   "about": "H-adb6c5583674",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_71."
+  },
+  {
+   "about": "H-ba5820780834",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_72."
+  },
+  {
+   "about": "H-bae56d238553",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_73."
+  },
+  {
+   "about": "H-bb0e9b2ef3e5",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_74."
+  },
+  {
+   "about": "H-bb3a9c3c275d",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_75."
+  },
+  {
+   "about": "H-bcc6edf08b6f",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_76."
+  },
+  {
+   "about": "H-bf5edf705c23",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_77."
+  },
+  {
+   "about": "H-c7cc9d1dfd8f",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_78."
+  },
+  {
+   "about": "H-c8542cc739fc",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_79."
+  },
+  {
+   "about": "H-d88e2b2e63a0",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_80."
+  },
+  {
+   "about": "H-dfd56bd4dc92",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_81."
+  },
+  {
+   "about": "H-e03771941db5",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_82."
+  },
+  {
+   "about": "H-e9b0f22d50c2",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_83."
+  },
+  {
+   "about": "H-ed85970c89b9",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_84."
+  },
+  {
+   "about": "H-f2de5388b5e0",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_85."
+  },
+  {
+   "about": "H-f107f69a89ca",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_86."
+  },
+  {
+   "about": "H-f2580f58244d",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_87."
+  },
+  {
+   "about": "H-f2ea3ace38e1",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_88."
+  },
+  {
+   "about": "H-f4debe7d0716",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_89."
+  },
+  {
+   "about": "H-fc4dfe871d03",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_90."
+  },
+  {
+   "about": "H-fe56513de08d",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a los dos en la misma causa y no dice que fueran juntos. Que los citaron juntos queda en la clave junto_91."
+  },
+  {
+   "about": "H-50a55d34f684",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El anuncio cita solo a José Álvarez y lo llama «amante de Antonia Gascón». No dice que fueran juntos. La relación entre los dos queda en su propia afirmación."
+  },
+  {
+   "about": "H-b4815263ed47",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El edicto dice que Félix Domínguez «en Setiembre último se hallaba al servicio del quinquillero Maximino Escribano». No dice que fueran juntos. El servicio queda en la clave amo_felix."
+  },
+  {
+   "about": "H-d516f172fcff",
+   "what": "value",
+   "before": "iba con: Francisco Mendoza Borja, tratante, y cuatro sujetos más",
+   "after": "citado en el mismo anuncio con: Francisco Mendoza Borja, tratante, y cuatro sujetos más",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-f86d5fcaf5ab",
+   "what": "value",
+   "before": "iba con: Simón Ramos, quinquillero",
+   "after": "citado en el mismo anuncio con: Simón Ramos, quinquillero",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-6e17c6ae00af",
+   "what": "value",
+   "before": "iba con: Avelino del Valle, vasero y quinquillero",
+   "after": "citado en el mismo anuncio con: Avelino del Valle, vasero y quinquillero",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-ece5da781c0a",
+   "what": "value",
+   "before": "iba con: Antonio Martín",
+   "after": "citado en el mismo anuncio con: Antonio Martín",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-1dd490f9cef0",
+   "what": "value",
+   "before": "iba con: Bárbara Sánchez Carpintero",
+   "after": "citada en el mismo anuncio con: Bárbara Sánchez Carpintero",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-ee73fcd9cb25",
+   "what": "value",
+   "before": "iba con: Cipriana de Paz Expósito",
+   "after": "citada en el mismo anuncio con: Cipriana de Paz Expósito",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-10d7321be4e9",
+   "what": "value",
+   "before": "iba con: María Valdés Echevarría",
+   "after": "citada en el mismo anuncio con: María Valdés Echevarría",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-2f4a084e23be",
+   "what": "value",
+   "before": "iba con: María Valdés Echevarría, paragüera",
+   "after": "citada en el mismo anuncio con: María Valdés Echevarría, paragüera",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-33669677519c",
+   "what": "value",
+   "before": "iba con: Victorina Berrio Alunda",
+   "after": "citada en el mismo anuncio con: Victorina Berrio Alunda",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-34f2a84dc4bd",
+   "what": "value",
+   "before": "iba con: María Teresa Merlo y Rubio",
+   "after": "citado en el mismo anuncio con: María Teresa Merlo y Rubio",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-f98f9562ae29",
+   "what": "value",
+   "before": "iba con: Manuel Sánchez Izquierdo, lañador",
+   "after": "citada en el mismo anuncio con: Manuel Sánchez Izquierdo, lañador",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-29651e2028f1",
+   "what": "value",
+   "before": "iba con: Domingo Vázquez Aller, lañador, 14",
+   "after": "citado en el mismo anuncio con: Domingo Vázquez Aller, lañador, 14",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-914b6f94b7b9",
+   "what": "value",
+   "before": "iba con: Manuel Pardo Díaz, quinquillero, 18",
+   "after": "citado en el mismo anuncio con: Manuel Pardo Díaz, quinquillero, 18",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-b43a6a522110",
+   "what": "value",
+   "before": "iba con: José Ruiz Chumilla y un barbero (coprocesados)",
+   "after": "citado en el mismo anuncio con: José Ruiz Chumilla y un barbero (coprocesados)",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-0ad5d732c96c",
+   "what": "value",
+   "before": "iba con: Lorenza Puentenueva y otros",
+   "after": "citado en el mismo anuncio con: Lorenza Puentenueva y otros",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-8624bcd80ecf",
+   "what": "value",
+   "before": "iba con: Antonio y Eustasio Abellán Carretero, José María de los Santos y sus mujeres",
+   "after": "citada en el mismo anuncio con: Antonio y Eustasio Abellán Carretero, José María de los Santos y sus mujeres",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-1ae320c2d958",
+   "what": "value",
+   "before": "iba con: Ramón de la Iglesia y Patricio Pardo Moreno",
+   "after": "citada en el mismo anuncio con: Ramón de la Iglesia y Patricio Pardo Moreno",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-ac6a1d0ad441",
+   "what": "value",
+   "before": "iba con: Ramón de la Iglesia y Rosa Blanco",
+   "after": "citado en el mismo anuncio con: Ramón de la Iglesia y Rosa Blanco",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-f9c936dba211",
+   "what": "value",
+   "before": "iba con: Rosa Blanco y Patricio Pardo Moreno",
+   "after": "citado en el mismo anuncio con: Rosa Blanco y Patricio Pardo Moreno",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-adf3991bc310",
+   "what": "value",
+   "before": "iba con: Maximino Escribano (amo)",
+   "after": "al servicio de: Maximino Escribano (amo)",
+   "cause": "wrong_inference",
+   "reason": "El edicto dice que Félix estaba «al servicio» de Maximino y no dice que fueran juntos."
+  },
+  {
+   "about": "H-c9ea0dd5a6d5",
+   "what": "value",
+   "before": "iba con: criado Félix Domínguez",
+   "after": "tenía a su servicio: criado Félix Domínguez",
+   "cause": "wrong_inference",
+   "reason": "El edicto dice que Félix estaba «al servicio» de Maximino y no dice que fueran juntos."
+  },
+  {
+   "about": "H-de4de6a91e1a",
+   "what": "value",
+   "before": "iba con: Bárbara Sánchez Carpintero",
+   "after": "citada en el mismo anuncio con: Bárbara Sánchez Carpintero",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-08365f9443b0",
+   "what": "value",
+   "before": "iba con: Manuel Blanco Expósito, hojalatero",
+   "after": "citado en el mismo anuncio con: Manuel Blanco Expósito, hojalatero",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-eb47de7d94f1",
+   "what": "value",
+   "before": "iba con: Adrián Fernández, cestero",
+   "after": "citado en el mismo anuncio con: Adrián Fernández, cestero",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-03773a388729",
+   "what": "value",
+   "before": "iba con: Celestina Rodríguez Alonso",
+   "after": "citada en el mismo anuncio con: Celestina Rodríguez Alonso",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-877aa964e0c5",
+   "what": "value",
+   "before": "iba con: María Rosa Calvo Rivero",
+   "after": "citada en el mismo anuncio con: María Rosa Calvo Rivero",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-5b1b1ca3b89f",
+   "what": "value",
+   "before": "iba con: Juan Antonio Herrera Hernández",
+   "after": "citado en el mismo anuncio con: Juan Antonio Herrera Hernández",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-808ef0bc50fd",
+   "what": "value",
+   "before": "iba con: Antonio Expósito de San Segundo",
+   "after": "citado en el mismo anuncio con: Antonio Expósito de San Segundo",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-0af0110c2d27",
+   "what": "value",
+   "before": "iba con: Salvadora Berjas",
+   "after": "citada en el mismo anuncio con: Salvadora Berjas",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-5b8facf66705",
+   "what": "value",
+   "before": "iba con: Antonia Arnaz y Vera",
+   "after": "citada en el mismo anuncio con: Antonia Arnaz y Vera",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-646b189f602a",
+   "what": "value",
+   "before": "iba con: Salvadora Berjas Mirón",
+   "after": "citada en el mismo anuncio con: Salvadora Berjas Mirón",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-8387d9c10439",
+   "what": "value",
+   "before": "iba con: Antonia Arnaz Vera",
+   "after": "citada en el mismo anuncio con: Antonia Arnaz Vera",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-4c4ee02adf80",
+   "what": "value",
+   "before": "iba con: José Antonio Gareta o Bareta Aguilar y Bernardo Manzanares García",
+   "after": "citado en el mismo anuncio con: José Antonio Gareta o Bareta Aguilar y Bernardo Manzanares García",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-d8917157b89c",
+   "what": "value",
+   "before": "iba con: Antonio Pinos y José Antonio Gareta",
+   "after": "citado en el mismo anuncio con: Antonio Pinos y José Antonio Gareta",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-91469878ae93",
+   "what": "value",
+   "before": "iba con: Francisco Olivares",
+   "after": "citado en el mismo anuncio con: Francisco Olivares",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron. El anuncio añade que se dice primo de Francisco."
+  },
+  {
+   "about": "H-39672fedaf20",
+   "what": "value",
+   "before": "iba con: Eusebia Palacios",
+   "after": "citado en el mismo anuncio con: Eusebia Palacios",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-954a0f01ebd0",
+   "what": "value",
+   "before": "iba con: Tomás San José",
+   "after": "citada en el mismo anuncio con: Tomás San José",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-acc386d75c83",
+   "what": "value",
+   "before": "iba con: Tomás San José, pordiosero",
+   "after": "citada en el mismo anuncio con: Tomás San José, pordiosero",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-b70d60d745cd",
+   "what": "value",
+   "before": "iba con: Eusebia Palacios, quinquillera",
+   "after": "citado en el mismo anuncio con: Eusebia Palacios, quinquillera",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-25e0a60425c1",
+   "what": "value",
+   "before": "iba con: Mariano Valverde Gómez y Asensio Guillamón",
+   "after": "citado en el mismo anuncio con: Mariano Valverde Gómez y Asensio Guillamón",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-271fea73f6e7",
+   "what": "value",
+   "before": "iba con: Mariano Valverde Gómez y Benito Esteban Sánchez",
+   "after": "citado en el mismo anuncio con: Mariano Valverde Gómez y Benito Esteban Sánchez",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-2ce1795f5b50",
+   "what": "value",
+   "before": "iba con: Benito Esteban Sánchez «Perneto» y Asensio Guillamón y Payaré",
+   "after": "citado en el mismo anuncio con: Benito Esteban Sánchez «Perneto» y Asensio Guillamón y Payaré",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-0932b3eef7d7",
+   "what": "value",
+   "before": "iba con: Ramón Vega",
+   "after": "citado en el mismo anuncio con: Ramón Vega",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-4d317bdab842",
+   "what": "value",
+   "before": "iba con: Isidoro",
+   "after": "citado en el mismo anuncio con: Isidoro",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-23a3dcd73b11",
+   "what": "value",
+   "before": "iba con: Isabel Blanco",
+   "after": "citada en el mismo anuncio con: Isabel Blanco",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-28e0cf5fd0e5",
+   "what": "value",
+   "before": "iba con: María López Carretero",
+   "after": "citada en el mismo anuncio con: María López Carretero",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-096f9b4cf25d",
+   "what": "value",
+   "before": "iba con: Francisco Roble Girado",
+   "after": "citada en el mismo anuncio con: Francisco Roble Girado",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-efd0e8be22fb",
+   "what": "value",
+   "before": "iba con: Perfecta Catalina García Caballero",
+   "after": "citado en el mismo anuncio con: Perfecta Catalina García Caballero",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-67782905ad3e",
+   "what": "value",
+   "before": "iba con: Florencia Cámara Parrilla",
+   "after": "citado en el mismo anuncio con: Florencia Cámara Parrilla",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-c01f6511c915",
+   "what": "value",
+   "before": "iba con: Juan Morcillo Rubio, quincallero",
+   "after": "citada en el mismo anuncio con: Juan Morcillo Rubio, quincallero",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-4623c3c10c86",
+   "what": "value",
+   "before": "iba con: Eugenio Cañada y García",
+   "after": "citado en el mismo anuncio con: Eugenio Cañada y García",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-c18955396bc7",
+   "what": "value",
+   "before": "iba con: […] Díaz Pintado",
+   "after": "citado en el mismo anuncio con: […] Díaz Pintado",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-6d92133b41c0",
+   "what": "value",
+   "before": "iba con: Faustino Merino, hojalatero",
+   "after": "citado en el mismo anuncio con: Faustino Merino, hojalatero",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-896db7aadc4d",
+   "what": "value",
+   "before": "iba con: Faustino Merino Domínguez, hojalatero",
+   "after": "citado en el mismo anuncio con: Faustino Merino Domínguez, hojalatero",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-c54b6c1a6973",
+   "what": "value",
+   "before": "iba con: Andrés Pastor, quinquillero",
+   "after": "citado en el mismo anuncio con: Andrés Pastor, quinquillero",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-395be51cfb13",
+   "what": "value",
+   "before": "iba con: Miguel Avellán",
+   "after": "citado en el mismo anuncio con: Miguel Avellán",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-736531731a4c",
+   "what": "value",
+   "before": "iba con: Juan Lorenzo Avellán",
+   "after": "citado en el mismo anuncio con: Juan Lorenzo Avellán",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-b600bc563327",
+   "what": "value",
+   "before": "iba con: Juan N., quinquillero, del mismo patio",
+   "after": "citado en el mismo anuncio con: Juan N., quinquillero, del mismo patio",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-d7298259181d",
+   "what": "value",
+   "before": "iba con: José Pérez",
+   "after": "citado en el mismo anuncio con: José Pérez",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-3257355ba04b",
+   "what": "value",
+   "before": "iba con: fugado con Joaquín Vila Castells, ambulante de quincalla, y Miguel Vicente Vidal, carnicero",
+   "after": "fugado con Joaquín Vila Castells, ambulante de quincalla, y Miguel Vicente Vidal, carnicero",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-913295600e3d",
+   "what": "value",
+   "before": "iba con: fugado con Felipe Miguel de San Nicolás",
+   "after": "fugado con Felipe Miguel de San Nicolás",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-773cabc55e2f",
+   "what": "value",
+   "before": "iba con: José Díez Pérez",
+   "after": "citado en el mismo anuncio con: José Díez Pérez",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-841e468c91fa",
+   "what": "value",
+   "before": "iba con: Máximo Calderón del Barrio",
+   "after": "citado en el mismo anuncio con: Máximo Calderón del Barrio",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-a66162aef6dd",
+   "what": "value",
+   "before": "iba con: José Prudencio Franco, lañador",
+   "after": "citado en el mismo anuncio con: José Prudencio Franco, lañador",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-dfa81eec7c6b",
+   "what": "value",
+   "before": "iba con: Manuel García Rodríguez, quinquillero",
+   "after": "citado en el mismo anuncio con: Manuel García Rodríguez, quinquillero",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-5d343bc68752",
+   "what": "value",
+   "before": "iba con: Francisca Fuentenebro y Mariana Roca",
+   "after": "citado en el mismo anuncio con: Francisca Fuentenebro y Mariana Roca",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-724918e6a2a7",
+   "what": "value",
+   "before": "iba con: Francisca Fuentenebro y Galo Ortega",
+   "after": "citada en el mismo anuncio con: Francisca Fuentenebro y Galo Ortega",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-c073f566ca4b",
+   "what": "value",
+   "before": "iba con: Mariana Roca y Galo Ortega",
+   "after": "citada en el mismo anuncio con: Mariana Roca y Galo Ortega",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-56ea94c7b224",
+   "what": "value",
+   "before": "iba con: Antonio de Gracia",
+   "after": "citado en el mismo anuncio con: Antonio de Gracia",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-70e75ff19995",
+   "what": "value",
+   "before": "iba con: Manuel Bilbao Expósito",
+   "after": "citado en el mismo anuncio con: Manuel Bilbao Expósito",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-d18acaa1cd1c",
+   "what": "value",
+   "before": "iba con: María Martínez Ballesteros",
+   "after": "citada en el mismo anuncio con: María Martínez Ballesteros",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-f596dfc11dc8",
+   "what": "value",
+   "before": "iba con: Francisca Echevarría",
+   "after": "citada en el mismo anuncio con: Francisca Echevarría",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-0450eea7f344",
+   "what": "value",
+   "before": "iba con: su madre y hermano",
+   "after": "citada en el mismo anuncio con: su madre y hermano",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-4b14951033b5",
+   "what": "value",
+   "before": "iba con: María García, Mariana Oliva y Cipriano García Barceló",
+   "after": "citado en el mismo anuncio con: María García, Mariana Oliva y Cipriano García Barceló",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-8e1148db5ab6",
+   "what": "value",
+   "before": "iba con: Manuel y Mariana Oliva García",
+   "after": "citada en el mismo anuncio con: Manuel y Mariana Oliva García",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-960ba92038be",
+   "what": "value",
+   "before": "iba con: familia Oliva García",
+   "after": "citado en el mismo anuncio con: familia Oliva García",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-2cff385654c4",
+   "what": "value",
+   "before": "iba con: Clemente Sánchez Martínez, de León, Puente de Castro",
+   "after": "citado en el mismo anuncio con: Clemente Sánchez Martínez, de León, Puente de Castro",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-637da0afc94d",
+   "what": "value",
+   "before": "iba con: Gregorio Sánchez Altiveres",
+   "after": "citado en el mismo anuncio con: Gregorio Sánchez Altiveres",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-46ca5af28023",
+   "what": "value",
+   "before": "iba con: Manuel Sánchez Iglesias",
+   "after": "citado en el mismo anuncio con: Manuel Sánchez Iglesias",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-d4438c8f0303",
+   "what": "value",
+   "before": "iba con: Manuel Santamaría, tendero ambulante, expósito de Burgos",
+   "after": "citado en el mismo anuncio con: Manuel Santamaría, tendero ambulante, expósito de Burgos",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-48fff6844f73",
+   "what": "value",
+   "before": "iba con: los Tocones",
+   "after": "citada en el mismo anuncio con: los Tocones",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-520e731d0afe",
+   "what": "value",
+   "before": "iba con: Joaquín Lara",
+   "after": "citado en el mismo anuncio con: Joaquín Lara",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-7f691d1ca4f7",
+   "what": "value",
+   "before": "iba con: Escolástico Sanz",
+   "after": "citado en el mismo anuncio con: Escolástico Sanz",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-ee0d33c6c9b6",
+   "what": "value",
+   "before": "iba con: Escolástico Sanz y Joaquín Lara, «los Tocones» (mismo sumario)",
+   "after": "citada en el mismo anuncio con: Escolástico Sanz y Joaquín Lara, «los Tocones» (mismo sumario)",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-3fef58f59a02",
+   "what": "value",
+   "before": "iba con: Francisco Herrera Muñoz, ambulante, de Campo Lugar",
+   "after": "citado en el mismo anuncio con: Francisco Herrera Muñoz, ambulante, de Campo Lugar",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-7bc84c57267e",
+   "what": "value",
+   "before": "iba con: Francisco González, gitano, y otros",
+   "after": "citado en el mismo anuncio con: Francisco González, gitano, y otros",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-d27dd20b7ded",
+   "what": "value",
+   "before": "iba con: Antonio el quinquillero (coprocesado)",
+   "after": "citado en el mismo anuncio con: Antonio el quinquillero (coprocesado)",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-0ede0a263faf",
+   "what": "value",
+   "before": "iba con: José Pérez",
+   "after": "citado en el mismo anuncio con: José Pérez",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-b15310ca6cb8",
+   "what": "value",
+   "before": "iba con: Juan N., quinquillero, del mismo patio",
+   "after": "citado en el mismo anuncio con: Juan N., quinquillero, del mismo patio",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-344982ce0988",
+   "what": "value",
+   "before": "iba con: José Virosta y otras",
+   "after": "citado en el mismo anuncio con: José Virosta y otras",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-516e50a06de6",
+   "what": "value",
+   "before": "iba con: José Virosta y otros",
+   "after": "citada en el mismo anuncio con: José Virosta y otros",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-c959e4688eb1",
+   "what": "value",
+   "before": "iba con: Cristóbal Plana Marqués, María Pérez Hernández, Feliciana Altivérez",
+   "after": "citado en el mismo anuncio con: Cristóbal Plana Marqués, María Pérez Hernández, Feliciana Altivérez",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-1087f85f671a",
+   "what": "value",
+   "before": "iba con: Raimundo Pérez?",
+   "after": "citada en el mismo anuncio con: Raimundo Pérez?",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-6bf99da223b9",
+   "what": "value",
+   "before": "iba con: María Fernández?",
+   "after": "citado en el mismo anuncio con: María Fernández?",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-9dd5c1288ca8",
+   "what": "value",
+   "before": "iba con: citado con María Fernández",
+   "after": "citado en el mismo anuncio con: María Fernández",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-5b5f1ae0c445",
+   "what": "value",
+   "before": "iba con: Sebastián de la Cruz Argudo, quinquillero",
+   "after": "citado en el mismo anuncio con: Sebastián de la Cruz Argudo, quinquillero",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-973393fd716d",
+   "what": "value",
+   "before": "iba con: Benito Esteban Sánchez, tendero en loza (coprocesado)",
+   "after": "citado en el mismo anuncio con: Benito Esteban Sánchez, tendero en loza (coprocesado)",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-14094e1d03d9",
+   "what": "value",
+   "before": "iba con: Gumersindo Campal Martínez",
+   "after": "citada en el mismo anuncio con: Gumersindo Campal Martínez",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-c3589111f548",
+   "what": "value",
+   "before": "iba con: Dolores Vázquez",
+   "after": "citado en el mismo anuncio con: Dolores Vázquez",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-1dc78fe685be",
+   "what": "value",
+   "before": "iba con: José Menéndez Fernández, quinquillero",
+   "after": "citada en el mismo anuncio con: José Menéndez Fernández, quinquillero",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-4e1466fa4abb",
+   "what": "value",
+   "before": "iba con: José Menéndez Fernández, quinquillero",
+   "after": "citado en el mismo anuncio con: José Menéndez Fernández, quinquillero",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-b36cb61b4d55",
+   "what": "value",
+   "before": "iba con: José Sánchez, jornalero, y su mujer Pilar Parra",
+   "after": "citado en el mismo anuncio con: José Sánchez, jornalero, y su mujer Pilar Parra",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-e9d7c505b521",
+   "what": "value",
+   "before": "iba con: Víctor Calvo Gómez",
+   "after": "citado en el mismo anuncio con: Víctor Calvo Gómez",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-f02ad094c945",
+   "what": "value",
+   "before": "iba con: Elías Fernández García, alambrero",
+   "after": "citado en el mismo anuncio con: Elías Fernández García, alambrero",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-3c5fdc21ab9d",
+   "what": "value",
+   "before": "iba con: citado con Eduardo José y Antonio Torres",
+   "after": "citado en el mismo anuncio con: Eduardo José y Antonio Torres",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-8dccb55009dc",
+   "what": "value",
+   "before": "iba con: citado con Hilario Cabrero y Eduardo José",
+   "after": "citado en el mismo anuncio con: Hilario Cabrero y Eduardo José",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-fd374995d697",
+   "what": "value",
+   "before": "iba con: citado con Hilario Cabrero y Antonio Torres",
+   "after": "citado en el mismo anuncio con: Hilario Cabrero y Antonio Torres",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-5e0017afa419",
+   "what": "value",
+   "before": "iba con: Isabel Moreno Sánchez y otros",
+   "after": "citado en el mismo anuncio con: Isabel Moreno Sánchez y otros",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-ac9f39cf4924",
+   "what": "value",
+   "before": "iba con: Antonio Pardo Moreno, hermanos Virosta del Oro, Lorenzo Rodríguez Dorado",
+   "after": "citada en el mismo anuncio con: Antonio Pardo Moreno, hermanos Virosta del Oro, Lorenzo Rodríguez Dorado",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-ae293bf23883",
+   "what": "value",
+   "before": "iba con: Isabel Moreno Sánchez y otros",
+   "after": "citado en el mismo anuncio con: Isabel Moreno Sánchez y otros",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-b0e994c72325",
+   "what": "value",
+   "before": "iba con: Isabel Moreno Sánchez y otros",
+   "after": "citado en el mismo anuncio con: Isabel Moreno Sánchez y otros",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-e0f73d1a11b6",
+   "what": "value",
+   "before": "iba con: Isabel Moreno Sánchez y otros",
+   "after": "citado en el mismo anuncio con: Isabel Moreno Sánchez y otros",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-810282634167",
+   "what": "value",
+   "before": "iba con: Agustín Pío",
+   "after": "citado en el mismo anuncio con: Agustín Pío",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-9fd37c23727e",
+   "what": "value",
+   "before": "iba con: Francisco Solano Martínez",
+   "after": "citado en el mismo anuncio con: Francisco Solano Martínez",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-00968377bfcd",
+   "what": "value",
+   "before": "iba con: Juana García Piquer y Teresa Flórez Abellán",
+   "after": "citada en el mismo anuncio con: Juana García Piquer y Teresa Flórez Abellán",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-2e441f0cd1bc",
+   "what": "value",
+   "before": "iba con: Nicolasa López Vega y Teresa Flórez Abellán",
+   "after": "citada en el mismo anuncio con: Nicolasa López Vega y Teresa Flórez Abellán",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-aa99fb6ac45f",
+   "what": "value",
+   "before": "iba con: Juana García Piquer y Nicolasa López Vega",
+   "after": "citada en el mismo anuncio con: Juana García Piquer y Nicolasa López Vega",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-1489e7b33f15",
+   "what": "value",
+   "before": "iba con: los otros dos",
+   "after": "citado en el mismo anuncio con: los otros dos",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-50b16802841c",
+   "what": "value",
+   "before": "iba con: Manuel y Dieguito",
+   "after": "citado en el mismo anuncio con: Manuel y Dieguito",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-60a3f9d07d9a",
+   "what": "value",
+   "before": "iba con: los otros dos",
+   "after": "citado en el mismo anuncio con: los otros dos",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-d625580a031e",
+   "what": "value",
+   "before": "iba con: Juan Durán y Dieguito",
+   "after": "citado en el mismo anuncio con: Juan Durán y Dieguito",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-5ae1f80c1b0b",
+   "what": "value",
+   "before": "iba con: Baldomero San José",
+   "after": "citada en el mismo anuncio con: Baldomero San José",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-9322ce11bd24",
+   "what": "value",
+   "before": "iba con: Segunda Duque Domínguez",
+   "after": "citado en el mismo anuncio con: Segunda Duque Domínguez",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-27d9da2b2b7d",
+   "what": "value",
+   "before": "iba con: dos cesteros coprocesados",
+   "after": "citado en el mismo anuncio con: dos cesteros coprocesados",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-926dea1505b7",
+   "what": "value",
+   "before": "iba con: Antonio Flores García, quinquillero",
+   "after": "citado en el mismo anuncio con: Antonio Flores García, quinquillero",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-e805db5f4f09",
+   "what": "value",
+   "before": "iba con: Antonio Flores García, quinquillero",
+   "after": "citado en el mismo anuncio con: Antonio Flores García, quinquillero",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-07dd1e6f61d7",
+   "what": "value",
+   "before": "iba con: Clotilde García Duque",
+   "after": "citado en el mismo anuncio con: Clotilde García Duque",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-849017b6b7ee",
+   "what": "value",
+   "before": "iba con: Clotilde García Duque, quinquillera?",
+   "after": "citado en el mismo anuncio con: Clotilde García Duque, quinquillera?",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-c9bbb029b7cc",
+   "what": "value",
+   "before": "iba con: José Virosta Altivérez?",
+   "after": "citada en el mismo anuncio con: José Virosta Altivérez?",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-6332709f1237",
+   "what": "value",
+   "before": "iba con: Consuelo Pardo Moreno",
+   "after": "citada en el mismo anuncio con: Consuelo Pardo Moreno",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-655770aeecf6",
+   "what": "value",
+   "before": "iba con: Isabel Moreno Sánchez",
+   "after": "citada en el mismo anuncio con: Isabel Moreno Sánchez",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-8976d09474b9",
+   "what": "value",
+   "before": "iba con: citada con Nicanora Collado Rubio",
+   "after": "citada en el mismo anuncio con: Nicanora Collado Rubio",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-dacb806145ea",
+   "what": "value",
+   "before": "iba con: citado con Nicanora Collado Rubio",
+   "after": "citado en el mismo anuncio con: Nicanora Collado Rubio",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-b7ced6081426",
+   "what": "value",
+   "before": "iba con: Feliciana Fuertes Torres",
+   "after": "citado en el mismo anuncio con: Feliciana Fuertes Torres",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-ffd42479a184",
+   "what": "value",
+   "before": "iba con: José María Martínez",
+   "after": "citada en el mismo anuncio con: José María Martínez",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-6336aa788380",
+   "what": "value",
+   "before": "iba con: Nicanora Collado Cruz",
+   "after": "citado en el mismo anuncio con: Nicanora Collado Cruz",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-9c7028bcd066",
+   "what": "value",
+   "before": "iba con: María Zarranza Moreno",
+   "after": "citada en el mismo anuncio con: María Zarranza Moreno",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-ae66d3ab488d",
+   "what": "value",
+   "before": "iba con: Felipa Queréndez, oficio no dicho",
+   "after": "citada en el mismo anuncio con: Felipa Queréndez, oficio no dicho",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-2a3a7f2dcd70",
+   "what": "value",
+   "before": "iba con: citado con Víctor Álvarez Arroyo y Ventura Mallén, ambulantes",
+   "after": "citado en el mismo anuncio con: Víctor Álvarez Arroyo y Ventura Mallén, ambulantes",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-47b84f8fd4bc",
+   "what": "value",
+   "before": "iba con: citado con Bibiano Moreno Sanz",
+   "after": "citado en el mismo anuncio con: Bibiano Moreno Sanz",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-cfc3bcde7880",
+   "what": "value",
+   "before": "iba con: citado con Bibiano Moreno Sanz",
+   "after": "citado en el mismo anuncio con: Bibiano Moreno Sanz",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-65c39c73bb1f",
+   "what": "value",
+   "before": "iba con: Consuelo Pardo Moreno, Rosa Fernández, María Valverde",
+   "after": "citada en el mismo anuncio con: Consuelo Pardo Moreno, Rosa Fernández, María Valverde",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-7f177f159df1",
+   "what": "value",
+   "before": "iba con: Isabel Moreno Sánchez",
+   "after": "citada en el mismo anuncio con: Isabel Moreno Sánchez",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-ca4fd8e64a8e",
+   "what": "value",
+   "before": "iba con: Isabel Moreno Sánchez",
+   "after": "citada en el mismo anuncio con: Isabel Moreno Sánchez",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-e1aef12a50ed",
+   "what": "value",
+   "before": "iba con: Isabel Moreno Sánchez",
+   "after": "citada en el mismo anuncio con: Isabel Moreno Sánchez",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-4dd6619ec813",
+   "what": "value",
+   "before": "iba con: Francisco Hernández Plá",
+   "after": "citado en el mismo anuncio con: Francisco Hernández Plá",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-fc82fcd53a99",
+   "what": "value",
+   "before": "iba con: Fernando Maestre y Cárdenas",
+   "after": "citado en el mismo anuncio con: Fernando Maestre y Cárdenas",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-1cab76dcc371",
+   "what": "value",
+   "before": "iba con: Carolina Martínez Álvarez",
+   "after": "citada en el mismo anuncio con: Carolina Martínez Álvarez",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-bfb365f22558",
+   "what": "value",
+   "before": "iba con: María Álvarez Zarzoso",
+   "after": "citada en el mismo anuncio con: María Álvarez Zarzoso",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-68e9b98985fb",
+   "what": "value",
+   "before": "iba con: Antonia Arnaz y Vera",
+   "after": "citada en el mismo anuncio con: Antonia Arnaz y Vera",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-fb5227c9c1c4",
+   "what": "value",
+   "before": "iba con: Salvadora Berjas Mirón",
+   "after": "citada en el mismo anuncio con: Salvadora Berjas Mirón",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-282fc45196d9",
+   "what": "value",
+   "before": "iba con: Aquilino Virosta Clemente",
+   "after": "citado en el mismo anuncio con: Aquilino Virosta Clemente",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-8ce5ac9e1756",
+   "what": "value",
+   "before": "iba con: Francisco Monteserín García",
+   "after": "citado en el mismo anuncio con: Francisco Monteserín García",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-3698f9c1e706",
+   "what": "value",
+   "before": "iba con: Aro / Fajardo",
+   "after": "citada en el mismo anuncio con: Aro / Fajardo",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-3ccf6783bd64",
+   "what": "value",
+   "before": "iba con: Remedios Fajardo Gómez",
+   "after": "citada en el mismo anuncio con: Remedios Fajardo Gómez",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-9a91787ae4da",
+   "what": "value",
+   "before": "iba con: María Aro González",
+   "after": "citada en el mismo anuncio con: María Aro González",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-f61b0d8c9efb",
+   "what": "value",
+   "before": "iba con: Aro / Fajardo",
+   "after": "citada en el mismo anuncio con: Aro / Fajardo",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-aaf25fc256a9",
+   "what": "value",
+   "before": "iba con: Antonia Gascón",
+   "after": "amante, según el juez: Antonia Gascón",
+   "cause": "wrong_inference",
+   "reason": "El anuncio llama a José Álvarez «amante de Antonia Gascón» y no dice que fueran juntos."
+  },
+  {
+   "about": "H-e9542715d848",
+   "what": "value",
+   "before": "iba con: José Álvarez",
+   "after": "amante, según el juez: José Álvarez",
+   "cause": "wrong_inference",
+   "reason": "El anuncio llama a José Álvarez «amante de Antonia Gascón» y no dice que fueran juntos."
+  },
+  {
+   "about": "H-02bd273fdf49",
+   "what": "value",
+   "before": "iba con: José Pérez",
+   "after": "citado en el mismo anuncio con: José Pérez",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-37a682f0dc13",
+   "what": "value",
+   "before": "iba con: Juan N., quinquillero, del mismo patio",
+   "after": "citado en el mismo anuncio con: Juan N., quinquillero, del mismo patio",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-a2986ac5c60d",
+   "what": "value",
+   "before": "iba con: coprocesado con Francisco, Clemente y María Merino y Manuel Abellar «Moreno»",
+   "after": "coprocesado con Francisco, Clemente y María Merino y Manuel Abellar «Moreno»",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-102587a0c425",
+   "what": "value",
+   "before": "iba con: Ildefonso de la Cruz y José Rivero",
+   "after": "citado en el mismo anuncio con: Ildefonso de la Cruz y José Rivero",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-4f94608606fc",
+   "what": "value",
+   "before": "iba con: Pedro Crespo e Ildefonso de la Cruz",
+   "after": "citado en el mismo anuncio con: Pedro Crespo e Ildefonso de la Cruz",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-da3d9bcc7530",
+   "what": "value",
+   "before": "iba con: Pedro Crespo y José Rivero",
+   "after": "citado en el mismo anuncio con: Pedro Crespo y José Rivero",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-7a2cee09e08c",
+   "what": "value",
+   "before": "iba con: Francisco Platón Peguero",
+   "after": "citado en el mismo anuncio con: Francisco Platón Peguero",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-7fad140c8165",
+   "what": "value",
+   "before": "iba con: Nicasio Marcos Martínez",
+   "after": "citado en el mismo anuncio con: Nicasio Marcos Martínez",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-8949ddebf510",
+   "what": "value",
+   "before": "iba con: Roque González y Bernabea Moreno",
+   "after": "citado en el mismo anuncio con: Roque González y Bernabea Moreno",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-954bae5bf60c",
+   "what": "value",
+   "before": "iba con: Roque González y Ramón Leganés",
+   "after": "citada en el mismo anuncio con: Roque González y Ramón Leganés",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-27e58f35f80b",
+   "what": "value",
+   "before": "iba con: fugado con José Oliver y Rivera, ebanista, de Reus",
+   "after": "fugado con José Oliver y Rivera, ebanista, de Reus",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-d4c9c4cce78a",
+   "what": "value",
+   "before": "iba con: Antonio Pinos y Bernardo Manzanares",
+   "after": "citado en el mismo anuncio con: Antonio Pinos y Bernardo Manzanares",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-f7b5c76abeef",
+   "what": "value",
+   "before": "iba con: Francisco Rufart, cocinero",
+   "after": "citado en el mismo anuncio con: Francisco Rufart, cocinero",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-620fddd836aa",
+   "what": "value",
+   "before": "iba con: Saturnina Vera y Leonor Navarro",
+   "after": "citado en el mismo anuncio con: Saturnina Vera y Leonor Navarro",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-84556dc0d0ac",
+   "what": "value",
+   "before": "iba con: Miguel López y Leonor Navarro",
+   "after": "citada en el mismo anuncio con: Miguel López y Leonor Navarro",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-9fbbe55b4bb2",
+   "what": "value",
+   "before": "iba con: Miguel López y Saturnina Vera",
+   "after": "citada en el mismo anuncio con: Miguel López y Saturnina Vera",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-6dd8fc871b99",
+   "what": "value",
+   "before": "iba con: los otros tres",
+   "after": "citada en el mismo anuncio con: los otros tres",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-ac123668c75e",
+   "what": "value",
+   "before": "iba con: Luisa Heleria",
+   "after": "citada en el mismo anuncio con: Luisa Heleria",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-b3a63ba60478",
+   "what": "value",
+   "before": "iba con: Remedio Gómez",
+   "after": "citada en el mismo anuncio con: Remedio Gómez",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-3543fc2fab72",
+   "what": "value",
+   "before": "iba con: los demás testigos",
+   "after": "citada en el mismo anuncio con: los demás testigos",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-5f3bccd830ed",
+   "what": "value",
+   "before": "iba con: los demás testigos",
+   "after": "citado en el mismo anuncio con: los demás testigos",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-0a2097673ab7",
+   "what": "value",
+   "before": "iba con: grupo citado junto, domiciliado en Salamanca (Peñuelas de San Blas y calle de Cervantes)",
+   "after": "grupo citado junto, domiciliado en Salamanca (Peñuelas de San Blas y calle de Cervantes)",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-18c3739e3a50",
+   "what": "value",
+   "before": "iba con: grupo citado junto, domiciliado en Salamanca (Peñuelas de San Blas y calle de Cervantes)",
+   "after": "grupo citado junto, domiciliado en Salamanca (Peñuelas de San Blas y calle de Cervantes)",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-850e46473f2a",
+   "what": "value",
+   "before": "iba con: Quintina Bravo y María Agustina Sánchez",
+   "after": "citada en el mismo anuncio con: Quintina Bravo y María Agustina Sánchez",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-09f090539ef0",
+   "what": "value",
+   "before": "iba con: su hermano y Jesús García Martín",
+   "after": "citado en el mismo anuncio con: su hermano y Jesús García Martín",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-86de7891fcb0",
+   "what": "value",
+   "before": "iba con: su hermano y Jesús García Martín",
+   "after": "citado en el mismo anuncio con: su hermano y Jesús García Martín",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-85eaff67d3c7",
+   "what": "value",
+   "before": "iba con: los otros tres",
+   "after": "citado en el mismo anuncio con: los otros tres",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-d65e946402a4",
+   "what": "value",
+   "before": "iba con: los otros tres",
+   "after": "citado en el mismo anuncio con: los otros tres",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-592ac52a1543",
+   "what": "value",
+   "before": "iba con: Federico Gómez Redondo, sin oficio dicho",
+   "after": "citado en el mismo anuncio con: Federico Gómez Redondo, sin oficio dicho",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-179c360ede50",
+   "what": "value",
+   "before": "iba con: los otros dos",
+   "after": "citado en el mismo anuncio con: los otros dos",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-af611a256ac2",
+   "what": "value",
+   "before": "iba con: los otros dos",
+   "after": "citado en el mismo anuncio con: los otros dos",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-28035bcb8185",
+   "what": "value",
+   "before": "iba con: procesado con Narciso Martínez y Cambronera, de San Martín de Valdeiglesias, oficio no dicho",
+   "after": "procesado con Narciso Martínez y Cambronera, de San Martín de Valdeiglesias, oficio no dicho",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-533a1bd85b2b",
+   "what": "value",
+   "before": "iba con: María de San Julián, quinquillera",
+   "after": "citado en el mismo anuncio con: María de San Julián, quinquillera",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  },
+  {
+   "about": "H-94df4c217fba",
+   "what": "value",
+   "before": "iba con: Justo de las Heras",
+   "after": "citado en el mismo anuncio con: Justo de las Heras",
+   "cause": "wrong_inference",
+   "reason": "El anuncio nombra a estas personas en la misma causa y no dice que fueran juntas. Se conserva con quién lo citaron."
+  }
+ ],
+ "passages": [
+  {
+   "key": "pg8",
+   "source": "s1",
+   "page": "p. 6",
+   "text": "El Sr, D. Salvador Sánchez y Martínez, Juez de primera instancia de mU% villa ¡de Bribuega, en auto de esta fecha ha feordádó m cite á José Sánchez, mayor de edad\" natural.de Fueniel viljo, jornalero, y á su mujer Pilar Parra, natural de dicha licalíducl, y ¡4 Juré Uenenáez Fernandez, natural del Ordial, provincia éñ Oviedo, de 51 años de edad, soltero, de oficio quinquillero, los tres ambulantes y sin domicilio conocido;\"para que en \"i término do 40 il m 9á contar desde el siguiente en que \"perca\" i este anuncio en la Gaceta de Madrid y M e iin c{Mal de la provincia\" comparezcan ante este Juzgado á prestar decJ inckm ir# \" \" m criminal q m se instruye por sustracción de vino ú\" la bodega de Trifon Galvez Machuca, veeino de Areliilla, en, la noche del 88 al 29 de Enero último; apercibidos que de no verificarlo les parará el perjuicio que ‘ ¿ • jiíig á i1 '# 1\" ^ : '■ . . Dado en Bríbuega á *0 de Febrero de 4880",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ocr_software"
+  },
+  {
+   "key": "pg26",
+   "source": "s2",
+   "page": "p. 545",
+   "text": "Hace presente por virtud de esta requisitoria que se cita, llama y emplaza al conocido por Antonio el quinquillero, cuyas señas se expresan á continuación, y al nombrado por Francisco González, gitano, para que en el término de 40 dias, contados desde la inserción de este edicto en la Gaceta de Madrid , comparezcan en este Juzgado á responder á los cargos qu® les resultan en la causa que se les sigue en unión de otro# por hurto de caballerías; apercibidos que de no verificarlo 546 31 AGOSTO DE 1874. Gaceta de Madrid.-—NÚM. 243. dentro de dicho término se sustanciará la causa en su ausencia y rebeldía y les parará el perjíticío que haya lugar. : Y ruego á todas las Autoridades y funcionarios de policía judicial que en el caso de ser habidos procedan á su captura y remisión á este Jü¿gád'o: con l a s séguridadés oportunas. Dada en Posadas á 4 6 de Agosto de 4874",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ocr_software"
+  },
+  {
+   "key": "pg34",
+   "source": "s3",
+   "page": "p. 866",
+   "text": "Por la presente se cita, llama y emplaza para que dentro del término de 20 días se presente en este Juzgado, apercibido que de no verificarlo se le declarará rebelde y le parará el perjuicio á que hubiere lugar, á Antonio Simón Serrano, procesado por resistencia á la Guardia civil, el cual se encuentra en libertad provisional bajo fianza; y no habiendo sido hallado, siendo necesaria su presentación, ruego a todas las Autoridades, así civiles como militares, que por cuantos medios estén á su alcance procedan a la busca y captura de (lidio procesado y conducirle á disposición de este Juzgaao en la cárcel de esta capital, pues en ello se interesa la recta administración de justicia. Dada en C ác e re s á 11 de Junio de 187o. \"R o m án Rodriguez.=Por su mandado, Plácido Lozano. Señas de Antonio Simón Serrano. Es natural de Santibañez el Bajo, de esta provincia, yecino de Badajoz por haber vivido allí siete ú ocho meses, sin que tenga domicilio conocido, de estado soltero, de oficio jornalero y quinquillero, y con los productos de su trabajo atiende á su ,subsistencia y la de dos hijos naturales que tiene, así como á la de la mujer que en su compañía vive, llamada María Ortiz Fernandez, natural de Villaíranca de los Barros, y el procesado es de 29 años de edad",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ocr_software"
+  },
+  {
+   "key": "pg47",
+   "source": "s4",
+   "page": "p. 13",
+   "text": "Por el presente primero, segundo y tercer pregón y edicto cito, llamo y emplazo á Bartolomé Martí Marco, vecino de Caudeté, contra el que se sigue causa criminal en este Juzgado por hurto dedos conejos, para que se presente en el mismo ó en su cárcel pública en término de 3o dias, contados desde el dia en que aparezca este anuncio en la Gaceta de Madrid ; pues si así lo hiciere será oido y se le administrará justicia en lo que la tuviere, y no haciéndolo sustanciaré y terminaré la causa en su rebeldía y le parará el perjuicio que haya lugar. Dado en Almansa á 25 de Noviembre de",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ocr_software"
+  },
+  {
+   "key": "pg50",
+   "source": "s5",
+   "page": "p. 840",
+   "text": "D. Canon Bombín y Olavarría, Juez de-primera instancia de esta ciudad, y su partido. Por la presente se cita y llama á Nieasio Marcos Martínez, soltero, de 31 años de edad, y Francisco Platón Peguero, casado, de 27 años de edad, ambos quinquilleros y vecinos de esta ciudad, para que en el término de 10 (lias, á contar desde el en que aparezca inserta en la Gaceta de Madrid , comparezcan ante este Juzgado A prestar declaración de inquirir en la causa que sobre falso testimonio ss les sigue; apercibidos si así no lo hicieren de pararles el perjuicio que hubiere lugar. Dada y firmada en Santander á 5 ele Setiembre de 1879",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ocr_software"
+  },
+  {
+   "key": "pg64",
+   "source": "s6",
+   "page": "p. 219",
+   "text": "D. Amadeo Domínguez Taboada, Juez de instrucción d< este partido. Por la presente requisitoria cito, llamo y emplazo á Jos< María Novas Monteagudo, vecino de Santiago, calle de Santí Marta de Abajo, núm. 9; Gregorio Sánchez Altiveres, residente en ía ciudad de Lugo, carretera vieja de la Coruña, 3 Clemente BLnchez Martínez, de León, calle del Puente de Castro, y en la actualidad ausentes en ignorado paradero para-que. dentro del término de ocho días, contados desde h publicación do este llamamiento, comparezcan ante este Juzgado con el fin de constituirse én prisión, por no haber comparecido á la pi\\esencia judicial en los días que se les señale al efecto, como p rocesaáos en el sumario que se les instruye sobre hurto de dinero; bajo apercibimiento de que si no comparecen serán declarados rebeldes y les pararán los perjuicios á que hubiere lugar con arreglo á derecho. Al propio tiempo ruego á las Autoridades, así civiles como militares, y encargo á¡los agentes de Orden público 3 demás de la policía jú<iicia¡l, manden proceder y procedan é la busca y captura dedichos procesados, y caso de ser habidos los pongan á mi disposición, con las seguridades debidas, en la cárcel de este partido. Dada en Chantada á 6 deOctubre de 1899.=Amadeo Domínguez.=El actuario, Manuel Fernández Párámo. Señas de procesados. Las del José María Novas: de veinte años, estatura regular, pelo castaño oscuro, ojos a l pelo,jiariz y boca regulares color del rostro trigueño, barbLEmpino y el bozo incipiente: Viste pobremente y no tiene seña particular visible. Las del Gregorio Sánchez; de q\\uince años, estatura corta, pelo negro, ojos al pelo, nariz pre nunciada, boca regular, color del rostro moreno, hoyoso de viruelas, sin otra seña particular visible; viste traje de pana á rayas, calza zapato de becerro y usa boina. Las del Clemente Sánchez: de diez apos de edad, estatura muy corta, pelo castaño oscuro, ojos al pelo, nariz y boca re guiares, color del rostro moreno, algo hoyoso de viruelas, se le observan en la mano derecha varias cicatrices, no tiene otra seña particular visible; viste traje de pana, calza zapatos de cuero y usa boina.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ocr_software"
+  },
+  {
+   "key": "pg72",
+   "source": "s7",
+   "page": "p. 232",
+   "text": "Por el presente segundo edicto y término de nueve dias se cita, llama y emplaza á José Perez y Juan N., quinquilleros, que vivían en Madrid, calle de San José, en Chamberí, núm. 7, en un mismo patio; el primero de 21 años de edad; viste pantalón á cuadros, sombrero blanco; y el segundo de 34 años, pantalón blanco, sombrero negro, chaqueta cazadora, ámbos vendían en la plazuela del Cármen , y cuyo actual paradero se ignora, para que dentro de dicho término se presenten en las cárceles de este partido para responder á los car gos que les resultan en la causa criminal pendiente en este Juzgado y Escribanía de D. José de la Morena por robo de dos muías de la propiedad de D. Manuel Lozano yD iaz, vecino de Villamantilla ; apercibidos que de no verificarlo les parará el perjuicio que haya lugar. Dado en Navalcarnero á 16 de Enero de 1872",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ocr_software"
+  },
+  {
+   "key": "pg77",
+   "source": "s8",
+   "page": "p. 789",
+   "text": "D. Santos García López, Juez de instrucción de Pastrana y su partido. Por la presente requisitoria, y como comprendidos en los números 1.° y 3.° del art. 835 de la ley de Enjuiciamiento criminal, se cita, llama y emplaza á los procesados José Mo~ reno Sauz y Félix Ortega García, cuyas señas personas al final se dirán, á fin de que en el término de diez días, á contar desde el siguiente al de la inserción de ésta en la Gaceta de Madrid y Boletines oficiales de las provincias de Guadalajara y Cuenca, comparezcan en este Juzgado para notificarles el auto declarando terminado el sumario; apercibidos que sino lo verifican serán declarados rebeldes, parándoles el perjuicio consiguiente. En nombre de S, M. la Reina Regente del Reino, exhorto y requiero á todas las Autoridades é individuos de la policía judicial de la Nación, y en el mío les ruego, procedan á la busG a, captura y conducción á estas cárceles de dichos procesados, cuyo prisión está decretada; pues así lo tengo acordado en la causa que contra aquéllos instruyo por robo. Dada en Pastrana á 16 de Agosto de 1899.=Santos García López.=Pór su mandado, Cieto F. Cuadrado. Procesados,. José Moreno Sanz, de treinta y tres años de edad, casado, quinquillero ambulante, es de estatura regular, pelo y ojos negros, color sano; viste traje de pana, natural de Algora, partido de Sigüenza. _ Félix Ortega García, natural de Atienza, de veintiséis años de edad, quinquillero ambulante, de estado soltero, de estatura regular, ojos negros, pelo ídem, color sano; viste traje de chaqueta de pana. Ambos procesados suelen frecuentar los pueblos de Córcoles, El Recuenco y Tinajas, provincias de Guadalajara y Cuenca.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ocr_software"
+  },
+  {
+   "key": "pg78",
+   "source": "s9",
+   "page": "p. 155",
+   "text": "E l Sr. D. José Donoso y Coronado, Júez de prim era in stan c ia de la villa y partido de Piedrabuena, con residencia en esta capital por acuerdo de la Superioridad, en causa criminal contra Blas Corrales y Domínguez sobre lesiones ménos graves al aiifio Juan Ramón Escribano, vecino de Miguelturra, ha mandado por providencia de este día se cite de presentación en su Juzgado, establecido en la plaza del Pilar, núm. i de esta capital, al joven Félix Domínguez, cuyo domicilio y residencia se Ignora, pero que en Setiembre último se hallaba al servicio del quinquillero Maximino Escribano, vecino de Miguelturra, para que dentro del término de 30 dias, á contar desde la inserción de la presente en la Gaceta de Madrid y Boletín oficial <de esta provincia, comparezca en dicho Juzgado con el fin de practicar un reconocimiento preciso en dicha causa; bajo las advertencias y apercibimientos establecidos en los artículos 49, pátfra'fo quinto, y 318 de la ley provisional de Enjuiciamiento c rim in a ]. Ciudad-Real 9 de Abril de 1874",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ocr_software"
+  },
+  {
+   "key": "pg79",
+   "source": "s10",
+   "page": "p. 74",
+   "text": "El Sr. Juez de instrucción de este partido, D. Ramiro Escalada y Carabias, ha acordado, en providencia de esta fecha, sean citadas por medio de la presente, que se insertará en el Boletín oficial de esta provincia y Gaceta de Madrid , las procesadas María Roca Calvo Rivero, natural de Palayo, hija de Manuel y Cipriana, y Catalina Rpfiríguez Alonso, natural de Zamora, hija de Manuel y Cipriana, solteras, de diez y nueve y veintiún años de edad respectivamente, quinquilleras, y cuyo actual paradero se ignora, para que el día 19 de Enero del año próximo venidero, á las once de su mañana comparezcan ante la Sala de vistas de la Audiencia provincial de Salamanca, en que darán principio las sesiones de juicio oral acordadas en causa que se, les siguió por el delito de hurto; bajo apercibimiento que de no comparece^ sin impedimento legítimo les parará el perjuicio á que hubiere lugar en derecho. , ' Ciudad Rodrigo 28 de Diciembre de I899",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ocr_software"
+  },
+  {
+   "key": "pg86",
+   "source": "s11",
+   "page": "p. 476",
+   "text": "pende causa criminal de oficio contra Antonio Gutiérrez Salceo, natural de Cabezón de Ja Sal, vecino de Sevilla, del comercio, hijo de Francisco y de Ramona, de 48 años, de estatura regular, ojos pardos, barba poca, color claro, vestido con chaqueta negra con dos corchetas abajo, pantalón de paño listado, zapatos rusos, faja encarnada, chaleco rizado negro y sombrero serrano; José Jurado Tornes, natural de Medins.-Sidonia, vecino de Sevilla, soltero, barbero, hijo de José y de Dolores, de 48 años, de estatura regular, ojos pardos, de barba, escasa; vestido con chaqueta de lana aplomada, blusa azul rayada, pantalón azul, zapatos rusos de campo y sombrero ca^monés de Jana; José Ruiz Chumilia, natural de Galarosa, vecino de Sevilla, quinquillero, casado, hijo de Trifon y de Franc;sc? , de 30 años, de estatura alta, ojos azules, barba rubia y color claro; vestido con chaqueta oscura salpicada de pirtitas blancas, pantalón listado en blanco, sombrero negro y alpargatas, y Francisco García Jiménez, hijo de Francisco y de Francisca, soltero, quinquillero, natural de Sanlúear de Barramcda, vecino de Sevilla, de 48 años, de estatura regular, cjos pardos, barba poca, color trigueño; vestido con chaqueta de paño negro, chaleco de Ja misma tela y color, pantalón de paño listado, botinas de chagrén negras y sombrero blanco, por robo frustrado; en cuya causa se ha resuelto Ja comparecencia de Jos mismos. En su virtud se exhorta y requiere á todas las Autoridades y agentes de policía judicial para que procedan á la busca y captura de dichos reos, y conseguido remitirlos á la cárcel de este partido, á los que se concede el término de 40 dias para que comparezcan en este Juzgado; bajo apercibimiento de ser declarados rebeldes y pararles el perjuicio á que haya lugar. Dado en Utrera á 2 de Febrero de 4875",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ocr_software"
+  },
+  {
+   "key": "pg90",
+   "source": "s12",
+   "page": "p. 940",
+   "text": "D. Leonardo Guerra Puerta, Juez-da instrucción de esta ! villa de la Mota y sh partido. \\ Por la presente requisitoria- cito, llamo y emplaza á José \\ Marí%de lo© Santo\" Pero, d© Ctoranta y sieta años, natural ¡ da Jeras de los Caballeros, hijo do Manuel y de Isabel, enea- ' jero, vendiendo en ambulancia; Antonio y Euetasio Abollan : Carretero, de treinta y seis y veintisiete años respectiv^m^n- 1 te, naturales dé Consuegra y da Pedro .Birnardo, hiios d© Ramón y de Mariana, tenderos ambulantes; Oirfeea Pérez I Madrigal, de treinta y nueve años, natural de Alburquerque, | hija de Manuel y do Josefa, casada con. el Antonio Abolíán; ? Casimira Martínez Prieto, da treinta y tres- \".ños, natural de • Ríelobos, partido de Coria, hija da Pedro y de Alfoosa, casa- ! da con el José María de los Santos, y á. Lorenza Puentenueva ' Sánchez de diez y nueva años, natural de Bo&da, partido de Ciudad Rodrigo, soltera, vendedora ambulante d© encajes y , puntillas, hija de Lorenzo y de Jcstá, é fin de que dentro del i término de diez días, costados de\"de el siguiente a! de la in- ) sardón de la presente en la G a c e t a dr Ma d r id y Boletín oft~ \\ eial de esta provincia, comparezcan ante este Juzgado con j objeto da que tengan lugar los reconocímientes acordados en j la causa que se les sigue por robo de.géneros de comercio del ¡ de D. Miguel Revuelta, vecino do San Pedro Lataree. i AI mismo tiempo ruego y encargo á todas i s Autorida- i des, tanto civiles como militares é individuos de la policía \\ judicial, procedan á la busca, captura y conducción á la cár- | cel d\" esta villa á dispos'-clón de ©¿te Juzgado de referidos \\ procesados y cuyas s\"ñas expresan á contiaueción. ¡ Dada en Mota del Marqué^ á 30 de Noviembre de 1894.= ■ Leonardo Guerra.=Andres Fernández. ? ■ Señas de José María de los Santos. 1 Estatura un metro 700 •milímetros, ojos castaños,'pelo negro, sin cicatriz, aunque tm e deformidad en la nariz (chato). ■ De E u s tasió Á bella n ■ Estatura un metro 600 milímetros, de buC1 1 color, ojos ; castaño claros, pelo negro, sin cicatriz; De Antonio Abellán. Estatura un ni^tro 640 milímetros, mor<$ft@9 pC^° 7 °jos ; negroB, sin cicatriz; todos los tres visten con blus&,J bom; bachos. \\ ' De Casimira Martines. | Estatura un metro 380 milímetros, morena, pelo y ojos l negros, con una cicatriz en la mejilla Izquierda. i De Lorenza Puentenueva. í Estatura un. metro 450 milímetros, d© buen color, ojos I azules, pelo castaño claro, sin cicatriz. u I Y de C íriaca P érez. I Estatura un metro 350 milímetros, ojob caitaño^, palo i pegre, con dos cicatrices m el cuello, lado derecho, y en la i ñáf% de viruelas",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ocr_software"
+  },
+  {
+   "key": "pg93",
+   "source": "s13",
+   "page": "p. 399",
+   "text": "D. José Gámiz y Cáliz, Doctor en Derecho y Juez mnuicipal de esta ciudad de Priego, provincia de Córdoba. Por la presente requisitoria, que se insertará en el Boletín oficial de esta provincia y en la Gaceta de Madrid , se cita, llama y emplaza á María Aro González, de edad de cuarenta años, de estado soltera, de oficio quincallera; y á Remedios Fajardo Gómez, de edad de veinte años, de estado soltera, de igual oficio, cuyos domicilios se ignoran, para que en el término de diez días, contados desde la fecha de la publicación de esta requisitoria en la Gaceta de Madrid y Boletín oficial de esta provincia, comparezcan en la sala audiencia de este Juzgado, sito plaza Antigua de Abastos, á responder en ju icio de faltas de los cargos que les resultan como acusados del hurto de un pavo, de la propiedad de Antonio Campaña Expósito, y de una gallina, de la de Pedro Puerto Aguilera, verificado en el partido de la Poyata, de este término, el día 14 de Noviembre de 1906; apercibidos que de no verificarlo les parará el perjuicio que haya lugar. Dada en Priego á 20 de Abril de 1907",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ocr_software"
+  },
+  {
+   "key": "pg97",
+   "source": "s14",
+   "page": "p. 167",
+   "text": "Por la presente se cita y llama á Bibiano Moreno Sanz, natural de Cuevas de Yelasco, provincia de Cuenca, casado, quinquillero; á Yíctor Alvarez Arroyo, natural de Arroyo, provincia de Yalladolid, casado, de veintisiete años, ambulante, y á Yentura Mallén, natural de Yecla, de cuarenta y dos años de edad, casado, ambulante, y los tres ausentes y en ignorado paradero, para que dentro del término de diez días, siguientes á la publicación de ésta en la Gaceta de Madrid y Boletín oficial de esta provincia, se presenten en este Juzgado y Escribanía del que autoriza á prestar declaración en causa criminal que me hallo instruyendo por el delito de disparo de arma de fuego y lesiones, cuyo hecho tuvo lugar á las diez y media de la noche del día 26 de Agosto último, en el pueblo de Trillo, de este partido judicial; bajo apercibimiento que de no hacerlo les parará el perjuicio que haya lugar con arreglo á lo que determina el art. 175 y siguientes de la ley de Enjuiciamiento criminal. Al propio tiempo, y de conformidad á lo prevenido en el artículo 178 de la propia ley, recomiendo á todas las Autoridades y agentes de la policía judicial procedan á la busca y captura de dichos sujetos; poniéndolos, caso de ser habidos, á disposición de este Juzgado, por tenerlo así acordado en el indicado sumario. Dada en Cifuentes á 6 de Octubre de 1888",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ocr_software"
+  },
+  {
+   "key": "pg98",
+   "source": "s15",
+   "page": "p. 1186",
+   "text": "D. Luis de la Sema y Raiz, Juez de instrucción de Saldaña y su partido. Por la presente requisitoria se cita, llama y emplaza á. Manuel Blanco, quinquillero, de cuarenta y ocho á cincuentaaños de edad, de carnes regulares, color pálido, padecs asma,... usa traje deteriorado, sin que sea andrajoso; monta una yegua negra, fina, estrellada, de regular alzada, más bien baja que alta, y muy andadora; le acompaña su esposa Cipriana, cuyo apellido se ignora, de treinta y dos á treinta seis años de edad, alta, gruesa, de buen color, que está eri&ndo un niño ó niña pequeño; otra que dicen es sobrina, d8 diez y siete á diez y ocho años\" alta, delgada, con hoyos pronunciados^de-viruelas, llamada María; un hijo de ocho á diez año??, bien parecido, llamado Eloy; una hija llamada Luciana, de cinco á seis años, bastante crecida, roja; le acompaña una perra pequeña con pintas más blancas que negras, el cual residió últimamente en Cabillas de Rueda, partido judicial deSahagún, provincia de León, y cuyo actual paradero s® ignora, para que dentro del término de diez días, contados desde la presente publicación en la Gaceta de Madrid y Boletines oficiales de esta provincia de Palencia y la de León, comparezca ante este Juzgado al objeto de declarar en la causa que contra el mismo se sigue por el delito de hurto: apercibiéndole que de no comparecer será declarado rebelde y le parará el perjuicio á que hubiere lugar con arreglo á derecho. Al propio tiempo ruego y encargo á todas las Autoridadesy agentes da la policía judicial procedan á la busca, captura y conducción á la cárcel de este partido de expresado Manuel Blanco, poniéndole á mi disposición. Y para su debida publicidad, libro la presente en Saldañaá 6 de Marzo de 1903",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ocr_software"
+  },
+  {
+   "key": "pg100",
+   "source": "s16",
+   "page": "p. 649",
+   "text": "D. Antonio Soriaiio, Juez de prim era instancia de esta ciudad de Toro y su partido. Por virtud de la p/'esente requisitoria se cita, llama y em plaza á Sebastian de la Cruz Argudo , de edad de 20 años, de estado soltero, quinquillero, residente en Valladolid, y á B enito Estéban Sánchez , de 18 años, soltero, tendero en loza, natural de Valde la Casa, partido de Béjar, residente en Castrom uño, partido de la N ava, á fin de que en el térm ino d e 30 dias comparezcan en este Juzgado por la Escribanía del qiu2 refrenda, con el objeto de que en presencia de su curador elijan defensores y hagan uso del traslado que se les ha conferido á consecuencia de la calificación del Promotor fiscal e n la causa que se sigue contra aquellos y otros sobre robo de rin reloj y dinero; bajo apercibimiento que de no presentarse serán declarados rebeldes, y les parará el perjuicio que lugar. Dado en Toro á 17 de Febrero de 1873",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ocr_software"
+  },
+  {
+   "key": "pg103",
+   "source": "s17",
+   "page": "p. 720",
+   "text": "Por la presente se cita, llama y emplaza &Felipa Queréndez, cujas señas personales se ignoran, y María Zarranza Moreno, alias la Quinquillera, de 89 años de edad, dedicada al comercio de quincalla <n ambulancia, y domiciliadas que han estado en lagcalle ¿el Coso de esta ciudad, para que en término de 10 días, desde la publicación de esta requisitoria en la Gaceta de Madrid y Boletín oficial de esta [provincia, comparezcan en este Juzgado á fin de recibirles declaración indagatoria,en causa que en el mismo se sigue por lesiones á Remigia Aragón y Manuela Acebedo el día 16 de Setiembre último; bajo apercibimiento que si no comparecieren serán declaradas rebeldes y las pararán los consiguientes perjuicios. Dada en Logroño á 80 de Febrero de 1884",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ocr_software"
+  }
+ ],
+ "links": [
+  {
+   "claim": "junto_1",
+   "passage": "T-f60763648e5c",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_2",
+   "passage": "T-f60763648e5c",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_3",
+   "passage": "T-f60763648e5c",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_4",
+   "passage": "T-f60763648e5c",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_5",
+   "passage": "T-19b4fea320ca",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_6",
+   "passage": "T-9da61578ff05",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_7",
+   "passage": "pg8",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_8",
+   "passage": "pg8",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_9",
+   "passage": "T-62490ccde31f",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_10",
+   "passage": "T-64d0b2f00e98",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_11",
+   "passage": "T-64d0b2f00e98",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_12",
+   "passage": "T-a3d4db8d7094",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_13",
+   "passage": "T-a3d4db8d7094",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_14",
+   "passage": "T-a3d4db8d7094",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_15",
+   "passage": "T-1f320ef4b212",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_16",
+   "passage": "T-1f320ef4b212",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_17",
+   "passage": "T-eede4265f924",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_18",
+   "passage": "T-bf6c9130d3b6",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_19",
+   "passage": "T-25b7c4646546",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_20",
+   "passage": "T-d204089dde25",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_21",
+   "passage": "T-d204089dde25",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_22",
+   "passage": "T-d723ba22538f",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_23",
+   "passage": "T-433854af03ab",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_24",
+   "passage": "T-433854af03ab",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_25",
+   "passage": "T-433854af03ab",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_26",
+   "passage": "T-d1fd9fa274aa",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_27",
+   "passage": "pg26",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_28",
+   "passage": "T-aedea0be3408",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_29",
+   "passage": "T-6fa21bdcff54",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_30",
+   "passage": "T-5be853517dce",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_31",
+   "passage": "T-5be853517dce",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_32",
+   "passage": "T-ab59b5d51bf8",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_33",
+   "passage": "T-f089d5dd2dad",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_34",
+   "passage": "T-2962deac8364",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_36",
+   "passage": "T-afa8bf77db0b",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_37",
+   "passage": "T-daec95dc5b0d",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_38",
+   "passage": "T-77b8d6cfbfb5",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_39",
+   "passage": "T-679349e85287",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_40",
+   "passage": "T-cdaa57d524ef",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_41",
+   "passage": "T-cdaa57d524ef",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_42",
+   "passage": "T-cdaa57d524ef",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_43",
+   "passage": "T-66902db4fb67",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_44",
+   "passage": "T-07e5897ca8c6",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_45",
+   "passage": "T-07e5897ca8c6",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_46",
+   "passage": "T-86e9695048aa",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_47",
+   "passage": "T-d2c67a11802c",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_48",
+   "passage": "T-80c80644ac04",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_49",
+   "passage": "T-3379c2f827c8",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_50",
+   "passage": "pg50",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_51",
+   "passage": "T-a51d27cdcb76",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_52",
+   "passage": "T-c0e8801f835d",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_53",
+   "passage": "T-6737eb82fc2c",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_54",
+   "passage": "T-d3c014ed26c6",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_55",
+   "passage": "T-478c1fa05f65",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_56",
+   "passage": "T-478c1fa05f65",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_57",
+   "passage": "T-7936f020c965",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_58",
+   "passage": "T-3187e402fe50",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_59",
+   "passage": "T-3187e402fe50",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_60",
+   "passage": "T-0db3eddcb2d0",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_61",
+   "passage": "T-72b76c7afac9",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_62",
+   "passage": "T-72b76c7afac9",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_63",
+   "passage": "T-72b76c7afac9",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_64",
+   "passage": "T-1038d42657b8",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_65",
+   "passage": "pg64",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_66",
+   "passage": "T-5e4630c149a5",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_67",
+   "passage": "T-468d68f02bfb",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_68",
+   "passage": "T-7bd69328e9d3",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_69",
+   "passage": "pg72",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_70",
+   "passage": "T-e560ca914cfd",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_71",
+   "passage": "T-a3e3caefe3fb",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_72",
+   "passage": "pg79",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_73",
+   "passage": "T-74b107692baf",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_74",
+   "passage": "T-a24b18802434",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_75",
+   "passage": "T-1a7ee9b28526",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_76",
+   "passage": "T-da0d78988468",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_77",
+   "passage": "T-0d6b542e29e3",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_78",
+   "passage": "pg86",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_79",
+   "passage": "T-f33e22411214",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_80",
+   "passage": "pg90",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_81",
+   "passage": "T-a2889a5d9438",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_82",
+   "passage": "T-433db4957aa7",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_83",
+   "passage": "T-3b57c6f527f6",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_84",
+   "passage": "pg97",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_85",
+   "passage": "pg97",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_86",
+   "passage": "T-0db3eddcb2d0",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_87",
+   "passage": "T-ce3fbb859f01",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_88",
+   "passage": "T-78cffd3897f7",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_89",
+   "passage": "T-d301736de545",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_90",
+   "passage": "pg103",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "junto_91",
+   "passage": "T-6427a3315567",
+   "relation": "supports",
+   "reason": "El anuncio nombra a los dos en la misma causa."
+  },
+  {
+   "claim": "amo_felix",
+   "passage": "pg78",
+   "relation": "supports",
+   "reason": "El edicto dice que Félix estaba al servicio de Maximino."
+  },
+  {
+   "claim": "vecinos_5",
+   "passage": "T-9da61578ff05",
+   "relation": "supports",
+   "reason": "El anuncio da el mismo domicilio a los dos."
+  },
+  {
+   "claim": "vecinos_18",
+   "passage": "T-bf6c9130d3b6",
+   "relation": "supports",
+   "reason": "El anuncio da el mismo domicilio a los dos."
+  },
+  {
+   "claim": "vecinos_69",
+   "passage": "T-7bd69328e9d3",
+   "relation": "supports",
+   "reason": "El anuncio da el mismo domicilio a los dos."
+  },
+  {
+   "claim": "vecinos_72",
+   "passage": "pg72",
+   "relation": "supports",
+   "reason": "El anuncio da el mismo domicilio a los dos."
+  },
+  {
+   "claim": "vecinos_52",
+   "passage": "T-c0e8801f835d",
+   "relation": "supports",
+   "reason": "El anuncio da el mismo domicilio a los dos."
+  },
+  {
+   "claim": "vecinos_103",
+   "passage": "pg103",
+   "relation": "supports",
+   "reason": "El anuncio da el mismo domicilio a los dos."
+  },
+  {
+   "claim": "frecuenta_jose_córc",
+   "passage": "pg77",
+   "relation": "supports",
+   "reason": "Lo dice de los dos procesados."
+  },
+  {
+   "claim": "frecuenta_jose_elre",
+   "passage": "pg77",
+   "relation": "supports",
+   "reason": "Lo dice de los dos procesados."
+  },
+  {
+   "claim": "frecuenta_jose_tina",
+   "passage": "pg77",
+   "relation": "supports",
+   "reason": "Lo dice de los dos procesados."
+  },
+  {
+   "claim": "frecuenta_felix_córc",
+   "passage": "pg77",
+   "relation": "supports",
+   "reason": "Lo dice de los dos procesados."
+  },
+  {
+   "claim": "frecuenta_felix_elre",
+   "passage": "pg77",
+   "relation": "supports",
+   "reason": "Lo dice de los dos procesados."
+  },
+  {
+   "claim": "frecuenta_felix_tina",
+   "passage": "pg77",
+   "relation": "supports",
+   "reason": "Lo dice de los dos procesados."
+  },
+  {
+   "claim": "H-0ad07212aab1",
+   "passage": "T-d651ddf7168d",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «va unido» con ella"
+  },
+  {
+   "claim": "H-139786c53365",
+   "passage": "T-477b7d41206a",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «una mujer que va en compañía de los anteriores»"
+  },
+  {
+   "claim": "H-dd91a81f29d0",
+   "passage": "T-477b7d41206a",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «una mujer que va en compañía de los anteriores»"
+  },
+  {
+   "claim": "H-e018bf519221",
+   "passage": "T-477b7d41206a",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «una mujer que va en compañía de los anteriores»"
+  },
+  {
+   "claim": "H-2588bbc5c2f7",
+   "passage": "T-27c2a10d5a77",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «acompañados de una niña»: iban juntos"
+  },
+  {
+   "claim": "H-42558ce8b175",
+   "passage": "T-b9d374897768",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «con la que va reunido»"
+  },
+  {
+   "claim": "H-5af91c72a39b",
+   "passage": "T-7d45695a8823",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «acompañaban á la referida Sergia»"
+  },
+  {
+   "claim": "H-5dc9755a3e7e",
+   "passage": "T-7d45695a8823",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «acompañaban á la referida Sergia»"
+  },
+  {
+   "claim": "H-7fad0a1d7009",
+   "passage": "T-7d45695a8823",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «acompañaban á la referida Sergia»"
+  },
+  {
+   "claim": "H-c2e3a48af90a",
+   "passage": "T-7d45695a8823",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «acompañaban á la referida Sergia»"
+  },
+  {
+   "claim": "H-69b5610bfdd6",
+   "passage": "pg47",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «haber salido en cuadrilla y armados de la ciudad de Búrgos»: lo dice el juez, como cargo"
+  },
+  {
+   "claim": "H-6e4cf8a519f4",
+   "passage": "T-5dca00a31a1a",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «que acompañan al primero»"
+  },
+  {
+   "claim": "H-7c8e60270dd7",
+   "passage": "T-b84dd9eca732",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «otros tres sujetos más desconocidos que les acompañaban»: el grupo iba junto"
+  },
+  {
+   "claim": "H-bc082b4a070a",
+   "passage": "T-1038d42657b8",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «á quien suele acompañar una mujer llamada Juana Díaz»"
+  },
+  {
+   "claim": "H-a6151bc6e54a",
+   "passage": "T-22e329ccba19",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «compañero del Navarro»"
+  },
+  {
+   "claim": "H-dcbbc2c698d2",
+   "passage": "T-e9092cb69b97",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «va unido á María Dolores Herval»"
+  },
+  {
+   "claim": "H-edd6ad9be87c",
+   "passage": "pg98",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «le acompaña su esposa Cipriana»; la frase sigue con «otra que dicen es sobrina», María"
+  },
+  {
+   "claim": "H-8dc8da68709f",
+   "passage": "T-d651ddf7168d",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «va unido» con ella"
+  },
+  {
+   "claim": "H-7a81e4fe6057",
+   "passage": "pg98",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «le acompaña su esposa Cipriana»; la frase sigue con «otra que dicen es sobrina», María"
+  },
+  {
+   "claim": "H-031d69f65592",
+   "passage": "pg47",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «haber salido en cuadrilla y armados de la ciudad de Búrgos»: lo dice el juez, como cargo"
+  },
+  {
+   "claim": "H-76840a893ed4",
+   "passage": "pg47",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «haber salido en cuadrilla y armados de la ciudad de Búrgos»: lo dice el juez, como cargo"
+  },
+  {
+   "claim": "H-45a05ba6ce58",
+   "passage": "T-1038d42657b8",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «á quien suele acompañar una mujer llamada Juana Díaz»"
+  },
+  {
+   "claim": "H-4498a7800206",
+   "passage": "T-e9092cb69b97",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «va unido á María Dolores Herval»"
+  },
+  {
+   "claim": "H-17b79390b945",
+   "passage": "T-b84dd9eca732",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «otros tres sujetos más desconocidos que les acompañaban»: el grupo iba junto"
+  },
+  {
+   "claim": "H-2ad10f89e751",
+   "passage": "T-b84dd9eca732",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «otros tres sujetos más desconocidos que les acompañaban»: el grupo iba junto"
+  },
+  {
+   "claim": "H-3f453ab3366a",
+   "passage": "T-7d45695a8823",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «acompañaban á la referida Sergia»"
+  },
+  {
+   "claim": "H-beb5622b6507",
+   "passage": "T-7d45695a8823",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «acompañaban á la referida Sergia»"
+  },
+  {
+   "claim": "H-d8b5bd07cdc6",
+   "passage": "T-7d45695a8823",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «acompañaban á la referida Sergia»"
+  },
+  {
+   "claim": "H-ffb33483bbdc",
+   "passage": "T-7d45695a8823",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «acompañaban á la referida Sergia»"
+  },
+  {
+   "claim": "H-233ee56bcf17",
+   "passage": "T-22e329ccba19",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «compañero del Navarro»"
+  },
+  {
+   "claim": "H-fd27c82dcd1e",
+   "passage": "T-22e329ccba19",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «compañero del Navarro»"
+  },
+  {
+   "claim": "H-04651b24d7d2",
+   "passage": "T-27c2a10d5a77",
+   "relation": "supports",
+   "reason": "El anuncio dice que iban juntos: «acompañados de una niña»: iban juntos"
+  }
+ ]
+}

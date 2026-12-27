@@ -198,7 +198,7 @@ def a_literary_work_is_nobody_real():
     j['characters'][0]['real_person']='P-000000000000'; put('data/works/novel.json',j); assert build(ok=False).returncode
 @test
 def who_says_what_is_no_claim():
-    reset(); build(); a=dump(); src,pas=q("select source_id,id from passages where text=?",WORDS)[0]; p=I('one','ines'); nine={'saying_texts','sayings','saying_roles','statements','stances','stance_records','stance_markers','idea_words','trait_ideas','interpretations','unknowns'}
+    reset(); build(); a=dump(); src,pas=q("select source_id,id from passages where text=?",WORDS)[0]; p=I('one','ines'); nine={'saying_texts','sayings','saying_roles','statements','stances','stance_records','stance_markers','idea_words','trait_ideas','interpretations','unknowns','question_replies'}
     s=lambda k,**x:dict(dict(key=k,subject='Inés',subject_ids=[p],kind='acts',holds='once'),**x)
     j=dict(schema=1,batch='who',created_by='t',created_on='2026-12-27',reports=['t/r.md'],texts=[dict(key='t1',passages=[pas],readers=2,read_on='2026-12-27',
      sayings=[dict(key='y1',inside=None,force='tells',voice='nobody',roles=[dict(role='writer',who='the clerk')]),dict(key='y2',inside='y1',words='que venía huyendo',force='tells',obtained='confession',roles=[dict(role='speaker',who='Inés Prova',id=p)])],
@@ -229,6 +229,17 @@ def who_says_what_is_no_claim():
     assert not one({})[1]
     for f in(lambda t:t['stances'][0].update(tells=['E-000000000000']),lambda t:t['stances'][0].update(tells=['P-1']),lambda t:t['stances'][0].update(same_as=['AG-000000000000']),lambda t:t.update(left_apart=[dict(id='PO-000000000000',why_en='x')]),lambda t:t['sayings'][1].update(answers='y1'),lambda t:t['sayings'][1].update(answers='y9'),
         lambda t:t['statements'][3].update(relation='condition_for')):   # the last: an "if" whose condition has no conditional stance
+        assert len(one({},f)[1])==1,one({},f)[1]
+    # how a question was met: also a silence, which has a question and no answer. And in what way a rule is accepted, one or more
+    m=copy.deepcopy(z); t=m['texts'][0]; t['replies']=[dict(question='q1',answer='y2',met='answered',told_by='reader'),dict(question='q2',met='silent',told_by='text',words='no tenía casa'),dict(asked_en='whose house',asked='Inés',asked_id=p,met='wont_say',told_by='text',words='casa')]; t['sayings'].insert(2,dict(key='q2',inside='y1',words='casa',force='asks',roles=[dict(role='speaker',who='the judge')]))
+    m['texts'][0]['interpretations'][0].update(response='accepts',how=['asks_mercy','outside_it']); m['texts'][1]['interpretations'][0].update(response='honours_not_applied'); put('data/sayings/who.json',m); build()
+    assert q("select asker,answer_id is null,met,told_by,met_words from v_questions_met order by met")==[('the judge',0,'answered','reader',None),('the judge',1,'silent','text','no tenía casa'),(None,1,'wont_say','text','casa')] and q('select asked,asked_en from v_questions_met where question_id is null')==[('Inés','whose house')] and q("select distinct met from v_questions_answers where met is not null")==[('answered',)]
+    assert q('select response,ibanez,accepts_how from v_answers_to_rules order by 1')==[('accepts','conversa','["asks_mercy", "outside_it"]'),('honours_not_applied',None,None)],q('select response,ibanez,accepts_how from v_answers_to_rules order by 1')
+    r,_=export(); assert not r.returncode,r.stderr[-400:]; assert sqlite3.connect(M+'/pub/marginalia-public.sqlite').execute('select count(*) from v_questions_met').fetchone()==(3,)
+    j=m; assert not one({})[1],one({})[1]
+    for f in(lambda t:t['replies'][0].update(met='silent'),lambda t:t['replies'][0].pop('answer'),lambda t:t['replies'][0].update(told_by='text'),lambda t:t['replies'][0].update(answer='y1'),lambda t:t['replies'][1].update(question='y1'),lambda t:t['replies'][1].update(words='nunca dicho'),lambda t:t['replies'][1].update(met='asks_back'),lambda t:t['replies'].append(dict(t['replies'][1])),lambda t:t['replies'].append(dict(question='q1',met='silent',told_by='text',words='casa')),
+        lambda t:t['replies'][2].pop('asked_en'),lambda t:t['replies'][2].pop('asked'),lambda t:t['replies'][2].update(told_by='reader'),lambda t:t['replies'][2].update(answer='y2'),lambda t:t['replies'][2].update(asked_id='P-000000000000'),lambda t:t['replies'][0].update(asked='Inés'),
+        lambda t:t['interpretations'][0].update(response='refuses'),lambda t:t['interpretations'][0].update(how='asks_mercy'),lambda t:t['interpretations'][0].update(how=['begs'])):
         assert len(one({},f)[1])==1,one({},f)[1]
 @test
 def a_date_with_one_limit_does_not_borrow_the_other_from_the_event():
@@ -442,6 +453,30 @@ def a_question_and_its_answer_are_one_link_wherever_it_is_written():
 def what_was_read_and_not_found_is_published():
     reset(); build(); again(lambda d:d.update(readings=[dict(source='s1',images_read='1-3',images_not_read='4-9',not_found='not copied: the sentence',reader='ai_model',read_on='2026-12-26')],source_remarks=[dict(source='s1',kind='misdated',value='El catálogo da otro año',speaker='researcher')])); build()
     r=subprocess.run([sys.executable,'-c','import sys;sys.path.insert(0,sys.argv[1]);import export_public as X;F,n=X.make(sys.argv[2]);print(F["tables/readings.jsonl"]+F["tables/source_remarks.jsonl"])',B+'/tools',B+'/generated/marginalia.sqlite'],capture_output=True,text=True); assert '4-9' in r.stdout and 'not copied' in r.stdout and 'misdated' in r.stdout and '"batch"' not in r.stdout,r.stdout+r.stderr[-300:]
+@test
+def an_institution_is_its_collective_and_has_no_second_identity():
+    open(M+'/t/in.md','w').write('# Report\n\nPRUEBA, Inquisición 7, f. 1: «gitana» «los inquisidores de Toledo mandamos prender a la dicha gitana María» «el Consejo mandó que se le diese tormento»\n')
+    reset(); batch('inst',reports=['t/in.md'],sources=dict(s1=S('PRUEBA, Inquisición 7','case_file','1600')),
+     collectives=dict(tol=dict(description_es='Tribunal de la Inquisición de Toledo',type='office',level='background',source='s1'),sup=dict(description_es='Consejo de la Suprema',type='office',level='background',source='s1')),
+     persons=dict(m=P('María la Prueba'),j=P('Juan Juez','male')),
+     events=dict(ar=dict(title_es='Causa contra María',date='1600',description_es='d',type='PROSECUTION',reality='established',level='main',source='s1',impacts=[dict(domain='liberty',direction='worsens',basis='text',agent='la Inquisición de Toledo')])),
+     claims=[c('m','takes_part_in','accused','ar',modality='charged',speaker='inquisition',speaker_id='Inquisición de Toledo',offences=[dict(code='theft')]),
+      c('m','group','COM.GITANO',speaker='inquisition',speaker_id='tol',stance='affirms',term='gitana',modality='alleged')],
+     institutions=[dict(collective='tol',kind='inquisition_tribunal',unit='one_body',names=['Inquisición de Toledo']),dict(collective='sup',kind='inquisition_council',unit='one_body',names=['Consejo de la Inquisición'])],
+     institution_relations=[dict(institution='tol',relation='answers_to',other='sup',date='1600',source='s1',words='el Consejo mandó que se le diese tormento',sure=2),dict(institution='tol',relation='seat_at',place='Toledo',date='1600',source='s1',our_words='x',sure=2)],
+     institution_powers=[dict(institution='sup',power='torture',stance='has',date='1600',source='s1',words='el Consejo mandó que se le diese tormento',sure=3)],
+     institution_acts=[dict(event='ar',institution='tol',person='j',office='inquisidor',role='ordered',basis='in_the_words',words='los inquisidores de Toledo mandamos prender a la dicha gitana María',source='s1',sure=3)],
+     source_makers=[dict(source='s1',institution='tol',role='made',basis='from_the_shelfmark',sure=2)])
+    d=json.load(open(B+'/incoming/inst.json')); E,A=VA.validate(d); assert not E,E
+    build(); n=lambda k:I('inst',k,'C' if k in('tol','sup') else 'P')
+    assert q('select institution_id,field from institution_mentions order by 2,1')==[(n('tol'),'effect_agent'),(n('tol'),'speaker'),(n('tol'),'speaker')],q('select * from institution_mentions')
+    assert q("select answers_to,seats,mentions,papers_made_sure,papers_made_guess from v_institutions where kind='inquisition_tribunal'")==[('Consejo de la Suprema','Toledo',3,0,1)],q('select * from v_institutions')
+    assert q("select distinct role,touched_id,code from v_institution_effects where touched='person'")==[('ordered',n('m'),'theft')]; assert q("select touched_id from v_institution_effects where touched='group'")
+    assert q('select speaking_institution_id,institutions_of_the_case from v_naming_and_power')==[(n('tol'),n('tol'))],q('select * from v_naming_and_power')
+    assert q('select person,office from v_institution_acts where found_in="act"')==[('Juan Juez','inquisidor')]; assert q('select kind from v_source_institution')==[('inquisition_tribunal',)]
+    G=dump(); build(); assert dump()==G
+    d['institution_acts'][0].pop('words'); d['source_makers'][0]['sure']=3; d['institution_relations'][0].pop('other'); d['institution_powers'][0]['institution']='m'; E=' '.join(VA.validate(d)[0]); assert all(x in E for x in('copy them','is a guess','goes with "other"','does not exist in collectives')),E
+
 @test
 def a_case_from_france_enters_like_any_other():
     """Invented, and dated so that it meets what differs: a year that begins at Easter, livres of Tours, a province that changed crown in 1659, a tribunal of the faith older than that of Castile"""

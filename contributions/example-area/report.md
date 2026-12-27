@@ -26,4 +26,4 @@ Leer las imágenes 10-14.
 
 ## AHN, Inquisición, 0000, Exp.01
 
-Palabras inventadas para el ejemplo de las recetas (`prompts/recipes.md`). F. 12r: «son gitanos los que andan sin casa» y «y no por ser hijos de gitanos»
+Palabras inventadas para el ejemplo de las recetas (`prompts/recipes.md`). F. 12r: «son gitanos los que andan sin casa» y «y no por ser hijos de gitanos» Para la receta de las instituciones, en la misma hoja: «vino en grado de apelacion de ante el alcalde mayor en la ciudad de Toledo», «el doctor Gago, alcalde mayor en la ciudad de Toledo» y «declaramos por libre a la dicha Catalina»

@@ -85,6 +85,26 @@ Most of these papers were written by courts, officials and priests. We cannot tr
 
 There is no single score of confidence. Whether the text is read correctly, whether it means that, and whether this is the same person are separate questions, with separate fields. They are estimates. None of them measures whether the thing happened. Do not multiply them.
 
+## Who had the power: institutions
+
+A court, a council or a parish is a collective like any other, so that it can be a party, speak, or have members. What makes it an institution stands in a row of `institutions` **with the same identifier**. There is no second list of bodies, and so nobody has to say that two entries are one.
+
+Five questions are kept apart, because a source may answer one and be silent about the rest:
+
+| Question | Where | What it needs |
+|---|---|---|
+| What was it? | `institutions`: kind, and whether it is one body or a whole that we cannot tell apart (`system`) | |
+| Whom did it answer to, where did it sit, over what could it act? | `institution_relations` | A source and a date for each step. A seat is a relation, because courts move |
+| What could it do? | `institution_powers`: it has the power, claims it, or is told that it does not have it | The words of the source |
+| What did it do, through which officer? | `institution_acts`, tied to an event or to a claim | `basis`: the words name it, or we know it from the case, from the town, or only from the shelfmark |
+| Who wrote this paper? | `source_makers` | The same `basis`. **It is not who speaks in it**: the writ of a court carries the words of both sides |
+
+- **A guess from the shelfmark is marked as a guess.** `from_the_shelfmark` can never be sure 3.
+- **A kind is enough when the body is not known.** A parish book whose parish nobody has entered gets `source_makers.kind = parish`, and no invented parish.
+- **The words already entered count.** `institution_names` holds the names that our records use. The program compares them, letter by letter, with who speaks, who decided and who caused an effect, and writes `institution_mentions`. No old claim is changed.
+- `v_institution_effects` goes from the body to whom it touched. `v_naming_and_power` puts beside each name given to somebody **what the voice that names could do** and what is recorded as happening to the one who is named. Neither says that the one caused the other.
+- What it does not say: that an institution without rows did nothing. It means that nobody has read it for this.
+
 ## A group is a name that somebody applies
 
 `groups` holds names such as agote, xueta, gitano or morisco, each with a definition and with what it does not include. A claim with predicate `group` means that a speaker applied that name to a person. Every view that counts groups says who named: the period, a scholar, a cataloguer or us. It does not mean that the person "was" that. If the person denied it, the denial is another claim. A surname, a trade or a parent never gives anyone a group.
@@ -127,7 +147,7 @@ The view `v_name_beside_own_words` puts the name that somebody else gives a pers
 
 **Literary works** stand apart from all of this. `works`, `work_editions`, `work_passages`, `characters`, `episodes` and `portrayals` keep what a novel, a play or a song says about a group, who says it in the work, and what happens in the story. A character is not a person, a scene is not an event, and the book is not one of our `sources`, so nothing invented enters a count, a map of events or a network. If a character is taken from a real person, `real_person_id` points to them, and their record does not change.
 
-**Who says what, and whether they say yes or no to it**, has tables of its own. `sayings` holds each time that somebody speaks, one inside another. `statements` holds what can be said, apart from who says it. `stances` joins the two: this saying affirms or denies that statement, puts it in an "if", asks it, leaves it open, calls for it or forbids it, in these words. `stance_markers` holds words such as "it seems", `idea_words` the word used for an idea, `interpretations` what a signed reader infers, and `unknowns` what the text leaves open. `saying_texts` says which passages were read, and by how many readers. They read again passages that are already here, so they are never counted with `claims`; `stances.claim_id` joins the two where they say the same. [SAYINGS.md](SAYINGS.md) gives the rules.
+**Who says what, and whether they say yes or no to it**, has tables of its own. `sayings` holds each time that somebody speaks, one inside another. `statements` holds what can be said, apart from who says it. `stances` joins the two: this saying affirms or denies that statement, puts it in an "if", asks it, leaves it open, calls for it or forbids it, in these words. `stance_markers` holds words such as "it seems", `idea_words` the word used for an idea, `interpretations` what a signed reader infers, `question_replies` how each question was met, silences too, and `unknowns` what the text leaves open. `saying_texts` says which passages were read, and by how many readers. They read again passages that are already here, so they are never counted with `claims`; `stances.claim_id` joins the two where they say the same. [SAYINGS.md](SAYINGS.md) gives the rules.
 
 An argument is always somebody's. It is never a fact, it gives nobody a group, and no count of people or events looks at it. Their number measures nothing: a long lawsuit has many and a short letter has few. The build refuses an argument whose words are not, letter by letter, in a passage of its document. In the files that contributions bring, the fields are called `source`, `text`, `from`, `to`, `on` and `speaker`: here they are `source_id`, `text_id`, `from_id`, `to_id`, `argument_ids` and `speaker_label`. [ARGUMENTS.md](ARGUMENTS.md) gives the rules.
 
@@ -259,7 +279,7 @@ Some questions of the framework have no field. An empty answer to them means tha
 | Compared with whom? | `event_impacts.compared_with`, new and empty so far. A name used as a comparison is `stance: compares` on the claim `group` (one row today) |
 | How did we find the document? | `sources.found_by`, filled only for the gazette notices |
 | Under which crown was a place at that date? | Nothing. `places` gives today's province and country. Perpignan before and after 1659 is the same place |
-| Which court or office stood above which, and over what territory? | An institution is a row in `collectives`, and `part_of` can join two of them. Hardly any is joined. `cases.office` gives the court in words for two cases in five, most of them deduced from the judge of the case, or knowing only the town of the court |
+| Which court or office stood above which, and over what territory? | `institution_relations`, since 27 December 2026, with a source for each step. It is short so far: the appeals to Valladolid, and a few tribunals under the Suprema. For the rest `cases.office` gives the court in words for two cases in five, most of them deduced from the judge of the case, or knowing only the town of the court |
 | Why did they move, stay or leave? | `why` on a place, with its speaker. New and empty |
 | Was the ordinary law applied or set aside? | The claim `law_applied`, with its speaker. New and empty |
 | Who gained? | `agent` says who did it. `collected_by`, who took the money. Nothing else |
