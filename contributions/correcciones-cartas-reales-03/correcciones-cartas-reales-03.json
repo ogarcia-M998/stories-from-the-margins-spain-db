@@ -1,0 +1,648 @@
+{
+ "schema": 3,
+ "batch": "correcciones-cartas-reales-03",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "claude",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "correcciones-cartas-reales-03/report.md"
+ ],
+ "sources": {
+  "r3577": {
+   "id": "F-5ad7a0e28244",
+   "shelfmark": "ACA, Cancillería, reg. 3577",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2454620",
+   "type": "register",
+   "method": "image"
+  },
+  "r3827": {
+   "id": "F-cec70aecc4f3",
+   "shelfmark": "ACA, Cancillería, reg. 3827",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2564398",
+   "type": "letter",
+   "method": "image"
+  },
+  "r3599": {
+   "id": "F-b9ef208b476b",
+   "shelfmark": "ACA, Cancillería, reg. 3599",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2441849",
+   "type": "register",
+   "method": "image"
+  },
+  "r3587": {
+   "id": "F-5e5081b49720",
+   "shelfmark": "ACA, Cancillería, reg. 3587",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2494252",
+   "type": "register",
+   "method": "image"
+  },
+  "r3649": {
+   "id": "F-10a4c527bfed",
+   "shelfmark": "ACA, Cancillería, reg. 3649",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2562436",
+   "type": "register",
+   "method": "image"
+  },
+  "r3637": {
+   "id": "F-80167823ebae",
+   "shelfmark": "ACA, Cancillería, reg. 3637",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2562424",
+   "type": "register",
+   "method": "image"
+  },
+  "r3615": {
+   "id": "F-aff1b6caab07",
+   "shelfmark": "ACA, Cancillería, reg. 3615",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2561777",
+   "type": "register",
+   "method": "image"
+  },
+  "r3569": {
+   "id": "F-e1682d1e8a3d",
+   "shelfmark": "ACA, Cancillería, reg. 3569",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/1931496",
+   "type": "letter",
+   "method": "image"
+  },
+  "r3610": {
+   "id": "F-1753db75becc",
+   "shelfmark": "ACA, Cancillería, reg. 3610",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2561772",
+   "type": "letter",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "despla": {
+   "name": "Ramon Desplà",
+   "sex": "male",
+   "level": "background",
+   "study": [
+    "several"
+   ],
+   "spellings": [
+    "Ramo(n) dezpla"
+   ],
+   "summary_es": "Dueño de un esclavo negro. El rey lo citó el 7 de febrero de 1481 por el ataque a Bartomeu Rodrigues, en Barcelona, el 12 de octubre de 1480."
+  },
+  "torello": {
+   "name": "Galcerà Torelló",
+   "sex": "male",
+   "level": "background",
+   "study": [
+    "several"
+   ],
+   "spellings": [
+    "Galcera(n) torello"
+   ],
+   "summary_es": "El marqués de Oristano le ocupó bienes, entre ellos un esclavo negro tasado en ciento cincuenta libras. Carta de abril de 1477."
+  },
+  "puig": {
+   "name": "Joan Puig",
+   "sex": "male",
+   "level": "background",
+   "study": [
+    "several"
+   ],
+   "spellings": [
+    "Joan puig"
+   ],
+   "summary_es": "Baile de Xàtiva en marzo de 1492. Embargó mil reales de Gómez Fajardo porque, según él, le tenía un esclavo negro contra su voluntad.",
+   "note": "Puede ser Joan Puig, baile de Xàtiva hacia 1480 (P-e7f07ba6a978), o Joan Despuig, que lo era entre 1483 y 1491 (P-1c5c0d43d725). No se unen: la carta no basta."
+  }
+ },
+ "events": {
+  "fin": {
+   "title_es": "El rey declara libres a los esclavos de judíos de Alguer que se bauticen",
+   "type": "RULE",
+   "date": "1481-10-08",
+   "source": "r3827",
+   "page": "imágenes 62-68",
+   "quote": "sed volumus ipsos liberos manere et In sua libertate nec Iterum In seruitutem redigantur",
+   "reality": "established",
+   "level": "main",
+   "place": "Barcelona",
+   "place_role": "decided",
+   "place_affected": "Alguer (Italia)",
+   "groups": [
+    "LEG.ENSLAVED",
+    "REL.JEW"
+   ],
+   "description_es": "Acaba con la concesión de 1451, que dejaba al dueño retener un año y un día al esclavo que se hacía cristiano, y venderlo. Ningún judío puede tener esclavos cristianos, y quien se bautiza sale enseguida de su poder y queda libre. No se sabe si se cumplió.",
+   "impacts": [
+    {
+     "group_code": "LEG.ENSLAVED",
+     "domain": "liberty",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "scope_ordered": "locality",
+     "basis": "text"
+    }
+   ]
+  }
+ },
+ "claims": [
+  {
+   "key": "d_part",
+   "source": "r3599",
+   "page": "imágenes 128-130",
+   "speaker": "administration",
+   "date": "1480-10-12",
+   "method": "image",
+   "subject": "despla",
+   "predicate": "takes_part_in",
+   "quote": "vos e lo dit negre catiu v(ost)re e altres de v(ost)ra companya enuestis lo dit rodrigues",
+   "object": "E-ae7824602bbf",
+   "value": "accused"
+  },
+  {
+   "key": "d_master",
+   "source": "r3599",
+   "page": "imágenes 128-130",
+   "speaker": "administration",
+   "date": "1480-10-12",
+   "method": "image",
+   "subject": "despla",
+   "predicate": "master_of",
+   "quote": "lo dit negre catiu v(ost)re",
+   "object": "P-d3ef274e5456"
+  },
+  {
+   "key": "t_master",
+   "source": "r3587",
+   "page": "imágenes 5-6",
+   "speaker": "administration",
+   "date": "1477-04",
+   "method": "image",
+   "subject": "torello",
+   "predicate": "master_of",
+   "quote": "los bens del dit Galcera(n) torello sume(n) Mil CCCCxx ll(iu)res / e mes auant hun sclau negre stimat Cent cinquanta ll(iu)res",
+   "object": "P-7c0184f40496"
+  },
+  {
+   "key": "p_occ",
+   "source": "r3649",
+   "page": "imágenes 327-328",
+   "speaker": "administration",
+   "date": "1492-03",
+   "method": "image",
+   "subject": "puig",
+   "predicate": "occupation",
+   "quote": "mossen Joan puig balle de xativa",
+   "value": "baile de Xàtiva",
+   "term": "balle de xativa"
+  },
+  {
+   "key": "p_master",
+   "source": "r3649",
+   "page": "imágenes 327-328",
+   "speaker": "litigant",
+   "date": "1492-03",
+   "method": "image",
+   "subject": "puig",
+   "predicate": "master_of",
+   "quote": "pretenent que lo dit don gomez faiardo li tenia hun sclau negre contra sa voluntat",
+   "object": "P-e9580eacdaf5",
+   "modality": "alleged"
+  }
+ ],
+ "passages": [
+  {
+   "key": "p3599",
+   "source": "r3599",
+   "page": "págs. 128-130",
+   "text": "Don ferrando etc(etera) En Ramo(n) dezpla vos be sabeu e Ignorar no podeu com tots los officials delas seques hon se baten les monedes dor e de argent axi enla p(re)sent Ciutat de Barch(elo)na com altres Ciutats n(ost)res son e stan sots special protecçio e saluaguardia n(ost)res […] E no obstants les dites coses vos ensemps ab vn negre catiu v(ost)re e altres qui en v(ost)ra companya ere(n) armats ab spases lances e altres linatges darmes vn dia quis comptaue dotze del mes de octobre p(ro)ppassat exint en Barthomeu rodrigues dela lotga dela p(re)sent Ciutat e tirant la via dela casa den pau Tolosa quant font dauant la font del angel vos e lo dit negre catiu v(ost)re e altres de v(ost)ra companya enuestis lo dit rodrigues donant p(er) aq(ue)ll moltes bastonades e apres coltellades e lançades entant q(ue) aq(ue)ll greume(n)t nafras ab lança e sino fos stat lo adiutori diuinal e de moltes ge(n)ts qui occorregueren se creu lo agueren mort […] lo dit Berthomeu rodrigues es stat Iniuriat e damnificat segons q(ue) deles dites coses e altres co(n)sta p(er) proces e enq(ue)sta […] vos citam / e amonestam diem / e manam q(ue) dins spay de quatre dies primers vinents e continuame(n)t comptadors apres q(ue) les p(rese)nts p(er)sonalme(n)t / o enla casa e habitacio v(ost)ra vos seran p(rese)ntades e lexades vingau e comparegau en propria p(er)sona dauant nos […] Dat(is) en Barch(elo)na a vij de febrer any dela natiuitat de n(ost)re Senyor Mil CCCCLxxxj yo el Rey",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "p3649",
+   "source": "r3649",
+   "page": "págs. 327-328",
+   "text": "Nobilis Gomez faiardo etc(etera) Don ferrando etc(etera) Al magnifich amat conseller e coper n(ost)re mossen luys ferrer loctinent de n(ost)re general gouernador enlo Regne de valencia salut e dilectio per part del noble e amat n(ost)re don gomez faiardo es stat a n(ost)ra serenitat humilment exposat com hauent ell hauer del Comte de cocentayna Mil reals dela paga de sanct Johan de Juny p(ro)ppassat tramete son fill p(er) rebrels e portar los hi […] per mossen Joan puig balle de xativa fon feta empara e detencio en la dita quantitat pretenent que lo dit don gomez faiardo li tenia hun sclau negre contra sa voluntat e que volia p(er) via dela detencio dela dita pecunia cobrar lo dit sclau e esser reintegrat del preu de aquell […] ell no sabia que lo dit son pare tingues tal sclau ni crehia que may lo hagues tengut […] lo dit sclau se stima valer vint e set o vint e vuyt ducats / e aq(ue)lls romangueren en poder del dit Comte de cocentayna […] la primera / e segona Jussions sots Incorrime(n)t de n(ost)ra Ira / e Indignacio / e pena de Mil florins dor […] restituir / e entregar los dits vint e set / o vint e vuyt ducats […] Dat(is) en la vila de Sancta fe a xv(?) dias de Marc any dela nat(iuitat) de n(ost)re Senor Mil CCCC Lxxxxij",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "p3587",
+   "source": "r3587",
+   "page": "págs. 5-6",
+   "text": "se mostra auctenticame(n)t vos dit Ill(ustr)e Marques e Capitans e officials v(ost)res / ans vos dit Ill(ustr)e Marques haguessen confirmacio del Senyor Rey de dit Marquesat e Comdat de Gociano hauer occupats molts bens dels dess(us) nomenats e molts altres dans donats axi diners de maquinies com forments ordis formages Jume(n)tes vi moltons bestiars grossos e menuts gallines bestuyts or argent caualls robes de bestir e forniment de casa armes sclaus e vna sclaua e molts altres bens […] los bens del dit Galcera(n) torello sume(n) Mil CCCCxx ll(iu)res / e mes auant hun sclau negre stimat Cent cinquanta ll(iu)res / los quals bens occupats e dans donats tant p(er) vos dit Ill(ustr)e Marques com p(er) germa(n)s Capitans vassalls e officials v(ost)res axi enla derrota de Vres com enla occupacio e detencio del dit Castell de Monreal […] dada enla villa del Alguer a xv(?) del mes de Abril del any Mil CCCC Lxxvij",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "d_part",
+   "passage": "p3599",
+   "words": "vos e lo dit negre catiu v(ost)re e altres de v(ost)ra companya enuestis lo dit rodrigues",
+   "relation": "supports",
+   "reason": "Lo dice la carta."
+  },
+  {
+   "claim": "d_master",
+   "passage": "p3599",
+   "words": "lo dit negre catiu v(ost)re",
+   "relation": "supports",
+   "reason": "Lo dice la carta."
+  },
+  {
+   "claim": "t_master",
+   "passage": "p3587",
+   "words": "los bens del dit Galcera(n) torello sume(n) Mil CCCCxx ll(iu)res / e mes auant hun sclau negre stimat Cent cinquanta ll(iu)res",
+   "relation": "supports",
+   "reason": "Lo dice la carta."
+  },
+  {
+   "claim": "p_occ",
+   "passage": "p3649",
+   "words": "mossen Joan puig balle de xativa",
+   "relation": "supports",
+   "reason": "Lo dice la carta."
+  },
+  {
+   "claim": "p_master",
+   "passage": "p3649",
+   "words": "pretenent que lo dit don gomez faiardo li tenia hun sclau negre contra sa voluntat",
+   "relation": "supports",
+   "reason": "Lo dice la carta."
+  },
+  {
+   "claim": "H-dd464b783e0c",
+   "passage": "p3587",
+   "words": "hun sclau negre stimat Cent cinquanta ll(iu)res",
+   "relation": "supports",
+   "reason": "La carta lo tasa y lo cuenta entre los bienes ocupados."
+  },
+  {
+   "claim": "H-2472345944a6",
+   "passage": "p3587",
+   "words": "hun sclau negre stimat Cent cinquanta ll(iu)res",
+   "relation": "supports",
+   "reason": "La carta lo tasa y lo cuenta entre los bienes ocupados."
+  },
+  {
+   "claim": "H-b298e54a6706",
+   "passage": "p3587",
+   "words": "hun sclau negre stimat Cent cinquanta ll(iu)res",
+   "relation": "supports",
+   "reason": "La carta lo tasa y lo cuenta entre los bienes ocupados."
+  }
+ ],
+ "corrections": [
+  {
+   "about": "H-5e2fb7877c44",
+   "what": "value",
+   "after": "Tarazona le reclama las pechas de sus tierras. Ya viuda, «rehusa pagar el dicho derecho» y pone pleito; la ciudad las reclama también al secretario Coloma",
+   "cause": "misreading",
+   "reason": "La ciudad se queja: la viuda «rehusa pagar el dicho derecho y les pone pleyto». El rey les escribe a los dos «q(ue) si assi es paguen», y remite el caso al arzobispo.",
+   "before": "Paga pechas en Tarazona, ya viuda; también las paga el secretario Coloma"
+  },
+  {
+   "about": "H-d4331346e8b8",
+   "what": "value",
+   "after": "Tarazona le reclama pechas y el rey le manda pagarlas «si assi es»",
+   "cause": "misreading",
+   "reason": "La ciudad se queja: la viuda «rehusa pagar el dicho derecho y les pone pleyto». El rey les escribe a los dos «q(ue) si assi es paguen», y remite el caso al arzobispo.",
+   "before": "Paga pechas en Tarazona"
+  },
+  {
+   "about": "E-3e30db112e71",
+   "what": "date",
+   "after": "1451-10-02",
+   "cause": "omitted_context",
+   "reason": "La carta da las dos fechas: 2 de octubre de 1451 para la concesión y 8 de octubre de 1481 para su fin.",
+   "before": "1479..1492"
+  },
+  {
+   "about": "E-3e30db112e71",
+   "what": "title_es",
+   "after": "La aljama judía de Alguer: esclavos convertidos retenidos año y día y luego vendidos (concesión de 1451)",
+   "cause": "omitted_context",
+   "reason": "La carta da las dos fechas: 2 de octubre de 1451 para la concesión y 8 de octubre de 1481 para su fin.",
+   "before": "La aljama judía de Alguer: esclavos convertidos retenidos año y día y luego vendidos"
+  },
+  {
+   "about": "E-3e30db112e71",
+   "what": "description_es",
+   "after": "El lugarteniente general Jaufré d’Ortosa concedió a la aljama que el dueño retuviera un año y un día al esclavo que se hiciera cristiano, y que lo vendiera en ese plazo. Lo cuenta la carta con que el rey acabó con ello el 8 de octubre de 1481. Antes, sin la fecha a la vista, el suceso estaba puesto entre 1479 y 1492.",
+   "cause": "omitted_context",
+   "reason": "La carta da las dos fechas: 2 de octubre de 1451 para la concesión y 8 de octubre de 1481 para su fin.",
+   "before": "Sin fecha anotada; el intervalo supone un año anterior a la expulsión de los judíos."
+  },
+  {
+   "about": "E-ae7824602bbf",
+   "what": "date",
+   "after": "1480-10-12",
+   "cause": "omitted_context",
+   "reason": "La carta, dada en Barcelona el 7 de febrero de 1481, dice «vn dia quis comptaue dotze del mes de octobre p(ro)ppassat».",
+   "before": "1479..1556"
+  },
+  {
+   "about": "H-ff53d7df43f5",
+   "what": "date",
+   "after": "1480-10-12",
+   "cause": "omitted_context",
+   "reason": "La carta, dada en Barcelona el 7 de febrero de 1481, dice «vn dia quis comptaue dotze del mes de octobre p(ro)ppassat».",
+   "before": "1479..1556"
+  },
+  {
+   "about": "H-9cdb0bb29afc",
+   "what": "date",
+   "after": "1480-10-12",
+   "cause": "omitted_context",
+   "reason": "La carta, dada en Barcelona el 7 de febrero de 1481, dice «vn dia quis comptaue dotze del mes de octobre p(ro)ppassat».",
+   "before": "1479..1556"
+  },
+  {
+   "about": "H-1eb882283d9d",
+   "what": "date",
+   "after": "1480-10-12",
+   "cause": "omitted_context",
+   "reason": "La carta, dada en Barcelona el 7 de febrero de 1481, dice «vn dia quis comptaue dotze del mes de octobre p(ro)ppassat».",
+   "before": "1479..1556"
+  },
+  {
+   "about": "H-8ea7565c3647",
+   "what": "date",
+   "after": "1480-10-12",
+   "cause": "omitted_context",
+   "reason": "La carta, dada en Barcelona el 7 de febrero de 1481, dice «vn dia quis comptaue dotze del mes de octobre p(ro)ppassat».",
+   "before": "1479..1556"
+  },
+  {
+   "about": "E-ae7824602bbf",
+   "what": "description_es",
+   "after": "Ramon Desplà, su esclavo negro y otros de su compañía atacaron a Rodrigues con palos, cuchilladas y lanzadas cuando salía de la lonja, delante de la fuente del Ángel. Quedó malherido de lanza. La carta los cita en cuatro días. También en reg. 3812, f. 109r.",
+   "cause": "omitted_context",
+   "reason": "La carta, dada en Barcelona el 7 de febrero de 1481, dice «vn dia quis comptaue dotze del mes de octobre p(ro)ppassat».",
+   "before": "También en reg. 3812, f. 109r. Sin fecha anotada: el intervalo es el ámbito del informe."
+  },
+  {
+   "about": "P-d3ef274e5456",
+   "what": "summary_es",
+   "after": "Su amo, Ramon Desplà, lo llevó armado al ataque a Bartomeu Rodrigues, en Barcelona, el 12 de octubre de 1480.",
+   "cause": "omitted_context",
+   "reason": "La carta, dada en Barcelona el 7 de febrero de 1481, dice «vn dia quis comptaue dotze del mes de octobre p(ro)ppassat».",
+   "before": "Su amo lo armó para el ataque a Bartomeu Rodrigues, en Barcelona. Sin fecha anotada en el informe."
+  },
+  {
+   "about": "P-9ae3837eceea",
+   "what": "summary_es",
+   "after": "Atacado en Barcelona el 12 de octubre de 1480 por Ramon Desplà, que llevaba armado a su esclavo negro.",
+   "cause": "omitted_context",
+   "reason": "La carta, dada en Barcelona el 7 de febrero de 1481, dice «vn dia quis comptaue dotze del mes de octobre p(ro)ppassat».",
+   "before": "Atacado en Barcelona por un hombre que llevó armado a su esclavo negro."
+  },
+  {
+   "about": "H-dd464b783e0c",
+   "what": "date",
+   "after": "1477-04",
+   "cause": "misreading",
+   "reason": "La carta está dada en Alguer «a xv(?) del mes de Abril del any Mil CCCC Lxxvij». El día se lee con duda.",
+   "before": "1479..1556"
+  },
+  {
+   "about": "H-2472345944a6",
+   "what": "date",
+   "after": "1477-04",
+   "cause": "misreading",
+   "reason": "La carta está dada en Alguer «a xv(?) del mes de Abril del any Mil CCCC Lxxvij». El día se lee con duda.",
+   "before": "1479..1556"
+  },
+  {
+   "about": "H-b298e54a6706",
+   "what": "date",
+   "after": "1477-04",
+   "cause": "misreading",
+   "reason": "La carta está dada en Alguer «a xv(?) del mes de Abril del any Mil CCCC Lxxvij». El día se lee con duda.",
+   "before": "1479..1556"
+  },
+  {
+   "about": "H-3d987f5769b6",
+   "what": "date",
+   "after": "1477-04",
+   "cause": "misreading",
+   "reason": "La carta está dada en Alguer «a xv(?) del mes de Abril del any Mil CCCC Lxxvij». El día se lee con duda.",
+   "before": "1479..1556"
+  },
+  {
+   "about": "P-7c0184f40496",
+   "what": "summary_es",
+   "after": "Tasado en ciento cincuenta libras. Estaba entre los bienes de Galcerà Torelló que ocupó el marqués de Oristano. La carta es de abril de 1477; el día se lee con duda.",
+   "cause": "omitted_context",
+   "reason": "La carta está dada en Alguer «a xv(?) del mes de Abril del any Mil CCCC Lxxvij». El día se lee con duda.",
+   "before": "Tasado en ciento cincuenta libras. Sin fecha anotada."
+  },
+  {
+   "about": "H-f468da8bb6c5",
+   "what": "date",
+   "after": "1492-03",
+   "cause": "omitted_context",
+   "reason": "La carta está dada en Santa Fe «a xv(?) dias de Marc any […] Mil CCCC Lxxxxij». El día se lee con duda.",
+   "before": "1479..1556"
+  },
+  {
+   "about": "H-d77fc722ece2",
+   "what": "date",
+   "after": "1492-03",
+   "cause": "omitted_context",
+   "reason": "La carta está dada en Santa Fe «a xv(?) dias de Marc any […] Mil CCCC Lxxxxij». El día se lee con duda.",
+   "before": "1479..1556"
+  },
+  {
+   "about": "H-501fc1884b0f",
+   "what": "date",
+   "after": "1492-03",
+   "cause": "omitted_context",
+   "reason": "La carta está dada en Santa Fe «a xv(?) dias de Marc any […] Mil CCCC Lxxxxij». El día se lee con duda.",
+   "before": "1479..1556"
+  },
+  {
+   "about": "H-23acb8036ef1",
+   "what": "date",
+   "after": "1492-03",
+   "cause": "omitted_context",
+   "reason": "La carta está dada en Santa Fe «a xv(?) dias de Marc any […] Mil CCCC Lxxxxij». El día se lee con duda.",
+   "before": "1479..1556"
+  },
+  {
+   "about": "H-501fc1884b0f",
+   "what": "alternative_reading",
+   "after": "Puede que el dueño fuera Joan Puig, baile de Xàtiva: decía que Fajardo le tenía al esclavo contra su voluntad. El hijo de Fajardo respondió que no sabía que su padre tuviera tal esclavo.",
+   "cause": "omitted_context",
+   "reason": "La carta: «li tenia hun sclau negre contra sa voluntat»."
+  },
+  {
+   "about": "P-e9580eacdaf5",
+   "what": "summary_es",
+   "after": "Tasado en 27 o 28 ducados. Joan Puig, baile de Xàtiva, lo reclamaba en marzo de 1492 y decía que Gómez Fajardo se lo tenía contra su voluntad.",
+   "cause": "omitted_context",
+   "reason": "La carta está dada en Santa Fe «a xv(?) dias de Marc any […] Mil CCCC Lxxxxij». El día se lee con duda.",
+   "before": "Tasado en 27 o 28 ducados. Sin fecha ni lugar anotados."
+  },
+  {
+   "about": "P-22f113a31d1a",
+   "what": "summary_es",
+   "after": "Joan Puig, baile de Xàtiva, decía en marzo de 1492 que le retenía un esclavo negro tasado en 27 o 28 ducados. Su hijo respondió que no sabía de tal esclavo.",
+   "cause": "omitted_context",
+   "reason": "La carta pone la posesión en boca de quien lo reclama.",
+   "before": "Dueño de un esclavo negro tasado en 27 o 28 ducados."
+  },
+  {
+   "about": "P-7a8b258df883",
+   "what": "name",
+   "after": "Joan xpian",
+   "cause": "omitted_context",
+   "reason": "La carta lo llama «Joan xpian» y «Johan xpian». Xàtiva es donde se halló a Mariem; no dice de dónde era él."
+  },
+  {
+   "about": "P-7a8b258df883",
+   "what": "descriptor",
+   "after": "dueño de Mariem",
+   "cause": "wrong_inference",
+   "reason": "La carta lo llama «Joan xpian» y «Johan xpian». Xàtiva es donde se halló a Mariem; no dice de dónde era él.",
+   "before": "dueño de Mariem, de Xàtiva, sin nombre"
+  },
+  {
+   "about": "P-b4133e909193",
+   "what": "summary_es",
+   "after": "Esclava mora que huyó y fue hallada en la morería de Xàtiva, donde según decían había acordado casarse. El baile general la declaró en posesión de su libertad. Su dueño, Joan xpian, apeló en 1481.",
+   "cause": "wrong_inference",
+   "reason": "La carta dice que «se troba en la moreria dela ciutat de xativa» a los veinticinco o treinta días de huir, «hon se diu havia contrattat de matrimoni».",
+   "before": "Esclava mora de Xàtiva que huyó a la morería, se casó y fue declarada libre por el baile. Su dueño apeló en 1481."
+  },
+  {
+   "about": "H-406c3018a74a",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "La carta dice que «se troba en la moreria dela ciutat de xativa» a los veinticinco o treinta días de huir, «hon se diu havia contrattat de matrimoni».",
+   "before": "recorded"
+  },
+  {
+   "about": "H-893313bfe691",
+   "what": "modality",
+   "after": "alleged",
+   "cause": "wrong_inference",
+   "reason": "La carta dice que «se troba en la moreria dela ciutat de xativa» a los veinticinco o treinta días de huir, «hon se diu havia contrattat de matrimoni».",
+   "before": "recorded"
+  },
+  {
+   "about": "E-314a29d85aa4",
+   "what": "place_role",
+   "after": "unknown",
+   "cause": "wrong_inference",
+   "reason": "La carta dice que «se troba en la moreria dela ciutat de xativa» a los veinticinco o treinta días de huir, «hon se diu havia contrattat de matrimoni».",
+   "before": "lived_there"
+  },
+  {
+   "about": "E-ce28df64d234",
+   "what": "title_es",
+   "after": "El rey regala a dos niñas negras enviadas de Sicilia a Juan II",
+   "cause": "wrong_inference",
+   "reason": "El rey dio la orden en Zaragoza. La carta no dice que las niñas estuvieran allí. Otra del 14 de agosto dice que Guillem Sánchez, que pagó sus gastos en Barcelona, había mantenido a una.",
+   "before": "Regalan en Zaragoza a dos niñas negras enviadas de Sicilia a Juan II"
+  },
+  {
+   "about": "E-ce28df64d234",
+   "what": "place_role",
+   "after": "decided",
+   "cause": "wrong_inference",
+   "reason": "El rey dio la orden en Zaragoza. La carta no dice que las niñas estuvieran allí. Otra del 14 de agosto dice que Guillem Sánchez, que pagó sus gastos en Barcelona, había mantenido a una."
+  },
+  {
+   "about": "E-ce28df64d234",
+   "what": "description_es",
+   "after": "De catorce y unos diez años. El rey dio la mayor a Joan Aymeric, maestresala de su casa, y la menor al obispo de Urgell. Las había enviado a su padre el tesorero de Sicilia. La orden se dio en Zaragoza; no consta que las niñas estuvieran allí.",
+   "cause": "omitted_context",
+   "reason": "El rey dio la orden en Zaragoza. La carta no dice que las niñas estuvieran allí. Otra del 14 de agosto dice que Guillem Sánchez, que pagó sus gastos en Barcelona, había mantenido a una.",
+   "before": "De catorce y unos diez años. El rey dio la mayor a Joan Aymeric, maestresala de su casa, y la menor al obispo de Urgell. Las había enviado a su padre el tesorero de Sicilia."
+  },
+  {
+   "about": "H-3f74756689b5",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "El rey dio la orden en Zaragoza. La carta no dice que las niñas estuvieran allí. Otra del 14 de agosto dice que Guillem Sánchez, que pagó sus gastos en Barcelona, había mantenido a una.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-1b0029753e24",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "El rey dio la orden en Zaragoza. La carta no dice que las niñas estuvieran allí. Otra del 14 de agosto dice que Guillem Sánchez, que pagó sus gastos en Barcelona, había mantenido a una.",
+   "before": "recorded"
+  },
+  {
+   "about": "E-0f3e9ddea141",
+   "what": "date",
+   "after": "..1492-11-13",
+   "cause": "misreading",
+   "reason": "El 13 de noviembre de 1492 es el día de la carta del rey, que cuenta la libertad como ya dada.",
+   "before": "1492-11-13?"
+  },
+  {
+   "about": "H-7546039846ba",
+   "what": "date",
+   "after": "..1492-11-13",
+   "cause": "misreading",
+   "reason": "El 13 de noviembre de 1492 es el día de la carta del rey, que cuenta la libertad como ya dada.",
+   "before": "1492-11-13?"
+  },
+  {
+   "about": "H-7b04299b4d73",
+   "what": "date",
+   "after": "..1492-11-13",
+   "cause": "misreading",
+   "reason": "El 13 de noviembre de 1492 es el día de la carta del rey, que cuenta la libertad como ya dada.",
+   "before": "1492-11-13?"
+  },
+  {
+   "about": "H-07a08c50bddb",
+   "what": "date",
+   "after": "..1492-11-13",
+   "cause": "misreading",
+   "reason": "El 13 de noviembre de 1492 es el día de la carta del rey, que cuenta la libertad como ya dada.",
+   "before": "1492-11-13?"
+  },
+  {
+   "about": "E-0f3e9ddea141",
+   "what": "description_es",
+   "after": "La habían comprado en Cádiz con un año de edad. El caso ya era conocido. El 13 de noviembre de 1492 es el día de la carta del rey, no el de la libertad, que ya estaba dada.",
+   "cause": "omitted_context",
+   "reason": "El 13 de noviembre de 1492 es el día de la carta del rey, que cuenta la libertad como ya dada.",
+   "before": "La habían comprado en Cádiz con un año de edad. El caso ya era conocido."
+  },
+  {
+   "about": "E-88e5655ec83f",
+   "what": "place",
+   "after": "Barcelona",
+   "cause": "wrong_inference",
+   "reason": "La carta está dada en Barcelona y dice «en aqueix Regne». No dice Cataluña, que era principado.",
+   "before": "Cataluña"
+  },
+  {
+   "about": "E-88e5655ec83f",
+   "what": "place_role",
+   "after": "decided",
+   "cause": "wrong_inference",
+   "reason": "La carta está dada en Barcelona y dice «en aqueix Regne». No dice Cataluña, que era principado."
+  }
+ ]
+}

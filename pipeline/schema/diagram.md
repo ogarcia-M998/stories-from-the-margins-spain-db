@@ -382,6 +382,7 @@ erDiagram
   saying_texts ||--o{ question_replies : "text_id"
   sayings |o--o{ question_replies : "question_id"
   sayings |o--o{ question_replies : "answer_id"
+  sources |o--o{ voices : "source_id"
   saying_texts ||--o{ unknowns : "text_id"
 ```
 
