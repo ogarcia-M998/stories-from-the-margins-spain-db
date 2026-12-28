@@ -61,8 +61,9 @@ Las diferencias se resolvieron con las reglas y no por quién leyó primero. En 
 - **«Preso, sucio, y mal tratado» y la «limpieza, y celo cuidadoso».** Se siguió al segundo: lo primero es un hecho que Valerio aprovecha, y lo segundo alaba al hospital y no a los locos.
 - **Jaula, grillos y cárcel.** Se dejó al primero: son órdenes duras, pero no dicen nada de cómo son los locos. Lo que se hace con ellos va en los episodios.
 - **Tomás al detener a Erifila** lo hace por orden del portero. Se dejó al primero: en ese momento decide.
-- **El médico.** Cuando explica qué son los «erotes» solo cuenta, como leyó el segundo. Cuando manda no encerrar al melancólico decide, como leyó el primero.
-- **Belardo y el portero** cuando vuelven la mirada hacia los de fuera. Se dejó al primero: hablan a favor de los locos.
+- **El médico.** Cuando explica qué son los «erotes» solo cuenta. Cuando dice que no se encierre al melancólico aconseja, y quien decide es el administrador. Se siguió al segundo en las dos cosas.
+- **El portero,** cuando dice que algunos de los que miran merecen más ese lugar. Se dejó al primero: habla a favor de los locos.
+- **«No me daréis un hombre tan perfecto».** Se siguió al segundo: quien dice que nadie está libre de locura se cuenta a sí mismo, y no habla a favor ni en contra.
 - **Leonato y Belardo.** Se siguió al segundo. Leonato roba, pero confiesa y lo devuelve. Belardo da al visitante la mejor respuesta de la escena.
 - **El príncipe** pasa por un caballero cualquiera hasta el final, también para quien lee. Se siguió al segundo: cambia.
 - **Rango.** Valerio sale a escena como caballero, y se siguió al segundo. Del conjunto de los locos no se dice, y también se siguió al segundo. De Pisano, Tomás y Martín tampoco se dice, y se dejó al primero. A Gerardo la obra lo llama «noble Caballero».
