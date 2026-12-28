@@ -1,0 +1,6961 @@
+{
+ "schema": 1,
+ "batch": "literatura-salto-del-pasiego-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-28",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "literatura-salto-del-pasiego-01/report.md"
+ ],
+ "notes": "El salto del pasiego, taken apart: who says what of whom, and whether they affirm it. The judgements by two readers, and four of the forty-two texts taken apart twice.",
+ "texts": [
+  {
+   "key": "pajaro-audaz",
+   "work_passages": [
+    "WP-bfa6ee535d36"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "They sing what a pasiego is by what he can do.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Los pasiegos y las pasiegas",
+       "id": "CH-9d7786f6ce6f"
+      }
+     ],
+     "words": "El resguardo no tiene las alas\nque las aves del valle de Pas"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the customs guard",
+     "object": "the wings of the birds of the Pas valley"
+    },
+    {
+     "key": "s2",
+     "relation": "leaps over",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "a pasiego",
+     "object": "chasms, with his stick",
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "by_nature",
+     "subject": "a pasiego",
+     "object": "a bold bird",
+     "subject_group": "COM.PASIEGO",
+     "ideas": [
+      {
+       "idea": "brave",
+       "word": "audaz"
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "explains",
+     "from": "s2",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "El resguardo no tiene las alas\nque las aves del valle de Pas"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "El palo fijando\ncon brío en el suelo,\nabismos saltando\ncon rápido vuelo",
+     "same_as": [
+      "PO-3505c340dac1"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "el pasiego es un pájaro audaz",
+     "same_as": [
+      "PO-3505c340dac1"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "El palo fijando\ncon brío en el suelo,\nabismos saltando\ncon rápido vuelo,\nsalvando horizontes,\ncruzando baldíos,\npor valles y montes\ny selvas y ríos,\nel pasiego es un pájaro audaz",
+     "same_as": [
+      "PO-3505c340dac1"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "They bring in goods hidden from the customs, and are proud of it",
+     "why_en": "They have just come down with bundles, and one of them kept watch",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "con-sus-fardos",
+   "work_passages": [
+    "WP-d47b2e6303d6"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The stage direction shows them loaded.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "carry",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "many pasiegos",
+     "object": "bundles, or macos, on their backs",
+     "subject_group": "COM.PASIEGO",
+     "subject_ids": [
+      "CH-e95902c43ac0"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "leap",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "some of them",
+     "object": "from one rock to another, leaning on their travelling sticks",
+     "subject_group": "COM.PASIEGO",
+     "subject_ids": [
+      "CH-e95902c43ac0"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Multitud de Pasiegos con sus fardos ó macos á la espalda",
+     "same_as": [
+      "PO-5cdba47c28b8"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Todos traen sus palos de viaje, saltando algunos apoyados en ellos de unas peñas á otras"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s1",
+     "what_en": "what is in the bundles",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "a-criar-chicos",
+   "work_passages": [
+    "WP-44d2195b03f1"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-28",
+   "note_en": "He curses the girls through the trade that awaits them.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pablo Mur",
+       "id": "CH-b493edf770b6"
+      },
+      {
+       "role": "addressee",
+       "who": "Las pasiegas",
+       "id": "CH-e0f88534eda6"
+      }
+     ],
+     "words": "Permita el cielo,\ngente incivil,\nque cuando á criar chicos\nvayais á Madrid,\nles salgan los dientes\nal primer Abril"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the pasiegas",
+     "subject_ids": [
+      "CH-e0f88534eda6"
+     ],
+     "object": "rude people"
+    },
+    {
+     "key": "s2",
+     "relation": "go to Madrid",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the pasiegas",
+     "subject_ids": [
+      "CH-e0f88534eda6"
+     ],
+     "object": "to nurse children",
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s3",
+     "relation": "cut their teeth",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the children they nurse",
+     "object": "in their first April"
+    },
+    {
+     "key": "s4",
+     "relation": "bite",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "the children they nurse",
+     "object": "their breasts"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "gente incivil",
+     "same_as": [
+      "PO-3676776c4778"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "cuando á criar chicos\nvayais á Madrid",
+     "same_as": [
+      "PO-8163fe271a06"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "les salgan los dientes\nal primer Abril"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "os muerdan ahí"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "Going to Madrid as wet nurses is what is expected of the girls of the valley",
+     "why_en": "He says «cuando», and nobody disputes it",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "no-es-el-mio",
+   "work_passages": [
+    "WP-7f6dcb0edbd0"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Asked about something else, he denies a bundle.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pablo Mur",
+       "id": "CH-b493edf770b6"
+      },
+      {
+       "role": "addressee",
+       "who": "Don Julián de Castro",
+       "id": "CH-e355ac1a41fe"
+      }
+     ],
+     "words": "Si es que el resguardo\ntropezó con algun fardo...\nno es el mio!..."
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has come upon",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the customs guard",
+     "object": "some bundle"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "the bundle",
+     "object": "his"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s1",
+     "to": "s2",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "conditional",
+     "words": "Si es que el resguardo\ntropezó con algun fardo"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no es el mio",
+     "same_as": [
+      "PO-f1907bdbf267"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Si es que el resguardo\ntropezó con algun fardo...\nno es el mio",
+     "same_as": [
+      "PO-f1907bdbf267"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "He does carry bundles",
+     "why_en": "He denies it before anybody asks, and the stage direction has him say it quickly",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "una-pobre-lugarena",
+   "work_passages": [
+    "WP-61bec8eccd98"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A duchess who was poor herself finds the match impossible.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Clemencia",
+       "id": "CH-fae6f0df7cb6"
+      },
+      {
+       "role": "addressee",
+       "who": "Don Julián de Castro",
+       "id": "CH-e355ac1a41fe"
+      }
+     ],
+     "words": "¿Dar un Sodupe su mano\ná una pobre lugareña?..."
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Julián de Castro",
+       "id": "CH-e355ac1a41fe"
+      },
+      {
+       "role": "addressee",
+       "who": "Clemencia",
+       "id": "CH-fae6f0df7cb6"
+      }
+     ],
+     "words": "Recordad que el padre de este,\nque á vos os hizo duquesa,\nno pensó al daros su mano\nen que erais pobre y plebeya",
+     "answers": "y1"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Clemencia",
+       "id": "CH-fae6f0df7cb6"
+      },
+      {
+       "role": "addressee",
+       "who": "Don Julián de Castro",
+       "id": "CH-e355ac1a41fe"
+      }
+     ],
+     "words": "Teneis razon..."
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "gives his hand",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "a Sodupe",
+     "object": "to a poor village girl"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Margarita",
+     "subject_ids": [
+      "CH-8d9689d22fdc"
+     ],
+     "object": "a poor village girl"
+    },
+    {
+     "key": "s3",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Clemencia",
+     "subject_ids": [
+      "CH-fae6f0df7cb6"
+     ],
+     "object": "poor and a commoner"
+    },
+    {
+     "key": "s4",
+     "relation": "made her a duchess",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the old duke",
+     "object": "by giving her his hand"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s4",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "¿Dar un Sodupe su mano\ná una pobre lugareña?",
+     "same_as": [
+      "PO-481fe2309f50"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "una pobre lugareña",
+     "same_as": [
+      "PO-481fe2309f50"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "erais pobre y plebeya",
+     "same_as": [
+      "PO-25944034ed18"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "que á vos os hizo duquesa"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "no pensó al daros su mano\nen que erais pobre y plebeya",
+     "same_as": [
+      "PO-25944034ed18"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Teneis razon"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "Julián answers that it has happened before, to her.",
+     "answer": "y2",
+     "words": "no pensó al daros su mano\nen que erais pobre y plebeya"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "She means that it cannot be",
+     "why_en": "A few lines before she says «No, no» to the idea that Margarita will be the duchess",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "no-me-vendo",
+   "work_passages": [
+    "WP-f4ba3af7171e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "She has been offered a dowry to marry another man.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Margarita de Idubeda",
+       "id": "CH-8d9689d22fdc"
+      },
+      {
+       "role": "addressee",
+       "who": "Pablo Mur",
+       "id": "CH-b493edf770b6"
+      }
+     ],
+     "words": "con oro quiere ponerme una mordaza y que mi mano para tí le venda"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "wants to gag her",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "the duke of Fontibre",
+     "subject_ids": [
+      "CH-c6c191e9cfa9"
+     ],
+     "object": "with gold"
+    },
+    {
+     "key": "s2",
+     "relation": "sells",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Margarita",
+     "subject_ids": [
+      "CH-8d9689d22fdc"
+     ],
+     "object": "her hand"
+    },
+    {
+     "key": "s3",
+     "relation": "sells",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Margarita",
+     "subject_ids": [
+      "CH-8d9689d22fdc"
+     ],
+     "object": "herself"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contradicts",
+     "from": "s3",
+     "to": "s1",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "con oro quiere ponerme una mordaza"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "leaves_open",
+     "words": "que mi mano para tí le venda"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "Yo, Pablo, no me vendo",
+     "same_as": [
+      "PO-63c4eaee4225"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "con oro quiere ponerme una mordaza y que mi mano para tí le venda. Yo, Pablo, no me vendo",
+     "same_as": [
+      "PO-63c4eaee4225"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "It is not the duke who wants it: the duchess and Julián lied to her",
+     "why_en": "Clemencia and Julián brought the money and said that they came in his name",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "como-manejan-el-palo",
+   "work_passages": [
+    "WP-65d7695f1f87"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "He threatens a duke with what pasiegos can do.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pablo Mur",
+       "id": "CH-b493edf770b6"
+      },
+      {
+       "role": "addressee",
+       "who": "Margarita de Idubeda",
+       "id": "CH-8d9689d22fdc"
+      }
+     ],
+     "words": "ó coronel, duque y todo va á saber muy lindamente cómo el palo manejan los pasiegos"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "handle",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "pasiegos",
+     "object": "the stick",
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s2",
+     "relation": "tells him",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the duke of Fontibre",
+     "subject_ids": [
+      "CH-c6c191e9cfa9"
+     ],
+     "object": "why he no longer loves her"
+    },
+    {
+     "key": "s3",
+     "relation": "learns",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the duke of Fontibre",
+     "subject_ids": [
+      "CH-c6c191e9cfa9"
+     ],
+     "object": "how pasiegos handle the stick"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "instead_of",
+     "from": "s3",
+     "to": "s2"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "cómo el palo manejan los pasiegos",
+     "same_as": [
+      "PO-3694ecc7144e"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "antes de una hora me ha dicho por qué hoy no quiere á la que ayer quería"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "coronel, duque y todo va á saber muy lindamente cómo el palo manejan los pasiegos",
+     "same_as": [
+      "PO-3694ecc7144e"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "ó antes de una hora me ha dicho por qué hoy no quiere á la que ayer quería, ó coronel, duque y todo va á saber"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "He will beat the duke",
+     "why_en": "The stick is what they fight with in the scene before",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "saya-corta",
+   "work_passages": [
+    "WP-210c229f68ce"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A duke comes near a short skirt only to take away its wearer's honour.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pablo Mur",
+       "id": "CH-b493edf770b6"
+      },
+      {
+       "role": "addressee",
+       "who": "Margarita de Idubeda",
+       "id": "CH-8d9689d22fdc"
+      }
+     ],
+     "words": "los duques de estos tiempos, Margarita, no suelen gustar de saya cortas como no sea para la honra arrastrar de quien las lleva"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Margarita de Idubeda",
+       "id": "CH-8d9689d22fdc"
+      },
+      {
+       "role": "addressee",
+       "who": "Pablo Mur",
+       "id": "CH-b493edf770b6"
+      }
+     ],
+     "words": "Calla, Pablo!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "like",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "dukes of these times",
+     "object": "short skirts"
+    },
+    {
+     "key": "s2",
+     "relation": "drag down",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "dukes of these times",
+     "object": "the honour of the women who wear them"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s2",
+     "to": "s1",
+     "to_denied": true
+    },
+    {
+     "key": "s3",
+     "relation": "goes on",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Pablo",
+     "subject_ids": [
+      "CH-b493edf770b6"
+     ],
+     "object": "speaking"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "los duques de estos tiempos, Margarita, no suelen gustar de saya cortas",
+     "same_as": [
+      "PO-905c306e5fa2"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "para la honra arrastrar de quien las lleva",
+     "same_as": [
+      "PO-905c306e5fa2"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "no suelen gustar de saya cortas como no sea para la honra arrastrar de quien las lleva",
+     "same_as": [
+      "PO-905c306e5fa2"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "forbids",
+     "words": "Calla, Pablo!"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "It is her own story",
+     "why_en": "She has a child by a duke, and he does not know it yet",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "hijos-en-el-cuevano",
+   "work_passages": [
+    "WP-3105d075a1b5"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The life he offers her, set against her dream of being a duchess.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pablo Mur",
+       "id": "CH-b493edf770b6"
+      },
+      {
+       "role": "addressee",
+       "who": "Margarita de Idubeda",
+       "id": "CH-8d9689d22fdc"
+      }
+     ],
+     "words": "en mi casa reina serás ¡más que duquesa!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "will be",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Margarita",
+     "subject_ids": [
+      "CH-8d9689d22fdc"
+     ],
+     "object": "a queen in his house"
+    },
+    {
+     "key": "s2",
+     "relation": "will cross the mountain",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Margarita",
+     "subject_ids": [
+      "CH-8d9689d22fdc"
+     ],
+     "object": "with her children curled up in the basket on her back"
+    },
+    {
+     "key": "s3",
+     "relation": "will laugh",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Margarita",
+     "subject_ids": [
+      "CH-8d9689d22fdc"
+     ],
+     "object": "at her dreams of a duke"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "en mi casa reina serás"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "con tus hijuelos acurrucados en el cuévano, como pájaros en nido, traspongas la montaña",
+     "same_as": [
+      "PO-ed6ef0675eec"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "riéndote á horcajadas de tus ducales sueños"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "A poor house with love is worth more than a title",
+     "why_en": "«más que duquesa»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "que-la-mujer-vuelva-con-cuartos",
+   "work_passages": [
+    "WP-43d94826a854"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "They pray that the wife bring money home, though the child go hungry.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Las pasiegas",
+       "id": "CH-e0f88534eda6"
+      },
+      {
+       "role": "addressee",
+       "who": "the saint of Casa Arbina"
+      }
+     ],
+     "words": "santo de casa Arbina,\nmira por nos"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Los pasiegos",
+       "id": "CH-e95902c43ac0"
+      },
+      {
+       "role": "addressee",
+       "who": "the saint of Casa Arbina"
+      }
+     ],
+     "words": "haz que la muller vuelva\ncon muchos cuartos"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "looks after",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the saint of Casa Arbina",
+     "object": "the women"
+    },
+    {
+     "key": "s2",
+     "relation": "comes back",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the wife",
+     "object": "with much money",
+     "subject_ids": [
+      "CH-e0f88534eda6"
+     ],
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the little child",
+     "object": "ever full"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s2",
+     "to": "s3",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "mira por nos"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "haz que la muller vuelva\ncon muchos cuartos",
+     "same_as": [
+      "PO-951a0b9ec07d"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "nunca el chicuco\nse encuentre harto"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Aunque nunca el chicuco\nse encuentre harto,\nhaz que la muller vuelva\ncon muchos cuartos",
+     "same_as": [
+      "PO-951a0b9ec07d"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "Their own child goes short of milk while she nurses another's for money",
+     "why_en": "On p. 6 they go to Madrid to nurse children",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "que-a-un-becerro-pudiera-amamantar",
+   "work_passages": [
+    "WP-56f6e6aa8c9b"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "What the doctor promised the king.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El doctor Chinchilla",
+       "id": "CH-69d0571f4a7a"
+      },
+      {
+       "role": "addressee",
+       "who": "Los pasiegos y las pasiegas",
+       "id": "CH-9d7786f6ce6f"
+      }
+     ],
+     "words": "Señor, para serviros\nla traeré tal,\nque á un becerro pudiera\namamantar"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El doctor Chinchilla",
+       "id": "CH-69d0571f4a7a"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ],
+     "words": "la traeré tal,\nque á un becerro pudiera\namamantar"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "will bring",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Doctor Chinchilla",
+     "subject_ids": [
+      "CH-69d0571f4a7a"
+     ],
+     "object": "a wet nurse from the valley"
+    },
+    {
+     "key": "s2",
+     "relation": "could suckle",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the wet nurse he will bring",
+     "object": "a calf",
+     "subject_group": "COM.PASIEGO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "la traeré tal"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "que á un becerro pudiera\namamantar",
+     "same_as": [
+      "PO-b9bc57f99d7a"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "He measures her by her milk, as one would a cow",
+     "why_en": "The comparison is with a calf",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "la-verdad-por-un-pasiego",
+   "work_passages": [
+    "WP-9f8a5adad1d0"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A pasiego contradicts a gentleman.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pablo Mur",
+       "id": "CH-b493edf770b6"
+      },
+      {
+       "role": "addressee",
+       "who": "El padre Vicente",
+       "id": "CH-10fb3f2ac971"
+      }
+     ],
+     "words": "la verdad alguna vez se ha de saber por un pasiego"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Julián de Castro",
+       "id": "CH-e355ac1a41fe"
+      },
+      {
+       "role": "addressee",
+       "who": "Pablo Mur",
+       "id": "CH-b493edf770b6"
+      }
+     ],
+     "words": "Miserable!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is learnt",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the truth",
+     "object": "from a pasiego",
+     "object_group": "COM.PASIEGO",
+     "norm": "must"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Pablo",
+     "subject_ids": [
+      "CH-b493edf770b6"
+     ],
+     "object": "a wretch"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "la verdad alguna vez se ha de saber por un pasiego",
+     "same_as": [
+      "PO-0652e6e31ac7"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Miserable!",
+     "same_as": [
+      "PO-6d3c60c61fc3"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "The truth is not expected from a pasiego",
+     "why_en": "He says «alguna vez», as if it were the first",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "los-muy-gandules",
+   "work_passages": [
+    "WP-af2d17498bac"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The women speak in secret of the men of the valley.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Las pasiegas",
+       "id": "CH-e0f88534eda6"
+      },
+      {
+       "role": "addressee",
+       "who": "El doctor Chinchilla",
+       "id": "CH-69d0571f4a7a"
+      }
+     ],
+     "words": "Así son todos\nlos muy bellacos\nen este valle\nprivilegiado"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the men of this valley",
+     "object": "rogues",
+     "subject_group": "COM.PASIEGO",
+     "subject_ids": [
+      "CH-e95902c43ac0"
+     ],
+     "amount": "all",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "bellacos"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "break their backs",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "the women",
+     "object": "with work",
+     "subject_group": "COM.PASIEGO",
+     "subject_ids": [
+      "CH-e0f88534eda6"
+     ],
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "deslomamos"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "sit",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "the men",
+     "object": "while the women work",
+     "subject_group": "COM.PASIEGO",
+     "subject_ids": [
+      "CH-e95902c43ac0"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the men",
+     "object": "lazy",
+     "subject_group": "COM.PASIEGO",
+     "subject_ids": [
+      "CH-e95902c43ac0"
+     ],
+     "ideas": [
+      {
+       "idea": "idle",
+       "word": "gandules"
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s2",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Así son todos\nlos muy bellacos\nen este valle\nprivilegiado",
+     "same_as": [
+      "PO-bfc6a230c703"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "nosotras\nnos deslomamos",
+     "same_as": [
+      "PO-7840bd8afe23"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "los muy gandules\nestán sentados",
+     "same_as": [
+      "PO-48d7e56eb53d"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "los muy gandules",
+     "same_as": [
+      "PO-48d7e56eb53d"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Mientras nosotras\nnos deslomamos,\nlos muy gandules\nestán sentados",
+     "same_as": [
+      "PO-7840bd8afe23",
+      "PO-48d7e56eb53d"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mi-mujercita",
+   "work_passages": [
+    "WP-5f4d666bcf40"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-28",
+   "note_en": "A husband shows his wife like goods, and the doctor sees through him.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Los pasiegos",
+       "id": "CH-e95902c43ac0"
+      },
+      {
+       "role": "addressee",
+       "who": "El doctor Chinchilla",
+       "id": "CH-69d0571f4a7a"
+      }
+     ],
+     "words": "mi mujercita\nes un milagro"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El doctor Chinchilla",
+       "id": "CH-69d0571f4a7a"
+      }
+     ],
+     "words": "Estos bribones\nestán saltando\npor verse libres\nlos muy bellacos"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "his wife",
+     "object": "a marvel",
+     "subject_group": "COM.PASIEGO",
+     "subject_ids": [
+      "CH-e0f88534eda6"
+     ],
+     "ideas": [
+      {
+       "idea": "admired",
+       "word": "milagro"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "look like",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "her breasts",
+     "object": "pitchers",
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s1"
+    },
+    {
+     "key": "s3",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the husbands",
+     "object": "rascals and rogues",
+     "subject_group": "COM.PASIEGO",
+     "subject_ids": [
+      "CH-e95902c43ac0"
+     ],
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "bribones"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "cannot wait",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "the husbands",
+     "object": "to be free of their wives",
+     "subject_group": "COM.PASIEGO",
+     "subject_ids": [
+      "CH-e95902c43ac0"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "mi mujercita\nes un milagro",
+     "same_as": [
+      "PO-211cf78bc189"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Mire qué pechos!\n—Parecen cántaros!",
+     "same_as": [
+      "PO-211cf78bc189"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "mi mujercita\nes un milagro.\nMire qué pechos!\n—Parecen cántaros!",
+     "same_as": [
+      "PO-211cf78bc189"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Estos bribones\nestán saltando\npor verse libres\nlos muy bellacos",
+     "same_as": [
+      "PO-14c56e6773cb"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "están saltando\npor verse libres",
+     "same_as": [
+      "PO-14c56e6773cb"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "valle-de-pas-en-el-panuelo",
+   "work_passages": [
+    "WP-9136217d3495"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The dress of a wet nurse at court, down to the name of the valley on her headscarf.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Las pasiegas",
+       "id": "CH-e0f88534eda6"
+      }
+     ],
+     "words": "Con las patenas de plata\ny sartales de coral,\nsaya con franjas doradas"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "will wear",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "the pasiegas",
+     "subject_ids": [
+      "CH-e0f88534eda6"
+     ],
+     "object": "silver medals, coral beads, a skirt with golden bands"
+    },
+    {
+     "key": "s2",
+     "relation": "says",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "her headscarf",
+     "object": "«Valle de Pas»"
+    },
+    {
+     "key": "s3",
+     "relation": "will die of envy",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the women of Madrid",
+     "object": "on seeing her",
+     "object_group": "COM.PASIEGO"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s1",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Con las patenas de plata\ny sartales de coral,\nsaya con franjas doradas"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "y pañuelo á la cabeza\nque diga: «Valle de Pas,»",
+     "same_as": [
+      "PO-5bf4b607275c"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "de envidia las madrileñas\nal verme se morirán",
+     "same_as": [
+      "PO-5bf4b607275c"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "que á la pierna hagan mirar...\ny pañuelo á la cabeza\nque diga: «Valle de Pas,»\nde envidia las madrileñas\nal verme se morirán",
+     "same_as": [
+      "PO-5bf4b607275c"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "In Madrid the name of the valley is worth money",
+     "why_en": "A wet nurse who shows where she comes from is better placed",
+     "sure": 1
+    }
+   ]
+  },
+  {
+   "key": "si-un-pasiego-fuera-autor",
+   "work_passages": [
+    "WP-d288a2235112"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Two women say that each has had four children at one birth.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El doctor Chinchilla",
+       "id": "CH-69d0571f4a7a"
+      },
+      {
+       "role": "addressee",
+       "who": "Las pasiegas",
+       "id": "CH-e0f88534eda6"
+      }
+     ],
+     "words": "Caso igual en los autores\nno encontré"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Las pasiegas",
+       "id": "CH-e0f88534eda6"
+      },
+      {
+       "role": "addressee",
+       "who": "El doctor Chinchilla",
+       "id": "CH-69d0571f4a7a"
+      }
+     ],
+     "words": "Ya lo hallara si un pasiego\nfuera autor"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El doctor Chinchilla",
+       "id": "CH-69d0571f4a7a"
+      },
+      {
+       "role": "addressee",
+       "who": "Las pasiegas",
+       "id": "CH-e0f88534eda6"
+      }
+     ],
+     "words": "Que no escriba, que no escriba\npor favor"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has found",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Doctor Chinchilla",
+     "subject_ids": [
+      "CH-69d0571f4a7a"
+     ],
+     "object": "such a case in the authors"
+    },
+    {
+     "key": "s2",
+     "relation": "were",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "a pasiego",
+     "object": "an author",
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s3",
+     "relation": "would find",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Doctor Chinchilla",
+     "subject_ids": [
+      "CH-69d0571f4a7a"
+     ],
+     "object": "the case in the books"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s2",
+     "to": "s3"
+    },
+    {
+     "key": "s4",
+     "relation": "writes",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the pasiego",
+     "subject_group": "COM.PASIEGO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "Caso igual en los autores\nno encontré"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "conditional",
+     "words": "si un pasiego\nfuera autor",
+     "same_as": [
+      "PO-5fc9b29be1c2"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Ya lo hallara"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Ya lo hallara si un pasiego\nfuera autor",
+     "same_as": [
+      "PO-5fc9b29be1c2"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "forbids",
+     "words": "Que no escriba, que no escriba\npor favor",
+     "same_as": [
+      "PO-77fa1fb5f944"
+     ]
+    }
+   ],
+   "markers": [
+    {
+     "words": "fuera",
+     "effect": "contrary_to_fact",
+     "reach": [
+      {
+       "stance": "c2",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "hallara",
+     "effect": "contrary_to_fact",
+     "reach": [
+      {
+       "stance": "c3",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "No pasiego has written, so their lives are not in the books",
+     "why_en": "They say it as something that has not happened",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "miramos-leemos-palpamos",
+   "work_passages": [
+    "WP-9f7c4395654c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "How doctors choose a wet nurse.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El doctor Chinchilla",
+       "id": "CH-69d0571f4a7a"
+      },
+      {
+       "role": "addressee",
+       "who": "Las pasiegas",
+       "id": "CH-e0f88534eda6"
+      }
+     ],
+     "words": "sacamos los doctores\nlas cosas más secretas"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "find out",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "doctors",
+     "object": "the most secret things, from outward signs"
+    },
+    {
+     "key": "s2",
+     "relation": "look at, read, feel and smell",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "doctors",
+     "object": "the women",
+     "object_group": "COM.PASIEGO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Por signos exteriores\nque reglas son discretas,\nsacamos los doctores\nlas cosas más secretas"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Miramos,\nleemos,\npalpamos,\nolemos",
+     "same_as": [
+      "PO-6c0b843864ba"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "The science is a cover for his desire",
+     "why_en": "His servant pulls at his coat when he comes too close",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "desfilad-sin-chistar",
+   "work_passages": [
+    "WP-61518d264f7b"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "They are to pass before him like troops.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El doctor Chinchilla",
+       "id": "CH-69d0571f4a7a"
+      },
+      {
+       "role": "addressee",
+       "who": "Las pasiegas",
+       "id": "CH-e0f88534eda6"
+      }
+     ],
+     "words": "Desfilad\nante mí\nsin chistar"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "parade before him",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the pasiegas",
+     "subject_ids": [
+      "CH-e0f88534eda6"
+     ],
+     "object": "without a word",
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s2",
+     "relation": "looks",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Doctor Chinchilla",
+     "subject_ids": [
+      "CH-69d0571f4a7a"
+     ],
+     "object": "and so finishes choosing",
+     "norm": "can"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s2",
+     "to": "s1"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "Desfilad\nante mí\nsin chistar",
+     "same_as": [
+      "PO-33dccdd19897"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "que mirar\npuedo así\ny acabar\nde elegir"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Desfilad\nante mí\nsin chistar,\nque mirar\npuedo así\ny acabar\nde elegir",
+     "same_as": [
+      "PO-33dccdd19897"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "los-pasieguitos",
+   "work_passages": [
+    "WP-14b34cf07a7a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Cornered by mothers and children, he is glad that the valley is small.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El doctor Chinchilla",
+       "id": "CH-69d0571f4a7a"
+      }
+     ],
+     "words": "Señor, Dios de los cielos,\nVírgen María,\nsi grande el valle fuera\nnos comerían"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "were",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the valley",
+     "object": "big"
+    },
+    {
+     "key": "s2",
+     "relation": "would eat up",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the little pasiegos",
+     "object": "those who come from outside",
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s1",
+     "to": "s2"
+    },
+    {
+     "key": "s3",
+     "relation": "made the valley",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "God",
+     "object": "small"
+    },
+    {
+     "key": "s4",
+     "relation": "eat up",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the little pasiegos",
+     "object": "those who come from outside",
+     "subject_group": "COM.PASIEGO",
+     "subject_ids": [
+      "CH-9d7786f6ce6f"
+     ]
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s4",
+     "to": "s3",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "conditional",
+     "words": "si grande el valle fuera"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "nos comerían"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "si grande el valle fuera\nnos comerían"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Dios lo hizo chico"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "forbids",
+     "words": "porque no nos merienden\nlos pasieguitos",
+     "same_as": [
+      "PO-84acc917535f"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "Dios lo hizo chico,\nporque no nos merienden\nlos pasieguitos",
+     "same_as": [
+      "PO-84acc917535f"
+     ]
+    }
+   ],
+   "markers": [
+    {
+     "words": "fuera",
+     "effect": "contrary_to_fact",
+     "reach": [
+      {
+       "stance": "c1",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "comerían",
+     "effect": "contrary_to_fact",
+     "reach": [
+      {
+       "stance": "c2",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "The people of the valley are many for so little land",
+     "why_en": "He is surrounded by children, and jokes about it",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "viva-herodes",
+   "work_passages": [
+    "WP-d47e27c553c3"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "He frightens them away with guns.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El doctor Chinchilla",
+       "id": "CH-69d0571f4a7a"
+      },
+      {
+       "role": "addressee",
+       "who": "Los pasiegos y las pasiegas",
+       "id": "CH-9d7786f6ce6f"
+      }
+     ],
+     "words": "Viva Herodes!!"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El doctor Chinchilla",
+       "id": "CH-69d0571f4a7a"
+      },
+      {
+       "role": "addressee",
+       "who": "the huntsmen"
+      }
+     ],
+     "words": "Muchachos, fuego!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "lives",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Herod, who killed the children",
+     "object_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s2",
+     "relation": "fire",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the huntsmen",
+     "object": "at the people"
+    },
+    {
+     "key": "s3",
+     "relation": "makes signs",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Doctor Chinchilla",
+     "subject_ids": [
+      "CH-69d0571f4a7a"
+     ],
+     "object": "that they are not to shoot"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contradicts",
+     "from": "s3",
+     "to": "s2"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "Viva Herodes!!",
+     "same_as": [
+      "PO-197ca6558388"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "Muchachos, fuego!"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Haciéndoles señas para que no disparen"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Haciéndoles señas para que no disparen"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "He wishes the children away, as a joke",
+     "why_en": "He is laughing with his people afterwards",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "loca-tan-joven",
+   "work_passages": [
+    "WP-c55318feda28"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "He believes that his own looks drove her mad.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El doctor Chinchilla",
+       "id": "CH-69d0571f4a7a"
+      },
+      {
+       "role": "addressee",
+       "who": "Lucía de Idubeda",
+       "id": "CH-bdb5e73fb80c"
+      }
+     ],
+     "words": "Loca tan jóven y bella!"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El doctor Chinchilla",
+       "id": "CH-69d0571f4a7a"
+      },
+      {
+       "role": "addressee",
+       "who": "Camarón",
+       "id": "CH-e32a3bd6575d"
+      }
+     ],
+     "words": "fijó los ojos en mí\nperdió el juicio"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Margarita",
+     "subject_ids": [
+      "CH-8d9689d22fdc"
+     ],
+     "object": "mad"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Margarita",
+     "subject_ids": [
+      "CH-8d9689d22fdc"
+     ],
+     "object": "young and beautiful"
+    },
+    {
+     "key": "s3",
+     "relation": "lost",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "Margarita",
+     "subject_ids": [
+      "CH-8d9689d22fdc"
+     ],
+     "object": "her mind"
+    },
+    {
+     "key": "s4",
+     "relation": "set her eyes",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Margarita",
+     "subject_ids": [
+      "CH-8d9689d22fdc"
+     ],
+     "object": "on him"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Loca tan jóven y bella!",
+     "same_as": [
+      "PO-b5511a937a45"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "tan jóven y bella",
+     "same_as": [
+      "PO-b5511a937a45"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "perdió el juicio",
+     "same_as": [
+      "PO-2e7d73e49775"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "fijó los ojos en mí",
+     "same_as": [
+      "PO-2e7d73e49775"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "fijó los ojos en mí\nperdió el juicio",
+     "same_as": [
+      "PO-2e7d73e49775"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "The play laughs at him: she lost her child the night before",
+     "why_en": "Her aunt tells it at once, and he understands everything as love for him",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "por-lo-bajo-canta",
+   "work_passages": [
+    "WP-35c774d8ebd4"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Her aunt tells the signs, and never says the word mad.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Lucía de Idubeda",
+       "id": "CH-bdb5e73fb80c"
+      },
+      {
+       "role": "addressee",
+       "who": "El doctor Chinchilla",
+       "id": "CH-69d0571f4a7a"
+      }
+     ],
+     "words": "Ya no solloza ni grita;\npero por lo bajo canta"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Margarita de Idubeda",
+       "id": "CH-8d9689d22fdc"
+      }
+     ],
+     "words": "El Duque me olvida"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "sobs or screams",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Margarita",
+     "subject_ids": [
+      "CH-8d9689d22fdc"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "sings",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Margarita",
+     "subject_ids": [
+      "CH-8d9689d22fdc"
+     ],
+     "object": "under her breath"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s1",
+     "to": "s2",
+     "from_denied": true
+    },
+    {
+     "key": "s3",
+     "relation": "forgets",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "the duke of Fontibre",
+     "subject_ids": [
+      "CH-c6c191e9cfa9"
+     ],
+     "object": "her"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "Ya no solloza ni grita",
+     "same_as": [
+      "PO-19f05da2558a"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "por lo bajo canta\nno sé qué cancion",
+     "same_as": [
+      "PO-19f05da2558a"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Ya no solloza ni grita;\npero por lo bajo canta",
+     "same_as": [
+      "PO-19f05da2558a"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "El Duque me olvida"
+    }
+   ]
+  },
+  {
+   "key": "su-sello-terrible",
+   "work_passages": [
+    "WP-e55a9bb423c9"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "He sees it in her eyes.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Luis de Sodupe",
+       "id": "CH-c6c191e9cfa9"
+      }
+     ],
+     "words": "La locura en su vaga mirada\nya su sello terrible grabó!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has stamped its terrible seal",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "madness",
+     "object": "on her wandering look",
+     "object_group": "HEA.MADNESS"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "La locura en su vaga mirada\nya su sello terrible grabó!",
+     "same_as": [
+      "PO-751f8884ced3"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "respeto-a-la-pobre-loca",
+   "work_passages": [
+    "WP-22f0c9649bde"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Accused of killing her child, she is defended because she is out of her mind.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Julián de Castro",
+       "id": "CH-e355ac1a41fe"
+      },
+      {
+       "role": "addressee",
+       "who": "El padre Vicente",
+       "id": "CH-10fb3f2ac971"
+      }
+     ],
+     "words": "Acusan de infanticidio\ná Margarita!"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the people of the village"
+      }
+     ],
+     "words": "Acusan de infanticidio\ná Margarita!"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El padre Vicente",
+       "id": "CH-10fb3f2ac971"
+      },
+      {
+       "role": "addressee",
+       "who": "Don Luis de Sodupe",
+       "id": "CH-c6c191e9cfa9"
+      }
+     ],
+     "words": "Está sin juicio"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El padre Vicente",
+       "id": "CH-10fb3f2ac971"
+      },
+      {
+       "role": "addressee",
+       "who": "Don Luis de Sodupe",
+       "id": "CH-c6c191e9cfa9"
+      }
+     ],
+     "words": "Respeto á la pobre loca!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has killed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Margarita",
+     "subject_ids": [
+      "CH-8d9689d22fdc"
+     ],
+     "object": "her child"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Margarita",
+     "subject_ids": [
+      "CH-8d9689d22fdc"
+     ],
+     "object": "out of her mind"
+    },
+    {
+     "key": "s3",
+     "relation": "respect",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "people",
+     "object": "the poor madwoman",
+     "object_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Margarita",
+     "subject_ids": [
+      "CH-8d9689d22fdc"
+     ],
+     "object": "a poor madwoman",
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "pobre"
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Acusan de infanticidio\ná Margarita!"
+    },
+    {
+     "key": "c2",
+     "saying": "y3",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Está sin juicio",
+     "same_as": [
+      "PO-c26680d56bcb"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y4",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "Respeto á la pobre loca!",
+     "same_as": [
+      "PO-5eb51cad07e8"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y4",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "la pobre loca",
+     "same_as": [
+      "PO-5eb51cad07e8"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y4",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Respeto á la pobre loca!",
+     "same_as": [
+      "PO-5eb51cad07e8"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "Whoever is out of their mind cannot be asked to answer for a crime",
+     "why_en": "He says it when he hears of the charge",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s1",
+     "what_en": "who took the child from her: the play shows it to the public, and nobody there knows",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "criadero-de-criadoras",
+   "work_passages": [
+    "WP-5527a73b49d2"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-28",
+   "note_en": "The court doctor on the valley.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El doctor Chinchilla",
+       "id": "CH-69d0571f4a7a"
+      },
+      {
+       "role": "addressee",
+       "who": "Clemencia",
+       "id": "CH-fae6f0df7cb6"
+      }
+     ],
+     "words": "Ya no maldigo las horas\nque el rey manda inexorable\nque pase en este insociable\ncriadero de criadoras"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the Pas valley",
+     "object": "an unsociable breeding ground of wet nurses",
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s2",
+     "relation": "orders him",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the king",
+     "object": "to spend his hours there"
+    },
+    {
+     "key": "s3",
+     "relation": "curses",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Doctor Chinchilla",
+     "subject_ids": [
+      "CH-69d0571f4a7a"
+     ],
+     "object": "those hours"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "este insociable\ncriadero de criadoras",
+     "same_as": [
+      "PO-3495a51f7917"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "que el rey manda inexorable\nque pase en este insociable\ncriadero de criadoras",
+     "same_as": [
+      "PO-3495a51f7917"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "Ya no maldigo las horas"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "He no longer minds, because the duchess is there",
+     "why_en": "He believes that she has come after him",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "solo-con-la-loca",
+   "work_passages": [
+    "WP-79628aa4fcf2"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "To him her madness is an opportunity.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Julián de Castro",
+       "id": "CH-e355ac1a41fe"
+      }
+     ],
+     "words": "Estoy solo con la loca!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is alone",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Julián",
+     "subject_ids": [
+      "CH-e355ac1a41fe"
+     ],
+     "object": "with the madwoman",
+     "object_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s2",
+     "relation": "sees or hears",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "anybody",
+     "object": "him",
+     "amount": "none"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Estoy solo con la loca!",
+     "same_as": [
+      "PO-f13b86da3693"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "Ninguno ve ni escucha"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "A madwoman is no witness",
+     "why_en": "He is glad that nobody sees or hears, though she is there",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "eso-es-fingido",
+   "work_passages": [
+    "WP-274960e85979"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Mad or feigning: the people do not believe her.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Margarita de Idubeda",
+       "id": "CH-8d9689d22fdc"
+      }
+     ],
+     "words": "Llorando está.\nEs que se cansa\nya de esperar"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Los pasiegos y las pasiegas",
+       "id": "CH-9d7786f6ce6f"
+      }
+     ],
+     "words": "Eso es fingido"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Los pasiegos y las pasiegas",
+       "id": "CH-9d7786f6ce6f"
+      }
+     ],
+     "words": "Muera! Muera!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is crying",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "her child"
+    },
+    {
+     "key": "s2",
+     "relation": "is tired",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "her child",
+     "object": "of waiting"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "explains",
+     "from": "s2",
+     "to": "s1"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "her madness",
+     "object": "feigned",
+     "subject_group": "HEA.MADNESS",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "fingido"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "dies",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Margarita",
+     "subject_ids": [
+      "CH-8d9689d22fdc"
+     ]
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s4"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Llorando está"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Es que se cansa\nya de esperar"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Llorando está.\nEs que se cansa\nya de esperar"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Eso es fingido",
+     "same_as": [
+      "PO-60a44da98e91"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "Muera! Muera!"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "Eso es fingido.\nMuera! Muera!"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "If she is feigning, nothing protects her",
+     "why_en": "They call for her death in the same breath",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "la-curacion-es-frecuente",
+   "work_passages": [
+    "WP-170d53661727"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The doctor speaks of a kind of madness, not only of her.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El doctor Chinchilla",
+       "id": "CH-69d0571f4a7a"
+      },
+      {
+       "role": "addressee",
+       "who": "Don Julián de Castro",
+       "id": "CH-e355ac1a41fe"
+      }
+     ],
+     "words": "En los de lesiones de afectividad,—como nosotros los llamamos,—y en todos aquellos producidos por ideas avasalladoras, la curacion es frecuente"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are cured",
+     "kind": "undergoes",
+     "holds": "often",
+     "subject": "cases of madness that come from a wounded affection or an overpowering idea",
+     "object": "often",
+     "subject_group": "HEA.MADNESS",
+     "amount": "several"
+    },
+    {
+     "key": "s2",
+     "relation": "call them",
+     "kind": "called",
+     "holds": "lasting",
+     "subject": "doctors",
+     "object": "cases of injured affection",
+     "object_group": "HEA.MADNESS"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "En los de lesiones de afectividad,—como nosotros los llamamos,—y en todos aquellos producidos por ideas avasalladoras, la curacion es frecuente",
+     "same_as": [
+      "PO-dbae93033c9d"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "En los de lesiones de afectividad,—como nosotros los llamamos",
+     "same_as": [
+      "PO-dbae93033c9d"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "He says it against Julián, who has just said that few recover",
+     "why_en": "The stage direction has him turn on Julián",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "sujeta-a-un-regimen",
+   "work_passages": [
+    "WP-58aac75e966d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Guarded, observed, treated, and then free.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El doctor Chinchilla",
+       "id": "CH-69d0571f4a7a"
+      },
+      {
+       "role": "addressee",
+       "who": "Don Luis de Sodupe",
+       "id": "CH-c6c191e9cfa9"
+      }
+     ],
+     "words": "la escolta que me acompaña pondré á sus órdenes, para que la demente sea por ella custodiada"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "guards",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "the escort",
+     "object": "the madwoman",
+     "object_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s2",
+     "relation": "observes",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Doctor Chinchilla",
+     "subject_ids": [
+      "CH-69d0571f4a7a"
+     ],
+     "object": "her",
+     "object_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s3",
+     "relation": "is put",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "Margarita",
+     "subject_ids": [
+      "CH-8d9689d22fdc"
+     ],
+     "object": "under a scientific treatment",
+     "subject_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s4",
+     "relation": "will be",
+     "kind": "becomes",
+     "holds": "lasting",
+     "subject": "Margarita",
+     "subject_ids": [
+      "CH-8d9689d22fdc"
+     ],
+     "object": "free and happy"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s4",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "para que la demente sea por ella custodiada",
+     "same_as": [
+      "PO-0a697ed27f66"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "observada por mí",
+     "same_as": [
+      "PO-0a697ed27f66"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "sujeta á un régimen científico",
+     "same_as": [
+      "PO-0a697ed27f66"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "podamos esperar verla pronto libre y feliz",
+     "same_as": [
+      "PO-0a697ed27f66"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "sujeta á un régimen científico,—podamos esperar verla pronto libre y feliz",
+     "same_as": [
+      "PO-0a697ed27f66"
+     ]
+    }
+   ],
+   "markers": [
+    {
+     "words": "esperar",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c4",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "It also takes her out of the hands of the judge and of the crowd",
+     "why_en": "He says that others must not be able to dispose of her",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "ya-al-elegirla-la-honre",
+   "work_passages": [
+    "WP-f2224945c022"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A duke and a duchess weigh low birth.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Luis de Sodupe",
+       "id": "CH-c6c191e9cfa9"
+      },
+      {
+       "role": "addressee",
+       "who": "Clemencia",
+       "id": "CH-fae6f0df7cb6"
+      }
+     ],
+     "words": "Que en cuna humilde nació\ny que á duquesa llegó\ncomo Margarita ahora"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Clemencia",
+       "id": "CH-fae6f0df7cb6"
+      },
+      {
+       "role": "addressee",
+       "who": "Don Luis de Sodupe",
+       "id": "CH-c6c191e9cfa9"
+      }
+     ],
+     "words": "La infeliz en su abolengo\npoco afortunada fué"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Luis de Sodupe",
+       "id": "CH-c6c191e9cfa9"
+      },
+      {
+       "role": "addressee",
+       "who": "Clemencia",
+       "id": "CH-fae6f0df7cb6"
+      }
+     ],
+     "words": "Ya al elegirla la honré",
+     "answers": "y2"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was born",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Clemencia",
+     "subject_ids": [
+      "CH-fae6f0df7cb6"
+     ],
+     "object": "in a humble cradle"
+    },
+    {
+     "key": "s2",
+     "relation": "became",
+     "kind": "becomes",
+     "holds": "lasting",
+     "subject": "Clemencia",
+     "subject_ids": [
+      "CH-fae6f0df7cb6"
+     ],
+     "object": "a duchess, as Margarita does now"
+    },
+    {
+     "key": "s3",
+     "relation": "was fortunate",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Margarita",
+     "subject_ids": [
+      "CH-8d9689d22fdc"
+     ],
+     "object": "in her ancestry"
+    },
+    {
+     "key": "s4",
+     "relation": "gave honour",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the duke of Fontibre",
+     "subject_ids": [
+      "CH-c6c191e9cfa9"
+     ],
+     "object": "to Margarita, by choosing her"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "en cuna humilde nació",
+     "same_as": [
+      "PO-cafa88be4f3f"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "que á duquesa llegó\ncomo Margarita ahora"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "en su abolengo\npoco afortunada fué",
+     "same_as": [
+      "PO-e4d19cdf3b27"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Ya al elegirla la honré",
+     "same_as": [
+      "PO-70e3f3b93f72"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "Honour comes down from the man who has it to the woman he picks",
+     "why_en": "He adds that he has enough to give and to keep",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "dice-el-mundo-que-estoy-loca",
+   "work_passages": [
+    "WP-4d892dda3e89"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The waltz of false honour. She turns the word round.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Margarita de Idubeda",
+       "id": "CH-8d9689d22fdc"
+      },
+      {
+       "role": "addressee",
+       "who": "Don Luis de Sodupe",
+       "id": "CH-c6c191e9cfa9"
+      },
+      {
+       "role": "addressee",
+       "who": "Don Julián de Castro",
+       "id": "CH-e355ac1a41fe"
+      }
+     ],
+     "words": "es el mundo quien lo está"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the world"
+      }
+     ],
+     "words": "Dice el mundo que estoy loca"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Margarita",
+     "subject_ids": [
+      "CH-8d9689d22fdc"
+     ],
+     "object": "mad"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the world",
+     "object": "mad"
+    },
+    {
+     "key": "s3",
+     "relation": "weeps",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "a mother who loses a child",
+     "norm": "must"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contradicts",
+     "from": "s2",
+     "to": "s1"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "estoy loca",
+     "same_as": [
+      "PO-88cf3d6825f7"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "es el mundo quien lo está",
+     "same_as": [
+      "PO-88cf3d6825f7"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "La madre que pierde un hijo\nqué ha de hacer sino llorar?"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Dice el mundo que estoy loca\ny es el mundo quien lo está",
+     "same_as": [
+      "PO-88cf3d6825f7"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "What they call madness is grief",
+     "why_en": "She gives it as the reason right after",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c2",
+     "says_en": "The madness of the world is that it dishonours the woman and not the man",
+     "why_en": "The next lines ask why he who sinned with her keeps his honour",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "ninos-y-locos",
+   "work_passages": [
+    "WP-6d20851a13bf"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-28",
+   "note_en": "The guilty man is afraid of what she may say.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Julián de Castro",
+       "id": "CH-e355ac1a41fe"
+      }
+     ],
+     "words": "Niños y locos dicen la verdad"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "tell",
+     "kind": "acts",
+     "holds": "by_nature",
+     "subject": "children and the mad",
+     "object": "the truth",
+     "subject_group": "HEA.MADNESS",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "verdad"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Niños y locos dicen la verdad",
+     "same_as": [
+      "PO-94991fb6822c"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "hecho-un-jandalo",
+   "work_passages": [
+    "WP-4cbfa232d5d7"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Two ways out of the valley for a man.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pablo Mur",
+       "id": "CH-b493edf770b6"
+      },
+      {
+       "role": "addressee",
+       "who": "El padre Vicente",
+       "id": "CH-10fb3f2ac971"
+      }
+     ],
+     "words": "pensando en irme á Comillas á casa de mi primo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "takes",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Pablo",
+     "subject_ids": [
+      "CH-b493edf770b6"
+     ],
+     "object": "the first ship for the Indies"
+    },
+    {
+     "key": "s2",
+     "relation": "comes back from Jerez",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "Pablo",
+     "subject_ids": [
+      "CH-b493edf770b6"
+     ],
+     "object": "as a jándalo, with a girl on the horse behind him"
+    },
+    {
+     "key": "s3",
+     "relation": "makes envious",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Pablo",
+     "subject_ids": [
+      "CH-b493edf770b6"
+     ],
+     "object": "the girls who laughed at him"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s3",
+     "to": "s2"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "leaves_open",
+     "words": "me metiera en el primer barco que saliese para las Indias"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "leaves_open",
+     "words": "emprender el camino de Jerez para volver en su dia hecho un jándalo con una moza á las ancas",
+     "same_as": [
+      "PO-194c39e52f07"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "leaves_open",
+     "words": "con quien dar dentera á esas"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "hecho un jándalo con una moza á las ancas con quien dar dentera á esas",
+     "same_as": [
+      "PO-194c39e52f07"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "como-los-ninos",
+   "work_passages": [
+    "WP-cab275fab71f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "How to handle the people who wanted to kill her.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El doctor Chinchilla",
+       "id": "CH-69d0571f4a7a"
+      },
+      {
+       "role": "addressee",
+       "who": "El padre Vicente",
+       "id": "CH-10fb3f2ac971"
+      }
+     ],
+     "words": "El pueblo es como los niños: no hay más que saber distraerlo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are like",
+     "kind": "like",
+     "holds": "by_nature",
+     "subject": "the people",
+     "object": "children",
+     "subject_group": "COM.PASIEGO",
+     "subject_ids": [
+      "CH-9d7786f6ce6f"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "often",
+     "subject": "the people",
+     "object": "distracted",
+     "subject_group": "COM.PASIEGO",
+     "subject_ids": [
+      "CH-9d7786f6ce6f"
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "explains",
+     "from": "s1",
+     "to": "s2"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "El pueblo es como los niños",
+     "same_as": [
+      "PO-4dd1ae38e01f"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "no hay más que saber distraerlo",
+     "same_as": [
+      "PO-4dd1ae38e01f"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "El pueblo es como los niños: no hay más que saber distraerlo",
+     "same_as": [
+      "PO-4dd1ae38e01f"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "yo-no-estoy-loca",
+   "work_passages": [
+    "WP-fed7c890dd9c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "She asks it like a child.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Luis de Sodupe",
+       "id": "CH-c6c191e9cfa9"
+      },
+      {
+       "role": "addressee",
+       "who": "Margarita de Idubeda",
+       "id": "CH-8d9689d22fdc"
+      }
+     ],
+     "words": "Loco me vuelves!"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Margarita de Idubeda",
+       "id": "CH-8d9689d22fdc"
+      },
+      {
+       "role": "addressee",
+       "who": "Don Luis de Sodupe",
+       "id": "CH-c6c191e9cfa9"
+      }
+     ],
+     "words": "Yo no estoy loca?"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is driven mad",
+     "kind": "becomes",
+     "holds": "for_now",
+     "subject": "the duke of Fontibre",
+     "subject_ids": [
+      "CH-c6c191e9cfa9"
+     ],
+     "object": "by her love"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Margarita",
+     "subject_ids": [
+      "CH-8d9689d22fdc"
+     ],
+     "object": "mad"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Loco me vuelves!"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "Yo no estoy loca?",
+     "same_as": [
+      "PO-242811442fe8"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y2",
+     "met": "not_told",
+     "told_by": "reader",
+     "note_en": "The passage has no answer. She goes on speaking herself."
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "She has caught the word he used for his love",
+     "why_en": "He says «Loco me vuelves» just before",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "pobre-loco",
+   "work_passages": [
+    "WP-94664fda63b4"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The word goes back to a man in his right mind.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Margarita de Idubeda",
+       "id": "CH-8d9689d22fdc"
+      },
+      {
+       "role": "addressee",
+       "who": "Don Luis de Sodupe",
+       "id": "CH-c6c191e9cfa9"
+      }
+     ],
+     "words": "Pobre loco!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "the duke of Fontibre",
+     "subject_ids": [
+      "CH-c6c191e9cfa9"
+     ],
+     "object": "a poor madman",
+     "subject_group": "HEA.MADNESS",
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "Pobre"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Pobre loco!",
+     "same_as": [
+      "PO-51e0a6735fc8"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "She thinks him mad because he says that their child lives",
+     "why_en": "He has just asked her not to believe that it is dead",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "guardar-a-una-pasiega",
+   "work_passages": [
+    "WP-d1ee4658aa65"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The song that opens the wedding.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Los pasiegos y las pasiegas",
+       "id": "CH-9d7786f6ce6f"
+      }
+     ],
+     "words": "Es guardar á una pasiega\nagua en cuévano guardar"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is like",
+     "kind": "like",
+     "holds": "by_nature",
+     "subject": "to keep watch over a pasiega",
+     "object": "keeping water in a basket",
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s2",
+     "relation": "is like",
+     "kind": "like",
+     "holds": "by_nature",
+     "subject": "to keep watch over a pasiega",
+     "object": "asking the Pas not to flow into the sea",
+     "subject_group": "COM.PASIEGO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Es guardar á una pasiega\nagua en cuévano guardar",
+     "same_as": [
+      "PO-1e047f8cad06"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "pedir que pare al Pisueña\ny que el Pas no vaya al mar"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "No father or husband can stop her doing as she likes",
+     "why_en": "They sing it at the wedding of one who had a child in secret",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "vuelven-duquesas",
+   "work_passages": [
+    "WP-2f85c0ecb1ec"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "What a pasiega may hope for when she leaves.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Los pasiegos y las pasiegas",
+       "id": "CH-9d7786f6ce6f"
+      }
+     ],
+     "words": "Del valle de Pas salen.\n—Trébole, trébole—\nmuchas pasiegas"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "leave the valley",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "many pasiegas",
+     "object": "in short skirts",
+     "subject_group": "COM.PASIEGO",
+     "subject_ids": [
+      "CH-e0f88534eda6"
+     ],
+     "amount": "several"
+    },
+    {
+     "key": "s2",
+     "relation": "come back",
+     "kind": "becomes",
+     "holds": "often",
+     "subject": "many pasiegas",
+     "object": "as duchesses",
+     "subject_group": "COM.PASIEGO",
+     "subject_ids": [
+      "CH-e0f88534eda6"
+     ],
+     "amount": "several"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s1",
+     "to": "s2"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "muchas pasiegas\n—trébole ¡ay!—\ncon la saya rabona",
+     "same_as": [
+      "PO-431673eb280a"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "muchas pasiegas\n—trébole ¡ay!—\ncon la saya rabona.\n—Trébole, trébole—\nvuelven duquesas",
+     "same_as": [
+      "PO-431673eb280a"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "con la saya rabona.\n—Trébole, trébole—\nvuelven duquesas",
+     "same_as": [
+      "PO-431673eb280a"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "It is a boast and a joke at Margarita, who marries a duke that day",
+     "why_en": "They sing it while the wedding goes by",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "el-loco-es-el",
+   "work_passages": [
+    "WP-08383097f6ab"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Out of envy they move the word from her to him.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Las pasiegas",
+       "id": "CH-e0f88534eda6"
+      }
+     ],
+     "words": "Loca la Margarita,\n—mírala, mírala!—\nestaba ayer"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "once",
+     "subject": "Margarita",
+     "subject_ids": [
+      "CH-8d9689d22fdc"
+     ],
+     "object": "mad yesterday"
+    },
+    {
+     "key": "s2",
+     "relation": "marries",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the duke of Fontibre",
+     "subject_ids": [
+      "CH-c6c191e9cfa9"
+     ],
+     "object": "her today"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "the duke of Fontibre",
+     "subject_ids": [
+      "CH-c6c191e9cfa9"
+     ],
+     "object": "the mad one"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Loca la Margarita,\n—mírala, mírala!—\nestaba ayer",
+     "same_as": [
+      "PO-0a69b244aad0"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Con ella hoy casa el duque"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "el loco es él!",
+     "same_as": [
+      "PO-0cc77f55503c"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Con ella hoy casa el duque...\n—mírala, mírala—\nel loco es él!",
+     "same_as": [
+      "PO-0cc77f55503c"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "A duke who marries a village girl must be mad",
+     "why_en": "They sing it with envy, says the stage direction",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "la-hija-y-la-razon",
+   "work_passages": [
+    "WP-9c5de8299118"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "One woman gets back what the other loses.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Clemencia",
+       "id": "CH-fae6f0df7cb6"
+      }
+     ],
+     "words": "El hijo amado y la razon recobra\ncuando yo pierdo la hija y la razon"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "recovers",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "Margarita",
+     "subject_ids": [
+      "CH-8d9689d22fdc"
+     ],
+     "object": "her child and her reason"
+    },
+    {
+     "key": "s2",
+     "relation": "loses",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "Clemencia",
+     "subject_ids": [
+      "CH-fae6f0df7cb6"
+     ],
+     "object": "her daughter and her reason"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s1",
+     "to": "s2"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "El hijo amado y la razon recobra",
+     "same_as": [
+      "PO-11f62085a904"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "yo pierdo la hija y la razon",
+     "same_as": [
+      "PO-11f62085a904"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "El hijo amado y la razon recobra\ncuando yo pierdo la hija y la razon",
+     "same_as": [
+      "PO-11f62085a904"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "It is a punishment from God",
+     "why_en": "She calls it «castigo justo» right after",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "una-pasiega-del-valle",
+   "work_passages": [
+    "WP-30b9bf25db71"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "He tells Pablo that somebody has loved him.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El doctor Chinchilla",
+       "id": "CH-69d0571f4a7a"
+      },
+      {
+       "role": "addressee",
+       "who": "Pablo Mur",
+       "id": "CH-b493edf770b6"
+      }
+     ],
+     "words": "de tí estuvo enamorada\ny aun sospecho que lo está"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the widow in mourning",
+     "subject_ids": [
+      "CH-e10b9d124a25"
+     ],
+     "object": "a pasiega of the valley",
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the widow in mourning",
+     "subject_ids": [
+      "CH-e10b9d124a25"
+     ],
+     "object": "of matchless beauty",
+     "ideas": [
+      {
+       "idea": "beautiful",
+       "word": "belleza"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "was in love",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the widow in mourning",
+     "subject_ids": [
+      "CH-e10b9d124a25"
+     ],
+     "object": "with Pablo"
+    },
+    {
+     "key": "s4",
+     "relation": "is still in love",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "the widow in mourning",
+     "subject_ids": [
+      "CH-e10b9d124a25"
+     ],
+     "object": "with Pablo"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Una pasiega del valle",
+     "same_as": [
+      "PO-9951bb4cd721"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "de belleza sin igual"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "de tí estuvo enamorada"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "aun sospecho que lo está"
+    }
+   ],
+   "markers": [
+    {
+     "words": "sospecho",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c4",
+       "sure": "stated"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "por-virtuosa-eligio",
+   "work_passages": [
+    "WP-c86cf1167b47"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The one chosen is the one who did not offer herself.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Luis de Eguílaz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El padre Vicente",
+       "id": "CH-10fb3f2ac971"
+      },
+      {
+       "role": "addressee",
+       "who": "Los pasiegos y las pasiegas",
+       "id": "CH-9d7786f6ce6f"
+      }
+     ],
+     "words": "Pasiegos del valle,\noid la eleccion"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are",
+     "kind": "called",
+     "holds": "lasting",
+     "subject": "the people",
+     "object": "pasiegos of the valley",
+     "subject_group": "COM.PASIEGO",
+     "subject_ids": [
+      "CH-9d7786f6ce6f"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "the widow in mourning",
+     "subject_ids": [
+      "CH-e10b9d124a25"
+     ],
+     "object": "a hidden violet"
+    },
+    {
+     "key": "s3",
+     "relation": "was married off",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the widow in mourning",
+     "subject_ids": [
+      "CH-e10b9d124a25"
+     ],
+     "object": "by force"
+    },
+    {
+     "key": "s4",
+     "relation": "chose her",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Doctor Chinchilla",
+     "subject_ids": [
+      "CH-69d0571f4a7a"
+     ],
+     "object": "as virtuous"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the widow in mourning",
+     "subject_ids": [
+      "CH-e10b9d124a25"
+     ],
+     "object": "virtuous",
+     "ideas": [
+      {
+       "idea": "good",
+       "word": "virtuosa"
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s5",
+     "to": "s4"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Pasiegos del valle"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Una violeta escondida",
+     "same_as": [
+      "PO-7f676fc348e1"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "la que casaron por fuerza",
+     "same_as": [
+      "PO-7f676fc348e1"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "por virtuosa eligió",
+     "same_as": [
+      "PO-7f676fc348e1"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "por virtuosa",
+     "same_as": [
+      "PO-7f676fc348e1"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "por virtuosa eligió",
+     "same_as": [
+      "PO-7f676fc348e1"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "Virtue counts for more than the milk and the finery the others showed",
+     "why_en": "She stood apart all through the choosing",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s3",
+     "what_en": "who married her off by force",
+     "mark": "not_stated"
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "work": "WK-aec65169ddee",
+   "speaker": "the play, which has no narrator",
+   "name_es": "La obra, que no tiene narrador",
+   "name_en": "The play, which has no narrator",
+   "stands": "other"
+  },
+  {
+   "work": "WK-aec65169ddee",
+   "speaker": "Los pasiegos y las pasiegas",
+   "name_es": "Los pasiegos y las pasiegas",
+   "name_en": "The pasiegos and pasiegas",
+   "stands": "own"
+  },
+  {
+   "work": "WK-aec65169ddee",
+   "speaker": "Pablo Mur",
+   "name_es": "Pablo Mur",
+   "name_en": "Pablo",
+   "stands": "own"
+  },
+  {
+   "work": "WK-aec65169ddee",
+   "speaker": "Clemencia",
+   "name_es": "Clemencia",
+   "name_en": "Clemencia",
+   "stands": "other"
+  },
+  {
+   "work": "WK-aec65169ddee",
+   "speaker": "Don Julián de Castro",
+   "name_es": "Don Julián de Castro",
+   "name_en": "Julián",
+   "stands": "other"
+  },
+  {
+   "work": "WK-aec65169ddee",
+   "speaker": "Margarita de Idubeda",
+   "name_es": "Margarita de Idubeda",
+   "name_en": "Margarita",
+   "stands": "own"
+  },
+  {
+   "work": "WK-aec65169ddee",
+   "speaker": "Las pasiegas",
+   "name_es": "Las pasiegas",
+   "name_en": "The pasiegas",
+   "stands": "own"
+  },
+  {
+   "work": "WK-aec65169ddee",
+   "speaker": "Los pasiegos",
+   "name_es": "Los pasiegos",
+   "name_en": "The pasiegos",
+   "stands": "own"
+  },
+  {
+   "work": "WK-aec65169ddee",
+   "speaker": "El doctor Chinchilla",
+   "name_es": "El doctor Chinchilla",
+   "name_en": "Doctor Chinchilla",
+   "stands": "other"
+  },
+  {
+   "work": "WK-aec65169ddee",
+   "speaker": "Lucía de Idubeda",
+   "name_es": "Lucía de Idubeda",
+   "name_en": "Lucía",
+   "stands": "own"
+  },
+  {
+   "work": "WK-aec65169ddee",
+   "speaker": "Don Luis de Sodupe",
+   "name_es": "Don Luis de Sodupe",
+   "name_en": "The duke of Fontibre",
+   "stands": "other"
+  },
+  {
+   "work": "WK-aec65169ddee",
+   "speaker": "the people of the village",
+   "name_es": "La gente del pueblo",
+   "name_en": "The people of the village",
+   "stands": "other"
+  },
+  {
+   "work": "WK-aec65169ddee",
+   "speaker": "El padre Vicente",
+   "name_es": "El padre Vicente",
+   "name_en": "Father Vicente",
+   "stands": "other"
+  },
+  {
+   "work": "WK-aec65169ddee",
+   "speaker": "the world",
+   "name_es": "El mundo",
+   "name_en": "The world",
+   "stands": "other"
+  }
+ ],
+ "voice_people": [
+  {
+   "work": "WK-aec65169ddee",
+   "speaker": "Los pasiegos y las pasiegas",
+   "id": "CH-9d7786f6ce6f",
+   "how": "is"
+  },
+  {
+   "work": "WK-aec65169ddee",
+   "speaker": "Pablo Mur",
+   "id": "CH-b493edf770b6",
+   "how": "is"
+  },
+  {
+   "work": "WK-aec65169ddee",
+   "speaker": "Clemencia",
+   "id": "CH-fae6f0df7cb6",
+   "how": "is"
+  },
+  {
+   "work": "WK-aec65169ddee",
+   "speaker": "Don Julián de Castro",
+   "id": "CH-e355ac1a41fe",
+   "how": "is"
+  },
+  {
+   "work": "WK-aec65169ddee",
+   "speaker": "Margarita de Idubeda",
+   "id": "CH-8d9689d22fdc",
+   "how": "is"
+  },
+  {
+   "work": "WK-aec65169ddee",
+   "speaker": "Las pasiegas",
+   "id": "CH-e0f88534eda6",
+   "how": "is"
+  },
+  {
+   "work": "WK-aec65169ddee",
+   "speaker": "Los pasiegos",
+   "id": "CH-e95902c43ac0",
+   "how": "is"
+  },
+  {
+   "work": "WK-aec65169ddee",
+   "speaker": "El doctor Chinchilla",
+   "id": "CH-69d0571f4a7a",
+   "how": "is"
+  },
+  {
+   "work": "WK-aec65169ddee",
+   "speaker": "Lucía de Idubeda",
+   "id": "CH-bdb5e73fb80c",
+   "how": "is"
+  },
+  {
+   "work": "WK-aec65169ddee",
+   "speaker": "Don Luis de Sodupe",
+   "id": "CH-c6c191e9cfa9",
+   "how": "is"
+  },
+  {
+   "work": "WK-aec65169ddee",
+   "speaker": "El padre Vicente",
+   "id": "CH-10fb3f2ac971",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "character": "CH-8d9689d22fdc",
+   "rank": "commoner",
+   "living": "not_stated",
+   "end": {
+    "rank": "noble",
+    "living": "not_stated"
+   }
+  },
+  {
+   "character": "CH-fae6f0df7cb6",
+   "rank": "noble",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-bdb5e73fb80c",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-c6c191e9cfa9",
+   "rank": "noble",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-69d0571f4a7a",
+   "rank": "not_stated",
+   "living": "learning"
+  },
+  {
+   "character": "CH-e355ac1a41fe",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-10fb3f2ac971",
+   "rank": "clergy",
+   "living": "church"
+  },
+  {
+   "character": "CH-b493edf770b6",
+   "rank": "not_stated",
+   "living": "carrying"
+  },
+  {
+   "character": "CH-e32a3bd6575d",
+   "rank": "not_stated",
+   "living": "service"
+  },
+  {
+   "character": "CH-e10b9d124a25",
+   "rank": "not_stated",
+   "living": "not_stated",
+   "end": {
+    "rank": "not_stated",
+    "living": "service"
+   }
+  },
+  {
+   "character": "CH-e95902c43ac0",
+   "rank": "not_stated",
+   "living": "carrying"
+  },
+  {
+   "character": "CH-e0f88534eda6",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-9d7786f6ce6f",
+   "rank": "not_stated",
+   "living": "mixed"
+  },
+  {
+   "character": "CH-b0fc2b39d250",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "work": "WK-aec65169ddee",
+   "speaker": "the play, which has no narrator",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "work": "WK-aec65169ddee",
+   "speaker": "the people of the village",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "work": "WK-aec65169ddee",
+   "speaker": "the world",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "not_stated"
+  }
+ ],
+ "judgements": [
+  {
+   "record": "CH-8d9689d22fdc",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-fae6f0df7cb6",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "covers": "whole",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "CH-bdb5e73fb80c",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-c6c191e9cfa9",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-69d0571f4a7a",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "covers": "whole",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "CH-e355ac1a41fe",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-10fb3f2ac971",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-b493edf770b6",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-e32a3bd6575d",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-e10b9d124a25",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-e95902c43ac0",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "covers": "whole",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "CH-e0f88534eda6",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "covers": "whole",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "CH-9d7786f6ce6f",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "covers": "whole",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "CH-b0fc2b39d250",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "covers": "whole",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "PO-3505c340dac1",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-3505c340dac1",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-5cdba47c28b8",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-5cdba47c28b8",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-3676776c4778",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-3676776c4778",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-8163fe271a06",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "self",
+   "settled": "self",
+   "why_en": "Both belong to the group named, so whoever speaks does it from inside."
+  },
+  {
+   "record": "PO-8163fe271a06",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-f1907bdbf267",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-f1907bdbf267",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-481fe2309f50",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-481fe2309f50",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-25944034ed18",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-25944034ed18",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-63c4eaee4225",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-63c4eaee4225",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-3694ecc7144e",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-3694ecc7144e",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-905c306e5fa2",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "self",
+   "settled": "self",
+   "why_en": "Both belong to the group named, so whoever speaks does it from inside."
+  },
+  {
+   "record": "PO-905c306e5fa2",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-ed6ef0675eec",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "self",
+   "settled": "self",
+   "why_en": "Both belong to the group named, so whoever speaks does it from inside."
+  },
+  {
+   "record": "PO-ed6ef0675eec",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "good",
+   "why_en": "He pictures her as a queen in his house, with her children like birds in a nest. His own side is praise."
+  },
+  {
+   "record": "PO-951a0b9ec07d",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "self",
+   "settled": "self",
+   "why_en": "Both belong to the group named, so whoever speaks does it from inside."
+  },
+  {
+   "record": "PO-951a0b9ec07d",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-b9bc57f99d7a",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "decides",
+   "settled": "decides",
+   "why_en": "He chooses the wet nurse in the name of the king, so the people of the valley are before somebody who decides."
+  },
+  {
+   "record": "PO-b9bc57f99d7a",
+   "matter": "favour",
+   "reading_1": "mixed",
+   "reading_2": "good",
+   "settled": "good",
+   "why_en": "He promises the king the best of nurses. That he praises her like an animal belongs to how the play treats him."
+  },
+  {
+   "record": "PO-0652e6e31ac7",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-0652e6e31ac7",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-6d3c60c61fc3",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-6d3c60c61fc3",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-bfc6a230c703",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "self",
+   "settled": "self",
+   "why_en": "Both belong to the group named, so whoever speaks does it from inside."
+  },
+  {
+   "record": "PO-bfc6a230c703",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-7840bd8afe23",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-7840bd8afe23",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-48d7e56eb53d",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "self",
+   "settled": "self",
+   "why_en": "Both belong to the group named, so whoever speaks does it from inside."
+  },
+  {
+   "record": "PO-48d7e56eb53d",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-211cf78bc189",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "self",
+   "settled": "self",
+   "why_en": "Both belong to the group named, so whoever speaks does it from inside."
+  },
+  {
+   "record": "PO-211cf78bc189",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-14c56e6773cb",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "decides",
+   "settled": "decides",
+   "why_en": "He chooses the wet nurse in the name of the king, so the people of the valley are before somebody who decides."
+  },
+  {
+   "record": "PO-14c56e6773cb",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-5bf4b607275c",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-5bf4b607275c",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-5fc9b29be1c2",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-5fc9b29be1c2",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "good",
+   "why_en": "They say that a pasiego would know more than the authors."
+  },
+  {
+   "record": "PO-77fa1fb5f944",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "decides",
+   "settled": "decides",
+   "why_en": "He chooses the wet nurse in the name of the king, so the people of the valley are before somebody who decides."
+  },
+  {
+   "record": "PO-77fa1fb5f944",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-6c0b843864ba",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-6c0b843864ba",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-33dccdd19897",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-33dccdd19897",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-84acc917535f",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "decides",
+   "settled": "decides",
+   "why_en": "He chooses the wet nurse in the name of the king, so the people of the valley are before somebody who decides."
+  },
+  {
+   "record": "PO-84acc917535f",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-197ca6558388",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "decides",
+   "settled": "decides",
+   "why_en": "He chooses the wet nurse in the name of the king, so the people of the valley are before somebody who decides."
+  },
+  {
+   "record": "PO-197ca6558388",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-3495a51f7917",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-3495a51f7917",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-cafa88be4f3f",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-cafa88be4f3f",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "A bare fact about her birth, granted to compare her with Margarita."
+  },
+  {
+   "record": "PO-e4d19cdf3b27",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-e4d19cdf3b27",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-70e3f3b93f72",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-70e3f3b93f72",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "good",
+   "why_en": "He answers his mother and takes the side of Margarita."
+  },
+  {
+   "record": "PO-194c39e52f07",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-194c39e52f07",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-4dd1ae38e01f",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "decides",
+   "settled": "decides",
+   "why_en": "He chooses the wet nurse in the name of the king, so the people of the valley are before somebody who decides."
+  },
+  {
+   "record": "PO-4dd1ae38e01f",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-1e047f8cad06",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-1e047f8cad06",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-431673eb280a",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-431673eb280a",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-9951bb4cd721",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "decides",
+   "settled": "decides",
+   "why_en": "He chooses the wet nurse in the name of the king, so the people of the valley are before somebody who decides."
+  },
+  {
+   "record": "PO-9951bb4cd721",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "good",
+   "why_en": "He goes on to praise her beauty."
+  },
+  {
+   "record": "PO-7f676fc348e1",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "He reads out a choice that somebody else has made."
+  },
+  {
+   "record": "PO-7f676fc348e1",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-b5511a937a45",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-b5511a937a45",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-2e7d73e49775",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-2e7d73e49775",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-19f05da2558a",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-19f05da2558a",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-751f8884ced3",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-751f8884ced3",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-c26680d56bcb",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-c26680d56bcb",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-5eb51cad07e8",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-5eb51cad07e8",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-f13b86da3693",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-f13b86da3693",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-60a44da98e91",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-60a44da98e91",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-dbae93033c9d",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "He explains the illness in general, and has nobody of that group before him."
+  },
+  {
+   "record": "PO-dbae93033c9d",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-0a697ed27f66",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-0a697ed27f66",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-88cf3d6825f7",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-88cf3d6825f7",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-94991fb6822c",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-94991fb6822c",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-242811442fe8",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-242811442fe8",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-51e0a6735fc8",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-51e0a6735fc8",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-0a69b244aad0",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-0a69b244aad0",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "bad",
+   "why_en": "They sing it at her on her wedding day, and call the duke mad for marrying her."
+  },
+  {
+   "record": "PO-0cc77f55503c",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-0cc77f55503c",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-11f62085a904",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "self",
+   "settled": "self",
+   "why_en": "It is her own reason that she loses."
+  },
+  {
+   "record": "PO-11f62085a904",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-ade7dbb466eb",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-ade7dbb466eb",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-f54cf9293cf1",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "self",
+   "settled": "self",
+   "why_en": "Both belong to the group named, so whoever speaks does it from inside."
+  },
+  {
+   "record": "SC-f54cf9293cf1",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-0a87bd256a1b",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-0a87bd256a1b",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-dca6ddb077fe",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "self",
+   "settled": "self",
+   "why_en": "Both belong to the group named, so whoever speaks does it from inside."
+  },
+  {
+   "record": "SC-dca6ddb077fe",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-d4bb82557943",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "self",
+   "settled": "self",
+   "why_en": "Both belong to the group named, so whoever speaks does it from inside."
+  },
+  {
+   "record": "SC-d4bb82557943",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-bff99a6bbecf",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "decides",
+   "settled": "decides",
+   "why_en": "He chooses the wet nurse in the name of the king, so the people of the valley are before somebody who decides."
+  },
+  {
+   "record": "SC-bff99a6bbecf",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-2f07a1cbffb2",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-2f07a1cbffb2",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-bc1c17f624fa",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-bc1c17f624fa",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-d719b7882b65",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-d719b7882b65",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-a747a935b425",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-a747a935b425",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-22e42b5677c1",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "decides",
+   "settled": "decides",
+   "why_en": "He chooses the wet nurse in the name of the king, so the people of the valley are before somebody who decides."
+  },
+  {
+   "record": "SC-22e42b5677c1",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-646fd1f82965",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "He reads out a choice that somebody else has made."
+  },
+  {
+   "record": "SC-646fd1f82965",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  }
+ ],
+ "placed": [
+  {
+   "record": "SC-2f07a1cbffb2",
+   "words": "la pobre loca",
+   "group": "HEA.MADNESS",
+   "about": "person"
+  },
+  {
+   "record": "SC-22e42b5677c1",
+   "words": "de belleza sin igual",
+   "group": "COM.PASIEGO",
+   "about": "person"
+  },
+  {
+   "record": "SC-646fd1f82965",
+   "words": "por virtuosa",
+   "group": "COM.PASIEGO",
+   "about": "person"
+  }
+ ],
+ "trait_ideas": [
+  {
+   "record": "PO-3505c340dac1",
+   "words": "un pájaro audaz",
+   "idea": "brave"
+  },
+  {
+   "record": "PO-481fe2309f50",
+   "words": "pobre lugareña",
+   "idea": "poor"
+  },
+  {
+   "record": "PO-25944034ed18",
+   "words": "pobre y plebeya",
+   "idea": "poor"
+  },
+  {
+   "record": "PO-3694ecc7144e",
+   "words": "el palo manejan",
+   "idea": "able"
+  },
+  {
+   "record": "PO-0652e6e31ac7",
+   "words": "la verdad",
+   "idea": "honest"
+  },
+  {
+   "record": "PO-6d3c60c61fc3",
+   "words": "Miserable",
+   "idea": "bad"
+  },
+  {
+   "record": "PO-bfc6a230c703",
+   "words": "los muy bellacos",
+   "idea": "bad"
+  },
+  {
+   "record": "PO-7840bd8afe23",
+   "words": "nos deslomamos",
+   "idea": "worker"
+  },
+  {
+   "record": "PO-48d7e56eb53d",
+   "words": "los muy gandules",
+   "idea": "idle"
+  },
+  {
+   "record": "PO-211cf78bc189",
+   "words": "un milagro",
+   "idea": "admired"
+  },
+  {
+   "record": "PO-14c56e6773cb",
+   "words": "bribones",
+   "idea": "bad"
+  },
+  {
+   "record": "PO-14c56e6773cb",
+   "words": "los muy bellacos",
+   "idea": "bad"
+  },
+  {
+   "record": "PO-5bf4b607275c",
+   "words": "de envidia las madrileñas\nal verme se morirán",
+   "idea": "admired"
+  },
+  {
+   "record": "PO-7f676fc348e1",
+   "words": "virtuosa",
+   "idea": "good"
+  },
+  {
+   "record": "PO-5eb51cad07e8",
+   "words": "pobre loca",
+   "idea": "wretched"
+  },
+  {
+   "record": "PO-60a44da98e91",
+   "words": "fingido",
+   "idea": "liar"
+  },
+  {
+   "record": "PO-94991fb6822c",
+   "words": "dicen la verdad",
+   "idea": "honest"
+  },
+  {
+   "record": "PO-51e0a6735fc8",
+   "words": "Pobre loco",
+   "idea": "wretched"
+  },
+  {
+   "record": "PO-3495a51f7917",
+   "words": "insociable",
+   "idea": "apart"
+  }
+ ]
+}
