@@ -9,21 +9,23 @@
 
 Un cantar llega a la base por cuatro manos, y cada una se guarda aparte:
 
-1. **La voz del cantar**: una mujer, un hombre, "nosotros", alguien que se burla. Va en `value` y en la tabla de abajo. No es la voz de Rogelia Gayo.
-2. **Quien lo dicta**: Rogelia Gayo, que dirigía un grupo que bailaba en escenarios. Va en `speaker_id`.
+1. **La voz del cantar**: una mujer, un hombre, "nosotros", alguien que se burla. Va en `works.json` (`speaker_es`) y en la tabla de abajo. No es la voz de Rogelia Gayo.
+2. **Quien lo dicta**: Rogelia Gayo, que dirigía un grupo que bailaba en escenarios. Es `author` del suceso del dictado.
 3. **Quien lo escribe**: Antón Ochoa, abogado y administrador de los bienes del marqués de Ferrera en Valdés. Es el `clerk` del suceso.
 4. **Quien lo publica**: el Muséu del Pueblu d'Asturies, en 2014.
 
-La fecha de 1929 es la del dictado (`date_said` y `said_in`). La de la composición no se sabe, y por eso `date` queda vacía. Que un vaqueiro cante algo no prueba que los vaqueiros lo inventaran: el número 11 y el 15 se cantaban en toda España en 1865.
+La fecha de 1929 es la del dictado, y está en el suceso. La de la composición no se sabe, y por eso `written` queda vacía. **Dónde está cada cosa.** Los cantares van en `works.json`, el sitio que la base tiene para novelas, comedias y canciones ([docs/WORKS.md](../../docs/WORKS.md)): lo que dice un cantar no cuenta como un hecho ni como un testimonio. Las personas, el dictado de 1929, las actuaciones y lo que recogió Cátedra van en el lote. Hasta el 28 de diciembre de 2026 los cantares estaban en el lote como afirmaciones; se pasaron enteros a `works.json` antes de fusionar.
+
+Que un vaqueiro cante algo no prueba que los vaqueiros lo inventaran: el número 11 y el 15 se cantaban en toda España en 1865.
 
 # A. Cantares vaqueiros recoyíos por Antón Ochoa (1929)
 
 - **Referencia:** *Cantares vaqueiros recoyíos por Antón Ochoa (1929)*. Transcripción de Jesús Suárez López; estudio, edición y notas de Juan Alfonso Fernández García. Xixón, Muséu del Pueblu d'Asturies, 2014. Colección Fontes pal estudiu de l'antropoloxía asturiana, 26. D. L. AS 00633-2014. 28 páginas numeradas, en asturiano.
 - **Shelfmark in the database:** Cantares vaqueiros recoyíos por Antón Ochoa (1929), ed. J. A. Fernández García, transcripción de J. Suárez López (Xixón, Muséu del Pueblu d’Asturies, 2014)
-- **Cómo llegó:** PDF que subió el responsable del proyecto. No hemos encontrado la dirección del PDF en la web del museo.
+- **Cómo llegó:** PDF que subió el responsable del proyecto. La misma edición se abre en https://obesia.com/descargas/cantaresv-ast.pdf, la web de un particular, y hay otra en castellano en https://obesia.com/descargas/cantaresv-esp.pdf, sin leer. No la hemos encontrado en la web del museo.
 - **El original:** cinco páginas a máquina, tamaño folio, con correcciones a mano, sin clasificar y sin música. Son 48 cantares y tres recitados (45, 46 y 50), «dictaos por Rogelia Gayo a Antón Ochoa». Una copia apareció entre los papeles de Fernando Álvarez-Cascos, sobrino de Ochoa por parte de madre. La edición no dice en qué archivo está hoy.
 - **Leído:** entero. **Del original, en imagen:** una de las cinco páginas, reproducida en la p. 13, con los números 41 a 50 y la sombra del 51.
-- **Derechos:** «© de los testos: los sos autores». Los versos son tradicionales, pero la recopilación de 1929 no consta impresa como tal hasta 2014. Quien publica por primera vez una obra inédita que ya es de todos puede tener derechos sobre ella durante 25 años (Ley de Propiedad Intelectual, arts. 129 y 130), y aquí eso llegaría hasta el final de 2039. No sabemos si es el caso, y esto no es un consejo legal. Como la base es pública, de la edición se copia solo el primer verso de los 25 cantares que se usan, o un trozo corto cuando se comenta (26, 39 y 51). Los otros 26 van con un resumen. El estudio y las notas no se copian: se citan frases cortas. Para tener los textos enteros hay que abrir la edición.
+- **Derechos:** «© de los testos: los sos autores». Los versos son tradicionales, pero la recopilación de 1929 no consta impresa como tal hasta 2014. Quien publica por primera vez una obra inédita que ya es de todos puede tener derechos sobre ella durante 25 años (Ley de Propiedad Intelectual, arts. 129 y 130), y aquí eso llegaría hasta el final de 2039. No sabemos si es el caso, y esto no es un consejo legal. Como la base es pública, de la edición se copia solo el primer verso de los 25 cantares que se usan, o un trozo corto cuando se comenta (13, 26, 39 y 51). Los otros 26 van con un resumen. El estudio y las notas no se copian: se citan frases cortas. Para tener los textos enteros hay que abrir la edición.
 - **Lo que no se puede afirmar:** que los textos estuvieran del todo inéditos. La edición no dice que en 1960 el *Eco de Luarca* imprimiera versos, y no hemos visto ese periódico. Tampoco sabemos si Rogelia Gayo o su familia dieron permiso.
 
 **Una diferencia entre el original y la edición.** En la foto de la p. 13, el número 46 empieza con dos versos: «Los vaqueiros del Vallin son ocho» y «Somn ocho para un rocin». La edición los junta en «Los vaqueiros del Vallín / son ocho para un rocín». En el 41, el original dice «casamientu» y la edición «casamiento». El recopilador escribió a máquina «munchu», una forma del centro de Asturias que, según la edición, Rogelia Gayo probablemente no usaba.
@@ -35,7 +37,7 @@ Primer verso, o un trozo que se comenta, de la edición de 2014:
 - **1** (p. 14): «Los vaqueiros vansi, vansi»
 - **4** (p. 15): «Fartóume de varechadas»
 - **12** (p. 16): «A la virxen de Belén»
-- **13** (p. 16): «Chamásteme vaqueirina»
+- **13** (p. 16): «Chamásteme vaqueirina / purque calzaba polainas»
 - **18** (p. 19): «Vaqueirina que na alzada»
 - **19** (p. 19): «Vaqueirina, vaqueirina»
 - **21** (p. 19): «Casa las fichas, vaqueiru»
@@ -143,7 +145,7 @@ La edición dice lo mismo de los 51 en cuatro cosas: **los dictó** Rogelia Gayo
 | 10 | Acevedo 1915 n.º 86 | Sí, según la edición: Acevedo 1915 | Nada; solo un resumen |
 | 11 | Lafuente 1865, II, p. 73; Rodríguez Marín n.º 1275; Doporto n.º 117; melodía, Alma asturiana n.º 63 | Sí: Lafuente, 1865, abierto | Nada; solo un resumen |
 | 12 | Idea parecida, Acevedo 1915 n.º 97; dice que se cantaba en el regondixu (González Cobas 1975) | No consta | Primer verso |
-| 13 | Lomax 1952 | No consta | Primer verso |
+| 13 | Lomax 1952 | No consta | Un trozo que se comenta |
 | 14 | Versión más suave, Acevedo 1915 n.º 135 | Sí, según la edición: Acevedo 1915 (versión más suave) | Nada; solo un resumen |
 | 15 | Lafuente 1865, II, p. 378 (dos variantes); Jiménez de Aragón n.º 297 | Sí: Rodríguez Marín, 1882, abierto | Nada; solo un resumen |
 | 16 | Melodía, Alma asturiana 1911 n.º 71 | Solo la melodía, según la edición | Nada; solo un resumen |
@@ -324,8 +326,9 @@ Otras coplas vienen de González Cobas (1975, pp. 49 y 51), Llano (p. 183 de la 
 
 ## Lo que no tiene campo todavía
 
-- Quién habla dentro del cantar, su género (copla, recitado, oración, adivinanza), la melodía y el baile.
-- Qué cantares son versiones de otro. Ahora solo se puede decir en una nota.
+- El género más fino (copla, recitado, oración, adivinanza), la melodía y el baile. `works.json` solo dice `song`.
+- Quién dictó y quién escribió una obra oral. Ahora hay que mirarlo en el suceso y en `refers_to`.
+- Qué cantares son versiones de otro. Ahora solo se puede decir en una nota y en `refers_to`.
 - Un cantar puede llevar la contraria a un documento, como el 51. No hay campo para ponerlos frente a frente sin decir que uno desmiente al otro.
 - En 1959 se creó en Aristébano el Festival Vaqueiro y de la Vaqueirada, «pa la reconocencia del puelu vaqueiru» (p. 7). No se ha entrado: solo hay una línea.
 
