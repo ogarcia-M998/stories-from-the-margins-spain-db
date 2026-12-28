@@ -19,7 +19,7 @@ De cada documento se leyeron todos los pasajes que todavía no estaban descompue
 - **Un cautivo de menos de quince años dice dos veces la verdad y luego se la hacen cambiar.** Orihuela, 1483: declara que quienes él no nombró «no tenien culpa» de su fuga; su amo «lo ha fet variar».
 - **Ser traído de niño no basta para dejar de ser francés.** Miguel Capella (1554) no habla francés «sino catalana», y unos oficiales quieren tratarlo como a un francés recién llegado.
 - **El hijo de condenado que pagó por quedar libre de la tacha la sigue teniendo.** Pero Fernández, boticario de Logroño (1503), dice que lo habilitaron por dinero; lo condenan «por ser como es fijo de condenado».
-- **En Ibiza los dueños pagan entre todos al cautivo muerto y al que lo mató.** Se habla del «just preu o valor» del cautivo, y de nada más.
+- **En Ibiza los dueños pagan entre todos al cautivo muerto y al que lo mató.** Se habla de «lo Just preu o valor» del cautivo, y de nada más.
 - **Qué hay aquí.** Los registros 189 a 210 de la lista, 46 textos. No son una muestra de los archivos: son los documentos que ya estaban en la base.
 
 ## Con qué cuidado hay que leerlo
