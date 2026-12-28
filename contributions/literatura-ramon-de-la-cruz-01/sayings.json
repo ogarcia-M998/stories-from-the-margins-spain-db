@@ -1,0 +1,5717 @@
+{
+ "schema": 1,
+ "batch": "literatura-ramon-de-la-cruz-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-28",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "literatura-ramon-de-la-cruz-01/report.md"
+ ],
+ "notes": "Two sainetes of Ramón de la Cruz, taken apart: who says what of whom, and whether they affirm it. The judgements by two readers, and four of the thirteen texts taken apart twice.",
+ "texts": [
+  {
+   "key": "de-hierro",
+   "work_passages": [
+    "WP-64f0f2c47c8c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A servant asks whether servants are made of iron, and the young master says that they should be.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the stage directions of «El adorno del Nacimiento»"
+      },
+      {
+       "role": "composer",
+       "who": "Ramón de la Cruz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El criado que hace Campano",
+       "id": "CH-31a3ebf000c2"
+      },
+      {
+       "role": "addressee",
+       "who": "El señorito Filiberto",
+       "id": "CH-14f61c3c9c6f"
+      }
+     ],
+     "words": "¿Acaso somos de hierro\nlos criados?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El señorito Filiberto",
+       "id": "CH-14f61c3c9c6f"
+      },
+      {
+       "role": "addressee",
+       "who": "El criado que hace Campano",
+       "id": "CH-31a3ebf000c2"
+      }
+     ],
+     "words": "Yo no sé\nsi lo son, mas deben serlo",
+     "answers": "y1"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are of",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the servants",
+     "object": "iron",
+     "subject_group": "OCC.SERVANT",
+     "subject_ids": [
+      "CH-31a3ebf000c2",
+      "CH-0cea2e6b05d6"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "must be of",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the servants",
+     "object": "iron",
+     "subject_group": "OCC.SERVANT",
+     "subject_ids": [
+      "CH-31a3ebf000c2",
+      "CH-0cea2e6b05d6"
+     ],
+     "norm": "must"
+    },
+    {
+     "key": "s3",
+     "relation": "pound",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the masters",
+     "object": "the servants when they feel like it",
+     "object_group": "OCC.SERVANT"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s3",
+     "to": "s2"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "¿Acaso somos de hierro\nlos criados?",
+     "same_as": [
+      "PO-80ecf2ef4897"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "leaves_open",
+     "words": "Yo no sé\nsi lo son"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "mas deben serlo",
+     "same_as": [
+      "PO-d7f552f3a1e3"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "cuando nos venga\nla gana los machaquemos",
+     "same_as": [
+      "PO-d7f552f3a1e3"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "deben serlo,\npara que cuando nos venga\nla gana los machaquemos",
+     "same_as": [
+      "PO-d7f552f3a1e3"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "The question expects a no, and he answers that it should be yes",
+     "answer": "y2",
+     "words": "mas deben serlo"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "He turns the complaint into a duty: whoever serves is there to take blows",
+     "why_en": "«para que cuando nos venga\nla gana los machaquemos»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "tamborilazos",
+   "work_passages": [
+    "WP-68e87ad3bce1"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A servant complains of the young master, and his father says that it pleases him.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the stage directions of «El adorno del Nacimiento»"
+      },
+      {
+       "role": "composer",
+       "who": "Ramón de la Cruz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La criada que hace Joaquina",
+       "id": "CH-0cea2e6b05d6"
+      },
+      {
+       "role": "addressee",
+       "who": "El padre del señorito",
+       "id": "CH-01bda57dab74"
+      }
+     ],
+     "words": "Señor, si nos tiene á todos\nmolidos con que ensayemos\npastorelas"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El padre del señorito",
+       "id": "CH-01bda57dab74"
+      },
+      {
+       "role": "addressee",
+       "who": "La criada que hace Joaquina",
+       "id": "CH-0cea2e6b05d6"
+      },
+      {
+       "role": "addressee",
+       "who": "El criado que hace Campano",
+       "id": "CH-31a3ebf000c2"
+      }
+     ],
+     "words": "Eso\nme gusta; esté él divertido"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has worn out",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "the young master Filiberto",
+     "subject_ids": [
+      "CH-14f61c3c9c6f"
+     ],
+     "object": "all the servants with rehearsals",
+     "object_group": "OCC.SERVANT"
+    },
+    {
+     "key": "s2",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "the servants",
+     "object": "stunned with drumbeats",
+     "subject_group": "OCC.SERVANT",
+     "subject_ids": [
+      "CH-0cea2e6b05d6",
+      "CH-31a3ebf000c2"
+     ],
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "aturdidos"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "pleases",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "that",
+     "object": "the father"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "the young master Filiberto",
+     "subject_ids": [
+      "CH-14f61c3c9c6f"
+     ],
+     "object": "amused"
+    },
+    {
+     "key": "s5",
+     "relation": "grinds",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the young master Filiberto",
+     "subject_ids": [
+      "CH-14f61c3c9c6f"
+     ],
+     "object": "the servants' bones",
+     "object_group": "OCC.SERVANT"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s5",
+     "to": "s4"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "nos tiene á todos\nmolidos con que ensayemos\npastorelas",
+     "same_as": [
+      "PO-61151db8151e"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "aturdidos\ná tamborilazos",
+     "same_as": [
+      "PO-61151db8151e"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Eso\nme gusta"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "esté él divertido"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "conditional",
+     "words": "mas que os muela los huesos",
+     "same_as": [
+      "PO-f5e86e792151"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "esté él divertido,\ny mas que os muela los huesos",
+     "same_as": [
+      "PO-f5e86e792151"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "The pain of the servants is told him as a complaint, and he takes it as good news",
+     "why_en": "«Eso\nme gusta» is his whole answer",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "mil-figuras",
+   "work_passages": [
+    "WP-e35fadd1825c"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-28",
+   "note_en": "The steward says aside what he will do.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the stage directions of «El adorno del Nacimiento»"
+      },
+      {
+       "role": "composer",
+       "who": "Ramón de la Cruz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El mayordomo",
+       "id": "CH-9ea6a010253a"
+      }
+     ],
+     "words": "Yo te traeré mil figuras"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "will bring the young master",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the steward",
+     "subject_ids": [
+      "CH-9ea6a010253a"
+     ],
+     "object": "a thousand figures",
+     "amount": "1000"
+    },
+    {
+     "key": "s2",
+     "relation": "are paid with",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the figures",
+     "object": "the young master's money"
+    },
+    {
+     "key": "s3",
+     "relation": "will put in his own pocket and his fellows'",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the steward",
+     "subject_ids": [
+      "CH-9ea6a010253a"
+     ],
+     "object": "the money",
+     "subject_group": "OCC.SERVANT"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Yo te traeré mil figuras"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "á pagar de tu dinero",
+     "same_as": [
+      "PO-a34df0df1478"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "y á cobrar de mi bolsillo\ny los de mis compañeros",
+     "same_as": [
+      "PO-a34df0df1478"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "It tells the audience, before anybody comes in, that the figures will be the servants",
+     "why_en": "He speaks aside, and in the second ending don Diego says it openly",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "cuatro-negros",
+   "work_passages": [
+    "WP-5d4c1d678a0b",
+    "WP-eca14e208218"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The steward brings four figures more, and they sing a carol.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the stage directions of «El adorno del Nacimiento»"
+      },
+      {
+       "role": "composer",
+       "who": "Ramón de la Cruz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El mayordomo",
+       "id": "CH-9ea6a010253a"
+      },
+      {
+       "role": "addressee",
+       "who": "El señorito Filiberto",
+       "id": "CH-14f61c3c9c6f"
+      }
+     ],
+     "words": "¡Señorito, qué fortuna!"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El señorito Filiberto",
+       "id": "CH-14f61c3c9c6f"
+      },
+      {
+       "role": "addressee",
+       "who": "El mayordomo",
+       "id": "CH-9ea6a010253a"
+      }
+     ],
+     "words": "¿Cuáles?"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El mayordomo",
+       "id": "CH-9ea6a010253a"
+      },
+      {
+       "role": "addressee",
+       "who": "El señorito Filiberto",
+       "id": "CH-14f61c3c9c6f"
+      }
+     ],
+     "words": "Estos cuatro negros",
+     "answers": "y2"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the four who sing"
+      }
+     ],
+     "words": "Esta noche qué la noche bena"
+    },
+    {
+     "key": "y5",
+     "inside": "y4",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Catalinica",
+       "id": "CH-1928c9e7a3b7"
+      },
+      {
+       "role": "speaker",
+       "who": "Francisquilla",
+       "id": "CH-7dc7589143b1"
+      },
+      {
+       "role": "addressee",
+       "who": "El negro que hace Simón",
+       "id": "CH-0ecbe32807f5"
+      },
+      {
+       "role": "addressee",
+       "who": "El negro que hace Merino",
+       "id": "CH-e3a40364c395"
+      }
+     ],
+     "words": "Mi moleno te quelo, te alolo"
+    },
+    {
+     "key": "y6",
+     "inside": "y4",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El negro que hace Simón",
+       "id": "CH-0ecbe32807f5"
+      },
+      {
+       "role": "speaker",
+       "who": "El negro que hace Merino",
+       "id": "CH-e3a40364c395"
+      },
+      {
+       "role": "addressee",
+       "who": "Catalinica",
+       "id": "CH-1928c9e7a3b7"
+      },
+      {
+       "role": "addressee",
+       "who": "Francisquilla",
+       "id": "CH-7dc7589143b1"
+      }
+     ],
+     "words": "Yo te quelo, mi molena, más"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "come in as",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the actresses and actors",
+     "object": "black people, with rattles, singing and dancing",
+     "subject_group": "ORI.NEGRO",
+     "subject_ids": [
+      "CH-1928c9e7a3b7",
+      "CH-7dc7589143b1",
+      "CH-0ecbe32807f5",
+      "CH-e3a40364c395"
+     ],
+     "ideas": [
+      {
+       "idea": "artist",
+       "word": "cantando y bailando"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "are really",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "these",
+     "object": "figures"
+    },
+    {
+     "key": "s3",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "which figures",
+     "object": "the good ones"
+    },
+    {
+     "key": "s4",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the figures",
+     "object": "these four black people",
+     "object_group": "ORI.NEGRO",
+     "amount": "4"
+    },
+    {
+     "key": "s5",
+     "relation": "will sup on",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "they",
+     "object": "nougat and spiced wine"
+    },
+    {
+     "key": "s6",
+     "relation": "will dance at",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "they",
+     "object": "the door of the holy stable"
+    },
+    {
+     "key": "s7",
+     "relation": "love",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Catalinica and Francisquilla",
+     "subject_ids": [
+      "CH-1928c9e7a3b7",
+      "CH-7dc7589143b1"
+     ],
+     "object": "their «moreno»",
+     "subject_group": "ORI.NEGRO",
+     "object_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s8",
+     "relation": "love still more",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the black man played by Simón and the black man played by Merino",
+     "subject_ids": [
+      "CH-0ecbe32807f5",
+      "CH-e3a40364c395"
+     ],
+     "object": "their «morena»",
+     "subject_group": "ORI.NEGRO",
+     "object_group": "ORI.NEGRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "de\nnegros, con sonajas, cantando y bailando",
+     "same_as": [
+      "PO-44206b772175"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "¡estas sí que son figuras!"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "¿Cuáles?"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Estos cuatro negros",
+     "same_as": [
+      "PO-f0680c2cedff"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y4",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "cenalemo tulón y hipocás"
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "y lempué bailaremo la cota\ná la puelta del santo poltal"
+    },
+    {
+     "key": "c7",
+     "saying": "y5",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "Mi moleno te quelo, te alolo",
+     "same_as": [
+      "PO-99f10110c173"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y6",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "Yo te quelo, mi molena, más",
+     "same_as": [
+      "PO-9b6a41e17a3b"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y2",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "He shows him the four",
+     "answer": "y3",
+     "words": "Estos cuatro negros"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "People are offered among the figures of clay and wood, and nobody on the stage finds it strange",
+     "why_en": "«estas sí que son figuras»",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c5",
+     "says_en": "The changed letters make their way of speaking part of the joke",
+     "why_en": "«tulón» for turrón, «hipocás» for hipocrás, «puelta» for puerta",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "chiquilituelo",
+   "work_passages": [
+    "WP-a96a89474cb6"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The young master wants two of them sawn shorter.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the stage directions of «El adorno del Nacimiento»"
+      },
+      {
+       "role": "composer",
+       "who": "Ramón de la Cruz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El señorito Filiberto",
+       "id": "CH-14f61c3c9c6f"
+      },
+      {
+       "role": "addressee",
+       "who": "El mayordomo",
+       "id": "CH-9ea6a010253a"
+      }
+     ],
+     "words": "Me parecen\nbien, solamente que advierto\nque no son los cuatro iguales"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El señorito Filiberto",
+       "id": "CH-14f61c3c9c6f"
+      },
+      {
+       "role": "addressee",
+       "who": "El mayordomo",
+       "id": "CH-9ea6a010253a"
+      }
+     ],
+     "words": "Anda, llama al carpintero"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El mayordomo",
+       "id": "CH-9ea6a010253a"
+      },
+      {
+       "role": "addressee",
+       "who": "El señorito Filiberto",
+       "id": "CH-14f61c3c9c6f"
+      }
+     ],
+     "words": "¿Para qué?"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El señorito Filiberto",
+       "id": "CH-14f61c3c9c6f"
+      },
+      {
+       "role": "addressee",
+       "who": "El mayordomo",
+       "id": "CH-9ea6a010253a"
+      }
+     ],
+     "words": "Para que corte\ná estos dos cuatro ú seis dedos\nde piernas",
+     "answers": "y3"
+    },
+    {
+     "key": "y5",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El negro que hace Simón",
+       "id": "CH-0ecbe32807f5"
+      },
+      {
+       "role": "addressee",
+       "who": "El señorito Filiberto",
+       "id": "CH-14f61c3c9c6f"
+      }
+     ],
+     "words": "Non é plesiso, siolo"
+    },
+    {
+     "key": "y6",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El señorito Filiberto",
+       "id": "CH-14f61c3c9c6f"
+      },
+      {
+       "role": "addressee",
+       "who": "El negro que hace Simón",
+       "id": "CH-0ecbe32807f5"
+      }
+     ],
+     "words": "¡Válgame Dios, y qué feo\nte parió tu madre?"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "seem to him",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the four",
+     "object": "good",
+     "subject_ids": [
+      "CH-1928c9e7a3b7",
+      "CH-7dc7589143b1",
+      "CH-0ecbe32807f5",
+      "CH-e3a40364c395"
+     ],
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s2",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the four",
+     "object": "the same height",
+     "subject_ids": [
+      "CH-1928c9e7a3b7",
+      "CH-7dc7589143b1",
+      "CH-0ecbe32807f5",
+      "CH-e3a40364c395"
+     ],
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s3",
+     "relation": "calls",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the steward",
+     "subject_ids": [
+      "CH-9ea6a010253a"
+     ],
+     "object": "the carpenter"
+    },
+    {
+     "key": "s4",
+     "relation": "wants the carpenter for",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the young master Filiberto",
+     "subject_ids": [
+      "CH-14f61c3c9c6f"
+     ],
+     "object": "something"
+    },
+    {
+     "key": "s5",
+     "relation": "cuts four or six inches of leg off",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the carpenter",
+     "object": "two of them",
+     "object_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s6",
+     "relation": "will be",
+     "kind": "becomes",
+     "holds": "not_said",
+     "subject": "the four",
+     "object": "the same height",
+     "subject_ids": [
+      "CH-1928c9e7a3b7",
+      "CH-7dc7589143b1",
+      "CH-0ecbe32807f5",
+      "CH-e3a40364c395"
+     ],
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s6",
+     "to": "s5"
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "to cut their legs",
+     "object": "necessary"
+    },
+    {
+     "key": "s8",
+     "relation": "will be",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "the black man played by Simón",
+     "subject_ids": [
+      "CH-0ecbe32807f5"
+     ],
+     "object": "very small if his lordship wishes",
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "loyal",
+       "word": "zi quele su señolía"
+      }
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "by_nature",
+     "subject": "the black man played by Simón",
+     "subject_ids": [
+      "CH-0ecbe32807f5"
+     ],
+     "object": "ugly from birth",
+     "subject_group": "ORI.NEGRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Me parecen\nbien"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "que no son los cuatro iguales"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "Anda, llama al carpintero"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "questions",
+     "words": "¿Para qué?"
+    },
+    {
+     "key": "c5",
+     "saying": "y4",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "Para que corte\ná estos dos cuatro ú seis dedos\nde piernas",
+     "same_as": [
+      "PO-7945e7ce3ebd"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "y de esta suerte\nquedan los cuatro parejos"
+    },
+    {
+     "key": "c7",
+     "saying": "y4",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Para que corte\ná estos dos cuatro ú seis dedos\nde piernas, y de esta suerte\nquedan los cuatro parejos",
+     "same_as": [
+      "PO-7945e7ce3ebd"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y5",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "Non é plesiso, siolo"
+    },
+    {
+     "key": "c9",
+     "saying": "y5",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "yo celé chiquilituelo\nzi quele su señolía",
+     "same_as": [
+      "PO-e82c47086cb5"
+     ]
+    },
+    {
+     "key": "c10",
+     "saying": "y6",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "qué feo\nte parió tu madre",
+     "same_as": [
+      "PO-3c130a201361"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y3",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "To have their legs cut",
+     "answer": "y4",
+     "words": "Para que corte\ná estos dos cuatro ú seis dedos\nde piernas"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c9",
+     "says_en": "He saves his legs by offering to be whatever he is wanted to be",
+     "why_en": "«Non é plesiso» answers an order to saw them",
+     "sure": 2
+    },
+    {
+     "key": "i2",
+     "about": "c5",
+     "says_en": "He gives the order as for a wooden figure, and the joke needs that he takes them for one",
+     "why_en": "He calls the carpenter and not anybody else",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "primos",
+   "work_passages": [
+    "WP-9939f56757b5"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "One of the four calls himself the young master's cousin, and a woman says what each can do.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the stage directions of «El adorno del Nacimiento»"
+      },
+      {
+       "role": "composer",
+       "who": "Ramón de la Cruz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El señorito Filiberto",
+       "id": "CH-14f61c3c9c6f"
+      },
+      {
+       "role": "addressee",
+       "who": "El negro que hace Simón",
+       "id": "CH-0ecbe32807f5"
+      },
+      {
+       "role": "addressee",
+       "who": "El negro que hace Merino",
+       "id": "CH-e3a40364c395"
+      },
+      {
+       "role": "addressee",
+       "who": "Francisquilla",
+       "id": "CH-7dc7589143b1"
+      },
+      {
+       "role": "addressee",
+       "who": "Catalinica",
+       "id": "CH-1928c9e7a3b7"
+      }
+     ],
+     "words": "¿Todos tienen parentesco?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El negro que hace Simón",
+       "id": "CH-0ecbe32807f5"
+      },
+      {
+       "role": "addressee",
+       "who": "El señorito Filiberto",
+       "id": "CH-14f61c3c9c6f"
+      }
+     ],
+     "words": "Y tolos plimos de uzía",
+     "answers": "y1"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El señorito Filiberto",
+       "id": "CH-14f61c3c9c6f"
+      },
+      {
+       "role": "addressee",
+       "who": "El negro que hace Simón",
+       "id": "CH-0ecbe32807f5"
+      },
+      {
+       "role": "addressee",
+       "who": "El negro que hace Merino",
+       "id": "CH-e3a40364c395"
+      },
+      {
+       "role": "addressee",
+       "who": "Francisquilla",
+       "id": "CH-7dc7589143b1"
+      },
+      {
+       "role": "addressee",
+       "who": "Catalinica",
+       "id": "CH-1928c9e7a3b7"
+      }
+     ],
+     "words": "Pues yo la usía dispenso"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Francisquilla",
+       "id": "CH-7dc7589143b1"
+      },
+      {
+       "role": "addressee",
+       "who": "El señorito Filiberto",
+       "id": "CH-14f61c3c9c6f"
+      }
+     ],
+     "words": "Pues zi quele manda, plimo,\nque toloz te sevilemo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the four",
+     "object": "kin",
+     "subject_ids": [
+      "CH-1928c9e7a3b7",
+      "CH-7dc7589143b1",
+      "CH-0ecbe32807f5",
+      "CH-e3a40364c395"
+     ],
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s2",
+     "relation": "are cousins of",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the four",
+     "object": "the young master",
+     "subject_ids": [
+      "CH-1928c9e7a3b7",
+      "CH-7dc7589143b1",
+      "CH-0ecbe32807f5",
+      "CH-e3a40364c395"
+     ],
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s3",
+     "relation": "lets them off",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the young master Filiberto",
+     "subject_ids": [
+      "CH-14f61c3c9c6f"
+     ],
+     "object": "calling him «usía»",
+     "object_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s4",
+     "relation": "must use with each other",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "cousins",
+     "object": "titles",
+     "norm": "must"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s3",
+     "from_denied": true
+    },
+    {
+     "key": "s5",
+     "relation": "will serve",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the four",
+     "object": "the young master if he gives orders",
+     "subject_ids": [
+      "CH-1928c9e7a3b7",
+      "CH-7dc7589143b1",
+      "CH-0ecbe32807f5",
+      "CH-e3a40364c395"
+     ],
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "useful",
+       "word": "sevilemo"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "dances",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Catalinica",
+     "subject_ids": [
+      "CH-1928c9e7a3b7"
+     ],
+     "object": "the fandunga and the copeo",
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "artist",
+       "word": "baila"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "sings",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Francisquilla",
+     "subject_ids": [
+      "CH-7dc7589143b1"
+     ],
+     "object": "seguidillas, tonadillas and many tales",
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "artist",
+       "word": "canto"
+      }
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "play",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the black man played by Simón and the black man played by Merino",
+     "subject_ids": [
+      "CH-0ecbe32807f5",
+      "CH-e3a40364c395"
+     ],
+     "object": "wonderfully",
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "artist",
+       "word": "tocan"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "¿Todos tienen parentesco?"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Y tolos plimos de uzía",
+     "same_as": [
+      "PO-f751eb74631e"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Pues yo la usía dispenso"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "entre primos no es razón\nandarse con tratamientos",
+     "same_as": [
+      "PO-07991114a99f"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Pues yo la usía dispenso;\nque entre primos no es razón\nandarse con tratamientos",
+     "same_as": [
+      "PO-07991114a99f"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "que toloz te sevilemo",
+     "same_as": [
+      "PO-98f0415f9898"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y4",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "que Cataliniya baila\nla fandunga y el copeo",
+     "same_as": [
+      "PO-0a434a643381"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y4",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "yo canto la zigaliya,\ntonalilla y mucho cuento"
+    },
+    {
+     "key": "c9",
+     "saying": "y4",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "y tocan que ez un primol\nPeriquillo y Antoñuelo",
+     "same_as": [
+      "PO-acc099b0b647"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "He says yes, and makes the young master one of the family",
+     "answer": "y2",
+     "words": "Y tolos plimos de uzía"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "He answers a question about them with a claim on the master, and the master laughs along",
+     "why_en": "«Y tolos plimos de uzía»",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s8",
+     "what_en": "which of the two men is Periquillo and which Antoñuelo",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "guantes",
+   "work_passages": [
+    "WP-994d89135e93"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The father looks at the skin of the two women, and the son is afraid of one of the men.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the stage directions of «El adorno del Nacimiento»"
+      },
+      {
+       "role": "composer",
+       "who": "Ramón de la Cruz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El padre del señorito",
+       "id": "CH-01bda57dab74"
+      },
+      {
+       "role": "addressee",
+       "who": "Catalinica",
+       "id": "CH-1928c9e7a3b7"
+      }
+     ],
+     "words": "¿Y tú eres Catalinica?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Catalinica",
+       "id": "CH-1928c9e7a3b7"
+      },
+      {
+       "role": "addressee",
+       "who": "El padre del señorito",
+       "id": "CH-01bda57dab74"
+      }
+     ],
+     "words": "Zí, ziolo",
+     "answers": "y1"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El padre del señorito",
+       "id": "CH-01bda57dab74"
+      },
+      {
+       "role": "addressee",
+       "who": "Catalinica",
+       "id": "CH-1928c9e7a3b7"
+      },
+      {
+       "role": "addressee",
+       "who": "Francisquilla",
+       "id": "CH-7dc7589143b1"
+      }
+     ],
+     "words": "Buen pellejo\ntienen las dos para guantes"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Catalinica",
+       "id": "CH-1928c9e7a3b7"
+      },
+      {
+       "role": "addressee",
+       "who": "El padre del señorito",
+       "id": "CH-01bda57dab74"
+      }
+     ],
+     "words": "¿Pala guantes?; ¡y qué poco!"
+    },
+    {
+     "key": "y5",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El negro que hace Merino",
+       "id": "CH-e3a40364c395"
+      },
+      {
+       "role": "addressee",
+       "who": "El padre del señorito",
+       "id": "CH-01bda57dab74"
+      }
+     ],
+     "words": "Zí, ziolo, que la quele"
+    },
+    {
+     "key": "y6",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El señorito Filiberto",
+       "id": "CH-14f61c3c9c6f"
+      },
+      {
+       "role": "addressee",
+       "who": "El mayordomo",
+       "id": "CH-9ea6a010253a"
+      }
+     ],
+     "words": "Este diablo me da miedo"
+    },
+    {
+     "key": "y7",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Catalinica",
+       "id": "CH-1928c9e7a3b7"
+      },
+      {
+       "role": "addressee",
+       "who": "El señorito Filiberto",
+       "id": "CH-14f61c3c9c6f"
+      }
+     ],
+     "words": "Porque eztá pleto, ziolo"
+    },
+    {
+     "key": "y8",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El señorito Filiberto",
+       "id": "CH-14f61c3c9c6f"
+      },
+      {
+       "role": "addressee",
+       "who": "Catalinica",
+       "id": "CH-1928c9e7a3b7"
+      }
+     ],
+     "words": "Y parecerán pimientos\nde Valencia"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "called",
+     "holds": "lasting",
+     "subject": "the one spoken to",
+     "object": "Catalinica"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "called",
+     "holds": "lasting",
+     "subject": "Catalinica",
+     "subject_ids": [
+      "CH-1928c9e7a3b7"
+     ],
+     "object": "Catalinica"
+    },
+    {
+     "key": "s3",
+     "relation": "have good skin for",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Catalinica and Francisquilla",
+     "subject_ids": [
+      "CH-1928c9e7a3b7",
+      "CH-7dc7589143b1"
+     ],
+     "object": "beaver gloves in winter",
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "beast_or_thing",
+       "word": "pellejo"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "is good for",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "her skin",
+     "object": "gloves"
+    },
+    {
+     "key": "s5",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "by_nature",
+     "subject": "Catalinica",
+     "subject_ids": [
+      "CH-1928c9e7a3b7"
+     ],
+     "object": "black colour",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s6",
+     "relation": "love",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "her parents and her «moreno»",
+     "object": "her as she is",
+     "object_group": "ORI.NEGRO"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s5",
+     "to": "s6"
+    },
+    {
+     "key": "s7",
+     "relation": "loves",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the black man played by Merino",
+     "subject_ids": [
+      "CH-e3a40364c395"
+     ],
+     "object": "Catalinica",
+     "subject_group": "ORI.NEGRO",
+     "object_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s8",
+     "relation": "will go after the holidays to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the black man played by Merino and Catalinica",
+     "subject_ids": [
+      "CH-e3a40364c395",
+      "CH-1928c9e7a3b7"
+     ],
+     "object": "the priest",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s9",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "once",
+     "subject": "the black man played by Merino",
+     "subject_ids": [
+      "CH-e3a40364c395"
+     ],
+     "object": "a devil",
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "devilish",
+       "word": "diablo"
+      }
+     ]
+    },
+    {
+     "key": "s10",
+     "relation": "frightens",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the black man played by Merino",
+     "subject_ids": [
+      "CH-e3a40364c395"
+     ],
+     "object": "the young master",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s11",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the black man played by Merino",
+     "subject_ids": [
+      "CH-e3a40364c395"
+     ],
+     "object": "black",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s11",
+     "to": "s10"
+    },
+    {
+     "key": "s12",
+     "relation": "will dress tomorrow",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the four",
+     "object": "all in red",
+     "subject_ids": [
+      "CH-1928c9e7a3b7",
+      "CH-7dc7589143b1",
+      "CH-0ecbe32807f5",
+      "CH-e3a40364c395"
+     ],
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s13",
+     "relation": "will look like",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the four",
+     "object": "peppers with black bows given to a widower",
+     "subject_ids": [
+      "CH-1928c9e7a3b7",
+      "CH-7dc7589143b1",
+      "CH-0ecbe32807f5",
+      "CH-e3a40364c395"
+     ],
+     "subject_group": "ORI.NEGRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "¿Y tú eres Catalinica?"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Zí, ziolo"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Buen pellejo\ntienen las dos para guantes\nde castor en el ivierno",
+     "same_as": [
+      "PO-5b34066fada7"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y4",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "¿Pala guantes?; ¡y qué poco!"
+    },
+    {
+     "key": "c5",
+     "saying": "y4",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "aunque tene coló pleto\nCatanlina",
+     "same_as": [
+      "PO-e316c8e6e18c"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "azí la quelen\nsus paires y su moleno",
+     "same_as": [
+      "PO-e316c8e6e18c"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y4",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "aunque tene coló pleto\nCatanlina, azí la quelen\nsus paires y su moleno",
+     "same_as": [
+      "PO-e316c8e6e18c"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y5",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "que la quele",
+     "same_as": [
+      "PO-5330912c7406"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y5",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "y lempué de Pascua ilemo\nal cula",
+     "same_as": [
+      "PO-5330912c7406"
+     ]
+    },
+    {
+     "key": "c10",
+     "saying": "y6",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "Este diablo",
+     "same_as": [
+      "PO-3c0ea7b10632"
+     ]
+    },
+    {
+     "key": "c11",
+     "saying": "y6",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "Este diablo me da miedo",
+     "same_as": [
+      "PO-3c0ea7b10632"
+     ]
+    },
+    {
+     "key": "c12",
+     "saying": "y7",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "Porque eztá pleto",
+     "same_as": [
+      "PO-77c5c832522d"
+     ]
+    },
+    {
+     "key": "c13",
+     "saying": "y7",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "Porque eztá pleto, ziolo",
+     "same_as": [
+      "PO-77c5c832522d"
+     ]
+    },
+    {
+     "key": "c14",
+     "saying": "y7",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "manana moz veztiremo\ntolito de cololado"
+    },
+    {
+     "key": "c15",
+     "saying": "y8",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "Y parecerán pimientos\nde Valencia, que regalan\ná un viudo con lazos negros",
+     "same_as": [
+      "PO-e38fe688ad24"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "She says yes",
+     "answer": "y2",
+     "words": "Zí, ziolo"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c6",
+     "says_en": "She answers him: what he takes for hide is a person whom others love",
+     "why_en": "«¿Pala guantes?; ¡y qué poco!»",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c12",
+     "says_en": "She offers to change the clothes, since the colour cannot be changed",
+     "why_en": "«manana moz veztiremo\ntolito de cololado»",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s8",
+     "what_en": "what «que nos infoze» means",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "muecas",
+   "work_passages": [
+    "WP-5872abe78054"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-28",
+   "note_en": "The cousin asks for the rattling again, and they leave.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the stage directions of «El adorno del Nacimiento»"
+      },
+      {
+       "role": "composer",
+       "who": "Ramón de la Cruz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Doña Joaquina",
+       "id": "CH-3a1884e536ae"
+      },
+      {
+       "role": "addressee",
+       "who": "Catalinica",
+       "id": "CH-1928c9e7a3b7"
+      },
+      {
+       "role": "addressee",
+       "who": "Francisquilla",
+       "id": "CH-7dc7589143b1"
+      },
+      {
+       "role": "addressee",
+       "who": "El negro que hace Simón",
+       "id": "CH-0ecbe32807f5"
+      },
+      {
+       "role": "addressee",
+       "who": "El negro que hace Merino",
+       "id": "CH-e3a40364c395"
+      }
+     ],
+     "words": "Repitan el sonajeo"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Catalinica",
+       "id": "CH-1928c9e7a3b7"
+      },
+      {
+       "role": "addressee",
+       "who": "Doña Joaquina",
+       "id": "CH-3a1884e536ae"
+      }
+     ],
+     "words": "Zí, ziolo",
+     "answers": "y1"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Catalinica",
+       "id": "CH-1928c9e7a3b7"
+      },
+      {
+       "role": "addressee",
+       "who": "Francisquilla",
+       "id": "CH-7dc7589143b1"
+      }
+     ],
+     "words": "Francisquiya,\nvuelve tú á cantar aquello"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "repeat",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the four",
+     "object": "the rattling",
+     "subject_ids": [
+      "CH-1928c9e7a3b7",
+      "CH-7dc7589143b1",
+      "CH-0ecbe32807f5",
+      "CH-e3a40364c395"
+     ],
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s2",
+     "relation": "sings again",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Francisquilla",
+     "subject_ids": [
+      "CH-7dc7589143b1"
+     ],
+     "object": "that song"
+    },
+    {
+     "key": "s3",
+     "relation": "leave repeating",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the four",
+     "object": "the play song of the Guineo, pulling faces",
+     "subject_ids": [
+      "CH-1928c9e7a3b7",
+      "CH-7dc7589143b1",
+      "CH-0ecbe32807f5",
+      "CH-e3a40364c395"
+     ],
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s4",
+     "relation": "makes as if to follow",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Don Diego",
+     "subject_ids": [
+      "CH-0e0259f0e5cf"
+     ],
+     "object": "them",
+     "object_group": "ORI.NEGRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "Repitan el sonajeo"
+    },
+    {
+     "key": "c2",
+     "saying": "y3",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Zí, ziolo"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "vuelve tú á cantar aquello"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Repitiendo el juguete del Guineo y muecas se entran",
+     "same_as": [
+      "PO-e6d59cdf370d"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Eusebio hace que los sigue"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "She says yes and asks her companion to sing",
+     "answer": "y3",
+     "words": "Zí, ziolo"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "The stage direction makes the song and the faces one single number: to be black on this stage is to sing and pull faces",
+     "why_en": "«Repitiendo el juguete del Guineo y muecas»",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "nadie-de-balde",
+   "work_passages": [
+    "WP-af028a408a59"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The steward asks that everybody be paid.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the stage directions of «El adorno del Nacimiento»"
+      },
+      {
+       "role": "composer",
+       "who": "Ramón de la Cruz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El mayordomo",
+       "id": "CH-9ea6a010253a"
+      },
+      {
+       "role": "addressee",
+       "who": "El señorito Filiberto",
+       "id": "CH-14f61c3c9c6f"
+      }
+     ],
+     "words": "Y es fuerza también que usía\ndisponga lo que les hemos\nde dar á todos"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El señorito Filiberto",
+       "id": "CH-14f61c3c9c6f"
+      },
+      {
+       "role": "addressee",
+       "who": "El mayordomo",
+       "id": "CH-9ea6a010253a"
+      }
+     ],
+     "words": "Pues, ¿no se están divirtiendo?"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El señorito Filiberto",
+       "id": "CH-14f61c3c9c6f"
+      },
+      {
+       "role": "addressee",
+       "who": "El mayordomo",
+       "id": "CH-9ea6a010253a"
+      }
+     ],
+     "words": "Diles que me paguen"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "must decide what to give",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the young master",
+     "object": "everybody",
+     "norm": "must"
+    },
+    {
+     "key": "s2",
+     "relation": "works for",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "anybody here",
+     "object": "nothing"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s1",
+     "from_denied": true
+    },
+    {
+     "key": "s3",
+     "relation": "are",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "they",
+     "object": "enjoying themselves"
+    },
+    {
+     "key": "s4",
+     "relation": "pay",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the ones who performed",
+     "object": "the young master"
+    },
+    {
+     "key": "s5",
+     "relation": "will amuse with his drum",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the young master Filiberto",
+     "subject_ids": [
+      "CH-14f61c3c9c6f"
+     ],
+     "object": "those who pay him"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Y es fuerza también que usía\ndisponga lo que les hemos\nde dar á todos, en mesas,\nen alhajas y dineros"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "que aquí nadie está de balde"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "que les hemos\nde dar á todos, en mesas,\nen alhajas y dineros;\nque aquí nadie está de balde"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "¿no se están divirtiendo?"
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "Diles que me paguen",
+     "same_as": [
+      "PO-b674c0d7dafc"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "conditional",
+     "words": "yo les divertiré á ellos\ncon mi tambor",
+     "same_as": [
+      "PO-b674c0d7dafc"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y2",
+     "met": "cannot_say",
+     "told_by": "reader",
+     "note_en": "He does not wait for an answer, and goes on to say that they should pay him"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "Work done for him is, for him, a pleasure of those who do it",
+     "why_en": "«¿no se están divirtiendo?»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "disfrazados",
+   "work_passages": [
+    "WP-4df4fea923c6"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-28",
+   "note_en": "In the second ending don Diego wants to pay for the black women, and then tells who they are.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the stage directions of «El adorno del Nacimiento»"
+      },
+      {
+       "role": "composer",
+       "who": "Ramón de la Cruz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Diego",
+       "id": "CH-0e0259f0e5cf"
+      },
+      {
+       "role": "addressee",
+       "who": "El padre del señorito",
+       "id": "CH-01bda57dab74"
+      }
+     ],
+     "words": "Aquel pastor yo le pago,\ny las negras"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El negro que hace Merino",
+       "id": "CH-e3a40364c395"
+      },
+      {
+       "role": "addressee",
+       "who": "Don Diego",
+       "id": "CH-0e0259f0e5cf"
+      }
+     ],
+     "words": "No quelemo\nlos negliyos"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El señorito Filiberto",
+       "id": "CH-14f61c3c9c6f"
+      },
+      {
+       "role": "addressee",
+       "who": "El negro que hace Merino",
+       "id": "CH-e3a40364c395"
+      }
+     ],
+     "words": "¿Por qué no?"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Doña Joaquina",
+       "id": "CH-3a1884e536ae"
+      },
+      {
+       "role": "addressee",
+       "who": "El señorito Filiberto",
+       "id": "CH-14f61c3c9c6f"
+      },
+      {
+       "role": "addressee",
+       "who": "El padre del señorito",
+       "id": "CH-01bda57dab74"
+      }
+     ],
+     "words": "¡Qué tonto eres, Filiberto!"
+    },
+    {
+     "key": "y5",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Diego",
+       "id": "CH-0e0259f0e5cf"
+      },
+      {
+       "role": "addressee",
+       "who": "El señorito Filiberto",
+       "id": "CH-14f61c3c9c6f"
+      }
+     ],
+     "words": "¿no ves que son tus criados"
+    },
+    {
+     "key": "y6",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El señorito Filiberto",
+       "id": "CH-14f61c3c9c6f"
+      },
+      {
+       "role": "addressee",
+       "who": "El padre del señorito",
+       "id": "CH-01bda57dab74"
+      }
+     ],
+     "words": "vayan todos noramala"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "pays for",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Don Diego",
+     "subject_ids": [
+      "CH-0e0259f0e5cf"
+     ],
+     "object": "the shepherd boy and the black women",
+     "object_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s2",
+     "relation": "want",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the black people",
+     "object": "it",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s3",
+     "relation": "refuse for",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the black people",
+     "object": "a reason",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the young master Filiberto",
+     "subject_ids": [
+      "CH-14f61c3c9c6f"
+     ],
+     "object": "a fool"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the father of the young master",
+     "subject_ids": [
+      "CH-01bda57dab74"
+     ],
+     "object": "a fool"
+    },
+    {
+     "key": "s6",
+     "relation": "is laughing at",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "the household",
+     "object": "the two masters"
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the young master Filiberto",
+     "subject_ids": [
+      "CH-14f61c3c9c6f"
+     ],
+     "object": "blind"
+    },
+    {
+     "key": "s8",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "all these",
+     "object": "the young master's servants in disguise",
+     "subject_ids": [
+      "CH-1928c9e7a3b7",
+      "CH-7dc7589143b1",
+      "CH-0ecbe32807f5",
+      "CH-e3a40364c395",
+      "CH-9ea6a010253a"
+     ],
+     "subject_group": "OCC.SERVANT"
+    },
+    {
+     "key": "s9",
+     "relation": "make fun of",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the servants",
+     "object": "the young master",
+     "subject_group": "OCC.SERVANT"
+    },
+    {
+     "key": "s10",
+     "relation": "go",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "all the servants",
+     "object": "away with bad luck",
+     "subject_group": "OCC.SERVANT"
+    },
+    {
+     "key": "s11",
+     "relation": "is left without",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "the house",
+     "object": "the Christmas crib"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s10",
+     "to": "s11"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Aquel pastor yo le pago,\ny las negras",
+     "same_as": [
+      "PO-ded80329f85c"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "No quelemo\nlos negliyos",
+     "same_as": [
+      "PO-5e516e28f072"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "¿Por qué no?"
+    },
+    {
+     "key": "c4",
+     "saying": "y4",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "¡Qué tonto eres, Filiberto!"
+    },
+    {
+     "key": "c5",
+     "saying": "y4",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Tío, ¡qué tonto es usía!"
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "¿No véis que se están riyendo\nla familia de vosotros?"
+    },
+    {
+     "key": "c7",
+     "saying": "y5",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "¡que seas tan ciego!"
+    },
+    {
+     "key": "c8",
+     "saying": "y5",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "son tus criados,\ndisfrazados, todos éstos",
+     "same_as": [
+      "PO-ad1b516d253e"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y6",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "¿Conmigo chuladas?"
+    },
+    {
+     "key": "c10",
+     "saying": "y6",
+     "statement": "s10",
+     "stance": "calls_for",
+     "words": "vayan todos noramala",
+     "same_as": [
+      "PO-c448a9292d8b"
+     ]
+    },
+    {
+     "key": "c11",
+     "saying": "y6",
+     "statement": "s11",
+     "stance": "leaves_open",
+     "words": "aunque no haya Nacimiento"
+    },
+    {
+     "key": "c12",
+     "saying": "y6",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "aunque no haya Nacimiento,\nvayan todos noramala",
+     "same_as": [
+      "PO-c448a9292d8b"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y3",
+     "met": "beside",
+     "told_by": "text",
+     "note_en": "His cousin answers for them, and says that he is a fool",
+     "words": "¡Qué tonto eres, Filiberto!"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c6",
+     "says_en": "Those who were laughed at were laughing: the servants have played the masters for money",
+     "why_en": "«se están riyendo\nla familia de vosotros»",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s2",
+     "what_en": "what they do not want: his money, or that another man should pay for the black women",
+     "mark": "undecided"
+    },
+    {
+     "about": "s2",
+     "what_en": "whether the words in imitation are said by the black man of the crib or by the servant who plays him",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "zarimbeque",
+   "work_passages": [
+    "WP-0e8b4f419871",
+    "WP-2e1595f7198a"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-28",
+   "note_en": "Two women dressed as black sing a tonadilla.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the stage directions of «La fingida Arcadia»"
+      },
+      {
+       "role": "composer",
+       "who": "Ramón de la Cruz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La negrilla que hace la Granadina",
+       "id": "CH-8bf7c4261f89"
+      },
+      {
+       "role": "speaker",
+       "who": "La negrilla que hace la Portuguesa",
+       "id": "CH-abbf9d26642b"
+      }
+     ],
+     "words": "Cantano y bailano\neste zarimbeque"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La negrilla que hace la Granadina",
+       "id": "CH-8bf7c4261f89"
+      },
+      {
+       "role": "addressee",
+       "who": "La negrilla que hace la Portuguesa",
+       "id": "CH-abbf9d26642b"
+      }
+     ],
+     "words": "¿Qué tene, neglita mía?"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La negrilla que hace la Granadina",
+       "id": "CH-8bf7c4261f89"
+      },
+      {
+       "role": "addressee",
+       "who": "La negrilla que hace la Portuguesa",
+       "id": "CH-abbf9d26642b"
+      }
+     ],
+     "words": "Yo te daré confitito"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La negrilla que hace la Portuguesa",
+       "id": "CH-abbf9d26642b"
+      },
+      {
+       "role": "addressee",
+       "who": "La negrilla que hace la Granadina",
+       "id": "CH-8bf7c4261f89"
+      }
+     ],
+     "words": "Daca, daca lo confite"
+    },
+    {
+     "key": "y5",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La negrilla que hace la Granadina",
+       "id": "CH-8bf7c4261f89"
+      },
+      {
+       "role": "addressee",
+       "who": "La negrilla que hace la Portuguesa",
+       "id": "CH-abbf9d26642b"
+      }
+     ],
+     "words": "¡Ah, golosa, y qué ben que lo finge!"
+    },
+    {
+     "key": "y6",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La negrilla que hace la Portuguesa",
+       "id": "CH-abbf9d26642b"
+      },
+      {
+       "role": "addressee",
+       "who": "La negrilla que hace la Granadina",
+       "id": "CH-8bf7c4261f89"
+      }
+     ],
+     "words": "¡Ah, bibona, y qué pícara que ere!"
+    },
+    {
+     "key": "y7",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La negrilla que hace la Granadina",
+       "id": "CH-8bf7c4261f89"
+      },
+      {
+       "role": "speaker",
+       "who": "La negrilla que hace la Portuguesa",
+       "id": "CH-abbf9d26642b"
+      }
+     ],
+     "words": "Es menti, es menti, es mentira"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "come in as",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "two actresses",
+     "object": "black women, singing with guitar and rattles",
+     "subject_group": "ORI.NEGRO",
+     "subject_ids": [
+      "CH-8bf7c4261f89",
+      "CH-abbf9d26642b"
+     ],
+     "ideas": [
+      {
+       "idea": "artist",
+       "word": "cantando"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "come",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the black women",
+     "object": "singing and dancing this zarimbeque",
+     "subject_group": "ORI.NEGRO",
+     "subject_ids": [
+      "CH-8bf7c4261f89",
+      "CH-abbf9d26642b"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "the black woman",
+     "object": "dying",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s4",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "the black girl played by la Portuguesa",
+     "subject_ids": [
+      "CH-abbf9d26642b"
+     ],
+     "object": "something wrong",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s5",
+     "relation": "will give her",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the black girl played by la Granadina",
+     "subject_ids": [
+      "CH-8bf7c4261f89"
+     ],
+     "object": "sweets, chestnuts and nuts"
+    },
+    {
+     "key": "s6",
+     "relation": "gives her",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the black girl played by la Granadina",
+     "subject_ids": [
+      "CH-8bf7c4261f89"
+     ],
+     "object": "the sweets"
+    },
+    {
+     "key": "s7",
+     "relation": "leaves",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "the wind",
+     "object": "her"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s7",
+     "to": "s6"
+    },
+    {
+     "key": "s8",
+     "relation": "fills",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the black girl played by la Portuguesa",
+     "subject_ids": [
+      "CH-abbf9d26642b"
+     ],
+     "object": "her belly",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s9",
+     "relation": "will amuse",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the black girl played by la Portuguesa",
+     "subject_ids": [
+      "CH-abbf9d26642b"
+     ],
+     "object": "her mercy once her belly is full",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s8",
+     "to": "s9"
+    },
+    {
+     "key": "s10",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the black girl played by la Portuguesa",
+     "subject_ids": [
+      "CH-abbf9d26642b"
+     ],
+     "object": "greedy for sweets",
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "greedy",
+       "word": "golosa"
+      }
+     ]
+    },
+    {
+     "key": "s11",
+     "relation": "feigns well",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the black girl played by la Portuguesa",
+     "subject_ids": [
+      "CH-abbf9d26642b"
+     ],
+     "object": "her illness",
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "finge"
+      }
+     ]
+    },
+    {
+     "key": "s12",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the black girl played by la Granadina",
+     "subject_ids": [
+      "CH-8bf7c4261f89"
+     ],
+     "object": "a rascal",
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "pícara"
+      }
+     ]
+    },
+    {
+     "key": "s13",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "all of it",
+     "object": "a lie and a play"
+    },
+    {
+     "key": "s14",
+     "relation": "cheers and amuses",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the play",
+     "object": "the man in the pit"
+    },
+    {
+     "key": "s15",
+     "relation": "will say a hundred times for four claps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the black girl played by la Granadina and the black girl played by la Portuguesa",
+     "subject_ids": [
+      "CH-8bf7c4261f89",
+      "CH-abbf9d26642b"
+     ],
+     "object": "good-bye",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "l3",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s14",
+     "to": "s15"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "de negras, cantando con\nla vihuela, sonajas ó pandereta",
+     "same_as": [
+      "PO-dad52cdf3afb"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Cantano y bailano\neste zarimbeque\ná entar en docena\nla neglas se vienen",
+     "same_as": [
+      "PO-6157ffc665b9"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "que la negla se muere",
+     "same_as": [
+      "PO-4b10b71adec5"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "questions",
+     "words": "¿Qué tene, neglita mía?\nDime, morena, qué tene",
+     "same_as": [
+      "PO-180ba0ffdf45"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Yo te daré confitito,\ncataña, piñaca y nuece"
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "Daca, daca lo confite"
+    },
+    {
+     "key": "c7",
+     "saying": "y4",
+     "statement": "s7",
+     "stance": "leaves_open",
+     "words": "para que el fato se ausente"
+    },
+    {
+     "key": "c8",
+     "saying": "y4",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Daca, daca lo confite\npara que el fato se ausente"
+    },
+    {
+     "key": "c9",
+     "saying": "y4",
+     "statement": "s8",
+     "stance": "conditional",
+     "words": "en llenando la tepita"
+    },
+    {
+     "key": "c10",
+     "saying": "y4",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "divertiré á su mercede"
+    },
+    {
+     "key": "c11",
+     "saying": "y4",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "en llenando la tepita\ndivertiré á su mercede"
+    },
+    {
+     "key": "c12",
+     "saying": "y5",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "¡Ah, golosa",
+     "same_as": [
+      "PO-f7916a6e422e"
+     ]
+    },
+    {
+     "key": "c13",
+     "saying": "y5",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "y qué ben que lo finge!",
+     "same_as": [
+      "PO-f7916a6e422e"
+     ]
+    },
+    {
+     "key": "c14",
+     "saying": "y6",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "qué pícara que ere!",
+     "same_as": [
+      "PO-2ea642b4969a"
+     ]
+    },
+    {
+     "key": "c15",
+     "saying": "y7",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "Es menti, es menti, es mentira.\nEs jugué, es jugué, es juguete"
+    },
+    {
+     "key": "c16",
+     "saying": "y7",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "Es menti, es menti, es mentira"
+    },
+    {
+     "key": "c17",
+     "saying": "y7",
+     "statement": "s14",
+     "stance": "conditional",
+     "words": "Que si al mosquetero\nalegra y divierte",
+     "same_as": [
+      "PO-df3b22c8785f"
+     ]
+    },
+    {
+     "key": "c18",
+     "saying": "y7",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "por cuato palmada\ndiremo cien vece",
+     "same_as": [
+      "PO-df3b22c8785f"
+     ]
+    },
+    {
+     "key": "c19",
+     "saying": "y7",
+     "statement": "l3",
+     "stance": "affirms",
+     "words": "si al mosquetero\nalegra y divierte,\npor cuato palmada\ndiremo cien vece",
+     "same_as": [
+      "PO-df3b22c8785f"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y2",
+     "met": "beside",
+     "told_by": "text",
+     "note_en": "She is not told what is wrong, but asked for the sweets",
+     "words": "Daca, daca lo confite"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c6",
+     "says_en": "The black woman is shown as somebody whose ills are cured with food",
+     "why_en": "«Daca, daca lo confite\npara que el fato se ausente»",
+     "sure": 2
+    },
+    {
+     "key": "i2",
+     "about": "c15",
+     "says_en": "The song itself says that it is all pretence, and that it is done for applause",
+     "why_en": "«Es jugué, es jugué, es juguete»",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s7",
+     "what_en": "«fato» may be «flato», wind in the belly, in the manner of speaking of the play. The book does not say so",
+     "mark": "undecided"
+    }
+   ]
+  },
+  {
+   "key": "esclavillas",
+   "work_passages": [
+    "WP-ba0983fad0f9"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Two men find the black women charming, and one asks them to be his slaves.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the stage directions of «La fingida Arcadia»"
+      },
+      {
+       "role": "composer",
+       "who": "Ramón de la Cruz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Sileno",
+       "id": "CH-1d24380fbae1"
+      },
+      {
+       "role": "addressee",
+       "who": "Ergasto, el embajador",
+       "id": "CH-1a010fced084"
+      }
+     ],
+     "words": "Graciosas son las negrillas"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ergasto, el embajador",
+       "id": "CH-1a010fced084"
+      },
+      {
+       "role": "addressee",
+       "who": "Sileno",
+       "id": "CH-1d24380fbae1"
+      }
+     ],
+     "words": "¿Quién le mete á usted en eso?"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ergasto, el embajador",
+       "id": "CH-1a010fced084"
+      },
+      {
+       "role": "addressee",
+       "who": "Sileno",
+       "id": "CH-1d24380fbae1"
+      }
+     ],
+     "words": "¡Pues ya se ve que lo son!"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ergasto, el embajador",
+       "id": "CH-1a010fced084"
+      },
+      {
+       "role": "addressee",
+       "who": "La negrilla que hace la Granadina",
+       "id": "CH-8bf7c4261f89"
+      },
+      {
+       "role": "addressee",
+       "who": "La negrilla que hace la Portuguesa",
+       "id": "CH-abbf9d26642b"
+      }
+     ],
+     "words": "¿Quieren ser mis esclavillas?"
+    },
+    {
+     "key": "y5",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La negrilla que hace la Granadina",
+       "id": "CH-8bf7c4261f89"
+      },
+      {
+       "role": "speaker",
+       "who": "La negrilla que hace la Portuguesa",
+       "id": "CH-abbf9d26642b"
+      },
+      {
+       "role": "addressee",
+       "who": "Ergasto, el embajador",
+       "id": "CH-1a010fced084"
+      }
+     ],
+     "words": "Zí, ziolo",
+     "answers": "y4"
+    },
+    {
+     "key": "y6",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ergasto, el embajador",
+       "id": "CH-1a010fced084"
+      }
+     ],
+     "words": "¡Esto va bueno!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the black girls",
+     "object": "charming",
+     "subject_group": "ORI.NEGRO",
+     "subject_ids": [
+      "CH-8bf7c4261f89",
+      "CH-abbf9d26642b"
+     ],
+     "ideas": [
+      {
+       "idea": "admired",
+       "word": "Graciosas"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "asked for",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "somebody",
+     "object": "Sileno's opinion"
+    },
+    {
+     "key": "s3",
+     "relation": "are plainly",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the black girls",
+     "object": "charming",
+     "subject_group": "ORI.NEGRO",
+     "subject_ids": [
+      "CH-8bf7c4261f89",
+      "CH-abbf9d26642b"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "would open their eyes wide to see",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "many men",
+     "object": "his own eyes in the two black girls",
+     "object_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s5",
+     "relation": "want to be",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the black girl played by la Granadina and the black girl played by la Portuguesa",
+     "subject_ids": [
+      "CH-8bf7c4261f89",
+      "CH-abbf9d26642b"
+     ],
+     "object": "his little slaves",
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclavillas"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "want to be",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the black girl played by la Granadina and the black girl played by la Portuguesa",
+     "subject_ids": [
+      "CH-8bf7c4261f89",
+      "CH-abbf9d26642b"
+     ],
+     "object": "his little slaves",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s7",
+     "relation": "goes",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "the matter",
+     "object": "well"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Graciosas son las negrillas",
+     "same_as": [
+      "PO-7da0f5872084"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "¿Quién le mete á usted en eso?"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "¡Pues ya se ve que lo son!"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "conditional",
+     "words": "si estas dos niñas negras\ntuvieran mis ojos dentro,\nhabían de abrir tanto ojo\nmás de cuatro para verlos",
+     "same_as": [
+      "PO-608d0893eb70"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y4",
+     "statement": "s5",
+     "stance": "questions",
+     "words": "¿Quieren ser mis esclavillas?",
+     "same_as": [
+      "PO-6e7e39b23eac"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y5",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Zí, ziolo"
+    },
+    {
+     "key": "c7",
+     "saying": "y6",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "¡Esto va bueno!"
+    }
+   ],
+   "markers": [
+    {
+     "words": "tuvieran",
+     "effect": "contrary_to_fact",
+     "reach": [
+      {
+       "stance": "c4",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y4",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "They say yes at once",
+     "answer": "y5",
+     "words": "Zí, ziolo"
+    },
+    {
+     "question": "y2",
+     "met": "not_told",
+     "told_by": "reader",
+     "note_en": "He answers himself, and Sileno says nothing more"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "Whoever sees two black women thinks first of owning them, and the piece needs no explanation for it",
+     "why_en": "Nobody has said that they are slaves or looking for a place",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "habilidades",
+   "work_passages": [
+    "WP-ff4988931bad"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "He asks them what they can do, and sends them away.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the stage directions of «La fingida Arcadia»"
+      },
+      {
+       "role": "composer",
+       "who": "Ramón de la Cruz"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ergasto, el embajador",
+       "id": "CH-1a010fced084"
+      },
+      {
+       "role": "addressee",
+       "who": "La negrilla que hace la Granadina",
+       "id": "CH-8bf7c4261f89"
+      },
+      {
+       "role": "addressee",
+       "who": "La negrilla que hace la Portuguesa",
+       "id": "CH-abbf9d26642b"
+      }
+     ],
+     "words": "¿Qué habilidades tenéis?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La negrilla que hace la Granadina",
+       "id": "CH-8bf7c4261f89"
+      },
+      {
+       "role": "speaker",
+       "who": "La negrilla que hace la Portuguesa",
+       "id": "CH-abbf9d26642b"
+      },
+      {
+       "role": "addressee",
+       "who": "Ergasto, el embajador",
+       "id": "CH-1a010fced084"
+      }
+     ],
+     "words": "Zí, ziolo, más de cento",
+     "answers": "y1"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La negrilla que hace la Granadina",
+       "id": "CH-8bf7c4261f89"
+      },
+      {
+       "role": "addressee",
+       "who": "Ergasto, el embajador",
+       "id": "CH-1a010fced084"
+      }
+     ],
+     "words": "Yo hago chocolate blanca"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La negrilla que hace la Portuguesa",
+       "id": "CH-abbf9d26642b"
+      },
+      {
+       "role": "addressee",
+       "who": "Ergasto, el embajador",
+       "id": "CH-1a010fced084"
+      }
+     ],
+     "words": "Y yo arroz con leche neglo"
+    },
+    {
+     "key": "y5",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ergasto, el embajador",
+       "id": "CH-1a010fced084"
+      },
+      {
+       "role": "addressee",
+       "who": "La negrilla que hace la Granadina",
+       "id": "CH-8bf7c4261f89"
+      },
+      {
+       "role": "addressee",
+       "who": "La negrilla que hace la Portuguesa",
+       "id": "CH-abbf9d26642b"
+      }
+     ],
+     "words": "aquesas habilidades\ntambién yo solo las tengo"
+    },
+    {
+     "key": "y6",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ergasto, el embajador",
+       "id": "CH-1a010fced084"
+      },
+      {
+       "role": "addressee",
+       "who": "La negrilla que hace la Granadina",
+       "id": "CH-8bf7c4261f89"
+      },
+      {
+       "role": "addressee",
+       "who": "La negrilla que hace la Portuguesa",
+       "id": "CH-abbf9d26642b"
+      }
+     ],
+     "words": "id con Dios á buscar amo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "have",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the black girl played by la Granadina and the black girl played by la Portuguesa",
+     "subject_ids": [
+      "CH-8bf7c4261f89",
+      "CH-abbf9d26642b"
+     ],
+     "object": "skills",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s2",
+     "relation": "have",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the black girl played by la Granadina and the black girl played by la Portuguesa",
+     "subject_ids": [
+      "CH-8bf7c4261f89",
+      "CH-abbf9d26642b"
+     ],
+     "object": "more than a hundred skills",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s3",
+     "relation": "makes",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the black girl played by la Granadina",
+     "subject_ids": [
+      "CH-8bf7c4261f89"
+     ],
+     "object": "white chocolate",
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "useful",
+       "word": "hago"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "can eat",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the black girl played by la Granadina",
+     "subject_ids": [
+      "CH-8bf7c4261f89"
+     ],
+     "object": "preserves for tea",
+     "subject_group": "ORI.NEGRO",
+     "norm": "can"
+    },
+    {
+     "key": "s5",
+     "relation": "likes",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the black girl played by la Granadina",
+     "subject_ids": [
+      "CH-8bf7c4261f89"
+     ],
+     "object": "much finery",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s6",
+     "relation": "makes",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the black girl played by la Portuguesa",
+     "subject_ids": [
+      "CH-abbf9d26642b"
+     ],
+     "object": "black rice pudding",
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "useful",
+       "word": "arroz con leche"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "can eat",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the black girl played by la Portuguesa",
+     "subject_ids": [
+      "CH-abbf9d26642b"
+     ],
+     "object": "bacon",
+     "subject_group": "ORI.NEGRO",
+     "norm": "can",
+     "ideas": [
+      {
+       "idea": "greedy",
+       "word": "comer"
+      }
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "wants",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the black girl played by la Portuguesa",
+     "subject_ids": [
+      "CH-abbf9d26642b"
+     ],
+     "object": "much money",
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "greedy",
+       "word": "mucho dinero"
+      }
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "has by himself",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Ergasto, the ambassador",
+     "subject_ids": [
+      "CH-1a010fced084"
+     ],
+     "object": "the same skills"
+    },
+    {
+     "key": "s10",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "chocolate, milk, preserves and bacon",
+     "object": "forbidden goods in his house"
+    },
+    {
+     "key": "s11",
+     "relation": "go to look for",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the black girl played by la Granadina and the black girl played by la Portuguesa",
+     "subject_ids": [
+      "CH-8bf7c4261f89",
+      "CH-abbf9d26642b"
+     ],
+     "object": "a master",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s10",
+     "to": "s11"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "¿Qué habilidades tenéis?"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "más de cento"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Yo hago chocolate blanca",
+     "same_as": [
+      "PO-99fb51173d24"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Yo sé merenar conzerva"
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Yo gusto de mucha gala"
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Y yo arroz con leche neglo",
+     "same_as": [
+      "PO-12730e17188d"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y4",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "Yo sé comer lo torrezno",
+     "same_as": [
+      "PO-129fb5234df6"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y4",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "Yo quero mucho dinero",
+     "same_as": [
+      "PO-af4acea3e25b"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y5",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "aquesas habilidades\ntambién yo solo las tengo",
+     "same_as": [
+      "PO-b9fe1039612b"
+     ]
+    },
+    {
+     "key": "c10",
+     "saying": "y5",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "chocolate,\nleche, conserva y torreznos\nes contrabando en mi casa"
+    },
+    {
+     "key": "c11",
+     "saying": "y6",
+     "statement": "s11",
+     "stance": "calls_for",
+     "words": "id con Dios á buscar amo",
+     "same_as": [
+      "PO-c673b29129ac"
+     ]
+    },
+    {
+     "key": "c12",
+     "saying": "y5",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "chocolate,\nleche, conserva y torreznos\nes contrabando en mi casa"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "More than a hundred, and they name them",
+     "answer": "y2",
+     "words": "Zí, ziolo, más de cento"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c11",
+     "says_en": "He is as poor as they are, and it is still they who need a master",
+     "why_en": "«es contrabando en mi casa»",
+     "sure": 2
+    },
+    {
+     "key": "i2",
+     "about": "c7",
+     "says_en": "What they offer as a service is what they would like to have",
+     "why_en": "«Yo sé comer lo torrezno»",
+     "sure": 3
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "the stage directions of «El adorno del Nacimiento»",
+   "name_es": "Las acotaciones de «El adorno del Nacimiento»",
+   "name_en": "The stage directions of «El adorno del Nacimiento»",
+   "stands": "other"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "El criado que hace Campano",
+   "name_es": "El criado que hace Campano",
+   "name_en": "The servant played by Campano",
+   "stands": "own"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "El señorito Filiberto",
+   "name_es": "El señorito Filiberto",
+   "name_en": "The young master Filiberto",
+   "stands": "other"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "La criada que hace Joaquina",
+   "name_es": "La criada que hace Joaquina",
+   "name_en": "The servant played by Joaquina",
+   "stands": "own"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "El padre del señorito",
+   "name_es": "El padre del señorito",
+   "name_en": "The father of the young master",
+   "stands": "other"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "El mayordomo",
+   "name_es": "El mayordomo",
+   "name_en": "The steward",
+   "stands": "own"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "the four who sing",
+   "name_es": "Los cuatro que cantan",
+   "name_en": "The four who sing",
+   "stands": "other"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "Catalinica; Francisquilla",
+   "name_es": "Catalinica y Francisquilla",
+   "name_en": "Catalinica and Francisquilla",
+   "stands": "other"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "El negro que hace Simón; El negro que hace Merino",
+   "name_es": "Los dos negros que cantan",
+   "name_en": "The black man played by Simón and the black man played by Merino",
+   "stands": "other"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "El negro que hace Simón",
+   "name_es": "El negro que hace Simón",
+   "name_en": "The black man played by Simón",
+   "stands": "other"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "Francisquilla",
+   "name_es": "Francisquilla",
+   "name_en": "Francisquilla",
+   "stands": "other"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "Catalinica",
+   "name_es": "Catalinica",
+   "name_en": "Catalinica",
+   "stands": "other"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "El negro que hace Merino",
+   "name_es": "El negro que hace Merino",
+   "name_en": "The black man played by Merino",
+   "stands": "other"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "Doña Joaquina",
+   "name_es": "Doña Joaquina",
+   "name_en": "Doña Joaquina",
+   "stands": "other"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "Don Diego",
+   "name_es": "Don Diego",
+   "name_en": "Don Diego",
+   "stands": "other"
+  },
+  {
+   "work": "WK-dd3370902521",
+   "speaker": "the stage directions of «La fingida Arcadia»",
+   "name_es": "Las acotaciones de «La fingida Arcadia»",
+   "name_en": "The stage directions of «La fingida Arcadia»",
+   "stands": "other"
+  },
+  {
+   "work": "WK-dd3370902521",
+   "speaker": "La negrilla que hace la Granadina; La negrilla que hace la Portuguesa",
+   "name_es": "Las dos negrillas",
+   "name_en": "The black girl played by la Granadina and the black girl played by la Portuguesa",
+   "stands": "other"
+  },
+  {
+   "work": "WK-dd3370902521",
+   "speaker": "La negrilla que hace la Granadina",
+   "name_es": "La negrilla que hace la Granadina",
+   "name_en": "The black girl played by la Granadina",
+   "stands": "other"
+  },
+  {
+   "work": "WK-dd3370902521",
+   "speaker": "La negrilla que hace la Portuguesa",
+   "name_es": "La negrilla que hace la Portuguesa",
+   "name_en": "The black girl played by la Portuguesa",
+   "stands": "other"
+  },
+  {
+   "work": "WK-dd3370902521",
+   "speaker": "Sileno",
+   "name_es": "Sileno",
+   "name_en": "Sileno",
+   "stands": "other"
+  },
+  {
+   "work": "WK-dd3370902521",
+   "speaker": "Ergasto, el embajador",
+   "name_es": "Ergasto, el embajador",
+   "name_en": "Ergasto, the ambassador",
+   "stands": "other"
+  }
+ ],
+ "voice_people": [
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "El criado que hace Campano",
+   "id": "CH-31a3ebf000c2",
+   "how": "is"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "El señorito Filiberto",
+   "id": "CH-14f61c3c9c6f",
+   "how": "is"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "La criada que hace Joaquina",
+   "id": "CH-0cea2e6b05d6",
+   "how": "is"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "El padre del señorito",
+   "id": "CH-01bda57dab74",
+   "how": "is"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "El mayordomo",
+   "id": "CH-9ea6a010253a",
+   "how": "is"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "Catalinica; Francisquilla",
+   "id": "CH-1928c9e7a3b7",
+   "how": "one_of"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "Catalinica; Francisquilla",
+   "id": "CH-7dc7589143b1",
+   "how": "one_of"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "El negro que hace Simón; El negro que hace Merino",
+   "id": "CH-0ecbe32807f5",
+   "how": "one_of"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "El negro que hace Simón; El negro que hace Merino",
+   "id": "CH-e3a40364c395",
+   "how": "one_of"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "El negro que hace Simón",
+   "id": "CH-0ecbe32807f5",
+   "how": "is"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "Francisquilla",
+   "id": "CH-7dc7589143b1",
+   "how": "is"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "Catalinica",
+   "id": "CH-1928c9e7a3b7",
+   "how": "is"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "El negro que hace Merino",
+   "id": "CH-e3a40364c395",
+   "how": "is"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "Doña Joaquina",
+   "id": "CH-3a1884e536ae",
+   "how": "is"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "Don Diego",
+   "id": "CH-0e0259f0e5cf",
+   "how": "is"
+  },
+  {
+   "work": "WK-dd3370902521",
+   "speaker": "La negrilla que hace la Granadina; La negrilla que hace la Portuguesa",
+   "id": "CH-8bf7c4261f89",
+   "how": "one_of"
+  },
+  {
+   "work": "WK-dd3370902521",
+   "speaker": "La negrilla que hace la Granadina; La negrilla que hace la Portuguesa",
+   "id": "CH-abbf9d26642b",
+   "how": "one_of"
+  },
+  {
+   "work": "WK-dd3370902521",
+   "speaker": "La negrilla que hace la Granadina",
+   "id": "CH-8bf7c4261f89",
+   "how": "is"
+  },
+  {
+   "work": "WK-dd3370902521",
+   "speaker": "La negrilla que hace la Portuguesa",
+   "id": "CH-abbf9d26642b",
+   "how": "is"
+  },
+  {
+   "work": "WK-dd3370902521",
+   "speaker": "Sileno",
+   "id": "CH-1d24380fbae1",
+   "how": "is"
+  },
+  {
+   "work": "WK-dd3370902521",
+   "speaker": "Ergasto, el embajador",
+   "id": "CH-1a010fced084",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "character": "CH-14f61c3c9c6f",
+   "rank": "noble",
+   "living": "property"
+  },
+  {
+   "character": "CH-01bda57dab74",
+   "rank": "noble",
+   "living": "property"
+  },
+  {
+   "character": "CH-9ea6a010253a",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "character": "CH-0e0259f0e5cf",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-3a1884e536ae",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-31a3ebf000c2",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "character": "CH-0cea2e6b05d6",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "character": "CH-1928c9e7a3b7",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "character": "CH-7dc7589143b1",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "character": "CH-0ecbe32807f5",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "character": "CH-e3a40364c395",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "character": "CH-8bf7c4261f89",
+   "rank": "not_stated",
+   "living": "show"
+  },
+  {
+   "character": "CH-abbf9d26642b",
+   "rank": "not_stated",
+   "living": "show"
+  },
+  {
+   "character": "CH-1a010fced084",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-1d24380fbae1",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "the stage directions of «El adorno del Nacimiento»",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "the four who sing",
+   "sex": "group",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "Catalinica; Francisquilla",
+   "sex": "group",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "work": "WK-e87c8aff68bc",
+   "speaker": "El negro que hace Simón; El negro que hace Merino",
+   "sex": "group",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "work": "WK-dd3370902521",
+   "speaker": "the stage directions of «La fingida Arcadia»",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "work": "WK-dd3370902521",
+   "speaker": "La negrilla que hace la Granadina; La negrilla que hace la Portuguesa",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "show"
+  }
+ ],
+ "judgements": [
+  {
+   "record": "CH-14f61c3c9c6f",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-01bda57dab74",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-9ea6a010253a",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-0e0259f0e5cf",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-3a1884e536ae",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-31a3ebf000c2",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-0cea2e6b05d6",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-1928c9e7a3b7",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-7dc7589143b1",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-0ecbe32807f5",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-e3a40364c395",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-8bf7c4261f89",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "The song says that it is all a play, and no judgement falls on her."
+  },
+  {
+   "record": "CH-abbf9d26642b",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "The song says that it is all a play, and no judgement falls on her."
+  },
+  {
+   "record": "CH-1a010fced084",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "He jokes with them, says that he is as poor as they are, and no judgement falls on him."
+  },
+  {
+   "record": "CH-1d24380fbae1",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-80ecf2ef4897",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-80ecf2ef4897",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-d7f552f3a1e3",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "PO-d7f552f3a1e3",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-61151db8151e",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-61151db8151e",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-f5e86e792151",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "PO-f5e86e792151",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-a34df0df1478",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-a34df0df1478",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "neither",
+   "why_en": "He only tells the plan, and the money is the joke."
+  },
+  {
+   "record": "PO-f0680c2cedff",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-f0680c2cedff",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-44206b772175",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-44206b772175",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-99f10110c173",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-99f10110c173",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-9b6a41e17a3b",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-9b6a41e17a3b",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-7945e7ce3ebd",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "owner",
+   "settled": "owner",
+   "why_en": "They are his servants, or black people he buys for the crib. Either way he is the master in the scene."
+  },
+  {
+   "record": "PO-7945e7ce3ebd",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-e82c47086cb5",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-e82c47086cb5",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-3c130a201361",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "owner",
+   "settled": "owner",
+   "why_en": "They are his servants, or black people he buys for the crib. Either way he is the master in the scene."
+  },
+  {
+   "record": "PO-3c130a201361",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-f751eb74631e",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-f751eb74631e",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "neither",
+   "why_en": "It is a joke on the title of the master, and praises nobody."
+  },
+  {
+   "record": "PO-07991114a99f",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "owner",
+   "settled": "owner",
+   "why_en": "They are his servants, or black people he buys for the crib. Either way he is the master in the scene."
+  },
+  {
+   "record": "PO-07991114a99f",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "neither",
+   "why_en": "He goes along with the joke and blames nobody."
+  },
+  {
+   "record": "PO-98f0415f9898",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-98f0415f9898",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "neither",
+   "why_en": "It is an offer to serve, without praise or blame."
+  },
+  {
+   "record": "PO-0a434a643381",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "self",
+   "settled": "self",
+   "why_en": "The speaker is one of the four, and speaks for all of them."
+  },
+  {
+   "record": "PO-0a434a643381",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-acc099b0b647",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "self",
+   "settled": "self",
+   "why_en": "The speaker is one of the four, and speaks for all of them."
+  },
+  {
+   "record": "PO-acc099b0b647",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-5b34066fada7",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "owner",
+   "settled": "owner",
+   "why_en": "They are his servants, or black people he buys for the crib. Either way he is the master in the scene."
+  },
+  {
+   "record": "PO-5b34066fada7",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-e316c8e6e18c",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-e316c8e6e18c",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-5330912c7406",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-5330912c7406",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-3c0ea7b10632",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "owner",
+   "settled": "owner",
+   "why_en": "They are his servants, or black people he buys for the crib. Either way he is the master in the scene."
+  },
+  {
+   "record": "PO-3c0ea7b10632",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-77c5c832522d",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "self",
+   "settled": "self",
+   "why_en": "The speaker is one of the four, and speaks for all of them."
+  },
+  {
+   "record": "PO-77c5c832522d",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-e38fe688ad24",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "owner",
+   "settled": "owner",
+   "why_en": "They are his servants, or black people he buys for the crib. Either way he is the master in the scene."
+  },
+  {
+   "record": "PO-e38fe688ad24",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-e6d59cdf370d",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-e6d59cdf370d",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "neither",
+   "why_en": "It only directs what the actors do."
+  },
+  {
+   "record": "PO-b674c0d7dafc",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "PO-b674c0d7dafc",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-ded80329f85c",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-ded80329f85c",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-5e516e28f072",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-5e516e28f072",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "They refuse something. Nothing is said for or against them."
+  },
+  {
+   "record": "PO-ad1b516d253e",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-ad1b516d253e",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-c448a9292d8b",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "PO-c448a9292d8b",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-dad52cdf3afb",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-dad52cdf3afb",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-6157ffc665b9",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-6157ffc665b9",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-4b10b71adec5",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-4b10b71adec5",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-180ba0ffdf45",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-180ba0ffdf45",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "neither",
+   "why_en": "She only asks what is wrong with her."
+  },
+  {
+   "record": "PO-f7916a6e422e",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-f7916a6e422e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-2ea642b4969a",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-2ea642b4969a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-df3b22c8785f",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-df3b22c8785f",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-7da0f5872084",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-7da0f5872084",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-608d0893eb70",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-608d0893eb70",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-6e7e39b23eac",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-6e7e39b23eac",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "neither",
+   "why_en": "It is a question in courtship, without praise or insult in its words."
+  },
+  {
+   "record": "PO-99fb51173d24",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-99fb51173d24",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-12730e17188d",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-12730e17188d",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-129fb5234df6",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-129fb5234df6",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-af4acea3e25b",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-af4acea3e25b",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-b9fe1039612b",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-b9fe1039612b",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-c673b29129ac",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-c673b29129ac",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "neither",
+   "why_en": "It only sends them off."
+  },
+  {
+   "record": "SC-61eb681069ba",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-61eb681069ba",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-63d04bf6db84",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-63d04bf6db84",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-c587f3d2bd1f",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-c587f3d2bd1f",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-788fb9a62e6a",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-788fb9a62e6a",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "neither",
+   "why_en": "It is an offer to serve, without praise or blame."
+  },
+  {
+   "record": "SC-989141deba38",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "self",
+   "settled": "self",
+   "why_en": "The speaker is one of the four, and speaks for all of them."
+  },
+  {
+   "record": "SC-989141deba38",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-5f175c5cf127",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-5f175c5cf127",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-20faeda9aca3",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "self",
+   "settled": "self",
+   "why_en": "The speaker is one of the four, and speaks for all of them."
+  },
+  {
+   "record": "SC-20faeda9aca3",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-d1026ab0731e",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "owner",
+   "settled": "owner",
+   "why_en": "They are his servants, or black people he buys for the crib. Either way he is the master in the scene."
+  },
+  {
+   "record": "SC-d1026ab0731e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-f71def66a907",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "owner",
+   "settled": "owner",
+   "why_en": "They are his servants, or black people he buys for the crib. Either way he is the master in the scene."
+  },
+  {
+   "record": "SC-f71def66a907",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-97d83d516a4c",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-97d83d516a4c",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-bd80f0f695c4",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-bd80f0f695c4",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-638ddb3e01b3",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-638ddb3e01b3",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "mixed",
+   "settled": "bad",
+   "why_en": "She finds her out in a pretence. The praise for doing it well is mocking."
+  },
+  {
+   "record": "SC-0b5721a6ee05",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-0b5721a6ee05",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-b626868fdedd",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-b626868fdedd",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-7e19240ce3cf",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-7e19240ce3cf",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "neither",
+   "why_en": "It is a question in courtship, without praise or insult in its words."
+  },
+  {
+   "record": "SC-043c367dc95b",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-043c367dc95b",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-57eecaaea095",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-57eecaaea095",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-4c1e6ca0ebe3",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-4c1e6ca0ebe3",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-415f8d437307",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-415f8d437307",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  }
+ ],
+ "placed": [],
+ "trait_ideas": [
+  {
+   "record": "PO-61151db8151e",
+   "words": "molidos",
+   "idea": "wretched"
+  },
+  {
+   "record": "PO-a34df0df1478",
+   "words": "á cobrar de mi bolsillo",
+   "idea": "liar"
+  },
+  {
+   "record": "PO-44206b772175",
+   "words": "cantando y bailando",
+   "idea": "artist"
+  },
+  {
+   "record": "PO-7945e7ce3ebd",
+   "words": "corte\ná estos dos",
+   "idea": "beast_or_thing"
+  },
+  {
+   "record": "PO-e82c47086cb5",
+   "words": "zi quele su señolía",
+   "idea": "loyal"
+  },
+  {
+   "record": "PO-98f0415f9898",
+   "words": "te sevilemo",
+   "idea": "useful"
+  },
+  {
+   "record": "PO-0a434a643381",
+   "words": "baila\nla fandunga y el copeo",
+   "idea": "artist"
+  },
+  {
+   "record": "PO-acc099b0b647",
+   "words": "tocan que ez un primol",
+   "idea": "artist"
+  },
+  {
+   "record": "PO-5b34066fada7",
+   "words": "pellejo\ntienen las dos para guantes",
+   "idea": "beast_or_thing"
+  },
+  {
+   "record": "PO-3c0ea7b10632",
+   "words": "diablo",
+   "idea": "devilish"
+  },
+  {
+   "record": "PO-ded80329f85c",
+   "words": "yo le pago",
+   "idea": "beast_or_thing"
+  },
+  {
+   "record": "PO-ad1b516d253e",
+   "words": "disfrazados",
+   "idea": "liar"
+  },
+  {
+   "record": "PO-dad52cdf3afb",
+   "words": "cantando",
+   "idea": "artist"
+  },
+  {
+   "record": "PO-f7916a6e422e",
+   "words": "golosa",
+   "idea": "greedy"
+  },
+  {
+   "record": "PO-f7916a6e422e",
+   "words": "qué ben que lo finge",
+   "idea": "liar"
+  },
+  {
+   "record": "PO-2ea642b4969a",
+   "words": "pícara",
+   "idea": "bad"
+  },
+  {
+   "record": "PO-7da0f5872084",
+   "words": "Graciosas",
+   "idea": "admired"
+  },
+  {
+   "record": "PO-608d0893eb70",
+   "words": "para verlos",
+   "idea": "admired"
+  },
+  {
+   "record": "PO-6e7e39b23eac",
+   "words": "esclavillas",
+   "idea": "enslaved"
+  },
+  {
+   "record": "PO-99fb51173d24",
+   "words": "hago chocolate",
+   "idea": "useful"
+  },
+  {
+   "record": "PO-12730e17188d",
+   "words": "arroz con leche",
+   "idea": "useful"
+  },
+  {
+   "record": "PO-129fb5234df6",
+   "words": "sé comer",
+   "idea": "greedy"
+  },
+  {
+   "record": "PO-af4acea3e25b",
+   "words": "mucho dinero",
+   "idea": "greedy"
+  }
+ ]
+}
