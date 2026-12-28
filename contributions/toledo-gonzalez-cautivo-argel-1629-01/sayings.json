@@ -1,0 +1,8086 @@
+{
+ "schema": 1,
+ "batch": "toledo-gonzalez-cautivo-argel-1629-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-28",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "toledo-gonzalez-cautivo-argel-1629-01/report.md"
+ ],
+ "notes": "The file taken apart as it was read: the two confessions question by question, the talk in the kitchen inside the statement of the servant, the claim of the priest and the answer of the corregidor, the letters, the guardianship and the absolution.",
+ "texts": [
+  {
+   "key": "cubierta",
+   "passages": [
+    "T-412e4f5a245a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The cover: who he is, for what, how it ended, and the order to send him.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "not named: whoever wrote the cover"
+      }
+     ],
+     "words": "contra / Ant(oni)o gon(zale)z Portugues Residente en Paracuellos / renegdo"
+    },
+    {
+     "key": "o1",
+     "inside": "y1",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) lopez Vazquez, parish priest",
+       "id": "P-df224df2bed4"
+      }
+     ],
+     "words": "ynbie este Reo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "a renegade",
+     "object_group": "REL.RENEGADE"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "Portuguese"
+    },
+    {
+     "key": "s3",
+     "relation": "lives in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "Paracuellos"
+    },
+    {
+     "key": "s4",
+     "relation": "is absolved",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "wrote to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "Ju(an) lopez Vazquez, parish priest",
+     "object_ids": [
+      "P-df224df2bed4"
+     ],
+     "pieces": {
+      "when": "8 May 1629"
+     }
+    },
+    {
+     "key": "s6",
+     "relation": "sends",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Ju(an) lopez Vazquez, parish priest",
+     "subject_ids": [
+      "P-df224df2bed4"
+     ],
+     "object": "Antonio Gonzalez",
+     "object_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "renegdo",
+     "tells": [
+      "E-bbdae48806ff"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Portugues"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Residente en Paracuellos"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Absuelto",
+     "tells": [
+      "E-27d616b2ce79"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "en 8 de Mayo 1629. se scribio al comis(ari)o de Paracuellos",
+     "tells": [
+      "E-21bf8e7c50a9"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "o1",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "ynbie este Reo",
+     "tells": [
+      "E-21bf8e7c50a9"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "peticion-del-cura-al-consejo-23-abril-1629",
+   "passages": [
+    "T-b52cecc16f45",
+    "T-be9048074c6b"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The priest tells the Council what happened. The decree of the Council stands at the head of the page.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "not named: the clerk of the Council"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) lopez Vazquez, parish priest",
+       "id": "P-df224df2bed4"
+      },
+      {
+       "role": "addressee",
+       "who": "the Council of the Inquisition",
+       "id": "C-7abdb9e07a96"
+      }
+     ],
+     "words": "ante. V. A. parezco y digo",
+     "obtained": "unasked"
+    },
+    {
+     "key": "c1x",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      },
+      {
+       "role": "addressee",
+       "who": "the corregidor Gil Ramirez de Arellano",
+       "id": "P-e316830db460"
+      }
+     ],
+     "words": "siendo de doce años le Cautibaron a el y a su p(adr)e",
+     "obtained": "confession"
+    },
+    {
+     "key": "d1",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Council of the Inquisition",
+       "id": "C-7abdb9e07a96"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "A los Inq(uisidor)es de T(ole)do se Remitan estos Papeles P(ar)a q(ue) hagan Just(ici)a"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is the parish priest of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Ju(an) lopez Vazquez, parish priest",
+     "subject_ids": [
+      "P-df224df2bed4"
+     ],
+     "object": "Paracuellos"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "a captive",
+     "object_group": "LEG.CAPTIVE"
+    },
+    {
+     "key": "s3",
+     "relation": "begs in",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "Paracuellos",
+     "pieces": {
+      "when": "at Easter"
+     }
+    },
+    {
+     "key": "s4",
+     "relation": "talks familiarly with",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "the Moors of the marques",
+     "object_ids": [
+      "C-2a5e97d071e6"
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "has in his service",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "the marques de belada",
+     "subject_ids": [
+      "P-2ebd6e8a003e"
+     ],
+     "object": "the Moors of the marques",
+     "object_ids": [
+      "C-2a5e97d071e6"
+     ],
+     "object_group": "LEG.CAPTIVE"
+    },
+    {
+     "key": "s6",
+     "relation": "speaks",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "Arabic with them"
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "a Moor",
+     "object_group": "REL.MUSLIM"
+    },
+    {
+     "key": "s8",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "a fugitive",
+     "ideas": [
+      {
+       "idea": "fugitive",
+       "word": "fugitibo"
+      }
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "told",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "a servant of the marquis",
+     "object": "the corregidor Gil Ramirez de Arellano",
+     "object_ids": [
+      "P-e316830db460"
+     ]
+    },
+    {
+     "key": "s10",
+     "relation": "put in prison",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the corregidor Gil Ramirez de Arellano",
+     "subject_ids": [
+      "P-e316830db460"
+     ],
+     "object": "Antonio Gonzalez",
+     "object_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    },
+    {
+     "key": "s11",
+     "relation": "were taken captive",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Antonio Gonzalez and gregorio gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51",
+      "P-a2f239d3d458"
+     ],
+     "pieces": {
+      "when": "when he was twelve years old"
+     }
+    },
+    {
+     "key": "s12",
+     "relation": "is from",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "Lisbon, a Portuguese"
+    },
+    {
+     "key": "s13",
+     "relation": "made him renounce",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "not said who",
+     "object": "Christ and his mother"
+    },
+    {
+     "key": "s14",
+     "relation": "required",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Ju(an) lopez Vazquez, parish priest",
+     "subject_ids": [
+      "P-df224df2bed4"
+     ],
+     "object": "that the case be left to him"
+    },
+    {
+     "key": "s15",
+     "relation": "did",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the corregidor Gil Ramirez de Arellano",
+     "subject_ids": [
+      "P-e316830db460"
+     ],
+     "object": "as he was asked"
+    },
+    {
+     "key": "s16",
+     "relation": "sees",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Council of the Inquisition",
+     "subject_ids": [
+      "C-7abdb9e07a96"
+     ],
+     "object": "the papers, and orders what must be done with him"
+    },
+    {
+     "key": "s17",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Council of the Inquisition",
+     "subject_ids": [
+      "C-7abdb9e07a96"
+     ],
+     "object": "the priest his orders"
+    },
+    {
+     "key": "s18",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "so poor that he eats of alms",
+     "object_group": "POV.POOR",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "probe"
+      }
+     ]
+    },
+    {
+     "key": "s19",
+     "relation": "are sent to",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the papers",
+     "object": "the Inquisition of Toledo",
+     "object_ids": [
+      "C-4aff01bc30ba"
+     ]
+    },
+    {
+     "key": "s20",
+     "relation": "does",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "justice"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Cura propio de las parrochiales de la Villa de Paracuellos"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "llego vn cautibo a pedir limosna"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "llego vn cautibo a pedir limosna",
+     "tells": [
+      "E-e7089dda5251"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Comunicaba familiarm(en)te Con los moros cau tibos"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "los moros cau tibos q(ue) tiene en su seru(ici)o el Marq(ue)s de"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "hablaua la lengua Arauiga con ellos"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "leaves_open",
+     "words": "si era moro"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "andaba fugitibo"
+    },
+    {
+     "key": "c9",
+     "saying": "w1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "dio auisso Otro cri(ad)o al alcalde mayor"
+    },
+    {
+     "key": "c10",
+     "saying": "w1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "puso en la carcel",
+     "tells": [
+      "E-250c7b73719c"
+     ]
+    },
+    {
+     "key": "c11",
+     "saying": "c1x",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "siendo de doce años le Cautibaron a el y a su p(adr)e",
+     "tells": [
+      "E-0ec7ecae98a0"
+     ]
+    },
+    {
+     "key": "c12",
+     "saying": "c1x",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "hera de naçion Portugues nat(ural) de lisboa"
+    },
+    {
+     "key": "c13",
+     "saying": "c1x",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "le hicieron Renegar de xp(ist)o n(uest)ro s(eño)r y de su bendita m(adr)e",
+     "tells": [
+      "E-53b473776738"
+     ]
+    },
+    {
+     "key": "c14",
+     "saying": "w1",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "hice vn Requirim(ien)to al d(ic)ho alcalde mayor",
+     "tells": [
+      "E-21f6568c3bae"
+     ]
+    },
+    {
+     "key": "c15",
+     "saying": "w1",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "el q(ua)l lo hiço"
+    },
+    {
+     "key": "c16",
+     "saying": "w1",
+     "statement": "s16",
+     "stance": "calls_for",
+     "words": "pido y sup(li)co los m(an)de ber y Vistos probea lo que se deba ha cer del d(ic)ho presso"
+    },
+    {
+     "key": "c17",
+     "saying": "w1",
+     "statement": "s17",
+     "stance": "calls_for",
+     "words": "me de el orden q(ue) debo obseruar"
+    },
+    {
+     "key": "c18",
+     "saying": "w1",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "es tam probe q(ue) come de limosna"
+    },
+    {
+     "key": "c19",
+     "saying": "d1",
+     "statement": "s19",
+     "stance": "calls_for",
+     "words": "A los Inq(uisidor)es de T(ole)do se Remitan estos Papeles",
+     "tells": [
+      "E-812e4406eaf1"
+     ]
+    },
+    {
+     "key": "c20",
+     "saying": "d1",
+     "statement": "s20",
+     "stance": "calls_for",
+     "words": "P(ar)a q(ue) hagan Just(ici)a"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w1",
+     "says_en": "He asks for a quick order because nobody pays for the food of the prisoner",
+     "why_en": "He puts the poverty right after asking what to do, joined with «q(ue)». He says it again the same day to the court of Toledo",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w1",
+     "what_en": "A few words under a stain: whose captives they were, and from what he was fleeing",
+     "mark": "illegible"
+    }
+   ]
+  },
+  {
+   "key": "carta-del-consejo-a-toledo-24-abril-1629",
+   "passages": [
+    "T-5ec77e421ae2"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The Council sends the case to the inquisitors of Toledo.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "P(edr)o Cifontes de Loarte; Juan de frias; gonçalo chacon; diego serrano de silva"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "presento en el consejo la peticion y testificacion"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "presented to the Council",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Ju(an) lopez Vazquez, parish priest",
+     "subject_ids": [
+      "P-df224df2bed4"
+     ],
+     "object": "the petition and the statements"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "a Portuguese"
+    },
+    {
+     "key": "s3",
+     "relation": "is in prison in",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "Paracuellos",
+     "object_group": "LEG.PRISONER"
+    },
+    {
+     "key": "s4",
+     "relation": "sees",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "the case, and does justice"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "presento en el consejo la peticion y testificacion que va con esta contra vn portugues"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "vn portugues"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "questa preso en la dicha villa"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "a pareçido que la veais señores y hagais Justicia",
+     "tells": [
+      "E-812e4406eaf1"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "auto-de-prision-17-abril-1629",
+   "passages": [
+    "T-371d8186a4c2"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The corregidor opens the case on what he has been told.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "alonso de anguita",
+       "id": "P-1e12faa685d8"
+      }
+     ],
+     "words": "ante mi alonso de anguita escriu(an)o"
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the corregidor Gil Ramirez de Arellano",
+       "id": "P-e316830db460"
+      }
+     ],
+     "words": "el señor Lizençiado Xil rremirez de arellano correxidor En la d(ic)ha billa diJo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "begs in",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "Paracuellos"
+    },
+    {
+     "key": "s2",
+     "relation": "wears",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "the dress of a captive slave",
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclauo"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "speaks",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "Arabic with the Moors of the marquis"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "a Moor or a renegade",
+     "object_group": "REL.MUSLIM"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s4",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s5",
+     "relation": "is put in",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "the public jail"
+    },
+    {
+     "key": "s6",
+     "relation": "are punished",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "ant and whoever else is guilty"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "anda pidiendo limosna Vn onbre"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "bestido En auito de esclauo cautiuo"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "se Puso a a blar con los moros que tiene. En la lengua arabiga",
+     "tells": [
+      "E-e7089dda5251"
+     ],
+     "claim": "H-3bf412b8d3e7"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "de que se tiene por zierto que es moro / o rrenegado"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "de que se tiene por zierto que es moro / o rrenegado",
+     "claim": "H-61673bc62f9f"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "Mando prender. al d(ic)ho cautiuo y Poner Le. En la carzel PuBLica desta uilla",
+     "tells": [
+      "E-250c7b73719c"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "para castigar al susod(ic)ho y a los demas que rresultaren culpados"
+    }
+   ],
+   "markers": [
+    {
+     "words": "segun la notiçia que dello a su merzed se a dado",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c5",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w1",
+     "says_en": "To speak Arabic is enough to be taken for a Moor or a renegade",
+     "why_en": "The order gives no other reason. The servant who told him also spoke Arabic, and is not arrested",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "declaracion-de-antonio-de-palma-18-abril-1629",
+   "passages": [
+    "T-daeec48c5cf6",
+    "T-9c3782721d52",
+    "T-a0807d37d5e9",
+    "T-e6ace774a62f",
+    "T-07f44ecd70d6"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The servant from Oran tells the first evening, his trap in Arabic, and what Oxa said of the money.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "alonso de anguita",
+       "id": "P-1e12faa685d8"
+      }
+     ],
+     "words": "ante mi alonso de anguita escriuano"
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de palma",
+       "id": "P-0aa656b6bc0d"
+      },
+      {
+       "role": "addressee",
+       "who": "the corregidor Gil Ramirez de Arellano",
+       "id": "P-e316830db460"
+      }
+     ],
+     "words": "diJo que lo que saue es que el primero dia. de pasqua Proximo Pasado que se contaron quinze deste mes",
+     "obtained": "examination"
+    },
+    {
+     "key": "r1",
+     "inside": "w1",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      },
+      {
+       "role": "addressee",
+       "who": "a servant of the kitchen",
+       "id": "P-e10124710b97"
+      }
+     ],
+     "words": "a un pobre. cautiuo cristiano que auia estado en arJel"
+    },
+    {
+     "key": "r2",
+     "inside": "w1",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "a servant of the kitchen",
+       "id": "P-e10124710b97"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      }
+     ],
+     "words": "uno de los criados de la coçina le diJo que alli se le daria Posada"
+    },
+    {
+     "key": "o1",
+     "inside": "w1",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de palma",
+       "id": "P-0aa656b6bc0d"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan agustin",
+       "id": "P-3c3c019f23c6"
+      }
+     ],
+     "words": "que espumara Vna olla"
+    },
+    {
+     "key": "h1",
+     "inside": "w1",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de palma; Juan agustin"
+      }
+     ],
+     "words": "auia allado Lo que auia menester"
+    },
+    {
+     "key": "q1",
+     "inside": "w1",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de palma",
+       "id": "P-0aa656b6bc0d"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      }
+     ],
+     "words": "en que estado estauan las guerras q(ue) se abian lebantado. entre arJel y tunez"
+    },
+    {
+     "key": "a1",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de palma",
+       "id": "P-0aa656b6bc0d"
+      }
+     ],
+     "words": "los de arJel abian benÇido",
+     "obtained": "inquiry",
+     "answers": "q1"
+    },
+    {
+     "key": "q2",
+     "inside": "w1",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de palma",
+       "id": "P-0aa656b6bc0d"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      }
+     ],
+     "words": "le diJese si. lo q(ue) abia En esto"
+    },
+    {
+     "key": "q2h",
+     "inside": "q2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "people here, not said who"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de palma",
+       "id": "P-0aa656b6bc0d"
+      }
+     ],
+     "words": "por aca se auia d(ic)ho que los turcos benian contra oran"
+    },
+    {
+     "key": "a2",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de palma",
+       "id": "P-0aa656b6bc0d"
+      }
+     ],
+     "words": "los turcos açian armada",
+     "obtained": "inquiry",
+     "answers": "q2"
+    },
+    {
+     "key": "t1x",
+     "inside": "w1",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de palma",
+       "id": "P-0aa656b6bc0d"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      }
+     ],
+     "words": "o mal azan Los cristianos"
+    },
+    {
+     "key": "q3",
+     "inside": "w1",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de palma",
+       "id": "P-0aa656b6bc0d"
+      }
+     ],
+     "words": "Pues heres tu moro"
+    },
+    {
+     "key": "a3",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de palma",
+       "id": "P-0aa656b6bc0d"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      }
+     ],
+     "words": "le diJo que si",
+     "obtained": "inquiry",
+     "answers": "q3"
+    },
+    {
+     "key": "h4",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de palma",
+       "id": "P-0aa656b6bc0d"
+      }
+     ],
+     "words": "mas Piedad tenian Los moros que los cristianos",
+     "obtained": "inquiry"
+    },
+    {
+     "key": "q4",
+     "inside": "w1",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de palma",
+       "id": "P-0aa656b6bc0d"
+      }
+     ],
+     "words": "que que sauia. de moro"
+    },
+    {
+     "key": "a4",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de palma",
+       "id": "P-0aa656b6bc0d"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      }
+     ],
+     "words": "le diJo que sauia las oraçiones de los moros",
+     "obtained": "inquiry",
+     "answers": "q4"
+    },
+    {
+     "key": "h5",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "oxa",
+       "id": "P-30c74e6dc1bf"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de palma",
+       "id": "P-0aa656b6bc0d"
+      }
+     ],
+     "words": "tenia el d(ic)ho esclauo. cautiuo trescientos rreales"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "swore",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "antonio de palma",
+     "subject_ids": [
+      "P-0aa656b6bc0d"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "can sign",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "antonio de palma",
+     "subject_ids": [
+      "P-0aa656b6bc0d"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "was born in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "antonio de palma",
+     "subject_ids": [
+      "P-0aa656b6bc0d"
+     ],
+     "object": "Oran"
+    },
+    {
+     "key": "s4",
+     "relation": "is the father of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "xpobal de montes",
+     "subject_ids": [
+      "P-916aac0e65ff"
+     ],
+     "object": "antonio de palma",
+     "object_ids": [
+      "P-0aa656b6bc0d"
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "is the mother of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "francisca de palma",
+     "subject_ids": [
+      "P-598bf7f58687"
+     ],
+     "object": "antonio de palma",
+     "object_ids": [
+      "P-0aa656b6bc0d"
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "is from",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "xpobal de montes",
+     "subject_ids": [
+      "P-916aac0e65ff"
+     ],
+     "object": "Alcalá la Real"
+    },
+    {
+     "key": "s7",
+     "relation": "is from",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "francisca de palma",
+     "subject_ids": [
+      "P-598bf7f58687"
+     ],
+     "object": "Oran"
+    },
+    {
+     "key": "s8",
+     "relation": "serves",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "antonio de palma",
+     "subject_ids": [
+      "P-0aa656b6bc0d"
+     ],
+     "object": "the marques de belada",
+     "object_ids": [
+      "P-2ebd6e8a003e"
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "antonio de palma",
+     "subject_ids": [
+      "P-0aa656b6bc0d"
+     ],
+     "object": "22 years old"
+    },
+    {
+     "key": "s10",
+     "relation": "came into",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "the kitchen of the palace, in the dress of a Moor",
+     "pieces": {
+      "when": "15 April 1629, at seven in the evening"
+     }
+    },
+    {
+     "key": "s11",
+     "relation": "give a bed to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "those of the kitchen",
+     "object": "Antonio Gonzalez",
+     "object_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    },
+    {
+     "key": "s12",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "a poor Christian captive",
+     "object_group": "LEG.CAPTIVE",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "pobre"
+      },
+      {
+       "idea": "christian",
+       "word": "cristiano"
+      }
+     ]
+    },
+    {
+     "key": "s13",
+     "relation": "was in",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "Algiers"
+    },
+    {
+     "key": "s14",
+     "relation": "is given",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "a bed there"
+    },
+    {
+     "key": "s15",
+     "relation": "speaks",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "the Christian language with those who were there"
+    },
+    {
+     "key": "s16",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "antonio de palma",
+     "subject_ids": [
+      "P-0aa656b6bc0d"
+     ],
+     "object": "Arabic"
+    },
+    {
+     "key": "s17",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan agustin",
+     "subject_ids": [
+      "P-3c3c019f23c6"
+     ],
+     "object": "a Moor by nation",
+     "object_group": "REL.MUSLIM"
+    },
+    {
+     "key": "s18",
+     "relation": "serves",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Juan agustin",
+     "subject_ids": [
+      "P-3c3c019f23c6"
+     ],
+     "object": "the marques de belada",
+     "object_ids": [
+      "P-2ebd6e8a003e"
+     ]
+    },
+    {
+     "key": "s19",
+     "relation": "skims",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan agustin",
+     "subject_ids": [
+      "P-3c3c019f23c6"
+     ],
+     "object": "a pot"
+    },
+    {
+     "key": "s20",
+     "relation": "has found",
+     "kind": "like",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "what he needed"
+    },
+    {
+     "key": "s21",
+     "relation": "is glad to hear them speak",
+     "kind": "like",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "Arabic"
+    },
+    {
+     "key": "s22",
+     "relation": "stands",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "the war between Algiers and Tunis",
+     "object": "?"
+    },
+    {
+     "key": "s23",
+     "relation": "have won",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "those of Algiers",
+     "object": "the war"
+    },
+    {
+     "key": "s24",
+     "relation": "come against",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the Turks",
+     "object": "Oran"
+    },
+    {
+     "key": "s25",
+     "relation": "are arming",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "the Turks",
+     "object": "a fleet"
+    },
+    {
+     "key": "s26",
+     "relation": "speaks",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "Turkish with the Moorish slaves of the marquis"
+    },
+    {
+     "key": "s27",
+     "relation": "understands",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "antonio de palma",
+     "subject_ids": [
+      "P-0aa656b6bc0d"
+     ],
+     "object": "Turkish"
+    },
+    {
+     "key": "s28",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the Moors of the marques",
+     "subject_ids": [
+      "C-2a5e97d071e6"
+     ],
+     "object": "Moorish slaves of the marquis",
+     "object_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclauos"
+      }
+     ]
+    },
+    {
+     "key": "s29",
+     "relation": "lay down to sleep beside",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "one of the two Moors"
+    },
+    {
+     "key": "s30",
+     "relation": "says good morning in",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "Arabic",
+     "pieces": {
+      "when": "16 April"
+     }
+    },
+    {
+     "key": "s31",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "a Christian",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "cristiano"
+      }
+     ]
+    },
+    {
+     "key": "s32",
+     "relation": "do",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Christians",
+     "object": "wrong"
+    },
+    {
+     "key": "s33",
+     "relation": "tells",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "what he has come for"
+    },
+    {
+     "key": "s34",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "antonio de palma",
+     "subject_ids": [
+      "P-0aa656b6bc0d"
+     ],
+     "object": "that Christians do wrong"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s33",
+     "to": "s34",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s35",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "antonio de palma",
+     "subject_ids": [
+      "P-0aa656b6bc0d"
+     ],
+     "object": "a Moor",
+     "object_group": "REL.MUSLIM"
+    },
+    {
+     "key": "s36",
+     "relation": "is glad",
+     "kind": "like",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "that Palma is a Moor"
+    },
+    {
+     "key": "s37",
+     "relation": "have",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Moors",
+     "object": "more pity than Christians"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s37",
+     "to": "s32",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s38",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "antonio de palma",
+     "subject_ids": [
+      "P-0aa656b6bc0d"
+     ],
+     "object": "what, as a Moor?"
+    },
+    {
+     "key": "s39",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "antonio de palma",
+     "subject_ids": [
+      "P-0aa656b6bc0d"
+     ],
+     "object": "the prayers of the Moors, many of them"
+    },
+    {
+     "key": "s40",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "a Moor",
+     "object_group": "REL.MUSLIM"
+    },
+    {
+     "key": "s41",
+     "relation": "lives in",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "the law of the Moors"
+    },
+    {
+     "key": "s42",
+     "relation": "told",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "antonio de palma",
+     "subject_ids": [
+      "P-0aa656b6bc0d"
+     ],
+     "object": "the corregidor Gil Ramirez de Arellano",
+     "object_ids": [
+      "P-e316830db460"
+     ]
+    },
+    {
+     "key": "s43",
+     "relation": "has",
+     "kind": "like",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "three hundred reales, in Moorish and Spanish coin"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "del qual fue rreçiuido Juramento En forma de d(e)r(ech)o",
+     "tells": [
+      "E-4effcbcf7f90"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no lo firmo porque diJo no sauer"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "ser natural de oran",
+     "claim": "H-7dc8d2a0a699"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "yJo de xpobal de montes",
+     "claim": "H-a67de990a854"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "de francisca. de palma su muger",
+     "claim": "H-b2c463431aec"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "su padre es natural. de alcala La rreal",
+     "claim": "H-3336237f48c8"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "la d(ic)ha su madre de oran",
+     "claim": "H-b82fba24e15e"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "En ser biçio de su ex(celenci)a el marques de Belada"
+    },
+    {
+     "key": "c9",
+     "saying": "w1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "DiJo ser de hedad de beynte y dos años"
+    },
+    {
+     "key": "c10",
+     "saying": "w1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "bn onbre en auito y traxe de moro",
+     "tells": [
+      "E-e7089dda5251"
+     ]
+    },
+    {
+     "key": "c11",
+     "saying": "r1",
+     "statement": "s11",
+     "stance": "calls_for",
+     "words": "si que rian dar posada. a un pobre. cautiuo cristiano que auia estado en arJel",
+     "tells": [
+      "E-e7089dda5251"
+     ]
+    },
+    {
+     "key": "c12",
+     "saying": "r1",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "un pobre. cautiuo cristiano",
+     "claim": "H-f0a84449e0d1"
+    },
+    {
+     "key": "c13",
+     "saying": "r1",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "auia estado en arJel"
+    },
+    {
+     "key": "c14",
+     "saying": "r2",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "alli se le daria Posada"
+    },
+    {
+     "key": "c15",
+     "saying": "w1",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "començo a ablar con los que estauan Presentes En lengua cristiana",
+     "claim": "H-1f5990502352"
+    },
+    {
+     "key": "c16",
+     "saying": "w1",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "este testigo saue La lengua. arauiga"
+    },
+    {
+     "key": "c17",
+     "saying": "w1",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "un mozo de nazion moro",
+     "claim": "H-17a44d67a90b"
+    },
+    {
+     "key": "c18",
+     "saying": "w1",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "criado de su ex(celenci)a que se llama Juan agustin"
+    },
+    {
+     "key": "c19",
+     "saying": "o1",
+     "statement": "s19",
+     "stance": "calls_for",
+     "words": "que espumara Vna olla. que estaua en la d(ic)ha coçina"
+    },
+    {
+     "key": "c20",
+     "saying": "h1",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "auia allado Lo que auia menester"
+    },
+    {
+     "key": "c21",
+     "saying": "h1",
+     "statement": "s21",
+     "stance": "affirms",
+     "words": "se olgaua. de aberlos oydo ablar En aquella lengua"
+    },
+    {
+     "key": "c22",
+     "saying": "q1",
+     "statement": "s22",
+     "stance": "questions",
+     "words": "en que estado estauan las guerras q(ue) se abian lebantado. entre arJel y tunez"
+    },
+    {
+     "key": "c23",
+     "saying": "a1",
+     "statement": "s23",
+     "stance": "affirms",
+     "words": "los de arJel abian benÇido"
+    },
+    {
+     "key": "c24",
+     "saying": "q2",
+     "statement": "s24",
+     "stance": "questions",
+     "words": "los turcos benian contra oran que le diJese si. lo q(ue) abia En esto"
+    },
+    {
+     "key": "c25",
+     "saying": "q2h",
+     "statement": "s24",
+     "stance": "affirms",
+     "words": "por aca se auia d(ic)ho que los turcos benian contra oran"
+    },
+    {
+     "key": "c26",
+     "saying": "a2",
+     "statement": "s25",
+     "stance": "affirms",
+     "words": "los turcos açian armada"
+    },
+    {
+     "key": "c27",
+     "saying": "a2",
+     "statement": "s24",
+     "stance": "leaves_open",
+     "words": "que no sauia si era para la çiudad de oran o para otras Partes"
+    },
+    {
+     "key": "c28",
+     "saying": "w1",
+     "statement": "s26",
+     "stance": "affirms",
+     "words": "ablando En La lengua turquesca",
+     "tells": [
+      "E-e7089dda5251"
+     ],
+     "claim": "H-49e3faf338a4"
+    },
+    {
+     "key": "c29",
+     "saying": "w1",
+     "statement": "s27",
+     "stance": "denies",
+     "words": "como este testigo no La saue no pudo Entender Lo que dizian"
+    },
+    {
+     "key": "c30",
+     "saying": "w1",
+     "statement": "s28",
+     "stance": "affirms",
+     "words": "los moros esclauos de su ex(celenci)a",
+     "claim": "H-4c58397f6ebd"
+    },
+    {
+     "key": "c31",
+     "saying": "w1",
+     "statement": "s29",
+     "stance": "affirms",
+     "words": "se fue a costar. en conpañia de uno de los d(ic)hos. dos moros"
+    },
+    {
+     "key": "c32",
+     "saying": "w1",
+     "statement": "s30",
+     "stance": "affirms",
+     "words": "le dio Los buenos dias. En la lengua a rabiga"
+    },
+    {
+     "key": "c33",
+     "saying": "w1",
+     "statement": "s31",
+     "stance": "denies",
+     "words": "este onbre no era cristiano",
+     "claim": "H-ef371e89370a"
+    },
+    {
+     "key": "c34",
+     "saying": "t1x",
+     "statement": "s32",
+     "stance": "affirms",
+     "words": "o mal azan Los cristianos",
+     "tells": [
+      "E-c4b2b365a43c"
+     ]
+    },
+    {
+     "key": "c35",
+     "saying": "w1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Para saber si con esta rraçon le deçia el yntento a que benia"
+    },
+    {
+     "key": "c36",
+     "saying": "q3",
+     "statement": "s35",
+     "stance": "questions",
+     "words": "Pues heres tu moro"
+    },
+    {
+     "key": "c37",
+     "saying": "a3",
+     "statement": "s35",
+     "stance": "affirms",
+     "words": "le diJo que si"
+    },
+    {
+     "key": "c38",
+     "saying": "w1",
+     "statement": "s36",
+     "stance": "affirms",
+     "words": "se olgo mucho de que este testigo le diJese que era moro"
+    },
+    {
+     "key": "c39",
+     "saying": "h4",
+     "statement": "s32",
+     "stance": "affirms",
+     "words": "que tenia rra çon este testigo"
+    },
+    {
+     "key": "c40",
+     "saying": "h4",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "Porque mas Piedad tenian Los moros que los cristianos"
+    },
+    {
+     "key": "c41",
+     "saying": "q4",
+     "statement": "s38",
+     "stance": "questions",
+     "words": "que que sauia. de moro"
+    },
+    {
+     "key": "c42",
+     "saying": "a4",
+     "statement": "s39",
+     "stance": "affirms",
+     "words": "sauia las oraçiones de los moros"
+    },
+    {
+     "key": "c43",
+     "saying": "w1",
+     "statement": "s40",
+     "stance": "affirms",
+     "words": "berdaderamente. es moro por las rraçones que le oyo dezir y su modo de ablar",
+     "claim": "H-b930b2d5f5d8"
+    },
+    {
+     "key": "c44",
+     "saying": "w1",
+     "statement": "s41",
+     "stance": "affirms",
+     "words": "biue en su ley de moro"
+    },
+    {
+     "key": "c45",
+     "saying": "w1",
+     "statement": "s42",
+     "stance": "affirms",
+     "words": "dio quenta al d(ic)ho s(eñ)or correxidor",
+     "tells": [
+      "E-c4b2b365a43c"
+     ]
+    },
+    {
+     "key": "c46",
+     "saying": "h5",
+     "statement": "s43",
+     "stance": "affirms",
+     "words": "trescientos rreales En moneda de moro y de españa Plata y oro"
+    }
+   ],
+   "markers": [
+    {
+     "words": "por aca se auia d(ic)ho",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c25",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "algunas sospechas",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c33",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "Para saber si con esta rraçon le deçia el yntento",
+     "effect": "contrary_to_fact",
+     "reach": [
+      {
+       "stance": "c37",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "berdaderamente",
+     "effect": "strengthens",
+     "reach": [
+      {
+       "stance": "c43",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "h4",
+     "says_en": "He speaks of what he has met with on the road",
+     "why_en": "He arrived ill and begging. Against: he agrees with a man whom he takes for a Moor, and Palma tells it to accuse him",
+     "sure": 1
+    },
+    {
+     "key": "i2",
+     "about": "w1",
+     "says_en": "He makes a crime of what he himself does",
+     "why_en": "Palma was born among Arabic speakers, speaks it, says that he is a Moor and that he knows their prayers. From the other he takes the same things as proof",
+     "sure": 2
+    }
+   ],
+   "replies": [
+    {
+     "question": "q1",
+     "answer": "a1",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "q2",
+     "answer": "a2",
+     "met": "answered",
+     "told_by": "reader",
+     "note_en": "In part: he confirms the fleet and does not know where it is going"
+    },
+    {
+     "question": "q3",
+     "answer": "a3",
+     "met": "answered",
+     "told_by": "reader",
+     "note_en": "He lies, to draw the other out"
+    },
+    {
+     "question": "q4",
+     "answer": "a4",
+     "met": "answered",
+     "told_by": "reader",
+     "note_en": "Whether it is true that he knew them is not said"
+    }
+   ]
+  },
+  {
+   "key": "confesion-ante-el-corregidor-18-abril-1629",
+   "passages": [
+    "T-5b7bf6d5dbc4",
+    "T-500ce309602a",
+    "T-f1bc0a63c198",
+    "T-b975e51e7395",
+    "T-6cf5abd769d0",
+    "T-e816287ab9dc"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "His first account: Antonio, of Lisbon.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "alonso de anguita",
+       "id": "P-1e12faa685d8"
+      }
+     ],
+     "words": "ante mi alonso de anguita escriu(an)o"
+    },
+    {
+     "key": "q1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the corregidor Gil Ramirez de Arellano",
+       "id": "P-e316830db460"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      }
+     ],
+     "words": "como se llama. de donde es v(e)z(ino) que hedad y ofiçio tiene"
+    },
+    {
+     "key": "a1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      },
+      {
+       "role": "addressee",
+       "who": "the corregidor Gil Ramirez de Arellano",
+       "id": "P-e316830db460"
+      }
+     ],
+     "words": "diJo que se llama antonio gonzalez",
+     "obtained": "examination",
+     "answers": "q1"
+    },
+    {
+     "key": "q2",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the corregidor Gil Ramirez de Arellano",
+       "id": "P-e316830db460"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      }
+     ],
+     "words": "como se llaman los Padres E aguelos deste confesante"
+    },
+    {
+     "key": "a2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      },
+      {
+       "role": "addressee",
+       "who": "the corregidor Gil Ramirez de Arellano",
+       "id": "P-e316830db460"
+      }
+     ],
+     "words": "su padre se llama gregorio gonzalez",
+     "obtained": "examination",
+     "answers": "q2"
+    },
+    {
+     "key": "h2",
+     "inside": "a2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "gregorio gonzalez; maria fernandez"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      }
+     ],
+     "words": "su aguelo materno se llamaba. sebastian fernandez"
+    },
+    {
+     "key": "q3",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the corregidor Gil Ramirez de Arellano",
+       "id": "P-e316830db460"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      }
+     ],
+     "words": "que tanto tienpo a. que este confesante. falta. de la d(ic)ha çiudad de lisboa"
+    },
+    {
+     "key": "a3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      },
+      {
+       "role": "addressee",
+       "who": "the corregidor Gil Ramirez de Arellano",
+       "id": "P-e316830db460"
+      }
+     ],
+     "words": "diJo que a nueBe a(ño)s Poco mas o menos",
+     "obtained": "examination",
+     "answers": "q3"
+    },
+    {
+     "key": "q4",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the corregidor Gil Ramirez de Arellano",
+       "id": "P-e316830db460"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      }
+     ],
+     "words": "todo el tienpo que dize a estado. cautiuo En arJel a biuido En la ley cristiana"
+    },
+    {
+     "key": "a4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      },
+      {
+       "role": "addressee",
+       "who": "the corregidor Gil Ramirez de Arellano",
+       "id": "P-e316830db460"
+      }
+     ],
+     "words": "lo que çerca desto Pasa es que despues de quatro meses de como fue. cautiuo",
+     "obtained": "examination",
+     "answers": "q4"
+    },
+    {
+     "key": "o4",
+     "inside": "a4",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the xerife who bought him",
+       "id": "P-885cd1636dce"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      }
+     ],
+     "words": "Le persuadio Por Palabras E rruegos. a este confesante. que deJase la fee de cristo y se bolbiese a la suya"
+    },
+    {
+     "key": "h4",
+     "inside": "a4",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pedro, renegade",
+       "id": "P-f888633f02a3"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      }
+     ],
+     "words": "Pedro que dizia ser de Vngria"
+    },
+    {
+     "key": "h5",
+     "inside": "a4",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "miguel, renegade",
+       "id": "P-1a1f48aba868"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      }
+     ],
+     "words": "miguel. y dicia ser de zeuta"
+    },
+    {
+     "key": "h6",
+     "inside": "a4",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the contramaestre",
+       "id": "P-12aed33a21d1"
+      },
+      {
+       "role": "addressee",
+       "who": "the captives of the ship"
+      }
+     ],
+     "words": "el d(ic)ho turco diJo que queria ser cristiano y que si querian Libertad. se fuesen"
+    },
+    {
+     "key": "h7",
+     "inside": "a4",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the twelve who fled with him"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      }
+     ],
+     "words": "yban a la çiudad de sebilla"
+    },
+    {
+     "key": "q5",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the corregidor Gil Ramirez de Arellano",
+       "id": "P-e316830db460"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      }
+     ],
+     "words": "donde yba este confesante Encaminado"
+    },
+    {
+     "key": "a5",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      },
+      {
+       "role": "addressee",
+       "who": "the corregidor Gil Ramirez de Arellano",
+       "id": "P-e316830db460"
+      }
+     ],
+     "words": "diJo que yba a la d(ic)ha çiudad de Lisboa",
+     "obtained": "examination",
+     "answers": "q5"
+    },
+    {
+     "key": "q6",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the corregidor Gil Ramirez de Arellano",
+       "id": "P-e316830db460"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      }
+     ],
+     "words": "a que Efeto bino este confesante a esta billa. siendo lugar apartado. de camino rreal"
+    },
+    {
+     "key": "a6",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      },
+      {
+       "role": "addressee",
+       "who": "the corregidor Gil Ramirez de Arellano",
+       "id": "P-e316830db460"
+      }
+     ],
+     "words": "llego a torreJon de ardoz que esta En el camino rreal que ba a madrid",
+     "obtained": "examination",
+     "answers": "q6"
+    },
+    {
+     "key": "q7",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the corregidor Gil Ramirez de Arellano",
+       "id": "P-e316830db460"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      }
+     ],
+     "words": "si es berdad que este confe sante traya treçientos rreales en oro moneda turquesca. y algo de plata"
+    },
+    {
+     "key": "a7",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      },
+      {
+       "role": "addressee",
+       "who": "the corregidor Gil Ramirez de Arellano",
+       "id": "P-e316830db460"
+      }
+     ],
+     "words": "lo niega y q(ue) quando este confesante llego a esta uilla No traya. ningun dinero",
+     "obtained": "examination",
+     "answers": "q7"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is in",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "the public jail, in the dress of a Moor",
+     "object_group": "LEG.PRISONER"
+    },
+    {
+     "key": "s2",
+     "relation": "swore",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "can sign",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "?"
+    },
+    {
+     "key": "s5",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "pieces": {
+      "name": "antonio gonzalez"
+     }
+    },
+    {
+     "key": "s6",
+     "relation": "was born in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "Lisbon, parish of Alfama"
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "a sailor, from early childhood"
+    },
+    {
+     "key": "s8",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "21 years old"
+    },
+    {
+     "key": "s9",
+     "relation": "has as parents and grandparents",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "?"
+    },
+    {
+     "key": "s10",
+     "relation": "is the father of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "gregorio gonzalez",
+     "subject_ids": [
+      "P-a2f239d3d458"
+     ],
+     "object": "Antonio Gonzalez",
+     "object_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    },
+    {
+     "key": "s11",
+     "relation": "is a captive in",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "gregorio gonzalez",
+     "subject_ids": [
+      "P-a2f239d3d458"
+     ],
+     "object": "Algiers",
+     "object_group": "LEG.CAPTIVE"
+    },
+    {
+     "key": "s12",
+     "relation": "is the mother of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "maria fernandez",
+     "subject_ids": [
+      "P-1e0a3600687d"
+     ],
+     "object": "Antonio Gonzalez",
+     "object_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    },
+    {
+     "key": "s13",
+     "relation": "is vezino of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "maria fernandez",
+     "subject_ids": [
+      "P-1e0a3600687d"
+     ],
+     "object": "Lisbon"
+    },
+    {
+     "key": "s14",
+     "relation": "knew",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "his grandparents"
+    },
+    {
+     "key": "s15",
+     "relation": "is the grandfather of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "sebastian fernandez",
+     "subject_ids": [
+      "P-206a73d9dd96"
+     ],
+     "object": "Antonio Gonzalez",
+     "object_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    },
+    {
+     "key": "s16",
+     "relation": "has been away from",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "Lisbon, for how long?"
+    },
+    {
+     "key": "s17",
+     "relation": "has been away from",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "Lisbon, for nine years"
+    },
+    {
+     "key": "s18",
+     "relation": "were sailing for",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez and gregorio gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51",
+      "P-a2f239d3d458"
+     ],
+     "object": "sugar to Brazil, and for black slaves to São Tomé",
+     "pieces": {
+      "when": "nine years ago"
+     }
+    },
+    {
+     "key": "s19",
+     "relation": "took captive",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Moors and renegades of Barbary",
+     "subject_ids": [
+      "C-185d2b8a1bf6"
+     ],
+     "object": "Antonio Gonzalez and gregorio gonzalez and the fifteen taken with them",
+     "object_ids": [
+      "P-cf15c5eb1b51",
+      "P-a2f239d3d458",
+      "C-af03f80b4613"
+     ]
+    },
+    {
+     "key": "s20",
+     "relation": "took to Algiers",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Moors and renegades of Barbary",
+     "subject_ids": [
+      "C-185d2b8a1bf6"
+     ],
+     "object": "Antonio Gonzalez and gregorio gonzalez and the fifteen taken with them",
+     "object_ids": [
+      "P-cf15c5eb1b51",
+      "P-a2f239d3d458",
+      "C-af03f80b4613"
+     ]
+    },
+    {
+     "key": "s21",
+     "relation": "bought",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the xerife who bought him",
+     "subject_ids": [
+      "P-885cd1636dce"
+     ],
+     "object": "Antonio Gonzalez",
+     "object_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "pieces": {
+      "when": "eight days later"
+     }
+    },
+    {
+     "key": "s22",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the xerife who bought him",
+     "subject_ids": [
+      "P-885cd1636dce"
+     ],
+     "object": "a blind Moor, a xerife",
+     "object_group": "REL.MUSLIM"
+    },
+    {
+     "key": "s23",
+     "relation": "lived in",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "the law of Christ while he was a captive"
+    },
+    {
+     "key": "s24",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "a Christian",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "cristiano"
+      }
+     ]
+    },
+    {
+     "key": "s25",
+     "relation": "renounced",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "the faith",
+     "pieces": {
+      "when": "when he was about twelve"
+     }
+    },
+    {
+     "key": "s26",
+     "relation": "leaves",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "the faith of Christ for his"
+    },
+    {
+     "key": "s27",
+     "relation": "agreed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    },
+    {
+     "key": "s28",
+     "relation": "beats and ill-treats",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the xerife who bought him",
+     "subject_ids": [
+      "P-885cd1636dce"
+     ],
+     "object": "Antonio Gonzalez",
+     "object_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    },
+    {
+     "key": "s29",
+     "relation": "was",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "a boy, oppressed, in a strange land and in the hands of enemies"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s29",
+     "to": "s25",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s30",
+     "relation": "was circumcised",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    },
+    {
+     "key": "s31",
+     "relation": "renounced from",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "the heart"
+    },
+    {
+     "key": "s32",
+     "relation": "renounced by",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "force and against his will"
+    },
+    {
+     "key": "s33",
+     "relation": "fled",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez and the twelve who fled with him",
+     "subject_ids": [
+      "P-cf15c5eb1b51",
+      "C-1bfc78c98ef8"
+     ],
+     "pieces": {
+      "when": "after nine years"
+     }
+    },
+    {
+     "key": "s34",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "antonio, renegade and Pedro, renegade and miguel, renegade",
+     "subject_ids": [
+      "P-5118aff13dc9",
+      "P-f888633f02a3",
+      "P-1a1f48aba868"
+     ],
+     "object": "renegades",
+     "object_group": "REL.RENEGADE"
+    },
+    {
+     "key": "s35",
+     "relation": "is from",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "antonio, renegade",
+     "subject_ids": [
+      "P-5118aff13dc9"
+     ],
+     "object": "Oporto"
+    },
+    {
+     "key": "s36",
+     "relation": "is from",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Pedro, renegade",
+     "subject_ids": [
+      "P-f888633f02a3"
+     ],
+     "object": "Hungary"
+    },
+    {
+     "key": "s37",
+     "relation": "is from",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "miguel, renegade",
+     "subject_ids": [
+      "P-1a1f48aba868"
+     ],
+     "object": "Ceuta"
+    },
+    {
+     "key": "s38",
+     "relation": "gave their freedom to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the contramaestre",
+     "subject_ids": [
+      "P-12aed33a21d1"
+     ],
+     "object": "Antonio Gonzalez and the twelve who fled with him",
+     "object_ids": [
+      "P-cf15c5eb1b51",
+      "C-1bfc78c98ef8"
+     ]
+    },
+    {
+     "key": "s39",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the contramaestre",
+     "subject_ids": [
+      "P-12aed33a21d1"
+     ],
+     "object": "a Turk",
+     "object_group": "ORI.TURCO"
+    },
+    {
+     "key": "s40",
+     "relation": "wants to be",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "the contramaestre",
+     "subject_ids": [
+      "P-12aed33a21d1"
+     ],
+     "object": "a Christian",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "cristiano"
+      }
+     ]
+    },
+    {
+     "key": "s41",
+     "relation": "want",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the captives of the ship",
+     "object": "their freedom"
+    },
+    {
+     "key": "s42",
+     "relation": "go",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the captives of the ship"
+    },
+    {
+     "key": "s43",
+     "relation": "goes with them to",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the contramaestre",
+     "subject_ids": [
+      "P-12aed33a21d1"
+     ],
+     "object": "Spain, back to the faith of Christ"
+    },
+    {
+     "key": "s44",
+     "relation": "came through",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez and the twelve who fled with him and the contramaestre",
+     "subject_ids": [
+      "P-cf15c5eb1b51",
+      "C-1bfc78c98ef8",
+      "P-12aed33a21d1"
+     ],
+     "object": "France, by Montpellier, to Aragon"
+    },
+    {
+     "key": "s45",
+     "relation": "fell ill in",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "Aragon, four leagues from Castile"
+    },
+    {
+     "key": "s46",
+     "relation": "left him there and went on",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the twelve who fled with him",
+     "subject_ids": [
+      "C-1bfc78c98ef8"
+     ]
+    },
+    {
+     "key": "s47",
+     "relation": "gives a penance to",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the Inquisition",
+     "object": "the others"
+    },
+    {
+     "key": "s48",
+     "relation": "go to",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the twelve who fled with him",
+     "subject_ids": [
+      "C-1bfc78c98ef8"
+     ],
+     "object": "the Inquisition of Seville"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s47",
+     "to": "s48",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s49",
+     "relation": "was in",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "a hospital, twelve days"
+    },
+    {
+     "key": "s50",
+     "relation": "came on",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "begging"
+    },
+    {
+     "key": "s51",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "why he was arrested"
+    },
+    {
+     "key": "s52",
+     "relation": "heard",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the corregidor Gil Ramirez de Arellano",
+     "subject_ids": [
+      "P-e316830db460"
+     ],
+     "object": "that he was a renegade"
+    },
+    {
+     "key": "s53",
+     "relation": "was arrested",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    },
+    {
+     "key": "l3",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s52",
+     "to": "s53",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s54",
+     "relation": "was going to",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "where?"
+    },
+    {
+     "key": "s55",
+     "relation": "is going to",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "Lisbon"
+    },
+    {
+     "key": "s56",
+     "relation": "tells",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "the Inquisition that he had renounced, and asks for a penance"
+    },
+    {
+     "key": "l4",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s56",
+     "to": "s55",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s57",
+     "relation": "came to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "Paracuellos, off the high road"
+    },
+    {
+     "key": "s58",
+     "relation": "came to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "Torrejón de Ardoz, on the high road to Madrid"
+    },
+    {
+     "key": "s59",
+     "relation": "begged in",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "Paracuellos"
+    },
+    {
+     "key": "s60",
+     "relation": "brought",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "three hundred reales, and gave them to Oxa to keep"
+    },
+    {
+     "key": "s61",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "oxa",
+     "subject_ids": [
+      "P-30c74e6dc1bf"
+     ],
+     "object": "a Moor, a servant of the marquis",
+     "object_group": "REL.MUSLIM"
+    },
+    {
+     "key": "s62",
+     "relation": "had",
+     "kind": "like",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "no money when he came"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Preso En la carzel puBLica desta billa. En auito de moro",
+     "tells": [
+      "E-4effcbcf7f90"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Le fue rreçiuido Juramento"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no lo firmo Porque diJo no saber"
+    },
+    {
+     "key": "c4",
+     "saying": "q1",
+     "statement": "s4",
+     "stance": "questions",
+     "words": "como se llama"
+    },
+    {
+     "key": "c5",
+     "saying": "a1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "se llama antonio gonzalez",
+     "claim": "H-da650113ea29"
+    },
+    {
+     "key": "c6",
+     "saying": "a1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "es natural. de la çiudad de lisboa. de la felegresia. de alfama",
+     "claim": "H-8ffab9a8ede9"
+    },
+    {
+     "key": "c7",
+     "saying": "a1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "su ofizio es marinero",
+     "claim": "H-8bbf3147902c"
+    },
+    {
+     "key": "c8",
+     "saying": "a1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "es de hedad de beynte y un años"
+    },
+    {
+     "key": "c9",
+     "saying": "q2",
+     "statement": "s9",
+     "stance": "questions",
+     "words": "como se llaman los Padres E aguelos deste confesante"
+    },
+    {
+     "key": "c10",
+     "saying": "a2",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "su padre se llama gregorio gonzalez",
+     "claim": "H-0ea263d6b6af"
+    },
+    {
+     "key": "c11",
+     "saying": "a2",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "queda cautiuo En la berberia En arJel",
+     "claim": "H-a930b28ff3b3"
+    },
+    {
+     "key": "c12",
+     "saying": "a2",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "su madre deste con fesante. se llama. maria fernandez",
+     "claim": "H-c030b547c4da"
+    },
+    {
+     "key": "c13",
+     "saying": "a2",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "es v(e)z(in)a De la d(ic)ha çiudad de lisboa",
+     "claim": "H-f48124718fff"
+    },
+    {
+     "key": "c14",
+     "saying": "a2",
+     "statement": "s14",
+     "stance": "denies",
+     "words": "no conoçio a sus aguelos"
+    },
+    {
+     "key": "c15",
+     "saying": "h2",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "su aguelo materno se llamaba. sebastian fernandez"
+    },
+    {
+     "key": "c16",
+     "saying": "q3",
+     "statement": "s16",
+     "stance": "questions",
+     "words": "que tanto tienpo a. que este confesante. falta. de la d(ic)ha çiudad de lisboa"
+    },
+    {
+     "key": "c17",
+     "saying": "a3",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "a nueBe a(ño)s"
+    },
+    {
+     "key": "c18",
+     "saying": "a3",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "yban. Por açucar al brasil y por negros a la çiudad de san tome"
+    },
+    {
+     "key": "c19",
+     "saying": "a3",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "Los cautibaron. moros y rrenegados de la berberia a este confesante. y a su padre E a otros quinze Personas mas",
+     "tells": [
+      "E-0ec7ecae98a0"
+     ]
+    },
+    {
+     "key": "c20",
+     "saying": "a3",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "los lle baron. a arJel"
+    },
+    {
+     "key": "c21",
+     "saying": "a3",
+     "statement": "s21",
+     "stance": "affirms",
+     "words": "a cauo de ocho dias. los ben dieron. y a este confesante. Le conpro Vn moro xerife çiego",
+     "tells": [
+      "E-7b08a77c5202"
+     ]
+    },
+    {
+     "key": "c22",
+     "saying": "a3",
+     "statement": "s22",
+     "stance": "affirms",
+     "words": "Vn moro xerife çiego",
+     "claim": "H-8be5135de72e"
+    },
+    {
+     "key": "c23",
+     "saying": "q4",
+     "statement": "s23",
+     "stance": "questions",
+     "words": "todo el tienpo que dize a estado. cautiuo En arJel a biuido En la ley cristiana"
+    },
+    {
+     "key": "c24",
+     "saying": "q4",
+     "statement": "s24",
+     "stance": "affirms",
+     "words": "Pues dize lo es"
+    },
+    {
+     "key": "c25",
+     "saying": "o4",
+     "statement": "s26",
+     "stance": "calls_for",
+     "words": "que deJase la fee de cristo y se bolbiese a la suya"
+    },
+    {
+     "key": "c26",
+     "saying": "a4",
+     "statement": "s27",
+     "stance": "denies",
+     "words": "no lo quiso azer ni tornarse moro"
+    },
+    {
+     "key": "c27",
+     "saying": "a4",
+     "statement": "s28",
+     "stance": "affirms",
+     "words": "Le començo a dar muchos Palos. E hizo Otros malos tratamientos y Por fuerza Le Persuadio Otras muchas bezes a que rrenegase",
+     "tells": [
+      "E-53b473776738"
+     ]
+    },
+    {
+     "key": "c28",
+     "saying": "a4",
+     "statement": "s25",
+     "stance": "affirms",
+     "words": "rrenego y Le rretaJaron",
+     "tells": [
+      "E-53b473776738"
+     ]
+    },
+    {
+     "key": "c29",
+     "saying": "a4",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "biendose Este confesante. oPrimido y mal tra tado y en tierra estraña. y en poder de Enemigos muchacho de cosa de doze años. rrenego"
+    },
+    {
+     "key": "c30",
+     "saying": "a4",
+     "statement": "s30",
+     "stance": "affirms",
+     "words": "rrenego y Le rretaJaron E hizieron las demas çeremonias para este Efeto a la usança de la berberia",
+     "tells": [
+      "E-53b473776738"
+     ]
+    },
+    {
+     "key": "c31",
+     "saying": "a4",
+     "statement": "s31",
+     "stance": "denies",
+     "words": "rrenego fue. Por fuerça y contra su boluntad y no de coraçon. Porque nunca le tubo de ser moro"
+    },
+    {
+     "key": "c32",
+     "saying": "a4",
+     "statement": "s32",
+     "stance": "affirms",
+     "words": "rrenego fue. Por fuerça y contra su boluntad"
+    },
+    {
+     "key": "c33",
+     "saying": "a4",
+     "statement": "s33",
+     "stance": "affirms",
+     "words": "se huyo el y otros doze cristianos",
+     "tells": [
+      "E-b7ae5aa19255"
+     ]
+    },
+    {
+     "key": "c34",
+     "saying": "a4",
+     "statement": "s34",
+     "stance": "affirms",
+     "words": "Otros tres rrenegados",
+     "claim": "H-2bc74653f906"
+    },
+    {
+     "key": "c35",
+     "saying": "a4",
+     "statement": "s35",
+     "stance": "affirms",
+     "words": "antonio y ser v(e)z(ino) de la ziudad de oporto",
+     "claim": "H-184cf5f2fa0c"
+    },
+    {
+     "key": "c36",
+     "saying": "h4",
+     "statement": "s36",
+     "stance": "affirms",
+     "words": "dizia ser de Vngria",
+     "claim": "H-f5b422be6e6b"
+    },
+    {
+     "key": "c37",
+     "saying": "h5",
+     "statement": "s37",
+     "stance": "affirms",
+     "words": "dicia ser de zeuta",
+     "claim": "H-e439327041c2"
+    },
+    {
+     "key": "c38",
+     "saying": "a4",
+     "statement": "s38",
+     "stance": "affirms",
+     "words": "quien los dio Libertad fue. Vn turco que tenia por su quenta. Vn nabio",
+     "tells": [
+      "E-b7ae5aa19255"
+     ]
+    },
+    {
+     "key": "c39",
+     "saying": "a4",
+     "statement": "s39",
+     "stance": "affirms",
+     "words": "Vn turco que tenia por su quenta. Vn nabio",
+     "claim": "H-c327f4492186"
+    },
+    {
+     "key": "c40",
+     "saying": "h6",
+     "statement": "s40",
+     "stance": "affirms",
+     "words": "queria ser cristiano"
+    },
+    {
+     "key": "c41",
+     "saying": "h6",
+     "statement": "s42",
+     "stance": "calls_for",
+     "words": "si querian Libertad. se fuesen"
+    },
+    {
+     "key": "c42",
+     "saying": "h6",
+     "statement": "s41",
+     "stance": "conditional",
+     "words": "si querian Libertad"
+    },
+    {
+     "key": "c43",
+     "saying": "h6",
+     "statement": "s43",
+     "stance": "affirms",
+     "words": "que el queria benir con ellos. a españa y bolberse a la fee de cristo"
+    },
+    {
+     "key": "c44",
+     "saying": "a4",
+     "statement": "s44",
+     "stance": "affirms",
+     "words": "entraron En la françia y binieron por mon piller y adar a tierra de aragon"
+    },
+    {
+     "key": "c45",
+     "saying": "a4",
+     "statement": "s45",
+     "stance": "affirms",
+     "words": "cayo malo en el d(ic)ho rreyno de aragon"
+    },
+    {
+     "key": "c46",
+     "saying": "a4",
+     "statement": "s46",
+     "stance": "affirms",
+     "words": "alli le deJaron los demas conpañeros y pasaron adelante"
+    },
+    {
+     "key": "c47",
+     "saying": "h7",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "a dar quenta a la ynquisizion Para que los Penitençiase"
+    },
+    {
+     "key": "c48",
+     "saying": "a4",
+     "statement": "s49",
+     "stance": "affirms",
+     "words": "estubo malo en el ospital. doçe dias",
+     "tells": [
+      "E-044b992fc0ae"
+     ]
+    },
+    {
+     "key": "c49",
+     "saying": "a4",
+     "statement": "s50",
+     "stance": "affirms",
+     "words": "se bino su camino adelante pidiendo Limosna"
+    },
+    {
+     "key": "c50",
+     "saying": "a4",
+     "statement": "s51",
+     "stance": "denies",
+     "words": "sin saber porque"
+    },
+    {
+     "key": "c51",
+     "saying": "a4",
+     "statement": "l3",
+     "stance": "affirms",
+     "words": "mas de que el s(eño)r correJidor Tubo notiçia que este confesante Era rrenegado"
+    },
+    {
+     "key": "c52",
+     "saying": "q5",
+     "statement": "s54",
+     "stance": "questions",
+     "words": "donde yba este confesante Encaminado"
+    },
+    {
+     "key": "c53",
+     "saying": "a5",
+     "statement": "l4",
+     "stance": "affirms",
+     "words": "yba a la d(ic)ha çiudad de Lisboa a dar quenta. a la ynquisiçion como abia rrenegado y Pedir le peni tençiasen"
+    },
+    {
+     "key": "c54",
+     "saying": "q6",
+     "statement": "s57",
+     "stance": "questions",
+     "words": "a que Efeto bino este confesante a esta billa"
+    },
+    {
+     "key": "c55",
+     "saying": "a6",
+     "statement": "s58",
+     "stance": "affirms",
+     "words": "llego a torreJon de ardoz que esta En el camino rreal que ba a madrid"
+    },
+    {
+     "key": "c56",
+     "saying": "a6",
+     "statement": "s59",
+     "stance": "affirms",
+     "words": "de alli bino a esta uilla donde a pedido Limosna"
+    },
+    {
+     "key": "c57",
+     "saying": "q7",
+     "statement": "s60",
+     "stance": "questions",
+     "words": "si es berdad que este confe sante traya treçientos rreales en oro moneda turquesca. y algo de plata"
+    },
+    {
+     "key": "c58",
+     "saying": "q7",
+     "statement": "s61",
+     "stance": "affirms",
+     "words": "un moro q(ue) se llama oxa criado de su ex(celenci)a",
+     "claim": "H-b80c883b0654"
+    },
+    {
+     "key": "c59",
+     "saying": "a7",
+     "statement": "s60",
+     "stance": "denies",
+     "words": "lo niega"
+    },
+    {
+     "key": "c60",
+     "saying": "a7",
+     "statement": "s62",
+     "stance": "affirms",
+     "words": "No traya. ningun dinero"
+    }
+   ],
+   "markers": [
+    {
+     "words": "Poco mas o menos",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c8",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "Poco mas o menos",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c17",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "dize",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c24",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "h6",
+     "says_en": "The Turk may have been a renegade himself",
+     "why_en": "«bolberse a la fee de cristo» says that he had been in it before. In the same sentence he wants «ser cristiano»",
+     "sure": 1
+    },
+    {
+     "key": "i2",
+     "about": "q6",
+     "says_en": "He is suspected of having come to see the Moors of the marquis",
+     "why_en": "The next question is whether he gave money to one of them to keep",
+     "sure": 2
+    }
+   ],
+   "replies": [
+    {
+     "question": "q1",
+     "answer": "a1",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "q2",
+     "answer": "a2",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "q3",
+     "answer": "a3",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "q4",
+     "answer": "a4",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "q5",
+     "answer": "a5",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "q6",
+     "answer": "a6",
+     "met": "beside",
+     "told_by": "reader",
+     "note_en": "He says from where he came, and that he begged there. He gives no reason for leaving the road"
+    },
+    {
+     "question": "q7",
+     "answer": "a7",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "traslado-20-abril-1629",
+   "passages": [
+    "T-bca355e1abcf"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The clerk certifies that this is a copy.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "alonso de anguita",
+       "id": "P-1e12faa685d8"
+      }
+     ],
+     "words": "en fee dello fize mi signo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "agrees with",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "this copy",
+     "object": "the original"
+    },
+    {
+     "key": "s2",
+     "relation": "asked for",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Ju(an) lopez Vazquez, parish priest",
+     "subject_ids": [
+      "P-df224df2bed4"
+     ],
+     "object": "the copy"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Concuerda Este trasLado con su orig(in)al"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "de pedim(ient)o del lizen çiado Juan lopez baz(quez)"
+    }
+   ]
+  },
+  {
+   "key": "requerimiento-del-comisario-18-abril-1629",
+   "passages": [
+    "T-10f075493dc5"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The priest claims the prisoner for the Inquisition.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) lopez Vazquez, parish priest",
+       "id": "P-df224df2bed4"
+      },
+      {
+       "role": "addressee",
+       "who": "the corregidor Gil Ramirez de Arellano",
+       "id": "P-e316830db460"
+      }
+     ],
+     "words": "Yo El l(icencia)do Ju(an) lopez Vazquez comis(ari)o del s(an)to off(ici)o"
+    },
+    {
+     "key": "c1x",
+     "inside": "y1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      },
+      {
+       "role": "addressee",
+       "who": "the corregidor Gil Ramirez de Arellano",
+       "id": "P-e316830db460"
+      }
+     ],
+     "words": "es christiano y que auia Renegado. de la fe de xp(ist)o",
+     "obtained": "confession"
+    },
+    {
+     "key": "o1",
+     "inside": "y1",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) lopez Vazquez, parish priest",
+       "id": "P-df224df2bed4"
+      },
+      {
+       "role": "addressee",
+       "who": "Jeronimo lopez",
+       "id": "P-8b441083bd9a"
+      }
+     ],
+     "words": "Requiero a Geronimo lopez alguacil mayor"
+    },
+    {
+     "key": "h1",
+     "inside": "y1",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) lopez Vazquez, parish priest",
+       "id": "P-df224df2bed4"
+      },
+      {
+       "role": "addressee",
+       "who": "the corregidor Gil Ramirez de Arellano",
+       "id": "P-e316830db460"
+      }
+     ],
+     "words": "de no hacerlo. segun y como d(ic)ho tengo protesto q(ue)rellarme"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "holds in prison",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "the corregidor Gil Ramirez de Arellano",
+     "subject_ids": [
+      "P-e316830db460"
+     ],
+     "object": "Antonio Gonzalez",
+     "object_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "wears",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "the dress of a Moor"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "a Christian",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "christiano"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "renounced",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "the faith of Christ"
+    },
+    {
+     "key": "s5",
+     "relation": "belongs to",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "this crime",
+     "object": "the inquisitors of Toledo",
+     "norm": "must"
+    },
+    {
+     "key": "s6",
+     "relation": "leaves",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the corregidor Gil Ramirez de Arellano",
+     "subject_ids": [
+      "P-e316830db460"
+     ],
+     "object": "the case, and hands him over with the papers"
+    },
+    {
+     "key": "s7",
+     "relation": "holds him",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Jeronimo lopez",
+     "subject_ids": [
+      "P-8b441083bd9a"
+     ],
+     "object": "with care"
+    },
+    {
+     "key": "s8",
+     "relation": "talk with, see or speak to",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the Moors of the marques",
+     "subject_ids": [
+      "C-2a5e97d071e6"
+     ],
+     "object": "Antonio Gonzalez",
+     "object_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "is known",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "it",
+     "object": "from the Moors of the marquis"
+    },
+    {
+     "key": "s10",
+     "relation": "could",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "escape",
+     "norm": "can"
+    },
+    {
+     "key": "s11",
+     "relation": "are kept away from",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the Moors of the marques",
+     "subject_ids": [
+      "C-2a5e97d071e6"
+     ],
+     "object": "Antonio Gonzalez",
+     "object_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s10",
+     "to": "s11",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s12",
+     "relation": "complains to",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Ju(an) lopez Vazquez, parish priest",
+     "subject_ids": [
+      "P-df224df2bed4"
+     ],
+     "object": "the inquisitors"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "tiene presso V(uestra) m(erce)d"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Con auito y vestido de moro"
+    },
+    {
+     "key": "c3",
+     "saying": "c1x",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "es christiano"
+    },
+    {
+     "key": "c4",
+     "saying": "c1x",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "auia Renegado. de la fe de xp(ist)o n(uest)ro s(eño)r"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "este delicto y castigo del pertenece Derecham(en)te a los s(eñor)es Inq(uisidor)es"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "se iniba del conocim(ien)to y me le Remita personalm(en)te con todo lo [actu]ado",
+     "tells": [
+      "E-21f6568c3bae"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "o1",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "le tenga con todo Recato y custodia"
+    },
+    {
+     "key": "c8",
+     "saying": "o1",
+     "statement": "s8",
+     "stance": "forbids",
+     "words": "no de lugar a q(ue) los captibos. Moros y moras del Marq(ue)s de Belada",
+     "tells": [
+      "E-21f6568c3bae"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "o1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "de quien todo lo sobre d(ic)ho se a sauido"
+    },
+    {
+     "key": "c10",
+     "saying": "o1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "por el peligro y fuga. q(ue) puede hacer"
+    },
+    {
+     "key": "c11",
+     "saying": "h1",
+     "statement": "s12",
+     "stance": "conditional",
+     "words": "protesto q(ue)rellarme ante los d(ic)hos s(eñor)es Inq(uisidor)es"
+    }
+   ],
+   "markers": [
+    {
+     "words": "como V(uestra) m(erce)d sabe",
+     "effect": "strengthens",
+     "reach": [
+      {
+       "stance": "c5",
+       "sure": "stated"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "respuesta-del-corregidor-19-abril-1629",
+   "passages": [
+    "T-4b7683467c74",
+    "T-02e0cf37efa3"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The corregidor lets the case go, with two conditions. The constable obeys.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Al(ons)o Gomez ortega",
+       "id": "P-cf8836d4045b"
+      }
+     ],
+     "words": "yo el ynfraescripto Notario de la s(an)ta ynqui siçion"
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the corregidor Gil Ramirez de Arellano",
+       "id": "P-e316830db460"
+      },
+      {
+       "role": "addressee",
+       "who": "Al(ons)o Gomez ortega",
+       "id": "P-cf8836d4045b"
+      }
+     ],
+     "words": "Dixo ques uerdad"
+    },
+    {
+     "key": "o1",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) lopez Vazquez, parish priest",
+       "id": "P-df224df2bed4"
+      },
+      {
+       "role": "addressee",
+       "who": "Jeronimo lopez",
+       "id": "P-8b441083bd9a"
+      }
+     ],
+     "words": "para que le tenga a buen cobro y recaudo"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Jeronimo lopez",
+       "id": "P-8b441083bd9a"
+      },
+      {
+       "role": "addressee",
+       "who": "Al(ons)o Gomez ortega",
+       "id": "P-cf8836d4045b"
+      }
+     ],
+     "words": "lo ov(ed)e çia y esta presto de cunplirlo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "read to the corregidor",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Al(ons)o Gomez ortega",
+     "subject_ids": [
+      "P-cf8836d4045b"
+     ],
+     "object": "the claim of the priest",
+     "pieces": {
+      "when": "19 April 1629"
+     }
+    },
+    {
+     "key": "s2",
+     "relation": "proceeds against",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "the corregidor Gil Ramirez de Arellano",
+     "subject_ids": [
+      "P-e316830db460"
+     ],
+     "object": "Antonio Gonzalez",
+     "object_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "a slave",
+     "object_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclabo"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "a captive and a renegade",
+     "object_group": "REL.RENEGADE"
+    },
+    {
+     "key": "s5",
+     "relation": "leaves",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the corregidor Gil Ramirez de Arellano",
+     "subject_ids": [
+      "P-e316830db460"
+     ],
+     "object": "the case to the inquisitors"
+    },
+    {
+     "key": "s6",
+     "relation": "keeps",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the royal jurisdiction",
+     "object": "its rights"
+    },
+    {
+     "key": "s7",
+     "relation": "is guilty in",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "other things"
+    },
+    {
+     "key": "s8",
+     "relation": "send back",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the inquisitors",
+     "object": "Antonio Gonzalez",
+     "object_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "hands over",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "alonso de anguita",
+     "subject_ids": [
+      "P-1e12faa685d8"
+     ],
+     "object": "a copy of everything"
+    },
+    {
+     "key": "s10",
+     "relation": "keeps safely",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Jeronimo lopez",
+     "subject_ids": [
+      "P-8b441083bd9a"
+     ],
+     "object": "Antonio Gonzalez",
+     "object_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    },
+    {
+     "key": "s11",
+     "relation": "obeys",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Jeronimo lopez",
+     "subject_ids": [
+      "P-8b441083bd9a"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "requeri con el requerim(ien)to",
+     "tells": [
+      "E-21f6568c3bae"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "proçede contra Ant(oni)o Gonzalez de na(ci) on portugues"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "era esclabo",
+     "claim": "H-4f74e7394705"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "sido cautiuo y Renegado"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "se yniue del cono cimi(en)to de la dicha caussa y se remite a los s(eño)res Inquisidores de la ciu(dad) de toledo",
+     "tells": [
+      "E-21f6568c3bae"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "sin per(jui) zio de la Jurisdiçion Real"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "conditional",
+     "words": "si mas ynformaçion re[sul] tare culpado en otras cosas"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "calls_for",
+     "words": "se le buelba a remitir para hacer Justiçia"
+    },
+    {
+     "key": "c9",
+     "saying": "w1",
+     "statement": "s9",
+     "stance": "calls_for",
+     "words": "el escri bano de la causa entregue vn traslado de todo lo escrito en ella"
+    },
+    {
+     "key": "c10",
+     "saying": "o1",
+     "statement": "s10",
+     "stance": "calls_for",
+     "words": "para que le tenga a buen cobro y recaudo"
+    },
+    {
+     "key": "c11",
+     "saying": "w2",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "lo ov(ed)e çia y esta presto de cunplirlo"
+    }
+   ],
+   "markers": [
+    {
+     "words": "ques uerdad",
+     "effect": "strengthens",
+     "reach": [
+      {
+       "stance": "c2",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "auer tenido notiçia",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c3",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "pa reçe",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c4",
+       "sure": "stated"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "carta-del-cura-a-toledo-23-abril-1629",
+   "passages": [
+    "T-07fe8fe09bf7"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The priest writes to the court of Toledo and asks for orders.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) lopez Vazquez, parish priest",
+       "id": "P-df224df2bed4"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "sup(li)co los mande ber"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "presented to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Ju(an) lopez Vazquez, parish priest",
+     "subject_ids": [
+      "P-df224df2bed4"
+     ],
+     "object": "the Council, the papers of the corregidor"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "a renegade",
+     "object_group": "REL.RENEGADE"
+    },
+    {
+     "key": "s3",
+     "relation": "was born in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "Lisbon"
+    },
+    {
+     "key": "s4",
+     "relation": "sends the papers to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Council of the Inquisition",
+     "subject_ids": [
+      "C-7abdb9e07a96"
+     ],
+     "object": "the Inquisition of Toledo",
+     "object_ids": [
+      "C-4aff01bc30ba"
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "sends the priest",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "orders on taking him to that court"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "so poor that he eats only of alms",
+     "object_group": "POV.POOR",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "pobre"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "En la suprema presente vnos papeles ful minados por el alcalde mayor"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "vn Renegado. q(ue) se llama Ant(oni)o Gonçalez"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "natural de lisboa"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "an mandado Remitir a V(uestra) s(eñorí)a",
+     "tells": [
+      "E-812e4406eaf1"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "me embie el orden q(ue) tengo de obseruar. en llebarle a ese tribunal"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "es tam pobre q(ue) no tiene q(ue) comer si no es de limosna"
+    }
+   ]
+  },
+  {
+   "key": "confesion-ante-el-inquisidor-zapata-10-mayo-1629",
+   "passages": [
+    "T-29cd805023b9",
+    "T-af6fe50aafdc",
+    "T-ef14c6823dd6",
+    "T-a30b0773b7c0"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "His second account: Sebastián, of Portonovo. Eight questions.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Juan de Mendoça",
+       "id": "P-a73eec5eecb2"
+      }
+     ],
+     "words": "Ante mi — Don Juan de Mendoça"
+    },
+    {
+     "key": "a0",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor fran(cis)co Çapata",
+       "id": "P-8120b7bc23e5"
+      }
+     ],
+     "words": "dijo llamarse Sebastian gonçalez",
+     "obtained": "examination"
+    },
+    {
+     "key": "q1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitor fran(cis)co Çapata",
+       "id": "P-8120b7bc23e5"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      }
+     ],
+     "words": "que edad y oficio tiene y que oficio tenia su Padre"
+    },
+    {
+     "key": "a1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor fran(cis)co Çapata",
+       "id": "P-8120b7bc23e5"
+      }
+     ],
+     "words": "el es de edad de beinte años",
+     "obtained": "examination",
+     "answers": "q1"
+    },
+    {
+     "key": "q2",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitor fran(cis)co Çapata",
+       "id": "P-8120b7bc23e5"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      }
+     ],
+     "words": "que tanto tienpo ha que le cautibaron"
+    },
+    {
+     "key": "a2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor fran(cis)co Çapata",
+       "id": "P-8120b7bc23e5"
+      }
+     ],
+     "words": "abra ocho años que le cautibaron",
+     "obtained": "examination",
+     "answers": "q2"
+    },
+    {
+     "key": "q3",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitor fran(cis)co Çapata",
+       "id": "P-8120b7bc23e5"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      }
+     ],
+     "words": "si todo el tienpo que tiene d(ic)ho que ha sido cautibo a bi bibido en la ley de Jusicristo"
+    },
+    {
+     "key": "a3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor fran(cis)co Çapata",
+       "id": "P-8120b7bc23e5"
+      }
+     ],
+     "words": "el amo que le conpro Le hacia muchas ca ricias",
+     "obtained": "examination",
+     "answers": "q3"
+    },
+    {
+     "key": "o3",
+     "inside": "a3",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the xerife who bought him",
+       "id": "P-885cd1636dce"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      }
+     ],
+     "words": "aconsejo que renegase de dios nuestro s(eño)r"
+    },
+    {
+     "key": "h3",
+     "inside": "a3",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pedro, renegade",
+       "id": "P-f888633f02a3"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      }
+     ],
+     "words": "Pedro que decia ser de ungria"
+    },
+    {
+     "key": "h4",
+     "inside": "a3",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the contramaestre",
+       "id": "P-12aed33a21d1"
+      },
+      {
+       "role": "addressee",
+       "who": "the captives of the ship"
+      }
+     ],
+     "words": "si querian libertad. que el se la daria"
+    },
+    {
+     "key": "h5",
+     "inside": "a3",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the twelve who fled with him"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      }
+     ],
+     "words": "iban a la ciudad de sebilla a presentarse a el s(an)to offi(ci)o"
+    },
+    {
+     "key": "q4",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitor fran(cis)co Çapata",
+       "id": "P-8120b7bc23e5"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      }
+     ],
+     "words": "que ceremonias hacia en la ley de maho ma"
+    },
+    {
+     "key": "a4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor fran(cis)co Çapata",
+       "id": "P-8120b7bc23e5"
+      }
+     ],
+     "words": "no hacia ceremonia alguna despues de ser Retajado",
+     "obtained": "examination",
+     "answers": "q4"
+    },
+    {
+     "key": "q5",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitor fran(cis)co Çapata",
+       "id": "P-8120b7bc23e5"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      }
+     ],
+     "words": "como abiendo pasado por ciudades en que ay in quisiciones no se ha denunciado y pedido misericor dia en ellas"
+    },
+    {
+     "key": "a5",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor fran(cis)co Çapata",
+       "id": "P-8120b7bc23e5"
+      }
+     ],
+     "words": "el iba con disinio de pasar a Lisboa",
+     "obtained": "examination",
+     "answers": "q5"
+    },
+    {
+     "key": "q6",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitor fran(cis)co Çapata",
+       "id": "P-8120b7bc23e5"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      }
+     ],
+     "words": "si quiere bibir y morir en la ley de cristo nues tro s(eño)r"
+    },
+    {
+     "key": "a6",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor fran(cis)co Çapata",
+       "id": "P-8120b7bc23e5"
+      }
+     ],
+     "words": "como tiene d(ic)ho el a sido buen cristiano",
+     "obtained": "examination",
+     "answers": "q6"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "came as a prisoner from",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "Paracuellos"
+    },
+    {
+     "key": "s2",
+     "relation": "swore",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "to tell the truth and keep the secret"
+    },
+    {
+     "key": "s3",
+     "relation": "can sign",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "pieces": {
+      "name": "Sebastian gonçalez"
+     }
+    },
+    {
+     "key": "s5",
+     "relation": "was born in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "Portonovo, in Galicia"
+    },
+    {
+     "key": "s6",
+     "relation": "went to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "Lisbon with his parents, as a small child"
+    },
+    {
+     "key": "s7",
+     "relation": "are the parents of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "gregorio gonzalez and maria fernandez",
+     "subject_ids": [
+      "P-a2f239d3d458",
+      "P-1e0a3600687d"
+     ],
+     "object": "Antonio Gonzalez",
+     "object_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "how old, and of what trade?"
+    },
+    {
+     "key": "s9",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "20 years old"
+    },
+    {
+     "key": "s10",
+     "relation": "are",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez and gregorio gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51",
+      "P-a2f239d3d458"
+     ],
+     "object": "sailors"
+    },
+    {
+     "key": "s11",
+     "relation": "were taken captive",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Antonio Gonzalez and gregorio gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51",
+      "P-a2f239d3d458"
+     ],
+     "object": "while fishing with others, a quarter of a league from land"
+    },
+    {
+     "key": "s12",
+     "relation": "sold to different owners",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the master of the ship",
+     "subject_ids": [
+      "P-fa43c799b7c0"
+     ],
+     "object": "Antonio Gonzalez and gregorio gonzalez",
+     "object_ids": [
+      "P-cf15c5eb1b51",
+      "P-a2f239d3d458"
+     ]
+    },
+    {
+     "key": "s13",
+     "relation": "bought",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the xerife who bought him",
+     "subject_ids": [
+      "P-885cd1636dce"
+     ],
+     "object": "Antonio Gonzalez",
+     "object_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    },
+    {
+     "key": "s14",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "not_said",
+     "subject": "the xerife who bought him",
+     "subject_ids": [
+      "P-885cd1636dce"
+     ],
+     "pieces": {
+      "name": "xarife"
+     }
+    },
+    {
+     "key": "s15",
+     "relation": "was taken captive",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "how long ago?"
+    },
+    {
+     "key": "s16",
+     "relation": "was a captive",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "for eight years",
+     "object_group": "LEG.CAPTIVE"
+    },
+    {
+     "key": "s17",
+     "relation": "was taken captive",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "eight years ago"
+    },
+    {
+     "key": "s18",
+     "relation": "lived in",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "the law of Christ while he was a captive"
+    },
+    {
+     "key": "s19",
+     "relation": "renounces",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "God and his mother"
+    },
+    {
+     "key": "s20",
+     "relation": "caresses",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the xerife who bought him",
+     "subject_ids": [
+      "P-885cd1636dce"
+     ],
+     "object": "Antonio Gonzalez",
+     "object_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    },
+    {
+     "key": "s21",
+     "relation": "agreed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "at first"
+    },
+    {
+     "key": "s22",
+     "relation": "shuts in, and beats, for four months",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "the xerife who bought him",
+     "subject_ids": [
+      "P-885cd1636dce"
+     ],
+     "object": "Antonio Gonzalez",
+     "object_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    },
+    {
+     "key": "s23",
+     "relation": "keeps from his father and from every Christian",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "the xerife who bought him",
+     "subject_ids": [
+      "P-885cd1636dce"
+     ],
+     "object": "Antonio Gonzalez",
+     "object_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    },
+    {
+     "key": "s24",
+     "relation": "renounced",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "God and his mother",
+     "pieces": {
+      "when": "when he was twelve"
+     }
+    },
+    {
+     "key": "s25",
+     "relation": "gets free of",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "the ill-treatment, and pleases his owner"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s25",
+     "to": "s24",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s26",
+     "relation": "was circumcised",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    },
+    {
+     "key": "s27",
+     "relation": "meant to be",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "a Moor",
+     "object_group": "REL.MUSLIM"
+    },
+    {
+     "key": "s28",
+     "relation": "hoped",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "that God would bring him to a land of Christians, to ask forgiveness"
+    },
+    {
+     "key": "s29",
+     "relation": "fled",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez and the twelve who fled with him",
+     "subject_ids": [
+      "P-cf15c5eb1b51",
+      "C-1bfc78c98ef8"
+     ],
+     "pieces": {
+      "when": "after eight years"
+     }
+    },
+    {
+     "key": "s30",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "antonio, renegade and Benito de figueroa and Pedro, renegade",
+     "subject_ids": [
+      "P-5118aff13dc9",
+      "P-de110bfddf5f",
+      "P-f888633f02a3"
+     ],
+     "object": "renegades",
+     "object_group": "REL.RENEGADE"
+    },
+    {
+     "key": "s31",
+     "relation": "is from",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "antonio, renegade",
+     "subject_ids": [
+      "P-5118aff13dc9"
+     ],
+     "object": "Ceuta"
+    },
+    {
+     "key": "s32",
+     "relation": "is from",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Benito de figueroa",
+     "subject_ids": [
+      "P-de110bfddf5f"
+     ],
+     "object": "Madrid"
+    },
+    {
+     "key": "s33",
+     "relation": "is from",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Pedro, renegade",
+     "subject_ids": [
+      "P-f888633f02a3"
+     ],
+     "object": "Hungary"
+    },
+    {
+     "key": "s34",
+     "relation": "robs",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the contramaestre",
+     "subject_ids": [
+      "P-12aed33a21d1"
+     ],
+     "object": "at sea with the ship"
+    },
+    {
+     "key": "s35",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the contramaestre",
+     "subject_ids": [
+      "P-12aed33a21d1"
+     ],
+     "object": "a Turk",
+     "object_group": "ORI.TURCO"
+    },
+    {
+     "key": "s36",
+     "relation": "landed in",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez and the twelve who fled with him and the contramaestre",
+     "subject_ids": [
+      "P-cf15c5eb1b51",
+      "C-1bfc78c98ef8",
+      "P-12aed33a21d1"
+     ],
+     "object": "a port called «lacita», in France, to take on water"
+    },
+    {
+     "key": "s37",
+     "relation": "want",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the captives of the ship",
+     "object": "their freedom"
+    },
+    {
+     "key": "s38",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the contramaestre",
+     "subject_ids": [
+      "P-12aed33a21d1"
+     ],
+     "object": "them their freedom"
+    },
+    {
+     "key": "s39",
+     "relation": "goes with them to",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the contramaestre",
+     "subject_ids": [
+      "P-12aed33a21d1"
+     ],
+     "object": "Spain, back to the faith of Christ"
+    },
+    {
+     "key": "s40",
+     "relation": "came through",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez and the twelve who fled with him and the contramaestre",
+     "subject_ids": [
+      "P-cf15c5eb1b51",
+      "C-1bfc78c98ef8",
+      "P-12aed33a21d1"
+     ],
+     "object": "France, Catalonia and Aragon"
+    },
+    {
+     "key": "s41",
+     "relation": "fell ill in",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "Aragon, four leagues from Castile"
+    },
+    {
+     "key": "s42",
+     "relation": "shows",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the Inquisition of Seville",
+     "object": "them mercy"
+    },
+    {
+     "key": "s43",
+     "relation": "go to",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the twelve who fled with him",
+     "subject_ids": [
+      "C-1bfc78c98ef8"
+     ],
+     "object": "the Inquisition of Seville"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s42",
+     "to": "s43",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s44",
+     "relation": "was in",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "a hospital, twelve days"
+    },
+    {
+     "key": "s45",
+     "relation": "was in prison",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "for some twenty-four days",
+     "object_group": "LEG.PRISONER"
+    },
+    {
+     "key": "s46",
+     "relation": "shows",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "him mercy"
+    },
+    {
+     "key": "s47",
+     "relation": "performs",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "ceremonies of the law of Muhammad"
+    },
+    {
+     "key": "s48",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "a renegade",
+     "object_group": "REL.RENEGADE"
+    },
+    {
+     "key": "s49",
+     "relation": "goes to",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "the mosques, to hear the sermons"
+    },
+    {
+     "key": "s50",
+     "relation": "finds",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "no way out of going to the mosque"
+    },
+    {
+     "key": "l3",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s50",
+     "to": "s49",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s51",
+     "relation": "reported himself to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "the Inquisition of a city on the way"
+    },
+    {
+     "key": "s52",
+     "relation": "passed through",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "cities that have an Inquisition"
+    },
+    {
+     "key": "l4",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s52",
+     "to": "s51",
+     "from_denied": false,
+     "to_denied": true
+    },
+    {
+     "key": "s53",
+     "relation": "meant to report himself to",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "the Inquisition of Lisbon"
+    },
+    {
+     "key": "s54",
+     "relation": "wants to live and die in",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "the law of Christ"
+    },
+    {
+     "key": "s55",
+     "relation": "turns away with all his heart from",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "the law of Muhammad"
+    },
+    {
+     "key": "s56",
+     "relation": "has been",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "a good Christian",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "cristiano"
+      },
+      {
+       "idea": "good",
+       "word": "buen"
+      }
+     ]
+    },
+    {
+     "key": "s57",
+     "relation": "did it from",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "the heart"
+    },
+    {
+     "key": "s58",
+     "relation": "feared",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "that his owner would ill-treat him"
+    },
+    {
+     "key": "s59",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "him a penance, with mercy"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "un honbre que bino preso de la uilla de Paracuellos",
+     "tells": [
+      "E-5338c924af91"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "prometio de decir berdad y guar dar secreto"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no firmo por no sa ber"
+    },
+    {
+     "key": "c4",
+     "saying": "a0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "dijo llamarse Sebastian gonçalez",
+     "claim": "H-134152d34d31"
+    },
+    {
+     "key": "c5",
+     "saying": "a0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "natural de Portonobo en el Reyno de ga licia",
+     "claim": "H-743ca1ba07ba"
+    },
+    {
+     "key": "c6",
+     "saying": "a0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "siendo muy niño fue a la ciudad de lisboa. con sus padres"
+    },
+    {
+     "key": "c7",
+     "saying": "a0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "sus padres que se llaman. gregorio gonzalez. y maria fernandez"
+    },
+    {
+     "key": "c8",
+     "saying": "q1",
+     "statement": "s8",
+     "stance": "questions",
+     "words": "que edad y oficio tiene"
+    },
+    {
+     "key": "c9",
+     "saying": "a1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "el es de edad de beinte años"
+    },
+    {
+     "key": "c10",
+     "saying": "a1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "es marinero este y su padre"
+    },
+    {
+     "key": "c11",
+     "saying": "a1",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "saliendo a pescar. este confesante y el d(ic)ho su padre en conpañia de otros pescadores estando como un quarto de Legua. de tiera Los cautibaron. Los moros",
+     "tells": [
+      "E-0ec7ecae98a0"
+     ]
+    },
+    {
+     "key": "c12",
+     "saying": "a1",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "los bendio a diferentes dueños",
+     "tells": [
+      "E-7b08a77c5202"
+     ]
+    },
+    {
+     "key": "c13",
+     "saying": "a1",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "el que le conpro a este confe sante"
+    },
+    {
+     "key": "c14",
+     "saying": "a1",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "se llamaba xarife",
+     "claim": "H-21f87b71cb62"
+    },
+    {
+     "key": "c15",
+     "saying": "q2",
+     "statement": "s15",
+     "stance": "questions",
+     "words": "que tanto tienpo ha que le cautibaron"
+    },
+    {
+     "key": "c16",
+     "saying": "a2",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "todos ellos a si do cautibo",
+     "claim": "H-5d9435f4100d"
+    },
+    {
+     "key": "c17",
+     "saying": "a2",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "abra ocho años que le cautibaron"
+    },
+    {
+     "key": "c18",
+     "saying": "q3",
+     "statement": "s18",
+     "stance": "questions",
+     "words": "a bi bibido en la ley de Jusicristo y guardado sus santos manda mientos"
+    },
+    {
+     "key": "c19",
+     "saying": "o3",
+     "statement": "s19",
+     "stance": "calls_for",
+     "words": "aconsejo que renegase de dios nuestro s(eño)r. y de su bendita madre"
+    },
+    {
+     "key": "c20",
+     "saying": "a3",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "Le hacia muchas ca ricias"
+    },
+    {
+     "key": "c21",
+     "saying": "a3",
+     "statement": "s21",
+     "stance": "denies",
+     "words": "este no lo quiso hacer"
+    },
+    {
+     "key": "c22",
+     "saying": "a3",
+     "statement": "s22",
+     "stance": "affirms",
+     "words": "Le tubo encerado quatro meses. castigandole y dandole muchos palos sin dejarle ber a su padre ni a ningun cristiano",
+     "tells": [
+      "E-53b473776738"
+     ]
+    },
+    {
+     "key": "c23",
+     "saying": "a3",
+     "statement": "s23",
+     "stance": "affirms",
+     "words": "sin dejarle ber a su padre ni a ningun cristiano"
+    },
+    {
+     "key": "c24",
+     "saying": "a3",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "por li brarse de aquel aprieto y dar gusto a su amo Renego de dios nuestro s(eñor)"
+    },
+    {
+     "key": "c25",
+     "saying": "a3",
+     "statement": "s24",
+     "stance": "affirms",
+     "words": "Renego de dios nuestro s(eñor). y de su bendita madre",
+     "tells": [
+      "E-53b473776738"
+     ]
+    },
+    {
+     "key": "c26",
+     "saying": "a3",
+     "statement": "s26",
+     "stance": "affirms",
+     "words": "le Retajaron a la usança de los moros",
+     "tells": [
+      "E-53b473776738"
+     ]
+    },
+    {
+     "key": "c27",
+     "saying": "a3",
+     "statement": "s27",
+     "stance": "denies",
+     "words": "nunca tubo intencion de ser moro",
+     "claim": "H-bb4a819125cc"
+    },
+    {
+     "key": "c28",
+     "saying": "a3",
+     "statement": "s28",
+     "stance": "affirms",
+     "words": "antes espero en dios nuestro s(eño)r que Le abia de traer a tiera de cristianos"
+    },
+    {
+     "key": "c29",
+     "saying": "a3",
+     "statement": "s29",
+     "stance": "affirms",
+     "words": "huirse de su amo y de arjel. el i otros doce cristianos",
+     "tells": [
+      "E-b7ae5aa19255"
+     ]
+    },
+    {
+     "key": "c30",
+     "saying": "a3",
+     "statement": "s30",
+     "stance": "affirms",
+     "words": "otros tres Renegados",
+     "claim": "H-766c9955e9c7"
+    },
+    {
+     "key": "c31",
+     "saying": "a3",
+     "statement": "s31",
+     "stance": "affirms",
+     "words": "Antonio becino de Ceuta",
+     "claim": "H-a6361bdade83"
+    },
+    {
+     "key": "c32",
+     "saying": "a3",
+     "statement": "s32",
+     "stance": "affirms",
+     "words": "Benito de figueroa. de madrid",
+     "claim": "H-56af1cfdf90c"
+    },
+    {
+     "key": "c33",
+     "saying": "h3",
+     "statement": "s33",
+     "stance": "affirms",
+     "words": "decia ser de ungria",
+     "claim": "H-2e4707e7874a"
+    },
+    {
+     "key": "c34",
+     "saying": "a3",
+     "statement": "s34",
+     "stance": "affirms",
+     "words": "sa lia a Robar. con el a la mar"
+    },
+    {
+     "key": "c35",
+     "saying": "a3",
+     "statement": "s35",
+     "stance": "affirms",
+     "words": "fue un turco que tenia por su quenta un nabio",
+     "claim": "H-93e96778cb71"
+    },
+    {
+     "key": "c36",
+     "saying": "a3",
+     "statement": "s36",
+     "stance": "affirms",
+     "words": "llegando a tiera a un puerto que llaman lacita en francia saliendo a hacer agua a tiera"
+    },
+    {
+     "key": "c37",
+     "saying": "h4",
+     "statement": "s37",
+     "stance": "conditional",
+     "words": "si querian libertad"
+    },
+    {
+     "key": "c38",
+     "saying": "h4",
+     "statement": "s38",
+     "stance": "affirms",
+     "words": "el se la daria",
+     "tells": [
+      "E-b7ae5aa19255"
+     ]
+    },
+    {
+     "key": "c39",
+     "saying": "h4",
+     "statement": "s39",
+     "stance": "affirms",
+     "words": "se iria con ellos a españa a bolberse a la fe de Jesucristo"
+    },
+    {
+     "key": "c40",
+     "saying": "a3",
+     "statement": "s40",
+     "stance": "affirms",
+     "words": "por francia cataluña y aragon"
+    },
+    {
+     "key": "c41",
+     "saying": "a3",
+     "statement": "s41",
+     "stance": "affirms",
+     "words": "quatro leguas de castilla caio enfermo este confesante"
+    },
+    {
+     "key": "c42",
+     "saying": "h5",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "iban a la ciudad de sebilla a presentarse a el s(an)to offi(ci)o de la Inqq(uisici)on de la d(ic)ha ciudad para que usase de misericordia con ellos"
+    },
+    {
+     "key": "c43",
+     "saying": "a3",
+     "statement": "s44",
+     "stance": "affirms",
+     "words": "estubo malo en un ospital doce dias",
+     "tells": [
+      "E-044b992fc0ae"
+     ]
+    },
+    {
+     "key": "c44",
+     "saying": "a3",
+     "statement": "s45",
+     "stance": "affirms",
+     "words": "a estado preso cerca de beinte y quatro dias",
+     "claim": "H-aec956e2a44a"
+    },
+    {
+     "key": "c45",
+     "saying": "a3",
+     "statement": "s46",
+     "stance": "calls_for",
+     "words": "pide misericordia de las culpas que contra si a confesado"
+    },
+    {
+     "key": "c46",
+     "saying": "q4",
+     "statement": "s47",
+     "stance": "questions",
+     "words": "que ceremonias hacia en la ley de maho ma"
+    },
+    {
+     "key": "c47",
+     "saying": "q4",
+     "statement": "s48",
+     "stance": "affirms",
+     "words": "tiene d(ic)ho fue renegado"
+    },
+    {
+     "key": "c48",
+     "saying": "a4",
+     "statement": "s47",
+     "stance": "denies",
+     "words": "no hacia ceremonia alguna despues de ser Retajado"
+    },
+    {
+     "key": "c49",
+     "saying": "a4",
+     "statement": "s49",
+     "stance": "affirms",
+     "words": "acudir algunas beces a sus mezquitas de los moros a oir sus predicas"
+    },
+    {
+     "key": "c50",
+     "saying": "a4",
+     "statement": "s50",
+     "stance": "conditional",
+     "words": "quando no podia escaparse"
+    },
+    {
+     "key": "c51",
+     "saying": "a4",
+     "statement": "l3",
+     "stance": "affirms",
+     "words": "esto lo hacia quando no podia escaparse"
+    },
+    {
+     "key": "c52",
+     "saying": "q5",
+     "statement": "l4",
+     "stance": "questions",
+     "words": "como abiendo pasado por ciudades en que ay in quisiciones no se ha denunciado"
+    },
+    {
+     "key": "c53",
+     "saying": "a5",
+     "statement": "s53",
+     "stance": "affirms",
+     "words": "el iba con disinio de pasar a Lisboa para ha cerlo en el s(an)to offi(ci)o que hay en aquella ciudad"
+    },
+    {
+     "key": "c54",
+     "saying": "q6",
+     "statement": "s54",
+     "stance": "questions",
+     "words": "si quiere bibir y morir en la ley de cristo nues tro s(eño)r"
+    },
+    {
+     "key": "c55",
+     "saying": "q6",
+     "statement": "s55",
+     "stance": "questions",
+     "words": "si de todo cora çon se aparta de qualquiera zeremonia"
+    },
+    {
+     "key": "c56",
+     "saying": "a6",
+     "statement": "s56",
+     "stance": "affirms",
+     "words": "el a sido buen cristiano",
+     "claim": "H-0aedfb293482"
+    },
+    {
+     "key": "c57",
+     "saying": "a6",
+     "statement": "s57",
+     "stance": "denies",
+     "words": "nunca. hiço lo que tiene d(ic)ho de coraçon sino por cunpli miento"
+    },
+    {
+     "key": "c58",
+     "saying": "a6",
+     "statement": "s58",
+     "stance": "affirms",
+     "words": "temiendo el que su amo no le tratase mal"
+    },
+    {
+     "key": "c59",
+     "saying": "a6",
+     "statement": "s55",
+     "stance": "affirms",
+     "words": "se aparta de todo coraçon de la fal sa ley de mahoma"
+    },
+    {
+     "key": "c60",
+     "saying": "a6",
+     "statement": "s54",
+     "stance": "affirms",
+     "words": "protesta de mo rir. y bibir en la ley de cristo nuestro s(eño)r"
+    },
+    {
+     "key": "c61",
+     "saying": "a6",
+     "statement": "s59",
+     "stance": "calls_for",
+     "words": "pide a este s(an)to offi(ci)o penitencia con mise ricordia"
+    }
+   ],
+   "markers": [
+    {
+     "words": "abra",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c17",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "nunca",
+     "effect": "strengthens",
+     "reach": [
+      {
+       "stance": "c27",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "cerca de",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c44",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "algunas beces",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c49",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "a0",
+     "says_en": "He may fear being taken for a subject of another crown, or be hiding from somebody. Or the first story was the false one",
+     "why_en": "Nobody asks why he gave another name in Paracuellos, and he does not say. The names of his parents are the same in both",
+     "sure": 1
+    },
+    {
+     "key": "i2",
+     "about": "a4",
+     "says_en": "He owns up to the mosque, and makes it a duty he shirked",
+     "why_en": "He is asked for ceremonies, denies them, and adds the mosque unasked, with its excuse",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "a0",
+     "what_en": "Which of the two names and birthplaces is true",
+     "mark": "undecided"
+    }
+   ],
+   "replies": [
+    {
+     "question": "q1",
+     "answer": "a1",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "q2",
+     "answer": "a2",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "q3",
+     "answer": "a3",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "q4",
+     "answer": "a4",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "q5",
+     "answer": "a5",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "q6",
+     "answer": "a6",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "audiencia-de-la-tarde-10-mayo-1629",
+   "passages": [
+    "T-889503ff72f4"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "He has nothing to add. The notary calls him Pedro.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "not named: the notary"
+      }
+     ]
+    },
+    {
+     "key": "q1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitor Ju(an) de godoy",
+       "id": "P-62a6f2de1109"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      }
+     ],
+     "words": "si a Acordado. algo. en su negocio q(ue) deua dicir Por descargo. de su Concien cia"
+    },
+    {
+     "key": "a1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor Ju(an) de godoy",
+       "id": "P-62a6f2de1109"
+      }
+     ],
+     "words": "no tiene mas q(ue) dicir ni confessar",
+     "obtained": "examination",
+     "answers": "q1"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "pieces": {
+      "name": "Pedro gon(zale)z"
+     }
+    },
+    {
+     "key": "s2",
+     "relation": "has remembered",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "something else for his conscience"
+    },
+    {
+     "key": "s3",
+     "relation": "forgives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "Antonio Gonzalez",
+     "object_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "mando entrar. en ella al d(ic)ho. Pedro gon(zale)z",
+     "claim": "H-2e8654e5be47"
+    },
+    {
+     "key": "c2",
+     "saying": "q1",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "si a Acordado. algo. en su negocio q(ue) deua dicir Por descargo. de su Concien cia"
+    },
+    {
+     "key": "c3",
+     "saying": "a1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no tiene mas q(ue) dicir ni confessar"
+    },
+    {
+     "key": "c4",
+     "saying": "a1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "pide Perdon con miseri cordia"
+    }
+   ],
+   "replies": [
+    {
+     "question": "q1",
+     "answer": "a1",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "curaduria-10-mayo-1629",
+   "passages": [
+    "T-553b6e619f80",
+    "T-503197f6eea8",
+    "T-e49a99448320"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "He is given a guardian, who swears to defend him, and a surety.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "not named: the notary"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitor Ju(an) de godoy",
+       "id": "P-62a6f2de1109"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      }
+     ],
+     "words": "combiene q(ue) sea Proueydo de Curador"
+    },
+    {
+     "key": "a1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor Ju(an) de godoy",
+       "id": "P-62a6f2de1109"
+      }
+     ],
+     "words": "nombraua. y nombro Por su curador. al d(octo)r Mig(uel) san(che)z",
+     "obtained": "examination"
+    },
+    {
+     "key": "p1x",
+     "inside": "n0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Mig(uel) san(che)z",
+       "id": "P-666a2710bb13"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor Ju(an) de godoy",
+       "id": "P-62a6f2de1109"
+      }
+     ],
+     "words": "prometio. q(ue) bien y fiel mente. de fendera al dicho menor"
+    },
+    {
+     "key": "p2x",
+     "inside": "n0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "chris toual de chaues",
+       "id": "P-4714045a27b0"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor Ju(an) de godoy",
+       "id": "P-62a6f2de1109"
+      }
+     ],
+     "words": "salia y salio Por tal fiador"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitor Ju(an) de godoy",
+       "id": "P-62a6f2de1109"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Mig(uel) san(che)z",
+       "id": "P-666a2710bb13"
+      }
+     ],
+     "words": "discernia y discirnio. al d(ic)ho d(octo)r Mig(uel) san(che)z. la d(ic)ha curadoria"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "under twenty-five years old"
+    },
+    {
+     "key": "s2",
+     "relation": "is given",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "a guardian, to go through the case with his advice"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the case",
+     "object": "well founded in law"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s3",
+     "to": "s2",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s4",
+     "relation": "chooses",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "who it will be"
+    },
+    {
+     "key": "s5",
+     "relation": "names as his guardian",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "doctor Mig(uel) san(che)z",
+     "object_ids": [
+      "P-666a2710bb13"
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "defends",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "doctor Mig(uel) san(che)z",
+     "subject_ids": [
+      "P-666a2710bb13"
+     ],
+     "object": "Antonio Gonzalez",
+     "object_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "leaves undefended",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "doctor Mig(uel) san(che)z",
+     "subject_ids": [
+      "P-666a2710bb13"
+     ],
+     "object": "Antonio Gonzalez",
+     "object_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "takes",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "doctor Mig(uel) san(che)z",
+     "subject_ids": [
+      "P-666a2710bb13"
+     ],
+     "object": "the advice of the lawyer who is appointed"
+    },
+    {
+     "key": "s9",
+     "relation": "suffers",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "harm through his fault or neglect"
+    },
+    {
+     "key": "s10",
+     "relation": "pays for",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "doctor Mig(uel) san(che)z",
+     "subject_ids": [
+      "P-666a2710bb13"
+     ],
+     "object": "the harm, with his person and goods"
+    },
+    {
+     "key": "s11",
+     "relation": "stands surety for",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "chris toual de chaues",
+     "subject_ids": [
+      "P-4714045a27b0"
+     ],
+     "object": "doctor Mig(uel) san(che)z",
+     "object_ids": [
+      "P-666a2710bb13"
+     ]
+    },
+    {
+     "key": "s12",
+     "relation": "pays",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "chris toual de chaues",
+     "subject_ids": [
+      "P-4714045a27b0"
+     ],
+     "object": "in his place, if he does not keep his word"
+    },
+    {
+     "key": "s13",
+     "relation": "give up",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "doctor Mig(uel) san(che)z and chris toual de chaues",
+     "subject_ids": [
+      "P-666a2710bb13",
+      "P-4714045a27b0"
+     ],
+     "object": "their own court and the laws that protect joint sureties"
+    },
+    {
+     "key": "s14",
+     "relation": "were witnesses of",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "fran(cis)co de Villabiciossa and Gaspar R(odrigue)z",
+     "subject_ids": [
+      "P-edbb1054b990",
+      "P-4e771ad78347"
+     ],
+     "object": "the guardianship"
+    },
+    {
+     "key": "s15",
+     "relation": "grants the guardianship to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the inquisitor Ju(an) de godoy",
+     "subject_ids": [
+      "P-62a6f2de1109"
+     ],
+     "object": "doctor Mig(uel) san(che)z",
+     "object_ids": [
+      "P-666a2710bb13"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "el tiene confessado y declarado ser menor de Veinte y çin co años"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "combiene q(ue) sea Proueydo de Curador con cuyo consejo y asistencia. siga esta caussa",
+     "tells": [
+      "E-d827a0360ec6"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Para q(ue) el Processo Vaya bien sustanciado"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "vea quien quiere q(ue) lo sea"
+    },
+    {
+     "key": "c5",
+     "saying": "a1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "nombro Por su curador. al d(octo)r Mig(uel) san(che)z"
+    },
+    {
+     "key": "c6",
+     "saying": "p1x",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "bien y fiel mente. de fendera al dicho menor"
+    },
+    {
+     "key": "c7",
+     "saying": "p1x",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "no lo dexara yndefen sso"
+    },
+    {
+     "key": "c8",
+     "saying": "p1x",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "donde su parecer no Vastare lo Tomara. con el letrado q(ue) le fuere señalado"
+    },
+    {
+     "key": "c9",
+     "saying": "p1x",
+     "statement": "s9",
+     "stance": "conditional",
+     "words": "si por su culpa. neglig(enci)a o mal Raco nar. el d(ic)ho Menor Reçiuiere"
+    },
+    {
+     "key": "c10",
+     "saying": "p1x",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "lo Pagara. Por su Per sona y bienes"
+    },
+    {
+     "key": "c11",
+     "saying": "p2x",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "salia y salio Por tal fiador. del d(ic)ho d(octo)r Mig(ue)l. san(che)z"
+    },
+    {
+     "key": "c12",
+     "saying": "p2x",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "el como su fiador lo pagara por el"
+    },
+    {
+     "key": "c13",
+     "saying": "n0",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "Renunciando como Renunciaron las leyes de la man comunidad"
+    },
+    {
+     "key": "c14",
+     "saying": "n0",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "siendo t(estig)os fran(cis)co de Villabiciossa y Gaspar R(odrigue)z[?]. nuncio y Portero",
+     "tells": [
+      "E-d827a0360ec6"
+     ]
+    },
+    {
+     "key": "c15",
+     "saying": "w2",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "discernia y discirnio. al d(ic)ho d(octo)r Mig(uel) san(che)z. la d(ic)ha curadoria",
+     "tells": [
+      "E-d827a0360ec6"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ratificacion-10-mayo-1629",
+   "passages": [
+    "T-4ef5c1e9e164",
+    "T-40553690c466"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "His confessions are read to him before his guardian, and he holds to them.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Lucas fern(ande)z",
+       "id": "P-cf59430d4226"
+      }
+     ],
+     "words": "Antemy — Lucas fern(ande)z"
+    },
+    {
+     "key": "a1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio Gonzalez",
+       "id": "P-cf15c5eb1b51"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor Ju(an) de godoy",
+       "id": "P-62a6f2de1109"
+      }
+     ],
+     "words": "aquella. hera su Confesion. y el la dijo segun se le hauia leydo",
+     "obtained": "examination"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "were read to",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the confessions of the prisoner",
+     "object": "Antonio Gonzalez",
+     "object_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "was on",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the hearing",
+     "object": "8 April"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "what was read",
+     "object": "his confession, as he said it"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the confession",
+     "object": "true"
+    },
+    {
+     "key": "s5",
+     "relation": "signed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "doctor Mig(uel) san(che)z",
+     "subject_ids": [
+      "P-666a2710bb13"
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "can sign",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "fueron leydas al d(ic)ho Ant(oni)o. gon(zale)z menor. las con fessiones",
+     "tells": [
+      "E-d827a0360ec6"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "desde la Audiencia q(ue) con el se tubo. en ocho de Abril deste año"
+    },
+    {
+     "key": "c3",
+     "saying": "a1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "aquella. hera su Confesion. y el la dijo segun se le hauia leydo"
+    },
+    {
+     "key": "c4",
+     "saying": "a1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "es Ansi Verdad"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "el qual d(ic)ho curador lo firmo"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "no lo firmo el Reo por no sauer"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "a1",
+     "says_en": "He has now sworn that both stories are true",
+     "why_en": "The clerk says «las con fessiones», in the plural. If the one of Paracuellos was among them, he confirmed two names and two birthplaces. The paper does not say which were read",
+     "sure": 1
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "What hearing of 8 April is meant. He was arrested on the 17th, and heard in Toledo on 10 May",
+     "mark": "undecided"
+    }
+   ]
+  },
+  {
+   "key": "absolucion-11-mayo-1629",
+   "passages": [
+    "T-ed2231f02c9d",
+    "T-e41f232b7f22"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The order to absolve him, and the absolution.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Lucas fern(ande)z",
+       "id": "P-cf59430d4226"
+      }
+     ],
+     "words": "Doy ffe y firme Lucas fern(ande)z"
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) de Godoy; fran(cis)co capata"
+      }
+     ],
+     "words": "los ss(eño)res. Inq(uisido)res. li cen(cia)dos. don Ju(an) de Godoy. y don fran(cis)co capata"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is absolved",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Antonio Gonzalez",
+     "subject_ids": [
+      "P-cf15c5eb1b51"
+     ],
+     "object": "ad cautelam"
+    },
+    {
+     "key": "s2",
+     "relation": "have seen",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the inquisitors",
+     "object": "his statement"
+    },
+    {
+     "key": "s3",
+     "relation": "told the order to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Lucas fern(ande)z",
+     "subject_ids": [
+      "P-cf59430d4226"
+     ],
+     "object": "doctor Mig(uel) san(che)z",
+     "object_ids": [
+      "P-666a2710bb13"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "dixeron q(ue) el suso d(ic)ho sea absuelto Adcautelan",
+     "tells": [
+      "E-27d616b2ce79"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "hauiendo visto. la de claracion echa en este s(an)to offi(ci)o. Por Ant(oni)o gon(zale)z"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "notifique el auto. de suso. al d(octo)r Mig(uel). san(che)z"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "fue absuelto Ad cautelan",
+     "tells": [
+      "E-27d616b2ce79"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w1",
+     "says_en": "They take his word that he was forced",
+     "why_en": "They absolve him the day after hearing him, with no accusation, no witness called and no penance written. Against: an absolution ad cautelam decides nothing about his guilt",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w1",
+     "what_en": "Whether he was given a penance, and where he went",
+     "mark": "not_stated"
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "Antonio Gonzalez",
+   "name_es": "Antonio González, que se llamó también Sebastián",
+   "name_en": "Antonio González, who also called himself Sebastián",
+   "stands": "own",
+   "year": 1629,
+   "through_es": "en lo que escriben los notarios de Paracuellos y de Toledo",
+   "through_en": "in what the notaries of Paracuellos and Toledo write"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "antonio de palma",
+   "name_es": "Antonio de Palma, criado",
+   "name_en": "Antonio de Palma, servant",
+   "stands": "other",
+   "year": 1629,
+   "through_es": "en lo que escribe el escribano Alonso de Anguita",
+   "through_en": "in what the clerk Alonso de Anguita writes"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "oxa",
+   "name_es": "Oxa, esclavo del marqués de Velada",
+   "name_en": "Oxa, slave of the marquis of Velada",
+   "stands": "other",
+   "year": 1629,
+   "through_es": "por lo que cuenta Antonio de Palma",
+   "through_en": "through what Antonio de Palma tells"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "a servant of the kitchen",
+   "name_es": "Un criado de la cocina",
+   "name_en": "A servant of the kitchen",
+   "stands": "other",
+   "year": 1629,
+   "through_es": "por lo que cuenta Antonio de Palma",
+   "through_en": "through what Antonio de Palma tells"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "people here, not said who",
+   "name_es": "Gente de por aquí, sin decir quién",
+   "name_en": "People from here, not said who",
+   "stands": "other",
+   "year": 1629,
+   "through_es": "por lo que cuenta Antonio de Palma",
+   "through_en": "through what Antonio de Palma tells"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "the xerife who bought him",
+   "name_es": "El jerife que lo compró",
+   "name_en": "The xerife who bought him",
+   "stands": "other",
+   "year": 1620,
+   "through_es": "por lo que cuenta Antonio González",
+   "through_en": "through what Antonio González tells"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "the contramaestre",
+   "name_es": "El contramaestre turco",
+   "name_en": "The Turkish contramaestre",
+   "stands": "other",
+   "year": 1629,
+   "through_es": "por lo que cuenta Antonio González",
+   "through_en": "through what Antonio González tells"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "Pedro, renegade",
+   "name_es": "Pedro, renegado de Hungría",
+   "name_en": "Pedro, renegade from Hungary",
+   "stands": "own",
+   "year": 1629,
+   "through_es": "por lo que cuenta Antonio González",
+   "through_en": "through what Antonio González tells"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "miguel, renegade",
+   "name_es": "Miguel, renegado de Ceuta",
+   "name_en": "Miguel, renegade from Ceuta",
+   "stands": "own",
+   "year": 1629,
+   "through_es": "por lo que cuenta Antonio González",
+   "through_en": "through what Antonio González tells"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "the twelve who fled with him",
+   "name_es": "Los doce que huyeron con él",
+   "name_en": "The twelve who fled with him",
+   "stands": "own",
+   "year": 1629,
+   "through_es": "por lo que cuenta Antonio González",
+   "through_en": "through what Antonio González tells"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "gregorio gonzalez; maria fernandez",
+   "name_es": "Los padres de Antonio González",
+   "name_en": "The parents of Antonio González",
+   "stands": "other",
+   "year": 1620,
+   "through_es": "por lo que cuenta Antonio González",
+   "through_en": "through what Antonio González tells"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "the corregidor Gil Ramirez de Arellano",
+   "name_es": "Gil Ramírez de Arellano, corregidor",
+   "name_en": "Gil Ramírez de Arellano, corregidor",
+   "stands": "other",
+   "year": 1629
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "alonso de anguita",
+   "name_es": "Alonso de Anguita, escribano",
+   "name_en": "Alonso de Anguita, clerk",
+   "stands": "other",
+   "year": 1629
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "Ju(an) lopez Vazquez, parish priest",
+   "name_es": "Juan López Vázquez, cura y comisario",
+   "name_en": "Juan López Vázquez, priest and agent of the Inquisition",
+   "stands": "other",
+   "year": 1629
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "Al(ons)o Gomez ortega",
+   "name_es": "Alonso Gómez Ortega, notario",
+   "name_en": "Alonso Gómez Ortega, notary",
+   "stands": "other",
+   "year": 1629
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "Jeronimo lopez",
+   "name_es": "Jerónimo López, alguacil",
+   "name_en": "Jerónimo López, constable",
+   "stands": "other",
+   "year": 1629
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "the inquisitor fran(cis)co Çapata",
+   "name_es": "Francisco Zapata, inquisidor",
+   "name_en": "Francisco Zapata, inquisitor",
+   "stands": "other",
+   "year": 1629
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "the inquisitor Ju(an) de godoy",
+   "name_es": "Juan de Godoy, inquisidor",
+   "name_en": "Juan de Godoy, inquisitor",
+   "stands": "other",
+   "year": 1629
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "Juan de Mendoça",
+   "name_es": "Juan de Mendoza, notario",
+   "name_en": "Juan de Mendoza, notary",
+   "stands": "other",
+   "year": 1629
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "Lucas fern(ande)z",
+   "name_es": "Lucas Fernández, notario",
+   "name_en": "Lucas Fernández, notary",
+   "stands": "other",
+   "year": 1629
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "doctor Mig(uel) san(che)z",
+   "name_es": "El doctor Miguel Sánchez, curador",
+   "name_en": "Doctor Miguel Sánchez, guardian",
+   "stands": "other",
+   "year": 1629
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "chris toual de chaues",
+   "name_es": "Cristóbal de Chaves, alcaide",
+   "name_en": "Cristóbal de Chaves, keeper of the prison",
+   "stands": "other",
+   "year": 1629
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "the Council of the Inquisition",
+   "name_es": "El Consejo de la Inquisición",
+   "name_en": "The Council of the Inquisition",
+   "stands": "other",
+   "year": 1629
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "the Inquisition of Toledo",
+   "name_es": "La Inquisición de Toledo",
+   "name_en": "The Inquisition of Toledo",
+   "stands": "other",
+   "year": 1629
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "P(edr)o Cifontes de Loarte; Juan de frias; gonçalo chacon; diego serrano de silva",
+   "name_es": "Los cuatro consejeros que firman",
+   "name_en": "The four councillors who sign",
+   "stands": "other",
+   "year": 1629
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "Ju(an) de Godoy; fran(cis)co capata",
+   "name_es": "Los inquisidores Godoy y Zapata",
+   "name_en": "The inquisitors Godoy and Zapata",
+   "stands": "other",
+   "year": 1629
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "not named: the notary",
+   "name_es": "El notario, sin nombrar",
+   "name_en": "The notary, not named",
+   "stands": "other",
+   "year": 1629
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "not named: the clerk of the Council",
+   "name_es": "El secretario del Consejo, sin nombrar",
+   "name_en": "The clerk of the Council, not named",
+   "stands": "other",
+   "year": 1629
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "not named: whoever wrote the cover",
+   "name_es": "Quien escribió la cubierta",
+   "name_en": "Whoever wrote the cover",
+   "stands": "other",
+   "year": 1629
+  }
+ ],
+ "voice_people": [
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "Antonio Gonzalez",
+   "id": "P-cf15c5eb1b51",
+   "how": "is"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "antonio de palma",
+   "id": "P-0aa656b6bc0d",
+   "how": "is"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "oxa",
+   "id": "P-30c74e6dc1bf",
+   "how": "is"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "a servant of the kitchen",
+   "id": "P-e10124710b97",
+   "how": "is"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "the xerife who bought him",
+   "id": "P-885cd1636dce",
+   "how": "is"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "the contramaestre",
+   "id": "P-12aed33a21d1",
+   "how": "is"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "Pedro, renegade",
+   "id": "P-f888633f02a3",
+   "how": "is"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "miguel, renegade",
+   "id": "P-1a1f48aba868",
+   "how": "is"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "the twelve who fled with him",
+   "id": "C-1bfc78c98ef8",
+   "how": "is"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "gregorio gonzalez; maria fernandez",
+   "id": "P-a2f239d3d458",
+   "how": "one_of"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "gregorio gonzalez; maria fernandez",
+   "id": "P-1e0a3600687d",
+   "how": "one_of"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "the corregidor Gil Ramirez de Arellano",
+   "id": "P-e316830db460",
+   "how": "is"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "alonso de anguita",
+   "id": "P-1e12faa685d8",
+   "how": "is"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "Ju(an) lopez Vazquez, parish priest",
+   "id": "P-df224df2bed4",
+   "how": "is"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "Al(ons)o Gomez ortega",
+   "id": "P-cf8836d4045b",
+   "how": "is"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "Jeronimo lopez",
+   "id": "P-8b441083bd9a",
+   "how": "is"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "the inquisitor fran(cis)co Çapata",
+   "id": "P-8120b7bc23e5",
+   "how": "is"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "the inquisitor Ju(an) de godoy",
+   "id": "P-62a6f2de1109",
+   "how": "is"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "Juan de Mendoça",
+   "id": "P-a73eec5eecb2",
+   "how": "is"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "Lucas fern(ande)z",
+   "id": "P-cf59430d4226",
+   "how": "is"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "doctor Mig(uel) san(che)z",
+   "id": "P-666a2710bb13",
+   "how": "is"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "chris toual de chaues",
+   "id": "P-4714045a27b0",
+   "how": "is"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "the Council of the Inquisition",
+   "id": "C-7abdb9e07a96",
+   "how": "is"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "the Inquisition of Toledo",
+   "id": "C-4aff01bc30ba",
+   "how": "is"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "P(edr)o Cifontes de Loarte; Juan de frias; gonçalo chacon; diego serrano de silva",
+   "id": "P-6851d993e0a6",
+   "how": "one_of"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "P(edr)o Cifontes de Loarte; Juan de frias; gonçalo chacon; diego serrano de silva",
+   "id": "P-0712294480a1",
+   "how": "one_of"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "P(edr)o Cifontes de Loarte; Juan de frias; gonçalo chacon; diego serrano de silva",
+   "id": "P-755d0443a976",
+   "how": "one_of"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "P(edr)o Cifontes de Loarte; Juan de frias; gonçalo chacon; diego serrano de silva",
+   "id": "P-f5320a31ef54",
+   "how": "one_of"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "Ju(an) de Godoy; fran(cis)co capata",
+   "id": "P-62a6f2de1109",
+   "how": "one_of"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "Ju(an) de Godoy; fran(cis)co capata",
+   "id": "P-8120b7bc23e5",
+   "how": "one_of"
+  }
+ ],
+ "profiles": [
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "Antonio Gonzalez",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "begging",
+   "words": {
+    "living": "anda pidiendo limosna Vn onbre"
+   }
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "antonio de palma",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "service",
+   "words": {
+    "living": "En ser biçio de su ex(celenci)a el marques de Belada"
+   }
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "oxa",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "a servant of the kitchen",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "service",
+   "words": {
+    "living": "uno de los criados de la coçina"
+   }
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "people here, not said who",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "the xerife who bought him",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "the contramaestre",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "taking",
+   "words": {
+    "living": "sa lia a Robar. con el a la mar"
+   }
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "Pedro, renegade",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "miguel, renegade",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "the twelve who fled with him",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "gregorio gonzalez; maria fernandez",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "the corregidor Gil Ramirez de Arellano",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office",
+   "words": {
+    "living": "Corregidor y Alcalde mayor en esta V(ill)a"
+   }
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "alonso de anguita",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office",
+   "words": {
+    "living": "alonso de anguita escriu(an)o"
+   }
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "Ju(an) lopez Vazquez, parish priest",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "church",
+   "words": {
+    "living": "Cura propio de las parrochiales de la Villa de Paracuellos"
+   }
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "Al(ons)o Gomez ortega",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office",
+   "words": {
+    "living": "Notario de la s(an)ta ynqui siçion"
+   }
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "Jeronimo lopez",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office",
+   "words": {
+    "living": "Jeronimo lope[z] alguaçil"
+   }
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "the inquisitor fran(cis)co Çapata",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office",
+   "words": {
+    "living": "Inquisidor L(icenci)ado Don fran(cis)co Çapata"
+   }
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "the inquisitor Ju(an) de godoy",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office",
+   "words": {
+    "living": "Inquisi(d)or licen(cia)do don Ju(an) de godoy"
+   }
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "Juan de Mendoça",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "Lucas fern(ande)z",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "doctor Mig(uel) san(che)z",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "chris toual de chaues",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office",
+   "words": {
+    "living": "Alcayde deste s(an)to offi(ci)o"
+   }
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "the Council of the Inquisition",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "the Inquisition of Toledo",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "P(edr)o Cifontes de Loarte; Juan de frias; gonçalo chacon; diego serrano de silva",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "Ju(an) de Godoy; fran(cis)co capata",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "not named: the notary",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "not named: the clerk of the Council",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-1462179a02a2",
+   "speaker": "not named: whoever wrote the cover",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  }
+ ]
+}
