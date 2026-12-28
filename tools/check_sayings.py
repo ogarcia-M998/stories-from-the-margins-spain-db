@@ -57,6 +57,8 @@ def check(folder):
         key=lambda r:r.get('id') or (r['voice_id'],r['who_id'])
         def has(t): own={key(r) for r in T[t]}; return [dict(r,batch='the database') for r in map(dict,find.q(f'SELECT * FROM {t}')) if key(r) not in own] if find.q(f"SELECT 1 FROM sqlite_master WHERE name='{t}'") else []   # a table may be newer than this copy, and this file may already be in it
         V_={r['id']:r for r in has('voices')+T['voices']}; ties=has('voice_people')+T['voice_people']
+        now=dict(map(tuple,find.q('SELECT record_id,person_id FROM redirects'))); mine={(r['voice_id'],now.get(r['who_id'],r['who_id'])):r['who_id'] for r in T['voice_people']}
+        ties=[r for r in ties if r in T['voice_people'] or mine.get((r['voice_id'],r['who_id'])) in (None,r['who_id'])]   # a person who was joined to another after this file was written is still one person
         E+=SY.nobody(ties,{i:r['work_id'] for i,r in V_.items()},ch)
         E+=SY.unfounded(T['profiles'],T['judgements'],dict(old,voices={i:r['source_id'] or r['work_id'] for i,r in V_.items()},joined={r['voice_id']:r['who_id'] for r in ties if r['how']=='is'},characters=ch,read=two('SELECT id,read FROM works','works','read'),sexes=two('SELECT id,sex FROM persons'),
             said=SY.passages_of(P,Q,of_work),stances={r[0] for r in find.q('SELECT id FROM stances')}|{a['id'] for a in T['stances']}|waiting(j.get('batch'),P)[1],portrayals={r['id'] for r in shown}))
