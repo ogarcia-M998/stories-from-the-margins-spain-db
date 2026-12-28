@@ -1,0 +1,5557 @@
+{
+ "schema": 1,
+ "batch": "toledo-juan-hungaro-esclavo-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-28",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "toledo-juan-hungaro-esclavo-01/report.md"
+ ],
+ "notes": "The file taken apart as it was read: the petition, the order, the whole hearing with its four questions, two opinions, the decree, and the letters with Toledo.",
+ "texts": [
+  {
+   "key": "cubierta",
+   "passages": [
+    "T-8cd846e4ab7a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The cover: who he is, and how it ended.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "not named: whoever wrote the cover"
+      }
+     ],
+     "words": "Contra Juan Vngaro natural de Pooria en Vngria"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was born in",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "Pooria, in Hungary"
+    },
+    {
+     "key": "s2",
+     "relation": "is by nation",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "Vngaro"
+    },
+    {
+     "key": "s3",
+     "relation": "was absolved ad cautelam",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "natural de Pooria en Vngria"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Juan Vngaro"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Absuelto ad cautelam",
+     "tells": [
+      "E-3a6c546aeb3c"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "peticion-de-juan-marzo-1620",
+   "passages": [
+    "T-e0e2236ab83c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The petition begins in the third person and goes over to the first. It is not signed.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      },
+      {
+       "role": "addressee",
+       "who": "the Council of the Inquisition",
+       "id": "C-7abdb9e07a96"
+      }
+     ],
+     "words": "Juan de naçion Vngaro diçe que",
+     "obtained": "unasked"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fray Pedro",
+       "id": "P-a9533407fc3f"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      }
+     ],
+     "words": "tenia neçesidad de presentarme ante V.S."
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      },
+      {
+       "role": "addressee",
+       "who": "the Council of the Inquisition",
+       "id": "C-7abdb9e07a96"
+      }
+     ],
+     "words": "pido misericordia y ser restetuido a la s(an)ta fe catolica",
+     "obtained": "unasked"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is by nation",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "Vngaro"
+    },
+    {
+     "key": "s2",
+     "relation": "seized",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the turcos",
+     "object": "Juan",
+     "object_ids": [
+      "P-130bc268c592"
+     ],
+     "pieces": {
+      "when": "when he was seven"
+     }
+    },
+    {
+     "key": "s3",
+     "relation": "made him renounce",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the turcos",
+     "object": "Juan",
+     "object_ids": [
+      "P-130bc268c592"
+     ],
+     "pieces": {
+      "how": "by force"
+     }
+    },
+    {
+     "key": "s4",
+     "relation": "was among",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "turcos",
+     "pieces": {
+      "how long": "two years"
+     }
+    },
+    {
+     "key": "s5",
+     "relation": "seized",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the galleys of the duque de osuna",
+     "object": "Juan",
+     "object_ids": [
+      "P-130bc268c592"
+     ],
+     "pieces": {
+      "when": "on a ship of turcos"
+     }
+    },
+    {
+     "key": "s6",
+     "relation": "became again",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "a Christian",
+     "pieces": {
+      "when": "on finding himself among Christians"
+     }
+    },
+    {
+     "key": "s7",
+     "relation": "went to confess with",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "fray Pedro",
+     "object_ids": [
+      "P-a9533407fc3f"
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "presents himself to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "the inquisitors",
+     "norm": "must"
+    },
+    {
+     "key": "s9",
+     "relation": "presents himself to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "the inquisitors"
+    },
+    {
+     "key": "s10",
+     "relation": "has mercy on",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Council of the Inquisition",
+     "subject_ids": [
+      "C-7abdb9e07a96"
+     ],
+     "object": "Juan",
+     "object_ids": [
+      "P-130bc268c592"
+     ]
+    },
+    {
+     "key": "s11",
+     "relation": "is restored to",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "the holy Catholic faith"
+    },
+    {
+     "key": "s12",
+     "relation": "remembers or knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "the surname of his parents"
+    },
+    {
+     "key": "s13",
+     "relation": "was",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "very small when he was seized"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s13",
+     "to": "s12",
+     "from_denied": false,
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Juan de naçion Vngaro"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "de edad de siete años le cogieron los turcos",
+     "tells": [
+      "E-19a58428f7cb"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "por fuerça le yçieron renegar",
+     "tells": [
+      "E-f2b349ae31ed"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "estubo entre turcos dos años",
+     "tells": [
+      "E-61105fa88b84"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "yendo en Vn nabio de turcos le cogieron las galeras del duque de osuna",
+     "tells": [
+      "E-9984a1c375ee"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "enbiendose entre cristianos lo bolbio a ser"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "yendome a confesar con frai pedro de s(an) agustin de la orden de s(an) agustin recoletos",
+     "tells": [
+      "E-2dd58d438c7a"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "tenia neçesidad de presentarme ante V.S."
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "presentarme ante V.S. como lo ago",
+     "tells": [
+      "E-52b05e2b5348"
+     ]
+    },
+    {
+     "key": "c10",
+     "saying": "y3",
+     "statement": "s10",
+     "stance": "calls_for",
+     "words": "pido misericordia"
+    },
+    {
+     "key": "c11",
+     "saying": "y3",
+     "statement": "s11",
+     "stance": "calls_for",
+     "words": "ser restetuido a la s(an)ta fe catolica",
+     "tells": [
+      "E-52b05e2b5348"
+     ]
+    },
+    {
+     "key": "c12",
+     "saying": "y1",
+     "statement": "s12",
+     "stance": "denies",
+     "words": "no se me acuerda ni se el apellido de mis padres"
+    },
+    {
+     "key": "c13",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "por coger me tan pequeño no se me acuerda ni se el apellido de mis padres"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "says_en": "To become a Christian again means that for a time he was not one, or did not live as one. His declaration will say that he always was, in his heart",
+     "why_en": "«lo bolbio a ser» here, and «antes y despues a sido. y es chatolico» on 24 March. Against: whoever wrote the petition for him may have chosen the word",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y1",
+     "what_en": "Who wrote the petition down. He could not sign",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "decreto-del-consejo-17-marzo-1620",
+   "passages": [
+    "T-7d011bf45ece",
+    "T-8cd2f72957c5"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The decree of the Council, written on the petition.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Council of the Inquisition",
+       "id": "C-7abdb9e07a96"
+      },
+      {
+       "role": "addressee",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      }
+     ],
+     "words": "q(ue) el inq(uisid)or. don gaspar de peralta oia a este moço y le examine y enbie al cons(ej)o su examen y declaracion"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "hears and examines",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "don gaspar de peralta",
+     "subject_ids": [
+      "P-fd0ebdf0e6b3"
+     ],
+     "object": "Juan",
+     "object_ids": [
+      "P-130bc268c592"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "sends",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "don gaspar de peralta",
+     "subject_ids": [
+      "P-fd0ebdf0e6b3"
+     ],
+     "object": "his examination and declaration to the Council"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "don gaspar de peralta oia a este moço y le examine",
+     "tells": [
+      "E-3c1c33aa5c81"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "enbie al cons(ej)o su examen y declaracion"
+    }
+   ]
+  },
+  {
+   "key": "carta-de-campofrio-18-marzo-1620",
+   "passages": [
+    "T-81452502b7e1"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The letter that sends the order of the Council to Peralta.",
+   "sayings": [
+    {
+     "key": "y2",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "A(lons)o Rroco Campofrio",
+       "id": "P-8f00c30921d2"
+      },
+      {
+       "role": "addressee",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      }
+     ],
+     "words": "Por el Memorial y decreto q(ue) Va con esta vera Vm como el cons(ej)o a ordenado que Vm examine al contenido"
+    },
+    {
+     "key": "y3",
+     "inside": "y2",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Council of the Inquisition",
+       "id": "C-7abdb9e07a96"
+      },
+      {
+       "role": "addressee",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      }
+     ],
+     "words": "que Vm examine al contenido y sepa del como esta instruido en las cosas de n(uest)ra s(an)ta fee Catholica"
+    },
+    {
+     "key": "y4",
+     "inside": "y2",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "A(lons)o Rroco Campofrio",
+       "id": "P-8f00c30921d2"
+      },
+      {
+       "role": "addressee",
+       "who": "God"
+      }
+     ],
+     "words": "G(uar)de n(uest)ro S(eñor) a Vm"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "hears and examines",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "don gaspar de peralta",
+     "subject_ids": [
+      "P-fd0ebdf0e6b3"
+     ],
+     "object": "Juan",
+     "object_ids": [
+      "P-130bc268c592"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "has ordered",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Council of the Inquisition",
+     "subject_ids": [
+      "C-7abdb9e07a96"
+     ],
+     "object": "the examination of Juan"
+    },
+    {
+     "key": "s3",
+     "relation": "finds out",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "don gaspar de peralta",
+     "subject_ids": [
+      "P-fd0ebdf0e6b3"
+     ],
+     "object": "how Juan is instructed in the holy Catholic faith"
+    },
+    {
+     "key": "s4",
+     "relation": "sends",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "don gaspar de peralta",
+     "subject_ids": [
+      "P-fd0ebdf0e6b3"
+     ],
+     "object": "the papers to the Council with his opinion"
+    },
+    {
+     "key": "s5",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "our Lord",
+     "object": "don gaspar de peralta",
+     "object_ids": [
+      "P-fd0ebdf0e6b3"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "el cons(ej)o a ordenado que Vm examine al contenido",
+     "tells": [
+      "E-3c1c33aa5c81"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y3",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "que Vm examine al contenido"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "sepa del como esta instruido en las cosas de n(uest)ra s(an)ta fee Catholica"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "hecha esta dilig(enci)a con su parecer la remita al cons(ej)o"
+    },
+    {
+     "key": "c5",
+     "saying": "y4",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "G(uar)de n(uest)ro S(eñor) a Vm"
+    }
+   ]
+  },
+  {
+   "key": "declaracion-de-juan-24-marzo-1620",
+   "passages": [
+    "T-687dc9fe3edd",
+    "T-53b4dba4b4cd",
+    "T-374778ef33e1",
+    "T-ff72ce05717f",
+    "T-b247847f2ace"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The whole hearing: what he tells unasked, four questions with their answers, and what the notary saw.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Luis de Montaluo Morales",
+       "id": "P-9f759458aabf"
+      }
+     ]
+    },
+    {
+     "key": "p0",
+     "inside": "n0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      },
+      {
+       "role": "addressee",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      }
+     ],
+     "words": "Jurado en forma de deçir Ver[dad] y Guardar secreto"
+    },
+    {
+     "key": "a0",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      },
+      {
+       "role": "addressee",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      }
+     ],
+     "words": "dixo. que era Xp(ist)iano Bautizado y Confirmado",
+     "obtained": "confession"
+    },
+    {
+     "key": "m1",
+     "inside": "a0",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the moros who took him",
+       "id": "C-a7535f4c02aa"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      }
+     ],
+     "words": "Les matarian Sino Renegaban"
+    },
+    {
+     "key": "m2",
+     "inside": "a0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the moros who took him",
+       "id": "C-a7535f4c02aa"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      }
+     ],
+     "words": "Les mandaron q(ue) dixesen que Renegaban"
+    },
+    {
+     "key": "say1",
+     "inside": "a0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      },
+      {
+       "role": "addressee",
+       "who": "the moros who took him",
+       "id": "C-a7535f4c02aa"
+      }
+     ],
+     "words": "Renegaban"
+    },
+    {
+     "key": "k1",
+     "inside": "a0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "a cleric of Naples",
+       "id": "P-f22019a8d035"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      }
+     ],
+     "words": "diese Graçias a Dios que Le abia sacado de poder de moros y que deprendiese bien Las oraçiones de Los Christianos"
+    },
+    {
+     "key": "f1",
+     "inside": "a0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fray Pedro",
+       "id": "P-a9533407fc3f"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      }
+     ],
+     "words": "no Le podia absolber sino es que prim(er)o fuese a dar quenta y delatarse si. ante Los señores ynquisidores"
+    },
+    {
+     "key": "q1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      }
+     ],
+     "words": "entendio que Renegaba de Xp(ist)o. n(uest)ro s(eño)r. y de su s(an)ta fee chatolica"
+    },
+    {
+     "key": "a1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      },
+      {
+       "role": "addressee",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      }
+     ],
+     "words": "dixo. que este era muy moço. quando Le passo. [lo] que tiene Comfesado",
+     "answers": "q1"
+    },
+    {
+     "key": "q2",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      }
+     ],
+     "words": "si el t(iem)po. que andubo con Los d(ic)hos mo[ros] Le enseñaron algunas Zeremonias / o / otra Cossa de La setta de mahoma"
+    },
+    {
+     "key": "a2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      },
+      {
+       "role": "addressee",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      }
+     ],
+     "words": "no Le ense[ña]ron çeremonia ninguna ni otra Cossa. de la d(ic)ha setta",
+     "answers": "q2"
+    },
+    {
+     "key": "q3",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      }
+     ],
+     "words": "si. este. a comfesado. sacramental m(en)[te] /o querido comfesarse mas Vezes de Las que [tiene] declarado. y si sabe La doctrina Xp(ist)iana"
+    },
+    {
+     "key": "a3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      },
+      {
+       "role": "addressee",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      }
+     ],
+     "words": "no se acuerda. aberse comfesado. Sacrament[al]mente ni querido comfesarse mas Vezes",
+     "answers": "q3"
+    },
+    {
+     "key": "o3",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      }
+     ],
+     "words": "abiendole mandado. yncar de Rodillas"
+    },
+    {
+     "key": "a3b",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      },
+      {
+       "role": "addressee",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      }
+     ],
+     "words": "todo lo qual dijo. que abia aprendido. estando con los d(ic)hos sus Padres"
+    },
+    {
+     "key": "q4",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      }
+     ],
+     "words": "donde quedaron Los. dos. compañeros. que Renegaron con este a quien pusieron por nombres amette y Resban"
+    },
+    {
+     "key": "a4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      },
+      {
+       "role": "addressee",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      }
+     ],
+     "words": "Los d(ic)hos. sus Compañeros. se quedaron en Napoles en seruiçio del duque de Osuna",
+     "answers": "q4"
+    },
+    {
+     "key": "a4b",
+     "inside": "a4",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "amethe",
+       "id": "P-3932fb0b95ca"
+      },
+      {
+       "role": "speaker",
+       "who": "Resban",
+       "id": "P-f1b000790d64"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      }
+     ],
+     "words": "por fuerza y Contra su Voluntad. abian dicho que Renegaban"
+    },
+    {
+     "key": "v4",
+     "inside": "n0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      },
+      {
+       "role": "addressee",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      }
+     ],
+     "words": "si se offreçiese otra ocass(i)on. antes. moriria. que dezir que Renegaba"
+    },
+    {
+     "key": "r4",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      },
+      {
+       "role": "addressee",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      }
+     ],
+     "words": "pide Perdon a n(uest)ro s(eño)r. Jesuxp(ist)o. y al ss(an)to. offi(ci)o penitençia con misericordia"
+    },
+    {
+     "key": "z1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      },
+      {
+       "role": "addressee",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      }
+     ],
+     "words": "dijo estaba Vien"
+    },
+    {
+     "key": "z2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      },
+      {
+       "role": "addressee",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      }
+     ],
+     "words": "no sabia"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "appeared before",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "don gaspar de peralta",
+     "object_ids": [
+      "P-fd0ebdf0e6b3"
+     ],
+     "pieces": {
+      "how": "of his own will, without being called",
+      "where": "in the house where peralta lodges, in Madrid",
+      "when": "24 March 1620"
+     }
+    },
+    {
+     "key": "s2",
+     "relation": "sent",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Council of the Inquisition",
+     "subject_ids": [
+      "C-7abdb9e07a96"
+     ],
+     "object": "Juan",
+     "object_ids": [
+      "P-130bc268c592"
+     ],
+     "pieces": {
+      "to": "the inquisitor"
+     }
+    },
+    {
+     "key": "s3",
+     "relation": "swore",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "to tell the truth and keep the secret"
+    },
+    {
+     "key": "s4",
+     "relation": "tells",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "the truth"
+    },
+    {
+     "key": "s5",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "the secret"
+    },
+    {
+     "key": "s6",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "not_said",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "Juan. de naçion hungaro"
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "a Christian, baptised and confirmed",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "Xp(ist)iano"
+      }
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "was confirmed in",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "the parish church of Santiago in Pooria"
+    },
+    {
+     "key": "s9",
+     "relation": "was born in",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "Pooria, in Hungary"
+    },
+    {
+     "key": "s10",
+     "relation": "were",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "El. Aurelio and aurelia",
+     "subject_ids": [
+      "P-e12134a17ab2",
+      "P-4e0e16aa53e9"
+     ],
+     "object": "Catholics",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "chatolicos"
+      }
+     ]
+    },
+    {
+     "key": "s11",
+     "relation": "is the father of",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "El. Aurelio",
+     "subject_ids": [
+      "P-e12134a17ab2"
+     ],
+     "object": "Juan",
+     "object_ids": [
+      "P-130bc268c592"
+     ]
+    },
+    {
+     "key": "s12",
+     "relation": "is the mother of",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "aurelia",
+     "subject_ids": [
+      "P-4e0e16aa53e9"
+     ],
+     "object": "Juan",
+     "object_ids": [
+      "P-130bc268c592"
+     ]
+    },
+    {
+     "key": "s13",
+     "relation": "is a slave of",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "don Juan Guiral Belon",
+     "object_ids": [
+      "P-e301f5866000"
+     ],
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclabo"
+      }
+     ]
+    },
+    {
+     "key": "s14",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "don Juan Guiral Belon",
+     "subject_ids": [
+      "P-e301f5866000"
+     ],
+     "object": "knight of the habit of San Juan"
+    },
+    {
+     "key": "s15",
+     "relation": "lives in",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "don Juan Guiral Belon",
+     "subject_ids": [
+      "P-e301f5866000"
+     ],
+     "object": "this court, Madrid"
+    },
+    {
+     "key": "s16",
+     "relation": "lives in",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "Juan or don Juan Guiral Belon",
+     "object": "a lodging house in the calle de la Cruz",
+     "subject_ids": [
+      "P-130bc268c592"
+     ]
+    },
+    {
+     "key": "s17",
+     "relation": "lived in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "La marquesa de Lanzarote",
+     "subject_ids": [
+      "P-1ab595f7aa3d"
+     ],
+     "object": "the same lodging house"
+    },
+    {
+     "key": "s18",
+     "relation": "remembers",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "the owner of the house"
+    },
+    {
+     "key": "s19",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Ju(an) de Baldes",
+     "subject_ids": [
+      "P-568009760dcf"
+     ],
+     "object": "the owner of the house"
+    },
+    {
+     "key": "s20",
+     "relation": "is",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "seventeen years old, a little more or less"
+    },
+    {
+     "key": "s21",
+     "relation": "comes",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "to unburden his conscience"
+    },
+    {
+     "key": "s22",
+     "relation": "herded",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "livestock near Pooria",
+     "pieces": {
+      "when": "when he was seven"
+     }
+    },
+    {
+     "key": "s23",
+     "relation": "is a brother of",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Bernabe",
+     "subject_ids": [
+      "P-55377415d1b6"
+     ],
+     "object": "Juan",
+     "object_ids": [
+      "P-130bc268c592"
+     ]
+    },
+    {
+     "key": "s24",
+     "relation": "was",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Bernabe",
+     "subject_ids": [
+      "P-55377415d1b6"
+     ],
+     "object": "ten years old"
+    },
+    {
+     "key": "s25",
+     "relation": "came in by",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the moros who took him",
+     "subject_ids": [
+      "C-a7535f4c02aa"
+     ],
+     "object": "the sea"
+    },
+    {
+     "key": "s26",
+     "relation": "captured",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the moros who took him",
+     "subject_ids": [
+      "C-a7535f4c02aa"
+     ],
+     "object": "Juan and Bernabe",
+     "object_ids": [
+      "P-130bc268c592",
+      "P-55377415d1b6"
+     ]
+    },
+    {
+     "key": "s27",
+     "relation": "knew",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "anything more of his brother"
+    },
+    {
+     "key": "s28",
+     "relation": "had",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "another owner than his brother"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s28",
+     "to": "s27",
+     "from_denied": false,
+     "to_denied": true
+    },
+    {
+     "key": "s29",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the owner of Juan",
+     "object": "a black moro of Berberia",
+     "object_group": "ORI.NEGRO",
+     "subject_ids": [
+      "P-779501d4dfa6"
+     ]
+    },
+    {
+     "key": "s30",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "the name of his first owner"
+    },
+    {
+     "key": "s31",
+     "relation": "tied up",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the moros who took him",
+     "subject_ids": [
+      "C-a7535f4c02aa"
+     ],
+     "object": "Juan and amethe and Resban",
+     "object_ids": [
+      "P-130bc268c592",
+      "P-3932fb0b95ca",
+      "P-f1b000790d64"
+     ],
+     "pieces": {
+      "when": "on going out to sea"
+     }
+    },
+    {
+     "key": "s32",
+     "relation": "captured",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the moros who took him",
+     "subject_ids": [
+      "C-a7535f4c02aa"
+     ],
+     "object": "amethe and Resban",
+     "object_ids": [
+      "P-3932fb0b95ca",
+      "P-f1b000790d64"
+     ],
+     "pieces": {
+      "where": "in Poland"
+     }
+    },
+    {
+     "key": "s33",
+     "relation": "remembers",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "the names of the two captives from Poland"
+    },
+    {
+     "key": "s34",
+     "relation": "renounce",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan and amethe and Resban",
+     "subject_ids": [
+      "P-130bc268c592",
+      "P-3932fb0b95ca",
+      "P-f1b000790d64"
+     ]
+    },
+    {
+     "key": "s35",
+     "relation": "kill",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the moros who took him",
+     "subject_ids": [
+      "C-a7535f4c02aa"
+     ],
+     "object": "Juan and amethe and Resban",
+     "object_ids": [
+      "P-130bc268c592",
+      "P-3932fb0b95ca",
+      "P-f1b000790d64"
+     ]
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s34",
+     "to": "s35",
+     "from_denied": true,
+     "to_denied": false
+    },
+    {
+     "key": "s36",
+     "relation": "threatened",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the moros who took him",
+     "subject_ids": [
+      "C-a7535f4c02aa"
+     ],
+     "object": "Juan and amethe and Resban",
+     "object_ids": [
+      "P-130bc268c592",
+      "P-3932fb0b95ca",
+      "P-f1b000790d64"
+     ],
+     "pieces": {
+      "with": "drawn swords"
+     }
+    },
+    {
+     "key": "s37",
+     "relation": "say",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan and amethe and Resban",
+     "subject_ids": [
+      "P-130bc268c592",
+      "P-3932fb0b95ca",
+      "P-f1b000790d64"
+     ],
+     "object": "that they renounce"
+    },
+    {
+     "key": "s38",
+     "relation": "were",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Juan and amethe and Resban",
+     "subject_ids": [
+      "P-130bc268c592",
+      "P-3932fb0b95ca",
+      "P-f1b000790d64"
+     ],
+     "object": "afraid"
+    },
+    {
+     "key": "l3",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s38",
+     "to": "s37",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s39",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan and amethe and Resban",
+     "subject_ids": [
+      "P-130bc268c592",
+      "P-3932fb0b95ca",
+      "P-f1b000790d64"
+     ],
+     "object": "what they renounced"
+    },
+    {
+     "key": "s40",
+     "relation": "called",
+     "kind": "called",
+     "holds": "lasting",
+     "subject": "the moros who took him",
+     "subject_ids": [
+      "C-a7535f4c02aa"
+     ],
+     "object": "Juan",
+     "object_ids": [
+      "P-130bc268c592"
+     ],
+     "pieces": {
+      "name": "ysuph"
+     }
+    },
+    {
+     "key": "s41",
+     "relation": "called",
+     "kind": "called",
+     "holds": "lasting",
+     "subject": "the moros who took him",
+     "subject_ids": [
+      "C-a7535f4c02aa"
+     ],
+     "object": "amethe and Resban",
+     "object_ids": [
+      "P-3932fb0b95ca",
+      "P-f1b000790d64"
+     ],
+     "pieces": {
+      "names": "amethe and Resban"
+     }
+    },
+    {
+     "key": "s42",
+     "relation": "dressed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the moros who took him",
+     "subject_ids": [
+      "C-a7535f4c02aa"
+     ],
+     "object": "Juan and amethe and Resban",
+     "object_ids": [
+      "P-130bc268c592",
+      "P-3932fb0b95ca",
+      "P-f1b000790d64"
+     ],
+     "pieces": {
+      "how": "as moros, with turbans"
+     }
+    },
+    {
+     "key": "s43",
+     "relation": "put on the ship",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the moros who took him",
+     "subject_ids": [
+      "C-a7535f4c02aa"
+     ],
+     "object": "Juan and amethe and Resban",
+     "object_ids": [
+      "P-130bc268c592",
+      "P-3932fb0b95ca",
+      "P-f1b000790d64"
+     ],
+     "pieces": {
+      "why": "to be sailors"
+     }
+    },
+    {
+     "key": "s44",
+     "relation": "were at sea with",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Juan and amethe and Resban",
+     "subject_ids": [
+      "P-130bc268c592",
+      "P-3932fb0b95ca",
+      "P-f1b000790d64"
+     ],
+     "object": "the moros who took him",
+     "object_ids": [
+      "C-a7535f4c02aa"
+     ],
+     "pieces": {
+      "how long": "two years"
+     }
+    },
+    {
+     "key": "s45",
+     "relation": "captured",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "nine galleys of Naples",
+     "object": "Juan and amethe and Resban and the moros who took him",
+     "object_ids": [
+      "P-130bc268c592",
+      "P-3932fb0b95ca",
+      "P-f1b000790d64",
+      "C-a7535f4c02aa"
+     ],
+     "pieces": {
+      "when": "on the way to Berberia"
+     }
+    },
+    {
+     "key": "s46",
+     "relation": "is a slave of",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "don octabio de aragon",
+     "object_ids": [
+      "P-6b416be4252e"
+     ],
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclabo"
+      }
+     ]
+    },
+    {
+     "key": "s47",
+     "relation": "handed over",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "don octabio de aragon",
+     "subject_ids": [
+      "P-6b416be4252e"
+     ],
+     "object": "Juan",
+     "object_ids": [
+      "P-130bc268c592"
+     ],
+     "pieces": {
+      "to": "don Alonso de musica"
+     }
+    },
+    {
+     "key": "s48",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "don Alonso de musica",
+     "subject_ids": [
+      "P-7da230bd9e5d"
+     ],
+     "object": "captain of infantry"
+    },
+    {
+     "key": "s49",
+     "relation": "serves",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "don Alonso de musica",
+     "object_ids": [
+      "P-7da230bd9e5d"
+     ],
+     "pieces": {
+      "how long": "seven years"
+     }
+    },
+    {
+     "key": "s50",
+     "relation": "sold",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "don Alonso de musica",
+     "subject_ids": [
+      "P-7da230bd9e5d"
+     ],
+     "object": "Juan",
+     "object_ids": [
+      "P-130bc268c592"
+     ],
+     "pieces": {
+      "to": "don Juan Guiral Belon",
+      "where": "Madrid"
+     }
+    },
+    {
+     "key": "s51",
+     "relation": "serves",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "don Juan Guiral Belon",
+     "object_ids": [
+      "P-e301f5866000"
+     ],
+     "pieces": {
+      "how long": "one year"
+     }
+    },
+    {
+     "key": "s52",
+     "relation": "absolved",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "a cleric of Naples",
+     "subject_ids": [
+      "P-f22019a8d035"
+     ],
+     "object": "Juan",
+     "object_ids": [
+      "P-130bc268c592"
+     ]
+    },
+    {
+     "key": "s53",
+     "relation": "wanted to confess with",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "a cleric of Naples",
+     "object_ids": [
+      "P-f22019a8d035"
+     ],
+     "pieces": {
+      "where": "in Naples"
+     }
+    },
+    {
+     "key": "s54",
+     "relation": "gives thanks to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "God"
+    },
+    {
+     "key": "s55",
+     "relation": "took",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "God",
+     "object": "Juan",
+     "object_ids": [
+      "P-130bc268c592"
+     ],
+     "pieces": {
+      "from": "the power of the moros"
+     }
+    },
+    {
+     "key": "s56",
+     "relation": "learns well",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "the prayers of the Christians"
+    },
+    {
+     "key": "s57",
+     "relation": "went to confess with",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "fray Pedro",
+     "object_ids": [
+      "P-a9533407fc3f"
+     ],
+     "pieces": {
+      "when": "about a month ago",
+      "where": "with the descalços agustinos of this court"
+     }
+    },
+    {
+     "key": "s58",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "the surname of fray Pedro"
+    },
+    {
+     "key": "s59",
+     "relation": "told",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "fray Pedro",
+     "object_ids": [
+      "P-a9533407fc3f"
+     ],
+     "pieces": {
+      "what": "his life"
+     }
+    },
+    {
+     "key": "s60",
+     "relation": "absolves",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "fray Pedro",
+     "subject_ids": [
+      "P-a9533407fc3f"
+     ],
+     "object": "Juan",
+     "object_ids": [
+      "P-130bc268c592"
+     ],
+     "norm": "power"
+    },
+    {
+     "key": "s61",
+     "relation": "accuses himself before",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "the inquisitors"
+    },
+    {
+     "key": "l4",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s61",
+     "to": "s60",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s62",
+     "relation": "understood",
+     "kind": "like",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "that he was renouncing Christ and his holy Catholic faith"
+    },
+    {
+     "key": "s63",
+     "relation": "wanted",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "the moros who took him",
+     "subject_ids": [
+      "C-a7535f4c02aa"
+     ],
+     "object": "him to renounce Christ"
+    },
+    {
+     "key": "s64",
+     "relation": "left",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "the holy Catholic faith"
+    },
+    {
+     "key": "s65",
+     "relation": "was glad to",
+     "kind": "like",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "dress as a moro"
+    },
+    {
+     "key": "s66",
+     "relation": "was",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "very young when it happened"
+    },
+    {
+     "key": "s67",
+     "relation": "was",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "afraid"
+    },
+    {
+     "key": "s68",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "that he renounced"
+    },
+    {
+     "key": "l5",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s67",
+     "to": "s68",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s69",
+     "relation": "put on",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "the habit of a moro",
+     "pieces": {
+      "how": "of his own will"
+     }
+    },
+    {
+     "key": "s70",
+     "relation": "was forced to put on",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "the habit of a moro",
+     "pieces": {
+      "by": "fear of death"
+     }
+    },
+    {
+     "key": "s71",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "chatolico Xp(ist)iano",
+     "pieces": {
+      "when": "before, during and after those two years"
+     },
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "chatolico Xp(ist)iano"
+      }
+     ]
+    },
+    {
+     "key": "s72",
+     "relation": "taught",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the moros who took him",
+     "subject_ids": [
+      "C-a7535f4c02aa"
+     ],
+     "object": "Juan",
+     "object_ids": [
+      "P-130bc268c592"
+     ],
+     "pieces": {
+      "what": "ceremonies or anything of the secta de mahoma"
+     }
+    },
+    {
+     "key": "s73",
+     "relation": "talked with",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the moros who took him",
+     "subject_ids": [
+      "C-a7535f4c02aa"
+     ],
+     "object": "Juan",
+     "object_ids": [
+      "P-130bc268c592"
+     ],
+     "pieces": {
+      "about": "what the moros keep"
+     }
+    },
+    {
+     "key": "s74",
+     "relation": "care only for",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the moros who took him",
+     "subject_ids": [
+      "C-a7535f4c02aa"
+     ],
+     "object": "robbing what comes their way",
+     "ideas": [
+      {
+       "idea": "bandit",
+       "word": "hechos cosarios"
+      }
+     ]
+    },
+    {
+     "key": "l6",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s74",
+     "to": "s72",
+     "from_denied": false,
+     "to_denied": true
+    },
+    {
+     "key": "s75",
+     "relation": "has confessed or wanted to confess",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "more times than he has told"
+    },
+    {
+     "key": "s76",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "the Christian doctrine"
+    },
+    {
+     "key": "s77",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "the four prayers and the commandments"
+    },
+    {
+     "key": "s78",
+     "relation": "kneels",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ]
+    },
+    {
+     "key": "s79",
+     "relation": "crosses",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "himself"
+    },
+    {
+     "key": "s80",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "the doctrine that he knows"
+    },
+    {
+     "key": "s81",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "the four prayers, the commandments and the general confession",
+     "pieces": {
+      "how": "very well"
+     }
+    },
+    {
+     "key": "s82",
+     "relation": "learned",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "the prayers",
+     "pieces": {
+      "where": "with his parents"
+     }
+    },
+    {
+     "key": "s83",
+     "relation": "prayed",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Juan and other captive Christians",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "pieces": {
+      "where": "among the moros"
+     }
+    },
+    {
+     "key": "s84",
+     "relation": "beat",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the moros who took him",
+     "subject_ids": [
+      "C-a7535f4c02aa"
+     ],
+     "object": "Juan and other captive Christians",
+     "object_ids": [
+      "P-130bc268c592"
+     ],
+     "pieces": {
+      "why": "for praying"
+     }
+    },
+    {
+     "key": "s85",
+     "relation": "prays with",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "the other servants of the house"
+    },
+    {
+     "key": "s86",
+     "relation": "stayed in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "amethe and Resban",
+     "subject_ids": [
+      "P-3932fb0b95ca",
+      "P-f1b000790d64"
+     ],
+     "object": "?"
+    },
+    {
+     "key": "s87",
+     "relation": "renounced",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "amethe and Resban",
+     "subject_ids": [
+      "P-3932fb0b95ca",
+      "P-f1b000790d64"
+     ],
+     "pieces": {
+      "how": "by force"
+     }
+    },
+    {
+     "key": "s88",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "amethe and Resban",
+     "subject_ids": [
+      "P-3932fb0b95ca",
+      "P-f1b000790d64"
+     ],
+     "object": "Christians at heart"
+    },
+    {
+     "key": "s89",
+     "relation": "stayed in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "amethe and Resban",
+     "subject_ids": [
+      "P-3932fb0b95ca",
+      "P-f1b000790d64"
+     ],
+     "object": "Naples, serving the duque de Osuna"
+    },
+    {
+     "key": "s90",
+     "relation": "is sorry for",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "having said that he renounced and having dressed as a moro"
+    },
+    {
+     "key": "s91",
+     "relation": "wants to be",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "a faithful Catholic Christian and to die for the faith",
+     "ideas": [
+      {
+       "idea": "loyal",
+       "word": "fiel"
+      }
+     ]
+    },
+    {
+     "key": "s92",
+     "relation": "dies",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "pieces": {
+      "when": "if it should happen again"
+     }
+    },
+    {
+     "key": "s93",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "that he renounces",
+     "pieces": {
+      "when": "if it should happen again"
+     }
+    },
+    {
+     "key": "l7",
+     "kind": "link",
+     "relation": "instead_of",
+     "from": "s92",
+     "to": "s93",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s94",
+     "relation": "has erred",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "in anything of this"
+    },
+    {
+     "key": "s95",
+     "relation": "pardons",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "our Lord Jesus Christ",
+     "object": "Juan",
+     "object_ids": [
+      "P-130bc268c592"
+     ]
+    },
+    {
+     "key": "s96",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Holy Office",
+     "object": "Juan",
+     "object_ids": [
+      "P-130bc268c592"
+     ],
+     "pieces": {
+      "what": "penance with mercy"
+     }
+    },
+    {
+     "key": "s97",
+     "relation": "confesses",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "norm": "may"
+    },
+    {
+     "key": "s98",
+     "relation": "wants to be",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "saved"
+    },
+    {
+     "key": "s99",
+     "relation": "read to him",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the notary",
+     "object": "his declaration"
+    },
+    {
+     "key": "s100",
+     "relation": "signed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "his declaration"
+    },
+    {
+     "key": "s101",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the declaration as written",
+     "object": "right"
+    },
+    {
+     "key": "s102",
+     "relation": "knows how to",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "sign"
+    },
+    {
+     "key": "s103",
+     "relation": "signed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "don gaspar de peralta",
+     "subject_ids": [
+      "P-fd0ebdf0e6b3"
+     ],
+     "object": "the declaration"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Pareçio de su Voluntad sin ser llama[do]",
+     "tells": [
+      "E-144c0303c5fb"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Los ss(eñor)es. del Cons(ej)o de su mag(esta)d de La general Inq(uisici)on. Remitieron al d(ic)ho s(eño)r Inq(uisid)or"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "abiendo Jurado en forma de deçir Ver[dad] y Guardar secreto"
+    },
+    {
+     "key": "c4",
+     "saying": "p0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "deçir Ver[dad]"
+    },
+    {
+     "key": "c5",
+     "saying": "p0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Guardar secreto"
+    },
+    {
+     "key": "c6",
+     "saying": "a0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "se dijo llamar Juan. de naçion hungaro",
+     "claim": "H-5a12839add8c"
+    },
+    {
+     "key": "c7",
+     "saying": "a0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "era Xp(ist)iano Bautizado y Confirmado"
+    },
+    {
+     "key": "c8",
+     "saying": "a0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "Le Confirmaron en La Iglessia Parr[o]chial de s(an)t. tiago. de el Lugar de Pooria en Vngria"
+    },
+    {
+     "key": "c9",
+     "saying": "a0",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "Pooria en Vngria de donde este es natural",
+     "claim": "H-5e90693e4630"
+    },
+    {
+     "key": "c10",
+     "saying": "a0",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "sus Padres q(ue) fueron chatolicos"
+    },
+    {
+     "key": "c11",
+     "saying": "a0",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "se llamaron El. Aurelio",
+     "claim": "H-4b28cef6c889"
+    },
+    {
+     "key": "c12",
+     "saying": "a0",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "su madr[e] aurelia",
+     "claim": "H-fbd3ef295d0a"
+    },
+    {
+     "key": "c13",
+     "saying": "a0",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "es esclabo de don Juan Guiral Belon",
+     "claim": "H-3a3399178d8c"
+    },
+    {
+     "key": "c14",
+     "saying": "a0",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "don Juan Guiral Belon. Cavallero del auito de s(an) Juan",
+     "claim": "H-193b99b26a02"
+    },
+    {
+     "key": "c15",
+     "saying": "a0",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "q(ue) Reside en esta corte",
+     "claim": "H-f3ae22edb51e"
+    },
+    {
+     "key": "c16",
+     "saying": "a0",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "Vive en La calle de La cruz en Vna cassa de Possadas",
+     "claim": "H-c9c2f1b4858d"
+    },
+    {
+     "key": "c17",
+     "saying": "a0",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "donde Viuio La marquesa de Lanzarote",
+     "claim": "H-f9d75e393399"
+    },
+    {
+     "key": "c18",
+     "saying": "a0",
+     "statement": "s18",
+     "stance": "denies",
+     "words": "no se acuerda del dueño dellas"
+    },
+    {
+     "key": "c19",
+     "saying": "a0",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "se llamaba el due[ño] de Las d(ic)has. cassas. Ju(an) de Baldes",
+     "claim": "H-3027856e2785"
+    },
+    {
+     "key": "c20",
+     "saying": "a0",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "este es de hedad de diez y siete años. poco mas / o meno[s]",
+     "claim": "H-324d27d10e91"
+    },
+    {
+     "key": "c21",
+     "saying": "a0",
+     "statement": "s21",
+     "stance": "affirms",
+     "words": "por descargo de su conçiençia Viene a dez[ir y] Manifestar"
+    },
+    {
+     "key": "c22",
+     "saying": "a0",
+     "statement": "s22",
+     "stance": "affirms",
+     "words": "siendo. este que declara de hedad de s[iete] años. guardaba Ganado en el Campo"
+    },
+    {
+     "key": "c23",
+     "saying": "a0",
+     "statement": "s23",
+     "stance": "affirms",
+     "words": "en compañia de Vn hermano Suy[o] Bernabe",
+     "claim": "H-69c3a3e83027"
+    },
+    {
+     "key": "c24",
+     "saying": "a0",
+     "statement": "s24",
+     "stance": "affirms",
+     "words": "Bernabe que seria de hedad de diez años",
+     "claim": "H-723fcb7943ad"
+    },
+    {
+     "key": "c25",
+     "saying": "a0",
+     "statement": "s25",
+     "stance": "affirms",
+     "words": "moros. entraron por el mar y corriendo La tie[rra]"
+    },
+    {
+     "key": "c26",
+     "saying": "a0",
+     "statement": "s26",
+     "stance": "affirms",
+     "words": "entraron por el mar y corriendo La tie[rra] Cautibaron a este y al d(ic)ho su hermano",
+     "tells": [
+      "E-19a58428f7cb"
+     ]
+    },
+    {
+     "key": "c27",
+     "saying": "a0",
+     "statement": "s27",
+     "stance": "denies",
+     "words": "no supo mas del el d(ic)ho su hermano"
+    },
+    {
+     "key": "c28",
+     "saying": "a0",
+     "statement": "s28",
+     "stance": "affirms",
+     "words": "por aber tenido diferente Dueño"
+    },
+    {
+     "key": "c29",
+     "saying": "a0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "por aber tenido diferente Dueño. que fue Vn moro neg[ro] de Berberia. que no sabe su nombre. no supo mas del el d(ic)ho su hermano"
+    },
+    {
+     "key": "c30",
+     "saying": "a0",
+     "statement": "s29",
+     "stance": "affirms",
+     "words": "fue Vn moro neg[ro] de Berberia",
+     "claim": "H-c65d23e39695"
+    },
+    {
+     "key": "c31",
+     "saying": "a0",
+     "statement": "s30",
+     "stance": "denies",
+     "words": "no sabe su nombre"
+    },
+    {
+     "key": "c32",
+     "saying": "a0",
+     "statement": "s31",
+     "stance": "affirms",
+     "words": "abiendo atado. a este y a otros dos Cautibos que llebaban",
+     "tells": [
+      "E-f2b349ae31ed"
+     ]
+    },
+    {
+     "key": "c33",
+     "saying": "a0",
+     "statement": "s32",
+     "stance": "affirms",
+     "words": "Cautibado. en Polonia"
+    },
+    {
+     "key": "c34",
+     "saying": "a0",
+     "statement": "s33",
+     "stance": "denies",
+     "words": "no se acuerda de sus nombres"
+    },
+    {
+     "key": "c35",
+     "saying": "m1",
+     "statement": "s34",
+     "stance": "conditional",
+     "words": "Sino Renegaban"
+    },
+    {
+     "key": "c36",
+     "saying": "m1",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "Les matarian Sino Renegaban",
+     "tells": [
+      "E-f2b349ae31ed"
+     ]
+    },
+    {
+     "key": "c37",
+     "saying": "a0",
+     "statement": "s36",
+     "stance": "affirms",
+     "words": "Les amenazaron. diziendo q(ue) Les matarian Sino Renegaban",
+     "tells": [
+      "E-f2b349ae31ed"
+     ]
+    },
+    {
+     "key": "c38",
+     "saying": "m2",
+     "statement": "s37",
+     "stance": "calls_for",
+     "words": "q(ue) dixesen que Renegaban"
+    },
+    {
+     "key": "c39",
+     "saying": "a0",
+     "statement": "s37",
+     "stance": "affirms",
+     "words": "dixeron que Renegaban",
+     "tells": [
+      "E-f2b349ae31ed"
+     ]
+    },
+    {
+     "key": "c40",
+     "saying": "a0",
+     "statement": "l3",
+     "stance": "affirms",
+     "words": "de miedo. dixeron que Renegaban"
+    },
+    {
+     "key": "c41",
+     "saying": "a0",
+     "statement": "s39",
+     "stance": "denies",
+     "words": "sin dezir de que"
+    },
+    {
+     "key": "c42",
+     "saying": "say1",
+     "statement": "s34",
+     "stance": "affirms",
+     "words": "Renegaban"
+    },
+    {
+     "key": "c43",
+     "saying": "a0",
+     "statement": "s40",
+     "stance": "affirms",
+     "words": "llamando a este. ysuph"
+    },
+    {
+     "key": "c44",
+     "saying": "a0",
+     "statement": "s41",
+     "stance": "affirms",
+     "words": "a los otros dos Cautibos. amethe. y Resban"
+    },
+    {
+     "key": "c45",
+     "saying": "a0",
+     "statement": "s42",
+     "stance": "affirms",
+     "words": "les Vistieron en abito de Moros. con turbantes",
+     "tells": [
+      "E-f2b349ae31ed"
+     ]
+    },
+    {
+     "key": "c46",
+     "saying": "a0",
+     "statement": "s43",
+     "stance": "affirms",
+     "words": "les pusieron en el nabio para que fuesen marineros",
+     "tells": [
+      "E-61105fa88b84"
+     ]
+    },
+    {
+     "key": "c47",
+     "saying": "a0",
+     "statement": "s44",
+     "stance": "affirms",
+     "words": "andabieron dos años en La mar con Los moros",
+     "tells": [
+      "E-61105fa88b84"
+     ]
+    },
+    {
+     "key": "c48",
+     "saying": "a0",
+     "statement": "s45",
+     "stance": "affirms",
+     "words": "encontraron con nuebe galeras de Napoles y Cautibaron a este y a los d(ic)hos. esclabos de Polonia. con los moros todos",
+     "tells": [
+      "E-9984a1c375ee"
+     ]
+    },
+    {
+     "key": "c49",
+     "saying": "a0",
+     "statement": "s46",
+     "stance": "affirms",
+     "words": "fue este. esclabo de don octabio de aragon",
+     "tells": [
+      "E-9984a1c375ee"
+     ],
+     "claim": "H-83bab3edd243"
+    },
+    {
+     "key": "c50",
+     "saying": "a0",
+     "statement": "s47",
+     "stance": "affirms",
+     "words": "en llegando a Napoles Le entrego a don Alonso de musica",
+     "tells": [
+      "E-8dfb5ec57b7d"
+     ]
+    },
+    {
+     "key": "c51",
+     "saying": "a0",
+     "statement": "s48",
+     "stance": "affirms",
+     "words": "don Alonso de musica Capp(it)an. de Infant(eri)a.",
+     "claim": "H-c3a5c1ed9592"
+    },
+    {
+     "key": "c52",
+     "saying": "a0",
+     "statement": "s49",
+     "stance": "affirms",
+     "words": "en cuyo seruiçio estubo siete años",
+     "tells": [
+      "E-8dfb5ec57b7d"
+     ]
+    },
+    {
+     "key": "c53",
+     "saying": "a0",
+     "statement": "s50",
+     "stance": "affirms",
+     "words": "Le bendio al d(ic)ho. don Ju(an) guiral belon",
+     "tells": [
+      "E-f8cec55b8511"
+     ]
+    },
+    {
+     "key": "c54",
+     "saying": "a0",
+     "statement": "s51",
+     "stance": "affirms",
+     "words": "a quien a Vn año que sirbe",
+     "tells": [
+      "E-f8cec55b8511"
+     ]
+    },
+    {
+     "key": "c55",
+     "saying": "a0",
+     "statement": "s53",
+     "stance": "affirms",
+     "words": "queriendo este comfesarse en napoles con Vn clerigo",
+     "tells": [
+      "E-e9034ca8022e"
+     ]
+    },
+    {
+     "key": "c56",
+     "saying": "a0",
+     "statement": "s52",
+     "stance": "denies",
+     "words": "no Le absolbio",
+     "tells": [
+      "E-e9034ca8022e"
+     ]
+    },
+    {
+     "key": "c57",
+     "saying": "k1",
+     "statement": "s54",
+     "stance": "calls_for",
+     "words": "diese Graçias a Dios"
+    },
+    {
+     "key": "c58",
+     "saying": "k1",
+     "statement": "s55",
+     "stance": "affirms",
+     "words": "Le abia sacado de poder de moros"
+    },
+    {
+     "key": "c59",
+     "saying": "k1",
+     "statement": "s56",
+     "stance": "calls_for",
+     "words": "deprendiese bien Las oraçiones de Los Christianos"
+    },
+    {
+     "key": "c60",
+     "saying": "a0",
+     "statement": "s57",
+     "stance": "affirms",
+     "words": "abra Vn mes. que se fue a comfesar en Los descalços agustinos desta q(ort)e. con Vn frayle que se llama fray Pedro",
+     "tells": [
+      "E-2dd58d438c7a"
+     ]
+    },
+    {
+     "key": "c61",
+     "saying": "a0",
+     "statement": "s58",
+     "stance": "denies",
+     "words": "no Le sabe el s(obre)nombre"
+    },
+    {
+     "key": "c62",
+     "saying": "a0",
+     "statement": "s59",
+     "stance": "affirms",
+     "words": "dandole q(uen)ta del discurso de su Vida"
+    },
+    {
+     "key": "c63",
+     "saying": "f1",
+     "statement": "s60",
+     "stance": "denies",
+     "words": "no Le podia absolber"
+    },
+    {
+     "key": "c64",
+     "saying": "f1",
+     "statement": "s61",
+     "stance": "conditional",
+     "words": "sino es que prim(er)o fuese a dar quenta y delatarse"
+    },
+    {
+     "key": "c65",
+     "saying": "f1",
+     "statement": "l4",
+     "stance": "affirms",
+     "words": "no Le podia absolber sino es que prim(er)o fuese a dar quenta y delatarse si. ante Los señores ynquisidores",
+     "tells": [
+      "E-2dd58d438c7a"
+     ]
+    },
+    {
+     "key": "c66",
+     "saying": "a0",
+     "statement": "s61",
+     "stance": "affirms",
+     "words": "como Lo a echo agora. en esta audiençia"
+    },
+    {
+     "key": "c67",
+     "saying": "q1",
+     "statement": "s62",
+     "stance": "questions",
+     "words": "entendio que Renegaba de Xp(ist)o. n(uest)ro s(eño)r. y de su s(an)ta fee chatolica"
+    },
+    {
+     "key": "c68",
+     "saying": "q1",
+     "statement": "s63",
+     "stance": "questions",
+     "words": "esso era Lo que los moros querian"
+    },
+    {
+     "key": "c69",
+     "saying": "q1",
+     "statement": "s64",
+     "stance": "questions",
+     "words": "assi abra Renegado. apartandose de n(uest)ra s(an)ta fee chatolica"
+    },
+    {
+     "key": "c70",
+     "saying": "q1",
+     "statement": "s65",
+     "stance": "questions",
+     "words": "si el aberse bestido de Moro. fue holgandose dello y como aprobando el aber Ren[egado]"
+    },
+    {
+     "key": "c71",
+     "saying": "a1",
+     "statement": "s66",
+     "stance": "affirms",
+     "words": "este era muy moço. quando Le passo"
+    },
+    {
+     "key": "c72",
+     "saying": "a1",
+     "statement": "l5",
+     "stance": "affirms",
+     "words": "por el miedo que Le pusieron. dixo. que Renegaba",
+     "tells": [
+      "E-f2b349ae31ed"
+     ]
+    },
+    {
+     "key": "c73",
+     "saying": "a1",
+     "statement": "s62",
+     "stance": "denies",
+     "words": "sin que entendiese que el Renegar era de Xp(ist)o n(uest)ro s(eño)r y de su s(an)ta fee chatolica"
+    },
+    {
+     "key": "c74",
+     "saying": "a1",
+     "statement": "s63",
+     "stance": "denies",
+     "words": "ni que ese fuese el ynten[to] de Los moros"
+    },
+    {
+     "key": "c75",
+     "saying": "a1",
+     "statement": "s69",
+     "stance": "denies",
+     "words": "el aberse puesto el auito de moro. no fu[e] de su Voluntad"
+    },
+    {
+     "key": "c76",
+     "saying": "a1",
+     "statement": "s70",
+     "stance": "affirms",
+     "words": "tambien forzado. por el mie[do] de La muerte"
+    },
+    {
+     "key": "c77",
+     "saying": "a1",
+     "statement": "s71",
+     "stance": "affirms",
+     "words": "antes y despues a sido. y es chatolico Xp(ist)iano"
+    },
+    {
+     "key": "c78",
+     "saying": "a1",
+     "statement": "s64",
+     "stance": "denies",
+     "words": "sin que en su Corazon se aya apartado de n(uest)ra ss(an)ta f[ee] chatolica"
+    },
+    {
+     "key": "c79",
+     "saying": "q2",
+     "statement": "s72",
+     "stance": "questions",
+     "words": "Le enseñaron algunas Zeremonias / o / otra Cossa de La setta de mahoma"
+    },
+    {
+     "key": "c80",
+     "saying": "a2",
+     "statement": "s72",
+     "stance": "denies",
+     "words": "no Le ense[ña]ron çeremonia ninguna ni otra Cossa. de la d(ic)ha setta"
+    },
+    {
+     "key": "c81",
+     "saying": "a2",
+     "statement": "s73",
+     "stance": "denies",
+     "words": "ni platicaron con el çerca de que supiese ni entendiese ninguna Cossa de Lo que Los moro[s] guardan"
+    },
+    {
+     "key": "c82",
+     "saying": "a2",
+     "statement": "s74",
+     "stance": "affirms",
+     "words": "no trata[ban] por entonçes de otra Cossa q(ue) de Robar Lo que [se les] offreçia"
+    },
+    {
+     "key": "c83",
+     "saying": "a2",
+     "statement": "l6",
+     "stance": "affirms",
+     "words": "Le pareçe a este que seria La ca[usa] el andar por La mar hechos cosarios"
+    },
+    {
+     "key": "c84",
+     "saying": "q3",
+     "statement": "s75",
+     "stance": "questions",
+     "words": "si. este. a comfesado. sacramental m(en)[te] /o querido comfesarse mas Vezes"
+    },
+    {
+     "key": "c85",
+     "saying": "q3",
+     "statement": "s76",
+     "stance": "questions",
+     "words": "si sabe La doctrina Xp(ist)iana"
+    },
+    {
+     "key": "c86",
+     "saying": "a3",
+     "statement": "s75",
+     "stance": "denies",
+     "words": "no se acuerda. aberse comfesado. Sacrament[al]mente ni querido comfesarse mas Vezes"
+    },
+    {
+     "key": "c87",
+     "saying": "a3",
+     "statement": "s77",
+     "stance": "affirms",
+     "words": "sabe La[s] quatro oraçiones. y los mandamientos de La Ley de dios"
+    },
+    {
+     "key": "c88",
+     "saying": "o3",
+     "statement": "s78",
+     "stance": "calls_for",
+     "words": "yncar de Rodillas"
+    },
+    {
+     "key": "c89",
+     "saying": "o3",
+     "statement": "s79",
+     "stance": "calls_for",
+     "words": "Persignarse"
+    },
+    {
+     "key": "c90",
+     "saying": "o3",
+     "statement": "s80",
+     "stance": "calls_for",
+     "words": "dijese La doctrina que sabia"
+    },
+    {
+     "key": "c91",
+     "saying": "n0",
+     "statement": "s81",
+     "stance": "affirms",
+     "words": "dijo Las quatro oraçiones. y Los mandamientos de La Ley. de Dios. y la confesion general. todo muy Vien dicho",
+     "tells": [
+      "E-144c0303c5fb"
+     ]
+    },
+    {
+     "key": "c92",
+     "saying": "a3b",
+     "statement": "s82",
+     "stance": "affirms",
+     "words": "abia aprendido. estando con los d(ic)hos sus Padres"
+    },
+    {
+     "key": "c93",
+     "saying": "a3b",
+     "statement": "s83",
+     "stance": "affirms",
+     "words": "este y otros Xp(ist)ianos Cautibos Rezaban Las d(ic)has oraçiones"
+    },
+    {
+     "key": "c94",
+     "saying": "a3b",
+     "statement": "s84",
+     "stance": "affirms",
+     "words": "Les maltrataban y daban de palos por ello",
+     "tells": [
+      "E-61105fa88b84"
+     ]
+    },
+    {
+     "key": "c95",
+     "saying": "a3b",
+     "statement": "s85",
+     "stance": "affirms",
+     "words": "Rezandolas con Los demas criados"
+    },
+    {
+     "key": "c96",
+     "saying": "q4",
+     "statement": "s86",
+     "stance": "questions",
+     "words": "donde quedaron Los. dos. compañeros. que Renegaron con este"
+    },
+    {
+     "key": "c97",
+     "saying": "q4",
+     "statement": "s87",
+     "stance": "questions",
+     "words": "si sabe y entendio. que el aber Renegado. fue por La fuerza que Les hizieron Los d(ic)hos moros"
+    },
+    {
+     "key": "c98",
+     "saying": "q4",
+     "statement": "s88",
+     "stance": "questions",
+     "words": "de corazon Vbiesen sido. siempre Xp(ist)ianos como este Lo a sido y es"
+    },
+    {
+     "key": "c99",
+     "saying": "a4",
+     "statement": "s89",
+     "stance": "affirms",
+     "words": "se quedaron en Napoles en seruiçio del duque de Osuna"
+    },
+    {
+     "key": "c100",
+     "saying": "a4b",
+     "statement": "s87",
+     "stance": "affirms",
+     "words": "por fuerza y Contra su Voluntad. abian dicho que Renegaban"
+    },
+    {
+     "key": "c101",
+     "saying": "a4b",
+     "statement": "s88",
+     "stance": "affirms",
+     "words": "de corazon. abian sido y eran Xp(ist)ianos"
+    },
+    {
+     "key": "c102",
+     "saying": "a4",
+     "statement": "s88",
+     "stance": "affirms",
+     "words": "eran Xp(ist)ianos como al press(en)te Lo eran. quando este Los dejo en napoles"
+    },
+    {
+     "key": "c103",
+     "saying": "a4",
+     "statement": "s90",
+     "stance": "affirms",
+     "words": "Le pesa mucho a este de aber dicho q(ue) Renegaba"
+    },
+    {
+     "key": "c104",
+     "saying": "a4",
+     "statement": "s91",
+     "stance": "affirms",
+     "words": "su animo. a sido siempre y es. de ser fiel y chatolico Xp(ist)iano y de morir por n(uest)ra ss(an)ta fee chatolica"
+    },
+    {
+     "key": "c105",
+     "saying": "v4",
+     "statement": "l7",
+     "stance": "affirms",
+     "words": "antes. moriria. que dezir que Renegaba"
+    },
+    {
+     "key": "c106",
+     "saying": "r4",
+     "statement": "s94",
+     "stance": "conditional",
+     "words": "Si. en algo. a herrado en esta Razon"
+    },
+    {
+     "key": "c107",
+     "saying": "r4",
+     "statement": "s95",
+     "stance": "calls_for",
+     "words": "pide Perdon a n(uest)ro s(eño)r. Jesuxp(ist)o."
+    },
+    {
+     "key": "c108",
+     "saying": "r4",
+     "statement": "s96",
+     "stance": "calls_for",
+     "words": "al ss(an)to. offi(ci)o penitençia con misericordia"
+    },
+    {
+     "key": "c109",
+     "saying": "r4",
+     "statement": "s97",
+     "stance": "calls_for",
+     "words": "se le de Liçençia para que pueda Comfesarse"
+    },
+    {
+     "key": "c110",
+     "saying": "r4",
+     "statement": "s98",
+     "stance": "affirms",
+     "words": "dessea salbarse"
+    },
+    {
+     "key": "c111",
+     "saying": "n0",
+     "statement": "s99",
+     "stance": "affirms",
+     "words": "Leyosele. su dicho"
+    },
+    {
+     "key": "c112",
+     "saying": "n0",
+     "statement": "s100",
+     "stance": "denies",
+     "words": "no Lo firmo por deç[ir] q(ue). no sabia",
+     "claim": "H-f55a20cfe93b"
+    },
+    {
+     "key": "c113",
+     "saying": "z1",
+     "statement": "s101",
+     "stance": "affirms",
+     "words": "estaba Vien"
+    },
+    {
+     "key": "c114",
+     "saying": "z2",
+     "statement": "s102",
+     "stance": "denies",
+     "words": "no sabia"
+    },
+    {
+     "key": "c115",
+     "saying": "n0",
+     "statement": "s103",
+     "stance": "affirms",
+     "words": "Lo firmo. el d(ic)ho s(eño)r. Inquisidor"
+    }
+   ],
+   "markers": [
+    {
+     "words": "poco mas / o meno[s]",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c20",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "seria",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c24",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "se acuerda muy Vien",
+     "effect": "strengthens",
+     "reach": [
+      {
+       "stance": "c72",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "Le pareçe",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c83",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "no se acuerda",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c86",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "dellos. entendio",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c102",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "a1",
+     "says_en": "He parts the word from the heart: what he said by force does not touch what he was",
+     "why_en": "He admits the word and the dress, and denies the understanding, the will and the change of heart, each by itself. Peralta will argue the same on the same day",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "a0",
+     "what_en": "Whether it is Juan or his master of whom he says that he lives in the calle de la Cruz",
+     "mark": "undecided"
+    }
+   ],
+   "replies": [
+    {
+     "question": "q1",
+     "answer": "a1",
+     "met": "answered",
+     "told_by": "reader",
+     "note_en": "He meets the four parts of the question one by one"
+    },
+    {
+     "question": "q2",
+     "answer": "a2",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "q3",
+     "answer": "a3",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "q4",
+     "answer": "a4",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "parecer-de-peralta-24-marzo-1620",
+   "passages": [
+    "T-be1f726e9492",
+    "T-995ac0efc0a4"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The first opinion of the inquisitor.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      },
+      {
+       "role": "addressee",
+       "who": "the Council of the Inquisition",
+       "id": "C-7abdb9e07a96"
+      }
+     ],
+     "words": "Ayer Lunes. 23 deste me entregaron Vn memorial de Vn esclabo Vngaro. que se llama Juan con [un] decreto de V. A."
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Council of the Inquisition",
+       "id": "C-7abdb9e07a96"
+      },
+      {
+       "role": "addressee",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      }
+     ],
+     "words": "manda que Le oyga examine. y embie al conss(ej)o. su examen y dec[lara]çion con mi pareçer"
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      },
+      {
+       "role": "addressee",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      }
+     ],
+     "words": "siendo muy niño de hedad de seis años Cautibaron Los moros"
+    },
+    {
+     "key": "y3b",
+     "inside": "y3",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      },
+      {
+       "role": "addressee",
+       "who": "the moros"
+      }
+     ],
+     "words": "Reniego"
+    },
+    {
+     "key": "y4",
+     "inside": "y1",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      },
+      {
+       "role": "addressee",
+       "who": "the Council of the Inquisition",
+       "id": "C-7abdb9e07a96"
+      }
+     ],
+     "words": "Le mande dar Liçe[nçia] para que se pueda comfesar sacramentalm[ente] para cumplir con La quaresma"
+    },
+    {
+     "key": "y5",
+     "inside": "y1",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      },
+      {
+       "role": "addressee",
+       "who": "the Council of the Inquisition",
+       "id": "C-7abdb9e07a96"
+      }
+     ],
+     "words": "podria dar La Liçençia que pide sin que sea neçesario. absolberle ad cautelam"
+    },
+    {
+     "key": "y6",
+     "inside": "y5",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "some authors, not named"
+      }
+     ],
+     "words": "no era menester. La d(ic)ha. absoluçion. ad Cautelam"
+    },
+    {
+     "key": "y7",
+     "inside": "y1",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      },
+      {
+       "role": "addressee",
+       "who": "the Council of the Inquisition",
+       "id": "C-7abdb9e07a96"
+      }
+     ],
+     "words": "V. A. se seruira de mandarlo ver. y Prober en ello Lo que mas Combenga"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "a Hungarian slave",
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclabo"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "gave him",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "somebody not named",
+     "object": "the petition and the decree",
+     "pieces": {
+      "when": "Monday 23 March"
+     }
+    },
+    {
+     "key": "s3",
+     "relation": "hears and examines",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "don gaspar de peralta",
+     "subject_ids": [
+      "P-fd0ebdf0e6b3"
+     ],
+     "object": "Juan",
+     "object_ids": [
+      "P-130bc268c592"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "sends",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "don gaspar de peralta",
+     "subject_ids": [
+      "P-fd0ebdf0e6b3"
+     ],
+     "object": "the papers to the Council with his opinion"
+    },
+    {
+     "key": "s5",
+     "relation": "captured",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the moros",
+     "object": "Juan",
+     "object_ids": [
+      "P-130bc268c592"
+     ],
+     "pieces": {
+      "when": "at six, when very small"
+     }
+    },
+    {
+     "key": "s6",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "«Reniego»"
+    },
+    {
+     "key": "s7",
+     "relation": "was",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "afraid"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s7",
+     "to": "s6",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s8",
+     "relation": "renounces",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "understood",
+     "kind": "like",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "that he was renouncing Christ and the faith"
+    },
+    {
+     "key": "s10",
+     "relation": "dressed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the moros",
+     "object": "Juan",
+     "object_ids": [
+      "P-130bc268c592"
+     ],
+     "pieces": {
+      "how": "as a moro"
+     }
+    },
+    {
+     "key": "s11",
+     "relation": "was at sea",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "two years, as a sailor"
+    },
+    {
+     "key": "s12",
+     "relation": "dealt with them in",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "anything of the setta of Mohoma"
+    },
+    {
+     "key": "s13",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "chatolico Xp(ist)iano",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "chatolico Xp(ist)iano"
+      }
+     ]
+    },
+    {
+     "key": "s14",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "the son of Catholic parents, baptised and confirmed"
+    },
+    {
+     "key": "s15",
+     "relation": "confesses",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "norm": "may"
+    },
+    {
+     "key": "s16",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "the four prayers, the commandments and the general confession",
+     "pieces": {
+      "how": "very well"
+     }
+    },
+    {
+     "key": "s17",
+     "relation": "is",
+     "kind": "like",
+     "holds": "by_nature",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "able and good by nature",
+     "ideas": [
+      {
+       "idea": "able",
+       "word": "abil"
+      },
+      {
+       "idea": "good",
+       "word": "buen natural"
+      }
+     ]
+    },
+    {
+     "key": "s18",
+     "relation": "is absolved",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "ad cautelam",
+     "norm": "must"
+    },
+    {
+     "key": "s19",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Council of the Inquisition",
+     "subject_ids": [
+      "C-7abdb9e07a96"
+     ],
+     "object": "Juan",
+     "object_ids": [
+      "P-130bc268c592"
+     ],
+     "pieces": {
+      "what": "leave to confess"
+     }
+    },
+    {
+     "key": "s20",
+     "relation": "meant to be",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "chatolico Xp(ist)iano"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s20",
+     "to": "s18",
+     "from_denied": false,
+     "to_denied": true
+    },
+    {
+     "key": "s21",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the absolution ad cautelam",
+     "object": "needed in a case like this"
+    },
+    {
+     "key": "s22",
+     "relation": "fits",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the opinion of some",
+     "object": "this case"
+    },
+    {
+     "key": "s23",
+     "relation": "decides",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Council of the Inquisition",
+     "subject_ids": [
+      "C-7abdb9e07a96"
+     ],
+     "object": "what suits best"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Vn esclabo Vngaro. que se llama Juan"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Ayer Lunes. 23 deste me entregaron Vn memorial"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "Le oyga examine"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "embie al conss(ej)o. su examen y dec[lara]çion con mi pareçer"
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "siendo muy niño de hedad de seis años Cautibaron Los moros estando en su tierra gua[r]dando ganado",
+     "tells": [
+      "E-19a58428f7cb"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "por miedo que Le pusier[on] con espadas desnudas para que Renega[se] sin deçirle de quien abia de Renegar. [dixo] Reniego",
+     "tells": [
+      "E-f2b349ae31ed"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y3b",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "Reniego"
+    },
+    {
+     "key": "c8",
+     "saying": "y3",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "ni entender que Lo deçia por Renegar de Xp(ist)o n(uest)ro s(eño)r. y de su ss(an)ta fee chatolica"
+    },
+    {
+     "key": "c9",
+     "saying": "y3",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "Lo Vistieron en abito de moro"
+    },
+    {
+     "key": "c10",
+     "saying": "y3",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "andubo por La mar dos años en comp[añia] de Los d(ic)hos. moros. como marinero",
+     "tells": [
+      "E-61105fa88b84"
+     ]
+    },
+    {
+     "key": "c11",
+     "saying": "y3",
+     "statement": "s12",
+     "stance": "denies",
+     "words": "sin q[ue] hubiese Comunicado ni tratado con ellos co[sa] alguna de La setta de Mohoma"
+    },
+    {
+     "key": "c12",
+     "saying": "y3",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "siem[pre] fue y a sido. chatolico Xp(ist)iano"
+    },
+    {
+     "key": "c13",
+     "saying": "y3",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "es hijo de Padres chatolicos. Bautizado. y c[on]firmado"
+    },
+    {
+     "key": "c14",
+     "saying": "y4",
+     "statement": "s15",
+     "stance": "calls_for",
+     "words": "Le mande dar Liçe[nçia] para que se pueda comfesar sacramentalm[ente]"
+    },
+    {
+     "key": "c15",
+     "saying": "y1",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "Sabe muy Vien Las quatro oraçiones. Los mandamientos de La Ley de Dios y La Comfesion general"
+    },
+    {
+     "key": "c16",
+     "saying": "y1",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "pareçe abil y de buen natural"
+    },
+    {
+     "key": "c17",
+     "saying": "y5",
+     "statement": "s19",
+     "stance": "calls_for",
+     "words": "podria dar La Liçençia que pide"
+    },
+    {
+     "key": "c18",
+     "saying": "y5",
+     "statement": "s18",
+     "stance": "denies",
+     "words": "sin que sea neçesario. absolberle ad cautelam",
+     "tells": [
+      "E-418bbc0e5407"
+     ]
+    },
+    {
+     "key": "c19",
+     "saying": "y5",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "La Intençion tubo siempre de ser chatolico. Xp(ist)iano"
+    },
+    {
+     "key": "c20",
+     "saying": "y5",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "sin que sea neçesario. absolberle ad cautelam por estar çierto. este moço de que La Intençion tubo siempre de ser chatolico. Xp(ist)iano",
+     "tells": [
+      "E-418bbc0e5407"
+     ]
+    },
+    {
+     "key": "c21",
+     "saying": "y5",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "el echo de Renegar fue sin. sentir que fuese en orden a Renegar de Xp(ist)o. n(uest)ro s(eño)r"
+    },
+    {
+     "key": "c22",
+     "saying": "y6",
+     "statement": "s21",
+     "stance": "denies",
+     "words": "no era menester. La d(ic)ha. absoluçion. ad Cautelam"
+    },
+    {
+     "key": "c23",
+     "saying": "y5",
+     "statement": "s22",
+     "stance": "affirms",
+     "words": "es casso en que mas propiam(en)te se puede guardar La opinion de algunos"
+    },
+    {
+     "key": "c24",
+     "saying": "y7",
+     "statement": "s23",
+     "stance": "calls_for",
+     "words": "Prober en ello Lo que mas Combenga"
+    }
+   ],
+   "markers": [
+    {
+     "words": "pareçe",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c16",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "podria",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c17",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y6",
+     "what_en": "Which authors held that the absolution was not needed",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "decreto-del-consejo-26-marzo-1620",
+   "passages": [
+    "T-29873165ba8b",
+    "T-addc50e897df"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The decree of the Council, written at the top of the opinion of Peralta.",
+   "sayings": [
+    {
+     "key": "d1",
+     "inside": null,
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Council of the Inquisition",
+       "id": "C-7abdb9e07a96"
+      },
+      {
+       "role": "addressee",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      }
+     ],
+     "words": "q(ue) el inq(uisid)or absuelba ad cautelam a este moço y le rremita a quien le confiese sacramentalm[ente] y rremita estos papeles a la inq(uisici)on de toledo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "absolves",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "don gaspar de peralta",
+     "subject_ids": [
+      "P-fd0ebdf0e6b3"
+     ],
+     "object": "Juan",
+     "object_ids": [
+      "P-130bc268c592"
+     ],
+     "pieces": {
+      "how": "ad cautelam"
+     }
+    },
+    {
+     "key": "s2",
+     "relation": "sends",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "don gaspar de peralta",
+     "subject_ids": [
+      "P-fd0ebdf0e6b3"
+     ],
+     "object": "Juan",
+     "object_ids": [
+      "P-130bc268c592"
+     ],
+     "pieces": {
+      "to": "somebody who will hear his confession"
+     }
+    },
+    {
+     "key": "s3",
+     "relation": "sends",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "don gaspar de peralta",
+     "subject_ids": [
+      "P-fd0ebdf0e6b3"
+     ],
+     "object": "the papers to the Inquisition of Toledo"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "d1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "absuelba ad cautelam a este moço",
+     "tells": [
+      "E-12c5f5dba863"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "d1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "le rremita a quien le confiese sacramentalm[ente]"
+    },
+    {
+     "key": "c3",
+     "saying": "d1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "rremita estos papeles a la inq(uisici)on de toledo",
+     "tells": [
+      "E-12c5f5dba863"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "d1",
+     "says_en": "The Council does not follow the opinion that it had asked for, and gives no reason",
+     "why_en": "Peralta writes twice that the absolution is not needed. The decree at the top of his paper orders it",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "segundo-parecer-de-peralta-25-marzo-1620",
+   "passages": [
+    "T-ff606526771b",
+    "T-c107fae448ab"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The second opinion of the inquisitor, to make the end of the first clear.",
+   "sayings": [
+    {
+     "key": "w1",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      },
+      {
+       "role": "addressee",
+       "who": "the Council of the Inquisition",
+       "id": "C-7abdb9e07a96"
+      }
+     ],
+     "words": "lo postrero q(ue) en el decia no fue muy clar[o]"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      },
+      {
+       "role": "addressee",
+       "who": "the Council of the Inquisition",
+       "id": "C-7abdb9e07a96"
+      }
+     ],
+     "words": "supp(li)ca a V. A. Le mande dar licencia para q(ue) pueda confesarse sacramentalmente"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "some authors, not named"
+      }
+     ],
+     "words": "no era menester La dicha absoluçion ad cautelam"
+    },
+    {
+     "key": "w4",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan",
+       "id": "P-130bc268c592"
+      },
+      {
+       "role": "addressee",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      }
+     ],
+     "words": "niega la Intencion"
+    },
+    {
+     "key": "w5",
+     "inside": "w1",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      },
+      {
+       "role": "addressee",
+       "who": "the Council of the Inquisition",
+       "id": "C-7abdb9e07a96"
+      }
+     ],
+     "words": "se sirua de mandar que esto se junte [a] La dicha declaracion"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is absolved",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "ad cautelam",
+     "norm": "must"
+    },
+    {
+     "key": "s2",
+     "relation": "confesses",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "norm": "may"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the absolution ad cautelam",
+     "object": "needed in a case like this"
+    },
+    {
+     "key": "s4",
+     "relation": "was",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the end of his first opinion",
+     "object": "clear"
+    },
+    {
+     "key": "s5",
+     "relation": "explains himself in",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "don gaspar de peralta",
+     "subject_ids": [
+      "P-fd0ebdf0e6b3"
+     ],
+     "object": "this paper"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s5",
+     "from_denied": true,
+     "to_denied": false
+    },
+    {
+     "key": "s6",
+     "relation": "is a slave of",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "a knight of San Juan",
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclauo"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "asks for",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "what is reasonable"
+    },
+    {
+     "key": "s8",
+     "relation": "confesses",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "the heretical deed"
+    },
+    {
+     "key": "s9",
+     "relation": "intended",
+     "kind": "like",
+     "holds": "once",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "to renounce the faith"
+    },
+    {
+     "key": "s10",
+     "relation": "is joined to",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "this paper",
+     "object": "the declaration"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "lo postrero q(ue) en el decia no fue muy clar[o]"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "por q(ue) lo postrero q(ue) en el decia no fue muy clar[o] He querido declararme en este Papel"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "esclauo de Vn caballero del auito de s(an) Joan"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "Le mande dar licencia para q(ue) pueda confesarse sacramentalmente"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "en q(ue) Pide Raçon"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "sin q(ue) sea neces(ari)o absoluerLe ad cautelam por las Raçones q(ue) Referi en el prim(er)o Parecer",
+     "tells": [
+      "E-418bbc0e5407"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "w3",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no era menester La dicha absoluçion ad cautelam"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "confiesa el echo [he]retical"
+    },
+    {
+     "key": "c9",
+     "saying": "w4",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "niega la Intencion"
+    },
+    {
+     "key": "c10",
+     "saying": "w5",
+     "statement": "s10",
+     "stance": "calls_for",
+     "words": "esto se junte [a] La dicha declaracion"
+    }
+   ]
+  },
+  {
+   "key": "carta-de-peralta-a-toledo-28-marzo-1620",
+   "passages": [
+    "T-314c6b20555d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Peralta sends the confession to the court of Toledo.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "El consejo me a mandado Remita a V.S. como lo Hago esa confesion espontanea de Vn esclauo Vngaro"
+    },
+    {
+     "key": "y1b",
+     "inside": "y1",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Council of the Inquisition",
+       "id": "C-7abdb9e07a96"
+      },
+      {
+       "role": "addressee",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      }
+     ],
+     "words": "Remita a V.S."
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "sends",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "don gaspar de peralta",
+     "subject_ids": [
+      "P-fd0ebdf0e6b3"
+     ],
+     "object": "the confession of Juan to Toledo"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the confession",
+     "object": "unprompted"
+    },
+    {
+     "key": "s3",
+     "relation": "serves in",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "Madrid"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "don gaspar de peralta",
+     "subject_ids": [
+      "P-fd0ebdf0e6b3"
+     ],
+     "object": "better in health"
+    },
+    {
+     "key": "s5",
+     "relation": "do good to",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the air and cheer of Madrid",
+     "object": "don gaspar de peralta",
+     "object_ids": [
+      "P-fd0ebdf0e6b3"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Remita a V.S. como lo Hago esa confesion espontanea de Vn esclauo Vngaro",
+     "tells": [
+      "E-1f623724befb"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "confesion espontanea"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "esclauo Vngaro q(ue) sirue en esta Corte"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "yo ando mejor gracias a [Dios, roto]"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "los aires y alegria desta tierra me Hacen pro[ue]cho"
+    },
+    {
+     "key": "c6",
+     "saying": "y1b",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "Remita a V.S."
+    }
+   ]
+  },
+  {
+   "key": "nota-de-recibo-30-marzo-1620",
+   "passages": [
+    "T-b952781063fa"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The note of the day on which the letter came.",
+   "sayings": [
+    {
+     "key": "t0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "not named: the court of Toledo"
+      }
+     ],
+     "words": "recebida en 30. de março 1620."
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was received",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the letter of peralta",
+     "pieces": {
+      "when": "30 March 1620"
+     }
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "t0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "recebida en 30. de março 1620."
+    }
+   ]
+  },
+  {
+   "key": "carta-de-toledo-31-marzo-1620",
+   "passages": [
+    "T-a762a359eed3"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The court of Toledo asks for the paper that is missing.",
+   "sayings": [
+    {
+     "key": "y2",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ber(nar)do de quiros",
+       "id": "P-1858803967b1"
+      },
+      {
+       "role": "speaker",
+       "who": "don gonçalo chacon",
+       "id": "P-33189db16ea5"
+      },
+      {
+       "role": "addressee",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      }
+     ],
+     "voice": "we_office",
+     "words": "Su carta de V.m. de 28. del presente emos reçebido"
+    },
+    {
+     "key": "y3",
+     "inside": "y2",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ber(nar)do de quiros",
+       "id": "P-1858803967b1"
+      },
+      {
+       "role": "speaker",
+       "who": "don gonçalo chacon",
+       "id": "P-33189db16ea5"
+      },
+      {
+       "role": "addressee",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      }
+     ],
+     "words": "suplicamos a V.m. se sirba de que se nos embie para ponella con la d[icha] confesion"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has received",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "the letter and the confession"
+    },
+    {
+     "key": "s2",
+     "relation": "was born in",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-130bc268c592"
+     ],
+     "object": "Pooria"
+    },
+    {
+     "key": "s3",
+     "relation": "came with",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the absolution",
+     "object": "the confession"
+    },
+    {
+     "key": "s4",
+     "relation": "ordered",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Council of the Inquisition",
+     "subject_ids": [
+      "C-7abdb9e07a96"
+     ],
+     "object": "the absolution of Juan ad cautelam"
+    },
+    {
+     "key": "s5",
+     "relation": "sends",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "don gaspar de peralta",
+     "subject_ids": [
+      "P-fd0ebdf0e6b3"
+     ],
+     "object": "the absolution to Toledo"
+    },
+    {
+     "key": "s6",
+     "relation": "shows for ever",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "the file",
+     "object": "that the order of the Council was carried out"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s6",
+     "to": "s5",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s7",
+     "relation": "are glad of",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Ber(nar)do de quiros and don gonçalo chacon",
+     "subject_ids": [
+      "P-1858803967b1",
+      "P-33189db16ea5"
+     ],
+     "object": "the better health of peralta"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Su carta de V.m. de 28. del presente emos reçebido"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Juan Vngaro natural de Pooria"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "con ella n[o viene] la absoluçion ad cautelam"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "la absoluçion ad cautelam que el mesmo consejo ordenó",
+     "tells": [
+      "E-12c5f5dba863"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "se nos embie para ponella con la d[icha] confesion",
+     "tells": [
+      "E-1f623724befb"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "l1",
+     "stance": "calls_for",
+     "words": "para que en todo tiempo conste se executó lo [manda]do por el consejo"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "Mucho holgamos de la mejoria de salud"
+    }
+   ]
+  },
+  {
+   "key": "certificado-de-peralta-4-abril-1620",
+   "passages": [
+    "T-506e491b7800"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Peralta certifies the absolution, at the foot of the letter from Toledo.",
+   "sayings": [
+    {
+     "key": "z1",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "certifico yo el licen(cia)do don gaspar de Peralta Inquisidor de toledo absolui ad cautelam a este moço Vngaro"
+    },
+    {
+     "key": "z2",
+     "inside": "z1",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "P(adr)e Antequera",
+       "id": "P-ae6d328d9726"
+      },
+      {
+       "role": "addressee",
+       "who": "don gaspar de peralta",
+       "id": "P-fd0ebdf0e6b3"
+      }
+     ],
+     "words": "me Respondio q(ue) lo Har[ia]"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "absolved",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "don gaspar de peralta",
+     "subject_ids": [
+      "P-fd0ebdf0e6b3"
+     ],
+     "object": "Juan",
+     "object_ids": [
+      "P-130bc268c592"
+     ],
+     "pieces": {
+      "how": "ad cautelam"
+     }
+    },
+    {
+     "key": "s2",
+     "relation": "sent",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "don gaspar de peralta",
+     "subject_ids": [
+      "P-fd0ebdf0e6b3"
+     ],
+     "object": "Juan",
+     "object_ids": [
+      "P-130bc268c592"
+     ],
+     "pieces": {
+      "to": "Father Antequera, with a paper"
+     }
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "P(adr)e Antequera",
+     "subject_ids": [
+      "P-ae6d328d9726"
+     ],
+     "object": "rector of the novitiate of Madrid"
+    },
+    {
+     "key": "s4",
+     "relation": "hears the confession of",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "P(adr)e Antequera",
+     "subject_ids": [
+      "P-ae6d328d9726"
+     ],
+     "object": "Juan",
+     "object_ids": [
+      "P-130bc268c592"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "z1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "absolui ad cautelam a este moço Vngaro",
+     "tells": [
+      "E-3a6c546aeb3c"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "z1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "le Remiti con Vn [papel] mio al P(adr)e Antequera",
+     "tells": [
+      "E-3a6c546aeb3c"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "z1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "P(adr)e Antequera Retor del nouiciado desta Villa de ma[drid]"
+    },
+    {
+     "key": "c4",
+     "saying": "z2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "q(ue) lo Har[ia]"
+    }
+   ],
+   "markers": [
+    {
+     "words": "certifico",
+     "effect": "strengthens",
+     "reach": [
+      {
+       "stance": "c1",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "z2",
+     "what_en": "Whether Father Antequera heard the confession. The certificate gives only his promise",
+     "mark": "not_stated"
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "Juan",
+   "name_es": "Juan",
+   "name_en": "Juan",
+   "stands": "own",
+   "year": 1620,
+   "through_es": "en la declaración que escribe Luis de Montalvo Morales",
+   "through_en": "in the hearing written down by Luis de Montalvo Morales"
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "amethe; Resban",
+   "name_es": "Los dos cautivos de Polonia",
+   "name_en": "The two captives from Poland",
+   "stands": "own",
+   "year": 1620,
+   "through_es": "por lo que cuenta Juan",
+   "through_en": "through what Juan tells"
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "the moros who took him",
+   "name_es": "Los moros que cautivaron a Juan",
+   "name_en": "The Moors who captured Juan",
+   "stands": "other",
+   "year": 1620,
+   "through_es": "por lo que cuenta Juan",
+   "through_en": "through what Juan tells"
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "a cleric of Naples",
+   "name_es": "Un clérigo de Nápoles",
+   "name_en": "A cleric of Naples",
+   "stands": "other",
+   "year": 1620,
+   "through_es": "por lo que cuenta Juan",
+   "through_en": "through what Juan tells"
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "fray Pedro",
+   "name_es": "Fray Pedro de San Agustín",
+   "name_en": "Fray Pedro de San Agustín",
+   "stands": "other",
+   "year": 1620,
+   "through_es": "por lo que cuenta Juan",
+   "through_en": "through what Juan tells"
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "Luis de Montaluo Morales",
+   "name_es": "Luis de Montalvo Morales",
+   "name_en": "Luis de Montalvo Morales",
+   "stands": "other",
+   "year": 1620
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "don gaspar de peralta",
+   "name_es": "Gaspar de Peralta",
+   "name_en": "Gaspar de Peralta",
+   "stands": "other",
+   "year": 1620
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "the Council of the Inquisition",
+   "name_es": "El Consejo de la Inquisición",
+   "name_en": "The Council of the Inquisition",
+   "stands": "other",
+   "year": 1620
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "A(lons)o Rroco Campofrio",
+   "name_es": "Alonso Roco Campofrío",
+   "name_en": "Alonso Roco Campofrío",
+   "stands": "other",
+   "year": 1620
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "Ber(nar)do de quiros; don gonçalo chacon",
+   "name_es": "Bernardo de Quirós y Gonzalo Chacón, por el tribunal de Toledo",
+   "name_en": "Bernardo de Quirós and Gonzalo Chacón, for the court of Toledo",
+   "stands": "other",
+   "year": 1620
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "not named: the court of Toledo",
+   "name_es": "Quien anota la carta en el tribunal de Toledo",
+   "name_en": "Whoever notes the letter in the court of Toledo",
+   "stands": "other",
+   "year": 1620
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "P(adr)e Antequera",
+   "name_es": "El padre Antequera",
+   "name_en": "Father Antequera",
+   "stands": "other",
+   "year": 1620,
+   "through_es": "por lo que certifica Gaspar de Peralta",
+   "through_en": "through the certificate of Gaspar de Peralta"
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "some authors, not named",
+   "name_es": "Algunos autores, sin nombrar",
+   "name_en": "Some authors, not named",
+   "stands": "other",
+   "year": 1620,
+   "through_es": "por lo que escribe Gaspar de Peralta",
+   "through_en": "through what Gaspar de Peralta writes"
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "not named: whoever wrote the cover",
+   "name_es": "Quien escribió la cubierta",
+   "name_en": "Whoever wrote the cover",
+   "stands": "other",
+   "year": 1620
+  }
+ ],
+ "voice_people": [
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "Juan",
+   "id": "P-130bc268c592",
+   "how": "is"
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "amethe; Resban",
+   "id": "P-3932fb0b95ca",
+   "how": "one_of"
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "amethe; Resban",
+   "id": "P-f1b000790d64",
+   "how": "one_of"
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "the moros who took him",
+   "id": "C-a7535f4c02aa",
+   "how": "is"
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "a cleric of Naples",
+   "id": "P-f22019a8d035",
+   "how": "is"
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "fray Pedro",
+   "id": "P-a9533407fc3f",
+   "how": "is"
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "Luis de Montaluo Morales",
+   "id": "P-9f759458aabf",
+   "how": "is"
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "don gaspar de peralta",
+   "id": "P-fd0ebdf0e6b3",
+   "how": "is"
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "the Council of the Inquisition",
+   "id": "C-7abdb9e07a96",
+   "how": "is"
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "A(lons)o Rroco Campofrio",
+   "id": "P-8f00c30921d2",
+   "how": "is"
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "Ber(nar)do de quiros; don gonçalo chacon",
+   "id": "P-1858803967b1",
+   "how": "one_of"
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "Ber(nar)do de quiros; don gonçalo chacon",
+   "id": "P-33189db16ea5",
+   "how": "one_of"
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "P(adr)e Antequera",
+   "id": "P-ae6d328d9726",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "Juan",
+   "sex": "male",
+   "rank": "enslaved",
+   "living": "slave_work",
+   "words": {
+    "sex": "Vn hombre que se dijo llamar Juan",
+    "rank": "esclabo de don Juan Guiral Belon",
+    "living": "en cuyo seruiçio estubo siete años"
+   }
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "amethe; Resban",
+   "sex": "group",
+   "rank": "enslaved",
+   "living": "slave_work",
+   "words": {
+    "sex": "Los d(ic)hos. sus Compañeros",
+    "rank": "esclabos de Polonia",
+    "living": "en seruiçio del duque de Osuna"
+   }
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "the moros who took him",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "taking",
+   "words": {
+    "sex": "Los d(ic)hos moros",
+    "living": "hechos cosarios"
+   }
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "a cleric of Naples",
+   "sex": "male",
+   "rank": "clergy",
+   "living": "church",
+   "words": {
+    "rank": "Vn clerigo"
+   }
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "fray Pedro",
+   "sex": "male",
+   "rank": "clergy",
+   "living": "church",
+   "words": {
+    "rank": "Vn frayle"
+   }
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "Luis de Montaluo Morales",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office",
+   "words": {
+    "living": "Nott(ari)o."
+   }
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "don gaspar de peralta",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office",
+   "words": {
+    "living": "Inq(uisid)or app(ostolic)o."
+   }
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "the Council of the Inquisition",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "A(lons)o Rroco Campofrio",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "Ber(nar)do de quiros; don gonçalo chacon",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "office",
+   "words": {
+    "living": "licen(cia)do Ber(nar)do de quiros"
+   }
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "not named: the court of Toledo",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "P(adr)e Antequera",
+   "sex": "male",
+   "rank": "clergy",
+   "living": "church",
+   "words": {
+    "rank": "P(adr)e Antequera"
+   }
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "some authors, not named",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-9593ca2a2f0f",
+   "speaker": "not named: whoever wrote the cover",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  }
+ ]
+}

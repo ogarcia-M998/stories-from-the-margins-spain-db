@@ -4,10 +4,10 @@ It reads <folder>/arguments.json. docs/ARGUMENTS.md explains every field. It say
 stands letter by letter in a passage of its document. It cannot say whether a paraphrase or a reading is right.
 rows(file) returns the rows of the four tables, with stable identifiers, for the program that builds the database.
 A file can name a text or an argument of another file as <batch>/<key>."""
-import sys,os,glob,json,re
+import sys,os,glob,json,re,copy
 HERE=os.path.dirname(os.path.abspath(__file__)); BASE=os.path.dirname(HERE); sys.path.insert(0,HERE)
-from lib import hid,parse_date
-import find,vocabulary as V_
+from lib import hid,parse_date,source_key
+import find,vocabulary as V_,stamp as ST
 CODES={
  'discourse':tuple(V_.VOCAB['discourse']),   # the list that literary works use too
  'text.kind':('petition','claim','answer','reply','appeal','ruling','order','letter','report','statement','deed','testament','power_of_attorney'),
@@ -36,12 +36,22 @@ def passages():
         S=j.get('sources') if isinstance(j,dict) else None
         if not isinstance(S,dict): continue
         for x in j.get('passages') or []:
-            s=(S.get(x.get('source')) or {}).get('id'); a=x.get('image_from'); b=x.get('image_to') or a
+            o=S.get(x.get('source')) or {}; s=o.get('id') or (o and hid('F',source_key(o))); a=x.get('image_from'); b=x.get('image_to') or a
             if s and a is not None:
                 for i in range(a,b+1): P.setdefault((s,i),[]).append(x.get('text') or '')
     for l in open(os.path.join(BASE,'data','tables','passages.jsonl'),encoding='utf-8'):
         r=json.loads(l); D.setdefault(r.get('source_id'),[]).append(r.get('text') or '')
     return P,D
+
+def fresh(folder):
+    """The documents and the people that wait in the same folder. They have no identifier yet: these are the ones that they will be given. -> (documents, people)"""
+    S=set(); H=set()
+    for p in glob.glob(os.path.join(folder,'*.json')):
+        try: d=json.load(open(p,encoding='utf-8'))
+        except ValueError: continue
+        if not isinstance(d,dict) or not isinstance(d.get('persons'),dict): continue
+        d=copy.deepcopy(d); ST.stamp(d,set(),{},{}); S|={x['id'] for x in (d.get('sources') or {}).values()}; H|={x['id'] for x in d['persons'].values()}
+    return S,H
 
 def others(j):
     """The texts and arguments of other files that this one names as <batch>/<key>"""
@@ -81,7 +91,7 @@ def check(folder):
         P[k]=new
     whole={s:list(v) for s,v in D.items()}
     for (s,_),v in P.items(): whole.setdefault(s,[]).extend(v)
-    src={r[0] for r in find.db().execute('SELECT id FROM sources')}; per={r[0] for r in find.db().execute('SELECT id FROM persons')}; said=set()
+    src={r[0] for r in find.db().execute('SELECT id FROM sources')}; per={r[0] for r in find.db().execute('SELECT id FROM persons')}; said=set(); S_,H_=fresh(os.path.dirname(p)); src|=S_; per|=H_
     for k,x in T.items():
         if k not in mine: continue
         if x.get('discourse') and not(x.get('discourse_sure') in(1,2,3) and x.get('discourse_why_es')): E.append(f'texts.{k}: "discourse" needs discourse_sure, 1 to 3, and discourse_why_es')
