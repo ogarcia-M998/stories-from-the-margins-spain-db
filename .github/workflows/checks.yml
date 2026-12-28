@@ -8,9 +8,11 @@ permissions:
 jobs:
   checks:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 2   # the commit before, to know what a pull request changes
       - uses: actions/setup-python@v6
         with:
           python-version: "3.13"
@@ -39,7 +41,13 @@ jobs:
           }
           export -f check
           python3 -c 'import sys; sys.path.insert(0, "tools"); import find; find.identifiers()'   # opens the database once, before the checks share it
-          printf '%s\0' contributions/*/ | xargs -0 -P "$(nproc)" -I{} bash -c 'check "$1"' _ {}
+          # a pull request that touches nothing outside contributions/ cannot break the other folders: only its own are checked. Every push to main checks them all
+          all=(contributions/*/)
+          if [ "$GITHUB_EVENT_NAME" = pull_request ] && changed=$(git diff --name-only HEAD^1 HEAD) && [ -n "$changed" ] && ! grep -qv '^contributions/[^/]*/' <<<"$changed"; then
+            mapfile -t all < <(cut -d/ -f1,2 <<<"$changed" | sort -u | sed 's#$#/#')
+          fi
+          echo "${#all[@]} folders to check"
+          printf '%s\0' "${all[@]}" | xargs -0 -P "$(nproc)" -I{} bash -c 'check "$1"' _ {}
       - name: Every record of literary works
         run: python3 tools/check_works.py contributions/*/works.json
       - name: Every text broken down into who says what

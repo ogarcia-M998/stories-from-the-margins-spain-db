@@ -1,0 +1,1133 @@
+{
+ "schema": 3,
+ "batch": "correcciones-enlaces-19",
+ "study": "several",
+ "created_on": "2026-12-28",
+ "created_by": "claude",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "correcciones-enlaces-19/report.md"
+ ],
+ "sources": {
+  "s": {
+   "id": "F-ffaa14f03cca",
+   "shelfmark": "AGS, CCA, CED, 158",
+   "method": "image",
+   "type": "royal_order",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5360557"
+  }
+ },
+ "claims": [],
+ "corrections": [
+  {
+   "about": "P-b1212d57b7d2",
+   "what": "summary_es",
+   "after": "Señor de la casa de Manzaneda, en Gozón. Un estudio dice que en 1706 cedió una casa y tierras al vaquero Torivio Lorenzo, pero la escritura de ese año la hacen su hija Leonor y su nieto Francisco Antonio. El texto del estudio dice también 1702. Si hubo otra escritura, no se ha visto.",
+   "cause": "wrong_inference",
+   "reason": "El estudio (Hernández Barrios, Ería, 2025, n. 22) cita la escritura del 5 de enero de 1706. Leída entera en las imágenes del archivo (AHA, Protocolos notariales, caja 151/2, ff. 1r-2v), la casa la dan «D(oñ)a leonor de Valdes Coalla» y «D(o)n fran(cis)co Antonio de la rriua Valdes Coalla su hijo», por «Cinquenta Reales de Vellon». ",
+   "before": "Señor de la casa de Manzaneda, en Gozón. En 1706 cedió una casa y tierras al vaquero Torivio Lorenzo."
+  },
+  {
+   "about": "P-c038dcaee668",
+   "what": "summary_es",
+   "after": "Vaquero de alzada de La Cabrera, en Gozón, y vecino de Somiedo. En 1706 doña Leonor de Valdés Coalla y su hijo Francisco Antonio, de la casa de Manzaneda, le dieron en foro para siempre una casa y tierras, por cincuenta reales y una azumbre de manteca al año. Llegó a tener nueve animales de carga.",
+   "cause": "wrong_inference",
+   "reason": "El estudio (Hernández Barrios, Ería, 2025, n. 22) cita la escritura del 5 de enero de 1706. Leída entera en las imágenes del archivo (AHA, Protocolos notariales, caja 151/2, ff. 1r-2v), la casa la dan «D(oñ)a leonor de Valdes Coalla» y «D(o)n fran(cis)co Antonio de la rriua Valdes Coalla su hijo», por «Cinquenta Reales de Vellon». ",
+   "before": "Vaquero de alzada de La Cabrera, en Gozón, y vecino de Somiedo. En 1706 recibió una casa y tierras de la casa de Manzaneda. Llegó a tener nueve animales de carga."
+  },
+  {
+   "about": "E-c214e7a0f73b",
+   "what": "primary_sources, note",
+   "after": "El pleito ya no existe. El Archivo Histórico de Asturias dice que el archivo de la Real Audiencia se destruyó entero en octubre de 1934. Lo que copió Acevedo es lo único que queda.",
+   "cause": "omitted_context",
+   "reason": "Respuesta del Archivo Histórico de Asturias, 28 de diciembre de 2026: el pleito está perdido «con toda seguridad», porque el archivo de la Real Audiencia se destruyó entero en octubre de 1934."
+  },
+  {
+   "about": "H-00b155419602",
+   "what": "term",
+   "after": "negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 1322,18): «una cédula que tiene reconocida de la venta de un esclavo negro llamado Gaspar López. Escribano del pleito: Juan» (T-efa2483366cf)."
+  },
+  {
+   "about": "H-00b155419602",
+   "what": "term_unconfirmed",
+   "before": "negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 1322,18): «una cédula que tiene reconocida de la venta de un esclavo negro llamado Gaspar López. Escribano del pleito: Juan» (T-efa2483366cf)."
+  },
+  {
+   "about": "H-00f46c90e6b4",
+   "what": "term",
+   "after": "negros",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada del documento (AGI, SANTO_DOMINGO, 179, R.4, N.74): «al puerto de esta ciudad el capitan don juan tostado tres negros» (T-395cff34bd8a)."
+  },
+  {
+   "about": "H-00f46c90e6b4",
+   "what": "term_unconfirmed",
+   "before": "negros de don Juan Tostado",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada del documento (AGI, SANTO_DOMINGO, 179, R.4, N.74): «al puerto de esta ciudad el capitan don juan tostado tres negros» (T-395cff34bd8a)."
+  },
+  {
+   "about": "H-02bb3e074be0",
+   "what": "term",
+   "after": "esclavo negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (Registros sacramentales de Euskadi, Hondarribia, 2361/002-01): «No consta la identidad de los padres. Consta que es \"un esclavo negro de Joan Belasco, capitán general de Gipuzkoa\".» (T-8e4f2dd37c59)."
+  },
+  {
+   "about": "H-02bb3e074be0",
+   "what": "term_unconfirmed",
+   "before": "esclavos negros",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (Registros sacramentales de Euskadi, Hondarribia, 2361/002-01): «No consta la identidad de los padres. Consta que es \"un esclavo negro de Joan Belasco, capitán general de Gipuzkoa\".» (T-8e4f2dd37c59)."
+  },
+  {
+   "about": "H-e3996e44a7aa",
+   "what": "(ficha nueva)",
+   "after": "{\"subject\": \"centinelas\", \"predicate\": \"group\", \"value\": \"ORI.NEGRO\", \"source\": \"sd\", \"term\": \"negros\", \"stance\": \"affirms\", \"modality\": \"recorded\", \"speaker\": \"witness\", \"quote\": \"el capitan don juan tostado siendo justicia mayor a tres negros suyos para haser senti nela por falta de soldados\", \"date\": \"1611-11~\"}",
+   "cause": "omitted_context",
+   "reason": "El grupo estaba clasificado por nosotros, sin la palabra de la fuente. La fuente (AGI, SANTO_DOMINGO, 179, R.4, N.74) dice: «el capitan don juan tostado siendo justicia mayor a tres negros suyos para haser senti nela por falta de soldados» (T-e715b27b1695)."
+  },
+  {
+   "about": "H-11ed9ebc0c40",
+   "what": "term",
+   "after": "negra",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada del documento (AHN, Inquisición, 3727, Exp.32): «Theresa de Jesus, natural delas Indias del Portugues, negra, soltera, de 18 años, esclava de la viuda del» (T-560ae2aad1d0)."
+  },
+  {
+   "about": "H-11ed9ebc0c40",
+   "what": "term_unconfirmed",
+   "before": "esclava negra",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada del documento (AHN, Inquisición, 3727, Exp.32): «Theresa de Jesus, natural delas Indias del Portugues, negra, soltera, de 18 años, esclava de la viuda del» (T-560ae2aad1d0)."
+  },
+  {
+   "about": "H-13fc953db20c",
+   "what": "term",
+   "after": "de color negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 904,20): «pleito: Alonso Arias. Escribanía: Lapuerta. La esclava era de color negro, se llamaba Lucía y según manifestaba Damián de» (T-245f4b9aafbb)."
+  },
+  {
+   "about": "H-13fc953db20c",
+   "what": "term_unconfirmed",
+   "before": "negra",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 904,20): «pleito: Alonso Arias. Escribanía: Lapuerta. La esclava era de color negro, se llamaba Lucía y según manifestaba Damián de» (T-245f4b9aafbb)."
+  },
+  {
+   "about": "H-146cee74961c",
+   "what": "term",
+   "after": "negra",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (AHN, Inquisición, 1821, Exp.2): «Autos y testificaciones del proceso de fe de Juana Lahorra, negra, Águeda Jorge y Sebastiana Enríquez, vecinas de» (T-6740c18a6faf)."
+  },
+  {
+   "about": "H-146cee74961c",
+   "what": "term_unconfirmed",
+   "before": "negra",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (AHN, Inquisición, 1821, Exp.2): «Autos y testificaciones del proceso de fe de Juana Lahorra, negra, Águeda Jorge y Sebastiana Enríquez, vecinas de» (T-6740c18a6faf)."
+  },
+  {
+   "about": "H-8c8b25b9988e",
+   "what": "(ficha nueva)",
+   "after": "{\"subject\": \"esclavos-moneda\", \"predicate\": \"group\", \"value\": \"ORI.NEGRO\", \"source\": \"cl\", \"term\": \"escalvos negros\", \"stance\": \"affirms\", \"modality\": \"recorded\", \"speaker\": \"administration\", \"quote\": \"de nuebe escalvos negros, que como pareçe por la data de mrs desta quenta,\", \"date\": \"1589\"}",
+   "cause": "omitted_context",
+   "reason": "El grupo estaba clasificado por nosotros, sin la palabra de la fuente. La fuente (Cortés López, «Negros para la Casa de la Moneda en Segovia», Studia Historica. Historia Moderna XIII (1995), 119-130) dice: «de nuebe escalvos negros, que como pareçe por la data de mrs desta quenta,» (T-9d4fe0d6876d)."
+  },
+  {
+   "about": "H-177f16fbdc07",
+   "what": "term",
+   "after": "Sclauo suyo negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada del documento (ACA, Cancillería, reg. 3585): «dessa ciudad ha sydo recorrido a nos diziendo que vn Sclauo suyo negro llamado Juan haziendole sobras el maestre de» (T-4776a1af4efb)."
+  },
+  {
+   "about": "H-177f16fbdc07",
+   "what": "term_unconfirmed",
+   "before": "esclavo negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada del documento (ACA, Cancillería, reg. 3585): «dessa ciudad ha sydo recorrido a nos diziendo que vn Sclauo suyo negro llamado Juan haziendole sobras el maestre de» (T-4776a1af4efb)."
+  },
+  {
+   "about": "H-1b3b72c13305",
+   "what": "term",
+   "after": "negra libre",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (AGI, Indiferente, 2067, N.24): «hija de Juan de Bustamante Naranjo y de María de Ortega (negra libre). Va a vivir con su hermana, residente en» (T-bcbc882261ce)."
+  },
+  {
+   "about": "H-1b3b72c13305",
+   "what": "term_unconfirmed",
+   "before": "negra libre",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (AGI, Indiferente, 2067, N.24): «hija de Juan de Bustamante Naranjo y de María de Ortega (negra libre). Va a vivir con su hermana, residente en» (T-bcbc882261ce)."
+  },
+  {
+   "about": "H-0020074428af",
+   "what": "(ficha nueva)",
+   "after": "{\"subject\": \"dos-negros\", \"predicate\": \"group\", \"value\": \"ORI.NEGRO\", \"source\": \"crit\", \"term\": \"negros\", \"stance\": \"affirms\", \"modality\": \"recorded\", \"speaker\": \"not_recorded\", \"quote\": \"legua de Olmedo en un caballo y su lanza, acompañado de dos negros.\"}",
+   "cause": "omitted_context",
+   "reason": "El grupo estaba clasificado por nosotros, sin la palabra de la fuente. La fuente (A. Cortijo Ocaña, «La leyenda del Caballero de Olmedo…», Criticón 68 (1996), pp. 101-111) dice: «legua de Olmedo en un caballo y su lanza, acompañado de dos negros.» (T-5e581dc456e7)."
+  },
+  {
+   "about": "H-1eb7692f1616",
+   "what": "term",
+   "after": "negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 150,44): «Valladolid, con Juan Manrique, sobre el robo de un esclavo negro, de nombre Miguel, y de edad de 20 años poco más» (T-9949f145c9c5)."
+  },
+  {
+   "about": "H-1eb7692f1616",
+   "what": "term_unconfirmed",
+   "before": "negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 150,44): «Valladolid, con Juan Manrique, sobre el robo de un esclavo negro, de nombre Miguel, y de edad de 20 años poco más» (T-9949f145c9c5)."
+  },
+  {
+   "about": "H-200df9ac5282",
+   "what": "term",
+   "after": "esclavo negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 332,8): «vecino de Arévalo (Ávila), sobre fraude en la venta de un esclavo negro» (T-087cf9cd3f0e)."
+  },
+  {
+   "about": "H-200df9ac5282",
+   "what": "term_unconfirmed",
+   "before": "esclavo negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 332,8): «vecino de Arévalo (Ávila), sobre fraude en la venta de un esclavo negro» (T-087cf9cd3f0e)."
+  },
+  {
+   "about": "H-20c8668cc322",
+   "what": "term",
+   "after": "esclava negra",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Pleitos Civiles, Fernando Alonso (F), caja 618,4): «de 8.500 maravedíes correspondientes a la compra de una esclava negra» (T-898248f0b293)."
+  },
+  {
+   "about": "H-20c8668cc322",
+   "what": "term_unconfirmed",
+   "before": "esclava negra",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Pleitos Civiles, Fernando Alonso (F), caja 618,4): «de 8.500 maravedíes correspondientes a la compra de una esclava negra» (T-898248f0b293)."
+  },
+  {
+   "about": "H-22ed0e8bdaa9",
+   "what": "term",
+   "after": "esclaua negra",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada del documento (ACA, Cancillería, reg. 3675): «alli enlo que pudiere e que agora en absencia suya vna esclaua negra quel vendio a micer melchior del mo(n)te dizq(ue)» (T-865781a1c523)."
+  },
+  {
+   "about": "H-22ed0e8bdaa9",
+   "what": "term_unconfirmed",
+   "before": "esclava negra",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada del documento (ACA, Cancillería, reg. 3675): «alli enlo que pudiere e que agora en absencia suya vna esclaua negra quel vendio a micer melchior del mo(n)te dizq(ue)» (T-865781a1c523)."
+  },
+  {
+   "about": "H-09c7ed60cdb9",
+   "what": "(ficha nueva)",
+   "after": "{\"subject\": \"c-1492\", \"predicate\": \"group\", \"value\": \"ORI.NEGRO\", \"source\": \"f-1492\", \"term\": \"esclavas negras\", \"stance\": \"affirms\", \"modality\": \"recorded\", \"speaker\": \"cataloguer\", \"quote\": \"sobre restitución a Violante Soto de ciertos bienes y 3 esclavas negras que le fueron robadas de su casa. Escribano del\"}",
+   "cause": "omitted_context",
+   "reason": "El grupo estaba clasificado por nosotros, sin la palabra de la fuente. La fuente (ARCHV, Registro de Ejecutorias, caja 51,13) dice: «sobre restitución a Violante Soto de ciertos bienes y 3 esclavas negras que le fueron robadas de su casa. Escribano del» (T-186fb82f7989)."
+  },
+  {
+   "about": "H-62267a2765be",
+   "what": "(ficha nueva)",
+   "after": "{\"subject\": \"esclavos-ingenios-lugo\", \"predicate\": \"group\", \"value\": \"ORI.NEGRO\", \"source\": \"c102\", \"term\": \"esclauos negros\", \"stance\": \"affirms\", \"modality\": \"recorded\", \"speaker\": \"administration\", \"quote\": \"la palma tres yngenios de açucar los q(ua)les se syruen de esclauos negros\", \"date\": \"1539\"}",
+   "cause": "omitted_context",
+   "reason": "El grupo estaba clasificado por nosotros, sin la palabra de la fuente. La fuente (AGS, CCA, CED, 102) dice: «la palma tres yngenios de açucar los q(ua)les se syruen de esclauos negros» (T-22e6bc1dddbb)."
+  },
+  {
+   "about": "H-350dd30ac13b",
+   "what": "term",
+   "after": "esclava negra",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 307,52): «Gómez, vecino de Palencia, sobre devolución de una esclava negra que se había fugado de casa del primero, estando» (T-fdcbf0eb171a)."
+  },
+  {
+   "about": "H-350dd30ac13b",
+   "what": "term_unconfirmed",
+   "before": "esclava negra",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 307,52): «Gómez, vecino de Palencia, sobre devolución de una esclava negra que se había fugado de casa del primero, estando» (T-fdcbf0eb171a)."
+  },
+  {
+   "about": "H-3a86a0aa6e85",
+   "what": "term",
+   "after": "esclavo negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (Registros sacramentales de Euskadi, Hondarribia, 2361/002-01): «No consta la identidad de los padres. Consta que es \"un esclavo negro de Antonio Cassadebante\".» (T-3ff95d6bf9a5)."
+  },
+  {
+   "about": "H-3a86a0aa6e85",
+   "what": "term_unconfirmed",
+   "before": "esclavos negros",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (Registros sacramentales de Euskadi, Hondarribia, 2361/002-01): «No consta la identidad de los padres. Consta que es \"un esclavo negro de Antonio Cassadebante\".» (T-3ff95d6bf9a5)."
+  },
+  {
+   "about": "H-7daf69b46b8c",
+   "what": "(ficha nueva)",
+   "after": "{\"subject\": \"esclavos-mencia\", \"predicate\": \"group\", \"value\": \"ORI.NEGRO\", \"source\": \"c158\", \"term\": \"esclavos negros\", \"stance\": \"affirms\", \"modality\": \"recorded\", \"speaker\": \"administration\", \"quote\": \"v(uest)ro marido usando de la d(ic)ha liçençia compro tres esclavos negros para labrar su hazienda y los dexo quando murio y\", \"date\": \"1573\"}",
+   "cause": "omitted_context",
+   "reason": "El grupo estaba clasificado por nosotros, sin la palabra de la fuente. La fuente (AGS, CCA, CED, 158) dice: «v(uest)ro marido usando de la d(ic)ha liçençia compro tres esclavos negros para labrar su hazienda y los dexo quando murio y» (T-1352d6090d17)."
+  },
+  {
+   "about": "H-4097c6ccacd5",
+   "what": "term",
+   "after": "negra libre",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (AGI, Contratación, 5227, N.2, R.36): «de pasajero a indias de Isabel de Flandes, natural de Lepe, negra libre, criada de Juan de Muesas, hija de Antón y» (T-5ed97e4a37dd)."
+  },
+  {
+   "about": "H-4097c6ccacd5",
+   "what": "term_unconfirmed",
+   "before": "negra libre",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (AGI, Contratación, 5227, N.2, R.36): «de pasajero a indias de Isabel de Flandes, natural de Lepe, negra libre, criada de Juan de Muesas, hija de Antón y» (T-5ed97e4a37dd)."
+  },
+  {
+   "about": "H-4242ccd3c5f8",
+   "what": "term",
+   "after": "esclavo negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 309,16): «de Sevilla, vecino de Salamanca, sobre la devolución de un esclavo negro» (T-175fd6f71ade)."
+  },
+  {
+   "about": "H-4242ccd3c5f8",
+   "what": "term_unconfirmed",
+   "before": "esclavo negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 309,16): «de Sevilla, vecino de Salamanca, sobre la devolución de un esclavo negro» (T-175fd6f71ade)."
+  },
+  {
+   "about": "H-f6d8cb822c93",
+   "what": "(ficha nueva)",
+   "after": "{\"subject\": \"negros-nao\", \"predicate\": \"group\", \"value\": \"ORI.NEGRO\", \"source\": \"r2\", \"term\": \"negros\", \"stance\": \"affirms\", \"modality\": \"recorded\", \"speaker\": \"litigant\", \"quote\": \"avia traydo a esta çibdad de Sevilla una nao cargada de negros para los vender, e que traya entrellos por lengua\", \"date\": \"..1511-05-14\"}",
+   "cause": "omitted_context",
+   "reason": "El grupo estaba clasificado por nosotros, sin la palabra de la fuente. La fuente (AGS, RGS, 1511-05, 746) dice: «avia traydo a esta çibdad de Sevilla una nao cargada de negros para los vender, e que traya entrellos por lengua» (T-60f40a85f0b6)."
+  },
+  {
+   "about": "H-4760be06f169",
+   "what": "term",
+   "after": "negro esclavo",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (Badator, 2750568): «Testamento de Marta de Verra. Carta de libertad de un negro esclavo del Capitán Juan López de Irigoyen. Contrato» (T-24f427ff96dd)."
+  },
+  {
+   "about": "H-4760be06f169",
+   "what": "term_unconfirmed",
+   "before": "un negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (Badator, 2750568): «Testamento de Marta de Verra. Carta de libertad de un negro esclavo del Capitán Juan López de Irigoyen. Contrato» (T-24f427ff96dd)."
+  },
+  {
+   "about": "H-479788f83b83",
+   "what": "term",
+   "after": "esclavo negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Pleitos Civiles, Taboada (OLV), caja 63,1): «Pleito litigado por Francisco de Medina, esclavo negro que fue de Gonzalo Ruiz de Medina, comendador de» (T-018812f9c183)."
+  },
+  {
+   "about": "H-479788f83b83",
+   "what": "term_unconfirmed",
+   "before": "esclavo negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Pleitos Civiles, Taboada (OLV), caja 63,1): «Pleito litigado por Francisco de Medina, esclavo negro que fue de Gonzalo Ruiz de Medina, comendador de» (T-018812f9c183)."
+  },
+  {
+   "about": "H-4821f8d0e0b4",
+   "what": "term",
+   "after": "negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 617,42): «vecindad, sobre reclamar el primero al segundo un esclavo negro llamado Alonso que le había vendido pero que no» (T-7e4658918c5b)."
+  },
+  {
+   "about": "H-4821f8d0e0b4",
+   "what": "term_unconfirmed",
+   "before": "negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 617,42): «vecindad, sobre reclamar el primero al segundo un esclavo negro llamado Alonso que le había vendido pero que no» (T-7e4658918c5b)."
+  },
+  {
+   "about": "H-f8dea42e244f",
+   "what": "(ficha nueva)",
+   "after": "{\"subject\": \"negres-santangel\", \"predicate\": \"group\", \"value\": \"ORI.NEGRO\", \"source\": \"r3578\", \"term\": \"negres\", \"stance\": \"affirms\", \"modality\": \"recorded\", \"speaker\": \"administration\", \"quote\": \"de sanctangel Regent entes hauem que en dies passats certs negres de aqueixa Ciutat feren hun furt en la casa de\", \"date\": \"1502-12-07\"}",
+   "cause": "omitted_context",
+   "reason": "El grupo estaba clasificado por nosotros, sin la palabra de la fuente. La fuente (ACA, Cancillería, reg. 3578) dice: «de sanctangel Regent entes hauem que en dies passats certs negres de aqueixa Ciutat feren hun furt en la casa de» (T-f66ea1411f62)."
+  },
+  {
+   "about": "H-4f42674607d1",
+   "what": "term",
+   "after": "negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Pleitos Civiles, Alonso Rodríguez (D), caja 34,3): «el pago de nueve mil maravedíes, importe de un esclavo negro de dieciséis años, cristiano, de nombre Alonso» (T-76f717981082)."
+  },
+  {
+   "about": "H-4f42674607d1",
+   "what": "term_unconfirmed",
+   "before": "negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Pleitos Civiles, Alonso Rodríguez (D), caja 34,3): «el pago de nueve mil maravedíes, importe de un esclavo negro de dieciséis años, cristiano, de nombre Alonso» (T-76f717981082)."
+  },
+  {
+   "about": "H-50fbe73a069b",
+   "what": "term",
+   "after": "pedro negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada del documento (AGS, CCA, CED, 146): «Ju(an) lopez de cubi carreta os comencastes a burlar con pedro negro esclauo de Ju(an) de simancas y dello resulto» (T-b2567b5ca9e4)."
+  },
+  {
+   "about": "H-50fbe73a069b",
+   "what": "term_unconfirmed",
+   "before": "Pedro negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada del documento (AGS, CCA, CED, 146): «Ju(an) lopez de cubi carreta os comencastes a burlar con pedro negro esclauo de Ju(an) de simancas y dello resulto» (T-b2567b5ca9e4)."
+  },
+  {
+   "about": "H-552d5653397f",
+   "what": "term",
+   "after": "seuastian negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada del documento (AGS, CCA, CED, 149): «rela cion q(ue) por la culpa q(ue) se os opuso tener a seuastian negro esclauo de» (T-9220c647fa6e)."
+  },
+  {
+   "about": "H-552d5653397f",
+   "what": "term_unconfirmed",
+   "before": "Sebastián negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada del documento (AGS, CCA, CED, 149): «rela cion q(ue) por la culpa q(ue) se os opuso tener a seuastian negro esclauo de» (T-9220c647fa6e)."
+  },
+  {
+   "about": "H-5533f887862e",
+   "what": "term",
+   "after": "esclavo negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Pleitos Civiles, Moreno (F), caja 251,2): «de dinero por la compraventa de un coche carroza y un esclavo negro.» (T-c87c9b753cfc)."
+  },
+  {
+   "about": "H-5533f887862e",
+   "what": "term_unconfirmed",
+   "before": "esclavo negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Pleitos Civiles, Moreno (F), caja 251,2): «de dinero por la compraventa de un coche carroza y un esclavo negro.» (T-c87c9b753cfc)."
+  },
+  {
+   "about": "H-5a4ea0b59706",
+   "what": "term",
+   "after": "esclava negra",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (Registros sacramentales de Euskadi, Hondarribia, 2361/002-01): «No consta la identidad de los padres. Consta que es \"una esclava negra de Mariana de Estala\".» (T-fe41f08817cd)."
+  },
+  {
+   "about": "H-5a4ea0b59706",
+   "what": "term_unconfirmed",
+   "before": "esclavos negros",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (Registros sacramentales de Euskadi, Hondarribia, 2361/002-01): «No consta la identidad de los padres. Consta que es \"una esclava negra de Mariana de Estala\".» (T-fe41f08817cd)."
+  },
+  {
+   "about": "H-5bc18049357f",
+   "what": "term",
+   "after": "esclavo negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 338,68): «Castro, estante en la Corte, sobre fraude en la venta de un esclavo negro que resultó ser borracho y tener otras muchas» (T-11c0e76d90af)."
+  },
+  {
+   "about": "H-5bc18049357f",
+   "what": "term_unconfirmed",
+   "before": "esclavo negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 338,68): «Castro, estante en la Corte, sobre fraude en la venta de un esclavo negro que resultó ser borracho y tener otras muchas» (T-11c0e76d90af)."
+  },
+  {
+   "about": "H-e37f85487932",
+   "what": "(ficha nueva)",
+   "after": "{\"subject\": \"negros-johor\", \"predicate\": \"group\", \"value\": \"ORI.NEGRO\", \"source\": \"tie\", \"term\": \"swarten\", \"stance\": \"affirms\", \"modality\": \"recorded\", \"speaker\": \"administration\", \"quote\": \"zeventyen Indyaensche vrouwen , ende tasschen de 50 a 60 swarten , met eenige dreggens. Dese Caravelle was van\", \"date\": \"1616-02-05\"}",
+   "cause": "omitted_context",
+   "reason": "El grupo estaba clasificado por nosotros, sin la palabra de la fuente. La fuente (P. A. Tiele, De Opkomst van het Nederlandsch gezag in Oost-Indië (1886)) dice: «zeventyen Indyaensche vrouwen , ende tasschen de 50 a 60 swarten , met eenige dreggens. Dese Caravelle was van» (T-cdf84d7ec085)."
+  },
+  {
+   "about": "H-ea56634762b4",
+   "what": "(ficha nueva)",
+   "after": "{\"subject\": \"negros-islas\", \"predicate\": \"group\", \"value\": \"ORI.NEGRO\", \"source\": \"sd\", \"term\": \"esclavos negros\", \"stance\": \"affirms\", \"modality\": \"recorded\", \"speaker\": \"not_recorded\", \"quote\": \"conmigo que es de V. Mag(esta)d que ay mas de dos mill esclavos negros en todas las yslas con que se podra hazer el\", \"date\": \"1612-02-11\"}",
+   "cause": "omitted_context",
+   "reason": "El grupo estaba clasificado por nosotros, sin la palabra de la fuente. La fuente (AGI, SANTO_DOMINGO, 179, R.4, N.74) dice: «conmigo que es de V. Mag(esta)d que ay mas de dos mill esclavos negros en todas las yslas con que se podra hazer el» (T-2d998afe940c)."
+  },
+  {
+   "about": "H-66f66d4208af",
+   "what": "term",
+   "after": "sclava negra",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada del documento (ACA, Cancillería, reg. 3615): «desala de nostra casa mossen Joan aymeric Cavaller Una sclava negra nostra de edat de xiiij anys. E per semblant del» (T-937d2f883070)."
+  },
+  {
+   "about": "H-66f66d4208af",
+   "what": "term_unconfirmed",
+   "before": "niñas negras",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada del documento (ACA, Cancillería, reg. 3615): «desala de nostra casa mossen Joan aymeric Cavaller Una sclava negra nostra de edat de xiiij anys. E per semblant del» (T-937d2f883070)."
+  },
+  {
+   "about": "H-67764362c813",
+   "what": "term",
+   "after": "negra",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 980,10): «Acciaioli, mercaderes y banqueros Se trataba de una esclava negra llamada Luisa y de dos esclavos llamados» (T-48dfe051a4b2)."
+  },
+  {
+   "about": "H-67764362c813",
+   "what": "term_unconfirmed",
+   "before": "negra",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 980,10): «Acciaioli, mercaderes y banqueros Se trataba de una esclava negra llamada Luisa y de dos esclavos llamados» (T-48dfe051a4b2)."
+  },
+  {
+   "about": "H-678371b501f1",
+   "what": "term",
+   "after": "negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 1002,3): «Arias. Escribanía: Lapuerta El esclavo, definido como negro, tenía alrededor de 20 años y se llamaba Antón» (T-c1c6feb6a8b6)."
+  },
+  {
+   "about": "H-678371b501f1",
+   "what": "term_unconfirmed",
+   "before": "negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 1002,3): «Arias. Escribanía: Lapuerta El esclavo, definido como negro, tenía alrededor de 20 años y se llamaba Antón» (T-c1c6feb6a8b6)."
+  },
+  {
+   "about": "H-9d34c8a1934f",
+   "what": "(ficha nueva)",
+   "after": "{\"subject\": \"cimarrones-chiman\", \"predicate\": \"group\", \"value\": \"ORI.NEGRO\", \"source\": \"p19\", \"term\": \"negros\", \"stance\": \"affirms\", \"modality\": \"recorded\", \"speaker\": \"administration\", \"quote\": \"treinta leguas de aqui auia vn antiquisimo y gran pueblo de negros çimarrones\", \"date\": \"1636\"}",
+   "cause": "omitted_context",
+   "reason": "El grupo estaba clasificado por nosotros, sin la palabra de la fuente. La fuente (AGI, PANAMA, 19, R.3, N.37) dice: «treinta leguas de aqui auia vn antiquisimo y gran pueblo de negros çimarrones» (T-0d29c8ceba09)."
+  },
+  {
+   "about": "H-6f7ac093448d",
+   "what": "term",
+   "after": "sclava negra",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada del documento (ACA, Cancillería, reg. 3615): «desala de nostra casa mossen Joan aymeric Cavaller Una sclava negra nostra de edat de xiiij anys. E per semblant del» (T-937d2f883070)."
+  },
+  {
+   "about": "H-6f7ac093448d",
+   "what": "term_unconfirmed",
+   "before": "niñas negras",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada del documento (ACA, Cancillería, reg. 3615): «desala de nostra casa mossen Joan aymeric Cavaller Una sclava negra nostra de edat de xiiij anys. E per semblant del» (T-937d2f883070)."
+  },
+  {
+   "about": "H-70719634f115",
+   "what": "term",
+   "after": "esclava negra",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada del documento (ARCHV, Registro de Ejecutorias, caja 308,65): «de sus propios dineros conpro para ella y en su nonbre vna esclava negra que se llamava Felipa del dicho Diego de Castro» (T-48d6abce658f)."
+  },
+  {
+   "about": "H-70719634f115",
+   "what": "term_unconfirmed",
+   "before": "esclava negra",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada del documento (ARCHV, Registro de Ejecutorias, caja 308,65): «de sus propios dineros conpro para ella y en su nonbre vna esclava negra que se llamava Felipa del dicho Diego de Castro» (T-48d6abce658f)."
+  },
+  {
+   "about": "H-708b52fdf0b2",
+   "what": "term",
+   "after": "esclavo negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Pleitos Civiles, Fernando Alonso (F), caja 1335,7): «por Diego Hernández por el impago en la compraventa de un esclavo negro» (T-91c77d9f4131)."
+  },
+  {
+   "about": "H-708b52fdf0b2",
+   "what": "term_unconfirmed",
+   "before": "esclavo negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Pleitos Civiles, Fernando Alonso (F), caja 1335,7): «por Diego Hernández por el impago en la compraventa de un esclavo negro» (T-91c77d9f4131)."
+  },
+  {
+   "about": "H-7276957a0483",
+   "what": "term",
+   "after": "negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 1362,17): «sobre la devolución del dinero de la compra de un esclavo negro y enfermo que había sido hecha por Pedro de» (T-13f6c5f89ef0)."
+  },
+  {
+   "about": "H-7276957a0483",
+   "what": "term_unconfirmed",
+   "before": "negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 1362,17): «sobre la devolución del dinero de la compra de un esclavo negro y enfermo que había sido hecha por Pedro de» (T-13f6c5f89ef0)."
+  },
+  {
+   "about": "H-7277260348d5",
+   "what": "term",
+   "after": "esclavos negros",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 1404,27): «sobre devolución del dinero que el segundo pagó por dos esclavos negros, uno de los cuáles estaba enfermo» (T-008cf4df9b39)."
+  },
+  {
+   "about": "H-7277260348d5",
+   "what": "term_unconfirmed",
+   "before": "negros",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 1404,27): «sobre devolución del dinero que el segundo pagó por dos esclavos negros, uno de los cuáles estaba enfermo» (T-008cf4df9b39)."
+  },
+  {
+   "about": "H-753487f1a09f",
+   "what": "term",
+   "after": "esclavo negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 602,52): «Gómez, de la misma vecindad, sobre la devolución de un esclavo negro que le vendió por sano y no fugitivo, al tener» (T-6dab0811be17)."
+  },
+  {
+   "about": "H-753487f1a09f",
+   "what": "term_unconfirmed",
+   "before": "esclavo negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 602,52): «Gómez, de la misma vecindad, sobre la devolución de un esclavo negro que le vendió por sano y no fugitivo, al tener» (T-6dab0811be17)."
+  },
+  {
+   "about": "H-758a8ea6ce62",
+   "what": "term",
+   "after": "esclavo negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 368,57): «de Jadraque (Guadalajara), sobre la devolución de un esclavo negro» (T-3991d3e7e222)."
+  },
+  {
+   "about": "H-758a8ea6ce62",
+   "what": "term_unconfirmed",
+   "before": "esclavo negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 368,57): «de Jadraque (Guadalajara), sobre la devolución de un esclavo negro» (T-3991d3e7e222)."
+  },
+  {
+   "about": "H-8439bf33c555",
+   "what": "term",
+   "after": "esclavo negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 349,13): «vecino de Astorga (León), sobre fraude en la venta de un esclavo negro» (T-2658ad546d36)."
+  },
+  {
+   "about": "H-8439bf33c555",
+   "what": "term_unconfirmed",
+   "before": "esclavo negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 349,13): «vecino de Astorga (León), sobre fraude en la venta de un esclavo negro» (T-2658ad546d36)."
+  },
+  {
+   "about": "H-85a50264674d",
+   "what": "term",
+   "after": "esclava prieta",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 324,46): «vecino de Huete (Cuenca), sobre fraude en la venta de una esclava prieta, que había resultado estar enferma y murió al» (T-9278feb9fcbe)."
+  },
+  {
+   "about": "H-85a50264674d",
+   "what": "term_unconfirmed",
+   "before": "esclava prieta",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 324,46): «vecino de Huete (Cuenca), sobre fraude en la venta de una esclava prieta, que había resultado estar enferma y murió al» (T-9278feb9fcbe)."
+  },
+  {
+   "about": "H-8d5b4b0268b2",
+   "what": "term",
+   "after": "sclaua negra",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada del documento (ACA, Cancillería, reg. 3667): «marido Joan vidal mercader dela dicha Ciudad le vendio vna sclaua negra laqual le era stada remetida dela Ciudad de» (T-56c494c99081)."
+  },
+  {
+   "about": "H-8d5b4b0268b2",
+   "what": "term_unconfirmed",
+   "before": "sclava negra",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada del documento (ACA, Cancillería, reg. 3667): «marido Joan vidal mercader dela dicha Ciudad le vendio vna sclaua negra laqual le era stada remetida dela Ciudad de» (T-56c494c99081)."
+  },
+  {
+   "about": "H-917ccd647050",
+   "what": "term",
+   "after": "esclava negra",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 307,41): «vecino de Salamanca, sobre fraude en la venta de una esclava negra y solicitud de devolución del dinero pagado por» (T-ae958774fc6c)."
+  },
+  {
+   "about": "H-917ccd647050",
+   "what": "term_unconfirmed",
+   "before": "esclava negra",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 307,41): «vecino de Salamanca, sobre fraude en la venta de una esclava negra y solicitud de devolución del dinero pagado por» (T-ae958774fc6c)."
+  },
+  {
+   "about": "H-94249db48d6a",
+   "what": "term",
+   "after": "negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada del documento (AGS, RGS, 1511-05, 224): «mas o menos t(ien)po q(ue) a el se le fue vn esclavo suyo negro de hedad de [¿...?] años poco mas o menos q(ue)» (T-52e7096777f6)."
+  },
+  {
+   "about": "H-94249db48d6a",
+   "what": "term_unconfirmed",
+   "before": "negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada del documento (AGS, RGS, 1511-05, 224): «mas o menos t(ien)po q(ue) a el se le fue vn esclavo suyo negro de hedad de [¿...?] años poco mas o menos q(ue)» (T-52e7096777f6)."
+  },
+  {
+   "about": "H-9dfd6853ecc7",
+   "what": "term",
+   "after": "esclava negra",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 316,11): «estante en la Corte, sobre fraude en la venta de una esclava negra, al haberle ocultado que estaba enferma en el» (T-34e235c43787)."
+  },
+  {
+   "about": "H-9dfd6853ecc7",
+   "what": "term_unconfirmed",
+   "before": "esclava negra",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 316,11): «estante en la Corte, sobre fraude en la venta de una esclava negra, al haberle ocultado que estaba enferma en el» (T-34e235c43787)."
+  },
+  {
+   "about": "H-a22e1e25e5b8",
+   "what": "term",
+   "after": "negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Pleitos Civiles, Fernando Alonso (F), caja 595,8): «del Campo (Valladolid), reclamando a éste último un esclavo negro llamado Diego Francisco, de 18 años poco más o» (T-c6e644b1dffe)."
+  },
+  {
+   "about": "H-a22e1e25e5b8",
+   "what": "term_unconfirmed",
+   "before": "negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Pleitos Civiles, Fernando Alonso (F), caja 595,8): «del Campo (Valladolid), reclamando a éste último un esclavo negro llamado Diego Francisco, de 18 años poco más o» (T-c6e644b1dffe)."
+  },
+  {
+   "about": "H-379672f7090a",
+   "what": "(ficha nueva)",
+   "after": "{\"subject\": \"c-1537\", \"predicate\": \"group\", \"value\": \"ORI.NEGRO\", \"source\": \"f-1537\", \"term\": \"cinco esclavos y una esclava negros\", \"stance\": \"affirms\", \"modality\": \"recorded\", \"speaker\": \"cataloguer\", \"quote\": \"su padre, Diego Suárez, había traído de Lisboa, incluidos cinco esclavos y una esclava negros, y que se habían quedado en poder de sus primos.\"}",
+   "cause": "omitted_context",
+   "reason": "El grupo estaba clasificado por nosotros, sin la palabra de la fuente. La fuente (ARCHV, Pleitos Civiles, Moreno (F), caja 452,1) dice: «su padre, Diego Suárez, había traído de Lisboa, incluidos cinco esclavos y una esclava negros, y que se habían quedado en poder de sus primos.» (T-94a70016cf8d)."
+  },
+  {
+   "about": "H-ab26fc259572",
+   "what": "term",
+   "after": "esclava negra",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 360,49): «de El Perdigón (Zamora), sobre fraude en la venta de una esclava negra» (T-a9a84872ee38)."
+  },
+  {
+   "about": "H-ab26fc259572",
+   "what": "term_unconfirmed",
+   "before": "esclava negra",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 360,49): «de El Perdigón (Zamora), sobre fraude en la venta de una esclava negra» (T-a9a84872ee38)."
+  },
+  {
+   "about": "H-afad73c1a147",
+   "what": "term",
+   "after": "negra libre",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (AGI, Indiferente, 2052, N.57): «de licencia para pasar a Puerto Rico a favor de Catalina, negra libre, hija de Juana García.» (T-749d64f38d6c)."
+  },
+  {
+   "about": "H-afad73c1a147",
+   "what": "term_unconfirmed",
+   "before": "negra libre",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (AGI, Indiferente, 2052, N.57): «de licencia para pasar a Puerto Rico a favor de Catalina, negra libre, hija de Juana García.» (T-749d64f38d6c)."
+  },
+  {
+   "about": "H-b39ec14f7ee7",
+   "what": "term",
+   "after": "esclavo negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 679,55): «vecino de Salamanca, sobre restitución de una burra que un esclavo negro del segundo había tomado a Benita Martín, o en su» (T-b61ed19f8c4b)."
+  },
+  {
+   "about": "H-b39ec14f7ee7",
+   "what": "term_unconfirmed",
+   "before": "esclavo negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 679,55): «vecino de Salamanca, sobre restitución de una burra que un esclavo negro del segundo había tomado a Benita Martín, o en su» (T-b61ed19f8c4b)."
+  },
+  {
+   "about": "H-b4674690d526",
+   "what": "term",
+   "after": "negro de Guinea, libre",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (AGI, Contratación, 5229, N.2, R.10): «de la Inquisición de México, con su criado Marcos Calderón, negro de Guinea, libre, vecino de Sevilla, a Nueva España. Fecha de la» (T-6d11e7a01ad9)."
+  },
+  {
+   "about": "H-b4674690d526",
+   "what": "term_unconfirmed",
+   "before": "negro de Guinea, libre",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (AGI, Contratación, 5229, N.2, R.10): «de la Inquisición de México, con su criado Marcos Calderón, negro de Guinea, libre, vecino de Sevilla, a Nueva España. Fecha de la» (T-6d11e7a01ad9)."
+  },
+  {
+   "about": "H-be267251a8c5",
+   "what": "term",
+   "after": "esclavo suyo negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada del documento (AGS, RGS, 1508-11, 674): «dexo en su testam(ent)o q(ue) le diesen a ella un esclavo suyo negro q(ue) tenya» (T-8a57631b2554)."
+  },
+  {
+   "about": "H-be267251a8c5",
+   "what": "term_unconfirmed",
+   "before": "esclavo negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada del documento (AGS, RGS, 1508-11, 674): «dexo en su testam(ent)o q(ue) le diesen a ella un esclavo suyo negro q(ue) tenya» (T-8a57631b2554)."
+  },
+  {
+   "about": "H-c127a90b76a7",
+   "what": "term",
+   "after": "negros",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 1404,27): «devolución del dinero que el segundo pagó por dos esclavos negros, uno de los cuáles estaba enfermo» (T-008cf4df9b39)."
+  },
+  {
+   "about": "H-c127a90b76a7",
+   "what": "term_unconfirmed",
+   "before": "negros",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 1404,27): «devolución del dinero que el segundo pagó por dos esclavos negros, uno de los cuáles estaba enfermo» (T-008cf4df9b39)."
+  },
+  {
+   "about": "H-c2b9b40b06fe",
+   "what": "term",
+   "after": "esclavo negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Pleitos Civiles, Lapuerta (F), caja 1597,3): «de Toledo, sobre la reclamación del dinero pagado por un esclavo negro que el mercader le vendió» (T-1219fa395d1d)."
+  },
+  {
+   "about": "H-c2b9b40b06fe",
+   "what": "term_unconfirmed",
+   "before": "esclavo negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Pleitos Civiles, Lapuerta (F), caja 1597,3): «de Toledo, sobre la reclamación del dinero pagado por un esclavo negro que el mercader le vendió» (T-1219fa395d1d)."
+  },
+  {
+   "about": "H-c503cb73a4ae",
+   "what": "term",
+   "after": "de color negro, ateçada",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 958,20): «de Moreno Se trata de una esclava llamada Vitoria, de color negro, ateçada, ladina, cautiva de buena guerra y de edad de 25» (T-741b838dee1d)."
+  },
+  {
+   "about": "H-c503cb73a4ae",
+   "what": "term_unconfirmed",
+   "before": "negra atezada",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 958,20): «de Moreno Se trata de una esclava llamada Vitoria, de color negro, ateçada, ladina, cautiva de buena guerra y de edad de 25» (T-741b838dee1d)."
+  },
+  {
+   "about": "H-6a2e0c2ed87a",
+   "what": "(ficha nueva)",
+   "after": "{\"subject\": \"negros-illescas\", \"predicate\": \"group\", \"value\": \"ORI.NEGRO\", \"source\": \"c140\", \"term\": \"esclavos negros\", \"stance\": \"affirms\", \"modality\": \"recorded\", \"speaker\": \"administration\", \"quote\": \"guarda fuessemos servido de hazerles m(e)r(ce)d de dos esclavos negros que estan en essa v(ill)a en poder de ciertas\", \"date\": \"1563\"}",
+   "cause": "omitted_context",
+   "reason": "El grupo estaba clasificado por nosotros, sin la palabra de la fuente. La fuente (AGS, CCA, CED, 140) dice: «guarda fuessemos servido de hazerles m(e)r(ce)d de dos esclavos negros que estan en essa v(ill)a en poder de ciertas» (T-f323fad95fc5)."
+  },
+  {
+   "about": "H-46b5bc103ad8",
+   "what": "(ficha nueva)",
+   "after": "{\"subject\": \"criollos-morenos\", \"predicate\": \"group\", \"value\": \"ORI.NEGRO\", \"source\": \"p24\", \"term\": \"criollos morenos\", \"stance\": \"affirms\", \"modality\": \"recorded\", \"speaker\": \"witness\", \"quote\": \"dies ynfantes de ambos castillos = ocho criollos morenos = y nueve hombres de mar\", \"date\": \"1668-06\"}",
+   "cause": "omitted_context",
+   "reason": "El grupo estaba clasificado por nosotros, sin la palabra de la fuente. La fuente (AGI, PANAMA, 24, R.1, N.8) dice: «dies ynfantes de ambos castillos = ocho criollos morenos = y nueve hombres de mar» (T-1a34021fca17)."
+  },
+  {
+   "about": "H-cf9b2a8349e4",
+   "what": "term",
+   "after": "esclavo negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 653,29): «conde de Monterrey, con Antonio Báez, vecino de Salamanca, esclavo negro, sobre haber huido el citado esclavo y reclamar» (T-c5f9f25d15a5)."
+  },
+  {
+   "about": "H-cf9b2a8349e4",
+   "what": "term_unconfirmed",
+   "before": "esclavo negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 653,29): «conde de Monterrey, con Antonio Báez, vecino de Salamanca, esclavo negro, sobre haber huido el citado esclavo y reclamar» (T-c5f9f25d15a5)."
+  },
+  {
+   "about": "H-d570810dd444",
+   "what": "term",
+   "after": "negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 126,18): «vecino de Sevilla, sobre la devolución de un esclavo negro llamado Diego.» (T-195108b553bf)."
+  },
+  {
+   "about": "H-d570810dd444",
+   "what": "term_unconfirmed",
+   "before": "negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 126,18): «vecino de Sevilla, sobre la devolución de un esclavo negro llamado Diego.» (T-195108b553bf)."
+  },
+  {
+   "about": "H-4afb5d977604",
+   "what": "(ficha nueva)",
+   "after": "{\"subject\": \"c-1505\", \"predicate\": \"group\", \"value\": \"ORI.NEGRO\", \"source\": \"f-1505\", \"term\": \"esclavos negros\", \"stance\": \"affirms\", \"modality\": \"recorded\", \"speaker\": \"cataloguer\", \"quote\": \"(La Rioja), sobre la prohibición del comercio de ciertos esclavos negros. Escribano del pleito: Cristóbal de la Serna.\"}",
+   "cause": "omitted_context",
+   "reason": "El grupo estaba clasificado por nosotros, sin la palabra de la fuente. La fuente (ARCHV, Registro de Ejecutorias, caja 197,8) dice: «(La Rioja), sobre la prohibición del comercio de ciertos esclavos negros. Escribano del pleito: Cristóbal de la Serna.» (T-ce26d0bcfbef)."
+  },
+  {
+   "about": "H-d5d2ad338b81",
+   "what": "term",
+   "after": "negra",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada del documento (ARCHV, Registro de Ejecutorias, caja 395,47): «Juan de Soria, fisico, vezino de la çiudad de Soria, vna negra que se llamaba Guiomar por preçio e contia de» (T-892c49a36b88)."
+  },
+  {
+   "about": "H-d5d2ad338b81",
+   "what": "term_unconfirmed",
+   "before": "esclava negra",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada del documento (ARCHV, Registro de Ejecutorias, caja 395,47): «Juan de Soria, fisico, vezino de la çiudad de Soria, vna negra que se llamaba Guiomar por preçio e contia de» (T-892c49a36b88)."
+  },
+  {
+   "about": "H-df6ab2325db3",
+   "what": "term",
+   "after": "negra",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 1404,27): «caydo con los dichos desmayos en la lunbre...\" Catalina era negra ateçada. Escribano del pleito: Juan de» (T-e9b6e1814607)."
+  },
+  {
+   "about": "H-df6ab2325db3",
+   "what": "term_unconfirmed",
+   "before": "negra",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 1404,27): «caydo con los dichos desmayos en la lunbre...\" Catalina era negra ateçada. Escribano del pleito: Juan de» (T-e9b6e1814607)."
+  },
+  {
+   "about": "H-dfe0118021d6",
+   "what": "term",
+   "after": "negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (AGI, Contratación, 5223, N.16): «y licencia de pasajero a Indias de Bernabé Bernaldino, negro, criado de Luis [Cortés] de Mesa, oidor de la» (T-e1d8c035a383)."
+  },
+  {
+   "about": "H-dfe0118021d6",
+   "what": "term_unconfirmed",
+   "before": "negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (AGI, Contratación, 5223, N.16): «y licencia de pasajero a Indias de Bernabé Bernaldino, negro, criado de Luis [Cortés] de Mesa, oidor de la» (T-e1d8c035a383)."
+  },
+  {
+   "about": "H-e1f565927cb9",
+   "what": "term",
+   "after": "negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada del documento (AHN, Inquisición, 3728, Exp.149): «El Ynqq(uisid)or. fiscal de Gran(a)da. Contra Juanico negro, alias Abrafaman [¿Abrajaman?] Vec(in)o de Mala» (T-2f04dd2280f6)."
+  },
+  {
+   "about": "H-e1f565927cb9",
+   "what": "term_unconfirmed",
+   "before": "negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada del documento (AHN, Inquisición, 3728, Exp.149): «El Ynqq(uisid)or. fiscal de Gran(a)da. Contra Juanico negro, alias Abrafaman [¿Abrajaman?] Vec(in)o de Mala» (T-2f04dd2280f6)."
+  },
+  {
+   "about": "H-ea4d3f31eb23",
+   "what": "term",
+   "after": "esclavo negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Pleitos Civiles, Pérez Alonso (F), caja 1794,2): «el primero la devolución del dinero que pagó por un esclavo negro que se había fugado de su casa.» (T-b06735bd260e)."
+  },
+  {
+   "about": "H-ea4d3f31eb23",
+   "what": "term_unconfirmed",
+   "before": "esclavo negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Pleitos Civiles, Pérez Alonso (F), caja 1794,2): «el primero la devolución del dinero que pagó por un esclavo negro que se había fugado de su casa.» (T-b06735bd260e)."
+  },
+  {
+   "about": "H-f0832f4aa275",
+   "what": "term",
+   "after": "esclavo negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada del documento (AGS, RGS, 1514-08, 355): «ante mi en el my consejo presento diziendo q(ue)l tiene vn esclavo negro» (T-b168e013e59a)."
+  },
+  {
+   "about": "H-f0832f4aa275",
+   "what": "term_unconfirmed",
+   "before": "esclavo negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada del documento (AGS, RGS, 1514-08, 355): «ante mi en el my consejo presento diziendo q(ue)l tiene vn esclavo negro» (T-b168e013e59a)."
+  },
+  {
+   "about": "H-f18b63a7031b",
+   "what": "term",
+   "after": "negro esclavo",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada del documento (AGS, CCA, CED, 135): «de v(uest)ra casa para yros a acostar vino de fuera un negro esclavo v(uest)ro q(ue) se dezia her(nan)do, y q(ue)» (T-f33c17ad5740)."
+  },
+  {
+   "about": "H-f18b63a7031b",
+   "what": "term_unconfirmed",
+   "before": "esclavo negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada del documento (AGS, CCA, CED, 135): «de v(uest)ra casa para yros a acostar vino de fuera un negro esclavo v(uest)ro q(ue) se dezia her(nan)do, y q(ue)» (T-f33c17ad5740)."
+  },
+  {
+   "about": "H-f25154e6e9c4",
+   "what": "term",
+   "after": "negro libre, atambor",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (AGI, Contratación, 526, N.1, R.1): «Heredera: su mujer. 6 Fols. Doc. 11 9.- Alonso de Castro, negro libre, atambor, casado con Isabel de Vargas, mulata, difunto a» (T-dc442ef5ce1f)."
+  },
+  {
+   "about": "H-f25154e6e9c4",
+   "what": "term_unconfirmed",
+   "before": "negro atambor",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (AGI, Contratación, 526, N.1, R.1): «Heredera: su mujer. 6 Fols. Doc. 11 9.- Alonso de Castro, negro libre, atambor, casado con Isabel de Vargas, mulata, difunto a» (T-dc442ef5ce1f)."
+  },
+  {
+   "about": "H-f468da8bb6c5",
+   "what": "term",
+   "after": "sclau negre",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada del documento (ACA, Cancillería, reg. 3649): «pretenent que lo dit don gomez faiardo li tenia hun sclau negre contra sa voluntat e que volia p(er) via dela» (T-14e5a3b9ede1)."
+  },
+  {
+   "about": "H-f468da8bb6c5",
+   "what": "term_unconfirmed",
+   "before": "esclavo negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada del documento (ACA, Cancillería, reg. 3649): «pretenent que lo dit don gomez faiardo li tenia hun sclau negre contra sa voluntat e que volia p(er) via dela» (T-14e5a3b9ede1)."
+  },
+  {
+   "about": "H-f4d3e86d1f45",
+   "what": "term",
+   "after": "esclava negra",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 352,37): «vecino de Valladolid, sobre fraude en la venta de una esclava negra» (T-6ae717b65969)."
+  },
+  {
+   "about": "H-f4d3e86d1f45",
+   "what": "term_unconfirmed",
+   "before": "esclava negra",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 352,37): «vecino de Valladolid, sobre fraude en la venta de una esclava negra» (T-6ae717b65969)."
+  },
+  {
+   "about": "H-f805502139cf",
+   "what": "term",
+   "after": "sclau negre",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada del documento (ACA, Cancillería, reg. 3828): «orrendo / e semblant al dess(us) enarrat es a saber per hun sclau negre del dit Andreu conhomicida ab lo dit son senyor e» (T-c16a592f8c18)."
+  },
+  {
+   "about": "H-f805502139cf",
+   "what": "term_unconfirmed",
+   "before": "esclavo negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada del documento (ACA, Cancillería, reg. 3828): «orrendo / e semblant al dess(us) enarrat es a saber per hun sclau negre del dit Andreu conhomicida ab lo dit son senyor e» (T-c16a592f8c18)."
+  },
+  {
+   "about": "H-85bd19b643b5",
+   "what": "(ficha nueva)",
+   "after": "{\"subject\": \"cautivos-navio-guinea\", \"predicate\": \"group\", \"value\": \"ORI.NEGRO\", \"source\": \"r3902\", \"term\": \"negros\", \"stance\": \"affirms\", \"modality\": \"recorded\", \"speaker\": \"administration\", \"quote\": \"ala costa de guinea Donde tomo dos nauios el vno cargado de negros y el otro de trigo\", \"date\": \"..1519-10-30\"}",
+   "cause": "omitted_context",
+   "reason": "El grupo estaba clasificado por nosotros, sin la palabra de la fuente. La fuente (ACA, Cancillería, reg. 3902) dice: «ala costa de guinea Donde tomo dos nauios el vno cargado de negros y el otro de trigo» (T-9e8313dce611)."
+  },
+  {
+   "about": "H-fa6b1323efe3",
+   "what": "term",
+   "after": "se bastian negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada del documento (AGS, CCA, CED, 124): «lugar teniente en el d(ic)ho offiçio, por parte de se bastian negro esclavo de alonso sanchez v(ecin)o dessa ciudad» (T-5a3e1600d077)."
+  },
+  {
+   "about": "H-fa6b1323efe3",
+   "what": "term_unconfirmed",
+   "before": "Sebastián negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada del documento (AGS, CCA, CED, 124): «lugar teniente en el d(ic)ho offiçio, por parte de se bastian negro esclavo de alonso sanchez v(ecin)o dessa ciudad» (T-5a3e1600d077)."
+  },
+  {
+   "about": "H-fdc7357f9b9d",
+   "what": "term",
+   "after": "esclavo negro",
+   "cause": "omitted_context",
+   "reason": "Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 948,8): «Hernández, vecino de Salamanca, sobre la posesión de un esclavo negro» (T-60c3a6226891)."
+  },
+  {
+   "about": "H-fdc7357f9b9d",
+   "what": "term_unconfirmed",
+   "before": "esclavo negro",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "La palabra está ya en «term», copiada de la fuente. Palabra copiada de la ficha del archivo (ARCHV, Registro de Ejecutorias, caja 948,8): «Hernández, vecino de Salamanca, sobre la posesión de un esclavo negro» (T-60c3a6226891)."
+  }
+ ]
+}

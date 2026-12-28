@@ -1303,3 +1303,28 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [literatura-lazarillo-01](literatura-lazarillo-01/report.md) | 6.0.82 | Lazarillo de Tormes, read whole and taken apart |
 | [toledo-moriscas-princesa-portugal-01](toledo-moriscas-princesa-portugal-01/report.md) | 6.0.82 | Three morisca girls, slaves of the princess of Portugal, before the Council of the Inquisition: Madrid, July 1571 |
 | [correcciones-enlaces-18](correcciones-enlaces-18/report.md) | 6.0.82 | Corrections about Ángela Muñoz, 1571 |
+| [dichos-pleitos-02](dichos-pleitos-02/report.md) | 6.0.83 | 51 court files taken apart whole (2): who speaks inside whom |
+| [dichos-pleitos-03](dichos-pleitos-03/report.md) | 6.0.83 | 46 court files taken apart whole (3): who speaks inside whom |
+| [dichos-pleitos-04](dichos-pleitos-04/report.md) | 6.0.83 | 44 court files taken apart whole (4): who speaks inside whom |
+| [dichos-pleitos-05](dichos-pleitos-05/report.md) | 6.0.83 | 39 court files taken apart whole (5): who speaks inside whom |
+| [dichos-pleitos-06](dichos-pleitos-06/report.md) | 6.0.83 | 39 court files taken apart whole (6): who speaks inside whom |
+| [dichos-pleitos-07](dichos-pleitos-07/report.md) | 6.0.83 | 43 court files taken apart whole (7): who speaks inside whom |
+| [dichos-pleitos-08](dichos-pleitos-08/report.md) | 6.0.83 | 38 court files taken apart whole (8): who speaks inside whom |
+| [dichos-pleitos-09](dichos-pleitos-09/report.md) | 6.0.83 | 35 court files taken apart whole (9): who speaks inside whom |
+| [literatura-banos-de-argel-01](literatura-banos-de-argel-01/report.md) | 6.0.83 | Los baños de Argel, by Cervantes, read whole and taken apart |
+| [literatura-celestina-01](literatura-celestina-01/report.md) | 6.0.83 | La Celestina, read whole and taken apart |
+| [literatura-frases-01](literatura-frases-01/report.md) | 6.0.83 | Single phrases that carry an idea, in seven works: power and favour |
+| [literatura-guarachas-cubanas-01](literatura-guarachas-cubanas-01/report.md) | 6.0.83 | Guarachas cubanas (1882): 96 songs read, 38 taken apart |
+| [literatura-guzman-01](literatura-guzman-01/report.md) | 6.0.83 | Guzmán de Alfarache, part one, read whole and taken apart |
+| [literatura-guzman-02](literatura-guzman-02/report.md) | 6.0.83 | Guzmán de Alfarache, part two, read whole and taken apart |
+| [literatura-lozana-01](literatura-lozana-01/report.md) | 6.0.83 | La lozana andaluza, read whole and taken apart |
+| [literatura-poema-del-cid-01](literatura-poema-del-cid-01/report.md) | 6.0.83 | Poema del Cid, read whole and taken apart |
+| [quien-habla-16](quien-habla-16/report.md) | 6.0.83 | Who speaks, and how they show people, in the first eight batches of court files |
+| [toledo-eleno-cespedes-1587-01](toledo-eleno-cespedes-1587-01/report.md) | 6.0.83 | Eleno de Céspedes before the Inquisition of Toledo, part 1: the hearings of July to September 1587 |
+| [toledo-gonzalez-cautivo-argel-1629-01](toledo-gonzalez-cautivo-argel-1629-01/report.md) | 6.0.83 | A captive back from Algiers: Antonio or Sebastián González before the Inquisition of Toledo, 1629 |
+| [toledo-isabel-villasenor-01](toledo-isabel-villasenor-01/report.md) | 6.0.83 | Isabel, slave of Diego de Villaseñor, before the Inquisition of Toledo, 1530-1532 |
+| [toledo-juan-de-tunez-1541-01](toledo-juan-de-tunez-1541-01/report.md) | 6.0.83 | The slave who raised treasure and cast out spirits: Juan de Túnez before the Inquisition of Toledo, 1541-1545 |
+| [toledo-juan-hungaro-esclavo-01](toledo-juan-hungaro-esclavo-01/report.md) | 6.0.83 | Juan, a Hungarian slave who had been made to renounce his faith: Madrid, March and April 1620 |
+| [toledo-zambra-guadalajara-1538-01](toledo-zambra-guadalajara-1538-01/report.md) | 6.0.83 | A zambra in Guadalajara: five people before the Inquisition of Toledo, 1538 |
+| [vaqueiros-gozon-foro-1706-01](vaqueiros-gozon-foro-1706-01/report.md) | 6.0.83 | A house for ever, in exchange for fifty reales and butter: the deed of Thorivio Lorenzo, 5 January 1706 |
+| [correcciones-enlaces-19](correcciones-enlaces-19/report.md) | 6.0.83 | Corrections: a deed of 1706, and the word of the source for each Black person |
