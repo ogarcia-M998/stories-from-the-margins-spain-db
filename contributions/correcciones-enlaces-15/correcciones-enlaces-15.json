@@ -1,0 +1,1161 @@
+{
+ "schema": 3,
+ "batch": "correcciones-enlaces-15",
+ "study": "several",
+ "created_on": "2026-12-28",
+ "created_by": "claude",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "correcciones-enlaces-15/report.md"
+ ],
+ "sources": {
+  "s": {
+   "id": "F-ffaa14f03cca",
+   "shelfmark": "AGS, CCA, CED, 158",
+   "method": "image",
+   "type": "royal_order",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5360557"
+  }
+ },
+ "claims": [],
+ "corrections": [
+  {
+   "about": "P-5b7ed7d41b54",
+   "what": "name",
+   "after": "[¿Paricio?]",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (aragon-y-otros-segunda-lectura-cuentas-01): la partida del 31 de diciembre de 1511 (img 210) se volvió a leer en la imagen: «A juº de ocaña e a [¿pari/çio?] peones de sesenta mrs de tres jornales a machacar granças».",
+   "before": "Antón García [?]"
+  },
+  {
+   "about": "P-5b7ed7d41b54",
+   "what": "note",
+   "after": "El nombre es una sola palabra corta y se lee mal: «[¿pari/çio?]». Antes leímos «Antón García», y no pone eso.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (aragon-y-otros-segunda-lectura-cuentas-01): la partida del 31 de diciembre de 1511 (img 210) se volvió a leer en la imagen: «A juº de ocaña e a [¿pari/çio?] peones de sesenta mrs de tres jornales a machacar granças»."
+  },
+  {
+   "about": "P-4ab58a1d6b51",
+   "what": "name",
+   "after": "[¿Fernº?]",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (aragon-y-otros-segunda-lectura-cuentas-01): la partida del 23 de diciembre de 1511 (img 210) se volvió a leer en la imagen: «A juº de camarma e [¿fernº?] peones quarenta mrs».",
+   "before": "Fonseca [?]"
+  },
+  {
+   "about": "P-4ab58a1d6b51",
+   "what": "note",
+   "after": "El nombre se lee mal: «[¿fernº?]». Puede ser una abreviatura de Fernando o de Francisco. Antes leímos «Fonseca», y no se ha visto.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (aragon-y-otros-segunda-lectura-cuentas-01): la partida del 23 de diciembre de 1511 (img 210) se volvió a leer en la imagen: «A juº de camarma e [¿fernº?] peones quarenta mrs»."
+  },
+  {
+   "about": "H-f8aa446093bf",
+   "what": "value",
+   "after": "Cobra 270 tarines (un año vencido a finales de junio)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (aragon-y-otros-segunda-lectura-cuentas-01): «por fin de junio».",
+   "before": "Cobra 270 tarines (un año vencido en julio)"
+  },
+  {
+   "about": "H-0551f7d700da",
+   "what": "value",
+   "after": "capellán mayor de la iglesia",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (aragon-y-otros-segunda-lectura-papeles-sueltos-01): «de dha Yglesia».",
+   "before": "capellán mayor de la cofradía"
+  },
+  {
+   "about": "H-8e4ae691e1db",
+   "what": "value",
+   "after": "Reclaman a Griñón por el jornal de la siega: treinta y siete reales por cada fanega de tierra",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (aragon-y-otros-segunda-lectura-papeles-sueltos-01): la ficha del archivo dice «treinta y siete reales por cada fanega de tierra».",
+   "before": "Reclaman a Griñón por el jornal de la siega; el catálogo no da la cantidad"
+  },
+  {
+   "about": "H-8e4ae691e1db",
+   "what": "money",
+   "after": "[{\"kind\": \"wage\", \"amount\": \"37 real\", \"system\": \"CAS\", \"system_inferred\": true, \"direction\": \"in\", \"per\": \"unit\", \"payment\": \"claimed\", \"our_words\": \"treinta y siete reales por cada fanega de tierra\"}]",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (aragon-y-otros-segunda-lectura-papeles-sueltos-01): la ficha del archivo dice «treinta y siete reales por cada fanega de tierra».",
+   "before": "[{\"kind\": \"wage\", \"amount\": \"?\", \"direction\": \"in\", \"payment\": \"claimed\", \"our_words\": \"por el jornal\"}]"
+  },
+  {
+   "about": "H-fbe7c66ad945",
+   "what": "date",
+   "after": "1554~",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (cedulas-segunda-lectura-gitanos-esclavos-y-bienes-palabras-01): la partida no tiene fecha propia. Va detrás de una orden de Toledo, 21 de mayo, de un año que se leyó como 1554 (img 303-304).",
+   "before": "1555~"
+  },
+  {
+   "about": "H-fbe7c66ad945",
+   "what": "note",
+   "after": "La partida no tiene fecha propia. Va detrás de una orden de Toledo, 21 de mayo, de un año que se leyó como 1554.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (cedulas-segunda-lectura-gitanos-esclavos-y-bienes-palabras-01): la partida no tiene fecha propia. Va detrás de una orden de Toledo, 21 de mayo, de un año que se leyó como 1554 (img 303-304)."
+  },
+  {
+   "about": "E-d3d20efdb4f9",
+   "what": "date",
+   "after": "1554~",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (cedulas-segunda-lectura-gitanos-esclavos-y-bienes-palabras-01): la partida no tiene fecha propia. Va detrás de una orden de Toledo, 21 de mayo, de un año que se leyó como 1554 (img 303-304).",
+   "before": "1555~"
+  },
+  {
+   "about": "E-d3d20efdb4f9",
+   "what": "note",
+   "after": "La partida no tiene fecha propia. Va detrás de una orden de Toledo, 21 de mayo, de un año que se leyó como 1554.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (cedulas-segunda-lectura-gitanos-esclavos-y-bienes-palabras-01): la partida no tiene fecha propia. Va detrás de una orden de Toledo, 21 de mayo, de un año que se leyó como 1554 (img 303-304)."
+  },
+  {
+   "about": "E-d3d20efdb4f9",
+   "what": "description_es",
+   "after": "El plazo era de ocho meses. La partida no tiene fecha propia: va detrás de una orden de mayo de un año que se leyó como 1554.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (cedulas-segunda-lectura-gitanos-esclavos-y-bienes-palabras-01): la partida no tiene fecha propia. Va detrás de una orden de Toledo, 21 de mayo, de un año que se leyó como 1554 (img 303-304).",
+   "before": "Sin fecha leída."
+  },
+  {
+   "about": "E-3be2b84a4cbd",
+   "what": "title_es",
+   "after": "Cristóbal Alférez de Bílchez quiere cambiar una casa suya por otra de las emparedadas de la Vera Cruz de Jaén",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (cedulas-segunda-lectura-navarra-y-galeras-palabras-01): pide «Don xpobal Alferez de Bilchez Vezino della», que quiere cambiar una casa de su mayorazgo, porque de ella «esta necesitado el d(ic)ho emparedam(ient)o para ensanche de su biuienda» (img 985). San Lorenzo, 19 de octubre de 1621 (img 986).",
+   "before": "Las emparedadas de la Vera Cruz de Jaén quieren permutar casas para ensanchar la vivienda"
+  },
+  {
+   "about": "E-3be2b84a4cbd",
+   "what": "description_es",
+   "after": "Lo pide él, y no ellas. La casa es de su mayorazgo, está en la collación de Santa María y linda con el emparedamiento, que la necesita para ensanchar su vivienda. Las emparedadas tienen otra en la misma collación, en el barrio de la Puerta Grande. La orden va al corregidor de Jaén. No consta aquí si se hizo el cambio.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (cedulas-segunda-lectura-navarra-y-galeras-palabras-01): pide «Don xpobal Alferez de Bilchez Vezino della», que quiere cambiar una casa de su mayorazgo, porque de ella «esta necesitado el d(ic)ho emparedam(ient)o para ensanche de su biuienda» (img 985). San Lorenzo, 19 de octubre de 1621 (img 986).",
+   "before": "Fecha sin leer."
+  },
+  {
+   "about": "E-3be2b84a4cbd",
+   "what": "date",
+   "after": "1621-10-19",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (cedulas-segunda-lectura-navarra-y-galeras-palabras-01): pide «Don xpobal Alferez de Bilchez Vezino della», que quiere cambiar una casa de su mayorazgo, porque de ella «esta necesitado el d(ic)ho emparedam(ient)o para ensanche de su biuienda» (img 985). San Lorenzo, 19 de octubre de 1621 (img 986).",
+   "before": "1601..1700"
+  },
+  {
+   "about": "E-3be2b84a4cbd",
+   "what": "page",
+   "after": "img 985-986",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (cedulas-segunda-lectura-navarra-y-galeras-palabras-01): pide «Don xpobal Alferez de Bilchez Vezino della», que quiere cambiar una casa de su mayorazgo, porque de ella «esta necesitado el d(ic)ho emparedam(ient)o para ensanche de su biuienda» (img 985). San Lorenzo, 19 de octubre de 1621 (img 986).",
+   "before": "img 985-986"
+  },
+  {
+   "about": "H-bfcb885cd26c",
+   "what": "value",
+   "after": "affected",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (cedulas-segunda-lectura-navarra-y-galeras-palabras-01): pide «Don xpobal Alferez de Bilchez Vezino della», que quiere cambiar una casa de su mayorazgo, porque de ella «esta necesitado el d(ic)ho emparedam(ient)o para ensanche de su biuienda» (img 985). San Lorenzo, 19 de octubre de 1621 (img 986).",
+   "before": "petitioner"
+  },
+  {
+   "about": "H-bfcb885cd26c",
+   "what": "note",
+   "after": "La casa les hacía falta para ensanchar su vivienda, según quien pide.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (cedulas-segunda-lectura-navarra-y-galeras-palabras-01): pide «Don xpobal Alferez de Bilchez Vezino della», que quiere cambiar una casa de su mayorazgo, porque de ella «esta necesitado el d(ic)ho emparedam(ient)o para ensanche de su biuienda» (img 985). San Lorenzo, 19 de octubre de 1621 (img 986)."
+  },
+  {
+   "about": "C-e1e7c8fe70be",
+   "what": "date",
+   "after": "1621-10-19",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (cedulas-segunda-lectura-navarra-y-galeras-palabras-01): pide «Don xpobal Alferez de Bilchez Vezino della», que quiere cambiar una casa de su mayorazgo, porque de ella «esta necesitado el d(ic)ho emparedam(ient)o para ensanche de su biuienda» (img 985). San Lorenzo, 19 de octubre de 1621 (img 986).",
+   "before": "1601..1700"
+  },
+  {
+   "about": "P-34a22a807893",
+   "what": "(ficha nueva)",
+   "after": "{\"name\": \"Cristóbal Alférez de Bílchez\", \"spellings\": [\"Don xpobal Alferez de Bilchez\"], \"sex\": \"male\", \"level\": \"connected\", \"summary_es\": \"Vecino de Jaén. En 1621 quería cambiar una casa de su mayorazgo por otra de las emparedadas de la Vera Cruz.\"}",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (cedulas-segunda-lectura-navarra-y-galeras-palabras-01): pide «Don xpobal Alferez de Bilchez Vezino della», que quiere cambiar una casa de su mayorazgo, porque de ella «esta necesitado el d(ic)ho emparedam(ient)o para ensanche de su biuienda» (img 985). San Lorenzo, 19 de octubre de 1621 (img 986)."
+  },
+  {
+   "about": "H-6dd6b7d32c96",
+   "what": "(ficha nueva)",
+   "after": "{\"subject\": \"alferez-bilchez\", \"predicate\": \"takes_part_in\", \"object\": \"permuta-veracruz\", \"value\": \"petitioner\", \"source\": \"ced344\", \"page\": \"img 985\", \"quote\": \"por parte de Don xpobal Alferez de Bilchez Vezino della\", \"modality\": \"recorded\", \"speaker\": \"administration\"}",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (cedulas-segunda-lectura-navarra-y-galeras-palabras-01): pide «Don xpobal Alferez de Bilchez Vezino della», que quiere cambiar una casa de su mayorazgo, porque de ella «esta necesitado el d(ic)ho emparedam(ient)o para ensanche de su biuienda» (img 985). San Lorenzo, 19 de octubre de 1621 (img 986)."
+  },
+  {
+   "about": "H-ab36ac0e6c68",
+   "what": "(ficha nueva)",
+   "after": "{\"subject\": \"alferez-bilchez\", \"predicate\": \"vecino_of\", \"value\": \"Jaén\", \"source\": \"ced344\", \"page\": \"img 985\", \"quote\": \"por parte de Don xpobal Alferez de Bilchez Vezino della\", \"date\": \"1621-10-19\", \"modality\": \"recorded\", \"speaker\": \"administration\"}",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (cedulas-segunda-lectura-navarra-y-galeras-palabras-01): pide «Don xpobal Alferez de Bilchez Vezino della», que quiere cambiar una casa de su mayorazgo, porque de ella «esta necesitado el d(ic)ho emparedam(ient)o para ensanche de su biuienda» (img 985). San Lorenzo, 19 de octubre de 1621 (img 986)."
+  },
+  {
+   "about": "H-ad66160252ac",
+   "what": "subject",
+   "before": "archv-salas-caja-no-recogida--juan-rodriguez",
+   "after": "Andrea Castillo Lobo",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (chancilleria-segunda-lectura-fichas-palabras-01): la ficha acusa a Andrea «de vivir amancebada con Santos Gutiérrez natural de la ciudad de Palencia con quien decía había formado compañía para la venta de los géneros en que trataba». A Juan lo acusa de «consentir su amancebamiento y vida desarreglada»."
+  },
+  {
+   "about": "H-ad66160252ac",
+   "what": "value",
+   "after": "según la acusación, vivía amancebada con Santos Gutiérrez, de Palencia, y decía que había formado compañía con él para vender los géneros",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (chancilleria-segunda-lectura-fichas-palabras-01): la ficha acusa a Andrea «de vivir amancebada con Santos Gutiérrez natural de la ciudad de Palencia con quien decía había formado compañía para la venta de los géneros en que trataba». A Juan lo acusa de «consentir su amancebamiento y vida desarreglada».",
+   "before": "iba con: Santos Gutiérrez, de Palencia"
+  },
+  {
+   "about": "H-ad66160252ac",
+   "what": "speaker",
+   "after": "litigant",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (chancilleria-segunda-lectura-fichas-palabras-01): la ficha acusa a Andrea «de vivir amancebada con Santos Gutiérrez natural de la ciudad de Palencia con quien decía había formado compañía para la venta de los géneros en que trataba». A Juan lo acusa de «consentir su amancebamiento y vida desarreglada»."
+  },
+  {
+   "about": "H-ad66160252ac",
+   "what": "modality",
+   "after": "alleged",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (chancilleria-segunda-lectura-fichas-palabras-01): la ficha acusa a Andrea «de vivir amancebada con Santos Gutiérrez natural de la ciudad de Palencia con quien decía había formado compañía para la venta de los géneros en que trataba». A Juan lo acusa de «consentir su amancebamiento y vida desarreglada».",
+   "before": "recorded"
+  },
+  {
+   "about": "H-603a6a22e458",
+   "what": "(ficha nueva)",
+   "after": "{\"subject\": \"archv-salas-caja-no-recogida--juan-rodriguez\", \"predicate\": \"other\", \"value\": \"lo acusan de tener altercados con Andrea y de consentir su amancebamiento\", \"source\": \"archv-salas-caja-no-recogida\", \"date\": \"1768..1770\", \"modality\": \"alleged\", \"speaker\": \"litigant\"}",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (chancilleria-segunda-lectura-fichas-palabras-01): la ficha acusa a Andrea «de vivir amancebada con Santos Gutiérrez natural de la ciudad de Palencia con quien decía había formado compañía para la venta de los géneros en que trataba». A Juan lo acusa de «consentir su amancebamiento y vida desarreglada»."
+  },
+  {
+   "about": "H-db6c6e36d1e4",
+   "what": "date",
+   "after": "1693-08-17..1693-12",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-segunda-lectura-a-xuetes-palabras-01): los defensores se nombran el 17 de agosto de 1693 (img 191, f. 8r), y solo después el fiscal «presentó una Acusacion» (img 195, f. 10r).",
+   "before": "1693-07"
+  },
+  {
+   "about": "H-db6c6e36d1e4",
+   "what": "note",
+   "after": "La acusación es posterior al 17 de agosto de 1693, cuando nombran a los defensores. No se ha visto el día.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-segunda-lectura-a-xuetes-palabras-01): los defensores se nombran el 17 de agosto de 1693 (img 191, f. 8r), y solo después el fiscal «presentó una Acusacion» (img 195, f. 10r)."
+  },
+  {
+   "about": "H-e7a28a41c4df",
+   "what": "date",
+   "after": "1720-12-27..1723-04-16",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-segunda-lectura-a-xuetes-palabras-01): el documento trae tres declaraciones suyas: 27 de diciembre de 1720 (img 31), 26 de noviembre de 1721 (img 41) y 16 de abril de 1723 (img 60).",
+   "before": "1722..1723"
+  },
+  {
+   "about": "H-e7a28a41c4df",
+   "what": "note",
+   "after": "El informe lo identifica como testigo; el Discurso rebate a «ese testigo» sin nombrarlo ahí. Declaró tres veces: el 27 de diciembre de 1720, el 26 de noviembre de 1721 y el 16 de abril de 1723. La acusación es de la primera.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-segunda-lectura-a-xuetes-palabras-01): el documento trae tres declaraciones suyas: 27 de diciembre de 1720 (img 31), 26 de noviembre de 1721 (img 41) y 16 de abril de 1723 (img 60).",
+   "before": "El informe lo identifica como testigo; el Discurso rebate a «ese testigo» sin nombrarlo ahí."
+  },
+  {
+   "about": "H-77429aa2035e",
+   "what": "date",
+   "after": "1693-09-09",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-segunda-lectura-a-xuetes-palabras-01): el 13 de agosto es el día de su petición. La audiencia en que le leen la acusación es «en nuebe dias del mes de settiembre, de mil seiscientos nobenta y tres años» (img 420, f. 9v).",
+   "before": "1693-08-13"
+  },
+  {
+   "about": "H-77429aa2035e",
+   "what": "note",
+   "after": "El hijo se había presentado como defensor el 13 de agosto de 1693.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-segunda-lectura-a-xuetes-palabras-01): el 13 de agosto es el día de su petición. La audiencia en que le leen la acusación es «en nuebe dias del mes de settiembre, de mil seiscientos nobenta y tres años» (img 420, f. 9v)."
+  },
+  {
+   "about": "H-9ba8c159ed21",
+   "what": "value",
+   "after": "dejó su casa; Isabel y su hijo le reclamaron un vestido y la amenazaron con quitárselo por justicia",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-segunda-lectura-a-xuetes-palabras-02): se fue porque «no le agradava el modo de vivir de dha Ysabel Tarongi» (img 32). El doctor Aguiló y su madre Isabel le pedían un vestido «amenaçando la que si no lo restituya, se lo quitarian por justicia, porque ya tenian orden de un Jues» (img 15). Estas páginas no cuentan ningún pleito.",
+   "before": "dejó su casa y pleiteó con ella por un vestido"
+  },
+  {
+   "about": "H-9ba8c159ed21",
+   "what": "note",
+   "after": "Se fue ella, porque no le gustaba el modo de vivir de Isabel. Antes poníamos que la despidieron, y después que pleiteó. En las páginas leídas solo hay una amenaza de ir a la justicia.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-segunda-lectura-a-xuetes-palabras-02): se fue porque «no le agradava el modo de vivir de dha Ysabel Tarongi» (img 32). El doctor Aguiló y su madre Isabel le pedían un vestido «amenaçando la que si no lo restituya, se lo quitarian por justicia, porque ya tenian orden de un Jues» (img 15). Estas páginas no cuentan ningún pleito.",
+   "before": "Las páginas dicen que se fue ella. Antes poníamos que la despidieron."
+  },
+  {
+   "about": "P-b12092b83197",
+   "what": "summary_es",
+   "after": "Criada de 16 o 17 años de Isabel Terongí. En septiembre de 1685 la denunció por blasfemia; dejó la casa, y su ama le reclamó un vestido con amenaza de ir a la justicia.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-segunda-lectura-a-xuetes-palabras-02): se fue porque «no le agradava el modo de vivir de dha Ysabel Tarongi» (img 32). El doctor Aguiló y su madre Isabel le pedían un vestido «amenaçando la que si no lo restituya, se lo quitarian por justicia, porque ya tenian orden de un Jues» (img 15). Estas páginas no cuentan ningún pleito.",
+   "before": "Criada de 16 o 17 años de Isabel Terongí. En septiembre de 1685 la denunció por blasfemia; luego pleiteó con ella por un vestido."
+  },
+  {
+   "about": "E-a95f4a01ca1e",
+   "what": "title_es",
+   "after": "Isabel Terongí reclama un vestido a su criada Juana Portella",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-segunda-lectura-a-xuetes-palabras-02): se fue porque «no le agradava el modo de vivir de dha Ysabel Tarongi» (img 32). El doctor Aguiló y su madre Isabel le pedían un vestido «amenaçando la que si no lo restituya, se lo quitarian por justicia, porque ya tenian orden de un Jues» (img 15). Estas páginas no cuentan ningún pleito.",
+   "before": "Pleito entre Isabel Terongí y su criada Juana Portella por un vestido"
+  },
+  {
+   "about": "E-a95f4a01ca1e",
+   "what": "description_es",
+   "after": "La criada dejó la casa. Isabel y su hijo, el doctor Aguiló, le pidieron un vestido hecho para ella y la amenazaron con quitárselo por justicia, porque decían tener ya orden de un juez. En las páginas leídas no se cuenta un pleito. Catalina Calafat dijo en 1689 que lo devolvió. No consta sentencia.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-segunda-lectura-a-xuetes-palabras-02): se fue porque «no le agradava el modo de vivir de dha Ysabel Tarongi» (img 32). El doctor Aguiló y su madre Isabel le pedían un vestido «amenaçando la que si no lo restituya, se lo quitarian por justicia, porque ya tenian orden de un Jues» (img 15). Estas páginas no cuentan ningún pleito.",
+   "before": "La criada, despedida, se llevó un vestido. Catalina Calafat dijo en 1689 que lo devolvió. No consta sentencia."
+  },
+  {
+   "about": "E-cc8e74b62ed2",
+   "what": "description_es",
+   "after": "Juana Portella, testigo única y a oscuras, dice que Isabel Terongí escupía al Cristo a medianoche. La criada dejó la casa, y su ama le reclamó un vestido. El investigador ve poco probable la blasfemia (20 %).",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-segunda-lectura-a-xuetes-palabras-02): se fue porque «no le agradava el modo de vivir de dha Ysabel Tarongi» (img 32). El doctor Aguiló y su madre Isabel le pedían un vestido «amenaçando la que si no lo restituya, se lo quitarian por justicia, porque ya tenian orden de un Jues» (img 15). Estas páginas no cuentan ningún pleito.",
+   "before": "Juana Portella, testigo única y a oscuras, dice que Isabel Terongí escupía al Cristo a medianoche. La criada fue despedida y hubo un pleito por un vestido. El investigador ve poco probable la blasfemia (20 %)."
+  },
+  {
+   "about": "H-b75c0f821ba3",
+   "what": "note",
+   "after": "No consta que llegara a haber pleito: solo la amenaza de ir a la justicia.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-segunda-lectura-a-xuetes-palabras-02): se fue porque «no le agradava el modo de vivir de dha Ysabel Tarongi» (img 32). El doctor Aguiló y su madre Isabel le pedían un vestido «amenaçando la que si no lo restituya, se lo quitarian por justicia, porque ya tenian orden de un Jues» (img 15). Estas páginas no cuentan ningún pleito."
+  },
+  {
+   "about": "H-1cdfcdd1b8f3",
+   "what": "note",
+   "after": "No consta que llegara a haber pleito: solo la amenaza de ir a la justicia.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-segunda-lectura-a-xuetes-palabras-02): se fue porque «no le agradava el modo de vivir de dha Ysabel Tarongi» (img 32). El doctor Aguiló y su madre Isabel le pedían un vestido «amenaçando la que si no lo restituya, se lo quitarian por justicia, porque ya tenian orden de un Jues» (img 15). Estas páginas no cuentan ningún pleito."
+  },
+  {
+   "about": "H-d7490228211f",
+   "what": "value",
+   "after": "causa ante la Inquisición de Valencia, «por supersticioso en sacar tesoros y proposiciones»",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-segunda-lectura-b-02): la ficha del catálogo da el delito: «por supersticioso en sacar tesoros y proposiciones».",
+   "before": "causa ante la Inquisición de Valencia; el informe no da el delito"
+  },
+  {
+   "about": "H-eb92a4bf89da",
+   "what": "offences",
+   "after": "[{\"code\": \"sorcery\", \"words\": \"supersticioso en sacar tesoros\"}, {\"code\": \"propositions\", \"words\": \"proposiciones\"}]",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-segunda-lectura-b-02): la ficha del catálogo da el delito: «por supersticioso en sacar tesoros y proposiciones»."
+  },
+  {
+   "about": "P-57392ce1928c",
+   "what": "summary_es",
+   "after": "Alias «Monsieur Pierre», en una causa de la Inquisición de Valencia por sacar tesoros con supersticiones y por proposiciones. Conocido solo por catálogo.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-segunda-lectura-b-02): la ficha del catálogo da el delito: «por supersticioso en sacar tesoros y proposiciones».",
+   "before": "Alias «Monsieur Pierre», en una causa de la Inquisición de Valencia. Conocido solo por catálogo."
+  },
+  {
+   "about": "H-fd574efef13e",
+   "what": "measures",
+   "after": "[{\"aspect\": \"population\", \"amount\": \"7 person\", \"origin\": \"stated\", \"our_words\": \"Catalina Sánchez y otras seis beatas\"}]",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (rgs-segunda-lectura-palabras-ya-copiadas-01): el catálogo dice «a Catalina Sánchez y a otras seis beatas», y el grupo de la base la incluye.",
+   "before": "[{\"aspect\": \"population\", \"amount\": \"6 person\", \"origin\": \"stated\", \"our_words\": \"seis beatas\"}]"
+  },
+  {
+   "about": "H-135520e670bf",
+   "what": "value",
+   "after": "Ermita de Santa María de Rebolledo (cerca de Burgos)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (rgs-segunda-lectura-palabras-ya-copiadas-01): el catálogo la llama «beata de la ermita de Santa María de Rebolledo, cercana a dicha ciudad» (Burgos).",
+   "before": "Burgos"
+  },
+  {
+   "about": "P-8d8d174fd1c3",
+   "what": "summary_es",
+   "after": "Beata de la ermita de Santa María de Rebolledo, cerca de Burgos, 1498. Solo catálogo.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (rgs-segunda-lectura-palabras-ya-copiadas-01): el catálogo la llama «beata de la ermita de Santa María de Rebolledo, cercana a dicha ciudad» (Burgos).",
+   "before": "Beata de ermita en Burgos, 1498. Solo catálogo."
+  },
+  {
+   "about": "P-f80e8d88e0bb",
+   "what": "summary_es",
+   "after": "Mulato. Lo prendieron por cuarenta ducados que debía del alquiler de una casa en Córdoba, a petición de doña Catalina de Villasís y don Francisco de Pastrana. Lo entregaron como esclavo a Hernán Páez de Castillejo. El expediente, de 1569, habla de pleitos en Granada y Guadix. Está en San Sebastián, y solo se ha leído la ficha.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (vascos-y-navarra-badator-fichas-y-cartas-palabras-01): la ficha (2743684) dice «Granada - Guadix: pleitos sobre un esclavo, Luis de la Cruz, mulato, preso a petición de doña Catalina de Villasís y de D. Francisco de Pastrana, por 40 ducados que les debía por el alquiler de una casa en Córdoba. Es entregado como esclavo a Hernán Páez de Castillejo».",
+   "before": "Mulato, en un expediente de San Sebastián de 1569; solo catálogo."
+  },
+  {
+   "about": "H-accd6a0f9578",
+   "what": "(ficha nueva)",
+   "after": "{\"subject\": \"luis-cruz\", \"predicate\": \"property\", \"value\": \"debía cuarenta ducados del alquiler de una casa en Córdoba\", \"source\": \"x2\", \"date\": \"..1569\", \"modality\": \"recorded\", \"speaker\": \"cataloguer\", \"money\": [{\"kind\": \"rent\", \"amount\": \"40 ducado\", \"system\": \"CAS\", \"system_inferred\": true, \"direction\": \"out\", \"payment\": \"owed\", \"our_words\": \"por 40 ducados que les debía por el alquiler de una casa en Córdoba\"}]}",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (vascos-y-navarra-badator-fichas-y-cartas-palabras-01): la ficha (2743684) dice «Granada - Guadix: pleitos sobre un esclavo, Luis de la Cruz, mulato, preso a petición de doña Catalina de Villasís y de D. Francisco de Pastrana, por 40 ducados que les debía por el alquiler de una casa en Córdoba. Es entregado como esclavo a Hernán Páez de Castillejo»."
+  },
+  {
+   "about": "H-fbc5884fe547",
+   "what": "(ficha nueva)",
+   "after": "{\"subject\": \"luis-cruz\", \"predicate\": \"group\", \"value\": \"LEG.ENSLAVED\", \"source\": \"x2\", \"date\": \"1569\", \"modality\": \"recorded\", \"speaker\": \"cataloguer\", \"term\": \"esclavo\", \"quote\": \"Es entregado como esclavo a Hernán Páez de Castillejo\"}",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (vascos-y-navarra-badator-fichas-y-cartas-palabras-01): la ficha (2743684) dice «Granada - Guadix: pleitos sobre un esclavo, Luis de la Cruz, mulato, preso a petición de doña Catalina de Villasís y de D. Francisco de Pastrana, por 40 ducados que les debía por el alquiler de una casa en Córdoba. Es entregado como esclavo a Hernán Páez de Castillejo»."
+  },
+  {
+   "about": "H-caf7cb0f61d9",
+   "what": "predicate",
+   "after": "native_of",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (vascos-y-navarra-badator-fichas-y-cartas-palabras-01): la ficha (2723813) dice «natural de Zamora».",
+   "before": "vecino_of"
+  },
+  {
+   "about": "H-caf7cb0f61d9",
+   "what": "note",
+   "before": "La ficha dice «de Zamora»",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (vascos-y-navarra-badator-fichas-y-cartas-palabras-01): la ficha (2723813) dice «natural de Zamora»."
+  },
+  {
+   "about": "H-b92be4009f09",
+   "what": "value",
+   "after": "Tolosa (Gipuzkoa)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (vascos-y-navarra-badator-fichas-y-cartas-palabras-01): la ficha (2723813) dice «Tolosa Autos de Domingo Martinez de Arteaga contra Francisco de Estrada [...] Instancia: Corregidor de Gipuzkoa». Bergara es donde está el archivo.",
+   "before": "Bergara (Gipuzkoa)"
+  },
+  {
+   "about": "E-c012f7cb5ac9",
+   "what": "place",
+   "after": "Tolosa (Gipuzkoa)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (vascos-y-navarra-badator-fichas-y-cartas-palabras-01): la ficha (2723813) dice «Tolosa Autos de Domingo Martinez de Arteaga contra Francisco de Estrada [...] Instancia: Corregidor de Gipuzkoa». Bergara es donde está el archivo.",
+   "before": "Bergara (Gipuzkoa)"
+  },
+  {
+   "about": "E-c012f7cb5ac9",
+   "what": "title_es",
+   "after": "Francisco de Estrada, acusado en Tolosa de ser esclavo loro",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (vascos-y-navarra-badator-fichas-y-cartas-palabras-01): la ficha (2723813) dice «Tolosa Autos de Domingo Martinez de Arteaga contra Francisco de Estrada [...] Instancia: Corregidor de Gipuzkoa». Bergara es donde está el archivo.",
+   "before": "Francisco de Estrada, acusado en Bergara de ser esclavo loro"
+  },
+  {
+   "about": "E-c012f7cb5ac9",
+   "what": "description_es",
+   "after": "Lo demanda Domingo Martínez de Arteaga ante el corregidor de Gipuzkoa. Ficha de catálogo; caso tratado por Azpiazu 2023.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (vascos-y-navarra-badator-fichas-y-cartas-palabras-01): la ficha (2723813) dice «Tolosa Autos de Domingo Martinez de Arteaga contra Francisco de Estrada [...] Instancia: Corregidor de Gipuzkoa». Bergara es donde está el archivo.",
+   "before": "Ficha de catálogo; caso tratado por Azpiazu 2023."
+  },
+  {
+   "about": "P-23fae766f868",
+   "what": "summary_es",
+   "after": "Natural de Zamora, «acusado de ser esclavo loro» en Tolosa en 1569, en unos autos de Domingo Martínez de Arteaga ante el corregidor de Gipuzkoa.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (vascos-y-navarra-badator-fichas-y-cartas-palabras-01): la ficha (2723813) dice «Tolosa Autos de Domingo Martinez de Arteaga contra Francisco de Estrada [...] Instancia: Corregidor de Gipuzkoa». Bergara es donde está el archivo.",
+   "before": "De Zamora, «acusado de ser esclavo loro» en Bergara en 1569."
+  },
+  {
+   "about": "H-f1eac7505483",
+   "what": "value",
+   "after": "deudor de 26.000 reales",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (vascos-y-navarra-badator-fichas-y-cartas-palabras-01): el contrato de 1615 (img 6) solo lo nombra porque debe 26.000 reales. Los géneros de Nueva España los tiene Bartolomé Guillén.",
+   "before": "deudor de 26.000 reales y receptor de envíos"
+  },
+  {
+   "about": "E-6f47ac4646c1",
+   "what": "description_es",
+   "after": "El Consejo de Guerra vio su memorial y resolvió que se le diera la libertad. Lo avisa Pedro de Medrano en una carta. Ficha de catálogo; no consta el lugar.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (vascos-y-navarra-badator-fichas-y-cartas-palabras-01): la ficha (2795657) dice que el Consejo de Guerra, «tras haber visto el memorial presentado por Felipe de Godoy, esclavo y maestro de trompetas de las galeras de España, ha resuelto se le dé libertad». Lo avisa Pedro de Medrano en una carta.",
+   "before": "Ficha de catálogo; no consta el resultado ni el lugar."
+  },
+  {
+   "about": "E-6f47ac4646c1",
+   "what": "response",
+   "after": "granted",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (vascos-y-navarra-badator-fichas-y-cartas-palabras-01): la ficha (2795657) dice que el Consejo de Guerra, «tras haber visto el memorial presentado por Felipe de Godoy, esclavo y maestro de trompetas de las galeras de España, ha resuelto se le dé libertad». Lo avisa Pedro de Medrano en una carta."
+  },
+  {
+   "about": "H-36a6b5f3c17c",
+   "what": "outcomes",
+   "after": "[{\"code\": \"claim_won\", \"our_words\": \"ha resuelto se le dé libertad\"}]",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (vascos-y-navarra-badator-fichas-y-cartas-palabras-01): la ficha (2795657) dice que el Consejo de Guerra, «tras haber visto el memorial presentado por Felipe de Godoy, esclavo y maestro de trompetas de las galeras de España, ha resuelto se le dé libertad». Lo avisa Pedro de Medrano en una carta."
+  },
+  {
+   "about": "P-46bb37d109ff",
+   "what": "summary_es",
+   "after": "Esclavo y maestro de trompetas de galeras; en 1668 el Consejo de Guerra resolvió que se le diera la libertad (Museo Naval, solo catálogo).",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (vascos-y-navarra-badator-fichas-y-cartas-palabras-01): la ficha (2795657) dice que el Consejo de Guerra, «tras haber visto el memorial presentado por Felipe de Godoy, esclavo y maestro de trompetas de las galeras de España, ha resuelto se le dé libertad». Lo avisa Pedro de Medrano en una carta.",
+   "before": "Esclavo y maestro de trompetas de galeras; expediente de libertad de 1668 (Museo Naval), solo catálogo."
+  },
+  {
+   "about": "H-ba5f085a5e75",
+   "what": "predicate",
+   "after": "resides_in",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (vascos-y-navarra-procesos-agn-fichas-palabras-01): el título de la ficha (02926561) dice «residente en Orduña (Vizcaya)».",
+   "before": "vecino_of"
+  },
+  {
+   "about": "P-f74a0570024a",
+   "what": "summary_es",
+   "after": "Quincallero, natural de Francia. En 1711 estaba preso por una deuda de 1.313 reales y pedía la libertad cediendo sus bienes. Tribunales Reales de Navarra.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (vascos-y-navarra-procesos-agn-fichas-palabras-01): el título de la ficha (02554041) dice «quincallero, natural de Francia, preso por deuda civil de 1.313 reales, contra Alejo de Casavuiton, mercader, residente en Pamplona». Lo de Pamplona es del mercader.",
+   "before": "Juan de Utrey, quincallero. Deudas. Tribunales Reales de Navarra, 1711."
+  },
+  {
+   "about": "E-1bff7d686d17",
+   "what": "description_es",
+   "after": "AGN, TRIBUNALES REALES (registro interno 02554041). Asuntos recogidos: deudas. Juan de Utrey, preso por 1.313 reales, pide la libertad y cede sus bienes. Litiga contra Alejo de Casavuiton y otros mercaderes de una compañía, naturales de Francia.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (vascos-y-navarra-procesos-agn-fichas-palabras-01): el título de la ficha (02554041) dice «quincallero, natural de Francia, preso por deuda civil de 1.313 reales, contra Alejo de Casavuiton, mercader, residente en Pamplona». Lo de Pamplona es del mercader.",
+   "before": "AGN, TRIBUNALES REALES (registro interno 02554041). Asuntos recogidos: deudas"
+  },
+  {
+   "about": "P-c59b80da5727",
+   "what": "(ficha nueva)",
+   "after": "{\"name\": \"José Gabriel\", \"sex\": \"male\", \"level\": \"connected\", \"summary_es\": \"Vecino de La Ventosa, en Santa Eulalia de Trabazos. Pleiteó por la herencia de su hermano José Domingo, quincallero, al que hallaron muerto de forma violenta en Abaurrea Alta.\"}",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (vascos-y-navarra-procesos-agn-fichas-palabras-01): el título de la ficha (02818635) dice «Jose Gabriel, vecino de La Ventosa en la feligresia de Santa Eulalia de Trabazos (Orense), hermano de Jose Domingo Gabriel, quincallero, sobre la sucesion en los bienes de Jose Domingo Gabriel, encontrado muerto de forma violenta en Abaurrea Alta»."
+  },
+  {
+   "about": "H-ac7d83193fa0",
+   "what": "(ficha nueva)",
+   "after": "{\"subject\": \"agn-tribunales-reales-registro-interno-02738111-02818635--jose-gabriel\", \"predicate\": \"sibling_of\", \"object\": \"agn-tribunales-reales-registro-interno-02738111-02818635--jose-domingo-gabriel\", \"source\": \"agn-tribunales-reales-registro-interno-02738111-02818635\", \"quote\": \"hermano de Jose Domingo Gabriel, quincallero\", \"modality\": \"recorded\", \"speaker\": \"cataloguer\"}",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (vascos-y-navarra-procesos-agn-fichas-palabras-01): el título de la ficha (02818635) dice «Jose Gabriel, vecino de La Ventosa en la feligresia de Santa Eulalia de Trabazos (Orense), hermano de Jose Domingo Gabriel, quincallero, sobre la sucesion en los bienes de Jose Domingo Gabriel, encontrado muerto de forma violenta en Abaurrea Alta»."
+  },
+  {
+   "about": "H-837762eda040",
+   "what": "(ficha nueva)",
+   "after": "{\"subject\": \"agn-tribunales-reales-registro-interno-02738111-02818635--jose-gabriel\", \"predicate\": \"vecino_of\", \"value\": \"Santa Eulalia de Trabazos (Orense)\", \"source\": \"agn-tribunales-reales-registro-interno-02738111-02818635\", \"date\": \"1809..1816\", \"quote\": \"vecino de La Ventosa en la feligresia de Santa Eulalia de Trabazos (Orense)\", \"modality\": \"recorded\", \"speaker\": \"cataloguer\"}",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (vascos-y-navarra-procesos-agn-fichas-palabras-01): el título de la ficha (02818635) dice «Jose Gabriel, vecino de La Ventosa en la feligresia de Santa Eulalia de Trabazos (Orense), hermano de Jose Domingo Gabriel, quincallero, sobre la sucesion en los bienes de Jose Domingo Gabriel, encontrado muerto de forma violenta en Abaurrea Alta»."
+  },
+  {
+   "about": "H-561574d9990b",
+   "what": "(ficha nueva)",
+   "after": "{\"subject\": \"agn-tribunales-reales-registro-interno-02738111-02818635--jose-gabriel\", \"predicate\": \"takes_part_in\", \"object\": \"ev-agn-tribunales-reales-registro-interno-02738111-02818635\", \"value\": \"petitioner\", \"source\": \"agn-tribunales-reales-registro-interno-02738111-02818635\", \"date\": \"1809..1816\", \"modality\": \"recorded\", \"speaker\": \"cataloguer\"}",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (vascos-y-navarra-procesos-agn-fichas-palabras-01): el título de la ficha (02818635) dice «Jose Gabriel, vecino de La Ventosa en la feligresia de Santa Eulalia de Trabazos (Orense), hermano de Jose Domingo Gabriel, quincallero, sobre la sucesion en los bienes de Jose Domingo Gabriel, encontrado muerto de forma violenta en Abaurrea Alta»."
+  },
+  {
+   "about": "H-a5d50894fa78",
+   "what": "predicate",
+   "after": "spouse_of",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (archivos-restantes-simancas-cedulas-palabras-01): «n(uest)ra m(e)r(ce)d y voluntad es de tomar y Reçebir por n(uest)ro portero de camara a Juan de villasante marido de la comadre, Mari alvarez de porras [...] veinte mill mrs de quitaçion» (p. 105, f. 50v).",
+   "before": "relative_of"
+  },
+  {
+   "about": "H-a5d50894fa78",
+   "what": "value",
+   "before": "marido o hijo, sin aclarar",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (archivos-restantes-simancas-cedulas-palabras-01): «n(uest)ra m(e)r(ce)d y voluntad es de tomar y Reçebir por n(uest)ro portero de camara a Juan de villasante marido de la comadre, Mari alvarez de porras [...] veinte mill mrs de quitaçion» (p. 105, f. 50v)."
+  },
+  {
+   "about": "P-f6dd10154de1",
+   "what": "summary_es",
+   "after": "Marido de la comadre María Álvarez de Porras. El rey lo tomó por portero de cámara, con veinte mil maravedís al año.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (archivos-restantes-simancas-cedulas-palabras-01): «n(uest)ra m(e)r(ce)d y voluntad es de tomar y Reçebir por n(uest)ro portero de camara a Juan de villasante marido de la comadre, Mari alvarez de porras [...] veinte mill mrs de quitaçion» (p. 105, f. 50v).",
+   "before": "Marido o hijo de la comadre María Álvarez de Porras; el documento no lo aclara."
+  },
+  {
+   "about": "H-ba8d3cbb0241",
+   "what": "(ficha nueva)",
+   "after": "{\"subject\": \"juan-villasante\", \"predicate\": \"occupation\", \"value\": \"portero de cámara del rey\", \"source\": \"c145\", \"page\": \"n 105\", \"quote\": \"por n(uest)ro portero de camara a Juan de villasante marido de la comadre\", \"modality\": \"recorded\", \"speaker\": \"administration\", \"money\": [{\"kind\": \"wage\", \"amount\": \"20000 maravedi\", \"system\": \"CAS\", \"direction\": \"in\", \"per\": \"year\", \"payment\": \"ordered\", \"our_words\": \"veinte mill mrs de quitaçion\"}]}",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (archivos-restantes-simancas-cedulas-palabras-01): «n(uest)ra m(e)r(ce)d y voluntad es de tomar y Reçebir por n(uest)ro portero de camara a Juan de villasante marido de la comadre, Mari alvarez de porras [...] veinte mill mrs de quitaçion» (p. 105, f. 50v)."
+  },
+  {
+   "about": "H-05379243941b",
+   "what": "value",
+   "after": "censo sobre una huerta de algodón de tres aranzadas, 3.500 maravedís al año, valorada en 35.000",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (archivos-restantes-simancas-sello-palabras-01): la página 26 da por censatario al saludador, «pero m(art)in loçano Saludador», y la 157 a su hijo, «p(er)o m(art)yn loçano fijo de p(er)o m(art)yn loçano Saludador». Ninguna dice «perpetuo».",
+   "before": "censo perpetuo sobre una huerta de algodón de tres aranzadas, 3.500 maravedís al año, valorada en 35.000"
+  },
+  {
+   "about": "H-05379243941b",
+   "what": "note",
+   "after": "En la página 26 el censatario es Pero Martín Lozano, saludador. En la 157 es su hijo, del mismo nombre. El valor de 35.000 está en la 157.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (archivos-restantes-simancas-sello-palabras-01): la página 26 da por censatario al saludador, «pero m(art)in loçano Saludador», y la 157 a su hijo, «p(er)o m(art)yn loçano fijo de p(er)o m(art)yn loçano Saludador». Ninguna dice «perpetuo»."
+  },
+  {
+   "about": "H-84d03a3841ff",
+   "what": "value",
+   "after": "Unos cuarenta mil maravedís este año, de los propios de la ciudad, para pobres enfermos de bubas; otros cuarenta mil se habían gastado el año anterior en la obra del hospital",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (archivos-restantes-simancas-sello-palabras-01): la carta da siempre una sola cifra, «en contia de [¿quarenta?] mill mrs», y al margen «Sobre unos xl U». Son para los pobres de este año, aparte de otros tantos gastados el año anterior «en la labor del d(ic)ho ospital». Sevilla, 5 de febrero de 1502 (img 1).",
+   "before": "Entre cuarenta y cincuenta mil maravedís al año de los propios de la ciudad para pobres enfermos de bubas"
+  },
+  {
+   "about": "H-84d03a3841ff",
+   "what": "money",
+   "after": "[{\"kind\": \"alms\", \"amount\": \"40000 maravedi\", \"system\": \"CAS\", \"system_inferred\": true, \"direction\": \"in\", \"per\": \"year\", \"our_words\": \"en contia de [¿quarenta?] mill mrs\"}]",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (archivos-restantes-simancas-sello-palabras-01): la carta da siempre una sola cifra, «en contia de [¿quarenta?] mill mrs», y al margen «Sobre unos xl U». Son para los pobres de este año, aparte de otros tantos gastados el año anterior «en la labor del d(ic)ho ospital». Sevilla, 5 de febrero de 1502 (img 1).",
+   "before": "[{\"kind\": \"alms\", \"amount\": \"40000..50000 maravedi\", \"system\": \"CAS\", \"system_inferred\": true, \"direction\": \"in\", \"per\": \"year\"}]"
+  },
+  {
+   "about": "H-84d03a3841ff",
+   "what": "date",
+   "after": "1502-02-05",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (archivos-restantes-simancas-sello-palabras-01): la carta da siempre una sola cifra, «en contia de [¿quarenta?] mill mrs», y al margen «Sobre unos xl U». Son para los pobres de este año, aparte de otros tantos gastados el año anterior «en la labor del d(ic)ho ospital». Sevilla, 5 de febrero de 1502 (img 1).",
+   "before": "1502-02-05?"
+  },
+  {
+   "about": "H-84d03a3841ff",
+   "what": "note",
+   "after": "La palabra «quarenta» se lee con duda, pero el margen pone «xl U».",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (archivos-restantes-simancas-sello-palabras-01): la carta da siempre una sola cifra, «en contia de [¿quarenta?] mill mrs», y al margen «Sobre unos xl U». Son para los pobres de este año, aparte de otros tantos gastados el año anterior «en la labor del d(ic)ho ospital». Sevilla, 5 de febrero de 1502 (img 1)."
+  },
+  {
+   "about": "E-c6997ce806d1",
+   "what": "title_es",
+   "after": "A petición del concejo de Orduña, mandan que las justicias no toquen los bienes de la casa de San Lázaro",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (archivos-restantes-simancas-sello-palabras-01): la ficha del archivo dice «Se ordena a las justicias no intervenir en las rentas ni bienes de la Casa de San Lázaro de Orduña, a petición del concejo de la misma que la administra», Medina del Campo, 17 de febrero de 1489.",
+   "before": "Orduña se queja sobre su casa de San Lázaro"
+  },
+  {
+   "about": "E-c6997ce806d1",
+   "what": "type",
+   "after": "GRACE",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (archivos-restantes-simancas-sello-palabras-01): la ficha del archivo dice «Se ordena a las justicias no intervenir en las rentas ni bienes de la Casa de San Lázaro de Orduña, a petición del concejo de la misma que la administra», Medina del Campo, 17 de febrero de 1489.",
+   "before": "LAWSUIT"
+  },
+  {
+   "about": "E-c6997ce806d1",
+   "what": "date",
+   "after": "1489-02-17",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (archivos-restantes-simancas-sello-palabras-01): la ficha del archivo dice «Se ordena a las justicias no intervenir en las rentas ni bienes de la Casa de San Lázaro de Orduña, a petición del concejo de la misma que la administra», Medina del Campo, 17 de febrero de 1489.",
+   "before": "1489-02-06"
+  },
+  {
+   "about": "E-c6997ce806d1",
+   "what": "description_es",
+   "after": "Lo pide el concejo, que administra la casa. La orden se da en Medina del Campo. Solo se ha leído la ficha del archivo.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (archivos-restantes-simancas-sello-palabras-01): la ficha del archivo dice «Se ordena a las justicias no intervenir en las rentas ni bienes de la Casa de San Lázaro de Orduña, a petición del concejo de la misma que la administra», Medina del Campo, 17 de febrero de 1489.",
+   "before": "Antecedente publicado; el informe no detalla la queja."
+  },
+  {
+   "about": "E-c6997ce806d1",
+   "what": "response",
+   "after": "granted",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (archivos-restantes-simancas-sello-palabras-01): la ficha del archivo dice «Se ordena a las justicias no intervenir en las rentas ni bienes de la Casa de San Lázaro de Orduña, a petición del concejo de la misma que la administra», Medina del Campo, 17 de febrero de 1489."
+  },
+  {
+   "about": "H-cb4a4639caff",
+   "what": "value",
+   "after": "beneficiary",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (archivos-restantes-simancas-sello-palabras-01): la ficha del archivo dice «Se ordena a las justicias no intervenir en las rentas ni bienes de la Casa de San Lázaro de Orduña, a petición del concejo de la misma que la administra», Medina del Campo, 17 de febrero de 1489.",
+   "before": "petitioner"
+  },
+  {
+   "about": "H-cb4a4639caff",
+   "what": "note",
+   "after": "Quien pide es el concejo de Orduña.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (archivos-restantes-simancas-sello-palabras-01): la ficha del archivo dice «Se ordena a las justicias no intervenir en las rentas ni bienes de la Casa de San Lázaro de Orduña, a petición del concejo de la misma que la administra», Medina del Campo, 17 de febrero de 1489."
+  },
+  {
+   "about": "F-27e371d11e2d",
+   "what": "date",
+   "after": "1489-02-17",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (archivos-restantes-simancas-sello-palabras-01): la ficha del archivo dice «Se ordena a las justicias no intervenir en las rentas ni bienes de la Casa de San Lázaro de Orduña, a petición del concejo de la misma que la administra», Medina del Campo, 17 de febrero de 1489.",
+   "before": "1489-02-06"
+  },
+  {
+   "about": "H-5f44ad85f9c1",
+   "what": "value",
+   "after": "El condestable le mandó dar una carta y le ayudó para el viaje",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (articulos-varios-libros-archive-palabras-01): «le mandó dar su letra, y ayudóle para su viaje y camino» (p. 427). El dinero, «alguna copia de henrriques», es del conde Jacobo (p. 426).",
+   "before": "El condestable le dio dinero"
+  },
+  {
+   "about": "H-5f44ad85f9c1",
+   "what": "money",
+   "before": "[{\"kind\": \"alms\", \"amount\": \"?\", \"direction\": \"in\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (articulos-varios-libros-archive-palabras-01): «le mandó dar su letra, y ayudóle para su viaje y camino» (p. 427). El dinero, «alguna copia de henrriques», es del conde Jacobo (p. 426)."
+  },
+  {
+   "about": "P-ad18855af144",
+   "what": "life_story_es",
+   "after": "El duque Paulo de la Pequeña Egipto llegó a Andújar a comienzos de 1470 con varias compañías de hombres y mujeres, unos quince días después de que hubiera pasado el conde Jacobo. Traía una carta del rey de Castilla y otras del rey de Francia y de grandes señores que contaban cómo andaba por el mundo en peregrinación, haciendo penitencia. El condestable Miguel Lucas de Iranzo lo recibió, le dio una carta y le ayudó para el viaje. Lo cuenta la crónica del condestable, escrita en su casa y atenta a mostrar su generosidad. Las cartas francesas hacen pensar que había pasado por Francia, aunque la crónica no describe el viaje. Un duque Pablo recibió salvoconducto en Zaragoza el 28 de junio de aquel año y un duque Paulo de Egipto pidió ayuda en Murcia en enero de 1471; probablemente son él, pero ningún documento lo enlaza.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (articulos-varios-libros-archive-palabras-01): «le mandó dar su letra, y ayudóle para su viaje y camino» (p. 427). El dinero, «alguna copia de henrriques», es del conde Jacobo (p. 426).",
+   "before": "El duque Paulo de la Pequeña Egipto llegó a Andújar a comienzos de 1470 con varias compañías de hombres y mujeres, unos quince días después de que hubiera pasado el conde Jacobo. Traía una carta del rey de Castilla y otras del rey de Francia y de grandes señores que contaban cómo andaba por el mundo en peregrinación, haciendo penitencia. El condestable Miguel Lucas de Iranzo lo recibió, le dio dinero y una carta para el camino. Lo cuenta la crónica del condestable, escrita en su casa y atenta a mostrar su generosidad. Las cartas francesas hacen pensar que había pasado por Francia, aunque la crónica no describe el viaje. Un duque Pablo recibió salvoconducto en Zaragoza el 28 de junio de aquel año y un duque Paulo de Egipto pidió ayuda en Murcia en enero de 1471; probablemente son él, pero ningún documento lo enlaza."
+  },
+  {
+   "about": "E-9b8812e8f02e",
+   "what": "description_es",
+   "after": "Llega unos quince días o poco más después del conde Jacobo, con compañías de hombres y mujeres. Trae carta del rey de Castilla y letras del rey de Francia y de grandes señores sobre su peregrinación en penitencia. El condestable le da una carta y le ayuda para el viaje.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (articulos-varios-libros-archive-palabras-01): «le mandó dar su letra, y ayudóle para su viaje y camino» (p. 427). El dinero, «alguna copia de henrriques», es del conde Jacobo (p. 426).",
+   "before": "Llega unos quince días o poco más después del conde Jacobo, con compañías de hombres y mujeres. Trae carta del rey de Castilla y letras del rey de Francia y de grandes señores sobre su peregrinación en penitencia. El condestable le da dinero y una carta."
+  },
+  {
+   "about": "H-f489b4d78bfe",
+   "what": "value",
+   "after": "A las que creían brujas, algunos las halagaban y no les negaban nada de lo que pedían",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (articulos-varios-libros-archive-palabras-01): el informe habla en general de quienes «procuran halagar á la que suponen causante de su desgracia, no negándole nada de lo que les pide» (p. 37). No lo dice de ella por su nombre, ni habla de miedo.",
+   "before": "Le daban todo lo que pedía por miedo a que les hiciera daño"
+  },
+  {
+   "about": "H-f489b4d78bfe",
+   "what": "stance",
+   "after": "doubts",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (articulos-varios-libros-archive-palabras-01): el informe habla en general de quienes «procuran halagar á la que suponen causante de su desgracia, no negándole nada de lo que les pide» (p. 37). No lo dice de ella por su nombre, ni habla de miedo."
+  },
+  {
+   "about": "H-f489b4d78bfe",
+   "what": "note",
+   "after": "El informe lo dice de las mujeres a las que llamaban brujas en el pueblo. No lo dice de ella por su nombre.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (articulos-varios-libros-archive-palabras-01): el informe habla en general de quienes «procuran halagar á la que suponen causante de su desgracia, no negándole nada de lo que les pide» (p. 37). No lo dice de ella por su nombre, ni habla de miedo.",
+   "before": "El informe lo dice de las mujeres a las que llamaban brujas en el pueblo."
+  },
+  {
+   "about": "P-3f7bb08b0164",
+   "what": "summary_es",
+   "after": "En Fuentepelayo, en Segovia, la citan como la bruja más conocida. El informe añade, sin nombrarla, que a la que creían causante de una desgracia algunos no le negaban nada de lo que pedía.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (articulos-varios-libros-archive-palabras-01): el informe habla en general de quienes «procuran halagar á la que suponen causante de su desgracia, no negándole nada de lo que les pide» (p. 37). No lo dice de ella por su nombre, ni habla de miedo.",
+   "before": "En Fuentepelayo, en Segovia, la llamaban bruja. Algunos vecinos le daban lo que pedía por miedo."
+  },
+  {
+   "about": "H-5412bb936397",
+   "what": "value",
+   "after": "Mallorca",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (articulos-varios-mallorca-palabras-01): «lo vemos mercadeando en Mallorca en 1472» (pp. 13-14 del PDF). Puede ser la isla o la ciudad.",
+   "before": "Palma de Mallorca"
+  },
+  {
+   "about": "H-5412bb936397",
+   "what": "note",
+   "after": "Puede ser la isla o la ciudad.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (articulos-varios-mallorca-palabras-01): «lo vemos mercadeando en Mallorca en 1472» (pp. 13-14 del PDF). Puede ser la isla o la ciudad."
+  },
+  {
+   "about": "H-cca920bbb8cf",
+   "what": "value",
+   "after": "Mallorca",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (articulos-varios-mallorca-palabras-01): «la decisión de residir en la isla [...] La presencia de Luis se constata desde 1465» (p. 12 del PDF).",
+   "before": "Palma de Mallorca"
+  },
+  {
+   "about": "H-13209034a622",
+   "what": "date",
+   "after": "1651-06-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (articulos-varios-michel-isturits-vignau-palabras-01): las ceremonias «feurent remises jusques aujourd’hui, qui est le 18e de juin», y él es el padrino (I, p. 114, n. 1).",
+   "before": "1651-04-04"
+  },
+  {
+   "about": "H-60bb2cb9750b",
+   "what": "date",
+   "after": "1651-06-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (articulos-varios-michel-isturits-vignau-palabras-01): las ceremonias «feurent remises jusques aujourd’hui, qui est le 18e de juin», y él es el padrino (I, p. 114, n. 1).",
+   "before": "1651-04-04"
+  },
+  {
+   "about": "H-9888cc19d56f",
+   "what": "date",
+   "after": "1651-06-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (articulos-varios-michel-isturits-vignau-palabras-01): las ceremonias «feurent remises jusques aujourd’hui, qui est le 18e de juin», y él es el padrino (I, p. 114, n. 1).",
+   "before": "1651-04-04"
+  },
+  {
+   "about": "P-55ebf02955d7",
+   "what": "summary_es",
+   "after": "Noble, cura de Orègue. Fue padrino de Marie de Gaztelou el 18 de junio de 1651, cuando se hicieron las ceremonias aplazadas del bautismo.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (articulos-varios-michel-isturits-vignau-palabras-01): las ceremonias «feurent remises jusques aujourd’hui, qui est le 18e de juin», y él es el padrino (I, p. 114, n. 1).",
+   "before": "Noble, cura de Orègue. Fue padrino de Marie de Gaztelou el 4 de abril de 1651."
+  },
+  {
+   "about": "H-907e20648e69",
+   "what": "date",
+   "after": "1738-04-05",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (articulos-varios-michel-isturits-vignau-palabras-01): la enterraron «le lendemain», en su presencia (I, p. 141, n. 3). Murió el 4 de abril.",
+   "before": "1738-04-04"
+  },
+  {
+   "about": "H-90f5245ac93d",
+   "what": "date",
+   "after": "1738-04-05",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (articulos-varios-michel-isturits-vignau-palabras-01): la enterraron «le lendemain», en su presencia (I, p. 141, n. 3). Murió el 4 de abril.",
+   "before": "1738-04-04"
+  },
+  {
+   "about": "H-112528a4aff4",
+   "what": "date",
+   "after": "1738-04-05",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (articulos-varios-michel-isturits-vignau-palabras-01): la enterraron «le lendemain», en su presencia (I, p. 141, n. 3). Murió el 4 de abril.",
+   "before": "1738-04-04"
+  },
+  {
+   "about": "H-1f560fbbb4c9",
+   "what": "date",
+   "after": "1738-04-05",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (articulos-varios-michel-isturits-vignau-palabras-01): la enterraron «le lendemain», en su presencia (I, p. 141, n. 3). Murió el 4 de abril.",
+   "before": "1738-04-04"
+  },
+  {
+   "about": "E-fbdf713c777d",
+   "what": "description_es",
+   "after": "Firma en Segovia que pagará a Juan Sánchez de Ávila «treynta y dos mill y çiento y veynte e çinco maravedis» en un año. Es el rescate de Gaspar de Baeza, su esclavo. Antes leímos en esa línea lo que costó sacarlo de la cárcel, y no lo dice.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (chancilleria-imagenes-pleitos-palabras-01): la imagen dice «por rraçon de rres/cate quel os doy por gaspar de baeça v(uest)ro esclavo». Es el rescate, y no habla de cárcel.",
+   "before": "Firma en Segovia que pagará a Juan Sánchez de Ávila «treynta y dos mill y çiento y veynte e çinco maravedis» en un año. En esa suma entra lo que costó sacar de la cárcel al esclavo."
+  },
+  {
+   "about": "H-031c806cb846",
+   "what": "value",
+   "after": "enemistado con ella, según la parte de Magdalena; según él, tuvieron palabras por cierto estiércol y después mucha amistad",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (chancilleria-imagenes-pleitos-palabras-01): él dice que habían tenido palabras, «y despues dello avian estado en mucha amistad» (img 5).",
+   "before": "enemistado con ella: según él, ella decía que allegados suyos le habían hurtado cierto estiércol"
+  },
+  {
+   "about": "H-6646bbffb912",
+   "what": "date",
+   "after": "1780-04",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (chancilleria-imagenes-vaqueiros-palabras-01): la página que da su braña (img 43) se escribió en Luarca en abril de 1780: «Diego de castro y [...] de la vraña siv.l de el coto de Lavio». La de mayo (img 49) no la nombra.",
+   "before": "1780-05"
+  },
+  {
+   "about": "H-967f7d6d9ff9",
+   "what": "stance",
+   "after": "doubts",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (chancilleria-imagenes-vaqueiros-palabras-01): en la misma página, más abajo, hay un «Pedro el Gaio de las Gallin.s» (img 27)."
+  },
+  {
+   "about": "H-967f7d6d9ff9",
+   "what": "note",
+   "after": "En la lista está detrás de «[...]cabrero». Más abajo la misma página nombra a «Pedro el Gaio de las Gallin.s», y pueden ser dos hombres.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (chancilleria-imagenes-vaqueiros-palabras-01): en la misma página, más abajo, hay un «Pedro el Gaio de las Gallin.s» (img 27)."
+  },
+  {
+   "about": "H-fc43d2bb57a7",
+   "what": "stance",
+   "after": "doubts",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (chancilleria-imagenes-vaqueiros-palabras-01): la escritura nombra a «Fran.co cano» y a «Fran.co de cano Maio[r]» (img 31), y a nadie que llame «menor»."
+  },
+  {
+   "about": "H-fc43d2bb57a7",
+   "what": "note",
+   "after": "No firma con su mano, según dicen después los vaqueros. La escritura dice «Fran.co cano», sin «menor». Puede ser él.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (chancilleria-imagenes-vaqueiros-palabras-01): la escritura nombra a «Fran.co cano» y a «Fran.co de cano Maio[r]» (img 31), y a nadie que llame «menor».",
+   "before": "No firma con su mano, según dicen después los vaqueros."
+  },
+  {
+   "about": "H-bcc663da3376",
+   "what": "value",
+   "after": "le confiscan 2.750 libras, y de ellas 1.600 son «resto marido»; su dote, de 1655, era de 2.848 libras. Su marido no estaba preso",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-a-xuetes-dotes-confiscaciones-palabras-01): la tabla 3 (p. 308): «CORTÈS, TERESA, mujer de Onofre Aguiló | 1 600 resto marido | 2 750 | 2848 | Josep Mateu | 14-03-1655». Las 2.848 libras son la dote ante el notario.",
+   "before": "le confiscan una dote de 2.848 libras; su marido no estaba preso"
+  },
+  {
+   "about": "H-bcc663da3376",
+   "what": "money",
+   "after": "[{\"kind\": \"seizure\", \"amount\": \"2750 libra\", \"system\": \"MALL\", \"system_inferred\": true, \"direction\": \"out\"}, {\"kind\": \"dowry\", \"amount\": \"2848 libra\", \"system\": \"MALL\", \"system_inferred\": true, \"direction\": \"in\", \"our_words\": \"dote\"}]",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-a-xuetes-dotes-confiscaciones-palabras-01): la tabla 3 (p. 308): «CORTÈS, TERESA, mujer de Onofre Aguiló | 1 600 resto marido | 2 750 | 2848 | Josep Mateu | 14-03-1655». Las 2.848 libras son la dote ante el notario.",
+   "before": "[{\"kind\": \"seizure\", \"amount\": \"2848 libra\", \"system\": \"MALL\", \"system_inferred\": true, \"direction\": \"out\", \"our_words\": \"dote\"}]"
+  },
+  {
+   "about": "P-1df287b259c1",
+   "what": "summary_es",
+   "after": "Mujer de Onofre Aguiló y hermana de Joan Antoni Cortès. Le confiscaron 2.750 libras, aunque su marido no estaba preso. Su dote, ante el notario Josep Mateu en 1655, era de 2.848 libras.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-a-xuetes-dotes-confiscaciones-palabras-01): la tabla 3 (p. 308): «CORTÈS, TERESA, mujer de Onofre Aguiló | 1 600 resto marido | 2 750 | 2848 | Josep Mateu | 14-03-1655». Las 2.848 libras son la dote ante el notario.",
+   "before": "Casada; a ella le confiscaron una dote de 2.848 libras aunque su marido no estaba preso."
+  },
+  {
+   "about": "H-b6e0eb6e4129",
+   "what": "value",
+   "after": "recibe un legado de 1.600 libras, 800 de cada hermano, porque es doncella y «no sabe de negocios»",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-a-xuetes-dotes-confiscaciones-palabras-01): el estudio (p. 310) dice que recibe «un legado de 1 600 libras, 800 de cada hermano porque es doncella y como dice textualmente el acta “no sabe de negocios”». No dice que lo administren ellos.",
+   "before": "recibe 1.600 libras, que administran sus hermanos porque «no sabe de negocios»"
+  },
+  {
+   "about": "P-be5495d1760d",
+   "what": "summary_es",
+   "after": "Recibió un legado de 1.600 libras, 800 de cada hermano, porque era doncella y, según el acta, «no sabe de negocios».",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-a-xuetes-dotes-confiscaciones-palabras-01): el estudio (p. 310) dice que recibe «un legado de 1 600 libras, 800 de cada hermano porque es doncella y como dice textualmente el acta “no sabe de negocios”». No dice que lo administren ellos.",
+   "before": "Le tocaron 1.600 libras, que administraron sus hermanos porque, según se dice, no sabía de negocios."
+  },
+  {
+   "about": "H-03a715ff57a4",
+   "what": "date",
+   "after": "1679",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-a-xuetes-dotes-confiscaciones-palabras-01): la tabla se titula «Viudas reconciliadas en 1679 con patrimonio propio confiscado» (p. 304), y la p. 305 dice «confiscada en los autos de fe de 1679».",
+   "before": "1678"
+  },
+  {
+   "about": "H-08a1c731c432",
+   "what": "date",
+   "after": "1679",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-a-xuetes-dotes-confiscaciones-palabras-01): la tabla se titula «Viudas reconciliadas en 1679 con patrimonio propio confiscado» (p. 304), y la p. 305 dice «confiscada en los autos de fe de 1679».",
+   "before": "1678"
+  },
+  {
+   "about": "H-359747505837",
+   "what": "date",
+   "after": "1679",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-a-xuetes-dotes-confiscaciones-palabras-01): la tabla se titula «Viudas reconciliadas en 1679 con patrimonio propio confiscado» (p. 304), y la p. 305 dice «confiscada en los autos de fe de 1679».",
+   "before": "1678"
+  },
+  {
+   "about": "H-5a25ed07f9cf",
+   "what": "date",
+   "after": "1679",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-a-xuetes-dotes-confiscaciones-palabras-01): la tabla se titula «Viudas reconciliadas en 1679 con patrimonio propio confiscado» (p. 304), y la p. 305 dice «confiscada en los autos de fe de 1679».",
+   "before": "1678"
+  },
+  {
+   "about": "H-5c785f06a11d",
+   "what": "date",
+   "after": "1679",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-a-xuetes-dotes-confiscaciones-palabras-01): la tabla se titula «Viudas reconciliadas en 1679 con patrimonio propio confiscado» (p. 304), y la p. 305 dice «confiscada en los autos de fe de 1679».",
+   "before": "1678"
+  },
+  {
+   "about": "H-c09225a0adc4",
+   "what": "date",
+   "after": "1679",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-a-xuetes-dotes-confiscaciones-palabras-01): la tabla se titula «Viudas reconciliadas en 1679 con patrimonio propio confiscado» (p. 304), y la p. 305 dice «confiscada en los autos de fe de 1679».",
+   "before": "1678"
+  },
+  {
+   "about": "H-c30e7f3d0337",
+   "what": "date",
+   "after": "1679",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-a-xuetes-dotes-confiscaciones-palabras-01): la tabla se titula «Viudas reconciliadas en 1679 con patrimonio propio confiscado» (p. 304), y la p. 305 dice «confiscada en los autos de fe de 1679».",
+   "before": "1678"
+  },
+  {
+   "about": "H-cb323bc456c7",
+   "what": "date",
+   "after": "1679",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-a-xuetes-dotes-confiscaciones-palabras-01): la tabla se titula «Viudas reconciliadas en 1679 con patrimonio propio confiscado» (p. 304), y la p. 305 dice «confiscada en los autos de fe de 1679».",
+   "before": "1678"
+  },
+  {
+   "about": "H-f8e2077c5a43",
+   "what": "date",
+   "after": "1679",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-a-xuetes-dotes-confiscaciones-palabras-01): la tabla se titula «Viudas reconciliadas en 1679 con patrimonio propio confiscado» (p. 304), y la p. 305 dice «confiscada en los autos de fe de 1679».",
+   "before": "1678"
+  },
+  {
+   "about": "H-38f28518cfdf",
+   "what": "date",
+   "after": "1679",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-a-xuetes-dotes-confiscaciones-palabras-01): la tabla se titula «Viudas reconciliadas en 1679 con patrimonio propio confiscado» (p. 304), y la p. 305 dice «confiscada en los autos de fe de 1679».",
+   "before": "1678"
+  },
+  {
+   "about": "H-09a93778345b",
+   "what": "date",
+   "after": "1679",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-a-xuetes-dotes-confiscaciones-palabras-01): la tabla se titula «Viudas reconciliadas en 1679 con patrimonio propio confiscado» (p. 304), y la p. 305 dice «confiscada en los autos de fe de 1679».",
+   "before": "1678"
+  },
+  {
+   "about": "H-4f77d5573f79",
+   "what": "date",
+   "after": "1679",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-a-xuetes-dotes-confiscaciones-palabras-01): la tabla se titula «Viudas reconciliadas en 1679 con patrimonio propio confiscado» (p. 304), y la p. 305 dice «confiscada en los autos de fe de 1679».",
+   "before": "1678"
+  },
+  {
+   "about": "H-9ab830b9c976",
+   "what": "date",
+   "after": "1679",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-a-xuetes-dotes-confiscaciones-palabras-01): la tabla se titula «Viudas reconciliadas en 1679 con patrimonio propio confiscado» (p. 304), y la p. 305 dice «confiscada en los autos de fe de 1679».",
+   "before": "1678"
+  },
+  {
+   "about": "H-ad906f37d42f",
+   "what": "date",
+   "after": "1679",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-a-xuetes-dotes-confiscaciones-palabras-01): la tabla se titula «Viudas reconciliadas en 1679 con patrimonio propio confiscado» (p. 304), y la p. 305 dice «confiscada en los autos de fe de 1679».",
+   "before": "1678"
+  },
+  {
+   "about": "H-bb6b885d83ce",
+   "what": "date",
+   "after": "1679",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-a-xuetes-dotes-confiscaciones-palabras-01): la tabla se titula «Viudas reconciliadas en 1679 con patrimonio propio confiscado» (p. 304), y la p. 305 dice «confiscada en los autos de fe de 1679».",
+   "before": "1678"
+  },
+  {
+   "about": "H-c3b6a14fd353",
+   "what": "date",
+   "after": "1679",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-a-xuetes-dotes-confiscaciones-palabras-01): la tabla se titula «Viudas reconciliadas en 1679 con patrimonio propio confiscado» (p. 304), y la p. 305 dice «confiscada en los autos de fe de 1679».",
+   "before": "1678"
+  },
+  {
+   "about": "H-ded41350bbca",
+   "what": "date",
+   "after": "1679",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-a-xuetes-dotes-confiscaciones-palabras-01): la tabla se titula «Viudas reconciliadas en 1679 con patrimonio propio confiscado» (p. 304), y la p. 305 dice «confiscada en los autos de fe de 1679».",
+   "before": "1678"
+  },
+  {
+   "about": "H-db56a99a055b",
+   "what": "value",
+   "after": "Aguiló pagó 7.800 libras que el marqués debía a los hermanos Fontichelli, y recibió la tierra",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-b-aguilo-texto-palabras-02): Aguiló recibió la tierra «por 7.800 libras que éste pagó por una deuda del marqués de Campofranco con los hermanos Fontichelli» (p. 182, tabla 53).",
+   "before": "deudor"
+  },
+  {
+   "about": "P-2d20fed81e32",
+   "what": "summary_es",
+   "after": "Debía 7.800 libras a los hermanos Fontichelli. Las pagó Agustín Antonio Aguiló, que recibió Son Moix Blanc en 1731.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-b-aguilo-texto-palabras-02): Aguiló recibió la tierra «por 7.800 libras que éste pagó por una deuda del marqués de Campofranco con los hermanos Fontichelli» (p. 182, tabla 53).",
+   "before": "Su deuda dio Son Moix Blanc a Agustín Antonio Aguiló en 1731."
+  },
+  {
+   "about": "H-4aed2db4f142",
+   "what": "note",
+   "after": "Era el plan del viaje. Según el estudio, tomó en su lugar el camino de tierras valencianas.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-b-varios-buhoneros-gitanos-comicos-palabras-01): la carta era «para sus viajes a Santiago y a Roma. Sin embargo, en lugar de encaminarse a estos lugares, tomó camino a tierras valencianas»."
+  },
+  {
+   "about": "H-8d49bbdeb078",
+   "what": "note",
+   "after": "Era el plan del viaje. Según el estudio, tomó en su lugar el camino de tierras valencianas.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-b-varios-buhoneros-gitanos-comicos-palabras-01): la carta era «para sus viajes a Santiago y a Roma. Sin embargo, en lugar de encaminarse a estos lugares, tomó camino a tierras valencianas»."
+  },
+  {
+   "about": "P-64080e718487",
+   "what": "summary_es",
+   "after": "Conde de Egipto Menor con salvoconducto de Lleida de 24 de septiembre de 1471, para ir a Santiago y Roma. Según un estudio, tomó en su lugar el camino de tierras valencianas. Conocido por estudios.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-b-varios-buhoneros-gitanos-comicos-palabras-01): la carta era «para sus viajes a Santiago y a Roma. Sin embargo, en lugar de encaminarse a estos lugares, tomó camino a tierras valencianas».",
+   "before": "Conde de Egipto Menor con salvoconducto de Lleida de 24 de septiembre de 1471, camino de Santiago y Roma. Conocido por estudios."
+  },
+  {
+   "about": "H-a0afccbe87b5",
+   "what": "value",
+   "after": "accused",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-b-varios-buhoneros-gitanos-comicos-palabras-01): «se detiene a Juan de Salazar y Rodrigo de Pinedo en calidad de cómplices» (p. 102, n. 7). No dice que lo condenaran.",
+   "before": "convicted"
+  },
+  {
+   "about": "H-a0afccbe87b5",
+   "what": "outcomes",
+   "before": "[{\"code\": \"convicted\", \"date\": \"1521-11..1522\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-b-varios-buhoneros-gitanos-comicos-palabras-01): «se detiene a Juan de Salazar y Rodrigo de Pinedo en calidad de cómplices» (p. 102, n. 7). No dice que lo condenaran."
+  },
+  {
+   "about": "H-a0afccbe87b5",
+   "what": "modality",
+   "after": "charged",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-b-varios-buhoneros-gitanos-comicos-palabras-01): «se detiene a Juan de Salazar y Rodrigo de Pinedo en calidad de cómplices» (p. 102, n. 7). No dice que lo condenaran.",
+   "before": "ruled"
+  },
+  {
+   "about": "H-a0afccbe87b5",
+   "what": "note",
+   "after": "Este artículo solo dice que lo detuvieron como cómplice. Que lo ajusticiaron viene de otro documento.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-b-varios-buhoneros-gitanos-comicos-palabras-01): «se detiene a Juan de Salazar y Rodrigo de Pinedo en calidad de cómplices» (p. 102, n. 7). No dice que lo condenaran."
+  },
+  {
+   "about": "H-fd0006518864",
+   "what": "note",
+   "after": "El artículo de Escobedo (p. 159) da el año 1701. Los de 1702 a 1705 pueden venir del otro estudio citado, que no se ha vuelto a abrir.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (estudios-b-varios-buhoneros-gitanos-comicos-palabras-01): dice de Martín Gil-Gaínza Echagüe que fue «más tarde en 1701 arrendatario del estanco del tabaco del Reino de Mallorca» (p. 159)."
+  },
+  {
+   "about": "E-1397a0974750",
+   "what": "note",
+   "after": "La cifra está en duda: una segunda lectura cree ver 45.634 maravedís. La primera palabra está abreviada. Falta otra lectura.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (archivos-restantes-simancas-cedulas-palabras-01): la página (pp. 632-633) parece decir «q(uaren)ta e çinco myll e seysçientos e treynta e quatro mrs»."
+  }
+ ]
+}
