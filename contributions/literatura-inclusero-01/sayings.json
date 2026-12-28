@@ -1,0 +1,5119 @@
+{
+ "schema": 1,
+ "batch": "literatura-inclusero-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-28",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "literatura-inclusero-01/report.md"
+ ],
+ "notes": "¡Inclusero!, taken apart: who says what of whom, and whether they affirm it. The judgements by two readers, and four of the twenty-four texts taken apart twice.",
+ "texts": [
+  {
+   "key": "hijo-del-cacique",
+   "work_passages": [
+    "WP-940756d2dd90"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Paca, at her window, says that she will not be the boss's son's.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Jesús Alfredo Iniesta"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Paca",
+       "id": "CH-e907c281dc9d"
+      }
+     ],
+     "words": "Que me traigan y me lleven\nningún cuidado me da"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "cares about",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Paca",
+     "subject_ids": [
+      "CH-e907c281dc9d"
+     ],
+     "object": "being talked of"
+    },
+    {
+     "key": "s2",
+     "relation": "will belong to",
+     "kind": "becomes",
+     "holds": "not_said",
+     "subject": "Paca",
+     "subject_ids": [
+      "CH-e907c281dc9d"
+     ],
+     "object": "the son of the village boss"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Vicente",
+     "subject_ids": [
+      "CH-17277a15f41d"
+     ],
+     "object": "the son of the village boss"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "ningún cuidado me da"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "yo no he de ser para el hijo\ndel cacique del lugar",
+     "same_as": [
+      "PO-71be659538b2"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "el hijo\ndel cacique del lugar",
+     "same_as": [
+      "PO-71be659538b2"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "no-ha-conocido-a-sus-padres",
+   "work_passages": [
+    "WP-dba05bb34cb3"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "He guesses what is said of him, and she stops him before the word.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Jesús Alfredo Iniesta"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      },
+      {
+       "role": "addressee",
+       "who": "Paca",
+       "id": "CH-e907c281dc9d"
+      }
+     ],
+     "words": "¿Dirá que no he conocido\ná mis padres?"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomasa",
+       "id": "CH-6cc4cebaba46"
+      },
+      {
+       "role": "addressee",
+       "who": "Paca",
+       "id": "CH-e907c281dc9d"
+      }
+     ],
+     "words": "no he conocido\ná mis padres"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Paca",
+       "id": "CH-e907c281dc9d"
+      },
+      {
+       "role": "addressee",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      }
+     ],
+     "words": "Eso, sí.",
+     "answers": "y1"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      },
+      {
+       "role": "addressee",
+       "who": "Paca",
+       "id": "CH-e907c281dc9d"
+      }
+     ],
+     "words": "Y que soy un..."
+    },
+    {
+     "key": "y5",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Paca",
+       "id": "CH-e907c281dc9d"
+      },
+      {
+       "role": "addressee",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      }
+     ],
+     "words": "¡No, Ruperto!"
+    },
+    {
+     "key": "y6",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      },
+      {
+       "role": "addressee",
+       "who": "Paca",
+       "id": "CH-e907c281dc9d"
+      }
+     ],
+     "words": "Sí, Paca, sí; si te advierto\nque no lo niego"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "knew",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "his parents"
+    },
+    {
+     "key": "s2",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Tomasa",
+     "subject_ids": [
+      "CH-6cc4cebaba46"
+     ],
+     "object": "that he never knew his parents"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "something that he does not finish saying"
+    },
+    {
+     "key": "s4",
+     "relation": "is sorry about it for her more than for",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "himself"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no he conocido\ná mis padres",
+     "same_as": [
+      "PO-861437f8dcd1"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y3",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Eso, sí"
+    },
+    {
+     "key": "c3",
+     "saying": "y4",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "soy un..."
+    },
+    {
+     "key": "c4",
+     "saying": "y5",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "¡No, Ruperto!",
+     "same_as": [
+      "PO-9718fe102bff"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y6",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Sí, Paca, sí; si te advierto\nque no lo niego",
+     "same_as": [
+      "PO-f913ebe287a3"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y6",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "por ti\nlo siento más que por mí"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "Paca says that this is what her mother says.",
+     "answer": "y3",
+     "words": "Eso, sí"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "The word is inclusero",
+     "why_en": "Vicente says it later, and Ruperto finishes the same sentence with it on p. 42",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "y5",
+     "says_en": "She stops the word, and does not say that the fact is false",
+     "why_en": "She has just granted that he never knew his parents",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "mi-honra",
+   "work_passages": [
+    "WP-b68a6043825e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Born of dishonour, as they will say; his honour he has earned himself.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Jesús Alfredo Iniesta"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      },
+      {
+       "role": "addressee",
+       "who": "Paca",
+       "id": "CH-e907c281dc9d"
+      }
+     ],
+     "words": "Desde luego presumía\nque tu madre te diría\nque nací de la deshonra"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomasa",
+       "id": "CH-6cc4cebaba46"
+      },
+      {
+       "role": "addressee",
+       "who": "Paca",
+       "id": "CH-e907c281dc9d"
+      }
+     ],
+     "words": "nací de la deshonra"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "supposed that Tomasa would tell",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "Paca"
+    },
+    {
+     "key": "s2",
+     "relation": "was born of",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "dishonour",
+     "ideas": [
+      {
+       "idea": "infamous",
+       "word": "deshonra"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "has",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "honour that is only his",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "honra"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "inherited it with",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "the illustrious, pompous and empty name of a family or a man"
+    },
+    {
+     "key": "s5",
+     "relation": "earned his honour with",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "his own hand"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s4",
+     "to": "s5",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Desde luego presumía\nque tu madre te diría"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "nací de la deshonra",
+     "same_as": [
+      "PO-783f97d8a56a"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "pero ¿ves toda mi honra?\nEs mía, tan sólo mía",
+     "same_as": [
+      "PO-a286dfd5781c"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no la heredé con el nombre\nilustre, ampuloso, vano,\nde una familia ó un hombre",
+     "same_as": [
+      "PO-a286dfd5781c"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "la gané yo con mi mano",
+     "same_as": [
+      "PO-a286dfd5781c"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "no la heredé con el nombre\nilustre, ampuloso, vano,\nde una familia ó un hombre;\naunque á ti misma te asombre,\nla gané yo con mi mano",
+     "same_as": [
+      "PO-a286dfd5781c"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "By his hand he may mean his work",
+     "why_en": "He is a craftsman with an apprentice",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s4",
+     "what_en": "what honour is, if it can be earned: he does not say what he did",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "ladron-de-gente-buena",
+   "work_passages": [
+    "WP-32ad263c8c77"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Good birth does not keep anybody from being a thief.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Jesús Alfredo Iniesta"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      },
+      {
+       "role": "addressee",
+       "who": "Paca",
+       "id": "CH-e907c281dc9d"
+      }
+     ],
+     "words": "pero pude ser ladrón,\naun siendo de gente buena"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "could have been",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "a thief"
+    },
+    {
+     "key": "s2",
+     "relation": "is born of",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "good people"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s1",
+     "to": "s2"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "conditional",
+     "words": "pude ser ladrón",
+     "same_as": [
+      "PO-dfc4840c7a53"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "conditional",
+     "words": "aun siendo de gente buena",
+     "same_as": [
+      "PO-dfc4840c7a53"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "pude ser ladrón,\naun siendo de gente buena",
+     "same_as": [
+      "PO-dfc4840c7a53"
+     ]
+    }
+   ],
+   "markers": [
+    {
+     "words": "pude",
+     "effect": "contrary_to_fact",
+     "reach": [
+      {
+       "stance": "c1",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "aun siendo",
+     "effect": "contrary_to_fact",
+     "reach": [
+      {
+       "stance": "c2",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "Birth settles nothing about what a person does",
+     "why_en": "A thief may come of good people, and he, without a cradle, is none",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "no-tener-cuna",
+   "work_passages": [
+    "WP-d6c352254bf9"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-28",
+   "note_en": "To have no cradle is a disgrace, and he is neither murderer nor thief.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Jesús Alfredo Iniesta"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      },
+      {
+       "role": "addressee",
+       "who": "Paca",
+       "id": "CH-e907c281dc9d"
+      }
+     ],
+     "words": "Ya ves que el no tener cuna\nes imborrable baldón"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "having no cradle",
+     "object": "a disgrace that cannot be wiped out",
+     "subject_group": "LEG.FOUNDLING",
+     "ideas": [
+      {
+       "idea": "infamous",
+       "word": "baldón"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "has",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "a cradle"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "a murderer",
+     "ideas": [
+      {
+       "idea": "murderer",
+       "word": "asesino"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "a thief",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "ladrón"
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s3",
+     "to": "s2",
+     "from_denied": true,
+     "to_denied": true
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "contradicts",
+     "from": "s4",
+     "to": "s1",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "el no tener cuna\nes imborrable baldón",
+     "same_as": [
+      "PO-38ddb546d661"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "sin tener ninguna",
+     "same_as": [
+      "PO-5ae03c0ed877"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no soy, sin tener ninguna,\nni asesino",
+     "same_as": [
+      "PO-5ae03c0ed877"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no soy, sin tener ninguna,\nni asesino ni ladrón",
+     "same_as": [
+      "PO-5ae03c0ed877"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "no soy, sin tener ninguna,\nni asesino ni ladrón",
+     "same_as": [
+      "PO-5ae03c0ed877"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "pues yo, por mi corazón,\nno soy, sin tener ninguna,\nni asesino ni ladrón"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "He denies the crimes that people expect of a foundling, though nobody has charged him with them here",
+     "why_en": "«ni asesino ni ladrón»",
+     "sure": 2
+    },
+    {
+     "key": "i2",
+     "about": "c1",
+     "says_en": "He may be mocking what people say, more than granting it",
+     "why_en": "He goes on with «pues yo» and shows that he is neither",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "cuenta-su-nacimiento",
+   "work_passages": [
+    "WP-579f2673a590"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The mother has told of his birth, and the old man calls her wicked for it.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Jesús Alfredo Iniesta"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      },
+      {
+       "role": "addressee",
+       "who": "Tío Manuel",
+       "id": "CH-97d8b5a9b647"
+      }
+     ],
+     "words": "Sí, señor; ya le ha contado\nmi nacimiento á la Paca"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tío Manuel",
+       "id": "CH-97d8b5a9b647"
+      },
+      {
+       "role": "addressee",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      }
+     ],
+     "words": "¿Lo ves, Ruperto, lo ves?"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has told Paca",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Tomasa",
+     "subject_ids": [
+      "CH-6cc4cebaba46"
+     ],
+     "object": "how he was born"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Tomasa",
+     "subject_ids": [
+      "CH-6cc4cebaba46"
+     ],
+     "object": "very wicked",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "mala"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "sees",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "what she is like"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s1",
+     "to": "s2"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "ya le ha contado\nmi nacimiento á la Paca",
+     "same_as": [
+      "PO-7d696a0506ce"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Esa mujer es muy mala",
+     "same_as": [
+      "PO-85c595f23e43"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "¿Lo ves, Ruperto, lo ves?"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Esa mujer es muy mala",
+     "same_as": [
+      "PO-85c595f23e43"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y2",
+     "met": "beside",
+     "told_by": "text",
+     "note_en": "He does not answer about her: the old man goes on.",
+     "words": "¿Lo ves, Ruperto, lo ves?"
+    }
+   ]
+  },
+  {
+   "key": "hombre-trabajador",
+   "work_passages": [
+    "WP-8faf951fa5c1"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A working man and a woman who loves him.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Jesús Alfredo Iniesta"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      },
+      {
+       "role": "addressee",
+       "who": "Jesús",
+       "id": "CH-5918b3330597"
+      }
+     ],
+     "words": "¿Pues hay nada más hermoso,\nde lo que hay sobre la tierra,\nque un hombre trabajador\ny una mujer que le quiera?"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is finer than",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "something on earth",
+     "object": "a working man and a woman who loves him"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "¿Pues hay nada más hermoso,\nde lo que hay sobre la tierra,\nque un hombre trabajador\ny una mujer que le quiera?",
+     "same_as": [
+      "PO-f92a7d8e2d34"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "not_told",
+     "told_by": "reader",
+     "note_en": "Not in the passage. Jesús says that one works gladly when somebody is grateful for it."
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "He speaks of himself: he is the working man, and Paca the woman",
+     "why_en": "He has just told Jesús how much she loves him",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "aprendiz-de-ruperto",
+   "work_passages": [
+    "WP-58ed44eeb94e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A stage direction shows what they live from.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Jesús Alfredo Iniesta"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Miguel",
+     "subject_ids": [
+      "CH-e9612c4fe47d"
+     ],
+     "object": "the apprentice of Ruperto"
+    },
+    {
+     "key": "s2",
+     "relation": "sews",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Miguel",
+     "subject_ids": [
+      "CH-e9612c4fe47d"
+     ],
+     "object": "straps, at a small table in the street"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "MIGUEL (aprendiz de Ruperto)",
+     "same_as": [
+      "PO-85302d309f24"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "saca una mesa pequeña y un asiento y se pone á coser unas correas"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "Ruperto is a master with his own work",
+     "why_en": "He has an apprentice, who calls him «maestro»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "vicente-o-el-inclusero",
+   "work_passages": [
+    "WP-d8f1996fe40b"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "She must choose between a man with a name and «the inclusero».",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Jesús Alfredo Iniesta"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Vicente",
+       "id": "CH-17277a15f41d"
+      },
+      {
+       "role": "addressee",
+       "who": "Paca",
+       "id": "CH-e907c281dc9d"
+      }
+     ],
+     "words": "Dilo pronto, dilo, dí:\n¿me quieres por fin á mí\nó quieres al inclusero?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Paca",
+       "id": "CH-e907c281dc9d"
+      },
+      {
+       "role": "addressee",
+       "who": "Vicente",
+       "id": "CH-17277a15f41d"
+      }
+     ],
+     "words": "¡Suelta y no seas cruel!"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Vicente",
+       "id": "CH-17277a15f41d"
+      },
+      {
+       "role": "addressee",
+       "who": "Paca",
+       "id": "CH-e907c281dc9d"
+      }
+     ],
+     "words": "¿El inclusero ó Vicente?"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Paca",
+       "id": "CH-e907c281dc9d"
+      },
+      {
+       "role": "addressee",
+       "who": "Vicente",
+       "id": "CH-17277a15f41d"
+      }
+     ],
+     "words": "Como estuviera presente\nno dirías eso de él"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "loves",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Paca",
+     "subject_ids": [
+      "CH-e907c281dc9d"
+     ],
+     "object": "Vicente"
+    },
+    {
+     "key": "s2",
+     "relation": "loves",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Paca",
+     "subject_ids": [
+      "CH-e907c281dc9d"
+     ],
+     "object": "Ruperto"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "called",
+     "holds": "lasting",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "the inclusero"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s1",
+     "to": "s2"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Vicente",
+     "subject_ids": [
+      "CH-17277a15f41d"
+     ],
+     "object": "cruel"
+    },
+    {
+     "key": "s5",
+     "relation": "is there",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "would say",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Vicente",
+     "subject_ids": [
+      "CH-17277a15f41d"
+     ],
+     "object": "that of him"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s5",
+     "to": "s6",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "¿me quieres por fin á mí"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "quieres al inclusero",
+     "same_as": [
+      "PO-3fc2eb5ce149"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "al inclusero",
+     "same_as": [
+      "PO-3fc2eb5ce149"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "¿me quieres por fin á mí\nó quieres al inclusero?",
+     "same_as": [
+      "PO-3fc2eb5ce149"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "forbids",
+     "words": "no seas cruel"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "¿El inclusero ó Vicente?"
+    },
+    {
+     "key": "c7",
+     "saying": "y4",
+     "statement": "s5",
+     "stance": "conditional",
+     "words": "Como estuviera presente",
+     "same_as": [
+      "PO-c8d543f701a7"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y4",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "no dirías eso de él",
+     "same_as": [
+      "PO-c8d543f701a7"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y4",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "Como estuviera presente\nno dirías eso de él",
+     "same_as": [
+      "PO-c8d543f701a7"
+     ]
+    }
+   ],
+   "markers": [
+    {
+     "words": "Como estuviera",
+     "effect": "contrary_to_fact",
+     "reach": [
+      {
+       "stance": "c7",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "beside",
+     "told_by": "text",
+     "note_en": "She tells him to let go.",
+     "words": "¡Suelta y no seas cruel!"
+    },
+    {
+     "question": "y3",
+     "met": "beside",
+     "told_by": "text",
+     "note_en": "She does not choose yet: she defends Ruperto. A few lines later she says that she loves him more than her life.",
+     "words": "no dirías eso de él"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "He gives his own name and takes away the other man's",
+     "why_en": "«¿El inclusero ó Vicente?»",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c8",
+     "says_en": "She treats the word as an insult that needs courage",
+     "why_en": "She does not say that it is false",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "te-mancha-mi-mano",
+   "work_passages": [
+    "WP-508ee9cb12ec"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "He takes her fear for disgust.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Jesús Alfredo Iniesta"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      },
+      {
+       "role": "addressee",
+       "who": "Paca",
+       "id": "CH-e907c281dc9d"
+      }
+     ],
+     "words": "¿Te mancha mi mano?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Paca",
+       "id": "CH-e907c281dc9d"
+      },
+      {
+       "role": "addressee",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      }
+     ],
+     "words": "No.",
+     "answers": "y1"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "stains",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "the hand of Ruperto",
+     "object": "Paca"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "¿Te mancha mi mano?",
+     "same_as": [
+      "PO-3197acdb4f43"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "No.",
+     "same_as": [
+      "PO-6169c3251588"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "She says that it does not.",
+     "answer": "y2",
+     "words": "No."
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "He thinks at once of his birth when somebody draws back",
+     "why_en": "Paca is only hiding that Vicente has threatened to kill him",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "tienes-padre-y-eres-rico",
+   "work_passages": [
+    "WP-51234d61d43f"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-28",
+   "note_en": "What Ruperto lacks covers the other man's faults.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Jesús Alfredo Iniesta"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      },
+      {
+       "role": "addressee",
+       "who": "Vicente",
+       "id": "CH-17277a15f41d"
+      }
+     ],
+     "words": "(Natural.) No me extraña:\ntienes padre y eres rico"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Vicente",
+     "subject_ids": [
+      "CH-17277a15f41d"
+     ],
+     "object": "a father"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Vicente",
+     "subject_ids": [
+      "CH-17277a15f41d"
+     ],
+     "object": "rich",
+     "ideas": [
+      {
+       "idea": "rich",
+       "word": "rico"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "covers",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "having a father and money",
+     "object": "many faults"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s1",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "tienes padre",
+     "same_as": [
+      "PO-607cabde8dfd"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "eres rico",
+     "same_as": [
+      "PO-607cabde8dfd"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "eso tapa muchas faltas",
+     "same_as": [
+      "PO-607cabde8dfd"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "tienes padre y eres rico;\neso tapa muchas faltas",
+     "same_as": [
+      "PO-607cabde8dfd"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "In Ruperto it is the other way round: with no father, a man without faults is stained",
+     "why_en": "He says so on p. 10: no cradle, and neither thief nor murderer",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "si-vienes-de-gente-hidalga",
+   "work_passages": [
+    "WP-5cf5f7afa18f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The word is thrown at him for the first time.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Jesús Alfredo Iniesta"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Vicente",
+       "id": "CH-17277a15f41d"
+      },
+      {
+       "role": "addressee",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      }
+     ],
+     "words": "Que te digan en la inclusa\nsi vienes de gente hidalga"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      },
+      {
+       "role": "addressee",
+       "who": "Vicente",
+       "id": "CH-17277a15f41d"
+      }
+     ],
+     "words": "¡Ya lo has dicho!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "tells Ruperto",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the foundling hospital",
+     "object": "whether he comes of gentle blood"
+    },
+    {
+     "key": "s2",
+     "relation": "comes of",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "gentle blood",
+     "ideas": [
+      {
+       "idea": "noble",
+       "word": "hidalga"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "called",
+     "holds": "lasting",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "an inclusero"
+    },
+    {
+     "key": "s4",
+     "relation": "masters",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "a violent impulse"
+    },
+    {
+     "key": "s5",
+     "relation": "has said",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Vicente",
+     "subject_ids": [
+      "CH-17277a15f41d"
+     ],
+     "object": "it"
+    },
+    {
+     "key": "s6",
+     "relation": "can throw in his face",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Vicente",
+     "subject_ids": [
+      "CH-17277a15f41d"
+     ],
+     "object": "anything else",
+     "norm": "can"
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Vicente",
+     "subject_ids": [
+      "CH-17277a15f41d"
+     ],
+     "object": "a wretch"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "Que te digan en la inclusa",
+     "same_as": [
+      "PO-b01cfb833a99"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "si vienes de gente hidalga",
+     "same_as": [
+      "PO-b01cfb833a99"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "¡inclusero!",
+     "same_as": [
+      "PO-ccd5c0c7fe89"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "(Domina en seguida un impulso violento)"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "¡Ya lo has dicho!"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "No puedes echarme en cara\notra cosa",
+     "same_as": [
+      "PO-428218224cf9"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "miserable"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "Vicente means that he does not",
+     "why_en": "He sends him to ask at the place where children without parents are left",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c5",
+     "says_en": "He was waiting for the word",
+     "why_en": "Paca and he had already left it unsaid",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "inclusa-palabra-amarga",
+   "work_passages": [
+    "WP-9a7ac1ac1fae"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-28",
+   "note_en": "Alone, he says the name of the place.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Jesús Alfredo Iniesta"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      }
+     ],
+     "words": "¡Inclusa! Palabra llena\nde amargura para mí..."
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is full of",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the word Inclusa",
+     "object": "bitterness for him"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "¡Inclusa! Palabra llena\nde amargura para mí",
+     "same_as": [
+      "PO-e7cfc7384a96"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "que-pecado-he-cometido",
+   "work_passages": [
+    "WP-e4533547da42"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "His sin is his birth, and he judges his parents without knowing them.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Jesús Alfredo Iniesta"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      }
+     ],
+     "words": "¿Qué pecado he cometido\npara que nadie me quiera?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      }
+     ],
+     "words": "Lo comprendo: haber nacido\nde una mujer... una fiera,\ny un miserable bandido",
+     "answers": "y1"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has committed",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "some sin"
+    },
+    {
+     "key": "s2",
+     "relation": "love",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "people",
+     "object": "Ruperto",
+     "amount": "none"
+    },
+    {
+     "key": "s3",
+     "relation": "was born of",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "a woman who is a wild beast, and a wretched bandit"
+    },
+    {
+     "key": "s4",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the parents of Ruperto",
+     "subject_ids": [
+      "CH-423fb82e99cf"
+     ],
+     "object": "a wild beast and a wretched bandit"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s2",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "¿Qué pecado he cometido",
+     "same_as": [
+      "PO-1786d13e5e07"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "nadie me quiera",
+     "same_as": [
+      "PO-1786d13e5e07"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "haber nacido\nde una mujer... una fiera,\ny un miserable bandido",
+     "same_as": [
+      "PO-1786d13e5e07"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "una mujer... una fiera,\ny un miserable bandido",
+     "same_as": [
+      "PO-91af88066f5b"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Lo comprendo: haber nacido"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "He answers himself.",
+     "answer": "y2",
+     "words": "Lo comprendo: haber nacido"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "He counts as a sin what others did",
+     "why_en": "He asks what he has done, and names his birth",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s4",
+     "what_en": "who his parents were: nobody knows",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "quien-vivio-en-la-inclusa",
+   "work_passages": [
+    "WP-0809bc0d690a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "What awaits, in the street, whoever has lived in the foundling hospital.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Jesús Alfredo Iniesta"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      }
+     ],
+     "words": "que no teniendo padres,\nvivir es padecer las amarguras\nde una mancha imborrable"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "people in the street"
+      }
+     ],
+     "words": "con el asco que da lo despreciable"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "suffers by living",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "subject": "whoever has no parents",
+     "object": "the bitterness of a stain that cannot be wiped out",
+     "subject_group": "LEG.FOUNDLING",
+     "ideas": [
+      {
+       "idea": "tainted",
+       "word": "mancha"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is pointed at by",
+     "kind": "undergoes",
+     "holds": "often",
+     "subject": "whoever lived in the foundling hospital",
+     "object": "people, on going out into the street",
+     "subject_group": "LEG.FOUNDLING"
+    },
+    {
+     "key": "s3",
+     "relation": "shun the touch of",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "people",
+     "object": "whoever lived in the foundling hospital",
+     "object_group": "LEG.FOUNDLING"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "whoever lived in the foundling hospital",
+     "object": "something contemptible",
+     "subject_group": "LEG.FOUNDLING",
+     "ideas": [
+      {
+       "idea": "despised",
+       "word": "despreciable"
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "no teniendo padres,\nvivir es padecer las amarguras\nde una mancha imborrable",
+     "same_as": [
+      "PO-57d211a8f7bc"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "quien vivió en la inclusa,\ncuando sale á la calle\nla gente le señala con el dedo",
+     "same_as": [
+      "PO-716d4d32d13d"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "con gesto y mirada repugnantes\nhuye de su contacto",
+     "same_as": [
+      "PO-716d4d32d13d"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "con el asco que da lo despreciable",
+     "same_as": [
+      "PO-716d4d32d13d"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "huye de su contacto\ncon el asco que da lo despreciable",
+     "same_as": [
+      "PO-716d4d32d13d"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y2",
+     "says_en": "The contempt is what others feel, and he takes it up only to refuse it",
+     "why_en": "The next line is «¿Despreciable? ¡Jamás!»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "despreciable-jamas",
+   "work_passages": [
+    "WP-5346afdb4d7a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "He lets the world despise him, and will not do it himself.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Jesús Alfredo Iniesta"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      }
+     ],
+     "words": "¿Despreciable? ¡Jamás!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "contemptible",
+     "ideas": [
+      {
+       "idea": "despised",
+       "word": "Despreciable"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "knows",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the world",
+     "object": "that he has a sense of honour"
+    },
+    {
+     "key": "s3",
+     "relation": "has",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "more sense of honour than the air has atoms",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "vergüenza"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "despises",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "himself, knowing himself"
+    },
+    {
+     "key": "s5",
+     "relation": "is greater, finer and cleaner than",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the honour of Ruperto",
+     "object": "the honour that is inherited"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s5",
+     "to": "s4",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "¿Despreciable? ¡Jamás!",
+     "same_as": [
+      "PO-e024e4eb7af0"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "el mundo que no sabe\nque tengo más vergüenza\nque átomos tiene el aire"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "tengo más vergüenza\nque átomos tiene el aire"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "forbids",
+     "words": "mas despreciarme yo, que me conozco"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "mi honra, que es más grande,\nmás hermosa y más limpia\nque esa honra heredable",
+     "same_as": [
+      "PO-203ea42cba1b"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "mas despreciarme yo, que me conozco,\nyo que tengo mi honra"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "He keeps the words of clean blood, and gives them to what he has done",
+     "why_en": "«más limpia» is said of an honour that nobody left him",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "la-mancha-de-un-delito",
+   "work_passages": [
+    "WP-2a79f502f247"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The stain is seen on him, and the crime was of two others.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Jesús Alfredo Iniesta"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      }
+     ],
+     "words": "que nadie ha de mirarme\nporque me ven la mancha\nde un delito que hicieron dos infames!..."
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      },
+      {
+       "role": "addressee",
+       "who": "God"
+      }
+     ],
+     "words": "¿Qué culpa tengo yo, Dios poderoso"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "will look at",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "people",
+     "object": "Ruperto",
+     "amount": "none"
+    },
+    {
+     "key": "s2",
+     "relation": "see on Ruperto",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "people",
+     "object": "the stain of a crime"
+    },
+    {
+     "key": "s3",
+     "relation": "committed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the parents of Ruperto",
+     "subject_ids": [
+      "CH-423fb82e99cf"
+     ],
+     "object": "a crime"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s1",
+     "to_denied": true
+    },
+    {
+     "key": "s4",
+     "relation": "is to blame for",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "having been thrown away"
+    },
+    {
+     "key": "s5",
+     "relation": "tore off and threw away like a rag",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the parents of Ruperto",
+     "subject_ids": [
+      "CH-423fb82e99cf"
+     ],
+     "object": "a piece of her own flesh"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "nadie ha de mirarme"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "me ven la mancha\nde un delito",
+     "same_as": [
+      "PO-3eeb4706d5a2"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "un delito que hicieron dos infames",
+     "same_as": [
+      "PO-3eeb4706d5a2"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "nadie ha de mirarme\nporque me ven la mancha"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "¿Qué culpa tengo yo",
+     "same_as": [
+      "PO-7a756c446134"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "una mala madre\nse arrancase un pedazo de su entraña\ny lo mismo que un trapo lo arrojase",
+     "same_as": [
+      "PO-09d573133022"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y2",
+     "met": "silent",
+     "told_by": "reader",
+     "note_en": "God does not answer. The scene ends with him saying that he will kill himself if his life goes on so."
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "The question means that he has none",
+     "why_en": "He names the two who did it",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s5",
+     "what_en": "how he was left, and where: he says only that he was thrown into the street",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "la-inclusa-no-mancha",
+   "work_passages": [
+    "WP-c5482b61fbe9"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The old man says that birth stains nobody, and that to bear a blow does.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Jesús Alfredo Iniesta"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tío Manuel",
+       "id": "CH-97d8b5a9b647"
+      },
+      {
+       "role": "addressee",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      }
+     ],
+     "words": "No mancha el origen,\nni la inclusa mancha"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "stains",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "origin",
+     "object": "a person",
+     "object_group": "LEG.FOUNDLING"
+    },
+    {
+     "key": "s2",
+     "relation": "stains",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the foundling hospital",
+     "object": "a person",
+     "object_group": "LEG.FOUNDLING"
+    },
+    {
+     "key": "s3",
+     "relation": "is dishonoured by",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "subject": "a person",
+     "object": "the infamy of others",
+     "amount": "none"
+    },
+    {
+     "key": "s4",
+     "relation": "must kill",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "whoever is a man and is struck"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "to put up with it",
+     "object": "a stain"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s2",
+     "to": "s5",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "No mancha el origen",
+     "same_as": [
+      "PO-79c9c7c9dead"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "ni la inclusa mancha",
+     "same_as": [
+      "PO-79c9c7c9dead"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "nadie se deshonra\ncon ajena infamia",
+     "same_as": [
+      "PO-79c9c7c9dead"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "si eres hombre\ny te pegan, mata"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "aguantarse, ¡esa,\nesa es una mancha!"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "ni la inclusa mancha;\nnadie se deshonra\ncon ajena infamia;\npero si eres hombre\ny te pegan, mata:\naguantarse, ¡esa,\nesa es una mancha!"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "He takes the stain off birth, and leaves it on a man who does not avenge himself",
+     "why_en": "He has just given him the knife",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "casarse-con-la-paca",
+   "work_passages": [
+    "WP-2b80229d3458"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The boss laughs at the thought of the marriage.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Jesús Alfredo Iniesta"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Señor Cleto",
+       "id": "CH-55bfe65a9a57"
+      },
+      {
+       "role": "addressee",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      }
+     ],
+     "words": "¿Cómo piensas\nque un hijo del señor Cleto\nva á casarse con... la Paca?"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "will marry",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Vicente",
+     "subject_ids": [
+      "CH-17277a15f41d"
+     ],
+     "object": "Paca"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "un hijo del señor Cleto\nva á casarse con... la Paca",
+     "same_as": [
+      "PO-7db4df8e2b23"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "not_told",
+     "told_by": "reader",
+     "note_en": "Not in the passage. Ruperto says that he can find no word that is clean of poison."
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "His son wants her as a pastime",
+     "why_en": "He has just called it «un entretenimiento\nde Vicente»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "acuerdate-de-quien-eres",
+   "work_passages": [
+    "WP-8cce02502b89"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-28",
+   "note_en": "He reminds him what he is without naming it.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Jesús Alfredo Iniesta"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Señor Cleto",
+       "id": "CH-55bfe65a9a57"
+      },
+      {
+       "role": "addressee",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      }
+     ],
+     "words": "¡Acuérdate de quién eres!"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      },
+      {
+       "role": "addressee",
+       "who": "Señor Cleto",
+       "id": "CH-55bfe65a9a57"
+      }
+     ],
+     "words": "Sí, señor, sí; lo recuerdo;\nno se me olvida un instante",
+     "answers": "y1"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "must remember",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "who he is"
+    },
+    {
+     "key": "s2",
+     "relation": "remembers",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "who he is"
+    },
+    {
+     "key": "s3",
+     "relation": "forgets",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "who he is"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "¡Acuérdate de quién eres!",
+     "same_as": [
+      "PO-e85e2c82f0a4"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "lo recuerdo",
+     "same_as": [
+      "PO-ee112187f73b"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no se me olvida un instante",
+     "same_as": [
+      "PO-ee112187f73b"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "He says that he never forgets it.",
+     "answer": "y2",
+     "words": "Sí, señor, sí; lo recuerdo"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "He means that he is an inclusero",
+     "why_en": "Ruperto begs him at once not to say the word",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "no-diga-la-palabra",
+   "work_passages": [
+    "WP-db0bbcf9f2f2"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "He begs the boss not to say it.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Jesús Alfredo Iniesta"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      },
+      {
+       "role": "addressee",
+       "who": "Señor Cleto",
+       "id": "CH-55bfe65a9a57"
+      }
+     ],
+     "words": "aunque tenga la palabra\nen sus labios verdinegros,\nno la suelte, no la diga,\nno la diga, señor Cleto"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has on his lips",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Señor Cleto",
+     "subject_ids": [
+      "CH-55bfe65a9a57"
+     ],
+     "object": "the word"
+    },
+    {
+     "key": "s2",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Señor Cleto",
+     "subject_ids": [
+      "CH-55bfe65a9a57"
+     ],
+     "object": "the word"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s2",
+     "to": "s1",
+     "from_denied": true
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Señor Cleto",
+     "subject_ids": [
+      "CH-55bfe65a9a57"
+     ],
+     "object": "the village boss"
+    },
+    {
+     "key": "s4",
+     "relation": "has",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Señor Cleto",
+     "subject_ids": [
+      "CH-55bfe65a9a57"
+     ],
+     "object": "influence and money",
+     "ideas": [
+      {
+       "idea": "rich",
+       "word": "dinero"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "aunque tenga la palabra\nen sus labios verdinegros",
+     "same_as": [
+      "PO-49dcc968e392"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "forbids",
+     "words": "no la suelte, no la diga",
+     "same_as": [
+      "PO-49dcc968e392"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "aunque tenga la palabra\nen sus labios verdinegros,\nno la suelte, no la diga",
+     "same_as": [
+      "PO-49dcc968e392"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Usted será muy... cacique",
+     "same_as": [
+      "PO-e1ee1edff570"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "tendrá influencia y dinero",
+     "same_as": [
+      "PO-e1ee1edff570"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "not_told",
+     "told_by": "reader",
+     "note_en": "Not in the passage. Cleto does not say the word, and leaves with a threat."
+    }
+   ]
+  },
+  {
+   "key": "aunque-soy-un-inclusero",
+   "work_passages": [
+    "WP-93c1fb90c7ee"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "He says the word himself, and what he is besides.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Jesús Alfredo Iniesta"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      },
+      {
+       "role": "addressee",
+       "who": "Señor Cleto",
+       "id": "CH-55bfe65a9a57"
+      }
+     ],
+     "words": "y nunca hable con desprecio\nni de mí, ni de la Paca"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "speaks with contempt of",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Señor Cleto",
+     "subject_ids": [
+      "CH-55bfe65a9a57"
+     ],
+     "object": "Ruperto and Paca"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "called",
+     "holds": "lasting",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "an inclusero"
+    },
+    {
+     "key": "s3",
+     "relation": "has",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "a heart and feelings"
+    },
+    {
+     "key": "s4",
+     "relation": "has",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "a sense of honour",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "vergüenza"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "has",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "a great soul",
+     "ideas": [
+      {
+       "idea": "good",
+       "word": "alma grande"
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s3",
+     "to": "s2"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s1",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "forbids",
+     "words": "nunca hable con desprecio\nni de mí, ni de la Paca"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "aunque soy un... inclusero",
+     "same_as": [
+      "PO-fa7345a35824"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "también tengo corazón\ny vergüenza y sentimientos",
+     "same_as": [
+      "PO-0f926f5a4049"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "vergüenza",
+     "same_as": [
+      "PO-0f926f5a4049"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "un alma grande",
+     "same_as": [
+      "PO-0f926f5a4049"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "aunque soy un... inclusero,\ntambién tengo corazón",
+     "same_as": [
+      "PO-0f926f5a4049"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "que aunque soy un... inclusero,\ntambién tengo corazón"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "not_told",
+     "told_by": "reader",
+     "note_en": "Not in the passage. Cleto says that he would not speak so to Vicente."
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "«También» answers a belief that such people have none of it",
+     "why_en": "Nobody has said so in words",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "la-punalada",
+   "work_passages": [
+    "WP-256e0277f1bc"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The word is said again, and he kills the man who says it.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Jesús Alfredo Iniesta"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Vicente",
+       "id": "CH-17277a15f41d"
+      },
+      {
+       "role": "addressee",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      }
+     ],
+     "words": "¡Inclusero!"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Vicente",
+       "id": "CH-17277a15f41d"
+      },
+      {
+       "role": "addressee",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      }
+     ],
+     "words": "¡Al fin tiene que ser!"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      },
+      {
+       "role": "addressee",
+       "who": "Vicente",
+       "id": "CH-17277a15f41d"
+      }
+     ],
+     "words": "¡Maldito seas!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "called",
+     "holds": "lasting",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "an inclusero"
+    },
+    {
+     "key": "s2",
+     "relation": "pushes aside",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "Paca, beside himself"
+    },
+    {
+     "key": "s3",
+     "relation": "draws",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Vicente",
+     "subject_ids": [
+      "CH-17277a15f41d"
+     ],
+     "object": "a knife"
+    },
+    {
+     "key": "s4",
+     "relation": "has to come",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the fight",
+     "object": "at last",
+     "norm": "must"
+    },
+    {
+     "key": "s5",
+     "relation": "stabs",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "Vicente"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "Vicente",
+     "subject_ids": [
+      "CH-17277a15f41d"
+     ],
+     "object": "cursed"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "¡Inclusero!",
+     "same_as": [
+      "PO-110cab55c6d8"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "(Fuera de sí, apartando á Paca.)"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "(Sacando un cuchillo.)"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "¡Al fin tiene que ser!"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "(Dándole una puñalada.)"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "¡Maldito seas!"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "It is the word that sets him off, before he sees the knife",
+     "why_en": "The stage direction puts him beside himself first, and Vicente draws afterwards",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "el-solo-se-mato",
+   "work_passages": [
+    "WP-0e90e9053173"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Two people take the blame, and he puts it on contempt.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Jesús Alfredo Iniesta"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Señor Cleto",
+       "id": "CH-55bfe65a9a57"
+      },
+      {
+       "role": "addressee",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      }
+     ],
+     "words": "¡Asesino!"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Paca",
+       "id": "CH-e907c281dc9d"
+      },
+      {
+       "role": "addressee",
+       "who": "Señor Cleto",
+       "id": "CH-55bfe65a9a57"
+      }
+     ],
+     "words": "¡No es él!"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tío Manuel",
+       "id": "CH-97d8b5a9b647"
+      },
+      {
+       "role": "addressee",
+       "who": "the people there"
+      }
+     ],
+     "words": "¡Yo soy el criminal!"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ruperto",
+       "id": "CH-d61f8d08c580"
+      },
+      {
+       "role": "addressee",
+       "who": "the people there"
+      }
+     ],
+     "words": "¡Mentira!\nEl sólo se mató con esta faca"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Ruperto",
+     "subject_ids": [
+      "CH-d61f8d08c580"
+     ],
+     "object": "a murderer"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Tío Manuel",
+     "subject_ids": [
+      "CH-97d8b5a9b647"
+     ],
+     "object": "the criminal"
+    },
+    {
+     "key": "s3",
+     "relation": "killed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Vicente",
+     "subject_ids": [
+      "CH-17277a15f41d"
+     ],
+     "object": "himself with this knife"
+    },
+    {
+     "key": "s4",
+     "relation": "will kill",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "whoever tries to wound his soul with base contempt",
+     "object": "himself",
+     "amount": "all"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "¡Asesino!",
+     "same_as": [
+      "PO-b363706e4702"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "¡No es él!"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "¡Yo soy el criminal!"
+    },
+    {
+     "key": "c4",
+     "saying": "y4",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "¡Mentira!"
+    },
+    {
+     "key": "c5",
+     "saying": "y4",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "El sólo se mató con esta faca"
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "se matará todo el que intente\ncon villano desprecio herirme el alma",
+     "same_as": [
+      "PO-00840ee671fd"
+     ]
+    }
+   ],
+   "markers": [
+    {
+     "words": "se mató",
+     "effect": "contrary_to_fact",
+     "reach": [
+      {
+       "stance": "c5",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "He killed him, and says that whoever insults him so brings it on himself",
+     "why_en": "The stage direction of the scene before has him give the stab",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c3",
+     "says_en": "He lies to save him",
+     "why_en": "He was not there when the stab was given",
+     "sure": 3
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "work": "WK-f38a050ada1e",
+   "speaker": "the play, which has no narrator",
+   "name_es": "La obra, que no tiene narrador",
+   "name_en": "The play, which has no narrator",
+   "stands": "other"
+  },
+  {
+   "work": "WK-f38a050ada1e",
+   "speaker": "Paca",
+   "name_es": "Paca",
+   "name_en": "Paca",
+   "stands": "other"
+  },
+  {
+   "work": "WK-f38a050ada1e",
+   "speaker": "Ruperto",
+   "name_es": "Ruperto",
+   "name_en": "Ruperto",
+   "stands": "own"
+  },
+  {
+   "work": "WK-f38a050ada1e",
+   "speaker": "Tomasa",
+   "name_es": "Tomasa",
+   "name_en": "Tomasa",
+   "stands": "other"
+  },
+  {
+   "work": "WK-f38a050ada1e",
+   "speaker": "Tío Manuel",
+   "name_es": "Tío Manuel",
+   "name_en": "Tío Manuel",
+   "stands": "other"
+  },
+  {
+   "work": "WK-f38a050ada1e",
+   "speaker": "Vicente",
+   "name_es": "Vicente",
+   "name_en": "Vicente",
+   "stands": "other"
+  },
+  {
+   "work": "WK-f38a050ada1e",
+   "speaker": "people in the street",
+   "name_es": "La gente de la calle",
+   "name_en": "People in the street",
+   "stands": "other"
+  },
+  {
+   "work": "WK-f38a050ada1e",
+   "speaker": "Señor Cleto",
+   "name_es": "Señor Cleto",
+   "name_en": "Señor Cleto",
+   "stands": "other"
+  }
+ ],
+ "voice_people": [
+  {
+   "work": "WK-f38a050ada1e",
+   "speaker": "Paca",
+   "id": "CH-e907c281dc9d",
+   "how": "is"
+  },
+  {
+   "work": "WK-f38a050ada1e",
+   "speaker": "Ruperto",
+   "id": "CH-d61f8d08c580",
+   "how": "is"
+  },
+  {
+   "work": "WK-f38a050ada1e",
+   "speaker": "Tomasa",
+   "id": "CH-6cc4cebaba46",
+   "how": "is"
+  },
+  {
+   "work": "WK-f38a050ada1e",
+   "speaker": "Tío Manuel",
+   "id": "CH-97d8b5a9b647",
+   "how": "is"
+  },
+  {
+   "work": "WK-f38a050ada1e",
+   "speaker": "Vicente",
+   "id": "CH-17277a15f41d",
+   "how": "is"
+  },
+  {
+   "work": "WK-f38a050ada1e",
+   "speaker": "Señor Cleto",
+   "id": "CH-55bfe65a9a57",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "character": "CH-d61f8d08c580",
+   "rank": "commoner",
+   "living": "craft"
+  },
+  {
+   "character": "CH-e907c281dc9d",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-6cc4cebaba46",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-b796ca82c9ef",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-e9612c4fe47d",
+   "rank": "commoner",
+   "living": "craft"
+  },
+  {
+   "character": "CH-5918b3330597",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-17277a15f41d",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-97d8b5a9b647",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-55bfe65a9a57",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-423fb82e99cf",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-d36b9fc15eda",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "work": "WK-f38a050ada1e",
+   "speaker": "the play, which has no narrator",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "work": "WK-f38a050ada1e",
+   "speaker": "people in the street",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "not_stated"
+  }
+ ],
+ "judgements": [
+  {
+   "record": "CH-d61f8d08c580",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-e907c281dc9d",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-6cc4cebaba46",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-b796ca82c9ef",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-e9612c4fe47d",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "The play gives him no part of his own: he sews and carries messages."
+  },
+  {
+   "record": "CH-5918b3330597",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "covers": "whole",
+   "reading_2": "neither",
+   "settled": "mixed",
+   "why_en": "He helps his friend, and the play laughs at him as a husband."
+  },
+  {
+   "record": "CH-17277a15f41d",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-97d8b5a9b647",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "covers": "whole",
+   "reading_2": "well",
+   "settled": "mixed",
+   "why_en": "He says that the foundling hospital does not stain and takes the blame, and he also gives the knife and advises a beating."
+  },
+  {
+   "record": "CH-55bfe65a9a57",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-423fb82e99cf",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-d36b9fc15eda",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-71be659538b2",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-71be659538b2",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "To turn somebody down is not to speak against them."
+  },
+  {
+   "record": "PO-861437f8dcd1",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-861437f8dcd1",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-9718fe102bff",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-9718fe102bff",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-f913ebe287a3",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-f913ebe287a3",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-783f97d8a56a",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-783f97d8a56a",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-a286dfd5781c",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-a286dfd5781c",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-dfc4840c7a53",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-dfc4840c7a53",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "neither",
+   "why_en": "He speaks of what he might have been, and praises nobody."
+  },
+  {
+   "record": "PO-38ddb546d661",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-38ddb546d661",
+   "matter": "favour",
+   "reading_1": "mixed",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "He grants it only to say the opposite in the next line, and that counts neither way."
+  },
+  {
+   "record": "PO-5ae03c0ed877",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-5ae03c0ed877",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-7d696a0506ce",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-7d696a0506ce",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-85c595f23e43",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-85c595f23e43",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-f92a7d8e2d34",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-f92a7d8e2d34",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-85302d309f24",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-85302d309f24",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-3fc2eb5ce149",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-3fc2eb5ce149",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-c8d543f701a7",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-c8d543f701a7",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-3197acdb4f43",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-3197acdb4f43",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-6169c3251588",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-6169c3251588",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-607cabde8dfd",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-607cabde8dfd",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-b01cfb833a99",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-b01cfb833a99",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-ccd5c0c7fe89",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-ccd5c0c7fe89",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-428218224cf9",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-428218224cf9",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-e7cfc7384a96",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-e7cfc7384a96",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-1786d13e5e07",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-1786d13e5e07",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-91af88066f5b",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "not_stated",
+   "settled": "not_stated",
+   "why_en": "He never knew them, so nothing says what power lies between them."
+  },
+  {
+   "record": "PO-91af88066f5b",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-57d211a8f7bc",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-57d211a8f7bc",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-716d4d32d13d",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-716d4d32d13d",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-e024e4eb7af0",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-e024e4eb7af0",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-203ea42cba1b",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-203ea42cba1b",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-3eeb4706d5a2",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-3eeb4706d5a2",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-7a756c446134",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-7a756c446134",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-09d573133022",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "not_stated",
+   "settled": "not_stated",
+   "why_en": "He never knew them, so nothing says what power lies between them."
+  },
+  {
+   "record": "PO-09d573133022",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-79c9c7c9dead",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-79c9c7c9dead",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-7db4df8e2b23",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-7db4df8e2b23",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-e85e2c82f0a4",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-e85e2c82f0a4",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-ee112187f73b",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-ee112187f73b",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-49dcc968e392",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-49dcc968e392",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "neither",
+   "why_en": "He only asks him not to say the word."
+  },
+  {
+   "record": "PO-e1ee1edff570",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-e1ee1edff570",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "He grants the influence and the money only to set his own heart against them."
+  },
+  {
+   "record": "PO-fa7345a35824",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-fa7345a35824",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-0f926f5a4049",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-0f926f5a4049",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-110cab55c6d8",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-110cab55c6d8",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-b363706e4702",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-b363706e4702",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-00840ee671fd",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-00840ee671fd",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-d0f39849b2a5",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "beside",
+   "settled": "self",
+   "why_en": "He speaks of himself, and reports what her mother will have said."
+  },
+  {
+   "record": "SC-d0f39849b2a5",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "neither",
+   "why_en": "He reports it to set against it the honour that he has earned."
+  },
+  {
+   "record": "SC-86776fbd0fd2",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-86776fbd0fd2",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-11c13c8c0edf",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-11c13c8c0edf",
+   "matter": "favour",
+   "reading_1": "mixed",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "He grants it only to say the opposite in the next line, and that counts neither way."
+  },
+  {
+   "record": "SC-af662d321008",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-af662d321008",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-c43bdfa4ba05",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-c43bdfa4ba05",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-429da73527b4",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-429da73527b4",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-0c1c62b62f3a",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-0c1c62b62f3a",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-4a39ce9359df",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "beside",
+   "settled": "self",
+   "why_en": "He reports what people feel while he shows his own side, so the side is his. Both readers judged the whole passage so."
+  },
+  {
+   "record": "SC-4a39ce9359df",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "bad",
+   "settled": "good",
+   "why_en": "He reports the disgust to complain of it. Both readers judged the whole passage so."
+  },
+  {
+   "record": "SC-c8c66ae7d01a",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-c8c66ae7d01a",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-c8116e64177b",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-c8116e64177b",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-758c372d88c3",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-758c372d88c3",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-e7e2858a099f",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-e7e2858a099f",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  }
+ ],
+ "placed": [
+  {
+   "record": "SC-d0f39849b2a5",
+   "words": "nací de la deshonra",
+   "group": "LEG.FOUNDLING",
+   "about": "person"
+  },
+  {
+   "record": "SC-86776fbd0fd2",
+   "words": "pero ¿ves toda mi honra?\nEs mía, tan sólo mía",
+   "group": "LEG.FOUNDLING",
+   "about": "person"
+  },
+  {
+   "record": "SC-af662d321008",
+   "words": "no soy, sin tener ninguna,\nni asesino",
+   "group": "LEG.FOUNDLING",
+   "about": "person"
+  },
+  {
+   "record": "SC-c43bdfa4ba05",
+   "words": "no soy, sin tener ninguna,\nni asesino ni ladrón",
+   "group": "LEG.FOUNDLING",
+   "about": "person"
+  },
+  {
+   "record": "SC-429da73527b4",
+   "words": "si vienes de gente hidalga",
+   "group": "LEG.FOUNDLING",
+   "about": "person"
+  },
+  {
+   "record": "SC-c8c66ae7d01a",
+   "words": "¿Despreciable? ¡Jamás!",
+   "group": "LEG.FOUNDLING",
+   "about": "person"
+  },
+  {
+   "record": "SC-c8116e64177b",
+   "words": "tengo más vergüenza\nque átomos tiene el aire",
+   "group": "LEG.FOUNDLING",
+   "about": "person"
+  },
+  {
+   "record": "SC-758c372d88c3",
+   "words": "vergüenza",
+   "group": "LEG.FOUNDLING",
+   "about": "person"
+  },
+  {
+   "record": "SC-e7e2858a099f",
+   "words": "un alma grande",
+   "group": "LEG.FOUNDLING",
+   "about": "person"
+  }
+ ],
+ "trait_ideas": [
+  {
+   "record": "PO-783f97d8a56a",
+   "words": "nací de la deshonra",
+   "idea": "infamous"
+  },
+  {
+   "record": "PO-a286dfd5781c",
+   "words": "mi honra",
+   "idea": "honest"
+  },
+  {
+   "record": "PO-38ddb546d661",
+   "words": "imborrable baldón",
+   "idea": "infamous"
+  },
+  {
+   "record": "PO-5ae03c0ed877",
+   "words": "asesino",
+   "idea": "murderer",
+   "against": true
+  },
+  {
+   "record": "PO-5ae03c0ed877",
+   "words": "ladrón",
+   "idea": "thief",
+   "against": true
+  },
+  {
+   "record": "PO-85c595f23e43",
+   "words": "muy mala",
+   "idea": "bad"
+  },
+  {
+   "record": "PO-3197acdb4f43",
+   "words": "mancha",
+   "idea": "tainted"
+  },
+  {
+   "record": "PO-607cabde8dfd",
+   "words": "rico",
+   "idea": "rich"
+  },
+  {
+   "record": "PO-b01cfb833a99",
+   "words": "gente hidalga",
+   "idea": "noble"
+  },
+  {
+   "record": "PO-91af88066f5b",
+   "words": "fiera",
+   "idea": "beast_or_thing"
+  },
+  {
+   "record": "PO-91af88066f5b",
+   "words": "miserable bandido",
+   "idea": "bandit"
+  },
+  {
+   "record": "PO-57d211a8f7bc",
+   "words": "mancha imborrable",
+   "idea": "tainted"
+  },
+  {
+   "record": "PO-716d4d32d13d",
+   "words": "despreciable",
+   "idea": "despised"
+  },
+  {
+   "record": "PO-e024e4eb7af0",
+   "words": "Despreciable",
+   "idea": "despised",
+   "against": true
+  },
+  {
+   "record": "PO-203ea42cba1b",
+   "words": "más limpia",
+   "idea": "honest"
+  },
+  {
+   "record": "PO-3eeb4706d5a2",
+   "words": "mancha",
+   "idea": "tainted"
+  },
+  {
+   "record": "PO-7a756c446134",
+   "words": "culpa",
+   "idea": "criminal",
+   "against": true
+  },
+  {
+   "record": "PO-09d573133022",
+   "words": "mala madre",
+   "idea": "bad"
+  },
+  {
+   "record": "PO-79c9c7c9dead",
+   "words": "mancha",
+   "idea": "tainted",
+   "against": true
+  },
+  {
+   "record": "PO-e1ee1edff570",
+   "words": "influencia y dinero",
+   "idea": "rich"
+  },
+  {
+   "record": "PO-0f926f5a4049",
+   "words": "vergüenza",
+   "idea": "honest"
+  },
+  {
+   "record": "PO-0f926f5a4049",
+   "words": "alma grande",
+   "idea": "good"
+  },
+  {
+   "record": "PO-b363706e4702",
+   "words": "Asesino",
+   "idea": "murderer"
+  }
+ ]
+}
