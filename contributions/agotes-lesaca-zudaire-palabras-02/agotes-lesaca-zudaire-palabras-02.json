@@ -1,0 +1,92 @@
+{
+ "schema": 3,
+ "batch": "agotes-lesaca-zudaire-palabras-02",
+ "study": "agotes",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "agotes-lesaca-zudaire-palabras-02/report.md"
+ ],
+ "passages": [
+  {
+   "key": "pad",
+   "source": "zu",
+   "page": "p. 421",
+   "text": "El primer vastago de Juan y Margarita queda consignado así [...] En años sucesivos se nombran María, M.a Cecilia, Jn Bautista y Juan hijos de los mismos padres. [...] entre los padrinos de estos hijos de agotes figuren algunos nombres de importancia como Jn Bta Valentena casado con una Urdanibia y escribano real.",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "mar",
+   "source": "zu",
+   "page": "p. 421",
+   "text": "Otro matrimonio Miquelchipirena —Recarte (o Erecarte) originario de Lesaca, tienen 6 hijos; al margen se lee \"agotes\" [...] \"En dos de mayo de mil seis settenta y ds baptice a Maria de Miquelchipirena hia legitima de Balthasar de Miguelchipirena y Maria de Recarte (Giecos) [...]\". A su hermana Margarita se le aplica el calificativo de gieca, como a sus padres",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-1113775b27be",
+   "passage": "pad",
+   "relation": "supports",
+   "reason": "«estos hijos de agotes» are the children of Juan de Maestruarena and Margarita de Miguelchipirena, and he was godfather to one of them."
+  },
+  {
+   "claim": "H-d942d87e019b",
+   "passage": "pad",
+   "relation": "supports",
+   "reason": "«estos hijos de agotes» are the children of Juan de Maestruarena and Margarita de Miguelchipirena, and he was godfather to one of them."
+  },
+  {
+   "claim": "H-3d7fa605babf",
+   "passage": "mar",
+   "relation": "supports",
+   "reason": "Margarita is sister of María, whose father is Balthasar."
+  },
+  {
+   "claim": "H-a6a11bcf7bd0",
+   "passage": "mar",
+   "relation": "supports",
+   "reason": "Margarita is sister of María, whose mother is María de Recarte, also written Erecarte."
+  },
+  {
+   "claim": "H-79dea442c00a",
+   "passage": "mar",
+   "relation": "supports",
+   "reason": "She is one of the six children written down as «agotes», and is called «gieca, como a sus padres»."
+  }
+ ],
+ "readings": [
+  {
+   "source": "zu",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "agotes-lesaca-zudaire-palabras-02/report.md",
+   "not_copied": "Only the lines above were copied. The rest of the study belongs to its author."
+  }
+ ],
+ "sources": {
+  "zu": {
+   "id": "F-75a505a707f6",
+   "type": "article",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/15778.pdf",
+   "method": "study",
+   "title": "Notas para una demografía de Lesaca (siglo XVII), por C. Zudaire"
+  }
+ }
+}

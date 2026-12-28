@@ -1,0 +1,118 @@
+{
+ "schema": 3,
+ "batch": "conversos-santangel-mallorca-palabras-02",
+ "study": "conversos_lepers",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "conversos-santangel-mallorca-palabras-02/report.md"
+ ],
+ "passages": [
+  {
+   "key": "vid",
+   "source": "pi",
+   "page": "p. 31",
+   "text": "el que llamamos Luis de Santángel II –padre de Luis de Santángel III, escribano de ración de Fernando el católico– [...] Aparece también en escena, en 1459, comerciando con dicho Santángel, el comerciante mallorquín Joan Vidal",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "ocr_corrected",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "mue",
+   "source": "pi",
+   "page": "p. 31",
+   "text": "el que llamamos Luis de Santángel II –padre de Luis de Santángel III, escribano de ración de Fernando el católico– [...] Muerto su padre en 1476, aparece a partir de entonces como su heredero universal",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "ocr_corrected",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "jai",
+   "source": "pi",
+   "page": "p. 32",
+   "text": "Otro hermano de Luis de Santángel III, llamado Jaime, también aparece detectado en Mallorca hacia 1466-67 [...] Sabemos de Galcerán algunas cosas más. Es el hijo menor de Luis Santángel II. Su padre, viéndole menos dotado para los negocios que sus hermanos Luis y Jaime",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "ocr_corrected",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "bac",
+   "source": "pi",
+   "page": "p. 33",
+   "text": "Por los datos que nos ofrece la talla o imposición tributaria de 1478 [...] en la misma Ylla d’en Baco en que vive Galcerán Santángel, encontramos a los hijos del mercader Bellviure [...] y al mercader Francesc Vallseca, hijo del famoso cartógrafo Gabriel Valseca",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "ocr_corrected",
+    "gap_skipped"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-13205100a8d4",
+   "passage": "vid",
+   "relation": "supports",
+   "reason": "He was trading with Luis de Santángel II in 1459."
+  },
+  {
+   "claim": "H-c845e01d83c4",
+   "passage": "mue",
+   "relation": "supports",
+   "reason": "«Muerto su padre en 1476», said of the father of Luis de Santángel III."
+  },
+  {
+   "claim": "H-48e70df5f82f",
+   "passage": "jai",
+   "relation": "supports",
+   "reason": "Jaime is brother of Luis III and of Galcerán, who is son of Luis II."
+  },
+  {
+   "claim": "H-9e4380b43ce1",
+   "passage": "bac",
+   "relation": "supports",
+   "reason": "Both were in the same block of houses in the levy of 1478."
+  }
+ ],
+ "readings": [
+  {
+   "source": "pi",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "conversos-santangel-mallorca-palabras-02/report.md",
+   "not_copied": "Only the lines above were copied. The rest of the study belongs to its author."
+  }
+ ],
+ "sources": {
+  "pi": {
+   "id": "F-874e300b8929",
+   "type": "article",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/2672913.pdf",
+   "method": "study",
+   "shelfmark": "R. Piña Homs, MRAMEGH, vol. octavo"
+  }
+ }
+}

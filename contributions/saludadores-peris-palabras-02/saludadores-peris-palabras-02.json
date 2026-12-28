@@ -1,0 +1,122 @@
+{
+ "schema": 3,
+ "batch": "saludadores-peris-palabras-02",
+ "study": "several",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "saludadores-peris-palabras-02/report.md"
+ ],
+ "passages": [
+  {
+   "key": "ere",
+   "source": "peris",
+   "page": "p. 75",
+   "text": "En 1663 el visitador eclesiástico que fue a la parroquia de Erenchún (Álava), donde existía una saludadora, mandó [...]:\n“…damos comisión al cura para que repela y eche del dicho lugar y los demás de este arciprestazgo de Eguilaz donde supiere anda la dicha saludadora, y no la admita a exercer el dicho oficio en que se ocupa hasta que parezca ante el ordinario",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "lag",
+   "source": "peris",
+   "page": "p. 76",
+   "text": "El concejo de Lagrán (Álava) pagaba a una saludadora en 1605, de acuerdo con el contrato hecho con ella, dos fanegas y media de trigo al año que entonces valían 42 reales",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "jae",
+   "source": "peris",
+   "page": "p. 78",
+   "text": "Algunos de ellos fueron condenados por la Inquisición pero sólo por carecer de licencia o tenerla falsificada, como aquel individuo de Jaén que decía tener título de saludador y al ser procesado en 1776 declaró que se lo había hecho un catalán por cuatro reales",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-daee481457bd",
+   "passage": "ere",
+   "relation": "supports",
+   "reason": "«una saludadora», in 1663."
+  },
+  {
+   "claim": "H-25a46d81ef11",
+   "passage": "ere",
+   "relation": "supports",
+   "reason": "The order is about her: she must stop until she comes before the judge of the bishop."
+  },
+  {
+   "claim": "H-ae4c8043a0f7",
+   "passage": "lag",
+   "relation": "supports",
+   "reason": "«una saludadora en 1605»."
+  },
+  {
+   "claim": "H-21a1df50dd45",
+   "passage": "lag",
+   "relation": "supports",
+   "reason": "The council paid her."
+  },
+  {
+   "claim": "H-2c11a0270807",
+   "passage": "lag",
+   "relation": "supports",
+   "reason": "The pay, the year and the contract are in the sentence."
+  },
+  {
+   "claim": "H-49723812d2fd",
+   "passage": "jae",
+   "relation": "supports",
+   "reason": "He is one of «ellos», the saludadores, and said that he had the title, in 1776."
+  },
+  {
+   "claim": "H-a9e1046236c6",
+   "passage": "jae",
+   "relation": "supports",
+   "reason": "«al ser procesado en 1776»."
+  },
+  {
+   "claim": "H-66087a0c3dab",
+   "passage": "jae",
+   "relation": "supports",
+   "reason": "He declared that a Catalan had made the title for four reales."
+  }
+ ],
+ "readings": [
+  {
+   "source": "peris",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "saludadores-peris-palabras-02/report.md",
+   "not_copied": "Only the lines above were copied. The rest of the study belongs to its author."
+  }
+ ],
+ "sources": {
+  "peris": {
+   "id": "F-2d3f80411640",
+   "type": "article",
+   "url": "https://funjdiaz.net/folklore/pdf/rf339.pdf",
+   "method": "study",
+   "title": "Peris Barrio, Revista de Folklore 339 (2009)"
+  }
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "schema": 3,
+ "batch": "agotes-roncal-idoate-palabras-02",
+ "study": "agotes",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "agotes-roncal-idoate-palabras-02/report.md"
+ ],
+ "passages": [
+  {
+   "key": "n7",
+   "source": "ido",
+   "page": "p. 491, n. 7",
+   "text": "En un proceso de 1613, se hace mención [...] de Juan Arnal de Salvatierra, de Miguel Az, de Villarreal, de Aragón",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "aco",
+   "source": "ido",
+   "page": "pp. 495-496",
+   "text": "proceso de 1613, ventilado entre Juan y Domingo Borra, habitantes en Roncal, Domingo, y Juan de Acós, junto con Juan de Aragués, de Burgui, de una parte, y el valle de Roncal [...] En cuanto a los Acós, eran hijos de Miguel de Acós, de Villarreal de Aragón y de María de Lascún, ya difuntos.",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "sen",
+   "source": "ido",
+   "page": "p. 511, apéndice n.º 8",
+   "text": "Fallamos atentos los autos y meritos del dicho processo y lo que del resulta, que deuemos de entretener y entretenemos y anparamos a los dichos Juan Borra, Juan y Domingo Acos, y Juan de Aragues demandante, en la possesión vel quassi en que an estado y estan de lleuar el riuete colorado en los capotes, [...] y de juntarse en los escannos de las yglesias de las dichas dos villas [...] miercoles a veynte y tres de marzo del anno mil seiscientos y honze",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "ver",
+   "source": "ido",
+   "page": "p. 501",
+   "text": "VERDUN.—Juan, fustero, Pedro Despes, su yerno, Miguel, hijo de Juan",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-e1f8026ea4d4",
+   "passage": "n7",
+   "relation": "supports",
+   "reason": "«Juan Arnal de Salvatierra»."
+  },
+  {
+   "claim": "H-3f0b30ed248a",
+   "passage": "n7",
+   "relation": "supports",
+   "reason": "«Miguel Az, de Villarreal, de Aragón»."
+  },
+  {
+   "claim": "H-5cbd8d8902b1",
+   "passage": "aco",
+   "relation": "supports",
+   "reason": "«los Acós» of the lawsuit are Domingo and Juan de Acós, named on p. 495, and p. 496 says whose sons they were."
+  },
+  {
+   "claim": "H-ccea1ade71e9",
+   "passage": "aco",
+   "relation": "supports",
+   "reason": "«los Acós» of the lawsuit are Domingo and Juan de Acós, named on p. 495, and p. 496 says whose sons they were."
+  },
+  {
+   "claim": "H-a5b322e1416c",
+   "passage": "aco",
+   "relation": "supports",
+   "reason": "«Miguel de Acós, de Villarreal de Aragón»."
+  },
+  {
+   "claim": "H-b5c58052a600",
+   "passage": "sen",
+   "relation": "supports",
+   "reason": "The court protects Juan Borra and Juan and Domingo Acós, on 23 March 1611."
+  },
+  {
+   "claim": "H-6e760ab95286",
+   "passage": "ver",
+   "relation": "supports",
+   "reason": "«fustero» is a carpenter. Idoate says so on p. 491: «carpinteros que eran o fusteros»."
+  }
+ ],
+ "readings": [
+  {
+   "source": "ido",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "agotes-roncal-idoate-palabras-02/report.md",
+   "not_copied": "The rest of the study was not copied: it belongs to its author. The judgment is printed whole on pp. 510-511."
+  }
+ ],
+ "sources": {
+  "ido": {
+   "id": "F-db55b99203b0",
+   "title": "Florencio Idoate, «Agotes en los valles de Roncal y Baztán», Príncipe de Viana 33 (1948), pp. 489-513",
+   "type": "article",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/2252673.pdf",
+   "method": "study"
+  }
+ }
+}

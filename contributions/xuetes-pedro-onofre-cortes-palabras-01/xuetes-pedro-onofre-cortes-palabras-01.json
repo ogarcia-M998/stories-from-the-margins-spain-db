@@ -1,0 +1,55 @@
+{
+ "schema": 3,
+ "batch": "xuetes-pedro-onofre-cortes-palabras-01",
+ "study": "xuetas",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "xuetes-pedro-onofre-cortes-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "pap",
+   "source": "s1",
+   "page": "f. 134v, img 286",
+   "image_from": 286,
+   "folio": "134v",
+   "text": "Papel que presento el reo.\nCon el nombre inefable de Jesus, y de su Madre Maria, á cuyo suplico que me de luz y gracia para [¿açertar?] una buena Confession General pr descargo de mi alma y conciencia Amen Jesus.\nYo Pedro Onofre Cortes me confiesso en Dios nro señr. Jesu Christo y en su humilde Madre Virgen Maria [...] por medio de este Confession General tanto de culpas proprias, como de agenas, y otros peccados\n[...]\nMas me acuso que siendo de edad de diez y nueve, o veynte años poco mas o menos Mi madre me enseñó la ley de Moyses, de que tengo fecha confession al S.to Tribunal, de que tambien tengo la penitencia yo cumplida, y la absolucion de todos los peccados echos y confessados ya",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-d8f9786fa9c7",
+   "passage": "pap",
+   "relation": "supports",
+   "reason": "The page is headed «Papel que presento el reo», and the writer names himself, «Yo Pedro Onofre Cortes», and calls it a «Confession General» of his own guilt and that of others."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "xuetes-pedro-onofre-cortes-palabras-01/report.md",
+   "not_copied": "Only image 286 was read. All the other images were not read for this batch."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AHN, Inquisición, 1705, Exp.15",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3563737",
+   "type": "case_file",
+   "method": "image"
+  }
+ }
+}
