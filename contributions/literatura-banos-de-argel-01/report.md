@@ -1043,3 +1043,7 @@ que no le tiene el de Argel.
 - **La impresión de 1615 de Ocho comedias y ocho entremeses nuevos.** Es la primera. Aquí se leyó la edición de 1915, que dice guardar su ortografía. Visto en: la portada de esta edición.
 - **El trato de Argel, la otra comedia de Cervantes sobre los cautivos.** Trata del mismo mundo y está por leer entera. Diría qué cambió en la segunda. Visto en: las notas de esta edición, que la citan.
 - **Los documentos sobre las obras de la Merced y los rescates en Argel.** La obra nombra a fray Jorge de Olivar y a fray Rodrigo de Arce como redentores (p. 343). Un registro diría a quiénes rescataron. Visto en: p. 343 de esta edición.
+
+## Las frases sueltas con una idea (añadido el 28 de diciembre de 2026)
+
+Al desmontar el texto, 92 frases llevan una idea y un grupo (que alguien es honrado, ladrón, pobre…). De cada una se juzga ahora qué poder tiene quien habla y si habla a favor o en contra, como ya se hacía con los retratos. 26 toman las dos lecturas de un retrato con las mismas palabras. Las demás las leyeron dos lectores, sin ver el segundo lo que puso el primero. Coincidieron en 118 juicios de 132. Donde no, la razón está en `sayings.json`. Cómo se hizo: [informe de las frases](../literatura-frases-01/report.md).

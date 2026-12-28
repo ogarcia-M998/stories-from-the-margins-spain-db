@@ -601,3 +601,7 @@ CEN. El te guie, y te dè mas paciencia con los tuyos. Alla yran estas putas ate
 
 - **La Comedia de Calisto y Melibea, Burgos, 1499, y las primeras tragicomedias.** Aquí se ha leído una impresión de cien años después. Falta comparar qué dicen las primeras en los lugares copiados. La reimpresión de 1902 está digitalizada y no se pudo abrir desde aquí. Visto en: https://archive.org/details/comediadecalisto00rojauoft (solo la ficha).
 - **Lo que la Inquisición mandó quitar de La Celestina.** En esta impresión siguen enteros «Yo Melibeo soy», el fraile de la moza, los abades y los obispos que se quitan el bonete. Hay que ver si las impresiones de 1632 y 1633 los conservan. Visto en: https://archive.org/details/TragicomediaDeCalistoYMelibea1632 y https://archive.org/details/TragicomediaDeCalistoYMelibea1633 (solo las fichas).
+
+## Las frases sueltas con una idea (añadido el 28 de diciembre de 2026)
+
+Al desmontar el texto, 56 frases llevan una idea y un grupo (que alguien es honrado, ladrón, pobre…). De cada una se juzga ahora qué poder tiene quien habla y si habla a favor o en contra, como ya se hacía con los retratos. 12 toman las dos lecturas de un retrato con las mismas palabras. Las demás las leyeron dos lectores, sin ver el segundo lo que puso el primero. Coincidieron en 82 juicios de 88. Donde no, la razón está en `sayings.json`. Cómo se hizo: [informe de las frases](../literatura-frases-01/report.md).
