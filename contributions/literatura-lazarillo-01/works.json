@@ -1,0 +1,2464 @@
+{
+ "schema": 1,
+ "batch": "literatura-lazarillo-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-28",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "literatura-lazarillo-01/report.md"
+ ],
+ "notes": "La vida de Lazarillo de Tormes, read whole. The words come from the images of the edition corrected by leave of the Inquisition (Madrid, 1573). It leaves out the one sentence that says that the stepfather is a slave, which is taken from an edition of 1884.",
+ "works": [
+  {
+   "key": "lazarillo-de-tormes",
+   "title": "La vida de Lazarillo de Tormes, y de sus fortunas y adversidades",
+   "author": "Anónimo",
+   "form": "novel",
+   "language": "es",
+   "truth": "presented_as_true",
+   "discourse": "literary",
+   "read": "whole",
+   "first_printed": "1554",
+   "groups": [],
+   "read_note_es": "Leída de principio a fin en el texto por máquina de una edición de 1922, que añade entre corchetes los trozos que solo están en la impresión de Alcalá. Los pasajes que aquí se copian se leyeron en las imágenes de la edición de Madrid, 1573, y uno en las de una edición de 1884.",
+   "dates_note_es": "La edición de 1922 (H. J. Chaytor) dice en su introducción que hay tres impresiones de 1554, de Burgos, Amberes y Alcalá. Aquí no se ha abierto ninguna de las tres.",
+   "summary_es": "Lázaro cuenta su vida en una carta. Su padre, molinero, es preso por robar y muere en una guerra. Su madre, lavandera, tiene un hijo con Zaide, un hombre negro y esclavo que roba para darles de comer; a él lo azotan y le echan grasa ardiendo, y a ella le prohíben acogerlo. Lázaro guía a un ciego que vive de rezar por dinero, lo mata de hambre y le pega, y a quien él acaba estrellando contra un poste. Sirve después a un clérigo avaro y a un escudero sin nada, para quien pide limosna en Toledo, hasta que la ciudad echa a los pobres de fuera y los azota. Con otros amos sube poco a poco, y acaba de pregonero, casado con la criada de un arcipreste y sordo a lo que se dice de ella.",
+   "summary_en": "Lázaro tells his life in a letter. His father, a miller, is jailed for stealing and dies in a war. His mother, a washerwoman, has a son with Zaide, a black enslaved man who steals to feed them; he is flogged and burnt with hot fat, and she is forbidden to take him in. Lázaro leads a blind man who lives by saying prayers for money, starves him and beats him, and whom he ends up sending head first into a post. He then serves a miserly priest and a squire who has nothing, and begs in Toledo to feed him, until the city drives out the poor from elsewhere and flogs them. With other masters he climbs little by little, and ends as town crier, married to the servant of an archpriest and deaf to what is said about her."
+  }
+ ],
+ "editions": [
+  {
+   "key": "laz-1573",
+   "work": "lazarillo-de-tormes",
+   "title": "Lazarillo de Tormes castigado. Impresso con licencia, del Consejo de la santa Inquisicion, y con preuilegio de su Magestad, para los reynos de Castilla y Aragon (en: Propaladia de Bartolome de Torres Naharro, y Lazarillo de Tormes)",
+   "place": "Madrid",
+   "printer": "Pierres Cosin",
+   "year": "1573",
+   "edition_kind": "later",
+   "url": "https://archive.org/details/propaladiadebart00torr",
+   "page_images_es": "https://archive.org/details/propaladiadebart00torr/page/n788/mode/1up",
+   "opened_on": "2026-12-28",
+   "read_from": "image",
+   "reuse": "free",
+   "holder": "Boston Public Library",
+   "note_es": "Ocupa los folios 373 a 417. El aviso al lector (f. 374r) dice que el libro estaba prohibido, que se leía e imprimía fuera, y que «se emendo de algunas cosas porque se hauia prohibido». Comparada con los textos de 1884 y 1922, le faltan la frase que llama esclavo a Zaide y los capítulos del fraile de la Merced y del buldero."
+  },
+  {
+   "key": "laz-1884",
+   "work": "lazarillo-de-tormes",
+   "title": "El Lazarillo de Tormes de D. D.-H. de Mendoza, con un estudio crítico por D. M. de Toro y Gómez",
+   "place": "París",
+   "printer": "Garnier",
+   "year": "1884",
+   "edition_kind": "later",
+   "url": "https://archive.org/details/ellazarillodetor00toro",
+   "page_images_es": "https://archive.org/details/ellazarillodetor00toro/page/12/mode/1up",
+   "opened_on": "2026-12-28",
+   "read_from": "image",
+   "reuse": "free",
+   "holder": "University of Toronto, Robarts Library",
+   "note_es": "Pone la novela a nombre de Diego Hurtado de Mendoza. Se usa solo para la frase que falta en la de 1573."
+  }
+ ],
+ "passages": [
+  {
+   "key": "lz-padre",
+   "edition": "laz-1573",
+   "page": "f. 376r-376v",
+   "image": 789,
+   "text": "achacaron a mi padre ciertas sangrias mal hechas en los costales de los que alli a moler venian. Porlo qual fue preso y confessô, y no nego, y padecio persecucion por justicia. Espéro en Dios, que está en la gloria pues el euangelio los lláma bienauenturados. En éste tiempo se hizo cierta armada contra Moros, entre los quales fue mi padre, que a la sazon estaua desterrado por el desastre ya dicho, con cargo de azemilero de vn cauallero que alla fue, y con su señor como leal criado fenecio su vida.",
+   "read_from": "image"
+  },
+  {
+   "key": "lz-madre",
+   "edition": "laz-1573",
+   "page": "f. 376v",
+   "image": 790,
+   "text": "Mi biuda madre como sin marido, y sin abrigo se viesse, determinô arrimarse a los buenos por ser vno d'ellos, y vinose a biuir a la ciudad, y alquilô vna casilla, y metiose a guisar de comer a ciertos estudiantes, y lauaua la ropa a ciertos moços de cauallos del Comendador de la Madalena. Demanera que frequentando las cauallerizas, ella y vn hombre moreno de aquellos q(ue) las bestias curauan vinieron en conocimiento.",
+   "read_from": "image"
+  },
+  {
+   "key": "lz-miedo",
+   "edition": "laz-1573",
+   "page": "f. 377r",
+   "image": 791,
+   "text": "Yo al principio de su entrada pesauame con el, y auiale miedo, viendo el color y mal gesto que tenia: mas desque vi que co(n) su venida mejoraua el comer, fuyle queriendo bie(n) porque siempre traya pan: pedaços de carne, y el inuierno leños a que nos calentauamos. Demanera, que continuando la possada, y conuersacion: mi madre vino a darme d(e)l vn negrito muy bonito: el qual yo brincaua, y ayudaua a acallar.",
+   "read_from": "image"
+  },
+  {
+   "key": "lz-coco",
+   "edition": "laz-1573",
+   "page": "f. 377r",
+   "image": 791,
+   "text": "Y acuerdome, qu'estando el negro de mi padrastro, trebejando con el moçuelo: como el niño via a mi madre y a mi blancos, y a el no, huya del con miedo para mi madre, y señalando con el dedo, dezia, mama coco. Y el respo(n)dio rie(n)do, o hide puta ruyn. Yo au(n)que bien mochacho notê aq(ue)lla palabra de mi hermanico: y dixe éntre mi: quantos deue d'auer enel mundo, que huye(n) de otros, porque no se vee(n) a si mismos.",
+   "read_from": "image"
+  },
+  {
+   "key": "lz-hurtos",
+   "edition": "laz-1573",
+   "page": "f. 377r-377v",
+   "image": 791,
+   "text": "Quiso nuestra fortuna que la conuersacion del Zayde, que assi se llamaua, llego a oydos del mayordomo, y hecha pesquisa, hallóse que la mitad por medio de la ceuada que para las bestias le dauan hurtaua: y saluados, leña, almohaças, ma(n)diles: y las mantas, y sauanas de los cauallos hazia perdidas, y qua(n)do otra cosa no podia, las bestias desherraua, y con todo esto acudia a mi madre para criar a mi hermanico, y prouosele quanto digo, y aun mas,",
+   "read_from": "image"
+  },
+  {
+   "key": "lz-pena",
+   "edition": "laz-1573",
+   "page": "f. 377v",
+   "image": 792,
+   "text": "Al triste de mi padrastro açotaron, y pringaro(n), y a mi madre pusiero(n) pena por justicia sobre el acostu(m)brado ce(n)tenario, qu'en casa d(e)l sobredicho come(n)dador no entrasse, ni al lastimado Zayde en la suya acogiesse. Por no echar la soga tras el caldero, la triste se esforçô y cu(m)plio la sentencia, y por euitar peligro, y quitarse de malas le(n)guas se fue a seruir a los q(ue) al presente biuia(n) enel meson d(e) la solana: y alli padecie(n)do mil importunidades se acabô de criar mi hermanico,",
+   "read_from": "image"
+  },
+  {
+   "key": "lz-esclavo",
+   "edition": "laz-1884",
+   "page": "p. 12-13",
+   "image": 22,
+   "text": "No nos maravillemos de un clérigo, ni de un fraile, porque el uno hurta de los pobres, y el otro de casa para sus devotas, y para ayuda de otro tanto, cuando á un pobre esclavo el amor le animaba á esto;",
+   "read_from": "image"
+  },
+  {
+   "key": "lz-entrega",
+   "edition": "laz-1573",
+   "page": "f. 378r",
+   "image": 793,
+   "text": "Eneste tiempo vino a possar al meson vn ciego, el qual parecie(n)dole, que yo seria para adestralle, me pidio a mi madre, y ella m'encomendo a el, dizie(n)dole como era hijo d(e) vn bue(n) ho(m)bre: el qual por ensalçar la fê, hauia muerto en la de los Gelues, y q(ue) ella co(n)fiaua en Dios, no saldria peor ho(m)bre q(ue) mi padre, y q(ue) le rogaua, me tratasse bien, y mirasse por mi: pues era huerfano. El respondio q(ue) assi lo haria, y q(ue) me recebia, no por moço, sino por hijo.",
+   "read_from": "image"
+  },
+  {
+   "key": "lz-toro",
+   "edition": "laz-1573",
+   "page": "f. 378v",
+   "image": 794,
+   "text": "y como sintio, que tenia la cabeça par de la piedra: affirmô rezio la mano, y diome vna gra(n) calabaçada enel diablo del Toro: que mas de tres dias me turô el dolor d(e) la cornada: y dixome: necio, aprénde: qu'el moço del ciego vn punto ha de saber mas que el diablo: y rio mucho de la burla.",
+   "read_from": "image"
+  },
+  {
+   "key": "lz-alumbro",
+   "edition": "laz-1573",
+   "page": "f. 379r",
+   "image": 795,
+   "text": "y fue assi, que despues de Dios, éste me dio la vida, y siendo ciego me alumbrô, y adestrô en la carrera de biuir. Huelgo de contar a vuessa merced éstas niñerias, para mostrar quanta virtud sea saber los hombres subir siendo baxos: y dexarse baxar siendo altos, quanto vicio. Pues torna(n)do al bueno de mi ciego: y contando sus cosas: vuessa merced sepa, que desde que Dios crio el mundo: ninguno formô mas astuto, ni sagaz, en su officio era vn aguila: ciento y tantas oraciones sabia de coro,",
+   "read_from": "image"
+  },
+  {
+   "key": "lz-ganancia",
+   "edition": "laz-1573",
+   "page": "f. 379v",
+   "image": 796,
+   "text": "Con esto andauase todo el mundo tras el, especialme(n)te mugeres, que qua(n)to les dezia creyan, d'estas sacaua el grandes prouechos, con las artes q(ue) digo, y ganaua mas en vn mes, que cien ciegos en vn año. Mas tambien quiero que sepa vuessa merced, que con todo lo que adquiria, y tenia, jamas, tan auariento, ni mezquino hombre no vi, tanto que me mataua a mi de hambre,",
+   "read_from": "image"
+  },
+  {
+   "key": "lz-jarro",
+   "edition": "laz-1573",
+   "page": "f. 382r",
+   "image": 801,
+   "text": "Desde aquella hora, quise mal al mal ciego, y au(n)que me queria y regalaua, y me curaua, bien vi, que se auia holgado del cruel castigo.",
+   "read_from": "image"
+  },
+  {
+   "key": "lz-caminos",
+   "edition": "laz-1573",
+   "page": "f. 382v",
+   "image": 802,
+   "text": "Y en esto, yo sie(m)pre le lleuaua por los peores caminos, y adrede por le hazer mal y daño, si auia piedras, por ellas, si lodo, por lo mas alto, que aunq(ue) yo no yua por lo mas enxuto, me holgaua de q(ue)brarme a mi vn ojo, por q(ue)brar dos, al que ninguno tenia.",
+   "read_from": "image"
+  },
+  {
+   "key": "lz-pesar",
+   "edition": "laz-1573",
+   "page": "f. 386v",
+   "image": 810,
+   "text": "Mas el pronostico del ciego no salio me(n)tiroso, que despues aca muchas vezes me acuerdo d'aquel ho(m)bre: que sin duda, deuia tener espiritu de profecia, y me pesa de los sinsabores que le hize, aunque bien se lo pague,",
+   "read_from": "image"
+  },
+  {
+   "key": "lz-poste",
+   "edition": "laz-1573",
+   "page": "f. 387v",
+   "image": 812,
+   "text": "Aun apenas lo hauia acabado de dezir, quando se abalança el pobre ciego, como cabron, y de toda su fuerça arreméte, tomando vn pásso atras de corrida, para hazer mayor salto, y da co(n) la cabeça enel poste, que sono tan rezio como si diera con vna gran calabaça, y cayô luego para atras medio muerto, y hendida la cabeça. Como, olistes la lo(n)ganiza, y no el poste? ole, ole, le dixe yo: y déxole en poder de mucha ge(n)te q(ue) lo hauia ydo a socorrer,",
+   "read_from": "image"
+  },
+  {
+   "key": "lz-calderero",
+   "edition": "laz-1573",
+   "page": "f. 391r",
+   "image": 819,
+   "text": "vn dia qu'el cuytado, ruyn y lazerado de mi amo auia ydo fuera del lugar, llegose a cáso a mi puerta vn calderero, el qual yo creo que fue angel embiado a mi porla mano d(e) Dios en aquel habito, preguntome si tenia algo que adobar,",
+   "read_from": "image"
+  },
+  {
+   "key": "lz-ensalma",
+   "edition": "laz-1573",
+   "page": "f. 398r",
+   "image": 833,
+   "text": "A ésta hora entrô vna vieja que ensalmaua y los vezinos, y comiençanme a quitar trapos de la cabeça y curar el garrotazo,",
+   "read_from": "image"
+  },
+  {
+   "key": "lz-despido",
+   "edition": "laz-1573",
+   "page": "f. 398r-398v",
+   "image": 833,
+   "text": "Lazaro, de oy mas eres tuyo, y no mio, búsca amo, y vete con Dios, que yo no quiero en mi co(m)pañia tan dilige(n)te seruidor, no es possible sino que ayas sido moço de ciego, y santiguandose de mi, como si yo estuuiera endemoniado, se torna a meter en casa, y cierra su puerta.",
+   "read_from": "image"
+  },
+  {
+   "key": "lz-gallofero",
+   "edition": "laz-1573",
+   "page": "f. 398v",
+   "image": 834,
+   "text": "y mie(n)tras estaua malo, sie(m)pre me dauan alguna limosna, mas despues que estuue sáno, todos me dezian. Tu bellaco, gallofero eres, busca, busca vn ámo a quie(n) siruas. Y ado(n)de se hallarâ esse? dezia yo entre mi, si Dios agora de nueuo (como crio el mu(n)do) no le criasse. Andando assi discurriendo de puerta en puerta con harto poco remedio (porque ya la caridad se subio al cielo) topóme Dios con vn escudero que yua por la calle,",
+   "read_from": "image"
+  },
+  {
+   "key": "lz-rebozadas",
+   "edition": "laz-1573",
+   "page": "f. 404r-404v",
+   "image": 845,
+   "text": "donde en vna huerta vi a mi ámo en gran requesta con dos reboçadas mugeres, al parecer de las que en aquel lugar no hazen fálta: antes muchas tienen por estylo de yrse a las mañanicas del verano a refrescar y almorzar sin lleuar quê, por aquellas frescas riberas, con confiança que no ha de faltar quien se lo dê, segun las tienen puestas en ésta costumbre aquellos Hidalgos del lugar. Y como digo el estaua entre ellas hecho vn Macias, diziendoles mas dulçuras que Ouidio escriuio. Pero como sintieron d'el que estaua bien enternecido, no se les hizo de verguença pedirle d'almorzar con el acostumbrado págo.",
+   "read_from": "image"
+  },
+  {
+   "key": "lz-oficio",
+   "edition": "laz-1573",
+   "page": "f. 405r",
+   "image": 847,
+   "text": "mas como yo éste officio le vuiesse mamado en la leche, quiero dezir que co(n) el gra(n) maestro el ciego lo apre(n)di, tan suficiente dicipulo sali, que aunque en este pueblo no hauia caridad, ni el año fuesse muy abundante, tan buena maña me di, que antes que el relox diesse las quatro, ya yo tenia otras tantas libras de pan ensiladas enel cuerpo, y mas de otras dos en las mangas y senos.",
+   "read_from": "image"
+  },
+  {
+   "key": "lz-honra",
+   "edition": "laz-1573",
+   "page": "f. 405v",
+   "image": 848,
+   "text": "Mas tu hazes como hombre de bien en esso, q(ue) mas vale pedillo por Dios que no hurtallo. Y assi el me ayúde como ello me parece bien, y solamente te encomiendo, no sepan q(ue) biues comigo, por lo que tóca a mi honrra,",
+   "read_from": "image"
+  },
+  {
+   "key": "lz-pobre",
+   "edition": "laz-1573",
+   "page": "f. 407v",
+   "image": 852,
+   "text": "Este (dezia yo) es pobre, y nadie dà lo que no tiene, mas el auariento ciego, y el malauenturado mezquino clerigo, que con darselo Dios a ambos, al vno de máno besada, y al otro de lengua suelta, me matauan de hambre, aquellos es jústo desamar, y aqueste es de auer manzilla.",
+   "read_from": "image"
+  },
+  {
+   "key": "lz-expulsion",
+   "edition": "laz-1573",
+   "page": "f. 408r",
+   "image": 853,
+   "text": "Y fue, como el año en ésta tierra fuesse esteril de pa(n), acordaro(n) en el ayu(n)tamie(n)to, que todos los pobres estrangeros se fuessen de la ciudad, con pregon, que el que de alli adelante topassen, fuesse punido con açotes. Y assi essecutando la ley, desde a quatro dias que el pregon se dio, vi lleuar vna procession de pobres açotando por las quatro calles. Lo qual me puso tan gran espánto, que nunca osê desmandarme a demandar.",
+   "read_from": "image"
+  },
+  {
+   "key": "lz-hilanderas",
+   "edition": "laz-1573",
+   "page": "f. 408r",
+   "image": 853,
+   "text": "A mi dieronme la vida vnas mugercillas hilanderas de algodon que hazian bonetes, y biuian par de nosotros, con las quales yo tuue vezindad y conocimiento, que de la lazeria que les trayan me dauan alguna cosilla, con la qual muy passado me passaua,",
+   "read_from": "image"
+  },
+  {
+   "key": "lz-inocente",
+   "edition": "laz-1573",
+   "page": "f. 414r",
+   "image": 865,
+   "text": "Las vezinas q(ue) estauan presentes, dixeron. Señores éste es vn niño inocente, y ha pocos dias q(ue) estâ co(n) esse escudero, y no sabe del mas q(ue) vuessas mercedes, sino quanto el pecadorcico se lléga aqui a nuestra casa, y le damos de comer lo q(ue) podemos por amor de Dios, y a las noches se yua a dormir co(n) el. Vista mi inoce(n)cia, dexaro(n)me, da(n)dome por libre",
+   "read_from": "image"
+  },
+  {
+   "key": "lz-pregonero",
+   "edition": "laz-1573",
+   "page": "f. 415v-416r",
+   "image": 868,
+   "text": "y es q(ue) te(n)go cargo d(e) pregonar los vinos q(ue) en ésta ciudad se venden, y en almonedas y cosas perdidas, aco(m)pañar los q(ue) padecen persecuciones por justicia, y declarar a bozes sus delitos, pregonero habla(n)do en bue(n) romance.",
+   "read_from": "image"
+  },
+  {
+   "key": "lz-rumor",
+   "edition": "laz-1573",
+   "page": "f. 416v-417r",
+   "image": 870,
+   "text": "verdad es, que algunos de mis amigos me han dicho algo desso, y aun por mas de tres vezes me han certificado, que antes que comigo casasse hauia parido tres vezes, hablando con reuerencia de vuessa merced, porque está ella delante,",
+   "read_from": "image"
+  }
+ ],
+ "characters": [
+  {
+   "key": "lz-laz",
+   "work": "lazarillo-de-tormes",
+   "name": "Lázaro de Tormes",
+   "kind": "fictional",
+   "sex": "male",
+   "summary_es": "Hijo de un molinero preso por robar y de una lavandera. Cuenta su vida. De niño guía a un ciego; luego sirve a un clérigo, pide limosna, sirve a un escudero, reparte agua y acaba de pregonero en Toledo. Lo golpean varios amos.",
+   "summary_en": "Son of a miller jailed for stealing and of a washerwoman. He tells his own life. As a boy he leads a blind man; then he serves a priest, begs, serves a squire, sells water and ends as town crier in Toledo. Several masters beat him.",
+   "pages": "ff. 376r-417v",
+   "age": "Niño al empezar; hombre casado al final",
+   "groups": [
+    {
+     "code": "POV.ORPHAN",
+     "word": "huerfano",
+     "said_by": "Antona Pérez, su madre",
+     "passage": "lz-entrega"
+    },
+    {
+     "code": "MOV.BEGGAR",
+     "word": "gallofero",
+     "said_by": "todos en Toledo, según Lázaro",
+     "passage": "lz-gallofero"
+    }
+   ]
+  },
+  {
+   "key": "lz-zay",
+   "work": "lazarillo-de-tormes",
+   "name": "Zaide",
+   "kind": "fictional",
+   "sex": "male",
+   "summary_es": "Hombre negro que cuida los caballos del comendador de la Magdalena, en Salamanca. Un texto dice que es esclavo. Lleva pan, carne y leña a la madre de Lázaro y tiene un hijo con ella. Lo descubren robando para criarlo, y lo azotan y le echan grasa ardiendo.",
+   "summary_en": "A black man who looks after the horses of the comendador of La Magdalena, in Salamanca. One text says that he is a slave. He brings bread, meat and firewood to the mother of Lázaro and has a son with her. He is found stealing to raise him, and is flogged and burnt with hot fat.",
+   "pages": "ff. 376v-377v",
+   "other_names": [
+    "Zayde",
+    "el Zayde"
+   ],
+   "groups": [
+    {
+     "code": "ORI.NEGRO",
+     "word": "negro",
+     "said_by": "Lázaro",
+     "passage": "lz-coco"
+    },
+    {
+     "code": "LEG.ENSLAVED",
+     "word": "esclavo",
+     "said_by": "Lázaro, solo fuera de la edición de 1573",
+     "passage": "lz-esclavo"
+    }
+   ]
+  },
+  {
+   "key": "lz-her",
+   "work": "lazarillo-de-tormes",
+   "name": "El hermano pequeño de Lázaro",
+   "kind": "fictional",
+   "sex": "male",
+   "summary_es": "Hijo de Antona Pérez y de Zaide. Muy niño, se asusta de su padre porque lo ve negro y a los demás blancos, y no sabe que él también lo es. Sin nombre.",
+   "summary_en": "Son of Antona Pérez and Zaide. As a very small child he takes fright at his father, because he sees him black and the others white, and does not know that he is black too. No name is given.",
+   "pages": "ff. 377r-378r",
+   "age": "Niño que aún no anda",
+   "groups": [
+    {
+     "code": "ORI.NEGRO",
+     "word": "negrito",
+     "said_by": "Lázaro",
+     "passage": "lz-miedo"
+    }
+   ]
+  },
+  {
+   "key": "lz-mad",
+   "work": "lazarillo-de-tormes",
+   "name": "Antona Pérez",
+   "kind": "fictional",
+   "sex": "female",
+   "summary_es": "Madre de Lázaro. Viuda, guisa para estudiantes y lava la ropa de los mozos de caballos. Tiene un hijo con Zaide. La justicia le prohíbe acogerlo y le manda no entrar en casa del comendador. Sirve después en un mesón y entrega a Lázaro al ciego.",
+   "summary_en": "Mother of Lázaro. A widow, she cooks for students and washes the clothes of the stable lads. She has a son with Zaide. The law forbids her to take him in and orders her to keep out of the house of the comendador. She then serves at an inn, and hands Lázaro over to the blind man.",
+   "pages": "ff. 376r-378v",
+   "groups": [
+    {
+     "code": "OCC.LAUNDRESS",
+     "word": "lauaua la ropa",
+     "said_by": "Lázaro",
+     "passage": "lz-madre"
+    }
+   ]
+  },
+  {
+   "key": "lz-pad",
+   "work": "lazarillo-de-tormes",
+   "name": "Tomé González",
+   "kind": "fictional",
+   "sex": "male",
+   "summary_es": "Padre de Lázaro, molinero en Tejares. Preso por robar de los costales, confiesa, sale desterrado y muere como acemilero en una expedición contra moros.",
+   "summary_en": "Father of Lázaro, a miller in Tejares. Jailed for stealing from the sacks, he confesses, is banished, and dies as a muleteer in an expedition against moros.",
+   "pages": "ff. 376r-376v",
+   "other_names": [
+    "Tome Gonçalez"
+   ],
+   "groups": [
+    {
+     "code": "LEG.BANISHED",
+     "word": "desterrado",
+     "said_by": "Lázaro",
+     "passage": "lz-padre"
+    }
+   ]
+  },
+  {
+   "key": "lz-cie",
+   "work": "lazarillo-de-tormes",
+   "name": "El ciego",
+   "kind": "fictional",
+   "sex": "male",
+   "summary_es": "Primer amo de Lázaro. Vive de rezar oraciones por dinero y de dar remedios. Listo y avaro, le enseña a vivir, lo mata de hambre y le pega. Lázaro lo hace saltar contra un poste de piedra y lo deja medio muerto.",
+   "summary_en": "First master of Lázaro. He lives by saying prayers for money and giving remedies. Clever and miserly, he teaches him how to live, starves him and beats him. Lázaro makes him jump into a stone post and leaves him half dead.",
+   "pages": "ff. 378r-387v",
+   "groups": [
+    {
+     "code": "HEA.DISABILITY",
+     "word": "ciego",
+     "said_by": "Lázaro",
+     "passage": "lz-entrega"
+    }
+   ]
+  },
+  {
+   "key": "lz-cle",
+   "work": "lazarillo-de-tormes",
+   "name": "El clérigo de Maqueda",
+   "kind": "fictional",
+   "sex": "male",
+   "summary_es": "Segundo amo de Lázaro. Guarda el pan bajo llave y lo mata de hambre. Lo deja sin sentido de un garrotazo al tomarlo por una culebra, y lo echa.",
+   "summary_en": "Second master of Lázaro. He keeps the bread locked up and starves him. He knocks him senseless with a club, taking him for a snake, and turns him out.",
+   "pages": "ff. 388r-398v"
+  },
+  {
+   "key": "lz-cal",
+   "work": "lazarillo-de-tormes",
+   "name": "El calderero",
+   "kind": "fictional",
+   "sex": "male",
+   "summary_es": "Hombre que va de puerta en puerta arreglando cosas y lleva un manojo de llaves. Le vende a Lázaro la que abre el arca del pan.",
+   "summary_en": "A man who goes from door to door mending things and carries a bunch of keys. He sells Lázaro the one that opens the chest where the bread is.",
+   "pages": "ff. 391r-391v",
+   "groups": [
+    {
+     "code": "OCC.COPPERSMITH",
+     "word": "calderero",
+     "said_by": "Lázaro",
+     "passage": "lz-calderero"
+    }
+   ]
+  },
+  {
+   "key": "lz-vie",
+   "work": "lazarillo-de-tormes",
+   "name": "La vieja que ensalmaba",
+   "kind": "fictional",
+   "sex": "female",
+   "summary_es": "Vieja de Maqueda que cura a Lázaro la herida de la cabeza, con los vecinos.",
+   "summary_en": "An old woman of Maqueda who, with the neighbours, heals the wound in the head of Lázaro.",
+   "pages": "f. 398r",
+   "groups": [
+    {
+     "code": "OCC.HEALER",
+     "word": "ensalmaua",
+     "said_by": "Lázaro",
+     "passage": "lz-ensalma"
+    }
+   ]
+  },
+  {
+   "key": "lz-tol",
+   "work": "lazarillo-de-tormes",
+   "name": "Los de Toledo",
+   "kind": "fictional",
+   "sex": "group",
+   "summary_es": "Los que dan limosna a Lázaro mientras está herido y lo llaman vago en cuanto sana.",
+   "summary_en": "Those who give Lázaro alms while he is hurt and call him an idler as soon as he is well.",
+   "pages": "f. 398v"
+  },
+  {
+   "key": "lz-esc",
+   "work": "lazarillo-de-tormes",
+   "name": "El escudero",
+   "kind": "fictional",
+   "sex": "male",
+   "summary_es": "Tercer amo de Lázaro, hidalgo de Castilla la Vieja. No tiene qué comer y lo disimula por honra. Come de lo que Lázaro pide de puerta en puerta. Huye sin pagar la casa.",
+   "summary_en": "Third master of Lázaro, an hidalgo from Old Castile. He has nothing to eat and hides it for the sake of honour. He eats what Lázaro begs from door to door. He runs away without paying for the house.",
+   "pages": "ff. 398v-414v",
+   "groups": [
+    {
+     "code": "POV.POOR",
+     "word": "pobre",
+     "said_by": "Lázaro",
+     "passage": "lz-pobre"
+    }
+   ]
+  },
+  {
+   "key": "lz-reb",
+   "work": "lazarillo-de-tormes",
+   "name": "Las mujeres rebozadas",
+   "kind": "fictional",
+   "sex": "group",
+   "summary_es": "Dos mujeres con la cara tapada que hablan con el escudero junto al río y le piden el almuerzo «con el acostumbrado págo». Al ver que no tiene dinero, lo dejan. El texto insinúa el trato y no pone nombre a lo que son.",
+   "summary_en": "Two women with covered faces who talk with the squire by the river and ask him for breakfast «con el acostumbrado págo». When they see that he has no money they leave him. The text hints at the bargain and gives no name to what they are.",
+   "pages": "ff. 404r-404v"
+  },
+  {
+   "key": "lz-pob",
+   "work": "lazarillo-de-tormes",
+   "name": "Los pobres de fuera de Toledo",
+   "kind": "fictional",
+   "sex": "group",
+   "summary_es": "Pobres que no son de la ciudad. En un año sin pan el ayuntamiento los echa, y a los que encuentra los hace azotar por las calles.",
+   "summary_en": "Poor people who are not from the city. In a year without bread the town council drives them out, and has those it finds flogged through the streets.",
+   "pages": "f. 408r",
+   "groups": [
+    {
+     "code": "POV.POOR",
+     "word": "pobres",
+     "said_by": "Lázaro, que cuenta el acuerdo",
+     "passage": "lz-expulsion"
+    }
+   ]
+  },
+  {
+   "key": "lz-hil",
+   "work": "lazarillo-de-tormes",
+   "name": "Las hilanderas vecinas",
+   "kind": "fictional",
+   "sex": "group",
+   "summary_es": "Mujeres que hilan algodón, hacen bonetes y viven al lado. Dan de comer a Lázaro de lo poco que tienen, y lo defienden cuando lo quieren llevar preso.",
+   "summary_en": "Women who spin cotton, make caps and live next door. They feed Lázaro from the little that they have, and defend him when he is about to be taken to jail.",
+   "pages": "ff. 408r-414r"
+  },
+  {
+   "key": "lz-muj",
+   "work": "lazarillo-de-tormes",
+   "name": "La mujer de Lázaro",
+   "kind": "fictional",
+   "sex": "female",
+   "summary_es": "Criada del arcipreste de San Salvador, que la casa con Lázaro. Se dice que antes parió tres veces. Ella jura y llora cuando se nombra. Sin nombre.",
+   "summary_en": "Servant of the archpriest of San Salvador, who marries her to Lázaro. It is said that she had given birth three times before. She swears and weeps when it is mentioned. No name is given.",
+   "pages": "ff. 416r-417v"
+  },
+  {
+   "key": "lz-arc",
+   "work": "lazarillo-de-tormes",
+   "name": "El arcipreste de San Salvador",
+   "kind": "fictional",
+   "sex": "male",
+   "summary_es": "Casa a su criada con Lázaro, les da trigo, carne y ropa vieja, y le aconseja no oír lo que se dice.",
+   "summary_en": "He marries his servant to Lázaro, gives them wheat, meat and old clothes, and advises him not to listen to what is said.",
+   "pages": "ff. 416r-417r"
+  }
+ ],
+ "episodes": [
+  {
+   "key": "lazarillo-de-tormes-e01",
+   "work": "lazarillo-de-tormes",
+   "order": 1,
+   "title_es": "Preso y desterrado por robar",
+   "title_en": "Jailed and banished for stealing",
+   "what_es": "Acusan al molinero Tomé González de robar de los costales. Lo prenden, confiesa y sale desterrado. Muere en una expedición contra moros. Lázaro dice que su padre «padecio persecucion por justicia».",
+   "what_en": "The miller Tomé González is accused of stealing from the sacks. He is taken, confesses and is banished. He dies in an expedition against moros. Lázaro says that his father «padecio persecucion por justicia».",
+   "place": "Tejares, aldea de Salamanca",
+   "place_kind": "real",
+   "place_role": "set_there",
+   "pages": "ff. 376r-376v",
+   "to": [
+    "lz-pad"
+   ],
+   "acts": [
+    "confine",
+    "relocate"
+   ],
+   "passages": [
+    "lz-padre"
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-e02",
+   "work": "lazarillo-de-tormes",
+   "order": 2,
+   "title_es": "Zaide entra en la casa",
+   "title_en": "Zaide comes into the house",
+   "what_es": "Antona Pérez, que lava la ropa de los mozos de cuadra, y Zaide se conocen en las caballerizas. Él lleva comida y leña, y tienen un hijo. Lázaro le tiene miedo al principio por el color, y luego lo quiere.",
+   "what_en": "Antona Pérez, who washes for the stable lads, and Zaide meet in the stables. He brings food and firewood, and they have a son. At first Lázaro fears him for his colour, and then grows fond of him.",
+   "place": "Salamanca",
+   "place_kind": "real",
+   "place_role": "set_there",
+   "pages": "ff. 376v-377r",
+   "place_id": "L-salamanca-salamanca",
+   "by": [
+    "lz-zay"
+   ],
+   "to": [
+    "lz-mad",
+    "lz-laz"
+   ],
+   "acts": [
+    "assist"
+   ],
+   "passages": [
+    "lz-madre",
+    "lz-miedo"
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-e03",
+   "work": "lazarillo-de-tormes",
+   "order": 3,
+   "title_es": "El niño se asusta de su padre",
+   "title_en": "The child is frightened of his father",
+   "what_es": "El hijo pequeño ve que su madre y Lázaro son blancos y su padre no, y huye de él gritando «coco». Zaide se ríe. Lázaro piensa que muchos huyen de otros porque no se ven a sí mismos.",
+   "what_en": "The small son sees that his mother and Lázaro are white and his father is not, and runs from him crying «coco». Zaide laughs. Lázaro thinks that many people run from others because they do not see themselves.",
+   "place": "Salamanca",
+   "place_kind": "real",
+   "place_role": "set_there",
+   "pages": "f. 377r",
+   "place_id": "L-salamanca-salamanca",
+   "by": [
+    "lz-her"
+   ],
+   "to": [
+    "lz-zay"
+   ],
+   "passages": [
+    "lz-coco"
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-e04",
+   "work": "lazarillo-de-tormes",
+   "order": 4,
+   "title_es": "Azotado y quemado con grasa",
+   "title_en": "Flogged and burnt with fat",
+   "what_es": "El mayordomo del comendador averigua que Zaide roba cebada, leña y mantas para criar a su hijo. Preguntan a Lázaro con amenazas y el niño lo cuenta. A Zaide lo azotan y lo pringan.",
+   "what_en": "The steward of the comendador finds out that Zaide steals barley, firewood and blankets to raise his son. They question Lázaro with threats, and the boy tells. Zaide is flogged and basted with hot fat.",
+   "place": "Salamanca",
+   "place_kind": "real",
+   "place_role": "set_there",
+   "pages": "f. 377v",
+   "place_id": "L-salamanca-salamanca",
+   "to": [
+    "lz-zay"
+   ],
+   "acts": [
+    "accuse",
+    "punish"
+   ],
+   "passages": [
+    "lz-hurtos",
+    "lz-pena",
+    "lz-esclavo"
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-e05",
+   "work": "lazarillo-de-tormes",
+   "order": 5,
+   "title_es": "La madre no puede volver a verlo",
+   "title_en": "The mother may not see him again",
+   "what_es": "La justicia prohíbe a Antona Pérez entrar en casa del comendador y acoger a Zaide. Ella cumple, y se va a servir a un mesón, donde cría al niño.",
+   "what_en": "The law forbids Antona Pérez to enter the house of the comendador and to take Zaide in. She obeys, and goes to serve at an inn, where she raises the child.",
+   "place": "Salamanca",
+   "place_kind": "real",
+   "place_role": "set_there",
+   "pages": "ff. 377v-378r",
+   "place_id": "L-salamanca-salamanca",
+   "to": [
+    "lz-mad",
+    "lz-zay"
+   ],
+   "acts": [
+    "punish",
+    "prohibit",
+    "split_family"
+   ],
+   "passages": [
+    "lz-pena"
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-e06",
+   "work": "lazarillo-de-tormes",
+   "order": 6,
+   "title_es": "Entregado a un ciego",
+   "title_en": "Handed over to a blind man",
+   "what_es": "Un ciego que para en el mesón pide a Lázaro para que lo guíe. La madre se lo encomienda por huérfano, y él promete tenerlo por hijo.",
+   "what_en": "A blind man staying at the inn asks for Lázaro as a guide. His mother entrusts him as an orphan, and he promises to keep him as a son.",
+   "place": "Salamanca",
+   "place_kind": "real",
+   "place_role": "set_there",
+   "pages": "ff. 378r-378v",
+   "place_id": "L-salamanca-salamanca",
+   "by": [
+    "lz-mad"
+   ],
+   "to": [
+    "lz-laz"
+   ],
+   "passages": [
+    "lz-entrega"
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-e07",
+   "work": "lazarillo-de-tormes",
+   "order": 7,
+   "title_es": "El golpe contra el toro de piedra",
+   "title_en": "The blow against the stone bull",
+   "what_es": "El ciego hace a Lázaro acercar la cabeza a un toro de piedra y se la estrella contra él, para que aprenda.",
+   "what_en": "The blind man makes Lázaro bring his head close to a stone bull and dashes it against it, so that he learns.",
+   "place": "Salamanca, a la entrada del puente",
+   "place_kind": "real",
+   "place_role": "set_there",
+   "pages": "f. 378v",
+   "place_id": "L-salamanca-salamanca",
+   "by": [
+    "lz-cie"
+   ],
+   "to": [
+    "lz-laz"
+   ],
+   "acts": [
+    "attack"
+   ],
+   "passages": [
+    "lz-toro"
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-e08",
+   "work": "lazarillo-de-tormes",
+   "order": 8,
+   "title_es": "De pueblo en pueblo, rezando por dinero",
+   "title_en": "From town to town, praying for money",
+   "what_es": "El ciego sabe más de cien oraciones, da remedios y pronósticos, y gana mucho. A Lázaro lo mata de hambre. Lázaro le roba pan, monedas y vino.",
+   "what_en": "The blind man knows more than a hundred prayers, gives remedies and forecasts, and earns much. He starves Lázaro. Lázaro steals bread, coins and wine from him.",
+   "place": "Camino de Salamanca a Toledo",
+   "place_kind": "real",
+   "place_role": "set_there",
+   "pages": "ff. 379r-381r",
+   "passages": [
+    "lz-alumbro",
+    "lz-ganancia"
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-e09",
+   "work": "lazarillo-de-tormes",
+   "order": 9,
+   "title_es": "El jarro",
+   "title_en": "The jug",
+   "what_es": "El ciego descubre que Lázaro le bebe el vino, le rompe el jarro en la cara y le quiebra los dientes. La gente a quien lo cuenta se ríe y dice que lo castigue. Desde entonces Lázaro lo lleva por los peores caminos.",
+   "what_en": "The blind man finds out that Lázaro drinks his wine, breaks the jug on his face and knocks out his teeth. The people to whom he tells it laugh and say that he should be punished. From then on Lázaro leads him along the worst paths.",
+   "place": "Camino de Salamanca a Toledo",
+   "place_kind": "real",
+   "place_role": "set_there",
+   "pages": "ff. 381v-383r",
+   "by": [
+    "lz-cie"
+   ],
+   "to": [
+    "lz-laz"
+   ],
+   "acts": [
+    "attack"
+   ],
+   "passages": [
+    "lz-jarro",
+    "lz-caminos"
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-e10",
+   "work": "lazarillo-de-tormes",
+   "order": 10,
+   "title_es": "El salto contra el poste",
+   "title_en": "The jump into the post",
+   "what_es": "Bajo la lluvia, Lázaro pone al ciego frente a un poste de piedra y le dice que salte un arroyo. El ciego se abre la cabeza. Lázaro se burla y huye.",
+   "what_en": "In the rain, Lázaro places the blind man in front of a stone post and tells him to jump over a stream. The blind man splits his head open. Lázaro mocks him and runs away.",
+   "place": "Escalona",
+   "place_kind": "real",
+   "place_role": "set_there",
+   "pages": "ff. 386v-387v",
+   "place_id": "L-escalona-toledo",
+   "by": [
+    "lz-laz"
+   ],
+   "to": [
+    "lz-cie"
+   ],
+   "acts": [
+    "attack"
+   ],
+   "passages": [
+    "lz-poste",
+    "lz-pesar"
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-e11",
+   "work": "lazarillo-de-tormes",
+   "order": 11,
+   "title_es": "La llave del calderero",
+   "title_en": "The coppersmith’s key",
+   "what_es": "Un calderero llega a la puerta. Lázaro, muerto de hambre, le compra con un pan la llave del arca. Le parece un ángel.",
+   "what_en": "A coppersmith comes to the door. Lázaro, starving, buys the key of the chest from him with a loaf. He seems an angel to him.",
+   "place": "Maqueda",
+   "place_kind": "real",
+   "place_role": "set_there",
+   "pages": "ff. 391r-391v",
+   "place_id": "L-maqueda-toledo",
+   "by": [
+    "lz-cal"
+   ],
+   "to": [
+    "lz-laz"
+   ],
+   "acts": [
+    "assist"
+   ],
+   "passages": [
+    "lz-calderero"
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-e12",
+   "work": "lazarillo-de-tormes",
+   "order": 12,
+   "title_es": "El garrotazo y la calle",
+   "title_en": "The club and the street",
+   "what_es": "El clérigo descarga un garrote sobre Lázaro, dormido, creyendo que mata una culebra. Lo curan los vecinos y una vieja que ensalma. En cuanto se tiene en pie, el clérigo lo echa.",
+   "what_en": "The priest brings a club down on Lázaro, asleep, believing that he is killing a snake. The neighbours and an old woman who heals with charms look after him. As soon as he can stand, the priest turns him out.",
+   "place": "Maqueda",
+   "place_kind": "real",
+   "place_role": "set_there",
+   "pages": "ff. 397r-398v",
+   "place_id": "L-maqueda-toledo",
+   "by": [
+    "lz-cle"
+   ],
+   "to": [
+    "lz-laz"
+   ],
+   "acts": [
+    "attack",
+    "refuse"
+   ],
+   "passages": [
+    "lz-ensalma",
+    "lz-despido"
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-e13",
+   "work": "lazarillo-de-tormes",
+   "order": 13,
+   "title_es": "Vago en cuanto sana",
+   "title_en": "An idler as soon as he is well",
+   "what_es": "En Toledo le dan limosna mientras tiene la herida abierta. Al sanar, todos le dicen que es un gallofero y que busque amo.",
+   "what_en": "In Toledo he is given alms while his wound is open. Once he is well, everybody tells him that he is a gallofero and should look for a master.",
+   "place": "Toledo",
+   "place_kind": "real",
+   "place_role": "set_there",
+   "pages": "f. 398v",
+   "place_id": "L-toledo-toledo",
+   "by": [
+    "lz-tol"
+   ],
+   "to": [
+    "lz-laz"
+   ],
+   "acts": [
+    "assist",
+    "refuse",
+    "insult"
+   ],
+   "passages": [
+    "lz-gallofero"
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-e14",
+   "work": "lazarillo-de-tormes",
+   "order": 14,
+   "title_es": "Las mujeres del río",
+   "title_en": "The women by the river",
+   "what_es": "El escudero corteja a dos mujeres rebozadas. Le piden el almuerzo a cambio de lo acostumbrado, él se excusa porque no tiene dinero, y lo dejan.",
+   "what_en": "The squire courts two women with covered faces. They ask him for breakfast in return for the usual, he makes excuses because he has no money, and they leave him.",
+   "place": "Toledo, una huerta junto al río",
+   "place_kind": "real",
+   "place_role": "set_there",
+   "pages": "ff. 404r-404v",
+   "place_id": "L-toledo-toledo",
+   "by": [
+    "lz-reb"
+   ],
+   "to": [
+    "lz-esc"
+   ],
+   "passages": [
+    "lz-rebozadas"
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-e15",
+   "work": "lazarillo-de-tormes",
+   "order": 15,
+   "title_es": "El criado pide para el amo",
+   "title_en": "The servant begs for the master",
+   "what_es": "Lázaro pide limosna para comer y da de comer a su amo. El escudero lo aprueba, y le ruega que nadie sepa que vive con él.",
+   "what_en": "Lázaro begs for food and feeds his master. The squire approves, and asks him not to let anybody know that he lives with him.",
+   "place": "Toledo",
+   "place_kind": "real",
+   "place_role": "set_there",
+   "pages": "ff. 405r-407v",
+   "place_id": "L-toledo-toledo",
+   "by": [
+    "lz-laz"
+   ],
+   "to": [
+    "lz-esc"
+   ],
+   "acts": [
+    "assist"
+   ],
+   "passages": [
+    "lz-oficio",
+    "lz-honra",
+    "lz-pobre"
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-e16",
+   "work": "lazarillo-de-tormes",
+   "order": 16,
+   "title_es": "La ciudad echa a los pobres de fuera",
+   "title_en": "The city drives out the poor from elsewhere",
+   "what_es": "En un año sin pan el ayuntamiento manda que se vayan todos los pobres que no son de la ciudad, bajo pena de azotes. A los cuatro días Lázaro ve cómo llevan una procesión de pobres azotándolos por las calles, y no se atreve a pedir más.",
+   "what_en": "In a year without bread the town council orders all the poor who are not from the city to leave, on pain of flogging. Four days later Lázaro sees a procession of poor people flogged through the streets, and does not dare to beg again.",
+   "place": "Toledo",
+   "place_kind": "real",
+   "place_role": "set_there",
+   "pages": "f. 408r",
+   "place_id": "L-toledo-toledo",
+   "to": [
+    "lz-pob",
+    "lz-laz"
+   ],
+   "acts": [
+    "relocate",
+    "punish",
+    "prohibit"
+   ],
+   "passages": [
+    "lz-expulsion"
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-e17",
+   "work": "lazarillo-de-tormes",
+   "order": 17,
+   "title_es": "Las hilanderas le dan de comer",
+   "title_en": "The spinners feed him",
+   "what_es": "Unas vecinas que hilan algodón dan a Lázaro de lo poco que tienen.",
+   "what_en": "Some neighbours who spin cotton give Lázaro something of the little that they have.",
+   "place": "Toledo",
+   "place_kind": "real",
+   "place_role": "set_there",
+   "pages": "f. 408r",
+   "place_id": "L-toledo-toledo",
+   "by": [
+    "lz-hil"
+   ],
+   "to": [
+    "lz-laz"
+   ],
+   "acts": [
+    "assist"
+   ],
+   "passages": [
+    "lz-hilanderas"
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-e18",
+   "work": "lazarillo-de-tormes",
+   "order": 18,
+   "title_es": "Las vecinas lo libran de la cárcel",
+   "title_en": "The neighbours save him from jail",
+   "what_es": "El escudero huye sin pagar. El alguacil agarra a Lázaro para que diga dónde están los bienes. Las vecinas dicen que es un niño inocente, y lo dejan libre.",
+   "what_en": "The squire runs away without paying. The constable seizes Lázaro to make him say where the goods are. The neighbours say that he is an innocent child, and he is let go.",
+   "place": "Toledo",
+   "place_kind": "real",
+   "place_role": "set_there",
+   "pages": "ff. 413r-414r",
+   "place_id": "L-toledo-toledo",
+   "by": [
+    "lz-hil"
+   ],
+   "to": [
+    "lz-laz"
+   ],
+   "acts": [
+    "protect"
+   ],
+   "passages": [
+    "lz-inocente"
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-e19",
+   "work": "lazarillo-de-tormes",
+   "order": 19,
+   "title_es": "Pregonero, y sordo",
+   "title_en": "Town crier, and deaf",
+   "what_es": "Lázaro pregona vinos, y los delitos de los condenados. Se casa con la criada del arcipreste. Le cuentan que ella parió tres veces antes. Jura no volver a nombrarlo y dice que está en la cumbre de la buena fortuna.",
+   "what_en": "Lázaro cries wines, and the crimes of the condemned. He marries the servant of the archpriest. He is told that she had given birth three times before. He swears never to mention it again and says that he is at the height of good fortune.",
+   "place": "Toledo",
+   "place_kind": "real",
+   "place_role": "set_there",
+   "pages": "ff. 415v-417v",
+   "place_id": "L-toledo-toledo",
+   "by": [
+    "lz-arc"
+   ],
+   "to": [
+    "lz-laz",
+    "lz-muj"
+   ],
+   "passages": [
+    "lz-pregonero",
+    "lz-rumor"
+   ]
+  }
+ ],
+ "portrayals": [
+  {
+   "key": "lazarillo-de-tormes-p01",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-padre",
+   "words": "padecio persecucion por justicia. Espéro en Dios, que está en la gloria pues el euangelio los lláma bienauenturados.",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-pad"
+   ],
+   "name_use": "applied",
+   "gist_es": "Cuenta la condena de su padre por robar con las palabras del evangelio sobre los perseguidos.",
+   "gist_en": "He tells the sentence of his father for stealing in the words of the gospel about the persecuted.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "note_es": "En el evangelio «por justicia» es por ser justo. Aquí es también por obra de la justicia. La burla la vemos nosotros: el texto no la señala.",
+   "attributes": [
+    {
+     "words": "padecio persecucion por justicia",
+     "stance": "affirmed",
+     "what_es": "Fue perseguido por la justicia",
+     "what_en": "He suffered persecution by the law"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p02",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-padre",
+   "words": "estaua desterrado por el desastre ya dicho, con cargo de azemilero de vn cauallero que alla fue, y con su señor como leal criado fenecio su vida",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-pad"
+   ],
+   "name_use": "applied",
+   "gist_es": "Llama desastre al robo, y a su padre desterrado y criado leal.",
+   "gist_en": "He calls the theft a mishap, and his father banished and a loyal servant.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "group_named": "desterrado",
+   "groups": [
+    "LEG.BANISHED"
+   ],
+   "attributes": [
+    {
+     "words": "leal criado",
+     "stance": "affirmed",
+     "what_es": "Fue un criado leal",
+     "what_en": "He was a loyal servant"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p03",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-madre",
+   "words": "Mi biuda madre como sin marido, y sin abrigo se viesse, determinô arrimarse a los buenos por ser vno d'ellos",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-mad"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Una viuda sin amparo busca arrimo entre los buenos.",
+   "gist_en": "A widow with no shelter seeks to lean on good people.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "note_es": "«Arrimarse a los buenos» vuelve al final, cuando Lázaro acepta el trato del arcipreste (f. 416v).",
+   "attributes": [
+    {
+     "words": "sin marido, y sin abrigo",
+     "stance": "affirmed",
+     "what_es": "No tiene marido ni amparo",
+     "what_en": "She has no husband and no shelter"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p04",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-madre",
+   "words": "lauaua la ropa a ciertos moços de cauallos del Comendador de la Madalena",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-mad"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Lava la ropa de los mozos de cuadra.",
+   "gist_en": "She washes the clothes of the stable lads.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "groups": [
+    "OCC.LAUNDRESS"
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p05",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-madre",
+   "words": "vn hombre moreno de aquellos q(ue) las bestias curauan",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-zay"
+   ],
+   "name_use": "applied",
+   "gist_es": "Presenta a Zaide por el color y por el oficio.",
+   "gist_en": "He introduces Zaide by his colour and by his work.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "group_named": "moreno",
+   "groups": [
+    "ORI.NEGRO"
+   ],
+   "bases": [
+    {
+     "basis": "colour",
+     "words": "moreno",
+     "told": "in_the_name",
+     "use": "defines",
+     "sure": 3,
+     "note_es": "El color está en el nombre que le da."
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p06",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-miedo",
+   "words": "auiale miedo, viendo el color y mal gesto que tenia",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-zay"
+   ],
+   "name_use": "untouched",
+   "gist_es": "De niño le tenía miedo por el color y la cara.",
+   "gist_en": "As a boy he was afraid of him for his colour and his face.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "groups": [
+    "ORI.NEGRO"
+   ],
+   "attributes": [
+    {
+     "words": "mal gesto",
+     "stance": "affirmed",
+     "what_es": "Tenía mala cara",
+     "what_en": "He had an ugly face"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "colour",
+     "words": "el color",
+     "told": "stated",
+     "use": "sign",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p07",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-miedo",
+   "words": "desque vi que co(n) su venida mejoraua el comer, fuyle queriendo bie(n) porque siempre traya pan: pedaços de carne, y el inuierno leños a que nos calentauamos",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-zay"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Le toma cariño porque trae comida y leña.",
+   "gist_en": "He grows fond of him because he brings food and firewood.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "attributes": [
+    {
+     "words": "siempre traya pan: pedaços de carne, y el inuierno leños",
+     "stance": "affirmed",
+     "what_es": "Traía siempre comida y leña",
+     "what_en": "He always brought food and firewood"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p08",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-miedo",
+   "words": "vn negrito muy bonito: el qual yo brincaua, y ayudaua a acallar",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-her"
+   ],
+   "name_use": "applied",
+   "gist_es": "Llama a su hermano negrito muy bonito.",
+   "gist_en": "He calls his brother a very pretty negrito.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "group_named": "negrito",
+   "groups": [
+    "ORI.NEGRO"
+   ],
+   "attributes": [
+    {
+     "words": "muy bonito",
+     "stance": "affirmed",
+     "what_es": "Era muy bonito",
+     "what_en": "He was very pretty"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p09",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-coco",
+   "words": "como el niño via a mi madre y a mi blancos, y a el no, huya del con miedo",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-zay"
+   ],
+   "name_use": "applied",
+   "gist_es": "El niño huye de su padre porque no es blanco como los demás.",
+   "gist_en": "The child runs from his father because he is not white like the others.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "groups": [
+    "ORI.NEGRO"
+   ],
+   "attributes": [
+    {
+     "words": "blancos, y a el no",
+     "stance": "affirmed",
+     "what_es": "No era blanco",
+     "what_en": "He was not white"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "colour",
+     "words": "blancos, y a el no",
+     "told": "stated",
+     "use": "sign",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p10",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-coco",
+   "words": "mama coco",
+   "voice_in_work": "character",
+   "about": [
+    "lz-zay"
+   ],
+   "name_use": "applied",
+   "gist_es": "El niño llama coco a su padre.",
+   "gist_en": "The child calls his father a bogeyman.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-her",
+   "groups": [
+    "ORI.NEGRO"
+   ],
+   "attributes": [
+    {
+     "words": "coco",
+     "stance": "affirmed",
+     "what_es": "Es un coco que da miedo",
+     "what_en": "He is a bogeyman"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p11",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-coco",
+   "words": "o hide puta ruyn",
+   "voice_in_work": "character",
+   "about": [
+    "lz-her"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Zaide se ríe del susto de su hijo e insulta en broma.",
+   "gist_en": "Zaide laughs at the fright of his son and insults him in jest.",
+   "sure": 2,
+   "found_by": 1,
+   "speaker": "lz-zay",
+   "note_es": "Lo dice riendo. Es lo único que dice en toda la obra."
+  },
+  {
+   "key": "lazarillo-de-tormes-p12",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-coco",
+   "words": "quantos deue d'auer enel mundo, que huye(n) de otros, porque no se vee(n) a si mismos",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-her"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Muchos huyen de otros porque no se ven a sí mismos.",
+   "gist_en": "Many people run from others because they do not see themselves.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "note_es": "Parte del niño negro que huye de su padre negro, y pasa a hablar de todo el mundo."
+  },
+  {
+   "key": "lazarillo-de-tormes-p13",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-hurtos",
+   "words": "la mitad por medio de la ceuada que para las bestias le dauan hurtaua",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-zay"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Se averigua que roba la mitad de la cebada, y más.",
+   "gist_en": "It is found that he steals half of the barley, and more.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "attributes": [
+    {
+     "words": "hurtaua",
+     "stance": "reported",
+     "what_es": "Robaba",
+     "what_en": "He stole"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p14",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-hurtos",
+   "words": "con todo esto acudia a mi madre para criar a mi hermanico",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-zay"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Con lo robado ayudaba a la madre a criar al hijo.",
+   "gist_en": "With what he stole he helped the mother to raise the child.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "attributes": [
+    {
+     "words": "acudia a mi madre para criar a mi hermanico",
+     "stance": "affirmed",
+     "what_es": "Ayudaba a criar a su hijo",
+     "what_en": "He helped to raise his son"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p15",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-esclavo",
+   "words": "No nos maravillemos de un clérigo, ni de un fraile, porque el uno hurta de los pobres, y el otro de casa para sus devotas, y para ayuda de otro tanto, cuando á un pobre esclavo el amor le animaba á esto",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-zay"
+   ],
+   "name_use": "applied",
+   "gist_es": "Si un pobre esclavo roba por amor, no hay que extrañarse de que roben clérigos y frailes.",
+   "gist_en": "If a poor slave steals for love, nobody should wonder that priests and friars steal.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "group_named": "esclavo",
+   "note_es": "No está en la edición de 1573, corregida con licencia de la Inquisición. Es el único lugar de la obra donde se dice que Zaide es esclavo.",
+   "groups": [
+    "LEG.ENSLAVED"
+   ],
+   "attributes": [
+    {
+     "words": "el amor le animaba á esto",
+     "stance": "affirmed",
+     "what_es": "Lo movía el amor",
+     "what_en": "Love moved him to it"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p16",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-pena",
+   "words": "Al triste de mi padrastro açotaron, y pringaro(n)",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-zay"
+   ],
+   "name_use": "untouched",
+   "gist_es": "A su padrastro lo azotaron y le echaron grasa ardiendo.",
+   "gist_en": "His stepfather was flogged and basted with hot fat.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "attributes": [
+    {
+     "words": "triste",
+     "stance": "affirmed",
+     "what_es": "Era un desdichado",
+     "what_en": "He was a poor wretch"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p17",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-pena",
+   "words": "ni al lastimado Zayde en la suya acogiesse",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-zay",
+    "lz-mad"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Le prohíben a la madre acoger a Zaide.",
+   "gist_en": "The mother is forbidden to take Zaide in.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "attributes": [
+    {
+     "words": "lastimado",
+     "stance": "affirmed",
+     "what_es": "Estaba herido",
+     "what_en": "He was hurt"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p18",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-pena",
+   "words": "la triste se esforçô y cu(m)plio la sentencia, y por euitar peligro, y quitarse de malas le(n)guas se fue a seruir",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-mad"
+   ],
+   "name_use": "untouched",
+   "gist_es": "La madre cumple la condena y se va a servir para que no hablen de ella.",
+   "gist_en": "The mother obeys the sentence and goes into service so that she is not talked about.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "attributes": [
+    {
+     "words": "la triste",
+     "stance": "affirmed",
+     "what_es": "Era una desdichada",
+     "what_en": "She was a poor wretch"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p19",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-entrega",
+   "words": "le rogaua, me tratasse bien, y mirasse por mi: pues era huerfano",
+   "voice_in_work": "character",
+   "about": [
+    "lz-laz"
+   ],
+   "name_use": "applied",
+   "gist_es": "La madre ruega al ciego que lo trate bien porque es huérfano.",
+   "gist_en": "The mother begs the blind man to treat him well because he is an orphan.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-mad",
+   "group_named": "huerfano",
+   "groups": [
+    "POV.ORPHAN"
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p20",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-entrega",
+   "words": "era hijo d(e) vn bue(n) ho(m)bre: el qual por ensalçar la fê, hauia muerto en la de los Gelues",
+   "voice_in_work": "character",
+   "about": [
+    "lz-pad"
+   ],
+   "name_use": "untouched",
+   "gist_es": "La madre presenta al padre como un buen hombre muerto por la fe, y calla que fue condenado.",
+   "gist_en": "The mother presents the father as a good man who died for the faith, and does not say that he was sentenced.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-mad",
+   "attributes": [
+    {
+     "words": "bue(n) ho(m)bre",
+     "stance": "affirmed",
+     "what_es": "Era un buen hombre",
+     "what_en": "He was a good man"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p21",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-entrega",
+   "words": "me recebia, no por moço, sino por hijo",
+   "voice_in_work": "character",
+   "about": [
+    "lz-laz"
+   ],
+   "name_use": "untouched",
+   "gist_es": "El ciego promete tenerlo por hijo y no por criado.",
+   "gist_en": "The blind man promises to keep him as a son and not as a servant.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-cie",
+   "attributes": [
+    {
+     "words": "por moço",
+     "stance": "denied",
+     "what_es": "Lo recibe como criado",
+     "what_en": "He takes him as a servant",
+     "of_whom": "these"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p22",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-toro",
+   "words": "necio, aprénde: qu'el moço del ciego vn punto ha de saber mas que el diablo",
+   "voice_in_work": "character",
+   "about": [
+    "lz-laz"
+   ],
+   "name_use": "applied",
+   "gist_es": "Quien guía a un ciego tiene que saber más que el diablo.",
+   "gist_en": "Whoever leads a blind man must know more than the devil.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-cie",
+   "attributes": [
+    {
+     "words": "necio",
+     "stance": "affirmed",
+     "what_es": "Es un necio",
+     "what_en": "He is a fool"
+    },
+    {
+     "words": "ha de saber mas que el diablo",
+     "stance": "affirmed",
+     "what_es": "El mozo de un ciego tiene que ser más listo que el diablo",
+     "what_en": "The boy of a blind man has to be cleverer than the devil"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p23",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-alumbro",
+   "words": "siendo ciego me alumbrô, y adestrô en la carrera de biuir",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-cie"
+   ],
+   "name_use": "applied",
+   "gist_es": "El ciego le dio luz y lo guió en la vida.",
+   "gist_en": "The blind man gave him light and guided him in life.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "group_named": "ciego",
+   "groups": [
+    "HEA.DISABILITY"
+   ],
+   "attributes": [
+    {
+     "words": "me alumbrô, y adestrô",
+     "stance": "affirmed",
+     "what_es": "Le abrió los ojos y lo guió",
+     "what_en": "He gave him light and guided him"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p24",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-alumbro",
+   "words": "quanta virtud sea saber los hombres subir siendo baxos: y dexarse baxar siendo altos, quanto vicio",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-laz"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Es virtud subir desde abajo, y vicio bajar siendo alto.",
+   "gist_en": "It is a virtue to rise from low down, and a vice to sink from high up.",
+   "sure": 2,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "note_es": "Habla de todos los hombres. Que habla de sí se entiende porque explica con ello para qué cuenta su vida.",
+   "attributes": [
+    {
+     "words": "baxos",
+     "stance": "affirmed",
+     "what_es": "Nació bajo",
+     "what_en": "He was born low"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p25",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-alumbro",
+   "words": "ninguno formô mas astuto, ni sagaz, en su officio era vn aguila: ciento y tantas oraciones sabia de coro",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-cie"
+   ],
+   "name_use": "untouched",
+   "gist_es": "No hubo otro más listo, y en su oficio era un águila.",
+   "gist_en": "There was none more cunning, and at his trade he was an eagle.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "attributes": [
+    {
+     "words": "mas astuto, ni sagaz",
+     "stance": "affirmed",
+     "what_es": "Era el más astuto",
+     "what_en": "He was the most cunning"
+    },
+    {
+     "words": "en su officio era vn aguila",
+     "stance": "affirmed",
+     "what_es": "Era muy bueno en su oficio",
+     "what_en": "He was very good at his trade"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p26",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-ganancia",
+   "words": "ganaua mas en vn mes, que cien ciegos en vn año",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-cie"
+   ],
+   "name_use": "applied",
+   "gist_es": "Ganaba más que cien ciegos juntos.",
+   "gist_en": "He earned more than a hundred blind men together.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "group_named": "ciegos",
+   "groups": [
+    "HEA.DISABILITY"
+   ],
+   "attributes": [
+    {
+     "words": "ganaua mas en vn mes",
+     "stance": "affirmed",
+     "what_es": "Ganaba mucho",
+     "what_en": "He earned a great deal"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p27",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-ganancia",
+   "words": "tan auariento, ni mezquino hombre no vi, tanto que me mataua a mi de hambre",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-cie"
+   ],
+   "name_use": "untouched",
+   "gist_es": "No vio hombre más avaro: lo mataba de hambre.",
+   "gist_en": "He never saw a more miserly man: he starved him.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "attributes": [
+    {
+     "words": "auariento, ni mezquino",
+     "stance": "affirmed",
+     "what_es": "Era muy avaro",
+     "what_en": "He was very miserly"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p28",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-jarro",
+   "words": "quise mal al mal ciego, y au(n)que me queria y regalaua, y me curaua, bien vi, que se auia holgado del cruel castigo",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-cie"
+   ],
+   "name_use": "applied",
+   "gist_es": "El ciego lo quería y lo curaba, pero disfrutó del castigo.",
+   "gist_en": "The blind man was fond of him and nursed him, but enjoyed the punishment.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "group_named": "ciego",
+   "groups": [
+    "HEA.DISABILITY"
+   ],
+   "attributes": [
+    {
+     "words": "mal ciego",
+     "stance": "affirmed",
+     "what_es": "Era malo",
+     "what_en": "He was bad"
+    },
+    {
+     "words": "me queria y regalaua, y me curaua",
+     "stance": "affirmed",
+     "what_es": "Lo quería y lo cuidaba",
+     "what_en": "He was fond of him and looked after him"
+    },
+    {
+     "words": "se auia holgado del cruel castigo",
+     "stance": "affirmed",
+     "what_es": "Disfrutaba haciéndole daño",
+     "what_en": "He enjoyed hurting him"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p29",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-caminos",
+   "words": "me holgaua de q(ue)brarme a mi vn ojo, por q(ue)brar dos, al que ninguno tenia",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-cie"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Se alegra de hacerse daño con tal de dañar al ciego, y hace un chiste con su ceguera.",
+   "gist_en": "He is glad to hurt himself as long as he harms the blind man, and jokes about his blindness.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "groups": [
+    "HEA.DISABILITY"
+   ],
+   "attributes": [
+    {
+     "words": "al que ninguno tenia",
+     "stance": "mocked",
+     "what_es": "No tenía ojos que quebrar",
+     "what_en": "He had no eyes to break"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "body",
+     "words": "ninguno tenia",
+     "told": "stated",
+     "use": "defines",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p30",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-pesar",
+   "words": "deuia tener espiritu de profecia, y me pesa de los sinsabores que le hize, aunque bien se lo pague",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-cie"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Años después cree que el ciego era adivino, y le pesa lo que le hizo.",
+   "gist_en": "Years later he believes that the blind man could foresee, and is sorry for what he did to him.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "attributes": [
+    {
+     "words": "deuia tener espiritu de profecia",
+     "stance": "affirmed",
+     "what_es": "Adivinaba lo que iba a pasar",
+     "what_en": "He could foresee what would happen"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p31",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-poste",
+   "words": "se abalança el pobre ciego, como cabron",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-cie"
+   ],
+   "name_use": "applied",
+   "gist_es": "El ciego salta como un cabrón y se abre la cabeza.",
+   "gist_en": "The blind man leaps like a he-goat and splits his head open.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "group_named": "ciego",
+   "groups": [
+    "HEA.DISABILITY"
+   ],
+   "attributes": [
+    {
+     "words": "pobre",
+     "stance": "affirmed",
+     "what_es": "Era un pobre hombre",
+     "what_en": "He was a poor man"
+    },
+    {
+     "words": "como cabron",
+     "stance": "mocked",
+     "what_es": "Salta como un animal",
+     "what_en": "He leaps like an animal"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p32",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-poste",
+   "words": "Como, olistes la lo(n)ganiza, y no el poste? ole, ole",
+   "voice_in_work": "character",
+   "about": [
+    "lz-cie"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Se burla del ciego herido: olió la longaniza y no el poste.",
+   "gist_en": "He mocks the injured blind man: he smelled the sausage and not the post.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz"
+  },
+  {
+   "key": "lazarillo-de-tormes-p33",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-calderero",
+   "words": "vn calderero, el qual yo creo que fue angel embiado a mi porla mano d(e) Dios en aquel habito",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-cal"
+   ],
+   "name_use": "applied",
+   "gist_es": "El calderero le parece un ángel enviado por Dios.",
+   "gist_en": "The coppersmith seems to him an angel sent by God.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "group_named": "calderero",
+   "groups": [
+    "OCC.COPPERSMITH"
+   ],
+   "attributes": [
+    {
+     "words": "angel embiado a mi porla mano d(e) Dios",
+     "stance": "affirmed",
+     "what_es": "Fue un ángel de Dios",
+     "what_en": "He was an angel of God"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p34",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-ensalma",
+   "words": "vna vieja que ensalmaua",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-vie"
+   ],
+   "name_use": "applied",
+   "gist_es": "Una vieja que cura con ensalmos.",
+   "gist_en": "An old woman who heals with charms.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "group_named": "ensalmaua",
+   "groups": [
+    "OCC.HEALER"
+   ],
+   "bases": [
+    {
+     "basis": "occupation",
+     "words": "ensalmaua",
+     "told": "in_the_name",
+     "use": "defines",
+     "sure": 3,
+     "note_es": "Lo que hace es el nombre que le da."
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p35",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-despido",
+   "words": "no es possible sino que ayas sido moço de ciego",
+   "voice_in_work": "character",
+   "about": [
+    "lz-laz"
+   ],
+   "name_use": "applied",
+   "gist_es": "Lázaro es tan listo robando que tiene que haber servido a un ciego.",
+   "gist_en": "Lázaro is so clever at stealing that he must have served a blind man.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-cle",
+   "group_named": "ciego",
+   "note_es": "Da por sabido que los mozos de los ciegos son ladrones o listos. El pasaje no lo dice con esas palabras.",
+   "groups": [
+    "HEA.DISABILITY"
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p36",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-despido",
+   "words": "santiguandose de mi, como si yo estuuiera endemoniado",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-laz"
+   ],
+   "name_use": "untouched",
+   "gist_es": "El clérigo se santigua de él como si tuviera el demonio.",
+   "gist_en": "The priest crosses himself at him as if he had the devil inside.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "attributes": [
+    {
+     "words": "como si yo estuuiera endemoniado",
+     "stance": "reported",
+     "what_es": "Lo tratan como a un endemoniado",
+     "what_en": "He is treated as if possessed"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p37",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-gallofero",
+   "words": "Tu bellaco, gallofero eres, busca, busca vn ámo a quie(n) siruas",
+   "voice_in_work": "character",
+   "about": [
+    "lz-laz"
+   ],
+   "name_use": "applied",
+   "gist_es": "En cuanto sana lo llaman bellaco y gallofero y le mandan servir.",
+   "gist_en": "As soon as he is well they call him a rogue and a gallofero and tell him to go into service.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-tol",
+   "group_named": "gallofero",
+   "groups": [
+    "MOV.BEGGAR"
+   ],
+   "attributes": [
+    {
+     "words": "bellaco",
+     "stance": "affirmed",
+     "what_es": "Es un bellaco",
+     "what_en": "He is a rogue"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p38",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-gallofero",
+   "words": "ya la caridad se subio al cielo",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-tol"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Ya no hay caridad en la tierra.",
+   "gist_en": "There is no charity left on earth.",
+   "sure": 2,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "note_es": "Lo dice de todos. Se une a los de Toledo porque son quienes no le dan.",
+   "attributes": [
+    {
+     "words": "la caridad se subio al cielo",
+     "stance": "affirmed",
+     "what_es": "No tienen caridad",
+     "what_en": "They have no charity"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p39",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-rebozadas",
+   "words": "dos reboçadas mugeres, al parecer de las que en aquel lugar no hazen fálta",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-reb"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Dos mujeres de las que en Toledo no faltan.",
+   "gist_en": "Two women of the sort that Toledo has no lack of.",
+   "sure": 2,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "note_es": "Van bajo quienes venden sexo porque el texto lo insinúa. No lo dice.",
+   "groups": [
+    "OCC.SEX_SELLER"
+   ],
+   "bases": [
+    {
+     "basis": "company",
+     "words": "de las que en aquel lugar no hazen fálta",
+     "told": "inferred",
+     "use": "sign",
+     "sure": 1,
+     "note_es": "No las nombra. Que cobran por su trato se deduce de «el acostumbrado págo»."
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p40",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-rebozadas",
+   "words": "no se les hizo de verguença pedirle d'almorzar con el acostumbrado págo",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-reb"
+   ],
+   "name_use": "untouched",
+   "gist_es": "No les da vergüenza pedir el almuerzo a cambio de lo acostumbrado.",
+   "gist_en": "They are not ashamed to ask for breakfast in return for the usual.",
+   "sure": 2,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "groups": [
+    "OCC.SEX_SELLER"
+   ],
+   "attributes": [
+    {
+     "words": "no se les hizo de verguença",
+     "stance": "affirmed",
+     "what_es": "No tienen vergüenza",
+     "what_en": "They have no shame"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p41",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-rebozadas",
+   "words": "segun las tienen puestas en ésta costumbre aquellos Hidalgos del lugar",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-reb"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Son los hidalgos quienes las tienen hechas a esa costumbre.",
+   "gist_en": "It is the hidalgos who have brought them to this custom.",
+   "sure": 2,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "note_es": "Pone en los hidalgos el origen de la costumbre.",
+   "groups": [
+    "OCC.SEX_SELLER"
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p42",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-oficio",
+   "words": "como yo éste officio le vuiesse mamado en la leche, quiero dezir que co(n) el gra(n) maestro el ciego lo apre(n)di",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-laz",
+    "lz-cie"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Pedir es para él un oficio, que aprendió con el ciego.",
+   "gist_en": "For him begging is a trade, which he learnt from the blind man.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "groups": [
+    "MOV.BEGGAR"
+   ],
+   "attributes": [
+    {
+     "words": "mamado en la leche",
+     "stance": "affirmed",
+     "what_es": "Sabe pedir desde siempre",
+     "what_en": "He has always known how to beg"
+    },
+    {
+     "words": "gra(n) maestro",
+     "stance": "affirmed",
+     "what_es": "El ciego era un gran maestro",
+     "what_en": "The blind man was a great master"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "occupation",
+     "words": "officio",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p43",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-honra",
+   "words": "tu hazes como hombre de bien en esso, q(ue) mas vale pedillo por Dios que no hurtallo",
+   "voice_in_work": "character",
+   "about": [
+    "lz-laz"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Pedir es de hombre de bien: es mejor que robar.",
+   "gist_en": "To beg is the act of a good man: it is better than to steal.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-esc",
+   "groups": [
+    "MOV.BEGGAR"
+   ],
+   "attributes": [
+    {
+     "words": "hombre de bien",
+     "stance": "affirmed",
+     "what_es": "Obra como hombre de bien",
+     "what_en": "He acts as a good man"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p44",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-honra",
+   "words": "solamente te encomiendo, no sepan q(ue) biues comigo, por lo que tóca a mi honrra",
+   "voice_in_work": "character",
+   "about": [
+    "lz-laz"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Le pide que nadie sepa que viven juntos, porque su honra sufriría.",
+   "gist_en": "He asks that nobody know that they live together, because his honour would suffer.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-esc",
+   "groups": [
+    "MOV.BEGGAR"
+   ],
+   "bases": [
+    {
+     "basis": "honour",
+     "words": "a mi honrra",
+     "told": "stated",
+     "use": "against",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p45",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-pobre",
+   "words": "Este (dezia yo) es pobre, y nadie dà lo que no tiene",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-esc"
+   ],
+   "name_use": "applied",
+   "gist_es": "El escudero es pobre, y no puede dar lo que no tiene.",
+   "gist_en": "The squire is poor, and cannot give what he does not have.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "group_named": "pobre",
+   "groups": [
+    "POV.POOR"
+   ],
+   "attributes": [
+    {
+     "words": "pobre",
+     "stance": "affirmed",
+     "what_es": "Es pobre",
+     "what_en": "He is poor"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p46",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-pobre",
+   "words": "el auariento ciego, y el malauenturado mezquino clerigo",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-cie",
+    "lz-cle"
+   ],
+   "name_use": "applied",
+   "gist_es": "El ciego y el clérigo eran avaros aunque Dios les daba.",
+   "gist_en": "The blind man and the priest were misers although God gave to them.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "group_named": "ciego",
+   "groups": [
+    "HEA.DISABILITY"
+   ],
+   "attributes": [
+    {
+     "words": "auariento",
+     "stance": "affirmed",
+     "what_es": "El ciego era avaro",
+     "what_en": "The blind man was a miser"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p47",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-expulsion",
+   "words": "que todos los pobres estrangeros se fuessen de la ciudad, con pregon, que el que de alli adelante topassen, fuesse punido con açotes",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-pob"
+   ],
+   "name_use": "applied",
+   "gist_es": "El ayuntamiento manda salir a todos los pobres de fuera, bajo pena de azotes.",
+   "gist_en": "The town council orders all the poor from elsewhere to leave, on pain of flogging.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "group_named": "pobres estrangeros",
+   "groups": [
+    "POV.POOR"
+   ],
+   "bases": [
+    {
+     "basis": "poverty",
+     "words": "pobres",
+     "told": "in_the_name",
+     "use": "defines",
+     "sure": 3,
+     "note_es": "Los nombra por pobres."
+    },
+    {
+     "basis": "birthplace",
+     "words": "estrangeros",
+     "told": "in_the_name",
+     "use": "defines",
+     "sure": 2,
+     "note_es": "«Estrangeros» es aquí que no son de la ciudad."
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p48",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-expulsion",
+   "words": "vi lleuar vna procession de pobres açotando por las quatro calles. Lo qual me puso tan gran espánto, que nunca osê desmandarme a demandar.",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-pob",
+    "lz-laz"
+   ],
+   "name_use": "applied",
+   "gist_es": "Ve azotar a los pobres por las calles y no se atreve a pedir más.",
+   "gist_en": "He sees the poor flogged through the streets and does not dare to beg again.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "group_named": "pobres",
+   "groups": [
+    "POV.POOR"
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p49",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-hilanderas",
+   "words": "A mi dieronme la vida vnas mugercillas hilanderas de algodon",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-hil"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Unas hilanderas le salvan la vida.",
+   "gist_en": "Some spinners save his life.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "attributes": [
+    {
+     "words": "dieronme la vida",
+     "stance": "affirmed",
+     "what_es": "Le salvaron la vida",
+     "what_en": "They saved his life"
+    },
+    {
+     "words": "mugercillas",
+     "stance": "affirmed",
+     "what_es": "Eran mujeres humildes",
+     "what_en": "They were humble women"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p50",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-inocente",
+   "words": "éste es vn niño inocente",
+   "voice_in_work": "character",
+   "about": [
+    "lz-laz"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Las vecinas dicen que es un niño inocente.",
+   "gist_en": "The neighbours say that he is an innocent child.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-hil",
+   "attributes": [
+    {
+     "words": "niño inocente",
+     "stance": "affirmed",
+     "what_es": "Es un niño sin culpa",
+     "what_en": "He is a child without guilt"
+    }
+   ]
+  },
+  {
+   "key": "lazarillo-de-tormes-p51",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-inocente",
+   "words": "le damos de comer lo q(ue) podemos por amor de Dios",
+   "voice_in_work": "character",
+   "about": [
+    "lz-laz",
+    "lz-hil"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Le dan de comer lo que pueden.",
+   "gist_en": "They feed him what they can.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-hil"
+  },
+  {
+   "key": "lazarillo-de-tormes-p52",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-pregonero",
+   "words": "aco(m)pañar los q(ue) padecen persecuciones por justicia, y declarar a bozes sus delitos, pregonero habla(n)do en bue(n) romance",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-laz"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Su oficio es ir con los condenados y gritar sus delitos.",
+   "gist_en": "His trade is to go with the condemned and cry out their crimes.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "note_es": "Llama a los condenados igual que llamó a su padre en el f. 376v."
+  },
+  {
+   "key": "lazarillo-de-tormes-p53",
+   "work": "lazarillo-de-tormes",
+   "passage": "lz-rumor",
+   "words": "antes que comigo casasse hauia parido tres vezes",
+   "voice_in_work": "narrator",
+   "about": [
+    "lz-muj"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Sus amigos le han dicho que su mujer parió tres veces antes de casarse.",
+   "gist_en": "His friends have told him that his wife gave birth three times before the wedding.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "lz-laz",
+   "attributes": [
+    {
+     "words": "hauia parido tres vezes",
+     "stance": "reported",
+     "what_es": "Parió tres veces antes de casarse con él",
+     "what_en": "She gave birth three times before marrying him"
+    }
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "what": "Las tres impresiones de 1554 (Burgos, Amberes y Alcalá)",
+   "why_es": "Son las más antiguas que se conocen según la edición de 1922, y llevan la frase sobre el «pobre esclavo». Hay que buscar sus imágenes para poner esa frase con la letra de 1554.",
+   "seen_in": "Introducción de H. J. Chaytor, 1922, https://archive.org/details/30081001736937"
+  },
+  {
+   "what": "Segunda parte de Lazarillo de Tormes, de Juan de Luna",
+   "why_es": "Tiene un episodio con gitanos que dicen que entre ellos hay clérigos, frailes, monjas y ladrones.",
+   "seen_in": "El mismo tomo de 1884, texto por máquina, hacia la p. 113"
+  },
+  {
+   "what": "El donado hablador (Alonso, mozo de muchos amos)",
+   "why_es": "Según el texto por máquina lleva un mulato esclavo y la carta de un esclavo huido a Argel.",
+   "seen_in": "El mismo tomo de 1884"
+  },
+  {
+   "what": "Acuerdos del ayuntamiento de Toledo contra los pobres de fuera, antes de 1554",
+   "why_es": "La novela cuenta uno con pregón y azotes. Si se conserva alguno, se podría poner al lado.",
+   "seen_in": "Lazarillo, f. 408r"
+  }
+ ]
+}
