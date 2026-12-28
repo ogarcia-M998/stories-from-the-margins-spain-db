@@ -1866,12 +1866,11 @@
    ],
    "bases": [
     {
-     "basis": "descent",
+     "basis": "blood",
      "words": "pureté de sang",
      "told": "stated",
      "use": "against",
-     "sure": 3,
-     "note_es": "En francés dice «sang», sangre. La base «blood» solo admite hoy la palabra española, así que va como ascendencia."
+     "sure": 3
     }
    ]
   },
@@ -2057,12 +2056,11 @@
    ],
    "bases": [
     {
-     "basis": "descent",
+     "basis": "blood",
      "words": "sang juif",
      "told": "stated",
      "use": "against",
-     "sure": 3,
-     "note_es": "En francés dice «sang», sangre. La base «blood» solo admite hoy la palabra española, así que va como ascendencia."
+     "sure": 3
     }
    ]
   },
@@ -3848,6 +3846,60 @@
    "what": "Colección de poesías en dialecto asturiano, 1839, impresa por Benito González: «El niño enfermo», de José Caveda",
    "why_es": "Es el poema entero de la vieja Rosenda, acusada de bruja.",
    "seen_in": "llano-del-folklore-asturiano-1922"
+  }
+ ],
+ "corrections": [
+  {
+   "table": "portrayals",
+   "record": "dembowski-deux-ans-en-espagne-1841-p18",
+   "field": "bases",
+   "before": [
+    {
+     "basis": "descent",
+     "words": "pureté de sang",
+     "told": "stated",
+     "use": "against",
+     "sure": 3,
+     "note_es": "En francés dice «sang», sangre. La base «blood» solo admite hoy la palabra española, así que va como ascendencia."
+    }
+   ],
+   "after": [
+    {
+     "basis": "blood",
+     "words": "pureté de sang",
+     "told": "stated",
+     "use": "against",
+     "sure": 3
+    }
+   ],
+   "reason_es": "El texto dice «sang», sangre en francés. Se puso como ascendencia porque la comprobación solo aceptaba la palabra española. Model la amplió a otras lenguas el 28 de diciembre de 2026 (petición 414).",
+   "on": "2026-12-28"
+  },
+  {
+   "table": "portrayals",
+   "record": "dembowski-deux-ans-en-espagne-1841-p25",
+   "field": "bases",
+   "before": [
+    {
+     "basis": "descent",
+     "words": "sang juif",
+     "told": "stated",
+     "use": "against",
+     "sure": 3,
+     "note_es": "En francés dice «sang», sangre. La base «blood» solo admite hoy la palabra española, así que va como ascendencia."
+    }
+   ],
+   "after": [
+    {
+     "basis": "blood",
+     "words": "sang juif",
+     "told": "stated",
+     "use": "against",
+     "sure": 3
+    }
+   ],
+   "reason_es": "El texto dice «sang», sangre en francés. Se puso como ascendencia porque la comprobación solo aceptaba la palabra española. Model la amplió a otras lenguas el 28 de diciembre de 2026 (petición 414).",
+   "on": "2026-12-28"
   }
  ]
 }
