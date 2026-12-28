@@ -1,0 +1,140 @@
+# Las órdenes reales, enteras (5): quién habla dentro de quién
+
+- **Hecho por:** claude-opus-5-6, 28 de diciembre de 2026. **Un solo lector**
+- **De dónde salen las palabras:** de pasajes que ya estaban en la base. No se volvieron a mirar las imágenes, y no hay pasajes nuevos
+- **Cómo se lee este archivo:** [docs/SAYINGS.es.md](../../docs/SAYINGS.es.md)
+
+**No añade ninguna afirmación a la base y no cambia ninguna.** Son 42 documentos en 57 textos, con 131 dichos, 348 declaraciones y 359 posturas. Que alguien diga algo de otro no prueba que fuera así.
+
+## Qué se descompuso
+
+Óscar pidió el 28 de diciembre de 2026 descomponer enteros todos los textos que ya estaban en la base. Después de los pleitos y las cartas siguen las órdenes reales, en un orden sorteado (semilla 20261228), para que lo hecho hasta cada momento sea una muestra de la clase y no una elección.
+
+De cada documento se leyeron todos los pasajes que todavía no estaban descompuestos. Los documentos largos se partieron en varios textos, según quién habla. Las fórmulas de escribano sin nada que se afirme, se niegue o se mande no tienen dicho propio.
+
+## Lo que se ve
+
+- **El rey perdona a quien no ha hecho nada, porque no tiene otra manera de soltarlo.** A Diego de Santiago, de Dos Hermanas, lo prendieron en 1639 por decir que era gitano, «sin hauer otra causa ni fundamento para ello». Remó más de cinco años. El papel que lo libera dice «os remito y perdono».
+- **Un esclavo es la moneda con la que otro sale de las galeras.** Pedro García de León debe pagar cien ducados «para q con ellos se comprase vn Esclauo». Diego Jiménez ha de dar «vn esclauo de tal bondad y calidad» como convenga. Del que va a remar en su lugar no se dice el nombre.
+- **El color de la muerta se alega como atenuante.** Alonso de Olmedo, ciego, mató a golpes a Beatriz Gómez y pide que se le alce el destierro porque «la dicha v(uest)ra muger hera mulata». El rey lo repite sin comentario y concede.
+- **La libertad no borra haber sido esclavo.** La ordenanza de los tejedores de Fuensalida prohíbe enseñar el oficio a ninguno «que sea esclavo, aunque esté libre». Francisco de Torres paga cincuenta ducados por abrir la tienda que su examen ya le permitía.
+- **El silencio de los moriscos se toma como prueba.** En el bando de 1609 para Andalucía, que ninguno delatara a otros muestra que «todos eran de vna misma voluntad y opinion», y que lo negaran, que lo ocultaban.
+- **Los pueblos piden que se queden, y lo piden por útiles.** Jerez, Villafranca, Vélez y Motril defienden en 1746 a sus herreros y a sus trabajadores del azúcar. Solo Jerez discute si son gitanos. El Consejo se lo concede a los pueblos, no a las familias.
+- **El Consejo niega el nombre y mantiene la acusación.** En el mismo texto dice que «ni lo son, ni deben parecerlo», y que son «tan perniciosa gente».
+- **Una orden deja oír lo que otros papeles callan.** El 11 de octubre de 1609 el rey manda que «ni se canten cantares[?] contra ellos»: alguien los cantaba.
+
+Son las órdenes 179 a 229 de la lista de la base de datos, menos las que no tratan de ninguno de los grupos. No son una muestra de todas las que hubo.
+
+## Con qué cuidado hay que leerlo
+
+- **El juicio de un solo lector es provisional.** Las interpretaciones van firmadas y dicen cuánta seguridad tienen.
+- **Muchos pasajes empiezan o acaban a media frase.** Cuando no se ve quién habla, el texto dice «not named» y anota la duda.
+- **Varios pasajes de un mismo documento repiten el mismo trozo.** La declaración se anotó una vez, con las palabras de uno de ellos.
+- **La base no es una muestra de los archivos.** El sorteo representa lo que la base tiene, y no lo que hubo.
+
+## What has no field yet
+
+- **Quién traduce, resume o copia.** Muchos dichos llegan por un resumen del fiscal o de la ejecutoria. Está como una voz que cuenta, y no se puede buscar aparte.
+- **Que alguien está presente y calla.** Hoy solo cabe en una duda o en una interpretación.
+
+## Pasajes que no entran en ningún texto
+
+Repiten lo que ya dicen los pasajes usados del mismo documento, o son cuentas, fechas, trámites y detalles de prueba que no dicen nada nuevo de una persona o de un grupo. Quien los quiera descomponer los encuentra aquí.
+
+- `T-0e6093e23273` (F-bf5fd8ea6e42)
+- `T-4953a91b565a` (F-bf5fd8ea6e42)
+- `T-4997091fd390` (F-9fc4d01d0cba)
+- `T-4dd5bec9f63a` (F-2dca709339a8)
+- `T-5686d0761d9d` (F-d86037fa17a7)
+- `T-5d3f7193b2cc` (F-bf5fd8ea6e42)
+- `T-7f8dcec2c5c1` (F-2dca709339a8)
+- `T-8640f33d0fad` (F-d86037fa17a7)
+- `T-94e3e9b7abbe` (F-2dca709339a8)
+- `T-967693261b09` (F-2dca709339a8)
+- `T-9aa6930708f7` (F-2dca709339a8)
+- `T-c70f99fce948` (F-2dca709339a8)
+- `T-ca20e66af54b` (F-2dca709339a8)
+- `T-d144be1b04cd` (F-8064e7c289b2)
+- `T-d977e99f04d6` (F-add53aaaa8fa)
+- `T-dc93b3601746` (F-9fc4d01d0cba)
+- `T-de0af5ef8b82` (F-2dca709339a8)
+- `T-e042f255376f` (F-2dca709339a8)
+- `T-fc210e0f04f7` (F-bf5fd8ea6e42)
+- `T-ff1ed8cd9293` (F-2dca709339a8)
+
+- royal_order F-8064e7c289b2, 2: Land left dry by the Guadalquivir: nothing on any group.
+- royal_order F-624d22284771, 1,2,3,4,5: People of Ronda attack threshers of Montejaque. The order does not say that these were New Christians, and a surname does not prove it.
+- royal_order F-d86037fa17a7, 1,2: The title of a treatise on the poor and a date, without anything said of anybody.
+- royal_order F-3d56215f6059, 1: A priest thrown out of a church for coming from a plague-struck place: nothing on any group.
+- royal_order F-add53aaaa8fa, 3: Granada asks for the taxes to be shared out again after the plague and the earthquake: nothing on any group.
+- royal_order F-e4cee3971a05, 1,2: An enquiry over a man shot with arrows by the Hermandad: nothing on any group.
+- royal_order F-84aa0aa4df1e, 1: The widow of a guard of the walls of Cádiz claims his wages: nothing on any group.
+- royal_order F-6ba57cb522a4, 1,2: The house of the Recogidas of Granada asks for water. It holds ninety to a hundred women who live by their work; the order does not say who they were.
+- royal_order F-aa7b07ba9687, 1: The chaplains of Toledo and the dawn mass in the plague: nothing on any group.
+- royal_order F-6eede97ece95, 1,2: The Crusade claims the goods of a woman who died of plague: nothing on any group.
+- royal_order F-9fc4d01d0cba, 2,5: A recluse asks a convent for the food that she paid for: nothing on any group.
+- royal_order F-a559af311496, 1,2: A village emptied by the plague is settled again and harassed: nothing on any group.
+- royal_order F-2dca709339a8, 7,12,14,15,17,21,22,23,25: Loose pieces of the same order and its closing formulas; what they say is in the four texts.
+- royal_order F-e6e5bce7c37c, 1,2: The measures of a house; one neighbour is "Arias, a player", and nothing more is said of the person.
+
+## Los textos
+
+| Texto | Documento | Pasajes | Qué es |
+| --- | --- | --- | --- |
+| dichos-ordenes-05-179a | [AGS, CCA, CED, 25](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5310419) | 2 | Fernando de Hoyo tells that a black man called Juan got into his ship in Venice without anybody's seeing him until they were ten leagues out. No owner has come, and he asks to keep him. The king lets him, until one does. What Juan was looking for on the ship is not said. |
+| dichos-ordenes-05-179b | [AGS, CCA, CED, 25](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5310419) | 1 | The governor of Zamora asks for Catalina, "a black slave who goes about" the city and whose owner nobody knows. The king gives her to him; he must hand her over if an owner comes. |
+| dichos-ordenes-05-180 | [AGS, CCA, CED, 156](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5360555) | 1 | In Cazorla, 1572: doctor Amador punishes his slave María for a theft, and she hangs herself. The next day Luis, a slave of a neighbour, goes missing. It was said that they were friends. The justice suspects that the doctor killed him. |
+| dichos-ordenes-05-181 | [AGS, RGS, LEG, 149102, 96](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/1623924) | 14 | Juan de Guzmán, a Canarian, asks for his aunt Juana's freedom. When Grand Canary was taken she became a Christian and was left free; the governor Pedro de Vera carried her off on a ship and sold her in Jerez. The governor's son says that she was one of those taken on the island. He brings no proof. The judge of Jerez had put them off "because they were Canarians". |
+| dichos-ordenes-05-182 | [Florencio Janer, Condición social de los moriscos de España (Madrid, 1857), doc. 124 (CXXIV), de 30-4-1610](https://archive.org/details/condicionsociald00jane/page/341) | 1 | The Morisco children of Valencia brought to Castile are free. But whoever brings them up till they are twelve may have their service for as many years again, "in payment for the work and cost". |
+| dichos-ordenes-05-183 | [AGS, CCA, CED, 102](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5316546) | 3 | The governor of the Canaries has three sugar mills worked by black slaves. Many die "of the great work that they have", and he needs new ones each year; the Moors only take silver for them. The king lets him take the silver out. |
+| dichos-ordenes-05-184 | [Florencio Janer, Condición social de los moriscos de España (Madrid, 1857), doc. 141 (CXLI), de 20-4-1613](https://archive.org/details/condicionsociald00jane/page/357) | 1 | The banishment was held to be over, and the count of Salazar's commission ended. Now "very certain and true" reports say that many Moriscos are coming back and none is leaving. The king gives the count everything again: no court may hear a Morisco but he. Licences to stay "for being old" were got with false proofs. |
+| dichos-ordenes-05-185 | [ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 23,21](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7340209) | 5 | The attorney of the Council says that the gitanos go to the courts to complain of the judges, and that this must end: "a people with no faith, honour or word" should not be heard. The women come, for the men are fugitives, and they spy and steal on the way. The Council agrees: no complaint of theirs is to be received, and the women are out of Madrid in four days. |
+| dichos-ordenes-05-186 | [AGS, CCA, CED, 71](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5315681) | 1 | Francisco Ruiz de Milla, of Úbeda, is charged by Antón Merlín with having killed "a black slave of his" called Vicente. |
+| dichos-ordenes-05-188 | [Florencio Janer, Condición social de los moriscos de España (Madrid, 1857), doc. 146 (CXLVI), de 18-12-1613](https://archive.org/details/condicionsociald00jane/page/363) | 1 | The count of Salazar will not wait for the Moriscos of Ricote to sell their land: they ask for time "with which they mean to put off leaving". They go on the day set, and may leave somebody to sell for them. |
+| dichos-ordenes-05-189 | [AGS, CCA, CED, 166](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5360565) | 1 | Lope de Vega was banished for ten years for the libels that he wrote against Jerónimo Velázquez, head of players, and his family. Velázquez has forgiven him, and the king lifts what is left. |
+| dichos-ordenes-05-190a | [AGS, CCA, CED, 219](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5392666) | 4 | Pedro de Campos sold forged stamped paper in his shop, and was sentenced to ten years of galleys. He gets out by giving a slave. |
+| dichos-ordenes-05-190b | [AGS, CCA, CED, 219](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5392666) | 3 | Francisco Antonio, "who before was called Alí", a slave of Málaga, was handed over to the galleys. After six years he ran away. The king forgives him what is left. |
+| dichos-ordenes-05-192 | [AGS, RGS, 1499-02, 185](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/1651699) | 1 | Juan de Acosta, a Greek who lives in the kingdom, was jailed in Logroño at the request of another Greek, Jorge López, for two hundred ducats that he had not taken. He had nobody to stand bail, and paid fifteen to get out. The judges of the court cleared him. Now he asks for his fifteen ducats. |
+| dichos-ordenes-05-193 | [Marcos de Guadalajara y Javier, Memorable expulsión y iustíssimo destierro de los moriscos de España (Pamplona](https://archive.org/details/memorableexpulsi00guaduoft) | 1 | Philip III's letter on Aragon: all the Moriscos are to be taken out. He could punish them in life and goods, so that letting them go is "a great mercy that I do them". |
+| dichos-ordenes-05-194 | [AGS, CCA, CED, 255](https://pares.cultura.gob.es/pares-htr/) | 2 | The marchioness of Mondéjar, eight months gone, wants to give birth with La Gallarda, a midwife, a Mudéjar: "she has a good opinion of her". No Mudéjar may enter the kingdom of Granada. The king suspends the law for six months, for this and no more. |
+| dichos-ordenes-05-195 | [AGS, CCA, CED, 206](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5361981) | 1 | Juan Cerrato, of Arcos, charged with having tried to force Bernarda de Heredia, a gitana, to be his lover, and with other crimes, is sentenced to three years of galleys. |
+| dichos-ordenes-05-196a | [AGS, CCA, CED, 148](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5360547) | 2 | Alonso de Olmedo, blind, killed his wife, Beatriz Gómez, by beating her. He asks to be spared the rest of his six years' banishment "considering that you are blind, live on alms, and that your wife was a mulatto". The king grants it: nobody complains. |
+| dichos-ordenes-05-196b | [AGS, CCA, CED, 148](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5360547) | 2 | Bernal, a young French coppersmith, was found dead near San Clemente with four deeds on him: people owed him sixty-four ducats. The king wants to know if he left heirs. |
+| dichos-ordenes-05-196c | [AGS, CCA, CED, 148](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5360547) | 1 | Francisco Hernández, New Christian of Vélez-Málaga, was brought from Barbary at three or four. He hears mass, deals with Old Christians "and with no Morisco, nor does he know their tongue". He asks to stay by the coast. |
+| dichos-ordenes-05-198a | [AGS, CCA, CED, 197](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5361972) | 1 | Francisco Pérez, a gitano blacksmith of Madrid, killed Manuel Mejía, a gitano too, at his door. He asks to be forgiven. |
+| dichos-ordenes-05-198b | [AGS, CCA, CED, 197](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5361972) | 2 | Pedro de Villegas, a player, stabbed José Calderón in the back in the street of Cantarranas, Madrid. He pays fifty ducats and is forgiven. |
+| dichos-ordenes-05-198c | [AGS, CCA, CED, 197](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5361972) | 2 | Clara de Villafuerte lived with ensign Domingo de Munave "as if they were married". She was sentenced to be walled in at Baeza for a year. The king changes it to two years of banishment. |
+| dichos-ordenes-05-198d | [AGS, CCA, CED, 197](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5361972) | 1 | José Torresano was a slave, was freed, and learnt to weave damask to feed his wife, an Old Christian, and children. The trade's rules forbid teaching it to a slave "even if he is free". The king gives him leave. |
+| dichos-ordenes-05-199 | [AGS, CCA, CED, 207](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5361982) | 3 | Francisco de Torres, of Málaga, once a slave, passed as a master maker of big jars five years ago. To be allowed to open a shop he pays the king fifty ducats. |
+| dichos-ordenes-05-200a | [AGS, CCA, CED, 153](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5360552) | 3 | May and April 1573: the gitanos held in La Serena and Plasencia go to the galleys, those who are fit. Three who have lived in Plasencia for seven years and are blacksmiths may stay "for now", and two of eighty and eighty-five are out on bail. |
+| dichos-ordenes-05-200b | [AGS, CCA, CED, 153](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5360552) | 1 | Vicente de Vargas and Francisco Núñez, blacksmiths of sixty, were arrested in Plasencia "under the name of gitanos". The first is one, and lame of an arm; the second is "a native of these kingdoms" and has the falling sickness. The king has them let go. |
+| dichos-ordenes-05-201 | [Florencio Janer, Condición social de los moriscos de España (Madrid, 1857), doc. 147 (CXLVII), de 4-1-1614](https://archive.org/details/condicionsociald00jane/page/364) | 1 | The Mudéjares of Murcia had ten days to declare themselves. Some were away or in hiding, a few for good reasons. The count of Salazar gives them ten more "with pity"; the truly rebellious, and those who come back, are to be hunted for good. |
+| dichos-ordenes-05-202a | [AGS, CCA, CED, 159](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5360558) | 3 | Pedro García de León was taking a galley convict to Seville, who got away. He was sentenced to pay a hundred ducats, to buy a slave who would row instead. The king forgives him if he has nothing to pay with. |
+| dichos-ordenes-05-202b | [AGS, CCA, CED, 159](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5360558) | 3 | Pedro de Torres, of the king's guard, denounced "a company of vagabond gitanos" in Torrejoncillo and tells what was done with the goods taken from them. |
+| dichos-ordenes-05-203 | [Marcos de Guadalajara y Javier, Memorable expulsión y iustíssimo destierro de los moriscos de España (Pamplona](https://archive.org/details/memorableexpulsi00guaduoft) | 1 | The ban for Andalusia, Granada, Murcia, Jaén and Hornachos. They were taken from Granada to do penance and became enemies of the faith; many have been punished by the Inquisition; they robbed and killed; they plotted with the Turk. None of them told on the others, "from which it is clearly judged" that all were of one mind. In thirty days they must be gone, on pain of death without trial. |
+| dichos-ordenes-05-204 | [AGS, RGS, 1499-06, 67](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/1652164) | 5 | Count Jácomo "of Egypt" complains of the judge of Tordesillas. A woman accused his people of stealing doubloons and a silver cup; the judge, without any proof, jailed six men and a boy, had it put about that they had done it, and made them pay. They sold cheap all that they had. "It was all a great trick": nothing had been stolen. |
+| dichos-ordenes-05-205 | [Florencio Janer, Condición social de los moriscos de España (Madrid, 1857), doc. 123 (CXXIII), de 19-1-1610](https://archive.org/details/condicionsociald00jane/page/340) | 1 | How the Moriscos who go to France must leave: each registers at home "with their features and all they carry", and passes through Burgos before the count of Salazar. From there on they may only have the money for the road. |
+| dichos-ordenes-05-207a | [AGS, CCA, CED, 141](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5360539) | 1 | Quiteria de Villanueva and María de Egipto ask for their husbands, Julián and Andrés, gitanos: sentenced to two years of galleys, they have rowed for three. The king has them let go. |
+| dichos-ordenes-05-207b | [AGS, CCA, CED, 141](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5360539) | 3 | Three who may stay by the coast: Juan Cornejo, a Greek Christian taken by the Moors as a child; Pedro Izquierdo, once a slave, who "turned from Moor to our holy faith"; and Juan de Cariaga, who came from Barbary at eighteen to be a Christian and kept watch "like an Old Christian". |
+| dichos-ordenes-05-208 | [AGS, CCA, CED, 217](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5392664) | 1 | Diego Jiménez, of Seville, whipped for restamping coins and sentenced to eight years of galleys, broke out with others. He is forgiven if he gives a slave "of such goodness and quality as is fit". |
+| dichos-ordenes-05-209 | [AGS, CCA, CED, 69](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5315679) | 1 | The king has two "loros" who ran away from Portugal looked into: whether they are free or slaves, whether they have owners or a letter of freedom. |
+| dichos-ordenes-05-210 | [Boletín de la Real Academia de la Historia, 11 (1887), ed. Fita, merced de 23 de marzo de 1494](https://archive.org/details/boletndelarealac11madr/page/427/mode/1up) | 1 | The Jews of Ávila "went away", and their burial ground is the king's. He gives it to the Dominicans. |
+| dichos-ordenes-05-211 | [AGS, EST,LEG,2638bis,63](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/12901108) | 1 | The ban of Valencia, 22 September 1609. The king tells the viceroy that none has been converted, that learned men told him he could kill them, that he tried soft means and that they plot with foreign princes. Three days to embark. Six houses in each hundred stay to look after the sugar, the rice and the water. Ten of the first to land will come back to say that nobody was harmed. |
+| dichos-ordenes-05-212 | [AGS, RGS, 1491-03, 62](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/1624034) | 1 | Safe conduct for count Felipe of Little Egypt: he travels with men and women "of his nation" in a penance, visiting churches. |
+| dichos-ordenes-05-213 | [AGS, CCA, CED, 112](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/5316556) | 10 | Three Egyptians, Heracles, Fernando and Bartolomé, were seized in Asturias for being in the kingdom and put in the galleys. Their wives, Gracia, María and Elena, promise that all six will leave "the dress of Egyptians" and settle. The prince agrees, with a harsh penalty if they do not. The captain "obeyed" and asked for proof of marriage. Meanwhile the men tried to break out. The prince accepts their oath. |
+| dichos-ordenes-05-214 | [AGS, RGS, 1480-11, 52](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/1604151) | 2 | Safe conduct for master Jorge, a silversmith of Negroponte, in Greece, and his companions. |
+| dichos-ordenes-05-215a | [AGS, CCA, CED, 191](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5361966) | 4 | Two bands of harvesters quarrel over a bundle of clothes. Martín Alonso was on his knees among them asking for peace when Juan Criado hit him from behind with a stone and killed him. The father forgives, and the king spares him what is left of his years in the mines of Almadén. |
+| dichos-ordenes-05-215b | [AGS, CCA, CED, 191](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5361966) | 1 | Lucas, a black slave of Osuna, was charged with the death of Pablo Delgado, a barber, for having been in the quarrel. The king forgives him. |
+| dichos-ordenes-05-217 | Archivo Municipal de Murcia, Leg. 4274, n.º 3 | 1 | Two councillors of Murcia complain: Egyptian men and women go about, "under colour of being fortune-tellers", deceive the farmers and rob them. |
+| dichos-ordenes-05-218 | [AGS, CCA, CED, 54](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5313039) | 4 | Rodrigo de Sosa, the son of a Moor of Fez, left his father's house to be a Christian, "the grace of the Holy Spirit breathing on him", and brought out two Christian captives. The king had ordered a slave of Seville bought for thirty thousand maravedís to be his wife. She has died. He gets the money. |
+| dichos-ordenes-05-219 | [Real cédula de 13 de abril de 1788, que copia las de 1782 y 1785, impresa en Taronjí (1877)](https://archive.org/details/algosobreelestad00taro/page/287) | 7 | Royal letters of 1782 to 1788 on "those of the Street" of Palma, "of Hebrew stock". Their six deputies had complained in 1773. They may live anywhere, and whatever marks them off is pulled down; nobody may insult them or call them Jews, Hebrews or chuetas; they are fit for every trade and for the land. |
+| dichos-ordenes-05-221 | [AGS, RGS, LEG, 149205, 301](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/1628475) | 5 | Pedro, a Canarian who lives in Seville, asks for his wife, María de la Gomera: she is free, and one Pedrosa, of Baeza, holds and treats her "as if she were his slave". |
+| dichos-ordenes-05-223a | [AGS, CCA, CED, 81](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5315691) | 2 | Sebastián de Palacios, the queen's carpenter, asks for the office that Hernando el Fisteli, now dead, had: to lead the Morisco musicians of Granada when they come out to gladden processions, feasts and weddings. |
+| dichos-ordenes-05-223b | [AGS, CCA, CED, 81](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5315691) | 1 | In Vera an earthquake swallowed the hospital where the poor were taken in. Some priests have taken its rent without any title and spend it on other things; the poor go through great hardship. |
+| dichos-ordenes-05-225 | [AGS, CCA, CED, 216](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5392663) | 1 | Diego de Santiago, of Dos Hermanas, was seized in 1639 "for saying that you were a gitano, without any other cause or ground". He is married, settled and lives by his day's wages. He has rowed for more than five years; his family is forsaken. The king lets him go, and calls it a pardon. |
+| dichos-ordenes-05-226 | [AGS, CCA, CED, 4](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2315606) | 4 | In Alcalá de Guadaíra clothes and other things were taken from don Pedro, "count of those of Egypt", "for they say that they were stolen". In two years no owner has come. The queen gives them to the nuns of Santa Clara of Seville. |
+| dichos-ordenes-05-227a | [ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 25,40](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7340339) | 3 | Two towns speak for people who are being put out as gitanos. The families of the Monges, of Jerez, have papers that declare them Spaniards; the city says that they are smiths and farmers and neither dress nor speak as gitanos. In Villafranca, since the smith Francisco de Vargas was thrown out, the farmers cannot plough. |
+| dichos-ordenes-05-227b | [ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 25,40](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7340339) | 2 | Vélez has sixteen families, born there, smiths and shearers; no Old Castilian is known to have mixed with them. Motril asks for twelve that work in the sugar. The captain general of Valencia has a hundred and thirty to spread out, "so that they forget their bad customs". |
+| dichos-ordenes-05-227c | [ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 25,40](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7340339) | 2 | Thirteen gitanos were arrested in Cádiz away from home without a licence. The governor asks what to do. The Council: six years in the galleys. Of three held in Madrid, who ask to live in Ávila and Jaén. |
+| dichos-ordenes-05-227d | [ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 25,40](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7340339) | 8 | The Council's rules of February and June 1746. One family of gitanos for each hundred neighbours, never two in a street; put on the rolls without the name, "for they are not such, nor should they seem so"; no dress or tongue of their own; trades for the boys and service for the girls. Towns that find them useful may keep them and answer for them. The aim is "to put out for ever the name of such pernicious people". |
+| dichos-ordenes-05-228 | [Florencio Janer, Condición social de los moriscos de España (Madrid, 1857), doc. 120 (CXX), de 11-10-1609](https://archive.org/details/condicionsociald00jane/page/338) | 1 | With the rumour of the banishment of Valencia, Old Christians ill-treat the Moriscos of Castile. The king forbids any harm to them, "nor are songs to be sung against them". |
