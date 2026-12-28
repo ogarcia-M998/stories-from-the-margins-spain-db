@@ -693,3 +693,7 @@ y exagerando el capitan mi bondad, inocencia y fidelidad, pidiendome perdon del 
 - **La impresión de Lisboa, 1604, de la segunda parte de Guzmán de Alfarache.** Es la primera. Aquí se leyó la de Valencia de 1605, y no se sabe qué cambia. Visto en: la licencia de 1605 que lleva esta impresión.
 - **La Segunda parte de Guzmán de Alfarache que firma Mateo Luján de Sayavedra.** Es la continuación de otro autor. Alemán se queja de ella en el prólogo y hace ladrón a un Sayavedra que dice ser su hermano (pp. 207-208). Leerla daría la otra versión. Visto en: el prólogo al lector y las pp. 207-208 de esta impresión.
 - **Los libros de galeotes y los castigos por alzamiento.** El libro cuenta que a los moros alzados les cortaban la nariz y las orejas para conocerlos (p. 584). Un documento diría si se hacía. Visto en: p. 584 de esta impresión.
+
+## Las frases sueltas con una idea (añadido el 28 de diciembre de 2026)
+
+Al desmontar el texto, 50 frases llevan una idea y un grupo (que alguien es honrado, ladrón, pobre…). De cada una se juzga ahora qué poder tiene quien habla y si habla a favor o en contra, como ya se hacía con los retratos. 8 toman las dos lecturas de un retrato con las mismas palabras. Las demás las leyeron dos lectores, sin ver el segundo lo que puso el primero. Coincidieron en 80 juicios de 84. Donde no, la razón está en `sayings.json`. Cómo se hizo: [informe de las frases](../literatura-frases-01/report.md).

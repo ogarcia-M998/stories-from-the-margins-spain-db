@@ -807,3 +807,7 @@ Guzmanillo este soldado se parece a ti, y a tu tierra, donde todo se lleua con f
 - **La impresión de Madrid, 1599, de Guzmán de Alfarache.** Es la primera. Aquí se leyó la de Bruselas de 1600, y no se sabe qué cambia. Visto en: la aprobación de 1599 que lleva esta impresión.
 - **Segunda parte de la vida de Guzmán de Alfarache, de Mateo Alemán (1604).** Cuenta el robo y la condena a galeras que esta parte solo anuncia. Hay una impresión de las dos partes de 1723. Visto en: https://archive.org/details/primeraysegundap00alem.
 - **Las leyes de pobres del siglo XVI.** El libro discute si hay que examinar al mendigo antes de darle (ff. 25v y 170r), y se burla de unas leyes con las ordenanzas de los mendigos (ff. 151v-153v). Compararlas con las leyes daría la otra cara. Visto en: ff. 25v, 151v-153v y 170r de esta impresión.
+
+## Las frases sueltas con una idea (añadido el 28 de diciembre de 2026)
+
+Al desmontar el texto, 55 frases llevan una idea y un grupo (que alguien es honrado, ladrón, pobre…). De cada una se juzga ahora qué poder tiene quien habla y si habla a favor o en contra, como ya se hacía con los retratos. 7 toman las dos lecturas de un retrato con las mismas palabras. Las demás las leyeron dos lectores, sin ver el segundo lo que puso el primero. Coincidieron en 87 juicios de 96. Donde no, la razón está en `sayings.json`. Cómo se hizo: [informe de las frases](../literatura-frases-01/report.md).
