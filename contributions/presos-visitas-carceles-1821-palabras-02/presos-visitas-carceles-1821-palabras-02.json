@@ -1,0 +1,99 @@
+{
+ "schema": 3,
+ "batch": "presos-visitas-carceles-1821-palabras-02",
+ "study": "several",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "presos-visitas-carceles-1821-palabras-02/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_villa",
+   "source": "g56",
+   "page": "pp. 305-306",
+   "text": "Audiencia de Extremadura. Visita general de cárceles. Diciembre 24 de 1821.\nCarcel del Tribunal. Su alcaide Felipe Bosch. [...]\nPresos en dicha carcel por inhabilitacion de la de villa.\nFrancisco Ruiz | El juez de primera instancia de Cáceres | 29 de Nov. último | Por dar de golpes á Gabriel Gutierrez y Francisco Polo | Ha contestado el reo á la acusacion | Idem.\nManuel Cilleros | El juez de primera instancia de esta villa | 17 del corriente | Desobediencia á la justicia con expresiones obscenas | Mandada recibir la confesion | Idem.\nDiego Bonilla | Idem | Idem | Idem | Idem | Idem.\nD. Matias Perez Gomez Margallo | El mismo | 15 del corriente | Por sospechas de ser autor de un pasquin | Librándose exhortos | Idem.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-8a5648bdcc97",
+   "passage": "l_villa",
+   "relation": "supports",
+   "reason": "Prisoner of the judge of «esta villa», held in the jail of the high court because the jail of the town was out of use. The row above names the court of the town: Cáceres."
+  },
+  {
+   "claim": "H-fd78edf658be",
+   "passage": "l_villa",
+   "relation": "supports",
+   "reason": "Prisoner of the judge of «esta villa», held in the jail of the high court because the jail of the town was out of use. The row above names the court of the town: Cáceres."
+  },
+  {
+   "claim": "H-ad7f0b52a7b1",
+   "passage": "l_villa",
+   "relation": "supports",
+   "reason": "Prisoner of the judge of «esta villa», held in the jail of the high court because the jail of the town was out of use. The row above names the court of the town: Cáceres."
+  }
+ ],
+ "readings": [
+  {
+   "source": "g56",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "presos-visitas-carceles-1821-palabras-02/report.md",
+   "not_copied": "The other tables, copied in the earlier report."
+  },
+  {
+   "source": "g60",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "presos-visitas-carceles-1821-palabras-02/report.md",
+   "not_copied": "Nothing new is copied: see the earlier report."
+  },
+  {
+   "source": "g73",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "presos-visitas-carceles-1821-palabras-02/report.md",
+   "not_copied": "Nothing new is copied: see the earlier report."
+  }
+ ],
+ "sources": {
+  "g56": {
+   "shelfmark": "Gaceta de Madrid, 1822/056",
+   "type": "gazette",
+   "date": "1822-02-24",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1822/056/C00305-00306.pdf",
+   "method": "image",
+   "id": "F-e9ae607f4ac9"
+  },
+  "g60": {
+   "shelfmark": "Gaceta de Madrid, 1822/060",
+   "type": "gazette",
+   "date": "1822-02-28",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1822/060/C00323-00324.pdf",
+   "method": "image",
+   "id": "F-4bb04bd74607"
+  },
+  "g73": {
+   "shelfmark": "Gaceta de Madrid, 1822/073",
+   "type": "gazette",
+   "date": "1822-03-12",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1822/073/C00391-00392.pdf",
+   "method": "image",
+   "id": "F-9d6f216a5859"
+  }
+ }
+}
