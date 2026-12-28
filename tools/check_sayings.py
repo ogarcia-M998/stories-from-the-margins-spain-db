@@ -3,11 +3,28 @@
 It reads <folder>/sayings.json. docs/SAYINGS.md explains every field. It says whether the file is well formed, whether every quotation stands letter
 by letter in its passage, and whether everything it points to is in the database. It cannot say whether a text was well understood.
 A passage, a person, an event or a claim may also come in a batch of the same folder, and a literary work with its characters in works.json of
-the same folder: use the identifiers that python3 tools/check_pass.py --ids contributions/<folder> prints. --show prints each text in plain lines, to compare it with the words."""
+the same folder: use the identifiers that python3 tools/check_pass.py --ids contributions/<folder> prints. A voice or a
+judgement may also be about a text broken down in another folder of contributions/ that is not in the database yet. --show prints each text in plain lines, to compare it with the words."""
 import sys,os,json,glob,copy
 HERE=os.path.dirname(os.path.abspath(__file__)); BASE=os.path.dirname(HERE); sys.path.insert(0,HERE)
 from lib import hid,source_key,IDS
 import find,sayings as SY,passages as PS,stamp as ST
+def waiting(batch,passages,_read={}):
+    """What the other folders of contributions/ say of texts of documents, which this copy of the database may not have yet.  -> ({(document, who speaks)}, {SC-…})"""
+    if not _read:
+        for f in glob.glob(os.path.join(BASE,'contributions','*','sayings.json')):
+            try: d=json.load(open(f,encoding='utf-8')); _read[d['batch']]=d.get('texts') or []
+            except (OSError,ValueError,KeyError,TypeError): continue   # its own check says what is wrong with it
+    who=set(); ids=set()
+    for b,texts in _read.items():
+        if b==batch: continue
+        for x in texts:
+            home=next((passages[i][0] for i in x.get('passages') or [] if i in passages),None)
+            for y in x.get('sayings') or []:
+                R=y.get('roles') or []; said=[r['who'] for r in R if r['role']=='speaker'] or [r['who'] for r in R if r['role']=='writer']
+                if home and said: who.add((home,'; '.join(said)))
+            ids|={hid('SC',b,x['key'],s['key']) for s in x.get('stances') or [] if 'key' in s}
+    return who,ids
 def check(folder):
     """-> (errors, notes, tables, the file)"""
     p=folder if folder.endswith('.json') else os.path.join(folder,'sayings.json')
@@ -42,10 +59,10 @@ def check(folder):
         V_={r['id']:r for r in has('voices')+T['voices']}; ties=has('voice_people')+T['voice_people']
         E+=SY.nobody(ties,{i:r['work_id'] for i,r in V_.items()},ch)
         E+=SY.unfounded(T['profiles'],T['judgements'],dict(old,voices={i:r['source_id'] or r['work_id'] for i,r in V_.items()},joined={r['voice_id']:r['who_id'] for r in ties if r['how']=='is'},characters=ch,read=two('SELECT id,read FROM works','works','read'),sexes=two('SELECT id,sex FROM persons'),
-            said=SY.passages_of(P,Q,of_work),stances={r[0] for r in find.q('SELECT id FROM stances')}|{a['id'] for a in T['stances']},portrayals={r['id'] for r in shown}))
+            said=SY.passages_of(P,Q,of_work),stances={r[0] for r in find.q('SELECT id FROM stances')}|{a['id'] for a in T['stances']}|waiting(j.get('batch'),P)[1],portrayals={r['id'] for r in shown}))
     if T['voices']:
         works=of_work; rows=lambda t:[dict(r) for r in find.q(f'SELECT * FROM {t}')]
-        known=SY.speakers(T,works)|SY.speakers({t:rows(t) for t in('saying_texts','sayings','saying_roles')},works)|SY.tellers(rows('group_attributes'),[dict(r) for r in find.q('SELECT p.*,h.name FROM portrayals p LEFT JOIN characters h ON h.id=p.speaker_id')]+[dict(r,work_id=r['work'],name=next((c['name'] for c in new('characters') if c['id']==r['speaker']),None)) for r in new('portrayals')])
+        known=SY.speakers(T,works)|SY.speakers({t:rows(t) for t in('saying_texts','sayings','saying_roles')},works)|SY.tellers(rows('group_attributes'),[dict(r) for r in find.q('SELECT p.*,h.name FROM portrayals p LEFT JOIN characters h ON h.id=p.speaker_id')]+[dict(r,work_id=r['work'],name=next((c['name'] for c in new('characters') if c['id']==r['speaker']),None)) for r in new('portrayals')])|waiting(j.get('batch'),P)[0]
         E+=[f'nobody called "{r["speaker"]}" speaks in {r["source_id"] or r["work_id"]}' for r in T['voices'] if (r['source_id'] or r['work_id'],r['speaker']) not in known]
     for r in j.get('reports') or []:
         if not os.path.isfile(os.path.join(BASE,'contributions',str(r))): E.append(f'the report {r} is not there')

@@ -1,0 +1,3208 @@
+{
+ "schema": 1,
+ "batch": "quien-habla-16",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-28",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "quien-habla-16/report.md"
+ ],
+ "notes": "Quién habla en los primeros ocho lotes de pleitos y en la muestra al azar, y cómo muestra cada frase a las personas.",
+ "voices": [
+  {
+   "source": "F-8c9008f6e855",
+   "speaker": "the count of Cifuentes, viceroy of Valencia",
+   "name_es": "El conde de Cifuentes, virrey de Valencia",
+   "name_en": "The count of Cifuentes, viceroy of Valencia",
+   "stands": "other",
+   "year": 1686
+  },
+  {
+   "source": "F-8c9008f6e855",
+   "speaker": "the king, in his answer",
+   "name_es": "El rey, en su respuesta",
+   "name_en": "The king, in his answer",
+   "stands": "other",
+   "year": 1686
+  },
+  {
+   "source": "F-794976379b71",
+   "speaker": "Bartolomé Cortés, that night",
+   "name_es": "Bartolomé Cortés, aquella noche",
+   "name_en": "Bartolomé Cortés, that night",
+   "stands": "own",
+   "year": 1688
+  },
+  {
+   "source": "F-c9869440a7cc",
+   "speaker": "Gabriel Cortés, a cell-mate",
+   "name_es": "Gabriel Cortés, compañero de celda",
+   "name_en": "Gabriel Cortés, a cell-mate",
+   "stands": "own",
+   "year": 1688
+  },
+  {
+   "source": "F-89ddc9807b12",
+   "speaker": "Agustín Cortés de Alfonso",
+   "name_es": "Agustín Cortés de Alfonso",
+   "name_en": "Agustín Cortés de Alfonso",
+   "stands": "own",
+   "year": 1677
+  },
+  {
+   "source": "F-8cd9c3c14aa5",
+   "speaker": "Guillaume, three men called Jean, Dominique and Marc Delom",
+   "name_es": "Guillaume, tres hombres llamados Jean, Dominique y Marc Delom",
+   "name_en": "Guillaume, three men called Jean, Dominique and Marc Delom",
+   "stands": "own",
+   "year": 1703
+  },
+  {
+   "source": "F-c842d1aadb61",
+   "speaker": "Bartolomé Cortés de Alfonso",
+   "name_es": "Bartolomé Cortés de Alfonso",
+   "name_en": "Bartolomé Cortés de Alfonso",
+   "stands": "own",
+   "year": 1688
+  },
+  {
+   "source": "F-8c1054086c5b",
+   "speaker": "Juana Gómez Pandilla, when she asked for a hearing",
+   "name_es": "Juana Gómez Pandilla, cuando pidió audiencia",
+   "name_en": "Juana Gómez Pandilla, when she asked for a hearing",
+   "stands": "own",
+   "year": 1749
+  },
+  {
+   "source": "F-69542257817c",
+   "speaker": "the \"vaqueros\" who keep cattle in the Principality of Asturias",
+   "name_es": "Los «vaqueros» que guardan ganado en el Principado de Asturias",
+   "name_en": "The \"vaqueros\" who keep cattle in the Principality of Asturias",
+   "stands": "own",
+   "year": 1485
+  },
+  {
+   "source": "F-38642be3c98d",
+   "speaker": "Miguel de Mendizabal",
+   "name_es": "Miguel de Mendizabal",
+   "name_en": "Miguel de Mendizabal",
+   "stands": "other",
+   "year": 1696
+  },
+  {
+   "source": "F-002a46f0d8a2",
+   "speaker": "not named: a witness",
+   "name_es": "Un testigo sin nombre",
+   "name_en": "Not named: a witness",
+   "stands": "other",
+   "year": 1771
+  },
+  {
+   "source": "F-87c7929dcf3f",
+   "speaker": "the prosecutor of the Inquisition of Toledo",
+   "name_es": "El fiscal de la Inquisición de Toledo",
+   "name_en": "The prosecutor of the Inquisition of Toledo",
+   "stands": "other",
+   "year": 1735
+  },
+  {
+   "source": "F-7dbbafc64b70",
+   "speaker": "José de Pinedo, warden",
+   "name_es": "José de Pinedo, alcaide",
+   "name_en": "José de Pinedo, warden",
+   "stands": "other",
+   "year": 1823
+  },
+  {
+   "source": "F-cdffd7777ef6",
+   "speaker": "Lorenzo Girau, clerk of Nice",
+   "name_es": "Lorenzo Girau, escribano de Niza",
+   "name_en": "Lorenzo Girau, clerk of Nice",
+   "stands": "other",
+   "year": 1678
+  },
+  {
+   "source": "F-d31690f502ff",
+   "speaker": "Juan de Oviedo, for the \"vaqueros\"",
+   "name_es": "Juan de Oviedo, por los «vaqueros»",
+   "name_en": "Juan de Oviedo, for the \"vaqueros\"",
+   "stands": "for_them",
+   "year": 1564
+  },
+  {
+   "source": "F-d31690f502ff",
+   "speaker": "those who complain of false neighbours",
+   "name_es": "Los que se quejan de los vecinos fingidos",
+   "name_en": "Those who complain of false neighbours",
+   "stands": "other",
+   "year": 1564
+  },
+  {
+   "source": "F-d31690f502ff",
+   "speaker": "the attorney of Villar de Vildas, 16 September 1539",
+   "name_es": "El procurador de Villar de Vildas, 16 de septiembre de 1539",
+   "name_en": "The attorney of Villar de Vildas, 16 September 1539",
+   "stands": "other",
+   "year": 1539
+  },
+  {
+   "source": "F-1001e7720657",
+   "speaker": "Luisa Pizarro Pedraza, 17 October 1652",
+   "name_es": "Luisa Pizarro Pedraza, 17 de octubre de 1652",
+   "name_en": "Luisa Pizarro Pedraza, 17 October 1652",
+   "stands": "own",
+   "year": 1652
+  },
+  {
+   "source": "F-9faf2633b56c",
+   "speaker": "the Royal Chancery of Valladolid, 11 February 1587",
+   "name_es": "La Real Chancillería de Valladolid, 11 de febrero de 1587",
+   "name_en": "The Royal Chancery of Valladolid, 11 February 1587",
+   "stands": "other",
+   "year": 1587
+  },
+  {
+   "source": "F-10949941c77a",
+   "speaker": "the writer of the paper, for the society",
+   "name_es": "El autor del papel, para la Sociedad",
+   "name_en": "The writer of the paper, for the society",
+   "stands": "other",
+   "year": 1764
+  },
+  {
+   "source": "F-73dd5845fda2",
+   "speaker": "the court of Madrid",
+   "name_es": "La Sala de Madrid",
+   "name_en": "The court of Madrid",
+   "stands": "other",
+   "year": 1811
+  },
+  {
+   "source": "F-85eb7f87ac64",
+   "speaker": "Diego Flores de Valdés, through Juan Sánchez",
+   "name_es": "Diego Flores de Valdés, por Juan Sánchez",
+   "name_en": "Diego Flores de Valdés, through Juan Sánchez",
+   "stands": "other",
+   "year": 1589
+  },
+  {
+   "source": "F-58a862f65294",
+   "speaker": "Francisco Palomino, chief judge of the territory of León, 23 December 1580",
+   "name_es": "Francisco Palomino, alcalde mayor del adelantamiento de León, 23 de diciembre de 1580",
+   "name_en": "Francisco Palomino, chief judge of the territory of León, 23 December 1580",
+   "stands": "other",
+   "year": 1580
+  },
+  {
+   "source": "F-63805eb554d9",
+   "speaker": "Lope de Miranda, in the suit",
+   "name_es": "Lope de Miranda, en el pleito",
+   "name_en": "Lope de Miranda, in the suit",
+   "stands": "other",
+   "year": 1584
+  },
+  {
+   "source": "F-13e1410943df",
+   "speaker": "Juan Bautista Diego Martí, in 1679",
+   "name_es": "Juan Bautista Diego Martí, en 1679",
+   "name_en": "Juan Bautista Diego Martí, in 1679",
+   "stands": "own",
+   "year": 1679
+  },
+  {
+   "source": "F-1cdb2d8fba4d",
+   "speaker": "the corregidor Manuel García de la Prada, December 1811",
+   "name_es": "El corregidor Manuel García de la Prada, diciembre de 1811",
+   "name_en": "The corregidor Manuel García de la Prada, December 1811",
+   "stands": "other",
+   "year": 1811
+  },
+  {
+   "source": "F-20ad8a35a1ce",
+   "speaker": "Isabel Cortés, her sister, after the failed flight of March 1688",
+   "name_es": "Isabel Cortés, su hermana, después de la huida fallida de marzo de 1688",
+   "name_en": "Isabel Cortés, her sister, after the failed flight of March 1688",
+   "stands": "own",
+   "year": 1688
+  },
+  {
+   "source": "F-1dcf9eff3c48",
+   "speaker": "the corregidor of Guadalajara, 26 June 1556",
+   "name_es": "El corregidor de Guadalajara, 26 de junio de 1556",
+   "name_en": "The corregidor of Guadalajara, 26 June 1556",
+   "stands": "other",
+   "year": 1556
+  },
+  {
+   "source": "F-c40173738c2e",
+   "speaker": "Antonio José Garcín, 1 September 1809",
+   "name_es": "Antonio José Garcín, 1 de septiembre de 1809",
+   "name_en": "Antonio José Garcín, 1 September 1809",
+   "stands": "own",
+   "year": 1809
+  },
+  {
+   "source": "F-467c539a7516",
+   "speaker": "the Marquess of Povar, viceroy of Valencia",
+   "name_es": "El marqués de Povar, virrey de Valencia",
+   "name_en": "The Marquess of Povar, viceroy of Valencia",
+   "stands": "other",
+   "year": 1624
+  },
+  {
+   "source": "F-467c539a7516",
+   "speaker": "the viceroy and the criminal court of Valencia",
+   "name_es": "El virrey y la Real Audiencia de lo criminal de Valencia",
+   "name_en": "The viceroy and the criminal court of Valencia",
+   "stands": "other",
+   "year": 1624
+  },
+  {
+   "source": "F-21a1995655de",
+   "speaker": "the criminal court of Valladolid, 22 January 1821",
+   "name_es": "La Sala del Crimen de Valladolid, 22 de enero de 1821",
+   "name_en": "The criminal court of Valladolid, 22 January 1821",
+   "stands": "other",
+   "year": 1821
+  },
+  {
+   "source": "F-da30c0bb5c92",
+   "speaker": "the rules for the Galera, by the judge Antonio Ignacio González Yebra and the court",
+   "name_es": "El reglamento de la Galera, por el juez Antonio Ignacio González Yebra y la Sala",
+   "name_en": "The rules for the Galera, by the judge Antonio Ignacio González Yebra and the court",
+   "stands": "other",
+   "year": 1784
+  },
+  {
+   "source": "F-da30c0bb5c92",
+   "speaker": "the judge Miguel Ramón Modet, protector of the Galera, September 1806",
+   "name_es": "El juez Miguel Ramón Modet, protector de la Galera, septiembre de 1806",
+   "name_en": "The judge Miguel Ramón Modet, protector of the Galera, September 1806",
+   "stands": "for_them",
+   "year": 1806
+  },
+  {
+   "source": "F-659f13e4e6ad",
+   "speaker": "the lawyer of Francisco Cardoso, on appeal",
+   "name_es": "El abogado de Francisco Cardoso, en apelación",
+   "name_en": "The lawyer of Francisco Cardoso, on appeal",
+   "stands": "other",
+   "year": 1516
+  },
+  {
+   "source": "F-ef5f38d57d14",
+   "speaker": "the duke of Castro-Terreño, captain general, 16 September 1833",
+   "name_es": "El duque de Castro-Terreño, capitán general, 16 de septiembre de 1833",
+   "name_en": "The duke of Castro-Terreño, captain general, 16 September 1833",
+   "stands": "other",
+   "year": 1833
+  },
+  {
+   "source": "F-0299248dacec",
+   "speaker": "Juan de Vargas Hurtado, governor of the Philippines, 11 February 1681",
+   "name_es": "Juan de Vargas Hurtado, gobernador de Filipinas, 11 de febrero de 1681",
+   "name_en": "Juan de Vargas Hurtado, governor of the Philippines, 11 February 1681",
+   "stands": "other",
+   "year": 1681
+  },
+  {
+   "source": "F-489c566d8a64",
+   "speaker": "the nobles of Lavio, through Nicolás Fernández Rivera",
+   "name_es": "Los hidalgos de Lavio, por Nicolás Fernández Rivera",
+   "name_en": "The nobles of Lavio, through Nicolás Fernández Rivera",
+   "stands": "other",
+   "year": 1780
+  },
+  {
+   "source": "F-489c566d8a64",
+   "speaker": "the certificates put in by the nobles of Lavio",
+   "name_es": "Las certificaciones que presentan los hidalgos de Lavio",
+   "name_en": "The certificates put in by the nobles of Lavio",
+   "stands": "other",
+   "year": 1780
+  },
+  {
+   "source": "F-4990e4c1abf3",
+   "speaker": "Melchora and María Fernández Jiménez",
+   "name_es": "Melchora y María Fernández Jiménez",
+   "name_en": "Melchora and María Fernández Jiménez",
+   "stands": "own",
+   "year": 1760
+  },
+  {
+   "source": "F-687e523d6d10",
+   "speaker": "Francisca Cortés",
+   "name_es": "Francisca Cortés",
+   "name_en": "Francisca Cortés",
+   "stands": "own",
+   "year": 1688
+  },
+  {
+   "source": "F-90031ec28a1d",
+   "speaker": "Diego García de Tineo, 6 December 1583",
+   "name_es": "Diego García de Tineo, 6 de diciembre de 1583",
+   "name_en": "Diego García de Tineo, 6 December 1583",
+   "stands": "for_them",
+   "year": 1583
+  },
+  {
+   "source": "F-49f0835c14cc",
+   "speaker": "Pierre de Labenne, agot of Rivière",
+   "name_es": "Pierre de Labenne, agot de Rivière",
+   "name_en": "Pierre de Labenne, agot of Rivière",
+   "stands": "own",
+   "year": 1736
+  },
+  {
+   "source": "F-2c100dfa8308",
+   "speaker": "Rafael Valls, his brother",
+   "name_es": "Rafael Valls, su hermano",
+   "name_en": "Rafael Valls, his brother",
+   "stands": "own",
+   "year": 1687
+  },
+  {
+   "source": "F-a1908e909e70",
+   "speaker": "Carlos O'Donnell, captain general, 4 February 1825",
+   "name_es": "Carlos O'Donnell, capitán general, 4 de febrero de 1825",
+   "name_en": "Carlos O'Donnell, captain general, 4 February 1825",
+   "stands": "other",
+   "year": 1825
+  },
+  {
+   "source": "F-a1908e909e70",
+   "speaker": "the criminal judges of Valladolid, 5 February 1825",
+   "name_es": "Los alcaldes del crimen de Valladolid, 5 de febrero de 1825",
+   "name_en": "The criminal judges of Valladolid, 5 February 1825",
+   "stands": "other",
+   "year": 1825
+  },
+  {
+   "source": "F-3458f10ed516",
+   "speaker": "Antonio de Anguiozar, corregidor of Coín",
+   "name_es": "Antonio de Anguiozar, corregidor de Coín",
+   "name_en": "Antonio de Anguiozar, corregidor of Coín",
+   "stands": "other",
+   "year": 1785
+  },
+  {
+   "source": "F-0c05c3bcf254",
+   "speaker": "Bárbara Pérez",
+   "name_es": "Bárbara Pérez",
+   "name_en": "Bárbara Pérez",
+   "stands": "own",
+   "year": 1625
+  },
+  {
+   "source": "F-43428ce6a802",
+   "speaker": "one of the parties",
+   "name_es": "Una de las partes",
+   "name_en": "One of the parties",
+   "stands": "unclear",
+   "year": 1598
+  },
+  {
+   "source": "F-7ec974f7d153",
+   "speaker": "the governor and judges of the criminal court of the Chancery of Valladolid, 9 May and 28 July 1806",
+   "name_es": "El gobernador y los alcaldes del crimen de la Chancillería de Valladolid, 9 de mayo y 28 de julio de 1806",
+   "name_en": "The governor and judges of the criminal court of the Chancery of Valladolid, 9 May and 28 July 1806",
+   "stands": "other",
+   "year": 1806
+  },
+  {
+   "source": "F-d31b319fc6af",
+   "speaker": "Diego de Fuenpinilla, for Catalina de Mendizábal",
+   "name_es": "Diego de Fuenpinilla, por Catalina de Mendizábal",
+   "name_en": "Diego de Fuenpinilla, for Catalina de Mendizábal",
+   "stands": "other",
+   "year": 1590
+  },
+  {
+   "source": "F-35040b3a96a2",
+   "speaker": "Antonio de Fuentes, Baltasar de Soto and the others",
+   "name_es": "Antonio de Fuentes, Baltasar de Soto y los demás",
+   "name_en": "Antonio de Fuentes, Baltasar de Soto and the others",
+   "stands": "own",
+   "year": 1618
+  },
+  {
+   "source": "F-5cfab27a3b03",
+   "speaker": "the secretary who acts as prosecutor of the Inquisition of Cuenca",
+   "name_es": "El secretario que hace de fiscal de la Inquisición de Cuenca",
+   "name_en": "The secretary who acts as prosecutor of the Inquisition of Cuenca",
+   "stands": "other",
+   "year": 1768
+  },
+  {
+   "source": "F-5cfab27a3b03",
+   "speaker": "a witness of Altarejos",
+   "name_es": "Un testigo de Altarejos",
+   "name_en": "A witness of Altarejos",
+   "stands": "other",
+   "year": 1768
+  },
+  {
+   "source": "F-a40832cfdd05",
+   "speaker": "María Antona, widow",
+   "name_es": "María Antona, viuda",
+   "name_en": "María Antona, widow",
+   "stands": "other",
+   "year": 1625
+  },
+  {
+   "source": "F-15179ff65205",
+   "speaker": "Licentiate Juan Suárez, prosecutor",
+   "name_es": "El licenciado Juan Suárez, fiscal",
+   "name_en": "Licentiate Juan Suárez, prosecutor",
+   "stands": "other",
+   "year": 1628
+  },
+  {
+   "source": "F-15179ff65205",
+   "speaker": "Juan de Mauri, for the two gitanos",
+   "name_es": "Juan de Mauri, por los dos gitanos",
+   "name_en": "Juan de Mauri, for the two gitanos",
+   "stands": "for_them",
+   "year": 1628
+  },
+  {
+   "source": "F-15179ff65205",
+   "speaker": "the judges of the Royal Chancery of Valladolid",
+   "name_es": "Los oidores y alcaldes de la Real Chancillería de Valladolid",
+   "name_en": "The judges of the Royal Chancery of Valladolid",
+   "stands": "other",
+   "year": 1628
+  },
+  {
+   "source": "F-2b51e3e00e14",
+   "speaker": "the attorney of María Serón, 11 June 1573",
+   "name_es": "El procurador de María Serón, 11 de junio de 1573",
+   "name_en": "The attorney of María Serón, 11 June 1573",
+   "stands": "for_them",
+   "year": 1573
+  },
+  {
+   "source": "F-2b51e3e00e14",
+   "speaker": "Alonso de Arellano, judge, 6 October 1573",
+   "name_es": "Alonso de Arellano, juez, 6 de octubre de 1573",
+   "name_en": "Alonso de Arellano, judge, 6 October 1573",
+   "stands": "other",
+   "year": 1573
+  },
+  {
+   "source": "F-a1eee67019b0",
+   "speaker": "Juan Pérez de Mendiola",
+   "name_es": "Juan Pérez de Mendiola",
+   "name_en": "Juan Pérez de Mendiola",
+   "stands": "own",
+   "year": 1598
+  },
+  {
+   "source": "F-199ad7e08a38",
+   "speaker": "Luis Herrero, morisco, as father",
+   "name_es": "Luis Herrero, morisco, como padre",
+   "name_en": "Luis Herrero, morisco, as father",
+   "stands": "own",
+   "year": 1574
+  },
+  {
+   "source": "F-199ad7e08a38",
+   "speaker": "Maximiano de Burgos, for Juan Vázquez Rengifo",
+   "name_es": "Maximiano de Burgos, por Juan Vázquez Rengifo",
+   "name_en": "Maximiano de Burgos, for Juan Vázquez Rengifo",
+   "stands": "other",
+   "year": 1574
+  },
+  {
+   "source": "F-ef821649b77a",
+   "speaker": "the count of Monterrey",
+   "name_es": "El conde de Monterrey",
+   "name_en": "The count of Monterrey",
+   "stands": "other",
+   "year": 1640
+  },
+  {
+   "source": "F-203bf2563f8c",
+   "speaker": "Pedro Mayorga",
+   "name_es": "Pedro Mayorga",
+   "name_en": "Pedro Mayorga",
+   "stands": "for_them",
+   "year": 1681
+  },
+  {
+   "source": "F-bb1c73ad1765",
+   "speaker": "Benito and Rafael Pomar",
+   "name_es": "Benito y Rafael Pomar",
+   "name_en": "Benito and Rafael Pomar",
+   "stands": "other",
+   "year": 1688
+  },
+  {
+   "source": "F-bb1c73ad1765",
+   "speaker": "Juan Sacarés, tailor, and Miguel Pont, shoemaker",
+   "name_es": "Juan Sacarés, sastre, y Miguel Pont, zapatero",
+   "name_en": "Juan Sacarés, tailor, and Miguel Pont, shoemaker",
+   "stands": "other",
+   "year": 1673
+  },
+  {
+   "source": "F-bb1c73ad1765",
+   "speaker": "some people of the Street, in jest",
+   "name_es": "Algunos de la Calle, en broma",
+   "name_en": "Some people of the Street, in jest",
+   "stands": "own",
+   "year": 1673
+  },
+  {
+   "source": "F-bb1c73ad1765",
+   "speaker": "Francisca Gintas, twenty-two, their servant since the age of seven",
+   "name_es": "Francisca Gintas, veintidós años, su criada desde los siete",
+   "name_en": "Francisca Gintas, twenty-two, their servant since the age of seven",
+   "stands": "for_them",
+   "year": 1673
+  },
+  {
+   "source": "F-bb1c73ad1765",
+   "speaker": "Pedro Onofre Cortés, her husband",
+   "name_es": "Pedro Onofre Cortés, su marido",
+   "name_en": "Pedro Onofre Cortés, her husband",
+   "stands": "own",
+   "year": 1688
+  },
+  {
+   "source": "F-bb1c73ad1765",
+   "speaker": "a prisoner who changed his law",
+   "name_es": "Un preso que cambió de ley",
+   "name_en": "A prisoner who changed his law",
+   "stands": "own",
+   "year": 1688
+  },
+  {
+   "source": "F-a238e735251e",
+   "speaker": "Miguel Mil",
+   "name_es": "Miguel Mil",
+   "name_en": "Miguel Mil",
+   "stands": "other",
+   "year": 1752
+  },
+  {
+   "source": "F-7e4fa7e85a24",
+   "speaker": "Alonso, through his guardian at law",
+   "name_es": "Alonso, por su curador",
+   "name_en": "Alonso, through his guardian at law",
+   "stands": "own",
+   "year": 1519
+  },
+  {
+   "source": "F-496f47c4ffd6",
+   "speaker": "the section of the ministry, 5 September 1845",
+   "name_es": "La Sección del Ministerio, 5 de septiembre de 1845",
+   "name_en": "The section of the ministry, 5 September 1845",
+   "stands": "other",
+   "year": 1845
+  },
+  {
+   "source": "F-88546c5e8d14",
+   "speaker": "García de Almudey, brother of Juan and Lucas",
+   "name_es": "García de Almudey, hermano de Juan y Lucas",
+   "name_en": "García de Almudey, brother of Juan and Lucas",
+   "stands": "own",
+   "year": 1576
+  },
+  {
+   "source": "F-88546c5e8d14",
+   "speaker": "Juan de Menchaca, chief constable of the Chancery",
+   "name_es": "Juan de Menchaca, alguacil mayor de la Chancillería",
+   "name_en": "Juan de Menchaca, chief constable of the Chancery",
+   "stands": "other",
+   "year": 1576
+  },
+  {
+   "source": "F-9834c06075bd",
+   "speaker": "Nicholas Vullis, English captain, thirty-five",
+   "name_es": "Nicolás Vullis, capitán inglés, treinta y cinco años",
+   "name_en": "Nicholas Vullis, English captain, thirty-five",
+   "stands": "other",
+   "year": 1688
+  },
+  {
+   "source": "F-e21b62e2ceeb",
+   "speaker": "Sebastián Hurtado de Corcuera, once governor of the Philippines",
+   "name_es": "Sebastián Hurtado de Corcuera, antiguo gobernador de Filipinas",
+   "name_en": "Sebastián Hurtado de Corcuera, once governor of the Philippines",
+   "stands": "other",
+   "year": 1655
+  },
+  {
+   "source": "F-e21b62e2ceeb",
+   "speaker": "Corcuera",
+   "name_es": "Corcuera",
+   "name_en": "Corcuera",
+   "stands": "other",
+   "year": 1655
+  },
+  {
+   "source": "F-9c75d28e9ca8",
+   "speaker": "Damián de Ribas, doctor and surgeon of the fleet",
+   "name_es": "Damián de Ribas, médico y cirujano de la armada",
+   "name_en": "Damián de Ribas, doctor and surgeon of the fleet",
+   "stands": "for_them",
+   "year": 1579
+  },
+  {
+   "source": "F-9c75d28e9ca8",
+   "speaker": "Damián de Ribas, in writing",
+   "name_es": "Damián de Ribas, por escrito",
+   "name_en": "Damián de Ribas, in writing",
+   "stands": "for_them",
+   "year": 1579
+  },
+  {
+   "source": "F-9c75d28e9ca8",
+   "speaker": "Juan Luis, arquebusier, twenty-six",
+   "name_es": "Juan Luis, arcabucero, veintiséis años",
+   "name_en": "Juan Luis, arquebusier, twenty-six",
+   "stands": "other",
+   "year": 1579
+  },
+  {
+   "source": "F-ea2a7e599d1b",
+   "speaker": "Juan Álvarez de Tineo, magistrate, 5 April 1581",
+   "name_es": "Juan Álvarez de Tineo, alcalde mayor, 5 de abril de 1581",
+   "name_en": "Juan Álvarez de Tineo, magistrate, 5 April 1581",
+   "stands": "other",
+   "year": 1581
+  },
+  {
+   "source": "F-0bdc915ff933",
+   "speaker": "Catalina Sánchez, Ana de Rojas, Beatriz Álvarez and others, through their attorney",
+   "name_es": "Catalina Sánchez, Ana de Rojas, Beatriz Álvarez y otras, por su procurador",
+   "name_en": "Catalina Sánchez, Ana de Rojas, Beatriz Álvarez and others, through their attorney",
+   "stands": "own",
+   "year": 1525
+  },
+  {
+   "source": "F-0bdc915ff933",
+   "speaker": "the brotherhood of the Consolación y Concepción, and Pedro Caro",
+   "name_es": "La cofradía de la Consolación y Concepción, y Pedro Caro",
+   "name_en": "The brotherhood of the Consolación y Concepción, and Pedro Caro",
+   "stands": "other",
+   "year": 1525
+  },
+  {
+   "source": "F-00d5142f41f6",
+   "speaker": "Elvira Hernández",
+   "name_es": "Elvira Hernández",
+   "name_en": "Elvira Hernández",
+   "stands": "own",
+   "year": 1578
+  },
+  {
+   "source": "F-e8bbdc249f32",
+   "speaker": "Antonio Arias Mon, for the Council",
+   "name_es": "Antonio Arias Mon, por el Consejo",
+   "name_en": "Antonio Arias Mon, for the Council",
+   "stands": "other",
+   "year": 1808
+  },
+  {
+   "source": "F-ad5f444fd2c2",
+   "speaker": "Alonso de Liébana Mancebo, clerk of the high court of Valladolid",
+   "name_es": "Alonso de Liébana Mancebo, escribano de cámara de la Chancillería de Valladolid",
+   "name_en": "Alonso de Liébana Mancebo, clerk of the high court of Valladolid",
+   "stands": "other",
+   "year": 1827
+  },
+  {
+   "source": "F-e8313378cc0b",
+   "speaker": "not named",
+   "name_es": "El decreto, sin nombrar a nadie",
+   "name_en": "Not named",
+   "stands": "other",
+   "year": 1788
+  },
+  {
+   "source": "F-55dea66a8f8e",
+   "speaker": "those who bar the vaqueiros",
+   "name_es": "Los que apartan a los vaqueiros",
+   "name_en": "Those who bar the vaqueiros",
+   "stands": "other",
+   "year": 1859
+  },
+  {
+   "source": "F-d4c86f7676d2",
+   "speaker": "the king",
+   "name_es": "El rey",
+   "name_en": "The king",
+   "stands": "other",
+   "year": 1545
+  },
+  {
+   "source": "F-14ebaaae87aa",
+   "speaker": "the writer of the order of 1749",
+   "name_es": "Quien redacta la orden de 1749",
+   "name_en": "The writer of the order of 1749",
+   "stands": "other",
+   "year": 1749
+  },
+  {
+   "source": "F-688407142de4",
+   "speaker": "the king",
+   "name_es": "El rey",
+   "name_en": "The king",
+   "stands": "other",
+   "year": 1622
+  },
+  {
+   "source": "F-0c1dd1de58ab",
+   "speaker": "the competent judges",
+   "name_es": "Los jueces competentes",
+   "name_en": "The competent judges",
+   "stands": "other",
+   "year": 1611
+  },
+  {
+   "source": "F-d7e32391b0d7",
+   "speaker": "the king",
+   "name_es": "El rey",
+   "name_en": "The king",
+   "stands": "other",
+   "year": 1491
+  }
+ ],
+ "voice_people": [
+  {
+   "source": "F-794976379b71",
+   "speaker": "Bartolomé Cortés, that night",
+   "id": "P-c42e6eda43e6",
+   "how": "is"
+  },
+  {
+   "source": "F-c9869440a7cc",
+   "speaker": "Gabriel Cortés, a cell-mate",
+   "id": "P-e51442bbf2f5",
+   "how": "is"
+  },
+  {
+   "source": "F-8cd9c3c14aa5",
+   "speaker": "Guillaume, three men called Jean, Dominique and Marc Delom",
+   "id": "P-a1b6d0018c21",
+   "how": "is"
+  },
+  {
+   "source": "F-c842d1aadb61",
+   "speaker": "Bartolomé Cortés de Alfonso",
+   "id": "P-c898f8c2bb83",
+   "how": "is"
+  },
+  {
+   "source": "F-8c1054086c5b",
+   "speaker": "Juana Gómez Pandilla, when she asked for a hearing",
+   "id": "P-3a4a0bd743e3",
+   "how": "is"
+  },
+  {
+   "source": "F-38642be3c98d",
+   "speaker": "Miguel de Mendizabal",
+   "id": "P-8b03a2a826cf",
+   "how": "is"
+  },
+  {
+   "source": "F-7dbbafc64b70",
+   "speaker": "José de Pinedo, warden",
+   "id": "P-80333bc70896",
+   "how": "is"
+  },
+  {
+   "source": "F-cdffd7777ef6",
+   "speaker": "Lorenzo Girau, clerk of Nice",
+   "id": "P-aa060cab29ec",
+   "how": "is"
+  },
+  {
+   "source": "F-d31690f502ff",
+   "speaker": "Juan de Oviedo, for the \"vaqueros\"",
+   "id": "P-6efe51a901fc",
+   "how": "is"
+  },
+  {
+   "source": "F-1001e7720657",
+   "speaker": "Luisa Pizarro Pedraza, 17 October 1652",
+   "id": "P-7e1f09e01427",
+   "how": "is"
+  },
+  {
+   "source": "F-85eb7f87ac64",
+   "speaker": "Diego Flores de Valdés, through Juan Sánchez",
+   "id": "P-600b6ac05a6c",
+   "how": "is"
+  },
+  {
+   "source": "F-58a862f65294",
+   "speaker": "Francisco Palomino, chief judge of the territory of León, 23 December 1580",
+   "id": "P-3330bb88af67",
+   "how": "is"
+  },
+  {
+   "source": "F-63805eb554d9",
+   "speaker": "Lope de Miranda, in the suit",
+   "id": "P-910c98d5db23",
+   "how": "is"
+  },
+  {
+   "source": "F-13e1410943df",
+   "speaker": "Juan Bautista Diego Martí, in 1679",
+   "id": "P-ccc85b80edf3",
+   "how": "is"
+  },
+  {
+   "source": "F-1cdb2d8fba4d",
+   "speaker": "the corregidor Manuel García de la Prada, December 1811",
+   "id": "P-b000f458148c",
+   "how": "is"
+  },
+  {
+   "source": "F-c40173738c2e",
+   "speaker": "Antonio José Garcín, 1 September 1809",
+   "id": "P-bdb374582f62",
+   "how": "is"
+  },
+  {
+   "source": "F-467c539a7516",
+   "speaker": "the Marquess of Povar, viceroy of Valencia",
+   "id": "P-c31942eff859",
+   "how": "is"
+  },
+  {
+   "source": "F-467c539a7516",
+   "speaker": "the viceroy and the criminal court of Valencia",
+   "id": "P-c31942eff859",
+   "how": "is"
+  },
+  {
+   "source": "F-da30c0bb5c92",
+   "speaker": "the rules for the Galera, by the judge Antonio Ignacio González Yebra and the court",
+   "id": "P-ac027daec28a",
+   "how": "is"
+  },
+  {
+   "source": "F-da30c0bb5c92",
+   "speaker": "the judge Miguel Ramón Modet, protector of the Galera, September 1806",
+   "id": "P-eec028012d7c",
+   "how": "is"
+  },
+  {
+   "source": "F-4990e4c1abf3",
+   "speaker": "Melchora and María Fernández Jiménez",
+   "id": "P-d2c4aa522e09",
+   "how": "is"
+  },
+  {
+   "source": "F-687e523d6d10",
+   "speaker": "Francisca Cortés",
+   "id": "P-b7a48a2ae468",
+   "how": "is"
+  },
+  {
+   "source": "F-49f0835c14cc",
+   "speaker": "Pierre de Labenne, agot of Rivière",
+   "id": "P-0cdc3c0a8bf7",
+   "how": "is"
+  },
+  {
+   "source": "F-a1908e909e70",
+   "speaker": "Carlos O'Donnell, captain general, 4 February 1825",
+   "id": "P-7170f659289e",
+   "how": "is"
+  },
+  {
+   "source": "F-3458f10ed516",
+   "speaker": "Antonio de Anguiozar, corregidor of Coín",
+   "id": "P-6e20de26c7d7",
+   "how": "is"
+  },
+  {
+   "source": "F-0c05c3bcf254",
+   "speaker": "Bárbara Pérez",
+   "id": "P-f530a1df5cc6",
+   "how": "is"
+  },
+  {
+   "source": "F-35040b3a96a2",
+   "speaker": "Antonio de Fuentes, Baltasar de Soto and the others",
+   "id": "P-dc07e873346e",
+   "how": "is"
+  },
+  {
+   "source": "F-a40832cfdd05",
+   "speaker": "María Antona, widow",
+   "id": "P-ee33b6f37b7b",
+   "how": "is"
+  },
+  {
+   "source": "F-2b51e3e00e14",
+   "speaker": "Alonso de Arellano, judge, 6 October 1573",
+   "id": "P-70d13c439f25",
+   "how": "is"
+  },
+  {
+   "source": "F-a1eee67019b0",
+   "speaker": "Juan Pérez de Mendiola",
+   "id": "P-430f46c9e65c",
+   "how": "is"
+  },
+  {
+   "source": "F-199ad7e08a38",
+   "speaker": "Luis Herrero, morisco, as father",
+   "id": "P-ee8605fd0ab3",
+   "how": "is"
+  },
+  {
+   "source": "F-199ad7e08a38",
+   "speaker": "Maximiano de Burgos, for Juan Vázquez Rengifo",
+   "id": "P-c9dcefdd5f6f",
+   "how": "is"
+  },
+  {
+   "source": "F-ef821649b77a",
+   "speaker": "the count of Monterrey",
+   "id": "P-3a999a49d16f",
+   "how": "is"
+  },
+  {
+   "source": "F-203bf2563f8c",
+   "speaker": "Pedro Mayorga",
+   "id": "P-664f30a72d2a",
+   "how": "is"
+  },
+  {
+   "source": "F-bb1c73ad1765",
+   "speaker": "Juan Sacarés, tailor, and Miguel Pont, shoemaker",
+   "id": "P-bbc361f8839c",
+   "how": "is"
+  },
+  {
+   "source": "F-bb1c73ad1765",
+   "speaker": "Pedro Onofre Cortés, her husband",
+   "id": "P-7ccf36929569",
+   "how": "is"
+  },
+  {
+   "source": "F-a238e735251e",
+   "speaker": "Miguel Mil",
+   "id": "P-f2ec8f658131",
+   "how": "is"
+  },
+  {
+   "source": "F-7e4fa7e85a24",
+   "speaker": "Alonso, through his guardian at law",
+   "id": "P-3322bb00c492",
+   "how": "is"
+  },
+  {
+   "source": "F-88546c5e8d14",
+   "speaker": "García de Almudey, brother of Juan and Lucas",
+   "id": "P-7da99ba6273e",
+   "how": "is"
+  },
+  {
+   "source": "F-88546c5e8d14",
+   "speaker": "Juan de Menchaca, chief constable of the Chancery",
+   "id": "P-818fcff13849",
+   "how": "is"
+  },
+  {
+   "source": "F-9834c06075bd",
+   "speaker": "Nicholas Vullis, English captain, thirty-five",
+   "id": "P-b7407476841b",
+   "how": "is"
+  },
+  {
+   "source": "F-e21b62e2ceeb",
+   "speaker": "Sebastián Hurtado de Corcuera, once governor of the Philippines",
+   "id": "P-80a8718bd965",
+   "how": "is"
+  },
+  {
+   "source": "F-e21b62e2ceeb",
+   "speaker": "Corcuera",
+   "id": "P-80a8718bd965",
+   "how": "is"
+  },
+  {
+   "source": "F-9c75d28e9ca8",
+   "speaker": "Damián de Ribas, doctor and surgeon of the fleet",
+   "id": "P-ce3af3eb1f25",
+   "how": "is"
+  },
+  {
+   "source": "F-9c75d28e9ca8",
+   "speaker": "Damián de Ribas, in writing",
+   "id": "P-ce3af3eb1f25",
+   "how": "is"
+  },
+  {
+   "source": "F-9c75d28e9ca8",
+   "speaker": "Juan Luis, arquebusier, twenty-six",
+   "id": "P-cc045294e7b5",
+   "how": "is"
+  },
+  {
+   "source": "F-ea2a7e599d1b",
+   "speaker": "Juan Álvarez de Tineo, magistrate, 5 April 1581",
+   "id": "P-d2b55cd1b9d2",
+   "how": "is"
+  },
+  {
+   "source": "F-0bdc915ff933",
+   "speaker": "Catalina Sánchez, Ana de Rojas, Beatriz Álvarez and others, through their attorney",
+   "id": "P-b8d1c0ef6f43",
+   "how": "is"
+  },
+  {
+   "source": "F-0bdc915ff933",
+   "speaker": "the brotherhood of the Consolación y Concepción, and Pedro Caro",
+   "id": "P-c4e2571daf0b",
+   "how": "is"
+  },
+  {
+   "source": "F-00d5142f41f6",
+   "speaker": "Elvira Hernández",
+   "id": "P-c5ce3bbc31e7",
+   "how": "is"
+  },
+  {
+   "source": "F-e8bbdc249f32",
+   "speaker": "Antonio Arias Mon, for the Council",
+   "id": "P-470107472c2f",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "source": "F-8c9008f6e855",
+   "speaker": "the count of Cifuentes, viceroy of Valencia",
+   "sex": "male",
+   "rank": "noble",
+   "living": "office"
+  },
+  {
+   "source": "F-8c9008f6e855",
+   "speaker": "the king, in his answer",
+   "sex": "male",
+   "rank": "ruler",
+   "living": "office"
+  },
+  {
+   "source": "F-794976379b71",
+   "speaker": "Bartolomé Cortés, that night",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-c9869440a7cc",
+   "speaker": "Gabriel Cortés, a cell-mate",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-89ddc9807b12",
+   "speaker": "Agustín Cortés de Alfonso",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-8cd9c3c14aa5",
+   "speaker": "Guillaume, three men called Jean, Dominique and Marc Delom",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-c842d1aadb61",
+   "speaker": "Bartolomé Cortés de Alfonso",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-8c1054086c5b",
+   "speaker": "Juana Gómez Pandilla, when she asked for a hearing",
+   "sex": "female",
+   "rank": "commoner",
+   "living": "healing"
+  },
+  {
+   "source": "F-69542257817c",
+   "speaker": "the \"vaqueros\" who keep cattle in the Principality of Asturias",
+   "sex": "group",
+   "rank": "commoner",
+   "living": "land"
+  },
+  {
+   "source": "F-38642be3c98d",
+   "speaker": "Miguel de Mendizabal",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-002a46f0d8a2",
+   "speaker": "not named: a witness",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-87c7929dcf3f",
+   "speaker": "the prosecutor of the Inquisition of Toledo",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-7dbbafc64b70",
+   "speaker": "José de Pinedo, warden",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "office"
+  },
+  {
+   "source": "F-cdffd7777ef6",
+   "speaker": "Lorenzo Girau, clerk of Nice",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "learning"
+  },
+  {
+   "source": "F-d31690f502ff",
+   "speaker": "Juan de Oviedo, for the \"vaqueros\"",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "learning"
+  },
+  {
+   "source": "F-d31690f502ff",
+   "speaker": "those who complain of false neighbours",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-d31690f502ff",
+   "speaker": "the attorney of Villar de Vildas, 16 September 1539",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "learning"
+  },
+  {
+   "source": "F-1001e7720657",
+   "speaker": "Luisa Pizarro Pedraza, 17 October 1652",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-9faf2633b56c",
+   "speaker": "the Royal Chancery of Valladolid, 11 February 1587",
+   "sex": "group",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "source": "F-10949941c77a",
+   "speaker": "the writer of the paper, for the society",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "learning"
+  },
+  {
+   "source": "F-73dd5845fda2",
+   "speaker": "the court of Madrid",
+   "sex": "group",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "source": "F-85eb7f87ac64",
+   "speaker": "Diego Flores de Valdés, through Juan Sánchez",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "arms"
+  },
+  {
+   "source": "F-58a862f65294",
+   "speaker": "Francisco Palomino, chief judge of the territory of León, 23 December 1580",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-63805eb554d9",
+   "speaker": "Lope de Miranda, in the suit",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "land"
+  },
+  {
+   "source": "F-13e1410943df",
+   "speaker": "Juan Bautista Diego Martí, in 1679",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-1cdb2d8fba4d",
+   "speaker": "the corregidor Manuel García de la Prada, December 1811",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-20ad8a35a1ce",
+   "speaker": "Isabel Cortés, her sister, after the failed flight of March 1688",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-1dcf9eff3c48",
+   "speaker": "the corregidor of Guadalajara, 26 June 1556",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-c40173738c2e",
+   "speaker": "Antonio José Garcín, 1 September 1809",
+   "sex": "male",
+   "rank": "enslaved",
+   "living": "slave_work"
+  },
+  {
+   "source": "F-467c539a7516",
+   "speaker": "the Marquess of Povar, viceroy of Valencia",
+   "sex": "male",
+   "rank": "noble",
+   "living": "office"
+  },
+  {
+   "source": "F-467c539a7516",
+   "speaker": "the viceroy and the criminal court of Valencia",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-21a1995655de",
+   "speaker": "the criminal court of Valladolid, 22 January 1821",
+   "sex": "group",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "source": "F-da30c0bb5c92",
+   "speaker": "the rules for the Galera, by the judge Antonio Ignacio González Yebra and the court",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-da30c0bb5c92",
+   "speaker": "the judge Miguel Ramón Modet, protector of the Galera, September 1806",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-659f13e4e6ad",
+   "speaker": "the lawyer of Francisco Cardoso, on appeal",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "learning"
+  },
+  {
+   "source": "F-ef5f38d57d14",
+   "speaker": "the duke of Castro-Terreño, captain general, 16 September 1833",
+   "sex": "male",
+   "rank": "noble",
+   "living": "office"
+  },
+  {
+   "source": "F-0299248dacec",
+   "speaker": "Juan de Vargas Hurtado, governor of the Philippines, 11 February 1681",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-489c566d8a64",
+   "speaker": "the nobles of Lavio, through Nicolás Fernández Rivera",
+   "sex": "group",
+   "rank": "noble",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-489c566d8a64",
+   "speaker": "the certificates put in by the nobles of Lavio",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "source": "F-4990e4c1abf3",
+   "speaker": "Melchora and María Fernández Jiménez",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-687e523d6d10",
+   "speaker": "Francisca Cortés",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-90031ec28a1d",
+   "speaker": "Diego García de Tineo, 6 December 1583",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "property"
+  },
+  {
+   "source": "F-49f0835c14cc",
+   "speaker": "Pierre de Labenne, agot of Rivière",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-2c100dfa8308",
+   "speaker": "Rafael Valls, his brother",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-a1908e909e70",
+   "speaker": "Carlos O'Donnell, captain general, 4 February 1825",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "arms"
+  },
+  {
+   "source": "F-a1908e909e70",
+   "speaker": "the criminal judges of Valladolid, 5 February 1825",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-3458f10ed516",
+   "speaker": "Antonio de Anguiozar, corregidor of Coín",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-0c05c3bcf254",
+   "speaker": "Bárbara Pérez",
+   "sex": "female",
+   "rank": "commoner",
+   "living": "healing"
+  },
+  {
+   "source": "F-43428ce6a802",
+   "speaker": "one of the parties",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-7ec974f7d153",
+   "speaker": "the governor and judges of the criminal court of the Chancery of Valladolid, 9 May and 28 July 1806",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-d31b319fc6af",
+   "speaker": "Diego de Fuenpinilla, for Catalina de Mendizábal",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "learning"
+  },
+  {
+   "source": "F-35040b3a96a2",
+   "speaker": "Antonio de Fuentes, Baltasar de Soto and the others",
+   "sex": "group",
+   "rank": "commoner",
+   "living": "land"
+  },
+  {
+   "source": "F-5cfab27a3b03",
+   "speaker": "the secretary who acts as prosecutor of the Inquisition of Cuenca",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-5cfab27a3b03",
+   "speaker": "a witness of Altarejos",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-a40832cfdd05",
+   "speaker": "María Antona, widow",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-15179ff65205",
+   "speaker": "Licentiate Juan Suárez, prosecutor",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-15179ff65205",
+   "speaker": "Juan de Mauri, for the two gitanos",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "learning"
+  },
+  {
+   "source": "F-15179ff65205",
+   "speaker": "the judges of the Royal Chancery of Valladolid",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-2b51e3e00e14",
+   "speaker": "the attorney of María Serón, 11 June 1573",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "learning"
+  },
+  {
+   "source": "F-2b51e3e00e14",
+   "speaker": "Alonso de Arellano, judge, 6 October 1573",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-a1eee67019b0",
+   "speaker": "Juan Pérez de Mendiola",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-199ad7e08a38",
+   "speaker": "Luis Herrero, morisco, as father",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-199ad7e08a38",
+   "speaker": "Maximiano de Burgos, for Juan Vázquez Rengifo",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "learning"
+  },
+  {
+   "source": "F-ef821649b77a",
+   "speaker": "the count of Monterrey",
+   "sex": "male",
+   "rank": "noble",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-203bf2563f8c",
+   "speaker": "Pedro Mayorga",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "learning"
+  },
+  {
+   "source": "F-bb1c73ad1765",
+   "speaker": "Benito and Rafael Pomar",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-bb1c73ad1765",
+   "speaker": "Juan Sacarés, tailor, and Miguel Pont, shoemaker",
+   "sex": "group",
+   "rank": "commoner",
+   "living": "craft"
+  },
+  {
+   "source": "F-bb1c73ad1765",
+   "speaker": "some people of the Street, in jest",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-bb1c73ad1765",
+   "speaker": "Francisca Gintas, twenty-two, their servant since the age of seven",
+   "sex": "female",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "source": "F-bb1c73ad1765",
+   "speaker": "Pedro Onofre Cortés, her husband",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-bb1c73ad1765",
+   "speaker": "a prisoner who changed his law",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-a238e735251e",
+   "speaker": "Miguel Mil",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "arms"
+  },
+  {
+   "source": "F-7e4fa7e85a24",
+   "speaker": "Alonso, through his guardian at law",
+   "sex": "male",
+   "rank": "enslaved",
+   "living": "service"
+  },
+  {
+   "source": "F-496f47c4ffd6",
+   "speaker": "the section of the ministry, 5 September 1845",
+   "sex": "group",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "source": "F-88546c5e8d14",
+   "speaker": "García de Almudey, brother of Juan and Lucas",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-88546c5e8d14",
+   "speaker": "Juan de Menchaca, chief constable of the Chancery",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "office"
+  },
+  {
+   "source": "F-9834c06075bd",
+   "speaker": "Nicholas Vullis, English captain, thirty-five",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "carrying"
+  },
+  {
+   "source": "F-e21b62e2ceeb",
+   "speaker": "Sebastián Hurtado de Corcuera, once governor of the Philippines",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-e21b62e2ceeb",
+   "speaker": "Corcuera",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-9c75d28e9ca8",
+   "speaker": "Damián de Ribas, doctor and surgeon of the fleet",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "learning"
+  },
+  {
+   "source": "F-9c75d28e9ca8",
+   "speaker": "Damián de Ribas, in writing",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "learning"
+  },
+  {
+   "source": "F-9c75d28e9ca8",
+   "speaker": "Juan Luis, arquebusier, twenty-six",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "arms"
+  },
+  {
+   "source": "F-ea2a7e599d1b",
+   "speaker": "Juan Álvarez de Tineo, magistrate, 5 April 1581",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-0bdc915ff933",
+   "speaker": "Catalina Sánchez, Ana de Rojas, Beatriz Álvarez and others, through their attorney",
+   "sex": "group",
+   "rank": "commoner",
+   "living": "sex_trade"
+  },
+  {
+   "source": "F-0bdc915ff933",
+   "speaker": "the brotherhood of the Consolación y Concepción, and Pedro Caro",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "sex_trade"
+  },
+  {
+   "source": "F-00d5142f41f6",
+   "speaker": "Elvira Hernández",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-e8bbdc249f32",
+   "speaker": "Antonio Arias Mon, for the Council",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-ad5f444fd2c2",
+   "speaker": "Alonso de Liébana Mancebo, clerk of the high court of Valladolid",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "office"
+  },
+  {
+   "source": "F-e8313378cc0b",
+   "speaker": "not named",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-55dea66a8f8e",
+   "speaker": "those who bar the vaqueiros",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-d4c86f7676d2",
+   "speaker": "the king",
+   "sex": "male",
+   "rank": "ruler",
+   "living": "office"
+  },
+  {
+   "source": "F-14ebaaae87aa",
+   "speaker": "the writer of the order of 1749",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-688407142de4",
+   "speaker": "the king",
+   "sex": "male",
+   "rank": "ruler",
+   "living": "office"
+  },
+  {
+   "source": "F-0c1dd1de58ab",
+   "speaker": "the competent judges",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-d7e32391b0d7",
+   "speaker": "the king",
+   "sex": "male",
+   "rank": "ruler",
+   "living": "office"
+  }
+ ],
+ "judgements": [
+  {
+   "record": "SC-13bb41d2cb1b",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "asks_power",
+   "settled": "asks_power",
+   "why_en": "He writes to the king, who decides."
+  },
+  {
+   "record": "SC-13bb41d2cb1b",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-2ee36c2a9433",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "asks_power",
+   "settled": "asks_power",
+   "why_en": "He writes to the king, who decides."
+  },
+  {
+   "record": "SC-2ee36c2a9433",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-d1049bba4673",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-d1049bba4673",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-56e0810b76b9",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-56e0810b76b9",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-235817d77d84",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-235817d77d84",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-7a934568350b",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-7a934568350b",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "It tells what was done to them."
+  },
+  {
+   "record": "SC-531b6d216d06",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-531b6d216d06",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-89b168253413",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-89b168253413",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-805204a374fd",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-805204a374fd",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-27c13dbb204e",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-27c13dbb204e",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-ae9d3f6f9467",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-ae9d3f6f9467",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-df59d1a0ba11",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-df59d1a0ba11",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-3cf6c599f5c3",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-3cf6c599f5c3",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-91a4a16fc408",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-91a4a16fc408",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "It only tells that they fled."
+  },
+  {
+   "record": "SC-5e340b76a1d6",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "He lives among them in Nice."
+  },
+  {
+   "record": "SC-5e340b76a1d6",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "He passes on a piece of news."
+  },
+  {
+   "record": "SC-ca6048cd1271",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-ca6048cd1271",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-057f56250bac",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-057f56250bac",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-8b5de1eeedc3",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-8b5de1eeedc3",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-c64182d5127a",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-c64182d5127a",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-406216f23c9a",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-406216f23c9a",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "It tells a fact without a judgement."
+  },
+  {
+   "record": "SC-b27b5f3f38a0",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-b27b5f3f38a0",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-2373d22a37ec",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-2373d22a37ec",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "bad",
+   "why_en": "It puts them under suspicion."
+  },
+  {
+   "record": "SC-56f9866be067",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-56f9866be067",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-09eae7f4e8f4",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-09eae7f4e8f4",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-dab004d7903a",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-dab004d7903a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-555e743e10ae",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-555e743e10ae",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-76e2c77701bf",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-76e2c77701bf",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-9debdb12b51e",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-9debdb12b51e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-95240c92d32a",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "The words do not say that he is one of them."
+  },
+  {
+   "record": "SC-95240c92d32a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-6752ec94244d",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-6752ec94244d",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-7e0aa99aaa2d",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-7e0aa99aaa2d",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-625bcaf7e248",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-625bcaf7e248",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-c8253dd0f56e",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "She sets herself apart from those who tried to flee."
+  },
+  {
+   "record": "SC-c8253dd0f56e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-99f43611e950",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-99f43611e950",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-c79f2dfb9d7c",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-c79f2dfb9d7c",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-6770ba619f94",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-6770ba619f94",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-a3a2d3255fa5",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-a3a2d3255fa5",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-c7c93385a89d",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-c7c93385a89d",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-0081f563c226",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-0081f563c226",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-97b59be062a3",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-97b59be062a3",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-16bda01961ce",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-16bda01961ce",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-7bfa55786510",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-7bfa55786510",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-abe1abd7dc85",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-abe1abd7dc85",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-a3c71eecf910",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-a3c71eecf910",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-2f5c77bf7dbd",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-2f5c77bf7dbd",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-0023a257e7f1",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-0023a257e7f1",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-f614ff14dba4",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-f614ff14dba4",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-bddfc73f5b06",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-bddfc73f5b06",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-bdb520d61685",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-bdb520d61685",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-38e6b4955c84",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "asks_power",
+   "settled": "asks_power",
+   "why_en": "The papers are put before a court."
+  },
+  {
+   "record": "SC-38e6b4955c84",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-4557ff3e3c0b",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "They tell an old story."
+  },
+  {
+   "record": "SC-4557ff3e3c0b",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-9de0054d49e8",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "It is said of five people, not of the whole group."
+  },
+  {
+   "record": "SC-9de0054d49e8",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-e0e0a697b483",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-e0e0a697b483",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-62002c3b66aa",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-62002c3b66aa",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-acc36c68a4c7",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "It is said of a few women, not of the whole group."
+  },
+  {
+   "record": "SC-acc36c68a4c7",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-f64182d8c4b1",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-f64182d8c4b1",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-492e7a9354b9",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-492e7a9354b9",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-e3f83160170c",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "He tells the tale to readers."
+  },
+  {
+   "record": "SC-e3f83160170c",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-62f0e42531ee",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-62f0e42531ee",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-431f64155b23",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-431f64155b23",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "good",
+   "why_en": "They go hungry because of the leading men, and the party says so to defend them."
+  },
+  {
+   "record": "SC-0fe8c727440f",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-0fe8c727440f",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-bcb1c6aebb27",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-bcb1c6aebb27",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-e9ccc2ffa50e",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-e9ccc2ffa50e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-9cace2621741",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-9cace2621741",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-1109e32694fa",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-1109e32694fa",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-391fb3bdf4e4",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-391fb3bdf4e4",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-51242979edd2",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-51242979edd2",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-b6c88456a8c2",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-b6c88456a8c2",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-7d52c1d94233",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-7d52c1d94233",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-bae48f4775aa",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-bae48f4775aa",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "The order sets a condition and comes with their acquittal."
+  },
+  {
+   "record": "SC-339caaec73e2",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-339caaec73e2",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-e71d22e55936",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-e71d22e55936",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-5e3f65340744",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "asks_power",
+   "settled": "asks_power",
+   "why_en": "He accuses before a judge."
+  },
+  {
+   "record": "SC-5e3f65340744",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-fc784fafce21",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "asks_power",
+   "settled": "self",
+   "why_en": "He is a morisco too."
+  },
+  {
+   "record": "SC-fc784fafce21",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-5ef10a2d189e",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-5ef10a2d189e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-db257a3eac7d",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "SC-db257a3eac7d",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-58969e511de8",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-58969e511de8",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-818a8b510def",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "SC-818a8b510def",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-a70a3155828f",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-a70a3155828f",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "bad",
+   "why_en": "It is told to the inquisitor against them."
+  },
+  {
+   "record": "SC-58894358657a",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-58894358657a",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-ba8530802a4e",
+   "matter": "power",
+   "reading_1": "under",
+   "reading_2": "asks_power",
+   "settled": "asks_power",
+   "why_en": "She speaks before the inquisitor."
+  },
+  {
+   "record": "SC-ba8530802a4e",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-11338b1339c8",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-11338b1339c8",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-5397d47c7bf3",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "He has left that law and says \"the Jews\"."
+  },
+  {
+   "record": "SC-5397d47c7bf3",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-e0d236223fba",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "SC-e0d236223fba",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-46fbdf34e2dd",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-46fbdf34e2dd",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "It says what is usual and does not blame."
+  },
+  {
+   "record": "SC-ffc9afd37e62",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-ffc9afd37e62",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-f501dd2e7450",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-f501dd2e7450",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-eaeb975a6f6d",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "asks_power",
+   "settled": "self",
+   "why_en": "He is a morisco too, and the children are his brothers."
+  },
+  {
+   "record": "SC-eaeb975a6f6d",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-9ceb0457db10",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-9ceb0457db10",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-80f926173610",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-80f926173610",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-f58ea170387e",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-f58ea170387e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-ab26092b8271",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "SC-ab26092b8271",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-0322e60c3e74",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-0322e60c3e74",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-ae1104ca2d70",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-ae1104ca2d70",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-0c894489cc0a",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-0c894489cc0a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-61abd3c040bd",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "SC-61abd3c040bd",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "good",
+   "why_en": "He promises them their freedom."
+  },
+  {
+   "record": "SC-84a66c8a40b2",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-84a66c8a40b2",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-f87495bf4f78",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-f87495bf4f78",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-df285f05e278",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "He sailed against him."
+  },
+  {
+   "record": "SC-df285f05e278",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-450fe8d97bc5",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-450fe8d97bc5",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-66f7f615a5e3",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-66f7f615a5e3",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-81a1ca64f78e",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-81a1ca64f78e",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-f84a4fceebea",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "self",
+   "settled": "self",
+   "why_en": "They are of the same trade."
+  },
+  {
+   "record": "SC-f84a4fceebea",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-636a15cd0727",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-636a15cd0727",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-69ce251b0d9d",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "asks_power",
+   "settled": "self",
+   "why_en": "She was taken in the same war, and the child is her son."
+  },
+  {
+   "record": "SC-69ce251b0d9d",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-e4dff5a1bc81",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-e4dff5a1bc81",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "bad",
+   "why_en": "It is the reason for shutting them in."
+  },
+  {
+   "record": "SC-05c231a003ad",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-05c231a003ad",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-d8c1012b0636",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-d8c1012b0636",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "bad",
+   "why_en": "It stands in a notice to seize them."
+  },
+  {
+   "record": "SC-e84986e76f76",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "not_stated",
+   "settled": "decides",
+   "why_en": "The words are of a royal decree."
+  },
+  {
+   "record": "SC-e84986e76f76",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-8bb1018a2c75",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-8bb1018a2c75",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-cbda18315632",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-cbda18315632",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "It only tells what they tried."
+  },
+  {
+   "record": "SC-49e082fc99b6",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-49e082fc99b6",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-be9d3666ed91",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-be9d3666ed91",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-4c7f96cde5bc",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-4c7f96cde5bc",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-85d69dbdaa4b",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-85d69dbdaa4b",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-5d01cedb497c",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "He is at war with them."
+  },
+  {
+   "record": "SC-5d01cedb497c",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  }
+ ]
+}
