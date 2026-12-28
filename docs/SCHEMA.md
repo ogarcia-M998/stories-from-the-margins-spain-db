@@ -22,6 +22,27 @@ Nothing is deleted when it turns out to be wrong, and three things are kept apar
 - **It was true and something replaced it**, such as a sentence changed on appeal: `superseded`, with a link to what came after.
 - **It was really said and later denied by whoever decides**: `overruled`.
 
+### Which columns of `claims` go with what
+
+The table has many columns, and most of them have nothing to say about most claims. To begin, read the view `v_claims_short`: the same rows, with names in place of identifiers and the few columns that nearly every claim has. Its column `also_filled` names what else that claim holds. An empty column never means "no": it means that nobody said it, or that nobody noted it.
+
+| To know | Columns | On which claims |
+|---|---|---|
+| What is said | `id`, `subject`, `predicate`, `object`, `value` | All. A tie, or a part in an event, has an `object`. An age or a trade has a `value` |
+| In which word of the source | `term`, `term_unconfirmed`, `contrast` | Names, groups and trades. `contrast` only where somebody denies a name and puts another in its place |
+| When it happened | `date_text`, `date_from`, `date_to`, `date_kind`, `date_end`, `date_end_to`, `date_basis`, `sort_date` | Any that has a date. The two ends serve what lasted: a stay, a trade, an event |
+| When it was said | `date_said`, `said_from`, `said_to` | Where the paper is later than the fact: above all `native_of`, and testimonies |
+| How the document counts time | `date_as_written`, `calendar` | Only where the document does not count as we do |
+| Where | `place_text`, `place_id`, `place_confidence`, `place_words` | Stays, origins, homes and the places of events |
+| How somebody moved | `presence`, `sequence`, `journey`, `duration`, `why` | `was_in`, `resides_in`, `stays_in` and `takes_part_in`. `sequence` and `journey` only where the source tells the order |
+| Which tie, and how it is known | `tie_kind`, `basis`, `probability`, `arguments` | `tied_to`, `father_of` and `mother_of` have a kind. `probability` and `arguments` go with what we infer, and with doubts about who is who |
+| Who says it | `speaker`, `speaker_id`, `speaker_name`, `voice` | All where somebody noted it |
+| How freely, and through whom | `coercion`, `on_behalf_of`, `heard_from`, `said_in` | Above all `testimony`, and what comes out of one: names, groups, ties |
+| With what force | `modality`, `stance`, `grounds`, `decided_by` | `modality` on all. `stance` and `grounds` on names, groups and charges. `decided_by` on sentences and what they order |
+| On which paper | `source_id`, `page`, `method`, `evidence`, `made_by`, `assumed` | All, except ties that only we infer |
+| How sure the reading is | `reading_confidence`, `interpretation_confidence`, `alternative_reading` | Only where the reader said so |
+| Whether it still stands | `status`, `standing`, `reason`, `undermined` | `status` and `standing` on all. The others only where something changed |
+
 `standing = 1` means that a claim still stands. When something is refuted, whatever rests on it is marked in `undermined`.
 
 ## The sources stand apart
