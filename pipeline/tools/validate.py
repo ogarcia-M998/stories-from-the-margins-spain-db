@@ -486,13 +486,13 @@ def validate(d,path='',known=None,new=False):
                 if o.get('group_named') and norm(o['group_named']) not in norm(o['words']) and not o.get('note'): a(w,'group_named is not inside the words: is it the name that this speaker uses here?')
                 words(o,w,src=o.get('source'))
             if t=='basis_reading':
-                a=[o.get(k) for k in('claim','event','argument') if o.get(k)]
-                if len(a)!=1: e(w,'a reading for the basis belongs to one claim, one event or one argument')
+                about=[o.get(k) for k in('claim','event','argument') if o.get(k)]
+                if len(about)!=1: e(w,'a reading for the basis belongs to one claim, one event or one argument')
                 if not(o.get('group') or o.get('group_named')): e(w,'which group? group, group_named or both')
-                has=[g for g in d.get('group_bases') or [] if a and a[0] in(g.get('claim'),g.get('event'),g.get('argument')) and not(g.get('group') and o.get('group') and g['group']!=o['group'])]
-                if o['result']=='said' and not has and not o.get('same_words_as') and not(a and (ANY_ID.fullmatch(a[0]) or ARG_ID.fullmatch(a[0]))): e(w,'result said, and no row of group_bases in this batch for it. Add the row, or name in same_words_as the claim that has it')   # for what is already in the database, the row may be in an earlier batch: build.py looks for it
-                if o['result']=='silent' and has: e(w,'result silent, and there is a basis for it. Which of the two?')
-                if o.get('same_words_as') and o['same_words_as'] in a: e(w,'same_words_as names another claim, not itself')
+                found=[g for g in d.get('group_bases') or [] if about and about[0] in(g.get('claim'),g.get('event'),g.get('argument')) and not(g.get('group') and o.get('group') and g['group']!=o['group'])]
+                if o['result']=='said' and not found and not o.get('same_words_as') and not(about and (ANY_ID.fullmatch(about[0]) or ARG_ID.fullmatch(about[0]))): e(w,'result said, and no row of group_bases in this batch for it. Add the row, or name in same_words_as the claim that has it')   # for what is already in the database, the row may be in an earlier batch: build.py looks for it
+                if o['result']=='silent' and found: e(w,'result silent, and there is a basis for it. Which of the two?')
+                if o.get('same_words_as') and o['same_words_as'] in about: e(w,'same_words_as names another claim, not itself')
                 if o['result']=='unclear' and not o.get('note'): e(w,'result unclear: the note says what the doubt is')
             if t=='group_attribute':
                 if o['stance']=='denied' and not o.get('of_whom'): e(w,'a trait is denied. Of whom? of_whom: all (none of them is so), not_all (some are), these (only those spoken of)')
