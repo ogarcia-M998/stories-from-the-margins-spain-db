@@ -606,6 +606,10 @@ def a_case_from_france_enters_like_any_other():
     G=dump(); build(); assert dump()==G
 
 @test
+def somebody_without_a_name_is_shown_in_brackets_only_once():
+    from build import in_brackets as B
+    assert B('esclavo negro, Segovia')=='[esclavo negro, Segovia]'==B('[esclavo negro, Segovia]'); assert B('[…] de Padilla')=='[[…] de Padilla]'
+@test
 def a_loss_without_a_reason_fails_the_release():
     K=R+'/public-kit' if os.path.isdir(R+'/public-kit') else os.path.dirname(R); sys.path.insert(0,K+'/tools'); import no_worse as NW; import contextlib,io
     def db(rows,cor=()):
