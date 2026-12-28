@@ -1,0 +1,1683 @@
+{
+ "schema": 3,
+ "batch": "expedientes-inquisicion-lara-1728-1759-04",
+ "study": "inquisition",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "expedientes-inquisicion-lara-1728-1759-04/report.md"
+ ],
+ "sources": {
+  "o": {
+   "shelfmark": "AHN, Inquisición, 3736, Exp.100",
+   "type": "case_file",
+   "date": "1758..1759",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3656131",
+   "pares_id": "3656131",
+   "method": "image"
+  },
+  "r": {
+   "shelfmark": "AHN, Inquisición, 3736, Exp.101",
+   "type": "case_file",
+   "date": "1758..1759",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3656096",
+   "pares_id": "3656096",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "sam": {
+   "name": "Samaniego, inquisidor de Granada",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Inquisidor de Granada en 1758. Votó prender a Josefa de Lara y oyó a su hermana Bernarda.",
+   "study": [
+    "inquisition",
+    "moriscos"
+   ],
+   "spellings": [
+    "Samaniego"
+   ]
+  },
+  "rov": {
+   "name": "[dudoso] Rovero, inquisidor de Granada",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Inquisidor de Granada en 1758. Votó prender a Josefa de Lara y la oyó en sus audiencias. El apellido no se lee con seguridad.",
+   "study": [
+    "inquisition",
+    "moriscos"
+   ],
+   "spellings": [
+    "Rovero"
+   ]
+  },
+  "cal": {
+   "name": "Calderón, inquisidor de Granada",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Inquisidor de Granada en 1758. Quiso esperar a la causa de Álvaro de Mendoza antes de prender a Josefa de Lara.",
+   "study": [
+    "inquisition",
+    "moriscos"
+   ],
+   "spellings": [
+    "Calderon"
+   ]
+  },
+  "gue": {
+   "name": "Juan de Guevara, sobrino de Josefa de Lara",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Puso diez mil reales para la casa que compraron sus tías en Málaga, según Josefa de Lara.",
+   "study": [
+    "inquisition",
+    "moriscos"
+   ],
+   "spellings": [
+    "Juan de Guebara"
+   ]
+  },
+  "isi": {
+   "name": "Isidro de Guevara, marido de Serafina de Lara",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Vivía en Zújar con su mujer, Serafina de Lara. Entre los dos nombres el papel lleva una abreviatura que no se lee bien.",
+   "study": [
+    "inquisition",
+    "moriscos"
+   ],
+   "spellings": [
+    "Isidro fr̃ra [?] de Guevara"
+   ]
+  },
+  "oli": {
+   "name": "Antonio de Olivares, confesor",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Confesor de Serafina de Lara y de su familia, en Zújar.",
+   "study": [
+    "inquisition",
+    "moriscos"
+   ],
+   "spellings": [
+    "D.n Antonio de Olivares"
+   ]
+  }
+ },
+ "events": {
+  "tj": {
+   "title_es": "La Inquisición de Granada vuelve a prender a Josefa de Lara, treinta años después",
+   "type": "PROSECUTION",
+   "date": "1758-02-18..1759-02-12",
+   "place": "Granada",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "connected",
+   "description_es": "Los inquisidores no se pusieron de acuerdo y decidió el Consejo. La prendieron en Málaga el 4 de mayo de 1758. El resumen se corta el 12 de febrero de 1759, cuando llaman al médico y al cirujano.",
+   "quote": "fuesse presa esta reo en carceles secretas",
+   "source": "o",
+   "page": "img 2",
+   "method": "image",
+   "date_kind": "duration"
+  },
+  "tb": {
+   "title_es": "La Inquisición de Granada vuelve a prender a Bernarda de Lara, de 74 años",
+   "type": "PROSECUTION",
+   "date": "1758-04-05..1759-02-12",
+   "place": "Granada",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "connected",
+   "description_es": "Entró en la cárcel el 10 de mayo de 1758. El médico y el cirujano dijeron que no podía sufrir tormento. Los jueces votaron en discordia. El papel no da el final.",
+   "quote": "fuesse presa esta reo en carceles secretas",
+   "source": "r",
+   "page": "img 2",
+   "method": "image",
+   "date_kind": "duration"
+  }
+ },
+ "claims": [
+  {
+   "key": "c0",
+   "subject": "P-6a715302f0a3",
+   "predicate": "takes_part_in",
+   "quote": "fuesse presa esta reo en carceles secretas",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 2",
+   "method": "image",
+   "object": "tj",
+   "value": "accused"
+  },
+  {
+   "key": "c1",
+   "subject": "sam",
+   "predicate": "takes_part_in",
+   "quote": "los Inquisidores Samaniego, y Rovero [?]",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 2",
+   "method": "image",
+   "object": "tj",
+   "value": "judge"
+  },
+  {
+   "key": "c2",
+   "subject": "rov",
+   "predicate": "takes_part_in",
+   "quote": "los Inquisidores Samaniego, y Rovero [?]",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 2",
+   "method": "image",
+   "object": "tj",
+   "value": "judge"
+  },
+  {
+   "key": "c3",
+   "subject": "cal",
+   "predicate": "takes_part_in",
+   "quote": "Calderon à q.e se esperasse",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 2",
+   "method": "image",
+   "object": "tj",
+   "value": "judge"
+  },
+  {
+   "key": "c4",
+   "subject": "P-b5f80caaaa72",
+   "predicate": "takes_part_in",
+   "quote": "fuesse presa esta reo en carceles secretas",
+   "modality": "recorded",
+   "source": "r",
+   "page": "img 2",
+   "method": "image",
+   "object": "tb",
+   "value": "accused"
+  },
+  {
+   "key": "c5",
+   "subject": "sam",
+   "predicate": "takes_part_in",
+   "quote": "ante el Inq.or Samaniego",
+   "modality": "recorded",
+   "source": "r",
+   "page": "img 2",
+   "method": "image",
+   "object": "tb",
+   "value": "judge"
+  },
+  {
+   "key": "c6",
+   "subject": "P-6a715302f0a3",
+   "predicate": "native_of",
+   "quote": "natural de dha ciudad de 63 años",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 1",
+   "method": "image",
+   "value": "Granada",
+   "place": "Granada"
+  },
+  {
+   "key": "c7",
+   "subject": "P-6a715302f0a3",
+   "predicate": "age",
+   "quote": "natural de dha ciudad de 63 años",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 1",
+   "method": "image",
+   "value": "63",
+   "date": "1758"
+  },
+  {
+   "key": "c8",
+   "subject": "P-6a715302f0a3",
+   "predicate": "marital_status",
+   "quote": "soltera",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 1",
+   "method": "image",
+   "value": "soltera",
+   "date": "1758"
+  },
+  {
+   "key": "c9",
+   "subject": "P-b5f80caaaa72",
+   "predicate": "native_of",
+   "quote": "natural de la misma Ciudad de 74 años",
+   "modality": "recorded",
+   "source": "r",
+   "page": "img 1",
+   "method": "image",
+   "value": "Granada",
+   "place": "Granada"
+  },
+  {
+   "key": "c10",
+   "subject": "P-b5f80caaaa72",
+   "predicate": "age",
+   "quote": "natural de la misma Ciudad de 74 años",
+   "modality": "recorded",
+   "source": "r",
+   "page": "img 1",
+   "method": "image",
+   "value": "74",
+   "date": "1758"
+  },
+  {
+   "key": "c11",
+   "subject": "P-b5f80caaaa72",
+   "predicate": "marital_status",
+   "quote": "soltera",
+   "modality": "recorded",
+   "source": "r",
+   "page": "img 1",
+   "method": "image",
+   "value": "soltera",
+   "date": "1758"
+  },
+  {
+   "key": "c12",
+   "subject": "P-6a715302f0a3",
+   "predicate": "sentence",
+   "quote": "fuesse reconciliada en forma con confiscacion de bienes, habito, y carcel por dos años",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 1",
+   "method": "image",
+   "value": "reconciliada con sambenito de dos aspas, bienes confiscados, dos años de hábito y cárcel, y cinco de destierro de Granada y Madrid",
+   "date": "1728-02-23",
+   "penalties": [
+    {
+     "kind": "confiscation",
+     "state": "ordered",
+     "our_words": "confiscación de bienes"
+    },
+    {
+     "kind": "prison",
+     "amount": "2 year",
+     "state": "changed",
+     "our_words": "hábito y cárcel"
+    },
+    {
+     "kind": "banishment",
+     "amount": "5 year",
+     "state": "changed",
+     "our_words": "destierro de Granada y de la Corte, ocho leguas en contorno"
+    }
+   ],
+   "speaker": "inquisition",
+   "speaker_id": "C-701bf42635a9"
+  },
+  {
+   "key": "c13",
+   "subject": "P-b5f80caaaa72",
+   "predicate": "sentence",
+   "quote": "sea reconciliada en forma con confiscacion de bienes habito, y carcel por dos años",
+   "modality": "recorded",
+   "source": "r",
+   "page": "img 1",
+   "method": "image",
+   "value": "reconciliada con sambenito de dos aspas, bienes confiscados, dos años de hábito y cárcel, y cinco de destierro de Granada y Madrid",
+   "date": "1728-02-23",
+   "penalties": [
+    {
+     "kind": "confiscation",
+     "state": "ordered",
+     "our_words": "confiscación de bienes"
+    },
+    {
+     "kind": "prison",
+     "amount": "2 year",
+     "state": "changed",
+     "our_words": "hábito y cárcel"
+    },
+    {
+     "kind": "banishment",
+     "amount": "5 year",
+     "state": "changed",
+     "our_words": "destierro de Granada y de la Corte, ocho leguas en contorno"
+    }
+   ],
+   "speaker": "inquisition",
+   "speaker_id": "C-701bf42635a9"
+  },
+  {
+   "key": "c14",
+   "subject": "P-6a715302f0a3",
+   "predicate": "sentence",
+   "quote": "la carcel fuesse por solo un año, y la confinacion del destierro à arvitrio del tribunal",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 1",
+   "method": "image",
+   "value": "el Consejo bajó la cárcel a un año; la sentencia se cumplió el 9 de mayo en el convento de los mercedarios calzados",
+   "date": "1728-05-09",
+   "penalties": [
+    {
+     "kind": "prison",
+     "amount": "1 year",
+     "state": "confirmed",
+     "our_words": "cárcel"
+    }
+   ]
+  },
+  {
+   "key": "c15",
+   "subject": "P-b5f80caaaa72",
+   "predicate": "sentence",
+   "quote": "la carcel fuesse por solo un año, y la confinacion del destierro por 4 [?] años",
+   "modality": "recorded",
+   "source": "r",
+   "page": "img 1",
+   "method": "image",
+   "value": "el Consejo bajó la cárcel a un año y el confinamiento a cuatro [dudoso]; el auto fue el 9 de mayo en el convento de los mercedarios calzados",
+   "date": "1728-05-09",
+   "note": "La cifra 4 no es segura.",
+   "penalties": [
+    {
+     "kind": "prison",
+     "amount": "1 year",
+     "state": "confirmed",
+     "our_words": "cárcel"
+    }
+   ]
+  },
+  {
+   "key": "c16",
+   "subject": "P-6a715302f0a3",
+   "predicate": "property",
+   "quote": "con confiscacion de bienes",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 1",
+   "method": "image",
+   "value": "La Inquisición de Granada manda confiscarle los bienes",
+   "date": "1728-02-23",
+   "speaker": "inquisition",
+   "speaker_id": "C-701bf42635a9"
+  },
+  {
+   "key": "c17",
+   "subject": "P-b5f80caaaa72",
+   "predicate": "property",
+   "quote": "con confiscacion de bienes",
+   "modality": "recorded",
+   "source": "r",
+   "page": "img 1",
+   "method": "image",
+   "value": "La Inquisición de Granada manda confiscarle los bienes",
+   "date": "1728-02-23",
+   "speaker": "inquisition",
+   "speaker_id": "C-701bf42635a9"
+  },
+  {
+   "key": "c18",
+   "subject": "P-b5f80caaaa72",
+   "predicate": "property",
+   "quote": "presa en carceles secretas con sequestro de bienes",
+   "modality": "recorded",
+   "source": "r",
+   "page": "img 1",
+   "method": "image",
+   "value": "La prenden y le embargan los bienes"
+  },
+  {
+   "key": "c19",
+   "subject": "P-6a715302f0a3",
+   "predicate": "property",
+   "quote": "con sequestro de bienes",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 2",
+   "method": "image",
+   "value": "El Consejo manda prenderla y embargarle los bienes",
+   "date": "1758-04-05",
+   "speaker": "inquisition",
+   "speaker_id": "C-7abdb9e07a96"
+  },
+  {
+   "key": "c20",
+   "subject": "P-b5f80caaaa72",
+   "predicate": "property",
+   "quote": "en carceles secretas con sequestro",
+   "modality": "recorded",
+   "source": "r",
+   "page": "img 2",
+   "method": "image",
+   "value": "El Consejo manda prenderla y embargarle los bienes",
+   "date": "1758-04-05",
+   "speaker": "inquisition",
+   "speaker_id": "C-7abdb9e07a96"
+  },
+  {
+   "key": "c21",
+   "subject": "P-6a715302f0a3",
+   "predicate": "property",
+   "quote": "vender [al margen: 36] algunas de dhas alajas para acavar de pagar una casa q.e compraron",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 2",
+   "method": "image",
+   "value": "Vendieron alhajas para acabar de pagar una casa que compraron en Málaga",
+   "speaker": "witness",
+   "speaker_id": "not named in the report"
+  },
+  {
+   "key": "c22",
+   "subject": "gue",
+   "predicate": "property",
+   "quote": "los diez mil suplio su sobrino Juan de Guebara",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 3",
+   "method": "image",
+   "value": "Puso diez mil [reales] para la casa que compraron en Málaga",
+   "speaker": "witness",
+   "speaker_id": "P-6a715302f0a3"
+  },
+  {
+   "key": "c23",
+   "subject": "P-6a715302f0a3",
+   "predicate": "relative_of",
+   "quote": "su sobrino Juan de Guebara",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 3",
+   "method": "image",
+   "object": "gue",
+   "value": "tía"
+  },
+  {
+   "key": "c24",
+   "subject": "P-6a715302f0a3",
+   "predicate": "group",
+   "quote": "casta, y gen.on de moros",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 2",
+   "method": "image",
+   "value": "REL.MORISCO",
+   "term": "casta, y gen.on de moros",
+   "speaker": "self",
+   "stance": "affirms",
+   "grounds": [
+    "descent"
+   ],
+   "date": "1758-05-18"
+  },
+  {
+   "key": "c25",
+   "subject": "P-b5f80caaaa72",
+   "predicate": "group",
+   "quote": "traian algun origen de los moros",
+   "modality": "recorded",
+   "source": "r",
+   "page": "img 2",
+   "method": "image",
+   "value": "REL.MORISCO",
+   "term": "origen de los moros",
+   "speaker": "self",
+   "stance": "affirms",
+   "grounds": [
+    "descent"
+   ],
+   "date": "1758-05-17"
+  },
+  {
+   "key": "c26",
+   "subject": "P-b5f80caaaa72",
+   "predicate": "testimony",
+   "quote": "por linea paterna no save esta reo de q.e gener.on provienen",
+   "modality": "recorded",
+   "source": "r",
+   "page": "img 2",
+   "method": "image",
+   "value": "De la línea de su padre no sabe de qué generación vienen. De la de su madre ha oído que tenían origen de los moros de Granada, y que en tiempo de moros habían tenido puestos muy honrosos.",
+   "date": "1758-05-17",
+   "speaker": "self"
+  },
+  {
+   "key": "c27",
+   "subject": "P-b5f80caaaa72",
+   "predicate": "testimony",
+   "quote": "dijo la avia pedido, para saver, qual sea el motivo de su prision",
+   "modality": "recorded",
+   "source": "r",
+   "page": "img 2",
+   "method": "image",
+   "value": "Pidió ella la audiencia para saber por qué estaba presa. Pensaba que podría responder a algún falso testimonio y salir cuanto antes.",
+   "date": "1758-05-17",
+   "speaker": "self"
+  },
+  {
+   "key": "c28",
+   "subject": "P-b5f80caaaa72",
+   "predicate": "testimony",
+   "quote": "con el aturdim.to q.e tenia, no la oio",
+   "modality": "recorded",
+   "source": "r",
+   "page": "img 3",
+   "method": "image",
+   "value": "Le preguntaron por la seda. Dijo que sí la usó, pero que no sabía que estuviera prohibida. Cuando le leyeron la sentencia estaba tan aturdida que no la oyó. Todas las castigadas la usaban con libertad.",
+   "date": "1758",
+   "speaker": "self"
+  },
+  {
+   "key": "c29",
+   "subject": "P-b5f80caaaa72",
+   "predicate": "testimony",
+   "quote": "solo rezaba con el rosario, ò sin el en los sitios, q.e ocurria",
+   "modality": "recorded",
+   "source": "r",
+   "page": "img 2",
+   "method": "image",
+   "value": "La acusaron de ponerse con el rosario en los rincones. Respondió que rezaba, con él o sin él, donde le venía bien en la casa.",
+   "date": "1758",
+   "speaker": "self"
+  },
+  {
+   "key": "c30",
+   "subject": "P-b5f80caaaa72",
+   "predicate": "resides_in",
+   "quote": "al reino de Valencia, quando fue à cumplir el destierro",
+   "modality": "recorded",
+   "source": "r",
+   "page": "img 2",
+   "method": "image",
+   "value": "Valencia (reino)",
+   "place": "Valencia (reino)",
+   "date": "1729..1758",
+   "date_kind": "within",
+   "note": "Fue a cumplir allí el destierro. No dice en qué lugar ni cuántos años."
+  },
+  {
+   "key": "c31",
+   "subject": "P-b5f80caaaa72",
+   "predicate": "other",
+   "quote": "no estaba la reo en dispos.on de sufrir tormento",
+   "modality": "recorded",
+   "source": "r",
+   "page": "img 3",
+   "method": "image",
+   "value": "no podía sufrir tormento ni que se lo pusieran a la vista",
+   "date": "1759-02-12",
+   "speaker": "physician"
+  },
+  {
+   "key": "c32",
+   "subject": "P-6a715302f0a3",
+   "predicate": "was_in",
+   "quote": "Fue presa esta reo en Malaga à 4 de Maio",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 2",
+   "method": "image",
+   "value": "Málaga",
+   "place": "Málaga",
+   "date": "1758-05-04"
+  },
+  {
+   "key": "c33",
+   "subject": "P-6a715302f0a3",
+   "predicate": "resides_in",
+   "quote": "se confino en la villa de Orze",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 1",
+   "method": "image",
+   "value": "Orce (Granada)",
+   "place": "Orce (Granada)",
+   "date": "1728~",
+   "note": "El tribunal mandó que no vivieran en puertos de mar."
+  },
+  {
+   "key": "c34",
+   "subject": "P-6a715302f0a3",
+   "predicate": "resides_in",
+   "quote": "en la villa de Cullar con esta reo, q.e vivia con su hermano Cecilio",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 1",
+   "method": "image",
+   "value": "Cúllar (Granada)",
+   "place": "Cúllar (Granada)",
+   "date": "1731..1732",
+   "date_kind": "within",
+   "speaker": "witness",
+   "speaker_id": "P-beddc88b4c8a"
+  },
+  {
+   "key": "c35",
+   "subject": "P-6a715302f0a3",
+   "predicate": "sibling_of",
+   "quote": "vivia con su hermano Cecilio",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 1",
+   "method": "image",
+   "object": "P-661f5f438db5",
+   "speaker": "witness",
+   "speaker_id": "P-beddc88b4c8a"
+  },
+  {
+   "key": "c36",
+   "subject": "P-6a715302f0a3",
+   "predicate": "sibling_of",
+   "quote": "su hermana Bernarda",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 3",
+   "method": "image",
+   "object": "P-b5f80caaaa72"
+  },
+  {
+   "key": "c37",
+   "subject": "P-6a715302f0a3",
+   "predicate": "sibling_of",
+   "quote": "la hermana de esta reo Serafina de Lara",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 3",
+   "method": "image",
+   "object": "P-585d81b0c0a0"
+  },
+  {
+   "key": "c38",
+   "subject": "P-b5f80caaaa72",
+   "predicate": "sibling_of",
+   "quote": "Cecilio [?] de Lara, y sus hermanas, q.e estaban en su compañia",
+   "modality": "recorded",
+   "source": "r",
+   "page": "img 1",
+   "method": "image",
+   "object": "P-661f5f438db5",
+   "speaker": "witness",
+   "speaker_id": "P-beddc88b4c8a"
+  },
+  {
+   "key": "c39",
+   "subject": "P-585d81b0c0a0",
+   "predicate": "spouse_of",
+   "quote": "Serafina de Lara casada en Zujar con Isidro fr̃ra [?] de Guevara",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 3",
+   "method": "image",
+   "object": "isi"
+  },
+  {
+   "key": "c40",
+   "subject": "P-585d81b0c0a0",
+   "predicate": "resides_in",
+   "quote": "casada en Zujar",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 3",
+   "method": "image",
+   "value": "Zújar (Granada)",
+   "place": "Zújar (Granada)"
+  },
+  {
+   "key": "c41",
+   "subject": "oli",
+   "predicate": "occupation",
+   "quote": "D.n Antonio de Olivares confesor suio",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 3",
+   "method": "image",
+   "value": "confesor",
+   "term": "confesor"
+  },
+  {
+   "key": "c42",
+   "subject": "P-6a715302f0a3",
+   "predicate": "signature",
+   "quote": "save leer, y escrivir",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 2",
+   "method": "image",
+   "value": "sabe leer y escribir"
+  },
+  {
+   "key": "c43",
+   "subject": "P-b5f80caaaa72",
+   "predicate": "signature",
+   "quote": "save leer, y escrivir",
+   "modality": "recorded",
+   "source": "r",
+   "page": "img 2",
+   "method": "image",
+   "value": "sabe leer y escribir"
+  },
+  {
+   "key": "c44",
+   "subject": "P-6a715302f0a3",
+   "predicate": "testimony",
+   "quote": "solo tuvieron el trato torpe, y fue por pura fragilidad",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 3",
+   "method": "image",
+   "value": "Es cierto que tuvo trato con Álvaro, y fue por pura fragilidad. Es falso que se dijera que esos pecados se perdonan sin confesarlos, como en la secta de Mahoma.",
+   "date": "1758",
+   "speaker": "self"
+  },
+  {
+   "key": "c45",
+   "subject": "P-6a715302f0a3",
+   "predicate": "testimony",
+   "quote": "no comian tocino, aunq.e se echaba en la olla, porq.e no las gustaba, pero comian jamon",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 3",
+   "method": "image",
+   "value": "Ni ella ni su hermana [dudoso] comían tocino porque no les gustaba, aunque se echaba en la olla. Comían jamón y todo lo demás del cerdo.",
+   "date": "1758",
+   "speaker": "self"
+  },
+  {
+   "key": "c46",
+   "subject": "P-6a715302f0a3",
+   "predicate": "testimony",
+   "quote": "esto hacian solo por limpiarse",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 3",
+   "method": "image",
+   "value": "La acusaron de calentar agua para lavarse los pies. Respondió que podía ser, y que lo hacían solo por limpiarse.",
+   "date": "1758",
+   "speaker": "self"
+  },
+  {
+   "key": "c47",
+   "subject": "P-6a715302f0a3",
+   "predicate": "testimony",
+   "quote": "ha tenido algunos impulsos, y malos pensam.tos",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 2",
+   "method": "image",
+   "value": "Desde que la reconciliaron no ha vuelto a la secta. Ha tenido malos pensamientos sobre la religión, pero no los admitía y se los contaba a su confesor.",
+   "date": "1758-05-18",
+   "speaker": "self"
+  },
+  {
+   "key": "c48",
+   "subject": "P-6a715302f0a3",
+   "predicate": "testimony",
+   "quote": "ella estaba mui mala, y para morir, y q.e asi se olvidasse de tal asunto",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 4",
+   "method": "image",
+   "value": "La acusaron de decir a Álvaro que se delataran. Contó que él fue a verla a Cúllar cuando estaba para morir. Le dijo que olvidara aquello, porque el confesor no la absolvía si no lo dejaba. Él se fue y no lo ha visto más.",
+   "date": "1758-07-05",
+   "speaker": "self"
+  },
+  {
+   "key": "c49",
+   "subject": "P-6a715302f0a3",
+   "predicate": "testimony",
+   "quote": "quiso Alvaro casarse con la reo, tuvieron el envarazo del trato anterior con su padre",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 4",
+   "method": "image",
+   "value": "Álvaro quiso casarse con ella, y no pudieron por el trato que ella había tenido antes con el padre de él.",
+   "date": "1758",
+   "speaker": "self"
+  },
+  {
+   "key": "c50",
+   "subject": "P-6a715302f0a3",
+   "predicate": "testimony",
+   "quote": "por ver q.e otras hacian lo mismo",
+   "modality": "recorded",
+   "source": "o",
+   "page": "img 4",
+   "method": "image",
+   "value": "Llevó seda y plata a pesar de la sentencia. Lo hizo sin reflexión, porque veía que otras lo hacían.",
+   "date": "1758",
+   "speaker": "self"
+  }
+ ],
+ "passages": [
+  {
+   "key": "p_o_h",
+   "source": "o",
+   "page": "img 1",
+   "text": "El Inq.or Fiscal de Granada contra Jpha de Lara natural de dha ciudad de 63 años soltera vecina de la [tachado: villa de orze] ciudad de Malaga, soltera,\nRelapsia en el Mahom.mo",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p_o_vot",
+   "source": "o",
+   "page": "img 1",
+   "text": "Se supone q.e esta reo, siendo de 33 años fue presa en dha Inq.on por dho delito, y seguida su causa en la forma ordinaria à 23 de febrero de 1728 se voto por tres Inq.res y un canonigo con poder del ordinario à q.e en auto publico de fee, si lo huviesse de proximo, y sino en una Yglesia, estando en forma de penitente con [tachado: sanbenito] sanbenito de dos aspas, se la leiesse su sentencia con meritos, abjurasse form.te sus errores, fuesse reconciliada en forma con confiscacion de bienes, habito, y carcel por dos años, y cumplidos desterrada de dha ciudad, y de esta Corte por 5 años con 8 leguas en contorno, y encargada à un calificador, q.e la instruiesse &.a Confirmose en el consejo dho voto diciendo q.e la carcel fuesse por solo un año, y la confinacion del destierro à arvitrio del tribunal. Se ejecuto dho auto à 9 de Maio de 728 en el convento de Mercenarios calzados.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p_o_mor",
+   "source": "o",
+   "page": "img 1",
+   "text": "Se supone asimismo q.e esta reo es de casta de moros, segun lo q.e resulta de las audiencias de sus complices, de las de esta reo, y su hermana Bernarda. Y q.e asi à esta como à sus complices se confino en la villa de Orze, mandando el tribunal expresam.te q.e no viviessen en puertos de Mar.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p_o_alv",
+   "source": "o",
+   "page": "img 1",
+   "text": "Estando preso en carceles secretas de dho tribunal por culpas de sortilegios, y relapsia en Mahometismo Alvaro Vicente de Mendoza natural de Granada, vecino de orze, y siendo de 42 [?] años, en audiencia voluntaria à 18 de Junio de 1756, q.e despues prosiguio la primera ordinaria dijo era de casta, y gen.on de moros, y en la tercera despues de la monicion à 23 de Junio dijo q.e en el año de 1731, ò 732 tuvo el declar.te trato ilicito en la villa de Cullar con esta reo, q.e vivia con su hermano Cecilio, y las hermanas todos castigados por dho tribunal, le parece, aunq.e no se afirma de positivo, q.e en el intermedio de dho trato, llevado de su pasion carnal, y sin otro fin particular, la dijo, ò q.e S. M. se apiadaria de aquel pecado, supuesto q.e no se podian casar",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p_o_dis",
+   "source": "o",
+   "page": "img 2",
+   "text": "El tribunal en vista de los ante.tes à 18 de Febrero de 758 voto en discordia porq.e los Inquisidores Samaniego, y Rovero [?] digeron fuesse presa con sequestro &.a y Calderon à q.e se esperasse lo q.e resultaba de la causa, y dilig.as mandadas practicar con Alvaro Mendoza",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p_o_con",
+   "source": "o",
+   "page": "img 2",
+   "text": "El consejo en 5 de Abril dijo fuesse presa esta reo en carceles secretas con sequestro de bienes, y se la siguiesse su causa asta definitiva como à relapsa en culpas de mahometismo sacandose de esta, y de las de sus complices lo q.e hacia contra cada una de ellas, y acumulandose à sus respectivas causas, sin q.e se omitiesse lo q.e avia en punto de aver usado de vestidos, y trages prohividos en virtud de la sentencia de reconciliacion, asi antes q.e se leiesse en Orze el edicto por el tribunal, como posteriorm.te",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p_o_pre",
+   "source": "o",
+   "page": "img 2",
+   "text": "Fue presa esta reo en Malaga à 4 de Maio, y conducida à las carceles secretas en 10 del mismo mes.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p_o_aud",
+   "source": "o",
+   "page": "img 2",
+   "text": "q.e es de [al margen: 67] casta, y gen.on de moros, y q.e asi esta reo, como sus hermanos, y parientes, q.e nombra, han sido reconciliados por tales, avria 30 años poco mas, ò menos: save leer, y escrivir, y respondio bien à quanto se la pregunto de la doctrina christiana: q.e avia 20 años fue à vivir à Malaga con sus hermanas, donde se ha mantenido con el oficio de bordadora: q.e no save, ni sospecha el motivo de su prision, sino es q.e sea algun testimonio, q.e se la aia levantado por alguno acumulandola delitos, q.e pertenezcan al santo oficio",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p_o_nif",
+   "source": "o",
+   "page": "img 2",
+   "text": "porq.e esta reo no ha faltado al cumplim.to de la religion catholica despues q.e fue castigada por delitos de mahometismo, de q.e salio arrepentida, y se ha conservado en la religion catholica, sin q.e la acuse la conciencia aver faltado à su observancia en materia, q.e toque al santo oficio, y si huviesse incurrido en algo, lo declararia en descargo de su conciencia: despues de la primera monicion, dijo q.e nada save de si, ni de otros, porq.e despues de su reconciliacion, no ha incurrido en la secta de Mahoma, ni save q.e otro de los q.e entonces fueron castigados aia caido en ella, y aunq.e esta reo ha tenido algunos impulsos, y malos pensam.tos sobre cosas de la religion catholi[al margen: 70]ca, no asentia à ellos, ni se paraba, los comunicaba à su confesor, y estaba à lo q.e este la aconsejaba, no aviendo jamas, no aviendo [así] apartado jamas su corazon de la religion catholica.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p_o_sed",
+   "source": "o",
+   "page": "img 2",
+   "text": "Hizose en Malaga nueva inform.on con 5 testigos q.e declaran ha usado esta reo de seda, y alajas de plata, y oro en su cuerpo, y casa, sin embargo de la sentencia q.e se la impuso quando la reconciliacion: añaden dos de ellos q.e tuvieron q.e vender [al margen: 36] algunas de dhas alajas para acavar de pagar una casa q.e compraron, y las costo 17[mil ?] r.s bien q.e",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p_o_cas",
+   "source": "o",
+   "page": "img 3",
+   "text": "la misma reo dijo q.e las costo 26[mil ?], pero q.e los diez mil suplio su sobrino Juan de Guebara.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p_o_tra",
+   "source": "o",
+   "page": "img 3",
+   "text": "Presentada la acus.on fiscal, dice q.e es cierto tuvo esta reo trato torpe con Alvaro Mendoza reconciliado; pero falso el q.e se dijesse q.e aquellos pecados, pidiendo à Dios misericor[al margen: 83]dia, se perdonarian, sin ser menester confesarlos, segun asi se observa en la secta de Mahoma, pues solo tuvieron el trato torpe, y fue por pura fragilidad, sin hacerlo en observancia de dha secta: q.e asimismo es cierto tuvo anteriorm.te trato deshonesto con Lorenzo Mendoza padre de Alvaro",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p_o_toc",
+   "source": "o",
+   "page": "img 3",
+   "text": "q.e esta reo, ni su hermana [?] no comian tocino, aunq.e se echaba en la olla, porq.e no las gustaba, pero comian jamon, porq.e les savia bien, como tambien todo lo demas del cerdo: q.e hace memoria q.e su hermana Bernarda comia tocino sin repugnancia, y la parece q.e tambien lo comia Feliciana; pero es falso q.e no lo echassen en la olla, ni se lo dejassen de dar à dho Alvaro, pues se lo daban en el plato, y lo comia",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p_o_pie",
+   "source": "o",
+   "page": "img 3",
+   "text": "q.e asimismo puede ser q.e por dho tpo de 731, ò 732 se huviesse calentado el agua, para q.e se lavassen los pies esta reo, ò alguna de [al margen: 84 B.] sus hermanas; pero q.e esto hacian solo por limpiarse, sin respeto à ceremonia de la secta de Mahoma, q.e no han observado despues q.e fueron reconciliadas",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p_o_ser",
+   "source": "o",
+   "page": "img 3",
+   "text": "al cap. 14 q.e ablando dho Alvaro sobre q.e la hermana de esta reo Serafina de Lara casada en Zujar con Isidro fr̃ra [?] de Guevara, y sus 4 [?] hijos estaban metidos en la virtud con la direcc.on de D.n Antonio de Olivares confesor suio, y celebrandolo esta reo, dijo Alvaro pues aca no estamos tan metidos en la virtud, y esta reo comprendio q.e lo decia aludiendo à q.e no tenian la vida [al margen: 80. y 85 B.] tan ajustada, y no porq.e fuesse mahometano, porq.e no tenian cosa opuesta à la relig.on cat.ca",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p_o_ref",
+   "source": "o",
+   "page": "img 4",
+   "text": "do fue reconciliada; pero ha sido sin reflexion, por ver q.e otras hacian lo mismo: en lo demas de los cargos se alla negativa.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p_o_cul",
+   "source": "o",
+   "page": "img 4",
+   "text": "dijo avia hecho memoria de lo q.e paso sobre el cargo q.e se la hizo de aver dho à Alvaro q.e se delatassen; pues lo q.e sucedio fue q.e dho Alvaro la fue à ver estando enferma en Cullar, y le dijo con respe[al margen: 88]to al trato torpe, q.e tuvieron q.e ella estaba mui mala, y para morir, y q.e asi se olvidasse de tal asunto, pues el confesor la avia dho q.e no la podia absolver, sino se apartaba de aquella comunicacion, lo q.e oido por Alvaro, se fue, y no le ha visto desde entonces.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p_o_cs2",
+   "source": "o",
+   "page": "img 4",
+   "text": "aunq.e es cierto quiso Alvaro casarse con la reo, tuvieron el envarazo del trato anterior con su padre, siendo falso el q.e se tratassen como casados segun dha secta.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p_r_h",
+   "source": "r",
+   "page": "img 1",
+   "text": "El Inq.or fiscal de Granada contra Bernarda de Lara natural de la misma Ciudad de 74 años soltera, vecina de Malaga\nRelapsia en el Mahom.mo",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p_r_bot",
+   "source": "r",
+   "page": "img 1",
+   "text": "Se supone q.e esta reo siendo de 44 años, soltera, y viviendo en compañia de sus hermanos, todos hijos de un boticario de la ciudad ia difunto fue presa en carceles secretas con sequestro de bienes por culpas de mahometismo, y seguida su causa asta definitiva, aviendose justificado asi en sus [tachado] audiencias, como en las de sus complices q.e era de casta, generacion de moros",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p_r_vot",
+   "source": "r",
+   "page": "img 1",
+   "text": "à 23 de Febrero de 1728 tres Inq.res y un canonigo con poder del ordinario votaron à q.e à esta reo en auto publico de fee si lo huviesse de proximo, y sino en una Yglesia, estando en forma de penitente con sanbenito de dos aspas, se lea su sentencia con meritos, abjure formalm.te sus errores, sea reconciliada en forma con confiscacion de bienes habito, y carcel por dos años, y cumplidos desterrada por 5 de Granada, y Madrid con 8 leguas en contorno, y encargada à un calificador, q.e la instruia, y fortifique &.a Que vista en el Consejo à 10 de Marzo se confirmo el voto, con q.e la carcel fuesse por solo un año, y la confinacion del destierro por 4 [?] años à arvitrio del tribunal. En 9 de Maio se hizo el auto, y abjuracion en el convento de Mercenarios calzados.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p_r_alv",
+   "source": "r",
+   "page": "img 1",
+   "text": "Allandose preso en dhas carceles secretas Alvaro Vicente de Mendoza natural de dha ciudad, y residente en orze por culpas de supersticiones, y culpas de relapso en mahometismo, siendo de 46 [?] años, en audiencia voluntaria, despues de las 3 ordinarias, y antes de la acusacion à 25 de Junio de 1756 dijo q.e por si hacia al conocim.to del santo oficio expresaba lo q.e le paso en casa de Cecilio [?] de Lara, y sus hermanas, q.e estaban en su compañia: estas son la reo, Feliciana, è Isavel todos castigados por moriscos, y es q.e observo no comian tozino en dha casa, ni se lo daban al dec.te q.e se quedaba alli à comer algunos dias, por lo q.e comian de la olla comun, q.e tenian: q.e ni separadam.te le daban cosa q.e fuesse de tozino, y de su propria voluntad manifestaban, sin preguntarles el dec.te sobre este particular q.e el no echar tozino en la olla, era porq.e no les gustaba",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p_r_con",
+   "source": "r",
+   "page": "img 2",
+   "text": "El tribunal en vista de los an.tes dio su voto en discordia; pero el Consejo à 5 de Abril de 758 dijo fuesse presa esta reo en carceles secretas con sequestro, y se la siguiesse su causa asta definitiva como à relapsa en culpas de mahometismo, se sacasse de esta lo conducente para las de sus complices, y de las de estos contra la reo, como se practica en las [al margen: 16 B] de complicidades, sin q.e se omitiesse lo q.e huviere en punto de aver contravenido à la sentencia impuesta en su primera causa, usando de vestidos, y trages &.a",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p_r_mot",
+   "source": "r",
+   "page": "img 2",
+   "text": "En audiencia voluntaria, q.e luego continuo la primera ordinaria à 17 de Maio ante el Inq.or Samaniego, dijo la avia pedido, para saver, qual sea el motivo de su prision, [al margen: 36 B] creiendo q.e de este modo podria dar satisfaccion de los delitos, q.e acaso se la imputen, por algun falso testim.o, y conseguir el salir quanto antes la [así] livertad, q.e desea",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p_r_lin",
+   "source": "r",
+   "page": "img 2",
+   "text": "confiesa aver sido castigada por mahometana, y q.e asimismo lo fueron los hermanos, y otros q.e nombra: q.e por linea paterna no save esta reo de q.e gener.on provienen; pero por la materna, y Almirante [así] ha oido q.e traian algun origen de los moros, q.e vivian en Granada al [al margen: 40] tpo de su conquista, y quando vivian siendo moros, tuvieron puestos mui onrosos",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p_r_val",
+   "source": "r",
+   "page": "img 2",
+   "text": "satisfizo lo bastante à las preguntas, q.e se la hicieron de la doctrina, save leer, y escrivir: no ha salido mas q.e al reino de Valencia, quando fue à cumplir el destierro: q.e [al margen: 41] no save el motivo de su prision, y q.e sera algun falso testim.o q.e la aian levantado.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p_r_ros",
+   "source": "r",
+   "page": "img 2",
+   "text": "al cap. 8 sobre ponerse con el rosario en los rincones, dice q.e no ha pasado por ella tal [al margen: 51 B.] cosa, pues solo rezaba con el rosario, ò sin el en los sitios, q.e ocurria en alguna parte de casa",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p_r_sed",
+   "source": "r",
+   "page": "img 3",
+   "text": "y solo por lo q.e toca à aver usado de seda, dice q.e es cierto, pero ha sido ignorando en un todo en q.e incurriesse en la prohivicion impuesta por la sentencia, pues quando se la leio esta, con el aturdim.to q.e tenia, no la oio, ni posteriorm.te la ha oido à persona alguna, antes bien todos los q.e estuvieron por los mismos delitos en dho tribunal, los usaban con livertad, y en esta intelig.a se persuadia à q.e no incurria en pena alguna.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p_r_med",
+   "source": "r",
+   "page": "img 3",
+   "text": "El medico, y Cirujano en 12 de Febrero de 759 digeron no estaba la reo en dispos.on de sufrir tormento, ni de ser puesta à su vista &.a",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-bb06b4ad05b1",
+   "passage": "p_o_h",
+   "relation": "supports",
+   "reason": "The heading gives the charge"
+  },
+  {
+   "claim": "H-326bec775cd7",
+   "passage": "p_o_vot",
+   "relation": "supports",
+   "reason": "The vote, the change made by the Council and the day of the sentence"
+  },
+  {
+   "claim": "H-3ed917fac015",
+   "passage": "p_o_h",
+   "relation": "supports",
+   "reason": "The heading says that she lives in Malaga"
+  },
+  {
+   "claim": "H-bc9c063397c0",
+   "passage": "p_o_aud",
+   "relation": "supports",
+   "reason": "She went to live in Malaga, and lived by embroidery"
+  },
+  {
+   "claim": "H-3ed917fac015",
+   "passage": "p_o_aud",
+   "relation": "supports",
+   "reason": "She went to live in Malaga, and lived by embroidery"
+  },
+  {
+   "claim": "H-394520867bf7",
+   "passage": "p_o_alv",
+   "relation": "supports",
+   "reason": "He says it, and she says that it is true"
+  },
+  {
+   "claim": "H-394520867bf7",
+   "passage": "p_o_tra",
+   "relation": "supports",
+   "reason": "He says it, and she says that it is true"
+  },
+  {
+   "claim": "H-61198669702d",
+   "passage": "p_o_tra",
+   "relation": "supports",
+   "reason": "She says that it is true"
+  },
+  {
+   "claim": "H-fc7d2992e09d",
+   "passage": "p_o_alv",
+   "relation": "supports",
+   "reason": "He speaks of her in his hearing of 23 June 1756"
+  },
+  {
+   "claim": "H-89ba36c71260",
+   "passage": "p_r_h",
+   "relation": "supports",
+   "reason": "The heading gives the charge"
+  },
+  {
+   "claim": "H-9f8e3e22b2c9",
+   "passage": "p_r_vot",
+   "relation": "supports",
+   "reason": "The vote, the change made by the Council and the day of the sentence"
+  },
+  {
+   "claim": "H-e16f3504e937",
+   "passage": "p_r_h",
+   "relation": "supports",
+   "reason": "The heading says that she lives in Malaga"
+  },
+  {
+   "claim": "H-7d14e8ea292b",
+   "passage": "p_r_alv",
+   "relation": "supports",
+   "reason": "He speaks of her in his hearing of 25 June 1756"
+  },
+  {
+   "claim": "H-80422f8a5d7d",
+   "passage": "p_r_bot",
+   "relation": "supports",
+   "reason": "The paper calls the brothers and sisters children of an apothecary"
+  },
+  {
+   "claim": "H-7bd4fcce5a0f",
+   "passage": "p_r_bot",
+   "relation": "supports",
+   "reason": "The paper calls the brothers and sisters children of an apothecary"
+  },
+  {
+   "claim": "H-c58f15f9f498",
+   "passage": "p_r_bot",
+   "relation": "supports",
+   "reason": "They are all children of the apothecary, and the second passage gives these names"
+  },
+  {
+   "claim": "H-49eae0c4d40d",
+   "passage": "p_r_bot",
+   "relation": "supports",
+   "reason": "They are all children of the apothecary, and the second passage gives these names"
+  },
+  {
+   "claim": "H-c58f15f9f498",
+   "passage": "p_r_alv",
+   "relation": "supports",
+   "reason": "They are all children of the apothecary, and the second passage gives these names"
+  },
+  {
+   "claim": "H-49eae0c4d40d",
+   "passage": "p_r_alv",
+   "relation": "supports",
+   "reason": "They are all children of the apothecary, and the second passage gives these names"
+  },
+  {
+   "claim": "H-ad0ffa8a47bb",
+   "passage": "p_r_alv",
+   "relation": "supports",
+   "reason": "The paper names the sisters"
+  },
+  {
+   "claim": "H-c6a5dfdc1565",
+   "passage": "p_r_alv",
+   "relation": "supports",
+   "reason": "The paper names the sisters"
+  },
+  {
+   "claim": "c0",
+   "passage": "p_o_con",
+   "relation": "supports",
+   "reason": "The Council orders her prison"
+  },
+  {
+   "claim": "c1",
+   "passage": "p_o_dis",
+   "relation": "supports",
+   "reason": "He voted for her prison"
+  },
+  {
+   "claim": "c2",
+   "passage": "p_o_dis",
+   "relation": "supports",
+   "reason": "He voted for her prison"
+  },
+  {
+   "claim": "c3",
+   "passage": "p_o_dis",
+   "relation": "supports",
+   "reason": "He voted to wait"
+  },
+  {
+   "claim": "c4",
+   "passage": "p_r_con",
+   "relation": "supports",
+   "reason": "The Council orders her prison"
+  },
+  {
+   "claim": "c5",
+   "passage": "p_r_mot",
+   "relation": "supports",
+   "reason": "He heard her"
+  },
+  {
+   "claim": "c6",
+   "passage": "p_o_h",
+   "relation": "supports",
+   "reason": "The city named just before is Granada"
+  },
+  {
+   "claim": "c7",
+   "passage": "p_o_h",
+   "relation": "supports",
+   "reason": "The heading gives it"
+  },
+  {
+   "claim": "c8",
+   "passage": "p_o_h",
+   "relation": "supports",
+   "reason": "The heading gives it"
+  },
+  {
+   "claim": "c9",
+   "passage": "p_r_h",
+   "relation": "supports",
+   "reason": "The city named just before is Granada"
+  },
+  {
+   "claim": "c10",
+   "passage": "p_r_h",
+   "relation": "supports",
+   "reason": "The heading gives it"
+  },
+  {
+   "claim": "c11",
+   "passage": "p_r_h",
+   "relation": "supports",
+   "reason": "The heading gives it"
+  },
+  {
+   "claim": "c12",
+   "passage": "p_o_vot",
+   "relation": "supports",
+   "reason": "The vote gives the penalties one by one"
+  },
+  {
+   "claim": "c13",
+   "passage": "p_r_vot",
+   "relation": "supports",
+   "reason": "The vote gives the penalties one by one"
+  },
+  {
+   "claim": "c14",
+   "passage": "p_o_vot",
+   "relation": "supports",
+   "reason": "The Council changed the vote, and it was carried out on 9 May"
+  },
+  {
+   "claim": "c15",
+   "passage": "p_r_vot",
+   "relation": "supports",
+   "reason": "The Council changed the vote on 10 March, and it was carried out on 9 May"
+  },
+  {
+   "claim": "c16",
+   "passage": "p_o_vot",
+   "relation": "supports",
+   "reason": "The vote takes her goods"
+  },
+  {
+   "claim": "c17",
+   "passage": "p_r_vot",
+   "relation": "supports",
+   "reason": "The vote takes her goods"
+  },
+  {
+   "claim": "c18",
+   "passage": "p_r_bot",
+   "relation": "supports",
+   "reason": "The paper says it of her first arrest"
+  },
+  {
+   "claim": "c19",
+   "passage": "p_o_con",
+   "relation": "supports",
+   "reason": "The Council orders it"
+  },
+  {
+   "claim": "c20",
+   "passage": "p_r_con",
+   "relation": "supports",
+   "reason": "The Council orders it"
+  },
+  {
+   "claim": "c21",
+   "passage": "p_o_sed",
+   "relation": "supports",
+   "reason": "Two of the five witnesses say it"
+  },
+  {
+   "claim": "c22",
+   "passage": "p_o_cas",
+   "relation": "supports",
+   "reason": "She says it"
+  },
+  {
+   "claim": "c23",
+   "passage": "p_o_cas",
+   "relation": "supports",
+   "reason": "She calls him her nephew"
+  },
+  {
+   "claim": "c24",
+   "passage": "p_o_aud",
+   "relation": "supports",
+   "reason": "She said it in her first hearing"
+  },
+  {
+   "claim": "c25",
+   "passage": "p_r_lin",
+   "relation": "supports",
+   "reason": "She said it in her first hearing, of her mother's line"
+  },
+  {
+   "claim": "c26",
+   "passage": "p_r_lin",
+   "relation": "supports",
+   "reason": "Her answer on her origin"
+  },
+  {
+   "claim": "c27",
+   "passage": "p_r_mot",
+   "relation": "supports",
+   "reason": "She asked for the hearing herself"
+  },
+  {
+   "claim": "c28",
+   "passage": "p_r_sed",
+   "relation": "supports",
+   "reason": "Her answer to the charge of wearing silk"
+  },
+  {
+   "claim": "c29",
+   "passage": "p_r_ros",
+   "relation": "supports",
+   "reason": "Her answer to chapter 8 of the charge"
+  },
+  {
+   "claim": "c30",
+   "passage": "p_r_val",
+   "relation": "supports",
+   "reason": "She says it"
+  },
+  {
+   "claim": "c31",
+   "passage": "p_r_med",
+   "relation": "supports",
+   "reason": "The physician and the surgeon say it"
+  },
+  {
+   "claim": "c32",
+   "passage": "p_o_pre",
+   "relation": "supports",
+   "reason": "She was taken there"
+  },
+  {
+   "claim": "c33",
+   "passage": "p_o_mor",
+   "relation": "supports",
+   "reason": "The court confined her there, away from the sea"
+  },
+  {
+   "claim": "c34",
+   "passage": "p_o_alv",
+   "relation": "supports",
+   "reason": "He says it"
+  },
+  {
+   "claim": "c35",
+   "passage": "p_o_alv",
+   "relation": "supports",
+   "reason": "He says it"
+  },
+  {
+   "claim": "c36",
+   "passage": "p_o_toc",
+   "relation": "supports",
+   "reason": "She calls her so"
+  },
+  {
+   "claim": "c37",
+   "passage": "p_o_ser",
+   "relation": "supports",
+   "reason": "The paper says it"
+  },
+  {
+   "claim": "c38",
+   "passage": "p_r_alv",
+   "relation": "supports",
+   "reason": "He says it"
+  },
+  {
+   "claim": "c39",
+   "passage": "p_o_ser",
+   "relation": "supports",
+   "reason": "The paper says it"
+  },
+  {
+   "claim": "c40",
+   "passage": "p_o_ser",
+   "relation": "supports",
+   "reason": "The paper says it"
+  },
+  {
+   "claim": "c41",
+   "passage": "p_o_ser",
+   "relation": "supports",
+   "reason": "The paper says it"
+  },
+  {
+   "claim": "c42",
+   "passage": "p_o_aud",
+   "relation": "supports",
+   "reason": "The paper says it"
+  },
+  {
+   "claim": "c43",
+   "passage": "p_r_val",
+   "relation": "supports",
+   "reason": "The paper says it"
+  },
+  {
+   "claim": "c44",
+   "passage": "p_o_tra",
+   "relation": "supports",
+   "reason": "Her answer to the charge"
+  },
+  {
+   "claim": "c45",
+   "passage": "p_o_toc",
+   "relation": "supports",
+   "reason": "Her answer on the bacon"
+  },
+  {
+   "claim": "c46",
+   "passage": "p_o_pie",
+   "relation": "supports",
+   "reason": "Her answer on the washing of feet"
+  },
+  {
+   "claim": "c47",
+   "passage": "p_o_nif",
+   "relation": "supports",
+   "reason": "What she said after the first warning"
+  },
+  {
+   "claim": "c48",
+   "passage": "p_o_cul",
+   "relation": "supports",
+   "reason": "She asked to be heard again, on 5 July"
+  },
+  {
+   "claim": "c49",
+   "passage": "p_o_cs2",
+   "relation": "supports",
+   "reason": "Her answer to the witnesses"
+  },
+  {
+   "claim": "c50",
+   "passage": "p_o_ref",
+   "relation": "supports",
+   "reason": "Her answer on the silk and the silver"
+  }
+ ],
+ "readings": [
+  {
+   "source": "o",
+   "copied": "whole",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "expedientes-inquisicion-lara-1728-1759-04/report.md"
+  },
+  {
+   "source": "r",
+   "copied": "whole",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "expedientes-inquisicion-lara-1728-1759-04/report.md"
+  }
+ ]
+}
