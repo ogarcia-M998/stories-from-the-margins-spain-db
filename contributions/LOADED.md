@@ -504,3 +504,18 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [literatura-renegada-valladolid-01](literatura-renegada-valladolid-01/report.md) | 6.0.75 | La renegada de Valladolid, relación en verso |
 | [quien-habla-08](quien-habla-08/report.md) | 6.0.75 | Who speaks, and how people are shown: beggars and the poor, La mulata, La renegada and Motezuma |
 | [correcciones-enlaces-09](correcciones-enlaces-09/report.md) | 6.0.75 | Corrections from thirteen short files of the Inquisition, and eleven links of the Gaceta of 1822 |
+| [expedientes-inquisicion-breves-1724-1782-03](expedientes-inquisicion-breves-1724-1782-03/report.md) | 6.0.76 | Five files of the Inquisition, read whole (1724-1782) |
+| [expedientes-inquisicion-lara-1728-1759-04](expedientes-inquisicion-lara-1728-1759-04/report.md) | 6.0.76 | Josefa and Bernarda de Lara before the Inquisition of Granada, read whole |
+| [literatura-tipos-espanoles-01](literatura-tipos-espanoles-01/report.md) | 6.0.76 | The maragato, the pedlars and the blind man in Los españoles pintados por sí mismos (1844) |
+| [literatura-inquisicion-hechicera-01](literatura-inquisicion-hechicera-01/report.md) | 6.0.76 | La inquisicion (1820) and La hechicera (1852), two plays |
+| [literatura-chuetas-conversos-vaqueiros-01](literatura-chuetas-conversos-vaqueiros-01/report.md) | 6.0.76 | Dembowski (1841), El tizón de la nobleza and Llano (1922) |
+| [quien-habla-09](quien-habla-09/report.md) | 6.0.76 | Who speaks, and how people are shown: La inquisicion, La hechicera and three types of 1844 |
+| [agotes-navarra-proceso-1725-palabras-02](agotes-navarra-proceso-1725-palabras-02/report.md) | 6.0.76 | The trial of Bozate of 1725: statements tied to their words |
+| [chuetas-montaner-palabras-02](chuetas-montaner-palabras-02/report.md) | 6.0.76 | Tarongí and Vallseca: statements tied to the words of Pere de Montaner |
+| [gitanos-navarra-1802-palabras-02](gitanos-navarra-1802-palabras-02/report.md) | 6.0.76 | Gitanos of Navarre, 1549-1802: statements tied to their words |
+| [gitanos-puerto-real-palabras-02](gitanos-puerto-real-palabras-02/report.md) | 6.0.76 | Gitanos of Puerto Real, 1783-1785: statements tied to their words |
+| [guipuzcoa-procesos-palabras-02](guipuzcoa-procesos-palabras-02/report.md) | 6.0.76 | Gitanos of Gipuzkoa: statements tied to their words |
+| [moriscos-hornachos-tablas-y-arboles-02](moriscos-hornachos-tablas-y-arboles-02/report.md) | 6.0.76 | Hornachos: baptisms, tables and family trees, statements tied to their words |
+| [vaqueiros-ensenada-palabras-02](vaqueiros-ensenada-palabras-02/report.md) | 6.0.76 | Vaqueiros of Las Regueras in 1752: statements tied to their words |
+| [correcciones-enlaces-10](correcciones-enlaces-10/report.md) | 6.0.76 | Corrections from seven short files of the Inquisition |
+| [correcciones-enlaces-11](correcciones-enlaces-11/report.md) | 6.0.76 | Corrections from seven articles, word by word |
