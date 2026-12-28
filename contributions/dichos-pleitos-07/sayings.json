@@ -9767,13 +9767,7 @@
      "kind": "undergoes",
      "holds": "once",
      "object": "the two sons of his master",
-     "subject_group": "OCC.SERVANT",
-     "ideas": [
-      {
-       "idea": "harmful",
-       "word": "golpes"
-      }
-     ]
+     "subject_group": "OCC.SERVANT"
     },
     {
      "key": "s2",
@@ -16489,6 +16483,19 @@
      "why_en": "\"no era mas que cere- monia\""
     }
    ]
+  }
+ ],
+ "corrections": [
+  {
+   "table": "text",
+   "text": "dichos-pleitos-07-302b",
+   "record": "dichos-pleitos-07-302b",
+   "field": "statements.s1.ideas",
+   "before": "harmful:golpes",
+   "after": null,
+   "cause": "wrong_inference",
+   "reason_es": "Los golpes los recibe el criado. La idea de «dañino» describía lo que le hacen, no a él.",
+   "on": "2026-12-28"
   }
  ]
 }

@@ -6270,13 +6270,7 @@
      "kind": "undergoes",
      "holds": "often",
      "object": "the pump",
-     "subject_group": "OCC.SOLDIER",
-     "ideas": [
-      {
-       "idea": "harmful",
-       "word": "tratandolos mal"
-      }
-     ]
+     "subject_group": "OCC.SOLDIER"
     },
     {
      "key": "s3",
@@ -15857,6 +15851,19 @@
      "why_en": "\"no me enseñara v(uestra) m(erced) persona, q(ue) aia vuelto\""
     }
    ]
+  }
+ ],
+ "corrections": [
+  {
+   "table": "text",
+   "text": "dichos-pleitos-08-331",
+   "record": "dichos-pleitos-08-331",
+   "field": "statements.s2.ideas",
+   "before": "harmful:tratandolos mal",
+   "after": null,
+   "cause": "wrong_inference",
+   "reason_es": "El mal trato lo reciben los soldados. La idea de «dañino» describía lo que les hacen, no a ellos.",
+   "on": "2026-12-28"
   }
  ]
 }
