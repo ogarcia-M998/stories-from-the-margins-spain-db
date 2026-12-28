@@ -1,0 +1,208 @@
+{
+ "schema": 3,
+ "batch": "imagenes-cedulas-registros-aragon-y-sello-palabras-01",
+ "study": "several",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "imagenes-cedulas-registros-aragon-y-sello-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "gomera",
+   "source": "r1492",
+   "page": "img 1-2",
+   "text": "[...] Alfonso Enrriques nuestro corregidor de la çibdad\nde Baeça [...] Pedro canario v(e)s(in)o de la\nçibdad de Seuilla nos fiso relaçion\n[...] que Maria de la Gomera\nsu muger [...] con los otros canarios\ne canarias que fueron traydos de la ysla\nde la Grand Canaria a estos Reynos de\nCastilla e seyendo ella horra en poder de vn\nPedrosa [?] v(e)s(in)o della el qual dis que la tiene e\ntrata como sy fuese su esclaua seyendo\nella libre e horra [...]\n[...] dada en la villa de\nSanta Fe a vij de mayo de xcij años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "image_from": 1,
+   "image_to": 2
+  },
+  {
+   "key": "oliver",
+   "source": "r3814",
+   "page": "págs. 200-201",
+   "text": "Infans Enricus etc. Dilecto algutzirio d(i)c(t)i d(omi)ni Regis et n(ost)ro ffrancisco oliuer\ndomizello salute(m) et dilectione(m) comperimus apud vicariu(m) et baiulu(m) Ciuitat(is)\ndertuse fuisse captos sex mercatores venetos [...]\n[...] vobis\nIniungimus et presenciu(m) tenore dicimus co(m)mittimus et ma(n)damus de n(ost)ri certa\nsciencia ut ad dicta(m) ciuitate(m) dertuse accedatis p(er)sonaliter et dictos mer\ncatores ad manus v(est)ras habeatis ip(s)osq(ue) ad nos adducatis salue pariter\net secure [...]\n[...] Dat(is) Barch(ino)ne xiiij die mens(is) dece(m)br(is)\na(n)no a nat(iuitate) d(omi)ni Mill(esim)o CCCC Lxxxiiij",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "image_from": 200,
+   "image_to": 201
+  },
+  {
+   "key": "bosia",
+   "source": "r3880",
+   "page": "págs. 94-95",
+   "text": "Cum Joannes de\nbosia naturalis Ciuitatis n(ost)re Neapolis habitans In Ciuitate\nbarch(ino)ne nuper ab Infidelibus Sarracenis Sancte et Catholice\nfidei Christiane Inimicis In Africam captiuatus extiterit\nVbi captus existens nonnulla diuersa disolamina sustinendo\nvt a captiuitate ip(s)a liberari se posset cum quodam m(er)catore\npaccauit et quantitatem magnam pro suo rescatu soluendo\nmercatori ip(s)i pro eo soluenti et eum liberanti et redimenti [...]\n[...] soluere promisit\net obligauit et eoq(ue) Infra tempus In quo dicto m(er)catori desol\nuendo se obligauit Infirmitate detentus rescatum ip(su)m soluere\net adimplere non potuit quendam eius filium donec solueret\nIn pignus posuit Verumquia Joannes de bosia ip(s)e Inopia\net necessitate ductus quantitatem ip(s)am dicto m(er)catori soluere\nnon potest neq(ue) dictum eius filium a pignore redimire nisi v(est)ris\nmediantibus elemosinis et succursu Igitur lacrimosis etia(m)\nsupplicationibus super his per dictum Joanne(m) nobis effusis pie\net caritatiue Inclinati [...]\n[...] Dat(um) In villa Vallisoleti die xxx mensis decembris anno a natiuitate domini Mº Dº decimo octauo(?)",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "image_from": 94,
+   "image_to": 95
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-b3daf9288b8a",
+   "passage": "gomera",
+   "relation": "supports",
+   "reason": "The letter goes to the corregidor of Baeza; she is «en poder de vn Pedrosa [?] v(e)s(in)o della». The date line now has its year, «vij de mayo de xcij años»."
+  },
+  {
+   "claim": "H-ded191b22ed2",
+   "passage": "gomera",
+   "relation": "supports",
+   "reason": "«vn Pedrosa [?] [...] el qual dis que la tiene e trata como sy fuese su esclaua»: so says her husband, 7 May 1492."
+  },
+  {
+   "claim": "H-6f0121530797",
+   "passage": "gomera",
+   "relation": "supports",
+   "reason": "The statement denies that she was a slave, and so does the letter: «seyendo ella libre e horra», 7 May 1492."
+  },
+  {
+   "claim": "H-5aa53939016f",
+   "passage": "oliver",
+   "relation": "supports",
+   "reason": "The order to go to Tortosa and bring the six merchants is addressed to the officer «ffrancisco oliuer domizello»."
+  },
+  {
+   "claim": "H-230c70cc0d2e",
+   "passage": "bosia",
+   "relation": "supports",
+   "reason": "The licence is given because he «ab Infidelibus Sarracenis [...] In Africam captiuatus extiterit», lived in Barcelona and came from Naples."
+  },
+  {
+   "claim": "H-34c78509e8a0",
+   "passage": "T-fda2228808a9",
+   "relation": "supports",
+   "reason": "«Gomes Garçia [...] e a [...] su muger v(ezin)os desa d(ic)ha çibdad de Segovia», in a letter of September 1494 about years before it."
+  },
+  {
+   "claim": "H-c8aefb3f9ae6",
+   "passage": "T-fda2228808a9",
+   "relation": "supports",
+   "reason": "«Maria Alvares [...] vezina [...] desa çibdad de Segovia», September 1494 (stamp of the archive)."
+  },
+  {
+   "claim": "H-2ded24507785",
+   "passage": "T-67b270b3ff22",
+   "relation": "supports",
+   "reason": "«una monja scolana menor de xv anys», 16 February 1486."
+  },
+  {
+   "claim": "H-5fed2bf95fad",
+   "passage": "T-67b270b3ff22",
+   "relation": "supports",
+   "reason": "«hauria violada forcivolment una monja scolana», told as news that had come («tenim avis»), 16 February 1486."
+  },
+  {
+   "claim": "H-a193ec6b5404",
+   "passage": "T-67b270b3ff22",
+   "relation": "supports",
+   "reason": "«una sclava del monestir de monsant», 16 February 1486."
+  },
+  {
+   "claim": "H-c4be7b21d16c",
+   "passage": "T-219fee391369",
+   "relation": "supports",
+   "reason": "«del Judio de n(uest)ra ciudad de alger q(ue) es ahi venido», 6 June 1511."
+  },
+  {
+   "claim": "H-fb5867575d4f",
+   "passage": "T-0f7ccf1ea104",
+   "relation": "supports",
+   "reason": "The order tells the earlier suit over the goods of Xuxa between Caterina and «los gacenis», and their appeal, and then decides."
+  },
+  {
+   "claim": "H-8e73ec167335",
+   "passage": "T-c27d7dd6ed73",
+   "relation": "supports",
+   "reason": "«agareni Civitatis Istius Ilerde», judged by the lieutenant of the alcadí of the Muslims of the city."
+  },
+  {
+   "claim": "H-bfc79d89d5fb",
+   "passage": "T-7254346f9962",
+   "relation": "supports",
+   "reason": "«Mahomet caragoci serraceni vicini morarie nostre Civitatis Dertuse»."
+  },
+  {
+   "claim": "H-767a84c5b8a1",
+   "passage": "T-2c7c29e0245d",
+   "relation": "supports",
+   "reason": "Count Martí and his company go «peregrinant e visitant» holy places, among them «lo glorios sant Jaume de galicia». The letter reports this as he told it."
+  },
+  {
+   "claim": "H-e59d1ac3628a",
+   "passage": "T-e0f1d848c232",
+   "relation": "supports",
+   "reason": "«el preso que lleuauan y vno de los matadores que por gran ventura fueron presos», after the converted Moriscos of Plasencia killed the men of the Inquisition."
+  }
+ ],
+ "readings": [
+  {
+   "source": "r1492",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "imagenes-cedulas-registros-aragon-y-sello-palabras-01/report.md",
+   "not_copied": "Read on the image in PARES on 28 December 2026. Abbreviations are opened in round brackets. The rest of the book or letter was not read."
+  },
+  {
+   "source": "r3814",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "imagenes-cedulas-registros-aragon-y-sello-palabras-01/report.md",
+   "not_copied": "Read on the image in PARES on 28 December 2026. Abbreviations are opened in round brackets. The rest of the book or letter was not read."
+  },
+  {
+   "source": "r3880",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "imagenes-cedulas-registros-aragon-y-sello-palabras-01/report.md",
+   "not_copied": "Read on the image in PARES on 28 December 2026. Abbreviations are opened in round brackets. The date line (page 95) is copied from the passage T-783cfbc770c4 of an earlier batch. The rest of the book or letter was not read."
+  }
+ ],
+ "sources": {
+  "r1492": {
+   "shelfmark": "AGS, RGS, LEG, 149205, 301",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/1628475",
+   "type": "royal_order",
+   "date": "1492-05-07",
+   "method": "image"
+  },
+  "r3814": {
+   "shelfmark": "ACA, Cancillería, reg. 3814",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2572009",
+   "type": "register",
+   "date": "1484-08-07..1484-12-14",
+   "method": "image"
+  },
+  "r3880": {
+   "shelfmark": "ACA, Cancillería, reg. 3880",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2310670",
+   "type": "register",
+   "date": "1517-12-30..1518-02-23",
+   "method": "image"
+  }
+ }
+}
