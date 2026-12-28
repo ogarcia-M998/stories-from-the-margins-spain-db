@@ -3788,3 +3788,55 @@ Pasajes añadidos para que se vea en las palabras de la obra el rango o el ofici
 - **tq-07-choza** (p. 7, imagen 8 de rod1865): Yo creo que todos los robos que se cometen en el camino real... un hombre que vive en medio del campo, solo... en una choza...
 - **tq-15-dote** (p. 15, imagen 16 de rod1865): Ese hombre es el depositario del futuro dote de mi Luisa, á quien le será entregado al cumplirse ese plazo,
 - **tq-31-marquesa** (p. 31, imagen 32 de rod1865): ¡Ah! señora marquesa...
+
+## Pasajes añadidos el 28 de diciembre de 2026
+
+Otra lectura entera de la misma obra encontró ocho pasajes más, sobre el oficio, el rango y la ropa de Tomás. Se han visto en imagen (página p = imagen p+2).
+
+- Entra en escena con la cesta al brazo y quiere una tienda fija (`tq-10-b`, `tq-10d-b`).
+- Quince años después tiene taller de encuadernación, tienda de quincalla y 34.000 reales ahorrados (`tq-26-b`, `tq-26b-b`, `tq-45b-b`). Antes gastaba todo lo que ganaba (`tq-45-b`).
+- Ya rico, lo quieren echar del baile por la figura (`tq-68c-b`), y la baronesa le dice que solo le falta cambiar de sastre (`tq-70-b`).
+
+**tq-10-b** (p. 10, imagen 12)
+
+Trae al brazo una
+gran cesta de quincalla y encajes.
+
+**tq-10d-b** (p. 10, imagen 12)
+
+Pues mejor estarias fijo en un sitio.
+TOMÁS. Esa es mi única ambicion. Tener una tienda fija
+
+**tq-26-b** (p. 26, imagen 28)
+
+¿Un comerciante tan rico como usted necesita hablar
+á un pobre tendero?
+
+**tq-26b-b** (p. 26, imagen 28)
+
+¿Y dónde pongo yo mi taller de encuadernacion y mi
+tienda de quincalla?
+
+**tq-45-b** (p. 45, imagen 47)
+
+era un mozo gastador
+que consumia en francachelas cuanto ganaba...
+
+**tq-45b-b** (p. 45, imagen 47)
+
+Y si hoy me veo hecho un comerciante de la
+Puerta del Sol con treinta y cuatro mil reales en cartera
+y la casa puesta; todo te lo debo á tí
+
+**tq-68c-b** (p. 68, imagen 70)
+
+Si, que su figura y su presencia...
+
+**tq-70-b** (p. 70, imagen 72)
+
+para ser un hombre distinguido
+solo le falta á usted...
+TOMÁS. ¿Hablar mejor?
+MATILDE. No, cambiar de sastre.
+
+**Dos lugares para el mismo pueblo.** La lista de personas pone el prólogo en «un pueblo de Cataluña» y luego se habla de Fraga (pp. 30 y 57), que está en Aragón. **Censura** (página final, texto hecho por máquina): Madrid, 2 de octubre de 1865, Narciso S. Serra, «con las supresiones hechas».
