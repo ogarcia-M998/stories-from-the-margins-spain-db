@@ -47,7 +47,7 @@ Nothing is changed in silence.
 | Something entered by mistake | Withdrawn, with the reason, in the working files | It leaves the next release |
 | Two readings of one passage | Both stay, with the words in which they differ | `passage_checks` |
 
-`tools/no_worse.py` then compares the new state with the one before. A loss that no correction explains stops the release.
+`tools/no_worse.py` then compares the new state with the one before. A loss without a written reason stops the release. The reason is that of the correction of that same value, or one written by hand in `releases/reasons.json`. `releases/<release>/losses.json` lists every value that became shorter or empty, with its reason. In 6.0.77 and 6.0.78 the release was let through with its losses explained only in general in the pull request. They were gone over one by one afterwards: four facts had been lost by mistake, and they come back in 6.0.79.
 
 `python3 tools/anomalies.py` then goes over the whole database and lists what cannot be true together, where the sources disagree, and where a claim says more than its evidence. When a case has been looked at, the result goes in `tools/anomalies_reviewed.json`, and the case stays in the list with it.
 

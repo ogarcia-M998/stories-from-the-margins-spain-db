@@ -55,7 +55,9 @@ def tests(R,A):
       data=dict(command='python3 tools/verify_release.py --full',passed=sum(l.startswith('ok ') for l in ver),failed=sum(l.startswith('FAILS ') and not l.startswith('FAILS:') for l in ver),lines=[re.sub(r'\s+',' ',l) for l in ver if l[:5] in('ok   ','FAILS')]),
       contributions=dict(command='python3 tools/check_batch.py contributions/<folder>',checked=sum(l.startswith('ok ') for l in con),failed=[l[6:] for l in con if l.startswith('FAILS')]),
       no_worse=dict(command='python3 tools/no_worse.py',against=read(R+'data/manifest.json')['previous'],result=nw[-1] if nw else None))
-    x['all_pass']=not(B or x['data']['failed'] or x['contributions']['failed']) and bool(P and x['data']['passed']); dump(f'{R}releases/{V}/tests.json',x); print('tests of',V,'| program',len(P),'of',len(P)+len(B),'| data',x['data']['passed'],'|',x['contributions']['checked'],'contributions |','all pass' if x['all_pass'] else 'SOMETHING FAILS'); return not x['all_pass']
+    LO=json.loads(G('losses.json') or 'null'); no=None if LO is None else [y['loss'] for y in LO if not y.get('reason')]   # each value that became shorter or empty, with its reason; one without a reason fails the release
+    if LO is not None: x['no_worse'].update(explained=len(LO)-len(no),failed=no,each=f'releases/{V}/losses.json'); dump(f'{R}releases/{V}/losses.json',LO)
+    x['all_pass']=not(B or x['data']['failed'] or x['contributions']['failed'] or no or no is None) and bool(P and x['data']['passed']); dump(f'{R}releases/{V}/tests.json',x); print('tests of',V,'| program',len(P),'of',len(P)+len(B),'| data',x['data']['passed'],'|',x['contributions']['checked'],'contributions |','all pass' if x['all_pass'] else 'SOMETHING FAILS'); return not x['all_pass']
 if __name__=='__main__':
     a=sys.argv[1:]
     if len(a)<2 or a[1] not in('manifest','tests'): sys.exit(__doc__)

@@ -12,7 +12,7 @@ You are helping to extend a historical database of people whom Spanish society a
 - **Never replace** the exact with the vague (a day with a year, a shelfmark with "an archive", the word of the document with a modern one), a document with a study, or a doubt with a certainty that no source gives.
 - **A gap is better than a guess.** Filling a field without a source makes the database worse, not fuller.
 - **If you are not sure that a change is an improvement, do not make it.** Leave things as they are and say what you saw.
-- Before you hand over, run `python3 tools/no_worse.py`. It compares your work with `origin/main` and must report 0 losses, or you explain each one in the pull request.
+- Before you hand over, run `python3 tools/no_worse.py`. It compares your work with `origin/main` and must report 0 losses, or you explain each one in the pull request. A loss counts as explained when `corrections` gives the reason for that very value.
 
 ## The second rule: go to the document
 
