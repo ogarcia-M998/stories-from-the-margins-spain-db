@@ -1,0 +1,100 @@
+{
+ "schema": 3,
+ "batch": "gitanos-puerto-real-estudio-palabras-03",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitanos-puerto-real-estudio-palabras-03/report.md"
+ ],
+ "passages": [
+  {
+   "key": "num",
+   "source": "pr",
+   "page": "p. 74",
+   "text": "En Puerto Real el censo realizado en el año 1783 nos da una cifra de 29 familias gitanas formadas por un total de 100 personas, número que en el nuevo censo elaborado en 1785 [...] registra un ligero aumento, anotándose en él a 31 familias integradas por 106 personas.",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "pra",
+   "source": "pr",
+   "page": "p. 71",
+   "text": "se promulga una Pragmática-Sanción con fuerza de Ley en la Granja de San Ildefonso fechada el 19 de septiembre de 1783 [...] tal como indica el propio conde de O´Reilly al ayuntamiento de Puerto Real al remitir una copia de ella el 18 de octubre del año 1783",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "ord",
+   "source": "pr",
+   "page": "p. 72",
+   "text": "Cádiz 18 de octubre de 1783. El conde de O´Reilly. [...] Atendiendo a estas órdenes en la villa de Puerto Real se van a realizar dos censos. El 12 de noviembre de 1783 se le encarga al regidor perpetuo don Lorenzo Daza y Guzmán que ejecute la formación de un primer empadronamiento [...] realizándose este padrón el 17 de ese mismo mes",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-3f92bd381c27",
+   "passage": "num",
+   "relation": "supports",
+   "reason": "The numbers of the list of 1783."
+  },
+  {
+   "claim": "H-b588ec619dc0",
+   "passage": "num",
+   "relation": "supports",
+   "reason": "The numbers of the list of 1785."
+  },
+  {
+   "claim": "H-0a7335410a5a",
+   "passage": "pra",
+   "relation": "supports",
+   "reason": "On 18 October he sent a copy of the law of 19 September."
+  },
+  {
+   "claim": "H-edbf9f8c9e70",
+   "passage": "ord",
+   "relation": "supports",
+   "reason": "The list was made «atendiendo a estas órdenes», on 17 November."
+  }
+ ],
+ "readings": [
+  {
+   "source": "pr",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "gitanos-puerto-real-estudio-palabras-03/report.md",
+   "not_copied": "Only the lines above were copied. The rest of the study belongs to its author."
+  }
+ ],
+ "sources": {
+  "pr": {
+   "id": "F-b1c75ac79b38",
+   "type": "article",
+   "url": "https://puertoreal.es/webs/Revista-Matagorda/N04-Art03.pdf",
+   "method": "study",
+   "title": "M. J. Izco Reina, La comunidad gitana en Puerto Real (Cádiz) a fines del siglo XVIII. Los censos de gitanos de 1783 y 1785, Matagorda, 4 (2022), pp. 65-106"
+  }
+ }
+}

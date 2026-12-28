@@ -1,0 +1,115 @@
+{
+ "schema": 3,
+ "batch": "gitanos-gipuzkoa-soraluce-palabras-02",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitanos-gipuzkoa-soraluce-palabras-02/report.md"
+ ],
+ "passages": [
+  {
+   "key": "lid",
+   "source": "so",
+   "page": "p. 68",
+   "text": "«La vida de los gitanos en Guipúzcoa» [...] El autor dice que poseían una organización interna y lazos de fraternidad con otras personas gitanas de las provincias limítrofes [...] Habla de un líder, conocido como Bonifacio, siendo sus sucesores Matías y Benigno",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "not",
+   "source": "so",
+   "page": "p. 68, n. 34",
+   "text": "Cabe la posibilidad de que el Bonifacio al que se refiere el autor tenga por apellidos Echeverria Larralde, y sea un hombre bautizado en 1844 en Legorreta, y muerto en 1895 en San Sebastián, hijo de Miguel Echeverria Carriquiri y Juana Bautista Larralde Giménez.",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-665532ee8b38",
+   "passage": "lid",
+   "relation": "supports",
+   "reason": "«siendo sus sucesores Matías y Benigno»: he led after Bonifacio."
+  },
+  {
+   "claim": "H-e2d4f931ac0f",
+   "passage": "lid",
+   "relation": "supports",
+   "reason": "«siendo sus sucesores Matías y Benigno»: he led after Bonifacio."
+  },
+  {
+   "claim": "H-a8cab0de66d2",
+   "passage": "lid",
+   "relation": "supports",
+   "reason": "He is named as leader of the gitanos of the article."
+  },
+  {
+   "claim": "H-e0821d4cbe69",
+   "passage": "lid",
+   "relation": "supports",
+   "reason": "He is named as leader of the gitanos of the article, after Bonifacio."
+  },
+  {
+   "claim": "H-dc5b61cf7306",
+   "passage": "lid",
+   "relation": "supports",
+   "reason": "He is named as leader of the gitanos of the article, after Bonifacio."
+  },
+  {
+   "claim": "H-af6d3a70ba3d",
+   "passage": "not",
+   "relation": "supports",
+   "reason": "«bautizado en 1844 en Legorreta»."
+  },
+  {
+   "claim": "H-84e1cbc76ca9",
+   "passage": "not",
+   "relation": "supports",
+   "reason": "«muerto en 1895 en San Sebastián»."
+  },
+  {
+   "claim": "H-ee1e3348e9b2",
+   "passage": "not",
+   "relation": "supports",
+   "reason": "«hijo de Miguel Echeverria Carriquiri»."
+  },
+  {
+   "claim": "H-4869c1165ed6",
+   "passage": "not",
+   "relation": "supports",
+   "reason": "He is called son of her and of Miguel Echeverria Carriquiri."
+  }
+ ],
+ "readings": [
+  {
+   "source": "so",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "gitanos-gipuzkoa-soraluce-palabras-02/report.md",
+   "not_copied": "Only the lines above were copied. The rest of the study belongs to its author."
+  }
+ ],
+ "sources": {
+  "so": {
+   "id": "F-ef4fabd2f320",
+   "type": "article",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/6697869.pdf",
+   "method": "study",
+   "shelfmark": "R. Soraluce, «La vida de los gitanos en Guipúzcoa», Revista Bascongada, 1899"
+  }
+ }
+}

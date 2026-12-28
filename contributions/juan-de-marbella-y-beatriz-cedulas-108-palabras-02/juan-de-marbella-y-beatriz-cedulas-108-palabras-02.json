@@ -1,0 +1,110 @@
+{
+ "schema": 3,
+ "batch": "juan-de-marbella-y-beatriz-cedulas-108-palabras-02",
+ "study": "enslaved",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "juan-de-marbella-y-beatriz-cedulas-108-palabras-02/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_marbella",
+   "source": "s1",
+   "page": "img 6-7, f. 2",
+   "text": "por parte de adria(n) de n(uest)ra cam(ar)a nos ha sido f(ec)ha R(elaci)on q(ue) Ju(an) de marvella mayordomo q(ue) fue de los frailes del monest(eri)o de la m(erce)d desta villa falleçio el dia de pascua de rresu rreçion Ultima q(ue) paso abintestato [...] y q(ue) aunq(ue) el d(ic)ho Ju(an) de marvella fue esclavo quando niño ha mas de xxxv a(ñ)os q(ue) murio su amo y q(ue)do el horro y libre [...] f(ec)ha en vallid A xxii de mayo de [¿1542?] a(ñ)os",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "image_from": 6,
+   "image_to": 7,
+   "folio": "2"
+  },
+  {
+   "key": "l_beatriz",
+   "source": "s1",
+   "page": "img 610-611, f. 302",
+   "text": "porquanto por p(ar)te de vos benito mend(e)z v(ecin)o de la v(ill)a de ucles nos ha sido f(ec)ha R(elaci)on q(ue) haviendo vos tenido por v(uest)ra una esclava q(ue) se dezia beatriz la ahorrast(e)s y desde a pocos dias q(ue) estava horra fallesçio sin hazer testam(ent)o ni dexar hijos ni p(er)sona a quien p(er)tenezcan hasta doze o treze d(ucad)os q(ue) tenia [...] y mand(am)os a q(ua)l q(uie)r p(erson)a en cuyo pode(r) estuvieren depositados los d(ic)hos din(er)os q(ue) assi dexo la d(ic)ha esclava q(ue) acuda con ellos a vos el d(ic)ho benito mend(e)z [...] f(ec)ha en vallid a xx de mayo de 1544 a(ñ)os",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "image_from": 610,
+   "image_to": 611,
+   "folio": "302"
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-1a8dd418f2bf",
+   "passage": "l_marbella",
+   "relation": "supports",
+   "reason": "«falleçio el dia de pascua de rresu rreçion Ultima q(ue) paso abintestato»."
+  },
+  {
+   "claim": "H-2bf5c8323879",
+   "passage": "l_beatriz",
+   "relation": "supports",
+   "reason": "«haviendo vos tenido por v(uest)ra una esclava q(ue) se dezia beatriz»."
+  },
+  {
+   "claim": "H-ed6cd840ca0d",
+   "passage": "l_beatriz",
+   "relation": "supports",
+   "reason": "The money is to be handed to Benito Méndez."
+  },
+  {
+   "claim": "H-c60048ec3fec",
+   "passage": "l_beatriz",
+   "relation": "supports",
+   "reason": "«desde a pocos dias q(ue) estava horra fallesçio»."
+  },
+  {
+   "claim": "H-4a0a4e0e69c9",
+   "passage": "l_beatriz",
+   "relation": "supports",
+   "reason": "«la ahorrast(e)s [...] estava horra»."
+  },
+  {
+   "claim": "H-277ad46260da",
+   "passage": "l_beatriz",
+   "relation": "supports",
+   "reason": "«hasta doze o treze d(ucad)os q(ue) tenia»."
+  },
+  {
+   "claim": "H-64834611b832",
+   "passage": "l_beatriz",
+   "relation": "supports",
+   "reason": "The order is about the money that she left, 20 May 1544."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "juan-de-marbella-y-beatriz-cedulas-108-palabras-02/report.md",
+   "not_copied": "Part of the questions on images 6 and 7, and the set forms."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AGS, CCA, CED, 108",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5316552",
+   "type": "royal_order",
+   "date": "1542..1544",
+   "method": "image"
+  }
+ }
+}
