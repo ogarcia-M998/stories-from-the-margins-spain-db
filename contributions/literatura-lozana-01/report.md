@@ -675,3 +675,7 @@ mas si lo dicimos nosotros, no lo tomarán los pacientes, y así es menester que
 
 - **La impresión de Venecia, hacia 1528.** El único ejemplar que conocían los editores de 1871 estaba en la Biblioteca Imperial de Viena. Hay que ver sus imágenes para comprobar las palabras, que aquí vienen de copias a mano. Visto en: Advertencia preliminar de la edición de 1871, pp. V-XIV.
 - **Tratado de Francisco Delicado sobre el leño de las Indias (Venecia, 1529).** Es de un enfermo que escribe sobre su cura del mal francés. Lo citan los editores y el propio autor (p. 334). Visto en: Advertencia preliminar de la edición de 1871, y la p. 334.
+
+## Las frases sueltas con una idea (añadido el 28 de diciembre de 2026)
+
+Al desmontar el texto, 77 frases llevan una idea y un grupo (que alguien es honrado, ladrón, pobre…). De cada una se juzga ahora qué poder tiene quien habla y si habla a favor o en contra, como ya se hacía con los retratos. 13 toman las dos lecturas de un retrato con las mismas palabras. Las demás las leyeron dos lectores, sin ver el segundo lo que puso el primero. Coincidieron en 110 juicios de 128. Donde no, la razón está en `sayings.json`. Cómo se hizo: [informe de las frases](../literatura-frases-01/report.md).
