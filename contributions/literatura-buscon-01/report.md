@@ -37,6 +37,31 @@ El hijo de un barbero ladrón y de una mujer a quien llaman hechicera quiere ser
 
 Cuatro lugares se contestan. La madre dice que esas cosas, «aunque sean verdad, no se han de dezir» (f. 3v). Pablos escribe a su tío: «me importa negar la sangre que tenemos» (f. 40v). En el Prado presume de preferir «vna muger limpia en cueros, que vna Iudia poderosa» (f. 64r). Y don Diego le repite en la cara quiénes eran su madre, su padre y su tío (f. 66r). La misma sospecha que pesaba sobre su madre la usa él para gustar a una familia.
 
+## Lo que juzgaron dos lectores
+
+El segundo lector, en el hilo del análisis del discurso, leyó las mismas fichas sin ver las respuestas del primero. Los dos son el mismo modelo de IA, así que coincidir prueba poco.
+
+| Qué se juzga | Coinciden | De |
+| --- | --- | --- |
+| Sexo | 53 | 54 |
+| Rango | 49 | 54 |
+| De qué vive | 48 | 54 |
+| Si cambia, y cómo acaba | 54 | 54 |
+| Cómo lo trata la obra | 26 | 37 |
+| Qué poder tiene quien habla sobre aquellos de quienes habla | 86 | 97 |
+| Si las palabras hablan a favor o en contra | 80 | 97 |
+
+Las diferencias se resolvieron con las reglas y no por quién leyó primero. En `sayings.json` quedan las dos lecturas y la razón.
+
+Tres clases de caso explican casi todas, y las tres salen de cómo se ríe esta novela:
+
+- **El narrador repite un rumor con un guiño.** «Sospechauase en el pueblo que no era Christiana Vieja» no es solo contar: la frase sigue con una burla que da la razón al rumor. Se siguió la segunda lectura: en contra.
+- **Un personaje alaba en serio y el libro se ríe.** El tío escribe con orgullo de cómo murió el padre. En las palabras se anota lo que quiere decir él, a favor, y la risa del libro va en cómo lo trata la obra.
+- **Pablos cuenta lo que hizo él con otros.** «viuiamos todos», «la hizimos entrambos»: habla de sí mismo, y no como quien solo narra. Se siguió la segunda lectura.
+
+En rango y modo de vida se siguió la segunda en una persona: de Aldonza no se dice de qué vive, y que esté casada no basta. En las demás se mantuvo la primera. El hermano de siete años y don Diego viven en casa de su familia o a su costa; el huésped de Alcalá, los mendigos y Almendros son gente del común por su oficio o por pedir; el maestro de esgrima vive de enseñar; Matorral, de dar cuchilladas por encargo; y el sexo del pregonero no se dice.
+
+Además, el segundo lector desmontó desde cero tres textos de quince, sacados a suerte. En «la-carcel» vio una orden que faltaba, la de los jueces al verdugo, y en «judia-y-hebreo» que no comer cerdo se da como señal de ser judía. Las dos se han añadido. En «comediantes-y-monjas» no faltaba nada.
 
 ## Rango y modo de vida
 
@@ -75,7 +100,7 @@ No tiene portada. Lleva aprobaciones de Zaragoza (29 de abril y 13 de mayo de 16
 
 **Libro primero**
 
-1. **Quién es (ff. 1r-2v).** Segovia. El padre, Clemente Pablo, «Tundidor de mexillas». La madre, Aldonza Saturno de Rebollo, nieta de «Lepido Ziuraconte». El hermano de siete años que roba mientras el padre afeita. El cuarto de la madre, lleno de calaveras.
+1. **Quién es (ff. 1r-2v).** Segovia. El padre, Clemente Pablo, «Tundidor de mexillas». La madre, Aldonza Saturno de Rebollo, que presume de antepasados romanos. El hermano de siete años que roba a quienes afeita su padre. El cuarto de la madre, lleno de calaveras.
 2. **La escuela (ff. 3r-5).** El hijo de don Alonso Coronel se hace su amigo. Le ponen apodos por el oficio de sus padres: navaja, ventosa, gato. Pablos llama Poncio Pilato a un consejero que se apellida Poncio de Aguirre, y lo azotan. En carnaval es rey de gallos en un caballo hambriento, y las verduleras le tiran nabos. Él les dice que lo toman por su madre, a la que ya sacaron así.
 3. **El pupilaje del licenciado Cabra (ff. 5-10).** Segovia. Caldo sin garbanzos, un trozo de tocino metido en una caja con agujeros y colgado en la olla. Un compañero muere de hambre. Una vieja sorda sirve la comida.
 4. **La convalecencia y la venta de Viveros (ff. 10-14).** Los curan con caldos. En la venta, el ventero, los rufianes, el cura y los estudiantes cenan a costa de don Diego.
@@ -84,7 +109,7 @@ No tiene portada. Lleva aprobaciones de Zaragoza (29 de abril y 13 de mayo de 16
 7. **La carta del verdugo (ff. 23v-25r).** El padre sube a la horca, se arregla los bigotes y pide que arreglen el escalón roto. La madre, en la Inquisición de Toledo. Cuatrocientos ducados de herencia. Quema la carta.
 8. **Camino de Segovia (ff. 25v-28).** Un arbitrista que quiere secar el mar con esponjas para ganar Ostende. Un loco que esgrime por el libro. El maestro mulato, en Rejas.
 9. **El sacristán poeta (ff. 28v-31).** Octavas para las once mil vírgenes, una comedia del Arca de Noé con papagayos. En Madrid lo esperan más de doce ciegos, que le compran oraciones: ocho reales de señal cada uno.
-10. **La pragmática contra los poetas (ff. 31-36r).** Que se recojan en Semana Santa «como a las malas mugeres». Que los poetas dejaron de ser moros y se han metido a pastores. El soldado. El ermitaño tahúr, que le gana seiscientos reales a Pablos y cien al soldado. El genovés y Besanzón.
+10. **La pragmática contra los poetas (ff. 31-36r).** Que se recojan en Semana Santa «como a las malas mugeres». Que los poetas, «despues que dexaron de ser moros (aunque toda via conseruan algunas reliquias), se han metido a Pastores» (f. 32r, del texto por máquina). El soldado. El ermitaño tahúr, que le gana seiscientos reales a Pablos y cien al soldado. El genovés, que habla de Besanzón.
 11. **La casa del verdugo (ff. 37r-40).** Junto al matadero, en casa de un aguador. Pasteles de a cuatro, que Pablos no come: son los que podrían llevar carne de los ajusticiados. Cobra unos trescientos ducados.
 12. **Huida (ff. 40v-42r).** La carta en que niega su sangre. Don Toribio, con las calzas rotas.
 13. **Cómo se vive en la corte sin nada (ff. 42v-45r).** Las casas con huesos de carnero en la puerta para fingir que se come bien. Los remiendos. La sopa del convento, a escondidas.
@@ -100,7 +125,7 @@ No tiene portada. Lleva aprobaciones de Zaragoza (29 de abril y 13 de mayo de 16
 7. **Don Felipe Tristán (ff. 65-70r).** La merienda en la Casa de Campo. Don Diego. Juega vestido de fraile benito y gana más de mil trescientos reales. Se cae del caballo delante de doña Ana. Sus amigos le roban todo. La cuchillada.
 8. **La Guía, y mendigo (ff. 70r-73v).** Doce puntos en la cara. Los guardias se la llevan. Vende la ropa. Sesenta reales cosidos en el jubón. Valcázar y los niños.
 9. **Comediante, poeta y galán de monjas (ff. 73v-79v).** Contrato por dos años. Tres pares de vestidos. Escribe oraciones para ciegos a ocho reales. Una criada gallega oye «guarda el oso», cree que hay uno y sale gritando a la calle: él la llama ignorante (f. 76v). Los que cortejan monjas, detrás de la reja.
-10. **Sevilla (ff. 80r-82v).** Trampas de naipes. El habla de los valentones: «gerida, mogino, gumo». Beben de bruces en una artesa de vino por los muertos y ahorcados. Matan a dos corchetes en la calle de la Mar. La iglesia mayor. Las Indias.
+10. **Sevilla (ff. 80r-82v).** Trampas de naipes. El habla de los valentones: «gerida, mogino, gumo». Beben de bruces en una artesa de vino a la memoria de Domingo Tiznado, Gayón, Escamilla y Alonso Álvarez, y juran vengar a este último. Matan a dos corchetes en la calle de la Mar. La iglesia mayor. Las Indias.
 
 ## Lo que no tiene campo todavía
 
