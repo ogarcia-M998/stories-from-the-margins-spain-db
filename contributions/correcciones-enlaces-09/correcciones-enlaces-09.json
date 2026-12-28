@@ -1,0 +1,592 @@
+{
+ "schema": 3,
+ "batch": "correcciones-enlaces-09",
+ "study": "several",
+ "created_on": "2026-12-28",
+ "created_by": "claude",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "correcciones-enlaces-09/report.md"
+ ],
+ "sources": {
+  "s": {
+   "id": "F-9b6ab7c69fcb",
+   "shelfmark": "AHN, Inquisición, 3736, Exp.103",
+   "type": "case_file",
+   "method": "image",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3656120"
+  }
+ },
+ "claims": [],
+ "corrections": [
+  {
+   "about": "E-7cb28d9c14cb",
+   "what": "place",
+   "after": "Valencia",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1769-01, AHN, Inquisición, 3735, Exp.389): lo dice su hermana: «paso a Madrid, despues de otros quatro a Valencia, y al entrar por la puerta de S(a)n Vicente, por averle querido registrar un guarda, le hirio, y se retiro a sagrado».",
+   "before": "Madrid"
+  },
+  {
+   "about": "E-7cb28d9c14cb",
+   "what": "title_es",
+   "after": "Vicente Visiedo hiere a un guarda en una puerta de Valencia y se acoge a sagrado",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1769-01, AHN, Inquisición, 3735, Exp.389): la puerta de San Vicente es la de Valencia.",
+   "before": "Vicente Visiedo hiere a un guarda en una puerta de Madrid y se acoge a sagrado"
+  },
+  {
+   "about": "E-7cb28d9c14cb",
+   "what": "date",
+   "after": "1750..1752-07",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1769-01, AHN, Inquisición, 3735, Exp.389): la hermana no da el día. Lo cuenta después de su vuelta de galeras, y antes de que se fuera en julio de 1752.",
+   "before": "1752"
+  },
+  {
+   "about": "E-7cb28d9c14cb",
+   "what": "description_es",
+   "after": "Fue en la puerta de San Vicente, cuando un guarda quiso registrarlo al entrar en la ciudad. Lo cuenta su hermana Tomasa. Desapareció en julio de 1752.",
+   "cause": "omitted_context",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1769-01, AHN, Inquisición, 3735, Exp.389): «paso a Madrid, despues de otros quatro a Valencia, y al entrar por la puerta de S(a)n Vicente, por averle querido registrar un guarda, le hirio, y se retiro a sagrado».",
+   "before": "Fue en la puerta de San Vicente. Desapareció en julio de 1752."
+  },
+  {
+   "about": "P-d5e0914d8aa1",
+   "what": "life_story_es",
+   "after": "Vicente Visiedo fue bautizado en San Martín de Valencia el 6 de abril de 1718 y trabajó de cochero. El 21 de septiembre de 1742 entró armado en el seminario jesuita de San Pablo e intentó sacar dinero al prefecto con amenazas. Cumplió seis años de galeras. Fue después cochero de Medina Sidonia en Madrid. Según su hermana, al volver a Valencia hirió a un guarda que quiso registrarlo en la puerta de San Vicente, y se acogió a sagrado. Desapareció en julio de 1752.\n\nEn agosto lo prendieron en Zaragoza con otros dos hombres armados. Dijo llamarse Isaac Abraham, ser de Liorna, marinero, y haber vivido veinte años en Esmirna. Se negó a jurar por la cruz: «nosotros los ebreos no juramos asi». Llevaba una licencia de Orán a nombre de Fernando León Alacaib. Un antiguo compañero de galera, Andrés Polo, lo había reconocido. Los cirujanos no se pusieron de acuerdo sobre si estaba circuncidado.\n\nLo condenaron a doscientos azotes, que recibió. El juez remitió lo demás a la Inquisición. La alegación, de 1753, sostiene que fingía ser judío, apoyada en la partida y en quienes lo conocían. Falta su respuesta y no hay sentencia. No se sabe por qué lo hizo.",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1769-01, AHN, Inquisición, 3735, Exp.389): «paso a Madrid, despues de otros quatro a Valencia, y al entrar por la puerta de S(a)n Vicente, por averle querido registrar un guarda, le hirio, y se retiro a sagrado».",
+   "before": "Vicente Visiedo fue bautizado en San Martín de Valencia el 6 de abril de 1718 y trabajó de cochero. El 21 de septiembre de 1742 entró armado en el seminario jesuita de San Pablo e intentó sacar dinero al prefecto con amenazas. Cumplió seis años de galeras. Fue después cochero de Medina Sidonia en Madrid, hirió a un guarda, se acogió a sagrado y desapareció en julio de 1752.\n\nEn agosto lo prendieron en Zaragoza con otros dos hombres armados. Dijo llamarse Isaac Abraham, ser de Liorna, marinero, y haber vivido veinte años en Esmirna. Se negó a jurar por la cruz: «nosotros los ebreos no juramos asi». Llevaba una licencia de Orán a nombre de Fernando León Alacaib. Un antiguo compañero de galera, Andrés Polo, lo había reconocido. Los cirujanos no se pusieron de acuerdo sobre si estaba circuncidado.\n\nLo condenaron a doscientos azotes, que recibió. El juez remitió lo demás a la Inquisición. La alegación, de 1753, sostiene que fingía ser judío, apoyada en la partida y en quienes lo conocían. Falta su respuesta y no hay sentencia. No se sabe por qué lo hizo."
+  },
+  {
+   "about": "H-7dbbd3fe314d",
+   "what": "date",
+   "after": "1743-03-29",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1769-01, AHN, Inquisición, 3735, Exp.389): «en 29 de Marzo de 743 fue sentenciado a seis años de galeras a remo, y sin sueldo».",
+   "before": "1742~"
+  },
+  {
+   "about": "E-151ec6b37df6",
+   "what": "place",
+   "after": "Cariñena (Zaragoza)",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1769-01, Audeza): «Tubo principio esta sumaria en la villa de Cariñena a once de Marzo de 748».",
+   "before": "Alpartir (Zaragoza)"
+  },
+  {
+   "about": "H-2662bade6d35",
+   "what": "value",
+   "after": "mentioned",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1769-01, López, AHN, Inquisición, 3730, Exp.376): el Consejo manda sacar lo que hacía contra el padre, Tomás López. A la madre solo se la nombra.",
+   "before": "accused"
+  },
+  {
+   "about": "H-2662bade6d35",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1769-01, López, AHN, Inquisición, 3730, Exp.376): el papel nombra a la madre, y no la acusa.",
+   "before": "charged"
+  },
+  {
+   "about": "H-50be659d37db",
+   "what": "value",
+   "after": "parientes: padre Tomás López, del mismo nombre",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1769-01, López, AHN, Inquisición, 3730, Exp.376): el reo es el hijo: «thomas Lopez padre del reo».",
+   "before": "parientes: hijo Tomás López"
+  },
+  {
+   "about": "H-307e4651e2cf",
+   "what": "value",
+   "after": "iba con: sus padres, con pretexto de ir a ferias",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1769-01, López, AHN, Inquisición, 3730, Exp.376): «se ausento el reo con sus padres con pretexto, q(ue) iba a ferias».",
+   "before": "iba con: mujer e hijo, a ferias"
+  },
+  {
+   "about": "H-9bdec102db1f",
+   "what": "value",
+   "after": "mentioned",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1769-01, López, AHN, Inquisición, 3730, Exp.376): Manuela no declaró en la comparecencia del 21 de junio, sino el 14 de septiembre.",
+   "before": "witness"
+  },
+  {
+   "about": "H-9bdec102db1f",
+   "what": "presence",
+   "before": "present",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1769-01, López, AHN, Inquisición, 3730, Exp.376): el papel no dice que estuviera en la comparecencia de junio."
+  },
+  {
+   "about": "H-9bdec102db1f",
+   "what": "note",
+   "after": "Declaró como testigo en la causa el 14 de septiembre de 1769, casi tres meses después de esta comparecencia. Lo que contó es que él se fue con sus padres cuando ella estaba embarazada.",
+   "cause": "omitted_context",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1769-01, López, AHN, Inquisición, 3730, Exp.376): «en la decla(raci)on q(ue) se la recivio dia 14 de sep(tiemb)re de 769»."
+  },
+  {
+   "about": "F-386ba7f94c5d",
+   "what": "url",
+   "after": "https://www.boe.es/datos/pdfs/BOE//1822/053/C00291-00292.pdf",
+   "cause": "misreading",
+   "reason": "Los números de la Gaceta de 1822 en boe.es llevan C y no A en el nombre del fichero. El enlace anterior no abría nada.",
+   "before": "https://www.boe.es/datos/pdfs/BOE//1822/053/A00291-00292.pdf"
+  },
+  {
+   "about": "F-4bb04bd74607",
+   "what": "url",
+   "after": "https://www.boe.es/datos/pdfs/BOE//1822/060/C00323-00324.pdf",
+   "cause": "misreading",
+   "reason": "Los números de la Gaceta de 1822 en boe.es llevan C y no A en el nombre del fichero. El enlace anterior no abría nada.",
+   "before": "https://www.boe.es/datos/pdfs/BOE//1822/060/A00323-00324.pdf"
+  },
+  {
+   "about": "F-4cf61ad60587",
+   "what": "url",
+   "after": "https://www.boe.es/datos/pdfs/BOE//1822/047/C00263-00264.pdf",
+   "cause": "misreading",
+   "reason": "Los números de la Gaceta de 1822 en boe.es llevan C y no A en el nombre del fichero. El enlace anterior no abría nada.",
+   "before": "https://www.boe.es/datos/pdfs/BOE//1822/047/A00263-00264.pdf"
+  },
+  {
+   "about": "F-7fc8f99a23bd",
+   "what": "url",
+   "after": "https://www.boe.es/datos/pdfs/BOE//1822/061/C00329-00330.pdf",
+   "cause": "misreading",
+   "reason": "Los números de la Gaceta de 1822 en boe.es llevan C y no A en el nombre del fichero. El enlace anterior no abría nada.",
+   "before": "https://www.boe.es/datos/pdfs/BOE//1822/061/A00329-00330.pdf"
+  },
+  {
+   "about": "F-9d6f216a5859",
+   "what": "url",
+   "after": "https://www.boe.es/datos/pdfs/BOE//1822/073/C00391-00392.pdf",
+   "cause": "misreading",
+   "reason": "Los números de la Gaceta de 1822 en boe.es llevan C y no A en el nombre del fichero. El enlace anterior no abría nada.",
+   "before": "https://www.boe.es/datos/pdfs/BOE//1822/073/A00391-00392.pdf"
+  },
+  {
+   "about": "F-b9cfe7c16b68",
+   "what": "url",
+   "after": "https://www.boe.es/datos/pdfs/BOE//1822/068/C00359-00360.pdf",
+   "cause": "misreading",
+   "reason": "Los números de la Gaceta de 1822 en boe.es llevan C y no A en el nombre del fichero. El enlace anterior no abría nada.",
+   "before": "https://www.boe.es/datos/pdfs/BOE//1822/068/A00359-00360.pdf"
+  },
+  {
+   "about": "F-caada3b831d4",
+   "what": "url",
+   "after": "https://www.boe.es/datos/pdfs/BOE//1822/044/C00251-00252.pdf",
+   "cause": "misreading",
+   "reason": "Los números de la Gaceta de 1822 en boe.es llevan C y no A en el nombre del fichero. El enlace anterior no abría nada.",
+   "before": "https://www.boe.es/datos/pdfs/BOE//1822/044/A00251-00252.pdf"
+  },
+  {
+   "about": "F-e9ae607f4ac9",
+   "what": "url",
+   "after": "https://www.boe.es/datos/pdfs/BOE//1822/056/C00305-00306.pdf",
+   "cause": "misreading",
+   "reason": "Los números de la Gaceta de 1822 en boe.es llevan C y no A en el nombre del fichero. El enlace anterior no abría nada.",
+   "before": "https://www.boe.es/datos/pdfs/BOE//1822/056/A00305-00306.pdf"
+  },
+  {
+   "about": "F-eac073547ce7",
+   "what": "url",
+   "after": "https://www.boe.es/datos/pdfs/BOE//1822/049/C00273-00274.pdf",
+   "cause": "misreading",
+   "reason": "Los números de la Gaceta de 1822 en boe.es llevan C y no A en el nombre del fichero. El enlace anterior no abría nada.",
+   "before": "https://www.boe.es/datos/pdfs/BOE//1822/049/A00273-00274.pdf"
+  },
+  {
+   "about": "F-16efe125dd3e",
+   "what": "url",
+   "after": "https://www.boe.es/datos/pdfs/BOE//1822/039/C00227-00228.pdf",
+   "cause": "misreading",
+   "reason": "Los números de la Gaceta de 1822 en boe.es llevan C y no A en el nombre del fichero. El enlace anterior no abría nada.",
+   "before": "https://www.boe.es/datos/pdfs/BOE//1822/039/1822/039/A00227-00228.pdf.pdf"
+  },
+  {
+   "about": "F-63ed480f5011",
+   "what": "url",
+   "after": "https://www.boe.es/datos/pdfs/BOE//1822/030/C00177-00178.pdf",
+   "cause": "misreading",
+   "reason": "Los números de la Gaceta de 1822 en boe.es llevan C y no A en el nombre del fichero. El enlace anterior no abría nada.",
+   "before": "https://www.boe.es/datos/pdfs/BOE//1822/030/1822/030/A00177-00178.pdf.pdf"
+  },
+  {
+   "about": "H-8a40964c977f",
+   "what": "value",
+   "after": "mentioned",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Chueca, AHN, Inquisición, 3734, Exp.25): «assi su segunda muger, como sus padres creieron era soltero este reo, y assi en nada cooperaron». ",
+   "before": "accused"
+  },
+  {
+   "about": "H-8a40964c977f",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Chueca, AHN, Inquisición, 3734, Exp.25): «assi su segunda muger, como sus padres creieron era soltero este reo, y assi en nada cooperaron». ",
+   "before": "charged"
+  },
+  {
+   "about": "H-8a40964c977f",
+   "what": "offences",
+   "before": "[{\"code\": \"bigamy\", \"derived\": true, \"our_words\": \"bigamia\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Chueca, AHN, Inquisición, 3734, Exp.25): «assi su segunda muger, como sus padres creieron era soltero este reo, y assi en nada cooperaron». "
+  },
+  {
+   "about": "H-8a40964c977f",
+   "what": "note",
+   "after": "Es la segunda mujer de Esteban Chueca. Él dijo que ella lo creía soltero. Nadie la acusa.",
+   "cause": "omitted_context",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Chueca, AHN, Inquisición, 3734, Exp.25): «assi su segunda muger, como sus padres creieron era soltero este reo, y assi en nada cooperaron». "
+  },
+  {
+   "about": "H-7c32cd192735",
+   "what": "value",
+   "after": "mentioned",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Chueca, AHN, Inquisición, 3734, Exp.25): «assi su segunda muger, como sus padres creieron era soltero este reo, y assi en nada cooperaron». ",
+   "before": "accused"
+  },
+  {
+   "about": "H-7c32cd192735",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Chueca, AHN, Inquisición, 3734, Exp.25): «assi su segunda muger, como sus padres creieron era soltero este reo, y assi en nada cooperaron». ",
+   "before": "charged"
+  },
+  {
+   "about": "H-7c32cd192735",
+   "what": "offences",
+   "before": "[{\"code\": \"bigamy\", \"derived\": true, \"our_words\": \"bigamia\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Chueca, AHN, Inquisición, 3734, Exp.25): «assi su segunda muger, como sus padres creieron era soltero este reo, y assi en nada cooperaron». "
+  },
+  {
+   "about": "H-7c32cd192735",
+   "what": "note",
+   "after": "Chueca dijo que los padres de Ana lo creían soltero. Nadie los acusa.",
+   "cause": "omitted_context",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Chueca, AHN, Inquisición, 3734, Exp.25): «assi su segunda muger, como sus padres creieron era soltero este reo, y assi en nada cooperaron». "
+  },
+  {
+   "about": "H-1277fceb15ac",
+   "what": "value",
+   "after": "mentioned",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Chueca, AHN, Inquisición, 3734, Exp.25): «assi su segunda muger, como sus padres creieron era soltero este reo, y assi en nada cooperaron». ",
+   "before": "accused"
+  },
+  {
+   "about": "H-1277fceb15ac",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Chueca, AHN, Inquisición, 3734, Exp.25): «assi su segunda muger, como sus padres creieron era soltero este reo, y assi en nada cooperaron». ",
+   "before": "charged"
+  },
+  {
+   "about": "H-1277fceb15ac",
+   "what": "offences",
+   "before": "[{\"code\": \"bigamy\", \"derived\": true, \"our_words\": \"bigamia\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Chueca, AHN, Inquisición, 3734, Exp.25): «assi su segunda muger, como sus padres creieron era soltero este reo, y assi en nada cooperaron». "
+  },
+  {
+   "about": "H-1277fceb15ac",
+   "what": "note",
+   "after": "Chueca dijo que los padres de Ana lo creían soltero. Nadie los acusa.",
+   "cause": "omitted_context",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Chueca, AHN, Inquisición, 3734, Exp.25): «assi su segunda muger, como sus padres creieron era soltero este reo, y assi en nada cooperaron». "
+  },
+  {
+   "about": "P-d48312f3ab91",
+   "what": "summary_es",
+   "after": "Segunda mujer de Esteban Chueca, a quien la Inquisición de Cuenca procesó por casarse dos veces (1759). Natural de Villanueva de la Jara. Según él, ella lo creía soltero.",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Chueca, AHN, Inquisición, 3734, Exp.25): «assi su segunda muger, como sus padres creieron era soltero este reo, y assi en nada cooperaron». ",
+   "before": "Ana Ximénez, natural de Villanueva de la Jara. Buscado o procesado por: bigamia. Inquisición, Cuenca, 1759."
+  },
+  {
+   "about": "P-7c7fc5957637",
+   "what": "summary_es",
+   "after": "Padre de Ana Ximénez. Sin nombre en el papel. Iba de camino con su mujer, su hija y Esteban Chueca, a quien creían soltero (Inquisición de Cuenca, 1759).",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Chueca, AHN, Inquisición, 3734, Exp.25): «assi su segunda muger, como sus padres creieron era soltero este reo, y assi en nada cooperaron». ",
+   "before": "Sin nombre. Buscado o procesado por: bigamia. Inquisición, Cuenca, 1759."
+  },
+  {
+   "about": "P-4615b49631f1",
+   "what": "summary_es",
+   "after": "Madre de Ana Ximénez. Sin nombre en el papel. Iba de camino con su marido, su hija y Esteban Chueca, a quien creían soltero (Inquisición de Cuenca, 1759).",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Chueca, AHN, Inquisición, 3734, Exp.25): «assi su segunda muger, como sus padres creieron era soltero este reo, y assi en nada cooperaron». ",
+   "before": "Sin nombre. Buscado o procesado por: bigamia. Inquisición, Cuenca, 1759."
+  },
+  {
+   "about": "H-d3a6054d5009",
+   "what": "value",
+   "after": "witness",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Lencina, AHN, Inquisición, 3729, Exp.18): el abad de Garde escribe que el reo estaba casado dos veces «segun se lo avia asegurado Maria Hernandez su segunda muger». ",
+   "before": "accused"
+  },
+  {
+   "about": "H-d3a6054d5009",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Lencina, AHN, Inquisición, 3729, Exp.18): el abad de Garde escribe que el reo estaba casado dos veces «segun se lo avia asegurado Maria Hernandez su segunda muger». ",
+   "before": "charged"
+  },
+  {
+   "about": "H-d3a6054d5009",
+   "what": "offences",
+   "before": "[{\"code\": \"bigamy\", \"derived\": true, \"our_words\": \"bigamia\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Lencina, AHN, Inquisición, 3729, Exp.18): el abad de Garde escribe que el reo estaba casado dos veces «segun se lo avia asegurado Maria Hernandez su segunda muger». "
+  },
+  {
+   "about": "H-d3a6054d5009",
+   "what": "note",
+   "after": "Es la segunda mujer de Miguel Lencina. Fue ella quien lo contó al abad de Garde, y declaró el 30 de diciembre de 1761. Nadie la acusa.",
+   "cause": "omitted_context",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Lencina, AHN, Inquisición, 3729, Exp.18): el abad de Garde escribe que el reo estaba casado dos veces «segun se lo avia asegurado Maria Hernandez su segunda muger». "
+  },
+  {
+   "about": "P-469b55b70c0c",
+   "what": "summary_es",
+   "after": "Vendía quinquillería por el valle de Baztan. Tenía 34 años en 1761. Segunda mujer de Miguel Lencina, contó al abad de Garde que él ya estaba casado, y declaró en la causa por bigamia (Inquisición de Logroño).",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Lencina, AHN, Inquisición, 3729, Exp.18): el abad de Garde escribe que el reo estaba casado dos veces «segun se lo avia asegurado Maria Hernandez su segunda muger». ",
+   "before": "María Hernández, vendiendo quinquilleria, de 34 años. Buscado o procesado por: bigamia. Inquisición, Logroño, 1761."
+  },
+  {
+   "about": "H-2e62e87f8bb6",
+   "what": "value",
+   "after": "witness",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Fernández, AHN, Inquisición, 3721, Exp.56): el reo es Francisco Fernández. Ella es su segunda mujer.",
+   "before": "accused"
+  },
+  {
+   "about": "H-2e62e87f8bb6",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Fernández, AHN, Inquisición, 3721, Exp.56): el reo es Francisco Fernández. Ella es su segunda mujer.",
+   "before": "charged"
+  },
+  {
+   "about": "H-2e62e87f8bb6",
+   "what": "offences",
+   "before": "[{\"code\": \"bigamy\", \"derived\": true, \"our_words\": \"bigamia\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Fernández, AHN, Inquisición, 3721, Exp.56): el reo es Francisco Fernández. Ella es su segunda mujer."
+  },
+  {
+   "about": "H-2e62e87f8bb6",
+   "what": "note",
+   "after": "Es la segunda mujer de Francisco Fernández, el reo. Nadie la acusa.",
+   "cause": "omitted_context",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Fernández, AHN, Inquisición, 3721, Exp.56): el reo es Francisco Fernández. Ella es su segunda mujer."
+  },
+  {
+   "about": "H-acbfdc7fd3bb",
+   "what": "value",
+   "after": "witness",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Fernández, AHN, Inquisición, 3721, Exp.56): «Blas Fern(ande)z herm(an)o del R(eo) q(ue) fue acompañandole à Xerez fue ex(amina)do y declaró».",
+   "before": "accused"
+  },
+  {
+   "about": "H-acbfdc7fd3bb",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Fernández, AHN, Inquisición, 3721, Exp.56): «Blas Fern(ande)z herm(an)o del R(eo) q(ue) fue acompañandole à Xerez fue ex(amina)do y declaró».",
+   "before": "charged"
+  },
+  {
+   "about": "H-acbfdc7fd3bb",
+   "what": "offences",
+   "before": "[{\"code\": \"bigamy\", \"derived\": true, \"our_words\": \"bigamia\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Fernández, AHN, Inquisición, 3721, Exp.56): «Blas Fern(ande)z herm(an)o del R(eo) q(ue) fue acompañandole à Xerez fue ex(amina)do y declaró»."
+  },
+  {
+   "about": "H-acbfdc7fd3bb",
+   "what": "note",
+   "after": "Es hermano del reo, Francisco Fernández, y declaró como testigo. Nadie lo acusa.",
+   "cause": "omitted_context",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Fernández, AHN, Inquisición, 3721, Exp.56): «Blas Fern(ande)z herm(an)o del R(eo) q(ue) fue acompañandole à Xerez fue ex(amina)do y declaró»."
+  },
+  {
+   "about": "P-d3c7997a0f8e",
+   "what": "summary_es",
+   "after": "Segunda mujer de Francisco Fernández, a quien la Inquisición de Sevilla procesó por casarse dos veces (1758). Tenía 14 años.",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Fernández, AHN, Inquisición, 3721, Exp.56): el reo es él, y no ella.",
+   "before": "Josefa de Tapia, de 14 años. Buscado o procesado por: bigamia. Inquisición, Sevilla, 1758."
+  },
+  {
+   "about": "P-d874dc9ba3aa",
+   "what": "summary_es",
+   "after": "Hermano de Francisco Fernández, a quien acompañó a Jerez. Declaró en su causa por bigamia (Inquisición de Sevilla, 1758).",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Fernández, AHN, Inquisición, 3721, Exp.56): el papel lo trae como testigo.",
+   "before": "Blas Fernández. Buscado o procesado por: bigamia. Inquisición, Sevilla, 1758."
+  },
+  {
+   "about": "H-b973e4302e0d",
+   "what": "value",
+   "after": "witness",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Diéguez, AHN, Inquisición, 3731, Exp.115): «Maria Saez Muger 2ª del R(e)o […] parecio de su volun(ta)d y declaro».",
+   "before": "accused"
+  },
+  {
+   "about": "H-b973e4302e0d",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Diéguez, AHN, Inquisición, 3731, Exp.115): «Maria Saez Muger 2ª del R(e)o […] parecio de su volun(ta)d y declaro».",
+   "before": "charged"
+  },
+  {
+   "about": "H-b973e4302e0d",
+   "what": "note",
+   "after": "Es la segunda mujer de José Diéguez, el reo. Fue a declarar por su voluntad. Nadie la acusa.",
+   "cause": "omitted_context",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Diéguez, AHN, Inquisición, 3731, Exp.115): «Maria Saez Muger 2ª del R(e)o […] parecio de su volun(ta)d y declaro»."
+  },
+  {
+   "about": "H-7fbbec7cc1a1",
+   "what": "note",
+   "after": "La primera cifra se puede leer 2 o 4: la edad es 25 o 45.",
+   "cause": "omitted_context",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Diéguez, AHN, Inquisición, 3731, Exp.115): la cifra no es segura."
+  },
+  {
+   "about": "H-aed94b07a5f5",
+   "what": "note",
+   "after": "La primera cifra se puede leer 2 o 4: la edad es 25 o 45.",
+   "cause": "omitted_context",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Diéguez, AHN, Inquisición, 3731, Exp.115): la cifra no es segura."
+  },
+  {
+   "about": "H-b6b7caa94258",
+   "what": "value",
+   "after": "Ciudad de Marruecos",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Santa Ana): «nat(ura)l de la Ciu(da)d de Marruecos En el Africa».",
+   "before": "Marruecos"
+  },
+  {
+   "about": "H-b6b7caa94258",
+   "what": "note",
+   "after": "El papel dice «Ciu(da)d de Marruecos En el Africa»: una ciudad, y no el país. Puede ser Marrakech.",
+   "cause": "omitted_context",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Santa Ana): es una ciudad."
+  },
+  {
+   "about": "P-48deeb04ecc2",
+   "what": "summary_es",
+   "after": "Tabernero de Cartagena, natural de la «Ciudad de Marruecos en el Africa». Denunció a José de Santa Ana en 1734.",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Santa Ana): es una ciudad, y no el país.",
+   "before": "Tabernero de Cartagena, nacido en Marruecos. Denunció a José de Santa Ana en 1734."
+  },
+  {
+   "about": "P-850bd0c0f70c",
+   "what": "name",
+   "after": "Luisa María de la Concepción",
+   "cause": "omitted_context",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Santa Ana): «Luisa M(ari)a de la Conzepz(i)on»."
+  },
+  {
+   "about": "E-f9e5aacfa34f",
+   "what": "description_es",
+   "after": "Pertenecen a la gran serie de causas granadinas de esos años. La reconciliación llevaba la prohibición de vestir seda y joyas. La sentencia de Isabel de Lara se leyó el 9 de mayo de 1728 en el convento de los mercenarios calzados. El papel no nombra allí la ciudad.",
+   "cause": "omitted_context",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Isabel de Lara, AHN, Inquisición, 3736, Exp.103): «A 9 de Maio de 1728 se egecuto dho auto en el convento de Mercenarios calzados».",
+   "before": "Pertenecen a la gran serie de causas granadinas de esos años. La reconciliación llevaba la prohibición de vestir seda y joyas."
+  },
+  {
+   "about": "H-8e2041ed08b0",
+   "what": "outcomes",
+   "before": "1728..1729",
+   "after": "1728-05-09",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Isabel de Lara, AHN, Inquisición, 3736, Exp.103): «A 9 de Maio de 1728 se egecuto dho auto»."
+  },
+  {
+   "about": "H-ec96828fb547",
+   "what": "source",
+   "before": "AHN, Inquisición, 3736, Exp.103",
+   "after": "AHN, Inquisición, 3736, Exp.104",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Isabel de Lara, AHN, Inquisición, 3736, Exp.103): este papel no nombra a Gabriela Díaz. Lo que se dice de Gabriela sale de su propio expediente, AHN, Inquisición, 3736, Exp.104, que ya teníamos."
+  },
+  {
+   "about": "H-7a67bc2af53d",
+   "what": "source",
+   "before": "AHN, Inquisición, 3736, Exp.103",
+   "after": "AHN, Inquisición, 3736, Exp.104",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Isabel de Lara, AHN, Inquisición, 3736, Exp.103): este papel no nombra a Gabriela Díaz. Lo que se dice de Gabriela sale de su propio expediente, AHN, Inquisición, 3736, Exp.104, que ya teníamos."
+  },
+  {
+   "about": "H-0f55fe632271",
+   "what": "source",
+   "before": "AHN, Inquisición, 3736, Exp.103",
+   "after": "AHN, Inquisición, 3736, Exp.106",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Isabel de Lara, AHN, Inquisición, 3736, Exp.103): este papel no nombra a Beatriz Díaz. Lo que se dice de Beatriz sale de su propio expediente, AHN, Inquisición, 3736, Exp.106, que ya teníamos."
+  },
+  {
+   "about": "H-f2b4b1787b1f",
+   "what": "source",
+   "before": "AHN, Inquisición, 3736, Exp.103",
+   "after": "AHN, Inquisición, 3736, Exp.106",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Isabel de Lara, AHN, Inquisición, 3736, Exp.103): este papel no nombra a Beatriz Díaz. Lo que se dice de Beatriz sale de su propio expediente, AHN, Inquisición, 3736, Exp.106, que ya teníamos."
+  },
+  {
+   "about": "P-f712ccec64fe",
+   "what": "spellings",
+   "after": "Margarita Valenti, y Forteza, Margarita Valenti, y Fortera",
+   "cause": "omitted_context",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Pomar, AHN, Inquisición, 3723, Exp.102): el papel escribe «Fortera»."
+  },
+  {
+   "about": "P-515db7915c47",
+   "what": "spellings",
+   "after": "Maria Fortera",
+   "cause": "omitted_context",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Pomar, AHN, Inquisición, 3723, Exp.102): el papel escribe «Fortera»."
+  },
+  {
+   "about": "E-a51c3f8b4a49",
+   "what": "groups",
+   "after": "OCC.QUINCALLERO",
+   "cause": "omitted_context",
+   "reason": "Leído al copiar entero el expediente (expedientes-inquisicion-breves-1734-1817-02, Lencina, AHN, Inquisición, 3729, Exp.18): el reo, Miguel Lencina, «andaba en lo mismo», vender quinquillería. El grupo venía solo de María Hernández, que ya no está como acusada."
+  }
+ ]
+}

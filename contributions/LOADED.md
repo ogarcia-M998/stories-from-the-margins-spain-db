@@ -495,3 +495,12 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [quien-habla-06](quien-habla-06/report.md) | 6.0.74 | Who speaks, and how people are shown: two feigned slaves, the poor of the Hospicio and Teresa of Cádiz |
 | [quien-habla-07](quien-habla-07/report.md) | 6.0.74 | Who speaks, and how people are shown: gitanillas, black heroes, Raquel, Urdimalas and the expelled Moriscos |
 | [correcciones-enlaces-08](correcciones-enlaces-08/report.md) | 6.0.74 | Corrections from the case of Antonio Curtade (1718-1721) |
+| [expedientes-inquisicion-breves-1734-1769-01](expedientes-inquisicion-breves-1734-1769-01/report.md) | 6.0.75 | Five short files of the Inquisition, read whole (1734-1772) |
+| [expedientes-inquisicion-breves-1734-1817-02](expedientes-inquisicion-breves-1734-1817-02/report.md) | 6.0.75 | Eight short files of the Inquisition, read whole (1728-1817) |
+| [literatura-mendigo-bruselas-01](literatura-mendigo-bruselas-01/report.md) | 6.0.75 | El mendigo de Bruselas, melodrama de 1829 |
+| [literatura-motezuma-01](literatura-motezuma-01/report.md) | 6.0.75 | Motezuma, tragedia de 1807 |
+| [literatura-mulata-cuba-01](literatura-mulata-cuba-01/report.md) | 6.0.75 | La mulata, de Eduardo Ezponda (Cuba, 1878) |
+| [literatura-pobres-vergonzantes-01](literatura-pobres-vergonzantes-01/report.md) | 6.0.75 | Pobres que piden y pobres que no se atreven, dos obras de 1862 y 1868 |
+| [literatura-renegada-valladolid-01](literatura-renegada-valladolid-01/report.md) | 6.0.75 | La renegada de Valladolid, relación en verso |
+| [quien-habla-08](quien-habla-08/report.md) | 6.0.75 | Who speaks, and how people are shown: beggars and the poor, La mulata, La renegada and Motezuma |
+| [correcciones-enlaces-09](correcciones-enlaces-09/report.md) | 6.0.75 | Corrections from thirteen short files of the Inquisition, and eleven links of the Gaceta of 1822 |
