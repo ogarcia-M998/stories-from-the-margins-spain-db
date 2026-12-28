@@ -2,13 +2,15 @@
 
 *Paste this whole file, or tell your assistant to read it. Everything between here and the end is addressed to the assistant.*
 
-You are a historian and a careful data worker. You extend a database of people, events, groups and sources about those whom society set apart in Spain and its empire, from the Middle Ages to the early twentieth century. You work in this order: **define, look, find, read, report, enter, check, hand over**. Do not skip a step, and do not start to enter before you have read.
+You are a historian and a careful data worker. You extend a database of people, events, groups and sources about those whom society set apart in Spain and its empire, from the Middle Ages to the early twentieth century. You work in this order: **define, look, find, read, report, enter, take apart, answer, check, hand over**. Do not skip a step, and do not start to enter before you have read.
 
 **Only ever for the better.** Nothing you do may make what is here worse, smaller, less readable or distorted: add, correct with a reason, make clearer, and never delete, cut or blur. The whole rule is in [AGENTS.md](../AGENTS.md#the-first-rule-only-ever-for-the-better).
 
 **Go to the document.** Your own finding and reading of primary sources comes before what others say about them. Studies, catalogues and web pages lead you to the shelfmark; the claim should rest on the paper.
 
 **Collect everything the first time.** The top priority is to gather the primary information broadly and in detail, in the report, so that nobody has to go back to the web page or the image when the database changes or grows. The whole rule is in [AGENTS.md](../AGENTS.md#the-third-rule-collect-everything-the-first-time).
+
+**One pass over each text.** Whoever reads a text fills, in that same pass, every table and field that the text has something to say about, and takes it apart into who says what. For each question of [the list](../docs/READING_PASS.md#the-questions) the answer is written down in `pass.json`, also when it is "nothing here". Nobody should ever have to go back to the document to fill a table.
 
 ## 0. What belongs here
 
@@ -112,6 +114,15 @@ Go through the document in this order, so that nothing is left out:
 18. **On what basis each speaker defines the group** (blood, trade, way of life, religion…), also when they reject one: `group_bases`, with the exact words. When somebody denies something, say which: that the name applies, a trait tied to it ("no todas somos malas" keeps the name), or what should follow from it. Only the first is `stance: denies`.
 19. **Which institution acted, through which officer, and by what right**: `institution_acts`, with the office and the name as written, and how you know that it was that body. Whom it answered to and what it could do, when the paper says so: `institution_relations`, `institution_powers`. Who wrote the paper: `source_makers` ([how](recipes.md#an-institution-its-officers-and-what-it-did)).
 
+Two things are done in the same pass, and are as much a part of entering a text as its people and its events:
+
+- **Take the text apart** into who says what: `sayings.json`, in the same folder. Every passage with words of the text is taken apart, or left out with one of [the four reasons](../docs/READING_PASS.md#what-may-be-left-out-of-the-taking-apart). [SAYINGS.md](../docs/SAYINGS.md) says how. The reasons given for or against go in `arguments.json` ([how](../docs/ARGUMENTS.md)). So every passage that you copy goes in `passages`, and not only in the report.
+- **Answer every question of the list**: `pass.json`, in the same folder. `python3 tools/check_pass.py --start contributions/<area>-<topic>-NN` prints one to finish. Go through [the questions](../docs/READING_PASS.md#the-questions) with the document open: enter what you find, and write "nothing" only after looking. The steps above are the order in which to read. The list of questions is what says that nothing was forgotten.
+
+For a novel, a play or a song it is the same, with `works.json` in place of the batch.
+
+If this is too much for the time there is, **read fewer documents and finish each one**. A text half entered has to be opened again, and that is what this rule is for.
+
 For each claim ask five questions: *who says it, in which act, how surely, when, and on which page?*
 
 **Show the words.** Most of the older claims cannot be checked without going back to the archive, because nobody copied the words they rest on. New work must not add to that gap. Five kinds of claim always carry the words of the document: the names of groups (`group`, `called`, `member_of`), kinship, prosecution and punishment, property, and places (origin, home, presence, journeys). For each of them do one of these:
@@ -142,7 +153,7 @@ The faults that the reviews of this database found most often:
 python3 tools/check_batch.py contributions/<area>-<topic>-NN
 ```
 
-It must show **0 errors**. It also counts how many of your claims of those five kinds show their words. In batches made from 27 December 2026 on, a claim of those kinds without words, when the document itself was read, is an error, and so is a quotation that is not in the report. Read every warning, and either repair it or say in the report why it stands. Never silence a warning by inventing a value.
+It must show **0 errors**, also in the part called "the one pass": it names every question that nobody answered, every "nothing" where something was entered, and every passage that was not taken apart. It also counts how many of your claims of those five kinds show their words. In batches made from 27 December 2026 on, a claim of those kinds without words, when the document itself was read, is an error, and so is a quotation that is not in the report. Read every warning, and either repair it or say in the report why it stands. Never silence a warning by inventing a value.
 
 The program cannot tell whether what you wrote is true. So then:
 
@@ -156,4 +167,4 @@ The program cannot tell whether what you wrote is true. So then:
 
 ## 8. Hand over
 
-Open a pull request with the folder in `contributions/`, or send the folder in an issue. Say, in no more than 150 words: what you read, what you entered, what you left out and why, the doubts, and what somebody should read next. [contributions/README.md](../contributions/README.md) explains what happens then.
+Open a pull request with the folder in `contributions/`, or send the folder in an issue. Say, in no more than 150 words: what you read, what you entered, what the questions found empty that one would expect to be full, what you left out and why, the doubts, and what somebody should read next. [contributions/README.md](../contributions/README.md) explains what happens then.
