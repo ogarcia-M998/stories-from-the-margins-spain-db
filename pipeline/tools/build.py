@@ -6,7 +6,7 @@
 Tables, columns, types and links come from schema_def.py; the logic of each value is here. The order of the files never changes the result."""
 import functools,sys,os,glob,sqlite3,shutil,collections,csv,tempfile,datetime,copy,time
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-from lib import *; import vocabulary as V, schema_def as D, stamp as ST_, passages as PS, arguments as ARG_, works as WO_, sayings as SY_, support as SU, trades as TR
+from lib import *; import vocabulary as V, schema_def as D, stamp as ST_, passages as PS, arguments as ARG_, works as WO_, sayings as SY_, reading_pass as RP_, support as SU, trades as TR
 from validate import validate,check_life
 DD=collections.defaultdict; MIN,MAX='0000-01-01','9999-12-31'
 class Stop(Exception): pass
@@ -691,6 +691,16 @@ def compute(batches,today,known_ledger,public,av):
     for h in claims.values():
         EV_=LE[h['subject']] if h['made_by']=='builder' else []; L=LK[h['id']] or [p for p,w in EV_ if SU.said(w,h,lb) or h['predicate']=='occurred_on' and h['date_from'] and int(h['date_from'][:4]) in SU.numbers(w)]; near=LN[h['id']] or EV_; un=h['id'] in UN or h['made_by']=='builder' and h['subject'] in UE
         h['evidence']='inferred' if h.get('basis')=='inferred' or not h.get('source_id') or h['modality']=='deduced' and h.get('speaker')=='researcher' else ('transcribed' if any(psg[p]['words_by']=='document' for p in L) else 'described') if L else 'passage_not_judged' if near else 'quote_unverified' if un else 'inferred' if h['modality']=='deduced' and h.get('speaker')!='scholar' else 'no_transcription_yet'
+    # --- why a statement has no words that support it. A link takes the row away, except where the page says otherwise: a reader closes that one
+    gaps=[]; f_=BASE+'data/support-gaps.tsv'
+    for l in open(f_,encoding='utf-8').read().split('\n')[1:] if os.path.exists(f_) else []:
+        if not l: continue
+        i,k,r_=l.split('\t'); h=claims.get(i)
+        if k not in V.VOCAB['support_gap']: stop(f'support-gaps.tsv, {i}: unknown code {k}')
+        if not h and i not in gone: stop(f'support-gaps.tsv: {i} does not exist')
+        if not h or not h['standing'] or LK.get(i) and k!='page_says_otherwise': continue
+        if k=='own_deduction' and h['evidence']!='inferred': k='not_checked'   # one of the two is wrong, and a reader must say which
+        gaps.append(dict(claim_id=i,code=k,decided_by='reader' if k=='page_says_otherwise' else 'rule',report=r_ or None))
     again={x[k] for x in checks if x['result'] in('agrees','differs') for k in('passage_id','second_passage_id') if x.get(k)}; rr={claims[i]['subject'] for i,L in list(LK.items())+list(LN.items()) if set(L)&again}
     for p in pers: m=p['_mets']; p['verification']='reread' if p['id'] in rr else 'image' if m&{'image','blind_rereading'} else 'htr_ocr' if m&{'htr','ocr'} else 'indirect'
     # --- the name of a group in a passage copied from the document of the event, when nobody has noted who says it
@@ -759,6 +769,8 @@ def compute(batches,today,known_ledger,public,av):
     # --- sayings: texts broken down into who says what. Never counted with the claims
     char_={x['id'] for x in WORK['characters']}; names_of_={x['id']:x['name'] for x in WORK['characters']}; p_={i:(x['source_id'],x['text']) for i,x in psg.items()}; w_={x['id']:(x['edition_id'],x['text']) for x in WORK['work_passages']}
     SAY,saycor,bad_=SY_.rows(BASE+'data',lambda i:i if i in char_ else R(i) if exists(R(i)) else None,p_,w_,lambda i:i if i in claims else None,dict(SY_.kept(p_,w_,ARG['arguments'],WORK['portrayals']),traits=SY_.traits([dict(claim_id=o.get('claim_id'),event_id=o.get('event_id'),argument_id=o.get('argument_id'),words=o['words']) for o in gatt],WORK['portrayals']),tellers=SY_.tellers([dict(source_id=o.get('source_id'),speaker=o['speaker'],speaker_name=o.get('speaker_name')) for o in gatt],[dict(p,name=names_of_.get(p.get('speaker_id'))) for p in WORK['portrayals']]),work_of={x['id']:x['work_id'] for x in WORK['work_editions']},characters={x['id']:x['work_id'] for x in WORK['characters']},read={x['id']:x.get('read') for x in WORK['works']},sexes={x['id']:x['sex'] for x in pers},portrayals={x['id'] for x in WORK['portrayals']})); [stop(m) for m in bad_]
+    wk_={x['id']:x['work_id'] for x in WORK['work_editions']}; apart_={i for t in SAY['saying_texts'] for i in t['passage_ids']+t['work_passage_ids']}
+    PASS,bad_=RP_.rows(BASE+'data',{**{i:s for i,(s,_) in p_.items()},**{i:wk_.get(e) for i,(e,_) in w_.items()}},set(srcs)|{x['id'] for x in WORK['works']},apart_); [stop(m) for m in bad_]
     [stop(f'correction in {c["batch"]} about {c["about"]}, and no argument or text has that identifier') for c in corr if ARG_ID.fullmatch(c['about']) and c['about'] not in known_a]; corr=list(corr)+argcor+saycor
     [stop(f'{o["batch"]}: group_bases, group_consequences, group_attributes or basis_readings names {o["argument_id"]}, and no argument has that identifier') for o in gbas+gcon+gatt+brea if o['argument_id'] and o['argument_id'] not in known_a]
     # --- ledger: nothing disappears in silence
@@ -794,10 +806,10 @@ def compute(batches,today,known_ledger,public,av):
             v=(h.get('speaker_id') or h.get('speaker_name')) if f_=='speaker' else h.get(k_); j=called_(v) if v else None
             if j: imen.append(dict(institution_id=j,field=f_,record_id=str(h['id']),words=None if v==j else v))
     ROWS=dict(entities=[dict(id=p['id'],kind='person',label=p['label']) for p in pers]+[dict(id=e['id'],kind='event',label=e['title_es']) for e in ev2]+[dict(id=c['id'],kind='collective',label=c['description_es']) for c in col2],
-     persons=pers,**ARG,**WORK,**SAY,lives=lives,life_persons=lpers,life_clashes=lcl,records=[dict(f,id=i,person_id=pmap[i]) for i,f in records.items()],names=names,events=ev2,
+     persons=pers,**ARG,**WORK,**SAY,**PASS,lives=lives,life_persons=lpers,life_clashes=lcl,records=[dict(f,id=i,person_id=pmap[i]) for i,f in records.items()],names=names,events=ev2,
      versions=[dict(o,id=i,entity_id=emap[i],speaker_name=o.get('speaker_id'),status=o.get('status','current')) for i,o in evs.items()]+[dict(o,id=i,entity_id=cmap[i],title_es=o['description_es'],description_es=None,speaker_name=o.get('speaker_id'),status=o.get('status','current')) for i,o in cols.items()],
      event_groups=[dict(event_id=e,group_code=g,basis=b,named_by=en_[e,g]) for (e,g),b in eg.items()],event_impacts=imp,collectives=col2,claims=list(claims.values()),claim_links=[dict(claim_id=a,relation=k,other_id=b) for a,k,b in clinks if a in claims],place_readings=preads,
-     money=money,measures=meas,claim_codes=codes,claim_trades=trd,translations=list(tra.values()),offences=offs,outcomes=outs,penalties=pens,harms=harms,sources=list(srcs.values()),source_remarks=remarks,primary_sources=prim,rules_invoked=ruls,place_names=plnm,place_relations=plrl,institutions=inst,institution_names=inames,institution_relations=irel,institution_powers=ipow,institution_acts=iact,institution_mentions=imen,source_makers=smak,group_bases=gbas,group_consequences=gcon,group_attributes=gatt,basis_readings=brea,passages=list(psg.values()),passage_locations=locs,passage_checks=checks,readings=readings,passage_links=plinks,unverified_quotes=unver,
+     money=money,measures=meas,claim_codes=codes,claim_trades=trd,translations=list(tra.values()),offences=offs,outcomes=outs,penalties=pens,harms=harms,sources=list(srcs.values()),source_remarks=remarks,primary_sources=prim,rules_invoked=ruls,place_names=plnm,place_relations=plrl,institutions=inst,institution_names=inames,institution_relations=irel,institution_powers=ipow,institution_acts=iact,institution_mentions=imen,source_makers=smak,group_bases=gbas,group_consequences=gcon,group_attributes=gatt,basis_readings=brea,passages=list(psg.values()),passage_locations=locs,passage_checks=checks,readings=readings,passage_links=plinks,unverified_quotes=unver,support_gaps=gaps,
      withdrawn=[dict(id=i,kind='reading' if i[1]!='-' else left[i][0][0] if left.get(i) else {'P':'person','E':'event','C':'collective','H':'claim','F':'source','T':'passage'}[i[0]],reason=x['reason'],by_decision=x['id'],withdrawn_on=x['decided_on']) for i,x in gone.items()]+[dict(id=i,kind='passage',code=x['code'],reason=x['reason'],text=disk[0][i]['text'],withdrawn_on=x['withdrawn_on']) for i,x in wd.items() if i not in gone],
      groups=[dict(g,code=k) for k,g in V.GROUPS.items()],vocabulary=[dict(vocabulary=v,code=c,label_en=x[0],label_es=x[1],definition_en=x[2]) for v,L_ in V.VOCAB.items() for c,x in L_.items()],places=pl['places'],place_wordings=[dict(wording=k,n=n,place_id=geo(k),confidence=entry(k).get('confidence'),reason=entry(k).get('reason') or (pl.get('not_located') or {}).get(k)) for k,n in lit.items()],
      corrections=corr,novelty=nov,discarded=disc,searches=sea,leads=leads,hypotheses=hyp,hypothesis_evidence=hev,objections=objs,batches=[{k:v for k,v in batches[l].items() if k in('batch','study','created_on','created_by','model','reports','notes')} for l in names_],

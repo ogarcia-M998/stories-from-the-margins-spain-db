@@ -9,9 +9,13 @@ You turn written reports into **batches**: one JSON file each, in `contributions
 - When you doubt between two ways of entering something: [DECISION_RULES.md](DECISION_RULES.md). Read it before your first batch.
 - Check each batch: `python3 tools/check_batch.py contributions/<batch>`. It must show 0 errors. Read every warning.
 
+## One pass, and every question answered
+
+Whoever reads a text fills everything in the same pass. The batch is one part of it. The others go in the same folder: `sayings.json`, with the text taken apart into who says what; `arguments.json`, if reasons are given; `works.json`, for a literary work; and `pass.json`, with an answer to every question of [the list](READING_PASS.md#the-questions). "Nothing here" is an answer, and it is given after looking. The list says which tables each question fills, so nothing depends on whether somebody remembers that a table exists.
+
 ## The keys you will nearly always use
 
-There are many keys. Most claims need these, and nothing else:
+There are many keys. Most claims need these, and nothing else. The other keys and blocks are found through the questions of the pass:
 
 - **What**: `subject`, `predicate`, and `object` (another record) or `value` (a text or a code).
 - **From where**: `source`, `page`, `quote`.

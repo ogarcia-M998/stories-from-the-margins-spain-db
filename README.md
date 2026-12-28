@@ -33,15 +33,15 @@ This repository contains the ongoing work of documenting people, families, event
    - Open, queryable dataset  
    - Clear documentation of uncertainty and source criticism
 
-### The database today: release 6.0.80
+### The database today: release 6.0.81
 
 | | |
 |---|---|
 | People | 26,032 (24,569 with a name) |
-| Events | 7,465 |
-| Statements, each with its source | 147,088 |
+| Events | 7,470 |
+| Statements, each with its source | 147,104 |
 | Sources | 5,520 |
-| Passages copied from documents | 42,593 |
+| Passages copied from documents | 42,761 |
 | Sums of money | 2,635 |
 
 People appear with their full names, as the sources give them.
@@ -57,7 +57,7 @@ An AI-assisted historical research corpus whose claims can be traced to their so
 - It is what we have read, not a sample of the past. A rise in one decade may be a rise in our reading.
 - A group name is what somebody called somebody. It does not say what the person was, and a surname proves nothing.
 - Documents were read, entered and summarised by AI models under human direction. No person has checked most of it. The fields `verification`, `evidence`, `assumed` and `derived` say how far each row can be trusted.
-- Most statements have no transcription yet: 121,067 are linked to words copied from a source, and for 96,547 it has been judged that those words support them. How everything was read is counted in [docs/PROVENANCE.md](docs/PROVENANCE.md).
+- Most statements have no transcription yet: 121,388 are linked to words copied from a source, and for 96,956 it has been judged that those words support them. How everything was read is counted in [docs/PROVENANCE.md](docs/PROVENANCE.md).
 - Summaries are in Spanish. The labels of the codes are in Spanish and English.
 - Coordinates come from an AI model and have not been checked.
 
@@ -65,7 +65,7 @@ An AI-assisted historical research corpus whose claims can be traced to their so
 
 - `data/` → the database: one SQLite file, the same tables as JSON Lines, a graph, and a dictionary. Start with [data/README.md](data/README.md)
 - `prompts/` → [complete instructions, for an AI model or a person](prompts/README.md), to find and add people, events, groups, places and sources
-- `docs/` → [how the database is built and why](docs/SCHEMA.md), [how each thing is entered](docs/EXTRACTION_GUIDE.md), [what to do in doubt](docs/DECISION_RULES.md), [every field and code](docs/data-dictionary.md), a [diagram of every table, field and join](docs/DIAGRAM.md), also [in Spanish](docs/DIAGRAM.es.md), and the [theoretical framework](docs/THEORETICAL_FRAMEWORK.md) with its [authors and terms](docs/AUTHORS_AND_TERMS.md), both also [in Spanish](docs/THEORETICAL_FRAMEWORK.es.md). [What is missing and why](docs/BLANK_SPACES.md), also [in Spanish](docs/BLANK_SPACES.es.md). [How to read a silence](docs/SILENCES.md), also [in Spanish](docs/SILENCES.es.md). [How novels, plays and songs are recorded](docs/WORKS.md), apart from real people and events, also [in Spanish](docs/WORKS.es.md). [Who says what, and whether they affirm it or deny it](docs/SAYINGS.md), also [in Spanish](docs/SAYINGS.es.md). [What a word says and what it does](docs/SAYING_AND_DOING.md), on how to read a quotation, also [in Spanish](docs/SAYING_AND_DOING.es.md)
+- `docs/` → [how the database is built and why](docs/SCHEMA.md), [how each thing is entered](docs/EXTRACTION_GUIDE.md), [what to do in doubt](docs/DECISION_RULES.md), [every field and code](docs/data-dictionary.md), a [diagram of every table, field and join](docs/DIAGRAM.md), also [in Spanish](docs/DIAGRAM.es.md), and the [theoretical framework](docs/THEORETICAL_FRAMEWORK.md) with its [authors and terms](docs/AUTHORS_AND_TERMS.md), both also [in Spanish](docs/THEORETICAL_FRAMEWORK.es.md). [What is missing and why](docs/BLANK_SPACES.md), also [in Spanish](docs/BLANK_SPACES.es.md). [What is asked of every text](docs/READING_PASS.md), also [in Spanish](docs/READING_PASS.es.md). [How to read a silence](docs/SILENCES.md), also [in Spanish](docs/SILENCES.es.md). [How novels, plays and songs are recorded](docs/WORKS.md), apart from real people and events, also [in Spanish](docs/WORKS.es.md). [Who says what, and whether they affirm it or deny it](docs/SAYINGS.md), also [in Spanish](docs/SAYINGS.es.md). [What a word says and what it does](docs/SAYING_AND_DOING.md), on how to read a quotation, also [in Spanish](docs/SAYING_AND_DOING.es.md)
 - `tools/` → `find.py` looks things up in the database; `check_batch.py` checks new material; `no_worse.py` checks that a change loses nothing; `verify_release.py` checks that your copy is whole; `provenance.py` counts how everything was read; `diagram.py` draws every table and join; `uncertainty.py` says what each claim, person or event rests on; `anomalies.py` looks for contradictions in the whole database; `blind_sample.py` draws records to be read again; `check_places.py` compares coordinates with a gazetteer. They need only Python 3
 - `pipeline/` → [the program that builds the database](pipeline/README.md), with its tests
 - `releases/` → [what each release holds and the result of its checks](releases/README.md), for programs and for people
@@ -90,4 +90,4 @@ The design has passed through five rounds of critical review. The data keeps gro
 Words copied from archives and books keep the terms of whoever holds them.
 
 ### Citation
-If you use this work, please cite the repository and acknowledge the project “Stories from the Margins – Spain”, release 6.0.80. For a single fact, cite its source (shelfmark and page) and its identifier `H-…`.
+If you use this work, please cite the repository and acknowledge the project “Stories from the Margins – Spain”, release 6.0.81. For a single fact, cite its source (shelfmark and page) and its identifier `H-…`.

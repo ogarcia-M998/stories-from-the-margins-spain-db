@@ -2,7 +2,7 @@
 
 *Lo escribe `tools/diagram.py` a partir de la definición de las tablas. No se edita a mano.* [In English](DIAGRAM.md).
 
-Tiene 97 tablas, 1260 campos y 300 uniones. De las tablas, 86 están publicadas en [`data/`](../data/README.md). Las otras 11 son de los archivos de trabajo: se describen aquí para que cualquiera vea cómo se hace la base, pero sus filas no se publican.
+Tiene 100 tablas, 1280 campos y 307 uniones. De las tablas, 89 están publicadas en [`data/`](../data/README.md). Las otras 11 son de los archivos de trabajo: se describen aquí para que cualquiera vea cómo se hace la base, pero sus filas no se publican.
 
 Qué significa cada campo está en el [diccionario de datos](data-dictionary.md), y por qué la base está hecha así, en [SCHEMA.md](SCHEMA.md) (los dos, en inglés). Si un campo se añadió después de la última versión, aquí ya sale dibujado y sus datos llegan con la siguiente.
 
@@ -18,18 +18,18 @@ La flecha va de la parte que tiene el campo a la parte a la que lleva. El númer
 
 ```mermaid
 flowchart TB
-  sources["<b>Los documentos y las palabras copiadas de ellos</b><br/>10 tablas"]
+  sources["<b>Los documentos y las palabras copiadas de ellos</b><br/>11 tablas"]
   claims["<b>Lo que dice una fuente: las afirmaciones</b><br/>13 tablas"]
   people["<b>Personas, colectivos y vidas unidas</b><br/>8 tablas"]
   events["<b>Los hechos y lo que hicieron</b><br/>4 tablas"]
   places["<b>Lugares y recorridos</b><br/>7 tablas"]
   institutions["<b>Las instituciones: juzgados, consejos, tribunales, parroquias</b><br/>7 tablas"]
   groups["<b>Los nombres de los grupos y las razones que se dan</b><br/>7 tablas"]
-  sayings["<b>Quién dice qué, y si lo afirma</b><br/>16 tablas"]
+  sayings["<b>Quién dice qué, y si lo afirma</b><br/>18 tablas"]
   arguments["<b>Los argumentos</b><br/>4 tablas"]
   works["<b>Las obras literarias, aparte de la gente real</b><br/>6 tablas"]
   codes["<b>Códigos, traducciones y datos de la versión</b><br/>3 tablas"]
-  sources -->|3| claims
+  sources -->|4| claims
   sources -->|3| events
   sources -->|1| groups
   claims -->|11| people
@@ -61,8 +61,8 @@ flowchart TB
   groups -->|5| arguments
   groups -->|6| sources
   groups -->|1| works
-  sayings -->|3| sources
-  sayings -->|13| works
+  sayings -->|6| sources
+  sayings -->|16| works
   sayings -->|5| people
   sayings -->|4| groups
   sayings -->|3| claims
@@ -93,7 +93,7 @@ flowchart TB
 
 ### Los documentos y las palabras copiadas de ellos
 
-- [`sources`](data-dictionary.md#sources), [`source_remarks`](data-dictionary.md#source_remarks), [`primary_sources`](data-dictionary.md#primary_sources), [`readings`](data-dictionary.md#readings), [`searches`](data-dictionary.md#searches), [`passages`](data-dictionary.md#passages), [`passage_locations`](data-dictionary.md#passage_locations), [`passage_checks`](data-dictionary.md#passage_checks), [`passage_links`](data-dictionary.md#passage_links), [`unverified_quotes`](data-dictionary.md#unverified_quotes).
+- [`sources`](data-dictionary.md#sources), [`source_remarks`](data-dictionary.md#source_remarks), [`primary_sources`](data-dictionary.md#primary_sources), [`readings`](data-dictionary.md#readings), [`searches`](data-dictionary.md#searches), [`passages`](data-dictionary.md#passages), [`passage_locations`](data-dictionary.md#passage_locations), [`passage_checks`](data-dictionary.md#passage_checks), [`passage_links`](data-dictionary.md#passage_links), [`unverified_quotes`](data-dictionary.md#unverified_quotes), [`support_gaps`](data-dictionary.md#support_gaps).
 
 ```mermaid
 erDiagram
@@ -121,6 +121,7 @@ erDiagram
   claims |o--o{ unverified_quotes : "claim_id"
   events |o--o{ unverified_quotes : "event_id"
   sources ||--o{ unverified_quotes : "source_id"
+  claims ||--o{ support_gaps : "claim_id"
   sources {
     text id PK
     text shelfmark
@@ -250,6 +251,12 @@ erDiagram
     text page
     text text "not published, required"
     text why "required"
+  }
+  support_gaps {
+    text claim_id PK, FK
+    text code "required"
+    text decided_by "required"
+    text report
   }
 ```
 
@@ -1282,7 +1289,7 @@ erDiagram
 
 ### Quién dice qué, y si lo afirma
 
-- [`saying_texts`](data-dictionary.md#saying_texts), [`sayings`](data-dictionary.md#sayings), [`saying_roles`](data-dictionary.md#saying_roles), [`statements`](data-dictionary.md#statements), [`stances`](data-dictionary.md#stances), [`stance_records`](data-dictionary.md#stance_records), [`stance_markers`](data-dictionary.md#stance_markers), [`idea_words`](data-dictionary.md#idea_words), [`interpretations`](data-dictionary.md#interpretations), [`question_replies`](data-dictionary.md#question_replies), [`voices`](data-dictionary.md#voices), [`voice_people`](data-dictionary.md#voice_people), [`profiles`](data-dictionary.md#profiles), [`judgements`](data-dictionary.md#judgements), [`phrase_groups`](data-dictionary.md#phrase_groups), [`unknowns`](data-dictionary.md#unknowns).
+- [`saying_texts`](data-dictionary.md#saying_texts), [`sayings`](data-dictionary.md#sayings), [`saying_roles`](data-dictionary.md#saying_roles), [`statements`](data-dictionary.md#statements), [`stances`](data-dictionary.md#stances), [`stance_records`](data-dictionary.md#stance_records), [`stance_markers`](data-dictionary.md#stance_markers), [`idea_words`](data-dictionary.md#idea_words), [`interpretations`](data-dictionary.md#interpretations), [`question_replies`](data-dictionary.md#question_replies), [`voices`](data-dictionary.md#voices), [`voice_people`](data-dictionary.md#voice_people), [`profiles`](data-dictionary.md#profiles), [`judgements`](data-dictionary.md#judgements), [`phrase_groups`](data-dictionary.md#phrase_groups), [`unknowns`](data-dictionary.md#unknowns), [`reading_pass`](data-dictionary.md#reading_pass), [`passages_left_out`](data-dictionary.md#passages_left_out).
 
 ```mermaid
 erDiagram
@@ -1354,6 +1361,12 @@ erDiagram
   sayings |o..o{ unknowns : "about_id"
   statements |o..o{ unknowns : "about_id"
   stances |o..o{ unknowns : "about_id"
+  sources |o--o{ reading_pass : "source_id"
+  works |o--o{ reading_pass : "work_id"
+  passages |o..o{ passages_left_out : "passage_id"
+  work_passages |o..o{ passages_left_out : "passage_id"
+  passages |o..o{ passages_left_out : "like_id"
+  work_passages |o..o{ passages_left_out : "like_id"
   saying_texts {
     text id PK
     text batch "required"
@@ -1544,6 +1557,26 @@ erDiagram
     text what_en "required"
     text mark "required"
     text note_en
+  }
+  reading_pass {
+    text id PK
+    text source_id FK
+    text work_id FK
+    text section "required"
+    text answer "required"
+    text why_en
+    text reader "required"
+    date read_on "required"
+    text batch "not published, required"
+  }
+  passages_left_out {
+    text passage_id PK, FK
+    text why "required"
+    text like_id FK
+    text note_en
+    text reader "required"
+    date read_on "required"
+    text batch "not published, required"
   }
 ```
 
@@ -1970,6 +2003,8 @@ No se pueden declarar un campo con una lista de identificadores, uno que puede l
 | `episodes.to_ids` | `characters` |
 | `episodes.passage_ids` | `work_passages` |
 | `portrayals.about_ids` | `characters` |
+| `passages_left_out.passage_id` | `passages`, `work_passages` |
+| `passages_left_out.like_id` | `passages`, `work_passages` |
 | `saying_texts.passage_ids` | `passages` |
 | `saying_texts.work_passage_ids` | `work_passages` |
 | `saying_roles.who_id` | `entities`, `characters` |
@@ -2029,4 +2064,4 @@ Hay dos uniones más que van por el texto y no por un identificador. Un campo co
 - `life_stops`: la vista `v_life_stops`, guardada.
 - `life_route_steps`: la vista `v_life_route_steps`, guardada.
 
-Las 62 vistas no tienen datos propios y no se dibujan. Están en el [diccionario de datos](data-dictionary.md#views).
+Las 64 vistas no tienen datos propios y no se dibujan. Están en el [diccionario de datos](data-dictionary.md#views).

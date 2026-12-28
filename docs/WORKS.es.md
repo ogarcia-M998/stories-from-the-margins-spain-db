@@ -119,4 +119,6 @@ Se escriben `contributions/<area>-<tema>-NN/works.json` y un `report.md` con tod
 
 Tiene que dar 0 errores. Comprueba las citas, los códigos, los lugares y que nadie se mezcle con otra obra. No puede saber si quien habla o el resumen están bien. **Hay que comprobar a quién se le habla**: en el primer archivo dos citas se habían dado a otra persona, y solo se vio al volver a leer la página.
 
+**La obra se lee en una sola pasada.** En la misma carpeta van `sayings.json`, con cada pasaje descompuesto en quién dice qué ([cómo](SAYINGS.es.md)), y `pass.json`, con una respuesta para cada pregunta que se hace a una obra literaria ([cómo](READING_PASS.es.md)). Nombran los pasajes, personajes y retratos con los identificadores que imprime `python3 tools/check_pass.py --ids contributions/<area>-<tema>-NN`. Después se ejecuta `python3 tools/check_pass.py contributions/<area>-<tema>-NN`.
+
 Lo que este registro todavía no tiene está en el informe del primer archivo: quién escucha, cómo se describen los cuerpos y las lecturas de lo que hace una escena.

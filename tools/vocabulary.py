@@ -1001,6 +1001,11 @@ differs|difiere|differing_words required"""),
 relation=_v("""supports|apoya|The words say what the claim says: a reader judged it, or the words of the claim stand in them
 not_judged|sin comprobar|The words come from the same place in the document. Nobody has checked that they say what the claim says
 contradicts|contradice|"""),
+support_gap=_v("""own_deduction|deducción nuestra|No document says it. We deduce it: it is our reasoning
+no_copy|sin copia a mano|We have no link to a copy, or the site does not let our programs open it. Nobody could check it here
+words_fall_short|las palabras no bastan|We hold words of the source, and they do not say it, or not all of it. The rest of the paper may say it
+page_says_otherwise|la página dice otra cosa|The page says something else. The statement may be wrong
+not_checked|sin comprobar|A copy or some words can be reached, and nobody has compared the statement with them again. It is still to be checked: it is not a failed search"""),
 names_person=_v("""in_words|en las palabras|The quoted words name the person
 in_passage|en el pasaje|The quoted words do not name the person, but the rest of the copied passage does
 not_named|sin nombrar|Neither the words nor the passage name the person. Who it is comes from elsewhere in the document, or only from our report"""),
@@ -1599,6 +1604,8 @@ for k,(en,es,d) in list(VOCAB['reality'].items()): _M.setdefault('event_'+k,(f'p
 for k,(en,es,d) in list(VOCAB['predicate'].items()): _M.setdefault('place_of_'+k,(f'place noted for: {en}',f'lugar anotado para: {es}','The place goes with that statement: it does not say that the person was there'))
 for k,(en,es,d) in list(VOCAB['place_role'].items()): _M.setdefault(k,(en,es,d))
 for k,(en,es,d) in list(_M.items()): _M.setdefault('denied_'+k,('somebody denies: '+en,'alguien niega: '+es,''))
+import reading_pass as _RP   # the questions of the one pass over each text: docs/READING_PASS.md
+VOCAB.update(pass_section={x['code']:(x['code'].replace('_',' '),x['code'].replace('_',' ') if x['es']=='' else x['es'],x['en']) for x in _RP.SECTIONS},pass_answer=dict(_RP.ANSWERS),left_out=dict(_RP.LEFT))
 ONLY_SUMMARY={'reality':{'versions_differ'},'sex':{'disputed'}}   # codes the builder writes and nobody enters
 RENAMED={'level':{'core':'main','borderline':'connected','context':'background'}}
 # value of one unit in the smallest unit of its system. Ratios without a sourced check are marked in schema/SCHEMA.md

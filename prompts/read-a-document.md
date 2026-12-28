@@ -4,6 +4,8 @@
 
 **Collect everything the first time.** The top priority is to gather the primary information broadly and in detail, in the report, so that nobody has to go back to the web page or the image when the database changes or grows. The whole rule is in [AGENTS.md](../AGENTS.md#the-third-rule-collect-everything-the-first-time).
 
+**One pass over each text.** Whoever reads a text fills, in that same pass, every table and field that the text has something to say about, and takes it apart into who says what. For each question of [the list](../docs/READING_PASS.md#the-questions) the answer is written down in `pass.json`, also when it is "nothing here". Nobody should ever have to go back to the document to fill a table.
+
 *The job.* You read one document and leave a report from which somebody else could enter everything, and check it, without having been there.
 
 ## Before reading
@@ -24,6 +26,8 @@
 7. Dates: the year may begin on 25 December or 25 March. Between 1 January and 24 March check it. Catholic Spain dropped ten days in October 1582.
 8. Money: name the coin and the kingdom. A libra of Mallorca is not one of Valencia.
 9. If a page does not open, or two pages give the same picture, write that you did not see it.
+
+Before you begin, read [the questions](../docs/READING_PASS.md#the-questions) that will be asked of this text. They are what to look for, and it is quicker to notice a thing while reading than to come back for it.
 
 A model reads handwriting badly in one particular way: it writes fluent, likely text where the page is hard. If your transcription reads easily and the hand does not, doubt it.
 

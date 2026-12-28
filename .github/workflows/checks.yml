@@ -44,3 +44,7 @@ jobs:
         run: python3 tools/check_works.py contributions/*/works.json
       - name: Every text broken down into who says what
         run: python3 tools/check_sayings.py contributions/*/sayings.json
+      - name: Every text read in one pass, with every question answered
+        run: |
+          python3 tools/check_pass.py contributions/example-area contributions/*/
+          python3 tools/check_pass.py --page && git diff --exit-code docs/READING_PASS.md docs/READING_PASS.es.md

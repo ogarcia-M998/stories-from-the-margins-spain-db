@@ -119,4 +119,6 @@ Write `contributions/<area>-<topic>-NN/works.json` and a `report.md` with every 
 
 It must report 0 errors. It checks the quotations, the codes, the places and that nobody is mixed with another work. It cannot tell whether the speaker or the summary is right. **Check who is spoken to**: in the first file two quotations had been given to the wrong person, and only reading the page again showed it.
 
+**The work is read in one pass.** In the same folder go `sayings.json`, with each passage taken apart into who says what ([how](SAYINGS.md)), and `pass.json`, with an answer to every question that is asked of a literary work ([how](READING_PASS.md)). They name the passages, characters and portrayals by the identifiers that `python3 tools/check_pass.py --ids contributions/<area>-<topic>-NN` prints. Then run `python3 tools/check_pass.py contributions/<area>-<topic>-NN`.
+
 What this record does not have yet is in the report of the first file: who listens, how bodies are described, and readings of what a scene does.

@@ -299,4 +299,8 @@ What a literary work says about a group goes in `works.json`, in a folder with i
 
 ## Who says what, and whether they say yes
 
-A petition tells what somebody else said, and a judge repeats it. To keep those voices apart, break the text down in `sayings.json`, in the same folder: who speaks inside whose words, what can be said, and whether they affirm it, deny it, put it in an "if" or order it. [docs/SAYINGS.md](../docs/SAYINGS.md) explains it, and `python3 tools/check_sayings.py --show contributions/<folder>` checks it. It never replaces the claims of the batch, and is not added to them.
+A petition tells what somebody else said, and a judge repeats it. To keep those voices apart, every new text is broken down in `sayings.json`, in the same folder: who speaks inside whose words, what can be said, and whether they affirm it, deny it, put it in an "if" or order it. [docs/SAYINGS.md](../docs/SAYINGS.md) explains it, and `python3 tools/check_sayings.py --show contributions/<folder>` checks it. It never replaces the claims of the batch, and is not added to them.
+
+## Everything was looked at
+
+`pass.json`, in the same folder, answers every question of [the list](../docs/READING_PASS.md#the-questions) for each text: `"filled"`, `"nothing"`, or for the judgements that need a second reader `{"not_done":"why"}`. `python3 tools/check_pass.py --start contributions/<folder>` prints one to finish. [The example](../contributions/example-area/pass.json) is complete.

@@ -6,7 +6,10 @@
 
 **Collect everything the first time.** The top priority is to gather the primary information broadly and in detail, in the report, so that nobody has to go back to the web page or the image when the database changes or grows. The whole rule is in [AGENTS.md](../AGENTS.md#the-third-rule-collect-everything-the-first-time).
 
+**One pass over each text.** Whoever reads a text fills, in that same pass, every table and field that the text has something to say about, and takes it apart into who says what. For each question of [the list](../docs/READING_PASS.md#the-questions) the answer is written down in `pass.json`, also when it is "nothing here". Nobody should ever have to go back to the document to fill a table.
+
 1. See everything we have: `python3 tools/find.py show P-…` (or `E-…`, `C-…`, `F-…`, `L-…`). Note which facts have a page and a quotation, which are marked `catalogue` or `deduced`, and what is absent.
+   Which questions were ever asked of its documents: `v_reading_pass` in the database. `not_asked` means that nobody has said whether they looked. An empty table proves nothing there.
 2. Go to its sources, with the shelfmark and the link that `show` prints. **Read the document again. Do not complete a record from its own summary**: if summary and document disagree, the document wins.
 3. If the record rests on a study, a catalogue entry or a search summary (`method`), **look for the document first**. When you have read it, enter the claims again with the document as source: the old ones stay, and the nearer source is what the reader sees. If you cannot reach it, add which document it is in `primary_sources`.
 4. Look for what is usually left out:
@@ -18,6 +21,8 @@
    - who said each thing and in which act (`said_in`), who decided (`decided_by`), for whom a lawyer speaks (`on_behalf_of`), the questions put to witnesses (`modality: asked`), the evidence (`proof`), who set it going (`started_by`), what was at stake (`at_stake`);
    - punishments and endings told only in the description of the event;
    - the person's own words.
+
+   When you have the document open again, do not fill only the hole you came for: make [the whole pass](../docs/READING_PASS.md) over it, take it apart, and write its `pass.json`. Then nobody has to open it a third time.
 5. Look for the person in other sources: every spelling, the spouse, the town, the notary, the next generation.
 6. Write a new folder in `contributions/` with its report. In the batch, name the existing record by its identifier wherever a key would go (this one is invented):
 

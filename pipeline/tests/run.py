@@ -143,6 +143,14 @@ def the_words_tell_whether_they_name_the_person():
     batch('read',links=[dict(claim=L[0][0],passage=L[0][1],relation='supports',reason='read beside the page')]); build('--incorporate')
     assert q('select relation,decided_by from passage_links where claim_id=? and passage_id=?',*L[0][:2]).count(('supports','reader'))==1 and not q("select 1 from passage_links where relation='not_judged' and claim_id=? and passage_id=?",*L[0][:2]),'a link that nobody had judged gives way to a reader who judged it'
 @test
+def a_gap_says_why_and_leaves_when_words_come():
+    f=B+'/data/support-gaps.tsv'; go=lambda **k:open(f,'w').write('claim\tcode\treport\n'+''.join(f'{i}\t{c_}\t\n' for i,c_ in k.items() if i))
+    reset(); build(); q1=lambda s:q(s)[0][0]; yes=q1("select claim_id from passage_links where relation='supports' and claim_id is not null"); no=q1("select id from claims where standing=1 and made_by='reader' and evidence='no_transcription_yet'")
+    go(**{yes:'words_fall_short',no:'own_deduction'}); build(); assert q('select claim_id,code,decided_by from support_gaps')==[(no,'not_checked','rule')],'words take the row away, and a deduction must be marked as inferred'
+    go(**{yes:'page_says_otherwise',no:'no_copy'}); build(); assert sorted(q('select claim_id,code,decided_by from support_gaps'))==sorted([(yes,'page_says_otherwise','reader'),(no,'no_copy','rule')])
+    dec(dict(id='g',type='refute',targets=[no])); build(); assert q('select claim_id from support_gaps')==[(yes,)],'only what stands'
+    go(**{no:'no_idea'}); assert build(ok=False).returncode; go(**{'H-000000000000':'no_copy'}); assert build(ok=False).returncode
+@test
 def a_name_stands_beside_the_persons_own_words():
     reset(); build()
     again(lambda d:d['claims'].extend([c('ines','group','COM.GITANO',key='n1',speaker='judge',stance='affirms',term_unconfirmed='gitana'),c('ines','group','COM.GITANO',key='n2',speaker='scholar',stance='affirms',term_unconfirmed='gitana'),c('ines','called','la fugada',key='n3',speaker='judge',term_unconfirmed='la fugada',src='s2')])); build()
@@ -274,6 +282,46 @@ def who_says_what_is_no_claim():
     vc('VO-000000000000'); assert build(ok=False).returncode; vc(vo); build(); assert q('select before,after from corrections where about=?',vo)==[('for_them',v['stands'])]
     for g in(dict(speaker='somebody else'),dict(stands='ours'),dict(work='WK-1'),dict(source=None),dict(through_es='x'),dict(year='1583')):
         put('data/sayings/voices.json',dict(schema=1,batch='voices',created_by='t',created_on='2026-12-27',reports=['t/r.md'],voices=[dict(v,**g)])); assert build(ok=False).returncode,g
+@test
+def every_table_and_field_is_asked_of_a_text():
+    import reading_pass as R,schema_def as D,vocabulary as V; seen={s for x in R.SECTIONS for s in x['seen'].split()}; why='put it in SECTIONS, OUTSIDE or ORDINARY of reading_pass.py (docs/READING_PASS.md, "When the model grows")'
+    left=set(D.TABLES)-{t for x in R.SECTIONS for t in x['tables'].split()}-set(R.OUTSIDE); assert not left,f'no question asks for the tables {left}: {why}'
+    left=set(V.VOCAB['predicate'])-{p for s in seen if s[:2]=='c:' for p in s[2:].split(',')}; assert not left,f'no question asks for the predicates {left}: {why}'
+    for kind,mark in(('root','b:'),('claim','c.'),('event','e.')):
+        left={k for k in VA.S[kind] if mark+k not in seen}-set(R.ORDINARY[kind]); assert not left,f'no question asks for the fields {left} of {kind}: {why}'; gone={s[2:] for s in seen if s[:2]==mark and s!='c:*'}|set(R.ORDINARY[kind]); assert not gone-set(VA.S[kind]),gone-set(VA.S[kind])
+    assert all(len(x)==7 and x['en'] and x['es'] and x['of'] in('document','work','both') for x in R.SECTIONS) and len(R.BY)==len(R.SECTIONS)
+@test
+def an_empty_table_can_be_told_from_one_nobody_looked_at():
+    import reading_pass as R; reset(); build(); a=dump(); src,pas=q("select source_id,id from passages where text=?",WORDS)[0]; A={k:'nothing' for k in R.asked('document')}; A.update(words='filled',judged={'not_done':'one reader'})
+    j=dict(schema=1,batch='pass-1',created_by='t',created_on='2026-12-29',reports=['t/r.md'],texts=[dict(sources=[src],read_on='2026-12-29',answers=A,left_out=[dict(passages=[pas],why='no_statement')])])
+    assert set(q('select distinct answer from v_reading_pass'))=={('not_asked',)}; put('data/pass/pass-1.json',j); build(); b=dump(); assert {t for t in a if a[t]!=b[t]}<={'reading_pass','passages_left_out','ledger'},[t for t in a if a[t]!=b[t]]
+    assert dict(q('select answer,count(*) from v_reading_pass where source_id=? group by 1',src))=={'filled':1,'not_done':1,'nothing':len(A)-2}; assert q("select why_en from reading_pass where answer='not_done'")==[('one reader',)]; assert q('select left_out,taken_apart from v_passages_apart where source_id=?',src)[0]==(1,0)
+    for f in(lambda x:x['answers'].pop('rules'),lambda x:x['answers'].update(rules='?'),lambda x:x['answers'].update(rules={'not_done':''}),lambda x:x['answers'].update(the_work='nothing'),lambda x:x.update(sources=['F-000000000000']),lambda x:x['left_out'][0].update(why='too long'),lambda x:x['left_out'][0].update(why='list'),lambda x:x['left_out'][0].update(why='list',like=pas)):
+        x=copy.deepcopy(j); f(x['texts'][0]); put('data/pass/pass-1.json',x); assert build(ok=False).returncode,'accepted'
+@test
+def a_text_half_read_is_named():
+    K=R+'/public-kit' if os.path.isdir(R+'/public-kit') else os.path.dirname(R); sys.path.append(K+'/tools'); import check_pass as C; d=M+'/half-1'
+    def look(f=lambda b,s,p:0,without=()):
+        J={n:json.load(open(f'{K}/contributions/example-area/{n}.json')) for n in('example-area','sayings','pass')}
+        for x in J.values(): x.update(batch='half-1',created_on='2026-12-29')
+        f(*J.values()); shutil.rmtree(d,ignore_errors=True); os.makedirs(d); [json.dump(x,open(f'{d}/{"half-1" if n=="example-area" else n}.json','w')) for n,x in J.items() if n not in without]; return C.check(d)
+    ans=lambda **k:lambda b,s,p:p['texts'][0]['answers'].update(k); one=lambda r,w:len(r[0])==1 and w in r[0][0]
+    E,A=look(); assert not E and len(A)==1,E
+    assert one(look(without=['pass']),'the pass is missing'); assert one(look(lambda b,s,p:p['texts'][0]['answers'].pop('goods')),'not considered: goods'); assert one(look(ans(goods='nothing')),'enters something there'); assert one(look(ans(rules='filled')),'nothing of this folder is there'); assert one(look(ans(rules={'not_done':'no time'})),'still to do')
+    def half(b,s,p): s['texts'].pop()
+    E,A=look(half); assert len(E)==1 and 'was not taken apart' in E[0],E
+    def left(b,s,p): i=s['texts'].pop()['passages']; p['texts'][0]['left_out']=[dict(passages=i,why='no_statement')]
+    assert not look(left)[0]; assert not look(lambda b,s,p:[x.update(created_on='2026-12-28') for x in(b,s)],without=['pass'])[0]
+    assert any('none of its words' in x for x in look(lambda b,s,p:b.pop('passages'))[0])
+    if os.path.isdir(K+'/docs'): assert not C.page(write=False),'run python3 tools/check_pass.py --page'
+    look(); assert set(C.start(d)['texts'][0]['answers'].values())=={'filled','?'} and any(i[:2]=='T-' for i,_ in C.identifiers(d))
+@test
+def a_work_and_its_words_come_together():
+    K=R+'/public-kit' if os.path.isdir(R+'/public-kit') else os.path.dirname(R); sys.path.append(K+'/tools'); import check_pass as C,check_sayings as CS,glob
+    p=next(p for p in sorted(glob.glob(K+'/contributions/*/works.json')) if json.load(open(p)).get('portrayals')); w=json.load(open(p)); d=M+'/work-1'; os.makedirs(d,exist_ok=True); w.update(batch='work-1',created_on='2026-12-29'); json.dump(w,open(d+'/works.json','w'))
+    i=hid('WP','work-1','passages',w['passages'][0]['key']); words=w['passages'][0]['text'].split(' // ')[0][:25].rsplit(' ',1)[0]; text=dict(key='t',work_passages=[i],readers=1,read_on='2026-12-29',sayings=[dict(key='y1',inside=None,force='tells',voice='nobody',roles=[dict(role='speaker',who='the narrator')])],statements=[dict(key='s1',subject='x',relation='is',object='y',kind='like',holds='not_said')],stances=[dict(key='c1',saying='y1',statement='s1',stance='affirms',words=words)])
+    json.dump(dict(schema=1,batch='work-1',created_by='t',created_on='2026-12-29',reports=['example-area/report.md'],texts=[text]),open(d+'/sayings.json','w')); r=CS.check(d); assert not r[0],r[0][:3]
+    r=C.check(d); assert sum('the pass is missing' in x for x in r[0])==len(w['works']) and sum('was not taken apart' in x for x in r[0])==len(w['passages'])-1
 @test
 def a_date_with_one_limit_does_not_borrow_the_other_from_the_event():
     reset(); build(); again(lambda d:d['claims'].append(c('ines','takes_part_in','witness','trial',date='..1500-11-30',key='early')))
