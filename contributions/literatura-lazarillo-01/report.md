@@ -38,6 +38,25 @@ Un pregonero de Toledo escribe su vida a alguien a quien llama «Vuestra Merced�
 - La orden del ayuntamiento no se cita: la cuenta Lázaro.
 - Todo está dentro de la voz de Lázaro, y a él lo inventó alguien que no firma. Que hable un pobre no quiere decir que lo escribiera un pobre.
 
+## Lo que juzgaron dos lectores
+
+El segundo lector, en el hilo del análisis del discurso, leyó las mismas fichas sin ver las respuestas del primero. Los dos son el mismo modelo de IA, así que coincidir prueba poco.
+
+| Qué se juzga | Coinciden | De |
+| --- | --- | --- |
+| Sexo | 22 | 22 |
+| Rango | 20 | 22 |
+| De qué vive | 20 | 22 |
+| Si cambia, y cómo acaba | 22 | 22 |
+| Cómo lo trata la obra | 13 | 16 |
+| Qué poder tiene quien habla sobre aquellos de quienes habla | 50 | 53 |
+| Si las palabras hablan a favor o en contra | 46 | 53 |
+
+Las diferencias se resolvieron con las reglas y no por quién leyó primero. En `sayings.json` quedan las dos lecturas y la razón. Se siguió la segunda en cinco: el trato a la mujer de Lázaro (no se puede decir), «padecio persecucion por justicia» (no se puede decir si defiende o se burla), «la triste se esforçô» (a favor), y dos sobre el poder de quien habla.
+
+En rango y modo de vida se mantuvo la primera en las tres personas en que diferían: el hermano pequeño tiene el rango de su casa, porque el texto da el de su madre; de la vieja que ensalmaba no se dice de qué vive; y el escudero vive de limosna, aunque sea otro quien la pide.
+
+Además, el segundo lector desmontó desde cero dos textos de siete, sacados a suerte. En «esclavo» salieron las mismas afirmaciones. En «padre-y-madre» vio dos cosas que faltaban y se han añadido: que confesar es también decir, y que «sangrias» encierra la acusación de robar. Lo que le faltaba a él, las razones que unen unas frases con otras, ya estaba.
 
 ## Rango y modo de vida
 
