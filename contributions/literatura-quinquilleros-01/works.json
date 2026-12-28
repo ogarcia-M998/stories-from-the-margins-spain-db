@@ -286,6 +286,70 @@
    "image": 32,
    "text": "¡Ah! señora marquesa...",
    "read_from": "image"
+  },
+  {
+   "key": "tq-10-b",
+   "edition": "rod1865",
+   "page": "p. 10",
+   "image": 12,
+   "text": "Trae al brazo una\ngran cesta de quincalla y encajes.",
+   "read_from": "image"
+  },
+  {
+   "key": "tq-10d-b",
+   "edition": "rod1865",
+   "page": "p. 10",
+   "image": 12,
+   "text": "Pues mejor estarias fijo en un sitio.\nTOMÁS. Esa es mi única ambicion. Tener una tienda fija",
+   "read_from": "image"
+  },
+  {
+   "key": "tq-26-b",
+   "edition": "rod1865",
+   "page": "p. 26",
+   "image": 28,
+   "text": "¿Un comerciante tan rico como usted necesita hablar\ná un pobre tendero?",
+   "read_from": "image"
+  },
+  {
+   "key": "tq-26b-b",
+   "edition": "rod1865",
+   "page": "p. 26",
+   "image": 28,
+   "text": "¿Y dónde pongo yo mi taller de encuadernacion y mi\ntienda de quincalla?",
+   "read_from": "image"
+  },
+  {
+   "key": "tq-45-b",
+   "edition": "rod1865",
+   "page": "p. 45",
+   "image": 47,
+   "text": "era un mozo gastador\nque consumia en francachelas cuanto ganaba...",
+   "read_from": "image"
+  },
+  {
+   "key": "tq-45b-b",
+   "edition": "rod1865",
+   "page": "p. 45",
+   "image": 47,
+   "text": "Y si hoy me veo hecho un comerciante de la\nPuerta del Sol con treinta y cuatro mil reales en cartera\ny la casa puesta; todo te lo debo á tí",
+   "read_from": "image"
+  },
+  {
+   "key": "tq-68c-b",
+   "edition": "rod1865",
+   "page": "p. 68",
+   "image": 70,
+   "text": "Si, que su figura y su presencia...",
+   "read_from": "image"
+  },
+  {
+   "key": "tq-70-b",
+   "edition": "rod1865",
+   "page": "p. 70",
+   "image": 72,
+   "text": "para ser un hombre distinguido\nsolo le falta á usted...\nTOMÁS. ¿Hablar mejor?\nMATILDE. No, cambiar de sastre.",
+   "read_from": "image"
   }
  ],
  "characters": [
@@ -1389,6 +1453,248 @@
      "stance": "affirmed",
      "what_es": "honradez",
      "what_en": "honesty"
+    }
+   ]
+  },
+  {
+   "key": "tomasq-p27",
+   "work": "tomasq",
+   "passage": "tq-10-b",
+   "words": "gran cesta de quincalla y encajes",
+   "voice_in_work": "stage_direction",
+   "about": [
+    "tomas"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Así entra en escena: con la tienda al brazo.",
+   "gist_en": "This is how he comes on: with his shop on his arm.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "OCC.QUINCALLERO"
+   ],
+   "bases": [
+    {
+     "basis": "occupation",
+     "words": "quincalla y encajes",
+     "told": "stated",
+     "use": "sign",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "tomasq-p28",
+   "work": "tomasq",
+   "passage": "tq-10d-b",
+   "words": "Esa es mi única ambicion. Tener una tienda fija",
+   "voice_in_work": "character",
+   "about": [
+    "tomas"
+   ],
+   "name_use": "untouched",
+   "gist_es": "No quiere andar siempre: quiere parar.",
+   "gist_en": "He does not want to walk for ever: he wants to settle.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "tomas",
+   "groups": [
+    "OCC.QUINCALLERO"
+   ],
+   "bases": [
+    {
+     "basis": "residence",
+     "words": "una tienda fija",
+     "told": "stated",
+     "use": "against",
+     "sure": 2,
+     "note_es": "Tener tienda fija es dejar de ser vendedor de camino."
+    }
+   ]
+  },
+  {
+   "key": "tomasq-p29",
+   "work": "tomasq",
+   "passage": "tq-26-b",
+   "words": "un pobre tendero",
+   "voice_in_work": "character",
+   "about": [
+    "tomas"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Su rango, dicho por él.",
+   "gist_en": "His standing, in his own words.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "tomas",
+   "note_es": "Lo dice por cortesía ante un comerciante rico.",
+   "groups": [
+    "OCC.QUINCALLERO"
+   ],
+   "bases": [
+    {
+     "basis": "poverty",
+     "words": "pobre",
+     "told": "stated",
+     "use": "sign",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "tomasq-p30",
+   "work": "tomasq",
+   "passage": "tq-26b-b",
+   "words": "mi taller de encuadernacion y mi\ntienda de quincalla",
+   "voice_in_work": "character",
+   "about": [
+    "tomas"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Ya tiene tienda fija y dos oficios.",
+   "gist_en": "He now has a fixed shop and two trades.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "tomas",
+   "groups": [
+    "OCC.QUINCALLERO"
+   ],
+   "bases": [
+    {
+     "basis": "occupation",
+     "words": "tienda de quincalla",
+     "told": "stated",
+     "use": "sign",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "tomasq-p31",
+   "work": "tomasq",
+   "passage": "tq-45-b",
+   "words": "un mozo gastador\nque consumia en francachelas cuanto ganaba",
+   "voice_in_work": "character",
+   "about": [
+    "tomas"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Cómo vivía cuando iba por los pueblos.",
+   "gist_en": "How he lived when he went from village to village.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "tomas",
+   "groups": [
+    "OCC.QUINCALLERO"
+   ],
+   "attributes": [
+    {
+     "words": "gastador",
+     "stance": "affirmed",
+     "what_es": "gastaba lo que ganaba",
+     "what_en": "spent all he earned"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "conduct",
+     "words": "consumia en francachelas cuanto ganaba",
+     "told": "stated",
+     "use": "sign",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "tomasq-p32",
+   "work": "tomasq",
+   "passage": "tq-45b-b",
+   "words": "un comerciante de la\nPuerta del Sol con treinta y cuatro mil reales en cartera",
+   "voice_in_work": "character",
+   "about": [
+    "tomas"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Su rango quince años después.",
+   "gist_en": "His standing fifteen years later.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "tomas",
+   "groups": [
+    "OCC.QUINCALLERO"
+   ],
+   "attributes": [
+    {
+     "words": "comerciante",
+     "stance": "affirmed",
+     "what_es": "es comerciante",
+     "what_en": "is a merchant"
+    }
+   ]
+  },
+  {
+   "key": "tomasq-p33",
+   "work": "tomasq",
+   "passage": "tq-68c-b",
+   "words": "su figura y su presencia",
+   "voice_in_work": "character",
+   "about": [
+    "tomas"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Lo quieren echar por el aspecto, hasta que ven los billetes.",
+   "gist_en": "They want to turn him out for his looks, until they see the banknotes.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "OCC.QUINCALLERO"
+   ],
+   "bases": [
+    {
+     "basis": "dress",
+     "words": "su figura y su presencia",
+     "told": "inferred",
+     "use": "against",
+     "sure": 2,
+     "note_es": "Se entiende que es por la ropa y las maneras."
+    }
+   ],
+   "speaker": "lopez"
+  },
+  {
+   "key": "tomasq-p34",
+   "work": "tomasq",
+   "passage": "tq-70-b",
+   "words": "para ser un hombre distinguido\nsolo le falta á usted...\nTOMÁS. ¿Hablar mejor?\nMATILDE. No, cambiar de sastre.",
+   "voice_in_work": "character",
+   "about": [
+    "tomas"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Con dinero, la diferencia queda en la ropa.",
+   "gist_en": "With money, the difference comes down to clothes.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "matilde",
+   "groups": [
+    "OCC.QUINCALLERO"
+   ],
+   "attributes": [
+    {
+     "words": "¿Hablar mejor?",
+     "stance": "affirmed",
+     "what_es": "habla mal",
+     "what_en": "speaks badly",
+     "note_es": "Lo supone él de sí mismo."
+    }
+   ],
+   "bases": [
+    {
+     "basis": "dress",
+     "words": "cambiar de sastre",
+     "told": "stated",
+     "use": "against",
+     "sure": 3
     }
    ]
   }

@@ -299,3 +299,4 @@ satisfecho de la confianza pública
 ## Pistas
 
 - **La obra de la que puede venir «El mendigo de Bruselas».** Pasa en Flandes, con nombres franceses y flamencos, y la portada no da autor. Podría ser una traducción, pero el impreso no lo dice. Habría que buscarlo en las carteleras de Barcelona de 1829. Visto en: portada de la edición de 1829.
+- **«Los tunos perseguidos», sainete (Valencia, José Ferrer de Orga).** Leído entero en el texto hecho por máquina. Tres tunos fingen ser un novio y su paje y acaban presos. A uno lo conocen por un tunante «que anda a la sopa en los Conventos». No se ha metido porque la obra no los une a ningún grupo de la base. Visto en: https://archive.org/details/saynetenuevointi00ferr_38.
