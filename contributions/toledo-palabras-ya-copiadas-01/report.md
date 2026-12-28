@@ -1,0 +1,1243 @@
+# Toledo trials: which copied words carry which statement
+
+This batch ties 548 statements, from 8 trials of the Inquisition of Toledo, to words already copied from their documents. It adds no new statement, person or passage.
+
+When these trials were entered, each statement was given the words it rests on, but nobody marked whether the words carry the whole statement. The links stood as "not judged". For this batch the 1,122 statements of nine sources were read one by one beside their words. No archive and no page was opened.
+
+## How it was judged
+
+- A link is marked `supports` only when the words themselves say the statement: who, and what they did or were. "Este testigo", "esta" or "yo" counts as a name when the passage shows who is speaking.
+- A bare name or a signature does not prove a role, and is left out. A signature does prove that the person signed.
+- 574 statements stay as "not judged". Their words lack the name, the place, the role or a part of the value, or the statement was left out in doubt. They are listed at the end of each source. This does not mean that they are false: the rest of the trial may say it, and longer words can be linked later.
+- One reader judged them, an AI model. Nobody else has checked them yet.
+
+## 1. AHN, Inquisición, 234, Exp.24
+
+- **Source in the database:** F-a4ac6ea7f7e2, Proceso de fe de Elena de Céspedes
+- **Link:** https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4580314
+- **Read:** not opened again.
+
+### Tied (189)
+
+- `H-c83e719fd0ac` (passage T-6d76700ac5bf) Francisco de Quero Ayllón, takes part in: La Inquisición de Toledo pide a Ocaña el proceso de Eleno de Céspedes, y la causa pasa a Toledo: «se entregue a françisco de quero ayllon»
+- `H-3dea7bb97905` (passage T-acbcc3c4fc81) Juan Caro de Corrales, tied to: Antonio de Mantilla, médico: «Juan caro de corrales en n(onbr)e del dotor A(ntoni)o man tilla»
+- `H-c28a007bdfaf` (passage T-4dc694b4d851) Juan Caro de Corrales, takes part in: La justicia de Ocaña prende al doctor Mantilla, por haber declarado que Eleno de Céspedes era hombre: «la p(resen)to ju(an) caro en n(onbr)e de su parte»
+- `H-0e6482f7efb7` (passage T-0ef162230814) Lorencio Gómez, procurador, takes part in: El alguacil Andrés de Liñán acusa a Eleno de Céspedes y a María del Caño de sodomía, y pide las penas más graves: «Lorencio gomez en n(onbr)e de andres de linan»
+- `H-7da138c7f466` (passage T-31975de3cd2a) Felipe de Miranda, alcalde mayor de Ocaña, takes part in: El alguacil Andrés de Liñán acusa a Eleno de Céspedes y a María del Caño de sodomía, y pide las penas más graves: «ante el l(icencia)do felipe de myranda»
+- `H-a2f5eef9de5d` (passage T-5030c49284bf) Eleno de Céspedes, signature: Firma la carta a Pedro López: «Eleno de cespedes»
+- `H-dd1367d9d1ee` (passage T-ec160411be5f) Eleno de Céspedes, takes part in: Eleno de Céspedes manda desde la cárcel su ropilla a Villarrubia, para que se la vendan: «enbie a v(uestra) m(erced) mi rropilla por la grande nesecidadad de dineros que yo tenia»
+- `H-337430828884` (passage T-aa50bb92e80a) Alonso Navarro, escribano real, takes part in: El alcalde mayor de Ocaña manda buscar en Villarrubia la ropa y el dinero de Eleno de Céspedes: «yo el d(ic)ho al(ons)o navarro es(criba)no rreal»
+- `H-5d5fe2b2deed` (passage T-bc9743253353) Eleno de Céspedes, takes part in: Eleno de Céspedes cura a dos niños quebrados y a otro muchacho en casa de Pedro López, en Villarrubia: «le curo dos nyños que tienes en su casa quebrados»
+- `H-6726cd3eb89c` (passage T-bc9743253353) Los dos niños quebrados de casa de Pedro López, en Villarrubia, tied to: Pedro López, de Villarrubia: «le curo dos nyños que tienes en su casa quebrados»
+- `H-6e57f1a17c9a` (passage T-bc9743253353) Eleno de Céspedes, tied to: Los dos niños quebrados de casa de Pedro López, en Villarrubia: «los curo çiertos dias con vnas vendas a manera de bragueros»
+- `H-f6c5ba41dea7` (passage T-bc9743253353) Pedro López, de Villarrubia, takes part in: Eleno de Céspedes cura a dos niños quebrados y a otro muchacho en casa de Pedro López, en Villarrubia: «entendien do q(ue) le avia de dar sanos los nyños»
+- `H-c6905cd01b08` (passage T-c7a28c1002de) Pedro López, de Villarrubia, takes part in: Eleno de Céspedes manda desde la cárcel su ropilla a Villarrubia, para que se la vendan: «a este t(estig)o se lo enbio con vn moço de ocaña»
+- `H-40d71c1c8b46` (passage T-aa50bb92e80a) Pedro Cabeza, de Villarrubia, takes part in: Eleno de Céspedes cura una postema a Pedro Cabeza, en Villarrubia, por doscientos reales: «vna postema q(ue) le salio en el cabo de la tripa e le curo mas de dos meses e no le acabo de sanar»
+- `H-43f6332cc2bb` (passage T-aa50bb92e80a) Pedro Cabeza, de Villarrubia, tied to: Eleno de Céspedes: «curava a este t(estig)o de vna postema»
+- `H-70d6b50ebb86` (passage T-aa50bb92e80a) Eleno de Céspedes, takes part in: Eleno de Céspedes cura una postema a Pedro Cabeza, en Villarrubia, por doscientos reales: «curava de çuruxia e curava a este t(estig)o»
+- `H-8a5b79fa2ef7` (passage T-1a212665f839) Juan Díaz, alguacil de Villarrubia, tied to: Eleno de Céspedes: «le deve diez e siete rr(eale)s q(ue) le dio p(ar)a comer»
+- `H-f736a4966324` (passage T-1a212665f839) Juan Díaz, alguacil de Villarrubia, takes part in: La justicia de Villarrubia prende a Eleno de Céspedes, antes de que le lleven a Ocaña: «estando presa la d(ic)ha hellena de çespedes en su casa por la justiçia desta d(ic)ha villa»
+- `H-0c120e347eff` (passage T-1d080a95f5f7) Íñigo Ordóñez, takes part in: La Inquisición de Toledo pide a Ocaña el proceso de Eleno de Céspedes, y la causa pasa a Toledo: «ante mi Iñigo ordoñez s(ecretari)o»
+- `H-281ac9bd4d33` (passage T-1d080a95f5f7) Eleno de Céspedes, takes part in: La Inquisición de Toledo pide a Ocaña el proceso de Eleno de Céspedes, y la causa pasa a Toledo: «baya a la Villa de ocaña y trayga presa a la d(ic)ha Elena de cespedes»
+- `H-543ecd4ddc61` (passage T-1d080a95f5f7) Lope de Mendoza, takes part in: La Inquisición de Toledo pide a Ocaña el proceso de Eleno de Céspedes, y la causa pasa a Toledo: «los señores Inq(uisidor)es don Rodrigo y don lope de mendoza»
+- `H-a216c59c9b32` (passage T-1d080a95f5f7) María del Caño, takes part in: La Inquisición de Toledo pide a Ocaña el proceso de Eleno de Céspedes, y la causa pasa a Toledo: «a la d(ic)ha maria del caño ansi mismo la ynbie el comis(ari)o de ocaña presa»
+- `H-e047a846dd21` (passage T-1d080a95f5f7) Rodrigo de Mendoza, takes part in: La Inquisición de Toledo pide a Ocaña el proceso de Eleno de Céspedes, y la causa pasa a Toledo: «los señores Inq(uisidor)es don Rodrigo y don lope de mendoza»
+- `H-106d8b31f3a1` (passage T-a154221e2b79) Jusepe Pantoja, takes part in: Dos consultores dicen que el caso de Eleno de Céspedes toca a la Inquisición: «Joseppe pantoja s(ecretari)o»
+- `H-382eb108dc23` (passage T-a154221e2b79) Eleno de Céspedes, takes part in: Dos consultores dicen que el caso de Eleno de Céspedes toca a la Inquisición: «la d(ic)ha Ana de çespedes siendo muger»
+- `H-47a8a82e3c53` (passage T-a154221e2b79) Lope de Mendoza, takes part in: Dos consultores dicen que el caso de Eleno de Céspedes toca a la Inquisición: «Inqui(sid)or don lope de mendoça que a la sazon estava solo en el tribunal»
+- `H-164d8c947bab` (passage T-9f90a1758bd8) Felipe de Miranda, alcalde mayor de Ocaña, takes part in: Primera confesión de Eleno de Céspedes en la cárcel de Ocaña: «el ll(icencia)do felipe de miranda su al(ca)l(d)e mayor»
+- `H-345226504f43` (passage T-9f90a1758bd8) Francisca de Medina, esclava de Benito de Medina, death: Había muerto antes de junio de 1587: «p(er)o hern(ande)z y de fran(cis)ca de medina difuntos»
+- `H-a895076eb5c0` (passage T-590ec4ae041d) Martín Jufre de Loaysa, gobernador de Ocaña, takes part in: Causa de la justicia de Ocaña contra Eleno de Céspedes y María del Caño: «ante don martin jufre de loaysa gobernador»
+- `H-e7f00fded5f2` (passage T-9f90a1758bd8) Pero Hernández, labrador de Alhama, death: Eleno dice que ha muerto: «p(er)o hern(ande)z y de fran(cis)ca de medina difuntos»
+- `H-f3f44dfec51f` (passage T-590ec4ae041d) Causa de la justicia de Ocaña contra Eleno de Céspedes y María del Caño, started by: Andrés de Liñán, alguacil de Ocaña: «denunçiaba e denunçio de eleno de çesp(e)des»
+- `H-7dd27d1153c1` (passage T-e820585070c6) Eleno de Céspedes, was in: Jaén: «no a estado en ella ny la a visto en su bida»
+- `H-9f8b5ccc34a3` (passage T-7db629a9153f) Eleno de Céspedes, gender reading: El nombre tiene sexo: el alcalde mayor dice que Eleno no se usa, y que Elena es de mujer: «el de elena es nonbre cono çido de muger y no de onbre»
+- `H-9c0160f7c75e` (passage T-db62c75f4d1d) P-63b248557d12, takes part in: Primera confesión de Eleno de Céspedes en la cárcel de Ocaña: «x(risto)bal d[...] escriu(an)o»
+- `H-cac2b0fcb1b6` (passage T-336e4249a2e2) Eleno de Céspedes, signature: Firma la primera confesión: «Eleno de çespedes»
+- `H-752330082ec9` (passage T-ff9bcc6cc281) Eleno de Céspedes, takes part in: El alguacil secuestra los bienes de Eleno de Céspedes en casa de Juan González, en Ocaña: «le secresto en el los bienes»
+- `H-82a406354ba3` (passage T-ebc61378f332) Martín Jufre de Loaysa, gobernador de Ocaña, takes part in: El alguacil secuestra los bienes de Eleno de Céspedes en casa de Juan González, en Ocaña: «don martin jufre de loaysa gobernador desta prob(inci)a m(an)do»
+- `H-a19e7c77eb6c` (passage T-92d30eb901a2) Juan González, vecino de Ocaña, takes part in: El alguacil secuestra los bienes de Eleno de Céspedes en casa de Juan González, en Ocaña: «puso los d(ic)hos bienes en depos(i)to en poder de ju(an) gon çalez»
+- `H-9d30057c5db5` (passage T-6509d4fcb1de) Juan de Medina, hermano de Eleno de Céspedes, sibling of: Eleno de Céspedes: «Juan de medina hijo de su madre de este»
+- `H-c6f47e0f9820` (passage T-6509d4fcb1de) Lope de Mendoza, takes part in: Causa de la Inquisición de Toledo contra Eleno de Céspedes, por casarse con una mujer y decir que tuvo dos naturas: «Inqui(sid)or. don lope de mendoça»
+- `H-da452de5a9ea` (passage T-6509d4fcb1de) Francisca de Medina, esclava de Benito de Medina, mother of: Eleno de Céspedes: «fran(cis)ca de medina su m(adr)e fue esclaua de benito de m(edin)a»
+- `H-03fa11008b3d` (passage T-84bd29c3940d) Cristóbal Lombardo, takes part in: En Alhama casan a Eleno de Céspedes, a los dieciséis años, con Cristóbal Lombardo, albañil de Jaén: «siendo esta de diez y seis años la casaron sus pa dres en Alama con christoual lombardo albañir»
+- `H-1ad86ef3f9f1` (passage T-84bd29c3940d) Eleno de Céspedes, takes part in: En Alhama casan a Eleno de Céspedes, a los dieciséis años, con Cristóbal Lombardo, albañil de Jaén: «siendo esta de diez y seis años la casaron sus pa dres en Alama con christoual lombardo albañir»
+- `H-2a11a8694ee1` (passage T-84bd29c3940d) María de Paz, takes part in: Eleno de Céspedes y María del Caño se casan y velan en San Benito de Yepes: «siendo padrinos de esta agustin del castillo y maria de paz»
+- `H-61845662eae4` (passage T-84bd29c3940d) Cristóbal, hijo de Eleno de Céspedes y de Cristóbal Lombardo, takes part in: Nace Cristóbal, hijo de Eleno de Céspedes y de Cristóbal Lombardo: «del tubo Vn hijo. q(ue) se llamo tambien christoual»
+- `H-8eef5915e0f8` (passage T-84bd29c3940d) Agustín del Castillo, de Yepes, takes part in: Eleno de Céspedes y María del Caño se casan y velan en San Benito de Yepes: «siendo padrinos de esta agustin del castillo y maria de paz»
+- `H-91b0906ce8aa` (passage T-84bd29c3940d) Doctor Vaca, cura de Ciempozuelos, takes part in: Eleno de Céspedes y María del Caño se desposan en Ciempozuelos: «los desposo El cura de çient poçuelos»
+- `H-e4b630c866db` (passage T-84bd29c3940d) Cristóbal Lombardo, spouse of: Eleno de Céspedes: «siendo esta de diez y seis años la casaron sus pa dres en Alama con christoual lombardo albañir»
+- `H-4616c409588d` (passage T-a6dfbb40933e) Benito de Medina, de Alhama de Granada, father of: Ana Daza: «Vna hija de su amo de esta q(ue). se llamaua Ana daça»
+- `H-b403c406390b` (passage T-a6dfbb40933e) Benito de Medina, de Alhama de Granada, spouse of: Elena de Céspedes, mujer de Benito de Medina: «la mu ger del d(ic)ho su amo que se llamaua Elena de çes pedes»
+- `H-e1681b882adf` (passage T-fd0bc0fff3f9) P-709e662c317a, employer of: Eleno de Céspedes: «asento en casa del Raçionero sant miguel»
+- `H-f4aee6aaa669` (passage T-fd0bc0fff3f9) P-22e9eff15479, teacher of: Eleno de Céspedes: «aprendio a tejer en casa de esta donde la yba a en señar Vn maestro que se llamaua castillo»
+- `H-17616037de7f` (passage T-5fc1d6560b9f) En Jerez prenden a Eleno de Céspedes por tirar un puñal al rufián Heredia, cause of: Eleno de Céspedes deja el hábito de mujer y toma el de hombre, para que no le conozcan: «por ame naças que la auia hecho El d(ic)ho heredia y otros Ru fianes sus compañeros por disfraçarse»
+- `H-2619bedbb2c4` (passage T-5fc1d6560b9f) P-48f656d8bc69, takes part in: Eleno de Céspedes deja el hábito de mujer y toma el de hombre, para que no le conozcan: «por ame naças que la auia hecho El d(ic)ho heredia y otros Ru fianes»
+- `H-999e65c3b3d2` (passage T-5fc1d6560b9f) Eleno de Céspedes, takes part in: Eleno de Céspedes deja el hábito de mujer y toma el de hombre, para que no le conozcan: «por disfraçarse esta de termino de andar en auito de hombre y dejo El de muger q(ue) hasta alli siempre truxo»
+- `H-ad08e89387a4` (passage T-5fc1d6560b9f) Cantan Marino (nombre dudoso), employer of: Eleno de Céspedes: «asento con cantan marino por moço de la branza»
+- `H-c8fa4b4fd7fa` (passage T-5fc1d6560b9f) Eleno de Céspedes, takes part in: El corregidor de Arcos manda a Eleno de Céspedes que se vista de mujer: «porque El corregidor sauia que esta hera muger la mando se pusiese en su abito y esta se puso Vn faldellin como muger»
+- `H-25dd6b0a822c` (passage T-85827608da96) Eleno de Céspedes, takes part in: En Jerez examinan de sastre a Eleno de Céspedes, y en el título ponen «sastra»: «se examino de sastre en Jerez. de la frontera. aunque en el titulo pu sieron sastra. por conozer que era esta muger»
+- `H-4b3c66c5385f` (passage T-85827608da96) Luis Ponce de León, capitán en la guerra de Granada, tied to: Eleno de Céspedes: «asento por soldado en la compa ñia de don luis ponçe de leon»
+- `H-a26fcd6de6cc` (passage T-85827608da96) Luis Ponce de León, capitán en la guerra de Granada, takes part in: Eleno de Céspedes va como soldado a la guerra de Granada, en la compañía de don Luis Ponce de León: «compa ñia de don luis ponçe de leon»
+- `H-ba9db27a7f9f` (passage T-85827608da96) Eleno de Céspedes, takes part in: Un vecino de Arcos paga a Eleno de Céspedes para que vaya por él a la guerra de Granada: «a esta se lo pago bien Vn vezino de los quintados y fue a la guerra por El segunda Vez»
+- `H-ca13f0d5f8ca` (passage T-85827608da96) Eleno de Céspedes, takes part in: Eleno de Céspedes va como soldado a la guerra de Granada, en la compañía de don Luis Ponce de León: «boluio a dejar El auito de muger y se puso otra Vez El auito de hombre llamandose siempre çespedes y asento por soldado»
+- `H-d03ab735dba9` (passage T-85827608da96) Eleno de Céspedes, tied to: P-2c12d8c8ff39: «hasta que Riño alli con Vn Regidor que se llamaua fulano bara»
+- `H-fc9ee6833943` (passage T-85827608da96) P-33b1beb5605d, takes part in: Un vecino de Arcos paga a Eleno de Céspedes para que vaya por él a la guerra de Granada: «a esta se lo pago bien Vn vezino de los quintados y fue a la guerra por El segunda Vez»
+- `H-f6ca5320c88c` (passage T-b87b0ac6417d) P-efc0a17eeb40, tied to: Eleno de Céspedes: «tomo amistad con Vn balençiano zurujano y le lleuo a su casa por guesped»
+- `H-5849efa481fc` (passage T-a275612c5235) Francisco del Caño, tied to: Eleno de Céspedes: «fue Guesped del d(ic)ho fran(cis)co del caño suegro de esta y le Regalaron alli mucho a esta»
+- `H-885cab40a2d9` (passage T-42219c613ed2) María del Caño, takes part in: El vicario de Madrid pregunta a Eleno de Céspedes si es capón, y le da licencia para las amonestaciones: «pidio por muger a la d(ic)ha Maria del caño»
+- `H-9b428d74d7dc` (passage T-42219c613ed2) Eleno de Céspedes, takes part in: Primera audiencia: Eleno de Céspedes cuenta su vida a la Inquisición de Toledo: «fue tray da de su carçel. la d(ic)ha Elena de çespedes»
+- `H-d18b6537366d` (passage T-42219c613ed2) Lope de Mendoza, takes part in: Primera audiencia: Eleno de Céspedes cuenta su vida a la Inquisición de Toledo: «Inqui(sid)or. don lope de mendoza»
+- `H-042dc5cc7f75` (passage T-387c92966d19) Eleno de Céspedes, takes part in: Eleno de Céspedes se hace lavatorios y sahumerios en Yepes, para cerrar su natura de mujer: «esta hizo çiertos labatorios con bino y ba laustias y alcoól y otros muchos Remedios y sa humerios para uer si podria çerrar su propia na tura de muger»
+- `H-1e3c88463e7e` (passage T-387c92966d19) Juan Bautista Neroni, vicario general de Madrid, takes part in: Isabel Ortiz pide a Eleno de Céspedes por marido, al oír las amonestaciones, y después se aparta: «Vino delante del Vicario de madrid. a apartarse»
+- `H-4803870451e6` (passage T-387c92966d19) Juan Bautista Neroni, vicario general de Madrid, takes part in: El vicario de Madrid pregunta a Eleno de Céspedes si es capón, y le da licencia para las amonestaciones: «dijeron abiendo Visto a esta que hera hombre y que no hera capon. y El d(ic)ho Vicario dio liçençia a esta para q(ue) se amonestasen»
+- `H-6a6b6b82ba81` (passage T-387c92966d19) Eleno de Céspedes, takes part in: El vicario de Madrid manda que dos médicos de la corte miren a Eleno de Céspedes, porque corre fama de que es macho y hembra: «El Vicario mando q(ue) biesen a esta dos me dicos de la corte y q(ue) prouera justiçia»
+- `H-6fcaaaa09cd9` (passage T-387c92966d19) Eleno de Céspedes, takes part in: Isabel Ortiz pide a Eleno de Céspedes por marido, al oír las amonestaciones, y después se aparta: «pidio a esta por marido diçiendo q(ue) esta le auia dado palabra de casamiento»
+- `H-911a2fb8efa4` (passage T-387c92966d19) Francisco Pantoja, secretario del vicario de Toledo, takes part in: Eleno de Céspedes pide al vicario de Toledo que le miren allí, y le mandan de vuelta a Madrid: «Ante Pantoja El secretario»
+- `H-a9cd4ad06d83` (passage T-387c92966d19) Eleno de Céspedes, sex: male: «dijeron abiendo Visto a esta que hera hombre y que no hera capon»
+- `H-c7f32d53474a` (passage T-387c92966d19) P-2e9e85ded987, takes part in: Eleno de Céspedes pide al vicario de Toledo que le miren allí, y le mandan de vuelta a Madrid: «fue su letrado El Doctor de Toro»
+- `H-c83062b88532` (passage T-387c92966d19) Doctor Vaca, cura de Ciempozuelos, takes part in: Isabel Ortiz pide a Eleno de Céspedes por marido, al oír las amonestaciones, y después se aparta: «El d(ic)ho cura de çient poçuelos los publico»
+- `H-c8e06c157d05` (passage T-387c92966d19) Los tres o cuatro hombres que miraron a Eleno de Céspedes en Madrid, por orden del vicario, takes part in: El vicario de Madrid pregunta a Eleno de Céspedes si es capón, y le da licencia para las amonestaciones: «dijeron abiendo Visto a esta que hera hombre»
+- `H-f56d87b027e3` (passage T-387c92966d19) P-41c2e790fc30, takes part in: Eleno de Céspedes pide al vicario de Toledo que le miren allí, y le mandan de vuelta a Madrid: «siendo su procurador de esta morales»
+- `H-0a31ca450429` (passage T-28d5da9b05cc) Juan Gutiérrez, letrado de Yepes, takes part in: Diez hombres miran a Eleno de Céspedes en Yepes, a la luz de una vela, y declaran que no tiene sexo de mujer: «q(ue) le ordeno. Ju(an) Gutierrez. letrado de yepes»
+- `H-90d9204e985f` (passage T-28d5da9b05cc) Los diez hombres que miraron a Eleno de Céspedes en Yepes: cirujanos, médicos y otros vecinos, takes part in: Diez hombres miran a Eleno de Céspedes en Yepes, a la luz de una vela, y declaran que no tiene sexo de mujer: «afirmando no tener esta sexo de muger diçiendo q(ue) tenia miembro de hombre»
+- `H-aa00fef607ea` (passage T-28d5da9b05cc) Diez hombres miran a Eleno de Céspedes en Yepes, a la luz de una vela, y declaran que no tiene sexo de mujer, proof: Diez hombres miran y tientan: «afirmando no tener esta sexo de muger diçiendo q(ue) tenia miembro de hombre»
+- `H-0f86ac54ff26` (passage T-3e70818c3b14) Eleno de Céspedes, betrothed to: María del Caño: «se desposo con la d(ic)ha maria del caño»
+- `H-317245b5eacb` (passage T-3e70818c3b14) Eleno de Céspedes, takes part in: El doctor Mantilla y el doctor Francisco Díaz miran a Eleno de Céspedes en Madrid y dicen que no tiene sexo de mujer: «procurando meter Vna tienta y los dedos Jamas pudieron haçer penetrar ni meter dedos ni tienta ninguna»
+- `H-49601a48aa1a` (passage T-3e70818c3b14) María del Caño, takes part in: Eleno de Céspedes y María del Caño se desposan en Ciempozuelos: «se desposo con la d(ic)ha maria del caño»
+- `H-4c53a54fa25f` (passage T-3e70818c3b14) Eleno de Céspedes, takes part in: Eleno de Céspedes y María del Caño se desposan en Ciempozuelos: «se desposo con la d(ic)ha maria del caño»
+- `H-5e6604fc0461` (passage T-3e70818c3b14) Ortega Velázquez, auditor y gobernador, takes part in: Eleno de Céspedes va como soldado a la guerra de Granada, en la compañía de don Luis Ponce de León: «siendo El auditor del campo E(n) la guerra de granada auia conoçido a esta y que deçian q(ue) hera muger y otros que deçian hera macho y hembra»
+- `H-68428fb8e589` (passage T-3e70818c3b14) Juan Bautista Neroni, vicario general de Madrid, takes part in: El vicario de Madrid da licencia a Eleno de Céspedes para casarse: «dio liçençia a esta para q(ue) se casase»
+- `H-e316b29d4c87` (passage T-3e70818c3b14) Eleno de Céspedes, lives with: María del Caño: «biuio alli en yepes. mas de Vn año haçiendo Vida ma ridable con la d(ic)ha maria del caño»
+- `H-e24d4f360b5f` (passage T-56592a77076e) Eleno de Céspedes, takes part in: En Sanlúcar, Eleno de Céspedes y Ana de Albánchez, mujer de un mercader, se hacen amantes: «a esta le vino gana de Vesarla y sin deçille cosa alguna la Vesso»
+- `H-a01048a45f44` (passage T-8a6b48d54eb9) Ana de Albánchez, takes part in: El corregidor de Sanlúcar de Barrameda manda salir de la ciudad a Eleno de Céspedes: «estaua. afiçionado A la dicha Ana de Albanchez»
+- `H-b1deeb615ed2` (passage T-8a6b48d54eb9) Ana de Albánchez, takes part in: En Sanlúcar, Eleno de Céspedes y Ana de Albánchez, mujer de un mercader, se hacen amantes: «la d(ic)ha Ana de albanchez. lleuo a esta a la cama»
+- `H-b3b28d08cc2d` (passage T-8a6b48d54eb9) Eleno de Céspedes, takes part in: El licenciado Tapia, cirujano de Sanlúcar, dice a Eleno de Céspedes que es hermafrodito y le da un corte: «curo a esta y en quinçe dias la dio sana»
+- `H-0d9db8edef68` (passage T-bb9e06c10972) Eleno de Céspedes, custom: No consentía que su mujer le tocara: «muchas Vezes procuro meter a esta la mano en sus partes Vergonçosas pero que jamas esta. se lo consintio»
+- `H-bab85de4bcb4` (passage T-2c6e3176a99e) Eleno de Céspedes, appearance: Dice que orinaba por el miembro, como los demás hombres: «orinaba por El como los de mas hom bres»
+- `H-a9dfae19a3cd` (passage T-928bbc609f01) Eleno de Céspedes, sex: female: «esta nunca fue sino mu ger como naçio y es de presente»
+- `H-03b0720bceee` (passage T-a759924dfbfb) Íñigo Ordóñez, takes part in: Primera audiencia: Eleno de Céspedes cuenta su vida a la Inquisición de Toledo: «Inigo ordoñez s(ecreta)rio»
+- `H-b24d384ef12f` (passage T-267f3b6347dc) Eleno de Céspedes, takes part in: Segunda audiencia: preguntan a Eleno de Céspedes si creyó que dos mujeres podían casarse: «fue trayda de su carçel. la d(ic)ha Elena de çespe des»
+- `H-f4d3d3bf6ab0` (passage T-267f3b6347dc) Lope de Mendoza, takes part in: Segunda audiencia: preguntan a Eleno de Céspedes si creyó que dos mujeres podían casarse: «Inqui(sid)or don lope de mendoza»
+- `H-87315cc8992a` (passage T-02176a3ce48d) Causa de la Inquisición de Toledo contra Eleno de Céspedes, por casarse con una mujer y decir que tuvo dos naturas, proof: No tiene papeles de la muerte del primer marido: los perdió: «esta a perdido todos los Recaudos que de esto tenia»
+- `H-8d3aee0d5ae0` (passage T-3c7cf03dbe48) María del Caño, takes part in: El alcalde mayor de Ocaña manda dos veces que Ciempozuelos envíe a María del Caño: «mande se notifique a la d(ic)ha maria del caño»
+- `H-e6138c63dd16` (passage T-3c7cf03dbe48) Felipe de Miranda, alcalde mayor de Ocaña, takes part in: Causa de la justicia de Ocaña contra Eleno de Céspedes y María del Caño: «e proçedido y proçedo contra eleno de çespedes»
+- `H-062caafc0d09` (passage T-f7d417a06fef) Lope de Mendoza, takes part in: Segunda monición a Eleno de Céspedes: «los s(eño)res Inq(uisido)res. don lope de mendoça»
+- `H-06bff43d37c5` (passage T-f7d417a06fef) Antonio Zapata, obispo electo de Cádiz, takes part in: Segunda monición a Eleno de Céspedes: «don Antonio çapata Electo ob(is)po de caliz»
+- `H-41e15ac4127c` (passage T-984f9539dfe4) Eleno de Céspedes, signature: Firma sus confesiones: «Elen(o) de cespedes»
+- `H-b3f8c9628ef8` (passage T-a759924dfbfb) Íñigo Ordóñez, takes part in: Segunda audiencia: preguntan a Eleno de Céspedes si creyó que dos mujeres podían casarse: «Inigo ordoñez s(ecreta)rio»
+- `H-e081a2411208` (passage T-ae3faf9cd222) Lope de Mendoza, takes part in: Dos médicos y un cirujano miran a Eleno de Céspedes en el patio de la cárcel, y dicen que es y fue siempre mujer: «Inqui(sido)res Don Rodrigo y Don lope de mendoça»
+- `H-e2021ece1f62` (passage T-ae3faf9cd222) Rodrigo de Mendoza, takes part in: Dos médicos y un cirujano miran a Eleno de Céspedes en el patio de la cárcel, y dicen que es y fue siempre mujer: «Inqui(sido)res Don Rodrigo y Don lope de mendoça»
+- `H-0c71b9fca28e` (passage T-13a4002cd323) Dos médicos y un cirujano miran a Eleno de Céspedes en el patio de la cárcel, y dicen que es y fue siempre mujer, proof: El examen del cuerpo por dos médicos y un cirujano: «miradola muy particular mente su natura y las demas partes circun Vezinas de muger»
+- `H-9e7b11f1a498` (passage T-a154221e2b79) Lope de Mendoza, takes part in: El fiscal acusa a Eleno de Céspedes de hereje, o al menos de muy sospechosa, por casarse en burla del matrimonio: «Inqui(sid)or don lope de mendoça»
+- `H-fe4b20651ffc` (passage T-2b15b494173d) Íñigo Ordóñez, takes part in: Dos médicos y un cirujano miran a Eleno de Céspedes en el patio de la cárcel, y dicen que es y fue siempre mujer: «Inigo ordoñez s(ecretari)o»
+- `H-7744fd7f26b2` (passage T-8fa0cf9e6dcd) Eleno de Céspedes, takes part in: Causa de la Inquisición de Toledo contra Eleno de Céspedes, por casarse con una mujer y decir que tuvo dos naturas: «acuso criminalmente A elena de çespedes»
+- `H-b28c265463d9` (passage T-8fa0cf9e6dcd) Eleno de Céspedes, stays in: Tribunal de la Inquisición de Toledo: «presa en las carçeles desta ynq(uisici)on»
+- `H-a549216c874e` (passage T-30fb57319bcf) Andrés Hurtado, alcalde de Ciempozuelos, takes part in: El alcalde de Ciempozuelos dice que la causa es suya, y pide que le envíen preso a Eleno de Céspedes: «esta causa le perteneze a el por ser casado el d(ic)ho eleno de çespedes en esta villa»
+- `H-f03cd7932ff6` (passage T-30fb57319bcf) María del Caño, takes part in: El alcalde de Ciempozuelos dice que la causa es suya, y pide que le envíen preso a Eleno de Céspedes: «no pareze aber cometido delito la d(ic)ha m(ari)a del caño»
+- `H-5685bf813284` (passage T-960c1184d339) Jusepe Pantoja, takes part in: El fiscal acusa a Eleno de Céspedes de hereje, o al menos de muy sospechosa, por casarse en burla del matrimonio: «Jusepe pantoja s(ecretari)o»
+- `H-8842a5e53a81` (passage T-d994aed9d002) Eleno de Céspedes, spouse of: María del Caño: «se casaron y velaron in façie ecle(sia)e elena alias eleno de çespedes con maria del cano»
+- `H-ea059c17aa80` (passage T-d994aed9d002) Gonzalo Franco, takes part in: Eleno de Céspedes y María del Caño se casan y velan en San Benito de Yepes: «los caso y velo gonçalo franco teniente cura»
+- `H-ab8f23b9e30e` (passage T-cd620924d4b1) Causa de la Inquisición de Toledo contra Eleno de Céspedes, por casarse con una mujer y decir que tuvo dos naturas, proof: La cédula del cura de Ciempozuelos para velarlos en Yepes. La cita un testigo: «por Virtud de vna çedula del Doctor Vaca»
+- `H-a7be20ca3045` (passage T-690eea343707) P-f9bfb6e651d7, takes part in: La Inquisición lee a Eleno de Céspedes lo que dicen seis testigos de la boda, sin sus nombres: «El d(ic)ho doctor gomez de belasco trato con la suso d(ic)ha»
+- `H-be620580ce54` (passage T-960c1184d339) Jusepe Pantoja, takes part in: La Inquisición lee a Eleno de Céspedes lo que dicen seis testigos de la boda, sin sus nombres: «Jusepe pantoja s(ecretari)o»
+- `H-c6908b06b91f` (passage T-23365c46d2f8) Lope de Mendoza, takes part in: Eleno de Céspedes presenta su defensa por escrito y pide que le absuelvan: «Inq(uisid)or don lope de mendoça»
+- `H-429f9425192a` (passage T-ffd518c0e374) Eleno de Céspedes, takes part in: Eleno de Céspedes presenta su defensa por escrito y pide que le absuelvan: «pres(en)to Vn scripto E Vn yntorrogato rio»
+- `H-5ed949636e1e` (passage T-ec33e432017f) Francisco Pantoja, secretario del vicario de Toledo, takes part in: Eleno de Céspedes presenta su defensa por escrito y pide que le absuelvan: «en poder del secret(ari)o fran(cis)co pantoja»
+- `H-a1ea022f0b6c` (passage T-960c1184d339) Jusepe Pantoja, takes part in: Eleno de Céspedes presenta su defensa por escrito y pide que le absuelvan: «Jusepe pantoja s(ecretari)o»
+- `H-4bf8e6ead9e0` (passage T-cadcae1ab043) Andrés Hurtado, alcalde de Ciempozuelos, takes part in: El alcalde mayor de Ocaña manda dos veces que Ciempozuelos envíe a María del Caño: «E el d(ic)ho all(cal)de m(an)do se notifique a la d(ic)ha m(ari)a del caño»
+- `H-86d6e8f2c705` (passage T-610457ce6d79) Francisco Romero, portero de Ocaña, takes part in: El alcalde mayor de Ocaña manda dos veces que Ciempozuelos envíe a María del Caño: «fr(ancis)co rromero v(ecin)o de ocaña e pres(en)to la carta de just(ici)a»
+- `H-3a643e81d7fe` (passage T-d34b46a03a11) Ana del Caño, takes part in: El alcalde mayor de Ocaña manda dos veces que Ciempozuelos envíe a María del Caño: «notifi que lo suso d(ic)ho ana del caño»
+- `H-910e2fc51689` (passage T-519365841b50) María del Caño, takes part in: Primera declaración de María del Caño, en Ocaña: «pareçio presente vna muger q(ue) se dixo llamar m(ari)a del caño»
+- `H-c253e2ed5377` (passage T-519365841b50) Felipe de Miranda, alcalde mayor de Ocaña, takes part in: Primera declaración de María del Caño, en Ocaña: «el ll(icencia)do felipe de myranda al(ca)l(d)e m(ay)or»
+- `H-1ef33e6be31f` (passage T-305870ed8b80) Ginés Roldán, procurador (apellido dudoso), takes part in: Causa de la justicia de Ocaña contra Eleno de Céspedes y María del Caño: «Gines rroldan[?] en n(ombr)e de heleno de çespedes çirujano»
+- `H-50dfd2af5ec6` (passage T-f6ed109b1489) Francisco Martínez, médico de Yepes, takes part in: Eleno de Céspedes hace en Yepes información de que es hombre: declaran nueve testigos: «presento por t(estig)o al dotor fran(cis)co m(artine)z»
+- `H-81d90aa76de0` (passage T-f653e8a216dc) Eleno de Céspedes, takes part in: Eleno de Céspedes hace en Yepes información de que es hombre: declaran nueve testigos: «eleno de çespedes estante en esta v(ill)a e presento esta petiçion»
+- `H-bc2d722496ef` (passage T-7c5e8e2ec348) P-f5f33b3d2464, takes part in: Eleno de Céspedes hace en Yepes información de que es hombre: declaran nueve testigos: «presento por t(estig)o para esta ynform(aci)on al licen(cia)do casas»
+- `H-ce31ff75622e` (passage T-4167349919b5) Juan Ramírez, de Yepes, takes part in: Eleno de Céspedes hace en Yepes información de que es hombre: declaran nueve testigos: «sento por t(estig)o a juan rramirez»
+- `H-3888fc54f071` (passage T-f18ab50effc4) Gonzalo Perosila, takes part in: Causa de la justicia de Ocaña contra Eleno de Céspedes y María del Caño: «gonçalo perosila en nombre de Eleno de çes pedes»
+- `H-7b6a9eb89187` (passage T-808b18d08296) Francisco de Gámez Ayala, takes part in: Eleno de Céspedes pide al vicario de Madrid licencia para casarse con María del Caño: «yo El d(ic)ho françisco de gamez Ayala notario doy fee»
+- `H-b704368b1842` (passage T-808b18d08296) Eleno de Céspedes, takes part in: Eleno de Céspedes pide al vicario de Madrid licencia para casarse con María del Caño: «pareçio el d(ic)ho Eleno de cespedes y presento vna petiçion»
+- `H-ce3b735e2e1a` (passage T-b96c47bb6f2f) Isabel Ortiz, viuda de Madrid, takes part in: Eleno de Céspedes pide al vicario de Madrid licencia para casarse con María del Caño: «por vna ysavel ortiz diçiendo que estava casada con el»
+- `H-1109ef262088` (passage T-4e86237f7e96) Francisco de Gámez Ayala, takes part in: El doctor Mantilla y el doctor Francisco Díaz miran a Eleno de Céspedes en Madrid y dicen que no tiene sexo de mujer: «an te mi françisco de gamez ayala notario»
+- `H-1ee0806cc3f9` (passage T-4e86237f7e96) Antonio de Mantilla, médico, takes part in: El doctor Mantilla y el doctor Francisco Díaz miran a Eleno de Céspedes en Madrid y dicen que no tiene sexo de mujer: «el a visto Al d(ic)ho Eleno de cespedes»
+- `H-55d853aa8dc2` (passage T-4e86237f7e96) Eleno de Céspedes, sex: male: «ni tiene cossa de sexo fe menil»
+- `H-13f1abc3eec5` (passage T-b5f75f88a86c) Juan Bautista Neroni, vicario general de Madrid, takes part in: El vicario de Madrid da licencia a Eleno de Céspedes para casarse: «declarava E declaro El d(ic)ho Eleno de cespedes no tener El ynpedi miento»
+- `H-bfb835527c99` (passage T-b5f75f88a86c) Francisco de Gámez Ayala, takes part in: El vicario de Madrid da licencia a Eleno de Céspedes para casarse: «Ante mi françisco de gamez ayala notario»
+- `H-c4fa93668a26` (passage T-b5f75f88a86c) El vicario de Madrid da licencia a Eleno de Céspedes para casarse, occurred on: 1586-02-17: «a diez y siete dias del mes de hebrero de mill E quinientos y ochenta E seis años»
+- `H-1e630dfc3197` (passage T-0d467a9489b2) Eleno de Céspedes, sex: female: «solamente sexo de mug(e)r y en su conpustura de su cuerpo muestra ser tal mug(e)r»
+- `H-8be20e1cfea5` (passage T-0d467a9489b2) Eleno de Céspedes, takes part in: Los doctores Gutiérrez y Villalta y el cirujano Diego Vázquez miran a Eleno de Céspedes en la cárcel de Ocaña, y dicen que es mujer: «vn hombre que diçe llamarse eleno de çespedes presso en la carçel rreal»
+- `H-ce9e7adc63d8` (passage T-0d467a9489b2) Alonso Gutiérrez, médico de Ocaña, takes part in: Los doctores Gutiérrez y Villalta y el cirujano Diego Vázquez miran a Eleno de Céspedes en la cárcel de Ocaña, y dicen que es mujer: «el a visto vn hombre que diçe llamarse eleno de çespedes»
+- `H-d530794dcc64` (passage T-19fe53fb7651) Martín Jufre de Loaysa, gobernador de Ocaña, takes part in: Los doctores Gutiérrez y Villalta y el cirujano Diego Vázquez miran a Eleno de Céspedes en la cárcel de Ocaña, y dicen que es mujer: «ante don m(art)yn jufre de loaysa governador»
+- `H-3cf65ecfc806` (passage T-5362dff39ef4) Los doctores Gutiérrez y Villalta y el cirujano Diego Vázquez miran a Eleno de Céspedes en la cárcel de Ocaña, y dicen que es mujer, proof: Dos médicos y un cirujano miran el cuerpo: «consto de su basso natural semejante e proprio de mug(e)r»
+- `H-a3924b6c9f59` (passage T-5362dff39ef4) Villalta de Carvajal, médico de Ocaña, takes part in: Los doctores Gutiérrez y Villalta y el cirujano Diego Vázquez miran a Eleno de Céspedes en la cárcel de Ocaña, y dicen que es mujer: «a visto a vn hombre que se diçe llamar eleno de çespedes»
+- `H-34af8fe95f9e` (passage T-19fe53fb7651) Eleno de Céspedes, sex: female: «solamente sexo de mug(e)r»
+- `H-9a96af2e8be3` (passage T-19fe53fb7651) Diego Vázquez, cirujano, en Ocaña, takes part in: Los doctores Gutiérrez y Villalta y el cirujano Diego Vázquez miran a Eleno de Céspedes en la cárcel de Ocaña, y dicen que es mujer: «an visto a vn hombre que se diçe llama eleno de çes pedes»
+- `H-bbb085fb2d0c` (passage T-131b58e813f5) María del Caño, takes part in: María del Caño se refugia en la iglesia de San Juan de Ocaña, y la justicia la saca: «no la an podido hallar antes esta rretrayda en san ju(an)»
+- `H-2f8a360e40cd` (passage T-8a50998e50b3) Martín Jufre de Loaysa, gobernador de Ocaña, takes part in: María del Caño se refugia en la iglesia de San Juan de Ocaña, y la justicia la saca: «m(an)do que se not(ifiqu)e a la d(ic)ha m(ari)a del caño que se este en esta villa»
+- `H-a8de02451992` (passage T-55c50b94e4aa) Martín Jufre de Loaysa, gobernador de Ocaña, takes part in: Cuatro matronas miran a María del Caño por orden del gobernador de Ocaña, y dicen que no es virgen: «don m(art)yn jufre de loaysa g(overnad)or deste partido para mas averiguaçion»
+- `H-c29880d32bd5` (passage T-55c50b94e4aa) María del Caño, takes part in: Cuatro matronas miran a María del Caño por orden del gobernador de Ocaña, y dicen que no es virgen: «ma tronas bean a la d(ic)ha m(ari)a del caño»
+- `H-24f5e7c2ab3d` (passage T-55c50b94e4aa) Martín Jufre de Loaysa, gobernador de Ocaña, takes part in: Segunda declaración de María del Caño, con amenaza de tormento: «don m(art)yn jufre de loaysa g(overnad)or deste partido»
+- `H-440121856b37` (passage T-33eb9cc5da99) María del Caño, takes part in: Segunda declaración de María del Caño, con amenaza de tormento: «m(an)do pareçer ante si a la d(ic)ha m(ari)a del caño»
+- `H-797a4193b041` (passage T-c9c8166c3daf) Eleno de Céspedes, sex: female: «en rrealidad de v(er)dad esta confe sante la a tenydo por mug(e)r»
+- `H-916a7b4ea4c6` (passage T-b07a82b83b24) P-63b248557d12, takes part in: Tres comadres examinan a Eleno de Céspedes en la cárcel de Ocaña con una vela de sebo, y dicen que es mujer: «cristobal d[...] es(criba)no»
+- `H-9c5cac97004b` (passage T-63b37e9e8565) Eleno de Céspedes, sex: female: «los pechos grandes conforme a el cuerpo y peçones naturales como de mug(e)r»
+- `H-46cd0aa79b0e` (passage T-feff1ad39a46) Eleno de Céspedes, takes part in: El alcalde mayor de Ocaña manda encerrar aparte a Eleno de Céspedes y a María del Caño: «elena de çespedes se quite e saque del aposento donde esta»
+- `H-da5bfd846b95` (passage T-feff1ad39a46) Felipe de Miranda, alcalde mayor de Ocaña, takes part in: El alcalde mayor de Ocaña manda encerrar aparte a Eleno de Céspedes y a María del Caño: «el l(icencia)do felipe de miranda al calde m(ay)or»
+- `H-581429a7a48d` (passage T-db670c25750a) Eleno de Céspedes, takes part in: Segunda confesión de Eleno de Céspedes en la cárcel de Ocaña: «mando pareçer ante si a elena de çespedes»
+- `H-b70989c78f58` (passage T-b30460c9bcb2) Eleno de Céspedes, charged with: Usar un miembro postizo: «myenbro pos tizo y artifiçial ymitando a el natural»
+- `H-6ebf0afaf56e` (passage T-5030c49284bf) Eleno de Céspedes, signature: Firma la segunda confesión: «Eleno de cespedes»
+- `H-845e77444262` (passage T-e70b3ebfa381) Eleno de Céspedes, takes part in: Se cuenta que Eleno de Céspedes quita un dolor de cabeza a una doncella de Villarrubia, tirándole de los cabellos y diciendo unas palabras: «quito el dolor de la cave ça a çierta don zella tirandola por los cavellos e diçiendole las d(ic)has palabras»
+- `H-cdaf0e0f765f` (passage T-a69f2527d8f0) Eleno de Céspedes, takes part in: Francisco Manuel de Mora declara para qué sirven las medicinas de la cesta de Eleno de Céspedes: «se le hallaron a la d(ic)ha helena de çespedes»
+- `H-576f882cf81d` (passage T-0d56dbc4c4a2) Antonio de Mantilla, médico, takes part in: La justicia de Ocaña prende al doctor Mantilla, por haber declarado que Eleno de Céspedes era hombre: «prendio el cuerpo al dotor mantilla»
+- `H-c92c5b7f42c0` (passage T-6a364307cb59) Hernando de Castellar, takes part in: La justicia de Ocaña prende al doctor Mantilla, por haber declarado que Eleno de Céspedes era hombre: «fer(nan)do de castellar v(ecin)o desta d(ic)ha villa rreçibio en fiado»
+- `H-448638860c05` (passage T-de66b2cdb074) Martín Jufre de Loaysa, gobernador de Ocaña, takes part in: La justicia de Ocaña prende al doctor Mantilla, por haber declarado que Eleno de Céspedes era hombre: «don martin ju fre de loaysa g(overnad)or»
+- `H-e30b84cee33a` (passage T-f7c4e758cceb) Eleno de Céspedes, takes part in: Tercer examen de Eleno de Céspedes en Ocaña, y careo con el doctor Mantilla: «m(an)do pareçer ante si a la d(ic)ha helena de çespedes»
+- `H-4634a4db95d6` (passage T-95312d7d359c) Antonio de Mantilla, médico, takes part in: Tercer examen de Eleno de Céspedes en Ocaña, y careo con el doctor Mantilla: «acareo a la d(ic)ha hele na de çespedes con el d(ic)ho doctor mantilla»
+- `H-9862c9d13c7f` (passage T-ee35f5d71175) Martín Jufre de Loaysa, gobernador de Ocaña, takes part in: El vicario de Toledo pide con censuras que devuelvan a María del Caño a la iglesia de donde la sacaron: «el vicario de toledo le molesta con penas e censuras para q(ue) la buelva a la yglesia»
+- `H-14c181c460a5` (passage T-5030c49284bf) Eleno de Céspedes, signature: Firma el tercer examen: «Eleno de cespedes»
+- `H-3e4b55b25dea` (passage T-3608cb178c33) Eleno de Céspedes, charged with: Hacer un hechizo para parecer hombre ante los médicos: «hiço algun hechiço v le dio a saber para que pare çiese honbre»
+- `H-436b202ec08a` (passage T-5765849cd97f) Los presos de la cárcel de Ocaña que contaban lo del rejalgar, takes part in: El gobernador de Ocaña interroga a cinco hombres sobre si Eleno de Céspedes se puso rejalgar para fingir la herida: «se a d(ic)ho entre los presos»
+- `H-6fa108bed7fa` (passage T-3608cb178c33) P-54d6d8a1714b, takes part in: Según el gobernador de Ocaña, el auditor Ortega Velázquez mandó a Eleno de Céspedes, en la guerra de Granada, que vistiera de mujer y tomase oficio: «siendo capitan el du que de arcos»
+- `H-b535b74d48ec` (passage T-3608cb178c33) Eleno de Céspedes, takes part in: Según el gobernador de Ocaña, el auditor Ortega Velázquez mandó a Eleno de Céspedes, en la guerra de Granada, que vistiera de mujer y tomase oficio: «le m(an)do truxese abito de muger e que tomase offiçio»
+- `H-50be4a522ee0` (passage T-2df2f4d19256) P-59f8bfb9ec83, tied to: Eleno de Céspedes: «bino el padre rrojas a confesalla»
+- `H-a9eff46466e7` (passage T-2df2f4d19256) Eleno de Céspedes, takes part in: La noche antes del examen, Eleno de Céspedes da voces en la cárcel de Ocaña y pide confesor: «a prima noche dio grandes boçes diçiendo que se muriese»
+- `H-ff82dfb9b290` (passage T-2df2f4d19256) P-59f8bfb9ec83, takes part in: La noche antes del examen, Eleno de Céspedes da voces en la cárcel de Ocaña y pide confesor: «bino el padre rrojas a confesalla»
+- `H-c0cd23b179e3` (passage T-427ccd0c7a90) Eleno de Céspedes, takes part in: El gobernador de Ocaña interroga a cinco hombres sobre si Eleno de Céspedes se puso rejalgar para fingir la herida: «los careo con la d(ic)ha helena de çespedes»
+- `H-61028800d30b` (passage T-5030c49284bf) Eleno de Céspedes, signature: Firma la petición en que pide letrado de pobres: «Eleno de cespedes»
+- `H-3fdae9ece6d8` (passage T-3cc52b8af30d) Martín Jufre de Loaysa, gobernador de Ocaña, takes part in: Inventario de los bienes de Eleno de Céspedes en Ocaña: «don m(art)yn jufre de loaisa governador»
+- `H-4d12514d4792` (passage T-3cc52b8af30d) Eleno de Céspedes, takes part in: Inventario de los bienes de Eleno de Céspedes en Ocaña: «los bienes que la d(ic)ha elena de çespedes tiene en esta villa»
+- `H-23b423dc5807` (passage T-debf0691a989) Juan González, vecino de Ocaña, takes part in: Inventario de los bienes de Eleno de Céspedes en Ocaña: «se constituyo por deposit(ari)o ju(an) gonçalez»
+
+### Left as not judged (200)
+
+- `H-62c617ec4af9` Diego Mudarra, de Villarrubia, takes part in. Words linked: «diego mudarra v(ecin)o de la v(ill)a de villa rrubia»
+- `H-9480a1b5ea98` Diego Mudarra, de Villarrubia, property. Words linked: «mas çinquenta myll m(a)r(avedi)s para la camara del rrey»
+- `H-d53b34242edd` Los testigos de la fianza del doctor Mantilla en Ocaña: Carrillo, Pedro Díaz y Bernabé de Medina, takes part in. Words linked: «e p(edr)o diaz e bernave de m(edin)a[?]»
+- `H-288dabf716e6` Felipe de Miranda, alcalde mayor de Ocaña, takes part in. Words linked: «le m(an)do soltar de la prision»
+- `H-37d8baecb0c9` Melchor López, alcaide de la cárcel de Ocaña, takes part in. Words linked: «p(edr)o lopez e melchor lopez»
+- `H-9ffa7d14b9ec` Martín Navarro, procurador, takes part in. Words linked: «a p(edr)o del pozo e m(art)yn navarro»
+- `H-c3832a2057dd` Pedro del Pozo, procurador, takes part in. Words linked: «a p(edr)o del pozo e m(art)yn navarro»
+- `H-3dc3341d7958` María del Caño, charged with. Words linked: «consintio e tuvo por bien que tubiese»
+- `H-7d898424b8bc` Eleno de Céspedes, takes part in. Words linked: «a las quales acuso criminalm(en)te»
+- `H-ca7ed7f078ea` María del Caño, takes part in. Words linked: «a las quales acuso criminalm(en)te»
+- `H-d71e68b5236c` Andrés de Liñán, alguacil de Ocaña, takes part in. Words linked: «andres de linan alguaçil desta provinçia»
+- `H-e0d40f3de5a3` María del Caño, takes part in. Words linked: «a las quales acuso criminalm(en)te»
+- `H-104afaa0ba46` P-1dc9e6d19c7a, takes part in. Words linked: «el lic(encia)do Agraz[?] de marquina[?]»
+- `H-a1472e3906eb` Eleno de Céspedes, condition. Words linked: «su serbidor de v(uestra) m(erced) Eleno de cespedes»
+- `H-d61106ec780a` Felipe de Miranda, alcalde mayor de Ocaña, takes part in. Words linked: «yo vos m(an)do que vays a la villa de villa rruvia»
+- `H-e62cd7b11058` Eleno de Céspedes, takes part in. Words linked: «declaren ante vos los vestidos e otras cosas»
+- `H-15eecc241cd9` Los dos niños quebrados de casa de Pedro López, en Villarrubia, takes part in. Words linked: «cada dia an estado mas malos e estan de presente peores»
+- `H-b1db3f3f4b21` Gerónimo de Madrid, escribano, takes part in. Words linked: «saque vn tr(asla)do del proceso»
+- `H-dacb195b60c4` Gerónimo de Madrid, escribano, takes part in. Words linked: «saque vn tr(asla)do del proceso contenido en es ta ca(rta) misiva»
+- `H-92c2ae8777db` Pedro López, de Villarrubia, condition. Words linked: «se lo leyo vn mochacho o dos cabo su casa»
+- `H-a1a366dd1c8a` Pedro Cabeza, de Villarrubia, property. Words linked: «so p(en)a de diez myll m(a)r(avedi)s»
+- `H-99a2c7086931` Pedro Cabeza, de Villarrubia, was in. Words linked: «es venydo a esta p(ri)sion[?]»
+- `H-255698f25811` Tribunal de la Inquisición de Toledo, takes part in. Words linked: «conpete a v(uest)ras mercedes el castigo»
+- `H-335b41e83f4d` Eleno de Céspedes, spouse of. Words linked: «vna fe de como fueron casados en yepes»
+- `H-cb0fa278a9ca` Martín Jufre de Loaysa, gobernador de Ocaña, takes part in. Words linked: «el governador va rretificando los testigos»
+- `H-e2cffdb7963d` María del Caño, takes part in. Words linked: «otra muger que se diçe maria del caño»
+- `H-e5d5ef87288c` Eleno de Céspedes, takes part in. Words linked: «vna muger de color mulata que se diçe elena de çespedes»
+- `H-60fdad7f3ead` Pedro de Bilbao, trinitario, takes part in. Words linked: «los padres fray Pedro de Bilbao»
+- `H-c51cb36a6a31` Francisco de Quero Ayllón, takes part in. Words linked: «fran(cis)co de q(ue)ro ayllon»
+- `H-d7cdcac7a282` Pedro de Contreras, prior de San Pedro Mártir de Toledo, takes part in. Words linked: «fray Pedro de Contreras Prior»
+- `H-1ffb4f9e23a3` Eleno de Céspedes, takes part in. Words linked: «hiçieron pareçer ante sy a vn onbre»
+- `H-e888c3d772cb` Martín Jufre de Loaysa, gobernador de Ocaña, takes part in. Words linked: «fueron a la car çel desta gobernaçion»
+- `H-208c8277ebab` P-b6cccbf53617, tied to. Words linked: «le curo y corto vn pellejo o pedaço de carne que tenia pegado al cuerpo en la p(ar)te de su natura y le dexo n […]»
+- `H-0a502ef3d4f4` Eleno de Céspedes, condition. Words linked: «lo fi(rmo) de su n(onbr)e»
+- `H-ee2229a12ae1` Juan González, vecino de Ocaña, property. Words linked: «mas de diez myll m(a)r(avedi)s para la camara del rrey»
+- `H-4a3d469c359f` Francisco de Peña, en Ocaña, takes part in. Words linked: «jorge del rrincon[?] e fran(cis)co de peña e laçaro carreño»
+- `H-4e255243f92d` Jorge del Rincón (lectura dudosa), takes part in. Words linked: «jorge del rrincon[?] e fran(cis)co de peña e laçaro carreño»
+- `H-f54eb494cd02` Lázaro Carreño, takes part in. Words linked: «jorge del rrincon[?] e fran(cis)co de peña e laçaro carreño»
+- `H-347c966b2ea3` Pero Hernández, labrador de Alhama, father of. Words linked: «Pero hernandez. v(ezin)o de alama que es labrador y tiene Vn molino»
+- `H-a1e12393945e` Pero Hernández, labrador de Alhama, father of. Words linked: «cree que tam bien lo era de su padre de este»
+- `H-33477504d5f7` Francisca de Medina, esclava de Benito de Medina, takes part in. Words linked: «la casaron sus pa dres en Alama»
+- `H-83b4c91c8548` Eleno de Céspedes, lives with. Words linked: «hiço Vida maridable con esta como tres meses»
+- `H-d3bdd4e6caa4` Pero Hernández, labrador de Alhama, takes part in. Words linked: «la casaron sus pa dres en Alama»
+- `H-2d8bafe817ee` Eleno de Céspedes, was in. Words linked: «con El se crio hasta ser de edad de ocho o diez años»
+- `H-307190db0a23` Eleno de Céspedes, was in. Words linked: «esta se fue con Ella y la siruio como dos años»
+- `H-4c57a4ceef06` Eleno de Céspedes, condition. Words linked: «saue leer y escreuir. y que no a estudiado»
+- `H-b26dad605a17` Benito de Medina, de Alhama de Granada, master of. Words linked: «q(ue) esta naçio esclaua avn que su amo de esta dixo que era libre»
+- `H-cbb614129e7a` Ana Daza, employer of. Words linked: «esta se fue con Ella y la siruio como dos años»
+- `H-dfc889584335` Eleno de Céspedes, condition. Words linked: «con El se crio hasta ser de edad de ocho o diez años»
+- `H-eaff8cf45d59` Eleno de Céspedes, called. Words linked: «a cuya contemplaçion llamaron a esta asi»
+- `H-121569f17aed` Cristóbal Lombardo, takes part in. Words linked: «El se ausento. y se fue quedando esta preñada»
+- `H-1a319fef6997` Eleno de Céspedes, takes part in. Words linked: «quedando esta preñada»
+- `H-e3c520d8e831` P-48f656d8bc69, takes part in. Words linked: «por q(ue) esta le tiro vn puñal»
+- `H-1ba98a5e2e07` Juan Núñez, cura de Santa María de Arcos, takes part in. Words linked: «asento esta con Juan nunez»
+- `H-574853851585` Francisco López, el Tabaola, employer of. Words linked: «le siruio esta de pastor como quinçe dias»
+- `H-b80d3ce5ef34` Juan Núñez, cura de Santa María de Arcos, employer of. Words linked: «le siruio como seys o siete meses»
+- `H-5dfb69b783d5` P-54d6d8a1714b, takes part in. Words linked: «estubo con El duque darcos en su compañia»
+- `H-2ee76a53e49b` Eleno de Céspedes, was in. Words linked: «alli hiço asiento y estubo en su offiçio de zurujano como seys años»
+- `H-536616eca71c` P-efc0a17eeb40, teacher of. Words linked: «començo a dar a esta liçiones de curar»
+- `H-90782414a9e5` Isabel Ortiz, viuda de Madrid, takes part in. Words linked: «pidio a esta por marido diçiendo q(ue) esta le auia dado palabra de casamiento»
+- `H-a001b42513b7` Isabel Ortiz, viuda de Madrid, betrothed to. Words linked: «pidio a esta por marido diçiendo q(ue) esta le auia dado palabra de casamiento»
+- `H-0bec5b09a681` María del Caño, takes part in. Words linked: «se ca saron y velaron. yn façie Eclesie en la parrochia de sant benito»
+- `H-2c37f711d1c4` Ortega Velázquez, auditor y gobernador, takes part in. Words linked: «escriuio al gouerna dor»
+- `H-2f6391a6db17` Martín Jufre de Loaysa, gobernador de Ocaña, takes part in. Words linked: «por esta carta El d(ic)ho gouernador»
+- `H-368385d4df22` Eleno de Céspedes, takes part in. Words linked: «se ca saron y velaron. yn façie Eclesie en la parrochia de sant benito»
+- `H-a1cc77de6bd9` Antonio de Mantilla, médico, takes part in. Words linked: «El doctor mantilla. y El Doctor fran(cis)co diaz. medico y zurujano de corte»
+- `H-c77c0dbf4e3a` Francisco Díaz, médico y cirujano de corte, takes part in. Words linked: «El doctor mantilla. y El Doctor fran(cis)co diaz. medico y zurujano de corte»
+- `H-4ade8b82afc0` Hernando de Toledo, mercader de lienzos, resides in. Words linked: «en casa de Vn mercader de lienços q(ue) se llama hernando de toledo»
+- `H-0870abe9bfd9` P-b6cccbf53617, takes part in. Words linked: «con Vna tienta que metio dio a esta Vna nabajada mas arriba del pellejo q(ue) auia empeçado a Romperse y dada […]»
+- `H-241629615916` Eleno de Céspedes, partner of. Words linked: «con Ella tubo muchas Veçes quenta y actos. como hombre y estubo en su casa sin que su marido entendiese nada»
+- `H-9262961df392` Ana de Albánchez, condition. Words linked: «la d(ic)ha Ana de albanchez. lleuo a esta a la cama»
+- `H-e07751cb6805` Hernando de Toledo, mercader de lienzos, takes part in. Words linked: «estubo en su casa sin que su marido entendiese nada»
+- `H-bf29206c154f` Eleno de Céspedes, partner of. Words linked: «espeçialmente con Vna hermana del cura de Arcos»
+- `H-fa45bd319ba1` Eleno de Céspedes, partner of. Words linked: «con otra muger casada del d(ic)ho lugar q(ue) se llamaua catalina nunez»
+- `H-398f0b345f5d` Eleno de Céspedes, takes part in. Words linked: «se le acabo de quitar en la carçel»
+- `H-3a0a92408c0e` Eleno de Céspedes, custom. Words linked: «por auer de comul gar no tenia quenta con Ella»
+- `H-13f75d2ab8bf` Eleno de Céspedes, condition. Words linked: «Elen(o) de cespedes»
+- `H-91a4f04a9859` Eleno de Céspedes, takes part in. Words linked: «no tiene Mas q(ue) deçir»
+- `H-14a007860212` P-76ee74f69204, takes part in. Words linked: «al Doctor de la fuente y al Doctor Villa lobos medicos»
+- `H-2d5581b67ffa` P-6855d9e4c705, takes part in. Words linked: «al Doctor de la fuente y al Doctor Villa lobos medicos»
+- `H-dd4682c72fb9` Eleno de Céspedes, takes part in. Words linked: «A la qual Vieron y mi raron»
+- `H-eb2f704577f1` Juan Gómez, cirujano de Toledo, takes part in. Words linked: «El liçen(cia)do Juan gomez cirujano»
+- `H-0b20c986dbb1` P-6855d9e4c705, condition. Words linked: «lo firmaron de sus nombres»
+- `H-51b33e43cf0c` P-76ee74f69204, condition. Words linked: «lo firmaron de sus nombres»
+- `H-b4e7cdbb7a02` Juan Gómez, cirujano de Toledo, condition. Words linked: «lo firmaron de sus nombres»
+- `H-762897e89e9b` Francisco Soto, de Ciempozuelos, takes part in. Words linked: «t(est)igos fr(ancis)co soto»
+- `H-9932aba8cfcd` Pedro Casal, escribano, takes part in. Words linked: «p(er)o casal es(crivan)o[?]»
+- `H-9e4043e6f993` Andrés Hurtado, alcalde de Ciempozuelos, takes part in. Words linked: «en ella ay proceso h(ech)o ante el pr(esente) s(cri)uano»
+- `H-77a08d9646fd` Sotocameno, condition. Words linked: «El liçen(cia)do sotocameno»
+- `H-7b80379518d1` Causa de la Inquisición de Toledo contra Eleno de Céspedes, por casarse con una mujer y decir que tuvo dos naturas, at stake. Words linked: «puestas y statuydos contra los q(ue) cometen semejan tes delictos»
+- `H-ac5ac077c705` Eleno de Céspedes, takes part in. Words linked: «niega ser herege y es christiana»
+- `H-c59b9e284cfb` P-f9bfb6e651d7, takes part in. Words linked: «prometio de ayudar a esta Reo bien y fiel m(en)te»
+- `H-41fd97e09344` Los seis testigos de la publicación del 1 de septiembre de 1587, sin nombrar, takes part in. Words linked: «Publicacion de los t(estig)os que deponen contra elena de çespedes»
+- `H-c3bb0b2bf7f0` Los seis testigos de la publicación del 1 de septiembre de 1587, sin nombrar, takes part in. Words linked: «sabe e vio como en la villa de yepes»
+- `H-23c6e2166b53` Eleno de Céspedes, takes part in. Words linked: «confiesa que es Verdad que se caso»
+- `H-2cf8c6cec3d5` Alonso Gutiérrez, médico de Ocaña, takes part in. Words linked: «El doctor gutierrez»
+- `H-30356ffdaada` Causa de la Inquisición de Toledo contra Eleno de Céspedes, por casarse con una mujer y decir que tuvo dos naturas, proof. Words linked: «ysauel m(art)in(e)z y m(ari)a go mez luçio y Ana de perea comadres»
+- `H-4af97defe8b4` Villalta de Carvajal, médico de Ocaña, was in. Words linked: «El doctor gutierrez y El doctor villalta medicos y diego vazquez cirujano»
+- `H-5a2c3e3ec029` Alonso Gutiérrez, médico de Ocaña, tied to. Words linked: «los medicos y cirujanos son sus Emulos»
+- `H-6689b09fb4ba` Ana de Perea, takes part in. Words linked: «Ana de perea comadres»
+- `H-6cfb5139a3f2` Diego Vázquez, cirujano, en Ocaña, takes part in. Words linked: «diego vazquez cirujano»
+- `H-74d054288f44` Villalta de Carvajal, médico de Ocaña, tied to. Words linked: «los medicos y cirujanos son sus Emulos»
+- `H-9ac049067f08` Alonso Gutiérrez, médico de Ocaña, was in. Words linked: «El doctor gutierrez y El doctor villalta medicos y diego vazquez cirujano»
+- `H-c27a0557e63e` Isabel Martínez, comadre, takes part in. Words linked: «ysauel m(art)in(e)z»
+- `H-c8958c0f8947` Diego Vázquez, cirujano, en Ocaña, was in. Words linked: «El doctor gutierrez y El doctor villalta medicos y diego vazquez cirujano»
+- `H-e47e0c5c38fe` Diego Vázquez, cirujano, en Ocaña, tied to. Words linked: «los medicos y cirujanos son sus Emulos»
+- `H-e4d545ced6f3` María Gómez Lucio, takes part in. Words linked: «m(ari)a go mez luçio»
+- `H-f3ed7a155a0c` Villalta de Carvajal, médico de Ocaña, takes part in. Words linked: «doctor villalta medicos»
+- `H-0e6d4f922765` P-f9bfb6e651d7, takes part in. Words linked: «El doctor Gomez de Velasco»
+- `H-6fc1ebdec446` P-f9bfb6e651d7, condition. Words linked: «El doctor Gomez de Velasco»
+- `H-b5982e141e56` María del Caño, takes part in. Words linked: «maria del caño muger desta»
+- `H-e05c1b5504ba` Isabel Ortiz, viuda de Madrid, takes part in. Words linked: «ysabel ortiz junto a s(an)t fran(cis)co biuda»
+- `H-8ab38b85432b` María del Caño, was in. Words linked: «pareçio presente vna muger q(ue) se dixo llamar m(ari)a del caño»
+- `H-c152dd996299` Ana del Caño, was in. Words linked: «ana del caño hija del d(ic)ho fr(ancis)co caño»
+- `H-cf6eb891fa32` María del Caño, was in. Words linked: «ny al d(ic)ho fr(ancis)co caño su padre no se hallo»
+- `H-36fb2f17f9f5` Eleno de Céspedes, resides in. Words linked: «el d(ic)ho eleno de çespedes rresidia alli»
+- `H-801b76f275ca` Eleno de Céspedes, spouse of. Words linked: «se velaron en yepes»
+- `H-a3361344b38f` María del Caño, condition. Words linked: «forzejo con ella y la conoçio carnalmente y llebo su virgynydad»
+- `H-b5649509e6ad` Eleno de Céspedes, partner of. Words linked: «forzejo con ella y la conoçio carnalmente y llebo su virgynydad»
+- `H-b69a88ccb532` Eleno de Céspedes, betrothed to. Words linked: «antes que se desposasen vn dia»
+- `H-0322a653a696` Eleno de Céspedes, takes part in. Words linked: «se fuese norabuena»
+- `H-361daad22c22` Eleno de Céspedes, lives with. Words linked: «vezes de noche e dias como tal su mug(e)r y como a su m(arid)o»
+- `H-392503267121` Gerónimo de Madrid, escribano, takes part in. Words linked: «g(eronim)o de madrid»
+- `H-6dad28b9e077` María del Caño, tied to. Words linked: «rriñeron y obieron palabras hordin(ari)as»
+- `H-86a97543d348` P-ed0ba388f50a, takes part in. Words linked: «enbio a llamar a vn her(ma)no suyo»
+- `H-b6387ba35523` María del Caño, takes part in. Words linked: «se queria yr en casa de su padre»
+- `H-c3353319a45b` Francisco del Caño, father of. Words linked: «enbio a llamar a vn her(ma)no suyo y se fue en casa de su padre»
+- `H-da949d442681` P-ed0ba388f50a, sibling of. Words linked: «vn her(ma)no suyo y se fue en casa de su padre»
+- `H-8aa05d8b57fa` Juan Fernández Caro, médico, takes part in. Words linked: «el doctor ju(an) fe(rnandez) caro medicos desta villa»
+- `H-6494f695f7c5` Ginés Roldán, procurador (apellido dudoso), was in. Words linked: «la presento gines rrol dan»
+- `H-ae66ef6814cc` Las personas de Yepes que decían que Eleno de Céspedes era mujer, o que tenía los dos sexos, takes part in. Words linked: «algunas per sonas desta v(ill)a por me ynjuriar y afren tar»
+- `H-a625d2becc11` Eleno de Céspedes, was in. Words linked: «pareçio presen(te) eleno de çespedes estante en esta v(ill)a»
+- `H-3b7c3d872bf9` Eleno de Céspedes hace en Yepes información de que es hombre: declaran nueve testigos, proof. Words linked: «le tento con los dedos por debaxo»
+- `H-3ceb2c858c96` Francisco Rodríguez de Villalta, takes part in. Words linked: «fran(cis)co rrodriguez de villalta v(ecin)o desta villa de yepes»
+- `H-6c341ddbdff3` Francisco Rodríguez de Villalta, condition. Words linked: «no firmo dixo que es de hedad»
+- `H-ac95a17e8324` Marcos de Melgar, calcetero, takes part in. Words linked: «mar cos de melgar calzetero»
+- `H-5f84e74ce327` Luis Martín Gajardo, takes part in. Words linked: «luys m(art)yn gajardo»
+- `H-7f0d247f9c1f` Luis Martín Gajardo, condition. Words linked: «es verdad para el juramento que hizo e no firmo»
+- `H-e209a8e5f804` Marcos de Melgar, calcetero, condition. Words linked: «es v(er)dad para el juramento que hizo e no firmo»
+- `H-0330c13d4656` Alonso de Segovia, zapatero de Yepes, takes part in. Words linked: «al(ons)o de segovia çapat(er)o»
+- `H-a0acfffd46f4` Alonso de Segovia, zapatero de Yepes, condition. Words linked: «lo firmo al(ons)o de segovia»
+- `H-acf2a6e58fa0` Pedro de la Parra, takes part in. Words linked: «es te t(estig)o fue llamado para que viese al d(ic)ho eleno de çespedes»
+- `H-8fe5d10e0015` Pedro de la Parra, condition. Words linked: «para el juramento que hizo e no firmo»
+- `H-9eabb8b4cb49` Juan Álvarez, alcalde de Yepes, takes part in. Words linked: «ynterponia e ynter puso su avtoridad e decreto judiçial»
+- `H-93386da22b5a` Alonso Banegas de Miranda, escribano, takes part in. Words linked: «paso todo ante my»
+- `H-c4891ed00e50` María del Caño, takes part in. Words linked: «con maria del caño hyja de françisco caño»
+- `H-56c4ff5a8d41` El doctor Mantilla y el doctor Francisco Díaz miran a Eleno de Céspedes en Madrid y dicen que no tiene sexo de mujer, occurred on. Words linked: «En ocho dias del mes de hebrero de»
+- `H-18a481331e89` Jusepe Pantoja, takes part in. Words linked: «por mandado del santo ofiçio»
+- `H-f93c62c459aa` Francisco Díaz, médico y cirujano de corte, takes part in. Words linked: «conosçe al d(ic)ho Eleno de cespedes»
+- `H-dcc0e6eb0aa6` Causa de la justicia de Ocaña contra Eleno de Céspedes y María del Caño, proof. Words linked: «como pareçe por el tenor desta»
+- `H-11b0ac3312b8` Melchor López, alcaide de la cárcel de Ocaña, was in. Words linked: «melchior lopez alcayde de la carçel»
+- `H-69004ae44ddc` Melchor López, alcaide de la cárcel de Ocaña, takes part in. Words linked: «melchior lopez alcayde de la carçel»
+- `H-b648e6240483` Francisco del Caño, takes part in. Words linked: «a la d(ic)ha m(ari)a del caño [...] su padre»
+- `H-e7e3546950fb` Francisco del Caño, was in. Words linked: «su padre y ella lo consintio»
+- `H-f54795dc049f` Cuatro matronas miran a María del Caño por orden del gobernador de Ocaña, y dicen que no es virgen, proof. Words linked: «si es ta conoçida de varon»
+- `H-af736d4d8774` Martín Jufre de Loaysa, gobernador de Ocaña, takes part in. Words linked: «quiere rremitir y enbiar el d(ic)ho proceso original»
+- `H-595de3e4f048` Inés López, matrona (apellido dudoso), age. Words linked: «es de hedad de çinquenta»
+- `H-62401f918f5f` Inés López, matrona (apellido dudoso), takes part in. Words linked: «ynes lopez[?] matrona»
+- `H-c0b83e23b09e` María Gómez Lucio, takes part in. Words linked: «mari gomez luçia matrona»
+- `H-04c5ee87d5dc` Isabel Martínez, comadre, takes part in. Words linked: «ysabel m(artin)ez matrona»
+- `H-36aee86a3780` Ana de Perea, takes part in. Words linked: «ana de perea matrona»
+- `H-b55e5162a8a6` Eleno de Céspedes, custom. Words linked: «quyriendole algunas vezes tentar con esta sospecha»
+- `H-bdf26e2dd796` Eleno de Céspedes, takes part in. Words linked: «la d(ic)ha elena de çespedes y no onbre»
+- `H-0bc3c112ae17` María del Caño, condition. Words linked: «como tenya que hazer con ella como honbre la engañava façil mente»
+- `H-1aaccae6cb8a` Blas Carrero, de Yepes (apellido dudoso), tied to. Words linked: «de blas carrero[?]»
+- `H-97cba63b9bd2` Eleno de Céspedes, takes part in. Words linked: «se fuese esta confesante a la yglesia de san ju(an)»
+- `H-5fa7fb619cd0` María del Caño, condition. Words linked: «p(ar)a el juram(ent)o q(ue) hizo e no f(irm)o»
+- `H-da7abff9df77` Gerónimo de Madrid, escribano, takes part in. Words linked: «g(eronim)o de madrid»
+- `H-922c0456694b` Martín Jufre de Loaysa, gobernador de Ocaña, takes part in. Words linked: «para averiguaçion deste negoçio»
+- `H-9f2bbed01627` Eleno de Céspedes, takes part in. Words linked: «bieron a vna mug(e)r que les fue mostrada»
+- `H-63ab67fd1f98` Eleno de Céspedes, takes part in. Words linked: «yo me tengo de yr con heleno de çespedes»
+- `H-73ee815972f0` María del Caño, takes part in. Words linked: «por fuerza yo me tengo de yr con heleno de çespedes»
+- `H-f09aab04ea97` P-657533a0347e, takes part in. Words linked: «salio de vn aposento y vio en el pa tio»
+- `H-e156b60f900f` María del Caño, takes part in. Words linked: «se ponga en otro aposento en el quarto de las mugeres distinto y apartado»
+- `H-86f7489538c1` Pedro de Rojas, regidor de Yepes, tied to. Words linked: «debe a pedro de rroxas Regidor dozientos R(eale)s y doze ducados»
+- `H-a287cddfb6b8` Eleno de Céspedes, property. Words linked: «mas a fran(cis)co [...]»
+- `H-c071ce91df2a` Gerónimo de Madrid, escribano, takes part in. Words linked: «g(eronim)o de madrid»
+- `H-56b0477e32cd` P-8ae798f248ad, takes part in. Words linked: «lo avia oydo a la mug(e)r de chamo rro»
+- `H-6f6812625234` Francisco Manuel de Mora declara para qué sirven las medicinas de la cesta de Eleno de Céspedes, proof. Words linked: «declare para que efecto son [...] cosas suso d(ic)has»
+- `H-0b1334383bae` Hernando de Castellar, property. Words linked: «çinquenta mill m(a)r(avedi)s para la camara del rrey nuestro señor»
+- `H-93c827f2e264` Rodrigo Mantilla, takes part in. Words linked: «rrodrigo mantilla v(ecin)os»
+- `H-e41e229e4b98` Martín Jufre de Loaysa, gobernador de Ocaña, takes part in. Words linked: «el d(ic)ho g(overnad)or»
+- `H-b6ad627cfe7a` Eleno de Céspedes, gender reading. Words linked: «es muger como no tray çar çillos e anda en habito de muger»
+- `H-fb8f59308e63` María del Caño, takes part in. Words linked: «el vicario de toledo le molesta con penas e censuras para q(ue) la buelva a la yglesia»
+- `H-16e750c9c6a0` Gerónimo de Madrid, escribano, takes part in. Words linked: «g(eronim)o de madrid»
+- `H-5e323e52d66c` Ortega Velázquez, auditor y gobernador, takes part in. Words linked: «le m(an)do truxese abito de muger e que tomase offiçio»
+- `H-ab8d526e74a9` Ortega Velázquez, auditor y gobernador, takes part in. Words linked: «el l(icencia)do ortega blaz quez»
+- `H-e09d51698b58` Martín Jufre de Loaysa, gobernador de Ocaña, takes part in. Words linked: «m(an)do haçer la ynformaçion syguiente»
+- `H-ec2850e73921` El gobernador de Ocaña interroga a cinco hombres sobre si Eleno de Céspedes se puso rejalgar para fingir la herida, proof. Words linked: «truxo rre jalgar para poner se en sus partes»
+- `H-25f578003b76` Miguel Sánchez Odón (segundo apellido dudoso), takes part in. Words linked: «a quella noche estubo con ella en el aposento»
+- `H-9f771dfaaa55` Melchor López, alcaide de la cárcel de Ocaña, takes part in. Words linked: «este t(estig)o y otra gente que alli estaba»
+- `H-c8c64370b29a` María del Caño, takes part in. Words linked: «bino su muger de la d(ic)ha helena de çespedes»
+- `H-dde56161a132` Melchor López, alcaide de la cárcel de Ocaña, condition. Words linked: «lo firmo y es de hedad de çinq(uen)ta años»
+- `H-9f05b9d3ec92` Baltasar Gómez, de Ocaña, takes part in. Words linked: «baltasar gomez v(ecin)o desta villa»
+- `H-3b95deaa25de` Baltasar Gómez, de Ocaña, takes part in. Words linked: «llegaron este t(estig)o e myguel s(anch)ez odon[?]»
+- `H-727ea0400c00` Baltasar Gómez, de Ocaña, condition. Words linked: «e no firmo y es de hedad de veinte e ocho años»
+- `H-19175e58497f` Pedro Abad, preso en Ocaña, tied to. Words linked: «la suso d(ic)ha ynbio a llamar a este t(estig)o»
+- `H-5516b3fa36ee` Juan de Molina, preso en Ocaña, condition. Words linked: «lo firmo y es de hedad de mas de quarenta e seis años»
+- `H-69ccbc9b1ef8` Francisco Manuel de Mora, takes part in. Words linked: «manuel de mora y di(eg)o vazq(ue)z»
+- `H-7de779aaee58` Diego Vázquez, cirujano, en Ocaña, takes part in. Words linked: «manuel de mora y di(eg)o vazq(ue)z»
+
+## 2. AHN, Inquisición, 194, Exp.7
+
+- **Source in the database:** F-e3dbdc5ae9a7, Proceso de fe de Isabel
+- **Link:** https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4551835
+- **Read:** not opened again.
+
+### Tied (71)
+
+- `H-12f671348085` (passage T-9d3f35e3d080) Catalina, sibling of: P-f1d2ffc326c1: «la muger del d(ic)ho Sotomayor se dize Cat(alin)a. y es h(erman)a. de su am(a) desta de clar(ant)e»
+- `H-c225c824ca15` (passage T-9d3f35e3d080) Madalena, takes part in: Diego de Villaseñor y su mujer hacen bautizar a su esclava y le ponen Isabel: «la bautizaro(n) Junta mente qua(n)do a esta declar(ant)e»
+- `H-b7bec7e9dbd7` (passage T-87e6b474015f) Fernando de Lunar, takes part in: El inquisidor Juan Yáñez interroga a Isabel en Alcázar: «yo fer(nan)do. delunar not(ari)o. app(ostolic)o. presente fuy»
+- `H-0e402900c3a2` (passage T-47317d664a5b) Fernando de Lunar, signature: Firma y rúbrica: «yo fer(nan)do. delunar app(ostolic)o. Not(ari)o. presente fuy»
+- `H-105765434607` (passage T-edba8f630bee) Pedro del Águila, takes part in: Isabel entra presa en la cárcel de la Inquisición de Toledo, el día de San Juan: «el alguazil p(edr)o del aguyla t(ra)xo presa»
+- `H-fab45156418f` (passage T-edba8f630bee) Juan Obregón, occupation: Notario de la Inquisición de Toledo: «por ante mi J(ua)n obregon not(ari)o»
+- `H-7f295c6e7c12` (passage T-66f361920f60) Isabel, takes part in: La Inquisición de Toledo manda prender a Isabel, aunque esté en sagrado: «q(ue) prendays el cuerpo a ysabel esclava de diego de villa señor vezino de alcaçar»
+- `H-873da6219ca3` (passage T-f3330c981832) Francisco Ximénez, takes part in: La Inquisición de Toledo manda prender a Isabel, aunque esté en sagrado: «fran(cis)co ximenez not(ari)o»
+- `H-ed8f0801facb` (passage T-66f361920f60) Francisco Ximénez, occupation: Notario de la Inquisición de Toledo: «por man(da)do de los señores Inq(uisid)ores. fran(cis)co ximenez not(ari)o»
+- `H-25d9f3823f2b` (passage T-9ed42dff2999) Isabel, takes part in: El inquisidor Mejía amonesta tres veces a Isabel para que confiese: «paresçio p(re)sente por su mandado la d(ic)ha ysabel esclava p(re)sa»
+- `H-b1a6ed78ffd7` (passage T-9ed42dff2999) Alonso Mejía, takes part in: El inquisidor Mejía amonesta tres veces a Isabel para que confiese: «El señor Inq(uisid)or alo(n)so mexia»
+- `H-48b6c6e5cb6f` (passage T-4bd8274b5656) Isabel, takes part in: Isabel no recuerda lo que le achacan, acepta lo que digan los testigos y pide penitencia: «pide penite(n)çia de qualq(ui)era cosa q(ue) aya d(ic)ho c(ont)ra n(uest)ra s(an)ta fee catholica»
+- `H-754e8a06af62` (passage T-4bd8274b5656) Isabel, charged with: No lo recuerda, y acepta lo que digan los testigos: «no se acuerda de las palabras q(ue) le an d(ic)ho q(ue) dixo c(ont)ra n(uest)ra s(an)ta fee»
+- `H-95f48462329c` (passage T-e221c15e0c23) Isabel, charged with: Dice que sí, en los primeros tiempos, y que después ha sido buena cristiana: «a hablado en algaravia e jurado Jur(ament)o de mora. alabala q(ue) q(ui)ere d(ezi)r p(ar)a ala»
+- `H-9ff519d5474b` (passage T-4bd8274b5656) Alonso Mejía, takes part in: Isabel no recuerda lo que le achacan, acepta lo que digan los testigos y pide penitencia: «ante el d(ic)ho s(eñ)or. inqui(sid)or. el liçen(cia)do. a(lons)o mexia»
+- `H-e0531178f575` (passage T-e221c15e0c23) Isabel, custom: Juró «alabala», por Alá, en los primeros tiempos: «jurado Jur(ament)o de mora. alabala q(ue) q(ui)ere d(ezi)r p(ar)a ala»
+- `H-f8e88164fab4` (passage T-ee1da4326e0e) Isabel, takes part in: El fiscal pide que entreguen a Isabel a la justicia seglar, que le quiten los bienes y que inhabiliten a su descendencia: «Relaxandola a la Justi(ci)a e braço seglar»
+- `H-27833b54aa99` (passage T-9ada935788c3) Pedro de Hermosilla, signature: Firma y rúbrica: «yo pedro de hermosilla nota(ri)o p(ubli)co fui»
+- `H-9845dc983ec1` (passage T-9ada935788c3) Alonso Mejía, takes part in: Isabel sale en fiado: su dueño se obliga a devolverla o a pagar cien ducados: «los liçen(cia)dos alonso mexia e pedro vaguer»
+- `H-aed7be803c68` (passage T-9ada935788c3) Pedro Vaguer, takes part in: Isabel sale en fiado: su dueño se obliga a devolverla o a pagar cien ducados: «los liçen(cia)dos alonso mexia e pedro vaguer»
+- `H-fe961f4ac3c1` (passage T-9ada935788c3) Pedro de Hermosilla, takes part in: Isabel sale en fiado: su dueño se obliga a devolverla o a pagar cien ducados: «yo pedro de hermosilla nota(ri)o p(ubli)co fui»
+- `H-689c790c3e49` (passage T-790081747184) Pedro Vaguer, takes part in: Diez jueces y letrados votan reconciliar a Isabel y darle cien azotes, la mitad en Alcázar: «alo(n)so mexia e Joaniañes e vaguer Inq(uisido)res ap(osto)licos»
+- `H-9e86b44e7e11` (passage T-790081747184) Alonso Mejía, takes part in: Diez jueces y letrados votan reconciliar a Isabel y darle cien azotes, la mitad en Alcázar: «alo(n)so mexia e Joaniañes e vaguer Inq(uisido)res ap(osto)licos»
+- `H-acf413d7bf9e` (passage T-91d4c09c1de8) Juan Obregón, signature: Firma y rúbrica: «yo ju(an) obregon not(ari)o presente fui»
+- `H-b59ce73e0dcb` (passage T-790081747184) Juan Yáñez, takes part in: Diez jueces y letrados votan reconciliar a Isabel y darle cien azotes, la mitad en Alcázar: «alo(n)so mexia e Joaniañes e vaguer Inq(uisido)res ap(osto)licos»
+- `H-2ec0734786a6` (passage T-312d39eec70e) Pedro de la Peña, signature: Firma y rúbrica: «El liçen(cia)do don p(edr)o de la peña»
+- `H-3e0d6d1f99ba` (passage T-312d39eec70e) Juan Yáñez, signature: Firma y rúbrica: «el liçen(cia)do Joan iañs»
+- `H-6a6cb274d120` (passage T-312d39eec70e) Pedro Vaguer, signature: Firma y rúbrica: «El liçen(cia)do vaguer»
+- `H-f8dd040a89cc` (passage T-312d39eec70e) Alonso Mejía, signature: Firma y rúbrica: «El liçen(cia)do A. mexia»
+- `H-4eb71d83b060` (passage T-9add59c967e7) Francisco Ximénez, takes part in: La Inquisición de Toledo declara hereje a Isabel, la reconcilia y la condena a cárcel, hábito y cien azotes: «yo fran(cis)co xi(men)ez notario fuy p(re)sente»
+- `H-bfd502ff1fcc` (passage T-9add59c967e7) Francisco Ximénez, signature: Firma y rúbrica: «yo fran(cis)co xi(men)ez notario fuy p(re)sente»
+- `H-07ec7312b9e4` (passage T-80e5c47ede8c) Pedro Vaguer, takes part in: La Inquisición cambia los azotes de Isabel por cinco mil maravedís y manda quitarle el hábito: «los señores ynq(uisido)res alo(n)so mexia e vaguer»
+- `H-693cdacae5d0` (passage T-b88c7908d656) Diego de Villaseñor, takes part in: El dueño de Isabel vuelve a pedir que le quiten el hábito, como a los demás penitenciados: «vmill mente suplyco a v(uest)ras merçedes por Reverençia de dios»
+- `H-92ec53e78eb2` (passage T-b88c7908d656) Isabel, takes part in: El dueño de Isabel vuelve a pedir que le quiten el hábito, como a los demás penitenciados: «ysabel mi esclaba a conplydo muy bien su peniten çia»
+- `H-a0f47720cac2` (passage T-80e5c47ede8c) Diego de Villaseñor, property: Ha de pagar cinco mil maravedís en nombre de Isabel, en vez de los azotes: «se devia de comutar la d(ic)ha pena de los açotes en q(ue) pague [?] el d(ic)ho di(eg)o de villa señor su amo. en no(m)bre de la d(ic)ha esclava çinco mill m(a)r(avedi)s p(ar)a los gastos ex(tra)ordinarios deste santo ofiçio»
+- `H-dc488dc8b981` (passage T-80e5c47ede8c) Isabel, health: Preñada cuando se despachó su causa: «por estar preñada a la sazon»
+- `H-e30db8143a0a` (passage T-b88c7908d656) Personas penitenciadas en Toledo junto con Isabel en 1531, takes part in: La Inquisición de Toledo declara hereje a Isabel, la reconcilia y la condena a cárcel, hábito y cien azotes: «los otros q(ue) fueron peni ten çiados Junta mente con ella»
+- `H-f02889f98f61` (passage T-80e5c47ede8c) Diego de Villaseñor, takes part in: La Inquisición cambia los azotes de Isabel por cinco mil maravedís y manda quitarle el hábito: «se devia de comutar la d(ic)ha pena de los açotes en q(ue) pague [?] el d(ic)ho di(eg)o de villa señor su amo. en no(m)bre de la d(ic)ha esclava çinco mill m(a)r(avedi)s»
+- `H-f9c529a7a1cd` (passage T-80e5c47ede8c) Alonso Mejía, takes part in: La Inquisición cambia los azotes de Isabel por cinco mil maravedís y manda quitarle el hábito: «los señores ynq(uisido)res alo(n)so mexia e vaguer»
+- `H-7406995c334f` (passage T-38089bc31d7b) Isabel, health: Abortó cuando estuvo presa: «del trabajo q(ue) Reçibio movio vna hija»
+- `H-2de12c236c32` (passage T-f6b7e538e55e) Pedro, takes part in: Pedro, esclavo de Alonso Romero, delata a Isabel ante el inquisidor Juan Yáñez: «dixo q(ue) viene a descargar su conçiençia»
+- `H-decb9bf228af` (passage T-f6b7e538e55e) Juan Yáñez, takes part in: Pedro, esclavo de Alonso Romero, delata a Isabel ante el inquisidor Juan Yáñez: «ante el s(eñ)or lic(encia)do Jua(n) yanez Inqui(sid)or»
+- `H-8cdd817b2389` (passage T-43e760d0c266) Pedro Vaguer, takes part in: Pedro y Juan de Ayllón se ratifican en Alcázar en lo que dijeron contra Isabel: «ante el Señor inq(uisid)or vaguer»
+- `H-2b22dfddf6d0` (passage T-18ab835cf398) Andrés Ximénez, takes part in: Tres esclavos y un liberto pasan el rato bajo una peña, y tres vecinos hablan con ellos: «yendo este t(estig)o. y bartolome de ales y andres xime nez»
+- `H-3640f76cb05a` (passage T-18ab835cf398) P-e1b4fd20dda3, takes part in: Tres esclavos y un liberto pasan el rato bajo una peña, y tres vecinos hablan con ellos: «sobre vn pleyto de vna h(erman)a. deste t(estig)o. q(ue) la q(ue)ria(n) casar por fuerça»
+- `H-4164a9d8ee86` (passage T-18ab835cf398) Juan de Ayllón, takes part in: Tres esclavos y un liberto pasan el rato bajo una peña, y tres vecinos hablan con ellos: «yendo este t(estig)o. y bartolome de ales y andres xime nez»
+- `H-6ce0d2ae5258` (passage T-18ab835cf398) P-e1b4fd20dda3, sibling of: Juan de Ayllón: «q(ue)ria(n) casar a la d(ic)ha h(erman)a. deste t(estig)o. co(n)tra su vo luntad»
+- `H-6ece85d7a775` (passage T-18ab835cf398) Bartolomé de Ales, takes part in: Tres esclavos y un liberto pasan el rato bajo una peña, y tres vecinos hablan con ellos: «yendo este t(estig)o. y bartolome de ales y andres xime nez»
+- `H-97d57c06208e` (passage T-780d78c13b58) Juan Yáñez, takes part in: Juan de Ayllón delata a Isabel y a Francisco ante el inquisidor Juan Yáñez: «ante el S(eñ)or lic(encia)do. Jua(n) yanez Inqui(sid)or»
+- `H-725357a3b814` (passage T-0afec82772db) Juan de Ayllón, takes part in: Juan de Ayllón dice a Isabel que sea buena cristiana, y ella le pregunta si él sería buen moro: «la di xo q(ue) no llorase. Sino q(ue) fuese bue(n)a y fuese bue(n)a cristia na»
+- `H-76c30b1f4258` (passage T-0afec82772db) Juan de Ayllón, spouse of: P-d65dc97a2f1c: «mando este t(estig)o. a su muger»
+- `H-862428fb746d` (passage T-f3330c981832) Juan de Ayllón, takes part in: Pedro y Juan de Ayllón se ratifican en Alcázar en lo que dijeron contra Isabel: «pareçio presente El d(ic)ho Juan de ay llo(n)»
+- `H-a965ef3c0172` (passage T-0afec82772db) P-d65dc97a2f1c, takes part in: Juan de Ayllón dice a Isabel que sea buena cristiana, y ella le pregunta si él sería buen moro: «mando este t(estig)o. a su muger q(ue) no la dexase en trar en su casa mas»
+- `H-c6d934d5993c` (passage T-0afec82772db) Juan de Ayllón, takes part in: Juan de Ayllón delata a Isabel y a Francisco ante el inquisidor Juan Yáñez: «desq(ue) vio q(ue) prendiero(n) en esta villa. al d(ic)ho esclavo del d(ic)ho G(onzal)o. ximenez lo vino a dezir»
+- `H-cdce3dae5a48` (passage T-0afec82772db) Diego de Villaseñor, takes part in: Diego de Villaseñor llama «mora perra» a su esclava Isabel y le pega: «su s(eñ)or la avia llamado mora perra y la avia dado»
+- `H-0438174f3184` (passage T-780d78c13b58) Diego de Villaseñor, spouse of: P-f1d2ffc326c1: «d(ieg)o de villa señor. y su muger»
+- `H-121a84d8f34f` (passage T-780d78c13b58) P-03000501bac7, takes part in: Un vizcaíno vende a Isabel a Diego de Villaseñor en Alcázar: «q(ue) la conpro de vn vizcayno q(ue) la traxo a es ta villa. de t(ie)rra de moros. despues q(ue) aportaro(n) al puerto de aza fi q(ue) es de cristianos»
+- `H-1559aea4e6b0` (passage T-780d78c13b58) P-03000501bac7, master of: Isabel: «la conpro de vn vizcayno q(ue) la traxo a es ta villa»
+- `H-52c30268c94b` (passage T-780d78c13b58) Isabel, custom: Solo sabe el avemaría y santiguarse: «no ha deprendido sino solamente el ave m(ari)a. y santiguar.se»
+- `H-59e0d973cc8a` (passage T-780d78c13b58) Juan Yáñez, takes part in: El inquisidor Juan Yáñez interroga a Isabel en Alcázar: «ante el S(eñ)or lic(encia)do. Jua(n) yanez Inqui(sid)or»
+- `H-63f921a62377` (passage T-780d78c13b58) P-f1d2ffc326c1, takes part in: Diego de Villaseñor y su mujer hacen bautizar a su esclava y le ponen Isabel: «el d(ic)ho d(ieg)o de villa señor. y su muger la hiziero(n) tornar cristiana en la yglesia de santa m(ari)a. desta d(ic)ha villa y la pusiero(n) por no(m)bre ysabel»
+- `H-7a5d42bdda4b` (passage T-780d78c13b58) Francisco de Buendía, godparent of: Isabel: «fuero(n) los padrinos fran(cis)co de bue(n) dia escri(ban)o. e vna mu ger q(ue) hera ama. de su s(eñor)a»
+- `H-80fe3a496eb5` (passage T-780d78c13b58) P-f6b22bec8c52, godparent of: Isabel: «fuero(n) los padrinos fran(cis)co de bue(n) dia escri(ban)o. e vna mu ger q(ue) hera ama. de su s(eñor)a»
+- `H-97abda761885` (passage T-780d78c13b58) Diego de Villaseñor, takes part in: Diego de Villaseñor y su mujer hacen bautizar a su esclava y le ponen Isabel: «ansi mesmo se hallaro(n) presen tes al d(ic)ho bautismo el d(ic)ho su amo»
+- `H-b135f8ca1f3a` (passage T-780d78c13b58) Isabel, takes part in: Diego de Villaseñor y su mujer hacen bautizar a su esclava y le ponen Isabel: «el d(ic)ho d(ieg)o de villa señor. y su muger la hiziero(n) tornar cristiana en la yglesia de santa m(ari)a. desta d(ic)ha villa y la pusiero(n) por no(m)bre ysabel»
+- `H-b3aaa68a1024` (passage T-780d78c13b58) Diego de Villaseñor y su mujer hacen bautizar a su esclava y le ponen Isabel, follows: Un vizcaíno vende a Isabel a Diego de Villaseñor en Alcázar: «esto se hizo luego dende a poco t(iem)po q(ue) la co(m)praro(n)»
+- `H-cc6837d16199` (passage T-780d78c13b58) Isabel, group: REL.MUSLIM: «fue pregu(n)tada Si es cristiana /omora. / dixo q(ue) cristiana»
+- `H-f4eb814edfbc` (passage T-780d78c13b58) Francisco de Buendía, takes part in: Diego de Villaseñor y su mujer hacen bautizar a su esclava y le ponen Isabel: «los padrinos fran(cis)co de bue(n) dia escri(ban)o»
+- `H-464c1f4ea1a0` (passage T-83f1492a5636) Mari Fernández, lives with: P-4c5a1cbcb9b2: «m(ar)i f(e)r(nande)s. q(ue) bivia co(n) la madre de su s(eñor)a»
+- `H-7fcfca064e8e` (passage T-83f1492a5636) Isabel, other: Da el trabajo por causa de no haber aprendido las oraciones: «q(ue) nunca hizo sino trabajar hasta cansar»
+- `H-cfc5f13d8bbc` (passage T-83f1492a5636) P-4c5a1cbcb9b2, mother of: P-f1d2ffc326c1: «la madre de su s(eñor)a. desta declar(ant)e»
+
+### Left as not judged (85)
+
+- `H-08f2a7f2b42d` Isabel, mother of. Words linked: «pario del vn(a) hija»
+- `H-0aca0f41d72d` P-b9d664c71d9b, resides in. Words linked: «conosçe a vna esclava de Ju(an) falco(n) tendero»
+- `H-18a1c9ab27db` Madalena, resides in. Words linked: «madalena esclava de sotomayor v(ecin)o desta v(ill)a»
+- `H-1a287d51aedb` Tías de Isabel, en su tierra, que criaron a la otra Isabel, takes part in. Words linked: «q(ue) la d(ic)ha ysabel fue criada de vnas sus tias des ta declar(ant)e. en su t(ie)rra. e q(ue) las captivaro […]»
+- `H-2dfc8d7d8d0b` P-f1d2ffc326c1, guardian of. Words linked: «la tiene(n) sus amos como si fuese su hija»
+- `H-8885e4ddfd09` Francisco, takes part in. Words linked: «pario del vn(a) hija»
+- `H-91483bc3a43a` Madalena, age. Words linked: «es ya muger en dias de mas de cinq(uen)ta años»
+- `H-97e5ea69190f` Francisco, father of. Words linked: «pario del vn(a) hija»
+- `H-a8c8073881b0` Isabel, esclava de Francisco Fernández, resides in. Words linked: «fue criada de vnas sus tias des ta declar(ant)e. en su t(ie)rra»
+- `H-c0680016521a` Francisco, partner of. Words linked: «le ha tenydo por amigo y la ha conosçido. carnal mente»
+- `H-cd923d3c9d98` P-5a510128778f, takes part in. Words linked: «pario del vn(a) hija»
+- `H-d3faf1d8b11b` Diego de Villaseñor, guardian of. Words linked: «la tiene(n) sus amos como si fuese su hija»
+- `H-d879e1c79c33` Tías de Isabel, en su tierra, que criaron a la otra Isabel, guardian of. Words linked: «fue criada de vnas sus tias des ta declar(ant)e. en su t(ie)rra»
+- `H-e4ea6f0ce0d0` Isabel, native of. Words linked: «la d(ic)ha ysabel fue criada de vnas sus tias des ta declar(ant)e. en su t(ie)rra»
+- `H-fe03f49f33c6` Isabel, takes part in. Words linked: «pario del vn(a) hija»
+- `H-4f00608bb355` Francisco, takes part in. Words linked: «pregunte(n) al d(ic)ho esclavo lo q(ue) sabe»
+- `H-8895f53c1925` Isabel, takes part in. Words linked: «si les pesçiere q(ue) deve(n) enbiar por ella»
+- `H-da1e4b7ed6e3` Gonzalo Ximénez, vecino of. Words linked: «g(onzal)o. ximenez v(ecin)o de la d(ic)ha v(ill)a»
+- `H-dc792815394a` Juan Yáñez, takes part in. Words linked: «dixo q(ue) le pesçia q(ue) se devia enbiar a los señores Inqui(sido)res»
+- `H-a6177b30aa14` Juan de Ortega, takes part in. Words linked: «el tiene presa en su poder en la d(ic)ha carçel»
+- `H-07e7434cdd06` Alonso Mejía, takes part in. Words linked: «El lic(encia)do. A. mexia»
+- `H-1fe203193a46` Pedro Vaguer, takes part in. Words linked: «El liçen(cia)do vaguer»
+- `H-ab60c726938d` Francisco, custom. Words linked: «traxo vn pedaço de toçino asado»
+- `H-72fdb8fa0151` Diego Ortiz de Angulo, takes part in. Words linked: «el d(ic)ho p(ro)motor fiscal q(ue) p(re)s(en)te. estava»
+- `H-9b8e58b4ca73` Isabel no recuerda lo que le achacan, acepta lo que digan los testigos y pide penitencia, follows. Words linked: «Et despues de lo suso d(ic)ho»
+- `H-9dc2aa4ee179` El fiscal pide que entreguen a Isabel a la justicia seglar, que le quiten los bienes y que inhabiliten a su descendencia, follows. Words linked: «E luego el d(ic)ho p(ro)motor fiscal»
+- `H-b8e358693df4` Pedro y Juan de Ayllón se ratifican en Alcázar en lo que dijeron contra Isabel, follows. Words linked: «co(n) q(ue) sus t(estig)os se Ratificasen»
+- `H-e9991179677e` La Inquisición de Toledo procesa a Isabel, esclava, y la reconcilia, proof. Words linked: «q(ue) sy testigos ay q(ue) digan q(ue) dixo las d(ic)has cosas. q(ue) ella se Remyte a ellos»
+- `H-0fd5bf797fa6` Juan Agudo, takes part in. Words linked: «Ju(an) agudo[?] port(er)o»
+- `H-47ae0a48815f` Diego de Villaseñor, takes part in. Words linked: «dara e pagara çient ducados de oro p(ar)a los gastos ex(tra)ordinarios deste s(an)to ofiçio»
+- `H-d4b92f825a35` Juan de Ortega, takes part in. Words linked: «Ju(an) de ortega all(cai)de»
+- `H-0ced9203b783` Diego de Alcántara, takes part in. Words linked: «fray di(eg)o de alcantara»
+- `H-18e3edecf421` Blas Ortiz, takes part in. Words linked: «El liçen(cia)do blas or tiz»
+- `H-6ebf5788e49d` Antonio Pizarro, takes part in. Words linked: «fray antonio piçarro»
+- `H-80684183d40a` Reginaldo de San Millán, takes part in. Words linked: «fray Reginaldo de san millan»
+- `H-92ce74e1f5cf` Pedro de la Peña, takes part in. Words linked: «pedro de la peña abad de sant viçente»
+- `H-94f20cdef4de` Pedro Vaguer, takes part in. Words linked: «su m(erce)d co(n) cluia e co(n)cluio co(n) ellos»
+- `H-b1f464996734` Alonso de Ocaña, takes part in. Words linked: «fray alonso de ocaña»
+- `H-d4f35400caf2` Juan de Mondragón, takes part in. Words linked: «fray Ju(an) de mo(n)dragon»
+- `H-03159c91362f` Pedro de la Peña, takes part in. Words linked: «El liçen(cia)do don p(edr)o de la peña»
+- `H-2bfb3c429436` Pedro Vaguer, takes part in. Words linked: «El liçen(cia)do vaguer»
+- `H-68f7ed4e0503` Pedro de Avilés, takes part in. Words linked: «el liçen(cia)do pedro de aviles»
+- `H-7d4a4022a728` Juan Yáñez, takes part in. Words linked: «el liçen(cia)do Joan iañs»
+- `H-f598a32b3b90` Alonso Mejía, takes part in. Words linked: «El liçen(cia)do A. mexia»
+- `H-5216b3eb76f5` Juan de Mariana, canónigo, takes part in. Words linked: «Juan de salazar e Ju(an) de mariana canonigos»
+- `H-8accf1bf6cca` Juan de Salazar, takes part in. Words linked: «Juan de salazar e Ju(an) de mariana canonigos»
+- `H-8f5a002dafaf` Fernando de Silva, takes part in. Words linked: «don fernando de silva»
+- `H-c87ad4f0eaf7` Juan de Silva, takes part in. Words linked: «don Juan de silva»
+- `H-3d142dfb60ff` El dueño de Isabel vuelve a pedir que le quiten el hábito, como a los demás penitenciados, follows. Words linked: «como en otra petiçion dixe»
+- `H-af9c64b50bea` La Inquisición cambia los azotes de Isabel por cinco mil maravedís y manda quitarle el hábito, follows. Words linked: «fue presentada la petiçio(n) desuso escripta»
+- `H-d199d33d7a59` La Inquisición cambia los azotes de Isabel por cinco mil maravedís y manda quitarle el hábito, size. Words linked: «por tienpo y espaçio de vn año y mas tienpo»
+- `H-533467764776` Alonso Mejía, takes part in. Words linked: «mexia e vaguer»
+- `H-662ec6580547` La Inquisición rebaja a nueve ducados lo que Isabel ha de pagar para que le quiten el hábito, follows. Words linked: «la comutaçio(n) q(ue) avian hecho»
+- `H-66a00559608a` Pedro Vaguer, takes part in. Words linked: «mexia e vaguer»
+- `H-2edc624a9b78` Diego de Villaseñor, takes part in. Words linked: «q(ue) se la lleve a su casa»
+- `H-6aa3881a67d6` Los inquisidores dan a Isabel su casa por cárcel y no le quitan el hábito, follows. Words linked: «al primer cap(itul)o. dixero(n)»
+- `H-a7dada46cec6` Isabel, takes part in. Words linked: «seria muy mu cho en convini ente a vna muger preñada se cutar pena de açotes en ella»
+- `H-19ed8e5cf1c8` Pedro, takes part in. Words linked: «pues yd a oyr missa por cunplir con la gente. p(er)o de co(n)tino en v(uest)ro coraço(n) sed moro»
+- `H-6a15d015bf93` Isabel, takes part in. Words linked: «vna esclava de villa señor»
+- `H-8831cd961183` Alonso Romero, takes part in. Words linked: «por consejo de sus amos a los quales dixo lo q(ue) dicho tiene»
+- `H-93f8de529e9c` Isabel, takes part in. Words linked: «pues yd a oyr missa por cunplir con la gente. p(er)o de co(n)tino en v(uest)ro coraço(n) sed moro»
+- `H-9ac2200948ae` La Inquisición de Toledo procesa a Isabel, esclava, y la reconcilia, started by. Words linked: «pedro esclavo de alonso Romero»
+- `H-669e95db345b` Martín Alonso, takes part in. Words linked: «estando p(re)sentes por discretas e Religiosas p(er)sonas»
+- `H-8a1f5bd590a6` Francisco Díaz Guerrero, takes part in. Words linked: «estando p(re)sentes por discretas e Religiosas p(er)sonas»
+- `H-33b85656b4c1` P-e1b4fd20dda3, condition. Words linked: «q(ue)ria(n) casar a la d(ic)ha h(erman)a. deste t(estig)o. co(n)tra su vo luntad»
+- `H-3b8edc8f4439` P-e95bf9a8e704, takes part in. Words linked: «viero(n) debaxo de vna peña q(ue) esta camino de la d(ic)ha huer ta. a vna negra de fran(cis)co f(e)r(nande)s […]»
+- `H-3f36e0e6b199` P-ced7a5cbe4e3, master of. Words linked: «fue antes de b.e matheo v(ecin)o de villa Robledo»
+- `H-556b3fcee702` Francisco, takes part in. Words linked: «Jura diox por eso estar mejor my ley q(ue) la v(uest)ra»
+- `H-946089e51e15` Francisco, takes part in. Words linked: «viero(n) debaxo de vna peña q(ue) esta camino de la d(ic)ha huer ta. a vna negra de fran(cis)co f(e)r(nande)s […]»
+- `H-ce485291b83c` Isabel, esclava de Francisco Fernández, takes part in. Words linked: «viero(n) debaxo de vna peña q(ue) esta camino de la d(ic)ha huer ta. a vna negra de fran(cis)co f(e)r(nande)s […]»
+- `H-d3204fa30db1` Isabel, takes part in. Words linked: «viero(n) debaxo de vna peña q(ue) esta camino de la d(ic)ha huer ta. a vna negra de fran(cis)co f(e)r(nande)s […]»
+- `H-a0d4ff6a792c` Isabel, takes part in. Words linked: «di Señor Si a ti captivar y tornar moro por fuerça. Serias bue(n) mo ro»
+- `H-bce96af3f741` Isabel, other. Words linked: «di Señor Si a ti captivar y tornar moro por fuerça. Serias bue(n) mo ro»
+- `H-f20ae95c32fe` Isabel, takes part in. Words linked: «yo de bue(n)a mora no buena cristiana»
+- `H-0f7d82ff1926` Isabel, resides in. Words linked: «avra nueve /o diez años q(ue) bive co(n) el d(ic)ho su amo»
+- `H-39585d716ecb` Diego de Villaseñor, master of. Words linked: «nueve /o diez años q(ue) bive co(n) el d(ic)ho su amo. q(ue) la conpro de vn vizcayno»
+- `H-8a48b11402a0` Isabel, condition. Words linked: «avra nueve /o diez años q(ue) bive co(n) el d(ic)ho su amo»
+- `H-b3a2102f530e` Diego de Villaseñor, takes part in. Words linked: «q(ue) la conpro de vn vizcayno q(ue) la traxo a es ta villa. de t(ie)rra de moros. despues q(ue) aportaro(n) a […]»
+- `H-b9d171a296cb` P-f6b22bec8c52, tied to. Words linked: «vna mu ger q(ue) hera ama. de su s(eñor)a. desta declar(ant)e»
+- `H-cb588f5e23db` P-f6b22bec8c52, takes part in. Words linked: «vna mu ger q(ue) hera ama. de su s(eñor)a»
+- `H-d0c2e6aaf89e` El inquisidor Juan Yáñez interroga a Isabel en Alcázar, proof. Words linked: «dixo el ave m(ari)a. Razona ble mente. y se santiguo y no se supo sinar»
+- `H-dcb2e3c1c3c6` Isabel, takes part in. Words linked: «Siendo man dada peresçer. por man(da)do. del d(ic)ho S(eñ)or. Inqui(sid)or»
+- `H-eb866fe8d98e` Isabel, baptism. Words linked: «el d(ic)ho d(ieg)o de villa señor. y su muger la hiziero(n) tornar cristiana en la yglesia de santa m(ari)a. d […]»
+- `H-fda4586266d5` P-f1d2ffc326c1, master of. Words linked: «el d(ic)ho d(ieg)o de villa señor. y su muger la hiziero(n) tornar cristiana»
+- `H-90502230e5b4` Isabel, condition. Words linked: «ella se bautizo de su propia voluntad»
+
+## 3. AHN, Inquisición, 198, Exp.10
+
+- **Source in the database:** F-321b797a1aad, Proceso de fe de Juan de Túnez
+- **Link:** https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4554056
+- **Read:** not opened again.
+
+### Tied (74)
+
+- `H-d36dffeaaf68` (passage T-0803a1d9dd23) Juan Vázquez, vecino de Toledo, age: más de 45: «dixo ser de hedad de mas de quarenta e çinco años»
+- `H-069e22c8a3b0` (passage T-ceb6859ef550) Melchor de Madrid, age: 22: «dixo ser de hedad de veynte e dos años»
+- `H-28e5a985e90b` (passage T-1bf4c695db7c) Agustín Yllán, takes part in: La Inquisición de Toledo toma declaración, en el proceso de Juan Osorio, a seis testigos y al esclavo Juan: «yo agustin yllan not(ari)o fuy presente»
+- `H-5baef41b1174` (passage T-1cc97a2e8821) Juana, nieta de Juan Vázquez, takes part in: Juan de Túnez intenta sacar un espíritu del cuerpo de Juan Álvarez, enfermo de Toledo: «dixo a la nyna que echase aquel papel en el fuego e lo echo la nyna»
+- `H-41fd72096088` (passage T-7e04837a848e) Juan de Túnez, takes part in: Juan de Túnez intenta sacar un espíritu del cuerpo de Juan Álvarez, enfermo de Toledo: «escribio en cada vna de aq(ue)llas syete çerezas e en cada vna de las syete pasas»
+- `H-5d325dfe6f9a` (passage T-7e04837a848e) Juan de Túnez, tied to: Juan Álvarez, hijo de Martín Hernández Golondrino: «el d(ic)ho dia de biernes el d(ic)ho esclavo dio de comer vnas çerezas al d(ic)ho enfermo»
+- `H-2c3b7bcff83a` (passage T-ed0a8b114c4c) P-53fafae6d343, relative of: Juan Pérez Osorio: «nyeto del comendador astorga»
+- `H-c8993de72b06` (passage T-3ff8f64d0c43) Luis Guerrero, takes part in: La Inquisición de Toledo toma declaración, en el proceso de Juan Osorio, a seis testigos y al esclavo Juan: «por ante luys guerrero not(ari)o»
+- `H-e5a577a91f7e` (passage T-3ff8f64d0c43) Juan Álvarez, hijo de Martín Hernández Golondrino, takes part in: Juan de Túnez intenta sacar un espíritu del cuerpo de Juan Álvarez, enfermo de Toledo: «el d(ic)ho. esclavo dio a comer al d(ic)ho juan albarez los pedaços de pan e las çerezas e las pasas»
+- `H-e6826fdbcc0d` (passage T-3ff8f64d0c43) Luis Guerrero, occupation: Notario de la Inquisición: «por ante luys guerrero not(ari)o»
+- `H-fb44756c29ba` (passage T-3ff8f64d0c43) Francisco Tello de Sandoval, takes part in: La Inquisición de Toledo toma declaración, en el proceso de Juan Osorio, a seis testigos y al esclavo Juan: «esta Ratificado este t(estig)o ante el señor ynq(uisid)or el liçen(cia)do fran(cis)co tello de sandoval»
+- `H-2f62cbcac3e8` (passage T-4a868c96beb9) P-bcbf90118c0e, takes part in: Juan Osorio lleva a su esclavo Juan de Túnez a buscar un tesoro en el convento de San Clemente de Toledo: «pedio el d(ic)ho esclavo a la avadesa que le mandase traer vn cabrito negro»
+- `H-4f5fdd63ea77` (passage T-4a868c96beb9) Juan Pérez Osorio, takes part in: Miguel Sánchez vende a Juan de Túnez a Juan Osorio, con dinero de doña María Niño: «este t(estig)o conpro vn esclavo que se llama ju(an)»
+- `H-95647b040729` (passage T-4a868c96beb9) Juan de Túnez, age: 25 o 26: «es loro de hedad de veynte e çinco años o veyn te e seys»
+- `H-9e4fe1e9361b` (passage T-4a868c96beb9) Las monjas de San Clemente de Toledo, takes part in: Juan Osorio lleva a su esclavo Juan de Túnez a buscar un tesoro en el convento de San Clemente de Toledo: «hizo en creyente a este t(estig)o e a la avadesa e a çiertas monjas»
+- `H-a057d1546f65` (passage T-4a868c96beb9) Juan Pérez Osorio, age: 23 o 24: «dixo ser de hedad de veynte e tres o veynte e quatro años»
+- `H-bd36dcf5e07f` (passage T-4a868c96beb9) Juan Pérez Osorio, master of: Juan de Túnez: «este t(estig)o conpro vn esclavo que se llama ju(an)»
+- `H-d9ed66d25130` (passage T-4a868c96beb9) Juan de Túnez, takes part in: Juan Osorio lleva a su esclavo Juan de Túnez a buscar un tesoro en el convento de San Clemente de Toledo: «entro el d(ic)ho esclavo e este t(estig)o en el d(ic)ho monesterio e el d(ic)ho esclavo ha llo vnas letras en arabigo en vn madero alto»
+- `H-0084930d917b` (passage T-ecb8c9e3427c) Juan Pérez Osorio, takes part in: Juan Osorio vende a Juan de Túnez a Cristóbal de Vargas, de Espartinas: «le vendio a xpoval de vargas estan te en espartinas por sesenta e seys ducados»
+- `H-00d52e2e5a5b` (passage T-ecb8c9e3427c) Juan de Túnez, takes part in: Juan de Túnez hace creer a Vargas y a Osorio que sabe hacer oro por alquimia: «hizo en creyente al d(ic)ho vargas e a este t(estig)o q(ue) sabia hazer alquimya»
+- `H-0e0b7c04d6e0` (passage T-ecb8c9e3427c) Cristóbal de Vargas, takes part in: Juan de Túnez hace creer a Vargas y a Osorio que sabe hacer oro por alquimia: «hizo en creyente al d(ic)ho vargas e a este t(estig)o q(ue) sabia hazer alquimya»
+- `H-4b26645b438d` (passage T-ecb8c9e3427c) Juan Pérez Osorio, takes part in: Juan de Túnez hace creer a Vargas y a Osorio que sabe hacer oro por alquimia: «hizo en creyente al d(ic)ho vargas e a este t(estig)o q(ue) sabia hazer alquimya»
+- `H-6d59920224a6` (passage T-ecb8c9e3427c) Cristóbal de Vargas, takes part in: Juan Osorio vende a Juan de Túnez a Cristóbal de Vargas, de Espartinas: «le vendio a xpoval de vargas estan te en espartinas por sesenta e seys ducados»
+- `H-7b99a0c9dc6d` (passage T-ecb8c9e3427c) Cristóbal de Vargas, master of: Juan de Túnez: «le vendio a xpoval de vargas»
+- `H-fe7d33829622` (passage T-ecb8c9e3427c) Pedro de la Peña, takes part in: Juan Osorio lleva a su esclavo Juan de Túnez a buscar un tesoro en el convento de San Clemente de Toledo: «luego este t(estig)o fue a dezir todo esto al señor liçen(cia)do pedro de la pena vicario»
+- `H-166a6e53d780` (passage T-c0ac18211e00) Juan de Túnez, takes part in: García del Sueldo promete diez ducados a Juan de Túnez si sana al enfermo, para ayuda de comprar su libertad: «e de que el esclavo no queria yr e se le hazia de mal de yr lo prometieron diez ducados para ayuda ahorrarse»
+- `H-31aaaac0ce23` (passage T-c0ac18211e00) Juan Pérez Osorio, takes part in: Juan de Túnez intenta sacar un espíritu del cuerpo de Juan Álvarez, enfermo de Toledo: «este t(estig)o mando traer vna estola e benyero(n) dos cle rigos»
+- `H-14c7243ac2aa` (passage T-f3d50e140192) Juan de Túnez, age: 25: «dixo ser de hedad de veynte e çinco años»
+- `H-2b775192bc84` (passage T-f3d50e140192) Los de las galeras de don Álvaro de Bazán, takes part in: Las galeras de don Álvaro de Bazán cautivan a Hali, de Túnez, cerca de Valencia: «le cativa ron los xpianos de don albaro capitan de las ga leras»
+- `H-32fc5ee9745e` (passage T-f3d50e140192) Juan Pérez Osorio, master of: Juan de Túnez: «a ju(an) osorio cuyo es agora»
+- `H-390a8356c749` (passage T-f3d50e140192) Antonio Téllez de Guzmán, takes part in: Don Álvaro de Bazán vende en Toledo a Hali a Antonio Téllez de Guzmán: «le truxo a esta çibdad para le vender e le vendio a an tonio tellez de guzman»
+- `H-5cdd661f6137` (passage T-f3d50e140192) Juan de Túnez, takes part in: Miguel Sánchez hace bautizar en la catedral de Toledo a su esclavo Hali, con el nombre de Juan Sánchez: «le hizo batizar en la yglia mayor desta çibdad e le pusyeron nonbre juan sanchez»
+- `H-8d6ae4b12ba1` (passage T-f3d50e140192) Antonio Téllez de Guzmán, takes part in: Antonio Téllez vende a Hali a Miguel Sánchez, tendero de la plaza mayor de Toledo: «el d(ic)ho antonio tellez le vendio a vn myguel sanchez que ven de pasas e almendras»
+- `H-94ff217dec22` (passage T-f3d50e140192) Álvaro de Bazán, capitán de las galeras en 1532, master of: Juan de Túnez: «don albaro de vaçan le traya consygo despues»
+- `H-9f296e29f1ab` (passage T-f3d50e140192) Miguel Sánchez, tendero de Toledo, takes part in: Antonio Téllez vende a Hali a Miguel Sánchez, tendero de la plaza mayor de Toledo: «el d(ic)ho antonio tellez le vendio a vn myguel sanchez que ven de pasas e almendras»
+- `H-a7f267f7d00c` (passage T-f3d50e140192) Álvaro de Bazán, capitán de las galeras en 1532, takes part in: Las galeras de don Álvaro de Bazán cautivan a Hali, de Túnez, cerca de Valencia: «don albaro capitan de las ga leras»
+- `H-07d7d7cc3471` (passage T-0c473449d798) Juan de Túnez, custom: Sabía el avemaría, con errores, y se santiguó: «sabe el abe maria avn que herro algunas palabras e se santiguo»
+- `H-0ac46f4cf1a5` (passage T-94e8ad7b1644) Alonso de León, takes part in: El notario Alonso de León rehace el proceso perdido de Juan de Túnez, para que no se quede en la cárcel: «yo alonsso de leon Notario del secreto desta ynq(uisici)on saq(ue) para hazer La s(ente)n(ci)a»
+- `H-74bb70287284` (passage T-94e8ad7b1644) Juan de Túnez, takes part in: El notario Alonso de León rehace el proceso perdido de Juan de Túnez, para que no se quede en la cárcel: «por q(ue) no se q(ue)de en la carçel el d(ic)ho Juan de tunez»
+- `H-a10499336147` (passage T-bf75b2c18b26) Juan Yáñez, takes part in: La Inquisición de Toledo toma declaración, en el proceso de Juan Osorio, a seis testigos y al esclavo Juan: «ante el muy Reberendo señor jnq(uisid)or juan ians»
+- `H-87f761e89a3c` (passage T-6ae230e3bfe0) Juan de Túnez, takes part in: Juan de Túnez promete curar una llaga a un hombre y se come la gallina negra que le pide: «este d(ic)ho Juan de tunez se comyo la gallina»
+- `H-8e0d9365997e` (passage T-361b6a7cc56c) Juan de Túnez, takes part in: Juan de Túnez confiesa a la Inquisición que siempre se ha tenido por moro: «se avia tenydo syempre por moro y no por xpiano»
+- `H-e3d1813f166f` (passage T-6ae230e3bfe0) P-8483ecb8d4f3, takes part in: Juan de Túnez promete curar una llaga a un hombre y se come la gallina negra que le pide: «sahumo con las plumas el d(ic)ho honbre»
+- `H-2b3828178f4c` (passage T-9ecb2d488e4e) García de Salinas, occupation: Notario de la Inquisición: «fuy presente yo garçia de salinas not(ari)o»
+- `H-5a3522b316c1` (passage T-9ecb2d488e4e) García de Salinas, takes part in: La Inquisición de Toledo vota amenazar con el tormento a Juan de Túnez y darle cien azotes: «fuy presente yo garçia de salinas not(ari)o»
+- `H-6ae6a7b818a5` (passage T-b181dd365155) Juan de Túnez, custom: Aprendió las oraciones cristianas en la cárcel: «ha deprendido las oraçiones y otras cosas de xpiano»
+- `H-3d6da7070db0` (passage T-4ef5274bc340) Beltrán de Guevara, inquisidor en 1544, takes part in: Juan de Túnez confirma sus confesiones, y los inquisidores y el ordinario votan otra vez su pena: «el s(eñ)or ynq(uisid)or el liçen(cia)do beltran de guebara»
+- `H-66cbf4804592` (passage T-b3b9537b4f02) Cristóbal Hernández de Valtodano, takes part in: Juan de Túnez confirma sus confesiones, y los inquisidores y el ordinario votan otra vez su pena: «los señores ynq(ui)sydores guebara e valtodano»
+- `H-10c7cb67164c` (passage T-af06101d4aaa) Alonso de León, takes part in: Juan de Túnez confirma sus confesiones, y los inquisidores y el ordinario votan otra vez su pena: «A lo qual fuy presente yo alonsso de leon»
+- `H-233aa24f83a2` (passage T-1bf4c695db7c) Blas Ortiz, takes part in: Juan de Túnez confirma sus confesiones, y los inquisidores y el ordinario votan otra vez su pena: «el señor dotor blas ortis canoni go e jues ordinario»
+- `H-4d746e7309b5` (passage T-1bf4c695db7c) Agustín Yllán, takes part in: Juan de Túnez confirma sus confesiones, y los inquisidores y el ordinario votan otra vez su pena: «yo agustin yllan not(ari)o fuy presente»
+- `H-da8799360c1e` (passage T-8eb153fb75a6) P-f15ee0ea9bcf, takes part in: Causa de la Inquisición de Toledo contra Juan de Túnez, esclavo, por hereje y por fingir que saca espíritus y tesoros: «fecho a pedimi(ent)o del Reverendo promotor fiscal»
+- `H-79fc89e79207` (passage T-a0579ccbfe95) Auto de fe de Toledo: Juan de Túnez es reconciliado, con cien azotes, coroza, sambenito y cárcel, proof: Sus confesiones y los testigos que presentó el fiscal: «ansi por las confisiones que ante nos el suso d(ic)ho a hecho ; como por la informaçion de testigos»
+- `H-0a5183e02bcf` (passage T-ba92bb59e590) Juan de Túnez, dress: Coroza en la cabeza, en el auto de fe: «con vna coraça en la cabeça»
+- `H-3b6fc9a3eac2` (passage T-ba92bb59e590) Juan de Túnez, stays in: Tribunal de la Inquisición de Toledo: «El qual tenga y este en la carçel perpetua de este sancto offi(ci)o. por tanto tienpo quanto fuere n(uest)ra voluntad»
+- `H-35ce6b482da5` (passage T-1d5d78b96b51) Alonso de León, takes part in: Auto de fe de Toledo: Juan de Túnez es reconciliado, con cien azotes, coroza, sambenito y cárcel: «nos los notarios del secreto desta ynquisyçion Alonsso de leon»
+- `H-165413df5d00` (passage T-d89cd1984552) Juan de Túnez, takes part in: La Inquisición de Toledo pregunta a Juan de Túnez de quién es esclavo: «mandaron pareçer ante si al d(ic)ho juan de tunes»
+- `H-28d2b3717da8` (passage T-606bd4770aa2) Agustín Yllán, takes part in: La Inquisición de Toledo dice a Juan de Túnez cómo ha de cumplir la penitencia: «yo agustin yllan notario fuy p(re)sente»
+- `H-6a44c16600b9` (passage T-d89cd1984552) Juan Pérez Osorio, takes part in: Miguel Sánchez vende a Juan de Túnez a Juan Osorio, con dinero de doña María Niño: «le vendio a juan osorio en quarenta e quatro / o quarenta e seys d(ucad)os»
+- `H-7dce8b04a1a1` (passage T-d89cd1984552) María Niño, takes part in: Miguel Sánchez vende a Juan de Túnez a Juan Osorio, con dinero de doña María Niño: «le dio los d(ic)hos ducados doña maria niño»
+- `H-1e872a64c675` (passage T-606bd4770aa2) Agustín Yllán, takes part in: La Inquisición de Toledo pregunta a Juan de Túnez de quién es esclavo: «yo agustin yllan notario fuy p(re)sente»
+- `H-2d20dfb8e8c3` (passage T-c08399226942) P. Cebrián, takes part in: El inquisidor general Tavera cambia la cárcel de Juan de Túnez por ayunos, romerías y oraciones, y manda soltarlo: «P. çebrian su secret(ari)o»
+- `H-f58f943efca8` (passage T-c08399226942) Tribunal de la Inquisición de Toledo, takes part in: El inquisidor general Tavera cambia la cárcel de Juan de Túnez por ayunos, romerías y oraciones, y manda soltarlo: «vos nos haveis comunicado y consultado»
+- `H-4f961dd4b16e` (passage T-73c017fbbf87) Cristóbal Hernández de Valtodano, takes part in: El inquisidor Valtodano averigua la fuga de Juan de Túnez: «ante el señor liç(encia)do valtodano»
+- `H-81d5d5f864a2` (passage T-73c017fbbf87) Alonso de Magán, age: 48: «dixo ser de hedad de quarenta e ocho años»
+- `H-032f37651bd6` (passage T-43b2f0717c7d) Juan Francés, penitente en Toledo en 1545, age: 37: «dixo q(ue) es de treinta e siete años»
+- `H-3d8d4ab41a92` (passage T-43b2f0717c7d) Alonso de Magán, takes part in: Juan de Túnez huye de la cárcel de la Inquisición de Toledo: «el all(ca)ide lo a buscado no pareçe»
+- `H-817dca19871c` (passage T-43b2f0717c7d) Juan Francés, penitente en Toledo en 1545, stays in: Tribunal de la Inquisición de Toledo: «an estado en la d(ic)ha carçel perpetua juntos mas de diez meses»
+- `H-956d092f79ec` (passage T-43b2f0717c7d) Juan Francés, penitente en Toledo en 1545, lives with: Juan de Túnez: «an estado en la d(ic)ha carçel perpetua juntos mas de diez meses»
+- `H-2e492d670a9b` (passage T-9d1554b79466) Isabel de la Fuente, takes part in: La Inquisición de Toledo toma declaración, en el proceso de Juan Osorio, a seis testigos y al esclavo Juan: «pareçio presente syendo llamada ysabel de la fuente»
+- `H-471694310dea` (passage T-5a7fc9f31d12) Alonso de León, takes part in: La Inquisición de Toledo toma declaración, en el proceso de Juan Osorio, a seis testigos y al esclavo Juan: «fuy presente yo alonso de leon not(ari)o»
+- `H-4082bf0f04c1` (passage T-30d06da91612) Juan Pérez Osorio, takes part in: García del Sueldo promete diez ducados a Juan de Túnez si sana al enfermo, para ayuda de comprar su libertad: «estubo presente a ello el d(ic)ho ju(an) osorio»
+- `H-8195f8710fd0` (passage T-30d06da91612) García del Sueldo, takes part in: García del Sueldo promete diez ducados a Juan de Túnez si sana al enfermo, para ayuda de comprar su libertad: «este t(estig)o hizo vna escriptura de darle diez ducados despues que estubiese sano»
+- `H-ecc74f883252` (passage T-30d06da91612) García del Sueldo, tied to: Juan de Túnez: «este t(estig)o hizo vna escriptura de darle diez ducados despues que estubiese sano»
+
+### Left as not judged (79)
+
+- `H-9f148beb230b` Juan Vázquez, vecino de Toledo, takes part in. Words linked: «este t(estig)o vido q(ue) la d(ic)ha letra no hera caste llana»
+- `H-1b159d289db3` Juan Vázquez, vecino de Toledo, relative of. Words linked: «tenya vna nyeta chiquyta»
+- `H-487ebb4a4b32` Juan Vázquez, vecino de Toledo, father of. Words linked: «oyo dezir a vna hija suya que lo abia visto la qual esta mala»
+- `H-370a14344e29` Elvira Álvarez, takes part in. Words linked: «su muger deste t(estig)o que se llama elbira albarez»
+- `H-9740682c42f4` Juan Vázquez, vecino de Toledo, takes part in. Words linked: «juan vazquez suegro deste t(estig)o»
+- `H-a2e4187ab3f5` Juan Pérez Osorio, takes part in. Words linked: «ju(an) perez osorio v(ezin)o de burgos nyeto del comendador astorga»
+- `H-e9b5e515b2d8` Baltasar de Alcocer, takes part in. Words linked: «baltasar de alcoçer tendero en el al cana»
+- `H-f57f653480e8` Isabel de la Fuente, takes part in. Words linked: «su madre del d(ic)ho enfermo»
+- `H-97d71392ec42` Juan de Túnez, baptism. Words linked: «abria medio mes que le abia hecho tornar xpiano en su poder»
+- `H-e5a6650490c1` Juan Pérez Osorio, takes part in. Words linked: «este t(estig)o fue a sant clemente e hablo al abadesa»
+- `H-277bdffca3f3` Francisco de Vera, takes part in. Words linked: «yva con el vn criado deste t(estig)o que se lla ma fran(cis)co de vera»
+- `H-218b2a9204af` Álvaro de Bazán, capitán de las galeras en 1532, takes part in. Words linked: «le truxo a esta çibdad para le vender e le vendio a an tonio tellez de guzman»
+- `H-360ad20634a9` Miguel Sánchez, tendero de Toledo, takes part in. Words linked: «le hizo batizar en la yglia mayor desta çibdad e le pusyeron nonbre juan sanchez»
+- `H-71676d642920` Antonio Téllez de Guzmán, master of. Words linked: «es tuvo con el pocos dias»
+- `H-7960e193ead7` Miguel Sánchez, tendero de Toledo, master of. Words linked: «estubo con el obra de quynze dias no mas»
+- `H-7aa147281d0c` Juan de Túnez, baptism. Words linked: «le hizo batizar en la yglia mayor desta çibdad»
+- `H-3b98fb281bce` Juan de Túnez, condition. Words linked: «no lo sabe en lengua castella na»
+- `H-7493e6308c37` Juan de Túnez, condition. Words linked: «le dexo en casa del d(ic)ho juan osorio»
+- `H-f127774525d1` Juan de Túnez, condition. Words linked: «este declarante sabe leer y escribir en len gua araviga / pero que no lo sabe en lengua castella na»
+- `H-a5bf889ee3cb` Juan Álvarez, hijo de Martín Hernández Golondrino, takes part in. Words linked: «dentro de quynze dias con el ayuda de dios este declarante les dixo que le daria sano»
+- `H-aa858003afdc` Juan de Túnez, takes part in. Words linked: «pareçio el d(ic)ho juan esclavo de juan osorio»
+- `H-08ba5abd2ee1` Juan Pérez Osorio, custom. Words linked: «se le llevo su amo deste t(estig)o bibo e lo comyo»
+- `H-09bf5cbca197` Juan Pérez Osorio, takes part in. Words linked: «Sacado del proçeso de ju(an) osorio a f(oli)o j»
+- `H-6308d92c5e01` P-737e65ebf61e, takes part in. Words linked: «dixiero(n) la madre del enfer(mo) e su hermana. del enfermo que le abian dado a humadas»
+- `H-7045277d99d2` García del Sueldo, takes part in. Words linked: «bolvio este t(estig)o e garçia del suel do mercador a casa del d(ic)ho enfermo»
+- `H-839e4047012c` Hernando de Santa Cruz, takes part in. Words linked: «e le hallaro(n) alli al d(ic)ho esclavo e a su amo»
+- `H-a5aae08dd7da` Francisco de Santa Cruz, takes part in. Words linked: «este t(estig)o e vn clerigo que se dize fran(cis)co de santa cruz»
+- `H-aadaaf381665` P-f39e73f5a667, takes part in. Words linked: «estava alli otro esclavo»
+- `H-66035ed1f6cd` Abdam, padre de Juan de Túnez, teacher of. Words linked: «le abia amostrado leer y escribir arabigo e curar endemo nyados y saca(r) tesoros»
+- `H-11c86622b921` Francisco Tello de Sandoval, takes part in. Words linked: «todos los d(ic)hos señores ynq(uisid)or ordinario y botantes»
+- `H-2d1dc869a893` Francisco Tello de Sandoval, takes part in. Words linked: «el liçen(cia)do sandoval»
+- `H-4e4ebcb8b427` Diego de Alcántara, takes part in. Words linked: «el ma estro frey di(eg)o de alcantara»
+- `H-63393371dce7` García de Salinas, takes part in. Words linked: «not(ari)o / q(ue) dando en su fuerça»
+- `H-6798c87297bd` Blas Ortiz, takes part in. Words linked: «doctor blas ortiz»
+- `H-6b60bb9bb1e8` Pedro de la Peña, takes part in. Words linked: «el dotor peña vicario gene ral»
+- `H-9f9accc32dc1` Diego Rodríguez (apellido dudoso), doctor, takes part in. Words linked: «los señores dotor di(eg)o R(odrigue)z[?]»
+- `H-ce7f7d802946` García de Salinas, condition. Words linked: «fuy presente yo garçia de salinas not(ari)o»
+- `H-f4585b80d59d` Blas Ortiz, takes part in. Words linked: «eçebto el dotor blas ortiz»
+- `H-138017fca0eb` Juan de Túnez, stays in. Words linked: «q(ue) estaua en la carcel perpetua»
+- `H-977caaf53c46` Juan de Túnez, charged with. Words linked: «dixo que Rezaba muchas bezes»
+- `H-24fa10ae9dfc` Pedro de Córdoba, takes part in. Words linked: «don pedro de cordova corregidor de t(oled)o»
+- `H-44e35831c27c` Beltrán de Guevara, inquisidor en 1544, takes part in. Words linked: «el lic(encia)do guevara»
+- `H-5dab1c9944b0` Alonso de León, condition. Words linked: «Alonsso de leon»
+- `H-66869284d878` Beltrán de Guevara, inquisidor en 1544, condition. Words linked: «el lic(encia)do guevara»
+- `H-720e19458c17` Beltrán de Guevara, inquisidor en 1544, takes part in. Words linked: «beltran de guevara»
+- `H-86f87e6d94ee` Blas Ortiz, takes part in. Words linked: «el doctor blas ortiz»
+- `H-8b596036b121` Blas Ortiz, condition. Words linked: «el doctor blas ortiz»
+- `H-94d06fc6bc83` Alonso de Soto Calderón, takes part in. Words linked: «el liçen(cia)do alonso de soto caldero(n)»
+- `H-b21cf70199c9` Cristóbal Hernández de Valtodano, takes part in. Words linked: «el licen(cia)do de valtodano»
+- `H-d319cdbd376b` Álvaro de Salazar, takes part in. Words linked: «albaro de salazar Regidor de toledo»
+- `H-d74be944238b` Cristóbal Hernández de Valtodano, takes part in. Words linked: «xponal hernandes de valtodano»
+- `H-eda3448036f9` Cristóbal Hernández de Valtodano, condition. Words linked: «el licen(cia)do de valtodano»
+- `H-08c1e9cbfde7` Gaspar Martínez (apellido dudoso), portero, takes part in. Words linked: «gaspar m(art)ines[?] portero»
+- `H-160bcfbdb4a7` María Niño, takes part in. Words linked: «doña maria niño»
+- `H-230de5297507` Alonso de Magán, takes part in. Words linked: «a(lons)o de magan all(ca)i(d)e de la carçel perpetua»
+- `H-41a3a257b5dd` Miguel Sánchez, tendero de Toledo, property. Words linked: «le vendio a juan osorio en quarenta e quatro / o quarenta e seys d(ucad)os»
+- `H-41fc188b8d58` Miguel Sánchez, tendero de Toledo, takes part in. Words linked: «esclavo de miguel sanches»
+- `H-48a329bacb8a` Juan Pérez Osorio, takes part in. Words linked: «juan osorio»
+- `H-9d548a65570c` Cristóbal Hernández de Valtodano, takes part in. Words linked: «xponal hernandes de valtodano»
+- `H-b84f3b5caad0` Miguel Sánchez, tendero de Toledo, takes part in. Words linked: «le vendio a juan osorio en quarenta e quatro / o quarenta e seys d(ucad)os»
+- `H-fc377ef7b5d5` Beltrán de Guevara, inquisidor en 1544, takes part in. Words linked: «beltran de guevara»
+- `H-03bb529a99f6` Cristóbal de Vargas, master of. Words linked: «por su esclavo para en pago de los d(ic)hos dineros q(ue) le avie enprestado»
+- `H-2f8b33c2aaea` María Niño, takes part in. Words linked: «pago a doña maria niño los dineros»
+- `H-483ab296424d` Xara, hijo del alcaide de la cárcel real de Toledo, takes part in. Words linked: «tiene poder para poder cobrar a este t(estig)o»
+- `H-49d44f280a7b` Cristóbal de Vargas, takes part in. Words linked: «al d(ic)ho xponal de vargas por su esclavo»
+- `H-693e1f899a7c` Agustín Yllán, condition. Words linked: «yo agustin yllan notario fuy p(re)sente»
+- `H-e447202ff69c` Cristóbal de Vargas, takes part in. Words linked: «hecho p(re)so a este t(estig)o e al d(ic)ho juan osorio en la carçel real»
+- `H-82cc224112c2` P. Cebrián, condition. Words linked: «P. çebrian su secret(ari)o»
+- `H-e5c7cd30beb2` Juan Tavera, condition. Words linked: «.J. Car(dena)lis.»
+- `H-3ee8373e1964` García del Sueldo, condition. Words linked: «hizo vn conosçimy(ent)o firmado de su nonbre»
+- `H-a062ed675f8e` Hernando de Santa Cruz, takes part in. Words linked: «este t(estig)o e garçia del sueldo fuero(n) a casa del arçediano de toledo»
+- `H-a4019ed0bc6f` Juan de Túnez, baptism. Words linked: «abia obra de mes y medio que se abia batizado poco mas o m(en)os estando en poder del d(ic)ho ju(an) osorio»
+- `H-09b70be83b1d` Juan de Túnez, stays in. Words linked: «lo tenia preso co(n) su sant benyto»
+- `H-30126a1c568b` Juan de Túnez, group. Words linked: «este testigo lo a tenydo en su poder dende el dia del dia de la madalena pasada»
+- `H-93efea986e6f` Alonso de Magán, tied to. Words linked: «este testigo lo a tenydo en su poder»
+- `H-af835bcaefa5` Juan de Túnez, condition. Words linked: «esta en la carçel perpetua»
+- `H-df3ea461c948` Juan de Túnez, takes part in. Words linked: «si conoçe a Ju(an) de tunez»
+- `H-3266397cd2e9` Isabel de la Fuente, takes part in. Words linked: «anoche el d(ic)ho esclavo vino a ver a su hijo desta t(estig)o»
+- `H-e74caad92b6e` Pedro de Molina, takes part in. Words linked: «hallaron alla a pedro de molina clerigo»
+
+## 4. AHN, Inquisición, 191, Exp.24
+
+- **Source in the database:** F-9402cea2c45d, Proceso de fe de Juan de Brugos, Julia, Francisco, Diego Dacifi y Catalina
+- **Link:** https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4545078
+- **Read:** not opened again.
+
+### Tied (63)
+
+- `H-1fc107bf6d17` (passage T-d0af9916256c) P-41cea67addda, employer of: Diego Dazafi: «di(eg)o. daçafi / criado del duq(ue) q(ue) esta en su caballeriza»
+- `H-2fb6a6157de5` (passage T-09ff9105f8dc) Cristóbal de Vanares, tied to: Julia: «de casa de va nares miraba(n) por vna ventana como lo hazia(n)»
+- `H-4c6debdede61` (passage T-57f42ba03482) García de Salinas, takes part in: El inquisidor Vaguer interroga a María, a Diego Dazafi y a Francisco: «yo g(arci)a de salinas not(ari)o»
+- `H-6fb2dd04526b` (passage T-d0af9916256c) Diego Dazafi, takes part in: El inquisidor Vaguer interroga a María, a Diego Dazafi y a Francisco: «pareçio sie(n)do lla mado di(eg)o»
+- `H-2dce3978f977` (passage T-ebb8584f369e) Diego de Borja, master of: Francisco: «fran(cis)co esclabo de di(eg)o de borJa»
+- `H-6817c8495baa` (passage T-81eebe776c39) Diego Dazafi, takes part in: Bailan la zambra una noche en casa de Julia, en Guadalajara, con unos viajeros que venían de las galeras: «este co(n)fesan te y su muger se estava(n) sentados»
+- `H-a7b6a9e22ff5` (passage T-1a0120346b1f) Francisco, takes part in: El inquisidor Vaguer interroga a María, a Diego Dazafi y a Francisco: «pareçio sie(n)do lla mado fran(cis)co esclabo»
+- `H-17e1a6058d74` (passage T-6d08a5591086) Francisco, takes part in: Bailan la zambra una noche en casa de Julia, en Guadalajara, con unos viajeros que venían de las galeras: «este declar(ante) y los q(ue) alli estava(n) cantavan y baylava(n)»
+- `H-4aa1017125f5` (passage T-6d08a5591086) P-3493bf00f669, takes part in: Bailan la zambra una noche en casa de Julia, en Guadalajara, con unos viajeros que venían de las galeras: «lo mirava(n) por vna ventana vna hiJa y cria da de xpo(b)al de vanares»
+- `H-6a82c0bb4da6` (passage T-6d08a5591086) Cristóbal de Vanares, employer of: P-665c14f03f60: «vna hiJa y cria da de xpo(b)al de vanares»
+- `H-efb477d7e3d8` (passage T-6d08a5591086) P-665c14f03f60, takes part in: Bailan la zambra una noche en casa de Julia, en Guadalajara, con unos viajeros que venían de las galeras: «lo mirava(n) por vna ventana vna hiJa y cria da de xpo(b)al de vanares»
+- `H-41d967fa2a69` (passage T-ebb8584f369e) Cristóbal Maldonado, takes part in: El fiscal Cristóbal Maldonado acusa a los cinco de la zambra: «el honrr(a)do xpoval maldona do promutor fiscal»
+- `H-5ba3072dbbc5` (passage T-35c2a4b7de50) Diego Dazafi, takes part in: Los cinco no alegan nada en su defensa y piden misericordia: «dixo q(ue) no quiere d(ezi)r nada»
+- `H-65c2df2fe4e9` (passage T-57f42ba03482) García de Salinas, takes part in: El fiscal Cristóbal Maldonado acusa a los cinco de la zambra: «yo g(arci)a de salinas not(ari)o»
+- `H-9a71b6a43d29` (passage T-ebb8584f369e) El fiscal Cristóbal Maldonado acusa a los cinco de la zambra, follows: El inquisidor Vaguer interroga a María, a Diego Dazafi y a Francisco: «todo lo q(ue) Resulta co(n)tra los suso d(ic)hos de su co(n)fisio(n)»
+- `H-fb1cf5e20d43` (passage T-ebb8584f369e) Pedro Vaguer, takes part in: El fiscal Cristóbal Maldonado acusa a los cinco de la zambra: «ante el muy R(everen)do. señor Inq(uisid)or. vaguer»
+- `H-fd79c1dce657` (passage T-57f42ba03482) García de Salinas, occupation: Notario de la Inquisición de Toledo: «yo g(arci)a de salinas not(ari)o»
+- `H-157eb1898163` (passage T-12d753788342) Cristóbal Maldonado, takes part in: La Inquisición de Toledo procesa en Guadalajara a cinco personas por bailar la zambra: «el honr(a)do xpoval maldonado promot(o)r fiscal»
+- `H-81cd0651ea94` (passage T-3c26dfc42903) Los cinco acusados de la zambra de Guadalajara, other: El fiscal dice que no aprenden las oraciones por descuido, porque no temen por su alma: «son negligentes p(ar)a apre(n)der lo q(ue) les co(n)viene a s(e)r buenos xpi(sti)anos»
+- `H-1cf07a6ad7e0` (passage T-7c82c7209aa8) Juan de Burgos, takes part in: La Inquisición de Toledo penitencia a los cinco en un auto de fe en Guadalajara y les prohíbe la zambra, los nombres de moros y el árabe: «el d(ic)ho promutor fiscal provo su inten çio(n) contra los d(ic)hos ju(an) de burgos y Julia su muger»
+- `H-55dd6acd5118` (passage T-7c82c7209aa8) Francisco, takes part in: La Inquisición de Toledo penitencia a los cinco en un auto de fe en Guadalajara y les prohíbe la zambra, los nombres de moros y el árabe: «el d(ic)ho promutor fiscal provo su inten çio(n) contra los d(ic)hos ju(an) de burgos y Julia su muger y fran(cis)co esclabo de di(eg)o de borJa y di(eg)o açafi y catalina esclava»
+- `H-a61daab4fb2b` (passage T-7c82c7209aa8) Catalina, takes part in: La Inquisición de Toledo penitencia a los cinco en un auto de fe en Guadalajara y les prohíbe la zambra, los nombres de moros y el árabe: «el d(ic)ho promutor fiscal provo su inten çio(n) contra los d(ic)hos ju(an) de burgos y Julia su muger y fran(cis)co esclabo de di(eg)o de borJa y di(eg)o açafi y catalina esclava»
+- `H-b3ed3c34dfcb` (passage T-7c82c7209aa8) La Inquisición de Toledo procesa en Guadalajara a cinco personas por bailar la zambra, proof: «ansi por sus confisiones como por testigos»
+- `H-f003e696ad45` (passage T-7c82c7209aa8) Diego Dazafi, takes part in: La Inquisición de Toledo penitencia a los cinco en un auto de fe en Guadalajara y les prohíbe la zambra, los nombres de moros y el árabe: «el d(ic)ho promutor fiscal provo su inten çio(n) contra los d(ic)hos ju(an) de burgos y Julia su muger y fran(cis)co esclabo de di(eg)o de borJa y di(eg)o açafi y catalina esclava»
+- `H-f68635f706eb` (passage T-7c82c7209aa8) Julia, takes part in: La Inquisición de Toledo penitencia a los cinco en un auto de fe en Guadalajara y les prohíbe la zambra, los nombres de moros y el árabe: «el d(ic)ho promutor fiscal provo su inten çio(n) contra los d(ic)hos ju(an) de burgos y Julia su muger»
+- `H-59b8a5051cbc` (passage T-b5e871555876) Diego de Borja, takes part in: La Inquisición de Toledo penitencia a los cinco en un auto de fe en Guadalajara y les prohíbe la zambra, los nombres de moros y el árabe: «a sus amos de los d(ic)hos esclavos se lo diga(n) y encargue(n)»
+- `H-beb6d4433e6a` (passage T-b5e871555876) Esclavos y otras personas convertidas del islam que vivían en Guadalajara, takes part in: La Inquisición de Toledo penitencia a los cinco en un auto de fe en Guadalajara y les prohíbe la zambra, los nombres de moros y el árabe: «amonestamos a los curas desta çibdad o a sus teni(ente)s de n(uest)ra parte e de la del s(eñ)or vic(ari)o q(ue) tenga(n) cuidado de los esclavos y otros amoriscados desta çibdad p(ar)a q(ue) sepa(n) las oraçiones de la ygl(es)ia»
+- `H-03fdebf49af0` (passage T-a65c0e9781c0) García de Salinas, takes part in: Cristóbal de Vanares, preso, cuenta lo que vio en el corral de Julia: «yo g(ar)cia de salinas not(ari)o»
+- `H-80dafd8d670a` (passage T-f4d3bb51de09) Cristóbal de Vanares, takes part in: En Cuaresma se pasan de mano en mano el bonete con la cruz de la bula y juegan a ser cristianos y moros: «este t(estig)o lo vido todo esto»
+- `H-a24ee5f8427a` (passage T-f4d3bb51de09) Hurones, master of: Juan, esclavo de Hurones: «vn esclabo de hurones q(ue) se dize ju(an)»
+- `H-a3aa2a4d1729` (passage T-f4d3bb51de09) Juan de Burgos, takes part in: En Cuaresma se pasan de mano en mano el bonete con la cruz de la bula y juegan a ser cristianos y moros: «la d(ic)ha Julia y su marido y se ponia(n) to dos el bonete»
+- `H-c7bd95eee4ee` (passage T-f4d3bb51de09) Julia, takes part in: En Cuaresma se pasan de mano en mano el bonete con la cruz de la bula y juegan a ser cristianos y moros: «la d(ic)ha Julia y su marido y se ponia(n) to dos el bonete»
+- `H-0726eec039d6` (passage T-ff759a36536c) Juan de Burgos, takes part in: El inquisidor Vaguer y el doctor Medina interrogan a Juan de Burgos y a Julia: «pareçio siendo llamado ju(an) de burgos»
+- `H-111bde847be8` (passage T-ff759a36536c) Viajeros que tocaron la zambra en casa de Julia, de camino de las galeras a Sevilla, occupation: Anduvieron en las galeras: «tres moriscos de las ga leras»
+- `H-be209d0709d7` (passage T-ff759a36536c) Medina, takes part in: El inquisidor Vaguer y el doctor Medina interrogan a Juan de Burgos y a Julia: «Inq(uisid)or vaguer e dottor medina»
+- `H-c9db00956951` (passage T-ff759a36536c) Pedro Vaguer, takes part in: El inquisidor Vaguer y el doctor Medina interrogan a Juan de Burgos y a Julia: «Inq(uisid)or vaguer e dottor medina»
+- `H-da5953e32ab0` (passage T-ff759a36536c) Juan de Burgos, custom: Sabe solo el avemaría, y no muy bien: «no sabe mas del ave m(ari)a. la q(ua)l dixo no muy bie(n)»
+- `H-e3fa72fb55cf` (passage T-ff759a36536c) Juan de Burgos, takes part in: Bailan la zambra una noche en casa de Julia, en Guadalajara, con unos viajeros que venían de las galeras: «este co(n)fesante y su mu ger y todos los q(ue) alli estava(n) en la zanbra baylavan»
+- `H-4daf20c04b9c` (passage T-61a9d8e28be6) Pedro Vaguer, takes part in: Catalina declara ante el inquisidor Vaguer, y la mandan no salir de Guadalajara: «Inq(uisid)or vaguer pareçio cat(alin)a»
+- `H-77bae5c7d709` (passage T-61a9d8e28be6) Catalina, takes part in: Catalina declara ante el inquisidor Vaguer, y la mandan no salir de Guadalajara: «pareçio cat(alin)a. esclaba»
+- `H-c25b737ebe6e` (passage T-61a9d8e28be6) Catalina, takes part in: Bailan la zambra una noche en casa de Julia, en Guadalajara, con unos viajeros que venían de las galeras: «tanbie(n) les ayudava a cantar en la d(ic)ha zanbra»
+- `H-ff4a044aa7d8` (passage T-61a9d8e28be6) Manuel Meléndez, master of: Catalina: «cat(alin)a. esclaba q(ue) fue de manuel melendez»
+- `H-51a15393eaef` (passage T-a65c0e9781c0) Cristóbal de Vanares, takes part in: Julia hace alcuzcuz para un primo que ha venido de Burgos y convida a tres más: «conbido a esta t(estig)o. y a vn gaspar q(ue) es moço despuelas del co(n)de de saldaña y a xpo(b)al de vanares»
+- `H-5933a520d85a` (passage T-a65c0e9781c0) P-067d4bb67b36, employer of: Gaspar: «vn gaspar q(ue) es moço despuelas del co(n)de de saldaña»
+- `H-6eb7205149ec` (passage T-a65c0e9781c0) P-06271857b156, takes part in: Julia hace alcuzcuz para un primo que ha venido de Burgos y convida a tres más: «la d(ic)ha Julia hizo vn poco de alcurcuçu p(ar)a vn primo suyo q(ue) avia venido de burgos a esta çibdad»
+- `H-75c2e9b68422` (passage T-a65c0e9781c0) Catalina, takes part in: Julia hace alcuzcuz para un primo que ha venido de Burgos y convida a tres más: «conbido a esta t(estig)o. y a vn gaspar q(ue) es moço despuelas del co(n)de de saldaña y a xpo(b)al de vanares»
+- `H-78d634113420` (passage T-a65c0e9781c0) Gaspar, takes part in: Julia hace alcuzcuz para un primo que ha venido de Burgos y convida a tres más: «conbido a esta t(estig)o. y a vn gaspar q(ue) es moço despuelas del co(n)de de saldaña y a xpo(b)al de vanares»
+- `H-791aae34bc8a` (passage T-a65c0e9781c0) García de Salinas, takes part in: Catalina declara ante el inquisidor Vaguer, y la mandan no salir de Guadalajara: «yo g(ar)cia de salinas not(ari)o»
+- `H-a1dc919ab8ee` (passage T-a65c0e9781c0) Julia, takes part in: Julia hace alcuzcuz para un primo que ha venido de Burgos y convida a tres más: «la d(ic)ha Julia hizo vn poco de alcurcuçu p(ar)a vn primo suyo q(ue) avia venido de burgos a esta çibdad»
+- `H-ccfa9c6d3622` (passage T-a65c0e9781c0) Julia, relative of: P-06271857b156: «vn primo suyo q(ue) avia venido de burgos»
+- `H-370cd7bf357b` (passage T-83ca5224e9df) Julia, takes part in: El inquisidor Vaguer y el doctor Medina interrogan a Juan de Burgos y a Julia: «pareçio siendo llamada Julia muger de ju(an) de burgos»
+- `H-3a0451d105d6` (passage T-83ca5224e9df) Antón de Yepes, tied to: Julia: «a anto(n) de y(ep)es[?] su v(ecin)o»
+- `H-3f52c7d79bfb` (passage T-83ca5224e9df) Julia, takes part in: Bailan la zambra una noche en casa de Julia, en Guadalajara, con unos viajeros que venían de las galeras: «esta co(n)fesante y todos los de mas baylaro(n) alli»
+- `H-94f5f7f5d2e5` (passage T-83ca5224e9df) P-ced0dd328b1d, master of: Julia: «fue esclaba del mase escuela de çiguença y q(ue) el la ahorro»
+- `H-bf7f24a90227` (passage T-83ca5224e9df) P-4394e40243f2, tied to: Julia: «a vn mesonero q(ue) esta frontero de su casa»
+- `H-c0b1c6613d95` (passage T-83ca5224e9df) Benito, tied to: Julia: «a benito y a su muger sus vezi nos»
+- `H-068c98638938` (passage T-c1c60b4839a5) María, mother of: P-69ceb0473d92: «la muger del d(ic)ho di(eg)o. y vna hiJa suya»
+- `H-190d93fc0bae` (passage T-c1c60b4839a5) Julia, custom: Se llamaban por los nombres de moros cuando estaban de fiesta: «q(ue) si llamava(n) estando en plazer»
+- `H-2231bbcfc6ac` (passage T-c1c60b4839a5) Julia, other: Vendía vino en su casa, también de noche: «qua(n) do alg(un)o. benia por vino la abria(n)»
+- `H-8ea8330f077c` (passage T-c1c60b4839a5) Viajeros que tocaron la zambra en casa de Julia, de camino de las galeras a Sevilla, takes part in: Bailan la zambra una noche en casa de Julia, en Guadalajara, con unos viajeros que venían de las galeras: «tanian vn atabaleJo y dos como flabtas los d(ic)hos tres moriscos»
+- `H-033bc743dfbf` (passage T-35c2a4b7de50) Pedro Vaguer, takes part in: El inquisidor Vaguer interroga a María, a Diego Dazafi y a Francisco: «ante el muy R(everen)do. s(eñor) Inq(uisid)or vaguer»
+- `H-a3058b668fc9` (passage T-c259b238a9d0) Manuel Meléndez, master of: Catalina: «vna esclaba de manuel melendez»
+- `H-acd7cb591fa3` (passage T-c259b238a9d0) María, takes part in: El inquisidor Vaguer interroga a María, a Diego Dazafi y a Francisco: «pareçio sie(n)do llamada maria»
+
+### Left as not judged (73)
+
+- `H-5e1d2ad35935` Diego Dazafi, custom. Words linked: «no sabe mas del ave m(ari)a. / y esta dixo no bie(n)»
+- `H-90e971d748c4` María, takes part in. Words linked: «ella ny su marido no baylaro(n) con los /otros»
+- `H-e5a636a1a410` Cristóbal de Vanares, takes part in. Words linked: «su hiJa y su moça y el d(ic)ho vanares»
+- `H-0acd64b806d0` El inquisidor Vaguer interroga a María, a Diego Dazafi y a Francisco, proof. Words linked: «su amo tiene el testim(oni)o»
+- `H-48e7f63b87db` Francisco, resides in. Words linked: «esclabo de di(eg)o de borJa el q(ua)l avie(n)do Jura do»
+- `H-d733762eb123` Diego Dazafi, charged with. Words linked: «los pies y andavan descalços / dixo q(ue) no»
+- `H-dbb9194b2633` Diego Dazafi, charged with. Words linked: «dize a fe muçi limi / dixo q(ue) no»
+- `H-2aae30008062` Francisco, charged with. Words linked: «no lo oyo / ni lo a oydo a ni(n)g(un)o»
+- `H-2cbd21ff75e9` Juan de Burgos, takes part in. Words linked: «fran(cis)co de burgos»
+- `H-5336fad03aa1` Diego Dazafi, takes part in. Words linked: «a di(eg)o daçifi»
+- `H-74b8f9287ef4` Francisco, takes part in. Words linked: «a fran(cis)co esclabo de di(eg)o de borJa»
+- `H-9af792c1ed62` Pedro Vaguer, takes part in. Words linked: «q(ue) le oyra y hara Just(ici)a»
+- `H-aa07fca8f328` Francisco, takes part in. Words linked: «pare çiero(n) todos los demas y dixero(n) lo mismo»
+- `H-ae39a4b8b976` Juan de Burgos, takes part in. Words linked: «pare çiero(n) todos los demas y dixero(n) lo mismo»
+- `H-aea50718cc43` Julia, takes part in. Words linked: «concluye y pide pen(itenci)a»
+- `H-c23c4f17f554` P-017e1dc4a3e7, takes part in. Words linked: «los ss. Inq(uisid)or vaguer vic(ari)o gen(er)al de alcala dotor medina»
+- `H-cc3a71305e20` Julia, takes part in. Words linked: «a Julia su muger»
+- `H-d23011290035` Catalina, takes part in. Words linked: «a cat(alin)a esclaba de manuel melendez»
+- `H-d234720509d5` Catalina, takes part in. Words linked: «pare çiero(n) todos los demas y dixero(n) lo mismo»
+- `H-1000b4780b76` Catalina, takes part in. Words linked: «catali na esclava de manuel melendez»
+- `H-3068f9aedc07` Diego Dazafi, charged with. Words linked: «hazia(n) la zanbra como qua(n)do era(n) moros»
+- `H-4e5279b53882` Catalina, charged with. Words linked: «hazia(n) la zanbra como qua(n)do era(n) moros»
+- `H-90d700e5ad30` Juan de Burgos, charged with. Words linked: «hazia(n) la zanbra como qua(n)do era(n) moros»
+- `H-a68773d58028` Francisco, charged with. Words linked: «hazia(n) la zanbra como qua(n)do era(n) moros»
+- `H-bea4c968bc1c` Julia, charged with. Words linked: «hazia(n) la zanbra como qua(n)do era(n) moros»
+- `H-ca5c3e9e57d8` Juan de Burgos, takes part in. Words linked: «ju(an) de burgos y su muger Ju lia»
+- `H-d3bb1980a8e2` Francisco, takes part in. Words linked: «fran(cis)co esclabo de di(eg)o de borJa»
+- `H-dabde75c7ca6` Julia, takes part in. Words linked: «ju(an) de burgos y su muger Ju lia»
+- `H-e0ce039894d9` Diego Dazafi, takes part in. Words linked: «di(eg)o daçifi»
+- `H-20c30f1e1c31` Julia, charged with. Words linked: «comia(n) manJares de moros ansi como alcurcuçu»
+- `H-411e697614e1` Juan de Burgos, charged with. Words linked: «comia(n) manJares de moros ansi como alcurcuçu»
+- `H-48bc82434759` Diego Dazafi, charged with. Words linked: «comia(n) manJares de moros ansi como alcurcuçu»
+- `H-860170d5bd08` Francisco, charged with. Words linked: «comia(n) manJares de moros ansi como alcurcuçu»
+- `H-8844010886e3` Catalina, charged with. Words linked: «comia(n) manJares de moros ansi como alcurcuçu»
+- `H-0b7aa9ba9b1c` Don Apóstol, takes part in. Words linked: «don apostol»
+- `H-17f0c10cb9c8` P-41cea67addda, takes part in. Words linked: «los ss. duq(ue) del ynfantazgo»
+- `H-2820f2f9b23f` Medina, takes part in. Words linked: «medina»
+- `H-39367d83df6c` García de Salinas, condition. Words linked: «yo g(arci)a de salinas not(ari)o»
+- `H-39571b3f6caf` García de Salinas, takes part in. Words linked: «yo g(arci)a de salinas not(ari)o»
+- `H-4c4f680b9c28` Pedro Vaguer, takes part in. Words linked: «doctor vaguer»
+- `H-634099904af6` Blasco (nombre dudoso), condition. Words linked: «Blasco[?] licenti(atu)s»
+- `H-ac10176eccdb` Don Alonso de Castilla, takes part in. Words linked: «don alonso de cast(ill)a»
+- `H-c2e3762d25c9` Pedro Vaguer, condition. Words linked: «doctor vaguer»
+- `H-d539c9ce0662` P-067d4bb67b36, takes part in. Words linked: «co(n)de y q(onde)s(a)[?] de saldana»
+- `H-d8cfdf09183e` Medina, condition. Words linked: «medina»
+- `H-e65651199ce0` Blasco (nombre dudoso), takes part in. Words linked: «Blasco[?] licenti(atu)s»
+- `H-1be496348f39` Francisco, takes part in. Words linked: «la d(ic)ha Julia y ju(an) de burgos su marido y vn esclabo de hurones q(ue) se dize ju(an) y el esclavo de ju( […]»
+- `H-547fbabb2102` Juan, esclavo de Hurones, takes part in. Words linked: «la d(ic)ha Julia y ju(an) de burgos su marido y vn esclabo de hurones q(ue) se dize ju(an) y el esclavo de ju( […]»
+- `H-9581a0344e42` Julia, takes part in. Words linked: «la d(ic)ha Julia y ju(an) de burgos su marido y vn esclabo de hurones q(ue) se dize ju(an) y el esclavo de ju( […]»
+- `H-a2b68bdd976c` Pedro Vaguer, takes part in. Words linked: «s(eñor) Inq(uisid)or va guer»
+- `H-a2b8c4e050b6` Juan de Burgos, takes part in. Words linked: «la d(ic)ha Julia y ju(an) de burgos su marido y vn esclabo de hurones q(ue) se dize ju(an) y el esclavo de ju( […]»
+- `H-bbef61aaa200` Diego de Borja, takes part in. Words linked: «tomo vna bula vn ju(an) de borJa»
+- `H-d0496e8d9c80` Juan, esclavo de Hurones, takes part in. Words linked: «estava(n) alli vn esclavo de hurones»
+- `H-f0665546409d` Francisco, takes part in. Words linked: «se ponia(n) to dos el bonete del esclavo de borJa»
+- `H-5432f30d8751` El inquisidor Vaguer y el doctor Medina interrogan a Juan de Burgos y a Julia, proof. Words linked: «q(ue) no tiene testim(oni)o»
+- `H-93a4e62c04a6` Juan de Burgos, condition. Words linked: «ju(an) de burgos v(ecin)o de gu(adalajar)a»
+- `H-f393e843e5b9` Diego Dazafi, takes part in. Words linked: «todos los q(ue) alli estava(n) en la zanbra baylavan»
+- `H-0f8e5f4b8709` Catalina, charged with. Words linked: «todos estos no(m)bres se llamava(n) alli aq(ue)lla noche»
+- `H-70ed71c7f210` Catalina, condition. Words linked: «dixo q(ue) no q(ue)ria yr porq(ue) benia can sada»
+- `H-74a3d17d3ecf` Catalina, condition. Words linked: «la ma(n)do q(ue) se fuese en casa de su amo»
+- `H-37cbd43e31fb` Julia, native of. Words linked: «ya venia parida de su t(ie)rra dos bezes»
+- `H-3ae1e2775c3f` Antón de Yepes, takes part in. Words linked: «a anto(n) de y(ep)es[?] su v(ecin)o»
+- `H-3e1b709a80ef` Antón de Yepes, vecino of. Words linked: «a anto(n) de y(ep)es[?] su v(ecin)o»
+- `H-6adf6796cc24` Julia, condition. Words linked: «Julia muger de ju(an) de burgos v(ecin)os de gu(adalajar)a»
+- `H-808a2e8b45b9` Benito, takes part in. Words linked: «q(ue) lo pregunte(n) a benito y a su muger»
+- `H-aed8fe9e8f3a` P-a828846d9a8e, takes part in. Words linked: «q(ue) lo pregunte(n) a benito y a su muger»
+- `H-b41b2f9cb5ff` Los dos hijos que Julia parió en su tierra, antes de hacerse cristiana, tied to. Words linked: «ya venia parida de su t(ie)rra dos bezes»
+- `H-e34725d83007` P-4394e40243f2, takes part in. Words linked: «a vn mesonero q(ue) esta frontero de su casa»
+- `H-2cd2de2bff04` P-69ceb0473d92, takes part in. Words linked: «la muger del d(ic)ho di(eg)o. y vna hiJa suya»
+- `H-82cf47e22e69` Julia, other. Words linked: «q(ue) si llamava(n) estando en plazer»
+- `H-87549fc72db3` Julia, charged with. Words linked: «las piernas alli qua(n)do hazia(n) la zanbra y otras noches / . dixo q(ue) no»
+- `H-bc87b00d43c4` Julia, charged with. Words linked: «es v(er)dad q(ue) si llamava(n) estando en plazer»
+- `H-ea7914e3afd3` Julia, charged with. Words linked: «delante della q(ue) nu(n)ca lo vido»
+
+## 5. AHN, Inquisición, 193, Exp.1
+
+- **Source in the database:** F-1462179a02a2, Proceso de fe de Antonio González
+- **Link:** https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4547639
+- **Read:** not opened again.
+
+### Tied (56)
+
+- `H-0efb989fe4a9` (passage T-412e4f5a245a) Juan López Vázquez, takes part in: La Inquisición de Toledo escribe al comisario de Paracuellos que envíe al preso: «se scribio al comis(ari)o de Paracuellos. ynbie este Reo»
+- `H-8cc8c3230913` (passage T-4b7683467c74) Gil Ramírez de Arellano, takes part in: Causa contra Antonio González por haber renegado en Argel: del corregidor de Paracuellos a la Inquisición de Toledo: «proçede contra Ant(oni)o Gonzalez de na(ci) on portugues»
+- `H-9d19b7b08759` (passage T-02e0cf37efa3) Jerónimo López, takes part in: El corregidor de Paracuellos manda encarcelar a Antonio González por sospecha de que es moro o renegado: «en cuyo poder esta Antonio Gonza[lez] portugues preso en la dicha carcel»
+- `H-ac8a087fa755` (passage T-4b7683467c74) Alonso Gómez Ortega, takes part in: El cura de Paracuellos, comisario de la Inquisición, reclama la causa, y el corregidor la deja: «yo el ynfraescripto Notario de la s(an)ta ynqui siçion requeri»
+- `H-08c98a38badc` (passage T-e816287ab9dc) Alonso de Anguita, takes part in: El corregidor de Paracuellos manda encarcelar a Antonio González por sospecha de que es moro o renegado: «ante mi alonso de anguita escriu(an)o»
+- `H-88aa7f2212a5` (passage T-9c3782721d52) Juan Agustín, takes part in: Antonio González pide posada en la cocina del marqués de Velada, en Paracuellos, y habla en árabe y en turco con sus esclavos: «Le dixo a un mozo de nazion moro y criado de su ex(celenci)a que se llama Juan agustin»
+- `H-8aa84d9cfb64` (passage T-9c3782721d52) P-2ebd6e8a003e, master of: Juan Agustín: «un mozo de nazion moro y criado de su ex(celenci)a»
+- `H-924d87929783` (passage T-9c3782721d52) P-e10124710b97, takes part in: Antonio González pide posada en la cocina del marqués de Velada, en Paracuellos, y habla en árabe y en turco con sus esclavos: «uno de los criados de la coçina le diJo que alli se le daria Posada»
+- `H-95614b81863d` (passage T-9c3782721d52) P-2ebd6e8a003e, takes part in: Antonio González pide posada en la cocina del marqués de Velada, en Paracuellos, y habla en árabe y en turco con sus esclavos: «las casas. del palaçio desta u(ill)a. donde Biue E rreside. su ex(celenci)a el marques de belada»
+- `H-a67de990a854` (passage T-9c3782721d52) Cristóbal de Montes, father of: Antonio de Palma: «yJo de xpobal de montes E de francisca. de palma su muger»
+- `H-b2c463431aec` (passage T-9c3782721d52) Francisca de Palma, mother of: Antonio de Palma: «yJo de xpobal de montes E de francisca. de palma su muger»
+- `H-bb6e425b175e` (passage T-9c3782721d52) Antonio González, que dijo llamarse también Sebastián, takes part in: Antonio González pide posada en la cocina del marqués de Velada, en Paracuellos, y habla en árabe y en turco con sus esclavos: «si que rian dar posada. a un pobre. cautiuo cristiano que auia estado en arJel»
+- `H-d301aa7935cf` (passage T-9c3782721d52) Antonio de Palma, takes part in: Antonio González pide posada en la cocina del marqués de Velada, en Paracuellos, y habla en árabe y en turco con sus esclavos: «bio entrar En la d(ic)ha coçina a ora de las siete»
+- `H-ecf37ff8876d` (passage T-9c3782721d52) P-2ebd6e8a003e, employer of: Antonio de Palma: «En ser biçio de su ex(celenci)a el marques de Belada»
+- `H-63d3d811a1e9` (passage T-a0807d37d5e9) Moros y moras cautivos del marqués de Velada, en Paracuellos, takes part in: Antonio González pide posada en la cocina del marqués de Velada, en Paracuellos, y habla en árabe y en turco con sus esclavos: «le deJo al d(ic)ho cautibo en con pañia. de los moros esclauos»
+- `H-8a30a17b578e` (passage T-a0807d37d5e9) P-2ebd6e8a003e, master of: Moros y moras cautivos del marqués de Velada, en Paracuellos: «los moros esclauos de su ex(celenci)a el d(ic)ho marques de belada»
+- `H-13310b729973` (passage T-e6ace774a62f) Moros y moras cautivos del marqués de Velada, en Paracuellos, takes part in: Antonio de Palma se hace pasar por moro ante Antonio González para sacarle a qué viene, y lo denuncia: «lle garon. los dos moros del d(ic)ho señor marques»
+- `H-218af53b8283` (passage T-e6ace774a62f) P-2ebd6e8a003e, master of: Oxa: «oxa uno de los moros con quien se quedo ablando»
+- `H-51ea558b2290` (passage T-e6ace774a62f) Antonio de Palma, takes part in: Antonio de Palma se hace pasar por moro ante Antonio González para sacarle a qué viene, y lo denuncia: «le diJo En la lengua arabiga. al d(ic)ho cautiuo / o mal azan Los cristianos. Para saber si con esta rraçon le deçia el yntento a que benia»
+- `H-77ff667ae5e1` (passage T-e6ace774a62f) Antonio de Palma, tied to: Antonio González, que dijo llamarse también Sebastián: «dio quenta al d(ic)ho s(eñ)or correxidor de todo lo que tiene d(ic)ho»
+- `H-a2d1f5821b5b` (passage T-e6ace774a62f) Antonio González, que dijo llamarse también Sebastián, takes part in: Antonio de Palma se hace pasar por moro ante Antonio González para sacarle a qué viene, y lo denuncia: «el d(ic)ho cautiuo. se olgo mucho de que este testigo le diJese que era moro»
+- `H-df083f600035` (passage T-e6ace774a62f) Gil Ramírez de Arellano, takes part in: Antonio de Palma se hace pasar por moro ante Antonio González para sacarle a qué viene, y lo denuncia: «su m(erce)d Le mando poner Preso Para saber La berdad»
+- `H-e672b4c2fccc` (passage T-e6ace774a62f) Oxa, takes part in: El corregidor toma declaración a Antonio de Palma y confesión a Antonio González: «oyo dezir a oxa uno de los moros»
+- `H-ebd20ec2dbd0` (passage T-e6ace774a62f) El corregidor de Paracuellos manda encarcelar a Antonio González por sospecha de que es moro o renegado, started by: Antonio de Palma: «dio quenta al d(ic)ho s(eñ)or correxidor de todo lo que tiene d(ic)ho»
+- `H-3618fb3c4a57` (passage T-07f44ecd70d6) Antonio de Palma, age: 22: «DiJo ser de hedad de beynte y dos años»
+- `H-6aaa1d8b26d8` (passage T-07f44ecd70d6) Alonso de Anguita, takes part in: El corregidor toma declaración a Antonio de Palma y confesión a Antonio González: «ante mi alonso de anguita escriuano»
+- `H-055250c41b5c` (passage T-500ce309602a) Los quince que fueron apresados con Antonio González y su padre, takes part in: Corsarios de Argel apresan en el mar a Antonio González, que tenía doce años, y a su padre: «a su padre E a otros quinze Personas mas»
+- `H-2442abe986e1` (passage T-500ce309602a) Sebastián Fernández, relative of: Antonio González, que dijo llamarse también Sebastián: «su aguelo materno se llamaba. sebastian fernandez»
+- `H-329a8eaeb6b9` (passage T-500ce309602a) P-885cd1636dce, master of: Antonio González, que dijo llamarse también Sebastián: «a cauo de ocho dias. los ben dieron. y a este confesante. Le conpro Vn moro xerife çiego El qual. Le a tenido En su poder»
+- `H-785a6eff6ab1` (passage T-500ce309602a) Moros y renegados de Berbería que apresaron la nave, takes part in: Corsarios de Argel apresan en el mar a Antonio González, que tenía doce años, y a su padre: «Los cautibaron. moros y rrenegados de la berberia»
+- `H-83d48d239c34` (passage T-500ce309602a) Antonio González, que dijo llamarse también Sebastián, age: 21: «es de hedad de beynte y un años. Poco mas o menos»
+- `H-f115f549acc0` (passage T-500ce309602a) P-885cd1636dce, takes part in: Venden en Argel a Antonio González y a su padre, a dueños distintos: «a cauo de ocho dias. los ben dieron. y a este confesante. Le conpro Vn moro xerife çiego»
+- `H-8478d355684d` (passage T-f1bc0a63c198) Antonio González, que dijo llamarse también Sebastián, takes part in: Antonio González huye de Argel con otros doce cristianos, en el barco de un turco que se va con ellos: «se huyo el y otros doze cristianos»
+- `H-bdad8e1f55b3` (passage T-f1bc0a63c198) P-885cd1636dce, takes part in: El jerife encierra y apalea a Antonio González hasta que reniega de la fe cristiana, y lo circuncidan: «el d(ic)ho su amo Le començo a dar muchos Palos»
+- `H-c5c6408cee74` (passage T-f1bc0a63c198) Los doce cristianos que huyeron de Argel con Antonio González, takes part in: Antonio González huye de Argel con otros doce cristianos, en el barco de un turco que se va con ellos: «se huyo el y otros doze cristianos»
+- `H-ec9c97310988` (passage T-f1bc0a63c198) Antonio González, que dijo llamarse también Sebastián, age: 12: «muchacho de cosa de doze años»
+- `H-1b2dbd224ff4` (passage T-6cf5abd769d0) Antonio González, que dijo llamarse también Sebastián, takes part in: Antonio González pasa doce días enfermo en un hospital de Aragón: «estubo malo en el ospital. doçe dias»
+- `H-02737e7ceaf4` (passage T-29cd805023b9) Gregorio González, father of: Antonio González, que dijo llamarse también Sebastián: «sus padres que se llaman. gregorio gonzalez. y maria fernandez»
+- `H-1d47b87de693` (passage T-29cd805023b9) Antonio González, que dijo llamarse también Sebastián, age: 20: «el es de edad de beinte años»
+- `H-c2f934030ecf` (passage T-29cd805023b9) P-fa43c799b7c0, takes part in: Venden en Argel a Antonio González y a su padre, a dueños distintos: «los bendio a diferentes dueños»
+- `H-ec1e77c92d6a` (passage T-29cd805023b9) María Fernández, mother of: Antonio González, que dijo llamarse también Sebastián: «sus padres que se llaman. gregorio gonzalez. y maria fernandez»
+- `H-f6760a0eb11a` (passage T-29cd805023b9) P-fa43c799b7c0, takes part in: Corsarios de Argel apresan en el mar a Antonio González, que tenía doce años, y a su padre: «el Patron de la nabe que los cautibo»
+- `H-3f6e9feef8cb` (passage T-af6fe50aafdc) P-12aed33a21d1, takes part in: Antonio González huye de Argel con otros doce cristianos, en el barco de un turco que se va con ellos: «si querian libertad. que el se la daria y se iria con ellos a españa»
+- `H-aeeaec6fec00` (passage T-af6fe50aafdc) Antonio González, que dijo llamarse también Sebastián, charged with: Dice que renegó para librarse de los malos tratos: «por li brarse de aquel aprieto y dar gusto a su amo Renego de dios nuestro s(eñor)»
+- `H-b4d91e301218` (passage T-ef14c6823dd6) Antonio González, que dijo llamarse también Sebastián, charged with: Dice que ninguna, salvo ir a la mezquita cuando no podía evitarlo: «no hacia ceremonia alguna despues de ser Retajado sino acudir algunas beces a sus mezquitas»
+- `H-08ca07f02d82` (passage T-a30b0773b7c0) Juan de Mendoza, takes part in: Antonio González declara ante el inquisidor Zapata, con el nombre de Sebastián, natural de Galicia: «Ante mi — Don Juan de Mendoça»
+- `H-3ef300958897` (passage T-553b6e619f80) Antonio González, que dijo llamarse también Sebastián, takes part in: La Inquisición de Toledo da curador a Antonio González por ser menor de veinticinco años, y ratifica su confesión: «el tiene confessado y declarado ser menor de Veinte y çin co años»
+- `H-75cb9178b630` (passage T-553b6e619f80) Miguel Sánchez, guardian of: Antonio González, que dijo llamarse también Sebastián: «nombro Por su curador. al d(octo)r Mig(uel) san(che)z»
+- `H-847a5dc983c1` (passage T-e49a99448320) Francisco de Villaviciosa, takes part in: La Inquisición de Toledo da curador a Antonio González por ser menor de veinticinco años, y ratifica su confesión: «siendo t(estig)os fran(cis)co de Villabiciossa»
+- `H-2b79a1a2db0f` (passage T-5ec77e421ae2) Antonio González, que dijo llamarse también Sebastián, takes part in: El Consejo de la Inquisición manda la causa de Antonio González al tribunal de Toledo: «contra vn portugues questa preso en la dicha villa»
+- `H-77ac04537579` (passage T-5ec77e421ae2) Juan López Vázquez, takes part in: Causa contra Antonio González por haber renegado en Argel: del corregidor de Paracuellos a la Inquisición de Toledo: «El licen(cia)do Joan lopez Vazquez cura de Paracuellos comisario de esa Inq(uisici)on presento en el consejo la peticion»
+- `H-46d035415bab` (passage T-40553690c466) Lucas Fernández, takes part in: La Inquisición de Toledo da curador a Antonio González por ser menor de veinticinco años, y ratifica su confesión: «Antemy — Lucas fern(ande)z»
+- `H-0943e6463ce2` (passage T-e41f232b7f22) Lucas Fernández, takes part in: La Inquisición de Toledo absuelve ad cautelam a Antonio González: «Doy ffe y firme Lucas fern(ande)z»
+- `H-0ca3010db62d` (passage T-e41f232b7f22) Miguel Sánchez, takes part in: La Inquisición de Toledo absuelve ad cautelam a Antonio González: «en presen cia del d(ic)ho d(octo)r Mig(uel) san(che)z»
+- `H-b144706f3327` (passage T-e41f232b7f22) Antonio González, que dijo llamarse también Sebastián, takes part in: La Inquisición de Toledo absuelve ad cautelam a Antonio González: «fue absuelto Ad cautelan»
+- `H-be4cb975ab7c` (passage T-10f075493dc5) Moros y moras cautivos del marqués de Velada, en Paracuellos, takes part in: El cura de Paracuellos, comisario de la Inquisición, reclama la causa, y el corregidor la deja: «no de lugar a q(ue) los captibos. Moros y moras del Marq(ue)s de Belada q(ue) de presente ay en esta d(ic)ha V(ill)a»
+
+### Left as not judged (45)
+
+- `H-5cea7076a973` Antonio González, que dijo llamarse también Sebastián, takes part in. Words linked: «ynbie este Reo»
+- `H-0b17f680ec79` Alonso Gómez Ortega, condition. Words linked: «El l(icencia)do Al(ons)o Gomez ortega»
+- `H-23cbe3473af4` Gil Ramírez de Arellano, takes part in. Words linked: «se yniue del cono cimi(en)to de la dicha caussa y se remite a los s(eño)res Inquisidores de la ciu(dad) de tol […]»
+- `H-af965ea00ab7` Gil Ramírez de Arellano, condition. Words linked: «El licen(cia)do Gil Remirez de Arellano»
+- `H-b9bb18c385ba` Jerónimo López, takes part in. Words linked: «para que le tenga a buen cobro y recaudo»
+- `H-fd86f52ac9f7` Jerónimo López, condition. Words linked: «lo firmo de su nombre»
+- `H-740130992836` Gil Ramírez de Arellano, takes part in. Words linked: «rreçiuio ynformaçion. sobre lo contenido En la cabeza de proçeso»
+- `H-056a44eac290` Antonio de Palma, resides in. Words linked: «al presente Esta y rreside En esta u(ill)a»
+- `H-c708275e13b3` Antonio González, que dijo llamarse también Sebastián, condition. Words linked: «si que rian dar posada. a un pobre. cautiuo cristiano que auia estado en arJel»
+- `H-a961ba3d6e8e` Antonio de Palma, condition. Words linked: «no lo firmo porque diJo no sauer»
+- `H-cfb10ffb6187` Antonio González, que dijo llamarse también Sebastián, takes part in. Words linked: «para ello Le fue rreçiuido Juramento»
+- `H-8eba1c33b8bb` Sebastián Fernández, father of. Words linked: «su aguelo materno se llamaba. sebastian fernandez»
+- `H-fdbf7f920d18` María Fernández, condition. Words linked: «es v(e)z(in)a De la d(ic)ha çiudad de lisboa»
+- `H-459e742d6bcd` Antonio González, que dijo llamarse también Sebastián, condition. Words linked: «rrenego fue. Por fuerça y contra su boluntad y no de coraçon. Porque nunca le tubo de ser moro»
+- `H-f01c3c5e95ea` Antonio González, que dijo llamarse también Sebastián, was in. Words linked: «duro en lo susod(ic)ho cosa de nuebe años»
+- `H-0f290e2c69fd` Pedro, compañero de huida de Antonio González, takes part in. Words linked: «Otro rrenegado. se llamaba Pedro»
+- `H-0fc10b08d1ea` Miguel, compañero de huida de Antonio González, takes part in. Words linked: «El Otro se llamaua miguel»
+- `H-3eff1e4ba81d` Antonio, compañero de huida de Antonio González, member of. Words linked: «Entre los quales benian Otros tres rrenegados»
+- `H-8c91f6b92da4` Los doce cristianos que huyeron de Argel con Antonio González, tied to. Words linked: «se binieron los d(ic)hos doze cristianos y rrenegados y el d(ic)ho turco»
+- `H-96040d0e0e0a` Antonio, compañero de huida de Antonio González, takes part in. Words linked: «El uno dellos se lla maba. antonio»
+- `H-9b045183e1e4` Pedro, compañero de huida de Antonio González, member of. Words linked: «Entre los quales benian Otros tres rrenegados»
+- `H-c2705b1bdd3d` Miguel, compañero de huida de Antonio González, member of. Words linked: «Entre los quales benian Otros tres rrenegados»
+- `H-2e5a8c55bef1` Antonio González, que dijo llamarse también Sebastián, charged with. Words linked: «de alli bino a esta uilla donde a pedido Limosna»
+- `H-642061272200` Alonso de Anguita, condition. Words linked: «en fee dello fize mi signo»
+- `H-e4f04bedc4d7` Antonio González, que dijo llamarse también Sebastián, condition. Words linked: «E no lo firmo Porque diJo no saber»
+- `H-740f705c5aba` Antonio González, que dijo llamarse también Sebastián, condition. Words linked: «es tam pobre q(ue) no tiene q(ue) comer si no es de limosna»
+- `H-32c570e0b30c` Antonio González, que dijo llamarse también Sebastián, was in. Words linked: «duro en lo suso d(ic)ho cosa de ocho años»
+- `H-529701ded7f3` Antonio González, que dijo llamarse también Sebastián, condition. Words linked: «Le tubo encerado quatro meses. castigandole y dandole muchos palos sin dejarle ber a su padre ni a ningun cris […]»
+- `H-57237d3a95a8` Benito de Figueroa, takes part in. Words linked: «el otro. Benito de figueroa. de madrid»
+- `H-cc6968117f79` Juan de Mendoza, condition. Words linked: «Ante mi — Don Juan de Mendoça»
+- `H-349e84d3e4c7` Miguel Sánchez, takes part in. Words linked: «q(ue) bien y fiel mente. de fendera al dicho menor»
+- `H-bf3de17615a3` Cristóbal de Chaves, takes part in. Words linked: «salia y salio Por tal fiador»
+- `H-9241d984bf8e` Gaspar Rodríguez (apellido dudoso), takes part in. Words linked: «Gaspar R(odrigue)z[?]. nuncio y Portero»
+- `H-17715bfc1998` Juan de Frías, takes part in. Words linked: «El licen(cia)do Juan [ele?] de frias»
+- `H-289a64e4fac6` Pedro Cifontes de Loarte, takes part in. Words linked: «D(on) P(edr)o Cifontes de Loarte»
+- `H-5d12b398a313` Gonzalo Chacón, takes part in. Words linked: «Don gonçalo chacon»
+- `H-897115f8804c` Diego Serrano de Silva, takes part in. Words linked: «D(octo)r don diego serrano de silva»
+- `H-02a80f9b3652` Juan de Godoy, takes part in. Words linked: «don Ju(an) de Godoy. y don fran(cis)co capata»
+- `H-2dd5aeb8d42b` Miguel Sánchez, condition. Words linked: «D(oct)or Miguel Sanchez»
+- `H-e88b24f1045d` Francisco Zapata, takes part in. Words linked: «don Ju(an) de Godoy. y don fran(cis)co capata»
+- `H-ee6bc67d82e7` Antonio González, que dijo llamarse también Sebastián, condition. Words linked: «no lo firmo el Reo por no sauer»
+- `H-de51fddf003c` Lucas Fernández, condition. Words linked: «Doy ffe y firme Lucas fern(ande)z»
+- `H-cc6f8504fe0a` Juan López Vázquez, condition. Words linked: «El l(icencia)do Ju(an) lopez Vazquez»
+- `H-706f387e26a2` Antonio González, que dijo llamarse también Sebastián, takes part in. Words linked: «se iniba del conocim(ien)to y me le Remita personalm(en)te con todo lo [actu]ado»
+- `H-a1b25dc6acdc` Juan López Vázquez, takes part in. Words linked: «se iniba del conocim(ien)to y me le Remita personalm(en)te con todo lo [actu]ado»
+
+## 6. AHN, Inquisición, 195, Exp.24
+
+- **Source in the database:** F-2ccf595b137c, Proceso de fe de Ángela de Mendoza
+- **Link:** https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4549553
+- **Read:** not opened again.
+
+### Tied (30)
+
+- `H-8ad0fcd8b85e` (passage T-334dcd33d15d) Leonor, mother of: Isabel: «oyo dezir que su abuela se llamo Leonor»
+- `H-4e20d10a9994` (passage T-4ec42226d282) Hermanos de Ángela Hernández y otros muchos que salían con ella a criar la seda, takes part in: Los moriscos alzados cogen a Ángela Hernández cuando sale a criar la seda y la llevan a «marsina»: «esta y sus her(ma)nos y otros muchos»
+- `H-564881e666ac` (passage T-4ec42226d282) Ángela Hernández, takes part in: Un cuñado rescata en Almería a Ángela Hernández y a su madre: «fueron ella y su madre rescatadas por Vn cuñado desta»
+- `H-7092fc2348ff` (passage T-4ec42226d282) Isabel, takes part in: Un cuñado rescata en Almería a Ángela Hernández y a su madre: «fueron ella y su madre rescatadas por Vn cuñado desta»
+- `H-755faeaf0e47` (passage T-4ec42226d282) Moriscos alzados que llevaron a «files» y a «marsina» a otros moriscos, takes part in: Los moriscos alzados cogen a Ángela Hernández cuando sale a criar la seda y la llevan a «marsina»: «Los captiuaron los moros»
+- `H-90cba6b3511b` (passage T-4ec42226d282) Los moriscos alzados cogen a Ángela Hernández cuando sale a criar la seda y la llevan a «marsina», follows: Un cuñado rescata en Almería a Ángela Hernández y a su madre: «despues saliendo esta y sus her(ma)nos»
+- `H-eba15db560fb` (passage T-4ec42226d282) P-bef0377606c5, takes part in: Un cuñado rescata en Almería a Ángela Hernández y a su madre: «rescatadas por Vn cuñado desta marido de maria su hermana»
+- `H-a5043bcc4cd5` (passage T-8f6f4ebbf7c3) Ángela Hernández, signature: No firma, por no saber escribir: «no lo firmo porq(ue) no saue escreuir»
+- `H-7fd505fe8f5e` (passage T-dbc83e1aa50b) Consejo de la Suprema y General Inquisición, takes part in: El Consejo de la Inquisición manda absolver por cautela a Ángela de Mendoza y Ángela Hernández: «los ss(eñor)es. del q(onsej)o. de su mag(esta)d.»
+- `H-dc22a2ede6dc` (passage T-328701957cef) Alonso de Dóriga, takes part in: Juan de Ovando absuelve por cautela a Ángela de Mendoza y Ángela Hernández y les manda rezar: «en presencia de mi alonso de doriga s(ecretari)o. del d(ic)ho q(onsej)o.»
+- `H-41ad82ced621` (passage T-8fd4a1b19a08) P-28eae8b2db4a, master of: Ángela de Mendoza: «angela de mendoça esclaua dela serenisima princesa de portugal»
+- `H-712b10326c15` (passage T-8fd4a1b19a08) Juan de Austria, takes part in: Don Juan de Austria envía a Ángela de Mendoza a Madrid, al servicio de la princesa de Portugal: «q(ue) La enbio aqui el s(eñ)or. don Ju(an) de austria»
+- `H-9eb10eb84e0f` (passage T-db91ad93e3db) Juan de Mendoza, sibling of: Ángela de Mendoza: «Juan de mendoça y luis de mendoça medios her(ma)nos»
+- `H-c41977e737dd` (passage T-db91ad93e3db) María Apez, death: «maria apez difuncta»
+- `H-ce1cfadb6594` (passage T-db91ad93e3db) Luis de Mendoza, sibling of: Ángela de Mendoza: «Juan de mendoça y luis de mendoça medios her(ma)nos»
+- `H-44c9b03519d0` (passage T-20d74e1bd3eb) Ángela de Mendoza, takes part in: En Granada no dan la comunión a los moriscos, según Ángela de Mendoza: «no a comulgado porq(ue) alla en granada no dan el s(an)to sacramento a los moriscos»
+- `H-0313bc56c145` (passage T-058a9e4e4c6c) Soldados de don Juan de Austria en la guerra de Granada, takes part in: Don Juan de Austria y sus soldados cautivan en «files» a Ángela de Mendoza y a su familia: «don ju(an) de austria y sus soldados»
+- `H-17157cd83c38` (passage T-058a9e4e4c6c) Juan de Austria, takes part in: Don Juan de Austria y sus soldados cautivan en «files» a Ángela de Mendoza y a su familia: «captiuas por el s(eñ)or. don ju(an) de austria y sus soldados»
+- `H-3d82cf4274f4` (passage T-8ceb909706de) Galdámez, takes part in: Ponen a Ángela de Mendoza en casa del alguacil Galdámez para que aprenda a labrar: «en casa del d(ic)ho alguazil galdamez»
+- `H-5434555cb74a` (passage T-058a9e4e4c6c) Moriscos alzados que llevaron a «files» y a «marsina» a otros moriscos, takes part in: Los moriscos alzados se llevan a «files» a Ángela de Mendoza, a su familia y a otros vecinos: «Los moros se alçaron y los lleuaron a files»
+- `H-b83fa67abe3a` (passage T-058a9e4e4c6c) P-8e0554cdef51, teacher of: Ángela de Mendoza: «las deprendio del cura dela d(ic)ha yglesia»
+- `H-d5307c123e6e` (passage T-058a9e4e4c6c) Ángela de Mendoza, takes part in: Ponen a Ángela de Mendoza en casa del alguacil Galdámez para que aprenda a labrar: «la pusieron en casa del d(ic)ho alguazil galdamez»
+- `H-228759087a6d` (passage T-8ceb909706de) Vecinos de «cosar» a quienes los alzados llevaron a «files», takes part in: Los moriscos alzados se llevan a «files» a Ángela de Mendoza, a su familia y a otros vecinos: «lleuaron a esta y a otros del lugar de cosar al de files»
+- `H-394c69cad82e` (passage T-30fda4e59500) Ángela de Mendoza, signature: No firma, por no saber escribir: «no Lo firmo porque no saue escreuir»
+- `H-852fbb26d2a3` (passage T-3d13d56771aa) P-28eae8b2db4a, master of: Ángela Hernández: «angela hernandez morisca del reyno de granada esclaua dela d(ic)ha serenisima princesa de portugal»
+- `H-b052008608ee` (passage T-3d13d56771aa) Ángela Hernández, takes part in: Un consejero de la Inquisición interroga en su posada a Ángela Hernández, de Rioja: «mando parecer ante si a angela hernandez morisca del reyno de granada»
+- `H-1708055fe0fc` (passage T-ced0e64d4df8) Ángela Hernández, takes part in: Llevan a Ángela Hernández de palacio a casa de una labrandera y después a otras dos casas: «de alli La pusieron en casa del alguazil galdamez a aprender Labor»
+- `H-35ed3d005eac` (passage T-ced0e64d4df8) Soldados de don Juan de Austria en la guerra de Granada, takes part in: Soldados de don Juan de Austria cautivan en «marsina» a Ángela Hernández y la traen a la corte: «algunos soldados del s(eñ)or. don Ju(an) de austria»
+- `H-3a5c7d818b0d` (passage T-ced0e64d4df8) Diego Maseraque, death: «Diego maseraque difuncto»
+- `H-bd1e32efbd98` (passage T-ced0e64d4df8) Antonia, takes part in: Llevan a Ángela Hernández de palacio a casa de una labrandera y después a otras dos casas: «sela enseña doña antoni(a) su muger»
+
+### Left as not judged (49)
+
+- `H-117432bc4595` Leonor, sibling of. Words linked: «Leonor q(ue) estaua casada enel lugar de mersina, E que no saue della»
+- `H-5128255c059f` Martín, sibling of. Words linked: «m(art)in que estaua casado enel d(ic)ho lugar de Riosa, E que no saue del»
+- `H-8da569078c87` Diego Maseraque, father of. Words linked: «Diego maseraq(ue) vezino de Riosa»
+- `H-969ec995a2ae` P-400f3b5a7766, mother of. Words linked: «no se acuerda de su abuela»
+- `H-ba59d563ecb4` María, sibling of. Words linked: «Maria que estaua casada en Riosa y que no saue della»
+- `H-effa2551acd5` Isabel, sibling of. Words linked: «ysabel que fue captiua E no saue della»
+- `H-37e029bc2451` Ángela Hernández, resides in. Words linked: «nacio y se crio enel d(ic)ho»
+- `H-3c5699b4d5f4` Ángela Hernández, charged with. Words linked: «siempre a sido buena xpiana y nunca a hecho ni d(ic)ho cosa alguna»
+- `H-794d39b9e7b9` Isabel, takes part in. Words linked: «alli en almeria fueron ella y su madre rescatadas»
+- `H-e70a2244a874` Alonso de Dóriga, takes part in. Words linked: «Paso ante mi al»
+- `H-33544bac4295` Ángela Hernández, takes part in. Words linked: «sean absueltas ad cautelam»
+- `H-5479b39fe8b3` Ángela de Mendoza, takes part in. Words linked: «sean absueltas ad cautelam»
+- `H-65e2008bce6a` Alonso de Dóriga, takes part in. Words linked: «lo qual paso ante mi»
+- `H-8fa495d4d5da` P-83d78e4e99a0, takes part in. Words linked: «comision especial del Ill(ustrisi)mo.»
+- `H-2d1d34686f95` Serrano, takes part in. Words linked: «serrano»
+- `H-5ab211d148be` Juan de Ovando absuelve por cautela a Ángela de Mendoza y Ángela Hernández y les manda rezar, follows. Words linked: «cumpliendo El acuerdo»
+- `H-9f9a0611f0e4` Mateo Vázquez, takes part in. Words linked: «mateo Vazquez.»
+- `H-afde8312ff22` González, takes part in. Words linked: «el dotor gonçalez fiscal»
+- `H-d8603405224b` Arenillas de Reinoso, takes part in. Words linked: «arremillas de rrenoso»
+- `H-1c95489695f4` Francisco de Soto Salazar, resides in. Words linked: «dentro dela posada del muy Ill(ustr)e y R(everendisi)mo. s(eñ)or. don fran(cis)co. de soto salazar»
+- `H-41604855fc24` Miguel Apez, father of. Words linked: «Miguel apez morisco»
+- `H-75f42c351a53` Ángela de Mendoza, takes part in. Words linked: «mando traer ante si Vna morisca delas del reyno de granada»
+- `H-9cb1e259fb84` Francisco de Soto Salazar, takes part in. Words linked: «don fran(cis)co. de soto salazar»
+- `H-bdd9eeaaebc4` P-28eae8b2db4a, takes part in. Words linked: «en serui(ci)o de su alteza»
+- `H-c7f4a5db6c4f` Miguel Apez, death. Words linked: «E que es di[functo]»
+- `H-078ce23e0f88` Lucía, sibling of. Words linked: «Lucia q(ue) biue en granada»
+- `H-69fcbfe2b3fb` Isabel, sibling of. Words linked: «ysabel y maria casadas que fueron captiuas en felis y no saue donde estan»
+- `H-756d0c34063c` María, sibling of. Words linked: «ysabel y maria casadas que fueron captiuas en felis y no saue donde estan»
+- `H-87cfcd94eeed` María Apez, mother of. Words linked: «maria apez difuncta»
+- `H-d0909df1414d` Antón Apez, father of. Words linked: «Anton apez que biuia en granada»
+- `H-53cf066365fc` Ángela de Mendoza, called. Words linked: «ella y sus padres y»
+- `H-032501235246` Antonia, takes part in. Words linked: «para q(ue) su muger la mostrase a labrar»
+- `H-0a7c93ecf200` Antonia, teacher of. Words linked: «para q(ue) su muger la mostrase a labrar»
+- `H-1c02a21d1f02` Ángela de Mendoza, lives with. Words linked: «la pusieron en casa del d(ic)ho alguazil galdamez»
+- `H-47c338ca53ef` Ángela de Mendoza, condition. Words linked: «la pusieron en casa del d(ic)ho alguazil galdamez»
+- `H-d6cac948aa03` Don Juan de Austria envía a Ángela de Mendoza a Madrid, al servicio de la princesa de Portugal, follows. Words linked: «de alli fue trayda aqui»
+- `H-e3a71dd87b09` Ponen a Ángela de Mendoza en casa del alguacil Galdámez para que aprenda a labrar, follows. Words linked: «despues la pusieron»
+- `H-27869d7ceb2f` Ángela de Mendoza, condition. Words linked: «si saue leer o escrebir, dixo q(ue) no»
+- `H-968976dfdd4a` Ángela de Mendoza, charged with. Words linked: «nunca hizieron cosa ninguna sino que todos heran buenos xpianos»
+- `H-984fc34a3f6b` Francisco de Soto Salazar, takes part in. Words linked: «don fran(cis)co. de soto salazar»
+- `H-becddf80fae1` Alonso de Dóriga, takes part in. Words linked: «Paso ante mi al»
+- `H-1145d9e235fc` Ángela Hernández, resides in. Words linked: «de alli La pusieron en casa del alguazil galdamez a aprender Labor»
+- `H-699b2b0811f1` Galdámez, takes part in. Words linked: «alguazil galdamez»
+- `H-83d18786c700` Ángela Hernández, condition. Words linked: «La pusieron en casa del alguazil galdamez»
+- `H-98093eefe6d2` P-28eae8b2db4a, takes part in. Words linked: «al serui(ci)o. de su alteza»
+- `H-a4560a0caaa2` Ángela Hernández, lives with. Words linked: «La pusieron en casa del alguazil galdamez»
+- `H-c29d0ca23415` Diego Maseraque, father of. Words linked: «Diego maseraque difuncto»
+- `H-c782c34ff5bc` Marcos Pereira, takes part in. Words linked: «marcos pereyra»
+- `H-e344323bb203` Sabina Verdugo, takes part in. Words linked: «sabina verdugo»
+
+## 7. AHN, Inquisición, 198, Exp.12
+
+- **Source in the database:** F-9593ca2a2f0f, Proceso de fe de Juan
+- **Link:** https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4554217
+- **Read:** not opened again.
+
+### Tied (43)
+
+- `H-9c0a71717647` (passage T-b247847f2ace) Gaspar de Peralta, signature: Firma y rúbrica: «licen(cia)do don gaspar de peralta»
+- `H-c49e7e019c05` (passage T-b247847f2ace) Luis de Montalvo Morales, takes part in: El inquisidor Peralta toma declaración en su posada de Madrid a Juan, esclavo húngaro: «Passo. ante mi. Luis de Montaluo Morales»
+- `H-f547130f96ec` (passage T-b247847f2ace) Luis de Montalvo Morales, signature: Firma y rúbrica: «Luis de Montaluo Morales. Nott(ari)o.»
+- `H-f55a20cfe93b` (passage T-b247847f2ace) Juan, signature: No firma, por no saber: «no Lo firmo por deç[ir] q(ue). no sabia»
+- `H-85690029fc9f` (passage T-addc50e897df) Juan, takes part in: El Consejo de la Inquisición manda absolver por cautela a Juan y enviar los papeles a Toledo: «absuelba ad cautelam a este moço y le rremita a quien le confiese sacramentalm[ente]»
+- `H-077cbf64cec7` (passage T-995ac0efc0a4) Gaspar de Peralta, takes part in: El inquisidor Peralta opina que no hace falta absolver a Juan, porque no quiso renegar: «sin que sea neçesario. absolberle ad cautelam»
+- `H-c5e85e28844b` (passage T-995ac0efc0a4) Juan, takes part in: El inquisidor Peralta opina que no hace falta absolver a Juan, porque no quiso renegar: «por estar çierto. este moço de que La Intençion tubo siempre de ser chatolico»
+- `H-196bd9e09013` (passage T-a762a359eed3) Gonzalo Chacón, signature: Firma y rúbrica: «licen(cia)do don gonçalo chacon»
+- `H-62f48b479f1f` (passage T-506e491b7800) Juan, takes part in: El inquisidor Peralta absuelve por cautela a Juan y lo envía a confesarse: «absolui ad cautelam a este moço Vngaro y q(ue) le Remiti con Vn [papel] mio al P(adr)e Antequera»
+- `H-ded97c06e5c0` (passage T-a762a359eed3) Bernardo de Quirós, signature: Firma y rúbrica: «licen(cia)do Ber(nar)do de quiros»
+- `H-e54f2a4e400b` (passage T-506e491b7800) Gaspar de Peralta, takes part in: El inquisidor Peralta absuelve por cautela a Juan y lo envía a confesarse: «absolui ad cautelam a este moço Vngaro»
+- `H-20d52d276404` (passage T-314c6b20555d) Gaspar de Peralta, takes part in: Peralta manda a Toledo la confesión de Juan, y Toledo le pide la absolución que falta: «El consejo me a mandado Remita a V.S. como lo Hago esa confesion espontanea de Vn esclauo Vngaro»
+- `H-955033f73c69` (passage T-314c6b20555d) Juan, takes part in: Peralta manda a Toledo la confesión de Juan, y Toledo le pide la absolución que falta: «esa confesion espontanea de Vn esclauo Vngaro»
+- `H-0aa2a335f519` (passage T-e0e2236ab83c) P-7a1f647a4381, takes part in: Nueve galeras de Nápoles toman el navío, y Juan pasa a ser esclavo de cristianos: «le cogieron las galeras del duque de osuna»
+- `H-76030359ffe8` (passage T-e0e2236ab83c) Pedro de San Agustín, takes part in: Juan, esclavo húngaro, pide a la Inquisición que lo vuelva a admitir en la fe católica: «frai pedro de s(an) agustin de la orden de s(an) agustin recoletos me dijo»
+- `H-8b6a44b43b9c` (passage T-8cd2f72957c5) Juan, takes part in: El Consejo de la Inquisición encarga al inquisidor Peralta que examine a Juan, el húngaro: «oia a este moço y le examine»
+- `H-f8d2f8f870ad` (passage T-8cd2f72957c5) Gaspar de Peralta, takes part in: El Consejo de la Inquisición encarga al inquisidor Peralta que examine a Juan, el húngaro: «q(ue) el inq(uisid)or. don gaspar de peralta oia a este moço»
+- `H-1dad8b1e8613` (passage T-81452502b7e1) El Consejo de la Inquisición encarga al inquisidor Peralta que examine a Juan, el húngaro, follows: Juan, esclavo húngaro, pide a la Inquisición que lo vuelva a admitir en la fe católica: «Por el Memorial y decreto q(ue) Va con esta»
+- `H-5ca66b4684bf` (passage T-81452502b7e1) Alonso Roco Campofrío, signature: Firma y rúbrica: «A(lons)o Rroco Campofrio»
+- `H-0a2eae967c71` (passage T-687dc9fe3edd) Juan, takes part in: El inquisidor Peralta toma declaración en su posada de Madrid a Juan, esclavo húngaro: «Pareçio de su Voluntad sin ser llama[do]»
+- `H-3027856e2785` (passage T-687dc9fe3edd) Juan de Baldés, occupation: Dueño de una casa de posadas: «se llamaba el due[ño] de Las d(ic)has. cassas. Ju(an) de Baldes»
+- `H-34c0ee0bb53a` (passage T-687dc9fe3edd) El. Aurelio, spouse of: Aurelia: «sus Padres q(ue) fueron chatolicos y se llamaron El. Aurelio y su madr[e] aurelia»
+- `H-3a3399178d8c` (passage T-687dc9fe3edd) Juan Guiral Belón, master of: Juan: «es esclabo de don Juan Guiral Belon»
+- `H-4b28cef6c889` (passage T-687dc9fe3edd) El. Aurelio, father of: Juan: «se llamaron El. Aurelio y su madr[e] aurelia»
+- `H-74c6f6a58779` (passage T-687dc9fe3edd) Moros que cautivaron a Juan en Hungría y anduvieron con él dos años por el mar, takes part in: Unos moros amenazan de muerte a tres cautivos, uno de ellos niño, para que renieguen: «Los d(ic)hos moros. con espadas desnudas abiendo atado. a este y a otros dos Cautibos»
+- `H-7db2afb6f75b` (passage T-687dc9fe3edd) P-779501d4dfa6, master of: Juan: «por aber tenido diferente Dueño. que fue Vn moro neg[ro] de Berberia»
+- `H-96ccffd874fd` (passage T-687dc9fe3edd) La Inquisición examina y absuelve por cautela a Juan, esclavo húngaro que había renegado, started by: self: «Pareçio de su Voluntad sin ser llama[do]»
+- `H-9acc057b9214` (passage T-687dc9fe3edd) Moros que cautivaron a Juan en Hungría y anduvieron con él dos años por el mar, takes part in: Unos moros cautivan en Hungría a Juan, de siete años, y a su hermano Bernabé: «[unos] moros. entraron por el mar y corriendo La tie[rra] Cautibaron a este»
+- `H-d6469739fc3a` (passage T-687dc9fe3edd) Gaspar de Peralta, takes part in: El inquisidor Peralta toma declaración en su posada de Madrid a Juan, esclavo húngaro: «Remitieron al d(ic)ho s(eño)r Inq(uisid)or. para que le examinase»
+- `H-fbd3ef295d0a` (passage T-687dc9fe3edd) Aurelia, mother of: Juan: «se llamaron El. Aurelio y su madr[e] aurelia»
+- `H-0ddb46e7fe58` (passage T-53b4dba4b4cd) Un capitán vende en Madrid a Juan, esclavo húngaro, a un caballero de San Juan, follows: Don Octavio de Aragón entrega a Juan, esclavo húngaro, al capitán don Alonso de «musica»: «abiendo benido en su serui(ci)o a madri[d] Le bendio»
+- `H-4875233b6d6c` (passage T-53b4dba4b4cd) Octavio de Aragón, takes part in: Nueve galeras de Nápoles toman el navío, y Juan pasa a ser esclavo de cristianos: «fue este. esclabo de don octabio de aragon»
+- `H-715baad7b6be` (passage T-53b4dba4b4cd) Juan, takes part in: Un clérigo de Nápoles no absuelve a Juan, esclavo húngaro, que quería confesarse: «queriendo este comfesarse en napoles con Vn clerigo. no Le absolbio»
+- `H-810228eb337f` (passage T-53b4dba4b4cd) Juan, takes part in: Un agustino descalzo manda a Juan presentarse ante los inquisidores antes de absolverlo: «no Le podia absolber sino es que prim(er)o fuese a dar quenta y delatarse si. ante Los señores ynquisidores»
+- `H-83bab3edd243` (passage T-53b4dba4b4cd) Octavio de Aragón, master of: Juan: «fue este. esclabo de don octabio de aragon»
+- `H-87e0089bc2b1` (passage T-53b4dba4b4cd) Nueve galeras de Nápoles toman el navío, y Juan pasa a ser esclavo de cristianos, follows: Juan, niño cautivo, pasa dos años de marinero en un navío de moros: «Caminando a Berberia encontraron con nuebe galeras de Napoles»
+- `H-a87c65957a66` (passage T-53b4dba4b4cd) P-f22019a8d035, takes part in: Un clérigo de Nápoles no absuelve a Juan, esclavo húngaro, que quería confesarse: «queriendo este comfesarse en napoles con Vn clerigo. no Le absolbio»
+- `H-b3fa0ed68ff3` (passage T-53b4dba4b4cd) Alonso de Múxica, takes part in: Don Octavio de Aragón entrega a Juan, esclavo húngaro, al capitán don Alonso de «musica»: «Le entrego a don Alonso de musica Capp(it)an. de Infant(eri)a. en cuyo seruiçio estubo siete años»
+- `H-b949e9774b34` (passage T-53b4dba4b4cd) Juan Guiral Belón, takes part in: Un capitán vende en Madrid a Juan, esclavo húngaro, a un caballero de San Juan: «Le bendio al d(ic)ho. don Ju(an) guiral belon. a quien a Vn año que sirbe»
+- `H-ce769ec50b66` (passage T-53b4dba4b4cd) Moros que cautivaron a Juan en Hungría y anduvieron con él dos años por el mar, takes part in: Nueve galeras de Nápoles toman el navío, y Juan pasa a ser esclavo de cristianos: «Cautibaron a este y a los d(ic)hos. esclabos de Polonia. con los moros todos que iban en Vn nabio»
+- `H-9621653cac23` (passage T-374778ef33e1) Juan, custom: No recuerda haber intentado confesarse más veces que las dos que ha contado: «no se acuerda. aberse comfesado. Sacrament[al]mente ni querido comfesarse mas Vezes de Las que a dicho»
+- `H-9100240eec2a` (passage T-ff72ce05717f) Moros que cautivaron a Juan en Hungría y anduvieron con él dos años por el mar, takes part in: Juan, niño cautivo, pasa dos años de marinero en un navío de moros: «este y otros Xp(ist)ianos Cautibos Rezaban Las d(ic)has oraçiones Les maltrataban y daban de palos por ello»
+- `H-fb0eff6dcb61` (passage T-ff72ce05717f) El inquisidor Peralta toma declaración en su posada de Madrid a Juan, esclavo húngaro, proof: «dijo Las quatro oraçiones. y Los mandamientos de La Ley. de Dios. y la confesion general. todo muy Vien dicho»
+
+### Left as not judged (21)
+
+- `H-ca51dd93f01a` Gaspar de Peralta, takes part in. Words linked: «absuelba ad cautelam a este moço»
+- `H-923157d4d75c` El Consejo de la Inquisición manda absolver por cautela a Juan y enviar los papeles a Toledo, follows. Words linked: «26 de M(ar)ço 1620. lo proueido»
+- `H-2ea1a7d349e7` Bernardo de Quirós, takes part in. Words linked: «licen(cia)do Ber(nar)do de quiros»
+- `H-bc718ab59f05` Antequera, takes part in. Words linked: «q(ue) me Respondio q(ue) lo Har[ia]»
+- `H-c2edaa84dfc5` Gonzalo Chacón, takes part in. Words linked: «licen(cia)do don gonçalo chacon»
+- `H-add8e8fcb7af` Gaspar de Peralta, was in. Words linked: «los aires y alegria desta tierra me Hacen pro[ue]cho»
+- `H-60443e0b4f97` Alonso Roco Campofrío, takes part in. Words linked: «como el cons(ej)o a ordenado que Vm examine al contenido»
+- `H-15feeff32def` Bernabé, resides in. Words linked: «en compañia de Vn hermano Suy[o] Bernabe»
+- `H-8b408e564073` P-779501d4dfa6, takes part in. Words linked: «diferente Dueño. que fue Vn moro neg[ro] de Berberia»
+- `H-012530fbd326` Alonso de Múxica, master of. Words linked: «Le entrego a don Alonso de musica Capp(it)an. de Infant(eri)a. en cuyo seruiçio estubo siete años»
+- `H-8f73910bb382` Octavio de Aragón, takes part in. Words linked: «Le entrego a don Alonso de musica Capp(it)an. de Infant(eri)a. en cuyo seruiçio estubo siete años»
+- `H-a3f0de512c08` Alonso de Múxica, takes part in. Words linked: «Le bendio al d(ic)ho. don Ju(an) guiral belon. a quien a Vn año que sirbe»
+- `H-c372a2f512a8` Juan, condition. Words linked: «de miedo. dixeron que Renegaban»
+- `H-c629d53f0274` Juan, group. Words linked: «les Vistieron en abito de Moros. con turbantes»
+- `H-c8fb54bf24ac` Pedro de San Agustín, takes part in. Words linked: «no Le podia absolber sino es que prim(er)o fuese a dar quenta y delatarse si. ante Los señores ynquisidores»
+- `H-a4edb4c69fcd` Juan, condition. Words linked: «no fu[e] de su Voluntad. Sino tambien forzado. por el mie[do] de La muerte»
+- `H-498392bbdef4` Resban, condition. Words linked: «por fuerza y Contra su Voluntad. abian dicho que Renegaban»
+- `H-743ea716cfb6` P-7a1f647a4381, master of. Words linked: «se quedaron en Napoles en seruiçio del duque de Osuna»
+- `H-8c03ad035827` Juan, condition. Words linked: «Rezandolas con Los demas criados»
+- `H-c9dbcf433b39` Amethe, condition. Words linked: «por fuerza y Contra su Voluntad. abian dicho que Renegaban»
+- `H-d889fc51a075` P-7a1f647a4381, master of. Words linked: «se quedaron en Napoles en seruiçio del duque de Osuna»
+
+## 8. AHN, Inquisición, 193, Exp.15
+
+- **Source in the database:** F-b53f9f190be7, Proceso de fe de Ángela de Hernández
+- **Link:** https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4557283
+- **Read:** not opened again.
+
+### Tied (22)
+
+- `H-3faa4f47938a` (passage T-4c49fe70cc61) Ángela de Hernández, signature: No firma, por no saber escribir: «no lo firmo porque no sauia escrebir»
+- `H-511d3b6ead70` (passage T-4c49fe70cc61) Consejo de la Suprema y General Inquisición, takes part in: El Consejo de la Inquisición manda absolver por cautela a Ángela de Hernández: «los ss(eñor)es. del q(onsej)o. de su mag(esta)d.»
+- `H-dd118cd65e8f` (passage T-4c49fe70cc61) Alonso de Dóriga, signature: Firma y rúbrica: «A(lons)o de doriga»
+- `H-227b4179d106` (passage T-0861c7fe4a12) Juan de Ovando, signature: Firma: «El licen(cia)do ju(an) de ouando»
+- `H-c8634b0ac6b7` (passage T-0861c7fe4a12) Alonso de Dóriga, takes part in: Juan de Ovando absuelve por cautela a Ángela de Hernández y le manda rezar cinco rosarios: «en presencia de mi alonso de doriga s(ecretari)o. del d(ic)ho q(onsej)o.»
+- `H-393629e3806f` (passage T-39e13e01f3fa) Juan de Austria, takes part in: Cautivan a la niña Ángela de Hernández y a su madre en la guerra de Granada: «fue captiua por el s(eño)r. don ju(an) de austria»
+- `H-3d1e571b8817` (passage T-39e13e01f3fa) Juan de Austria, takes part in: Don Juan de Austria da a la niña Ángela de Hernández a la princesa de Portugal: «el d(ic)ho s(eño)r. don ju(an) la dio»
+- `H-3dccfd0d7689` (passage T-39e13e01f3fa) Ángela de Hernández, takes part in: Un consejero de la Inquisición interroga en su posada a una niña morisca de diez u once años: «mando traer ante si a Vna mochacha morisca»
+- `H-cbaa70b95eaf` (passage T-39e13e01f3fa) P-28eae8b2db4a, takes part in: Don Juan de Austria da a la niña Ángela de Hernández a la princesa de Portugal: «la dio ala serenisima princesa de portugal»
+- `H-fccfa9442b1f` (passage T-39e13e01f3fa) P-28eae8b2db4a, master of: Ángela de Hernández: «es esclaua dela serenisima princesa de portugal»
+- `H-7bf79d40afc7` (passage T-bdc0b5532788) Ángela de Hernández, takes part in: Ponen a la esclava Ángela de Hernández a labrar en casa de la labrandera mayor de la reina: «la pusiero(n) a labrar»
+- `H-887ab4c9cdfc` (passage T-bdc0b5532788) Ponen a la esclava Ángela de Hernández a labrar en casa de la labrandera mayor de la reina, follows: Don Juan de Austria da a la niña Ángela de Hernández a la princesa de Portugal: «despues que el s(eño)r. don ju(an) la dio a su alteza la pusiero(n) a labrar»
+- `H-9248dc262e71` (passage T-bdc0b5532788) María de Montoya, takes part in: Ponen a la esclava Ángela de Hernández a labrar en casa de la labrandera mayor de la reina: «en casa de doña maria de montoya»
+- `H-0be043af90d9` (passage T-e0b39eab5694) María de Montoya, teacher of: Ángela de Hernández: «aqui selas a mostrado la d(ic)ha doña maria de montoya adonde esta como tiene d(ic)ho, por mandado de su alteza»
+- `H-334c3f6af66f` (passage T-e0b39eab5694) P-28eae8b2db4a, takes part in: Ponen a la esclava Ángela de Hernández a labrar en casa de la labrandera mayor de la reina: «por mandado de su alteza»
+- `H-6d1e2975c54c` (passage T-691c8b22bd07) María de Montoya, teacher of: Cecilia: «a estado a labrar en casa dela d(ic)ha doña maria de montoya»
+- `H-dba3e0ac0c80` (passage T-691c8b22bd07) Cecilia, takes part in: Dos esclavas moriscas se llaman «mahomet» en casa de la labrandera, y riñen a una: «la d(ic)ha cecilia se quexo desto ala d(ic)ha doña maria de montoya»
+- `H-dc823640d892` (passage T-691c8b22bd07) María Magdalena, master of: Cecilia: «es esclaua de doña maria magdalena»
+- `H-9b2bda8fdc9a` (passage T-410aa0fefa68) María de Montoya, takes part in: Cecilia dice que Ángela de Hernández le manda no rezar, y Ángela lo niega: «la d(ic)ha doña maria de mo(n)toya llamo otro dia a esta»
+- `H-c3ff613df22f` (passage T-410aa0fefa68) Ángela de Hernández, lives with: Cecilia: «acostandose algunas noches esta y la d(ic)ha cecilia»
+- `H-d152b41f589d` (passage T-410aa0fefa68) Cecilia, takes part in: Cecilia dice que Ángela de Hernández le manda no rezar, y Ángela lo niega: «la d(ic)ha cecilia se Enojo con esta»
+- `H-fadcda3a7f17` (passage T-410aa0fefa68) María de Montoya, takes part in: Dos esclavas moriscas se llaman «mahomet» en casa de la labrandera, y riñen a una: «la d(ic)ha doña maria llamo a esta»
+
+### Left as not judged (21)
+
+- `H-0236a898413c` El Consejo de la Inquisición manda absolver por cautela a Ángela de Hernández, follows. Words linked: «auiendo visto los ss(eñor)es.»
+- `H-37edd11a4c27` Alonso de Dóriga, takes part in. Words linked: «Paso ante mi al»
+- `H-3846ec0b1fe8` Alonso de Dóriga, takes part in. Words linked: «lo qual paso ante mi»
+- `H-4fbdf687e26a` P-83d78e4e99a0, takes part in. Words linked: «comision especial del Ill(ustrisi)mo.»
+- `H-5e0e022045c8` Ángela de Hernández, takes part in. Words linked: «sea absuelta ad cautelam»
+- `H-332815d7da2d` Arenillas de Reinoso, takes part in. Words linked: «arenillas de Renoso»
+- `H-5594bbe6eb30` Juan de Ovando absuelve por cautela a Ángela de Hernández y le manda rezar cinco rosarios, follows. Words linked: «cumpliendo El acuerdo»
+- `H-85ef57c4da38` González, takes part in. Words linked: «el dotor gonçalez fiscal»
+- `H-8cd4c133a076` Serrano, takes part in. Words linked: «serrano»
+- `H-9ab7db94b2dd` Mateo Vázquez, takes part in. Words linked: «mateo vazquez»
+- `H-84d535d5a0a8` Francisco de Soto Salazar, takes part in. Words linked: «don fran(cis)co de soto salazar»
+- `H-0617f0fd5220` P-b312445eb49e, mother of. Words linked: «a su abuela no la conocio»
+- `H-5729d9f3d304` Ángela de Hernández, resides in. Words linked: «la pusiero(n) a labrar en casa de doña maria de montoya labrandera mayor dela reyna n(uest)ra s(eñor)a y alli […]»
+- `H-578579175fe6` Xemerel, father of. Words linked: «Xemerel alguazil del d(ic)ho lugar de bulodot que es muerto»
+- `H-7b2c1971d16a` Hernando de Homon, father of. Words linked: «her(nan)do de homon Recuero. y su madre ysabel, que siruia a su marido y su casa»
+- `H-9321777fc579` María, mother of. Words linked: «su abuela se llamaua maria»
+- `H-b406bd05d1e0` Homon, father of. Words linked: «homon que trataua en comprar y vender paño, E yba alas ferias»
+- `H-eb48fcbdfc5d` Ángela de Hernández, condition. Words linked: «en casa de doña maria de montoya»
+- `H-11f6c1d96b58` Ángela de Hernández, resides in. Words linked: «alli se crio en casa de sus padres hasta que fue captiua»
+- `H-ab5700b3d850` Ángela de Hernández, condition. Words linked: «no saue leer ni escrebir»
+- `H-46fd8eacd16d` Cecilia, was in. Words linked: «q(ue) a estado a labrar en casa dela d(ic)ha doña maria de montoya»
+
+## Archivo Histórico Nacional, Órdenes Militares, Archivo Histórico de Toledo (Pleitos), leg. 35538, libro de alcabalas de bienes raíces de los moriscos de Daimiel
+
+### Left as not judged (1)
+
+- `H-9a7ccb49970b` Jerónimo López Toro, el viejo, property. Words linked: none
+
+## What has no field yet
+
+Nothing new was read.
+
+## Not read
+
+The images and the full transcriptions were not opened again for this batch.
