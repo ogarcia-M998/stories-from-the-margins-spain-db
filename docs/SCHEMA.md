@@ -58,6 +58,8 @@ A passage is never edited or deleted. Its identifier depends on its letters, and
 
 `claims.evidence` says what each claim rests on: words transcribed, words of a cataloguer or scholar, a quotation still to confirm, no transcription yet, or our inference. **Most claims have no transcription yet.** `v_to_transcribe` lists the documents to read again.
 
+`support_gaps` says why a statement has no words that support it. The search for pages stopped on 28 December 2026, and 9,845 statements entered from a reading were still without them. Each was put under one code: `own_deduction` (we deduce it), `no_copy` (nobody could check it here), `words_fall_short` (the words we hold do not say it, or not all), `page_says_otherwise` (it may be wrong) and `not_checked` (still to be checked, which is not a failed search). Only `page_says_otherwise` was read line by line. A program sorted the rest from the reports, checked on samples, and some can be under the wrong code. **A statement without a row here is not thereby supported**: most of those that the program makes from an event have neither words nor a row.
+
 `term` and every field called `words` pass a stricter test: the words must be quoted as the words of **that** document, not of another one in the same report. What does not pass it is in `term_unconfirmed` and `our_words`. About 2,000 names and most charges from the gazette are there today: the report gives the word, but does not show it between marks beside its document.
 
 That a passage is linked to a claim does not mean that it proves it. `passage_links.relation` is `supports` only when a reader has judged so, or when the very words of the claim stand in the passage. The rest are `not_judged`.

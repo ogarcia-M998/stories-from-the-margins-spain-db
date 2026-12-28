@@ -1283,3 +1283,17 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [quien-habla-15](quien-habla-15/report.md) | 6.0.80 | Who speaks in those four works |
 | [gaceta-paginas-vistas-01](gaceta-paginas-vistas-01/report.md) | 6.0.80 | Six notices of the Gaceta read on the page, not by the machine |
 | [correcciones-enlaces-16](correcciones-enlaces-16/report.md) | 6.0.80 | Corrections from the fourteenth group of the rereading |
+| [agotes-gers-registros-1603-1635-01](agotes-gers-registros-1603-1635-01/report.md) | 6.0.81 | Lialores, registers 0001 to 0003: baptisms, burials and a wedding, 1606-1635 |
+| [agotes-gers-registros-1636-1673-01](agotes-gers-registros-1636-1673-01/report.md) | 6.0.81 | Lialores, registers 0004 to 0007: baptisms, burials and weddings, 1636-1673 |
+| [agotes-gers-registros-1681-1748-01](agotes-gers-registros-1681-1748-01/report.md) | 6.0.81 | Lialores, registers 0009 to 1_0006: baptisms, burials and weddings, 1683-1748 |
+| [gaceta-imagenes-bautismos-01](gaceta-imagenes-bautismos-01/report.md) | 6.0.81 | Baptisms in the Gaceta de Madrid, 1741-1828: the date lines |
+| [gaceta-imagenes-ciegos-sordos-hospicios-01](gaceta-imagenes-ciegos-sordos-hospicios-01/report.md) | 6.0.81 | Blind and deaf pupils, hospices and a prison for women in the Gaceta de Madrid, 1781-1847: the date lines |
+| [gaceta-imagenes-requisitorias-01](gaceta-imagenes-requisitorias-01/report.md) | 6.0.81 | Edicts of judges in the Gaceta de Madrid, 1873-1918: the words that were missing |
+| [imagenes-cedulas-camara-castilla-palabras-01](imagenes-cedulas-camara-castilla-palabras-01/report.md) | 6.0.81 | Words of royal orders of the Chamber of Castile (AGS, CCA, CED) |
+| [imagenes-cedulas-registros-aragon-y-sello-palabras-01](imagenes-cedulas-registros-aragon-y-sello-palabras-01/report.md) | 6.0.81 | Words of the registers of the Crown of Aragon and of the Seal of Castile |
+| [imagenes-chancilleria-pleitos-palabras-01](imagenes-chancilleria-pleitos-palabras-01/report.md) | 6.0.81 | Nine suits of the Chancillería de Valladolid, read in the images |
+| [imagenes-indias-y-otros-01](imagenes-indias-y-otros-01/report.md) | 6.0.81 | Letters and papers of Aragon, Simancas and the Indies: words read on the images |
+| [imagenes-inquisicion-portadas-y-sueltas-palabras-01](imagenes-inquisicion-portadas-y-sueltas-palabras-01/report.md) | 6.0.81 | Covers of trials and single pages of the Inquisition: the words |
+| [afirmaciones-corregidas-palabras-ya-copiadas-01](afirmaciones-corregidas-palabras-ya-copiadas-01/report.md) | 6.0.81 | Statements that were corrected and now agree with words already copied |
+| [correcciones-enlaces-17](correcciones-enlaces-17/report.md) | 6.0.81 | Corrections from the fifteenth group of the rereading |
+| [correcciones-enlaces-17-palabras-01](correcciones-enlaces-17-palabras-01/report.md) | 6.0.81 | Seven of the corrected statements and the words that carry them |

@@ -2,7 +2,7 @@
 
 *Written by `tools/diagram.py` from the definition of the tables. Do not edit by hand.* [En español](DIAGRAM.es.md).
 
-It has 99 tables, 1276 fields and 306 joins. 88 of the tables are published in [`data/`](../data/README.md). The other 11 belong to the working files: they are described here so that anybody can see how the database is made, but their rows are not published.
+It has 100 tables, 1280 fields and 307 joins. 89 of the tables are published in [`data/`](../data/README.md). The other 11 belong to the working files: they are described here so that anybody can see how the database is made, but their rows are not published.
 
 What each field means is in the [data dictionary](data-dictionary.md), and why the database is built this way in [SCHEMA.md](SCHEMA.md). If a field was added after the last release, it is drawn here already and its data come with the next one.
 
@@ -18,7 +18,7 @@ An arrow goes from the part that holds the field to the part that it leads to. T
 
 ```mermaid
 flowchart TB
-  sources["<b>Documents and the words copied from them</b><br/>10 tables"]
+  sources["<b>Documents and the words copied from them</b><br/>11 tables"]
   claims["<b>What a source says: the claims</b><br/>13 tables"]
   people["<b>People, collectives and joined lives</b><br/>8 tables"]
   events["<b>Events and what they did</b><br/>4 tables"]
@@ -29,7 +29,7 @@ flowchart TB
   arguments["<b>Arguments</b><br/>4 tables"]
   works["<b>Literary works, apart from real people</b><br/>6 tables"]
   codes["<b>Codes, translations and data of the release</b><br/>3 tables"]
-  sources -->|3| claims
+  sources -->|4| claims
   sources -->|3| events
   sources -->|1| groups
   claims -->|11| people
@@ -93,7 +93,7 @@ flowchart TB
 
 ### Documents and the words copied from them
 
-- [`sources`](data-dictionary.md#sources), [`source_remarks`](data-dictionary.md#source_remarks), [`primary_sources`](data-dictionary.md#primary_sources), [`readings`](data-dictionary.md#readings), [`searches`](data-dictionary.md#searches), [`passages`](data-dictionary.md#passages), [`passage_locations`](data-dictionary.md#passage_locations), [`passage_checks`](data-dictionary.md#passage_checks), [`passage_links`](data-dictionary.md#passage_links), [`unverified_quotes`](data-dictionary.md#unverified_quotes).
+- [`sources`](data-dictionary.md#sources), [`source_remarks`](data-dictionary.md#source_remarks), [`primary_sources`](data-dictionary.md#primary_sources), [`readings`](data-dictionary.md#readings), [`searches`](data-dictionary.md#searches), [`passages`](data-dictionary.md#passages), [`passage_locations`](data-dictionary.md#passage_locations), [`passage_checks`](data-dictionary.md#passage_checks), [`passage_links`](data-dictionary.md#passage_links), [`unverified_quotes`](data-dictionary.md#unverified_quotes), [`support_gaps`](data-dictionary.md#support_gaps).
 
 ```mermaid
 erDiagram
@@ -121,6 +121,7 @@ erDiagram
   claims |o--o{ unverified_quotes : "claim_id"
   events |o--o{ unverified_quotes : "event_id"
   sources ||--o{ unverified_quotes : "source_id"
+  claims ||--o{ support_gaps : "claim_id"
   sources {
     text id PK
     text shelfmark
@@ -250,6 +251,12 @@ erDiagram
     text page
     text text "not published, required"
     text why "required"
+  }
+  support_gaps {
+    text claim_id PK, FK
+    text code "required"
+    text decided_by "required"
+    text report
   }
 ```
 
