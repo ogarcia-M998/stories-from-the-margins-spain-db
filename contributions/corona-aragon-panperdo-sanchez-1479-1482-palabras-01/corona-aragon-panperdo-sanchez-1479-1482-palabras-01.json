@@ -1,0 +1,108 @@
+{
+ "schema": 3,
+ "batch": "corona-aragon-panperdo-sanchez-1479-1482-palabras-01",
+ "study": "several",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "corona-aragon-panperdo-sanchez-1479-1482-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_cambi",
+   "source": "s1",
+   "page": "pág. 165",
+   "text": "hauem pres vn cambi de mil ducats dor sobre vos pagadors a Ma\nnuel e luis de pan p(er)do mercaders de aqueixa Ciutat\n[...]\nen luis de Sant Angel . lo qual p(er) seruey n(ost)re nos ha bestrets aq(ue)lls\n[...]\nvos preg[am] encarregam e manam\nq(ue) de contine(n)t accepten e complian lo dit cambi e paguen als sobredits\nmanuel e luis de pan p(er)do los dits mil ducats dor",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "image_from": 165,
+   "image_to": 165
+  },
+  {
+   "key": "l_rey",
+   "source": "s1",
+   "page": "pág. 165",
+   "text": "Lo Rey\nProcurador reyal\n[...]\nhauem pres vn cambi de mil ducats dor\n[...]\nDat(is) en Cordoua @ [¿xj?] de maig\ndel any Mil cccc Lxxxii yo el Rey",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "image_from": 165,
+   "image_to": 165
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-3fce8706b942",
+   "passage": "l_cambi",
+   "relation": "supports",
+   "reason": "The royal procurator has to pay the thousand ducats to Manuel and Luis de Pan Perdo, merchants of the city of Majorca."
+  },
+  {
+   "claim": "H-726f7e194809",
+   "passage": "l_cambi",
+   "relation": "supports",
+   "reason": "The royal procurator has to pay the thousand ducats to Manuel and Luis de Pan Perdo, merchants of the city of Majorca."
+  },
+  {
+   "claim": "H-c65550d7b0c4",
+   "passage": "l_cambi",
+   "relation": "supports",
+   "reason": "The bill of a thousand gold ducats, taken by the king, is payable to the two together, Manuel and Luis de Pan Perdo. The words do not say how it was to be shared."
+  },
+  {
+   "claim": "H-a0ac584dbf6d",
+   "passage": "l_cambi",
+   "relation": "supports",
+   "reason": "The bill of a thousand gold ducats, taken by the king, is payable to the two together, Manuel and Luis de Pan Perdo. The words do not say how it was to be shared."
+  },
+  {
+   "claim": "H-9b669309a4f4",
+   "passage": "l_rey",
+   "relation": "supports",
+   "reason": "The king takes the bill, gives the order and signs it."
+  },
+  {
+   "claim": "H-a3298796d2ca",
+   "passage": "T-937d2f883070",
+   "relation": "supports",
+   "reason": "The king calls Joan Aymeric \"amat mestre desala de nostra casa\". The letter is of 12 August 1479."
+  },
+  {
+   "claim": "H-1b9419a587a0",
+   "passage": "T-6e844fe84691",
+   "relation": "supports",
+   "reason": "Guillem Sánchez kept the enslaved black girl from 3 March to 24 April, at one sueldo a day, until she was handed to Joan Aymerich. The number of days in the letter, ninety, does not fit those dates."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "corona-aragon-panperdo-sanchez-1479-1482-palabras-01/report.md",
+   "not_copied": "The upper letter of page 165 was read in the image and copied in part. Of the next letters, on pages 165 and 166, only the first lines were read. Pages 38-40 were not opened now."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "ACA, Cancillería, reg. 3615",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2561777",
+   "type": "register",
+   "date": "1479..1482",
+   "method": "image"
+  }
+ }
+}
