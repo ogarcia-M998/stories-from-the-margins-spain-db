@@ -1,0 +1,1977 @@
+{
+ "schema": 3,
+ "batch": "ordenes-gitanos-sevilla-1710-1734-01",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "ordenes-gitanos-sevilla-1710-1734-01/report.md"
+ ],
+ "sources": {
+  "c34": {
+   "shelfmark": "Biblioteca de la Universidad de Sevilla, A 136/048(51)",
+   "title": "Carta de fray Gaspar, obispo de Barcelona y gobernador del Consejo, a don Rodrigo Caballero, sobre los gitanos, con el acuerdo de Sevilla",
+   "type": "early_print",
+   "date": "1734-02-16..1734-03-05",
+   "url": "https://archive.org/details/A13604851",
+   "method": "ocr"
+  },
+  "p10": {
+   "shelfmark": "Biblioteca de la Universidad de Sevilla, A 136/048(09)",
+   "title": "Provisión del Consejo sobre las cuadrillas de ladrones de los caminos, impresa en Sevilla",
+   "type": "early_print",
+   "date": "1710-05-24..1710-06-12",
+   "url": "https://archive.org/details/A13604809",
+   "method": "ocr"
+  },
+  "p26": {
+   "shelfmark": "Biblioteca de la Universidad de Sevilla, A 136/048(35)",
+   "title": "Provisión del Consejo que renueva la pragmática de 1717 contra los gitanos, copia de Sevilla",
+   "type": "early_print",
+   "date": "1726-10-01..1726-11-22",
+   "url": "https://archive.org/details/A13604835",
+   "method": "ocr"
+  }
+ },
+ "persons": {
+  "gas": {
+   "name": "Gaspar, obispo de Barcelona",
+   "sex": "male",
+   "level": "connected",
+   "spellings": [
+    "Don Fray Gaspar Obispo de Barzelona"
+   ],
+   "summary_es": "Fraile, obispo de Barcelona y gobernador del Consejo de Castilla. En febrero de 1734 mandó prender a los gitanos que no cumplieran la pragmática."
+  },
+  "rod": {
+   "name": "Rodrigo Caballero",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Asistente de Sevilla en 1734. A él iba dirigida la orden de perseguir a los gitanos."
+  },
+  "sau": {
+   "name": "Pedro de Saura y Valcárcel",
+   "sex": "male",
+   "level": "background",
+   "spellings": [
+    "Don Pedro de Saura y Valcarzel"
+   ],
+   "summary_es": "Teniente del asistente de Sevilla. En marzo de 1734 presidió el cabildo que mandó imprimir la carta contra los gitanos."
+  },
+  "xim": {
+   "name": "Juan Ximénez de Pineda",
+   "sex": "male",
+   "level": "background",
+   "spellings": [
+    "Don Juan Ximenez de Pineda"
+   ],
+   "summary_es": "Certificó en 1734 el acuerdo de Sevilla de imprimir la carta contra los gitanos."
+  },
+  "mon": {
+   "name": "Marqués de Monroy, que hizo imprimir una orden en Sevilla en 1710",
+   "sex": "male",
+   "level": "background",
+   "spellings": [
+    "Marques de Monroy"
+   ],
+   "summary_es": "En junio de 1710 mandó imprimir en Sevilla la orden contra las cuadrillas de los caminos."
+  },
+  "rip": {
+   "name": "Conde de Ripalda, asistente de Sevilla en 1726",
+   "sex": "male",
+   "level": "background",
+   "spellings": [
+    "señor Conde de Ripalda"
+   ],
+   "summary_es": "Asistente de Sevilla. En noviembre de 1726 hizo publicar allí la pragmática contra los gitanos."
+  },
+  "ber": {
+   "name": "Bernardo de Solís",
+   "sex": "male",
+   "level": "background",
+   "spellings": [
+    "D. Bernardo de Solis"
+   ],
+   "summary_es": "Escribano de cámara del Consejo. En 1710 escribió la orden contra las cuadrillas de los caminos."
+  },
+  "bal": {
+   "name": "Baltasar de San Pedro Acevedo",
+   "sex": "male",
+   "level": "background",
+   "spellings": [
+    "Don Balthasar de San Pedro Azevedo"
+   ],
+   "summary_es": "Escribano de cámara del Consejo. En 1726 escribió la orden contra los gitanos."
+  }
+ },
+ "collectives": {
+  "yeb": {
+   "description_es": "Cinco hombres llamados gitanos, a quienes se achaca un robo en tierras de Yébenes en 1734 o poco antes",
+   "type": "gang",
+   "sex": "mixed",
+   "place": "Los Yébenes (Toledo)",
+   "level": "connected",
+   "source": "c34",
+   "page": "p. 1"
+  },
+  "sie": {
+   "description_es": "Ocho hombres a caballo llamados gitanos, a quienes se achaca un robo hacia Sierra Morena en 1734 o poco antes",
+   "type": "gang",
+   "sex": "mixed",
+   "place": "Sierra Morena",
+   "level": "connected",
+   "source": "c34",
+   "page": "p. 1"
+  },
+  "cor": {
+   "description_es": "Dos hombres a caballo llamados gitanos, a quienes se achaca un robo por la parte de Córdoba en 1734 o poco antes",
+   "type": "gang",
+   "sex": "mixed",
+   "place": "Córdoba",
+   "level": "connected",
+   "source": "c34",
+   "page": "p. 1"
+  },
+  "cua": {
+   "description_es": "Cuadrillas de ladrones, «y entre ellos muchos Gitanos», que según el Consejo robaban en los caminos en 1710",
+   "type": "gang",
+   "sex": "mixed",
+   "place": "La Mancha",
+   "level": "connected",
+   "source": "p10",
+   "page": "p. 1"
+  },
+  "veg": {
+   "description_es": "Gitanos avecindados en los pueblos en 1734, a quienes las justicias dejaban salir",
+   "type": "community",
+   "sex": "mixed",
+   "level": "main",
+   "source": "c34",
+   "page": "p. 1"
+  }
+ },
+ "events": {
+  "ord": {
+   "title_es": "El gobernador del Consejo manda prender a los gitanos que no cumplan la pragmática",
+   "type": "RULE",
+   "date": "1734-02-16",
+   "place": "Madrid",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Sevilla"
+    }
+   ],
+   "reality": "established",
+   "level": "main",
+   "description_es": "Escribe al asistente de Sevilla después de tres robos. Echa la culpa a las justicias, que dejan salir a los gitanos de sus pueblos. Les prohíbe los cambios, los trueques y las romerías, y manda negarles los permisos de viaje si no hay una causa muy precisa.",
+   "quote": "se prendan a todos los Gitanos, que no vivan contenidos",
+   "source": "c34",
+   "page": "p. 1",
+   "method": "ocr"
+  },
+  "cab": {
+   "title_es": "Sevilla manda imprimir y repartir la carta contra los gitanos",
+   "type": "MEASURE",
+   "date": "1734-03-05",
+   "place": "Sevilla",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Sevilla"
+    }
+   ],
+   "reality": "established",
+   "level": "connected",
+   "description_es": "El cabildo leyó la carta del gobernador del Consejo y acordó imprimirla.",
+   "quote": "que se imprima, y reparta",
+   "source": "c34",
+   "page": "p. 2",
+   "method": "ocr"
+  },
+  "ry": {
+   "title_es": "Cinco gitanos roban en tierras de Yébenes, según el gobernador del Consejo",
+   "type": "VIOLENCE",
+   "date": "..1734-02-16",
+   "date_kind": "within",
+   "place": "Los Yébenes (Toledo)",
+   "place_role": "happened",
+   "reality": "alleged",
+   "speaker": "administration",
+   "speaker_id": "gas",
+   "level": "connected",
+   "description_es": "Lo cuenta el gobernador del Consejo en su carta. No dice a quién robaron ni cuándo.",
+   "quote": "vno en la Jurisdiccion de Yebenes por cinco Gitanos",
+   "source": "c34",
+   "page": "p. 1",
+   "method": "ocr"
+  },
+  "rs": {
+   "title_es": "Ocho gitanos a caballo roban hacia Sierra Morena, según el gobernador del Consejo",
+   "type": "VIOLENCE",
+   "date": "..1734-02-16",
+   "date_kind": "within",
+   "place": "Sierra Morena",
+   "place_role": "happened",
+   "reality": "alleged",
+   "speaker": "administration",
+   "speaker_id": "gas",
+   "level": "connected",
+   "description_es": "Lo cuenta el gobernador del Consejo en su carta. No dice a quién robaron ni cuándo.",
+   "quote": "otro azia Sierra-morena por ocho de á cavallo",
+   "source": "c34",
+   "page": "p. 1",
+   "method": "ocr"
+  },
+  "rc": {
+   "title_es": "Dos gitanos a caballo roban por la parte de Córdoba, según el gobernador del Consejo",
+   "type": "VIOLENCE",
+   "date": "..1734-02-16",
+   "date_kind": "within",
+   "place": "Córdoba",
+   "place_role": "happened",
+   "reality": "alleged",
+   "speaker": "administration",
+   "speaker_id": "gas",
+   "level": "connected",
+   "description_es": "Lo cuenta el gobernador del Consejo en su carta. No dice a quién robaron ni cuándo.",
+   "quote": "el vltimo á la parte de Cordova por otros dos",
+   "source": "c34",
+   "page": "p. 1",
+   "method": "ocr"
+  },
+  "o10": {
+   "title_es": "El Consejo manda rondar los caminos contra las cuadrillas de ladrones, «y entre ellos muchos Gitanos»",
+   "type": "RULE",
+   "date": "1710-05-24",
+   "place": "Madrid",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Corona de Castilla"
+    }
+   ],
+   "reality": "established",
+   "level": "main",
+   "description_es": "Cada pueblo debía dar gente para rondar y preguntar a los que fueran en cuadrilla de dónde venían y adónde iban. Si se resistían, podían matarlos. También mandó talar el monte a sesenta pasos de cada lado de los caminos. Los corregidores responderían de los robos.",
+   "quote": "andan diferentes Quadrillas de Ladrones agavillados, y entre ellos muchos Gitanos",
+   "source": "p10",
+   "page": "p. 1",
+   "method": "ocr"
+  },
+  "s10": {
+   "title_es": "Sevilla imprime la orden de 1710 contra las cuadrillas de los caminos",
+   "type": "MEASURE",
+   "date": "1710-06-12",
+   "place": "Sevilla",
+   "place_role": "happened",
+   "places_affected": [
+    {
+     "place": "Reino de Sevilla"
+    }
+   ],
+   "reality": "established",
+   "level": "background",
+   "description_es": "La mandó imprimir el marqués de Monroy para que llegara antes a las villas y lugares.",
+   "quote": "para su mayor brevedad se mandó imprimir",
+   "source": "p10",
+   "page": "p. 3",
+   "method": "ocr"
+  },
+  "s26": {
+   "title_es": "Sevilla publica la pragmática contra los gitanos renovada en 1726",
+   "type": "MEASURE",
+   "date": "1726-11-22",
+   "place": "Sevilla",
+   "place_role": "happened",
+   "places_affected": [
+    {
+     "place": "Sevilla"
+    }
+   ],
+   "reality": "established",
+   "level": "connected",
+   "description_es": "La publicó por orden del asistente, el conde de Ripalda. La fecha es la del certificado de la copia: el pregón pudo ser antes.",
+   "quote": "se publicó en ella, para su cumplimiento",
+   "source": "p26",
+   "page": "p. 19",
+   "method": "ocr"
+  }
+ },
+ "claims": [
+  {
+   "key": "c0",
+   "subject": "yeb",
+   "predicate": "group",
+   "quote": "cinco Gitanos",
+   "modality": "recorded",
+   "source": "c34",
+   "page": "p. 1",
+   "method": "ocr",
+   "value": "COM.GITANO",
+   "term": "Gitanos",
+   "date": "..1734-02-16",
+   "stance": "affirms",
+   "speaker_id": "gas",
+   "speaker": "administration"
+  },
+  {
+   "key": "c1",
+   "subject": "yeb",
+   "predicate": "size",
+   "quote": "cinco Gitanos",
+   "modality": "recorded",
+   "source": "c34",
+   "page": "p. 1",
+   "method": "ocr",
+   "value": "5 personas",
+   "measures": [
+    {
+     "aspect": "present",
+     "amount": "5 person",
+     "origin": "stated"
+    }
+   ],
+   "speaker_id": "gas",
+   "speaker": "administration"
+  },
+  {
+   "key": "c2",
+   "subject": "yeb",
+   "predicate": "takes_part_in",
+   "quote": "cinco Gitanos",
+   "modality": "alleged",
+   "source": "c34",
+   "page": "p. 1",
+   "method": "ocr",
+   "object": "ry",
+   "value": "accused",
+   "speaker_id": "gas",
+   "speaker": "administration"
+  },
+  {
+   "key": "c3",
+   "subject": "sie",
+   "predicate": "group",
+   "quote": "ocho de á cavallo",
+   "modality": "recorded",
+   "source": "c34",
+   "page": "p. 1",
+   "method": "ocr",
+   "value": "COM.GITANO",
+   "term": "Gitanos",
+   "date": "..1734-02-16",
+   "stance": "affirms",
+   "speaker_id": "gas",
+   "speaker": "administration"
+  },
+  {
+   "key": "c4",
+   "subject": "sie",
+   "predicate": "size",
+   "quote": "ocho de á cavallo",
+   "modality": "recorded",
+   "source": "c34",
+   "page": "p. 1",
+   "method": "ocr",
+   "value": "8 personas",
+   "measures": [
+    {
+     "aspect": "present",
+     "amount": "8 person",
+     "origin": "stated"
+    }
+   ],
+   "speaker_id": "gas",
+   "speaker": "administration"
+  },
+  {
+   "key": "c5",
+   "subject": "sie",
+   "predicate": "takes_part_in",
+   "quote": "ocho de á cavallo",
+   "modality": "alleged",
+   "source": "c34",
+   "page": "p. 1",
+   "method": "ocr",
+   "object": "rs",
+   "value": "accused",
+   "speaker_id": "gas",
+   "speaker": "administration"
+  },
+  {
+   "key": "c6",
+   "subject": "cor",
+   "predicate": "group",
+   "quote": "otros dos, tambien de á cavallo",
+   "modality": "recorded",
+   "source": "c34",
+   "page": "p. 1",
+   "method": "ocr",
+   "value": "COM.GITANO",
+   "term": "Gitanos",
+   "date": "..1734-02-16",
+   "stance": "affirms",
+   "speaker_id": "gas",
+   "speaker": "administration"
+  },
+  {
+   "key": "c7",
+   "subject": "cor",
+   "predicate": "size",
+   "quote": "otros dos, tambien de á cavallo",
+   "modality": "recorded",
+   "source": "c34",
+   "page": "p. 1",
+   "method": "ocr",
+   "value": "2 personas",
+   "measures": [
+    {
+     "aspect": "present",
+     "amount": "2 person",
+     "origin": "stated"
+    }
+   ],
+   "speaker_id": "gas",
+   "speaker": "administration"
+  },
+  {
+   "key": "c8",
+   "subject": "cor",
+   "predicate": "takes_part_in",
+   "quote": "otros dos, tambien de á cavallo",
+   "modality": "alleged",
+   "source": "c34",
+   "page": "p. 1",
+   "method": "ocr",
+   "object": "rc",
+   "value": "accused",
+   "speaker_id": "gas",
+   "speaker": "administration"
+  },
+  {
+   "key": "c9",
+   "subject": "cua",
+   "predicate": "group",
+   "quote": "y entre ellos muchos Gitanos",
+   "modality": "recorded",
+   "source": "p10",
+   "page": "p. 1",
+   "method": "ocr",
+   "value": "COM.GITANO",
+   "term": "Gitanos",
+   "date": "1710",
+   "stance": "affirms",
+   "note": "El papel dice que había muchos gitanos entre ellos, y no que lo fueran todos.",
+   "speaker": "administration"
+  },
+  {
+   "key": "c10",
+   "subject": "cua",
+   "predicate": "custom",
+   "quote": "con la suposicion de ser Ministros de nuestra Real Persona, llevando despachos falsos",
+   "modality": "alleged",
+   "source": "p10",
+   "page": "p. 1",
+   "method": "ocr",
+   "value": "entraban en los pueblos pequeños fingiendo ser ministros del rey, con papeles falsos",
+   "date": "1710",
+   "speaker": "administration"
+  },
+  {
+   "key": "c11",
+   "subject": "cua",
+   "predicate": "custom",
+   "quote": "adonde transportan, y extraen estas cavallerias",
+   "modality": "alleged",
+   "source": "p10",
+   "page": "p. 1",
+   "method": "ocr",
+   "value": "llevaban a Portugal los caballos y mulas que quitaban en los caminos",
+   "date": "1710",
+   "speaker": "administration"
+  },
+  {
+   "key": "c12",
+   "subject": "cua",
+   "predicate": "takes_part_in",
+   "quote": "Quadrillas de Ladrones agavillados",
+   "modality": "recorded",
+   "source": "p10",
+   "page": "p. 1",
+   "method": "ocr",
+   "object": "o10",
+   "value": "affected"
+  },
+  {
+   "key": "c13",
+   "subject": "veg",
+   "predicate": "group",
+   "quote": "los Gitanos, por la suma tolerancia de las Justicias donde están avezindados",
+   "modality": "recorded",
+   "source": "c34",
+   "page": "p. 1",
+   "method": "ocr",
+   "value": "COM.GITANO",
+   "term": "Gitanos",
+   "date": "1734-02-16",
+   "stance": "affirms",
+   "speaker_id": "gas",
+   "speaker": "administration"
+  },
+  {
+   "key": "c14",
+   "subject": "veg",
+   "predicate": "takes_part_in",
+   "quote": "se prendan a todos los Gitanos",
+   "modality": "recorded",
+   "source": "c34",
+   "page": "p. 1",
+   "method": "ocr",
+   "object": "ord",
+   "value": "affected"
+  },
+  {
+   "key": "c15",
+   "subject": "ord",
+   "predicate": "responds_to",
+   "quote": "vltimamente han hecho tres robos",
+   "modality": "recorded",
+   "source": "c34",
+   "page": "p. 1",
+   "method": "ocr",
+   "object": "ry"
+  },
+  {
+   "key": "c16",
+   "subject": "ord",
+   "predicate": "responds_to",
+   "quote": "otro azia Sierra-morena",
+   "modality": "recorded",
+   "source": "c34",
+   "page": "p. 1",
+   "method": "ocr",
+   "object": "rs"
+  },
+  {
+   "key": "c17",
+   "subject": "ord",
+   "predicate": "responds_to",
+   "quote": "á la parte de Cordova",
+   "modality": "recorded",
+   "source": "c34",
+   "page": "p. 1",
+   "method": "ocr",
+   "object": "rc"
+  },
+  {
+   "key": "c18",
+   "subject": "ord",
+   "predicate": "other",
+   "quote": "les consienten salgan de los Pueblos con toda libertad",
+   "modality": "recorded",
+   "source": "c34",
+   "page": "p. 1",
+   "method": "ocr",
+   "value": "Culpa a las justicias de los pueblos, que dejan salir a los gitanos con toda libertad",
+   "date": "1734-02-16",
+   "speaker_id": "gas",
+   "speaker": "administration"
+  },
+  {
+   "key": "c19",
+   "subject": "ord",
+   "predicate": "other",
+   "quote": "sin consentirles se exerciten en cambios, y trueques, y que salgan á romerías",
+   "modality": "recorded",
+   "source": "c34",
+   "page": "p. 1",
+   "method": "ocr",
+   "value": "No debían dejarles hacer cambios ni trueques, ni salir a romerías",
+   "date": "1734-02-16",
+   "speaker_id": "gas",
+   "speaker": "administration"
+  },
+  {
+   "key": "c20",
+   "subject": "ord",
+   "predicate": "other",
+   "quote": "que no sea para diligencia muy precisa, y que conste de ella en los Ayuntamientos",
+   "modality": "recorded",
+   "source": "c34",
+   "page": "p. 1",
+   "method": "ocr",
+   "value": "Solo podían salir por una causa muy precisa, apuntada en el ayuntamiento",
+   "date": "1734-02-16",
+   "speaker_id": "gas",
+   "speaker": "administration"
+  },
+  {
+   "key": "c21",
+   "subject": "ord",
+   "predicate": "threatens",
+   "quote": "tan severa providencia, para el castigo del que faltare á su obligacion",
+   "modality": "recorded",
+   "source": "c34",
+   "page": "p. 1",
+   "method": "ocr",
+   "value": "A las justicias y corregidores que se descuidaran, un castigo que sirviera de ejemplo",
+   "penalties": [
+    {
+     "kind": "not_stated",
+     "state": "threatened",
+     "our_words": "un castigo que sirva de ejemplo"
+    }
+   ],
+   "date": "1734-02-16",
+   "speaker_id": "gas",
+   "speaker": "administration"
+  },
+  {
+   "key": "c22",
+   "subject": "ord",
+   "predicate": "other",
+   "quote": "me ha de dar puntual quenta",
+   "modality": "recorded",
+   "source": "c34",
+   "page": "pp. 1-2",
+   "method": "ocr",
+   "value": "El asistente debía vigilar a las justicias de los pueblos y denunciar a las que fallaran",
+   "date": "1734-02-16",
+   "speaker_id": "gas",
+   "speaker": "administration"
+  },
+  {
+   "key": "c23",
+   "subject": "gas",
+   "predicate": "takes_part_in",
+   "quote": "Don Fray Gaspar Obispo de Barzelona",
+   "modality": "recorded",
+   "source": "c34",
+   "page": "p. 2",
+   "method": "ocr",
+   "object": "ord",
+   "value": "author"
+  },
+  {
+   "key": "c24",
+   "subject": "rod",
+   "predicate": "takes_part_in",
+   "quote": "Señor Don Rodrigo Caballero",
+   "modality": "ordered",
+   "source": "c34",
+   "page": "p. 2",
+   "method": "ocr",
+   "object": "ord",
+   "value": "enforcer"
+  },
+  {
+   "key": "c25",
+   "subject": "gas",
+   "predicate": "occupation",
+   "quote": "Obispo de Barzelona",
+   "modality": "recorded",
+   "source": "c34",
+   "page": "p. 2",
+   "method": "ocr",
+   "value": "obispo de Barcelona",
+   "term": "Obispo de Barzelona",
+   "date": "1734-02-16"
+  },
+  {
+   "key": "c26",
+   "subject": "gas",
+   "predicate": "occupation",
+   "quote": "Señor Governador del Consejo",
+   "modality": "recorded",
+   "source": "c34",
+   "page": "p. 2",
+   "method": "ocr",
+   "value": "gobernador del Consejo de Castilla",
+   "term": "Governador del Consejo",
+   "date": "1734-03-05"
+  },
+  {
+   "key": "c27",
+   "subject": "rod",
+   "predicate": "occupation",
+   "quote": "Señor Don Rodrigo Caballero, nuestro Assistente",
+   "modality": "recorded",
+   "source": "c34",
+   "page": "p. 2",
+   "method": "ocr",
+   "value": "asistente de Sevilla",
+   "term": "Assistente",
+   "date": "1734-03-05"
+  },
+  {
+   "key": "c28",
+   "subject": "sau",
+   "predicate": "takes_part_in",
+   "quote": "se juntaron el Señor Theniente Don Pedro de Saura y Valcarzel",
+   "modality": "recorded",
+   "source": "c34",
+   "page": "p. 2",
+   "method": "ocr",
+   "object": "cab",
+   "value": "author"
+  },
+  {
+   "key": "c29",
+   "subject": "sau",
+   "predicate": "occupation",
+   "quote": "Señor Theniente Don Pedro de Saura y Valcarzel",
+   "modality": "recorded",
+   "source": "c34",
+   "page": "p. 2",
+   "method": "ocr",
+   "value": "teniente del asistente de Sevilla",
+   "term": "Theniente",
+   "date": "1734-03-05"
+  },
+  {
+   "key": "c30",
+   "subject": "xim",
+   "predicate": "takes_part_in",
+   "quote": "de que Zertifico – Don Juan Ximenez de Pineda",
+   "modality": "recorded",
+   "source": "c34",
+   "page": "p. 2",
+   "method": "ocr",
+   "object": "cab",
+   "value": "clerk"
+  },
+  {
+   "key": "c31",
+   "subject": "cab",
+   "predicate": "carries_out",
+   "quote": "en vista de la Carta del Señor Governador del Consejo",
+   "modality": "recorded",
+   "source": "c34",
+   "page": "p. 2",
+   "method": "ocr",
+   "object": "ord"
+  },
+  {
+   "key": "c32",
+   "subject": "o10",
+   "predicate": "other",
+   "quote": "en que tiene mucha parte la negligencia, y omission de las Justicias",
+   "modality": "recorded",
+   "source": "p10",
+   "page": "p. 1",
+   "method": "ocr",
+   "value": "Dice que buena parte del daño era culpa del descuido de las justicias",
+   "date": "1710-05-24",
+   "speaker": "administration"
+  },
+  {
+   "key": "c33",
+   "subject": "o10",
+   "predicate": "other",
+   "quote": "se os ha de hazer carga de los robos, y salteamientos",
+   "modality": "recorded",
+   "source": "p10",
+   "page": "pp. 1-2",
+   "method": "ocr",
+   "value": "Los corregidores responderían de los robos si no probaban haber hecho lo que les tocaba",
+   "date": "1710-05-24",
+   "speaker": "administration"
+  },
+  {
+   "key": "c34",
+   "subject": "o10",
+   "predicate": "other",
+   "quote": "examinar a todos los que encontraren en quadrilla",
+   "modality": "recorded",
+   "source": "p10",
+   "page": "p. 2",
+   "method": "ocr",
+   "value": "Las rondas debían preguntar a todo el que fuera en cuadrilla de dónde venía y adónde iba, y detener a los sospechosos",
+   "date": "1710-05-24",
+   "speaker": "administration"
+  },
+  {
+   "key": "c35",
+   "subject": "o10",
+   "predicate": "threatens",
+   "quote": "a prenderlos, ó a matarlos, en caso de resistencia",
+   "modality": "recorded",
+   "source": "p10",
+   "page": "p. 2",
+   "method": "ocr",
+   "value": "A los de las cuadrillas que se resistieran, la muerte a manos de las rondas",
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "threatened",
+     "our_words": "si se resisten"
+    }
+   ],
+   "date": "1710-05-24",
+   "speaker": "administration"
+  },
+  {
+   "key": "c36",
+   "subject": "o10",
+   "predicate": "other",
+   "quote": "desmontar los caminos sesenta passos de vna parte, y sesenta de otra",
+   "modality": "recorded",
+   "source": "p10",
+   "page": "p. 3",
+   "method": "ocr",
+   "value": "Mandó talar el monte sesenta pasos a cada lado de los caminos, y pagarlo con la leña o con los bienes de los pueblos cercanos",
+   "date": "1710-05-24",
+   "speaker": "administration"
+  },
+  {
+   "key": "c37",
+   "subject": "o10",
+   "predicate": "threatens",
+   "quote": "de veinte mil maravedis para la nuestra Camara",
+   "modality": "recorded",
+   "source": "p10",
+   "page": "p. 3",
+   "method": "ocr",
+   "value": "Veinte mil maravedís al escribano que no la notificara",
+   "date": "1710-05-24",
+   "penalties": [
+    {
+     "kind": "fine",
+     "amount": "20000 maravedi",
+     "state": "threatened"
+    }
+   ],
+   "speaker": "administration"
+  },
+  {
+   "key": "c38",
+   "subject": "ber",
+   "predicate": "takes_part_in",
+   "quote": "Yo D. Bernardo de Solis",
+   "modality": "recorded",
+   "source": "p10",
+   "page": "p. 3",
+   "method": "ocr",
+   "object": "o10",
+   "value": "clerk"
+  },
+  {
+   "key": "c39",
+   "subject": "P-9e86a92dc53a",
+   "predicate": "takes_part_in",
+   "quote": "a Don Luis Curiel y Texada, Cavallero del Orden de Santiago nuestro Fiscal",
+   "modality": "recorded",
+   "source": "p10",
+   "page": "p. 2",
+   "method": "ocr",
+   "object": "o10",
+   "value": "mentioned"
+  },
+  {
+   "key": "c40",
+   "subject": "P-9e86a92dc53a",
+   "predicate": "occupation",
+   "quote": "Don Luis Curiel y Texada, Cavallero del Orden de Santiago nuestro Fiscal",
+   "modality": "recorded",
+   "source": "p10",
+   "page": "p. 2",
+   "method": "ocr",
+   "value": "fiscal del Consejo, caballero de Santiago",
+   "term": "nuestro Fiscal",
+   "date": "1710-05-24"
+  },
+  {
+   "key": "c41",
+   "subject": "mon",
+   "predicate": "takes_part_in",
+   "quote": "de orden del Excelentissimo señor Marques de Monroy",
+   "modality": "recorded",
+   "source": "p10",
+   "page": "p. 3",
+   "method": "ocr",
+   "object": "s10",
+   "value": "author"
+  },
+  {
+   "key": "c42",
+   "subject": "s10",
+   "predicate": "carries_out",
+   "quote": "para efecto de su cumplimiento en las Villas, y Lugares de este Reynado",
+   "modality": "recorded",
+   "source": "p10",
+   "page": "p. 3",
+   "method": "ocr",
+   "object": "o10"
+  },
+  {
+   "key": "c43",
+   "subject": "E-7b2cd04e531d",
+   "predicate": "other",
+   "quote": "declarando sus nombres, edad y estado, y los hijos que tuvieren",
+   "modality": "recorded",
+   "source": "p26",
+   "page": "pp. 4-5",
+   "method": "ocr",
+   "value": "En treinta días todos debían declarar ante la justicia su nombre, edad, estado, hijos, oficio, armas y animales",
+   "date": "1717-05-14",
+   "speaker": "administration"
+  },
+  {
+   "key": "c44",
+   "subject": "E-7b2cd04e531d",
+   "predicate": "threatens",
+   "quote": "si fuere hombre, incurra en la pena de seis años de Galeras, y si fuere muger, en la de cien azotes",
+   "modality": "recorded",
+   "source": "p26",
+   "page": "p. 5",
+   "method": "ocr",
+   "value": "A quien no se registrara: seis años de galeras al hombre; cien azotes y destierro a la mujer",
+   "penalties": [
+    {
+     "kind": "galleys",
+     "amount": "6 year",
+     "state": "threatened",
+     "our_words": "a los hombres"
+    },
+    {
+     "kind": "flogging",
+     "amount": "100 lash",
+     "state": "threatened",
+     "our_words": "a las mujeres"
+    },
+    {
+     "kind": "expulsion",
+     "state": "threatened",
+     "our_words": "a las mujeres"
+    }
+   ],
+   "date": "1717-05-14",
+   "speaker": "administration"
+  },
+  {
+   "key": "c45",
+   "subject": "E-7b2cd04e531d",
+   "predicate": "other",
+   "quote": "serán Toledo, Guadalaxara, Cuenca",
+   "modality": "recorded",
+   "source": "p26",
+   "page": "p. 6",
+   "method": "ocr",
+   "value": "Los pueblos eran Toledo, Guadalajara, Cuenca, Ávila, Segovia, León, Toro, Palencia, Aranda de Duero, Burgos, Soria, Ágreda, Logroño, Santo Domingo de la Calzada, San Clemente, Ciudad Real, Chinchilla, Murcia, Plasencia, Cáceres, Trujillo, Córdoba, Antequera, Ronda, Carmona, Jaén, Úbeda, Alcalá la Real, Oviedo, Orense, Betanzos, San Felipe (Játiva), Orihuela, Alcira, Castellón de la Plana, Calatayud, Tarazona, Teruel, Daroca, Borja y Barbastro",
+   "date": "1717-05-14",
+   "speaker": "administration"
+  },
+  {
+   "key": "c46",
+   "subject": "E-7b2cd04e531d",
+   "predicate": "other",
+   "quote": "mas que el de la labranza, y cultura de los campos",
+   "modality": "recorded",
+   "source": "p26",
+   "page": "p. 7",
+   "method": "ocr",
+   "value": "Solo podían trabajar en el campo, ellos, sus mujeres y sus hijos",
+   "date": "1717-05-14",
+   "speaker": "administration"
+  },
+  {
+   "key": "c47",
+   "subject": "E-7b2cd04e531d",
+   "predicate": "threatens",
+   "quote": "incurran en perdimiento de los tales cavallos, y yeguas",
+   "modality": "recorded",
+   "source": "p26",
+   "page": "p. 7",
+   "method": "ocr",
+   "value": "A quien tuviera caballos o yeguas, perderlos y dos meses de cárcel",
+   "penalties": [
+    {
+     "kind": "confiscation",
+     "state": "threatened",
+     "our_words": "los caballos y yeguas"
+    },
+    {
+     "kind": "prison",
+     "amount": "2 month",
+     "state": "threatened"
+    }
+   ],
+   "date": "1717-05-14",
+   "speaker": "administration"
+  },
+  {
+   "key": "c48",
+   "subject": "E-7b2cd04e531d",
+   "predicate": "threatens",
+   "quote": "la pena de seis años de Galeras",
+   "modality": "recorded",
+   "source": "p26",
+   "page": "p. 8",
+   "method": "ocr",
+   "value": "A los que fueran a ferias o mercados, seis años de galeras",
+   "penalties": [
+    {
+     "kind": "galleys",
+     "amount": "6 year",
+     "state": "threatened"
+    }
+   ],
+   "date": "1717-05-14",
+   "speaker": "administration"
+  },
+  {
+   "key": "c49",
+   "subject": "E-7b2cd04e531d",
+   "predicate": "threatens",
+   "quote": "ni hablar de la lengua, que ellos llaman gerigonza",
+   "modality": "recorded",
+   "source": "p26",
+   "page": "p. 9",
+   "method": "ocr",
+   "value": "Por vivir en barrio aparte, vestir de otro modo o hablar jerigonza: seis años de galeras al hombre; cien azotes y destierro a la mujer",
+   "penalties": [
+    {
+     "kind": "galleys",
+     "amount": "6 year",
+     "state": "threatened",
+     "our_words": "a los hombres"
+    },
+    {
+     "kind": "flogging",
+     "amount": "100 lash",
+     "state": "threatened",
+     "our_words": "a las mujeres"
+    },
+    {
+     "kind": "expulsion",
+     "state": "threatened",
+     "our_words": "a las mujeres"
+    }
+   ],
+   "date": "1717-05-14",
+   "speaker": "administration"
+  },
+  {
+   "key": "c50",
+   "subject": "E-7b2cd04e531d",
+   "predicate": "threatens",
+   "quote": "aunque no se les pruebe otro delito, incurran en la pena de muerte",
+   "modality": "recorded",
+   "source": "p26",
+   "page": "pp. 9-10",
+   "method": "ocr",
+   "value": "A tres o más juntos con armas de fuego, la muerte, aunque no se les probara otro delito",
+   "penalties": [
+    {
+     "kind": "death",
+     "state": "threatened"
+    }
+   ],
+   "date": "1717-05-14",
+   "speaker": "administration"
+  },
+  {
+   "key": "c51",
+   "subject": "E-7b2cd04e531d",
+   "predicate": "threatens",
+   "quote": "siendo Noble, en la pena de seis mil ducados",
+   "modality": "recorded",
+   "source": "p26",
+   "page": "p. 11",
+   "method": "ocr",
+   "value": "A quien los ayudara: seis mil ducados si era noble; diez años de galeras si no lo era",
+   "penalties": [
+    {
+     "kind": "fine",
+     "amount": "6000 ducado",
+     "state": "threatened",
+     "our_words": "si era noble"
+    },
+    {
+     "kind": "galleys",
+     "amount": "10 year",
+     "state": "threatened",
+     "our_words": "si no era noble"
+    }
+   ],
+   "date": "1717-05-14",
+   "speaker": "administration"
+  },
+  {
+   "key": "c52",
+   "subject": "E-7b2cd04e531d",
+   "predicate": "other",
+   "quote": "deponiendolo assi a lo menos cinco testigos",
+   "modality": "recorded",
+   "source": "p26",
+   "page": "p. 11",
+   "method": "ocr",
+   "value": "Pasaba por gitano quien llevara ese traje, hablara jerigonza o tuviera esa fama según cinco testigos",
+   "date": "1717-05-14",
+   "speaker": "administration"
+  },
+  {
+   "key": "c53",
+   "subject": "E-7b2cd04e531d",
+   "predicate": "other",
+   "quote": "las deposiciones de las mismas personas a quien se huvieren hecho los robos",
+   "modality": "recorded",
+   "source": "p26",
+   "page": "pp. 11-12",
+   "method": "ocr",
+   "value": "Para condenarlos por robos en despoblado bastaban dos víctimas de buena fama",
+   "date": "1717-05-14",
+   "speaker": "administration"
+  },
+  {
+   "key": "c54",
+   "subject": "E-33724a435a6a",
+   "predicate": "other",
+   "quote": "por Decreto que proveyeron en nueve de Septiembre proximo passado",
+   "modality": "recorded",
+   "source": "p26",
+   "page": "p. 17",
+   "method": "ocr",
+   "value": "El Consejo lo había decidido el 9 de septiembre de 1726",
+   "date": "1726-09-09",
+   "speaker": "administration"
+  },
+  {
+   "key": "c55",
+   "subject": "bal",
+   "predicate": "takes_part_in",
+   "quote": "Yo Don Balthasar de San Pedro Azevedo",
+   "modality": "recorded",
+   "source": "p26",
+   "page": "p. 19",
+   "method": "ocr",
+   "object": "E-33724a435a6a",
+   "value": "clerk"
+  },
+  {
+   "key": "c56",
+   "subject": "rip",
+   "predicate": "takes_part_in",
+   "quote": "por mandado del señor Conde de Ripalda",
+   "modality": "recorded",
+   "source": "p26",
+   "page": "p. 19",
+   "method": "ocr",
+   "object": "s26",
+   "value": "author"
+  },
+  {
+   "key": "c57",
+   "subject": "rip",
+   "predicate": "occupation",
+   "quote": "Conde de Ripalda, Assistente de esta Ciudad de Sevilla",
+   "modality": "recorded",
+   "source": "p26",
+   "page": "p. 19",
+   "method": "ocr",
+   "value": "asistente de Sevilla, intendente y superintendente general",
+   "term": "Assistente",
+   "date": "1726-11-22"
+  },
+  {
+   "key": "c58",
+   "subject": "s26",
+   "predicate": "carries_out",
+   "quote": "se publicó en ella, para su cumplimiento",
+   "modality": "recorded",
+   "source": "p26",
+   "page": "p. 19",
+   "method": "ocr",
+   "object": "E-33724a435a6a"
+  }
+ ],
+ "passages": [
+  {
+   "key": "p_tol",
+   "source": "c34",
+   "page": "p. 1",
+   "text": "Haviendo tenido noticias, del grave desorden con que viven los Gitanos, por la suma tolerancia de las Justicias donde están avezindados, que les consienten salgan de los Pueblos con toda libertad a cometer robos, y otros insultos, consternando á los Passageros, por la poca seguridad de los caminos",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_rob",
+   "source": "c34",
+   "page": "p. 1",
+   "text": "vltimamente han hecho tres robos, vno en la Jurisdiccion de Yebenes por cinco Gitanos, otro azia Sierra-morena por ocho de á cavallo, y el vltimo á la parte de Cordova por otros dos, tambien de á cavallo",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_pre",
+   "source": "c34",
+   "page": "p. 1",
+   "text": "se prendan a todos los Gitanos, que no vivan contenidos, y arreglados á la vltima Real Pragmatica, comunicada generalmente á todo el Reyno para su observancia, sin consentirles se exerciten en cambios, y trueques, y que salgan á romerías, negandoles las licencias que pidan, y para otras cosas, que no sea para diligencia muy precisa, y que conste de ella en los Ayuntamientos",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_ame",
+   "source": "c34",
+   "page": "p. 1",
+   "text": "de qualquiera descuido, y omission que aya en las Justicias, y Corregidores, luego que tenga noticia de ello, para que estaré mui á la vista, y para no admitir disculpas sin fundamento, tomaré tan severa providencia, para el castigo del que faltare á su obligacion, que sirva de exemplo, y escarmiento en los demás",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_com",
+   "source": "c34",
+   "page": "pp. 1-2",
+   "text": "esta misma Orden comunicará V.S. a todos los Pueblos de su Partido, a fin de que les conste, bien entendido de que ha de zelar á las Justicias, para saber como la practican; y que si entendiere V.S. no corresponden á su obligacion, y proceden con omission en esta importancia, con los Gitanos que tengan vezindad en sus Pueblos, me ha de dar puntual quenta, para que se haga con ellas vn exemplar escarmiento",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_fch",
+   "source": "c34",
+   "page": "p. 2",
+   "text": "Madrid, diez y seis de Febrero de mil setezientos treinta y quatro – Don Fray Gaspar Obispo de Barzelona – Señor Don Rodrigo Caballero",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_acu",
+   "source": "c34",
+   "page": "p. 2",
+   "text": "En la Muy Noble, y Muy Leal Ciudad de Sevilla, en Viernes cinco dias del mes de Marzo de mil setezientos y treinta y quatro años: En el Cabildo que la Ciudad tuvo, y zelebró este dia, en que se juntaron el Señor Theniente Don Pedro de Saura y Valcarzel, y algunos de los Cavalleros Veinte y Quatros, y Jurados, se vio la preinserta Carta del Señor Governador del Consejo, y en su vista se hizo por la Ciudad el Acuerdo siguiente – Acordose de conformidad, en vista de la Carta del Señor Governador del Consejo, escripta al Señor Don Rodrigo Caballero, nuestro Assistente, que se imprima, y reparta, de cuya providencia dará noticia el Señor Don Pedro de Saura al dicho Señor Assistente, para que su Señoria de las que corresponden á su authoridad, y manejo – Segun consta por la dicha Carta, y Acuerdo, que está inserto en el Libro Capitular á que me refiero, de que para el efecto contenido en dicho Acuerdo, le hize sacar en el dicho dia, de que Zertifico – Don Juan Ximenez de Pineda",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_and",
+   "source": "p10",
+   "page": "p. 1",
+   "text": "se nos ha dado noticia, que en diferentes parages de la Mancha, Castilla, y otras partes andan diferentes Quadrillas de Ladrones agavillados, y entre ellos muchos Gitanos, robando en los caminos á los Passageros, y entrandose en los Lugares cortos con la suposicion de ser Ministros de nuestra Real Persona, llevando despachos falsos, y ocupando las casas de los vezinos, passando a detener a las Justicias, y á las personas, que roban con maña, y violencia, aviendo hecho en esta forma muy considerables robos, mudandose despues de vnas partes á otras; y que en los caminos, además de robar á todos los passageros que encuentran, les quitan assimismo los cavallos, y mulas que llevan, y especialmente en las Provincias proximas á Portugal, adonde transportan, y extraen estas cavallerias",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_cau",
+   "source": "p10",
+   "page": "p. 1",
+   "text": "en que tiene mucha parte la negligencia, y omission de las Justicias",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_man",
+   "source": "p10",
+   "page": "pp. 1-2",
+   "text": "os mandamos á todos, y cada vno de vos en vuestros Lugares, y jurisdiciones, segun dicho es, que luego que la recibais, zeleis con todo cuydado, y aplicacion los territorios de vuestra [jurisdiccion], y los del vuestro partido, aunque sean de Señorio, Abadengo, ó essemptos, haziendo saber á los demas lo que va referido, para que executen lo que vá expressado, Con advertencia, de que desde aóra en adelante se os ha de hazer carga de los robos, y salteamientos, que se hizieren en los terminos de vuestras jurisdicciones, no constando aver hecho cada vno de vos las diligencias, que estuvieren de vuestra parte, y fueren necessarias para evitarlos, y castigar los agressores de semejantes delitos",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "p_ron",
+   "source": "p10",
+   "page": "p. 2",
+   "text": "se reparta segun los vezindarios de los Lugares la gente que fuere necessaria para rondar, y zelar sus terminos, y examinar a todos los que encontraren en quadrilla, especialmente si fueren armados, y a cavallo, obligandoles á manifestar, y dezir el viage que llevan, de adonde salieron, y á que parte van, assegurando sus personas, en caso de juzgarlos sospechosos, de que os han de dar quenta; y hecho os aveis de informar muy bien de la verdad de ello, para proceder a la liberacion, ó castigo de los que fueren delinquentes",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_mat",
+   "source": "p10",
+   "page": "p. 2",
+   "text": "en caso de tener noticia de que ay quadrilla de semejante gente, que sea superior en numero a la de los Zeladores, queremos assimismo, que de los Lugares de aquel Partido se junte mayor numero de gente, para efecto de seguir a la que fuere de mal vivir, y anduviere en Quadrillas, como va referido, passando a prenderlos, ó a matarlos, en caso de resistencia",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_dqu",
+   "source": "p10",
+   "page": "p. 2",
+   "text": "de los hurtos que se hizieren en el termino de cada Lugar, ayan de escrivir las Justicias sus causas, y dar quenta de ello a vos los dichos nuestros Corregidores, y a Don Luis Curiel y Texada, Cavallero del Orden de Santiago nuestro Fiscal, ó á los Fiscales de nuestras Chancillerias de Valladolid, ó Granada, que se hallaren mas immediatas",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_des",
+   "source": "p10",
+   "page": "p. 3",
+   "text": "en los caminos publicos ay algunos montes espesos, donde se ocultan dichos Reos, y que salen de ellos incautos a robar á los passageros, mandamos a vos los dichos Corregidores deis las ordenes, y providencias convenientes para desmontar los caminos sesenta passos de vna parte, y sesenta de otra, librando para ello despachos necessarios á las Justicias, en cuyos territorios estuvieren los tales montes, assistiendo personalmente á reconocer los sitios donde los juzgaren necessarios, y la costa que en esto se causare, permitimos se saque de la leña que se cortare, ú de los proprios de los Lugares circunvezinos que fueren mas interessados",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_mvd",
+   "source": "p10",
+   "page": "p. 3",
+   "text": "pena de la nuestra merced, y de veinte mil maravedis para la nuestra Camara a qualquier Escrivano lo notifique a quien convenga, y de ello dé testimonio",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_dad",
+   "source": "p10",
+   "page": "p. 3",
+   "text": "Dada en la Villa de Madrid á veinte y quatro dias del mes de Mayo de mil setecientos y diez años: D. Francisco Ronquillo. D. Gaspar de Quintanadueñas. D. Marcos Salvador. El Marques del Alcazar. D. Gregorio de Mercado. Yo D. Bernardo de Solis, Secretario del Rey nuestro señor, y su Escrivano de Camara, lo hize escrivir por su mandado, con acuerdo de los de su Consejo",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_imp",
+   "source": "p10",
+   "page": "p. 3",
+   "text": "Es copia de la copia de la Provision original, que para efecto de su cumplimiento en las Villas, y Lugares de este Reynado, de orden del Excelentissimo señor Marques de Monroy, y para su mayor brevedad se mandó imprimir, con que concuerda esta, a que me refiero. En Sevilla en doze dias del mes de Junio de mil setecientos y diez años",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_xreg",
+   "source": "p26",
+   "page": "pp. 4-5",
+   "text": "Que dentro del termino de treinta dias de la publicacion de esta Pragmatica, que se deberá hazer en todas las Ciudades, Villas, y Lugares, Cabezas de Partido, sean obligados todos los que se dizen Gitanos, y Gitanas, que se hallaren en estos Reynos, á comparecer ante las Justicias de los Lugares donde estuvieren avezindados, ó habitaren, assi Realengos, como de territorio de las Ordenes de Abadengo, ó Señorio, ó eximidos, declarando sus nombres, edad y estado, y los hijos que tuvieren, con sus nombres, y edades, y tambien sus oficios, y modos de vivir, y todas las armas que tuvieren",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_xregp",
+   "source": "p26",
+   "page": "p. 5",
+   "text": "Que si passados los treinta dias, fuere aprehendido alguno de los que se dizen Gitano, ó Gitana, que no aya cumplido con hazer el dicho registro, ó que no le aya hecho puntual, y cumplidamente, y aya ocultado alguna de las cosas contenidas en el Capitulo antecedente, por el mismo hecho, si fuere hombre, incurra en la pena de seis años de Galeras, y si fuere muger, en la de cien azotes, y destierro de estos Reynos",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_xvez",
+   "source": "p26",
+   "page": "p. 6",
+   "text": "las Ciudades, y Villas donde se les deberá assignar vezindad, sin arbitrio, ni facultad de poder dispensar, ni darlas en otra parte, serán Toledo, Guadalaxara, Cuenca, Avila, Segovia, Leon, Toro, Palencia, Aranda de Duero, Burgos, Soria, Agreda, Logroño, Santo Domingo de la Calzada, San Clemente, Ciudad-Real, Chinchilla, Murcia, Plasencia, Caceres, Truxillo, Cordova, Antequera, Ronda, Carmona, Jaén, Vbeda, Alcala la Real, Oviedo, Orense, Betanzos, San Phelipe, Colin-Xativa, Orihuela, Alcira, Castellon de la Plana, Calatayud, Tarazona, Teruel, Daroca, Borja, y Balbastro",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_xlab",
+   "source": "p26",
+   "page": "p. 7",
+   "text": "no puedan tener otro exercicio, ni modo de vivir mas que el de la labranza, y cultura de los campos, en que tambien podrán ayudarlos sus mugeres, y hijos, de edad competente, sin que á vnos, ni a otros se les permita otro oficio, ni exercicio, trato, ni comercio, que expressamente les prohibimos, especialmente el de herreros",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_xcav",
+   "source": "p26",
+   "page": "p. 7",
+   "text": "no puedan tener en sus casas, ni fuera de ellas, cavallos, ni yeguas, ni servirse de ellos en manera alguna; y si les fueren aprehendidos, ó les fuere averiguado que los tienen, incurran en perdimiento de los tales cavallos, y yeguas, cuyo precio se aplica a gastos de Justicia, y demas se les dé la pena de dos meses de Carcel",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_xfer",
+   "source": "p26",
+   "page": "p. 8",
+   "text": "Que los que se dizen Gitanos avezindados, no puedan acudir, ni assistir a Ferias, ni Mercados; y si en contravencion de esto fueren hallados, y aprehendidos en algun Mercado, ó Feria, incurran por el mismo hecho en la pena de seis años de Galeras",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_xlen",
+   "source": "p26",
+   "page": "p. 9",
+   "text": "no puedan habitar en barrios separados de los otros vezinos, ni vsar de trage diverso del que vsan comunmente todos, ni hablar de la lengua, que ellos llaman gerigonza, so pena á los hombres de seis años de Galeras, y a las mugeres, de cien azotes, y destierro de el Reyno",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_xmue",
+   "source": "p26",
+   "page": "pp. 9-10",
+   "text": "si fueren aprehendidos juntos en quadrilla algunos de los que se dizen Gitanos en el numero de tres, ó mas, con armas de fuego, cortas, ó largas, a pie, ó a cavallo, sean, ó no avezindados en estos Reynos aunque no se les pruebe otro delito, incurran en la pena de muerte",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_xpro",
+   "source": "p26",
+   "page": "p. 11",
+   "text": "qualquiera contra quien se probare aver favorecido, receptado, ó auxiliado despues del dia de la publicacion de esta Pragmatica, en qualquier forma dentro, ó fuera de sus casas, a los dichos que se dizen Gitanos, incurra, siendo Noble, en la pena de seis mil ducados, á nuestra Camara, y gastos de Justicia por mitad: y siendo plebeyo, en la de diez años de Galeras",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_xqui",
+   "source": "p26",
+   "page": "p. 11",
+   "text": "qualquiera hombre, ó muger, que se aprehendiere en el trage, y habito de que hasta aora ha vsado este genero de gente, ó contra quien se probare aver vsado de la lengua, que ellos llaman gerigonza, sea tenido por tal, para el efecto referido; y lo mismo se entienda contra aquellos en quienes se probare la fama, y opinion comun de aver sido tenidos, y reputados por tales en los Lugares donde huvieren morado, y residido, deponiendolo assi a lo menos cinco testigos",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_xdos",
+   "source": "p26",
+   "page": "pp. 11-12",
+   "text": "para convencer a los que se dizen Gitanos en estos casos, sean bastantes las deposiciones de las mismas personas a quien se huvieren hecho los robos, ú otras ofensas en despoblado, siendo a lo menos dos contestes de vn mismo hecho, y de buena opinion, y fama",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_xdec",
+   "source": "p26",
+   "page": "p. 17",
+   "text": "visto por los del nuestro Consejo, por Decreto que proveyeron en nueve de Septiembre proximo passado, se acordó dar esta nuestra Carta",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_xfir",
+   "source": "p26",
+   "page": "p. 19",
+   "text": "Dada en Madrid á primero de Octubre de mil setecientos y veinte y seis años. Don Pasqual de Villa-Campa. Don Gregorio de Mercado. Don Alfonso Castellanos y la Torre. Don Rodrigo de Zepeda. Don Juan de Valcarcel. Yo Don Balthasar de San Pedro Azevedo, Escrivano de Camara del Rey nuestro Señor, la hize escrivir por su mandado, con Acuerdo de los de su Consejo.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "p_xsev",
+   "source": "p26",
+   "page": "p. 19",
+   "text": "Concuerda esta Copia con la de que fue sacada, que por mandado del señor Conde de Ripalda, Assistente de esta Ciudad de Sevilla, y su tierra, Intendente, y Superintendente General de esta Provincia, se publicó en ella, para su cumplimiento, á que me refiero, que por aora queda en esta Escrivania de Govierno de mi cargo. Sevilla, y Noviembre veinte y dos de mil setecientos y veinte y seis años.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "transcription_rules": [
+    "ocr_corrected"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "c0",
+   "passage": "p_rob",
+   "relation": "supports",
+   "reason": "The letter speaks of three robberies by gitanos, and gives the number for each"
+  },
+  {
+   "claim": "c1",
+   "passage": "p_rob",
+   "relation": "supports",
+   "reason": "The letter gives the number"
+  },
+  {
+   "claim": "c2",
+   "passage": "p_rob",
+   "relation": "supports",
+   "reason": "The letter lays the robbery on them"
+  },
+  {
+   "claim": "c3",
+   "passage": "p_rob",
+   "relation": "supports",
+   "reason": "The letter speaks of three robberies by gitanos, and gives the number for each"
+  },
+  {
+   "claim": "c4",
+   "passage": "p_rob",
+   "relation": "supports",
+   "reason": "The letter gives the number"
+  },
+  {
+   "claim": "c5",
+   "passage": "p_rob",
+   "relation": "supports",
+   "reason": "The letter lays the robbery on them"
+  },
+  {
+   "claim": "c6",
+   "passage": "p_rob",
+   "relation": "supports",
+   "reason": "The letter speaks of three robberies by gitanos, and gives the number for each"
+  },
+  {
+   "claim": "c7",
+   "passage": "p_rob",
+   "relation": "supports",
+   "reason": "The letter gives the number"
+  },
+  {
+   "claim": "c8",
+   "passage": "p_rob",
+   "relation": "supports",
+   "reason": "The letter lays the robbery on them"
+  },
+  {
+   "claim": "c9",
+   "passage": "p_and",
+   "relation": "supports",
+   "reason": "The order says that many among them were gitanos"
+  },
+  {
+   "claim": "c10",
+   "passage": "p_and",
+   "relation": "supports",
+   "reason": "The order says it"
+  },
+  {
+   "claim": "c11",
+   "passage": "p_and",
+   "relation": "supports",
+   "reason": "The order says it"
+  },
+  {
+   "claim": "c12",
+   "passage": "p_and",
+   "relation": "supports",
+   "reason": "The order is against them"
+  },
+  {
+   "claim": "c13",
+   "passage": "p_tol",
+   "relation": "supports",
+   "reason": "The letter calls them so"
+  },
+  {
+   "claim": "c14",
+   "passage": "p_pre",
+   "relation": "supports",
+   "reason": "The order is against them"
+  },
+  {
+   "claim": "c15",
+   "passage": "p_rob",
+   "relation": "supports",
+   "reason": "The letter gives the robberies as its reason"
+  },
+  {
+   "claim": "c16",
+   "passage": "p_rob",
+   "relation": "supports",
+   "reason": "The letter gives the robberies as its reason"
+  },
+  {
+   "claim": "c17",
+   "passage": "p_rob",
+   "relation": "supports",
+   "reason": "The letter gives the robberies as its reason"
+  },
+  {
+   "claim": "c18",
+   "passage": "p_tol",
+   "relation": "supports",
+   "reason": "He says it"
+  },
+  {
+   "claim": "c19",
+   "passage": "p_pre",
+   "relation": "supports",
+   "reason": "He orders it"
+  },
+  {
+   "claim": "c20",
+   "passage": "p_pre",
+   "relation": "supports",
+   "reason": "He orders it"
+  },
+  {
+   "claim": "c21",
+   "passage": "p_ame",
+   "relation": "supports",
+   "reason": "He says it to the justices"
+  },
+  {
+   "claim": "c22",
+   "passage": "p_com",
+   "relation": "supports",
+   "reason": "He orders it"
+  },
+  {
+   "claim": "c23",
+   "passage": "p_fch",
+   "relation": "supports",
+   "reason": "He signs it"
+  },
+  {
+   "claim": "c24",
+   "passage": "p_fch",
+   "relation": "supports",
+   "reason": "It is written to him"
+  },
+  {
+   "claim": "c25",
+   "passage": "p_fch",
+   "relation": "supports",
+   "reason": "He signs so"
+  },
+  {
+   "claim": "c26",
+   "passage": "p_acu",
+   "relation": "supports",
+   "reason": "Seville calls the writer of the letter so"
+  },
+  {
+   "claim": "c27",
+   "passage": "p_acu",
+   "relation": "supports",
+   "reason": "Seville calls him so"
+  },
+  {
+   "claim": "c28",
+   "passage": "p_acu",
+   "relation": "supports",
+   "reason": "He was at the meeting"
+  },
+  {
+   "claim": "c29",
+   "passage": "p_acu",
+   "relation": "supports",
+   "reason": "The minute calls him so"
+  },
+  {
+   "claim": "c30",
+   "passage": "p_acu",
+   "relation": "supports",
+   "reason": "He certifies it"
+  },
+  {
+   "claim": "c31",
+   "passage": "p_acu",
+   "relation": "supports",
+   "reason": "The town acted on the letter"
+  },
+  {
+   "claim": "c32",
+   "passage": "p_cau",
+   "relation": "supports",
+   "reason": "The order says it"
+  },
+  {
+   "claim": "c33",
+   "passage": "p_man",
+   "relation": "supports",
+   "reason": "The order says it"
+  },
+  {
+   "claim": "c34",
+   "passage": "p_ron",
+   "relation": "supports",
+   "reason": "The order says it"
+  },
+  {
+   "claim": "c35",
+   "passage": "p_mat",
+   "relation": "supports",
+   "reason": "The order says it"
+  },
+  {
+   "claim": "c36",
+   "passage": "p_des",
+   "relation": "supports",
+   "reason": "The order says it"
+  },
+  {
+   "claim": "c37",
+   "passage": "p_mvd",
+   "relation": "supports",
+   "reason": "The order says it"
+  },
+  {
+   "claim": "c38",
+   "passage": "p_dad",
+   "relation": "supports",
+   "reason": "He wrote it for the Council"
+  },
+  {
+   "claim": "c39",
+   "passage": "p_dqu",
+   "relation": "supports",
+   "reason": "The justices had to report to him"
+  },
+  {
+   "claim": "c40",
+   "passage": "p_dqu",
+   "relation": "supports",
+   "reason": "The order calls him so"
+  },
+  {
+   "claim": "c41",
+   "passage": "p_imp",
+   "relation": "supports",
+   "reason": "He ordered the printing"
+  },
+  {
+   "claim": "c42",
+   "passage": "p_imp",
+   "relation": "supports",
+   "reason": "It was printed so that the order be carried out"
+  },
+  {
+   "claim": "c43",
+   "passage": "p_xreg",
+   "relation": "supports",
+   "reason": "Chapter 1 says it"
+  },
+  {
+   "claim": "c44",
+   "passage": "p_xregp",
+   "relation": "supports",
+   "reason": "Chapter 2 says it"
+  },
+  {
+   "claim": "c45",
+   "passage": "p_xvez",
+   "relation": "supports",
+   "reason": "Chapter 3 gives the list"
+  },
+  {
+   "claim": "c46",
+   "passage": "p_xlab",
+   "relation": "supports",
+   "reason": "Chapter 4 says it"
+  },
+  {
+   "claim": "c47",
+   "passage": "p_xcav",
+   "relation": "supports",
+   "reason": "Chapter 5 says it"
+  },
+  {
+   "claim": "c48",
+   "passage": "p_xfer",
+   "relation": "supports",
+   "reason": "Chapter 9 says it"
+  },
+  {
+   "claim": "c49",
+   "passage": "p_xlen",
+   "relation": "supports",
+   "reason": "Chapter 11 says it"
+  },
+  {
+   "claim": "c50",
+   "passage": "p_xmue",
+   "relation": "supports",
+   "reason": "Chapter 14 says it"
+  },
+  {
+   "claim": "c51",
+   "passage": "p_xpro",
+   "relation": "supports",
+   "reason": "Chapter 16 says it"
+  },
+  {
+   "claim": "c52",
+   "passage": "p_xqui",
+   "relation": "supports",
+   "reason": "Chapter 17 says it"
+  },
+  {
+   "claim": "c53",
+   "passage": "p_xdos",
+   "relation": "supports",
+   "reason": "Chapter 18 says it"
+  },
+  {
+   "claim": "c54",
+   "passage": "p_xdec",
+   "relation": "supports",
+   "reason": "The order says it"
+  },
+  {
+   "claim": "c55",
+   "passage": "p_xfir",
+   "relation": "supports",
+   "reason": "He wrote it for the Council"
+  },
+  {
+   "claim": "c56",
+   "passage": "p_xsev",
+   "relation": "supports",
+   "reason": "He ordered it"
+  },
+  {
+   "claim": "c57",
+   "passage": "p_xsev",
+   "relation": "supports",
+   "reason": "The certificate calls him so"
+  },
+  {
+   "claim": "c58",
+   "passage": "p_xsev",
+   "relation": "supports",
+   "reason": "It was published there so that it be carried out"
+  }
+ ],
+ "readings": [
+  {
+   "source": "c34",
+   "copied": "whole",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "report": "ordenes-gitanos-sevilla-1710-1734-01/report.md"
+  },
+  {
+   "source": "p10",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "report": "ordenes-gitanos-sevilla-1710-1734-01/report.md",
+   "not_copied": "The titles of the king, in the first lines."
+  },
+  {
+   "source": "p26",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-27",
+   "report": "ordenes-gitanos-sevilla-1710-1734-01/report.md",
+   "not_copied": "Only fourteen passages are corrected. The rest is in the report as the automatic reading gave it."
+  }
+ ]
+}
