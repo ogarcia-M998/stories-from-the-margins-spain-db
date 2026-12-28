@@ -1328,3 +1328,24 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [toledo-zambra-guadalajara-1538-01](toledo-zambra-guadalajara-1538-01/report.md) | 6.0.83 | A zambra in Guadalajara: five people before the Inquisition of Toledo, 1538 |
 | [vaqueiros-gozon-foro-1706-01](vaqueiros-gozon-foro-1706-01/report.md) | 6.0.83 | A house for ever, in exchange for fifty reales and butter: the deed of Thorivio Lorenzo, 5 January 1706 |
 | [correcciones-enlaces-19](correcciones-enlaces-19/report.md) | 6.0.83 | Corrections: a deed of 1706, and the word of the source for each Black person |
+| [dichos-cartas-01](dichos-cartas-01/report.md) | 6.0.84 | 50 letters taken apart whole (1): who speaks inside whom |
+| [dichos-cartas-02](dichos-cartas-02/report.md) | 6.0.84 | 50 letters taken apart whole (2): who speaks inside whom |
+| [dichos-impresos-01](dichos-impresos-01/report.md) | 6.0.84 | 35 early prints and loose papers taken apart whole: who speaks inside whom |
+| [dichos-ordenes-01](dichos-ordenes-01/report.md) | 6.0.84 | 47 royal orders taken apart whole (1): who speaks inside whom |
+| [dichos-ordenes-02](dichos-ordenes-02/report.md) | 6.0.84 | 33 royal orders taken apart whole (2): who speaks inside whom |
+| [dichos-ordenes-03](dichos-ordenes-03/report.md) | 6.0.84 | 34 royal orders taken apart whole (3): who speaks inside whom |
+| [dichos-ordenes-04](dichos-ordenes-04/report.md) | 6.0.84 | 17 royal orders taken apart whole (4): who speaks inside whom |
+| [dichos-ordenes-05](dichos-ordenes-05/report.md) | 6.0.84 | 42 royal orders taken apart whole (5): who speaks inside whom |
+| [dichos-pleitos-10](dichos-pleitos-10/report.md) | 6.0.84 | 45 court files taken apart whole (10): who speaks inside whom |
+| [dichos-pleitos-11](dichos-pleitos-11/report.md) | 6.0.84 | 30 court files taken apart whole (11): who speaks inside whom |
+| [dichos-pleitos-12](dichos-pleitos-12/report.md) | 6.0.84 | 57 court files taken apart whole (12): who speaks inside whom |
+| [dichos-pleitos-13](dichos-pleitos-13/report.md) | 6.0.84 | The vaqueros of Asturias against the count of Luna, 1527-1557, taken apart whole (13) |
+| [dichos-prensa-01](dichos-prensa-01/report.md) | 6.0.84 | 60 newspaper pieces taken apart whole: who speaks inside whom |
+| [dichos-registros-01](dichos-registros-01/report.md) | 6.0.84 | 45 parish entries taken apart whole: who writes the name, and where |
+| [literatura-berceo-milagros-01](literatura-berceo-milagros-01/report.md) | 6.0.84 | Berceo, Milagros de Nuestra Señora, read whole and taken apart |
+| [literatura-poema-de-jose-01](literatura-poema-de-jose-01/report.md) | 6.0.84 | Poema de José, read whole and taken apart |
+| [literatura-ramon-de-la-cruz-01](literatura-ramon-de-la-cruz-01/report.md) | 6.0.84 | Two sainetes of Ramón de la Cruz with black parts, 1758 and 1770, read whole and taken apart |
+| [literatura-sem-tob-proverbios-01](literatura-sem-tob-proverbios-01/report.md) | 6.0.84 | Sem Tob de Carrión, Proverbios morales, read whole and taken apart |
+| [quien-habla-17](quien-habla-17/report.md) | 6.0.84 | Who speaks, and how they show people: the last court files, the letters and the royal orders |
+| [toledo-eleno-cespedes-1587-02](toledo-eleno-cespedes-1587-02/report.md) | 6.0.84 | Eleno de Céspedes and María del Caño before the judges of Ocaña, part 2: June and July 1587 |
+| [correcciones-enlaces-20](correcciones-enlaces-20/report.md) | 6.0.84 | Corrections: three facts in the case of Eleno de Céspedes |

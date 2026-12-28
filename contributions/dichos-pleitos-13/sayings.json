@@ -1,0 +1,5782 @@
+{
+ "schema": 1,
+ "batch": "dichos-pleitos-13",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-28",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "dichos-pleitos-13/report.md"
+ ],
+ "notes": "Every document of the list, in a random order (seed 20261228), taken apart whole.",
+ "texts": [
+  {
+   "key": "dichos-pleitos-13-474a",
+   "passages": [
+    "T-0495e820f992",
+    "T-2aedf2050df7",
+    "T-45746accf3bb",
+    "T-4a8a07cba771",
+    "T-54b146ca1f95",
+    "T-5a5d157b6c07",
+    "T-867767107f56",
+    "T-95d47f2df220",
+    "T-9a9175f1710f",
+    "T-9b105dbb74bd",
+    "T-aa651c99945f",
+    "T-f43274d4cd97",
+    "T-fa88fa460f77"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The vaqueros' powers of attorney of February 1527. They speak for themselves, as \"we\". Since time immemorial they have gone up to the summer pastures. The count, as a powerful lord, first raised the price and then threw them out, because sheep pay more. They cannot write, and others sign for them.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "E ansi por parte de los dichos vaqueros se presento ante el dicho juez",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Royal Chancery of Valladolid, which copies the papers of the case, 1557"
+      },
+      {
+       "role": "addressee",
+       "who": "the courts of the kingdom"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "Sepan quantos esta carta de procuraçion vieren como nos Pedro Garrido",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the vaqueros of Valdés, Pravia and Salas, for themselves and all the vaqueros who go up in summer, Muñas de Cima, 13 February 1527",
+       "id": "P-a7f2ac486067",
+       "group": "COM.VAQUEIRO"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan García de Tineo, Juan del Otero and Pedro Garrido",
+       "id": "P-b6312c9f3c5e",
+       "group": "COM.VAQUEIRO"
+      }
+     ],
+     "voice": "we_group"
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "requests",
+     "words": "nos queremos juntar [?] con los otros vaqueros que dieron el dicho poder",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the vaqueros of Tineo, Navelgas, 17 February 1527",
+       "group": "COM.VAQUEIRO"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan García de Tineo, Pedro Garrido and Juan del Otero",
+       "id": "P-b6312c9f3c5e",
+       "group": "COM.VAQUEIRO"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y1",
+     "force": "requests",
+     "words": "dizir los agravios que nos son fechos por el conde de Luna",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the vaqueros of Soto de los Infantes, Tineo, 24 February 1527",
+       "group": "COM.VAQUEIRO"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan García de Tineo, Juan del Otero and Pedro Garrido",
+       "id": "P-b6312c9f3c5e",
+       "group": "COM.VAQUEIRO"
+      }
+     ]
+    },
+    {
+     "key": "y5",
+     "inside": "y1",
+     "force": "tells",
+     "words": "E yo Rui Garçia de Tineo, scrivano publico de sus magestades",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Rui García de Tineo, notary"
+      },
+      {
+       "role": "addressee",
+       "who": "whoever reads the deed"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the vaqueros and their forebears",
+     "relation": "go up every summer, in peace, since time out of mind, to",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the pastures",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s2",
+     "subject": "the vaqueros",
+     "relation": "pay for the grazing a sum of money to",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the count, his lessees and the other lords",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s3",
+     "subject": "the count and the other lords",
+     "relation": "have lately brought into the pastures",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "many merino sheep and herds from outside",
+     "subject_ids": [
+      "P-0c647f4fd521"
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "the vaqueros",
+     "relation": "have had their grazing prices raised, little by little, by",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "the lords, as powerful men in their own lands",
+     "object_ids": [
+      "P-0c647f4fd521"
+     ],
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s5",
+     "subject": "the vaqueros",
+     "relation": "were thrown out by force, against their old custom, from",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the pastures",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s6",
+     "subject": "other shepherds and sheep owners",
+     "relation": "pay the lords",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "more"
+    },
+    {
+     "key": "s7",
+     "subject": "the lords",
+     "relation": "dismiss the vaqueros and rent the pastures to",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "other shepherds",
+     "subject_ids": [
+      "P-0c647f4fd521"
+     ],
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s8",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s6",
+     "to": "s7"
+    },
+    {
+     "key": "s9",
+     "subject": "the vaqueros",
+     "relation": "share the royal and council taxes with",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the neighbours of the districts",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s10",
+     "subject": "the vaqueros",
+     "relation": "pay",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the king's sales taxes and services",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s11",
+     "subject": "the lords",
+     "relation": "give back to the vaqueros",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "their possession of the pastures",
+     "subject_ids": [
+      "P-0c647f4fd521"
+     ],
+     "object_group": "COM.VAQUEIRO",
+     "norm": "must"
+    },
+    {
+     "key": "s12",
+     "subject": "the count and the other lords",
+     "relation": "want to throw out the vaqueros and bring in",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "outside shepherds with merino sheep",
+     "subject_ids": [
+      "P-0c647f4fd521"
+     ],
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s13",
+     "subject": "the vaqueros",
+     "relation": "lose to the count",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "the possession they had of old",
+     "object_ids": [
+      "P-0c647f4fd521"
+     ],
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s14",
+     "subject": "the loss of the herds",
+     "relation": "does harm to",
+     "kind": "like",
+     "holds": "for_now",
+     "object": "the king, the vaqueros and other people",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s15",
+     "subject": "the vaqueros",
+     "relation": "do not know how to",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "write",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s16",
+     "subject": "those who give the power",
+     "relation": "are known to the notary as",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "wandering vaqueros",
+     "subject_group": "COM.VAQUEIRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "soliamos estar en posiçion paçifica de ynmemorial tienpo a esta parte de ir cada verano de cada un año con nuestros ganados mayores y menores a los dichos puertos",
+     "same_as": [
+      "AG-1970f78e2ff3"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "por ello pagamos de çiertos años a esta parte al dicho señor conde y a los sus arrendadores",
+     "same_as": [
+      "AG-63ca3ad9a1be"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "han traido y metido en los dichos puertos, en el tienpo del verano, muchas ovejas merinas y ganados de fuera parte",
+     "same_as": [
+      "AG-85f74093ebc3"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "como señores poderosos, en sus tierras o de poder asoluto, nos han acreçentado los preçios que por apaçentar los ganados en los dichos puertos soliamos pagar",
+     "same_as": [
+      "AG-1e7e494bba7b"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "por fuerça nos han hechado fuera de los dichos puertos, desapoderandonos asolutamente dellos y de la ynmemorial costunbre",
+     "same_as": [
+      "AG-8a1ba65eea06"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "porque les dan mas yntereses",
+     "same_as": [
+      "AG-65a87c957ee0"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "dispidiendonos dellos, arrendandolos y dandolos a los otros pastores y ovegeros"
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "arrendandolos y dandolos a los otros pastores y ovegeros porque les dan mas yntereses",
+     "same_as": [
+      "AG-65a87c957ee0"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "mas desto pagavan e contribuyen [en] los dichos conçejos e cotos y lugares dellos con los vezinos dellos en las otras pagas",
+     "same_as": [
+      "AG-c551fbb64b7e"
+     ]
+    },
+    {
+     "key": "c10",
+     "saying": "y2",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "ansimismo pagan de los maravedis de las alcavalas e serviçios de su magestad",
+     "same_as": [
+      "AG-6d2d77baf62b"
+     ]
+    },
+    {
+     "key": "c11",
+     "saying": "y2",
+     "statement": "s11",
+     "stance": "calls_for",
+     "words": "que nos buelvan y restituyan en la dicha nuestra posiçion",
+     "same_as": [
+      "AG-ad800c9a6f82"
+     ]
+    },
+    {
+     "key": "c12",
+     "saying": "y2",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "porque nos los dichos vaqueros no sabiamos scrivir"
+    },
+    {
+     "key": "c13",
+     "saying": "y3",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "soliamos ir paçentar nuestros ganados en los tienpos del verano"
+    },
+    {
+     "key": "c14",
+     "saying": "y3",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "nos quieren alançar dellos e meter pastores de fuera parte con ovejas merinas y otros ganados, en perjuizio nuestro",
+     "same_as": [
+      "AG-d7e1056ff29f"
+     ]
+    },
+    {
+     "key": "c15",
+     "saying": "y3",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "no savian scrivir para aqui firmar sus nonbres"
+    },
+    {
+     "key": "c16",
+     "saying": "y4",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "quitandonos de la posiçion que antiguamente teniamos",
+     "same_as": [
+      "AG-7acc660231f1"
+     ]
+    },
+    {
+     "key": "c17",
+     "saying": "y4",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "el daño que dello se sigue a su magestad y a nosotros y a otras personas",
+     "same_as": [
+      "AG-975646511b4b"
+     ]
+    },
+    {
+     "key": "c18",
+     "saying": "y5",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "los quales conosco como vaqueros andantes"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y2",
+     "sure": 3,
+     "says_en": "They put themselves forward as neighbours who share the taxes, and not only as people with a custom",
+     "why_en": "\"con los vezinos dellos en las otras pagas\""
+    },
+    {
+     "key": "i2",
+     "about": "y4",
+     "sure": 2,
+     "says_en": "They present their loss as the king's loss, so that the king has a reason to hear them",
+     "why_en": "\"el daño que dello se sigue a su magestad y a nosotros\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-pleitos-13-474b",
+   "passages": [
+    "T-13ba568736bb",
+    "T-13c9ba9ebe12",
+    "T-1f81197137a7",
+    "T-26d4b0d22316",
+    "T-311b773a2071",
+    "T-677279392c24",
+    "T-6a215b7ca080",
+    "T-7b938a8b32eb",
+    "T-8da71199c6f6",
+    "T-a05a157125ce",
+    "T-b4afeab6d977",
+    "T-bfe847e01735"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Juan del Otero's claim before the judge Corita, April 1527, and the answer of the count's lawyer. The claim: we have grazed there since time out of mind at a fixed price, and the count puts new charges on us. The answer: the land is the count's, so there can be no charge, only a price. And who are these people \"who call themselves vaqueros\", without a house, a prior or a rector?",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "E ansi presentada la dicha demanda, vista por el dicho juez, mando dar y dio su mandamiento",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Royal Chancery of Valladolid, which copies the papers of the case, 1557"
+      },
+      {
+       "role": "addressee",
+       "who": "the courts of the kingdom"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "requests",
+     "words": "nos hizo relaçion por su petiçion diziendo",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan del Otero, vaquero, to the Council, 1527",
+       "id": "P-b6312c9f3c5e",
+       "group": "COM.VAQUEIRO"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y1",
+     "force": "requests",
+     "words": "presento ante el un escrito de demanda contra el dicho don Francisco Hernandez de Quiñones",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan del Otero, vaquero, Mayorga, 15 April 1527",
+       "id": "P-b6312c9f3c5e",
+       "group": "COM.VAQUEIRO"
+      },
+      {
+       "role": "addressee",
+       "who": "the judge Pedro de Corita",
+       "id": "P-f041d33b33f5"
+      }
+     ]
+    },
+    {
+     "key": "y5",
+     "inside": "y1",
+     "force": "requests",
+     "words": "como yo don Francisco Fernandez de Quiñones conde de Luna otorgo y conosco",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the count of Luna, Benavides, 10 May 1527",
+       "id": "P-0c647f4fd521"
+      },
+      {
+       "role": "addressee",
+       "who": "his chief judge, licenciado de Castro"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y6",
+     "inside": "y1",
+     "force": "tells",
+     "words": "presento ante el dicho juez de comision un scrito de exeçiones en respuesta de la dicha demanda",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "licenciado de Castro, the count's chief judge, for the count",
+       "id": "P-29e7b71a1157"
+      },
+      {
+       "role": "addressee",
+       "who": "the judge Pedro de Corita",
+       "id": "P-f041d33b33f5"
+      }
+     ],
+     "answers": "y4"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the vaqueros and their forebears",
+     "relation": "have grazed their cattle in peace since time out of mind in",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the pastures",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s2",
+     "subject": "the vaqueros and the old lords",
+     "relation": "agreed on five maravedis for each large animal and one for each small one, and kept to it for",
+     "kind": "acts",
+     "holds": "once",
+     "object": "more than sixty years",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s3",
+     "subject": "the vaqueros",
+     "relation": "have new charges put on them every day by",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "the count and the other lords",
+     "object_ids": [
+      "P-0c647f4fd521"
+     ],
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s4",
+     "subject": "the count",
+     "relation": "appoints",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the justice of Laciana",
+     "subject_ids": [
+      "P-0c647f4fd521"
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "the vaqueros",
+     "relation": "cannot obtain",
+     "kind": "like",
+     "holds": "for_now",
+     "object": "justice there",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "can"
+    },
+    {
+     "key": "s6",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s5"
+    },
+    {
+     "key": "s7",
+     "subject": "the count and the lords",
+     "relation": "take from the vaqueros more than",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "five maravedis and one maravedi a head",
+     "subject_ids": [
+      "P-0c647f4fd521"
+     ],
+     "object_group": "COM.VAQUEIRO",
+     "norm": "banned"
+    },
+    {
+     "key": "s8",
+     "subject": "the vaqueros",
+     "relation": "enter the pastures without asking leave of",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the count or anybody else",
+     "object_ids": [
+      "P-0c647f4fd521"
+     ],
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "may"
+    },
+    {
+     "key": "s9",
+     "subject": "the count's agents",
+     "relation": "have put on their cattle, against the old custom,",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "new charges",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s10",
+     "subject": "the vaqueros",
+     "relation": "owe no more than",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "five maravedis for each large animal and one for each small one",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s11",
+     "subject": "the count",
+     "relation": "admits, to the harm of the vaqueros' cattle,",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "herds from Extremadura",
+     "subject_ids": [
+      "P-0c647f4fd521"
+     ],
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s12",
+     "subject": "the new charges",
+     "relation": "break",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "the law of Toledo"
+    },
+    {
+     "key": "s13",
+     "subject": "the count",
+     "relation": "gives back to the vaqueros",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "what he took unjustly above the old rate",
+     "subject_ids": [
+      "P-0c647f4fd521"
+     ],
+     "object_group": "COM.VAQUEIRO",
+     "norm": "must"
+    },
+    {
+     "key": "s14",
+     "subject": "the count",
+     "relation": "lets in, to the harm of the vaqueros,",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "herds from Extremadura",
+     "subject_ids": [
+      "P-0c647f4fd521"
+     ],
+     "object_group": "COM.VAQUEIRO",
+     "norm": "banned"
+    },
+    {
+     "key": "s15",
+     "subject": "those who are suing",
+     "relation": "only call themselves",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "vaqueros of Asturias",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s16",
+     "subject": "the vaqueros",
+     "relation": "want to go in with their herds to",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "the count's own pastures",
+     "object_ids": [
+      "P-0c647f4fd521"
+     ],
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s17",
+     "subject": "the pastures",
+     "relation": "lie in the kingdom of León and belong to",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "the count",
+     "object_ids": [
+      "P-0c647f4fd521"
+     ]
+    },
+    {
+     "key": "s18",
+     "subject": "the vaqueros",
+     "relation": "have, by contract or by old custom, a right to",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "graze at five maravedis a head",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "may"
+    },
+    {
+     "key": "s19",
+     "subject": "five maravedis",
+     "relation": "was, when things were worth less,",
+     "kind": "like",
+     "holds": "once",
+     "object": "the fair price of the grazing"
+    },
+    {
+     "key": "s20",
+     "subject": "the agreement on the price",
+     "relation": "was personal and died with",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "those who made it",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s22",
+     "subject": "a custom",
+     "relation": "is made by the consent of",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "a people and most of its members, through many acts"
+    },
+    {
+     "key": "s23",
+     "subject": "the so-called vaqueros",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "a corporation or approved college, with a prior or a rector",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s24",
+     "subject": "any single vaquero",
+     "relation": "has held the grazing for",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the time that the law requires",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s25",
+     "subject": "the vaqueros",
+     "relation": "went into the pastures, if they did, only by",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the will of the counts, without gaining a right",
+     "object_ids": [
+      "P-0c647f4fd521"
+     ],
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s26",
+     "subject": "the agreement",
+     "relation": "shows that there was never",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "an owner who opposed them, as such a right requires"
+    },
+    {
+     "key": "s27",
+     "subject": "whoever wants to gain such a right",
+     "relation": "must act with",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "the intention of gaining it",
+     "norm": "must"
+    },
+    {
+     "key": "s28",
+     "subject": "the vaqueros",
+     "relation": "were in a position to graze, against the counts' will, in",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "the pastures",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "can"
+    },
+    {
+     "key": "s29",
+     "subject": "the vaqueros",
+     "relation": "lost whatever possession they had by",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "not using it for ten or twenty years",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s30",
+     "subject": "some of the vaqueros",
+     "relation": "rented the pastures from the count's lessees at",
+     "kind": "acts",
+     "holds": "often",
+     "object": "a price that changed from year to year",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s31",
+     "subject": "the count",
+     "relation": "has put on the vaqueros or anybody else",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "a new charge",
+     "subject_ids": [
+      "P-0c647f4fd521"
+     ],
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s32",
+     "subject": "an owner",
+     "relation": "sets for his own thing",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the terms he likes",
+     "norm": "may"
+    },
+    {
+     "key": "s33",
+     "subject": "the charges that the law forbids",
+     "relation": "are those that lords put unjustly on",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "their subjects"
+    },
+    {
+     "key": "s34",
+     "subject": "the count",
+     "relation": "rents his pastures at an agreed price, without force, to",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "whoever offers most, vaqueros or shepherds",
+     "subject_ids": [
+      "P-0c647f4fd521"
+     ],
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s35",
+     "subject": "the vaqueros",
+     "relation": "are free to take their herds every year to",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "the pastures of other lords",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "may"
+    },
+    {
+     "key": "s36",
+     "subject": "to bind the count and leave the vaqueros free",
+     "relation": "would be",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "very unjust",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s37",
+     "subject": "the vaqueros",
+     "relation": "have, apart from fields and hills,",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "a house or a home",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s38",
+     "subject": "the vaqueros",
+     "relation": "live winter and summer, with their wives and children and without entering settled places, in",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "huts",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "outsider",
+       "word": "sin entrar en poblado"
+      }
+     ]
+    },
+    {
+     "key": "s39",
+     "subject": "the vaqueros",
+     "relation": "live in the manner of",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "the people of Egypt",
+     "subject_group": "COM.VAQUEIRO",
+     "object_group": "COM.GITANO"
+    },
+    {
+     "key": "s40",
+     "subject": "the vaqueros",
+     "relation": "are of use to",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "the king or their neighbours",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s41",
+     "subject": "the vaqueros",
+     "relation": "cheat, going to free fairs and other places, on",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "their sales taxes",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "fraude"
+      }
+     ]
+    },
+    {
+     "key": "s42",
+     "subject": "the vaqueros",
+     "relation": "go as they please from pasture to pasture with",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "no fixed seat",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "vagrant",
+       "word": "sin tener asiento alguno"
+      }
+     ]
+    },
+    {
+     "key": "s43",
+     "subject": "the vaqueros",
+     "relation": "could stop the count, even if they were more settled, from",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "bringing other herds into his pastures",
+     "object_ids": [
+      "P-0c647f4fd521"
+     ],
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "can"
+    },
+    {
+     "key": "s44",
+     "subject": "a lessee",
+     "relation": "does anything to the harm of",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the owner",
+     "norm": "can"
+    },
+    {
+     "key": "s45",
+     "subject": "a lessee",
+     "relation": "is, in law,",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "a possessor"
+    },
+    {
+     "key": "s47",
+     "subject": "the vaqueros",
+     "relation": "are left to enjoy, without asking leave,",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "the pastures",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "must"
+    },
+    {
+     "key": "s46",
+     "subject": "an agreement needs the consent of both sides, and prescription",
+     "relation": "is made",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "without consent"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y3",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "de tienpo ynmemorial aca los dichos vaqueros y sus antepasados avian estado y estavan en paçifica posiçion, uso y costunbre de paçer con sus vacas e ganados",
+     "same_as": [
+      "AG-0ce18b933c43"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y3",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "lo qual diz que se avia guardado de mas de sesenta años a esta parte",
+     "same_as": [
+      "AG-717030abb0cc"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "les avian ynpuesto y les ponian cada dia nuevas ynposiçiones sobre ello",
+     "same_as": [
+      "AG-6414189dddbb"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "la justiçia de la Çiana puesta por mano del dicho conde de Luna",
+     "same_as": [
+      "AG-5dfa53068ec8"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "no podian alcançar conplimiento de justiçia",
+     "same_as": [
+      "AG-5dfa53068ec8"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "por ser la justiçia de la Çiana puesta por mano del dicho conde de Luna, no podian alcançar conplimiento de justiçia",
+     "same_as": [
+      "AG-5dfa53068ec8"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y3",
+     "statement": "s7",
+     "stance": "forbids",
+     "words": "que de aqui adelante no se llevasen mas de los çinco maravedis por cada cabeça mayor e un maravedi por la menor",
+     "same_as": [
+      "AG-aadaa5f280ba"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y4",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "avian stado y estavan en posiçion, uso, costunbre de paçer con sus vacas e ganados en el tienpo del verano",
+     "same_as": [
+      "AG-a45ed941d35d"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y4",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "entrar libremente con los dichos ganados en los dichos terminos sin pedir liçençia al dicho conde ni a otra persona alguna",
+     "same_as": [
+      "AG-1313c55ea800"
+     ]
+    },
+    {
+     "key": "c10",
+     "saying": "y4",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "avian puesto ynposiçiones de nuevo en sus ganados contra la dicha costunbre y prescriçion ynmemorial",
+     "same_as": [
+      "AG-9e9d7ac525c9"
+     ]
+    },
+    {
+     "key": "c11",
+     "saying": "y4",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "no lo podiendo llevar ni ser obligados a pagar mas de los çinco maravedis por cada cabeça mayor e un maravedi por cada cabeça menor",
+     "same_as": [
+      "AG-f52ba3cfd1a1"
+     ]
+    },
+    {
+     "key": "c12",
+     "saying": "y4",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "acogian ganados stremeños en los dichos puertos e terminos en perjuizio de sus ganados",
+     "same_as": [
+      "AG-b3dcb13fced8"
+     ]
+    },
+    {
+     "key": "c13",
+     "saying": "y4",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "las quales ynposiçiones heran contra la ley de Toledo que lo suso dicho hablava",
+     "same_as": [
+      "AG-5af2f5599fdb"
+     ]
+    },
+    {
+     "key": "c14",
+     "saying": "y4",
+     "statement": "s7",
+     "stance": "forbids",
+     "words": "ni les llevasen mas de los çinco maravedis por cabeça mayor ni mas de un maravedi por cada cabeça menor",
+     "same_as": [
+      "AG-f6c40e05e749"
+     ]
+    },
+    {
+     "key": "c15",
+     "saying": "y4",
+     "statement": "s47",
+     "stance": "calls_for",
+     "words": "los dexasen gozar de los dichos pastos sin pedir liçençia alguna para ello",
+     "same_as": [
+      "AG-51353b684eb3"
+     ]
+    },
+    {
+     "key": "c16",
+     "saying": "y4",
+     "statement": "s14",
+     "stance": "forbids",
+     "words": "en perjuizio de los dichos vaqueros y de sus ganados no acogiesen ganados stremeños",
+     "same_as": [
+      "AG-a0b79d085645"
+     ]
+    },
+    {
+     "key": "c17",
+     "saying": "y4",
+     "statement": "s13",
+     "stance": "calls_for",
+     "words": "condenase al dicho conde a que restituyese a los dichos sus partes lo que oviese llevado ynjustamente",
+     "same_as": [
+      "AG-ae0dd7aa95bf"
+     ]
+    },
+    {
+     "key": "c18",
+     "saying": "y5",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "los que se llaman vaqueros de Sturias"
+    },
+    {
+     "key": "c19",
+     "saying": "y5",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "en razon de querer entrar a paçer con sus ganados en los mis puertos de la Çiana y otros qualesquier mis puertos",
+     "same_as": [
+      "AG-d60a2388e09a"
+     ]
+    },
+    {
+     "key": "c20",
+     "saying": "y6",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "quellos [que] se llamavan vaqueros"
+    },
+    {
+     "key": "c21",
+     "saying": "y6",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "heran [termino?] en el reyno de Leon e su tierra y señorio del dicho conde, heran suyos propios",
+     "same_as": [
+      "AG-7bee10de9f67"
+     ]
+    },
+    {
+     "key": "c22",
+     "saying": "y6",
+     "statement": "s18",
+     "stance": "denies",
+     "words": "nunca avian tenido derecho de entrar en los dichos terminos de la manera que dizian a paçer con sus ganados al preçio de los çinco maravedis",
+     "same_as": [
+      "AG-b6b6046ee4a6"
+     ]
+    },
+    {
+     "key": "c23",
+     "saying": "y6",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "podia aver tanto tienpo que, segun las cosas [valian] menos que al presente, seria justo preçio del dicho pasto",
+     "same_as": [
+      "AG-d35c5919e393"
+     ]
+    },
+    {
+     "key": "c24",
+     "saying": "y6",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "seria personal e no pasaria a los açesores [sucesores], ni a mas personas se estenderia de aquellas con quien se contratase",
+     "same_as": [
+      "AG-ab8eea66a7a3"
+     ]
+    },
+    {
+     "key": "c25",
+     "saying": "y6",
+     "statement": "s46",
+     "stance": "affirms",
+     "words": "la convençion hera de voluntad e consentimiento de partes fecha, e la prescriçion hera al contrario",
+     "same_as": [
+      "AG-990bae9ea817"
+     ]
+    },
+    {
+     "key": "c26",
+     "saying": "y6",
+     "statement": "s22",
+     "stance": "affirms",
+     "words": "por consentimiento de pueblo y de la mayor parte del e por muchos actos",
+     "same_as": [
+      "AG-7e5b38866228"
+     ]
+    },
+    {
+     "key": "c27",
+     "saying": "y6",
+     "statement": "s23",
+     "stance": "denies",
+     "words": "no hera universidad ni colegio aprovado, ni que toviesen prior ni retor para lo poder ser",
+     "same_as": [
+      "AG-a7cbc8df1a52"
+     ]
+    },
+    {
+     "key": "c28",
+     "saying": "y6",
+     "statement": "s24",
+     "stance": "denies",
+     "words": "tanpoco se podian ayudar como de personas particulares, porque ninguno dellos tenia posiçion vel casi por el tienpo requerido",
+     "same_as": [
+      "AG-e256fc68d05b"
+     ]
+    },
+    {
+     "key": "c29",
+     "saying": "y6",
+     "statement": "s25",
+     "stance": "affirms",
+     "words": "seria con voluntad del dicho conde su parte y de los otros condes sus proçesores en sus tienpos, y sin ganar a sus tierras derecho y posiçion",
+     "same_as": [
+      "AG-aa092a40c6af"
+     ]
+    },
+    {
+     "key": "c30",
+     "saying": "y6",
+     "statement": "s26",
+     "stance": "affirms",
+     "words": "de que resultava que no avia contradiçion donde dizian que avia yntervenido yguala",
+     "same_as": [
+      "AG-33b93a018ff8"
+     ]
+    },
+    {
+     "key": "c31",
+     "saying": "y6",
+     "statement": "s27",
+     "stance": "affirms",
+     "words": "lo hiziesen con animo y entençion de ganar el tal derecho",
+     "same_as": [
+      "AG-d6ab896aef93"
+     ]
+    },
+    {
+     "key": "c32",
+     "saying": "y6",
+     "statement": "s28",
+     "stance": "denies",
+     "words": "los dichos vaqueros no fueran partes para [que] contra voluntad de los dichos condes pudiesen paçer los dichos puertos con sus ganados",
+     "same_as": [
+      "AG-1114fc4da948"
+     ]
+    },
+    {
+     "key": "c33",
+     "saying": "y6",
+     "statement": "s29",
+     "stance": "affirms",
+     "words": "aquella avrian perdido por no uso e contrario fecho, que bastaria segun derecho para la poder perder",
+     "same_as": [
+      "AG-74711dc59c6c"
+     ]
+    },
+    {
+     "key": "c34",
+     "saying": "y6",
+     "statement": "s30",
+     "stance": "affirms",
+     "words": "algunos de los dichos vaqueros en los mismos años los avian arrendado de los arrendadores del dicho conde por el preçio que se ygualavan",
+     "same_as": [
+      "AG-00f5907a5fac"
+     ]
+    },
+    {
+     "key": "c35",
+     "saying": "y6",
+     "statement": "s31",
+     "stance": "denies",
+     "words": "nunca avia puesto, ni se podia dizir aver puesto, nueva ynposiçion",
+     "same_as": [
+      "AG-57f90197eec7"
+     ]
+    },
+    {
+     "key": "c36",
+     "saying": "y6",
+     "statement": "s32",
+     "stance": "affirms",
+     "words": "en la cosa propia cada uno podia poner la condiçion que queria, e se llamava señor della",
+     "same_as": [
+      "AG-28c9fca58820"
+     ]
+    },
+    {
+     "key": "c37",
+     "saying": "y6",
+     "statement": "s33",
+     "stance": "affirms",
+     "words": "las que los señores pusiesen ynjustamente a sus suditos, haziendoles pagar contra su voluntad lo que no les devian",
+     "same_as": [
+      "AG-9fc7b1516c62"
+     ]
+    },
+    {
+     "key": "c38",
+     "saying": "y6",
+     "statement": "s34",
+     "stance": "affirms",
+     "words": "arrendava sus pastos a las personas que mas le querian dar, ansi vaqueros como ovejeros, por el preçio que se convenian",
+     "same_as": [
+      "AG-686656c0e3f7"
+     ]
+    },
+    {
+     "key": "c39",
+     "saying": "y6",
+     "statement": "s35",
+     "stance": "affirms",
+     "words": "ellos tenian libertad de ir cada un año que avian querido a paçer con sus ganados a puertos de otros señores"
+    },
+    {
+     "key": "c40",
+     "saying": "y6",
+     "statement": "s36",
+     "stance": "affirms",
+     "words": "cosa muy ynjusta seria que en contrato de buena fee la una parte estoviese obligada y la otra libre",
+     "same_as": [
+      "AG-83ad35bd279d"
+     ]
+    },
+    {
+     "key": "c41",
+     "saying": "y6",
+     "statement": "s37",
+     "stance": "denies",
+     "words": "no tenian casa ni morada, salvo los canpos y montes",
+     "same_as": [
+      "AG-52eddc139348"
+     ]
+    },
+    {
+     "key": "c42",
+     "saying": "y6",
+     "statement": "s38",
+     "stance": "affirms",
+     "words": "no tenian casa ni morada, salvo los canpos y montes, donde en ynvierno y verano abitavan en sus cavañas con sus mugeres e hijos, sin entrar en poblado",
+     "same_as": [
+      "AG-52eddc139348"
+     ]
+    },
+    {
+     "key": "c43",
+     "saying": "y6",
+     "statement": "s39",
+     "stance": "affirms",
+     "words": "a manera de los de Hegipto, de que yo ni aun sus vezinos se aprovechavan",
+     "same_as": [
+      "AG-45b125d19896"
+     ]
+    },
+    {
+     "key": "c44",
+     "saying": "y6",
+     "statement": "s40",
+     "stance": "denies",
+     "words": "de que yo ni aun sus vezinos se aprovechavan",
+     "same_as": [
+      "AG-45b125d19896"
+     ]
+    },
+    {
+     "key": "c45",
+     "saying": "y6",
+     "statement": "s41",
+     "stance": "affirms",
+     "words": "tales maneras por donde fazian fraude en sus alcavalas e buscavan modos para no las pagar, yendo a ferias francas y otros lugares",
+     "same_as": [
+      "AG-26cdcff7f499"
+     ]
+    },
+    {
+     "key": "c46",
+     "saying": "y6",
+     "statement": "s42",
+     "stance": "affirms",
+     "words": "se andavan a su voluntad de puerto en puerto sin tener asiento alguno",
+     "same_as": [
+      "AG-d26c2d5b6df8"
+     ]
+    },
+    {
+     "key": "c47",
+     "saying": "y6",
+     "statement": "s43",
+     "stance": "denies",
+     "words": "aunque ellos stoviesen mas de asiento, no heran partes, aunque la yguala que dizian mostrasen y toviesen, para ynpedir al dicho conde",
+     "same_as": [
+      "AG-56204efdb58e"
+     ]
+    },
+    {
+     "key": "c48",
+     "saying": "y6",
+     "statement": "s44",
+     "stance": "denies",
+     "words": "el colono o arrendatario no podia hazer cosa en perjuizio del señor della",
+     "same_as": [
+      "AG-e34f9400776f"
+     ]
+    },
+    {
+     "key": "c49",
+     "saying": "y6",
+     "statement": "s45",
+     "stance": "denies",
+     "words": "el que se llamava arrendador la ley no le llamava poseedor",
+     "same_as": [
+      "AG-5b61c4c2a3fd"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y6",
+     "sure": 3,
+     "says_en": "The lawyer sets the vaqueros beside the \"people of Egypt\" so that they look like people without a place, who cannot own a custom",
+     "why_en": "\"a manera de los de Hegipto\""
+    },
+    {
+     "key": "i2",
+     "about": "y6",
+     "sure": 3,
+     "says_en": "He asks of herders what only a town, a guild or a convent has, and turns the lack of it into a lack of right",
+     "why_en": "\"ni que toviesen prior ni retor para lo poder ser\""
+    },
+    {
+     "key": "i3",
+     "about": "y5",
+     "sure": 2,
+     "says_en": "The count does not take the name from them for certain: he says that they give it to themselves",
+     "why_en": "\"los que se llaman vaqueros de Sturias\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-pleitos-13-474c",
+   "passages": [
+    "T-08cafaa31394",
+    "T-37577b77970b",
+    "T-7ba5909100e0",
+    "T-badd9b2de519",
+    "T-fa42d4d7a4b7"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The end of the count's answer and Juan del Otero's reply, May 1527. The count's lawyer says that the vaqueros bring only damage. Juan del Otero turns each charge around: they are sons and residents of those districts, they pay taxes and tithes, the churches need them, and the damage is done by the sheep of the count's lessees.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "De la qual dicha petiçion por el dicho juez se mando dar traslado a las otras partes",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Royal Chancery of Valladolid, which copies the papers of the case, 1557"
+      },
+      {
+       "role": "addressee",
+       "who": "the courts of the kingdom"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "por lo qual pidio al dicho juez declarase a los dichos vaqueros por no partes",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "licenciado de Castro, the count's chief judge, for the count",
+       "id": "P-29e7b71a1157"
+      },
+      {
+       "role": "addressee",
+       "who": "the judge Pedro de Corita",
+       "id": "P-f041d33b33f5"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "tells",
+     "words": "presento antel dicho juez otro scrito en que dixo",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan del Otero, vaquero, for himself and the others",
+       "id": "P-b6312c9f3c5e",
+       "group": "COM.VAQUEIRO"
+      },
+      {
+       "role": "addressee",
+       "who": "the judge Pedro de Corita",
+       "id": "P-f041d33b33f5"
+      }
+     ],
+     "answers": "y2"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "a lessee",
+     "relation": "turns against the lord",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the possession that he holds by lease",
+     "norm": "banned"
+    },
+    {
+     "key": "s2",
+     "subject": "the vaqueros, those of today and those before them,",
+     "relation": "bring to the principality and the places where they live",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "some profit",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s3",
+     "subject": "the vaqueros",
+     "relation": "bring to the land",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "much damage",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "daños"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "the vaqueros",
+     "relation": "let their pigs and other animals, when nobody sees them, into",
+     "kind": "acts",
+     "holds": "often",
+     "object": "their neighbours' grain and grass",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s5",
+     "subject": "the vaqueros",
+     "relation": "buy grain in advance and then sell it at",
+     "kind": "acts",
+     "holds": "often",
+     "object": "high prices",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "greedy",
+       "word": "vendiendolo despues en grandes preçios"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "the vaqueros",
+     "relation": "are to be declared",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "no party to the suit",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s7",
+     "subject": "the vaqueros' right",
+     "relation": "comes from",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "the agreement on five maravedis",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s8",
+     "subject": "the vaqueros' grandparents and forebears",
+     "relation": "had the right to graze by",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "origin, residence, custom or prescription",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s9",
+     "subject": "the vaqueros of today",
+     "relation": "are strangers to",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "those forebears",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "outsider",
+       "word": "stranos"
+      }
+     ]
+    },
+    {
+     "key": "s10",
+     "subject": "the forebears",
+     "relation": "went into the pastures as",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "residents and natives of the districts",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s11",
+     "subject": "the count",
+     "relation": "can rightly call himself",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "lord of Laciana",
+     "subject_ids": [
+      "P-0c647f4fd521"
+     ],
+     "norm": "may"
+    },
+    {
+     "key": "s12",
+     "subject": "freedom of the land",
+     "relation": "goes without saying, and nobody may put on the vaqueros",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "an obstacle or a charge",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s13",
+     "subject": "whoever says that the land is not free",
+     "relation": "has to",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "prove it",
+     "norm": "must"
+    },
+    {
+     "key": "s14",
+     "subject": "the vaqueros",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "vassals of the Crown",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s15",
+     "subject": "the new charge",
+     "relation": "is condemned by",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "common law and the laws of the kingdom"
+    },
+    {
+     "key": "s16",
+     "subject": "the pastures",
+     "relation": "are, once outside sheep come in, enough for",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "all the herds"
+    },
+    {
+     "key": "s17",
+     "subject": "the sheep from outside",
+     "relation": "come smeared with",
+     "kind": "like",
+     "holds": "often",
+     "object": "juniper oil, which the vaqueros' cattle loathe"
+    },
+    {
+     "key": "s18",
+     "subject": "the vaqueros",
+     "relation": "were ill-treated until their beards were plucked, and had taken from them",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "their cattle",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s19",
+     "subject": "the vaqueros",
+     "relation": "were driven out, but did not lose",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "their right, because they took written testimony",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s20",
+     "subject": "a right used only part of the year",
+     "relation": "is lost only after",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "twice twenty years"
+    },
+    {
+     "key": "s21",
+     "subject": "the vaqueros",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "sons and residents of those districts",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s22",
+     "subject": "people",
+     "relation": "received among themselves",
+     "kind": "acts",
+     "holds": "often",
+     "object": "even the Egyptians to whom the vaqueros are compared",
+     "object_group": "COM.GITANO"
+    },
+    {
+     "key": "s23",
+     "subject": "the vaqueros",
+     "relation": "have paid in Laciana and Ribas de Sil, without fraud,",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "all their sales taxes",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s24",
+     "subject": "the vaqueros",
+     "relation": "pay of the tax quota of the district",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "a third",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s25",
+     "subject": "Juan del Otero",
+     "relation": "has admitted that the vaqueros came in as",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "tenants",
+     "subject_ids": [
+      "P-b6312c9f3c5e"
+     ],
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s26",
+     "subject": "the vaqueros",
+     "relation": "bring to all the land where they live",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "many profits",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "useful",
+       "word": "provechos"
+      }
+     ]
+    },
+    {
+     "key": "s27",
+     "subject": "the vaqueros",
+     "relation": "are missing from",
+     "kind": "like",
+     "holds": "for_now",
+     "object": "the districts",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s28",
+     "subject": "the churches",
+     "relation": "have, since the vaqueros are gone,",
+     "kind": "like",
+     "holds": "for_now",
+     "object": "a priest who wants to serve them"
+    },
+    {
+     "key": "s29",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s27",
+     "to": "s28",
+     "to_denied": true
+    },
+    {
+     "key": "s30",
+     "subject": "the vaqueros",
+     "relation": "pay tithe there for the whole household though they stay for",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the lesser part of the year",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s31",
+     "subject": "many towns of Castile",
+     "relation": "live on the vaqueros'",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "meat, cheese and butter",
+     "object_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "useful",
+       "word": "se aprovechavan"
+      }
+     ]
+    },
+    {
+     "key": "s32",
+     "subject": "whoever does wrong",
+     "relation": "can be punished by",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "justice"
+    },
+    {
+     "key": "s33",
+     "subject": "the outside herds",
+     "relation": "harm not only the vaqueros but",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "the residents of the two districts and of Cangas and Somiedo",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s34",
+     "subject": "the outside herds",
+     "relation": "damage, wherever they go in,",
+     "kind": "acts",
+     "holds": "often",
+     "object": "grain and meadows"
+    },
+    {
+     "key": "s35",
+     "subject": "the laws of the Mesta",
+     "relation": "hold in",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "this land"
+    },
+    {
+     "key": "s36",
+     "subject": "the outside herds",
+     "relation": "profit nobody but",
+     "kind": "like",
+     "holds": "for_now",
+     "object": "the count",
+     "object_ids": [
+      "P-0c647f4fd521"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "forbids",
+     "words": "arrendador que queria ynterbertir la posiçion para costituirla contra el señor",
+     "same_as": [
+      "AG-9cc3c9a843c8"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "los dichos vaqueros presentes ni los pasados ningun provecho consiguio dellos el dicho prinçipado ni otra parte donde abitavan, sino muchos daños",
+     "same_as": [
+      "AG-f189197e54ac"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "antes trayan grandes daños e ynconvinientes a la tierra"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "quando no heran vistos, los panes, yervas y cotos de bueis de sus vezinos con puercos y otros ganados que trayan",
+     "same_as": [
+      "AG-c491c3e2e5a1"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "conprando pan ante mano e vendiendolo despues en grandes preçios",
+     "same_as": [
+      "AG-529bbe5c8814"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "declarase a los dichos vaqueros por no partes, e su demanda por ninguna",
+     "same_as": [
+      "AG-a27e03418833"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y3",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "no fundava su derecho por convençion",
+     "same_as": [
+      "AG-930fb5515837"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y3",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "sus aguelos y pasados avian tenido el tal derecho, o por origen o vezidad, o por costunbre o prescriçion",
+     "same_as": [
+      "AG-f95a69a2f721"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y3",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "no heran los de al presente stranos de aquellos",
+     "same_as": [
+      "AG-3e4da4ac69b1"
+     ]
+    },
+    {
+     "key": "c10",
+     "saying": "y3",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "mas presumiase por vezindad y naturaleza de los conçejos",
+     "same_as": [
+      "AG-026ce577af88"
+     ]
+    },
+    {
+     "key": "c11",
+     "saying": "y3",
+     "statement": "s11",
+     "stance": "questions",
+     "words": "ni sabia quel dicho conde de [Luna] justamente se pudiese dizir señor de la Çiana",
+     "same_as": [
+      "AG-7f58309a67d5"
+     ]
+    },
+    {
+     "key": "c12",
+     "saying": "y3",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "la libertad hera de suyo, y en los tales puertos a ellos no se podia poner ynpedimiento ni ynposiçion",
+     "same_as": [
+      "AG-00f1ae6be1a4"
+     ]
+    },
+    {
+     "key": "c13",
+     "saying": "y3",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "a quien quisiese dizir lo contrario seria obligado a provar servidunbre",
+     "same_as": [
+      "AG-0b6ad49f6999"
+     ]
+    },
+    {
+     "key": "c14",
+     "saying": "y3",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "heran vasallos de la corona real",
+     "same_as": [
+      "AG-e1ac1ec5a4b7"
+     ]
+    },
+    {
+     "key": "c15",
+     "saying": "y3",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "era ynposiçion reprovada por derecho comun e por leis destos reynos",
+     "same_as": [
+      "AG-532851221fc3"
+     ]
+    },
+    {
+     "key": "c16",
+     "saying": "y3",
+     "statement": "s16",
+     "stance": "denies",
+     "words": "los pastos no bastavan para todo",
+     "same_as": [
+      "AG-2bcd00b2f138"
+     ]
+    },
+    {
+     "key": "c17",
+     "saying": "y3",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "las ovejas venian untadas con azeite de nebro",
+     "same_as": [
+      "AG-0a22866af371"
+     ]
+    },
+    {
+     "key": "c18",
+     "saying": "y3",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "maltratando fasta pelarles las barbas e tomandoles sus ganados",
+     "same_as": [
+      "AG-348b06cbbe74"
+     ]
+    },
+    {
+     "key": "c19",
+     "saying": "y3",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "aviendo sido spelidos no perdian derecho, porque avian tomado testimonios",
+     "same_as": [
+      "AG-2477793316a1"
+     ]
+    },
+    {
+     "key": "c20",
+     "saying": "y3",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "termino de veinte años duplicados, por ser la causa discontinua",
+     "same_as": [
+      "AG-7dd168611dbc"
+     ]
+    },
+    {
+     "key": "c21",
+     "saying": "y3",
+     "statement": "s21",
+     "stance": "affirms",
+     "words": "heran hijos e [?] vezinos de los dichos conçejos",
+     "same_as": [
+      "AG-0646d370a0fe"
+     ]
+    },
+    {
+     "key": "c22",
+     "saying": "y3",
+     "statement": "s22",
+     "stance": "affirms",
+     "words": "a los geçianos a quien los conparavan reçibian [?] las gentes entre si",
+     "same_as": [
+      "AG-26b1f8b9ae8c"
+     ]
+    },
+    {
+     "key": "c23",
+     "saying": "y3",
+     "statement": "s23",
+     "stance": "affirms",
+     "words": "avian pagado todas las alcavalas e mis [?] de tributo en la dicha Çiana e Ribas de Sil sin fraude",
+     "same_as": [
+      "AG-12b26f9cc111"
+     ]
+    },
+    {
+     "key": "c24",
+     "saying": "y3",
+     "statement": "s24",
+     "stance": "affirms",
+     "words": "pagavan la terçera parte del encabeçamiento",
+     "same_as": [
+      "AG-d6077ca778eb"
+     ]
+    },
+    {
+     "key": "c25",
+     "saying": "y3",
+     "statement": "s25",
+     "stance": "denies",
+     "words": "no avia confesado que los dichos vaqueros ovieran entrado por arrendamiento",
+     "same_as": [
+      "AG-adfc4cafb075"
+     ]
+    },
+    {
+     "key": "c26",
+     "saying": "y3",
+     "statement": "s26",
+     "stance": "affirms",
+     "words": "avia muchos provechos en toda la tierra donde stavan",
+     "same_as": [
+      "AG-744c644b1f0c"
+     ]
+    },
+    {
+     "key": "c27",
+     "saying": "y3",
+     "statement": "s27",
+     "stance": "affirms",
+     "words": "por faltar ellos",
+     "same_as": [
+      "AG-0dda4a663b5a"
+     ]
+    },
+    {
+     "key": "c28",
+     "saying": "y3",
+     "statement": "s28",
+     "stance": "denies",
+     "words": "ya no avia ministro que quisiese servir, y çesava el ofiçio divino",
+     "same_as": [
+      "AG-0dda4a663b5a"
+     ]
+    },
+    {
+     "key": "c29",
+     "saying": "y3",
+     "statement": "s29",
+     "stance": "affirms",
+     "words": "por faltar ellos ya no avia ministro que quisiese servir, y çesava el ofiçio divino",
+     "same_as": [
+      "AG-0dda4a663b5a"
+     ]
+    },
+    {
+     "key": "c30",
+     "saying": "y3",
+     "statement": "s30",
+     "stance": "affirms",
+     "words": "aunque la menor parte del año en los dichos conçejos stoviesen, por solo ello alli dezmavan y pagavan por toda casa",
+     "same_as": [
+      "AG-305b49f986d9"
+     ]
+    },
+    {
+     "key": "c31",
+     "saying": "y3",
+     "statement": "s31",
+     "stance": "affirms",
+     "words": "dellos se aprovechavan muchos pueblos en Castilla de carnes para matar, y de quesos e manteca",
+     "same_as": [
+      "AG-038e1ed35b97"
+     ]
+    },
+    {
+     "key": "c32",
+     "saying": "y3",
+     "statement": "s32",
+     "stance": "affirms",
+     "words": "quien mal lo hiziese, justiçia avia para le castigar",
+     "same_as": [
+      "AG-3bc620c9715a"
+     ]
+    },
+    {
+     "key": "c33",
+     "saying": "y3",
+     "statement": "s33",
+     "stance": "affirms",
+     "words": "no solamente ellos pero los moradores de los dichos dos conçejos e de los de Cangas y Somiedo",
+     "same_as": [
+      "AG-69f209d3c8a2"
+     ]
+    },
+    {
+     "key": "c34",
+     "saying": "y3",
+     "statement": "s34",
+     "stance": "affirms",
+     "words": "con sus cavañas dañavan panes y prados por doquiera que entrasen",
+     "same_as": [
+      "AG-13ce92e93ec2"
+     ]
+    },
+    {
+     "key": "c35",
+     "saying": "y3",
+     "statement": "s35",
+     "stance": "denies",
+     "words": "las leis de mestas e cañadas fueron locales, a estas partes no se entendian",
+     "same_as": [
+      "AG-3fe82507b751"
+     ]
+    },
+    {
+     "key": "c36",
+     "saying": "y3",
+     "statement": "s36",
+     "stance": "affirms",
+     "words": "salvo por el provecho del dicho conde en particular",
+     "same_as": [
+      "AG-b9cfe299b72c"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y3",
+     "sure": 2,
+     "says_en": "He does not defend the \"Egyptians\". He uses them as the lower case: if even they were received, the vaqueros all the more",
+     "why_en": "\"a los geçianos a quien los conparavan\""
+    },
+    {
+     "key": "i2",
+     "about": "y3",
+     "sure": 3,
+     "says_en": "He answers the charge of being homeless by turning it on the sheep that come from outside",
+     "why_en": "\"por doquiera que entrasen\""
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y3",
+     "what_en": "many words of the reply",
+     "mark": "illegible",
+     "note_en": "The right side of image 10 is hard to read, so parts of these reasons are missing."
+    }
+   ]
+  },
+  {
+   "key": "dichos-pleitos-13-474d",
+   "passages": [
+    "T-12e9dcc507ab",
+    "T-3e7fbf783295",
+    "T-4178cc849060",
+    "T-48bd35f7262e",
+    "T-540639bf5e37",
+    "T-54a734b4c531",
+    "T-8d6998adc8fa",
+    "T-980ab9622cbb",
+    "T-9905203fa7d8",
+    "T-acb0c0ac6603",
+    "T-ba4f8343cbf4",
+    "T-d31a38fbea9f",
+    "T-de01362fca63",
+    "T-f6ab79ef75b1",
+    "T-fbbd80599a5d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The judge Corita's ruling, June and July 1527. The count is owner and may rent to whom he likes. But the vaqueros who used to go in may still do so at the old price, if the judge names them, and only with their own cattle. Whoever misses one year loses the right. A custom of all becomes a list of names.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "sobre ello fue el dicho pleito concluso",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Royal Chancery of Valladolid, which copies the papers of the case, 1557"
+      },
+      {
+       "role": "addressee",
+       "who": "the courts of the kingdom"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "orders",
+     "words": "estas tales no las suspendais, salvo hazer la ynformaçion",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Council, for the king, 8 June 1527"
+      },
+      {
+       "role": "addressee",
+       "who": "the judge Pedro de Corita",
+       "id": "P-f041d33b33f5"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y2",
+     "force": "requests",
+     "words": "nos hizo relaçion por su petiçion diziendo quel y sus antepasados acostunbravan arrendar",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the count of Luna, to the king",
+       "id": "P-0c647f4fd521"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y1",
+     "force": "orders",
+     "words": "declaro y declaro el dicho señor conde, de por si e por sus proçesores, estar en posiçion",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "licenciado Pedro de Corita, Cangas, 21 June 1527",
+       "id": "P-f041d33b33f5"
+      },
+      {
+       "role": "addressee",
+       "who": "the count of Luna and the vaqueros",
+       "id": "P-0c647f4fd521",
+       "group": "COM.VAQUEIRO"
+      }
+     ]
+    },
+    {
+     "key": "y5",
+     "inside": "y1",
+     "force": "orders",
+     "words": "declarava y declaro, conforme a ella y a las condiçiones e aditamentos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "licenciado Pedro de Corita, Cangas, 28 June 1527",
+       "id": "P-f041d33b33f5"
+      },
+      {
+       "role": "addressee",
+       "who": "the count of Luna and the vaqueros",
+       "id": "P-0c647f4fd521",
+       "group": "COM.VAQUEIRO"
+      }
+     ]
+    },
+    {
+     "key": "y6",
+     "inside": "y1",
+     "force": "tells",
+     "words": "dixeron que, para mejor poder determinar los pastos y terminos quelos dichos vaqueros avian menester",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Menén Lana and Juan Martínez de Arduña, chosen to mark the land, 2 July 1527",
+       "id": "P-3b18997ca85f"
+      },
+      {
+       "role": "addressee",
+       "who": "the vaqueros",
+       "group": "COM.VAQUEIRO"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the count and his forebears",
+     "relation": "have rented out the pastures of Laciana and Ribas de Sil for",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "more than forty years",
+     "subject_ids": [
+      "P-0c647f4fd521"
+     ],
+     "amount": "40"
+    },
+    {
+     "key": "s2",
+     "subject": "the judge",
+     "relation": "decides",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the suit",
+     "subject_ids": [
+      "P-f041d33b33f5"
+     ],
+     "norm": "banned"
+    },
+    {
+     "key": "s3",
+     "subject": "the judge",
+     "relation": "suspends charges held by privilege, from time out of mind or for",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "forty years",
+     "subject_ids": [
+      "P-f041d33b33f5"
+     ],
+     "norm": "banned"
+    },
+    {
+     "key": "s4",
+     "subject": "the count",
+     "relation": "rents out the pastures, as his own, to",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "whom he likes",
+     "subject_ids": [
+      "P-0c647f4fd521"
+     ],
+     "norm": "may"
+    },
+    {
+     "key": "s5",
+     "subject": "the count",
+     "relation": "brings in",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the sheep and cattle that he likes",
+     "subject_ids": [
+      "P-0c647f4fd521"
+     ],
+     "norm": "may"
+    },
+    {
+     "key": "s6",
+     "subject": "the vaqueros",
+     "relation": "were thrown out by force, complained and were not",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "heard",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s7",
+     "subject": "some vaqueros of Asturias",
+     "relation": "go in and graze by the old custom, without",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "any obstacle",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "may"
+    },
+    {
+     "key": "s8",
+     "subject": "those who go in",
+     "relation": "bring more than",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "their own cattle",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "banned"
+    },
+    {
+     "key": "s9",
+     "subject": "a vaquero",
+     "relation": "stays away for",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "one year",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s10",
+     "subject": "that vaquero",
+     "relation": "loses",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "the right",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s11",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s9",
+     "to": "s10"
+    },
+    {
+     "key": "s12",
+     "subject": "vaqueros who have taken leases of those pastures",
+     "relation": "share in",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the ruling",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s13",
+     "subject": "what concerns the other vaqueros",
+     "relation": "is sent, without harm to their right, to",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the king",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s14",
+     "subject": "about two dozen vaqueros, named one by one,",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "those who may go in",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s15",
+     "subject": "Juan Antón, vaquero,",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "a shrewd man who knows the pastures",
+     "subject_ids": [
+      "P-c12a5e9f733e"
+     ],
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "clever",
+       "word": "astuto"
+      }
+     ]
+    },
+    {
+     "key": "s16",
+     "subject": "some vaqueros of Asturias",
+     "relation": "have been used, since time out of mind, to go and graze for",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "five maravedis and one maravedi a head",
+     "subject_group": "COM.VAQUEIRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y3",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "quel y sus antepasados acostunbravan arrendar los puertos de la Çiana e Ribas de Sil a las personas",
+     "same_as": [
+      "AG-29854e5619be"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y3",
+     "statement": "s2",
+     "stance": "forbids",
+     "words": "nos suplico vos mandasemos que no sentençieis el dicho pleito",
+     "same_as": [
+      "AG-e12d9cbdfe44"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "forbids",
+     "words": "o por espaçio de quarenta años han stado en posiçion de se coger, estas tales no las suspendais",
+     "same_as": [
+      "AG-af4641b466e6"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y4",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "poder arrendar como suyos a las personas que quisiesen",
+     "same_as": [
+      "AG-ab640f41ea66"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y4",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "en quanto al meter ovejas y ganados que quisiere, ansimismo declarava poderlo hazer libremente",
+     "same_as": [
+      "AG-56f0a4f16eba"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "pareçe aver sido forçiblemente hechados de los dichos puertos e averse reclamado y no aver sido oydos",
+     "same_as": [
+      "AG-b1be5374be74"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y4",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "paçer con sus ganados en los dichos puertos conforme a la dicha costunbre, e sobre ello no les poder ser puesto ningun ynpedimiento alguno",
+     "same_as": [
+      "AG-f8fc199c520d"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y4",
+     "statement": "s8",
+     "stance": "forbids",
+     "words": "no metan en los dichos puertos, los que ansi ovieren de entrar, mas de sus propios ganados",
+     "same_as": [
+      "AG-245180d8630f"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y4",
+     "statement": "s9",
+     "stance": "conditional",
+     "words": "quel que dexare de ir un año",
+     "same_as": [
+      "AG-66ef14e1b6bc"
+     ]
+    },
+    {
+     "key": "c10",
+     "saying": "y4",
+     "statement": "s11",
+     "stance": "calls_for",
+     "words": "quel que dexare de ir un año aya caido de su derecho",
+     "same_as": [
+      "AG-66ef14e1b6bc"
+     ]
+    },
+    {
+     "key": "c11",
+     "saying": "y4",
+     "statement": "s10",
+     "stance": "calls_for",
+     "words": "aya caido de su derecho",
+     "same_as": [
+      "AG-66ef14e1b6bc"
+     ]
+    },
+    {
+     "key": "c12",
+     "saying": "y4",
+     "statement": "s12",
+     "stance": "denies",
+     "words": "con tanto que no sean [?] de los que aya[n] fecho arrendamientos por los dichos pastos",
+     "same_as": [
+      "AG-067f5d9c4717"
+     ]
+    },
+    {
+     "key": "c13",
+     "saying": "y4",
+     "statement": "s13",
+     "stance": "calls_for",
+     "words": "en quanto a todo lo otro de los otros vaqueros, ansi declarados en los dichos poderes como no declarados, sin perjuizio de su derecho, lo remitia y remitio a sus magestades",
+     "same_as": [
+      "AG-b3e7cec282b6"
+     ]
+    },
+    {
+     "key": "c14",
+     "saying": "y5",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "los vaqueros que avian de entrar e avia[n] uso y costunbre en los puertos de la Çiana"
+    },
+    {
+     "key": "c15",
+     "saying": "y6",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "hera honbre astuto e ynformado de los puertos e pastos dellos"
+    },
+    {
+     "key": "c16",
+     "saying": "y4",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "avian stado en costunbre de ir a paçer a los puertos del conçejo de la Çiana, dando çinco maravedis por cada cabeça mayor",
+     "same_as": [
+      "AG-1f5a20b503ae"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y4",
+     "sure": 3,
+     "says_en": "A custom that was said to belong to all vaqueros becomes a permit for the persons on a list, and it can run out",
+     "why_en": "\"quel que dexare de ir un año aya caido de su derecho\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-pleitos-13-474e",
+   "passages": [
+    "T-02f73929b564",
+    "T-5fbe8ea2e448"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The appeal before the Council. For the vaqueros: the right belongs to all of them, for being vaqueros and owners of herds, and what they signed they signed out of fear. For the new count: they were tenants, they knew it, they are \"separate persons\" and the low price was a favour done to honour them.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "De todo lo qual por parte del dicho conde de Luna fue apelado",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Royal Chancery of Valladolid, which copies the papers of the case, 1557"
+      },
+      {
+       "role": "addressee",
+       "who": "the courts of the kingdom"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "orders",
+     "words": "Yo el liçençiado Pedro de Corita, juez de comision de sus magestades entre los vaqueros de las Asturias",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "licenciado Pedro de Corita, Cangas, 2 July 1527",
+       "id": "P-f041d33b33f5"
+      },
+      {
+       "role": "addressee",
+       "who": "Francisco de Peñaranda, constable",
+       "id": "P-1c8a50aac722"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "requests",
+     "words": "presento una petiçion en que dixo que, por mi mandado ver e examinar el proçeso",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Suero de Canero, for Alonso Boto, Pedro Boto and the other vaqueros",
+       "id": "P-154e15fe7730",
+       "group": "COM.VAQUEIRO"
+      },
+      {
+       "role": "addressee",
+       "who": "the Council"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y1",
+     "force": "requests",
+     "words": "presento ante ellos una petiçion, en que dixo que de la sentençia dada",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Francisco Pérez, for the new count Claudio Fernández de Quiñones"
+      },
+      {
+       "role": "addressee",
+       "who": "the Council"
+      }
+     ],
+     "answers": "y3"
+    },
+    {
+     "key": "y5",
+     "inside": "y1",
+     "force": "requests",
+     "words": "en respuesta della presento otra petiçion",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Rui Díaz, for the vaqueros",
+       "group": "COM.VAQUEIRO"
+      },
+      {
+       "role": "addressee",
+       "who": "the Council"
+      }
+     ],
+     "answers": "y4"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "anybody",
+     "relation": "disturbs in their grazing",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the named vaqueros",
+     "object_group": "COM.VAQUEIRO",
+     "norm": "banned"
+    },
+    {
+     "key": "s2",
+     "subject": "those who have the right to go in",
+     "relation": "are only",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "those whom the judge names after inquiry",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s3",
+     "subject": "the ruling, where it favours the vaqueros,",
+     "relation": "is just and open to",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "no appeal",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s4",
+     "subject": "the vaqueros",
+     "relation": "have, as vaqueros, since time out of mind, a right to",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "graze freely with their herds",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "may"
+    },
+    {
+     "key": "s5",
+     "subject": "the vaqueros",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "owners of herds",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s6",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s5",
+     "to": "s4"
+    },
+    {
+     "key": "s7",
+     "subject": "all the vaqueros",
+     "relation": "graze, with no difference of persons or places and no limit, in",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the pastures",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "may"
+    },
+    {
+     "key": "s8",
+     "subject": "some vaqueros",
+     "relation": "took leases out of fear and under",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the force of the count and his agents",
+     "object_ids": [
+      "P-0c647f4fd521"
+     ],
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "fearful",
+       "word": "temor"
+      }
+     ]
+    },
+    {
+     "key": "s9",
+     "subject": "the vaqueros' attorney",
+     "relation": "had his beard plucked by",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the count's men",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s10",
+     "subject": "the vaqueros",
+     "relation": "were threatened, arrested and ill-treated by",
+     "kind": "undergoes",
+     "holds": "often",
+     "object": "the count's men",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s11",
+     "subject": "in dealings between a lord and his vassals",
+     "relation": "the law always presumes",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "force and fear",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s12",
+     "subject": "the vaqueros",
+     "relation": "lost by some years of leases",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "the right gained in time out of mind",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s13",
+     "subject": "the pastures",
+     "relation": "are too small even for",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "the vaqueros' own cattle",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s14",
+     "subject": "the older leases",
+     "relation": "only farmed out the old rate, and so confirm",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "the custom"
+    },
+    {
+     "key": "s15",
+     "subject": "the count's side",
+     "relation": "made in the last fifteen years, to the harm of the vaqueros,",
+     "kind": "acts",
+     "holds": "often",
+     "object": "leases of another kind",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s16",
+     "subject": "all the vaqueros, present and future,",
+     "relation": "graze freely, at the old price, in",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the pastures",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "may"
+    },
+    {
+     "key": "s17",
+     "subject": "the count or his people",
+     "relation": "disturb the vaqueros or bring in",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "herds from outside",
+     "object_group": "COM.VAQUEIRO",
+     "norm": "banned"
+    },
+    {
+     "key": "s18",
+     "subject": "the vaqueros",
+     "relation": "have, against the count's will, a right to",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "graze in his pastures",
+     "object_ids": [
+      "P-a0957c5b0f7f"
+     ],
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s19",
+     "subject": "the vaqueros",
+     "relation": "grazed there, if they did, as tenants and for",
+     "kind": "acts",
+     "holds": "often",
+     "object": "a fixed price",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s20",
+     "subject": "five maravedis",
+     "relation": "was at that time",
+     "kind": "like",
+     "holds": "once",
+     "object": "the fair price"
+    },
+    {
+     "key": "s21",
+     "subject": "the count",
+     "relation": "has to rent at that price, or to",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the vaqueros",
+     "subject_ids": [
+      "P-a0957c5b0f7f"
+     ],
+     "object_group": "COM.VAQUEIRO",
+     "norm": "must"
+    },
+    {
+     "key": "s22",
+     "subject": "the vaqueros",
+     "relation": "meant to gain, by using it,",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "a right",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s23",
+     "subject": "the vaqueros",
+     "relation": "took themselves to be",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "tenants and no more",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s24",
+     "subject": "the vaqueros",
+     "relation": "paid at other times",
+     "kind": "acts",
+     "holds": "often",
+     "object": "more",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s25",
+     "subject": "the vaqueros",
+     "relation": "stopped going to graze",
+     "kind": "acts",
+     "holds": "often",
+     "object": "whenever they wished",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s26",
+     "subject": "the vaqueros who went there",
+     "relation": "were as many as",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "the judge declared",
+     "object_ids": [
+      "P-f041d33b33f5"
+     ],
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s27",
+     "subject": "the vaqueros",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "separate persons",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s28",
+     "subject": "the vaqueros",
+     "relation": "stand for",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "a corporation",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s29",
+     "subject": "the counts",
+     "relation": "used against the vaqueros",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the force that is alleged",
+     "subject_ids": [
+      "P-0c647f4fd521"
+     ],
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s30",
+     "subject": "the count",
+     "relation": "brings in what cattle he likes, for the pastures are",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "his",
+     "subject_ids": [
+      "P-a0957c5b0f7f"
+     ],
+     "norm": "may"
+    },
+    {
+     "key": "s31",
+     "subject": "the count",
+     "relation": "has to rent the grass at those prices to",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the persons on the list",
+     "subject_ids": [
+      "P-a0957c5b0f7f"
+     ],
+     "object_group": "COM.VAQUEIRO",
+     "norm": "must"
+    },
+    {
+     "key": "s32",
+     "subject": "the vaqueros",
+     "relation": "have always recognised as lord of the pastures",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the count",
+     "object_ids": [
+      "P-0c647f4fd521"
+     ],
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s33",
+     "subject": "the count and his agents",
+     "relation": "rented to the vaqueros at a low price in order to do them",
+     "kind": "acts",
+     "holds": "often",
+     "object": "honour",
+     "subject_ids": [
+      "P-0c647f4fd521"
+     ],
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s34",
+     "subject": "the vaqueros",
+     "relation": "felt bound to graze in",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "those pastures and no others",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s35",
+     "subject": "the count",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "lord of the pastures",
+     "subject_ids": [
+      "P-a0957c5b0f7f"
+     ]
+    },
+    {
+     "key": "s36",
+     "subject": "the pastures",
+     "relation": "belong to the council of Laciana and to",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "the vaqueros",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s37",
+     "subject": "the custom",
+     "relation": "belongs to all vaqueros and herd owners, past and to come, as",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "a body",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s38",
+     "subject": "the count",
+     "relation": "disturbed the vaqueros' right only by",
+     "kind": "acts",
+     "holds": "often",
+     "object": "force",
+     "subject_ids": [
+      "P-0c647f4fd521"
+     ],
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s39",
+     "subject": "the five maravedis",
+     "relation": "were",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "rent under a lease"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "forbids",
+     "words": "anparo y defiendo a los dichos vaqueros, y a cada uno dellos, que de aqui adelante no les sea perturbado el pasto",
+     "same_as": [
+      "AG-2fc3f4749815"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "aquellos que tenian derecho de entrar [heran] aquellos que yo declarase avido sobre ello mi ynformaçion",
+     "same_as": [
+      "AG-b948d854e6b8"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "que en quanto heran en favor de los dichos sus partes heran justas y dellas no avia lugar apelaçion",
+     "same_as": [
+      "AG-800f173c0607"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "los dichos sus partes tenian derecho, [e] uso, costunbre ynmemorial, como vaqueros, de paçer con sus ganados mayores y menores libremente",
+     "same_as": [
+      "AG-0845dec408c7"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "por ser señores de ganados",
+     "same_as": [
+      "AG-ca0259f3a3b9"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "la qual costunbre y derecho tenia[n] por ser señores de ganados",
+     "same_as": [
+      "AG-ca0259f3a3b9"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y3",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "no haziendo diferençia de personas ni de terminos, e sin les poner pena ni limite",
+     "same_as": [
+      "AG-00e1d58dd113"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y3",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "por fuerça que el dicho conde y sus fatores avian fecho a los dichos vaqueros sobre ello, e contra voluntad de los vaqueros e por temor",
+     "same_as": [
+      "AG-0d1a5384025d"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y3",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "aun le avian pelado las barbas al procurador de los dichos vaqueros"
+    },
+    {
+     "key": "c10",
+     "saying": "y3",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "le avian pelado las barbas al procurador de los dichos vaqueros, e les avian amenazado y les avian prendido e maltratado",
+     "same_as": [
+      "AG-28e7f14bdd9b"
+     ]
+    },
+    {
+     "key": "c11",
+     "saying": "y3",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "por ser entre señor y vasallos, sienpre se presumia fuerça y miedo en los tales casos",
+     "same_as": [
+      "AG-e2349c7cedff"
+     ]
+    },
+    {
+     "key": "c12",
+     "saying": "y3",
+     "statement": "s12",
+     "stance": "denies",
+     "words": "no se perdio el derecho que tenia[n] adquirido por el tienpo ynmemorial",
+     "same_as": [
+      "AG-9905a134a1c9"
+     ]
+    },
+    {
+     "key": "c13",
+     "saying": "y3",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "los dichos terminos heran pequeños [e] no abastavan para se apaçentar en ellos los ganados de los dichos sus partes",
+     "same_as": [
+      "AG-fc5d4a228f27"
+     ]
+    },
+    {
+     "key": "c14",
+     "saying": "y3",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "lo suso dicho hera en confirmaçion de la posiçion e costunbre memorial",
+     "same_as": [
+      "AG-a0ee870d2e77"
+     ]
+    },
+    {
+     "key": "c15",
+     "saying": "y3",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "avian fecho otros arrendamientos de otra calidad, arrendando los dichos pastos en daño de los dichos vaqueros, aquello hera de lo que sus partes se quexavan",
+     "same_as": [
+      "AG-ba60a713dbf1"
+     ]
+    },
+    {
+     "key": "c16",
+     "saying": "y3",
+     "statement": "s16",
+     "stance": "calls_for",
+     "words": "todos los dichos vaqueros que al presente heran o fuesen de alli adelante pudiesen libremente paçer con sus ganados",
+     "same_as": [
+      "AG-698859d9a8b0"
+     ]
+    },
+    {
+     "key": "c17",
+     "saying": "y3",
+     "statement": "s17",
+     "stance": "forbids",
+     "words": "ni metiese ganados de fuera parte en perjuizio de los dichos sus partes, so graves penas",
+     "same_as": [
+      "AG-4b21f00d31fe"
+     ]
+    },
+    {
+     "key": "c18",
+     "saying": "y4",
+     "statement": "s18",
+     "stance": "denies",
+     "words": "no tenian derecho de paçer en los puertos del dicho conde contra su voluntad",
+     "same_as": [
+      "AG-8842abe22a56"
+     ]
+    },
+    {
+     "key": "c19",
+     "saying": "y4",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "si algunas vezes en ellos avia[n] paçido, fue por arrendamiento e por preçio señalado",
+     "same_as": [
+      "AG-37035ff498c9"
+     ]
+    },
+    {
+     "key": "c20",
+     "saying": "y4",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "entonçes hera su preçio justo los çinco maravedis que por cada cabeça mayor",
+     "same_as": [
+      "AG-340279cb0176"
+     ]
+    },
+    {
+     "key": "c21",
+     "saying": "y4",
+     "statement": "s21",
+     "stance": "denies",
+     "words": "no hera obligado de darlos por arrendamiento por aquel preçio ni a los vaqueros",
+     "same_as": [
+      "AG-b73a21cb437d"
+     ]
+    },
+    {
+     "key": "c22",
+     "saying": "y4",
+     "statement": "s22",
+     "stance": "denies",
+     "words": "nunca tovieron yntento de el quirillo [adquirirlo] por prescriçion; sinple se tovieron por arrendadores",
+     "same_as": [
+      "AG-4517034ce693"
+     ]
+    },
+    {
+     "key": "c23",
+     "saying": "y4",
+     "statement": "s23",
+     "stance": "affirms",
+     "words": "sinple se tovieron por arrendadores",
+     "same_as": [
+      "AG-4517034ce693"
+     ]
+    },
+    {
+     "key": "c24",
+     "saying": "y4",
+     "statement": "s24",
+     "stance": "affirms",
+     "words": "otras vezes pagavan mas, segun pareçia por la provança",
+     "same_as": [
+      "AG-9fb7182b05e5"
+     ]
+    },
+    {
+     "key": "c25",
+     "saying": "y4",
+     "statement": "s25",
+     "stance": "affirms",
+     "words": "dexavan de ir a paçer quando querian",
+     "same_as": [
+      "AG-181643dac9d2"
+     ]
+    },
+    {
+     "key": "c26",
+     "saying": "y4",
+     "statement": "s26",
+     "stance": "denies",
+     "words": "no heran tantos como el dicho liçençiado Corita avia declarado",
+     "same_as": [
+      "AG-22cb0dcad6ea"
+     ]
+    },
+    {
+     "key": "c27",
+     "saying": "y4",
+     "statement": "s27",
+     "stance": "affirms",
+     "words": "heran personas diversas",
+     "same_as": [
+      "AG-2dbc81dcb9f6"
+     ]
+    },
+    {
+     "key": "c28",
+     "saying": "y4",
+     "statement": "s28",
+     "stance": "denies",
+     "words": "porque heran personas diversas y no representavan universidad; cada uno arrendara por si como tal estava",
+     "same_as": [
+      "AG-2dbc81dcb9f6"
+     ]
+    },
+    {
+     "key": "c29",
+     "saying": "y4",
+     "statement": "s29",
+     "stance": "denies",
+     "words": "no avian fecho las fuerças que en contrario se dizian, porque justamente pudiera[n] ynpedir que contra su voluntad entrasen en los puertos",
+     "same_as": [
+      "AG-405ba4660f56"
+     ]
+    },
+    {
+     "key": "c30",
+     "saying": "y4",
+     "statement": "s30",
+     "stance": "affirms",
+     "words": "podia meter en ellos el ganado que quisiese, porque heran suyos",
+     "same_as": [
+      "AG-605aa69d8c11"
+     ]
+    },
+    {
+     "key": "c31",
+     "saying": "y4",
+     "statement": "s31",
+     "stance": "denies",
+     "words": "sin que fuese obligado a [ar]rendar las dichas hiervas de los dichos puertos por los dichos preçios a las personas declaradas",
+     "same_as": [
+      "AG-c267e75fa57d"
+     ]
+    },
+    {
+     "key": "c32",
+     "saying": "y4",
+     "statement": "s32",
+     "stance": "affirms",
+     "words": "sienpre reconoçieron al dicho conde por señor dello",
+     "same_as": [
+      "AG-6f4e5c1020b2"
+     ]
+    },
+    {
+     "key": "c33",
+     "saying": "y4",
+     "statement": "s33",
+     "stance": "affirms",
+     "words": "por hazerles honrra los arrendavan el e sus fatores en poco preçio",
+     "same_as": [
+      "AG-68ab56e8038a"
+     ]
+    },
+    {
+     "key": "c34",
+     "saying": "y4",
+     "statement": "s34",
+     "stance": "denies",
+     "words": "ni los tales vaqueros se tenia[n] por obligados de paçer en aquellos puertos, y no en otros",
+     "same_as": [
+      "AG-de40e12aa71c"
+     ]
+    },
+    {
+     "key": "c35",
+     "saying": "y5",
+     "statement": "s35",
+     "stance": "denies",
+     "words": "quel dicho conde no hera señor de los dichos puertos"
+    },
+    {
+     "key": "c36",
+     "saying": "y5",
+     "statement": "s36",
+     "stance": "affirms",
+     "words": "no hera señor de los dichos puertos, que heran del conçejo de la Çiana e de los vaqueros",
+     "same_as": [
+      "AG-430bbe348291"
+     ]
+    },
+    {
+     "key": "c37",
+     "saying": "y5",
+     "statement": "s37",
+     "stance": "affirms",
+     "words": "hera general para todos los vaqueros e señores de ganados que avia avido y oviese en el dicho conçejo e en el dicho prinçipado de Esturias, por via de universidad",
+     "same_as": [
+      "AG-77093ae8abfd"
+     ]
+    },
+    {
+     "key": "c38",
+     "saying": "y5",
+     "statement": "s38",
+     "stance": "affirms",
+     "words": "perturbar a sus partes su derecho avia sido todo por fuerça, como estava provado",
+     "same_as": [
+      "AG-05ab7350e79c"
+     ]
+    },
+    {
+     "key": "c39",
+     "saying": "y5",
+     "statement": "s39",
+     "stance": "denies",
+     "words": "no se entendia dezir que los çinco maravedis por la caveça mayor [e] un maravedi por la menor fuese por arrendamiento",
+     "same_as": [
+      "AG-3b7d1adeca75"
+     ]
+    },
+    {
+     "key": "c40",
+     "saying": "y3",
+     "statement": "s30",
+     "stance": "denies",
+     "words": "el dicho conde no podia meter en los dichos terminos ovejas de stremo ni otras ganados de fuera",
+     "same_as": [
+      "AG-9251c80f384b"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y4",
+     "sure": 3,
+     "says_en": "The whole quarrel turns on whether the vaqueros are one people or many tenants. The count needs them to be many",
+     "why_en": "\"no representavan universidad\""
+    },
+    {
+     "key": "i2",
+     "about": "y4",
+     "sure": 2,
+     "says_en": "He speaks of the vaqueros' own mind, which nobody has asked them about, and makes it an argument against them",
+     "why_en": "\"sinple se tovieron por arrendadores\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-pleitos-13-474f",
+   "passages": [
+    "T-0197b830b2a5",
+    "T-169daa9857e4",
+    "T-1a19f9269a74",
+    "T-413dc2c5c2df",
+    "T-484f8e964da4",
+    "T-599efb002a6d",
+    "T-696cea3c794d",
+    "T-7a5483e95932",
+    "T-8943cf443913",
+    "T-8cf748a91f08",
+    "T-e7fbca53d5d2",
+    "T-e8870efba174",
+    "T-f128444fe96c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The widows and orphans, 1531 to 1537. The vaqueros on the list die, and the count's officers take the cattle of their widows. They hold a son's cows until he swears never to use the ruling, and jail men until they swear to pay more. The officers answer that the permit was for the dead man alone.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "la dicha carta e provision suso yncorporada",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Royal Chancery of Valladolid, which copies the papers of the case, 1557"
+      },
+      {
+       "role": "addressee",
+       "who": "the courts of the kingdom"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "orders",
+     "words": "porque vos mandamos que luego que con ella fuerdes requerido veais lo suso dicho",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Council, for the king, Ávila, September 1531"
+      },
+      {
+       "role": "addressee",
+       "who": "the governor of Asturias and the chief judge of Cangas and Tineo"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y2",
+     "force": "requests",
+     "words": "diziendo quel liçençiado Corrita, nuestro juez de stancos e ynposiçiones",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Alonso del Río, vaquero, for himself, for the widow Domenja and her children and for the other vaqueros",
+       "id": "P-1c502f6efb60",
+       "group": "COM.VAQUEIRO"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y1",
+     "force": "tells",
+     "words": "presento ante el dicho alcalde mayor un scrito de acusaçion",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pedro Arduña, for the vaqueros, Cangas, 1537",
+       "id": "P-a574f693916c",
+       "group": "COM.VAQUEIRO"
+      },
+      {
+       "role": "addressee",
+       "who": "the chief judge Gaspar de Magallanes",
+       "id": "P-a186b3f831c4"
+      }
+     ]
+    },
+    {
+     "key": "y5",
+     "inside": "y4",
+     "force": "tells",
+     "words": "avia respondido que no queria",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Fernán Buelta, judge of Laciana for the count, to those who asked for the cows",
+       "id": "P-310ae1fc47bb"
+      },
+      {
+       "role": "addressee",
+       "who": "the vaqueros",
+       "group": "COM.VAQUEIRO"
+      }
+     ]
+    },
+    {
+     "key": "y6",
+     "inside": "y1",
+     "force": "tells",
+     "words": "presentaron ante el dicho alcalde mayor un scrito en respuesta de la dicha acusaçion",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Fernán Buelta, Gonzalo de Lorca and Hernán García, for themselves and the count",
+       "id": "P-310ae1fc47bb"
+      },
+      {
+       "role": "addressee",
+       "who": "the chief judge Gaspar de Magallanes",
+       "id": "P-a186b3f831c4"
+      }
+     ],
+     "answers": "y4"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the chief judge of Cangas",
+     "relation": "keeps and carries out, while the suit lasts,",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "Corita's ruling",
+     "norm": "must"
+    },
+    {
+     "key": "s2",
+     "subject": "Domenja, a widow, and her orphan children",
+     "relation": "are not allowed",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "what the ruling gave her husband",
+     "subject_ids": [
+      "P-cc4e4d2cd762"
+     ],
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s3",
+     "subject": "Domenja",
+     "relation": "is asked, where her husband paid five maravedis a head, for",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "more than three reales",
+     "subject_ids": [
+      "P-cc4e4d2cd762"
+     ],
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s4",
+     "subject": "the children and the widows, while they stay widows,",
+     "relation": "enjoy",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the freedom of the fathers",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "may"
+    },
+    {
+     "key": "s5",
+     "subject": "the vaqueros",
+     "relation": "were given by Corita's ruling",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the right to graze freely in Laciana",
+     "object_ids": [
+      "P-f041d33b33f5"
+     ],
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s6",
+     "subject": "Domenja and her children",
+     "relation": "had taken from them by the count's men",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "eight cows",
+     "subject_ids": [
+      "P-cc4e4d2cd762"
+     ],
+     "subject_group": "COM.VAQUEIRO",
+     "amount": "8"
+    },
+    {
+     "key": "s7",
+     "subject": "Fernán Buelta",
+     "relation": "can do",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "anything but what the count orders",
+     "subject_ids": [
+      "P-310ae1fc47bb"
+     ],
+     "object_ids": [
+      "P-a0957c5b0f7f"
+     ],
+     "norm": "can"
+    },
+    {
+     "key": "s8",
+     "subject": "Pedro Rulio",
+     "relation": "had to swear, to have his two cows back, that he would never use",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the ruling",
+     "subject_ids": [
+      "P-c9212d3b196b"
+     ],
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s9",
+     "subject": "each vaquero",
+     "relation": "pays by custom, for sales tax and other dues,",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "two hundred and fifty maravedis",
+     "subject_group": "COM.VAQUEIRO",
+     "amount": "250"
+    },
+    {
+     "key": "s10",
+     "subject": "the vaqueros of the ruling",
+     "relation": "were kept in jail by Fernán Buelta until they swore to pay as sales tax",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "one maravedi in every ten",
+     "object_ids": [
+      "P-310ae1fc47bb"
+     ],
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s11",
+     "subject": "the vaqueros",
+     "relation": "have had taken from them by the count's officers",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "the lands that Corita marked out",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s12",
+     "subject": "Fernán Buelta's leases",
+     "relation": "leave the vaqueros",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "nothing to graze on",
+     "subject_ids": [
+      "P-310ae1fc47bb"
+     ],
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s13",
+     "subject": "Fernán Buelta",
+     "relation": "is at once",
+     "kind": "classed",
+     "holds": "for_now",
+     "object": "judge and leaseholder",
+     "subject_ids": [
+      "P-310ae1fc47bb"
+     ]
+    },
+    {
+     "key": "s14",
+     "subject": "the vaqueros",
+     "relation": "suffer from the officers",
+     "kind": "undergoes",
+     "holds": "often",
+     "object": "extortion of many kinds",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s15",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s13",
+     "to": "s14"
+    },
+    {
+     "key": "s16",
+     "subject": "the children and the widows of the vaqueros on the list",
+     "relation": "are refused",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "the grazing",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s17",
+     "subject": "the later list of names",
+     "relation": "was made when the ruling was under appeal, and is",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "void"
+    },
+    {
+     "key": "s18",
+     "subject": "most of those who complain",
+     "relation": "were",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "tenants",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s19",
+     "subject": "the grazing",
+     "relation": "has what it needs to be",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "a real right",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s20",
+     "subject": "the permit",
+     "relation": "ended when its holders died, and could pass to",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "their widows and children",
+     "object_group": "COM.VAQUEIRO",
+     "norm": "can"
+    },
+    {
+     "key": "s21",
+     "subject": "the ruling",
+     "relation": "can favour",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "people whom it does not name",
+     "object_group": "COM.VAQUEIRO",
+     "norm": "can"
+    },
+    {
+     "key": "s22",
+     "subject": "those who stayed away for a year",
+     "relation": "lost, even if alive,",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "the grazing",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s23",
+     "subject": "the widows and children",
+     "relation": "bring against the count, if they claim a right,",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "a new suit",
+     "object_ids": [
+      "P-a0957c5b0f7f"
+     ],
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "must"
+    },
+    {
+     "key": "s24",
+     "subject": "the widows and children",
+     "relation": "may well have their cattle",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "seized in the pastures",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "may"
+    },
+    {
+     "key": "s25",
+     "subject": "Domenja",
+     "relation": "agreed to",
+     "kind": "acts",
+     "holds": "once",
+     "object": "a lease of her own",
+     "subject_ids": [
+      "P-cc4e4d2cd762"
+     ],
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s26",
+     "subject": "the vaqueros",
+     "relation": "had in their sales tax",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "anything new",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s27",
+     "subject": "the vaqueros",
+     "relation": "have paid of what they owe not even",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "a third",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s28",
+     "subject": "the vaqueros",
+     "relation": "gave up the disputed meadow in exchange for",
+     "kind": "acts",
+     "holds": "once",
+     "object": "another one",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s29",
+     "subject": "the count",
+     "relation": "brings in as many cattle as had",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the vaqueros who have died",
+     "subject_ids": [
+      "P-a0957c5b0f7f"
+     ],
+     "object_group": "COM.VAQUEIRO",
+     "norm": "may"
+    },
+    {
+     "key": "s30",
+     "subject": "the count and his officers",
+     "relation": "disturb in the use of those lands",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the vaqueros",
+     "subject_ids": [
+      "P-a0957c5b0f7f"
+     ],
+     "object_group": "COM.VAQUEIRO",
+     "norm": "banned"
+    },
+    {
+     "key": "s31",
+     "subject": "the count, as owner,",
+     "relation": "rents out the pastures to",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "whom he likes",
+     "subject_ids": [
+      "P-a0957c5b0f7f"
+     ],
+     "norm": "may"
+    },
+    {
+     "key": "s32",
+     "subject": "the count and his officers",
+     "relation": "keep from the pastures",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the vaqueros named in the ruling",
+     "subject_ids": [
+      "P-a0957c5b0f7f"
+     ],
+     "object_group": "COM.VAQUEIRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "la guardeis y executeis como en ella se contiene",
+     "same_as": [
+      "AG-372aa8e3a038"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y3",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "no le quieren guardar lo contenido en la dicha sentençia, ni consienten quella ni los dichos sus hijos gozen de la preminençia del dicho su padre",
+     "same_as": [
+      "AG-f15e7753ede0"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "e agora le piden y llevan mas de tres reales",
+     "same_as": [
+      "AG-ba94543149fb"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "gozasen de la libertad de sus padres",
+     "same_as": [
+      "AG-a4131e5d5f1f"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y4",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "avia adjudicado que sus partes con sus ganados podiesen paçer libremente en los terminos de la Çiana",
+     "same_as": [
+      "AG-ee5fab73d80d"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "avian tomado ocho vacas",
+     "same_as": [
+      "AG-8702256907bf"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y5",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "no podia hazer otra cosa mas de lo quel conde le mandava",
+     "same_as": [
+      "AG-a96ec8e19cb3"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y4",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "avian tomado del juramento que jamas gozaria de la dicha sentençia ni a ella se llamaria",
+     "same_as": [
+      "AG-6d3631452d18"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y4",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "de alcavalas y otros tributos pagase cada uno dellos dozientos e çinquenta maravedis",
+     "same_as": [
+      "AG-18c02c878721"
+     ]
+    },
+    {
+     "key": "c10",
+     "saying": "y4",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "no los avia soltado fasta que sobre juramento de diez maravedis uno de alcavala"
+    },
+    {
+     "key": "c11",
+     "saying": "y4",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "les avia[n] tomado los dichos terminos que por el dicho liçençiado Corrita les avia sido señalado",
+     "same_as": [
+      "AG-9c4a0ae8ae8a"
+     ]
+    },
+    {
+     "key": "c12",
+     "saying": "y4",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "ninguna cosa les dexava[n] en que apaçentasen sus ganados",
+     "same_as": [
+      "AG-51602ef192a9"
+     ]
+    },
+    {
+     "key": "c13",
+     "saying": "y4",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "siendo juez, hera arrendatario",
+     "same_as": [
+      "AG-1438cf272289"
+     ]
+    },
+    {
+     "key": "c14",
+     "saying": "y4",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "hazian las storsiones y otras muchas",
+     "same_as": [
+      "AG-1438cf272289"
+     ]
+    },
+    {
+     "key": "c15",
+     "saying": "y4",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "siendo juez, hera arrendatario, y por lo suso dicho hazian las storsiones y otras muchas",
+     "same_as": [
+      "AG-1438cf272289"
+     ]
+    },
+    {
+     "key": "c16",
+     "saying": "y4",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "a los hijos de los contenidos en la dicha sentençia no les quirian dexar gozar, ni tanpoco a las mugeres que se les morian sus maridos y stavan biudas",
+     "same_as": [
+      "AG-071ce9a1903b"
+     ]
+    },
+    {
+     "key": "c17",
+     "saying": "y6",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "la declaraçion no avia avido lugar, porque de la dicha sentençia stava ya apelado",
+     "same_as": [
+      "AG-fc5cd2980e30"
+     ]
+    },
+    {
+     "key": "c18",
+     "saying": "y6",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "los mas de las partes contrarias fueran arrendatarios, como protestavan que pareçia",
+     "same_as": [
+      "AG-1674be7f7ac4"
+     ]
+    },
+    {
+     "key": "c19",
+     "saying": "y6",
+     "statement": "s19",
+     "stance": "denies",
+     "words": "le faltavan los requisitos que asi fueren requiria[n] para que el derecho de paçer se pudiese dizir real",
+     "same_as": [
+      "AG-a27d238df2d2"
+     ]
+    },
+    {
+     "key": "c20",
+     "saying": "y6",
+     "statement": "s20",
+     "stance": "denies",
+     "words": "no podia pasar a los dichos mugeres ni hijos de los difuntos",
+     "same_as": [
+      "AG-6b59a983066b"
+     ]
+    },
+    {
+     "key": "c21",
+     "saying": "y6",
+     "statement": "s21",
+     "stance": "denies",
+     "words": "no se podia entender en favor de otras personas no nonbradas",
+     "same_as": [
+      "AG-2bf411d75982"
+     ]
+    },
+    {
+     "key": "c22",
+     "saying": "y6",
+     "statement": "s22",
+     "stance": "affirms",
+     "words": "de aquellos que dentro del año faltaron, aunque fuera[n] bivos",
+     "same_as": [
+      "AG-2c2fcc912570"
+     ]
+    },
+    {
+     "key": "c23",
+     "saying": "y6",
+     "statement": "s23",
+     "stance": "calls_for",
+     "words": "si las mugeres e hijos algun derecho pretendian, avia[n] ser pedido al dicho conde su parte por nuevo juizio",
+     "same_as": [
+      "AG-7b4b172ba908"
+     ]
+    },
+    {
+     "key": "c24",
+     "saying": "y6",
+     "statement": "s24",
+     "stance": "affirms",
+     "words": "pues por lo que dicho stava no tenia[n] derecho, podia[n] ser muy bien prendados hallandolos en los dichos puertos",
+     "same_as": [
+      "AG-5c5d7c02103e"
+     ]
+    },
+    {
+     "key": "c25",
+     "saying": "y6",
+     "statement": "s25",
+     "stance": "affirms",
+     "words": "la dicha Domenja se avia conçertado e avia fecho su contrato de arrendamiento",
+     "same_as": [
+      "AG-a2d74442c160"
+     ]
+    },
+    {
+     "key": "c26",
+     "saying": "y6",
+     "statement": "s26",
+     "stance": "denies",
+     "words": "ningunas ynnovaçiones se les avia fecho, e si mas avia[n] depositado, aun conpelidos [?] no avian conplido el terçio de lo que devian",
+     "same_as": [
+      "AG-444aedea5738"
+     ]
+    },
+    {
+     "key": "c27",
+     "saying": "y6",
+     "statement": "s27",
+     "stance": "affirms",
+     "words": "no avian conplido el terçio de lo que devian",
+     "same_as": [
+      "AG-444aedea5738"
+     ]
+    },
+    {
+     "key": "c28",
+     "saying": "y6",
+     "statement": "s28",
+     "stance": "affirms",
+     "words": "quellos la avian trocado por otra que tenian",
+     "same_as": [
+      "AG-5f2c7d539ef3"
+     ]
+    },
+    {
+     "key": "c29",
+     "saying": "y6",
+     "statement": "s29",
+     "stance": "affirms",
+     "words": "podian muy bien meter otros tantos ganados como tenian los vaqueros que se avian muerto",
+     "same_as": [
+      "AG-7af3d582d1ef"
+     ]
+    },
+    {
+     "key": "c30",
+     "saying": "y4",
+     "statement": "s30",
+     "stance": "forbids",
+     "words": "no los perturbasen de gozar de los dichos terminos",
+     "same_as": [
+      "AG-22f2ce866ce6"
+     ]
+    },
+    {
+     "key": "c31",
+     "saying": "y6",
+     "statement": "s31",
+     "stance": "affirms",
+     "words": "los puertos se podia[n] arrendar a quien quisiese",
+     "same_as": [
+      "AG-4bf24c846eb0"
+     ]
+    },
+    {
+     "key": "c32",
+     "saying": "y6",
+     "statement": "s32",
+     "stance": "denies",
+     "words": "el dicho conde ni ellos no les enpidia[n]",
+     "same_as": [
+      "AG-df750f2b8131"
+     ]
+    }
+   ],
+   "left_apart": [
+    {
+     "id": "AG-28e7f14bdd9b",
+     "why_en": "It is said in the appeal before the Council and is tied there, in the text 474e."
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y6",
+     "sure": 3,
+     "says_en": "What the first judge wrote to protect the vaqueros is now read against them: a list of names empties as people die",
+     "why_en": "\"otros tantos ganados como tenian los vaqueros que se avian muerto\""
+    },
+    {
+     "key": "i2",
+     "about": "y5",
+     "sure": 2,
+     "says_en": "The judge of the place says openly that he carries out the count's will and not the king's order",
+     "why_en": "\"no podia hazer otra cosa mas de lo quel conde le mandava\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-pleitos-13-474g",
+   "passages": [
+    "T-1eb5350094ce",
+    "T-307546d2658d",
+    "T-31e32d82b619",
+    "T-79aa368dfe77",
+    "T-821d42919c74",
+    "T-86cf9020b268",
+    "T-a10ba07cf5a4",
+    "T-b6f16b0cb3fa",
+    "T-d891b049ac41",
+    "T-ddb482d0e424",
+    "T-f2b13fa5da94"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The chief judge Magallanes rules for the vaqueros, 26 May 1537. Widows and children keep the grazing, leases made under duress are void and the cows go back. He leaves to the higher court whether the right dies with each man. The count's attorney appeals: it does.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "dio y pronunçio en el sentençia difinitiva del tenor siguiente",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Royal Chancery of Valladolid, which copies the papers of the case, 1557"
+      },
+      {
+       "role": "addressee",
+       "who": "the courts of the kingdom"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "orders",
+     "words": "como mejor puedo e de derecho devo, conformandome con la dicha comision",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "licenciado Gaspar de Magallanes, chief judge of Cangas, 26 May 1537",
+       "id": "P-a186b3f831c4"
+      },
+      {
+       "role": "addressee",
+       "who": "the count's officers and the vaqueros",
+       "group": "COM.VAQUEIRO"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "requests",
+     "words": "en nonbre del dicho conde de Luna y sus consortes",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de Lezcano, for the count and his officers"
+      },
+      {
+       "role": "addressee",
+       "who": "the Royal Chancery"
+      }
+     ],
+     "answers": "y2"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "anybody, of whatever rank,",
+     "relation": "disturbs in those pastures",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the vaqueros",
+     "object_group": "COM.VAQUEIRO",
+     "norm": "banned"
+    },
+    {
+     "key": "s2",
+     "subject": "the leases that Buelta gave to other vaqueros, against the ruling,",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "void",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s3",
+     "subject": "the widows, the children and the cattle of the dead vaqueros",
+     "relation": "keep, until the king decides,",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "the use of the pastures",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "must"
+    },
+    {
+     "key": "s4",
+     "subject": "the vaqueros' right",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "personal and not real",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s5",
+     "subject": "the leases that vaqueros make freely",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "valid, and end their right",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s6",
+     "subject": "the widows",
+     "relation": "give away anything to the harm of",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the orphans",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "banned"
+    },
+    {
+     "key": "s7",
+     "subject": "Fernán Buelta",
+     "relation": "is any longer both judge and leaseholder of",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the pastures",
+     "subject_ids": [
+      "P-310ae1fc47bb"
+     ],
+     "norm": "banned"
+    },
+    {
+     "key": "s8",
+     "subject": "the vaqueros and Domenja",
+     "relation": "made their leases, as is presumed, because of",
+     "kind": "undergoes",
+     "holds": "often",
+     "object": "harassment",
+     "subject_ids": [
+      "P-cc4e4d2cd762"
+     ],
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s9",
+     "subject": "the leases that they made after their cattle was seized",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "valid",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s10",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s8",
+     "to": "s9",
+     "to_denied": true
+    },
+    {
+     "key": "s11",
+     "subject": "Gonzalo de Lorca",
+     "relation": "gives back to Domenja del Oso, or pays for,",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the five cows",
+     "subject_ids": [
+      "P-68deaebeb5b1"
+     ],
+     "object_ids": [
+      "P-cc4e4d2cd762"
+     ],
+     "object_group": "COM.VAQUEIRO",
+     "norm": "must",
+     "amount": "5"
+    },
+    {
+     "key": "s12",
+     "subject": "Corita's ruling",
+     "relation": "gave to certain vaqueros a personal permit that ends",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "when they die",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s13",
+     "subject": "the count and his lessees",
+     "relation": "rent out the same pastures to",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "other shepherds",
+     "subject_ids": [
+      "P-a0957c5b0f7f"
+     ],
+     "norm": "may"
+    },
+    {
+     "key": "s14",
+     "subject": "the vaqueros who took new leases",
+     "relation": "gave up",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "any right they had",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "can"
+    },
+    {
+     "key": "s15",
+     "subject": "the count",
+     "relation": "puts others in the place of",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the dead vaqueros",
+     "subject_ids": [
+      "P-a0957c5b0f7f"
+     ],
+     "object_group": "COM.VAQUEIRO",
+     "norm": "may"
+    },
+    {
+     "key": "s16",
+     "subject": "the vaqueros",
+     "relation": "have proved",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "their claim",
+     "subject_group": "COM.VAQUEIRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "forbids",
+     "words": "que ninguna persona, de qualquier stado que sea, perturbe la[s] posiçion[es] de las dichas lianas a los dichos vaqueros",
+     "same_as": [
+      "AG-760993ae3576"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "pronunçio por ningunos los arrendamientos, por quanto contra el tenor de la sentençia no se podian hazer",
+     "same_as": [
+      "AG-6d88c0782645"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "quelos ganados e mugeres y hijos de los difuntos, e los que murieren, queden en el uso de pastar en las dichas lianas",
+     "same_as": [
+      "AG-44b097463431"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "leaves_open",
+     "words": "en quanto al derecho que ansi los vaqueros tienen a ser personal o real, lo rremito al superior",
+     "same_as": [
+      "AG-1fb6ad00b01b"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "arrendamientos que spontaneamente, no siendo apremiados a ello, ser fechos, que sean validos",
+     "same_as": [
+      "AG-5f8249cb6faf"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "forbids",
+     "words": "las biudas no podian disponer cosa alguna en perjuizio de los hijos huerfanos",
+     "same_as": [
+      "AG-824f7c256685"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "forbids",
+     "words": "que mas no sea arrendatario e juez de los dichos puertos",
+     "same_as": [
+      "AG-a9baf503eb91"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "por vexaçion los hazian e no de otra manera",
+     "same_as": [
+      "AG-6f1536c53e23"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "todos los arrendamientos quelos vaqueros hazian siendo prendados desta manera, y el que hizo la dicha Domenja, no sean validos"
+    },
+    {
+     "key": "c10",
+     "saying": "y2",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "no sean validos, porque se presume, [e] se recoligne [?], que por vexaçion los hazian e no de otra manera",
+     "same_as": [
+      "AG-6f1536c53e23"
+     ]
+    },
+    {
+     "key": "c11",
+     "saying": "y2",
+     "statement": "s11",
+     "stance": "calls_for",
+     "words": "mando por esta mi sentençia quel dicho Gonçalo de Lorca restituya las dichas çinco vacas"
+    },
+    {
+     "key": "c12",
+     "saying": "y3",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "dava facultad personal de paçer a çiertos vaqueros en los puertos del dicho conde, y espirava el derecho, muertos aquellos",
+     "same_as": [
+      "AG-93a0c2cd71b6"
+     ]
+    },
+    {
+     "key": "c13",
+     "saying": "y3",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "no quitava al dicho conde ni a sus arrendadores que no pudiesen usar de los dichos puertos y arrendarlo a otros pastores",
+     "same_as": [
+      "AG-3501f9dde48f"
+     ]
+    },
+    {
+     "key": "c14",
+     "saying": "y3",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "las partes contrarias pudieron renunçiar qualquier derecho que toviesen",
+     "same_as": [
+      "AG-c2b1913f685f"
+     ]
+    },
+    {
+     "key": "c15",
+     "saying": "y3",
+     "statement": "s15",
+     "stance": "calls_for",
+     "words": "quel lugar de los vaqueros muertos pudiese el dicho conde meter otros en su lugar",
+     "same_as": [
+      "AG-53a07d28bee7"
+     ]
+    },
+    {
+     "key": "c16",
+     "saying": "y2",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "provaron su yntençion, e doyla por bien provada",
+     "same_as": [
+      "AG-9454780f0b4a"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y2",
+     "sure": 3,
+     "says_en": "This judge takes the harassment as something the law may presume, and does not ask the widow to prove it",
+     "why_en": "\"que por vexaçion los hazian e no de otra manera\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-pleitos-13-474h",
+   "passages": [
+    "T-018abf5c8943",
+    "T-0598a0a8dc6e",
+    "T-0ccb25eb5783",
+    "T-0d673ad5046d",
+    "T-18d2bd971fea",
+    "T-33d9f91fc0c9",
+    "T-5481bd277e1d",
+    "T-68aa13b79cc4",
+    "T-72bb4adc3538",
+    "T-89234d3c81bc",
+    "T-8f4649710e6e",
+    "T-982d2ac0926b",
+    "T-9f10799906e1",
+    "T-a3eb98f60d80",
+    "T-aa8efd0060f6",
+    "T-b77aa4c3bc35",
+    "T-baa1fba7102a",
+    "T-c57aa8a06b93",
+    "T-ea5fde8317e7",
+    "T-eb10203306e0",
+    "T-ec51a10a1ed2"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The Chancery decides, 1555 to 1557. It clears the count and lays silence on the vaqueros for ever. Their attorney answers that it was enough to be a vaquero, that they are simple, poor people frightened by a powerful man, and that the hills were once nobody's. The ruling is confirmed. It gives no reasons.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Executoria a pedimiento del conde de Luna contra los vaqueros del prinçipado de Asturias",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Royal Chancery of Valladolid, 30 June 1557"
+      },
+      {
+       "role": "addressee",
+       "who": "the courts of the kingdom",
+       "group": "COM.VAQUEIRO"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "mandase revocar y dar por libres a los dichos sus partes de lo contra ellos pedido",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de Lezcano, for the count and his officers"
+      },
+      {
+       "role": "addressee",
+       "who": "the Royal Chancery"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "requests",
+     "words": "en respuesta della Gaspar de Valcaçar, en nonbre de los dichos Alonso Voto e sus consortes",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Gaspar de Valcázar, for Alonso Boto and the other vaqueros",
+       "id": "P-e48434f649b4",
+       "group": "COM.VAQUEIRO"
+      },
+      {
+       "role": "addressee",
+       "who": "the Royal Chancery"
+      }
+     ],
+     "answers": "y2"
+    },
+    {
+     "key": "y4",
+     "inside": "y1",
+     "force": "requests",
+     "words": "por ende quellos, y cada uno dellos por si, davan todo su poder conplido",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Mallo and other vaqueros, Luarca, 4 January 1553",
+       "id": "P-ed0d9ea06c30",
+       "group": "COM.VAQUEIRO"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso López de Aguiar, their attorney"
+      }
+     ]
+    },
+    {
+     "key": "y5",
+     "inside": "y1",
+     "force": "orders",
+     "words": "Fallamos quel liçençiado Corita",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the judges of the Chancery, 8 March 1555"
+      },
+      {
+       "role": "addressee",
+       "who": "the vaqueros and the count",
+       "id": "P-a0957c5b0f7f",
+       "group": "COM.VAQUEIRO"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y6",
+     "inside": "y1",
+     "force": "requests",
+     "words": "dixo que suplicava de la dicha sentençia, dada contra sus partes",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Álvar Pérez de Espinaredo, for the vaqueros, 1555",
+       "id": "P-bf004cd3b81b",
+       "group": "COM.VAQUEIRO"
+      },
+      {
+       "role": "addressee",
+       "who": "the Royal Chancery"
+      }
+     ],
+     "answers": "y5"
+    },
+    {
+     "key": "y7",
+     "inside": "y1",
+     "force": "orders",
+     "words": "fue y es buena, justa, derechamente dada y pronunçiada",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the judges of the Chancery on review, 28 July 1556"
+      },
+      {
+       "role": "addressee",
+       "who": "the vaqueros and the count",
+       "id": "P-a0957c5b0f7f",
+       "group": "COM.VAQUEIRO"
+      }
+     ],
+     "answers": "y6"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the count's officers",
+     "relation": "used their leases by",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the count's custom",
+     "object_ids": [
+      "P-a0957c5b0f7f"
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the count's lessees",
+     "relation": "rent out the pastures and bring into them",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "vaqueros",
+     "object_group": "COM.VAQUEIRO",
+     "norm": "may"
+    },
+    {
+     "key": "s3",
+     "subject": "the successors of the vaqueros",
+     "relation": "hold in the same way",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "what Corita's ruling gave",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s4",
+     "subject": "the vaqueros",
+     "relation": "would have paid, had they not been forced, for",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "what was already due to them",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s5",
+     "subject": "the vaqueros",
+     "relation": "gave up by a lease",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the right won by a ruling",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s6",
+     "subject": "the vaqueros and their heirs",
+     "relation": "have kept for them",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "Corita's ruling",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "must"
+    },
+    {
+     "key": "s7",
+     "subject": "the vaqueros and their forebears",
+     "relation": "used to graze their herds in",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the pastures",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s8",
+     "subject": "the vaqueros who give the power",
+     "relation": "do not know how to",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "sign",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s9",
+     "subject": "the rulings of Corita and Magallanes",
+     "relation": "are, as wrongly judged,",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "revoked"
+    },
+    {
+     "key": "s10",
+     "subject": "the count",
+     "relation": "is cleared of",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "all that the vaqueros claimed",
+     "subject_ids": [
+      "P-a0957c5b0f7f"
+     ],
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s11",
+     "subject": "the vaqueros",
+     "relation": "bring ever again",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "this claim",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "banned"
+    },
+    {
+     "key": "s12",
+     "subject": "the vaqueros",
+     "relation": "have to be, in order to gain the right,",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a council or a corporation",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "must"
+    },
+    {
+     "key": "s13",
+     "subject": "to be a vaquero of the principality",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "enough to hold the right, now and in future",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s14",
+     "subject": "the judges",
+     "relation": "confirm, where they favour the vaqueros,",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the earlier rulings",
+     "object_group": "COM.VAQUEIRO",
+     "norm": "must"
+    },
+    {
+     "key": "s15",
+     "subject": "the vaqueros",
+     "relation": "have grazed with their herds since time out of mind in",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the pastures",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s16",
+     "subject": "a custom from time out of mind",
+     "relation": "has the force of",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "a privilege"
+    },
+    {
+     "key": "s17",
+     "subject": "the vaqueros",
+     "relation": "have followed the custom always in",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the same way",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s18",
+     "subject": "the vaqueros",
+     "relation": "made any leases under force and just fear of",
+     "kind": "undergoes",
+     "holds": "often",
+     "object": "the count, who seized their cattle and jailed them",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "fearful",
+       "word": "temor"
+      }
+     ]
+    },
+    {
+     "key": "s19",
+     "subject": "the vaqueros",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "such simple people, of so little learning",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "dull",
+       "word": "de tan poco saber"
+      }
+     ]
+    },
+    {
+     "key": "s20",
+     "subject": "all the vaqueros",
+     "relation": "made",
+     "kind": "acts",
+     "holds": "once",
+     "object": "those leases",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s21",
+     "subject": "the count and his agents",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "very powerful persons, used to doing violence",
+     "subject_ids": [
+      "P-a0957c5b0f7f"
+     ]
+    },
+    {
+     "key": "s22",
+     "subject": "the vaqueros",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "poor vaqueros",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "pobres"
+      }
+     ]
+    },
+    {
+     "key": "s23",
+     "subject": "any pressure on them",
+     "relation": "is enough, in law, to be",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "force",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s24",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s22",
+     "to": "s23"
+    },
+    {
+     "key": "s25",
+     "subject": "the vaqueros",
+     "relation": "lost by those leases",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "the right they already had complete",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s26",
+     "subject": "the vaqueros",
+     "relation": "always protested against",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the leases forced on them",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s27",
+     "subject": "the right",
+     "relation": "passes on to",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "the vaqueros' children as heirs",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s28",
+     "subject": "the pastures",
+     "relation": "were of old",
+     "kind": "classed",
+     "holds": "once",
+     "object": "common waste"
+    },
+    {
+     "key": "s29",
+     "subject": "the pastures",
+     "relation": "belonged of old to",
+     "kind": "like",
+     "holds": "once",
+     "object": "the count",
+     "object_ids": [
+      "P-a0957c5b0f7f"
+     ]
+    },
+    {
+     "key": "s30",
+     "subject": "the count",
+     "relation": "meddled in the pastures in order to",
+     "kind": "acts",
+     "holds": "often",
+     "object": "usurp them",
+     "subject_ids": [
+      "P-a0957c5b0f7f"
+     ]
+    },
+    {
+     "key": "s31",
+     "subject": "the ruling of 1555",
+     "relation": "is, in spite of the vaqueros' reasons,",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "confirmed",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s32",
+     "subject": "the right",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "only personal",
+     "object_group": "COM.VAQUEIRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "usavan de sus arrendamientos, [segund] la costunbre [que] del dicho conde de Luna sienpre avia tenido y tenia",
+     "same_as": [
+      "AG-ab32d2d32203"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "podian arrendar y meter vaqueros en los dichos puertos",
+     "same_as": [
+      "AG-30b64a2cb125"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "de la misma manera quelos avia",
+     "same_as": [
+      "AG-d12d386278d6"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "si no fueran forçados, que no dieran dineros ni tomaran por arrendamiento lo que graçiosamente les hera devido",
+     "same_as": [
+      "AG-cf11aeddd699"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "el derecho queles avia sido adquirido por sentençia no avia[n] sido vistos renunçiar por un arrendamiento",
+     "same_as": [
+      "AG-02cd4c6aed81"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "se guardase a los dichos sus partes y a sus herederos la sentençia del liçençiado Corita",
+     "same_as": [
+      "AG-9a060426f0b8"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y4",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "e en ellos y sus antepasados solian pastar sus ganados",
+     "same_as": [
+      "AG-7e8527e935a4"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y4",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "porque no sabian firmar rogavan a Juan Marcos de Paredes"
+    },
+    {
+     "key": "c9",
+     "saying": "y5",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "devemos revocar y revocamos su juizio y sentençias de los dichos juezes",
+     "same_as": [
+      "AG-eaf4ecc67b48"
+     ]
+    },
+    {
+     "key": "c10",
+     "saying": "y5",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "asolvemos al dicho conde de Luna de todo lo contra el pedido y demandado por parte de los dichos vaqueros",
+     "same_as": [
+      "AG-242efec661c3"
+     ]
+    },
+    {
+     "key": "c11",
+     "saying": "y5",
+     "statement": "s11",
+     "stance": "forbids",
+     "words": "ponemos perpetuo silençio para que no selo puedan mas pedir ni demandar",
+     "same_as": [
+      "AG-b2070539f2c2"
+     ]
+    },
+    {
+     "key": "c12",
+     "saying": "y6",
+     "statement": "s12",
+     "stance": "denies",
+     "words": "no hera neçesario quelos dichos sus partes fuesen conçejo ni universidad",
+     "same_as": [
+      "AG-2ef132adee36"
+     ]
+    },
+    {
+     "key": "c13",
+     "saying": "y6",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "no hera neçesario quelos dichos sus partes fuesen conçejo ni universidad, antes bastava ser vaqueros del dicho prinçipado",
+     "same_as": [
+      "AG-2ef132adee36"
+     ]
+    },
+    {
+     "key": "c14",
+     "saying": "y6",
+     "statement": "s14",
+     "stance": "calls_for",
+     "words": "diviendo los dichos mis oydores confirmar las sentençias de los dichos liçençiado Corita e liçençiado Magallanes en todo aquello que podian ser en favor de los dichos sus partes",
+     "same_as": [
+      "AG-9ea5382451c1"
+     ]
+    },
+    {
+     "key": "c15",
+     "saying": "y6",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "avian stado y estavan en posiçion, uso, costunbre de tienpo memorial [ynmemorial] a aquella parte de paçer con sus ganados",
+     "same_as": [
+      "AG-aa9ab94d635a"
+     ]
+    },
+    {
+     "key": "c16",
+     "saying": "y6",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "la dicha [y]nmemorial tenia fuerça de privilegio",
+     "same_as": [
+      "AG-b35f04183968"
+     ]
+    },
+    {
+     "key": "c17",
+     "saying": "y6",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "sienpre se avia husado el dicho huso y costunbre uniformemente, sin varia[çi]on alguna",
+     "same_as": [
+      "AG-932eeb002fae"
+     ]
+    },
+    {
+     "key": "c18",
+     "saying": "y6",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "serian fechos, otorgados por fuerça y justo temor, por las premias quel dicho conde hazia",
+     "same_as": [
+      "AG-5c23632129f5"
+     ]
+    },
+    {
+     "key": "c19",
+     "saying": "y6",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "vaqueros y gentes tan sinple e de tan poco saber",
+     "same_as": [
+      "AG-f3e829a6a2ec"
+     ]
+    },
+    {
+     "key": "c20",
+     "saying": "y6",
+     "statement": "s20",
+     "stance": "denies",
+     "words": "no los otorgavan ni otorgaron todos los dichos sus partes, sino algunos particulares, de los quales no podian perjudicar a los demas",
+     "same_as": [
+      "AG-3aad53f94423"
+     ]
+    },
+    {
+     "key": "c21",
+     "saying": "y6",
+     "statement": "s21",
+     "stance": "affirms",
+     "words": "siendo el dicho conde y sus hazedores personas mucho poderosas"
+    },
+    {
+     "key": "c22",
+     "saying": "y6",
+     "statement": "s22",
+     "stance": "affirms",
+     "words": "siendo los dichos sus partes unos pobres vaqueros",
+     "same_as": [
+      "AG-78b3044df39b"
+     ]
+    },
+    {
+     "key": "c23",
+     "saying": "y6",
+     "statement": "s23",
+     "stance": "affirms",
+     "words": "qualquier premia se divia juzgar por muy bastante",
+     "same_as": [
+      "AG-78b3044df39b"
+     ]
+    },
+    {
+     "key": "c24",
+     "saying": "y6",
+     "statement": "s24",
+     "stance": "affirms",
+     "words": "siendo los dichos sus partes unos pobres vaqueros, segund que heran, qualquier premia se divia juzgar por muy bastante",
+     "same_as": [
+      "AG-78b3044df39b"
+     ]
+    },
+    {
+     "key": "c25",
+     "saying": "y6",
+     "statement": "s25",
+     "stance": "denies",
+     "words": "por los tales arrendamientos no perdian ni seles quitava el derecho que ya de antes tenian formado, perfeto e adquirido",
+     "same_as": [
+      "AG-13c91772886b"
+     ]
+    },
+    {
+     "key": "c26",
+     "saying": "y6",
+     "statement": "s26",
+     "stance": "affirms",
+     "words": "sienpre reclamaron e se avian quexado de los tales arrendamientos que por fuerça seles hazia hazer",
+     "same_as": [
+      "AG-8d43ac994ac0"
+     ]
+    },
+    {
+     "key": "c27",
+     "saying": "y6",
+     "statement": "s27",
+     "stance": "affirms",
+     "words": "antes pasava a sus hijos heredores",
+     "same_as": [
+      "AG-ab118fa580de"
+     ]
+    },
+    {
+     "key": "c28",
+     "saying": "y6",
+     "statement": "s28",
+     "stance": "affirms",
+     "words": "antiguamente los dichos puertos heran unos valdios",
+     "same_as": [
+      "AG-4dba8d297e12"
+     ]
+    },
+    {
+     "key": "c29",
+     "saying": "y6",
+     "statement": "s29",
+     "stance": "denies",
+     "words": "antiguamente los dichos puertos heran unos valdios, que ni heran del dicho conde, ni tenia que ver en ellos",
+     "same_as": [
+      "AG-4dba8d297e12"
+     ]
+    },
+    {
+     "key": "c30",
+     "saying": "y6",
+     "statement": "s30",
+     "stance": "affirms",
+     "words": "se yntrometia en ello a lo usurpar",
+     "same_as": [
+      "AG-e4a96f6083e4"
+     ]
+    },
+    {
+     "key": "c31",
+     "saying": "y7",
+     "statement": "s31",
+     "stance": "affirms",
+     "words": "sin enbargo de las razones a manera de agravios contra ella dichas y alegados, la devemos confirmar e confirmamos en grado de revista",
+     "same_as": [
+      "AG-2f10bc93eea9"
+     ]
+    },
+    {
+     "key": "c32",
+     "saying": "y6",
+     "statement": "s32",
+     "stance": "denies",
+     "words": "hera solamente personal, pues se fundava en posiçion, uso",
+     "same_as": [
+      "AG-81b9f398f58b"
+     ]
+    }
+   ],
+   "left_apart": [
+    {
+     "id": "AG-0ce18b933c43",
+     "why_en": "It is said in the first petition of 1527 and is tied there, in the text 474b."
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y6",
+     "sure": 3,
+     "says_en": "To save the leases from counting against them, their own attorney makes them simple and ignorant",
+     "why_en": "\"gentes tan sinple e de tan poco saber\""
+    },
+    {
+     "key": "i2",
+     "about": "y7",
+     "sure": 3,
+     "says_en": "The court calls their reasons \"reasons in the manner of grievances\" and answers none of them",
+     "why_en": "\"las razones a manera de agravios contra ella dichas y alegados\""
+    },
+    {
+     "key": "i3",
+     "about": "y5",
+     "sure": 3,
+     "says_en": "Silence is laid on them for ever, thirty years after they first asked",
+     "why_en": "\"perpetuo silençio\""
+    }
+   ]
+  }
+ ]
+}

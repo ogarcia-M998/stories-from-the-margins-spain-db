@@ -1,0 +1,7530 @@
+{
+ "schema": 1,
+ "batch": "dichos-ordenes-02",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-28",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "dichos-ordenes-02/report.md"
+ ],
+ "notes": "Every document of the list, in a random order (seed 20261228), taken apart whole.",
+ "texts": [
+  {
+   "key": "dichos-ordenes-02-060",
+   "passages": [
+    "T-91e180c044fe"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The king drives out also the Moriscos called Mudéjares, of the valley of Ricote in Murcia. Two years before they had been spared because they were thought to live as Christians. Now he \"has learnt\" that some live scandalously.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "ordeno y mando que todos los Christianos nuevos Moriscos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Philip III, San Lorenzo, 8 October 1611",
+       "id": "P-5a938ab33a5c"
+      },
+      {
+       "role": "addressee",
+       "who": "everybody",
+       "group": "REL.MORISCO"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "orders",
+     "words": "mande publicar un bando",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king, 9 December 1609",
+       "id": "P-5a938ab33a5c"
+      },
+      {
+       "role": "addressee",
+       "who": "everybody"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "tells",
+     "words": "se a sauido por muy ciertas vias",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "people not named"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y1",
+     "force": "tells",
+     "words": "parecer de mi Consejo de estado y de muchos doctos Hombres",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Council of State and learned men"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the old Moriscos of Murcia, called Mudéjares,",
+     "relation": "were spared from",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the first banishment",
+     "subject_group": "REL.MUDEJAR"
+    },
+    {
+     "key": "s2",
+     "subject": "the Mudéjares",
+     "relation": "live as",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "Christians",
+     "subject_group": "REL.MUDEJAR",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "Christianamente"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s1"
+    },
+    {
+     "key": "s4",
+     "subject": "some of them, above all in the valley of Ricote,",
+     "relation": "behave scandalously against",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "God, the king and the few Old Christians",
+     "subject_group": "REL.MUDEJAR",
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "dañada"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "the places of the valley of Ricote",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "apart from Old Christians",
+     "subject_group": "REL.MUDEJAR",
+     "ideas": [
+      {
+       "idea": "apart",
+       "word": "separados"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "all the Moriscos of those places, even the old ones, men, women and children,",
+     "relation": "leave Spain within",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "thirty days",
+     "subject_group": "REL.MORISCO",
+     "norm": "must",
+     "amount": "30"
+    },
+    {
+     "key": "s7",
+     "subject": "those who stay or come back",
+     "relation": "lose their life and",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "all their goods",
+     "subject_group": "REL.MORISCO",
+     "norm": "must"
+    },
+    {
+     "key": "s8",
+     "subject": "the penalties",
+     "relation": "need",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "a trial or a sentence",
+     "norm": "banned"
+    },
+    {
+     "key": "s9",
+     "subject": "anybody",
+     "relation": "takes in, hides or defends for evermore",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "a Morisco, man or woman",
+     "object_group": "REL.MORISCO",
+     "norm": "banned"
+    },
+    {
+     "key": "s10",
+     "subject": "the goods of the Moriscos",
+     "relation": "are those of",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "traitors to God and the king",
+     "object_group": "REL.MORISCO",
+     "ideas": [
+      {
+       "idea": "rebel",
+       "word": "lesa Magestad"
+      }
+     ]
+    },
+    {
+     "key": "s11",
+     "subject": "the king",
+     "relation": "uses with them",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "mercy",
+     "subject_ids": [
+      "P-5a938ab33a5c"
+     ],
+     "object_group": "REL.MORISCO"
+    },
+    {
+     "key": "s12",
+     "subject": "the Moriscos",
+     "relation": "leave to the king of what they take out",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "half",
+     "subject_group": "REL.MORISCO",
+     "norm": "must",
+     "amount": "some"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "se eceptuaron y reseruaron los Moriscos antiguos del Reino de Murcia que llaman Mudexares"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "por entenderse que viuian Christianamente"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "por entenderse que viuian Christianamente"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "proceden escandalosamente contra el seruicio de dios y mio"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "questan separados de Christianos viejos"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "salgan dentro de treynta días primeros siguientes"
+    },
+    {
+     "key": "c7",
+     "saying": "y4",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "expeler del dicho Reino de Murcia todos los Christianos nuevos Moriscos aunque sean antiguos"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "incurrirán en pena de Muerte y confiscación de todos sus bienes"
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "sin otro processo, ni sentencia, ni declaración"
+    },
+    {
+     "key": "c10",
+     "saying": "y1",
+     "statement": "s9",
+     "stance": "forbids",
+     "words": "no sean osados de recibir, ni receptar, ni acoger, ni defender publica ni secretamente morisco"
+    },
+    {
+     "key": "c11",
+     "saying": "y1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "como bienes de prodictores de Crimen de lesa Magestad Divina y Humana"
+    },
+    {
+     "key": "c12",
+     "saying": "y1",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "toda via vsando de Clemencia con ellos"
+    },
+    {
+     "key": "c13",
+     "saying": "y1",
+     "statement": "s12",
+     "stance": "calls_for",
+     "words": "dexando para mi Real hazienda la mitad de lo que sacaren"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "sure": 3,
+     "says_en": "It is \"some of them\" in the charge and \"all, without excepting any\" in the penalty",
+     "why_en": "\"algunos dellos\""
+    },
+    {
+     "key": "i2",
+     "about": "y1",
+     "sure": 3,
+     "says_en": "To take half and the houses is called mercy, because it could have been everything",
+     "why_en": "\"vsando de Clemencia\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-061",
+   "passages": [
+    "T-e3052c6c5a81",
+    "T-fa18fc8a3a3a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The king and queen address the Egyptians and Greeks \"who wander about\" their kingdoms, and take back every safe conduct that they had given them.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "mandamos que se faga e cunpla",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king and queen, Madrid, 4 March 1499"
+      },
+      {
+       "role": "addressee",
+       "who": "the Egyptians and Greeks who go about the kingdom",
+       "group": "COM.GITANO"
+      }
+     ],
+     "voice": "we_office"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the Egyptians and Greeks, with their wives, children and households,",
+     "relation": "wander about",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "these kingdoms",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "vagrant",
+       "word": "vagando"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the safe conducts of the king",
+     "relation": "hold for",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "the Egyptians and Greeks",
+     "object_group": "COM.GITANO",
+     "norm": "banned"
+    },
+    {
+     "key": "s3",
+     "subject": "those who do not obey",
+     "relation": "pay",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "ten thousand maravedís",
+     "norm": "must",
+     "amount": "10000"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "andais vagando por estos n(uest)ros rreinos"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "forbids",
+     "words": "sin enbargo de qual quier nuestra carta de seguro"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "so pena de la nuestra merçed e de diez mill maravedis"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y1",
+     "what_en": "what they are ordered to do",
+     "mark": "not_read",
+     "note_en": "The middle of the law is not among the copied pieces."
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-062",
+   "passages": [
+    "T-2db4db3caa30",
+    "T-487699e863c6"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Santo Domingo de la Calzada accuses its judge: in the plague he held back those who were leaving, let in nobody who came for food, and people died in a few days without the sacraments.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "nos fizo relaçion por su petiçion",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Council, for the king and queen, August 1506"
+      },
+      {
+       "role": "addressee",
+       "who": "the governor of Santo Domingo de la Calzada"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "en nonbre del conçejo regidores e ofiçiales e omes buenos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Martín Alonso de Campnero, for the town",
+       "id": "P-45b39ff0b475"
+      },
+      {
+       "role": "addressee",
+       "who": "the Council"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the judge Velasco de Medina and the constable Cristóbal de Escobar",
+     "relation": "did many wrongs to",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the people of the town",
+     "subject_ids": [
+      "P-1f282f3ac87a",
+      "P-f96e875eea8d"
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the judge and the constable",
+     "relation": "held back, with their goods,",
+     "kind": "acts",
+     "holds": "often",
+     "object": "those who were leaving because of the plague",
+     "subject_ids": [
+      "P-1f282f3ac87a",
+      "P-f96e875eea8d"
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "those held back",
+     "relation": "died within three or four days, many without",
+     "kind": "like",
+     "holds": "often",
+     "object": "the sacraments"
+    },
+    {
+     "key": "s4",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s3"
+    },
+    {
+     "key": "s5",
+     "subject": "the judge and the constable",
+     "relation": "let people take out or come in for",
+     "kind": "acts",
+     "holds": "often",
+     "object": "food",
+     "subject_ids": [
+      "P-1f282f3ac87a",
+      "P-f96e875eea8d"
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "the judge and the constable",
+     "relation": "beat and insulted",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the people of the town",
+     "subject_ids": [
+      "P-1f282f3ac87a",
+      "P-f96e875eea8d"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "an fecho muchos agravios"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "los que se yban fuera deteniendo a ellos"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "las tales personas fallesçian e muchos dellos / syn reçebir los sacramentos"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "a cabsa de lo qual diz que acaesçia"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "no consentia sacar provision"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "desonrrando e maltratando a / los vezinos"
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-063",
+   "passages": [
+    "T-4ef1d11e152e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Six months later the law against the Egyptians is sent out again.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "nos mandamos dar e dimos una n(uest)ra carta",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king and queen, September 1499"
+      },
+      {
+       "role": "addressee",
+       "who": "the judges"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "orders",
+     "words": "a vos los greçianos e egiçianos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king and queen"
+      },
+      {
+       "role": "addressee",
+       "who": "the Greeks and Egyptians",
+       "group": "COM.GITANO"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the Greeks and Egyptians, with their wives, children and households,",
+     "relation": "wander about",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "these kingdoms",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "vagrant",
+       "word": "vagando"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "andays vagando por estos n(uest)ros rreynos"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y1",
+     "what_en": "what they are ordered to do",
+     "mark": "not_read",
+     "note_en": "Only the opening is copied."
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-064a",
+   "passages": [
+    "T-0793cc53b2d4",
+    "T-0cf75063b147"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Two brothers swam ashore from their father's wreck at Algiers and were made captives. Six hundred gold ducats are asked for them. The cardinal asks the Trinitarians to ransom them with the others.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "requests",
+     "words": "yo vos rruego y encargo q(ue)",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "cardinal Adrian, for the king, Valladolid, 20 June 1520"
+      },
+      {
+       "role": "addressee",
+       "who": "the minister of the Trinity of Toledo"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "me / sup(li)co y pidio por m(e)r(ce)d",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Domingo de Cubieta",
+       "id": "P-c8bba34d4146"
+      },
+      {
+       "role": "addressee",
+       "who": "the cardinal"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Juan de Cubieta",
+     "relation": "was lost with his ship in",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the storm of Algiers",
+     "subject_ids": [
+      "P-897b3cdc440d"
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "his two sons",
+     "relation": "swam ashore and were made captives in",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "Algiers",
+     "subject_group": "LEG.CAPTIVE"
+    },
+    {
+     "key": "s3",
+     "subject": "the two brothers",
+     "relation": "are held for a ransom of",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "six hundred gold ducats",
+     "subject_group": "LEG.CAPTIVE",
+     "amount": "600"
+    },
+    {
+     "key": "s4",
+     "subject": "the family",
+     "relation": "is left",
+     "kind": "classed",
+     "holds": "for_now",
+     "object": "very poor",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "muy pobres"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s1",
+     "to": "s4"
+    },
+    {
+     "key": "s6",
+     "subject": "the two brothers",
+     "relation": "come out with",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "the other captives",
+     "subject_group": "LEG.CAPTIVE",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "el d(ic)ho su padre se p(er)dio en la tormenta de alger"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "a nado y los cabtivaron en la d(ic)ha argel"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "les piden de rrescate"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "quedaron muy pobres"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "por se aver perdido el dicho / su padre con la dicha nao quedaron muy pobres"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "q(ue) salgan / con los otros cabtivos"
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-064b",
+   "passages": [
+    "T-e52b719cebc9"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The same day the cardinal recommends to the Trinitarians the son and the brother of two captains, captives in Algiers.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "requests",
+     "words": "yo vos [...] rruego y encargo mucho",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "cardinal Adrian, for the king, Valladolid, 20 June 1520"
+      },
+      {
+       "role": "addressee",
+       "who": "the minister of the Trinity of Toledo"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "me suplicaron y pidieron por m(erce)d",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Luis de la Cueva and Alonso Vázquez de Acuña",
+       "id": "P-116a38f927db"
+      },
+      {
+       "role": "addressee",
+       "who": "the cardinal"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "a son of the one and a brother of the other",
+     "relation": "are captives in",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "Algiers",
+     "subject_group": "LEG.CAPTIVE"
+    },
+    {
+     "key": "s2",
+     "subject": "the son and the brother",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "ransomed",
+     "subject_group": "LEG.CAPTIVE",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "ellos tiene(n) cativos en argel a un hijo y un hermano"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "puedan rrescatar a los d(ic)hos su hijo y hermano"
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-066",
+   "passages": [
+    "T-117a1ec51d07",
+    "T-213cb3604b4f",
+    "T-4301845cb65e",
+    "T-ae611118c702"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Juan de Vargas praises a balsam from the Indies in Amusco. The town's attorney, \"at the prompting of the physician and the apothecary\", says that it is false and sold like a mountebank. They jail him and keep his balsam and his horse. The king has them given back, but the jars come back empty.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "hagais bolver y Restituyr al d(ic)ho Joan de vargas",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king, Toledo and Madrid, May 1539 and April 1540"
+      },
+      {
+       "role": "addressee",
+       "who": "the judges of Amusco"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "me ha hecho rel(açi)on q(ue) estando el en essa villa",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de Vargas",
+       "id": "P-0a5e5d10f7f4",
+       "group": "OCC.HEALER"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y2",
+     "force": "tells",
+     "words": "dio querella dél ante vosotros",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the attorney of Amusco"
+      },
+      {
+       "role": "addressee",
+       "who": "the judges of Amusco"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y2",
+     "force": "tells",
+     "words": "presentó por t(estig)os al dicho médico y boticario",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the physician and the apothecary"
+      },
+      {
+       "role": "addressee",
+       "who": "the judges of Amusco"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Juan de Vargas",
+     "relation": "goes from town to town telling the good of",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the balsam of the Indies",
+     "subject_ids": [
+      "P-0a5e5d10f7f4"
+     ],
+     "subject_group": "OCC.HEALER"
+    },
+    {
+     "key": "s2",
+     "subject": "the balsam",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "false and adulterated",
+     "object_ids": [
+      "P-0a5e5d10f7f4"
+     ],
+     "object_group": "OCC.HEALER",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "falso y sofisticado"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "Juan de Vargas",
+     "relation": "goes about with it like",
+     "kind": "acts",
+     "holds": "often",
+     "object": "a mountebank",
+     "subject_ids": [
+      "P-0a5e5d10f7f4"
+     ],
+     "subject_group": "OCC.HEALER"
+    },
+    {
+     "key": "s4",
+     "subject": "the physician and the apothecary",
+     "relation": "prompted",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the attorney's complaint",
+     "object_ids": [
+      "P-0a5e5d10f7f4"
+     ],
+     "object_group": "OCC.HEALER"
+    },
+    {
+     "key": "s5",
+     "subject": "Juan de Vargas",
+     "relation": "was jailed, and lost",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the balsam and a horse",
+     "subject_ids": [
+      "P-0a5e5d10f7f4"
+     ],
+     "subject_group": "OCC.HEALER"
+    },
+    {
+     "key": "s6",
+     "subject": "Juan de Vargas",
+     "relation": "could, by the king's letters, make known",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the balsam",
+     "subject_ids": [
+      "P-0a5e5d10f7f4"
+     ],
+     "subject_group": "OCC.HEALER",
+     "norm": "may"
+    },
+    {
+     "key": "s7",
+     "subject": "Juan de Vargas",
+     "relation": "broke out of jail for fear that",
+     "kind": "acts",
+     "holds": "once",
+     "object": "they would wrong him",
+     "subject_ids": [
+      "P-0a5e5d10f7f4"
+     ],
+     "subject_group": "OCC.HEALER",
+     "ideas": [
+      {
+       "idea": "fearful",
+       "word": "temor"
+      }
+     ]
+    },
+    {
+     "key": "s8",
+     "subject": "the jars of the balsam",
+     "relation": "came to court with something",
+     "kind": "like",
+     "holds": "once",
+     "object": "in them",
+     "object_ids": [
+      "P-0a5e5d10f7f4"
+     ],
+     "object_group": "OCC.HEALER"
+    },
+    {
+     "key": "s9",
+     "subject": "Juan de Vargas",
+     "relation": "is given back",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "the balsam and the horse",
+     "subject_ids": [
+      "P-0a5e5d10f7f4"
+     ],
+     "subject_group": "OCC.HEALER",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "publicando el p(ro)uecho q(ue) del balsamo de las yndias se siguya"
+    },
+    {
+     "key": "c2",
+     "saying": "y3",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "el balsamo q(ue) traya hera falso y sofisticado"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "andava con ello a manera de chocarrería"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "por ynduzimiento del médico y boticario della"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "le prendistes y le tomastes el dicho bálsamo y un cavallo"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "havía podido y podía publicar el dicho bálsamo"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "por temor que no le agraviásedes, se salió de la cárcel"
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "syn venyr en ellas cosa alguna"
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s9",
+     "stance": "calls_for",
+     "words": "bolver y Restituyr al d(ic)ho Joan de vargas"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y2",
+     "sure": 3,
+     "says_en": "Whoever judges the remedy lives by selling remedies: that is his whole defence",
+     "why_en": "\"por ynduzimiento del médico y boticario\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-067a",
+   "passages": [
+    "T-00e1b3ca26d2"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Coppersmiths of Seville are being tried for agreeing among themselves how to sell. The king asks about it, for his share of the fines.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "a my es fecha Relaçion",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king, 1513 or 1514"
+      },
+      {
+       "role": "addressee",
+       "who": "the asistente of Seville"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "certain coppersmiths of Seville",
+     "relation": "made a league and a monopoly over",
+     "kind": "acts",
+     "holds": "once",
+     "object": "selling the things of their trade"
+    },
+    {
+     "key": "s2",
+     "subject": "the coppersmiths",
+     "relation": "have incurred",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "penalties for the king's chamber"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "hizieron liga e monipodio en el vender de lo tocante a su ofiçio"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "an yncurrido en çiertas penas para n(uest)ra camara"
+    }
+   ],
+   "markers": [
+    {
+     "words": "a my es fecha Relaçion",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c1",
+       "sure": "stated"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-067b",
+   "passages": [
+    "T-949bfb0fb7cf",
+    "T-c3193cd33c3a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "María, \"of the colour loro\", enslaved, has been lost for two years and no owner comes. The king gives her in deposit to his chronicler Gonzalo de Ayora, to use her as his own.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "yo vos / mando que, sy assy es, hagays entregar",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king, Madrid, December 1513"
+      },
+      {
+       "role": "addressee",
+       "who": "the judges of El Burgo"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "yo he sydo yn/formado",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "people not named"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "María",
+     "relation": "is a slave, of the colour",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "loro",
+     "subject_ids": [
+      "P-7bf68a1ee097"
+     ],
+     "subject_group": "ORI.LORO",
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclava"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "María",
+     "relation": "has been lost for nearly",
+     "kind": "like",
+     "holds": "for_now",
+     "object": "two years",
+     "subject_ids": [
+      "P-7bf68a1ee097"
+     ],
+     "subject_group": "ORI.LORO",
+     "amount": "2"
+    },
+    {
+     "key": "s3",
+     "subject": "an owner of María",
+     "relation": "has come",
+     "kind": "like",
+     "holds": "for_now",
+     "object": "forward",
+     "object_ids": [
+      "P-7bf68a1ee097"
+     ],
+     "object_group": "ORI.LORO"
+    },
+    {
+     "key": "s4",
+     "subject": "María",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "object": "lost goods",
+     "subject_ids": [
+      "P-7bf68a1ee097"
+     ],
+     "subject_group": "ORI.LORO"
+    },
+    {
+     "key": "s5",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s4",
+     "from_denied": true
+    },
+    {
+     "key": "s6",
+     "subject": "María",
+     "relation": "is given in deposit, to use as his own until an owner comes, to",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "Gonzalo de Ayora",
+     "subject_ids": [
+      "P-7bf68a1ee097"
+     ],
+     "object_ids": [
+      "P-c4edb9ebf6a8"
+     ],
+     "subject_group": "ORI.LORO",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "una / esclava de color lora que se llama Marya"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "çerca de dos años que se [es?] perdida"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no ha paresçido dueño"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "de manera que es mostrenca"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "no ha paresçido dueño, / de manera que es mostrenca"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "hagays entregar y entregueys / la dicha esclava a Gonçalo de Yora"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "sure": 2,
+     "says_en": "\"To use her as his own\" is written of a woman as of a tool",
+     "why_en": "\"se syrva e aproveche / della como de suya\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-069",
+   "passages": [
+    "T-3c65ba2b4dc8",
+    "T-8c98ca589cc7"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Sixteen years after the law of 1499 the Egyptians \"go about together, wandering\". The judges are threatened with losing their posts.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "la guardeys e cunplays",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the queen, Plasencia, 20 December 1515"
+      },
+      {
+       "role": "addressee",
+       "who": "the judges"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the Egyptians",
+     "relation": "go about together, wandering through",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "these kingdoms",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "vagrant",
+       "word": "vagando"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the judges",
+     "relation": "carry out",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the law against the Egyptians",
+     "object_group": "COM.GITANO",
+     "norm": "must"
+    },
+    {
+     "key": "s3",
+     "subject": "the judges who do not",
+     "relation": "lose their posts and pay",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "ten thousand maravedís",
+     "norm": "must",
+     "amount": "10000"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "los d(ic)hos exipçianos andan juntos vagando"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "veays la d(ic)ha n(uest)ra pragmatica sençion [...] e la guardeys e cunplays"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "de privaçio(n) de los ofiçios e de diez mill mrs"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "sure": 3,
+     "says_en": "The penalty has moved from those who wander to those who should stop them: the law has not been carried out",
+     "why_en": "\"de privaçio(n) de los ofiçios\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-071a",
+   "passages": [
+    "T-1fe875cb505b",
+    "T-69c8504b0eda"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The king pays Nicolás de los Ríos for taking his company to Ampudia, for three plays, and for the five days that he did not earn in Valladolid.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "os mando que de qualesquier m(a)r(avedi)s",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king, Valladolid, 27 February 1602"
+      },
+      {
+       "role": "addressee",
+       "who": "Diego de Santoyo, receiver of fines"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Nicolás de los Ríos",
+     "relation": "put on for the king in Ampudia",
+     "kind": "acts",
+     "holds": "once",
+     "object": "three plays",
+     "subject_ids": [
+      "P-4b24b76e5d8f"
+     ],
+     "subject_group": "OCC.PLAYER",
+     "amount": "3"
+    },
+    {
+     "key": "s2",
+     "subject": "Nicolás de los Ríos",
+     "relation": "could play, for that reason, for five days in",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the court",
+     "subject_ids": [
+      "P-4b24b76e5d8f"
+     ],
+     "subject_group": "OCC.PLAYER",
+     "amount": "5"
+    },
+    {
+     "key": "s3",
+     "subject": "Nicolás de los Ríos",
+     "relation": "is paid",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "three thousand three hundred and ninety reales and a half",
+     "subject_ids": [
+      "P-4b24b76e5d8f"
+     ],
+     "subject_group": "OCC.PLAYER",
+     "norm": "must",
+     "amount": "3390"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "tres comedias que Represento en mi presencia"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "en cinco dias que no Represen to por esta Causa"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "deis y pagueis a niculas de rios autor de comedias tres mil y trecientos y noventa Reales"
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-071b",
+   "passages": [
+    "T-5236b350ea38",
+    "T-a8fdab27e585",
+    "T-aa7188cd98c6"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A play of Nicolás de los Ríos offended the ambassador of France, \"though of very little substance\", and he had to leave. The king lets him play again; he had pleaded the alms that plays give to the hospitals.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "os damos licen(ci)a para q(ue)",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king, 1601 or 1602"
+      },
+      {
+       "role": "addressee",
+       "who": "Nicolás de los Ríos",
+       "id": "P-4b24b76e5d8f",
+       "group": "OCC.PLAYER"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "supp(lican)donos que teniendo consi(deraci)on",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Nicolás de los Ríos",
+       "id": "P-4b24b76e5d8f",
+       "group": "OCC.PLAYER"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y2",
+     "force": "tells",
+     "words": "se agravio de que representastes en la Villa de Madrid",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the ambassador of the king of France"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Nicolás de los Ríos",
+     "relation": "put on in Madrid in 1600 a play that touched on",
+     "kind": "acts",
+     "holds": "once",
+     "object": "matters of France",
+     "subject_ids": [
+      "P-4b24b76e5d8f"
+     ],
+     "subject_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s2",
+     "subject": "what the play said of France",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "once",
+     "object": "very slight"
+    },
+    {
+     "key": "s3",
+     "subject": "Nicolás de los Ríos",
+     "relation": "was ordered out, with his company, and not to play in",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "these kingdoms",
+     "subject_ids": [
+      "P-4b24b76e5d8f"
+     ],
+     "subject_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s4",
+     "subject": "Nicolás de los Ríos",
+     "relation": "has played since then in",
+     "kind": "acts",
+     "holds": "once",
+     "object": "these kingdoms",
+     "subject_ids": [
+      "P-4b24b76e5d8f"
+     ],
+     "subject_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s5",
+     "subject": "if he plays",
+     "relation": "the hospitals gain",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "much good and alms",
+     "object_ids": [
+      "P-4b24b76e5d8f"
+     ],
+     "object_group": "OCC.PLAYER",
+     "ideas": [
+      {
+       "idea": "useful",
+       "word": "beneficio"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "Nicolás de los Ríos",
+     "relation": "plays, for as long as the king wishes, in",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the court and the kingdom",
+     "subject_ids": [
+      "P-4b24b76e5d8f"
+     ],
+     "subject_group": "OCC.PLAYER",
+     "norm": "may"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y3",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "una comedia q(ue) tocava en algunas cosas de aquel Reyno"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "aunq(ue) de muy poca sustancia"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "se os mando saliesedes de aquella Villa con v(uest)ra Compañia"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no haveis repren tado mas en estos d(ic)hos Reinos desde entonces"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "resultara mucho beneficio, y limos(n)a a los Hospitales"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "podais representar comedias en n(uest)ra Corte"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y2",
+     "sure": 3,
+     "says_en": "He does not defend the theatre for itself, but for the money that it leaves to the sick",
+     "why_en": "\"limos(n)a a los Hospitales\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-071c",
+   "passages": [
+    "T-31fb6ddd5d97",
+    "T-8c99111baf3e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Francisco Martínez of Segovia cheated a creditor with a receipt. The king changes eight years of galleys for eight of banishment, if he gives a slave \"who is useful\" to row.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "os comutamos la d(ic)ha pena",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king, Valladolid, 13 December 1602"
+      },
+      {
+       "role": "addressee",
+       "who": "Francisco Martínez",
+       "id": "P-3325316a1db8"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "por parte de vos Fran(cis)co Martinez",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Francisco Martínez",
+       "id": "P-3325316a1db8"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y2",
+     "force": "tells",
+     "words": "dio querella de vos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Andrés Marín"
+      },
+      {
+       "role": "addressee",
+       "who": "the judges of Segovia"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Francisco Martínez",
+     "relation": "made believe that he had paid the whole of",
+     "kind": "acts",
+     "holds": "once",
+     "object": "a debt of three thousand reales",
+     "subject_ids": [
+      "P-3325316a1db8"
+     ],
+     "amount": "3000",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "Induçido algunos testigos"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "Francisco Martínez",
+     "relation": "was sentenced to row for",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "eight years",
+     "subject_ids": [
+      "P-3325316a1db8"
+     ],
+     "amount": "8"
+    },
+    {
+     "key": "s3",
+     "subject": "a useful slave",
+     "relation": "rows in the place of",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "Francisco Martínez",
+     "object_ids": [
+      "P-3325316a1db8"
+     ],
+     "subject_group": "LEG.ENSLAVED",
+     "norm": "must",
+     "ideas": [
+      {
+       "idea": "useful",
+       "word": "util"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "Francisco Martínez",
+     "relation": "is banished instead for",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "eight years",
+     "subject_ids": [
+      "P-3325316a1db8"
+     ],
+     "amount": "8"
+    },
+    {
+     "key": "s5",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s3",
+     "to": "s4"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y3",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "publicando q(ue) se la haviades pagado"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "ocho a(ño)s de serv(ici)o de galeras al remo sin sueldo"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "conditional",
+     "words": "con que seais obligado a dar y deis un esclavo"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "os comutamos la d(ic)ha pena de ocho anos"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "con que seais obligado a dar y deis un esclavo"
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-074",
+   "passages": [
+    "T-a31e43cfd741"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "All subjects of the king of France must leave within fifteen days, whether they are vagrants or live by their trades, on pain of death.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "salgan dellos desde el dia q(ue) esta mi carta fuere pregonada",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king and queen, 1502"
+      },
+      {
+       "role": "addressee",
+       "who": "everybody"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the French, Bretons and Milanese",
+     "relation": "go about as vagrants or live by",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "their trades",
+     "subject_group": "LEG.FOREIGNER",
+     "ideas": [
+      {
+       "idea": "vagrant",
+       "word": "vagamundos"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "all the subjects of the king of France",
+     "relation": "leave these kingdoms within",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "fifteen days",
+     "subject_group": "LEG.FOREIGNER",
+     "norm": "must",
+     "amount": "15"
+    },
+    {
+     "key": "s3",
+     "subject": "those who stay",
+     "relation": "lose",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "their life and goods",
+     "subject_group": "LEG.FOREIGNER",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "andan vagamundos o byven de sus oficios"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "fasta quinze dias primeros siguyentes"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "so pena de muerte e de perdimiento de byenes"
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-075",
+   "passages": [
+    "T-376f40c2abcf"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The king orders the judges to believe the count of Salazar in everything about driving out the Moriscos.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "Yo os encargo y mando le deys entero crédito",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Philip III, Aranda, 10 July 1610"
+      },
+      {
+       "role": "addressee",
+       "who": "governors and judges"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "orders",
+     "words": "os advertirá de la forma que se ha de tener en la execucion",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the count of Salazar",
+       "id": "P-8d96c227f4d4"
+      },
+      {
+       "role": "addressee",
+       "who": "governors and judges"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the Moriscos of Castile, Extremadura and La Mancha",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "driven out",
+     "subject_group": "REL.MORISCO",
+     "norm": "must"
+    },
+    {
+     "key": "s2",
+     "subject": "the judges",
+     "relation": "believe in all of this",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the count of Salazar",
+     "object_ids": [
+      "P-8d96c227f4d4"
+     ],
+     "norm": "must"
+    },
+    {
+     "key": "s3",
+     "subject": "the judges",
+     "relation": "act with great",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "watchfulness and care",
+     "object_group": "REL.MORISCO",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "Bando que he mandado publicar sobre la expulsión de los moriscos"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "le deys entero crédito, en lo que de mi parte os dixere"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "se proceda en esto con mucha vigilancia y cuydado"
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-076a",
+   "passages": [
+    "T-1d47e18d8afa",
+    "T-20e6b3589a5f",
+    "T-43a79f2352bf",
+    "T-47357ba1ef63",
+    "T-4e457bc1900a",
+    "T-50b55e9e6276",
+    "T-685318b8488d",
+    "T-90dda473fa4e",
+    "T-fa9ff830c5ba"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A judge sent to inspect clerks gets a second job: a \"great troop of gitanos\" that steals flocks in small places near Caracena. He may arrest them, those who hide them, and report the judges who let them be.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "os mandamos que siendo con ella requerido ayais ynformacion",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Council, for King Philip IV, Madrid, 8 March 1638"
+      },
+      {
+       "role": "addressee",
+       "who": "Gabriel López de Salas",
+       "id": "P-d1e7114b03c4"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "sabed que en el dicho partido y lugares de caniçera",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "people not named"
+      },
+      {
+       "role": "addressee",
+       "who": "the Council"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "promises",
+     "words": "si fabor y ayuda ubiere menester esta presto de se le dar",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the judges of Calahorra, Caracena and Miedes",
+       "id": "P-9eef086fe82e"
+      },
+      {
+       "role": "addressee",
+       "who": "Gabriel López de Salas"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "a great troop of gitanos",
+     "relation": "robs and harms",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "the small villages and the open country",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "grandes extorssiones"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the gitanos",
+     "relation": "steal",
+     "kind": "acts",
+     "holds": "often",
+     "object": "their flocks",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "hurtandoles"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the gitanos",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "for_now",
+     "object": "armed",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "armed",
+       "word": "armados"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "somebody",
+     "relation": "stops",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "the gitanos",
+     "object_group": "COM.GITANO"
+    },
+    {
+     "key": "s5",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s4",
+     "to_denied": true
+    },
+    {
+     "key": "s6",
+     "subject": "the gitanos",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "punished",
+     "subject_group": "COM.GITANO",
+     "norm": "must"
+    },
+    {
+     "key": "s7",
+     "subject": "those who hid or helped the gitanos",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "arrested and tried",
+     "object_group": "COM.GITANO",
+     "norm": "must"
+    },
+    {
+     "key": "s8",
+     "subject": "the judges who did not punish the gitanos",
+     "relation": "are reported to",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "the Council",
+     "object_group": "COM.GITANO",
+     "norm": "must"
+    },
+    {
+     "key": "s9",
+     "subject": "the judge's wages",
+     "relation": "are paid by",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "those found guilty",
+     "object_group": "COM.GITANO",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "anda gran tropa de gita nos haciendo grandes extorssiones y vexaciones"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "hurtandoles sus ganados y molestandoles en sus cassas"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "por andar armados"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "sin aver quien se lo ynpida"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "sin aver quien se lo ynpida por andar armados"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "conviene que los susso dhos sean castigados"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "prendedles los cuerpos y presos proceded contra ellos"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "calls_for",
+     "words": "ayais ynformacion contra las Justicias de los lugares"
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s9",
+     "stance": "calls_for",
+     "words": "los quales ayais y cobreis de los culpados"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "sure": 3,
+     "says_en": "The one who judges is paid by those whom he finds guilty",
+     "why_en": "\"los quales ayais y cobreis de los culpados en el dho negocio\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-076b",
+   "passages": [
+    "T-3abc9dac5e9a",
+    "T-69021cadb94b",
+    "T-750cf1096b32",
+    "T-9a412ee5c835",
+    "T-9ef0bf607e08",
+    "T-a64ad5673e60",
+    "T-aeff90c41027",
+    "T-ba923b25d526",
+    "T-bf50395f79c6",
+    "T-d0040b0ff7ee",
+    "T-e9cdbcd22430"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Thirteen years later the same judge gets thirty days more. Town after town kisses the paper and lets him act; the governor of Berlanga kisses it too, and refuses: it holds only for Caracena.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "Prorrogado al liz.do Gravuel lopez de salas",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Council, Madrid, 17 February 1651"
+      },
+      {
+       "role": "addressee",
+       "who": "Gabriel López de Salas",
+       "id": "P-d1e7114b03c4"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "promises",
+     "words": "esta presto de se le dar carceles y prisiones",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the judges of Caracena, Retortillo, Miedes, Paredes and Gormaz",
+       "id": "P-679d085a76b6"
+      },
+      {
+       "role": "addressee",
+       "who": "Gabriel López de Salas"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "tells",
+     "words": "dixo que la obedecia como carta del Rey",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Francisco del Campo, governor of Berlanga",
+       "id": "P-3fecff225efb"
+      },
+      {
+       "role": "addressee",
+       "who": "Gabriel López de Salas"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "troops of gitanos",
+     "relation": "wander about",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "the places of Peralejo and Cañicera",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "vagrant",
+       "word": "bagando"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "Gabriel López de Salas",
+     "relation": "has thirty days more to act against",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the gitanos",
+     "subject_ids": [
+      "P-d1e7114b03c4"
+     ],
+     "object_group": "COM.GITANO",
+     "norm": "power",
+     "amount": "30"
+    },
+    {
+     "key": "s3",
+     "subject": "Gabriel López de Salas",
+     "relation": "uses his commission in",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the towns around",
+     "subject_ids": [
+      "P-d1e7114b03c4"
+     ],
+     "object_group": "COM.GITANO",
+     "norm": "may"
+    },
+    {
+     "key": "s4",
+     "subject": "the commission",
+     "relation": "is limited to",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "the town of Caracena and its land"
+    },
+    {
+     "key": "s5",
+     "subject": "the commission",
+     "relation": "is carried out in",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "Berlanga",
+     "object_group": "COM.GITANO"
+    },
+    {
+     "key": "s6",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s5",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "las tropas de Xitanos que andubieren bagando"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Por treynta dias mas"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "el dho s.r Juez Use della"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "haverse Restringido la dicha Comiss.on a la villa de Caracena"
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "en quanto a su cumplimien to no a lugar"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "no a lugar por quanto por la certificacion de la prorrogacion"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y3",
+     "sure": 3,
+     "says_en": "He obeys and does not comply: the paper is kissed, set on the head and left without effect",
+     "why_en": "\"la beso y puso sobre su caueça y en quanto a su cumplimien to no a lugar\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-077",
+   "passages": [
+    "T-90c93794a96f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The pedlars and nine other trades of Seville complain that they alone are made to pay the tax of the Hermandad, with the excuse that they are richer. The city admits that they are right, and says that it can do nothing for six years.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "vos mandamos que [renglón y medio tachados] avn que no sea pasado el tienpo del dicho arrendamiento",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king and queen, Córdoba, 7 January 1492"
+      },
+      {
+       "role": "addressee",
+       "who": "the city of Seville"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "disyendo que ellos pechan e contribuyen todos los pechos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the pedlars, coarse-cloth and linen sellers, old-clothes men, tanners, esparto workers, lace makers, buskin makers and shoemakers of Seville",
+       "group": "OCC.QUINCALLERO"
+      },
+      {
+       "role": "addressee",
+       "who": "the king and queen"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y2",
+     "force": "tells",
+     "words": "disyendo ser los ofiçiales de mas cabdales",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the councillors of Seville"
+      },
+      {
+       "role": "addressee",
+       "who": "the king and queen"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y2",
+     "force": "tells",
+     "words": "respondistes que bien veyades",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the councillors of Seville"
+      },
+      {
+       "role": "addressee",
+       "who": "the ten trades"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the ten trades",
+     "relation": "are, of all the craftsmen,",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "the richest",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "rich",
+       "word": "mas cabdales"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "only the ten trades",
+     "relation": "pay the whole tax of",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the Hermandad",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s3",
+     "subject": "the ten trades",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "in the right",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s4",
+     "subject": "the city",
+     "relation": "can put it right before the end of",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the lease of the tax",
+     "object_group": "OCC.QUINCALLERO",
+     "norm": "can"
+    },
+    {
+     "key": "s5",
+     "subject": "the tax",
+     "relation": "is shared among",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "all the people of the city",
+     "norm": "must"
+    },
+    {
+     "key": "s6",
+     "subject": "the ten trades",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "wronged",
+     "subject_group": "OCC.QUINCALLERO",
+     "norm": "banned"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y3",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "ser los ofiçiales de mas cabdales que los otros ofiçiales"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no seyendo ello asy"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "aveys fecho e fazeys que ellos solamente ayan de pagar toda la contribuçion"
+    },
+    {
+     "key": "c4",
+     "saying": "y4",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "bien veyades que tenian rason e justiçia"
+    },
+    {
+     "key": "c5",
+     "saying": "y4",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "fasta que ellos fuesen conplidos los non podiades remediar"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "la echeys e repartays por manera que la ley dela Hermandad se guarde"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "forbids",
+     "words": "los dichos ofiçiales no resçiban agravio contra justiçia"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y4",
+     "sure": 3,
+     "says_en": "The city owns that it is unjust and goes on collecting: the lease weighs more than the right",
+     "why_en": "\"bien veyades que tenian rason e justiçia, pero que por quanto teniades arrendada\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-078",
+   "passages": [
+    "T-a5fec2b25df2",
+    "T-eb00dfcdaa50"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Cristóbal de Santiago Ortiz was a player and head of a company \"with youth and imprudence\". Now that he has left it he asks to be fit for honours again, and names a father and a grandfather. The king puts him back \"in the state in which you were before\".",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "os restituymos y hauemos por restituydo al punto, ser y estado",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king, September 1624"
+      },
+      {
+       "role": "addressee",
+       "who": "Cristóbal de Santiago Ortiz",
+       "id": "P-2c6a274acbe5",
+       "group": "OCC.PLAYER"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "suplicándonos […] fuéssemos seruido de auilitaros",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Cristóbal de Santiago Ortiz",
+       "id": "P-2c6a274acbe5",
+       "group": "OCC.PLAYER"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Cristóbal de Santiago Ortiz",
+     "relation": "is the son of a lawyer and grandson of an attorney of the Inquisition, all",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "hidalgos",
+     "subject_ids": [
+      "P-2c6a274acbe5"
+     ],
+     "object_ids": [
+      "P-aa90382f9140",
+      "P-f6b5e2c77ac0"
+     ],
+     "subject_group": "OCC.PLAYER",
+     "ideas": [
+      {
+       "idea": "noble",
+       "word": "hijosdalgo"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "Cristóbal de Santiago Ortiz",
+     "relation": "worked, out of youth and imprudence, as",
+     "kind": "acts",
+     "holds": "once",
+     "object": "head of a company of players",
+     "subject_ids": [
+      "P-2c6a274acbe5"
+     ],
+     "subject_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s3",
+     "subject": "Cristóbal de Santiago Ortiz",
+     "relation": "has left",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the trade",
+     "subject_ids": [
+      "P-2c6a274acbe5"
+     ],
+     "subject_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s4",
+     "subject": "Cristóbal de Santiago Ortiz",
+     "relation": "is put back in the standing that he had before",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "he was a player",
+     "subject_ids": [
+      "P-2c6a274acbe5"
+     ],
+     "subject_group": "OCC.PLAYER",
+     "norm": "may"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "todos hijosdalgo y personas de buen predicamento"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "con la mocedad y imprudencia, después de muertos v(uest)ros padres, exercitastes ofi(ci)o de autor de comedias"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "le haueis dejado"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "en que estáuades antes y al t(iem)po que hiciésedes el dho oficio y el de representante"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "sure": 3,
+     "says_en": "Acting takes away honour, as the pardon shows by giving it back",
+     "why_en": "\"os restituymos y hauemos por restituydo al punto, ser y estado\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-079",
+   "passages": [
+    "T-1343e28d43c0",
+    "T-a6b89e0f6b90",
+    "T-cad91b0cf0a4",
+    "T-ebf04d468f2b"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The king forbids the Chancery of Valladolid to give the gitanos papers to change their town. Six years later it does so for two of them in Burgos, and the Council is astonished.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "os mando que siendo os presentada proveais",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king, Madrid, 6 December 1704"
+      },
+      {
+       "role": "addressee",
+       "who": "the president and judges of the Chancery of Valladolid"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "Se me a dado notizia de los Inconvenientes y perjui zios",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "people not named"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "tells",
+     "words": "acordo q escriviese a VS",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Council, by Luis Curiel, Madrid, 13 August 1710",
+       "id": "P-9e86a92dc53a"
+      },
+      {
+       "role": "addressee",
+       "who": "the president of the Chancery"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "papers that let the gitanos change their town",
+     "relation": "bring",
+     "kind": "like",
+     "holds": "often",
+     "object": "trouble and harm",
+     "object_group": "COM.GITANO"
+    },
+    {
+     "key": "s2",
+     "subject": "the gitanos",
+     "relation": "are given",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "papers to change their town",
+     "subject_group": "COM.GITANO",
+     "norm": "banned"
+    },
+    {
+     "key": "s3",
+     "subject": "two gitanos",
+     "relation": "were given by the Chancery",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the right to live in Burgos",
+     "subject_group": "COM.GITANO",
+     "amount": "2"
+    },
+    {
+     "key": "s4",
+     "subject": "to give such papers",
+     "relation": "belongs only to",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the Council",
+     "object_group": "COM.GITANO",
+     "norm": "power"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "los Inconvenientes y perjui zios que se siguen de darse Provisiones"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "forbids",
+     "words": "no se despachen Provisiones Alguna a Instanzia de Jitanos"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "despacho Provision para q la Ciudad de Burgos diere Vezindad a dos Jitanos"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "el dar estos despachos toca al Consejo"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y3",
+     "sure": 2,
+     "says_en": "What startles the Council in 1710 is who gave the paper, not that it was given",
+     "why_en": "\"el dar estos despachos toca al Consejo\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-081a",
+   "passages": [
+    "T-05cd1c21a00a",
+    "T-8cc8aef30f21"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Several enslaved people from the East Indies, held in Madrid by Portuguese masters, have sued them: they say that they are free and could not be made captives. The king takes the suits from the judges of Madrid and gives them to the Council of Portugal, where one of the masters sits.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "os encomendamos y cometemos las dichas causas",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king, San Lorenzo, 6 August 1588"
+      },
+      {
+       "role": "addressee",
+       "who": "the Council of Portugal"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "yo he sido ynformado que los portugueses",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "people not named"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y2",
+     "force": "tells",
+     "words": "pretendiendo que son libres",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the enslaved people of the East Indies",
+       "group": "LEG.ENSLAVED"
+      },
+      {
+       "role": "addressee",
+       "who": "the judges of Madrid"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the Portuguese at court",
+     "relation": "have and bring",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "slaves from the East Indies",
+     "object_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclavos"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "some of the slaves",
+     "relation": "have sued",
+     "kind": "acts",
+     "holds": "once",
+     "object": "their masters",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s3",
+     "subject": "the slaves of the East Indies",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "free",
+     "subject_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "free",
+       "word": "libres"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "the slaves of the East Indies",
+     "relation": "could be made",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "captives",
+     "subject_group": "LEG.ENSLAVED",
+     "norm": "can"
+    },
+    {
+     "key": "s5",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s3",
+     "from_denied": true
+    },
+    {
+     "key": "s6",
+     "subject": "a slave of doctor Ruy de Matos, of that same Council,",
+     "relation": "has sued for",
+     "kind": "acts",
+     "holds": "once",
+     "object": "his freedom",
+     "object_ids": [
+      "P-98148551508d"
+     ],
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s7",
+     "subject": "any other judge",
+     "relation": "hears",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "these suits",
+     "object_group": "LEG.ENSLAVED",
+     "norm": "banned"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "tienen y traen esclavos de la Yndia oriental"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "algunos de los quales han puesto demanda a sus amos"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "pretendiendo que son libres"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "que no pudieron ser cauptivos"
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "pretendiendo que son libres y que no pudieron ser cauptivos"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "especialmente un esclavo de la dicha India del dotor Ruy de Matos, dese dicho nuestro Consejo, le puso demanda"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "forbids",
+     "words": "que otros juezes ni justicias algunas no puedan conocer ni conozcan"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "sure": 3,
+     "says_en": "The man who asks for his freedom will be judged by his master's colleagues",
+     "why_en": "\"del dotor Ruy de Matos, dese dicho nuestro Consejo\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-081b",
+   "passages": [
+    "T-60a3ce57b0cc",
+    "T-71b430fec9eb",
+    "T-aec4b73aafb4"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Juan de Grados ran away from the mines of Almadén, and his slave Cristóbal Hernández \"Mazambique\" was put there in his place, where he worked for fifteen years. The king lets both go: the master is forgiven, and the slave goes out with him.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "por la presente os remitimos y perdonamos lo que os falta",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king, Madrid, 18 December 1587"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan de Grados",
+       "id": "P-f4a891c83795"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "por parte de vos, Juan de Grados",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de Grados",
+       "id": "P-f4a891c83795"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Juan de Grados, a deserter,",
+     "relation": "was sentenced to galleys, changed for",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "five years in the mines of Almadén",
+     "subject_ids": [
+      "P-f4a891c83795"
+     ],
+     "amount": "5"
+    },
+    {
+     "key": "s2",
+     "subject": "Juan de Grados",
+     "relation": "left the mines without leave on",
+     "kind": "acts",
+     "holds": "once",
+     "object": "28 March 1572",
+     "subject_ids": [
+      "P-f4a891c83795"
+     ],
+     "ideas": [
+      {
+       "idea": "fugitive",
+       "word": "ausentastes"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "Cristóbal Hernández Mazambique",
+     "relation": "was taken out of the goods of",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "Juan de Grados",
+     "subject_ids": [
+      "P-00f2106633d6"
+     ],
+     "object_ids": [
+      "P-f4a891c83795"
+     ],
+     "subject_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclavo"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "Cristóbal Hernández Mazambique",
+     "relation": "has worked in the mines, and still does, in the place of",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "Juan de Grados",
+     "subject_ids": [
+      "P-00f2106633d6"
+     ],
+     "object_ids": [
+      "P-f4a891c83795"
+     ],
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s5",
+     "subject": "Juan de Grados",
+     "relation": "was taken back to the mines on",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "15 March 1587",
+     "subject_ids": [
+      "P-f4a891c83795"
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "Juan de Grados and his slave",
+     "relation": "are let out of",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "the mines",
+     "subject_ids": [
+      "P-f4a891c83795",
+      "P-00f2106633d6"
+     ],
+     "subject_group": "LEG.ENSLAVED",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "cinco años de servicio de galera al remo sin sueldo"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "os ausentastes"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "se cogio de vuestros bienes un esclavo"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "el qual a servido y sirve al presente en vuestro lugar"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "os tornaron a llevar a ellas en quince de março"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "os dexe salir dellas y al dicho esclavo libremente"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "sure": 3,
+     "says_en": "Fifteen years of the slave do not count as served: the master still has something \"left to serve\" that must be forgiven him",
+     "why_en": "\"lo que os falta por cumplir\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-082a",
+   "passages": [
+    "T-4458a5e51dc4",
+    "T-fbda6a58d452",
+    "T-fe01c9245a9f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A black man, bought in Lisbon by captain Salamanqués, left him, was bought by the Mint of Segovia, and years later went back to the captain's house. Two masters go to law over him. The captain must pay eighty ducats, and asks for time.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "avemos tenido por bien",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king, 1598"
+      },
+      {
+       "role": "addressee",
+       "who": "captain Cristóbal Salamanqués",
+       "id": "P-a4f33755c588"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "supplicandonos q(ue) teniendo con sideraçion",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Cristóbal Salamanqués",
+       "id": "P-a4f33755c588"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y2",
+     "force": "tells",
+     "words": "diziendo q(ue) el le avia Comprado",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Hans Belta, of the Mint of Segovia",
+       "id": "P-6204f594351c"
+      },
+      {
+       "role": "addressee",
+       "who": "the judge"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "a black slave",
+     "relation": "was bought in Lisbon by",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "Cristóbal Salamanqués",
+     "object_ids": [
+      "P-a4f33755c588"
+     ],
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclavo"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the black slave",
+     "relation": "left Lisbon and",
+     "kind": "acts",
+     "holds": "once",
+     "object": "went away",
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "fugitive",
+       "word": "ausentó"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the black slave",
+     "relation": "came after some years to the house of",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Cristóbal Salamanqués",
+     "object_ids": [
+      "P-a4f33755c588"
+     ],
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s4",
+     "subject": "the black slave",
+     "relation": "was bought for the Mint by",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "Hans Belta",
+     "object_ids": [
+      "P-6204f594351c"
+     ],
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s5",
+     "subject": "Cristóbal Salamanqués",
+     "relation": "pays Hans Belta for the slave",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "eighty ducats",
+     "subject_ids": [
+      "P-a4f33755c588"
+     ],
+     "object_ids": [
+      "P-6204f594351c"
+     ],
+     "object_group": "ORI.NEGRO",
+     "norm": "must",
+     "amount": "80"
+    },
+    {
+     "key": "s6",
+     "subject": "Cristóbal Salamanqués",
+     "relation": "has served in the war for",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "fifty-four years",
+     "subject_ids": [
+      "P-a4f33755c588"
+     ],
+     "amount": "54",
+     "ideas": [
+      {
+       "idea": "loyal",
+       "word": "servido"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "subject": "Cristóbal Salamanqués",
+     "relation": "is in need, with",
+     "kind": "like",
+     "holds": "for_now",
+     "object": "a wife and children",
+     "subject_ids": [
+      "P-a4f33755c588"
+     ],
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "neçesidad"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "comprastes En lisboa un esclavo negro"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "desde allí se ausentó y se fue"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "aviendo os retirado a v(uest)ra casa en la villa de Alaexos [?], se vino a ella el dicho esclavo"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "diziendo q(ue) el le avia Comprado con otros p(ara) n(uest)ro serviçio"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "pagareis los d(ic)hos 80 d(ucad)os"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "nos aveys servido de 54 años a esta p(ar)te en la guerra"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "estays con neçesidad por tener mug(e)r y hijos"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y2",
+     "what_en": "why the man went to the captain's house",
+     "mark": "not_stated",
+     "note_en": "He crosses half the country to it; nobody says that he was asked."
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-082b",
+   "passages": [
+    "T-4ae9ad7ac416"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A jailer let a galley convict get away and was sentenced to pay fifty ducats for a slave to replace him. The king gives the money to two doorkeepers instead.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "Por la presente hazemos a vos los d(ic)hos P(edr)o de Tejada, y her(nan)do despinosa",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king, Madrid, 18 December 1598"
+      },
+      {
+       "role": "addressee",
+       "who": "Pedro de Tejada and Hernando de Espinosa"
+      }
+     ],
+     "voice": "we_office"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Cristóbal Liso, sentenced to four years of galleys,",
+     "relation": "escaped from",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the jail of Fuenmayor",
+     "subject_group": "LEG.GALLEY_CONVICT",
+     "ideas": [
+      {
+       "idea": "fugitive",
+       "word": "se fue y ausento"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "Pedro de Torralba, the jailer,",
+     "relation": "was sentenced to pay, to buy a slave for the galleys,",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "fifty ducats",
+     "subject_ids": [
+      "P-e45dc21566f3"
+     ],
+     "object_group": "LEG.ENSLAVED",
+     "amount": "50"
+    },
+    {
+     "key": "s3",
+     "subject": "the fifty ducats",
+     "relation": "go to",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "the two doorkeepers",
+     "norm": "must",
+     "amount": "50"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "se fue y ausento de la d(ic)ha Carcel"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "condenado para comprar un esclavo q(ue) sirviesse en n(uest)ras Galeras en lugar de xpoval liso"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "de los d(ic)hos cinq(uen)ta d(ucad)os por yguales partes"
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-083",
+   "passages": [
+    "T-e166e97167d4"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Rodrigo de Narváez gives the king two hundred ducats for the war, and nobody else may build a playhouse in Antequera, now or ever.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "mandamos que agora ni en ningun t(iem)po no se pue da labrar",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king, Valsaín, 28 October 1630"
+      },
+      {
+       "role": "addressee",
+       "who": "everybody"
+      }
+     ],
+     "voice": "we_office"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Rodrigo de Narváez",
+     "relation": "has built in Antequera",
+     "kind": "acts",
+     "holds": "once",
+     "object": "a playhouse",
+     "subject_ids": [
+      "P-116405890b11"
+     ],
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s2",
+     "subject": "Rodrigo de Narváez",
+     "relation": "has offered for the wars",
+     "kind": "acts",
+     "holds": "once",
+     "object": "two hundred ducats",
+     "subject_ids": [
+      "P-116405890b11"
+     ],
+     "amount": "200"
+    },
+    {
+     "key": "s3",
+     "subject": "anybody else",
+     "relation": "builds in Antequera",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "another playhouse",
+     "object_group": "OCC.PLAYER",
+     "norm": "banned"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "haueis labra do vna casa de comedias"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "haueis ofrecido seruirnos con ducientos ducados"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "forbids",
+     "words": "no se pue da labrar ni labre otra casa de comedias"
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-084a",
+   "passages": [
+    "T-5c3c1789f020",
+    "T-731e4c1e0813",
+    "T-48ddc5651d57",
+    "T-b1fb0bc443fe"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Juan Ruiz wounded Francisco de Alvarado, prosecutor of the expulsion of the Moriscos. The king lets him give a slave to row in his place.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "dando Vos Vn esclauo a satisfaçion de los offiçiales",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king, 1616"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan Ruiz",
+       "id": "P-55e2714b25f2"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "Por p(ar)te de Vos Juan Ruiz",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Ruiz",
+       "id": "P-55e2714b25f2"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Juan Ruiz",
+     "relation": "wounded",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the prosecutor of the expulsion of the Moriscos",
+     "subject_ids": [
+      "P-55e2714b25f2"
+     ],
+     "object_group": "REL.MORISCO"
+    },
+    {
+     "key": "s2",
+     "subject": "Juan Ruiz",
+     "relation": "was sentenced to row for",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "four years",
+     "subject_ids": [
+      "P-55e2714b25f2"
+     ],
+     "amount": "4"
+    },
+    {
+     "key": "s3",
+     "subject": "a slave",
+     "relation": "rows in the place of",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "Juan Ruiz",
+     "object_ids": [
+      "P-55e2714b25f2"
+     ],
+     "subject_group": "LEG.ENSLAVED",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "haviades dado Una herida a fran(cis)co de Aluarado fiscal de la expulsion de los moriscos"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "fuistes condenado en quatro a(ño)s de seruicio de galeras"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "dando Vos Vn esclauo a satisfaçion de los offiçiales"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y2",
+     "what_en": "whether the wound had to do with the Moriscos",
+     "mark": "not_stated",
+     "note_en": "The office of the wounded man is told, not the reason."
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-084b",
+   "passages": [
+    "T-64cae6b42b0f",
+    "T-f59747f54fd2"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Pedro Morillo, sentenced in Mexico over Luisa de Salazar, broke his chain and led other convicts in a mutiny at Acapulco. He too may give a slave.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "lo haue mos Tenido por bien",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king, 1616"
+      },
+      {
+       "role": "addressee",
+       "who": "Pedro Morillo",
+       "id": "P-c53885917449"
+      }
+     ],
+     "voice": "we_office"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Pedro Morillo",
+     "relation": "had a friendship with",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "Luisa de Salazar",
+     "subject_ids": [
+      "P-c53885917449"
+     ],
+     "subject_group": "GEN.CONCUBINAGE"
+    },
+    {
+     "key": "s2",
+     "subject": "Pedro Morillo",
+     "relation": "broke loose and led, on the way to Acapulco,",
+     "kind": "acts",
+     "holds": "once",
+     "object": "a plot, a flight and a mutiny of the convicts",
+     "subject_ids": [
+      "P-c53885917449"
+     ],
+     "subject_group": "LEG.GALLEY_CONVICT",
+     "ideas": [
+      {
+       "idea": "rebel",
+       "word": "motin"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "a slave",
+     "relation": "rows in the place of",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "Pedro Morillo",
+     "object_ids": [
+      "P-c53885917449"
+     ],
+     "subject_group": "LEG.ENSLAVED",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "por haueros opuesto que Teniades amistad con luissa de sa lazar"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "conspi raçion fuga y motin que hiçistes con los d(ic)hos forcados"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "dando Vos Vn esclauo a satisfacion de los officiales"
+    }
+   ],
+   "markers": [
+    {
+     "words": "por haueros opuesto",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c1",
+       "sure": "stated"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-085",
+   "passages": [
+    "T-21e614cf62f0",
+    "T-50b77efaff30",
+    "T-813273d94958"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Sebastián, slave of an apothecary of Salamanca, was fined and banished for half a year because he wanted to stab a butcher. The queen lifts what is left.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "por la presente os alço lo que del d(ic)ho medio año",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the queen, Madrid, 30 August 1535"
+      },
+      {
+       "role": "addressee",
+       "who": "Sebastián",
+       "id": "P-6d1725eb8ffb",
+       "group": "LEG.ENSLAVED"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "por parte de Vos sebastian esclauo",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Sebastián",
+       "id": "P-6d1725eb8ffb",
+       "group": "LEG.ENSLAVED"
+      },
+      {
+       "role": "addressee",
+       "who": "the queen"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y2",
+     "force": "tells",
+     "words": "dio quexa de vos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Cristóbal Descalante, butcher"
+      },
+      {
+       "role": "addressee",
+       "who": "the justice of Salamanca"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Sebastián",
+     "relation": "is the slave of",
+     "kind": "classed",
+     "holds": "for_now",
+     "object": "an apothecary",
+     "subject_ids": [
+      "P-6d1725eb8ffb"
+     ],
+     "subject_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclauo"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "Sebastián",
+     "relation": "wanted to stab",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "Cristóbal Descalante",
+     "subject_ids": [
+      "P-6d1725eb8ffb"
+     ],
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s3",
+     "subject": "Sebastián",
+     "relation": "was fined, and banished for",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "half a year",
+     "subject_ids": [
+      "P-6d1725eb8ffb"
+     ],
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s4",
+     "subject": "Sebastián",
+     "relation": "is spared",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "what is left",
+     "subject_ids": [
+      "P-6d1725eb8ffb"
+     ],
+     "subject_group": "LEG.ENSLAVED"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "sebastian esclauo de morales boticario"
+    },
+    {
+     "key": "c2",
+     "saying": "y3",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "quesistes acuchillar a xp(ist)oval descalante carniçero"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "en medio año de destierro"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "os alço lo que del d(ic)ho medio año de destierro os falta por cumplir"
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-086",
+   "passages": [
+    "T-d405af483602"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The king orders out within two months the Moriscos of Granada who stayed or came back, also those with proofs that they lived as good Christians, \"because of the great suspicion that there is of these proofs\". He also drives out the old Moriscos who lived apart or paid as Moriscos.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "os encargo y mando: que luego en recibiendo esta, hagáis publicar",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Philip III, Madrid, 22 March 1611",
+       "id": "P-5a938ab33a5c"
+      },
+      {
+       "role": "addressee",
+       "who": "governors and judges"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "aunque hayan hecho informaciones, de que han viuido como buenos christianos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Moriscos who had proofs made",
+       "group": "REL.MORISCO"
+      },
+      {
+       "role": "addressee",
+       "who": "the judges"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "orders",
+     "words": "sentencias declaratorias de juezes competentes",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the judges who let some stay"
+      },
+      {
+       "role": "addressee",
+       "who": "the Moriscos who won them",
+       "group": "REL.MORISCO"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "many Moriscos stayed and some came back, trying to",
+     "relation": "hide",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject_group": "REL.MORISCO"
+    },
+    {
+     "key": "s2",
+     "subject": "all the Moriscos who were of Granada",
+     "relation": "leave the king's lands within",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "two months",
+     "subject_group": "REL.MORISCO",
+     "norm": "must",
+     "amount": "2"
+    },
+    {
+     "key": "s3",
+     "subject": "some of the Moriscos",
+     "relation": "have lived as",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "good Christians",
+     "subject_group": "REL.MORISCO",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "buenos christianos"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "the proofs of good Christian life",
+     "relation": "are under",
+     "kind": "like",
+     "holds": "for_now",
+     "object": "great suspicion",
+     "object_group": "REL.MORISCO",
+     "ideas": [
+      {
+       "idea": "suspect",
+       "word": "gran sospecha"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s3",
+     "to": "s2"
+    },
+    {
+     "key": "s6",
+     "subject": "the Moriscos with a judge's sentence in their favour",
+     "relation": "stay in",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "these kingdoms",
+     "subject_group": "REL.MORISCO",
+     "norm": "may"
+    },
+    {
+     "key": "s7",
+     "subject": "the old Moriscos who lived in quarters apart, or paid as Moriscos,",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "driven out",
+     "subject_group": "REL.MORISCO",
+     "norm": "must",
+     "ideas": [
+      {
+       "idea": "apart",
+       "word": "separadas"
+      }
+     ]
+    },
+    {
+     "key": "s8",
+     "subject": "the Old Christians married to Morisca women, with wives and children,",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "driven out",
+     "norm": "banned"
+    },
+    {
+     "key": "s9",
+     "subject": "the Morisco priests, friars and nuns, and those who are slaves,",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "driven out",
+     "subject_group": "REL.MORISCO",
+     "norm": "banned"
+    },
+    {
+     "key": "s10",
+     "subject": "those found after the two months",
+     "relation": "lose",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "their life and goods",
+     "subject_group": "REL.MORISCO",
+     "norm": "must"
+    },
+    {
+     "key": "s11",
+     "subject": "the judges",
+     "relation": "make a list of",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "those who may stay",
+     "object_group": "REL.MORISCO",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "han quedado muchos y buelto algunos de los que salieron, procurando encubrirse"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "dentro de dos meses salgan de mis Reynos y Señoríos todos los moriscos"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "han viuido como buenos christianos"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "por la gran sospecha que se tiene destas informaciones"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "sin exceptar ninguno, aunque hayan hecho informaciones, de que han viuido como buenos christianos"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "por las quales se les permite quedarse en estos reynos"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "todos aquellos que hubieren viuido en pueblos, ó barrios, ó calles separadas"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "forbids",
+     "words": "no se deue entender, ni se entienda esta orden con los christianos viejos casados con moriscas"
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s9",
+     "stance": "forbids",
+     "words": "que fueren sacerdotes, frailes ó monjas, ni con los que actualmente son esclauos"
+    },
+    {
+     "key": "c10",
+     "saying": "y1",
+     "statement": "s10",
+     "stance": "calls_for",
+     "words": "so pena de la vida y perdimiento de bienes"
+    },
+    {
+     "key": "c11",
+     "saying": "y1",
+     "statement": "s11",
+     "stance": "calls_for",
+     "words": "hagays una lista para que se sepa quién y quántos son reseruados"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "sure": 3,
+     "says_en": "To be able to prove that one is a good Christian becomes a ground for suspicion",
+     "why_en": "\"por la gran sospecha que se tiene destas informaciones\""
+    },
+    {
+     "key": "i2",
+     "about": "y1",
+     "sure": 3,
+     "says_en": "The one who is a slave may stay; the one who had been a slave and was free must go",
+     "why_en": "\"auiendo sido esclauos, eran libres\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-087",
+   "passages": [
+    "T-9396d233ba88",
+    "T-ff07854d55e8"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Pedro Patiño sold Alí, a white slave of Safi, to Anfreón Cataño, who bought him for the duke; the buyer died of the plague and the price is in dispute.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "sepades q(ue) Pedro [¿Patyño?] vesyno de la çibdad de Xeres",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Council, for the queen, March 1509"
+      },
+      {
+       "role": "addressee",
+       "who": "the judges"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "me fyso rrelaçion por su petyçion",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pedro Patiño",
+       "id": "P-59f0f0f27308"
+      },
+      {
+       "role": "addressee",
+       "who": "the queen"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Alí, a white slave of Safi,",
+     "relation": "was in the house of",
+     "kind": "tied",
+     "holds": "once",
+     "object": "Pedro Patiño",
+     "subject_ids": [
+      "P-f1b24a36cf1d"
+     ],
+     "object_ids": [
+      "P-59f0f0f27308"
+     ],
+     "subject_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclavo"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "Alí",
+     "relation": "was bought for seventy-four gold metical by",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "Anfreón Cataño",
+     "subject_ids": [
+      "P-f1b24a36cf1d"
+     ],
+     "object_ids": [
+      "P-821e25598728"
+     ],
+     "subject_group": "LEG.ENSLAVED",
+     "amount": "74"
+    },
+    {
+     "key": "s3",
+     "subject": "Anfreón Cataño",
+     "relation": "died of",
+     "kind": "like",
+     "holds": "once",
+     "object": "the plague",
+     "subject_ids": [
+      "P-821e25598728"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "teniendo el en su casa vn esclavo blanco de Çafy"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "por setenta e q(uatr)o metycales de oro"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "el d(ic)ho Anfreon e paso desta presente vida"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y1",
+     "what_en": "what the queen orders",
+     "mark": "not_read",
+     "note_en": "The end of the letter is not among the copied pieces."
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-088a",
+   "passages": [
+    "T-293fde3faab8"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Rafael Carbón, sentenced to death in Seville for restamping coins, may give a slave who rows ten years in his place.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "os comuto la pena de muerte en 10 a(ño)s",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king, Zaragoza, 25 August 1642"
+      },
+      {
+       "role": "addressee",
+       "who": "Rafael Carbón",
+       "id": "P-9ebb3104ea39"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "por p(ar)te de vos Rafael Carvon",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Rafael Carbón",
+       "id": "P-9ebb3104ea39"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Rafael Carbón",
+     "relation": "was sentenced for restamping money to",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "death",
+     "subject_ids": [
+      "P-9ebb3104ea39"
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "a slave",
+     "relation": "rows ten years in the place of",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "Rafael Carbón",
+     "object_ids": [
+      "P-9ebb3104ea39"
+     ],
+     "subject_group": "LEG.ENSLAVED",
+     "norm": "must",
+     "amount": "10"
+    },
+    {
+     "key": "s3",
+     "subject": "Rafael Carbón",
+     "relation": "is forgiven",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "death and the galleys",
+     "subject_ids": [
+      "P-9ebb3104ea39"
+     ]
+    },
+    {
+     "key": "s4",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s2",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "entre otras penas os condeno a muerte"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "conditional",
+     "words": "dando vos un esclavo a satisf(aci)on"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "os remito y perdono los d(ic)hos 10 a(ño)s"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "dando vos un esclavo a satisf(aci)on"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "sure": 3,
+     "says_en": "A sentence of death ends as ten years of somebody else's life",
+     "why_en": "\"q(ue) sirva en v(uest)ro lug(a)r en las d(ic)has galeras\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-088b",
+   "passages": [
+    "T-4df0b682dfa6",
+    "T-d4d547948270"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Two gentlemen of Granada, enemies of the player and company head Pedro de la Rosa, had a flask of ash thrown in his face. He has forgiven, and the king forgives.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "os remito y perdono los d(ic)hos dos años",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king, Madrid, 25 July 1641"
+      },
+      {
+       "role": "addressee",
+       "who": "Luis Maza",
+       "id": "P-c53b32718000"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "por p(ar)te de vos D(on) Luys Maça",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Luis Maza",
+       "id": "P-c53b32718000"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Luis Maza and Juan Carrillo",
+     "relation": "were enemies of",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "Pedro de la Rosa",
+     "subject_ids": [
+      "P-c53b32718000",
+      "P-7ca5166e3121"
+     ],
+     "object_ids": [
+      "P-905c257c3d8b"
+     ],
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s2",
+     "subject": "Juan Carrillo",
+     "relation": "threw a flask of ash in the face of",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Pedro de la Rosa",
+     "subject_ids": [
+      "P-7ca5166e3121"
+     ],
+     "object_ids": [
+      "P-905c257c3d8b"
+     ],
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s3",
+     "subject": "Luis Maza",
+     "relation": "was sentenced to serve in Oran for",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "two years",
+     "subject_ids": [
+      "P-c53b32718000"
+     ],
+     "amount": "2"
+    },
+    {
+     "key": "s4",
+     "subject": "Pedro de la Rosa",
+     "relation": "has forgiven",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Luis Maza",
+     "subject_ids": [
+      "P-905c257c3d8b"
+     ],
+     "object_ids": [
+      "P-c53b32718000"
+     ],
+     "subject_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s5",
+     "subject": "Luis Maza",
+     "relation": "is forgiven",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "the two years",
+     "subject_ids": [
+      "P-c53b32718000"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "por enemistad q(ue) ambos tenia des con Pedro de la Rosa"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "le tiro un redomaço de ceniça por la cara"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "os condenaron entre otras penas en dos años de servicio en oran"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "despues el d(ic)ho P(edr)o de La Rosa os ha per donado"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "os remito y perdono los d(ic)hos dos años"
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-088c",
+   "passages": [
+    "T-d1f9b2c3ae04"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Antonio Careaga, enslaved, took one thousand six hundred reales from a chest. The king forgives him six years of banishment.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "os remito y perdono los 6 a(ño)s de destierro",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king, Madrid, 27 December 1641"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Careaga",
+       "id": "P-49965cb535d5",
+       "group": "LEG.ENSLAVED"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "por p(ar)te de vos Ant(oni)o Careaga esclavo",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio Careaga",
+       "id": "P-49965cb535d5",
+       "group": "LEG.ENSLAVED"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Antonio Careaga",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "object": "a slave",
+     "subject_ids": [
+      "P-49965cb535d5"
+     ],
+     "subject_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclavo"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "Antonio Careaga",
+     "relation": "took from a chest",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "sixteen hundred reales",
+     "subject_ids": [
+      "P-49965cb535d5"
+     ],
+     "subject_group": "LEG.ENSLAVED",
+     "amount": "1600"
+    },
+    {
+     "key": "s3",
+     "subject": "Antonio Careaga",
+     "relation": "was banished for",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "six years",
+     "subject_ids": [
+      "P-49965cb535d5"
+     ],
+     "subject_group": "LEG.ENSLAVED",
+     "amount": "6"
+    },
+    {
+     "key": "s4",
+     "subject": "Antonio Careaga",
+     "relation": "is forgiven",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "the six years",
+     "subject_ids": [
+      "P-49965cb535d5"
+     ],
+     "subject_group": "LEG.ENSLAVED"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Ant(oni)o Careaga esclavo"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "le sacastis 1U600. r(eale)s en moneda de v(ell)on"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "los 6 a(ño)s de destierro en q(ue) assi fuites condenado"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "os remito y perdono los 6 a(ño)s de destierro"
+    }
+   ],
+   "markers": [
+    {
+     "words": "porq(ue) se os opuso",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c2",
+       "sure": "stated"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-089",
+   "passages": [
+    "T-2d577c5160ff"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Francisco, slave of a shoemaker of Aracena, threw a stone when both were boys; Sebastián died of it some days later.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "la just(ici)a de la d(ic)ha villa os prendio e proçedio contra vos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king"
+      },
+      {
+       "role": "addressee",
+       "who": "Francisco",
+       "id": "P-8536c8be5104",
+       "group": "LEG.ENSLAVED"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "nos ha sido hecha Relaçion q(ue) vn dia del mes de octubre",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Francisco",
+       "id": "P-8536c8be5104",
+       "group": "LEG.ENSLAVED"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Francisco",
+     "relation": "is the slave of",
+     "kind": "classed",
+     "holds": "for_now",
+     "object": "a shoemaker",
+     "subject_ids": [
+      "P-8536c8be5104"
+     ],
+     "subject_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclauo"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "Francisco and Sebastián",
+     "relation": "were",
+     "kind": "classed",
+     "holds": "once",
+     "object": "very young boys",
+     "subject_ids": [
+      "P-8536c8be5104"
+     ],
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s3",
+     "subject": "Francisco",
+     "relation": "hit on the head with a stone",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Sebastián",
+     "subject_ids": [
+      "P-8536c8be5104"
+     ],
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s4",
+     "subject": "Sebastián",
+     "relation": "died some days later of",
+     "kind": "like",
+     "holds": "once",
+     "object": "the blow"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "fran(cis)co esclauo de Ju(an) xpoual çapatero"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "siendo ambos mochachos de poca hedad"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "le tirastes con vna piedra con q(ue) le açertastes en la cabeça"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "dende a çiertos dias murio"
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-090a",
+   "passages": [
+    "T-45702d38ee25",
+    "T-f7dd5331e703"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Cristina de Angulo was taken to the walled women's house of Baeza over a married man. It is told that his wife suffered for it, and that she tried to set fire to a convent to get out. The king lets her go, but not back to Madrid.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "os damos licencia para que podais salir",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king, Madrid, 12 May 1627"
+      },
+      {
+       "role": "addressee",
+       "who": "Cristina de Angulo",
+       "id": "P-9bc94798900d"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "porque se os opusso que",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "those who accused her"
+      },
+      {
+       "role": "addressee",
+       "who": "the judges of the court"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Cristina de Angulo",
+     "relation": "has had for more than six years a scandalous friendship with",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "Sebastián Tornero, a married man",
+     "subject_ids": [
+      "P-9bc94798900d"
+     ],
+     "object_ids": [
+      "P-7c24ed093038"
+     ],
+     "subject_group": "GEN.CONCUBINAGE",
+     "amount": "6"
+    },
+    {
+     "key": "s2",
+     "subject": "Sebastián Tornero",
+     "relation": "gave because of her a bad life to",
+     "kind": "acts",
+     "holds": "often",
+     "object": "his wife",
+     "subject_ids": [
+      "P-7c24ed093038"
+     ],
+     "object_ids": [
+      "P-9bc94798900d"
+     ],
+     "object_group": "GEN.CONCUBINAGE"
+    },
+    {
+     "key": "s3",
+     "subject": "Cristina de Angulo",
+     "relation": "wanted to set fire, to get out, to",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the convent of Santa Catalina",
+     "subject_ids": [
+      "P-9bc94798900d"
+     ],
+     "subject_group": "GEN.CONCUBINAGE",
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "ponerle fuego"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "Cristina de Angulo",
+     "relation": "was taken by a constable to",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the walled house of Baeza",
+     "subject_ids": [
+      "P-9bc94798900d"
+     ],
+     "subject_group": "GEN.CONCUBINAGE"
+    },
+    {
+     "key": "s5",
+     "subject": "anybody",
+     "relation": "presses a complaint against",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "Cristina de Angulo",
+     "object_ids": [
+      "P-9bc94798900d"
+     ],
+     "object_group": "GEN.CONCUBINAGE"
+    },
+    {
+     "key": "s6",
+     "subject": "Cristina de Angulo",
+     "relation": "leaves the walled house",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "freely",
+     "subject_ids": [
+      "P-9bc94798900d"
+     ],
+     "subject_group": "GEN.CONCUBINAGE",
+     "norm": "may"
+    },
+    {
+     "key": "s7",
+     "subject": "Cristina de Angulo",
+     "relation": "comes into",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "Madrid",
+     "subject_ids": [
+      "P-9bc94798900d"
+     ],
+     "subject_group": "GEN.CONCUBINAGE",
+     "norm": "banned"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "havia mas de seis años que teniades amistad escandalossa con Sevastian Tornero"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "por v(uest)ra caussa dava mala vida a su muger"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "haviades querido ponerle fuego para saliros del"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "os llevo al enparedamiento de Vaeza"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "no haviendo parte querellossa contra vos"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "podais salir del dho enparedamiento"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "forbids",
+     "words": "conque no entreis en la dha Villa de Madrid"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y2",
+     "sure": 3,
+     "says_en": "The man ill-treats his wife, and it is the other woman who is locked up",
+     "why_en": "\"por v(uest)ra caussa dava mala vida a su muger\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-090b",
+   "passages": [
+    "T-efb554ddf7c5",
+    "T-f2e3ab076efb"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The player Bartolomé Romero killed José de Urroz, who would not give him a mule at night. The dead man's mother has forgiven him.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Porquanto por parte de vos Bartholome Romero representante",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king, April 1627"
+      },
+      {
+       "role": "addressee",
+       "who": "Bartolomé Romero",
+       "id": "P-1f49382d228d",
+       "group": "OCC.PLAYER"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "nos ha sido hecha relacion que yendo de paso",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Bartolomé Romero",
+       "id": "P-1f49382d228d",
+       "group": "OCC.PLAYER"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Bartolomé Romero",
+     "relation": "was travelling with the company of",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Andrés de la Vega",
+     "subject_ids": [
+      "P-1f49382d228d"
+     ],
+     "object_ids": [
+      "P-4976c2d24445"
+     ],
+     "subject_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s2",
+     "subject": "José de Urroz",
+     "relation": "would give him",
+     "kind": "acts",
+     "holds": "once",
+     "object": "a mule",
+     "subject_ids": [
+      "P-980e8f696120"
+     ],
+     "object_ids": [
+      "P-1f49382d228d"
+     ],
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s3",
+     "subject": "Bartolomé Romero",
+     "relation": "killed with a sword",
+     "kind": "acts",
+     "holds": "once",
+     "object": "José de Urroz",
+     "subject_ids": [
+      "P-1f49382d228d"
+     ],
+     "object_ids": [
+      "P-980e8f696120"
+     ],
+     "subject_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s4",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s3",
+     "from_denied": true
+    },
+    {
+     "key": "s5",
+     "subject": "Constanza de Castañeda, the dead man's mother,",
+     "relation": "has forgiven",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Bartolomé Romero",
+     "subject_ids": [
+      "P-81234479b498"
+     ],
+     "object_ids": [
+      "P-1f49382d228d"
+     ],
+     "object_group": "OCC.PLAYER"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "yendo de paso en la Comp(añi)a de Andres de la Vega"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no os la quiso dar"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "poniendo vos mano a la espada le distes una estocada de que murio"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "no os la quiso dar y sobre ello tuvistes palabras"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "por haveros perdonado Costança de Castaneda"
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-092",
+   "passages": [
+    "T-dbe6c1f39a53"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The king drives out the Moriscos of Castile, Extremadura and La Mancha. Those whom he had let go and did not go \"are very restless\"; and all of them, he says, are of one opinion and will against God and him.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "me he resuelto, con parecer",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Philip III, Aranda, 10 July 1610"
+      },
+      {
+       "role": "addressee",
+       "who": "everybody"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "se ha entendido por diversas y muy ciertas vías",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "people not named"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the Moriscos of Valencia, Andalusia, Granada, Murcia, Catalonia and Aragon",
+     "relation": "were driven out for",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "their faults",
+     "subject_group": "REL.MORISCO",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "culpas"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the Moriscos who have not left",
+     "relation": "are very restless and sell",
+     "kind": "like",
+     "holds": "for_now",
+     "object": "what they own",
+     "subject_group": "REL.MORISCO"
+    },
+    {
+     "key": "s3",
+     "subject": "all the Moriscos of Spain",
+     "relation": "are of one opinion and will against",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "God, the king and the kingdom",
+     "subject_group": "REL.MORISCO",
+     "ideas": [
+      {
+       "idea": "rebel",
+       "word": "contra el servicio de Dios y mio"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s3"
+    },
+    {
+     "key": "s5",
+     "subject": "the Old Christians married to Morisca women, those who came from Barbary to convert, clerics, nuns and slaves",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "driven out",
+     "subject_group": "REL.MORISCO",
+     "norm": "banned"
+    },
+    {
+     "key": "s6",
+     "subject": "the Moriscos",
+     "relation": "leave through Valencia, Aragon or",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "Castile",
+     "subject_group": "REL.MORISCO",
+     "norm": "banned"
+    },
+    {
+     "key": "s7",
+     "subject": "the Moriscos already driven out",
+     "relation": "come back into",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the kingdom",
+     "subject_group": "REL.MORISCO",
+     "norm": "banned"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "por las culpas y razones contenidas en los Bandos"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "están muy inquietos y van disponiendo de sus haciendas"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "han sido y son todos de una misma opinión y voluntad contra el servicio de Dios y mio"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "de que se infiere su ánimo y intención"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "forbids",
+     "words": "ni han de ser expelidos los christianos viejos casados con moriscas"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "forbids",
+     "words": "que no lo puedan hazer por los Reynos de Valencia, Aragón, ni Castilla"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "forbids",
+     "words": "ni bueluan á entrar en mis Reynos"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "sure": 3,
+     "says_en": "Staying is taken as proof as much as leaving: whoever sells means to go, and whoever does not is of the same will",
+     "why_en": "\"de que se infiere su ánimo y intención\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-095a",
+   "passages": [
+    "T-55767ae08b69",
+    "T-d4bd3d8dbfff",
+    "T-204a68d37a55",
+    "T-9f8bed265f10",
+    "T-ebc5119629ef"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Pedro García \"the Strong\" stole flocks and broke into the grain store of the poor. The king forgives him ten years of galleys because he is ruptured and \"useless\", if he gives a slave or a convict.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "os rre mitimos y perdonamos los d(ic)hos diez años",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king, July 1608"
+      },
+      {
+       "role": "addressee",
+       "who": "Pedro García",
+       "id": "P-d74bf46d991d"
+      }
+     ],
+     "voice": "we_office"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Pedro García",
+     "relation": "stole cattle and broke into",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the grain store of the poor",
+     "subject_ids": [
+      "P-d74bf46d991d"
+     ],
+     "object_group": "POV.POOR"
+    },
+    {
+     "key": "s2",
+     "subject": "Pedro García",
+     "relation": "was sentenced to row for",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "ten years",
+     "subject_ids": [
+      "P-d74bf46d991d"
+     ],
+     "amount": "10"
+    },
+    {
+     "key": "s3",
+     "subject": "Pedro García",
+     "relation": "is ruptured, and",
+     "kind": "classed",
+     "holds": "for_now",
+     "object": "useless for the oar",
+     "subject_ids": [
+      "P-d74bf46d991d"
+     ],
+     "ideas": [
+      {
+       "idea": "ill",
+       "word": "que brado"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "a slave or a convict",
+     "relation": "rows in the place of",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "Pedro García",
+     "object_ids": [
+      "P-d74bf46d991d"
+     ],
+     "subject_group": "LEG.ENSLAVED",
+     "norm": "must"
+    },
+    {
+     "key": "s5",
+     "subject": "Pedro García",
+     "relation": "is forgiven",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "the ten years",
+     "subject_ids": [
+      "P-d74bf46d991d"
+     ]
+    },
+    {
+     "key": "s6",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s5"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "hecho algunos vrtos de ganado mayor y menor"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Condenado entre otras penas en diez años"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "sois ynutil y de ningun prouecho por ser que brado"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "Vn esclabo o galeote que en V(uest)ro lug(a)r sirua"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "os rre mitimos y perdonamos los d(ic)hos diez años"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "teniendo Consideracion a que sois ynutil y de ningun prouecho"
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-095b",
+   "passages": [
+    "T-7ba0922904ef",
+    "T-db0d516a73fd"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Juan Callejo, ill, fifty years old, with a wife and four children, was sentenced to four years for breaking his banishment.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Vos fuistes condenado por el teniente de correg(id)or",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king, July 1608"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan Callejo",
+       "id": "P-f7850851989f"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Juan Callejo",
+     "relation": "was sentenced for breaking his banishment to row for",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "four years",
+     "subject_ids": [
+      "P-f7850851989f"
+     ],
+     "amount": "4"
+    },
+    {
+     "key": "s2",
+     "subject": "Juan Callejo",
+     "relation": "is ill and has",
+     "kind": "classed",
+     "holds": "for_now",
+     "object": "a wife and four children",
+     "subject_ids": [
+      "P-f7850851989f"
+     ],
+     "ideas": [
+      {
+       "idea": "ill",
+       "word": "enfermo"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "en quatro años de galeras por quebrantam(ien)to de ciertos Destierros"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "sois enfermo y de edad de cinquenta años con familia de muger y quatro hijos"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y1",
+     "what_en": "that he may give a slave in his place",
+     "mark": "not_read",
+     "note_en": "The title of the event tells it; the copied pieces do not hold it."
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-096a",
+   "passages": [
+    "T-58bcb613e811"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Isabel Brabosa, a mulatto woman of Murcia, died without a will or heirs. Two physicians of the court ask for what she left.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Nro Corregidor de la ciudad de murcia",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king, 1567 to 1570"
+      },
+      {
+       "role": "addressee",
+       "who": "the governor of Murcia"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "por par te del dotor Madera n(uest)ro medico",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Madera and licentiate Almazán, physicians"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Isabel Brabosa",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "a mulatto woman",
+     "subject_ids": [
+      "P-0e548a553493"
+     ],
+     "subject_group": "ORI.MULATO"
+    },
+    {
+     "key": "s2",
+     "subject": "Isabel Brabosa",
+     "relation": "left any",
+     "kind": "tied",
+     "holds": "once",
+     "object": "heirs",
+     "subject_ids": [
+      "P-0e548a553493"
+     ],
+     "subject_group": "ORI.MULATO"
+    },
+    {
+     "key": "s3",
+     "subject": "what Isabel Brabosa left",
+     "relation": "belongs to",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "the king",
+     "object_ids": [
+      "P-0e548a553493"
+     ],
+     "object_group": "ORI.MULATO"
+    },
+    {
+     "key": "s4",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s3",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "ysauel brabosa mulata"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no hauer dexado ningunos herederos"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "sus bienes pertenescen a n(uest)ra Camara"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "por lo qual y no hauer dexado ningunos herederos"
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-096b",
+   "passages": [
+    "T-9220c647fa6e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Sebastián, black and enslaved, held guilty of the death of Alonso Macías, was given to the dead man's father, to be his and to be sold outside Seville, \"for the harm that you received\".",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "porquanto por parte de vos Juan macias",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king, 5 March 1567"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan Macías, the father"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "nos ha sido hecha rela cion q(ue) por la culpa",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Macías"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Sebastián",
+     "relation": "was guilty in the death of",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "Alonso Macías",
+     "subject_ids": [
+      "P-896bf654a936"
+     ],
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclauo"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "Sebastián",
+     "relation": "was banished from Seville for",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "ten years",
+     "subject_ids": [
+      "P-896bf654a936"
+     ],
+     "subject_group": "ORI.NEGRO",
+     "amount": "10"
+    },
+    {
+     "key": "s3",
+     "subject": "Sebastián",
+     "relation": "was given as his own, to be sold elsewhere, to",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the father of the dead man",
+     "subject_ids": [
+      "P-896bf654a936"
+     ],
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s4",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s1",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "la culpa q(ue) se os opuso tener a seuastian negro esclauo"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "condenado en diez años de destr(ierr)o"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "adjudicado el d(ic)ho esclauo a vos para q(ue) fuese v(uest)ro y pudiesedes vender"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "por el daño que rrescibistes de la muert"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y2",
+     "sure": 3,
+     "says_en": "The guilty man is also the payment: the father gets him as goods",
+     "why_en": "\"para q(ue) fuese v(uest)ro y pudiesedes vender\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-097",
+   "passages": [
+    "T-0a2079b8eacb",
+    "T-80ea04412388",
+    "T-d9493e42fcce",
+    "T-e7d64bae3d96"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Benaoján and Montejaque tell that twenty of their men have been killed in two years and no justice done, and that those of Ronda give out that they are robbers and killers, \"being farmers and plain people\".",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "que no vos entremetays a conosçer de los debates",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Council, for the queen, Seville, 14 June 1511"
+      },
+      {
+       "role": "addressee",
+       "who": "the governor of Ronda"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "me fue fecha rrelaçion por su petiçion",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the council of Benaoján and Montejaque"
+      },
+      {
+       "role": "addressee",
+       "who": "the queen"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y2",
+     "force": "tells",
+     "words": "les levantan los vezinos de la dicha çiudad de Ronda",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the people of Ronda"
+      },
+      {
+       "role": "addressee",
+       "who": "everybody"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the people of the town",
+     "relation": "are so harried by those of Ronda that they do not leave",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "their houses"
+    },
+    {
+     "key": "s2",
+     "subject": "twenty men",
+     "relation": "have been killed in",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "two years",
+     "amount": "20"
+    },
+    {
+     "key": "s3",
+     "subject": "the deaths",
+     "relation": "have been",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "punished"
+    },
+    {
+     "key": "s4",
+     "subject": "the people of the town",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "robbers and killers",
+     "subject_group": "DIS.BANDIT",
+     "ideas": [
+      {
+       "idea": "bandit",
+       "word": "salteadores"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "the people of the town",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "farmers and plain folk",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "gente llana"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "whoever of them is taken",
+     "relation": "is put, against the law, to",
+     "kind": "undergoes",
+     "holds": "often",
+     "object": "torture"
+    },
+    {
+     "key": "s7",
+     "subject": "the governor of Ronda",
+     "relation": "judges what happens outside",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "his land",
+     "norm": "banned"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "non osan salir de sus casas"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "veynte onbres, e que nunca sobre ello"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "nunca sobre ello se les fizo justiçia"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "que son / salteadores e matadores"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "les levantan los vezinos"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "syendo ellos labradores / e gente llana"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "proçedeys contra él [?] mandándole [?] a tormentos"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "forbids",
+     "words": "no vos entremetays a conosçer de los debates"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y2",
+     "sure": 3,
+     "says_en": "To call them robbers explains the twenty dead without having to look for who killed them",
+     "why_en": "\"salteadores e matadores\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-100",
+   "passages": [
+    "T-3dfbf27eff70",
+    "T-6ab3e716b58d",
+    "T-6c332e1e860f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The whole text of the ban of 1610 on the Moriscos of Castile, cried in Pastrana on market day. It gathers every charge: stubborn, plotting with the Turk, heretics and traitors. It justifies punishing all for some by comparing them to a college that is dissolved, and to a sickness that spreads.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "Ordeno, y mando, que todos los dichos Christianos nueuos Moriscos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Philip III, Aranda, 10 July 1610",
+       "id": "P-5a938ab33a5c"
+      },
+      {
+       "role": "addressee",
+       "who": "everybody",
+       "group": "REL.MORISCO"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "se ha entendido por diuersas y muy ciertas vias",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "people not named"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "tells",
+     "words": "por muy doctos y piadosos hombres se me ha representado",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "very learned and pious men"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y1",
+     "force": "promises",
+     "words": "los tomo, y recibo debaxo de mi proteccion, amparo, y seguro Real",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king",
+       "id": "P-5a938ab33a5c"
+      },
+      {
+       "role": "addressee",
+       "who": "the Moriscos",
+       "group": "REL.MORISCO"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "all the Moriscos of Spain",
+     "relation": "are of one opinion and will against",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "God, the king and the kingdom",
+     "subject_group": "REL.MORISCO"
+    },
+    {
+     "key": "s2",
+     "subject": "the Moriscos",
+     "relation": "have held on, in spite of every effort to convert them, to",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "their stubbornness",
+     "subject_group": "REL.MORISCO",
+     "ideas": [
+      {
+       "idea": "fanatic",
+       "word": "obstinacion"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the Moriscos",
+     "relation": "have plotted against the Crown, asking for help from",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the Turk and other princes",
+     "subject_group": "REL.MORISCO",
+     "ideas": [
+      {
+       "idea": "rebel",
+       "word": "conspirar"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "the Moriscos",
+     "relation": "are by their crimes",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "heretics, apostates and traitors",
+     "subject_group": "REL.MORISCO",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "Hereges, Apostatas"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "the king",
+     "relation": "could punish without scruple in their lives and goods",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the Moriscos",
+     "subject_ids": [
+      "P-5a938ab33a5c"
+     ],
+     "object_group": "REL.MORISCO",
+     "norm": "may"
+    },
+    {
+     "key": "s6",
+     "subject": "the king",
+     "relation": "uses with the Moriscos",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "that harshness",
+     "subject_ids": [
+      "P-5a938ab33a5c"
+     ],
+     "object_group": "REL.MORISCO"
+    },
+    {
+     "key": "s7",
+     "subject": "the Moriscos",
+     "relation": "are scandalous, harmful and dangerous to",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "the state and good subjects",
+     "subject_group": "REL.MORISCO",
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "dañosas"
+      }
+     ]
+    },
+    {
+     "key": "s8",
+     "subject": "when some of a college commit a grave crime",
+     "relation": "is dissolved",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "the whole college",
+     "norm": "must"
+    },
+    {
+     "key": "s9",
+     "subject": "the Moriscos",
+     "relation": "are cast out so that is not spread",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "their contagion",
+     "subject_group": "REL.MORISCO",
+     "norm": "must",
+     "ideas": [
+      {
+       "idea": "ill",
+       "word": "contagion"
+      }
+     ]
+    },
+    {
+     "key": "s10",
+     "subject": "all the Moriscos, men, women and children, without exception,",
+     "relation": "are driven from Spain within",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "sixty days",
+     "subject_group": "REL.MORISCO",
+     "norm": "must",
+     "amount": "60"
+    },
+    {
+     "key": "s11",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s7",
+     "to": "s10"
+    },
+    {
+     "key": "s12",
+     "kind": "link",
+     "relation": "compares",
+     "from": "s8",
+     "to": "s10"
+    },
+    {
+     "key": "s13",
+     "subject": "the Old Christians married to Morisca women, clerics, nuns, converts from Barbary and slaves",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "driven out",
+     "subject_group": "REL.MORISCO",
+     "norm": "banned"
+    },
+    {
+     "key": "s14",
+     "subject": "those who stay",
+     "relation": "lose their life and goods, without",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "trial or sentence",
+     "subject_group": "REL.MORISCO",
+     "norm": "must"
+    },
+    {
+     "key": "s15",
+     "subject": "the land and houses of the Moriscos",
+     "relation": "belong from now on to",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "the king",
+     "object_group": "REL.MORISCO"
+    },
+    {
+     "key": "s16",
+     "subject": "the Moriscos",
+     "relation": "are harmed during the sixty days in",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "person or goods",
+     "subject_group": "REL.MORISCO",
+     "norm": "banned"
+    },
+    {
+     "key": "s17",
+     "subject": "the Moriscos who take money, silver or jewels",
+     "relation": "leave to the king",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "half",
+     "subject_group": "REL.MORISCO",
+     "norm": "must",
+     "amount": "some"
+    },
+    {
+     "key": "s18",
+     "subject": "the ban",
+     "relation": "was cried in the squares of Pastrana on a Wednesday,",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "market day"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "han sido, y son todos de vna misma opinion y voluntad"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "han perseuerado los dichos moriscos en su obstinacion y dureza"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "tratado de conspirar contra mi Real Corona"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "los tenian conuencidos de Hereges, Apostatas, y proditores"
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "podia sin escrupulo castigarlos en las vidas y haziendas"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "no he querido vsar deste expediente, sino de piedad"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "personas tan escandalosas, dañosas, y peligrosas al estado"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "es razon que el tal Colegio, o Vniuersidad, sea disuelto y aniquilado"
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s9",
+     "stance": "calls_for",
+     "words": "porque su contagion no se pegue a los otros"
+    },
+    {
+     "key": "c10",
+     "saying": "y1",
+     "statement": "s10",
+     "stance": "calls_for",
+     "words": "salgan dentro de sesenta dias primeros siguientes"
+    },
+    {
+     "key": "c11",
+     "saying": "y1",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "la razon de bueno y Christiano gouierno me obliga en conciencia a expeler"
+    },
+    {
+     "key": "c12",
+     "saying": "y1",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "como quiera que quando algun graue y detestable crimen se comete por algunos de algun Colegio"
+    },
+    {
+     "key": "c13",
+     "saying": "y1",
+     "statement": "s13",
+     "stance": "forbids",
+     "words": "ni han de ser expelidos los Christianos viejos casados con Moriscas"
+    },
+    {
+     "key": "c14",
+     "saying": "y1",
+     "statement": "s14",
+     "stance": "calls_for",
+     "words": "sin otro processo, sentencia, ni declaracion"
+    },
+    {
+     "key": "c15",
+     "saying": "y1",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "las rayzes han de quedar por hazienda mia"
+    },
+    {
+     "key": "c16",
+     "saying": "y4",
+     "statement": "s16",
+     "stance": "forbids",
+     "words": "sin que en el dicho tiempo les sea hecho mal, ni daño"
+    },
+    {
+     "key": "c17",
+     "saying": "y1",
+     "statement": "s17",
+     "stance": "calls_for",
+     "words": "dexar la mitad de todo ello para mi hazienda"
+    },
+    {
+     "key": "c18",
+     "saying": "y1",
+     "statement": "s18",
+     "stance": "calls_for",
+     "words": "se pregone publicamente, para que venga à noticia de todos"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "sure": 3,
+     "says_en": "The comparison with the college does the work that the proof does not: it lets those pay who did nothing",
+     "why_en": "\"los menores por los mayores, y los vnos por los otros sean punidos\""
+    },
+    {
+     "key": "i2",
+     "about": "y1",
+     "sure": 3,
+     "says_en": "The learned men speak of killing, so that banishment may look like pity",
+     "why_en": "\"no he querido vsar deste expediente, sino de piedad\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-101",
+   "passages": [
+    "T-0122e575c582",
+    "T-056f2835667a",
+    "T-165c3798dfa0",
+    "T-390c9bbcf0e6",
+    "T-52b9cc011133",
+    "T-c4e872848e03",
+    "T-c7e4138662e6",
+    "T-d84f8048b6bc"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The law of 1692 tells two centuries of laws on the gitanos and explains why they failed: the slackness of the judges. Nobody says that the laws themselves were wrong.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "por el mismo hecho los embieis à las dichas Galeras",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Charles II, Madrid, 20 November 1692"
+      },
+      {
+       "role": "addressee",
+       "who": "the judges"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "orders",
+     "words": "mandar en la Pragmatica, que promulgaron el año passado de mil quatrocientos y noventa y nueve",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Catholic Monarchs, 1499"
+      },
+      {
+       "role": "addressee",
+       "who": "the Egyptians",
+       "group": "COM.GITANO"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "orders",
+     "words": "por otra ley que el señor Rey Don Phelipe Tercero",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Philip III, 1619"
+      },
+      {
+       "role": "addressee",
+       "who": "the gitanos",
+       "group": "COM.GITANO"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y1",
+     "force": "orders",
+     "words": "por otra ley que el Rey Don Phelipe Quarto",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Philip IV, 9 May 1633"
+      },
+      {
+       "role": "addressee",
+       "who": "the gitanos",
+       "group": "COM.GITANO"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the Egyptians",
+     "relation": "live within sixty days by known trades and",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "settled in one place",
+     "subject_group": "COM.GITANO",
+     "norm": "must",
+     "amount": "60"
+    },
+    {
+     "key": "s2",
+     "subject": "all the gitanos",
+     "relation": "leave the kingdom for ever within",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "six months",
+     "subject_group": "COM.GITANO",
+     "norm": "must",
+     "amount": "6"
+    },
+    {
+     "key": "s3",
+     "subject": "those who call themselves gitanos",
+     "relation": "dress, speak or work as",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "gitanos",
+     "subject_group": "COM.GITANO",
+     "norm": "banned"
+    },
+    {
+     "key": "s4",
+     "subject": "a gitano caught on the roads",
+     "relation": "becomes the slave of",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "whoever catches him",
+     "subject_group": "COM.GITANO",
+     "norm": "must",
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclavo"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "the judges",
+     "relation": "have been slack in carrying out",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the laws",
+     "object_group": "COM.GITANO"
+    },
+    {
+     "key": "s6",
+     "subject": "a gitano found with firearms",
+     "relation": "serves in the galleys for",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "eight years",
+     "subject_group": "COM.GITANO",
+     "norm": "must",
+     "amount": "8"
+    },
+    {
+     "key": "s7",
+     "subject": "the gitanos",
+     "relation": "go to fairs, or barter or sell",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "animals",
+     "subject_group": "COM.GITANO",
+     "norm": "banned"
+    },
+    {
+     "key": "s8",
+     "subject": "the gitanos",
+     "relation": "dress as gitanos or speak",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the jargon",
+     "subject_group": "COM.GITANO",
+     "norm": "banned"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "viviessen por oficios conocidos, en que mejor se supiessen aprovechar"
+    },
+    {
+     "key": "c2",
+     "saying": "y3",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "mandò que todos los Gitanos que se hallassen en estos Reynos saliessen de ellos dentro de seis meses"
+    },
+    {
+     "key": "c3",
+     "saying": "y4",
+     "statement": "s3",
+     "stance": "forbids",
+     "words": "no vistiessen, ni anduviessen con traxe de Gitanos"
+    },
+    {
+     "key": "c4",
+     "saying": "y4",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "quedasse por esclavo del que le cogiesse"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "deviendo atribuirse à la floxedad de las Iusticias"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "en las quales nos sirvan por tiempo de ocho años"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "forbids",
+     "words": "les prohibimos el que puedan salir à las ferias"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "forbids",
+     "words": "à los quales prohibimos el que puedan andar en trage de Gitanos, ni hablar la lengua"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "sure": 3,
+     "says_en": "They speak the language \"to look like them\": by the law, gitanos are people who pretend to be gitanos",
+     "why_en": "\"de que vsan para parecerse a ellos\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-102",
+   "passages": [
+    "T-c17c753edcef"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Pedro de Haro, a gunpowder maker of Galera, tells that \"the Moors\" who lived there destroyed his house and goods in the rising. In Huéscar his house was made into a hospital, and his family fell ill. He asks for land and to be let off a debt.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "asks",
+     "words": "queremos saver si es assi",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Philip II, 11 February 1574"
+      },
+      {
+       "role": "addressee",
+       "who": "Pedro de Deza, president of the Chancery of Granada"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "suplicandonos [...] fuesemos servido",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pedro de Haro",
+       "id": "P-8e80ec3d88f6"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the Moors who lived in Galera",
+     "relation": "rose, and destroyed the houses and goods of",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Pedro de Haro",
+     "object_ids": [
+      "P-8e80ec3d88f6"
+     ],
+     "subject_group": "REL.MORISCO",
+     "ideas": [
+      {
+       "idea": "rebel",
+       "word": "se alço"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the house of Pedro de Haro in Huéscar",
+     "relation": "was taken for",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "a hospital",
+     "object_ids": [
+      "P-8e80ec3d88f6"
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "Pedro de Haro and his family",
+     "relation": "were left very",
+     "kind": "like",
+     "holds": "for_now",
+     "object": "ill",
+     "subject_ids": [
+      "P-8e80ec3d88f6"
+     ],
+     "ideas": [
+      {
+       "idea": "ill",
+       "word": "muy enfermo"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "Pedro de Haro",
+     "relation": "is let off",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "a hundred and twenty ducats",
+     "subject_ids": [
+      "P-8e80ec3d88f6"
+     ],
+     "norm": "must",
+     "amount": "120"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "los moros vezinos della le derrivaron y destruyeron las d(ic)has casas"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "le fue tomada para ospital"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "quedo muy enfermo el y los de su cassa"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "mandarle hazer suelta de ciento y veinte ducados"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "si es assi que el susod(ic)ho perdio la hazienda"
+    }
+   ]
+  },
+  {
+   "key": "dichos-ordenes-02-103",
+   "passages": [
+    "T-42e928beb800",
+    "T-65a03a638686"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Pedro de Camino, a thief of a silver lamp, gets out of the mines of Almadén by leaving a slave. The administrator asks for more: if the slave dies, he must give another. The king says that one is enough.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "deis por libre a la pers(on)a",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king, Aranjuez, 21 April 1638"
+      },
+      {
+       "role": "addressee",
+       "who": "Guillermo Sailier, administrator of the mines",
+       "id": "P-3bf710c82c00"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "orders",
+     "words": "os alçamos y remitimos lo q(ue) os falta",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king, Madrid, 4 March 1638"
+      },
+      {
+       "role": "addressee",
+       "who": "Pedro de Camino",
+       "id": "P-566ac7268189"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "orders",
+     "words": "la mandastes cumplir con q(ue)",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Guillermo Sailier",
+       "id": "P-3bf710c82c00"
+      },
+      {
+       "role": "addressee",
+       "who": "Pedro de Camino",
+       "id": "P-566ac7268189"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Pedro de Camino",
+     "relation": "stole from a hermitage",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "a silver lamp, a banner and other things",
+     "subject_ids": [
+      "P-566ac7268189"
+     ],
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "hurtos"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "a slave",
+     "relation": "works in the mines in the place of",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "Pedro de Camino",
+     "object_ids": [
+      "P-566ac7268189"
+     ],
+     "subject_group": "LEG.ENSLAVED",
+     "norm": "must"
+    },
+    {
+     "key": "s3",
+     "subject": "the slave",
+     "relation": "dies before",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "the ten years are over",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s4",
+     "subject": "Pedro de Camino",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "another slave",
+     "subject_ids": [
+      "P-566ac7268189"
+     ],
+     "object_group": "LEG.ENSLAVED",
+     "norm": "must"
+    },
+    {
+     "key": "s5",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s3",
+     "to": "s4"
+    },
+    {
+     "key": "s6",
+     "subject": "whoever stood surety",
+     "relation": "is",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "set free of it"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "hicistes uno en una hermita de la d(ic)ha v(ill)a de una lanpara de p(la)ta"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "haviendo vos dexado y puesto en v(uest)ro lug(a)r un esclavo"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "conditional",
+     "words": "si vivi endo el si muriese el esclavo"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "huviese de dar otro hasta acavar de cumplir los d(ic)hos 10 a(ño)s"
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "si vivi endo el si muriese el esclavo"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "haviendo cumplido con dar el d(ic)ho esclavo"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y3",
+     "sure": 3,
+     "says_en": "Whoever runs the mercury mine counts on the slave dying before the ten years are out",
+     "why_en": "\"si vivi endo el si muriese el esclavo\""
+    }
+   ]
+  }
+ ]
+}

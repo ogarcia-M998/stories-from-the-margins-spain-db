@@ -1,0 +1,6987 @@
+{
+ "schema": 1,
+ "batch": "dichos-prensa-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-28",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "dichos-prensa-01/report.md"
+ ],
+ "notes": "Every document of the list, in a random order (seed 20261228), taken apart whole.",
+ "texts": [
+  {
+   "key": "dichos-prensa-01-000",
+   "passages": [
+    "T-6086a8cc2f02"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "In 1877 a writer says that some churches still keep the beam that parted farmers and vaqueros, and that in some markets the money is left on a stone so as not to touch them.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Aún hay iglesias que conservan la inmensa viga",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "A. Pidal y Mon",
+       "group": "COM.VAQUEIRO"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "some churches",
+     "relation": "still keep",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the beam that parts farmers and vaqueros",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s2",
+     "subject": "the buyers in some markets",
+     "relation": "leave on a stone",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the price of the vaquero's cattle",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s3",
+     "subject": "the vaquero",
+     "relation": "is feared for",
+     "kind": "undergoes",
+     "holds": "often",
+     "object": "his touch",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s4",
+     "subject": "the touch of the vaquero",
+     "relation": "recalls that of",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "the lepers of the Middle Ages",
+     "subject_group": "COM.VAQUEIRO",
+     "object_group": "HEA.LEPROSY"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Aún hay iglesias que conservan la inmensa viga atravesada por la nave, como insuperable barrera entre labradores y vaqueros"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "áun hay mercados en los que el precio de la res se deposita sobre una piedra, de donde lo recoge el vaquero"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "cuyo temido contacto"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "cuyo temido contacto parece recordar el de los antiguos leprosos de la Edad Media"
+    }
+   ],
+   "markers": [
+    {
+     "words": "parece",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c4",
+       "sure": "open"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-001",
+   "passages": [
+    "T-45bf43d188e2"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A newspaper names six people held as presumed authors of the robbery of money and hardware in Torrelavega.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "como presuntas autores del robo",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La Verdad (Santander)"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Antonio Gutiérrez de la V., José Virosta, Francisca Achillon, Feliciana Altiverez, Rosa Santamaría and Tomasa Gonzalez",
+     "relation": "stole",
+     "kind": "acts",
+     "holds": "once",
+     "object": "money and hardware in Torrelavega"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "como presuntas autores del robo de metálico y objetos de quincalla cometido en Torrelavega"
+    }
+   ],
+   "markers": [
+    {
+     "words": "presuntas",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c1",
+       "sure": "open"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-002",
+   "passages": [
+    "T-e5f68318482a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "An open letter mocks the French traveller Violard, who had written that the chuetas of Palma had a church of their own.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "confieso mi torpeza",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the writer of the open letter"
+      },
+      {
+       "role": "addressee",
+       "who": "his friend Enrique"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "he visitado las ruinas",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Violard"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers of his letters"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Violard",
+     "relation": "visited",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the ruins of the convent of Santo Domingo"
+    },
+    {
+     "key": "s2",
+     "subject": "the chuetas",
+     "relation": "have",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "a church of their own",
+     "subject_group": "COM.XUETA"
+    },
+    {
+     "key": "s3",
+     "subject": "that church",
+     "relation": "is given over only to",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "the worship of the chuetas",
+     "object_group": "COM.XUETA"
+    },
+    {
+     "key": "s4",
+     "subject": "Violard",
+     "relation": "talks",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "nonsense at length"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "he visitado las ruinas"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "una iglesia particular"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "dedicada, única y exclusivamente al culto de los chuetas"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "despues ya de disparatar largo y tendido"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "como no la sé tampoco exista, una iglesia particular"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "sure": 3,
+     "says_en": "The torpor he confesses is a mockery: he means that there is no such church",
+     "why_en": "\"confieso mi torpeza\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-004a",
+   "passages": [
+    "T-36c1e7b244e7",
+    "T-47c2edc3a863",
+    "T-a729b9db74b8",
+    "T-ac8e8d1bce45"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The Demological Society of Madrid goes on arguing where the vaqueros de alzada come from. Juan Menéndez Pidal describes their customs, says how they were kept apart in markets, churches and graves, and rejects that they come from moriscos or lepers.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "celebró sesion la Sociedad Demológica",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La Ilustración cantábrica"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "El orador hizo una completa descripcion",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Menéndez Pidal",
+       "id": "P-84d4081b7e07"
+      },
+      {
+       "role": "addressee",
+       "who": "the Demological Society"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the Demological Society",
+     "relation": "argued about",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the origin of the vaqueros de alzada",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s2",
+     "subject": "the vaqueros",
+     "relation": "live by",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "raising cattle",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s3",
+     "subject": "the vaqueros",
+     "relation": "drop wax of the Holy Week candles in",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the ears of their cattle",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s4",
+     "subject": "the vaqueros",
+     "relation": "trust their small children to",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the tame oxen, which rock them between their horns",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s5",
+     "subject": "the vaqueros",
+     "relation": "put on their children",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the cigua against the evil eye",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s6",
+     "subject": "the vaqueros",
+     "relation": "keep with faith, from one generation to the next,",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "amulets",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s7",
+     "subject": "the vaqueros",
+     "relation": "come from",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "the moriscos",
+     "subject_group": "COM.VAQUEIRO",
+     "object_group": "REL.MORISCO"
+    },
+    {
+     "key": "s8",
+     "subject": "the vaqueros",
+     "relation": "come from",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "lepers",
+     "subject_group": "COM.VAQUEIRO",
+     "object_group": "HEA.LEPROSY"
+    },
+    {
+     "key": "s9",
+     "subject": "anybody",
+     "relation": "took from the hand of the vaqueros",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the price of what was bought",
+     "object_group": "COM.VAQUEIRO",
+     "amount": "none"
+    },
+    {
+     "key": "s10",
+     "subject": "the vaqueros",
+     "relation": "were kept apart in church from",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "the rest of the faithful",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "apart",
+       "word": "separados"
+      }
+     ]
+    },
+    {
+     "key": "s11",
+     "subject": "the vaqueros",
+     "relation": "were buried with",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "the rest of the faithful",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s12",
+     "subject": "everybody else",
+     "relation": "was called by the vaqueros",
+     "kind": "called",
+     "holds": "often",
+     "object": "chuetas",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s13",
+     "subject": "everybody else",
+     "relation": "was called by the vaqueros",
+     "kind": "called",
+     "holds": "often",
+     "object": "marnuetos"
+    },
+    {
+     "key": "s14",
+     "subject": "the funeral meals of the vaqueros",
+     "relation": "are like those of",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "the old Cantabrians",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s15",
+     "subject": "the vaqueros",
+     "relation": "were like the old Cantabrians in leaving to the women",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "the work of the land",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s16",
+     "subject": "the vaqueros",
+     "relation": "believed that the cattle took fright at",
+     "kind": "acts",
+     "holds": "often",
+     "object": "unseen beings",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s17",
+     "subject": "the vaqueros",
+     "relation": "have",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "a certain haughtiness and pride of race",
+     "subject_group": "COM.VAQUEIRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "continuó la discusion acerca del orígen de los Vaqueros de alzada"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "citó la cria de ganados á que se dedican"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "echan gotas de cera del tenebrario en las orejas de los ganados"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "confían los hijuelos á los mansos bueyes, que los mecen suavemente entre sus astas"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "la cigua que ponen á los niños como preservativo del mal de ojo"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "otros amuletos que con la misma fe conservan de generacion en generacion"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "Rechazó los pretendidos orígenes de moriscos y leprosos"
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "Rechazó los pretendidos orígenes de moriscos y leprosos"
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "nadie recibía de su mano el precio de las compras en los mercados, viéndose precisados á dejarlo sobre una piedra"
+    },
+    {
+     "key": "c10",
+     "saying": "y2",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "en las iglesias estaban separados de los demas fieles"
+    },
+    {
+     "key": "c11",
+     "saying": "y2",
+     "statement": "s11",
+     "stance": "denies",
+     "words": "tampoco se enterraban con ellos"
+    },
+    {
+     "key": "c12",
+     "saying": "y2",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "ellos llamaban chuetas á los demas"
+    },
+    {
+     "key": "c13",
+     "saying": "y2",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "tambien los llamaban marnuetos"
+    },
+    {
+     "key": "c14",
+     "saying": "y2",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "como los cántabros antiguos, celebraban sus fúnebres banquetes sobre la misma mesa donde estuvo depositado el cadáver de otro vaquero"
+    },
+    {
+     "key": "c15",
+     "saying": "y2",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "como aquéllos, dejaban á las mujeres el laboreo de las tierras"
+    },
+    {
+     "key": "c16",
+     "saying": "y2",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "creían, al ver espantarse el ganado, que esto se debía á séres invisibles para los conductores del mismo"
+    },
+    {
+     "key": "c17",
+     "saying": "y2",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "los vaqueros tienen cierta altivez y orgullo de raza"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-004b",
+   "passages": [
+    "T-3159cd5f2c2a",
+    "T-982dacd77f05"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The doctor Ambrosio Rodríguez denies that the vaqueros come from lepers and says that they come from the moriscos of the Alpujarras. He finds nothing odd in their dances and puts the quarrels down to pastures.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Describió con todos sus pormenores las brañas",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La Ilustración cantábrica"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "opinó que no podían ser descendientes de leprosos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ambrosio Rodríguez",
+       "id": "P-20e2b1ece055"
+      },
+      {
+       "role": "addressee",
+       "who": "the Demological Society"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the vaqueros",
+     "relation": "come from",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "lepers",
+     "subject_group": "COM.VAQUEIRO",
+     "object_group": "HEA.LEPROSY"
+    },
+    {
+     "key": "s2",
+     "subject": "the vaqueros",
+     "relation": "have shown",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "the bacillus of leprosy",
+     "subject_group": "COM.VAQUEIRO",
+     "object_group": "HEA.LEPROSY"
+    },
+    {
+     "key": "s3",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s1",
+     "from_denied": true,
+     "to_denied": true
+    },
+    {
+     "key": "s4",
+     "subject": "the brain of the vaqueros",
+     "relation": "has been studied",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "enough",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s5",
+     "subject": "the mothers",
+     "relation": "press lightly the back of the head of",
+     "kind": "acts",
+     "holds": "often",
+     "object": "their children",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s6",
+     "subject": "the superstitions of the vaqueros",
+     "relation": "are shared with",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "the Germans and other peoples of the north of Europe",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s7",
+     "subject": "the dances of the vaqueros",
+     "relation": "have something not found in",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "those of their neighbours",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s8",
+     "subject": "the quarrels between the vaqueros and their neighbours",
+     "relation": "came down to",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "rivalry and pastures",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s9",
+     "subject": "the huts of the vaqueros",
+     "relation": "have at times been",
+     "kind": "undergoes",
+     "holds": "often",
+     "object": "set on fire",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s10",
+     "subject": "the vaqueros",
+     "relation": "had to pay tributes to",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the counts of Miranda, Peñalba and others",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s11",
+     "subject": "the vaqueros",
+     "relation": "come from",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "the moriscos of the Alpujarras",
+     "subject_group": "COM.VAQUEIRO",
+     "object_group": "REL.MORISCO"
+    },
+    {
+     "key": "s12",
+     "subject": "the inequality of origin",
+     "relation": "ended with",
+     "kind": "becomes",
+     "holds": "once",
+     "object": "the Constitution, in 1820"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no podían ser descendientes de leprosos"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "en los vaqueros no se ha observado el bacillus leprae"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "no podían ser descendientes de leprosos, porque en los vaqueros no se ha observado el bacillus leprae"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no se ha estudiado suficientemente su cerebro"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "les comprimen ligeramente el occipucio"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "les son comunes, como las fiestas de las vísperas de San Juan, con los alemanes y otros pueblos del Norte de Europa"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "En sus bailes nada observó de particular que no tuviesen los limítrofes"
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "se reducían á rivalidades y cuestiones sobre pastos"
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "Otras veces han sido incendiadas sus cabañas"
+    },
+    {
+     "key": "c10",
+     "saying": "y2",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "las atempas ó tributos que hubieron de pagar los vaqueros á los condes de Miranda, Peñalba y otros"
+    },
+    {
+     "key": "c11",
+     "saying": "y2",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "descienden de los moriscos de las Alpujarras"
+    },
+    {
+     "key": "c12",
+     "saying": "y2",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "desapareció al promulgarse la Constitucion del reino en 1820"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-005",
+   "passages": [
+    "T-8aebb4862067"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The deaths of the day in Palma, with don Antonio Miró Segura among them.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "don Antonio Miró Segura, casado, 78 años",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La Última Hora (Palma)"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Antonio Miró Segura",
+     "relation": "died at the age of",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "78",
+     "subject_ids": [
+      "P-2ecaa6d5456c"
+     ],
+     "amount": "78"
+    },
+    {
+     "key": "s2",
+     "subject": "Antonio Miró Segura",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "for_now",
+     "object": "married",
+     "subject_ids": [
+      "P-2ecaa6d5456c"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "don Antonio Miró Segura, casado, 78 años"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "casado"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-006",
+   "passages": [
+    "T-00c24e2c9ee1",
+    "T-f0e38471586e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The paper mocks Violard's letters, and prints in Spanish one in which the traveller thanks the editor of La Almudaina.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "las mentiras mil, metidas en sus cartas",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El Noticiero Balear"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "me presentó á todos sus colegas",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Violard"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers of the Moniteur de l'Algérie"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "tells",
+     "words": "Gran Farsante",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Mateo Obrador",
+       "id": "P-df84ad6a40f2"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers of El Isleño"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Violard's letters",
+     "relation": "are full of",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "lies"
+    },
+    {
+     "key": "s2",
+     "subject": "the editor of La Almudaina",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a sociable and distinguished young man",
+     "subject_ids": [
+      "P-69e8763e11fe"
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the editor of La Almudaina",
+     "relation": "put himself at the service of",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Violard",
+     "subject_ids": [
+      "P-69e8763e11fe"
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "Violard",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "often",
+     "object": "the Great Humbug"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "las mentiras mil, metidas en sus cartas"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "joven sociable, distinguido"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "este periodista se puso á mi entera disposición"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Gran Farsante"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-007",
+   "passages": [
+    "T-07a4c060f1e6",
+    "T-38bd95fb20c9",
+    "T-6eb6ef8d69e2"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A study of 1879 says that the vaqueros of Asturias are still held in servitude and contempt, and in a note that nothing is left of the old prejudice against them.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "el estado de servidumbre, desprecio",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the author of the study"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "those known as vaqueros",
+     "relation": "are held in",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "servitude",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s2",
+     "subject": "those known as vaqueros",
+     "relation": "are held in",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "contempt",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "despised",
+       "word": "desprecio"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "those known as vaqueros",
+     "relation": "are denied",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "social regard",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s4",
+     "subject": "the people of the place",
+     "relation": "keep",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the old prejudice against the vaqueros",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s5",
+     "subject": "the vaqueros and the other classes",
+     "relation": "dealt with each other as tradition set, until",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "some four or five lustrums ago",
+     "subject_group": "COM.VAQUEIRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "el estado de servidumbre"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "desprecio y falta de consideracion social en que hasta aún hoy se tienen en Astúrias á los conocidos por vaqueros"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "falta de consideracion social"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no permite ni conserva ya, como sucede en otras provincias, nada de las preocupaciones que contra los vaqueros alcanzó el Sr. Jovellanos"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "hasta hace unos cuatro ó cinco lustros las relaciones entre los vaqueros y demás clases sociales"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-008",
+   "passages": [
+    "T-e70fa0b5dcd5"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A radio of Barcelona announces songs of the vaqueiros de alzada.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Canciones de los vaqueiros",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the magazine Ondas"
+      },
+      {
+       "role": "addressee",
+       "who": "the listeners"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the songs announced",
+     "relation": "are those of",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "the vaqueiros de alzada",
+     "object_group": "COM.VAQUEIRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Canciones de los vaqueiros de Alzada y de la montaña del occidente de Asturias"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-009",
+   "passages": [
+    "T-ecf0f31fcc8e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A republican paper counts the vaqueiros among the ancestors of the spirit of protest that Spanish democracy inherits.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "la representa y la personifica la democracia republicana",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El País (Madrid)"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the vaqueiros de alzada, the payeses de remensa and others",
+     "relation": "claim before History",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the spirit of reform and protest",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s2",
+     "subject": "Spanish republican democracy",
+     "relation": "is the lawful heir of",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "that spirit"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "reivindican los Vaqueiros de alzada de Asturias y los payeses de remensa de Cataluña"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "heredera legítima del espíritu de reforma y de protesta"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-010",
+   "passages": [
+    "T-c5d83d2d993d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The Civil Guard holds a quinquillero of eighteen in Mérida on suspicion of robbing a showman with trained dogs. The paper adds a man of Fregenal.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "ha detenido á un sujeto",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Diario de Badajoz"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Fabián Fernández Requejo",
+     "relation": "was held by",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the Civil Guard of Mérida",
+     "subject_ids": [
+      "P-81ec68540809"
+     ],
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "subject": "Fabián Fernández Requejo",
+     "relation": "is by trade",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "a quinquillero",
+     "subject_ids": [
+      "P-81ec68540809"
+     ],
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s3",
+     "subject": "Fabián Fernández Requejo",
+     "relation": "stole the takings of",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Francisco Mariani",
+     "subject_ids": [
+      "P-81ec68540809"
+     ],
+     "object_ids": [
+      "P-25714adfabf2"
+     ],
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s4",
+     "subject": "Julián Suero Durán",
+     "relation": "had some part in",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the theft",
+     "subject_ids": [
+      "P-dfbf1467418d"
+     ]
+    },
+    {
+     "key": "s5",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s1"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "ha detenido á un sujeto de profesión quinquillero"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "de profesión quinquillero"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "por recaer fundadas sospechas sea autor de un hurto"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "en el citado hurto tiene alguna participación un vecino de Fregenal de la Sierra"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "por recaer fundadas sospechas sea autor de un hurto"
+    }
+   ],
+   "markers": [
+    {
+     "words": "fundadas sospechas",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c3",
+       "sure": "open"
+      }
+     ]
+    },
+    {
+     "words": "Parece ser",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c4",
+       "sure": "open"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-011",
+   "passages": [
+    "T-9eeb136b9af8"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A paper on old customs of the vaqueros, given as already lost, is read in Madrid.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "extinguidas ya",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El Imparcial (Madrid)"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the old customs of the vaqueros de alzada",
+     "relation": "have",
+     "kind": "becomes",
+     "holds": "once",
+     "object": "died out",
+     "subject_group": "COM.VAQUEIRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "antiguas costumbres extinguidas ya de los vaqueros de alzada en Asturias"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-012",
+   "passages": [
+    "T-f8df5fec4386"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The vaqueiros dance before the Prince of Asturias at the end of the show.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "ejecutaron bailes típicos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La Época"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the vaqueiros de alzada",
+     "relation": "danced at the end of",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the show",
+     "subject_group": "COM.VAQUEIRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "los “vaqueiros de Alzada” ejecutaron bailes típicos"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-013",
+   "passages": [
+    "T-ce747cf8526d",
+    "T-cfe51469d7a2",
+    "T-f5e4ab5f191b",
+    "T-fdeadce8487a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Pachín de Melas tells of a feast day in the braña: old dances with a frying pan and a tambourine, and two songs of the girl who plays.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Es día de fiesta en la “braña”",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pachín de Melas",
+       "id": "P-4c1c8169728d"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "Ahora sale a bailare / un amigo que yo tengo",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the girl who sings",
+       "group": "COM.VAQUEIRO"
+      },
+      {
+       "role": "addressee",
+       "who": "those who dance"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the vaqueiros",
+     "relation": "gather in their Sunday clothes to dance",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the old and monotonous dances",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s2",
+     "subject": "the vaqueiros",
+     "relation": "have no instruments but",
+     "kind": "tied",
+     "holds": "often",
+     "object": "a frying pan and a large tambourine",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s3",
+     "subject": "a friend of the girl who sings",
+     "relation": "is about to dance with",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "her"
+    },
+    {
+     "key": "s4",
+     "subject": "a friend of the girl who sings",
+     "relation": "comes out to",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "dance"
+    },
+    {
+     "key": "s5",
+     "subject": "the girl who sings",
+     "relation": "will give",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "two more beats to the tambourine"
+    },
+    {
+     "key": "s6",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s5"
+    },
+    {
+     "key": "s7",
+     "subject": "the mother of the girl who sings",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "poor"
+    },
+    {
+     "key": "s8",
+     "subject": "the mother",
+     "relation": "had to give her",
+     "kind": "acts",
+     "holds": "often",
+     "object": "bread"
+    },
+    {
+     "key": "s9",
+     "subject": "the mother",
+     "relation": "filled her with",
+     "kind": "acts",
+     "holds": "often",
+     "object": "kisses"
+    },
+    {
+     "key": "s10",
+     "kind": "link",
+     "relation": "instead_of",
+     "from": "s9",
+     "to": "s8",
+     "to_denied": true
+    },
+    {
+     "key": "s11",
+     "subject": "the mother",
+     "relation": "then broke into",
+     "kind": "acts",
+     "holds": "often",
+     "object": "tears"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Los “vaqueiros”, con los trajes típicos, domingueros, se reúnen para trenzar los viejos y monótonos bailes"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Tienen como únicos instrumentos una sartén de largo mango tañido a golpe de hierro y un pandero grande"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "se apresta a bailar, pero no con ella"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Ahora sale a bailare / un amigo que yo tengo"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "por eso voy a dare / (mi vida del alma) / dos golpes más al pandeiro"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "por eso voy a dare"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "Mi madre, como era probe"
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "non tenía pan que me dare"
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "fartucábame de besos"
+    },
+    {
+     "key": "c10",
+     "saying": "y2",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "non tenía pan que me dare, / fartucábame de besos"
+    },
+    {
+     "key": "c11",
+     "saying": "y2",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "luego rompía a llorare"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-014",
+   "passages": [
+    "T-79d633ed81e6"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A writer of 1909 takes the vaqueiros for the first people of Asturias, driven to the worst land by invaders of higher civilisation.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "inducen á creer que esos primitivos habitantes eran los vaqueiros",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "C."
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the vaqueiros de alzada",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "a well-defined people or race",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s2",
+     "subject": "the vaqueiros",
+     "relation": "were",
+     "kind": "tied",
+     "holds": "once",
+     "object": "the first inhabitants of Asturias",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s3",
+     "subject": "the invaders",
+     "relation": "were above the vaqueiros in",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "civilisation and means to fight",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s4",
+     "subject": "the vaqueiros",
+     "relation": "were driven to",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the worst land of the country",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s5",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s4"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "pueblo ó raza bien definida que aún se conserva"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "inducen á creer que esos primitivos habitantes eran los vaqueiros"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "éstos, superiores en civilización y por tanto en medios para la lucha"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "les fueron echando hacia los peores terrenos del país"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "éstos, superiores en civilización y por tanto en medios para la lucha, les fueron echando hacia los peores terrenos del país"
+    }
+   ],
+   "markers": [
+    {
+     "words": "inducen á creer",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c2",
+       "sure": "open"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-015",
+   "passages": [
+    "T-7ac5bdce50c1"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A playwright says that he is writing a film set among the vaqueiros.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Ahora trabajo por el guión de una película",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Alfredo Escosura",
+       "id": "P-c63cabe9fc2f"
+      },
+      {
+       "role": "addressee",
+       "who": "Heraldo de Madrid"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Alfredo Escosura",
+     "relation": "is writing",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "the script of the film \"Cumbres\"",
+     "subject_ids": [
+      "P-c63cabe9fc2f"
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the story of the film",
+     "relation": "takes place among",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "the vaqueiros de alzada",
+     "object_group": "COM.VAQUEIRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Ahora trabajo por el guión de una película titulada “Cumbres”"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "cuya acción se desarrolla entre las “vaqueiros de alzada”"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-016",
+   "passages": [
+    "T-819f2b14d463"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A magazine sorts Asturias into three groups that hardly deal with each other: vaqueiros, xaldos and marnuetos.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "casi no se relacionan",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Alrededor del mundo"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "those who live in the lowland",
+     "relation": "are called",
+     "kind": "called",
+     "holds": "often",
+     "object": "vaqueiros de alzada",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s2",
+     "subject": "the vaqueiros de alzada",
+     "relation": "have dealings with",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "those of the mountain and those of the coast",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s3",
+     "subject": "those of the mountain",
+     "relation": "are called by the vaqueiros",
+     "kind": "called",
+     "holds": "often",
+     "object": "xaldos"
+    },
+    {
+     "key": "s4",
+     "subject": "those of the coast",
+     "relation": "are known as",
+     "kind": "called",
+     "holds": "often",
+     "object": "marnuetos"
+    },
+    {
+     "key": "s5",
+     "subject": "the differences between the groups",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "very marked"
+    },
+    {
+     "key": "s6",
+     "kind": "link",
+     "relation": "example_of",
+     "from": "s2",
+     "to": "s5",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "los que habitan en la vega, llamados vaqueiros de alzada"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "casi no se relacionan con los de la montaña"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "á quienes llaman xaldos"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "conocidos con el nombre de marnuetos"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Tan marcadas son las diferencias de estos grupos"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Tan marcadas son las diferencias de estos grupos que los que habitan en la vega, llamados vaqueiros de alzada, casi no se relacionan"
+    }
+   ],
+   "markers": [
+    {
+     "words": "casi",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c2",
+       "sure": "stated"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-018",
+   "passages": [
+    "T-d62947f237b5"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A Catholic paper says that the mark that parted the vaqueiros in church is gone, and that before the Virgin of Acebo there was never ill will.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "borrado ya el estigma de otros tiempos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El Universo"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the stigma of the vaqueiros",
+     "relation": "is now",
+     "kind": "becomes",
+     "holds": "once",
+     "object": "wiped out",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s2",
+     "subject": "the vaqueiros",
+     "relation": "were parted by thick lines on the wall of some parish churches from",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "the other social classes",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s3",
+     "subject": "the vaqueiros",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "poor",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "pobres"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "the vaqueiros and the rest",
+     "relation": "felt before the Virgin of Acebo",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "ill will for each other",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s5",
+     "subject": "the humble tribes",
+     "relation": "bring a good share of",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the pilgrims and the alms",
+     "subject_group": "COM.VAQUEIRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "borrado ya el estigma de otros tiempos"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "en los muros de alguna parroquia gruesas líneas marcaban la separación entre los pobres vaqueiros y demás clases sociales"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "los pobres vaqueiros"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "nunca existió antipatía entre unos y otros"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "siendo notable contingente de concurso y limosnas el de las humildes tribus"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-020",
+   "passages": [
+    "T-97faaa087576"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The village of Villalba expects its fair. The quinquilleros and nougat sellers leave on the third day for the next one.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Se aproxima la feria de esta villa",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Noticiero extremeño"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the quinquilleros and nougat sellers",
+     "relation": "leave on the third day for",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the fair of La Parra",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "subject": "the fair",
+     "relation": "is less a fair for business than",
+     "kind": "classed",
+     "holds": "often",
+     "object": "an evening feast"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "al tercero ya empiezan á salir los quinquilleros, turroneros y demás puestos, para otra que se celebra el 24 en el inmediato pueblo de La Parra"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Más bien que feria de negocio puede decirse que es una velada"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-022",
+   "passages": [
+    "T-a4f723d9f7c5",
+    "T-b152dfaf5f16"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "El Isleño tells who Violard is: a Frenchman from Algiers who wrote nine letters on his trip to Mallorca.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "saltaba á tierra en el muelle de Palma",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El Isleño (Palma)"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Émile Violard",
+     "relation": "landed in",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Palma",
+     "subject_ids": [
+      "P-0857f5f49f5f"
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "Émile Violard",
+     "relation": "is by nation",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "French",
+     "subject_ids": [
+      "P-0857f5f49f5f"
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "Émile Violard",
+     "relation": "wrote",
+     "kind": "acts",
+     "holds": "once",
+     "object": "nine letters on his journey to Mallorca",
+     "subject_ids": [
+      "P-0857f5f49f5f"
+     ],
+     "amount": "9"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "saltaba á tierra en el muelle de Palma"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "francés de nación"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "vieron la luz nueve cartas que á este sujeto se le ocurrió escribir sobre su viaje á Mallorca"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-023",
+   "passages": [
+    "T-62a705db0cce"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A musician finds the customs of the vaqueros picturesque and their songs most original.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "tienen unas costumbres muy pintorescas",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Rogelio Villar",
+       "id": "P-b76c74c0034b"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the customs of the vaqueros",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "very picturesque",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s2",
+     "subject": "the songs of the vaqueros",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "most original",
+     "subject_group": "COM.VAQUEIRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "tienen unas costumbres muy pintorescas"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "unos cantares originalísimos"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-024",
+   "passages": [
+    "T-c3d12e077738"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The Asturian Centre of Madrid announces that the vaqueiros will dance at its feast in May.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "promises",
+     "words": "habrá, por lo tanto, romería",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Mesalán"
+      },
+      {
+       "role": "addressee",
+       "who": "the members of the Asturian Centre"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the vaqueiros de alzada",
+     "relation": "will dance at",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the feast of May",
+     "subject_group": "COM.VAQUEIRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "parejas de bailes típicos asturianos, entre las que figurarán los vaqueiros de alzada"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-025",
+   "passages": [
+    "T-264e2b9fadf4"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A newspaper of Havana calls the vaqueiros a race of mysterious origin and lists what was forbidden to them until few years before.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Proceden de aquella raza de misterioso origen",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Diario de la Marina (La Habana)"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the race that lives in the brañas",
+     "relation": "has an origin that is",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "a mystery",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s2",
+     "subject": "the people of the brañas",
+     "relation": "ride",
+     "kind": "acts",
+     "holds": "often",
+     "object": "a saddled horse",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "banned"
+    },
+    {
+     "key": "s3",
+     "subject": "the people of the brañas",
+     "relation": "carry on their shoulders",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the saints",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "banned"
+    },
+    {
+     "key": "s4",
+     "subject": "the people of the brañas",
+     "relation": "marry",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "the Astures of the valleys",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "banned"
+    },
+    {
+     "key": "s5",
+     "subject": "the people of the brañas",
+     "relation": "take in church",
+     "kind": "acts",
+     "holds": "often",
+     "object": "a place other than a corner apart",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "banned"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "aquella raza de misterioso origen que vive en las brañas"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no podía lícitamente montar en caballo ensillado"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "ni llevar santos en andas"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "ni casar con los astures de los valles"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "ni ocupar en las iglesias otro lugar que un rincón que los apartaba del resto de las gentes"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-026",
+   "passages": [
+    "T-963d4151d46a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The talk on the origin of the vaqueiros did not take place, and the members left without knowing it.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "no se celebró",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El Liberal (Madrid)"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "debió celebrarse anoche",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La Correspondencia"
+      },
+      {
+       "role": "addressee",
+       "who": "its readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the session of the Demological Academy",
+     "relation": "was",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "held"
+    },
+    {
+     "key": "s2",
+     "subject": "the members",
+     "relation": "learned",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the origin of the vaqueiros",
+     "object_group": "COM.VAQUEIRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no se celebró"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "se fueron sin conocer el origen de los vaqueiros"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "debió celebrarse anoche en la Academia Demológica Asturiana"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-027",
+   "passages": [
+    "T-30724c925228",
+    "T-8f880e6d47fe",
+    "T-fb0b8ff5fd64"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A music journal calls the vaqueros an outlawed race shut in its mountains, and compares their songs with those of the black people of America.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "También ofrece interés particular",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Di Gonsa"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the vaqueros de alzada",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "an outlawed race",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "outcast",
+       "word": "proscrita"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the vaqueros de alzada",
+     "relation": "live shut up in",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "their mountains",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "apart",
+       "word": "confinada"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the vaqueros de alzada",
+     "relation": "have contact with",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the people of the nearby councils",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s4",
+     "subject": "the songs of the vaqueros",
+     "relation": "are in their melody",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "primitive",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s5",
+     "subject": "the songs of the vaqueros",
+     "relation": "have some kinship with",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "those of the black people of America",
+     "subject_group": "COM.VAQUEIRO",
+     "object_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s6",
+     "subject": "Martínez Torner",
+     "relation": "gave talks on",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the Asturian song book",
+     "subject_ids": [
+      "P-b7fb8296501b"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "raza proscrita"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "vive confinada en sus montañas"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "sin contacto apenas con los habitantes de los concejos inmediatos"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "de factura melódica primitiva y extraña vaguedad tonal"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "parecen tener cierta afinidad con los de los negros de América"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "dió por encargo del Ateneo en el teatro Jovellanos unas interesantes conferencias, acerca del cancionero asturiano"
+    }
+   ],
+   "markers": [
+    {
+     "words": "apenas",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c3",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "parecen tener",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c5",
+       "sure": "open"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-028",
+   "passages": [
+    "T-05dcf884708f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A piece on the Maori likens their tattoos to what the vaqueiros carve on clogs, spoons and crooks.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "recuerdan esos dibujos de los vaqueiros",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La Prensa (Madrid)"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the tattoos of the Maori",
+     "relation": "recall",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "the drawings of the vaqueiros",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s2",
+     "subject": "the vaqueiros",
+     "relation": "draw on",
+     "kind": "acts",
+     "holds": "often",
+     "object": "clogs, wooden spoons and crooks",
+     "subject_group": "COM.VAQUEIRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "se tatúan el rostro con líneas extravagantes que recuerdan esos dibujos de los vaqueiros de Asturias"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "que hacen éstos en los zuecos, en las cucharas de madera y en los palos de las cayadas"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-029",
+   "passages": [
+    "T-42c9c807f405"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A summons in the newspaper calls three people «los gitanos» before giving their names.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "se cita y llama á los gitanos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the court that summons"
+      },
+      {
+       "role": "addressee",
+       "who": "the people summoned"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "María Octavia Clemente Santos, Aquilino Virosta Clemente and José Virosta Altiverez",
+     "relation": "are called",
+     "kind": "called",
+     "holds": "for_now",
+     "object": "gitanos",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s2",
+     "subject": "the three people summoned",
+     "relation": "appear before",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the court",
+     "subject_group": "COM.GITANO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "los gitanos María Octavia Clemente Santos, Aquilino Virosta Clemente y José Virosta Altiverez"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "se cita y llama á los gitanos"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-031",
+   "passages": [
+    "T-1ce3d88e5081",
+    "T-e29f1207b0f8"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "El Isleño refutes Violard: the ruins of Santo Domingo are gone for fifty years, the Inquisition never sat there, and what he learned of the chuetas is worth the same.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Lo cual podría ser cierto",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El Isleño (Palma)"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "las ruinas del convento de Santo Domingo, donde estaba instalada la Inquisición",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Violard"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers of his letters"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Violard",
+     "relation": "has seen and visited",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the ruins of Santo Domingo"
+    },
+    {
+     "key": "s2",
+     "subject": "the Inquisition",
+     "relation": "was housed in",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "the convent of Santo Domingo"
+    },
+    {
+     "key": "s3",
+     "subject": "the ruins of Santo Domingo",
+     "relation": "have been there in",
+     "kind": "tied",
+     "holds": "for_now",
+     "object": "the last fifty years"
+    },
+    {
+     "key": "s4",
+     "subject": "the Inquisition",
+     "relation": "had",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "a house of its own by the Plaza Mayor"
+    },
+    {
+     "key": "s5",
+     "subject": "what Violard learned of the descendants of the converted Israelites",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "exact",
+     "object_group": "COM.XUETA"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "ha visto y visitado, ahora, en 1891"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "donde estaba instalada la Inquisición"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "las tales ruinas no existen hace más de cincuenta años"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "en el convento de Santo Domingo no estuvo instalada jamás la Inquisición"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "junto á la actual Plaza Mayor tenía casa propia"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "datos históricos no menos que éste exactos sobre los descendientes de israelitas conversos"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "sure": 3,
+     "says_en": "«Exact» is said in mockery: he means as false as the ruins",
+     "why_en": "\"no menos que éste exactos\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-032",
+   "passages": [
+    "T-26174be1e9d0",
+    "T-4980dc7cc38e",
+    "T-4fc17eec7aa7",
+    "T-ae6d8b502497",
+    "T-c7778e0130ad",
+    "T-dd8b8ea6ee00"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Eighteen workers of Palma answer those who say that the people are not ready to hear a chueta priest: they do not look at who preaches, and those who promise to end the prejudice slowly have not done it in two hundred years.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "nosotros creemos que para oír la palabra evangélica bastantes motivos tenemos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "eighteen workers of Palma"
+      },
+      {
+       "role": "addressee",
+       "who": "the public"
+      }
+     ],
+     "voice": "we_group"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "promises",
+     "words": "Ofrecen abolirlos de un modo lento y paulatino",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "those who have not done it in two hundred years"
+      },
+      {
+       "role": "addressee",
+       "who": "the public"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the workers who sign",
+     "relation": "have reasons enough to be ready for",
+     "kind": "classed",
+     "holds": "for_now",
+     "object": "the word of the Gospel"
+    },
+    {
+     "key": "s2",
+     "subject": "the workers who sign",
+     "relation": "stop to look at",
+     "kind": "acts",
+     "holds": "often",
+     "object": "who gives the sermon"
+    },
+    {
+     "key": "s3",
+     "subject": "the truth of the Gospel",
+     "relation": "would make ready",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the workers who sign"
+    },
+    {
+     "key": "s4",
+     "subject": "the workers who sign",
+     "relation": "are not yet",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "ready"
+    },
+    {
+     "key": "s5",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s4",
+     "to": "s3"
+    },
+    {
+     "key": "s6",
+     "subject": "those in charge",
+     "relation": "keep from his ministry",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "a man made a priest"
+    },
+    {
+     "key": "s7",
+     "subject": "to make a man a priest and keep him from his ministry",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "imprudence"
+    },
+    {
+     "key": "s8",
+     "subject": "a return to the old system",
+     "relation": "will make take root",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the prejudice"
+    },
+    {
+     "key": "s9",
+     "subject": "those who have not done it in two hundred years",
+     "relation": "will abolish slowly",
+     "kind": "acts",
+     "holds": "often",
+     "object": "what is complained of"
+    },
+    {
+     "key": "s10",
+     "subject": "those same people",
+     "relation": "have abolished it in",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "two hundred years",
+     "amount": "200"
+    },
+    {
+     "key": "s11",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s9",
+     "to": "s10",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "bastantes motivos tenemos ya para estar preparados",
+     "same_as": [
+      "AG-dba1496efd77"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "cuando vamos á oír un sermón no nos paramos en ver quién es el que lo pronuncia",
+     "same_as": [
+      "AG-17edf042c79d"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "conditional",
+     "words": "aunque no lo estuviéramos",
+     "same_as": [
+      "AG-dba1496efd77"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "la misma verdad evangélica nos prepararía",
+     "same_as": [
+      "AG-dba1496efd77"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "aunque no lo estuviéramos la misma verdad evangélica nos prepararía",
+     "same_as": [
+      "AG-dba1496efd77"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "Dar la dignidad del Sacerdocio, é impedir que el Sacerdote desempeñe su ministerio en todas las esferas, eso sí que es imprudencia",
+     "same_as": [
+      "AG-61f5894b9b88"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "el tiempo confirmará y hará arraigar la preocupación",
+     "same_as": [
+      "AG-2538d754657a"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "conditional",
+     "words": "impedir que el Sacerdote desempeñe su ministerio en todas las esferas",
+     "same_as": [
+      "AG-61f5894b9b88"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "Ofrecen abolirlos de un modo lento y paulatino",
+     "same_as": [
+      "AG-b1e72c728028"
+     ]
+    },
+    {
+     "key": "c10",
+     "saying": "y1",
+     "statement": "s10",
+     "stance": "denies",
+     "words": "Los mismos que no los han quitado en doscientos años",
+     "same_as": [
+      "AG-b1e72c728028"
+     ]
+    },
+    {
+     "key": "c11",
+     "saying": "y1",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "¿Y quién? Los mismos que no los han quitado en doscientos años",
+     "same_as": [
+      "AG-b1e72c728028"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "sure": 2,
+     "says_en": "What is to be ended «slowly» seems to be the treatment of the chuetas: these passages do not name them",
+     "why_en": "\"Ofrecen abolirlos de un modo lento y paulatino\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-033",
+   "passages": [
+    "T-6c5f27435838"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A song about a tambourine made of sheepskin.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Esti pandeiru que toco",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the woman who sings"
+      },
+      {
+       "role": "addressee",
+       "who": "those who listen"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the tambourine",
+     "relation": "is made of",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "sheepskin"
+    },
+    {
+     "key": "s2",
+     "subject": "what bleated yesterday on the hill",
+     "relation": "today",
+     "kind": "becomes",
+     "holds": "once",
+     "object": "plays"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "ya de peyechu de ubecha"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "ayer berraba en el monte, / hoy toca que rechumbecha"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-034",
+   "passages": [
+    "T-3f4f681dcc8e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A writer sets the vaqueiros of the highest braña at the far end of a country that all goes to its pilgrimages.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "el país entero se anima",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Abate-Morón"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the vaqueiros of the highest braña",
+     "relation": "liven up, like the whole country, at",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the pilgrimages",
+     "subject_group": "COM.VAQUEIRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "desde el primer personaje de la provincia hasta los caldereros del Nalón ó los vaqueiros de la más alta braña"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-030",
+   "passages": [
+    "T-823a3180bbd1"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A newspaper announces that the talk on the origin of the vaqueiros goes on the next day, with two speakers.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "promises",
+     "words": "continuará la Academia demológica la discusion pendiente",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La Fe (Madrid)"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the Demological Academy",
+     "relation": "will go on arguing about",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the origin of the vaqueiros",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s2",
+     "subject": "Juan Menéndez Pidal",
+     "relation": "will speak on",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the same subject",
+     "subject_ids": [
+      "P-84d4081b7e07"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "la discusion pendiente acerca del orígen de los Vaqueiros en el Principado de Astúrias"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "haciendo uso de la palabra sobre el mismo tema el Sr. D. Juan Menendez Pidal"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-035",
+   "passages": [
+    "T-8865342e497f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A newspaper of Palma prints in Spanish the letter of the Algiers journalist on the chuetas: he calls them Jews converted by force who mix with nobody, says that they were burnt as usurers and sorcerers, doubts their prayers, and says that they robbed him in their shops.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "De trecho en trecho se encuentran antiguas casas",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Las Baleares (Palma)"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "He querido observar si eran también tan..... mercantiles",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Émile Violard",
+       "id": "P-0857f5f49f5f"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers of his letters"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y3",
+     "inside": "y2",
+     "force": "tells",
+     "words": "por creerlos usureros y dados á la hechicería",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the people of Mallorca in other times"
+      },
+      {
+       "role": "addressee",
+       "who": "-"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y2",
+     "force": "threatens",
+     "words": "si en el término de veinte días no habían adjurado su religión, serían quemados",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "an inquisitor"
+      },
+      {
+       "role": "addressee",
+       "who": "the Jews of Mallorca",
+       "group": "REL.JEW"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the chuetas",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "Jews converted by force",
+     "subject_group": "COM.XUETA"
+    },
+    {
+     "key": "s2",
+     "subject": "the nobles",
+     "relation": "have dealings with",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the chuetas",
+     "object_group": "COM.XUETA"
+    },
+    {
+     "key": "s3",
+     "subject": "the chuetas",
+     "relation": "are mostly",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "traders in novelties, hardware and shoes",
+     "subject_group": "COM.XUETA"
+    },
+    {
+     "key": "s4",
+     "subject": "the chuetas",
+     "relation": "mix with others than",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "themselves",
+     "subject_group": "COM.XUETA",
+     "ideas": [
+      {
+       "idea": "apart",
+       "word": "no se mezclan"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "the chuetas",
+     "relation": "keep",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the Semitic type",
+     "subject_group": "COM.XUETA"
+    },
+    {
+     "key": "s6",
+     "subject": "the chuetas",
+     "relation": "keep, unhappily,",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "their customs",
+     "subject_group": "COM.XUETA"
+    },
+    {
+     "key": "s7",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s5",
+     "from_denied": true
+    },
+    {
+     "key": "s8",
+     "subject": "the people of Mallorca",
+     "relation": "burned in other times",
+     "kind": "acts",
+     "holds": "often",
+     "object": "these children of Israel",
+     "object_group": "COM.XUETA"
+    },
+    {
+     "key": "s9",
+     "subject": "these children of Israel",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "usurers",
+     "subject_group": "COM.XUETA",
+     "ideas": [
+      {
+       "idea": "greedy",
+       "word": "usureros"
+      }
+     ]
+    },
+    {
+     "key": "s10",
+     "subject": "these children of Israel",
+     "relation": "are given to",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "sorcery",
+     "subject_group": "COM.XUETA",
+     "ideas": [
+      {
+       "idea": "sorcerer",
+       "word": "hechicería"
+      }
+     ]
+    },
+    {
+     "key": "s11",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s9",
+     "to": "s8"
+    },
+    {
+     "key": "s12",
+     "subject": "the Jews",
+     "relation": "changed at once their unleavened bread for",
+     "kind": "becomes",
+     "holds": "once",
+     "object": "the host",
+     "subject_group": "COM.XUETA"
+    },
+    {
+     "key": "s13",
+     "subject": "the chuetas",
+     "relation": "have",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "a church of their own",
+     "subject_group": "COM.XUETA"
+    },
+    {
+     "key": "s14",
+     "subject": "the chuetas",
+     "relation": "pray in secret to",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the only God of Abraham",
+     "subject_group": "COM.XUETA",
+     "norm": "can"
+    },
+    {
+     "key": "s15",
+     "subject": "the chuetas",
+     "relation": "are as mercenary as",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "the Jews who never abjured",
+     "subject_group": "COM.XUETA",
+     "ideas": [
+      {
+       "idea": "greedy",
+       "word": "mercantiles"
+      }
+     ]
+    },
+    {
+     "key": "s16",
+     "subject": "Émile Violard",
+     "relation": "was robbed in",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the shops of the chuetas",
+     "subject_ids": [
+      "P-0857f5f49f5f"
+     ],
+     "object_group": "COM.XUETA",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "robado"
+      }
+     ]
+    },
+    {
+     "key": "s17",
+     "subject": "the Jews",
+     "relation": "abjured their religion within",
+     "kind": "acts",
+     "holds": "once",
+     "object": "twenty days",
+     "subject_group": "REL.JEW",
+     "amount": "20"
+    },
+    {
+     "key": "s18",
+     "subject": "the Jews",
+     "relation": "would be burned on a slow fire and flayed by",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the Holy Inquisition",
+     "subject_group": "REL.JEW"
+    },
+    {
+     "key": "s19",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s17",
+     "to": "s18",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "judíos conversos por fuerza"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "No alternan en modo alguno con los «chuetas»"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "son en su mayoría mercaderes en artículos de novedades, quincallería y calzado"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no se mezclan ni rozan más que entre ellos mismos"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "conserven el tipo semítico"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "desgraciadamente, sus costumbres"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "no se mezclan ni rozan más que entre ellos mismos, lo que hace conserven el tipo semítico"
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "los mallorquines achicharraban pura y sencillamente estos hijos de Israel"
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "por creerlos usureros y dados á la hechicería"
+    },
+    {
+     "key": "c10",
+     "saying": "y2",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "trocaron súbitamente su pan ácimo por la hostia"
+    },
+    {
+     "key": "c11",
+     "saying": "y2",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "Tienen una iglesia particular donde se les obliga á elevar sus preces"
+    },
+    {
+     "key": "c12",
+     "saying": "y2",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "clandestinamente capaces son de dirigirlas al único dios de Abraham"
+    },
+    {
+     "key": "c13",
+     "saying": "y2",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "No es un error: kif kif"
+    },
+    {
+     "key": "c14",
+     "saying": "y2",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "He sido robado como pudiera haberlo sido en la calle de la Lyre"
+    },
+    {
+     "key": "c15",
+     "saying": "y3",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "por creerlos usureros"
+    },
+    {
+     "key": "c16",
+     "saying": "y3",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "dados á la hechicería"
+    },
+    {
+     "key": "c17",
+     "saying": "y4",
+     "statement": "s17",
+     "stance": "conditional",
+     "words": "si en el término de veinte días no habían adjurado su religión"
+    },
+    {
+     "key": "c18",
+     "saying": "y4",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "serían quemados á fuego lento en plaza pública y desollados"
+    },
+    {
+     "key": "c19",
+     "saying": "y4",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "si en el término de veinte días no habían adjurado su religión, serían quemados á fuego lento en plaza pública"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y2",
+     "sure": 3,
+     "says_en": "He goes to the shops already sure of what he will find: the question holds the answer",
+     "why_en": "\"si eran también tan..... mercantiles\""
+    },
+    {
+     "key": "i2",
+     "about": "y2",
+     "sure": 2,
+     "says_en": "He calls the inquisitor an imbecile for converting them: he jokes about the burning and not against it",
+     "why_en": "\"un imbécil Inquisidor se propuso convertirles\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-036",
+   "passages": [
+    "T-1d2b6439c81d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A paper on old customs of the vaqueros, already died out, is read at the Society of Anthropology.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "presentó una comunicación",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La Libertad (Madrid)"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the old customs of the vaqueros de alzada",
+     "relation": "have",
+     "kind": "becomes",
+     "holds": "once",
+     "object": "died out",
+     "subject_group": "COM.VAQUEIRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "antiguas costumbres, extinguidas ya, de los Vaqueros de Alzada en Asturias"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-037",
+   "passages": [
+    "T-a4bf442a73d1"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "An article on houses finds the thatched huts of León sisters to those of the brañas where the vaqueiros live.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "vemos las chozas cubiertas de paja",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the author of the article"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the vaqueiros de alzada",
+     "relation": "live in",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the brañas of Asturias",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s2",
+     "subject": "the rough stone huts of Susañe",
+     "relation": "are sisters of",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "the houses of the brañas",
+     "object_group": "COM.VAQUEIRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "las brañas asturianas, en que viven los vaqueiros de alzada"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "hermanos de las casas gallegas inmediatas, de las brañas asturianas"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-038",
+   "passages": [
+    "T-31c5abc26d8d",
+    "T-cba62bf800b8"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The vaqueiros of Valdés come on stage in Oviedo to loud applause. The chronicler names the ten who play and dance and copies the songs: they go away and the girls weep, and the priest is asked to dance.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "La ovación dura todavía",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Emilio García de Paredes",
+       "id": "P-3fc038ed91b3"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "Los vaqueiros vánse vánse",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the vaqueiros who sing",
+       "group": "COM.VAQUEIRO"
+      },
+      {
+       "role": "addressee",
+       "who": "the public"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y2",
+     "force": "tells",
+     "words": "porque diz que tien corona",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the priest"
+      },
+      {
+       "role": "addressee",
+       "who": "those who dance"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y2",
+     "force": "exclaims",
+     "words": "¡Adiós mion Xuanín del alma",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "a vaqueira",
+       "group": "COM.VAQUEIRO"
+      },
+      {
+       "role": "addressee",
+       "who": "her Xuanín"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the vaqueiros de alzada",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "most famous",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "admired",
+       "word": "celebérremos"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the vaqueiros de alzada",
+     "relation": "are greeted with",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "thunderous applause",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "admired",
+       "word": "estruendosos aplausos"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "Rogelia Gayo, of Aristébano,",
+     "relation": "leads",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the troupe of Valdés",
+     "subject_ids": [
+      "P-f37b51532485"
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "the ten people named",
+     "relation": "will dance at least",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the Media vuelta, the Vaqueira and the Araña"
+    },
+    {
+     "key": "s5",
+     "subject": "the vaqueiros",
+     "relation": "go",
+     "kind": "acts",
+     "holds": "often",
+     "object": "away",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s6",
+     "subject": "the vaqueiras",
+     "relation": "weep when",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the vaqueiros go",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s7",
+     "subject": "twenty cows",
+     "relation": "are watched by",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "Maricaxo, the daughter of Migayón"
+    },
+    {
+     "key": "s8",
+     "subject": "the priest",
+     "relation": "dances",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "with the others"
+    },
+    {
+     "key": "s9",
+     "subject": "the priest",
+     "relation": "has",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a tonsure"
+    },
+    {
+     "key": "s10",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s9",
+     "to": "s8",
+     "to_denied": true
+    },
+    {
+     "key": "s11",
+     "subject": "God",
+     "relation": "forgives",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "everything"
+    },
+    {
+     "key": "s12",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s11",
+     "to": "s8"
+    },
+    {
+     "key": "s13",
+     "subject": "the vaqueira",
+     "relation": "will sleep tonight with",
+     "kind": "tied",
+     "holds": "for_now",
+     "object": "somebody",
+     "subject_group": "COM.VAQUEIRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "los celebérremos vaqueiros de alzada"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Se les saluda con estruendosos aplausos"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Directora y Jefe: Da. Rogelio Gayo"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Bailarán, por lo menos, la \"Media vuelta,\" la \"Vaqueira\" y la \"Araña.\""
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Los vaqueiros vánse vánse"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "las vaqueiras choran, choran"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "que las cuida Maricaxo"
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "calls_for",
+     "words": "beicha, señor cura, beicha"
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "que Dios todas las perdona"
+    },
+    {
+     "key": "c10",
+     "saying": "y2",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "beicha, señor cura, beicha, / que Dios todas las perdona"
+    },
+    {
+     "key": "c11",
+     "saying": "y3",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "El señor cura non beicha"
+    },
+    {
+     "key": "c12",
+     "saying": "y3",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "diz que tien corona"
+    },
+    {
+     "key": "c13",
+     "saying": "y3",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "non beicha, (baila) / porque diz que tien corona"
+    },
+    {
+     "key": "c14",
+     "saying": "y4",
+     "statement": "s13",
+     "stance": "questions",
+     "words": "con quién voy dormire agora"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-039",
+   "passages": [
+    "T-c00ac1af1e7c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The reviewer of Acevedo's book thinks that his work helped to make peace between marnuetos, xaldos and vaqueiros, and calls the vaqueiros persecuted without cause.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "No pueden leerse sin emoción aquellas páginas",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "A. Balbín",
+       "id": "P-68ca975921ab"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "marnuetos, xaldos and vaqueiros",
+     "relation": "acknowledged each other as",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Asturians",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s2",
+     "subject": "the vaqueiros",
+     "relation": "were persecuted with",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "ground or justice",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "persecuted",
+       "word": "perseguidos"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "reconociéndose todos asturianos"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "los infundada e injustificadamente perseguidos"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-040",
+   "passages": [
+    "T-8c8dbaca35af"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "El Isleño closes its answer to Violard with a list of what he claims to have seen: ruins that are gone, priests who dance, and churches only for converted Israelites.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Mas, poco supone eso en quien acertó á ver",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El Isleño (Palma)"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "iglesias particulares de israelitas conversos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Violard"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers of his letters"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Violard",
+     "relation": "managed to see",
+     "kind": "acts",
+     "holds": "once",
+     "object": "ruins of Santo Domingo, pardoned bulls and dancing priests in Palma"
+    },
+    {
+     "key": "s2",
+     "subject": "the converted Israelites",
+     "relation": "have",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "churches of their own",
+     "subject_group": "COM.XUETA"
+    },
+    {
+     "key": "s3",
+     "subject": "there are in Alaró",
+     "relation": "some",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "swindling Moors",
+     "object_group": "REL.MUSLIM",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "trapaceros"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "acertó á ver ruinas de Santo Domingo en Palma, y toros indultados y curas bailando cachuchas"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "iglesias particulares de israelitas conversos"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "moros trapaceros en Alaró"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "sure": 3,
+     "says_en": "«Managed to see» is mockery: none of it is there",
+     "why_en": "\"acertó á ver\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-041",
+   "passages": [
+    "T-27c63be18ca0"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The death notice of Pablo Taronjí, father of the priest Ignacio Taronjí.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "requests",
+     "words": "suplican á sus amigos le tengan presente en sus oraciones",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the widow and children of Pablo Taronjí"
+      },
+      {
+       "role": "addressee",
+       "who": "his friends"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Pablo Taronjí y Pomar",
+     "relation": "died on",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "16 June 1889",
+     "subject_ids": [
+      "P-b12c94967799"
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "Pablo Taronjí y Pomar",
+     "relation": "was the father of",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "the priest Ignacio Taronjí",
+     "subject_ids": [
+      "P-b12c94967799"
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the friends",
+     "relation": "pray for",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the dead man",
+     "object_ids": [
+      "P-b12c94967799"
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "the friends",
+     "relation": "come to",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the funeral in Santa Eulalia"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Falleció día 16 de Junio de 1889"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "su hijo Don Ignacio Taronjí Pbro."
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "le tengan presente en sus oraciones"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "asistan al funeral"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-042",
+   "passages": [
+    "T-00a6911b8cda"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "An avalanche buries the house of a clog maker in Perlunes and kills his wife and five of his children while he is away working.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "un gran alud cayó estrepitosamente sobre el pueblo",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Diario de Burgos"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "an avalanche",
+     "relation": "buried",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the house of Higinio Feito Rubio",
+     "object_ids": [
+      "P-7ffd7b700933"
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "Concepción Feito Moreno and five of her children",
+     "relation": "were taken out",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "dead",
+     "subject_ids": [
+      "P-13c2261b2790"
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "another son",
+     "relation": "was saved because his bed was under",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "a beam"
+    },
+    {
+     "key": "s4",
+     "subject": "Higinio Feito Rubio",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "a clog maker",
+     "subject_ids": [
+      "P-7ffd7b700933"
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "Higinio Feito Rubio",
+     "relation": "had gone for his trade to",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Tuiza",
+     "subject_ids": [
+      "P-7ffd7b700933"
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "Perlunes",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a wretched little village"
+    },
+    {
+     "key": "s7",
+     "subject": "the neighbours",
+     "relation": "came at once to help",
+     "kind": "acts",
+     "holds": "once",
+     "object": "those of the house"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "el alud sepultó la casa"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "extrajeron los cadáveres de Concepción Feito Moreno, esposa de Higinio, y los de sus hijos"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "logró salvar la vida merced a que su lecho se hallaba bajo una viga"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Higinio, que es madreñero"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "se hallaba en el pueblo de Tuiza"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "aquel miserable pueblecito"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "salieron inmediatamente para prestar auxilio a los de la casa siniestrada"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-043",
+   "passages": [
+    "T-0de16d785471",
+    "T-d2adec88c04e",
+    "T-f6eed5f186fe"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Casariego tells that the vaqueiros had their own place, marked by a line, and that they took their feast away because many laughed at it.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "tenían un lugar señalado para ellos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "J. E. Casariego",
+       "id": "P-d9963570a14a"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the vaqueiros",
+     "relation": "had set apart for them",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "a place",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "apart",
+       "word": "lugar señalado"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the vaqueiros",
+     "relation": "cross",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the line",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "banned"
+    },
+    {
+     "key": "s3",
+     "subject": "many",
+     "relation": "mocked",
+     "kind": "acts",
+     "holds": "often",
+     "object": "their feast",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s4",
+     "subject": "the vaqueiros",
+     "relation": "agreed to go with their feast",
+     "kind": "acts",
+     "holds": "once",
+     "object": "farther away",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s5",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s4"
+    },
+    {
+     "key": "s6",
+     "subject": "the sons of the mountain",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "austere",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s7",
+     "subject": "Rogelia Gayo",
+     "relation": "arranged",
+     "kind": "acts",
+     "holds": "once",
+     "object": "all these feasts",
+     "subject_ids": [
+      "P-f37b51532485"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "tenían un lugar señalado para ellos"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "limitado por una raya que no podían pasar"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "muchos se mofaban de ella"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "acordaron irse más lejos"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "como muchos se mofaban de ella, los austeros hijos de la montaña acordaron irse más lejos"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "los austeros hijos de la montaña"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "La organizadora de todos estos festejos fué la popular Rogelia"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-044",
+   "passages": [
+    "T-92a4dc2da518"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Another newspaper announces the same session on the origin of the vaqueiros.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "promises",
+     "words": "continuará la academia Demológica la discusion pendiente",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La Correspondencia de España"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the Demological Academy",
+     "relation": "will go on arguing about",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the origin of the vaqueiros",
+     "object_group": "COM.VAQUEIRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "la discusion pendiente acerca del orígen de los “Vaqueiros” en el principado de Asturias"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-045",
+   "passages": [
+    "T-967f06be4c46"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A newspaper of The Hague speaks of the sad list of outcasts in a book on the accursed races of France and Spain.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "une triste liste de proscrits",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Journal de La Haye"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the book on the accursed races",
+     "relation": "gives in its introduction",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "a sad list of outcasts"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "une triste liste de proscrits dans l’introduction d’une histoire des races maudites"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-046",
+   "passages": [
+    "T-7846ace52b70"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The translated letter of the traveller makes the chuetas the one exception in a country where all is alike.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "En este dichoso país todo se enlaza maravillosamente",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Las Baleares (Palma), printing Violard's letter"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Mallorca",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "the land where all is alike"
+    },
+    {
+     "key": "s2",
+     "subject": "the chuetas",
+     "relation": "are the only",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "exception",
+     "subject_group": "COM.XUETA",
+     "ideas": [
+      {
+       "idea": "apart",
+       "word": "sola excepción"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "es el país de la homogeneidad por excelencia"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "con la sola excepción de los chuetas"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-047",
+   "passages": [
+    "T-5677febdddf3"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A sonnet thanks the author of a book that defends the poor vaqueiros, a mocked race, and wishes that marnuetos and villagers may take them for brothers.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "exclaims",
+     "words": "¡Qué hermoso libro el suyo!",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Carlos Miranda",
+       "id": "P-3b409b69533a"
+      },
+      {
+       "role": "addressee",
+       "who": "the author of the book"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the book",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "beautiful"
+    },
+    {
+     "key": "s2",
+     "subject": "the race that grazes its cattle on the braña",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "mocked",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "despised",
+       "word": "escarnecida"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the vaqueiros",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "poor",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "pobres"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "the race",
+     "relation": "may be for ever grateful to",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the author of the book",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s5",
+     "subject": "marnuetos and villagers",
+     "relation": "take for brothers",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the vaqueiros",
+     "object_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "equal",
+       "word": "hermanos"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "the vaqueiros",
+     "relation": "are children of",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "mother Spain",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s7",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s6",
+     "to": "s5"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "¡Qué hermoso libro el suyo!"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "la raza escarnecida"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "los pobres “vaqueiros”"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Bien le puede quedar reconocida / para siempre la raza escarnecida"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "¡Quiera Dios que “marsuetos” y aldeanos / de hoy más los consideren como hermanos"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "ya que son hijos de la madre España!"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "los consideren como hermanos, ya que son hijos de la madre España!"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-048",
+   "passages": [
+    "T-19c4d0152e84",
+    "T-1cd6a0c344aa"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Luis Bello visits the school of Leiriella. The vaqueiro may still feel the old isolation of his race, but his children go to school with the others. In Novellana the fishermen still know where the line was.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Es posible que en los montes de Asturias vaya más despacio la comunicación",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "L. Bello"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "los pescadores de Cudillero saben",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the fishermen of Cudillero"
+      },
+      {
+       "role": "addressee",
+       "who": "L. Bello"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the vaqueiro",
+     "relation": "feels around him",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "the age-old isolation of his race",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "apart",
+       "word": "aislamiento"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the vaqueiro",
+     "relation": "knows",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the origin and the crime of his race",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s3",
+     "subject": "the children of the vaqueiro",
+     "relation": "go to school with",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the others",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s4",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s1",
+     "to": "s3"
+    },
+    {
+     "key": "s5",
+     "subject": "a neighbour",
+     "relation": "built and gave to the town council",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the school buildings"
+    },
+    {
+     "key": "s6",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s5",
+     "to": "s3"
+    },
+    {
+     "key": "s7",
+     "subject": "the vaqueiros",
+     "relation": "had kept for them in the church of Novellana",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "a place",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s8",
+     "subject": "the vaqueiros",
+     "relation": "go beyond",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the line",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "banned"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "el vaqueiro sienta a su alrededor el aislamiento secular de su raza"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "cuyo origen y cuyo delito desconoce"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "sus hijos van a la escuela con los otros"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Pero sus hijos van a la escuela con los otros"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "un vecino que construyó los edificios y los cedió al Ayuntamiento"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "esto es posible hoy, gracias a la iniciativa de un vecino"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "cuál era el sitio reservado a los vaqueiros"
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "la raya de donde no debían pasar"
+    }
+   ],
+   "markers": [
+    {
+     "words": "Es posible",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c1",
+       "sure": "open"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "sure": 2,
+     "says_en": "He writes «crime» for something nobody has named: the guilt is the word of the others",
+     "why_en": "\"cuyo delito desconoce\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-049",
+   "passages": [
+    "T-cca28570037e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The feast of the bollu announces groups of vaqueiros who will dance, and special trains.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "promises",
+     "words": "acudirán gaiteros, grupos de bailadores",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the magazine Asturias (Madrid)"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "groups of vaqueiros de alzada",
+     "relation": "will come to dance at",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the feast",
+     "subject_group": "COM.VAQUEIRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "acudirán gaiteros, grupos de bailadores llaniscos y de vaqueiros de alzada"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-050",
+   "passages": [
+    "T-ec968cd01379"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A writer puts the vaqueiros beside the people of the Albaicín, of Las Batuecas and of Astorga: families of hidalgos strange to our world.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "una familia de hidalgos, ajena á las cosas de este mundo",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Fresmasán"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the vaqueiros de alzada in Asturias",
+     "relation": "are what are in Granada",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "those of the Albaicín",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s2",
+     "subject": "the vaqueiros de alzada",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a family of hidalgos",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "noble",
+       "word": "hidalgos"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the vaqueiros de alzada",
+     "relation": "are strange to",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "the things of this world",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "outsider",
+       "word": "ajena"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Vallelmoro con los vaqueiros de alzada, en Asturias, son lo que los del Albaicín en Granada"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "una familia de hidalgos"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "ajena á las cosas de este mundo que nosotros vivimos"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-051",
+   "passages": [
+    "T-062720783e4f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The title of a paper calls the Morisco descent of the vaqueros a tradition or legend.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Origen de la tradición o leyenda",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Uría y Ríu",
+       "id": "P-f83bb93bcc5f"
+      },
+      {
+       "role": "addressee",
+       "who": "the Society of Anthropology"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "atribuye ascendencia morisca a los vaqueros",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the tradition or legend"
+      },
+      {
+       "role": "addressee",
+       "who": "-"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the Morisco descent of the vaqueros",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a tradition or legend",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s2",
+     "subject": "the vaqueros de alzada",
+     "relation": "come from",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "the moriscos",
+     "subject_group": "COM.VAQUEIRO",
+     "object_group": "REL.MORISCO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "tradición o leyenda que atribuye ascendencia morisca a los vaqueros de alzada de Asturias"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "atribuye ascendencia morisca a los vaqueros de alzada"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-052",
+   "passages": [
+    "T-0734d5042c4c",
+    "T-96d456dc98c1"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Acevedo rejoices that young people of the braña wear their costume with pride in the capital. The line that parted them faded little by little and the beam in church was pulled down.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "asks",
+     "words": "¿no es verdad que consuela el ver hoy",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Bernardo Acevedo",
+       "id": "P-1a535c6eaac6"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the young people of the braña",
+     "relation": "wear in the capital with pride",
+     "kind": "acts",
+     "holds": "once",
+     "object": "their costume",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s2",
+     "subject": "the young people of the braña",
+     "relation": "mix without mistrust with",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the whole region",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s3",
+     "subject": "to see it",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a comfort"
+    },
+    {
+     "key": "s4",
+     "subject": "the vaqueiros",
+     "relation": "were divided by a line from",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "their countrymen",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s5",
+     "subject": "that line",
+     "relation": "was little by little",
+     "kind": "becomes",
+     "holds": "often",
+     "object": "wiped out"
+    },
+    {
+     "key": "s6",
+     "subject": "the vaqueiros",
+     "relation": "were parted by a beam in church from",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "the rest of the faithful",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s7",
+     "subject": "the beam",
+     "relation": "was pulled down by",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "pious hands"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "luciendo con orgullo su traje típico"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "fraternizando sin recelos, con la región entera"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "¿no es verdad que consuela el ver hoy"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "aquella línea que dividía á los vaqueiros de sus otros comprovincianos"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "fué poco á poco borrándose"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "la viga que los separaba en la iglesia del resto de los fieles"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "fué arrancada por manos piadosas"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "sure": 3,
+     "says_en": "The question is no question: he expects a yes",
+     "why_en": "\"¿no es verdad que consuela\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-053",
+   "passages": [
+    "T-4e2e4cdabdb2",
+    "T-53ddb3710b95",
+    "T-61688b918e7f",
+    "T-a21308c0e1fa"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The reviewer of Uría's booklet treats the Morisco origin of the vaqueros as a vulgar version that many writers took up, and says that they lived apart and maligned until very near times.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "fué aceptada por muchos escritores",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Eugenia Astur",
+       "id": "P-b28566d57c06"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "fué aceptada por muchos escritores",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "many writers"
+      },
+      {
+       "role": "addressee",
+       "who": "-"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the Morisco origin of the vaqueros",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a vulgar version",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s2",
+     "subject": "the vaqueros",
+     "relation": "lived until very near times",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "apart",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "apart",
+       "word": "aislada"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the vaqueros",
+     "relation": "lived until very near times",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "maligned",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "despised",
+       "word": "denigrada"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "the booklet",
+     "relation": "fights",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the Morisco legend"
+    },
+    {
+     "key": "s5",
+     "subject": "the vaqueros",
+     "relation": "come from",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "the moriscos",
+     "subject_group": "COM.VAQUEIRO",
+     "object_group": "REL.MORISCO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "La versión vulgar que le asigna origen morisco"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "vivió siempre aislada"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "denigrada hasta muy cercanos tiempos"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "la leyenda morisca que impugna"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "origen morisco fué aceptada por muchos escritores"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-054",
+   "passages": [
+    "T-dfd7b623bac5"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Two quinquilleros from Benamejí are held in Aceuchal as presumed authors of a theft of horses.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "han sido detenidos los quinquilleros ambulantes",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Nuevo diario de Badajoz"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "José García Felechón and Pedro Martínez Rueda",
+     "relation": "were",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "arrested",
+     "subject_ids": [
+      "P-fda260bc293f"
+     ],
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "subject": "José García Felechón and Pedro Martínez Rueda",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "travelling quinquilleros",
+     "subject_ids": [
+      "P-fda260bc293f"
+     ],
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s3",
+     "subject": "José García Felechón and Pedro Martínez Rueda",
+     "relation": "stole",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the horses of the Jorilla pasture",
+     "subject_ids": [
+      "P-fda260bc293f"
+     ],
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s4",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s1"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "han sido detenidos los quinquilleros ambulantes José García Felechon y Pedro Martínez Rueda"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "los quinquilleros ambulantes"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "como presuntos autores del robo de caballerías"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "detenidos los quinquilleros ambulantes José García Felechon y Pedro Martínez Rueda, naturales de Benamegí (Córdoba) como presuntos autores del robo"
+    }
+   ],
+   "markers": [
+    {
+     "words": "presuntos",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c3",
+       "sure": "open"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-055",
+   "passages": [
+    "T-11a4b406709c",
+    "T-1b49d4227f15",
+    "T-2bdd09e03fab"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A writing on the floor of a church forbade the vaqueiros to go farther for mass. A poor vaqueiro, the Marquesito, rubbed out the «no» with his stick over many years.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "extiéndese a lo largo de las losas",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "C. Cabal",
+       "id": "P-7986b889bab5"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "orders",
+     "words": "De aquí a oir misa no pasarán los baqueros",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the writing on the floor of the church"
+      },
+      {
+       "role": "addressee",
+       "who": "the vaqueiros",
+       "group": "COM.VAQUEIRO"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "tells",
+     "words": "Lo borró un pobre vaqueiro",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "somebody who talks with C. Cabal"
+      },
+      {
+       "role": "addressee",
+       "who": "C. Cabal",
+       "id": "P-7986b889bab5"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the vaqueiros",
+     "relation": "go beyond the writing to",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "hear mass",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "banned"
+    },
+    {
+     "key": "s2",
+     "subject": "the Marquesito",
+     "relation": "rubbed out with the tip of his stick",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the «no» of the writing",
+     "subject_ids": [
+      "P-85ac6902d849"
+     ],
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s3",
+     "subject": "the Marquesito",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a poor vaqueiro",
+     "subject_ids": [
+      "P-85ac6902d849"
+     ],
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "pobre"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "the Marquesito",
+     "relation": "saw it done after",
+     "kind": "acts",
+     "holds": "once",
+     "object": "many years and much hiding",
+     "subject_ids": [
+      "P-85ac6902d849"
+     ],
+     "subject_group": "COM.VAQUEIRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "forbids",
+     "words": "De aquí a oir misa no pasarán los baqueros"
+    },
+    {
+     "key": "c2",
+     "saying": "y3",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Lo borró un pobre vaqueiro, el Marquesito, que empleaba en la faena el regatón de un bastón"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "un pobre vaqueiro, el Marquesito"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "la vió terminada al cabo de muchos años y de mucho disimulo"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y3",
+     "sure": 3,
+     "says_en": "Without the «no», the same writing lets them pass: he undoes the order with its own words",
+     "why_en": "\"Lo borró un pobre vaqueiro\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-056",
+   "passages": [
+    "T-cc38365fd1c3"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "An article on men and women apart in church recalls the writings that stopped the vaqueiros at the porch, and says that they have passed.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "La misma Iglesia tiene abandonada hace tiempo la separación",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Luis Santullano",
+       "id": "P-558726c06260"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "orders",
+     "words": "De aquí no pasarán los vaqueiros",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the stones of some small churches of the North"
+      },
+      {
+       "role": "addressee",
+       "who": "the vaqueiros",
+       "group": "COM.VAQUEIRO"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the Church",
+     "relation": "has given up",
+     "kind": "becomes",
+     "holds": "once",
+     "object": "parting men and women in the temple"
+    },
+    {
+     "key": "s2",
+     "subject": "the vaqueiros",
+     "relation": "have passed beyond",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the line",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s3",
+     "subject": "the vaqueiras",
+     "relation": "have passed, mixed with",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the men",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s4",
+     "subject": "the vaqueiros",
+     "relation": "go beyond",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the porch",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "banned"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "La misma Iglesia tiene abandonada hace tiempo la separación de hombres y mujeres en el templo"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Y los vaqueiros han pasado"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Y también las vaqueiras, entremezcladas con ellos"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "forbids",
+     "words": "De aquí no pasarán los vaqueiros"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-057",
+   "passages": [
+    "T-0ef072a3eac6"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The vaqueiros give the typical note before the Prince of Asturias in the theatre of Luarca.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "tomaron parte los vaqueiros de Alzada",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La Voz de Asturias"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the vaqueiros de alzada",
+     "relation": "gave with their costumes, songs and dances",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the typical note",
+     "subject_group": "COM.VAQUEIRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "con sus trajes, cantos y bailes dieron la nota típica"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-058",
+   "passages": [
+    "T-5d5afe67fa1a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "An archaeology journal calls the vaqueros a race that does not mix and had its place in church behind a grille.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "existe una raza, los Vaqueros de Alzada",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the author of the study"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the vaqueros de alzada",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "a race",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s2",
+     "subject": "the vaqueros de alzada",
+     "relation": "mix with",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the rest of the people of the land",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "apart",
+       "word": "no se mezclan"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the vaqueros de alzada",
+     "relation": "had in church until lately",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "a place apart, behind a grille",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "apart",
+       "word": "lugar aparte"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "existe una raza, los Vaqueros de Alzada"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no se mezclan con el resto de los habitantes del país"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "teniendo hasta hace poco lugar aparte señalado en el templo y dividido por una verja"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-059",
+   "passages": [
+    "T-acabf81091e7"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A free-thinking paper sets the vaqueros beside the Comuneros: moved by new ideas, they rise to defend their rights.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "ó bien llega un instante",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "M. Moreno y López"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the vaqueros de alzada, the Hermandinos and the Comuneros",
+     "relation": "rushed to defend",
+     "kind": "acts",
+     "holds": "once",
+     "object": "their rights",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s2",
+     "subject": "the vaqueros de alzada, the Hermandinos and the Comuneros",
+     "relation": "were moved by",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "new ideas",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s3",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s1"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "se lanzan á la defensa de sus derechos"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "impulsados por nuevas ideas"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "impulsados por nuevas ideas se lanzan á la defensa de sus derechos"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-060",
+   "passages": [
+    "T-41de7300f9f7"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Two hundred sheaves of Francisco Segura Forteza burn by the carelessness of some children.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "se incendiaron doscientos haces de trigo",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La Tarde (Palma)"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Francisco Segura Forteza",
+     "relation": "lost in a fire",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "two hundred sheaves of wheat",
+     "subject_ids": [
+      "P-1953019677ac"
+     ],
+     "amount": "200"
+    },
+    {
+     "key": "s2",
+     "subject": "the fire",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "an accident"
+    },
+    {
+     "key": "s3",
+     "subject": "some children",
+     "relation": "caused by carelessness",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the fire"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "se incendiaron doscientos haces de trigo"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "El siniestro fué casual"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "debido á la imprudencia de unos chiquillos"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-061",
+   "passages": [
+    "T-b96e24ea7b07"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A study on Jovellanos lists the origins given to the vaqueiros: runaway Roman slaves, rebel Moorish slaves, or moriscos.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "¿Cuál fué el origen de los famosos y trashumantes vaqueiros",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the author of the study on Jovellanos"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "asks",
+     "words": "¿Procedían de los antiguos esclavos romanos fugitivos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Jovellanos"
+      },
+      {
+       "role": "addressee",
+       "who": "-"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the vaqueiros",
+     "relation": "come from",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "runaway Roman slaves",
+     "subject_group": "COM.VAQUEIRO",
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s2",
+     "subject": "the vaqueiros",
+     "relation": "come from",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "the Moorish slaves who rebelled under King Aurelio",
+     "subject_group": "COM.VAQUEIRO",
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s3",
+     "subject": "the vaqueiros",
+     "relation": "come from",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "the moriscos who came after the conquest of Granada",
+     "subject_group": "COM.VAQUEIRO",
+     "object_group": "REL.MORISCO"
+    },
+    {
+     "key": "s4",
+     "subject": "the vaqueiros",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "famous and wandering",
+     "subject_group": "COM.VAQUEIRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "¿Procedían de los antiguos esclavos romanos fugitivos"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "¿Eran descendientes de aquellos otros esclavos moros que se rebelaron en Asturias"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "ó bien de los moriscos"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "los famosos y trashumantes vaqueiros"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y2",
+     "what_en": "what Jovellanos concludes about those three origins",
+     "mark": "not_read",
+     "note_en": "The passage breaks off at «ninguna de aquellas teorías era»"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-062",
+   "passages": [
+    "T-a17489defd31"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A third newspaper on the paper read about customs of the vaqueros that have died out.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "presentó una comunicación",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El Liberal (Madrid)"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the old customs of the vaqueros de Alzada",
+     "relation": "have",
+     "kind": "becomes",
+     "holds": "once",
+     "object": "died out",
+     "subject_group": "COM.VAQUEIRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "antiguas costumbres extinguidas ya de los vaqueros de Alzada en Asturias"
+    }
+   ]
+  },
+  {
+   "key": "dichos-prensa-01-063",
+   "passages": [
+    "T-107135965f5a",
+    "T-ee3567d1e6b9"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Julia Segurola, who leads a group of vaqueiros, teaches the girls to play so that the tradition is not lost.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Llegaron los vaqueiros de Alzada",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pueblo (Madrid)"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "enseño a tocar la «payecha» a las chicas jóvenes",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Julia Segurola",
+       "id": "P-30a61d097c23"
+      },
+      {
+       "role": "addressee",
+       "who": "Pueblo (Madrid)"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the vaqueiros de Alzada",
+     "relation": "arrived in",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Madrid",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s2",
+     "subject": "Julia Segurola",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a typical old woman of Asturias",
+     "subject_ids": [
+      "P-30a61d097c23"
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "Julia Segurola",
+     "relation": "leads",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the group",
+     "subject_ids": [
+      "P-30a61d097c23"
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "Julia Segurola",
+     "relation": "teaches the young girls to play",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the payecha",
+     "subject_ids": [
+      "P-30a61d097c23"
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "the tradition",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "lost"
+    },
+    {
+     "key": "s6",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s5",
+     "to": "s4",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Llegaron los vaqueiros de Alzada"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "una típica anciana asturiana"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Dirige el grupo Julia Segurola"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "enseño a tocar la «payecha» a las chicas jóvenes"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "forbids",
+     "words": "no quiero que se pierda la tradición"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "porque no quiero que se pierda la tradición"
+    }
+   ]
+  }
+ ]
+}
