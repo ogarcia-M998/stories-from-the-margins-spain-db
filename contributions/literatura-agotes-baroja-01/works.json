@@ -191,7 +191,7 @@
    "key": "bar-poeta",
    "work": "agotes",
    "name": "un antiguo poeta agote del Bearn",
-   "kind": "unclear",
+   "kind": "presented_as_real",
    "sex": "male",
    "summary_es": "Baroja copia tres versos suyos. No da su nombre.",
    "summary_en": "Baroja copies three lines of his. He does not give his name.",
@@ -209,7 +209,7 @@
    "key": "bar-vieja",
    "work": "agotes",
    "name": "una vieja de Arizcun",
-   "kind": "unclear",
+   "kind": "presented_as_real",
    "sex": "female",
    "summary_es": "Explica el odio a los agotes con un cuento sobre la Virgen.",
    "summary_en": "She explains the hatred of the agotes with a tale about the Virgin.",
@@ -219,7 +219,7 @@
    "key": "bar-goyeneche",
    "work": "agotes",
    "name": "un Goyeneche, conde de Saceda",
-   "kind": "unclear",
+   "kind": "presented_as_real",
    "sex": "male",
    "summary_es": "Nacido en Arizcun. Llevó gente de Bozate a Nuevo Baztán en el siglo XVIII, según Baroja.",
    "summary_en": "Born in Arizcun. He took people from Bozate to Nuevo Baztán in the 18th century, according to Baroja.",
@@ -802,6 +802,35 @@
    "what": "Traslado de gente de Bozate a Nuevo Baztán en el siglo XVIII",
    "why_es": "Baroja lo da por hecho. Haría falta el documento.",
    "seen_in": "Las horas solitarias, p. 262"
+  }
+ ],
+ "corrections": [
+  {
+   "table": "characters",
+   "record": "bar-poeta",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "Baroja copia sus versos como de alguien que existió. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
+  },
+  {
+   "table": "characters",
+   "record": "bar-vieja",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "Baroja cuenta lo que ella decía como de una persona real. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
+  },
+  {
+   "table": "characters",
+   "record": "bar-goyeneche",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "Baroja da su título, su pueblo y lo que hizo como hechos. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
   }
  ]
 }

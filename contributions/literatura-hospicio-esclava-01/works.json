@@ -412,7 +412,7 @@
    "key": "he-teresa",
    "work": "faustina",
    "name": "Teresa",
-   "kind": "unclear",
+   "kind": "presented_as_real",
    "sex": "female",
    "summary_es": "Esclava comprada por el padre de Faustina, que se la da a ella. Hace lo que su dueña le pide, a cambio de la libertad. La matan antes de quince días.",
    "summary_en": "A slave bought by Faustina's father, who gives her to Faustina. She does what her owner asks, in exchange for freedom. She is killed within a fortnight.",
@@ -430,7 +430,7 @@
    "key": "he-faustina",
    "work": "faustina",
    "name": "Faustina",
-   "kind": "unclear",
+   "kind": "presented_as_real",
    "sex": "female",
    "summary_es": "De familia muy noble de Cádiz. Mata a su amante, a un fraile y a su esclava. Muere arrepentida.",
    "summary_en": "From a very noble family of Cádiz. She kills her lover, a friar and her slave. She dies repentant.",
@@ -440,7 +440,7 @@
    "key": "he-padre",
    "work": "faustina",
    "name": "el padre de Faustina",
-   "kind": "unclear",
+   "kind": "presented_as_real",
    "sex": "male",
    "summary_es": "Noble. Compra a Teresa y se la da a su hija. Arregla el casamiento por la hacienda.",
    "summary_en": "A nobleman. He buys Teresa and gives her to his daughter. He arranges the marriage for the property.",
@@ -450,7 +450,7 @@
    "key": "he-marido",
    "work": "faustina",
    "name": "el marido de Faustina",
-   "kind": "unclear",
+   "kind": "presented_as_real",
    "sex": "male",
    "summary_es": "No llega a saber del engaño, según el romance.",
    "summary_en": "According to the ballad he does not learn of the deceit.",
@@ -460,7 +460,7 @@
    "key": "he-vecinos",
    "work": "faustina",
    "name": "los vecinos",
-   "kind": "unclear",
+   "kind": "presented_as_real",
    "sex": "group",
    "summary_es": "Acuden a sacar a la esclava del pozo, cuando ya está muerta.",
    "summary_en": "They come to get the slave out of the well, when she is already dead.",
@@ -1341,6 +1341,53 @@
    "what": "«La negra por el honor», de Moreto",
    "why_es": "Comedia con una negra en el título. No se pudo abrir.",
    "seen_in": "https://archive.org/details/A25020109"
+  }
+ ],
+ "corrections": [
+  {
+   "table": "characters",
+   "record": "he-teresa",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "El romance se presenta como relación de un hecho. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
+  },
+  {
+   "table": "characters",
+   "record": "he-faustina",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "El romance se presenta como relación de un hecho. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
+  },
+  {
+   "table": "characters",
+   "record": "he-padre",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "El romance se presenta como relación de un hecho. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
+  },
+  {
+   "table": "characters",
+   "record": "he-marido",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "El romance se presenta como relación de un hecho. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
+  },
+  {
+   "table": "characters",
+   "record": "he-vecinos",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "El romance se presenta como relación de un hecho. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
   }
  ]
 }

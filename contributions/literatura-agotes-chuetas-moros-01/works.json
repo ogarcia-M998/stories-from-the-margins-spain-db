@@ -666,7 +666,7 @@
    "key": "mar-casados",
    "work": "maragatos",
    "name": "un maragato casado en Madrid y su mujer",
-   "kind": "unclear",
+   "kind": "presented_as_real",
    "sex": "group",
    "summary_es": "El autor cuenta que se casó en Madrid. Los suyos lo miraron con enojo hasta que los dos se fueron.",
    "summary_en": "The author tells that he married in Madrid. His people looked on them with anger until both left.",
@@ -686,7 +686,7 @@
    "key": "gue-baile",
    "work": "gueto",
    "name": "dos chuetas expulsados de un baile de Mallorca",
-   "kind": "unclear",
+   "kind": "presented_as_real",
    "sex": "group",
    "summary_es": "Castelar cuenta que los echaron por descender de judíos. No dice sus nombres ni el año.",
    "summary_en": "Castelar tells that they were put out for descending from Jews. He gives neither their names nor the year.",
@@ -704,7 +704,7 @@
    "key": "gue-liorna",
    "work": "gueto",
    "name": "una judía de Liorna",
-   "kind": "unclear",
+   "kind": "presented_as_real",
    "sex": "female",
    "summary_es": "Viaja por Europa con su marido, griego, y vive en Damasco. Aprendió español en la sinagoga. Castelar la conoce en Florencia.",
    "summary_en": "She travels in Europe with her Greek husband and lives in Damascus. She learnt Spanish in the synagogue. Castelar meets her in Florence.",
@@ -722,7 +722,7 @@
    "key": "gue-gitanas",
    "work": "gueto",
    "name": "las gitanas del Gueto de Roma",
-   "kind": "unclear",
+   "kind": "presented_as_real",
    "sex": "group",
    "summary_es": "Paran a los que pasan para echarles las cartas.",
    "summary_en": "They stop passers-by to read the cards for them.",
@@ -3671,6 +3671,42 @@
    "after": null,
    "reason_es": "Los rasgos se dan a todos los grupos de la lectura, y este no se dice de los dos. Lo encontró Discourse en maragatos-p35 el 27 de diciembre de 2026. Se separa en dos lecturas: nada se pierde, lo quitado de aquí está en gueto-p05b.",
    "on": "2026-12-27"
+  },
+  {
+   "table": "characters",
+   "record": "mar-casados",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "El autor los cuenta como un caso ocurrido. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
+  },
+  {
+   "table": "characters",
+   "record": "gue-baile",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "Castelar lo cuenta como un hecho. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
+  },
+  {
+   "table": "characters",
+   "record": "gue-liorna",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "Castelar dice que la conoció en Florencia. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
+  },
+  {
+   "table": "characters",
+   "record": "gue-gitanas",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "Castelar las describe como gente que vio en Roma. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
   }
  ]
 }
