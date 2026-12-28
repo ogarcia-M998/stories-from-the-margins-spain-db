@@ -535,6 +535,23 @@ def a_case_from_france_enters_like_any_other():
     d['place_relations'][0].update(collective='par'); d['place_relations'][1].pop('our_words'); d['place_names'][0]['source']='nope'; E=' '.join(VA.validate(d)[0]); assert 'one of the two' in E and 'what does the document say' in E and 'nope' in E,E
     G=dump(); build(); assert dump()==G
 
+@test
+def a_loss_without_a_reason_fails_the_release():
+    K=R+'/public-kit' if os.path.isdir(R+'/public-kit') else os.path.dirname(R); sys.path.insert(0,K+'/tools'); import no_worse as NW; import contextlib,io
+    def db(rows,cor=()):
+        x=sqlite3.connect(':memory:'); x.executescript('create table persons(id,name,label,summary_es,not_to_confuse_with,groups,sex);create table claims(id,subject,object,predicate,value,date_from,standing);create table corrections(about,what,after,reason);')
+        x.execute("insert into persons values('P-1',?,?,?,null,null,'male')",rows[0]); x.execute("insert into claims values('H-1','P-1',null,'was_in',null,?,1)",(rows[1],)); x.executemany('insert into corrections values(?,?,?,?)',cor); return x
+    A=((None,'[sargento de Mallorca]',None),'1886-12-08')
+    def f(b,*cor): w={}; L=NW.compare(db(A),db(b,cor),w); return [l for l in L if l not in w],[l for l in L if l in w]
+    assert [len(z) for z in f((A[0],None))]==[1,0]; assert [len(z) for z in f((A[0],None),('H-1','date','(quitado)','the date is that of the paper'))]==[0,1]
+    k=f((('Bautista','Bautista',None),A[1]),('P-1','name','Bautista','the page says it')); assert len(k[0])==1 and 'sargent' in k[0][0],k
+    assert f((('Bautista','Bautista','Sargento de Mallorca.'),A[1]))==([],[])
+    import release_files as RF; T_=M+'/rel/'; os.makedirs(T_+'data',exist_ok=True); os.makedirs(T_+'releases/9.9.9',exist_ok=True); os.makedirs(T_+'c',exist_ok=True); json.dump(dict(release='9.9.9',previous=None),open(T_+'data/manifest.json','w')); w=lambda n,s:open(T_+'c/'+n,'w').write(s); w('t1.txt','ok    a\n'); w('verify.txt','ok    b\n'); w('contributions.txt','ok c\n')
+    def all_pass():
+        with contextlib.redirect_stdout(io.StringIO()): RF.tests(T_,T_+'c')
+        return json.load(open(T_+'releases/9.9.9/tests.json'))['all_pass']
+    assert not all_pass(); w('losses.json','[]'); assert all_pass(); w('losses.json','[{"loss":"x","reason":null}]'); assert not all_pass(); w('losses.json','[{"loss":"x","reason":"y"}]'); assert all_pass()
+
 if __name__=='__main__':
     bad=0; a=sys.argv[1] if len(sys.argv)>1 else ''; k,n=map(int,a.split('/')) if '/' in a else (0,0)
     for j,f in enumerate(T):

@@ -47,7 +47,7 @@ Nada se cambia en silencio.
 | Algo introducido por error | Se retira, con la razón, en los archivos de trabajo | Sale en la versión siguiente |
 | Dos lecturas de un pasaje | Quedan las dos, con las palabras en que difieren | `passage_checks` |
 
-Después `tools/no_worse.py` compara el estado nuevo con el anterior. Una pérdida que ninguna corrección explica detiene la versión.
+Después `tools/no_worse.py` compara el estado nuevo con el anterior. Una pérdida sin razón escrita detiene la versión. La razón es la de la corrección de ese mismo valor, o una escrita a mano en `releases/reasons.json`. `releases/<versión>/losses.json` da cada valor que quedó más corto o vacío, con su razón. En la 6.0.77 y la 6.0.78 se dejó pasar la versión con las pérdidas explicadas solo en general en el pull request. Después se revisaron una a una: cuatro datos se habían perdido por error, y vuelven en la 6.0.79.
 
 `python3 tools/anomalies.py` recorre después toda la base y enumera lo que no puede ser cierto a la vez, dónde no coinciden las fuentes y dónde una afirmación dice más de lo que permiten sus pruebas. Cuando se ha mirado un caso, el resultado va en `tools/anomalies_reviewed.json`, y el caso sigue en la lista con él.
 
