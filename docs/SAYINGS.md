@@ -216,8 +216,8 @@ A file may have `profiles`: one for each character, or for each voice that is no
 `{"source": "F-…", "speaker": "Catalina", "sex": "female", "rank": "enslaved", "living": "slave_work", "end": {"rank": "freed", "living": "not_stated"}, "words": {"rank": "…"}}`
 
 - For a character, give `"character": "CH-…"` instead of the speaker, and leave out `sex`, which is on its record.
-- **Exactly one code from each list**, and the lists say what each means: `profile_sex`, `profile_rank`, `profile_living`. If two ranks fit, take the first in the order of the list.
-- Judge only from what the text shows. **A surname, a way of speaking or the name of a group never gives a rank or a living.** `not_stated` is a good answer. `no_rank` and `no_living` are for whoever is no person: a city, a narrator, God.
+- **Exactly one code from each list**, and the lists say what each means: `profile_sex`, `profile_rank`, `profile_living`. If two ranks fit, take the first in the order of the list. If somebody lives from several things, take the one that the text shows them living from most, and show it in `words`. `mixed` is only for a group.
+- Judge only from what the text shows. **A surname, a way of speaking or the name of a group never gives a rank or a living.** Neither does an insult: to be called whore, thief or witch is not to live from it. `not_stated` is a good answer. `no_rank` and `no_living` are for whoever is no person: a city, a narrator, God.
 - `end` is only for somebody who changes in the story, or who turns out to be somebody else. The first codes are then for how they first appear.
 - `words`: the exact words that show it. Without them, the value rests on our summary.
 - In a document this belongs to the voice in that document, and not to the person: the same person may be enslaved in one paper and free in another.

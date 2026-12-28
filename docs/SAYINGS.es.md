@@ -218,8 +218,8 @@ Un archivo puede llevar `profiles`: uno por cada personaje, o por cada voz que n
 `{"source": "F-…", "speaker": "Catalina", "sex": "female", "rank": "enslaved", "living": "slave_work", "end": {"rank": "freed", "living": "not_stated"}, "words": {"rank": "…"}}`
 
 - Para un personaje se pone `"character": "CH-…"` en lugar de quien habla, y no se pone `sex`, que está en su ficha.
-- **Un código, y solo uno, de cada lista.** Las listas dicen qué significa cada uno: `profile_sex`, `profile_rank`, `profile_living`. Si caben dos condiciones, se toma la primera en el orden de la lista.
-- Se juzga solo por lo que el texto muestra. **Un apellido, una manera de hablar o el nombre de un grupo nunca dan una condición ni un modo de vida.** `not_stated` es una buena respuesta. `no_rank` y `no_living` son para quien no es una persona: una ciudad, un narrador, Dios.
+- **Un código, y solo uno, de cada lista.** Las listas dicen qué significa cada uno: `profile_sex`, `profile_rank`, `profile_living`. Si caben dos condiciones, se toma la primera en el orden de la lista. Si alguien vive de varias cosas, se toma aquella de la que el texto más lo muestra vivir, y se enseña en `words`. `mixed` es solo para un grupo.
+- Se juzga solo por lo que el texto muestra. **Un apellido, una manera de hablar o el nombre de un grupo nunca dan una condición ni un modo de vida.** Tampoco un insulto: que a alguien lo llamen puta, ladrón o bruja no es vivir de ello. `not_stated` es una buena respuesta. `no_rank` y `no_living` son para quien no es una persona: una ciudad, un narrador, Dios.
 - `end` es solo para quien cambia en la historia o resulta ser otra persona. Los primeros códigos dicen entonces cómo aparece.
 - `words`: las palabras exactas que lo muestran. Sin ellas, el valor se apoya en nuestro resumen.
 - En un documento, esto es de la voz en ese documento y no de la persona: la misma persona puede estar en esclavitud en un papel y ser libre en otro.

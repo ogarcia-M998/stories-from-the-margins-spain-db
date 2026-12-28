@@ -1494,6 +1494,8 @@ craft|oficio manual|Makes or repairs things
 land|campo|Field or herd
 service|servicio|Serves in a house or for a master. Also a foreman
 show|espectáculo|Dances, sings, tells fortunes
+sex_trade|vender sexo o mediar en ello|Lives from selling sex or from arranging it: whoever sells it on their own account, the go-between, whoever lives off somebody else who does. The text shows the money, the goods or the trade: to be called whore or bawd is not enough. Whoever is sold by others and gets nothing is not here: not_stated, or slave_work if enslaved, and what is done to them goes in the statements
+healing|curar y asistir partos sin título|Midwife, saludadora, whoever cures with herbs, words or hands and has no title. A doctor or surgeon with a title is learning
 property|rentas|Rents, an estate, inherited money
 begging|limosna|Begs
 taking|robo|Robbery, theft, piracy
