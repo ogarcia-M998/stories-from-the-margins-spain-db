@@ -1,4 +1,4 @@
-# How sure this is: release 6.0.78
+# How sure this is: release 6.0.79
 
 *Made by `python3 tools/uncertainty.py` from the public database. Do not edit by hand. The same figures, and every case found, are in `releases/<release>/uncertainty.json`. [En español](UNCERTAINTY.es.md).*
 
@@ -9,13 +9,13 @@
 | What | Where it stands |
 |---|---|
 | The data is well formed and holds together | **Checked** by programs at each release (`releases/<release>/tests.json`) |
-| A claim can be followed to its source and its words | **In part.** All have a source or say that they are ours. 88% have words judged to say it |
+| A claim can be followed to its source and its words | **In part.** All have a source or say that they are ours. 90% have words judged to say it |
 | Like evidence is treated alike | **In part.** Rules refuse or warn. Two AI coders agreed on only 26% to 68% of the codes, before the guide was mended |
 | The record says what the document says | **Not verified.** No person has compared it with the documents. What AI models found on reading again is below |
 
 ## What the claims rest on
 
-The 117,882 claims that stand and were entered from a reading. 80% were read in the document itself, on its image or in machine text. 54% were read on the image and also have words judged to say it. Each claim has one answer to each of six questions. There is no single score, because a good reading of a doubtful statement and a doubtful reading of a good one are different things.
+The 117,888 claims that stand and were entered from a reading. 80% were read in the document itself, on its image or in machine text. 55% were read on the image and also have words judged to say it. Each claim has one answer to each of six questions. There is no single score, because a good reading of a doubtful statement and a doubtful reading of a good one are different things.
 
 For one claim, person or event: `python3 tools/uncertainty.py show H-…`.
 
@@ -23,10 +23,10 @@ For one claim, person or event: `python3 tools/uncertainty.py show H-…`.
 
 | Answer | Code | Claims | Share |
 |---|---|---|---|
-| A model looked at the image of the page | `image` | 69,514 | 59% |
+| A model looked at the image of the page | `image` | 69,517 | 59% |
 | Text that a machine recognised, with its errors | `machine_text` | 24,382 | 21% |
 | A modern study or edition. The database does not tell them apart yet | `study` | 19,284 | 16% |
-| The archive's own description | `catalogue` | 3,633 | 3% |
+| The archive's own description | `catalogue` | 3,636 | 3% |
 | An index | `index` | 1,064 | under 1% |
 | What a search engine showed | `search` | 5 | under 1% |
 | Not noted | `not_stated` | 0 | 0% |
@@ -35,37 +35,37 @@ For one claim, person or event: `python3 tools/uncertainty.py show H-…`.
 
 | Answer | Code | Claims | Share |
 |---|---|---|---|
-| Copied, and compared with a second reading | `copied_and_compared` | 191 | under 1% |
-| Copied once | `copied` | 107,579 | 91% |
-| Read twice according to the report, but the words are not here | `read_twice_not_copied` | 579 | under 1% |
-| A quotation that our report does not show word for word | `quotation_not_confirmed` | 259 | under 1% |
-| Not copied: go to the page | `not_copied` | 9,274 | 8% |
+| Copied, and compared with a second reading | `copied_and_compared` | 192 | under 1% |
+| Copied once | `copied` | 108,899 | 92% |
+| Read twice according to the report, but the words are not here | `read_twice_not_copied` | 514 | under 1% |
+| A quotation that our report does not show word for word | `quotation_not_confirmed` | 170 | under 1% |
+| Not copied: go to the page | `not_copied` | 8,113 | 7% |
 
 ### Whether those words say it (`relation`)
 
 | Answer | Code | Claims | Share |
 |---|---|---|---|
-| Judged to say it, by a model or because the words of the claim stand in them | `supports` | 104,173 | 88% |
+| Judged to say it, by a model or because the words of the claim stand in them | `supports` | 106,350 | 90% |
 | They say otherwise | `contradicts` | 5 | under 1% |
-| Linked, and nobody has judged it | `not_judged` | 3,592 | 3% |
-| There are no words to judge | `no_words` | 10,112 | 9% |
+| Linked, and nobody has judged it | `not_judged` | 2,736 | 2% |
+| There are no words to judge | `no_words` | 8,797 | 7% |
 
 ### What kind of statement it is (`statement`)
 
 | Answer | Code | Claims | Share |
 |---|---|---|---|
-| The source, or an authority in it, states, rules or orders it | `stated` | 25,620 | 22% |
-| Somebody alleges it, charges it or repeats it | `reported` | 22,963 | 19% |
-| A modern author or cataloguer says it | `modern_author` | 11,319 | 10% |
+| The source, or an authority in it, states, rules or orders it | `stated` | 25,622 | 22% |
+| Somebody alleges it, charges it or repeats it | `reported` | 22,966 | 19% |
+| A modern author or cataloguer says it | `modern_author` | 11,323 | 10% |
 | We deduce it | `our_inference` | 4,546 | 4% |
-| It is disputed, doubted or denied | `contested` | 745 | under 1% |
-| Nobody noted with what force it was said: the program took it as recorded | `force_not_noted` | 52,689 | 45% |
+| It is disputed, doubted or denied | `contested` | 748 | under 1% |
+| Nobody noted with what force it was said: the program took it as recorded | `force_not_noted` | 52,683 | 45% |
 
 ### Whether we know which person it is (`identity`)
 
 | Answer | Code | Claims | Share |
 |---|---|---|---|
-| One record, under the name the source gives | `one_record` | 84,160 | 71% |
+| One record, under the name the source gives | `one_record` | 84,166 | 71% |
 | Somebody whose name the source does not give | `without_a_name` | 4,638 | 4% |
 | We joined several records into one person | `joined_by_us` | 9,073 | 8% |
 | Another record may be the same person, and it is not settled | `perhaps_also_another_record` | 11,777 | 10% |
@@ -75,25 +75,25 @@ For one claim, person or event: `python3 tools/uncertainty.py show H-…`.
 
 | Answer | Code | Claims | Share |
 |---|---|---|---|
-| Compared with a gazetteer | `gazetteer` | 12,457 | 11% |
+| Compared with a gazetteer | `gazetteer` | 12,456 | 11% |
 | From the memory of an AI model | `estimated` | 5,531 | 5% |
-| It has no place | `no_place` | 99,894 | 85% |
+| It has no place | `no_place` | 99,901 | 85% |
 
 ## People, families, places and dates
 
-- **People:** 26,029. For 6,616 nobody here has read the document: only a catalogue, an index or a study. 1,298 have no claim with words judged to support it. 980 are several records that we joined, and 2,056 may be the same as another record.
-- **Names of groups:** of 20,687 times that somebody is given one, 1,651 are our deduction, 2,789 come from a modern author or cataloguer and 451 are contested.
-- **Family ties:** 10,040 entered as written in a source and 1,274 proposed by us. For 5,491 the reader did not say which, and the program took them as written. The percentages on proposed ties are estimates that nobody has tested. They serve to order and to choose, and are not probabilities to calculate with.
+- **People:** 26,031. For 6,617 nobody here has read the document: only a catalogue, an index or a study. 998 have no claim with words judged to support it. 980 are several records that we joined, and 2,056 may be the same as another record.
+- **Names of groups:** of 20,688 times that somebody is given one, 1,651 are our deduction, 2,790 come from a modern author or cataloguer and 451 are contested.
+- **Family ties:** 10,041 entered as written in a source and 1,274 proposed by us. For 5,492 the reader did not say which, and the program took them as written. The percentages on proposed ties are estimates that nobody has tested. They serve to order and to choose, and are not probabilities to calculate with.
 - **Places:** 1,635 of 2,814 were compared with a gazetteer. The rest are where an AI model remembers them.
 
 How exact the dates of the events are:
 
 | Date | Events | Share |
 |---|---|---|
-| To the day | 4,646 | 62% |
+| To the day | 4,647 | 62% |
 | Within one year | 1,418 | 19% |
 | Within ten years | 663 | 9% |
-| Wider than ten years | 81 | 1% |
+| Wider than ten years | 80 | 1% |
 | Only before or after a date | 656 | 9% |
 | No date | 0 | 0% |
 

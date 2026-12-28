@@ -1,0 +1,24 @@
+# Restituciones: lo que decía una descripción y se perdió al poner el nombre
+
+Hecho por claude-opus-5-6, 28 de diciembre de 2026. No se ha abierto ningún documento nuevo.
+
+Quien no tiene nombre en el papel figura en la base con una descripción, como «molinero de Olocau». Cuando otra lectura encuentra el nombre, el nombre ocupa el lugar de la descripción. En la copia pública la descripción dejaba de verse, y con ella algún dato que no estaba en ningún otro campo.
+
+- **Cuatro personas** perdieron así un dato en las versiones 6.0.77 y 6.0.78.
+- **Otras cinco** lo habían perdido antes, porque su ficha está unida a otra que tiene nombre.
+- **Una** seguía diciendo «sin nombre», y ya lo tiene.
+
+Los datos vuelven al resumen de cada persona. Se han comparado las 96 fichas que tienen descripción y nombre.
+
+| Ficha | Campo | Antes | Ahora | Por qué |
+|---|---|---|---|---|
+| P-8b723f17aa75 | summary_es |  | Sargento de Mallorca y marido de Magdalena Fenollet. Ya había muerto. | La copia pública dejó de decirlo cuando la ficha pasó de una descripción a un nombre. Lo dice la descripción que ya tenía la ficha: «sargento de Mallorca, marido difunto de Magdalena Fenollet». |
+| P-d4519670b3c5 | summary_es |  | Suegro de Rafael Joaquín Valls, tenido por buen cristiano. | La copia pública dejó de decirlo cuando la ficha pasó de una descripción a un nombre. Lo dice la descripción que ya tenía la ficha: «suegro de Rafael Joaquín Valls, tenido por buen cristiano». |
+| P-5271a5bad1c5 | summary_es | Solo oyó que Aimon no quería dormir más con Gracia. | Mujer de la casa de Roque Cruzate y ama de María Francisca de Gracia. Solo oyó que Aimon no quería dormir más con Gracia. | La copia pública dejó de decirlo cuando la ficha pasó de una descripción a un nombre. Lo dice la descripción que ya tenía la ficha: «mujer de la casa de Roque Cruzate, ama de María Francisca de Gracia». |
+| P-c0410564a92a | summary_es | Aconsejó a Gabriel Sabugueiro ir a Roma a pedir absolución. | Molinero de Olocau. Aconsejó a Gabriel Sabugueiro ir a Roma a pedir absolución. | La copia pública dejó de decirlo cuando la ficha pasó de una descripción a un nombre. Lo dice la descripción que ya tenía la ficha: «molinero de Olocau». |
+| P-75ba3cc177d3 | summary_es | Sin nombre, quinquillero. Detención. Ramales, 1900-11-08. | Un tal Pedro, quinquillero. Detención. Ramales, 1900-11-08. | La ficha ya tiene nombre: «un tal Pedro» (1900/312, p. 500). |
+| P-4aee5d016a50 | summary_es | Segunda mujer de Rafael Cortés de Alfonso, casada en 1684. Era de la calle por una parte y descendía por otra de cristianos viejos de Sóller. | Segunda mujer de Rafael Cortés de Alfonso, casada en 1684. Era de la calle por una parte y descendía por otra de cristianos viejos de Sóller. La familia de Sóller era la del padre. | La copia pública no lo decía, porque la persona está unida a otra ficha. Lo dice la descripción de la ficha unida: «de familia de Sóller por parte de padre». |
+| P-51bc7f75f03f | summary_es | Mujer de Pedro Onofre Cortés de Guillermo en 1677-1678. Dejó de pedir perdón a sus vecinos por la ventana cuando empezó el pleito del portal. | Mujer de Pedro Onofre Cortés de Guillermo en 1677-1678. Dejó de pedir perdón a sus vecinos por la ventana cuando empezó el pleito del portal. Fue la primera mujer de Pedro Onofre, e hija de Isabel Forteza y Juanot Martí. | La copia pública no lo decía, porque la persona está unida a otra ficha. Lo dice la descripción de la ficha unida: «primera mujer de Pedro Onofre Cortés, hija de Isabel Forteza y Juanot Martí». |
+| P-c2662569d574 | summary_es | Hija de Rafael Joaquín y Margarita Valls; en 1715 pasó con él a Ciutadella y en enero de 1723 tenía 14 años. | Hija de Rafael Joaquín y Margarita Valls; en 1715 pasó con él a Ciutadella y en enero de 1723 tenía 14 años. Era la hija menor. | La copia pública no lo decía, porque la persona está unida a otra ficha. Lo dice la descripción de la ficha unida: «hija menor de Rafael Joaquín Valls, de 14 años en enero de 1723». |
+| P-caffbe7290a2 | summary_es | Hija de Rafael Joaquín y Margarita Valls. Pasó a Ciutadella con su padre en 1715 y murió a los 21 años en 1722. | Hija de Rafael Joaquín y Margarita Valls. Pasó a Ciutadella con su padre en 1715 y murió a los 21 años en 1722. Era la hija mayor. | La copia pública no lo decía, porque la persona está unida a otra ficha. Lo dice la descripción de la ficha unida: «hija mayor de Rafael Joaquín Valls, muerta en 1722 con 21 años». |
+| P-d579a3449194 | summary_es | Marido de Leonor Martí, difunto antes de 1690; su propia causa póstuma se cita en otros procesos. | Marido de Leonor Martí, difunto antes de 1690; su propia causa póstuma se cita en otros procesos. Era padre de Isabel Cortés y suegro de Miguel Cortés, Calenos. | La copia pública no lo decía, porque la persona está unida a otra ficha. Lo dice la descripción de la ficha unida: «padre de Isabel Cortés y suegro de Miguel Cortés, Calenos». |

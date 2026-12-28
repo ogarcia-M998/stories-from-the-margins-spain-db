@@ -1,11 +1,11 @@
 {
  "manifest": 1,
- "release": "6.0.78",
+ "release": "6.0.79",
  "schema": "3",
- "made_on": "2026-12-28T12:09:47+00:00",
+ "made_on": "2026-12-28T13:51:44+00:00",
  "title": "Stories from the margins of Spain and its empire: database",
  "licence": "CC BY-NC 4.0",
- "how_to_cite": "Stories from the margins of Spain and its empire, database, release 6.0.78. Cite the source of each claim (shelfmark and page) together with its identifier H-…",
+ "how_to_cite": "Stories from the margins of Spain and its empire, database, release 6.0.79. Cite the source of each claim (shelfmark and page) together with its identifier H-…",
  "written_by": "Read, entered and summarised by AI models (Claude, Anthropic) under human direction. Most of it has not been checked by a person: see verification, evidence, assumed and derived.",
  "warnings": [
   "This is what we have read, not a sample of the past. No count here says how common anything was, and a rise in one decade may be a rise in our reading: look at the table searches.",
@@ -15,34 +15,34 @@
   "Rival sums and figures are rival rows. Never add money of different systems, or units of different kinds."
  ],
  "previous": {
-  "release": "6.0.77",
-  "commit": "649fb7a753c69c12638ab6d6510574b6f983dcab",
-  "sha256": "6bc31f817e6a6b37f59864c462d8588170b7ec857edc40b9427f01c5ba9b3763"
+  "release": "6.0.78",
+  "commit": "9c0c6e3757a98c4a5ad09f7ebb8f1a3a3cc64bea",
+  "sha256": "a8efc3ee1c7f1dbd091459900859a0df5d30d4ba63cf851e14a77a443b8eae3e"
  },
- "commit": "the one that adds this file: git log --format=%H -1 -- releases/6.0.78/manifest.json",
+ "commit": "the one that adds this file: git log --format=%H -1 -- releases/6.0.79/manifest.json",
  "made_with": {
   "python": "3.13.18",
   "sqlite": "3.55.0",
   "program": "pipeline/tools/build.py and pipeline/tools/export_public.py, in this same commit"
  },
- "build_fingerprint": "d56f286d6b6fcccc",
+ "build_fingerprint": "25b840471fca47df",
  "built_twice_with_the_same_bytes": true,
- "sqlite_sha256": "001f5e3909dbb91d423ccd03e60ee228d3464b92726bea157037638435837ea9",
+ "sqlite_sha256": "04ac83c45bd6716a259ca7775c1119f2017944c8a8e5970bb925b92cfa14a34c",
  "rows": {
   "argument_links": 1069,
   "argument_readings": 18,
   "argument_texts": 409,
   "arguments": 1043,
   "basis_readings": 5003,
-  "cases": 16490,
+  "cases": 16492,
   "characters": 537,
   "claim_codes": 952,
   "claim_links": 123,
   "claim_trades": 8205,
-  "claims": 147072,
+  "claims": 147081,
   "collectives": 2023,
-  "corrections": 6480,
-  "entities": 35516,
+  "corrections": 6637,
+  "entities": 35518,
   "episodes": 303,
   "event_groups": 9575,
   "event_impacts": 4151,
@@ -61,7 +61,7 @@
   "institution_relations": 42,
   "institutions": 378,
   "interpretations": 90,
-  "judgements": 5019,
+  "judgements": 5085,
   "life_clashes": 1,
   "life_persons": 39,
   "life_route_steps": 5,
@@ -69,28 +69,28 @@
   "lives": 13,
   "measures": 764,
   "meta": 13,
-  "money": 2633,
-  "names": 33930,
-  "offences": 7081,
+  "money": 2635,
+  "names": 33933,
+  "offences": 7083,
   "outcomes": 4002,
   "passage_checks": 23,
-  "passage_links": 155831,
-  "passage_locations": 43364,
-  "passages": 41272,
+  "passage_links": 158344,
+  "passage_locations": 44205,
+  "passages": 42084,
   "penalties": 3179,
-  "persons": 26029,
-  "phrase_groups": 1163,
+  "persons": 26031,
+  "phrase_groups": 1164,
   "place_names": 10,
   "place_readings": 61,
   "place_relations": 22,
-  "place_wordings": 4161,
+  "place_wordings": 4162,
   "places": 2814,
   "portrayals": 2031,
   "primary_sources": 990,
-  "profiles": 1906,
+  "profiles": 1977,
   "question_replies": 24,
-  "readings": 3250,
-  "redirects": 27404,
+  "readings": 3670,
+  "redirects": 27406,
   "route_steps": 2289,
   "rules_invoked": 0,
   "saying_roles": 403,
@@ -99,1221 +99,284 @@
   "searches": 22,
   "source_makers": 4044,
   "source_remarks": 2249,
-  "sources": 5519,
+  "sources": 5520,
   "stance_markers": 52,
   "stance_records": 103,
   "stances": 863,
   "statements": 823,
-  "stops": 69624,
-  "trait_ideas": 1127,
+  "stops": 69629,
+  "trait_ideas": 1128,
   "translations": 0,
   "unknowns": 96,
-  "unverified_quotes": 1961,
+  "unverified_quotes": 1953,
   "vocabulary": 1771,
   "voice_people": 351,
-  "voices": 557,
+  "voices": 570,
   "work_editions": 80,
   "work_passages": 1903,
   "works": 74
  },
  "rows_added": {
-  "cases": -13,
-  "characters": 46,
-  "claim_trades": 2,
-  "claims": 182,
-  "collectives": 8,
-  "corrections": 488,
-  "entities": 43,
-  "episodes": 18,
-  "event_groups": 10,
-  "event_sizes": 18,
-  "events": 18,
-  "institution_acts": 245,
-  "institution_mentions": 2,
-  "institution_names": 13,
-  "institutions": 11,
-  "judgements": 230,
-  "names": 29,
-  "offences": -13,
-  "passage_links": 4932,
-  "passage_locations": 1331,
-  "passages": 1288,
-  "persons": 17,
-  "phrase_groups": 27,
-  "place_readings": 2,
-  "place_wordings": 8,
-  "places": 6,
-  "portrayals": 125,
-  "primary_sources": 4,
-  "profiles": 81,
-  "readings": 760,
-  "redirects": 18,
-  "route_steps": 5,
-  "source_remarks": 3,
-  "sources": 10,
-  "stops": 63,
-  "trait_ideas": 24,
-  "unverified_quotes": -61,
-  "vocabulary": 1,
-  "voice_people": 19,
-  "voices": 26,
-  "work_editions": 6,
-  "work_passages": 112,
-  "works": 6
+  "cases": 2,
+  "claims": 9,
+  "corrections": 157,
+  "entities": 2,
+  "judgements": 66,
+  "money": 2,
+  "names": 3,
+  "offences": 2,
+  "passage_links": 2513,
+  "passage_locations": 841,
+  "passages": 812,
+  "persons": 2,
+  "phrase_groups": 1,
+  "place_wordings": 1,
+  "profiles": 71,
+  "readings": 420,
+  "redirects": 2,
+  "sources": 1,
+  "stops": 5,
+  "trait_ideas": 1,
+  "unverified_quotes": -8,
+  "voices": 13
  },
- "schema_changes": {
-  "new_codes": [
-   "character_kind:presented_as_real"
-  ]
- },
+ "schema_changes": {},
  "contributions_added": [
   {
-   "folder": "contributions/agotes-bozate-pleito-1749-palabras-01",
-   "holds": "Words for the suit of the agotes of Bozate against the houses of Elizondo, Elvetea and Irurita, 1749"
+   "folder": "contributions/aragon-y-otros-segunda-lectura-cuentas-01",
+   "holds": "Accounts read again: galleys of Naples and the College of Alcalá"
   },
   {
-   "folder": "contributions/agotes-lialores-1701-1710-palabras-01",
-   "holds": "Lialores, registers 0010 and 1_0002: three burials, 1701, 1707 and 1710"
+   "folder": "contributions/aragon-y-otros-segunda-lectura-papeles-sueltos-01",
+   "holds": "Single papers and records, tied to their words"
   },
   {
-   "folder": "contributions/alemanda-centelles-boda-secreta-valencia-1501-palabras-01",
-   "holds": "Alemanda Centelles and the secret wedding, October 1501: the words behind the statements"
+   "folder": "contributions/aragon-y-otros-segunda-lectura-registros-01",
+   "holds": "Letters of the kings of Aragon, read again on the images"
   },
   {
-   "folder": "contributions/alonso-el-negro-pedro-del-peso-1516-1519-palabras-01",
-   "holds": "Alonso «el negro» against Pedro del Peso (Valladolid, 1516 to 1519): the words"
+   "folder": "contributions/archivos-restantes-fichas-y-estudios-palabras-01",
+   "holds": "Entries of the archive and two studies: people tried at Mallorca and Granada, a widow of a bookseller, two smiths of the Trocadero"
   },
   {
-   "folder": "contributions/alonso-ropero-carnicero-malaga-1741-palabras-01",
-   "holds": "Alonso Ropero, butcher of Málaga, 1741: the words behind the statements"
+   "folder": "contributions/archivos-restantes-inquisicion-curanderos-palabras-01",
+   "holds": "Healers before the Inquisition: the words of seven papers of the Archivo Histórico Nacional"
   },
   {
-   "folder": "contributions/ana-de-gijon-convento-zamora-palabras-01",
-   "holds": "Ana de Gijón and Doña Elena, a convent in Zamora (about 1581): the words"
+   "folder": "contributions/archivos-restantes-simancas-cedulas-palabras-01",
+   "holds": "Books of royal orders of Simancas: midwives of the queens, a pardon, a school and an apothecary"
   },
   {
-   "folder": "contributions/ana-gaspar-paris-zaragoza-1753-palabras-01",
-   "holds": "Ana Gaspar, seamstress from Franche-Comté, Zaragoza 1753: the words behind the statements"
+   "folder": "contributions/archivos-restantes-simancas-sello-palabras-01",
+   "holds": "Royal letters of the Registro General del Sello, 1480-1512: words for statements still open"
   },
   {
-   "folder": "contributions/andres-de-alcazar-cirujano-segovia-1556-1557-palabras-01",
-   "holds": "Licenciado Andrés de Alcázar, surgeon of Segovia (1556 and 1557): the words"
+   "folder": "contributions/articulos-varios-cagots-cascarots-bearn-palabras-01",
+   "holds": "Words for cagots and cascarots of the Basque Country, Béarn and Bigorre, from the book of Fay"
   },
   {
-   "folder": "contributions/anton-esclavo-negro-alcala-la-real-1527-palabras-01",
-   "holds": "Antón, an enslaved black man in the jail of Alcalá la Real (1527): the words"
+   "folder": "contributions/articulos-varios-cagots-landas-palabras-01",
+   "holds": "Words for the cagots of the Landes, from the book of Fay"
   },
   {
-   "folder": "contributions/antonio-esclavo-de-zarate-cestona-1568-1571-palabras-01",
-   "holds": "Antonio, slave of Agustín de Zárate, lost in Zestoa (1568 to 1571): the words"
+   "folder": "contributions/articulos-varios-esclavitud-canarias-granada-palabras-01",
+   "holds": "Enslaved people in Tenerife and Granada"
   },
   {
-   "folder": "contributions/antonio-hernandez-negro-salamanca-1572-1576-palabras-01",
-   "holds": "Antonio Hernández, a black man of Salamanca, against the heirs of Amador de Mena (1572 to 1576): the words"
+   "folder": "contributions/articulos-varios-gitanos-navarra-sur-palabras-01",
+   "holds": "Gitanos in six articles: Navarre, Gipuzkoa, Almadén, Vera, Lorca, Granada and Alcalá la Real"
   },
   {
-   "folder": "contributions/archivos-varios-madrid-mancha-osuna-valencia-palabras-01",
-   "holds": "Words for papers of Madrid, La Mancha, the noble houses, Valencia and the Council of Aragón, 1628-1816"
+   "folder": "contributions/articulos-varios-idoate-agotes-palabras-01",
+   "holds": "Idoate, the agotes of Baztan and Lantz"
   },
   {
-   "folder": "contributions/archivos-varios-nobleza-consejos-ultramar-palabras-01",
-   "holds": "Words for papers of Valladolid, Puerto Rico, the noble houses and the Councils, 1504-1849"
+   "folder": "contributions/articulos-varios-libros-archive-palabras-01",
+   "holds": "Single statements from archive.org books and short articles"
   },
   {
-   "folder": "contributions/asalto-de-jarafuel-1710-palabras-01",
-   "holds": "Fifty robbers in Jarafuel (28 September 1710): the words"
+   "folder": "contributions/articulos-varios-mallorca-palabras-01",
+   "holds": "Mallorca: six articles on Jews, conversos and Xuetes"
   },
   {
-   "folder": "contributions/blas-de-victoria-escribano-1609-palabras-01",
-   "holds": "Blas de Victoria, clerk of a commission against gypsies (1595 to 1609): the words"
+   "folder": "contributions/articulos-varios-michel-isturits-vignau-palabras-01",
+   "holds": "Michel, registers of Isturits, Andoins and Le Vignau"
   },
   {
-   "folder": "contributions/brana-de-cerecedo-tineo-1577-1587-palabras-02",
-   "holds": "The people of the braña of Cerecedo, in Tineo, and the pastures (1577 to 1587): the words, second part"
+   "folder": "contributions/articulos-varios-prensa-tarragona-palabras-01",
+   "holds": "Words for Gitanos in the newspapers of Tarragona, Reus and Montblanc, 1860-1928"
   },
   {
-   "folder": "contributions/cacique-enrique-muerte-azua-1535-palabras-01",
-   "holds": "The death of the cacique Enrique, in a letter of Diego Caballero (28 September 1535): the words"
+   "folder": "contributions/articulos-varios-tierra-de-barros-palabras-01",
+   "holds": "Words for slaves, moriscos and gitanos of Tierra de Barros, 1552-1761"
   },
   {
-   "folder": "contributions/cagots-bearn-lehodie-lucq-palabras-01",
-   "holds": "Two fathers in the notaries of Béarn: Léhodie and Lucq"
+   "folder": "contributions/articulos-varios-turcas-cadiz-palabras-01",
+   "holds": "Words for the Turkish women of Cádiz, 1695-1738"
   },
   {
-   "folder": "contributions/cagots-bearn-montaner-1379-palabras-01",
-   "holds": "Words for ten crestiaas of Béarn in the agreement of Montaner, 6 December 1379"
+   "folder": "contributions/cedulas-segunda-lectura-gitanos-esclavos-y-bienes-palabras-01",
+   "holds": "Gypsies in the galleys, enslaved people and small goods in the books of cédulas: the words of the documents"
   },
   {
-   "folder": "contributions/cagots-bonnut-lier-saint-aubin-palabras-01",
-   "holds": "Words for three cagot families: Bonnut 1635, Lier 1722 and Saint-Aubin 1668"
+   "folder": "contributions/cedulas-segunda-lectura-navarra-y-galeras-palabras-01",
+   "holds": "Navarre, galleys and houses of women in books 247 to 374 of the cédulas: the words of the documents"
   },
   {
-   "folder": "contributions/cagots-condom-boucau-biarritz-palabras-01",
-   "holds": "Words for cagots of Condom, Biarritz, Vieux-Boucau, Toulouse and Bonnut, 1627-1715"
+   "folder": "contributions/chancilleria-imagenes-pleitos-palabras-01",
+   "holds": "Suits in Valladolid: debts, theft, slavery and an edict"
   },
   {
-   "folder": "contributions/cagots-estados-navarra-1672-1690-palabras-01",
-   "holds": "The States of Navarre and the cagots, 1672-1690: the words of the resolutions"
+   "folder": "contributions/chancilleria-imagenes-vaqueiros-palabras-01",
+   "holds": "Vaqueros in the writs of Valladolid: the words of images that had not been opened"
   },
   {
-   "folder": "contributions/cagots-gurs-nogue-1763-palabras-01",
-   "holds": "Words for the ruling in favour of the Nogué of Gurs, 1763"
+   "folder": "contributions/chancilleria-segunda-lectura-fichas-palabras-01",
+   "holds": "Entries of the catalogue and other short sources of the Chancillería of Valladolid: the words"
   },
   {
-   "folder": "contributions/cagots-montbert-delom-1703-palabras-01",
-   "holds": "Words for the ruling on the Delom of Montbert, 1703"
+   "folder": "contributions/chancilleria-segunda-lectura-libertad-palabras-01",
+   "holds": "Lawsuits over freedom in the Chancillería of Valladolid: how the steps belong together"
   },
   {
-   "folder": "contributions/cagots-pau-obligacion-1383-palabras-01",
-   "holds": "Words for the bond of the crestiaas in the church of Pau, January 1383/1384"
+   "folder": "contributions/chancilleria-segunda-lectura-vaqueiros-palabras-01",
+   "holds": "The vaqueros of Lavio and of Las Cerezales in two writs of Valladolid: more words"
   },
   {
-   "folder": "contributions/cagots-registros-pau-y-libros-palabras-01",
-   "holds": "Cagots and agotes in the registers of Pau, in Martín de Vizcay and in Gorosabel: the words"
+   "folder": "contributions/estudios-a-esclavizados-tejeda-segovia-cadiz-palabras-01",
+   "holds": "Words for enslaved people and their children in Gran Canaria, Segovia and Cádiz, 1589-1765"
   },
   {
-   "folder": "contributions/cagots-riviere-informacion-1718-palabras-03",
-   "holds": "More words for the inquiry into the fight in the church of Rivière, 31 August 1718"
+   "folder": "contributions/estudios-a-gitanos-blog-adonay55-palabras-01",
+   "holds": "Words for the first counts of Egipto Menor, 1415-1475, in three pages of Manuel Martínez Martínez"
   },
   {
-   "folder": "contributions/calamocha-mallorca-almeria-montblanc-1377-1922-palabras-01",
-   "holds": "Words for people of Calamocha, Almendralejo, Mallorca, Almería and Montblanc, 1377-1922"
+   "folder": "contributions/estudios-a-vaqueiros-verdicio-1721-1989-palabras-01",
+   "holds": "Words for the vaqueiros of Les Cabañes and the priest of Verdicio, 1721-1989"
   },
   {
-   "folder": "contributions/caldereros-riscle-cortes-siglo-xv-xvi-palabras-01",
-   "holds": "Words for the tinkers of 1449, the crestians of Riscle and four petitions of the Cortes"
+   "folder": "contributions/estudios-a-xuetes-dotes-confiscaciones-palabras-01",
+   "holds": "Words for the women of the Calle and their goods, Mallorca 1677-1691"
   },
   {
-   "folder": "contributions/catalina-de-villaverde-tabernera-toledo-1591-palabras-01",
-   "holds": "Catalina de Villaverde, who kept a tavern in Toledo, against a rival tavern (1591): the words"
+   "folder": "contributions/estudios-b-aguilo-arbol-16-palabras-01",
+   "holds": "Words for the family ties in the tree of annex 16 (M. Aguiló Femenias, 2015)"
   },
   {
-   "folder": "contributions/catalina-romana-hospitalera-topas-1577-1580-palabras-01",
-   "holds": "Catalina Romana, who kept the hospital of Topas (1577 to 1580): the words"
+   "folder": "contributions/estudios-b-aguilo-arbol-17-palabras-01",
+   "holds": "Words for the family ties in the tree of annex 17 (M. Aguiló Femenias, 2015)"
   },
   {
-   "folder": "contributions/catalina-vaguer-zaragoza-1761-palabras-01",
-   "holds": "Catalina Vaguer, married twice, Zaragoza 1761: the words behind the statements"
+   "folder": "contributions/estudios-b-aguilo-arbol-18-palabras-01",
+   "holds": "Words for the family ties in the tree of annex 18 (M. Aguiló Femenias, 2015)"
   },
   {
-   "folder": "contributions/cautivos-joannes-navarro-alicante-1555-palabras-01",
-   "holds": "Joannes Navarro, rower of Alicante, captive and ransomed, 1554-1555: the words behind the statements"
+   "folder": "contributions/estudios-b-aguilo-arbol-19-palabras-01",
+   "holds": "Words for the family ties in the tree of annex 19 (M. Aguiló Femenias, 2015)"
   },
   {
-   "folder": "contributions/cestero-gaspar-jimenez-llerena-1758-palabras-01",
-   "holds": "Gaspar Jiménez, basket maker married twice, Llerena 1758: the words behind the statements"
+   "folder": "contributions/estudios-b-aguilo-arbol-20-palabras-01",
+   "holds": "Words for the family ties in the tree of annex 20 (M. Aguiló Femenias, 2015)"
   },
   {
-   "folder": "contributions/chancilleria-gobierno-y-oficios-palabras-01",
-   "holds": "Papers of the criminal chambers of Valladolid: vagabonds, pedlars, tinkers and others"
+   "folder": "contributions/estudios-b-aguilo-texto-palabras-01",
+   "holds": "Words for the trades and goods of the xuetas of Palma, 1735-1862 (M. Aguiló Femenias, 2015)"
   },
   {
-   "folder": "contributions/cofradia-san-pedro-aranda-1500-palabras-01",
-   "holds": "García de Cuesta and Pedro Seco el Mozo, put out of the brotherhood of San Pedro of Aranda (1500): the words"
+   "folder": "contributions/estudios-b-aguilo-texto-palabras-02",
+   "holds": "Words for the wealth, offices and kin of the xuetas of Palma, 1718-1891 (M. Aguiló Femenias, 2015)"
   },
   {
-   "folder": "contributions/conversos-beatriz-guiera-encarnacion-avila-palabras-01",
-   "holds": "Words for Beatriz Guiera, head of the Encarnación of Ávila, 1495-1511"
+   "folder": "contributions/estudios-b-varios-buhoneros-gitanos-comicos-palabras-01",
+   "holds": "Words for pedlars, Gypsy counts, players, a surgeon and others, from ten studies and web pages"
   },
   {
-   "folder": "contributions/conversos-coloma-santangel-1491-1492-palabras-01",
-   "holds": "Statements of two letters of Ferdinand II, 1491 and 1492"
+   "folder": "contributions/estudios-b-xuetas-colom-pons-palabras-01",
+   "holds": "Words for what two studies say about the seized goods of the xuetes (1679-1697)"
   },
   {
-   "folder": "contributions/conversos-pardo-mallorca-palabras-01",
-   "holds": "Words for the Pardo of Mallorca in the article of P. de Montaner"
+   "folder": "contributions/indias-segunda-lectura-armada-drake-01",
+   "holds": "The fleet of Guatemala against Drake, second reading: the words of Juan Luis and of other witnesses"
   },
   {
-   "folder": "contributions/conversos-teruel-1504-palabras-01",
-   "holds": "Teruel and its converted Muslims, 1504-1506: the words behind the statements"
+   "folder": "contributions/indias-segunda-lectura-caribes-trinidad-01",
+   "holds": "The Caribs and the people of Trinidad, 1600-1615, second reading: questions, witnesses and letters"
   },
   {
-   "folder": "contributions/corona-aragon-cancilleria-1475-1519-palabras-01",
-   "holds": "Words for letters of the Chancery of Aragón, 1475-1519"
+   "folder": "contributions/indias-segunda-lectura-papeles-sueltos-01",
+   "holds": "Second reading: short papers of the Indies archive (Amusco, Jerez, Diu, Santo Domingo, Cádiz, A Coruña, Lima), 1533-1830"
   },
   {
-   "folder": "contributions/corona-aragon-cartas-varias-palabras-01",
-   "holds": "Words for letters of the chancery and papers of the Council of Aragon, 1480-1680"
+   "folder": "contributions/indias-segunda-lectura-servicios-y-pleitos-01",
+   "holds": "Second reading: services and lawsuits of the Indies (Penonomé, Mindanao, Loaísa, Caboto, the Canela), 1530-1613"
   },
   {
-   "folder": "contributions/criados-granja-de-la-silva-1614-1683-palabras-01",
-   "holds": "Servants of the farm of La Silva (1614 to 1683): the words"
+   "folder": "contributions/inquisicion-segunda-lectura-a-cautivos-y-esclavos-palabras-01",
+   "holds": "Second reading of seven Inquisition papers: captives, slaves and strangers"
   },
   {
-   "folder": "contributions/cristianos-viejos-01",
-   "holds": "Who was called an Old Christian"
+   "folder": "contributions/inquisicion-segunda-lectura-a-xuetes-palabras-01",
+   "holds": "Second reading of ten Majorcan trials: the words that were missing, first part"
   },
   {
-   "folder": "contributions/cristina-de-angulo-francisco-ubeda-1627-1629-palabras-01",
-   "holds": "Cristina de Angulo in Baeza, and Francisco, an enslaved man of Úbeda (1627 and 1629): the words"
+   "folder": "contributions/inquisicion-segunda-lectura-a-xuetes-palabras-02",
+   "holds": "Second reading of ten Majorcan trials: the words that were missing, second part"
   },
   {
-   "folder": "contributions/cristobal-guayacundo-1620-palabras-01",
-   "holds": "Cristóbal Guayacundo, Indian of the New Kingdom of Granada (1620): the words"
+   "folder": "contributions/inquisicion-segunda-lectura-b-01",
+   "holds": "Trials of the Xuetes of Mallorca, second reading (1)"
   },
   {
-   "folder": "contributions/cuadrilla-de-canete-alora-1785-palabras-01",
-   "holds": "The band of José Cañete (Álora, 1785): the words"
+   "folder": "contributions/inquisicion-segunda-lectura-b-02",
+   "holds": "Short Inquisition papers and catalogue entries, second reading (2)"
   },
   {
-   "folder": "contributions/curandera-magdalena-fenollet-valencia-1645-palabras-01",
-   "holds": "Magdalena Fenollet, healer in Valencia, 1645: the words behind the statements"
+   "folder": "contributions/rgs-segunda-lectura-beata-vaqueros-y-boyero-01",
+   "holds": "Sister Petronila, the cowherds of Fabero and a dead ox-herd, 1512-1513: the words behind the statements"
   },
   {
-   "folder": "contributions/curtade-moreles-gardela-murcia-1720-palabras-01",
-   "holds": "The Morel brothers and Lorenzo Gardela in the case of Curtade, Murcia 1720-1721: the words behind the statements"
+   "folder": "contributions/rgs-segunda-lectura-convertidos-y-egipcianos-01",
+   "holds": "New converts, Egyptians, French and coppersmiths in letters of the Court Seal, 1502-1515: the words behind the statements"
   },
   {
-   "folder": "contributions/diego-lopez-de-alcaraz-1620-palabras-01",
-   "holds": "Diego López de Alcaraz, manager of a company of players (1620): the words"
+   "folder": "contributions/rgs-segunda-lectura-criadas-y-mujeres-01",
+   "holds": "Servants, a disputed nun, public women and others in letters of the Court Seal, 1479-1501: the words behind the statements"
   },
   {
-   "folder": "contributions/dote-beltran-vidal-mallorca-1502-palabras-01",
-   "holds": "The dowry that Jeroni Beltran feared to lose, 1502: the words behind the statements"
+   "folder": "contributions/rgs-segunda-lectura-esclavos-01",
+   "holds": "Enslaved people in letters of the Court Seal, 1506-1513: the words behind the statements"
   },
   {
-   "folder": "contributions/eibar-ondategui-estupro-1603-palabras-01",
-   "holds": "Words for the complaint of Catalina de Ondategui, Éibar, 1603"
+   "folder": "contributions/rgs-segunda-lectura-palabras-ya-copiadas-01",
+   "holds": "Letters of the Court Seal whose words were already copied, 1485-1501: the words behind the statements"
   },
   {
-   "folder": "contributions/errenteria-berdabio-1569-1570-palabras-01",
-   "holds": "Words for Martín de Berdabio and two patients of the Magdalena of Rentería, 1569-1570"
+   "folder": "contributions/rgs-segunda-lectura-peste-y-hospitales-01",
+   "holds": "Plague, hospitals and healers in letters of the Court Seal, 1504-1517: the words behind the statements"
   },
   {
-   "folder": "contributions/errenteria-lope-amasorrarain-1610-palabras-01",
-   "holds": "Words for Lope de Amasorrarain and the witches of Rentería, 20 October 1610"
+   "folder": "contributions/vascos-y-navarra-badator-fichas-y-cartas-palabras-01",
+   "holds": "Records of the Basque archives and two papers read on the image: statements tied to their words"
   },
   {
-   "folder": "contributions/esclavizados-almendralejo-nieto-1644-palabras-01",
-   "holds": "Words for Bernabé, Ana and María in the will of Alonso Nieto, Almendralejo, 1644"
+   "folder": "contributions/vascos-y-navarra-errenteria-magdalena-lepra-palabras-01",
+   "holds": "The Magdalena of Rentería and its sick, 1561-1611: statements tied to their words"
   },
   {
-   "folder": "contributions/esclavizados-chancilleria-fichas-palabras-01",
-   "holds": "People in slavery before the Chancillería of Valladolid: the words of the cards and of two judgments"
+   "folder": "contributions/vascos-y-navarra-procesos-agn-fichas-palabras-01",
+   "holds": "Lawsuits of Navarre known by the record of the archive: statements tied to their words"
   },
   {
-   "folder": "contributions/esclavizados-granada-iglesia-mayor-1533-1570-palabras-01",
-   "holds": "Words for baptisms and marriages in the Iglesia Mayor of Granada, 1533-1570"
+   "folder": "contributions/quien-habla-14",
+   "holds": "Who speaks in the songs of the vaqueiros"
   },
   {
-   "folder": "contributions/esclavizados-granada-san-miguel-san-nicolas-palabras-01",
-   "holds": "Words for the parishes of San Miguel and San Nicolás of Granada, 1544-1568"
+   "folder": "contributions/correcciones-enlaces-15",
+   "holds": "Corrections from the twelfth and thirteenth groups of the rereading"
   },
   {
-   "folder": "contributions/esclavizados-magdalena-de-la-cruz-1735-palabras-01",
-   "holds": "Words for Magdalena de la Cruz, «negra de nación», in the sermon of 1735"
-  },
-  {
-   "folder": "contributions/esclavizados-negra-tullida-sevilla-1605-palabras-01",
-   "holds": "Statements of a crippled Black woman and her former master, about 1605"
-  },
-  {
-   "folder": "contributions/esclavizados-peralta-barros-granada-palma-manila-palabras-01",
-   "holds": "Words for enslaved people in Peralta, Tierra de Barros, Granada, Palma and Manila, 1547-1725"
-  },
-  {
-   "folder": "contributions/esclavizados-sevilla-juan-1615-palabras-01",
-   "holds": "Words for the sale and the flight of Juan, Seville, 1615"
-  },
-  {
-   "folder": "contributions/esclavizados-tenerife-nofca-catalina-1505-palabras-01",
-   "holds": "Words for the exchange of Nofca and the sale of Catalina, Tenerife, 1505"
-  },
-  {
-   "folder": "contributions/esclavos-huidos-argel-1766-palabras-01",
-   "holds": "Christian slaves who fled from Algiers in 1766: the words of the Gaceta"
-  },
-  {
-   "folder": "contributions/filipinas-johor-carabela-1616-palabras-01",
-   "holds": "Words for the people of the caravel taken near Johor, 1616"
-  },
-  {
-   "folder": "contributions/filipinas-vuelta-a-su-tierra-palabras-01",
-   "holds": "People of the Philippines and China who go back from Spain, and an abuse of tribute in Ilocos: the words of ten documents"
-  },
-  {
-   "folder": "contributions/franceses-vagabundos-alicante-1698-palabras-01",
-   "holds": "The French vagrants of Alicante, 1698: the words behind the statements"
-  },
-  {
-   "folder": "contributions/francisco-alonso-cofradia-sangre-cebreros-1583-palabras-01",
-   "holds": "Francisco Alonso the Elder and his sons against the brotherhood of the Blood of Christ of Cebreros (1583): the words"
-  },
-  {
-   "folder": "contributions/francisco-antonio-ali-pedro-de-campos-1645-1646-palabras-01",
-   "holds": "Francisco Antonio, once Alí, and Pedro de Campos, both condemned to the galleys (1645 and 1646): the words"
-  },
-  {
-   "folder": "contributions/francisco-cacique-de-xicalango-1552-palabras-01",
-   "holds": "Don Francisco, cacique of Xicalango, and the conquest of Yucatán (1552): the words"
-  },
-  {
-   "folder": "contributions/gabriel-sabugueiro-albeitar-zaragoza-1752-palabras-01",
-   "holds": "Gabriel Sabugueiro, horse doctor tried in Zaragoza, 1751-1753: the words behind the statements"
-  },
-  {
-   "folder": "contributions/gaceta-varios-1723-1948-palabras-01",
-   "holds": "Words of 44 small issues of the Gaceta, on many matters, 1723-1948"
-  },
-  {
-   "folder": "contributions/general-molina-criados-y-esclavo-1631-palabras-01",
-   "holds": "General Juan Bautista de Molina, his niece and his slave Antón, on the way to the Philippines (1631): the words"
-  },
-  {
-   "folder": "contributions/geronimo-de-robles-hernando-moreno-1622-palabras-01",
-   "holds": "Gerónimo de Robles and Hernando Moreno, enslaved black men pardoned by the king (1622): the words"
-  },
-  {
-   "folder": "contributions/gitanas-presas-1749-1763-palabras-03",
-   "holds": "Words for the gitanas held in Plasencia, Toledo, Llerena, Valencia and Zaragoza, 1749-1763"
-  },
-  {
-   "folder": "contributions/gitanas-presas-1749-1765-palabras-02",
-   "holds": "Words for the gitanas held after the round-up of 1749"
-  },
-  {
-   "folder": "contributions/gitano-pedro-jose-montoya-toledo-1734-palabras-01",
-   "holds": "Pedro José de Montoya, sheep-shearer called gitano, Toledo 1734-1735: the words behind the statements"
-  },
-  {
-   "folder": "contributions/gitanos-ayala-menagaray-1749-palabras-01",
-   "holds": "The gitanos of Ayala imprisoned, 14 September 1749: the words behind the statements"
-  },
-  {
-   "folder": "contributions/gitanos-consejo-barcelona-guipuzcoa-1633-1903-palabras-01",
-   "holds": "Words for the gitanos before the Council, in Barcelona, Guadix and Gipuzkoa, 1633-1903"
-  },
-  {
-   "folder": "contributions/gitanos-en-hinojosa-1628-1629-palabras-01",
-   "holds": "Gypsies in Hinojosa del Duque (1628 and 1629): the words"
-  },
-  {
-   "folder": "contributions/gitanos-falces-larraga-1573-palabras-01",
-   "holds": "Words for the complaint of the gitanos of Falces and Larraga, 1573"
-  },
-  {
-   "folder": "contributions/gitanos-iturbide-ustariz-1597-palabras-01",
-   "holds": "Words for the case against Pascual de Itúrbide, called Ustáriz, 1597"
-  },
-  {
-   "folder": "contributions/gitanos-jorge-de-soto-mombeltran-1595-palabras-01",
-   "holds": "The lawsuit against Jorge de Soto, 1595: the words that join its steps"
-  },
-  {
-   "folder": "contributions/gitanos-medinaceli-horca-1643-palabras-01",
-   "holds": "Four gitanos of Medinaceli sentenced together, 1643: the words behind the statements"
-  },
-  {
-   "folder": "contributions/gitanos-navarra-1573-1589-palabras-01",
-   "holds": "Words for three trials of gitanos in Navarre, 1573, 1581 and 1589"
-  },
-  {
-   "folder": "contributions/gitanos-puerto-real-jarcia-1783-palabras-01",
-   "holds": "Words for the four houses of the Jarcia in Puerto Real, 1783"
-  },
-  {
-   "folder": "contributions/gitanos-san-juan-de-luz-recuento-1769-palabras-01",
-   "holds": "Words for the count of the bohemians of Saint-Jean-de-Luz, 18 September 1769"
-  },
-  {
-   "folder": "contributions/gitanos-torrejoncillo-garcia-de-leon-1577-1583-palabras-01",
-   "holds": "The gitanos of Torrejoncillo, and Pedro García de León (1577 and 1583): the words"
-  },
-  {
-   "folder": "contributions/gitanos-vendedores-gaceta-1886-331-palabras-01",
-   "holds": "Gitanos and travelling sellers in the Gaceta de Madrid of 27 November 1886: the words of the edicts"
-  },
-  {
-   "folder": "contributions/gomis-germania-palermo-1529-palabras-01",
-   "holds": "Francesc Gomis, fined after the Germania of Mallorca, 1529: the words behind the statements"
-  },
-  {
-   "folder": "contributions/gregorio-de-vargas-cautivos-champa-1593-palabras-01",
-   "holds": "Captives of the king of Champa, as told in Manila (1593): the words"
-  },
-  {
-   "folder": "contributions/herederos-dezcallar-mallorca-1491-palabras-01",
-   "holds": "The heirs of Pere d'Aybrí Dezcallar and the debts to condemned people, Mallorca 1491: the words behind the statements"
-  },
-  {
-   "folder": "contributions/hermanos-bustamante-quiros-1592-palabras-01",
-   "holds": "Juan, Gonzalo and Amador de Bustamante, smiths of Quirós (1592): the words"
-  },
-  {
-   "folder": "contributions/hernando-de-alfaraz-morisco-segovia-1583-1585-palabras-01",
-   "holds": "Hernando de Alfaraz, morisco, against licenciado Olías de la Cruz (Segovia and Valladolid, 1583 to 1585): the words"
-  },
-  {
-   "folder": "contributions/hombre-negro-francia-sarobe-1561-1562-palabras-01",
-   "holds": "The black man claimed from Juan de Sarobe (Bilbao and Valladolid, 1561 and 1562): the words"
-  },
-  {
-   "folder": "contributions/huerfanos-muntanyes-senes-1479-palabras-01",
-   "holds": "The orphans Muntanyés of Senés and their uncle, 1479: the words behind the statements"
-  },
-  {
-   "folder": "contributions/indias-canares-aldana-vergara-quito-1566-palabras-01",
-   "holds": "Lorenzo de Aldana drives Captain Vergara out of the land of the Cañares: the words of an information of services, Quito 1566"
-  },
-  {
-   "folder": "contributions/indias-cartas-y-peticiones-palabras-01",
-   "holds": "Letters and petitions of the Indies and the Philippines, 1530-1803: the words of sixteen documents"
-  },
-  {
-   "folder": "contributions/indias-difuntos-fichas-agi-palabras-01",
-   "holds": "People who died in the Indies: the words of thirteen catalogue entries of the Archivo General de Indias"
-  },
-  {
-   "folder": "contributions/indias-fichas-agi-varios-palabras-01",
-   "holds": "Where they were born and where they lived, and other cases: the words of nine catalogue entries of the Archivo General de Indias"
-  },
-  {
-   "folder": "contributions/indias-guerra-y-cautivos-palabras-01",
-   "holds": "Captives, soldiers and sailors in the wars of the Indies: the words of eight documents"
-  },
-  {
-   "folder": "contributions/indias-monjas-osorno-lima-1603-palabras-01",
-   "holds": "The nuns of Santa Isabel of Osorno: the words of the information made in Lima, 1603"
-  },
-  {
-   "folder": "contributions/indias-osorno-castro-arostigui-1602-palabras-01",
-   "holds": "The wars of Osorno and Castro in Chile: the words of the information of Juan de Arostigui, 1602-1615"
-  },
-  {
-   "folder": "contributions/indias-pasajeros-fichas-agi-palabras-01",
-   "holds": "Free Black, mulatto and Indian passengers: the words of nine catalogue entries of the Archivo General de Indias"
-  },
-  {
-   "folder": "contributions/ines-de-ladrote-morisca-valladolid-1578-1579-palabras-01",
-   "holds": "Inés de Ladrote, morisca, against doña María del Castillo (Valladolid, 1578 and 1579): the words"
-  },
-  {
-   "folder": "contributions/inquisicion-alegaciones-y-procesos-varios-palabras-01",
-   "holds": "Words for papers of the Inquisition in the Archivo Histórico Nacional, 1537-1782"
-  },
-  {
-   "folder": "contributions/inquisicion-mallorca-fichas-1614-1692-palabras-01",
-   "holds": "Words of the catalogue for trials of the tribunal of Mallorca, 1614-1692"
-  },
-  {
-   "folder": "contributions/inquisicion-mallorca-mieres-arbona-1517-palabras-01",
-   "holds": "Two letters of the Council of the Inquisition to Mallorca, January and February 1517: the words behind the statements"
-  },
-  {
-   "folder": "contributions/inquisicion-toledo-murcia-sicilia-fichas-palabras-01",
-   "holds": "Words for trials of Murcia, Zaragoza, Logroño, Granada, Toledo, Llerena and Sicily, 1613-1766"
-  },
-  {
-   "folder": "contributions/jacobo-pierres-flamenco-florida-1568-palabras-01",
-   "holds": "Jacobo Pierres, a Fleming who served in Florida, asks for his pay (1568): the words"
-  },
-  {
-   "folder": "contributions/juan-callejo-pedro-garcia-el-fuerte-1608-palabras-01",
-   "holds": "Juan Callejo and Pedro García el Fuerte give an enslaved man for the galleys (1608): the words"
-  },
-  {
-   "folder": "contributions/juan-castelindala-vuelta-filipinas-1633-palabras-01",
-   "holds": "Juan Castelindala goes back to the Philippines (1633): the words"
-  },
-  {
-   "folder": "contributions/juan-de-castro-tidore-1582-palabras-01",
-   "holds": "Juan de Castro, son of a Spaniard, writes from Tidore (24 March 1582): the words"
-  },
-  {
-   "folder": "contributions/juan-de-la-sierra-verdugo-palencia-1581-palabras-01",
-   "holds": "Juan de la Sierra, executioner of Palencia, accused of whipping without force (1581): the words"
-  },
-  {
-   "folder": "contributions/juan-de-oran-carta-falsa-burgos-1557-palabras-01",
-   "holds": "Juan de Orán and the false letter of freedom (Burgos and Valladolid, 1557): the words"
-  },
-  {
-   "folder": "contributions/juan-de-segura-benito-de-cisneros-1586-1587-palabras-01",
-   "holds": "Juan de Segura against don Benito de Cisneros (Valladolid, 1586 and 1587): the words"
-  },
-  {
-   "folder": "contributions/juan-de-vargas-balsamo-amusco-1539-palabras-01",
-   "holds": "Juan de Vargas and the balsam of the Indies in Amusco (1539): the words"
-  },
-  {
-   "folder": "contributions/juan-esteban-cruz-logrono-1717-palabras-01",
-   "holds": "Juan Esteban de la Cruz, Logroño 1717: the words behind the statements"
-  },
-  {
-   "folder": "contributions/juan-perez-de-mendiola-durango-1597-palabras-01",
-   "holds": "Juan Pérez de Mendiola, called «agote» in a street of Durango (1597): the words"
-  },
-  {
-   "folder": "contributions/juan-perez-esclavo-juan-de-quintanilla-1559-1570-palabras-01",
-   "holds": "Juan Pérez, a slave killed near Solía, and the brothers Quintanilla (1559 to 1570): the words"
-  },
-  {
-   "folder": "contributions/juan-pinto-rio-de-la-plata-1585-palabras-01",
-   "holds": "Juan Pinto on the River Plate, in Brazil and in England (paper of 1585): the words"
-  },
-  {
-   "folder": "contributions/juan-ruiz-pedro-morillo-galeras-1616-palabras-01",
-   "holds": "Juan Ruiz and Pedro Morillo give an enslaved man to leave the galleys (1616): the words"
-  },
-  {
-   "folder": "contributions/juan-y-francisco-loros-huidos-de-portugal-1525-palabras-01",
-   "holds": "Juan and Francisco, two «loros» who had fled from Portugal (1525): the words"
-  },
-  {
-   "folder": "contributions/juana-de-toro-juana-de-porras-1506-palabras-01",
-   "holds": "Juana de Toro against Juana de Porras (Toro and Valladolid, 1506): the words"
-  },
-  {
-   "folder": "contributions/judios-aljama-tortosa-1484-palabras-01",
-   "holds": "The Jews of Tortosa who asked for a share in the offices, 1484: the words behind the statements"
-  },
-  {
-   "folder": "contributions/judios-avila-fita-1479-1494-palabras-01",
-   "holds": "Words for five orders on the Jews of Ávila and of the kingdoms, 1479-1494"
-  },
-  {
-   "folder": "contributions/ladrones-monte-de-castillejo-la-maya-1816-palabras-01",
-   "holds": "Seven armed men rob muleteers in the wood of Castillejo (23 January 1816): the words"
-  },
-  {
-   "folder": "contributions/lagunilla-cofradia-animas-bejar-1589-1591-palabras-01",
-   "holds": "Antonio Fernández de Lagunilla and the brotherhood of the Souls of Béjar (1589 to 1591): the words"
-  },
-  {
-   "folder": "contributions/lucia-antonia-martinez-madrid-1579-1582-palabras-01",
-   "holds": "Lucía, also called Antonia Martínez Morena, against doctor Antonio Martínez (Madrid and Valladolid, 1579 to 1582): the words"
-  },
-  {
-   "folder": "contributions/luis-de-soto-jornada-de-la-florida-1575-palabras-01",
-   "holds": "Luis de Soto and the journey to Florida (enquiry of February 1575): the words"
-  },
-  {
-   "folder": "contributions/luis-hernandez-morisco-valladolid-1578-1579-palabras-01",
-   "holds": "Luis Hernández, morisco, against Pedro de Miranda Salón (Valladolid, 1578 and 1579): the words"
-  },
-  {
-   "folder": "contributions/maestro-de-dobro-1839-palabras-01",
-   "holds": "The schoolmaster of Dobro and the man called «el tambor de Aedo» (June 1839): the words"
-  },
-  {
-   "folder": "contributions/malaga-ugarte-catalina-antonio-palabras-01",
-   "holds": "Catalina and Antonio in an account book of Málaga"
-  },
-  {
-   "folder": "contributions/mallorca-memorial-agravios-inquisicion-1491-palabras-01",
-   "holds": "The complaints of Mallorca against the Inquisition, 1491: the words behind the statements"
-  },
-  {
-   "folder": "contributions/manuel-rodriguez-moreno-salamanca-1580-1582-palabras-01",
-   "holds": "Manuel Rodríguez Moreno against don Antonio del Castillo Puertocarrero (Salamanca and Valladolid, 1580 to 1582): the words"
-  },
-  {
-   "folder": "contributions/maria-de-manje-criada-san-sebastian-1589-1591-palabras-01",
-   "holds": "María de Manje, nurse and servant in San Sebastián, asks for her wages (1589 to 1591): the words"
-  },
-  {
-   "folder": "contributions/maria-de-ocampo-toledo-1566-1567-palabras-01",
-   "holds": "María de Ocampo against Luis Sánchez de Canales (Toledo and Valladolid, 1566 and 1567): the words"
-  },
-  {
-   "folder": "contributions/maria-nina-de-las-emparedadas-1513-palabras-01",
-   "holds": "María, a girl who lived with the recluses of the Antigua in Valladolid (5 February 1513): the words"
-  },
-  {
-   "folder": "contributions/maria-perez-aldonza-lunel-huesca-1492-1493-palabras-01",
-   "holds": "María Pérez Domech and Aldonza Lunel ask the king for justice, 1492-1493: the words behind the statements"
-  },
-  {
-   "folder": "contributions/marineros-de-dieppe-1555-palabras-01",
-   "holds": "The sailors of Dieppe questioned in Seville (9 February 1555): the words"
-  },
-  {
-   "folder": "contributions/melchora-fernandez-granada-1761-palabras-01",
-   "holds": "Melchora Fernández Jiménez, Granada 1761: the words behind the statements"
-  },
-  {
-   "folder": "contributions/mencia-de-hellin-y-fonseca-cedulas-palabras-01",
-   "holds": "Royal orders for Mencía de Hellín and on the goods of Hernando de Fonseca: the words"
-  },
-  {
-   "folder": "contributions/miguel-garcia-morisco-valladolid-1578-1581-palabras-01",
-   "holds": "Miguel García, morisco, against Jerónimo López (Valladolid, 1578 to 1581): the words"
-  },
-  {
-   "folder": "contributions/miguel-rodriguez-morisco-zamora-1580-palabras-01",
-   "holds": "Miguel Rodríguez, morisco, against Francisco de Ledesma (Zamora and Valladolid, 1580): the words"
-  },
-  {
-   "folder": "contributions/mineros-riotinto-1913-palabras-73",
-   "holds": "The hearings of the miners of Riotinto, May 1913: more words"
-  },
-  {
-   "folder": "contributions/misol-rabi-jato-zamora-1487-1491-palabras-01",
-   "holds": "Misol against rabbi Jato Avemiver (Zamora and Valladolid, 1487 to 1491): the words"
-  },
-  {
-   "folder": "contributions/moriscas-feliciana-lara-granada-1758-palabras-01",
-   "holds": "Feliciana de Lara, tried again for Islam in Granada, 1758-1759: the words behind the statements"
-  },
-  {
-   "folder": "contributions/moriscos-almagro-daimiel-residencia-1613-palabras-01",
-   "holds": "Words for the moriscos of Almagro and Daimiel in the residencia of 1613"
-  },
-  {
-   "folder": "contributions/moriscos-almeria-avis-venegas-palabras-03",
-   "holds": "More words for the Avís Venegas of Almería"
-  },
-  {
-   "folder": "contributions/moriscos-hornachos-sentencia-1614-palabras-01",
-   "holds": "Words for the regidores of Hornachos named in a judgement of 1614"
-  },
-  {
-   "folder": "contributions/moriscos-vendidos-valencia-1528-palabras-01",
-   "holds": "Two Moriscos sold in Valencia and a ransomed family of Málaga, 1528: the words behind the statements"
-  },
-  {
-   "folder": "contributions/moriscos-villanueva-segura-ventas-1615-1622-palabras-01",
-   "holds": "Words for the goods of moriscos sold in Villanueva del Segura, 1615-1622"
-  },
-  {
-   "folder": "contributions/moriscos-xuetas-madrid-gallarta-1611-1903-palabras-01",
-   "holds": "Words for moriscos, xuetas, the hygiene section of Madrid and the miners of Gallarta, 1611-1903"
-  },
-  {
-   "folder": "contributions/mostrencos-galeras-y-pueblos-cedulas-camara-palabras-01",
-   "holds": "Ownerless enslaved people, galley sentences and towns in thirty books of royal orders of the Cámara de Castilla (1490 to 1670): the words"
-  },
-  {
-   "folder": "contributions/motin-rota-extranjeros-1809-palabras-01",
-   "holds": "The riot of Rota against sick foreigners and prisoners, February 1809: the words behind the statements"
-  },
-  {
-   "folder": "contributions/mulatos-encarnacion-aguilera-avila-palabras-03",
-   "holds": "Words for the Aguilera Ávila of Encarnación, 1779-1822"
-  },
-  {
-   "folder": "contributions/musulmanes-benissanet-1496-palabras-01",
-   "holds": "The Muslims of Benissanet in the lawsuit of the Castellan of Amposta, 1496: the words behind the statements"
-  },
-  {
-   "folder": "contributions/napolitanos-presos-orihuela-1686-palabras-01",
-   "holds": "The Neapolitan prisoners of Orihuela, 1686: the words behind the statements"
-  },
-  {
-   "folder": "contributions/navarra-idoate-gitanos-agotes-brujas-1558-1757-palabras-01",
-   "holds": "Words for gitanos, agotes and people accused of witchcraft in Navarre, 1558-1757"
-  },
-  {
-   "folder": "contributions/nicolas-de-los-rios-y-francisco-martinez-palabras-01",
-   "holds": "Nicolás de los Ríos, manager of a company of players, and Francisco Martínez of Segovia (1601 and 1602): the words"
-  },
-  {
-   "folder": "contributions/olarte-loydi-san-sebastian-1598-palabras-01",
-   "holds": "Martín de Olarte and his brother against Andrés de Loydi, silversmiths of San Sebastián (1598): the words"
-  },
-  {
-   "folder": "contributions/pedro-de-alcola-canaria-1652-palabras-01",
-   "holds": "Pedro de Alcolá, son of an enslaved woman, may hold public office in Canaria (1652): the words"
-  },
-  {
-   "folder": "contributions/pedro-de-soto-gitano-arevalo-1573-1574-palabras-01",
-   "holds": "Pedro de Soto, called «xitano», accused in Arévalo of helping a slave to steal (1573 to 1574): the words"
-  },
-  {
-   "folder": "contributions/pedro-el-negro-cuellar-juan-de-vivero-1527-palabras-01",
-   "holds": "Pedro el negro, prisoner in Cuéllar, accused of the death of don Juan de Vivero (1527): the words"
-  },
-  {
-   "folder": "contributions/perdones-licencias-y-esclavos-cedulas-camara-palabras-01",
-   "holds": "Pardons, licences and enslaved people in twenty books of royal orders of the Cámara de Castilla (1517 to 1665): the words"
-  },
-  {
-   "folder": "contributions/pleitos-libertad-chancilleria-palabras-01",
-   "holds": "Lawsuits for freedom in the Chancillería of Valladolid: the words"
-  },
-  {
-   "folder": "contributions/puertos-de-somiedo-saliencia-1538-1598-palabras-01",
-   "holds": "The pastures of Somiedo and the people of Saliencia (1538 to 1598): the words"
-  },
-  {
-   "folder": "contributions/quien-dicta-cada-norma-01",
-   "holds": "Who issued each rule, and who asked for it"
-  },
-  {
-   "folder": "contributions/quincalleros-zamora-1916-palabras-01",
-   "holds": "Elisa Pardo Moreno, 1916, and the summonses whose words are missing"
-  },
-  {
-   "folder": "contributions/quinquilleros-gaceta-1841-1888-palabras-02",
-   "holds": "The words behind the statements about tinkers and pedlars in the Gaceta de Madrid, 1841-1888 (second part)"
-  },
-  {
-   "folder": "contributions/quinquilleros-gaceta-1852-1885-palabras-03",
-   "holds": "The words behind the statements about tinkers and pedlars in the Gaceta de Madrid, 1852-1885 (third part)"
-  },
-  {
-   "folder": "contributions/quinquilleros-gaceta-1872-1888-palabras-01",
-   "holds": "Pedlars and tinkers in the Gaceta de Madrid, 1872-1888: the words of seventeen issues"
-  },
-  {
-   "folder": "contributions/quinquilleros-gaceta-1874-palabras-01",
-   "holds": "Two edicts of the Gaceta of 1874: five links made by hand"
-  },
-  {
-   "folder": "contributions/quinquilleros-gaceta-1887-1908-palabras-03",
-   "holds": "The words behind the statements about tinkers and pedlars in the Gaceta de Madrid, 1887-1908 (third part)"
-  },
-  {
-   "folder": "contributions/quinquilleros-gaceta-1893-1902-palabras-01",
-   "holds": "Pedlars and tinkers in the Gaceta de Madrid, 1893-1902: the words of nine issues"
-  },
-  {
-   "folder": "contributions/quinquilleros-gaceta-1893-1902-palabras-02",
-   "holds": "The words behind the statements about tinkers and pedlars in the Gaceta de Madrid, 1893-1902 (second part)"
-  },
-  {
-   "folder": "contributions/quinquilleros-gaceta-1903-1922-palabras-02",
-   "holds": "The words behind the statements about tinkers and pedlars in the Gaceta de Madrid, 1903-1922 (second part)"
-  },
-  {
-   "folder": "contributions/quinquilleros-gaceta-1904-1908-palabras-01",
-   "holds": "Pedlars, tinkers and gitanos in the Gaceta de Madrid, 1904-1908: the words of twelve issues"
-  },
-  {
-   "folder": "contributions/rgs-ali-safi-jerez-1509-palabras-01",
-   "holds": "Alí of Safi, sold in Jerez, about 1505: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-ama-de-montemayor-y-maria-diaz-1490-1501-palabras-01",
-   "holds": "The wet nurse of Montemayor, 1501, and María Díaz of Écija, 1490: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-andres-negro-cordova-1508-palabras-01",
-   "holds": "Andrés, a black man of Córdoba who won his freedom, 1508: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-anton-de-rojas-1491-palabras-01",
-   "holds": "Antón de Rojas, pedlar, and his wife, reconciled and without goods, 1491: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-antona-de-portugal-1505-palabras-01",
-   "holds": "Antona de Portugal, freed after her captivity in Vélez de la Gomera, 1505: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-antona-hojeda-sevilla-1511-palabras-01",
-   "holds": "Antona against Jerónimo de Hojeda, Seville, 1511: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-antonio-negro-molina-1507-palabras-01",
-   "holds": "Antonio, a black man freed and then sold, Molina, 1507: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-asonada-luey-1506-palabras-01",
-   "holds": "The armed gathering at the abbey of Luey, 1506: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-bachiller-sevilla-ubeda-1509-palabras-01",
-   "holds": "The physician who stayed in the plague of Úbeda, 1509: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-beatriz-guiera-abril-1495-palabras-01",
-   "holds": "Beatriz Guiera asks for the goods of her mother, April 1495: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-beatriz-guiera-enero-1495-palabras-01",
-   "holds": "Beatriz Guiera and her brother, January 1495: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-benaojan-montejaque-1511-palabras-01",
-   "holds": "Benaoján and Montejaque complain of Ronda, 1511: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-boda-elvas-1515-palabras-01",
-   "holds": "The wedding party stopped at Badajoz, 1515: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-boonero-yanguas-1501-palabras-01",
-   "holds": "A pedlar without a name to be arrested, San Pedro de Yanguas, 1501: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-boticario-logrono-1503-palabras-01",
-   "holds": "Pero Fernández, apothecary of Logroño, son of a man condemned for heresy, 1502-1503: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-caceres-peste-1507-palabras-01",
-   "holds": "Cáceres closes its gates in the plague, 1507: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-caceres-peste-julio-1507-palabras-01",
-   "holds": "The plague in Cáceres and those kept out of the town, 1507: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-cebreros-cofradias-1504-palabras-01",
-   "holds": "Two confraternities of Cebreros and the search for converso descent, 1504: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-cementerio-moros-huete-1503-palabras-01",
-   "holds": "The burial ground of the Moors of Huete, 1503: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-consul-castello-barcelona-1506-palabras-01",
-   "holds": "Joan de Castelló, consul in Barcelona, reconciled twice, 1506: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-convertidos-baza-ronda-malaga-1507-1515-palabras-01",
-   "holds": "New converts of Baza, Vélez-Málaga, Benaoján and Montejaque, 1507-1515: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-cortijo-fuente-cubierta-1508-palabras-01",
-   "holds": "The tenants of the Fuente Cubierta after the bad harvest and the locusts, 1508: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-cristobal-de-torres-soria-1513-palabras-01",
-   "holds": "Cristóbal de Torres, corregidor of Soria, and those who sued him, 1513: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-diego-de-llerena-1510-palabras-01",
-   "holds": "Diego de Llerena, who wounded himself after deaths in the plague, Salobreña, about 1508: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-disciplinantes-zamora-1514-1515-palabras-01",
-   "holds": "The two brotherhoods of flagellants in Zamora, 1514-1515: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-elvira-ferrel-cadiz-1511-palabras-01",
-   "holds": "Elvira Ferrel asks for the wages of her husband, guard in the plague of Cádiz, 1511: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-esclavo-alcazares-sevilla-1502-palabras-01",
-   "holds": "The black slave kept in the Alcázares of Seville, 1502: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-esclavo-almendral-1514-palabras-01",
-   "holds": "The slave of Almendral who sued for his freedom, 1514: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-esclavos-1507-1513-palabras-01",
-   "holds": "Enslaved people in letters of the royal seal, 1507-1513: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-examinador-ensalmadores-1503-palabras-01",
-   "holds": "The supposed examiner of healers, Segovia, 1503: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-fernando-del-rey-sevilla-1508-palabras-01",
-   "holds": "Fernando del Rey, freed slave of the Alcázares of Seville, 1500-1508: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-forasteros-villa-de-pun-1511-palabras-01",
-   "holds": "The four men unwanted in Villa de Pun, 1511: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-francisco-negro-palos-1511-palabras-01",
-   "holds": "Francisco negro sues for his freedom, Palos, 1511: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-isabel-de-leon-arevalo-1505-palabras-01",
-   "holds": "Isabel, daughter of Fernando de León, ill-treated by her husband, 1505: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-isabel-de-salamanca-1511-palabras-01",
-   "holds": "Isabel de Salamanca and her children declared free, 1511: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-isabel-lora-lepe-1514-palabras-01",
-   "holds": "Isabel, «de color lora», and her daughter Francisca, 1514: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-istan-1507-palabras-01",
-   "holds": "The converts of Istán, taken and sold, 1507: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-juan-de-francia-1503-palabras-01",
-   "holds": "Juan de Francia, herdsman arrested as a Frenchman in Vélez-Málaga, 1503: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-juan-de-olea-1507-palabras-01",
-   "holds": "Juan de Olea, shot with arrows by the hermandad, and his widow Juana, 1507: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-juan-huido-jimena-1511-palabras-01",
-   "holds": "Juan, a black slave who fled and was held in Jimena, 1511: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-juana-canaria-1491-palabras-01",
-   "holds": "Juana canaria declared free, Seville, 1491: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-juana-de-burgos-1479-palabras-01",
-   "holds": "Juana, condemned for a killing by her jealous husband, Burgos, 1479: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-juana-rebollo-peste-1510-palabras-01",
-   "holds": "Juana, widow of a man dead of plague, and the fifth of his goods, 1510: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-luis-negro-madrid-1503-palabras-01",
-   "holds": "Luis, black slave hanged for theft, 1503: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-mari-diez-coria-1514-palabras-01",
-   "holds": "Mari Díez, thrown out of her house in Coria, 1514: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-maria-de-la-gomera-1492-palabras-01",
-   "holds": "María de la Gomera, free and held as a slave in Baeza, 1492: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-maria-guedeja-1499-palabras-01",
-   "holds": "María Guedeja, nun or wife, Salamanca, 1499: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-molina-ubeda-1508-palabras-01",
-   "holds": "The regidores of the Molina lineage in the Alcázar of Úbeda, 1508: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-montejaque-1512-palabras-01",
-   "holds": "The attack on the harvesters of Montejaque, 1511-1512: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-padrinos-convertidos-1512-palabras-01",
-   "holds": "The converts from Judaism of the kingdom of Granada and the rule on godparents, 1511-1512: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-pedro-de-foronda-1513-palabras-01",
-   "holds": "Pedro de Foronda, drowned in the fleet of Bobadilla, and his mother, 1513: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-pedro-sanchez-gibraltar-1502-palabras-01",
-   "holds": "Pedro Sánchez, freed man put in irons in Gibraltar, 1502: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-peregrinos-pancorbo-1500-palabras-01",
-   "holds": "The pilgrims of Bruges and Paris in Pancorbo, 1500: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-pero-negro-alcala-1514-palabras-01",
-   "holds": "Pero, a free black man held as a stray in Guadalajara and Alcalá, 1514: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-peste-1506-1516-palabras-01",
-   "holds": "Plague and hunger in letters of the royal seal, 1506-1516: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-prometida-juan-chamorro-1504-palabras-01",
-   "holds": "The betrothed of Juan Chamorro, sold in Seville, 1504: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-saludador-yeste-1515-palabras-01",
-   "holds": "The healer Pedro Cavallero and the servant of Yeste, 1514-1515: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-saludadores-y-examinador-1507-1514-palabras-01",
-   "holds": "Saludadores, a hangman and the examiner of healers, 1507-1514: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-san-lazaro-bilbao-orduna-1512-palabras-01",
-   "holds": "The houses of San Lázaro of Bilbao and Orduña dispute the sick, 1512: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-san-lazaro-burgos-1508-palabras-01",
-   "holds": "The privilege of San Lázaro of Burgos, 1367-1508: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-san-lazaro-malaga-1504-palabras-01",
-   "holds": "San Lázaro and the hospital of the bubas of Málaga under one roof, 1504: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-san-lazaro-sevilla-1478-palabras-01",
-   "holds": "The lepers who would not enter San Lázaro of Seville, 1478: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-san-pedro-aranda-san-lazaro-leon-y-malaga-palabras-01",
-   "holds": "The brotherhood of San Pedro in Aranda, and the houses of San Lázaro of León and Málaga: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-santo-domingo-peste-1506-palabras-01",
-   "holds": "Santo Domingo de la Calzada left without government in the plague, 1506: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-seguros-y-pesquisas-1506-1515-palabras-01",
-   "holds": "Safe-conducts, robbers and inquiries, 1506-1515: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-vaqueros-buhoneros-caldereros-1485-1514-palabras-01",
-   "holds": "Cowherds of Asturias, pedlars of Seville and tinkers at Sabiote, 1485-1514: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rgs-vaqueros-valdes-tineo-1513-palabras-01",
-   "holds": "The armed bands against the vaqueros of Valdés and Tineo, 1513: the words behind the statements"
-  },
-  {
-   "folder": "contributions/rodrigo-de-sosa-de-fez-1522-palabras-01",
-   "holds": "Rodrigo de Sosa, new Christian of Fez, and the slave he was to marry (1522): the words"
-  },
-  {
-   "folder": "contributions/salamanques-y-torralba-cedulas-1598-palabras-01",
-   "holds": "Captain Salamanqués and his runaway slave, and the jailer Pedro de Torralba (1598): the words"
-  },
-  {
-   "folder": "contributions/saludador-jose-ruiz-cuenca-1765-palabras-01",
-   "holds": "José Ruiz, saludador, before the Inquisition of Cuenca, 1765: the words behind the statements"
-  },
-  {
-   "folder": "contributions/saludador-juan-campo-villaescuerna-1594-palabras-01",
-   "holds": "Villaescuerna hires the saludador Juan del Campo, 19 December 1594: the words behind the statements"
-  },
-  {
-   "folder": "contributions/saludador-magdaleno-llodio-1751-palabras-01",
-   "holds": "Llodio hires the saludador Antolín Magdaleno, 31 October 1751: the words behind the statements"
-  },
-  {
-   "folder": "contributions/saludador-zubicaray-alegria-1627-palabras-01",
-   "holds": "Alegría hires the saludador Jacobe de Zubicaray, 12 February 1627: the words behind the statements"
-  },
-  {
-   "folder": "contributions/santero-penarroya-manzanares-1608-palabras-01",
-   "holds": "The santero of Peñarroya thrown out of a tavern in Manzanares, 1607-1608: the words behind the statements"
-  },
-  {
-   "folder": "contributions/sebastian-y-jorge-esclavos-sevilla-1555-palabras-01",
-   "holds": "Sebastián and Jorge, slaves in Seville (5 June 1555): the words"
-  },
-  {
-   "folder": "contributions/sevilla-misericordia-hermanos-1590-palabras-02",
-   "holds": "The brothers of the Misericordia of Seville in March 1590"
-  },
-  {
-   "folder": "contributions/sordos-ciegos-gaceta-1844-palabras-01",
-   "holds": "The words behind the statements about the blind pupils of Barcelona in the Gaceta de Madrid, 6 December 1844"
-  },
-  {
-   "folder": "contributions/teresa-jesus-esclava-madrid-1762-palabras-01",
-   "holds": "Teresa de Jesús, enslaved in Madrid, 1762: the words behind the statements"
-  },
-  {
-   "folder": "contributions/torcedores-seda-granada-luis-morales-1641-1642-palabras-01",
-   "holds": "The silk twisters of Granada, and Luis de Morales of Seville (1641 and 1642): the words"
-  },
-  {
-   "folder": "contributions/vagabundos-ejecutorias-penas-palabras-01",
-   "holds": "The sentences of seven people tried as vagabonds"
-  },
-  {
-   "folder": "contributions/vaqueiros-acevedo-palabras-05",
-   "holds": "Words for two statements from the book of Acevedo on the vaqueiros"
-  },
-  {
-   "folder": "contributions/vaqueiros-cantares-01",
-   "holds": "Songs of the vaqueiros de alzada, dictated by Rogelia Gayo in 1929, and prayers heard by María Cátedra"
-  },
-  {
-   "folder": "contributions/vaqueiros-chancilleria-pleitos-palabras-01",
-   "holds": "Lawsuits over brañas in the Chancillería of Valladolid: the words"
-  },
-  {
-   "folder": "contributions/vaqueiros-garcia-del-real-1870-palabras-01",
-   "holds": "Statements of the vaqueros in the article of Luciano García del Real, 1870"
-  },
-  {
-   "folder": "contributions/vaqueiros-marines-andallon-palabras-01",
-   "holds": "Words for the vaqueiro families of Mariñes"
-  },
-  {
-   "folder": "contributions/vaqueiros-michel-jovellanos-quiros-palabras-01",
-   "holds": "Words for the vaqueiros in Michel, Jovellanos and Bernaldo de Quirós, 1782-1906"
-  },
-  {
-   "folder": "contributions/vaqueiros-prensa-1909-1935-palabras-01",
-   "holds": "Vaqueiros in three newspapers, 1909, 1924 and 1935: who danced, who was shut out, who died"
-  },
-  {
-   "folder": "contributions/viajes-y-senorios-libros-palabras-01",
-   "holds": "Words from seven books and articles: Florida, Maluco, Quito, Chiloé, La Española, Galicia and Zaragoza"
-  },
-  {
-   "folder": "contributions/xuetes-ana-cortes-lino-botiga-consul-palabras-01",
-   "holds": "Ana Cortés changes the subject and speaks of flax, about 1687: the words behind the statements"
-  },
-  {
-   "folder": "contributions/xuetes-ana-cortes-sureda-1689-palabras-01",
-   "holds": "Ana Cortés, wife of Juanot Sureda, before the Inquisition of Mallorca, March 1689: the words behind the statements"
-  },
-  {
-   "folder": "contributions/xuetes-ana-marti-isabel-pomar-1688-palabras-01",
-   "holds": "Ana Martí and Isabel Pomar in the case of 1688-1690: the words behind the statements"
-  },
-  {
-   "folder": "contributions/xuetes-bru-cortes-1791-1793-palabras-01",
-   "holds": "Words for the witnesses of Bru Cortès and the goods of two forebears, Palma, 1734-1793"
-  },
-  {
-   "folder": "contributions/xuetes-compania-palermo-1625-palabras-01",
-   "holds": "Words for the company of four xueta merchants for the trade with Palermo, 1625"
-  },
-  {
-   "folder": "contributions/xuetes-cronologia-1791-1795-palabras-01",
-   "holds": "Words for the chronology of the enlistment of 1795 in Palma"
-  },
-  {
-   "folder": "contributions/xuetes-felanitx-tarongi-1841-palabras-01",
-   "holds": "Words for the attacks on Francesc Marian Tarongí in Felanitx, 1841"
-  },
-  {
-   "folder": "contributions/xuetes-francisca-aguilo-1692-1695-palabras-01",
-   "holds": "Francisca Aguiló before the Inquisition of Mallorca, 1692-1695: the words behind the statements"
-  },
-  {
-   "folder": "contributions/xuetes-garau-fee-triunfante-1691-palabras-01",
-   "holds": "Words of Garau for the autos of March and May 1691 in Mallorca"
-  },
-  {
-   "folder": "contributions/xuetes-gremios-1786-1800-riera-palabras-01",
-   "holds": "Words for the xuetes at the doors of the guilds of Palma, 1786-1800, and the syndic of 1794"
-  },
-  {
-   "folder": "contributions/xuetes-jeronimo-diego-cortes-memoria-palabras-01",
-   "holds": "Jerónimo Diego Cortés, tried after his death, 1678-1693: the words behind the statements"
-  },
-  {
-   "folder": "contributions/xuetes-jose-aguilo-teresa-cortes-1688-palabras-01",
-   "holds": "Teresa Cortés and the relatives who left for Nice, 1688: the words behind the statements"
-  },
-  {
-   "folder": "contributions/xuetes-manacor-cortes-1839-palabras-01",
-   "holds": "Statements of the baptism of Manuel Cortés, Manacor, 29 December 1839"
-  },
-  {
-   "folder": "contributions/xuetes-miguel-melchor-cortes-1692-palabras-01",
-   "holds": "Miguel Melchor Cortés tells of the talk about his marriage, 1667 (heard in 1692): the words behind the statements"
-  },
-  {
-   "folder": "contributions/xuetes-muntaner-grabador-1767-palabras-02",
-   "holds": "Words for the letters about the engraver Francisco Muntaner, 1767-1768"
-  },
-  {
-   "folder": "contributions/xuetes-papel-ciudad-1778-palabras-01",
-   "holds": "Words for three statements of the paper of the City of Palma against the Calle, 1778"
-  },
-  {
-   "folder": "contributions/xuetes-pina-testamento-1821-palabras-01",
-   "holds": "Words for the Piña of the testament of 1821"
-  },
-  {
-   "folder": "contributions/xuetes-sureda-pinya-telas-1695-palabras-01",
-   "holds": "Words for the partnership of Joan Sureda and Gabriel Pinya, 1695-1702"
-  },
-  {
-   "folder": "contributions/literatura-gitanos-siglos-xvi-xvii-01",
-   "holds": "Five works of 1567 to 1626 by Lope de Rueda, Espinel and Alcalá Yáñez: gitanas and gitanos, two black women and a Morisco"
-  },
-  {
-   "folder": "contributions/quien-habla-13",
-   "holds": "Who speaks, and how people are shown: Lope de Rueda, Espinel and Alcalá Yáñez"
-  },
-  {
-   "folder": "contributions/correcciones-enlaces-14",
-   "holds": "Corrections from the lists of 28 December of the rereading"
+   "folder": "contributions/restituciones-descripciones-01",
+   "holds": "What a description said, and was lost from view when the name took its place"
   }
  ],
  "files": {
@@ -1322,24 +385,24 @@
    "bytes": 119896
   },
   "data/README.md": {
-   "sha256": "c47f5a56b75596b72af3a9fba78ddfd6d7e1ac308102456c45046f41eb32fb87",
+   "sha256": "cf5cbca322065a08a84cddc15f8a52e1a33c97972141cca945fff7e5a391159c",
    "bytes": 1253
   },
   "data/SHA256SUMS": {
-   "sha256": "1f856eed17de110ba90d087565da964ca402ff68dba4d4f61c766c1e3fbf900f",
+   "sha256": "3e1535a4f68b56b35e924b2bd2a7744478b86acb55e491142d4ca8fd7d03df3e",
    "bytes": 94
   },
   "data/marginalia-public.sqlite.gz": {
-   "sha256": "a8efc3ee1c7f1dbd091459900859a0df5d30d4ba63cf851e14a77a443b8eae3e",
-   "bytes": 51798135
+   "sha256": "422aecec7c1448cc15da2dd3732ff3194cb76ed66011fbf8ec4cf2fb04494fbf",
+   "bytes": 52077437
   },
   "data/graph/edges.csv": {
-   "sha256": "6f5043f335df9c5dd30822075c90fdd069408166636d5740629b90f2f7f637c5",
-   "bytes": 4886677
+   "sha256": "ca06666cfde7bbe98d1bfcb4931e372504b3847f577a67426bd79e92a45e71fc",
+   "bytes": 4887120
   },
   "data/graph/nodes.csv": {
-   "sha256": "6ee5f331ffd4982c8cc4f0f68da57f693e0c39ffc6e28e341e28cf0ee57467a5",
-   "bytes": 2018242
+   "sha256": "318cd487db2287d09fb3b06e3d9cd5da8ecb8d65ba7297ddc2b3de729e7b07e3",
+   "bytes": 2018403
   },
   "data/tables/argument_links.jsonl": {
    "sha256": "4893f9782b656853e07e4953ad79584d8bc34f5b2c34473a9b425c62d76ac539",
@@ -1362,8 +425,8 @@
    "bytes": 884691
   },
   "data/tables/cases.jsonl": {
-   "sha256": "85adf5249da915b1f81b8e32d6300ac046808dfb75b50082c36bc94e0a7dc3e6",
-   "bytes": 8429086
+   "sha256": "1a50ca319d8839ff941f4ae0f8ee04f0fdfe0b557ce90f750c0bae414e361e06",
+   "bytes": 8429985
   },
   "data/tables/characters.jsonl": {
    "sha256": "2e9c39e3661004445371be1b14bf5c69c91cbcb8ceea383a085773e4a4ad5435",
@@ -1382,24 +445,24 @@
    "bytes": 599426
   },
   "data/tables/claims.jsonl": {
-   "sha256": "437cda545f5c53fb8fc4b651522ed5c083afe994b6c59d173ffddc5bf9f66344",
-   "bytes": 69004152
+   "sha256": "bdc86bf2c2197e0206982e76805c819d23c104dda55420f835628bfac845aedf",
+   "bytes": 68990555
   },
   "data/tables/collectives.jsonl": {
-   "sha256": "72d86eebba377b2940bb08912962f2646159f174514e0f22d861be40403b91ba",
+   "sha256": "e05508fa0eb66c44351d1d3b0fd4412879506a6a0dd3edbd0a2199704b0a70d9",
    "bytes": 627908
   },
   "data/tables/corrections.jsonl": {
-   "sha256": "f27decbe0c501a0df22fd388c26caa5ca759ac4645230af2f7c0052a2d0fabd2",
-   "bytes": 2126919
+   "sha256": "69876f83f315e892668ef1ba76e31850022b24e1c6b5ededeeb08726fc0b9211",
+   "bytes": 2209977
   },
   "data/tables/episodes.jsonl": {
    "sha256": "12151196ca80d3befc97f72a20503e0acadedad78e10953b562b0cef79957c67",
    "bytes": 238399
   },
   "data/tables/event_groups.jsonl": {
-   "sha256": "789e9874e7fb3bda6fdc3e897df8e3650f00219584cbfdc60665f5b4adf6d496",
-   "bytes": 1035666
+   "sha256": "7fee791c85d8d694b100d5a4bdeec4d9d83d7cda9f64574f9afc336e705d5c65",
+   "bytes": 1035779
   },
   "data/tables/event_impacts.jsonl": {
    "sha256": "c711b073c3767acdbbfdd6b0ce868862a4f5b77e1367d24601139c3128fab3eb",
@@ -1410,8 +473,8 @@
    "bytes": 1346649
   },
   "data/tables/events.jsonl": {
-   "sha256": "2683239f4ad0a282dcc3db20c36659e61e2d4f6aec48be0f429a9a5b9f846b86",
-   "bytes": 6000451
+   "sha256": "527eea7319c6c133e47b0daac057276fd380c9c8df43b94941437c68c8e21fd1",
+   "bytes": 6001683
   },
   "data/tables/group_attributes.jsonl": {
    "sha256": "da0e9ba41d7e07d00bab0f55c7101520d5b178d3679a8d5464e275b68bf8f854",
@@ -1466,8 +529,8 @@
    "bytes": 37706
   },
   "data/tables/judgements.jsonl": {
-   "sha256": "30e9e6ab7aae5dc5db42e999c8ebcdc237e3df047c0bb6b33958dbc9c80b34da",
-   "bytes": 1014807
+   "sha256": "d2df64353dc043acf097e87b2de5b2ab512bcc8ef2878826e8a3033e5b6fded1",
+   "bytes": 1028327
   },
   "data/tables/life_clashes.jsonl": {
    "sha256": "f68811115d63cae3403c25cd7735b2af887fafa17c9068128ce0444c42b5276d",
@@ -1490,56 +553,56 @@
    "bytes": 4574
   },
   "data/tables/measures.jsonl": {
-   "sha256": "b045c299e495a53f43993cda0961a49922038270794fed4d9161b0d06361e331",
-   "bytes": 173500
+   "sha256": "f0570fbfa61a990dde161343a4c504383853b59a564c0badab64e97093eed178",
+   "bytes": 173526
   },
   "data/tables/meta.jsonl": {
-   "sha256": "55a12ae6591f51c996a53cb0eee8914bd393d71964abcc298d7db6c12e306a44",
+   "sha256": "4f74cb4df957f2975cf85d44da0861a31aafa3dac46e16c98e9310d134981d62",
    "bytes": 1865
   },
   "data/tables/money.jsonl": {
-   "sha256": "45f34ca15ead198e71a3fa1bba4d5db5c3964571069b18b175b7f8fcd48f6e9a",
-   "bytes": 741098
+   "sha256": "10965715b39770317335b1c5f2d65387f0ce53c35db8c114f8d35d27d410cb92",
+   "bytes": 742096
   },
   "data/tables/names.jsonl": {
-   "sha256": "698aac0d14cb2fc1036994bfa35f274a574e38f304f92903c94134594235ffb6",
-   "bytes": 7640970
+   "sha256": "6d1a44dd3ae849fdd470796454004f65fd5cc4a97f8592f9cc5a28c2d58a8626",
+   "bytes": 7643062
   },
   "data/tables/offences.jsonl": {
-   "sha256": "bbef16a5ffc428b0091ab14851601e1605edfd1294246075966c4831aadede98",
-   "bytes": 744536
+   "sha256": "3cd2b535837b5229c9a0aa41643255ce6106026ad5399e1baaa56cf1d216fe82",
+   "bytes": 744738
   },
   "data/tables/outcomes.jsonl": {
-   "sha256": "de68dca07c5d092c02b4451db8256d8e6e44f0924d9430dc2223d11f1f8d1fbf",
-   "bytes": 326148
+   "sha256": "aa9b6a51b831dc24a7faee5f0d1d5c57cc00b52e243b780bf831f6a526b3ac34",
+   "bytes": 326165
   },
   "data/tables/passage_checks.jsonl": {
    "sha256": "2b9dd83f0dda6b6f13355de0bd23bb284e127fb77755622626d985f37c1b9983",
    "bytes": 4608
   },
   "data/tables/passage_links.jsonl": {
-   "sha256": "7a0090567103b6fbd9e9cde5e428849aee6335bd2e6e722e7b0b730121ff219e",
-   "bytes": 25530140
+   "sha256": "9146f194528f5bf0c3f5d69dc877dc9d213621600a49ab573cf6347f5febf915",
+   "bytes": 25838978
   },
   "data/tables/passage_locations.jsonl": {
-   "sha256": "137db5d2dd6e5526b35d3bb44d956443df655aa23ca2671f759953fd9788a8c3",
-   "bytes": 6331637
+   "sha256": "3af01e3b1d763eae62d45f8e562c11a585620f0c95576cf180a337a469eff6c5",
+   "bytes": 6487955
   },
   "data/tables/passages.jsonl": {
-   "sha256": "463004a59512547b2a6787ba9652ef19e451c6e76ed958543f133c49beaf5feb",
-   "bytes": 19146532
+   "sha256": "54a6db34f3cd21f1a252b64bf48dae9dc79ea0fd2e3bbb76dbe520e120f0b9bf",
+   "bytes": 19463630
   },
   "data/tables/penalties.jsonl": {
    "sha256": "af62c45deb553ba86686be63848c45d53917f124dd573992fb369090059ba1e7",
    "bytes": 501728
   },
   "data/tables/persons.jsonl": {
-   "sha256": "fc0f15c69bc69b8a23aec0dd7cd23a1db19c9417407c6c054b4de3ad79ec9477",
-   "bytes": 11829892
+   "sha256": "25acb7b7966784f98a27c1ea56f16ed75172129b8abe90c382a2d909424ce324",
+   "bytes": 11832356
   },
   "data/tables/phrase_groups.jsonl": {
-   "sha256": "10ee6c79d434c3396438cc4b809898b8301c368d6270965d74fb9b2b95b0043b",
-   "bytes": 225280
+   "sha256": "8680efb4d0f5a0ff4f6372eaae0289d8176882de85e0d2e5dd437e9a89623570",
+   "bytes": 225478
   },
   "data/tables/place_names.jsonl": {
    "sha256": "ad45fd0ef873a104e4596d017e04eae657c65f7e43cef6b4e3f90b48c3964f35",
@@ -1554,8 +617,8 @@
    "bytes": 11141
   },
   "data/tables/place_wordings.jsonl": {
-   "sha256": "0c45d4a3dbf8c55c6b7eea071a5a47313e2522bc880f0ea009d65f13497e05cf",
-   "bytes": 369079
+   "sha256": "d75dccb294a8cf927b3fbe9c8afcc97590aa218ba08c2e2343ff96c6d19b2a7d",
+   "bytes": 369207
   },
   "data/tables/places.jsonl": {
    "sha256": "cb5eaa3debc9fa7fd18227ed5135ed19ecbec707b1f8d94be1f0ff2cc5dbc108",
@@ -1570,24 +633,24 @@
    "bytes": 201188
   },
   "data/tables/profiles.jsonl": {
-   "sha256": "09e1536f3cf733728fd9a22116c53b296cf128de41a2aa4ae4df00eeaf979dfd",
-   "bytes": 333479
+   "sha256": "5c72925941cabcdd2b0050cd2309ff229ab3f7d5489f79970f93cbea42d4f2eb",
+   "bytes": 345970
   },
   "data/tables/question_replies.jsonl": {
    "sha256": "b2864b65aff2778787524e5ea08c2c44b2227e29b46d892a77c39b9a6789a0af",
    "bytes": 7308
   },
   "data/tables/readings.jsonl": {
-   "sha256": "05a7fc21e1a7b4bafe6af633acca12bd7704bcbf9b7ac32ea4f0f0420c6c618b",
-   "bytes": 540922
+   "sha256": "7cdd81fb4e461d3d5dfe24da037f2c6c03e902ac4d8f564152c7583d0780b0db",
+   "bytes": 622719
   },
   "data/tables/redirects.jsonl": {
-   "sha256": "8b3baa81679d05e7a2ffbe216147b81326d3d87799317ee6e1fbd99ae6a35113",
-   "bytes": 1726452
+   "sha256": "b16549d272176dd4a67f44801d003a6d8a1162ce6a079c3d2977f9458d20dc3d",
+   "bytes": 1726578
   },
   "data/tables/route_steps.jsonl": {
-   "sha256": "2747b1456f46b19b3be4b2352caf4c78f01a92c4b18dfd8837c5d47035e0dbb1",
-   "bytes": 1648617
+   "sha256": "59e327f1022edc1544b8de1dbc1719f197e7a812870cd92095b78c141f091e00",
+   "bytes": 1648620
   },
   "data/tables/rules_invoked.jsonl": {
    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -1618,8 +681,8 @@
    "bytes": 396556
   },
   "data/tables/sources.jsonl": {
-   "sha256": "1cc0971ad195cc6e7a76151f5f45d9036a02383d027bc312b7c7bb3c7535609d",
-   "bytes": 1547355
+   "sha256": "82afb01ea4dda767fdf0d61eec7f85bc71684e387bea561da0e85f5a620a0a2c",
+   "bytes": 1551225
   },
   "data/tables/stance_markers.jsonl": {
    "sha256": "f864b6c742a2b28ada43f3feb40204fead2545f94f32a3a81c50f2f00088de81",
@@ -1638,12 +701,12 @@
    "bytes": 203154
   },
   "data/tables/stops.jsonl": {
-   "sha256": "0dff9b8493064a2a2f873d54534bbd5894c1221e6da8cddc28b00149be39c814",
-   "bytes": 47307930
+   "sha256": "4fb7c3835ce1644f2c61432a3e4fff3279f17c09dacdda6a69fe684d26870ef0",
+   "bytes": 47311319
   },
   "data/tables/trait_ideas.jsonl": {
-   "sha256": "1b6c4bfe19944b99f36e205370bfcc8a69db47b6e6ed85dcc498cc999d8b84d4",
-   "bytes": 175865
+   "sha256": "5b065b8befb216b8fbd8e6c13f71b084f8184976f9315b6b5613309b41d7ea70",
+   "bytes": 176020
   },
   "data/tables/translations.jsonl": {
    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -1654,8 +717,8 @@
    "bytes": 20472
   },
   "data/tables/unverified_quotes.jsonl": {
-   "sha256": "6389e0c2baf789b6fd075bf8a52b33aaca55fe1bf05dd33476730c3af2e100f3",
-   "bytes": 197463
+   "sha256": "8b3478f6b4125ad1fa80351c0e95da66669fd47b954b04c4c63045120237ae1e",
+   "bytes": 196686
   },
   "data/tables/vocabulary.jsonl": {
    "sha256": "797f330351d25678016a6943143fd64d66fd7555b5fd60d7ee9b19bb067dc43b",
@@ -1666,8 +729,8 @@
    "bytes": 46293
   },
   "data/tables/voices.jsonl": {
-   "sha256": "73a7674693939698f4f3c7e0f70a8f5f284ef9f7031d2675eff01e3c855446db",
-   "bytes": 136110
+   "sha256": "5e16859a3de6ce8d8afdeb357278d518b521e6a38cb688b3a6596d7afb77d056",
+   "bytes": 139419
   },
   "data/tables/work_editions.jsonl": {
    "sha256": "642cfa88a3968cf7f6e210c6f1a920f303c7b3b817785476fb884999bd6a49db",
@@ -1682,7 +745,7 @@
    "bytes": 131467
   }
  },
- "checks": "releases/6.0.78/tests.json",
- "provenance": "releases/6.0.78/provenance.json",
+ "checks": "releases/6.0.79/tests.json",
+ "provenance": "releases/6.0.79/provenance.json",
  "how_to_verify": "python3 tools/verify_release.py --full"
 }
