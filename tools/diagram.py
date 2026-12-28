@@ -14,7 +14,7 @@ import schema_def as D, export_public as X, vocabulary as V
 
 # theme: colour, title, what it holds (English, Spanish), tables. A table with no theme stops the program
 THEME=dict(
- sources=('#2f6f8f','Documents and the words copied from them','Los documentos y las palabras copiadas de ellos','sources source_remarks primary_sources readings searches passages passage_locations passage_checks passage_links unverified_quotes'),
+ sources=('#2f6f8f','Documents and the words copied from them','Los documentos y las palabras copiadas de ellos','sources source_remarks primary_sources readings searches passages passage_locations passage_checks passage_links unverified_quotes support_gaps'),
  claims=('#8a4b2a','What a source says: the claims','Lo que dice una fuente: las afirmaciones','claims claim_links claim_codes claim_trades place_readings offences outcomes penalties harms money measures cases corrections'),
  people=('#6b4c9a','People, collectives and joined lives','Personas, colectivos y vidas unidas','entities persons names redirects lives life_persons life_clashes collectives'),
  events=('#a33b4a','Events and what they did','Los hechos y lo que hicieron','events event_groups event_impacts event_sizes'),
