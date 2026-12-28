@@ -56,7 +56,7 @@ In the public tables they are `work_editions` and `work_passages`. They are not 
 | Field | What it holds |
 |---|---|
 | `name`, `other_names`, `sex`, `age` | As the work gives them. Somebody without a name gets a description |
-| `kind` | `fictional`, `real_person_in_fiction`, or `unclear` when the work does not let us know |
+| `kind` | `fictional`; `real_person_in_fiction`, somebody who existed, as the work imagines them; `presented_as_real`, when the work tells of them as somebody who exists or existed, such as the author of a life or the people met on a journey; or `unclear` when the work does not let us know. `presented_as_real` is what the work claims, and proves nothing: the proof goes in `real_person` and its basis. A work that says it tells true things may still have a character that it gives as invented |
 | `groups` | Each group with the `word` used, who says it and the passage. Nobody gets a group from a surname, a trade or a guess |
 | `turns_out_es`, `turns_out_en` | What the work reveals at the end |
 | `real_person`, `real_person_basis_es` | See rule 5 |

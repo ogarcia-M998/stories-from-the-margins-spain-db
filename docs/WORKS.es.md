@@ -56,7 +56,7 @@ En las tablas públicas se llaman `work_editions` y `work_passages`. No son `sou
 | Campo | Qué guarda |
 |---|---|
 | `name`, `other_names`, `sex`, `age` | Como los da la obra. Quien no tiene nombre lleva una descripción |
-| `kind` | `fictional`, `real_person_in_fiction` o `unclear`, si la obra no permite saberlo |
+| `kind` | `fictional`; `real_person_in_fiction`, alguien que existió, tal como lo imagina la obra; `presented_as_real`, si la obra habla de alguien que existe o existió, como quien cuenta su propia vida o la gente que encuentra en un viaje; o `unclear`, si la obra no permite saberlo. `presented_as_real` es lo que la obra afirma, y no prueba nada: la prueba va en `real_person` y su fundamento. Una obra que dice contar cosas verdaderas puede tener también un personaje que da por inventado |
 | `groups` | Cada grupo con la palabra usada (`word`), quién la dice y el pasaje. Nadie recibe un grupo por un apellido, un oficio o una suposición |
 | `turns_out_es`, `turns_out_en` | Lo que la obra revela al final |
 | `real_person`, `real_person_basis_es` | Véase la regla 5 |
