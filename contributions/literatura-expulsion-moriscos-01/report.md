@@ -19,7 +19,7 @@ Sobre moriscos la base solo tenía a Cervantes y a Calderón. Estas dos se escri
 
 - **Dos nobles, dos definiciones.** Para Torrellas son los que vinieron de África y vencieron en el Guadalete (`vel-8b`, `vel-9`). Para Blanes han nacido aquí, son cristianos y son «Españoles cual nosotros» (`vel-8`, `vel-9b`).
 - **La fe.** Uno dice que fingen (`vel-9c`); el otro, que nadie cree a la fuerza (`vel-9d`). La obra da la razón a los dos: Molina sigue siendo musulmán (`vel-24`) y Diego es cristiano (`vel-24b`).
-- **«Raza» la dicen todos.** Torrellas para maldecirlos (`vel-11`, `vel-68d`), Blanes para compadecerlos (`vel-8`), Molina para llamarlos a luchar (`vel-24c`) e Isabel para quererlos (`vel-77c`). También la dicen de los cristianos: Isabel de los suyos (`vel-80`) y Molina, con odio (`vel-81`). Estas dos no llevan grupo.
+- **«Raza» la dicen todos.** Torrellas para maldecirlos (`vel-11`, `vel-68d`), Blanes para compadecerlos (`vel-8`), Molina para llamarlos a luchar (`vel-24c`) e Isabel para quererlos (`vel-77c`). También la dicen de los cristianos: Isabel de los suyos (`vel-80`), Torrellas de su hija (`vel-87b`) y Molina, con odio (`vel-81`). Estas tres no llevan grupo.
 - **Lo que se les prohibió:** baños, vestidos, idioma y costumbres (`vel-23b`). Y, sin embargo, la obra pide que los actores vistan como españoles (`vel-17c`), y a Alamín le basta decir que es cristiano viejo (`vel-49`).
 - **«Cristianos nuevos, por baldon»** (`vel-23c`): el nombre del bautismo hecho insulto.
 - **La nobleza.** Isabel rechaza a Diego porque mancha la suya (`vel-32c`, `vel-33b`). Él también es noble, y de reyes (`vel-24e`, `vel-33d`).
@@ -698,7 +698,7 @@ En `mor-9`, la palabra «labradores» está partida al final de la línea en el 
 
 ## Lo que no tiene campo todavía
 
-- **La palabra «raza» dicha del grupo que domina** (`vel-80`, `vel-81`). Se ha apuntado sin grupo.
+- **La palabra «raza» dicha del grupo que domina** (`vel-80`, `vel-81`, `vel-87b`). Se ha apuntado sin grupo.
 - **El personaje que cambia de idea sobre el grupo.** Isabel, Torrellas y Molina no piensan al final lo que pensaban al principio. La base guarda cada frase, pero no el cambio.
 - **Una obra que habla de una época con palabras de otra.** 1873 y 1918 hablan de 1609 y 1490.
 - **A quién dedica el autor la obra** (`mor-ded`).
