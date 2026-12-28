@@ -103,7 +103,7 @@ Una cita sin `attributes` no ata nada al nombre en las palabras copiadas.
 
 Cada entrada lleva `basis` (un código de `grounds`), `words` (exactas, dentro de `words` de la cita), `told` (`stated`: dicho; `in_the_name`: en el nombre; `inferred`: deducido), `use` (`defines`: define; `sign`: señal; `proof`: prueba; `against`: en contra; `supposed`: solo supuesto; `rejected`: rechazado), `sure` (de 1 a 3) y `note_es`, que es obligatoria cuando algo se deduce.
 
-`race` y `blood` se ponen solo cuando las palabras dicen *raza*, *casta*, *semita* o *sangre*. La palabra se guarda como está escrita, y nunca con el sentido de hoy. Un atributo es cómo se dice que son. Una base es lo que los hace del grupo. Las mismas palabras pueden ser las dos cosas: «son en ellos como acidentes inseparables».
+`race` y `blood` se ponen solo cuando las palabras dicen *raza*, *casta*, *semita* o *sangre*, o las mismas palabras en la lengua de la obra, como *race* y *sang* en francés. La palabra se guarda como está escrita, y nunca con el sentido de hoy. Un atributo es cómo se dice que son. Una base es lo que los hace del grupo. Las mismas palabras pueden ser las dos cosas: «son en ellos como acidentes inseparables».
 
 `leads` guarda lo que se vio y no se leyó. `corrections` guarda cada valor cambiado: `table`, `record`, `field`, `before` (antes), `after` (después), `reason_es` y `on` (el día).
 
