@@ -478,3 +478,9 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [quien-habla-03](quien-habla-03/report.md) | 6.0.72 | Who speaks, and how people are shown: Sarmiento, Castelar, El Abencerraje and Baroja |
 | [quien-habla-04](quien-habla-04/report.md) | 6.0.72 | Who speaks, and how people are shown: the two plays of La judía de Toledo |
 | [correcciones-enlaces-06](correcciones-enlaces-06/report.md) | 6.0.72 | Corrections from two edicts read again in their images: Dénia (1874) and Almendralejo (1873) |
+| [ciego-carvallo-romances-madrid-1753-01](ciego-carvallo-romances-madrid-1753-01/report.md) | 6.0.73 | Gregorio Álvarez Carvallo and the blind ballad sellers of Madrid (1753) |
+| [transcription-links-105](transcription-links-105/report.md) | 6.0.73 | Transcription links 105 (46 links) |
+| [literatura-gitanos-maragatos-01](literatura-gitanos-maragatos-01/report.md) | 6.0.73 | El gitano Canuto Mojarra (1816) y La esfinge maragata, de Concha Espina |
+| [literatura-mendigos-torres-01](literatura-mendigos-torres-01/report.md) | 6.0.73 | Los mendigos, y pordioseros, almanaque de Diego de Torres Villarroel (1753) |
+| [quien-habla-05](quien-habla-05/report.md) | 6.0.73 | Who speaks, and how people are shown: executioners, Canuto Mojarra, La esfinge maragata and the beggars of Torres Villarroel |
+| [correcciones-enlaces-07](correcciones-enlaces-07/report.md) | 6.0.73 | Corrections: what a lawyer said of a Gitano in 1595, and the ballads that a blind man shared out in 1753 |

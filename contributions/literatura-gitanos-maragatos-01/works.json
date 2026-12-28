@@ -600,6 +600,30 @@
    "image": 358,
    "text": "Puede usted escribirle a mi padre que me caso con Antonio.",
    "read_from": "image"
+  },
+  {
+   "key": "esf-77",
+   "edition": "esf-1920",
+   "page": "p. 77",
+   "image": 83,
+   "text": "siendo ambos nacidos de la misma tierra castellana",
+   "read_from": "image"
+  },
+  {
+   "key": "esf-179",
+   "edition": "esf-1920",
+   "page": "p. 179",
+   "image": 185,
+   "text": "Ascensión Crespo y Fidalgo es una maragata sonriente y graciosa a quien un leve roce con gentes extrañas a la suya ha dejado suave matiz de alegría en las palabras y en los pensamientos",
+   "read_from": "image"
+  },
+  {
+   "key": "esf-179b",
+   "edition": "esf-1920",
+   "page": "p. 179",
+   "image": 185,
+   "text": "posee un título de maestra elemental que no logra encumbrarla mucho ni distanciarla moralmente de su país",
+   "read_from": "image"
   }
  ],
  "characters": [
@@ -867,7 +891,15 @@
    "sex": "female",
    "summary_es": "Amiga de Mariflor. Le compra sus cosas por muy poco.",
    "summary_en": "Mariflor's friend. She buys her belongings for very little.",
-   "pages": "pp. 181-182, 282"
+   "pages": "pp. 181-182, 282",
+   "groups": [
+    {
+     "code": "COM.MARAGATO",
+     "word": "una maragata",
+     "said_by": "quien narra",
+     "passage": "esf-179"
+    }
+   ]
   },
   {
    "key": "gm-martin",
@@ -2751,6 +2783,71 @@
      "what_es": "es pobre",
      "what_en": "is poor",
      "of_whom": "these"
+    }
+   ]
+  },
+  {
+   "key": "esfinge-p36",
+   "work": "esfinge",
+   "passage": "esf-179",
+   "words": "Ascensión Crespo y Fidalgo es una maragata sonriente y graciosa a quien un leve roce con gentes extrañas a la suya ha dejado suave matiz de alegría",
+   "voice_in_work": "narrator",
+   "about": [
+    "gm-ascension"
+   ],
+   "name_use": "applied",
+   "gist_es": "Es alegre, y la novela lo pone a cuenta de haber tratado un poco con gente de fuera.",
+   "gist_en": "She is cheerful, and the novel puts it down to having mixed a little with outsiders.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "una maragata",
+   "groups": [
+    "COM.MARAGATO"
+   ],
+   "attributes": [
+    {
+     "words": "sonriente y graciosa",
+     "stance": "affirmed",
+     "what_es": "es alegre y graciosa",
+     "what_en": "is cheerful and charming",
+     "of_whom": "these"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "contact",
+     "words": "un leve roce con gentes extrañas a la suya",
+     "told": "stated",
+     "use": "against",
+     "sure": 2,
+     "note_es": "La alegría le viene de fuera: da por hecho que la gente del país no es así."
+    }
+   ]
+  },
+  {
+   "key": "esfinge-p37",
+   "work": "esfinge",
+   "passage": "esf-179b",
+   "words": "un título de maestra elemental que no logra encumbrarla mucho ni distanciarla moralmente de su país",
+   "voice_in_work": "narrator",
+   "about": [
+    "gm-ascension"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Tiene estudios, y aun así sigue siendo de los suyos.",
+   "gist_en": "She has studied, and even so she is still one of her own people.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "COM.MARAGATO"
+   ],
+   "bases": [
+    {
+     "basis": "birthplace",
+     "words": "ni distanciarla moralmente de su país",
+     "told": "stated",
+     "use": "proof",
+     "sure": 2
     }
    ]
   }

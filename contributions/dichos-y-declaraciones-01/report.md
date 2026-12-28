@@ -737,3 +737,7 @@ Se añadieron a las posturas `same_as` y `tells`. No cambió ninguna palabra, po
 
 - **Cinco argumentos y diez retratos** de estos textos descansan en las mismas palabras que alguna postura, y ya están unidos: ninguno quedó fuera.
 - **Hechos que alguna voz cuenta:** el corte de sayas (1957), las cofradías de Villefranque (1737), la orden de las Juntas de Gipuzkoa y dos expulsiones de Gabriel de Iturralde (1697), el ganado quitado a los vaqueros (1485) y la prisión de tres egipcianos (1545).
+
+## Corregido el 27 de diciembre de 2026: `mombeltran-1595`
+
+La lectura `T-ad40f727897b`, copiada arriba, se retiró. La imagen 11 dice «no era xitano sino castellano español», sin «e» y sin duda. El texto se apoya ahora en `T-f9e74b420a84` (imagen 11) y `T-2936950e48b1` (imagen 12), que tienen las mismas palabras enteras. «Español» es una palabra segura del abogado, y se quita la pregunta de si el papel la dice. Los demás pasos del desglose son los mismos. La razón entera está en [correcciones-enlaces-07](../correcciones-enlaces-07/report.md).
