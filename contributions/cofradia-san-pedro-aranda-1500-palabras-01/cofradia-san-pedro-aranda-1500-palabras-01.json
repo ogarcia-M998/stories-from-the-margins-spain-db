@@ -1,0 +1,108 @@
+{
+ "schema": 3,
+ "batch": "cofradia-san-pedro-aranda-1500-palabras-01",
+ "study": "conversos_lepers",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "cofradia-san-pedro-aranda-1500-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_par",
+   "source": "s1",
+   "page": "img 3",
+   "text": "E se comen(ç)o p(ri)meram(en)te en la d(ic)ha v(ill)a\nde aranda [...]\n[...] entre garçia cuesta e pero\nseco el moço v(ecin)os de la d(ic)ha v(ill)a de aran\nda E su p(rocurad)or en su nonbre de la vna\np(ar)te E los al(ca)l(de)s E mayordo\nmos E cofrades de la cofra[...] d(ic)ha(?) de señor\nsan p(edr)o de la d(ic)ha v(ill)a de aranda E su p(rocurad)or\nen su nonbre de la otra",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "image_from": 3,
+   "image_to": 3
+  },
+  {
+   "key": "l_ech",
+   "source": "s1",
+   "page": "img 3",
+   "text": "vençidos E contra toda rrazon E\nder(ech)o diz q(ue) los d(ic)hos al(ca)l(de)s E mayordo\nmos E cofrades de la d(ic)ha cofradia\nde san p(edr)o les [...] p(ri)uados de la\nd(ic)ha cofradia syn tener cabsa nin\nrrazon alguna",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "image_from": 3,
+   "image_to": 3
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-e8a870433a9a",
+   "passage": "l_par",
+   "relation": "supports",
+   "reason": "The two parties of the lawsuit."
+  },
+  {
+   "claim": "H-517e4e5e49f0",
+   "passage": "l_par",
+   "relation": "supports",
+   "reason": "The two parties of the lawsuit."
+  },
+  {
+   "claim": "H-517e4e5e49f0",
+   "passage": "l_ech",
+   "relation": "supports",
+   "reason": "They were put out of the brotherhood."
+  },
+  {
+   "claim": "H-3f663fd80c32",
+   "passage": "l_ech",
+   "relation": "supports",
+   "reason": "They were put out of the brotherhood."
+  },
+  {
+   "claim": "H-3f663fd80c32",
+   "passage": "l_par",
+   "relation": "supports",
+   "reason": "Who they are: García de Cuesta and Pedro Seco el Mozo."
+  },
+  {
+   "claim": "H-6ff42aebc8e8",
+   "passage": "T-59106f858aed",
+   "relation": "supports",
+   "reason": "They are to be put back in the possession «en que estavan de ser cofrades»."
+  },
+  {
+   "claim": "H-d8ee89a9afd0",
+   "passage": "T-59106f858aed",
+   "relation": "supports",
+   "reason": "They are to be put back in the possession «en que estavan de ser cofrades»."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "cofradia-san-pedro-aranda-1500-palabras-01/report.md",
+   "not_copied": "Images 4 to 12 were not read again."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 150,50",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/503700",
+   "type": "case_file",
+   "date": "1500-08-25",
+   "method": "image"
+  }
+ }
+}

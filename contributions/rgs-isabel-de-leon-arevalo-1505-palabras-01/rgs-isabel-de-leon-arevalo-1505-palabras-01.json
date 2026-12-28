@@ -1,0 +1,86 @@
+{
+ "schema": 3,
+ "batch": "rgs-isabel-de-leon-arevalo-1505-palabras-01",
+ "study": "moriscos",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "rgs-isabel-de-leon-arevalo-1505-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "source": "s1",
+   "page": "img 1-3",
+   "image_from": 1,
+   "image_to": 3,
+   "text": "Fer(nan)do de Leon v(ezin)o de la villa de Arevalo nuevamente convertido a n(uest)ra santa fee catolica me fiso rrelaçion por su petiçion disiendo q(ue)l caso a Ysabel su fija con Fran(cis)co de Cardenas segund lo manda la madre santa yglesia de Rroma [...] tomo por mançeba a vna Fran(cis)ca muger casada [...] e q(ue)l no fase vida maridable con la d(ic)ha su fija e la trata mal echandola de casa e tomandola toda la hasienda e amenazandola q(ue) la ha de matar e yr se a Portugal con la d(ic)ha su mançeba [...] dada en la çibdad de Toro a veynte dias del mes de enero año del nasçimi(ent)o de n(uest)ro señor Ihu Xpo de mill e quinientos e çinco años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "key": "l_q"
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-660137410961",
+   "passage": "l_q",
+   "relation": "supports",
+   "reason": "«Ysabel su fija»."
+  },
+  {
+   "claim": "H-29a257ad1349",
+   "passage": "l_q",
+   "relation": "supports",
+   "reason": "He married «Ysabel su fija con Francisco de Cardenas», before January 1505."
+  },
+  {
+   "claim": "H-15c10c1d1e2b",
+   "passage": "l_q",
+   "relation": "supports",
+   "reason": "The father says that the husband ill-treats Isabel, throws her out and threatens to kill her."
+  },
+  {
+   "claim": "H-467562d5c7a4",
+   "passage": "l_q",
+   "relation": "supports",
+   "reason": "The father says that the husband ill-treats Isabel, throws her out and threatens to kill her."
+  },
+  {
+   "claim": "H-82e5b2f1ed83",
+   "passage": "l_q",
+   "relation": "supports",
+   "reason": "Fernando de León complains to the queen of his son-in-law. 20 January 1505."
+  },
+  {
+   "claim": "H-f279f68ce7f7",
+   "passage": "l_q",
+   "relation": "supports",
+   "reason": "Fernando de León complains to the queen of his son-in-law. 20 January 1505."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "rgs-isabel-de-leon-arevalo-1505-palabras-01/report.md",
+   "not_copied": "Some lines of image 1 about the husband were not read."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AGS, RGS, 1505-01, 285",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "type": "register",
+   "date": "1505-01",
+   "method": "image"
+  }
+ }
+}

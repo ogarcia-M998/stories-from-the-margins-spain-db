@@ -1,0 +1,132 @@
+{
+ "schema": 3,
+ "batch": "rgs-benaojan-montejaque-1511-palabras-01",
+ "study": "moriscos",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "rgs-benaojan-montejaque-1511-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "source": "s1",
+   "page": "img 1-2",
+   "image_from": 1,
+   "image_to": 2,
+   "text": "Sepades que por parte del conçejo / e ofiçiales e omes buenos de la v(ill)a de Benauxan e Montexaca, que es de / doña Beatriz Pimentel, muger que fue de don Gra (García) de Toledo ya / defunto, me fue fecha rrelaçion por su petiçion [...] los vezinos desa dicha çiudad los maltra/tan y fatigan tanto que non osan salir de sus casas / con sus ganados, e que de dos años a esta parte les / han muerto en el término de Ronda y en el de Benauxan / veynte onbres [...] syendo ellos labradores / e gente llana [...] Dada en la çiudad de Sevilla a catorze días / del mes de junio de mill e quinientos e honze años.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-23",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "key": "l_b"
+  },
+  {
+   "source": "s1",
+   "page": "img 1-2",
+   "image_from": 1,
+   "image_to": 2,
+   "text": "Sepades que por parte del conçejo / e ofiçiales e omes buenos de la v(ill)a de Benauxan e Montexaca, que es de / doña Beatriz Pimentel, muger que fue de don Gra (García) de Toledo ya / defunto, me fue fecha rrelaçion por su petiçion [...] los vezinos desa dicha çiudad los maltra/tan y fatigan tanto que non osan salir de sus casas / con sus ganados, e que de dos años a esta parte les / han muerto en el término de Ronda y en el de Benauxan / veynte onbres [...] vos / mando que no vos entremetays a conosçer de los debates / e delitos que acaesçieren fuera de vuestra juredyçión [...] Dada en la çiudad de Sevilla a catorze días / del mes de junio de mill e quinientos e honze años.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-23",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "key": "l_o"
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-26c156a20de5",
+   "passage": "l_b",
+   "relation": "supports",
+   "reason": "The town «es de doña Beatriz Pimentel». 14 June 1511."
+  },
+  {
+   "claim": "H-f6ad6418ce37",
+   "passage": "l_b",
+   "relation": "supports",
+   "reason": "«Muger que fue de don García de Toledo ya defunto». 14 June 1511."
+  },
+  {
+   "claim": "H-c8fdbd3c063a",
+   "passage": "l_b",
+   "relation": "supports",
+   "reason": "«Veynte onbres» in two years, before 14 June 1511."
+  },
+  {
+   "claim": "H-6cf5565fb07f",
+   "passage": "l_b",
+   "relation": "supports",
+   "reason": "Twenty men were killed, says the town."
+  },
+  {
+   "claim": "H-c7a153f49ec3",
+   "passage": "l_b",
+   "relation": "supports",
+   "reason": "«Les han muerto [...] veynte onbres»: they were men of the town that complains."
+  },
+  {
+   "claim": "H-c6c5ba80f6a8",
+   "passage": "l_b",
+   "relation": "supports",
+   "reason": "The town complains of the killings and of the ill treatment."
+  },
+  {
+   "claim": "H-db3f3ab1d9e8",
+   "passage": "l_b",
+   "relation": "supports",
+   "reason": "«Labradores e gente llana» who do not dare to leave their houses with their cattle. 14 June 1511."
+  },
+  {
+   "claim": "H-320154479a2d",
+   "passage": "l_o",
+   "relation": "supports",
+   "reason": "The order to the corregidor of Ronda answers the petition about the killings and ill treatment."
+  },
+  {
+   "claim": "H-d6a71c21b21d",
+   "passage": "l_o",
+   "relation": "supports",
+   "reason": "The council of the town makes the petition."
+  },
+  {
+   "claim": "H-f93a63bb3273",
+   "passage": "l_o",
+   "relation": "supports",
+   "reason": "The petition says whose the town is."
+  },
+  {
+   "claim": "H-1c7a22232d4d",
+   "passage": "T-0a2079b8eacb",
+   "relation": "supports",
+   "reason": "«A cavsa que ellos defyenden sus términos» against Ronda they are ill treated, says the town."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "rgs-benaojan-montejaque-1511-palabras-01/report.md",
+   "not_copied": "The earlier copy gives its day."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AGS, RGS, 1511-06, 202",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "type": "royal_order",
+   "date": "1511-06-14",
+   "method": "image"
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "schema": 3,
+ "batch": "catalina-vaguer-zaragoza-1761-palabras-01",
+ "study": "inquisition",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "catalina-vaguer-zaragoza-1761-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_die",
+   "source": "s1",
+   "page": "img 2-3",
+   "text": "examinada d(ic)ha Cathalina en 26 de Sep(tiemb)re reconocio su memorial firmado por mano[?], y respondiendo à las preguntas, dijo avria 6 años aconsejaron à la dec(laran)te Dn. Diego Ronen[?] Alferez del regim(ien)to de Ybernia, y Dn. Ruperto Huells[?] then(ien)te del mismo regim(ien)to porq(ue) corria la dec(laran)te entonces con d(ic)ho Dn. Diego\n[...]\nq(ue) aviendo quedado embarazada por el trato, q(ue) tuvo con su amo el oficial",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "image_from": 2,
+   "image_to": 3
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-28182cf87317",
+   "passage": "T-567b1119120a",
+   "relation": "supports",
+   "reason": "\"Casada dos veces\"; she denounces herself on 23 January 1761"
+  },
+  {
+   "claim": "H-a200a31e46c3",
+   "passage": "T-567b1119120a",
+   "relation": "supports",
+   "reason": "\"Y contra Christian Marcos [...] Por Complice\""
+  },
+  {
+   "claim": "H-6c0c49d4c1ec",
+   "passage": "T-567b1119120a",
+   "relation": "supports",
+   "reason": "\"aviendo estado en Francia con dicho Clami\""
+  },
+  {
+   "claim": "H-152c1b1a98cf",
+   "passage": "T-eb2673bd09d6",
+   "relation": "supports",
+   "reason": "\"volvio à comparecer en Zaragoza à 22 de Septiembre\""
+  },
+  {
+   "claim": "H-01d325d9ac93",
+   "passage": "T-eb2673bd09d6",
+   "relation": "supports",
+   "reason": "Paper of 26 June 1757: \"por no saver escrivir dicho Clamis [...] el hecho una Cruz\""
+  },
+  {
+   "claim": "H-5ad21473651e",
+   "passage": "T-25fcac7a6fdc",
+   "relation": "supports",
+   "reason": "\"fue por miedo que la declarante le tenia, y amenazas, que la echaba\""
+  },
+  {
+   "claim": "H-568c84b4bee0",
+   "passage": "T-25fcac7a6fdc",
+   "relation": "supports",
+   "reason": "The child she expected: \"aviendo quedado embarazada por el trato, que tuvo con su amo el oficial\""
+  },
+  {
+   "claim": "H-e4d720fc0856",
+   "passage": "T-25fcac7a6fdc",
+   "relation": "supports",
+   "reason": "The unnamed woman at the wedding: \"la que la acompañaba, la dio un empujon\""
+  },
+  {
+   "claim": "H-ac39eeec3797",
+   "passage": "l_die",
+   "relation": "supports",
+   "reason": "\"corria la declarante entonces con dicho Dn. Diego\", six years before 1761"
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "catalina-vaguer-zaragoza-1761-palabras-01/report.md",
+   "not_copied": "What the earlier report did not copy. The document was not opened for this batch: the words were copied on this day from the earlier transcription."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AHN, Inquisición, 3732, Exp.385",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/1681940",
+   "type": "case_file",
+   "date": "1761",
+   "method": "image"
+  }
+ }
+}

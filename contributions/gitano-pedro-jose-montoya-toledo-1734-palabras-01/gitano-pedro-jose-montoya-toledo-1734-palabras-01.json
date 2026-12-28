@@ -1,0 +1,104 @@
+{
+ "schema": 3,
+ "batch": "gitano-pedro-jose-montoya-toledo-1734-palabras-01",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitano-pedro-jose-montoya-toledo-1734-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_cab",
+   "source": "s1",
+   "page": "img 1, f. 1r",
+   "text": "El fiscal del Trib.l de Toledo = Contra Pedro Joseph de Montoia nat.l de la Puebla de Al\nmoradiel de ofizio Esquilador y de profesion Gitano = p.r blasfemo heretical; biene botada en\nPlenario en la forma sig.te f. 88.\nA este R. se le formo causa p.r haverle delatado en 11 de Nobiem.re de 1734 Juan de Mo\nya Alcaide de la Carzel de la hermandad Vieja de d.ha Ciud.d de Toledo; y examina\ndos 8 de los muchos contextes q cito: p.r q los restantes consto hallarse en galeras\np.r testim.o dado p.r el Es.no de d.ho Juzgado, resulta q de los 9 testig.s todos maiores\nexcepto 2; los 8 son formales y [¿de?] contextes en haverle oido a este R. repetidas vezes las\nBlasfemias sig.tes",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ],
+   "image_from": 1,
+   "image_to": 1,
+   "folio": "1r"
+  },
+  {
+   "key": "l_pri",
+   "source": "s1",
+   "page": "img 1, f. 1r",
+   "text": "Contra Pedro Joseph de Montoia\n[...]\nen cuio estado se boto p.r el Trib.l [...] la prision de este R. en carzeles\nsecret.s con sequestro de bienes y q se le siguiese su causa hasta la difinitiba\nel q se confirmo p.r auto del Cons.o de 7. de febrero pasado de este a.o y execu\ntada la prision en 16. del mismo mes\n[...]\ny q creia q su compa\nñeros de Carzel (q todos eran mala canalla) le havrian delatado abultando sus\nd.hos a lo q tambien havrian conspirado el Alcaide y la Alcaidesa p.r lo q estos\ndeseaban echarle de la Carzel",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped",
+    "gap_unread"
+   ],
+   "image_from": 1,
+   "image_to": 1,
+   "folio": "1r"
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-02201ea1368d",
+   "passage": "l_cab",
+   "relation": "supports",
+   "reason": "\"de ofizio Esquilador y de profesion Gitano\""
+  },
+  {
+   "claim": "H-504183f02f8c",
+   "passage": "l_cab",
+   "relation": "supports",
+   "reason": "\"de ofizio Esquilador y de profesion Gitano\""
+  },
+  {
+   "claim": "H-9fa7d4264b30",
+   "passage": "l_cab",
+   "relation": "supports",
+   "reason": "\"por blasfemo heretical\"; reported on 11 November 1734"
+  },
+  {
+   "claim": "H-41b18485f348",
+   "passage": "l_cab",
+   "relation": "supports",
+   "reason": "Reported by the governor of the prison of the Hermandad Vieja of Toledo, \"8 de los muchos contextes\", his fellow prisoners"
+  },
+  {
+   "claim": "H-a685bfea4359",
+   "passage": "l_cab",
+   "relation": "supports",
+   "reason": "Reported by the governor of the prison of the Hermandad Vieja of Toledo, \"8 de los muchos contextes\", his fellow prisoners"
+  },
+  {
+   "claim": "H-cbfa3d3b601a",
+   "passage": "l_pri",
+   "relation": "supports",
+   "reason": "He believes that \"el Alcaide y la Alcaidesa\" plotted to have him reported"
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "gitano-pedro-jose-montoya-toledo-1734-palabras-01/report.md",
+   "not_copied": "The list of blasphemies on image 1 and the answers on images 2 and 3, read and not copied."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AHN, Inquisición, 3722, Exp.166",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3550179",
+   "type": "case_file",
+   "date": "1735",
+   "method": "image"
+  }
+ }
+}

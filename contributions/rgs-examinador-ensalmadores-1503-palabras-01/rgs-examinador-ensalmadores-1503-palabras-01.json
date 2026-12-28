@@ -1,0 +1,108 @@
+{
+ "schema": 3,
+ "batch": "rgs-examinador-ensalmadores-1503-palabras-01",
+ "study": "itinerants",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "rgs-examinador-ensalmadores-1503-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "source": "s1",
+   "page": "img 1-2",
+   "image_from": 1,
+   "image_to": 2,
+   "text": "Ju(an) G(uti)er(re)s de S[...] nos fiso rrel(açi)o(n) por su petiç(ion) disi(end)o q(ue) puede aver tres e q(ua)t(r)o meses poco mas o menos t(ien)po q(ue) vos [...] ydo a la çibdad de Segovia disi(end)o q(ue) llevavades poder de nos para examinar los ensalmad(or)es e saludad(or)es de n(uest)ros rreynos e disi(end)o q(ue)l ensalmava e curava alg(un)as p(er)sonas syn ser examinado [...] e dis q(ue) le llevastes de cohecho q(ua)t(r)o ducados e q(ue) le llevo otro ducado vno q(ue) se desia ser v(uest)ro fiscal [...] dada en la çibdad de Seg(ovi)a a veynte e tres dias de otub(r)e de myle e quinyent(o)s e tres años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "key": "l_a"
+  },
+  {
+   "source": "s1",
+   "page": "img 1-2",
+   "image_from": 1,
+   "image_to": 2,
+   "text": "a vos el liç(ençia)do [...] Ju(an) G(uti)er(re)s de S[...] nos fiso rrel(açi)o(n) por su petiç(ion) disi(end)o q(ue) puede aver tres e q(ua)t(r)o meses poco mas o menos t(ien)po q(ue) vos [...] ydo a la çibdad de Segovia disi(end)o q(ue) llevavades poder de nos para examinar los ensalmad(or)es e saludad(or)es de n(uest)ros rreynos e disi(end)o q(ue)l ensalmava e curava alg(un)as p(er)sonas syn ser examinado [...] e dis q(ue) le llevastes de cohecho q(ua)t(r)o ducados e q(ue) le llevo otro ducado vno q(ue) se desia ser v(uest)ro fiscal [...] fasta q(ua)t(r)o dias prim(er)os syguientes los q(ua)les vos damos e asynamos por todo plaso e t(ermin)o perentorio acabado vengades e parescades p(er)sonalmente ante nos en el n(uest)ro q(onsej)o a dar rrason como e de q(ue) manera lo suso d(ic)ho pasa [...] dada en la çibdad de Seg(ovi)a a veynte e tres dias de otub(r)e de myle e quinyent(o)s e tres años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "key": "l_c"
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-0ad3d006532e",
+   "passage": "l_a",
+   "relation": "supports",
+   "reason": "He said that he had power of the king and queen to examine «ensalmadores e saludadores», three or four months before October 1503."
+  },
+  {
+   "claim": "H-184cbbbc3a5b",
+   "passage": "l_a",
+   "relation": "supports",
+   "reason": "Another man «que se desia ser vuestro fiscal» took one ducat."
+  },
+  {
+   "claim": "H-cf7aaf2dfd67",
+   "passage": "l_a",
+   "relation": "supports",
+   "reason": "The petition says that he took four ducats «de cohecho»."
+  },
+  {
+   "claim": "H-fc71fb78d6e2",
+   "passage": "l_a",
+   "relation": "supports",
+   "reason": "The money was taken from the petitioner, who healed without having been examined."
+  },
+  {
+   "claim": "H-753e277ed977",
+   "passage": "l_c",
+   "relation": "supports",
+   "reason": "The council calls the licenciado because of the bribe that the petition tells."
+  },
+  {
+   "claim": "H-9037d4e674e9",
+   "passage": "l_c",
+   "relation": "supports",
+   "reason": "The licenciado must come in person within four days to give an account."
+  },
+  {
+   "claim": "H-ae2ba307a5f0",
+   "passage": "l_c",
+   "relation": "supports",
+   "reason": "The case begins with his petition."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "rgs-examinador-ensalmadores-1503-palabras-01/report.md",
+   "not_copied": "Formulas and signatures at the end are only partly copied."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AGS, RGS, 1503-10, 264",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "type": "case_file",
+   "date": "1503-10-23",
+   "method": "image"
+  }
+ }
+}

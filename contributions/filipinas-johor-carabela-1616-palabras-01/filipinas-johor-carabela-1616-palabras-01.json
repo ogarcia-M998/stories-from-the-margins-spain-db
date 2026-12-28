@@ -1,0 +1,91 @@
+{
+ "schema": 3,
+ "batch": "filipinas-johor-carabela-1616-palabras-01",
+ "study": "indies",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "filipinas-johor-carabela-1616-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_cap",
+   "source": "s1",
+   "page": "pp. 123-124",
+   "text": "(Brief van Steven van der Haghen aan Bewindhebbers der O. I. Compagnie, in d. 10 Maart 1616.)\n[...]\nHyerop hebben de voorsz. Orangkaijas ons aengedyent datter een Spaensch schip oft scheepken om den voorsz. houck aen eenen anderen hóuck genaempt Eandgaij ' gestrant was, daer van het volck tot 70 a 80 int getal , zoo witte als swarte , met het gesalveerde goet haer aen landt bij den voorsz. houck waren onthoudende.\n[...]\nWaerover wij andermael goet gevonden hebben , ontrent hondert man te landtwaerts daer naertoe te zeynden. omme den V3'andt op zijn onversyenst te bespringen ende te overvallen. Godt Almachtich heeft ons zonder eenige schade de victorye verleent, dye wg daervoor als mede voart voorgaende nyet genoeeh en connen bedancken, ende hebben becomen achtyen Bpaignarden, zeventyen Indyaensche vrouwen , ende tasschen de 50 a 60 swarten , met eenige dreggens. Dese Caravelle was van ontrent vyffentwintich lasten, quam nyt de Manillas",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "ocr_raw",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "l_gal",
+   "source": "s1",
+   "page": "pp. 129-130",
+   "text": "hebben verstaen van eenen gevangen Spaenschen capiteyn genoemt Juan Gallego de Missia, dye op een vande vgff carvellen * sP 1613 hyer int landt is gecomen , dat de vaert tusschen de Philippinen ende Noua Hispania zal aff wesen, ende datter jaerlicx van Sevilien zullen comen zes oft acht Galioenen dye de gecochte Chinese goederen in Spaignen zullen brengen ende faciliteren de voyage van Spaignen tot de Philippinen seer\n[...]\nOpte rede voor Jacatra den Xen Martij anno XVJc ende zestyen.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "ocr_raw",
+    "gap_skipped"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-7c21adcd7d60",
+   "passage": "l_cap",
+   "relation": "supports",
+   "reason": "«Zeventyen Indyaensche vrouwen» are taken."
+  },
+  {
+   "claim": "H-a7d6ce32b453",
+   "passage": "l_cap",
+   "relation": "supports",
+   "reason": "«Tasschen de 50 a 60 swarten» are taken."
+  },
+  {
+   "claim": "H-df8351b0e739",
+   "passage": "l_cap",
+   "relation": "supports",
+   "reason": "«Achtyen Bpaignarden» (eighteen Spaniards) are taken."
+  },
+  {
+   "claim": "H-42266322e37d",
+   "passage": "l_cap",
+   "relation": "supports",
+   "reason": "The letter that tells the capture is of Steven van der Haghen, who sent the hundred men."
+  },
+  {
+   "claim": "H-c1ba11cd0608",
+   "passage": "l_gal",
+   "relation": "supports",
+   "reason": "«Hebben verstaen van eenen gevangen Spaenschen capiteyn genoemt Juan Gallego de Missia»: the ships that will come each year from Seville. The letter is dated 10 March 1616."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "filipinas-johor-carabela-1616-palabras-01/report.md",
+   "not_copied": "The letter was read from page 120 to page 130. The page image was not seen."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "id": "F-f0de5a7df0ca",
+   "shelfmark": "P. A. Tiele, De Opkomst van het Nederlandsch gezag in Oost-Indië (1886)",
+   "type": "book",
+   "method": "ocr"
+  }
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "schema": 3,
+ "batch": "pedro-de-soto-gitano-arevalo-1573-1574-palabras-01",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "pedro-de-soto-gitano-arevalo-1573-1574-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_acu",
+   "source": "s1",
+   "page": "img 2",
+   "text": "a veinte y tres dias del mes de juni[o] de mjll e qui(nient)os\ny setenta E tres a(ñ)os [...]\n[...]\n[...] pedro de soto xita\nno y a otros sus consortes diz(iend)o [...] q(ue) teniendo En\nsu cassa por suyo E como suyo a domingo Esclabo\nEl [...] le hurtaba [...] mucha cantidad\nde [...] capas y Espadas y otras\ncossas y El d(ic)ho p(edr)o de soto y los otros sus",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "image_from": 2,
+   "image_to": 2
+  },
+  {
+   "key": "l_ayu",
+   "source": "s1",
+   "page": "img 3",
+   "text": "consortes le davan fabor E ayuda para\n[...] hurtar",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "image_from": 3,
+   "image_to": 3
+  },
+  {
+   "key": "l_gal",
+   "source": "s1",
+   "page": "img 3",
+   "text": "fallo\natento los autos E meritos deste\nproçesso q(ue) por la culpa que\nrresulta contra El d(ic)ho p(edr)o de soto xitano\nle debo de condenar E condeno a que desta\ncarçel donde Esta sea llebado a las\ngaleras de su mag(estad) En las quales\nsirba al rremo sin sueldo por t(iem)po\ny Espaçio de quatro a(ñ)os",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ],
+   "image_from": 3,
+   "image_to": 3
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-ffc070e780db",
+   "passage": "l_acu",
+   "relation": "supports",
+   "reason": "Accused on 23 June 1573, with others, about what the slave Domingo stole."
+  },
+  {
+   "claim": "H-ffc070e780db",
+   "passage": "l_ayu",
+   "relation": "supports",
+   "reason": "«le davan fabor E ayuda»."
+  },
+  {
+   "claim": "H-0bfcf20da7e0",
+   "passage": "l_gal",
+   "relation": "supports",
+   "reason": "Condemned to four years in the galleys; he is in the prison of the town."
+  },
+  {
+   "claim": "H-f875b683d4a2",
+   "passage": "l_gal",
+   "relation": "supports",
+   "reason": "Condemned to four years in the galleys; he is in the prison of the town."
+  },
+  {
+   "claim": "H-0a6b66ab642f",
+   "passage": "l_gal",
+   "relation": "supports",
+   "reason": "The sentence of the corregidor in this same case."
+  },
+  {
+   "claim": "H-0a6b66ab642f",
+   "passage": "T-0cce7e82c348",
+   "relation": "supports",
+   "reason": "The whole case, as the archive describes it."
+  },
+  {
+   "claim": "H-df2e14b8fdbd",
+   "passage": "T-0cce7e82c348",
+   "relation": "supports",
+   "reason": "The whole case, as the archive describes it."
+  },
+  {
+   "claim": "H-df2e14b8fdbd",
+   "passage": "l_acu",
+   "relation": "supports",
+   "reason": "The accusation that opens it."
+  },
+  {
+   "claim": "H-f98801419bf2",
+   "passage": "T-3b26e1120713",
+   "relation": "supports",
+   "reason": "The hundred lashes, in the sentence of Valladolid."
+  },
+  {
+   "claim": "H-f875b683d4a2",
+   "passage": "l_acu",
+   "relation": "supports",
+   "reason": "The date in the same document."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "pedro-de-soto-gitano-arevalo-1573-1574-palabras-01/report.md",
+   "not_copied": "Large parts of images 2 to 5, in a very quick hand, were not read."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1282,7",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4741042",
+   "type": "case_file",
+   "date": "1574-02",
+   "method": "image"
+  }
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "schema": 3,
+ "batch": "napolitanos-presos-orihuela-1686-palabras-01",
+ "study": "itinerants",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "napolitanos-presos-orihuela-1686-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_rey",
+   "source": "s1",
+   "page": "img 1",
+   "text": "El Rey\nIll.e Conde de Cifuentes Marq.s de Alconchel\nPrimo mi lugart.e y Cap.n Gral. Los Ministros\nde fronteras y Armadas en Cartagena me han\ndado quenta de que vos les haueis escrito ser\nnecessaria la identidad de los hombres presos\nque estan en orihuela con personas que los co\nnoscan para que la Justicia de esse Reyno los\nentregue, y todas las noticias que hubiere dado\nel Marq.s del Carpio de los Bandidos Napoli\ntanos, sus delictos y condenaciones, y si se exe\ncutò en virtud de sentencia, o, por la potestad\npolitica, o, economica por obligar los fue\nros à todas estas circunstancias, diciendo aquellos\nMinistros que no hay alli quien pueda co\nnocer si los referidos presos son de los Bandidos\nfugitiuos, sino solo sus compañeros que estan\nen las Galeras, y que hasta nueba orden no pue\nden hazer mas q.e remitir copias auctorizadas\nde todos los despachos que les embio el Marques\ndel Carpio. Y si bien enterado dello he mandado\nse de orden al Duque de Veraguas para lo de la\nIdentidad. He resuelto encargar y mandaros\n(como lo hago) que constando de la identidad\ndestos presos faciliteis lo posible los demas\nrequisitos que escriuisteis a los d.hos Ministros de",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ],
+   "image_from": 1,
+   "image_to": 1
+  },
+  {
+   "key": "l_car",
+   "source": "s1",
+   "page": "img 11-14",
+   "text": "los pressos, que hai en la Ciudad de Orihuela pues no consta, q(ue) sean los Vandidos Napolitanos, que embio el Marques del Carpio para Orán\n[...]\nla Remission, y con las condiciones expres\nsadas. guarde Dios la C. R. P.\nde V. Mag.d como la christiandad ha\nmenester. R.l de Valencia, y nou.re 26\nde 1686.\nEl Conde de Cifuentes\nAlferez Mayor",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "image_from": 11,
+   "image_to": 14
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-a17eeb1a487b",
+   "passage": "l_rey",
+   "relation": "supports",
+   "reason": "The king writes to the Count of Cifuentes, Marquis of Alconchel, \"mi lugarteniente y Capitan General\" of \"esse Reyno\": the office of the viceroy"
+  },
+  {
+   "claim": "H-15ca0bfc9ab7",
+   "passage": "l_car",
+   "relation": "supports",
+   "reason": "The letter of 26 November 1686 from the palace of Valencia is signed \"El Conde de Cifuentes\""
+  },
+  {
+   "claim": "H-081329284715",
+   "passage": "T-25ccaf7a0a1a",
+   "relation": "supports",
+   "reason": "\"entregandose al Capitan General, de las Galeras Duque de Veraguas\""
+  },
+  {
+   "claim": "H-27ee6ab3b4be",
+   "passage": "T-25ccaf7a0a1a",
+   "relation": "supports",
+   "reason": "\"los pressos, que hai en la Ciudad de Orihuela\": he does not hand them over without knowing who they are"
+  },
+  {
+   "claim": "H-3de7f28c135d",
+   "passage": "T-25ccaf7a0a1a",
+   "relation": "supports",
+   "reason": "\"los Vandidos Napolitanos, que embio el Marques del Carpio para Orán\""
+  },
+  {
+   "claim": "H-c71440324f85",
+   "passage": "T-25ccaf7a0a1a",
+   "relation": "supports",
+   "reason": "\"los Vandidos Napolitanos, que embio el Marques del Carpio para Orán\""
+  },
+  {
+   "claim": "H-ceee5dbb4e1c",
+   "passage": "T-2032edbae69b",
+   "relation": "supports",
+   "reason": "\"Executese la entrega destos Vandidos\""
+  },
+  {
+   "claim": "H-1d2cc1cd743e",
+   "passage": "T-2032edbae69b",
+   "relation": "supports",
+   "reason": "The king agrees \"en la forma que proponen el Virrey y la Audiencia\""
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "napolitanos-presos-orihuela-1686-palabras-01/report.md",
+   "not_copied": "Images 2, 12, 13, 15 to 23 and 25 to 35 were not copied."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "ACA, Consejo de Aragón, Legajos, 0585, nº 026",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2662874",
+   "type": "case_file",
+   "date": "1686",
+   "method": "image"
+  }
+ }
+}

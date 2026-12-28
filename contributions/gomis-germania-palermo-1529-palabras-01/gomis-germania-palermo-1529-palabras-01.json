@@ -1,0 +1,80 @@
+{
+ "schema": 3,
+ "batch": "gomis-germania-palermo-1529-palabras-01",
+ "study": "several",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gomis-germania-palermo-1529-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_gom",
+   "source": "s1",
+   "page": "img 221-222, ff. 109v-110r",
+   "text": "francisci gomis\nDon Carlos etc. al Spectable noble magnifico y amat Conse\nller loctinent y capitan gen(e)r(a)l en lo predit n(ost)re regne de mallor\nques Salut y dilectio per part d(e)n francesc gomis de aquexa\nCiutat nos es esta feta relacio que Jatsesia ell en les populars\nsedicions y germania que es esta los anys passats en aq(ue)\nix regne no haverse adherit ab los agermanats ne hage\nentreuengut en les Insolencies violencies y robos p(er) aq(ue)lls\np(er)petrats [...] pochs mesos apres que la dita Comocio y se\ndicio popullar fon comoguda / ell se parti de aqueixe\nregne y tant quant dura la dita germania estigue en\nla Ciutad de palerm del n(ost)re regne de Sicilia / en lo q(u)al\ncarrega bona suma de forments p(er) subuencio de n(ost)re re\nal exercit\n[...]\nessent don miquel de gurrea loctinent y Capitan gen(e)r(a)l\nn(ost)ro en aqueixe regne p(er) sinistres Informacions Condem\nna lo dit gomis ~~preten y reputa esser immolta~~ en pagar\na la regia Cort p(er) subuencio y ayuda deles despeses\nen trenta liures de aqueixa moneda\n[...] // [...] y perço nos ha fet suplicar\n[...]\nvos diem cometem y manam\n[...]\nal dit Suplicant breu y expedit com\npliment de Justicia li ministreu\n[...]\nDat(a) en la n(ost)ra\nCiutat de Barcelona / a nou del mes de Junij del any dela\nnatiuitat de n(ost)re senyor mil Cinccents vint y nou",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "image_from": 221,
+   "image_to": 222
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-523b9b93580a",
+   "passage": "l_gom",
+   "relation": "supports",
+   "reason": "\"no haverse adherit ab los agermanats\", as Gomis says; the words were checked on the image"
+  },
+  {
+   "claim": "H-85a2c40dc918",
+   "passage": "l_gom",
+   "relation": "supports",
+   "reason": "\"nos ha fet suplicar\"; \"Don Carlos etc. [...] vos diem cometem y manam\", 9 June 1529"
+  },
+  {
+   "claim": "H-9b229c204d22",
+   "passage": "l_gom",
+   "relation": "supports",
+   "reason": "\"nos ha fet suplicar\"; \"Don Carlos etc. [...] vos diem cometem y manam\", 9 June 1529"
+  },
+  {
+   "claim": "H-d4db16e0c4af",
+   "passage": "l_gom",
+   "relation": "supports",
+   "reason": "\"francesc gomis de aquexa Ciutat\", to the lieutenant of the kingdom of Mallorca"
+  },
+  {
+   "claim": "H-f6a5af53d6c3",
+   "passage": "l_gom",
+   "relation": "supports",
+   "reason": "\"essent don miquel de gurrea loctinent y Capitan gen(e)r(a)l\""
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "gomis-germania-palermo-1529-palabras-01/report.md",
+   "not_copied": "Nothing of this letter that bears on the statements. The other letters of the register were not opened."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "ACA, Cancillería, reg. 3906",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2311125",
+   "type": "letter",
+   "date": "1530..1537",
+   "method": "image"
+  }
+ }
+}

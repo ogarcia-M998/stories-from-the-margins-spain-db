@@ -1,0 +1,80 @@
+{
+ "schema": 3,
+ "batch": "rgs-francisco-negro-palos-1511-palabras-01",
+ "study": "enslaved",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "rgs-francisco-negro-palos-1511-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "source": "s1",
+   "page": "img 1",
+   "image_from": 1,
+   "image_to": 1,
+   "text": "R.G.S. 1511-5-210 [pencil mark of the archive] [...] Fran(cis)co negro esclavo q(ue) fue de Juan Arias ya defunto v(ezin)o q(ue) fue de esa d(ic)ha villa demandante de la vna p(ar)te e los heredes del d(ic)ho Juan Arias rreos e defendientes de la otra sobre rrason de la libertad del d(ic)ho Fran(cis)co negro",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "key": "l_n"
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-0b15ac9b0357",
+   "passage": "l_n",
+   "relation": "supports",
+   "reason": "«Juan Arias ya defunto». The month is only in the pencil mark of the archive."
+  },
+  {
+   "claim": "H-1dd70f7e87ae",
+   "passage": "l_n",
+   "relation": "supports",
+   "reason": "Francisco is «demandante» in the lawsuit about his freedom. The month is only in the pencil mark of the archive."
+  },
+  {
+   "claim": "H-36a33f466996",
+   "passage": "l_n",
+   "relation": "supports",
+   "reason": "He is called «Francisco negro». The month is only in the pencil mark of the archive."
+  },
+  {
+   "claim": "H-935ebf1ddb06",
+   "passage": "l_n",
+   "relation": "supports",
+   "reason": "The lawsuit is against the heirs of Juan Arias. The month is only in the pencil mark of the archive."
+  },
+  {
+   "claim": "H-d64f773a5725",
+   "passage": "l_n",
+   "relation": "supports",
+   "reason": "«Esclavo que fue de Juan Arias». The month is only in the pencil mark of the archive."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "rgs-francisco-negro-palos-1511-palabras-01/report.md",
+   "not_copied": "The lower halves of images 2 and 3 were not read, and image 4 could not be shown. The date of the letter was not seen."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AGS, RGS, 1511-05, 210",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "type": "letter",
+   "date": "1511-05",
+   "method": "image"
+  }
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "schema": 3,
+ "batch": "rodrigo-de-sosa-de-fez-1522-palabras-01",
+ "study": "enslaved",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "rodrigo-de-sosa-de-fez-1522-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_sos",
+   "source": "s1",
+   "page": "img 702-703, f. 349",
+   "text": "li(cencia)do fran(cis)co de vargas. n(uest)ro thesorero e del n(uest)ro cons(ej)o. sabed q(ue) yo por una mi çe(dula)\nfirmada de los mis governadores destos Reynos. mande a sancho m(art)i(ne)s de\nleyba asystente de la çibdad de sevilla q(ue) de los m(a)r(avedi)s perteneçientes a\nmi camara e fisco en la dicha çibdad de sevilla. Rescatase una esclava q(ue)\ntenya el Jurado gaspar rramirez v(ezin)o de la dicha çibdad por treynta mill m(a)r(avedi)s e la\ndiese por muger a Rodrigo de sosa xpiano nuevo de moro por q(ue) yo avya\nsydo ynformado q(ue) syendo hijo de un moro honbre [...] natural de la\nçibdad de fez. espirando en el la gracia del espiritu santo. se avya salido de casa\nde su padre por se tornar xpiano como lo hizo. e sacado consygo\ndos cativos xpianos q(ue) estavan en casa del dicho su padre e el queria\ntomar por muger la dicha esclava e agora por parte del dicho Rodrigo de\nsosa me es fecha relaçion q(ue) la dicha esclava con q(ui)en asy se avya\nde casar es falleçida desta presente vida [...]",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "image_from": 702,
+   "image_to": 703,
+   "folio": "349"
+  },
+  {
+   "key": "l_fec",
+   "source": "s1",
+   "page": "img 703",
+   "text": "[...] a mi camara e fisco deys e pagueys\nal d(ic)ho Rodrigo de sosa o a q(ui)en su poder oviere los d(ic)hos\ntreynta mill m(a)r(avedi)s [...] fecha en [¿bitoria?] a çinco dias de\n[¿henero?] de mill e quini(ent)os e veynte e dos años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "image_from": 703,
+   "image_to": 703
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-d51ea8b801a6",
+   "passage": "l_sos",
+   "relation": "supports",
+   "reason": "The order to free the slave for 30,000 maravedís and marry her to him, and the news that she died."
+  },
+  {
+   "claim": "H-d51ea8b801a6",
+   "passage": "l_fec",
+   "relation": "supports",
+   "reason": "The date of the order, 1522."
+  },
+  {
+   "claim": "H-deb485c7d893",
+   "passage": "l_fec",
+   "relation": "supports",
+   "reason": "The date of the order, 1522."
+  },
+  {
+   "claim": "H-deb485c7d893",
+   "passage": "l_sos",
+   "relation": "supports",
+   "reason": "The order says that she has died."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "rodrigo-de-sosa-de-fez-1522-palabras-01/report.md",
+   "not_copied": "The lines on how the money was to be paid were left out: the hand is hard and some words are not sure. The rest of the book was not opened."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AGS, CCA, CED, 54",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5313039",
+   "type": "letter",
+   "date": "1522",
+   "method": "image"
+  }
+ }
+}

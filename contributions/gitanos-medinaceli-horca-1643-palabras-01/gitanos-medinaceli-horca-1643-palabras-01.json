@@ -1,0 +1,93 @@
+{
+ "schema": 3,
+ "batch": "gitanos-medinaceli-horca-1643-palabras-01",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitanos-medinaceli-horca-1643-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_jun",
+   "source": "s1",
+   "page": "img 2-3",
+   "text": "En el pleito que es entre partes, de la una, el promotor fiscal, actor acusante, y de la otra, reos acusados, Francisco de Mendoza, Sebastian de Albarado, Juan de Nicolas y Domingo de Mendoça, zitanos bagantes, sobre los hurtos y rrobos deduzidos en estos autos [...] y vista etcetera.\n[...]\ndada y pronunciada en la ciudad de Valladolid a diez de março de este presente [sic] año de seiscientos y quarenta y tres",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped",
+    "gap_not_explained"
+   ],
+   "image_from": 2,
+   "image_to": 3
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-8275ee55cb28",
+   "passage": "l_jun",
+   "relation": "supports",
+   "reason": "The four are \"reos acusados\" together \"sobre los hurtos y rrobos deduzidos en estos autos\"; judged again in Valladolid on 10 March 1643"
+  },
+  {
+   "claim": "H-9c7ecee9eeb6",
+   "passage": "l_jun",
+   "relation": "supports",
+   "reason": "The four are \"reos acusados\" together \"sobre los hurtos y rrobos deduzidos en estos autos\"; judged again in Valladolid on 10 March 1643"
+  },
+  {
+   "claim": "H-cb471e430475",
+   "passage": "l_jun",
+   "relation": "supports",
+   "reason": "The four are \"reos acusados\" together \"sobre los hurtos y rrobos deduzidos en estos autos\"; judged again in Valladolid on 10 March 1643"
+  },
+  {
+   "claim": "H-d1e43d3e23bf",
+   "passage": "l_jun",
+   "relation": "supports",
+   "reason": "The four are \"reos acusados\" together \"sobre los hurtos y rrobos deduzidos en estos autos\"; judged again in Valladolid on 10 March 1643"
+  },
+  {
+   "claim": "H-d3067e40cb2f",
+   "passage": "l_jun",
+   "relation": "supports",
+   "reason": "The four are \"reos acusados\" together \"sobre los hurtos y rrobos deduzidos en estos autos\"; judged again in Valladolid on 10 March 1643"
+  },
+  {
+   "claim": "H-eac772a443fc",
+   "passage": "l_jun",
+   "relation": "supports",
+   "reason": "The four are \"reos acusados\" together \"sobre los hurtos y rrobos deduzidos en estos autos\"; judged again in Valladolid on 10 March 1643"
+  },
+  {
+   "claim": "H-09bd1bda3d9d",
+   "passage": "T-a63cebf3ab5b",
+   "relation": "supports",
+   "reason": "Valladolid judges \"la dicha sentencia\" of \"el dicho alcalde mayor\", and changes it"
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "gitanos-medinaceli-horca-1643-palabras-01/report.md",
+   "not_copied": "What the earlier transcription did not copy. The document was not opened for this batch: the words were copied on this day from the earlier transcription."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "Valladolid, Archivo de la Real Chancillería, REGISTRO DE EJECUTORIAS, CAJA 2732, 12",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5751677",
+   "type": "case_file",
+   "date": "1644-06",
+   "method": "image"
+  }
+ }
+}

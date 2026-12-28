@@ -1,0 +1,208 @@
+{
+ "schema": 3,
+ "batch": "marineros-de-dieppe-1555-palabras-01",
+ "study": "wars",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "marineros-de-dieppe-1555-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_cub",
+   "source": "s1",
+   "page": "img 1",
+   "text": "Sevilla: Año de 1555. Declaracion tomada á quatro Franceses, de los Catorce que embió presos el Duque de Medina sidonia á los Jueces de la Casa de la Contratacion de Sevilla, por haver tomado tierra en las Costas de Andalucia de resultas de una tormenta en que naufragó el Navio en que venian",
+   "words_by": "archive_staff",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ],
+   "image_from": 1,
+   "image_to": 1
+  },
+  {
+   "key": "l_jur",
+   "source": "s1",
+   "page": "img 3",
+   "text": "En la muy noble e muy leal çib\ndad de sevilla sabado nuebe\ndias del mes de hebrero [...]\nmill e qui(niento)s e çinquenta [e çinco] años\nlos muy mag(nifi)cos señores Juezes ofiçia\nles desta casa de la contrataçi(o)n [...] a niculao cordiel\nfrances uno de los catorze franceses\nde los catorze que enbio a esta casa\nel duque de medina y estando antellos\ny presente juntamente con ochoa de\nAlbolancho y rroberto burdete yn\nterpetres que tomaron para hazer\npreguntas al dicho niculao cordiel\ny a los otros franceses tomaron y rre\nçibieron juramento del dicho niculao\ncordiel frances en forma de d(e)r(ech)o",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped",
+    "gap_damaged"
+   ],
+   "image_from": 3,
+   "image_to": 3
+  },
+  {
+   "key": "l_nic",
+   "source": "s1",
+   "page": "img 4",
+   "text": "fuele preguntado al dicho niculao\ncordiel frances que de donde es na\ntural y que ofiçio tiene dixo que es na\ntural de la villa de diepa y es mari\nnero",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ],
+   "image_from": 4,
+   "image_to": 4
+  },
+  {
+   "key": "l_jua",
+   "source": "s1",
+   "page": "img 8",
+   "text": "E luego fue rreçebido juramento\nde juan [¿senor?] frances en forma de\nd(e)r(ech)o [...] e por los dichos ynterpetres\nle fueron fechas las preguntas sigui\nentes [...] dixo\nque es marinero e natural de la villa de\ndiepa y que a tres meses que salieron\nde la villa de diepa",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "image_from": 8,
+   "image_to": 8
+  },
+  {
+   "key": "l_adr",
+   "source": "s1",
+   "page": "img 9",
+   "text": "que venia por capitan dellos A\ndrian deconte que hera el que traya la\nvandera",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ],
+   "image_from": 9,
+   "image_to": 9
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-9345cb850eb9",
+   "passage": "l_jur",
+   "relation": "supports",
+   "reason": "Both are taken as interpreters for the questions of 9 February 1555."
+  },
+  {
+   "claim": "H-59eee7abd394",
+   "passage": "l_jur",
+   "relation": "supports",
+   "reason": "Both are taken as interpreters for the questions of 9 February 1555."
+  },
+  {
+   "claim": "H-adb898f3d960",
+   "passage": "l_jur",
+   "relation": "supports",
+   "reason": "The judges take his oath and question him, one of the fourteen Frenchmen sent by the duke."
+  },
+  {
+   "claim": "H-c814a39f2b4f",
+   "passage": "l_nic",
+   "relation": "supports",
+   "reason": "He says that he is a sailor."
+  },
+  {
+   "claim": "H-c814a39f2b4f",
+   "passage": "l_jur",
+   "relation": "supports",
+   "reason": "Gives the day and year of his answers."
+  },
+  {
+   "claim": "H-b5825e3c45b4",
+   "passage": "l_cub",
+   "relation": "supports",
+   "reason": "The cover, written by a later archivist, says that the duke sent the fourteen as prisoners."
+  },
+  {
+   "claim": "H-b5825e3c45b4",
+   "passage": "l_jur",
+   "relation": "supports",
+   "reason": "Names him as one of the fourteen, on 9 February 1555."
+  },
+  {
+   "claim": "H-74dc57db7705",
+   "passage": "l_cub",
+   "relation": "supports",
+   "reason": "The cover says that the four who were questioned came from the fourteen sent as prisoners."
+  },
+  {
+   "claim": "H-74dc57db7705",
+   "passage": "l_jua",
+   "relation": "supports",
+   "reason": "He is one of the Frenchmen questioned."
+  },
+  {
+   "claim": "H-74dc57db7705",
+   "passage": "l_jur",
+   "relation": "supports",
+   "reason": "Gives the day and year of the questions."
+  },
+  {
+   "claim": "H-62c98840806a",
+   "passage": "l_jua",
+   "relation": "supports",
+   "reason": "He says that he is a sailor."
+  },
+  {
+   "claim": "H-62c98840806a",
+   "passage": "l_jur",
+   "relation": "supports",
+   "reason": "Gives the day and year of the questions."
+  },
+  {
+   "claim": "H-c61c651903ea",
+   "passage": "l_jua",
+   "relation": "supports",
+   "reason": "His oath and the questions put to him."
+  },
+  {
+   "claim": "H-34ad0db49a5b",
+   "passage": "l_adr",
+   "relation": "supports",
+   "reason": "One of the men questioned names him as the captain of the ships."
+  },
+  {
+   "claim": "H-1faf5244fcd3",
+   "passage": "T-9e211636f458",
+   "relation": "supports",
+   "reason": "Nicolao Cordiel tells how he and his companions ran aground at Conil with the boat that they had taken."
+  },
+  {
+   "claim": "H-8f20e4e3179e",
+   "passage": "T-9e211636f458",
+   "relation": "supports",
+   "reason": "Nicolao Cordiel tells how he and his companions ran aground at Conil with the boat that they had taken."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "marineros-de-dieppe-1555-palabras-01/report.md",
+   "not_copied": "Images 2, 11 and 12 were not opened, and only the top of image 5 was read."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AGI, JUSTICIA, 1160, N.5, R.1",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/93526",
+   "type": "case_file",
+   "date": "1555-02-09",
+   "method": "image"
+  }
+ }
+}

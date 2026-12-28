@@ -1,0 +1,108 @@
+{
+ "schema": 3,
+ "batch": "rgs-mari-diez-coria-1514-palabras-01",
+ "study": "medicine",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "rgs-mari-diez-coria-1514-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "source": "s1",
+   "page": "img 1-4",
+   "image_from": 1,
+   "image_to": 4,
+   "text": "Mari Diez monja p(ro)fesa de la horden de Sanbenito me hizo rrelaçion por su petiçion [...] de monjas en la çibdad de Coria las q(ua)l a cavsa de çierta pestilençia e de otras cosas se avia despoblado de las d(ic)has monjas hasta tanto q(ue) no avia quedado syno ella sola [...] paçificamente en la d(ic)ha casa de syete e ocho años a esta parte syrviendo a Dios n(uest)ro señor en su abito de oservançia podia aver diez dias q(ue) avian ydo a la d(ic)ha casa Alonso de Aguilar pertiguero de la d(ic)ha yglesia [...] moços de coro de la d(ic)ha yglesia con otros muchos fasta veynte honbres e q(ue) entraro(n) en el d(ic)ho monest(eri)o donde ella estava con mucho rroydo e alboroto dandose favor los vnos a los otros e la tomaro(n) por fuerça e contra su voluntad e la sacaron arrastrando del d(ic)ho monest(eri)o e la echaro(n) fuera [...] dada en Valla(doli)d a diez e seys dias del mes de setienbre de myl e q(uinient)os e catorze años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "key": "l_m"
+  },
+  {
+   "source": "s1",
+   "page": "img 2-4",
+   "image_from": 2,
+   "image_to": 4,
+   "text": "los d(ic)hos sus partes proveyan en la d(ic)ha hermita cada q(ua)ndo q(ue) hera menester de vna muger q(ue) toviese ella para la barrer e ençender vna lanpara e q(ue) estava ella syn aver en la d(ic)ha hermita horden de San Benito [...] los d(ic)hos sus partes tenian facultad de los poner e tirar [...] e q(ue) sy en q(ui)tar la d(ic)ha Mari Diaz de la d(ic)ha hermita lo avian podido faser [...] dada en Valla(doli)d a diez e seys dias del mes de setienbre de myl e q(uinient)os e catorze años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "key": "l_h"
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-59f489bc2fa3",
+   "passage": "l_m",
+   "relation": "supports",
+   "reason": "She had lived seven or eight years in the house of nuns «en la çibdad de Coria». September 1514."
+  },
+  {
+   "claim": "H-900ee0177ea1",
+   "passage": "l_m",
+   "relation": "supports",
+   "reason": "«Fasta veynte honbres»."
+  },
+  {
+   "claim": "H-9c064a3a98f4",
+   "passage": "l_m",
+   "relation": "supports",
+   "reason": "She says that she was taken by force and dragged out."
+  },
+  {
+   "claim": "H-ca2997761d4b",
+   "passage": "l_m",
+   "relation": "supports",
+   "reason": "She names the pertiguero of the cathedral and choir boys among them."
+  },
+  {
+   "claim": "H-d21c78b5f8b3",
+   "passage": "l_m",
+   "relation": "supports",
+   "reason": "She calls herself «monja profesa de la horden de Sanbenito». The cathedral chapter denies it."
+  },
+  {
+   "claim": "H-ddecd2ac07d9",
+   "passage": "l_m",
+   "relation": "supports",
+   "reason": "She calls herself «monja profesa de la horden de Sanbenito». The cathedral chapter denies it."
+  },
+  {
+   "claim": "H-93e2e8ea93fa",
+   "passage": "l_h",
+   "relation": "supports",
+   "reason": "The cathedral chapter says that it kept a woman in the hermitage to sweep it and light a lamp, and that it could put Mari Díez out of it."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "rgs-mari-diez-coria-1514-palabras-01/report.md",
+   "not_copied": "Several names of the men, and the lower half of image 3, were not read."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AGS, RGS, 1514-09, 786",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "type": "royal_order",
+   "date": "1514-09",
+   "method": "image"
+  }
+ }
+}

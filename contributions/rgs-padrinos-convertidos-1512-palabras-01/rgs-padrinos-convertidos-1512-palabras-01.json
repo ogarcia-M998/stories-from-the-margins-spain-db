@@ -1,0 +1,117 @@
+{
+ "schema": 3,
+ "batch": "rgs-padrinos-convertidos-1512-palabras-01",
+ "study": "conversos_lepers",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "rgs-padrinos-convertidos-1512-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "source": "s1",
+   "page": "img 1",
+   "image_from": 1,
+   "image_to": 1,
+   "text": "mando e defiendo firme mente q(ue) de aquy adelante los padrinos e madrinas [...] de los d(ic)hos nueva mente convertidos tomaren p(ar)a los bautismos de sus hijos e parientes e hermanos e p(ar)a sus casamientos sean xpianos viejos e q(ue) no lo pueda ser ningund nueva mente convertido de moro ny de Judio",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "key": "l_r"
+  },
+  {
+   "source": "s1",
+   "page": "img 2",
+   "image_from": 2,
+   "image_to": 2,
+   "text": "E agora Ju(an) lorenço en nonbre de los nueva mente convertidos [de ju-, añadido volado] dios del d(ic)ho Reyno de granada me fizo Relaçion q(ue) me suplicavan e pedian por m(erce)d mandase ver la d(ic)ha mi c(art)a e declarar sy la proybiçion en la d(ic)ha mi c(art)a contenida avia de ser perpetua o tenporal",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ],
+   "key": "l_s"
+  },
+  {
+   "source": "s1",
+   "page": "img 1-2",
+   "image_from": 1,
+   "image_to": 2,
+   "text": "de los d(ic)hos nueva mente convertidos tomaren p(ar)a los bautismos de sus hijos e parientes e hermanos e p(ar)a sus casamientos sean xpianos viejos e q(ue) no lo pueda ser ningund nueva mente convertido de moro ny de Judio [...] E agora Ju(an) lorenço en nonbre de los nueva mente convertidos [de ju-, añadido volado] dios del d(ic)ho Reyno de granada me fizo Relaçion q(ue) me suplicavan e pedian por m(erce)d mandase ver la d(ic)ha mi c(art)a e declarar sy la proybiçion en la d(ic)ha mi c(art)a contenida avia de ser perpetua o tenporal [...] declaro e mando q(ue) de aqui adelante los d(ic)hos xpianos nueva mente convertidos de Judios e sus mugeres puedan ser e sean padrinos e madrinas de las bodas e casamientos de los xpianos viejos e de sus fijos [...] dada en la çibdad de burgos a xxix de mayo de JUdxij años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "key": "l_t"
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-b3b42fa06d04",
+   "passage": "l_r",
+   "relation": "supports",
+   "reason": "No convert «de moro ny de Judio» may be godparent: the rule falls on the converts from Judaism too."
+  },
+  {
+   "claim": "H-58844fa87a63",
+   "passage": "l_s",
+   "relation": "supports",
+   "reason": "Juan Lorenzo makes the petition in the name of the converts from Judaism."
+  },
+  {
+   "claim": "H-f333fb87ae12",
+   "passage": "l_s",
+   "relation": "supports",
+   "reason": "Juan Lorenzo makes the petition in the name of the converts from Judaism."
+  },
+  {
+   "claim": "H-c75002f2551d",
+   "passage": "l_t",
+   "relation": "supports",
+   "reason": "They ask whether the ban of the earlier letter is for ever."
+  },
+  {
+   "claim": "H-694d7f4431d5",
+   "passage": "l_t",
+   "relation": "supports",
+   "reason": "The converts from Judaism and their wives may be godparents at the weddings of old Christians."
+  },
+  {
+   "claim": "H-7c835614cf18",
+   "passage": "l_t",
+   "relation": "supports",
+   "reason": "The queen declares the point that the petition had asked about."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "rgs-padrinos-convertidos-1512-palabras-01/report.md",
+   "not_copied": "The earlier copy gives no day of reading, so the day is the one on which its words were copied here."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AGS, RGS, 1512-05, 720",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "type": "register",
+   "date": "1512-05-29",
+   "method": "image"
+  }
+ }
+}

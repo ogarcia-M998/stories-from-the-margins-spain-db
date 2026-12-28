@@ -1,0 +1,119 @@
+{
+ "schema": 3,
+ "batch": "esclavizados-tenerife-nofca-catalina-1505-palabras-01",
+ "study": "enslaved",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "esclavizados-tenerife-nofca-catalina-1505-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_d",
+   "source": "s1",
+   "page": "f. 24v; ed. p. 47",
+   "text": "En San Christoual III dias de dizienbre de IUDV años.\n[...]\ncómo Ana Gutierres, muger de Pero Lopez de Villera, vecinos de esta ysla, con licencia del dicho su marido que presente hera que le pidio e demandó y el dicho Pero Lopez ge [sic] la dio etcetera, dixo que por rrason que el dicho [Pero] Lopez su marido e Gonzalo del Castillo, vecino desta ysla, fisieron trueco e canbio de dos esclauos su[yos], el vno del dicho su marido, que anda alçado, que se llama Nufca, por otro esclauo del dicho Gonzalo Cas[tillo] e que asymismo el dicho su marido vendio al dicho Gonzalo del Castillo vna esclaua s[u]ya con vn s[u] fi[jo], que asymismo anda alçada, muger del dicho Nofca, que se llama Catalina, por çierta c[on]tia de [maravedís]",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "folio": "24v"
+  },
+  {
+   "key": "l_h",
+   "source": "s1",
+   "page": "ed. p. 47, heading and text",
+   "text": "1505, diciembre, 3. San Cristóbal de La Laguna.\n[...]\nArchivo Histórico Provincial de Santa Cruz de Tenerife, Protocolos Notariales, signatura 177, folio 24 v.\n[...]\ncómo Ana Gutierres, muger de Pero Lopez de Villera, vecinos de esta ysla [...] Gonzalo del Castillo, vecino desta ysla",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "folio": "24v"
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-99cc29e02902",
+   "passage": "l_h",
+   "relation": "supports",
+   "reason": "«Vecinos de esta ysla» and «vecino desta ysla», in a deed of San Cristóbal de La Laguna, Tenerife."
+  },
+  {
+   "claim": "H-e45b86210f86",
+   "passage": "l_h",
+   "relation": "supports",
+   "reason": "«Vecinos de esta ysla» and «vecino desta ysla», in a deed of San Cristóbal de La Laguna, Tenerife."
+  },
+  {
+   "claim": "H-35eca0580add",
+   "passage": "l_h",
+   "relation": "supports",
+   "reason": "«Vecinos de esta ysla» and «vecino desta ysla», in a deed of San Cristóbal de La Laguna, Tenerife."
+  },
+  {
+   "claim": "H-815800e7fe5a",
+   "passage": "l_d",
+   "relation": "supports",
+   "reason": "He bought Catalina «con vn su fijo»."
+  },
+  {
+   "claim": "H-da1e5da8a2f3",
+   "passage": "l_d",
+   "relation": "supports",
+   "reason": "He got Nufca in «trueco e canbio» for another slave."
+  },
+  {
+   "claim": "H-c07515b4a1e6",
+   "passage": "l_d",
+   "relation": "supports",
+   "reason": "«Vna esclaua suya con vn su fijo [...] que se llama Catalina»."
+  },
+  {
+   "claim": "H-02a4c9e84c0d",
+   "passage": "l_d",
+   "relation": "supports",
+   "reason": "«Vendio al dicho Gonzalo del Castillo vna esclaua suya con vn su fijo»."
+  },
+  {
+   "claim": "H-7cdc7384bbba",
+   "passage": "l_d",
+   "relation": "supports",
+   "reason": "«Vendio al dicho Gonzalo del Castillo vna esclaua suya con vn su fijo»."
+  },
+  {
+   "claim": "H-b98021756d5e",
+   "passage": "l_d",
+   "relation": "supports",
+   "reason": "Nufca is «el vno del dicho su marido», given in exchange."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "esclavizados-tenerife-nofca-catalina-1505-palabras-01/report.md",
+   "not_copied": "The original was not seen. The rest of the deed is in the older report."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "id": "F-74134351ab50",
+   "shelfmark": "Archivo Histórico Provincial de Santa Cruz de Tenerife, Protocolos Notariales, signatura 177",
+   "type": "register",
+   "date": "1505-12-03",
+   "url": "https://dialnet.unirioja.es/descarga/libro/354286.pdf",
+   "method": "study"
+  }
+ }
+}

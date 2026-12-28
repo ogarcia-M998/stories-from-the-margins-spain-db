@@ -1,0 +1,91 @@
+{
+ "schema": 3,
+ "batch": "rgs-maria-de-la-gomera-1492-palabras-01",
+ "study": "enslaved",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "rgs-maria-de-la-gomera-1492-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "source": "s1",
+   "page": "img 1",
+   "image_from": 1,
+   "image_to": 1,
+   "text": "Alfonso Enrriques nuestro corregidor de la çibdad de Baeça [...] Pedro canario vesino de la çibdad de Seuilla nos fiso relaçion [...] Maria de la Gomera su muger [...] seyendo ella horra en poder de vn Pedrosa [?] vesino della el qual dis que la tiene e trata como sy fuese su esclaua",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "key": "l_m"
+  },
+  {
+   "source": "s1",
+   "page": "img 1-2",
+   "image_from": 1,
+   "image_to": 2,
+   "text": "Alfonso Enrriques nuestro corregidor de la çibdad de Baeça [...] Pedro canario vesino de la çibdad de Seuilla nos fiso relaçion [...] Maria de la Gomera su muger [...] seyendo ella horra en poder de vn Pedrosa [?] vesino della el qual dis que la tiene e trata como sy fuese su esclaua [...] poner en toda libertad",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-25",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "key": "l_n"
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-2ab185b0bb1a",
+   "passage": "l_m",
+   "relation": "supports",
+   "reason": "«Vn Pedrosa [?] vesino della», which is Baeza."
+  },
+  {
+   "claim": "H-623929226d56",
+   "passage": "l_m",
+   "relation": "supports",
+   "reason": "He holds and treats her as a slave although she is free, says her husband."
+  },
+  {
+   "claim": "H-6393ef4cee3f",
+   "passage": "l_n",
+   "relation": "supports",
+   "reason": "The letter is addressed to him, and he is to free her if it is so."
+  },
+  {
+   "claim": "H-e41fb3d3184c",
+   "passage": "l_n",
+   "relation": "supports",
+   "reason": "She is to be put «en toda libertad», if the inquiry shows that it is so."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "rgs-maria-de-la-gomera-1492-palabras-01/report.md",
+   "not_copied": "The earlier copy gives its day."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AGS, RGS, LEG, 149205, 301",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/1628475",
+   "type": "royal_order",
+   "date": "1492-05-07",
+   "method": "image",
+   "pares_id": "1628475"
+  }
+ }
+}

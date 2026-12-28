@@ -1,0 +1,133 @@
+{
+ "schema": 3,
+ "batch": "francisco-alonso-cofradia-sangre-cebreros-1583-palabras-01",
+ "study": "conversos_lepers",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "francisco-alonso-cofradia-sangre-cebreros-1583-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_dem",
+   "source": "s1",
+   "page": "img 3",
+   "text": "las p(ar)tes contrarias por ynjuriar a sus p(ar)tes [...]\na persuasion de alg(un)os cofrades no avian querido ni querian\nReçeuir a los d(ic)hos sus p(ar)tes por tales cofrades de la d(ic)ha\ncofradia",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "image_from": 3,
+   "image_to": 3
+  },
+  {
+   "key": "l_rev",
+   "source": "s1",
+   "page": "img 4",
+   "text": "En el pleito ques entre fran(cis)co al(ons)o el viejo [...]\nlegitimo adminis(tra)dor de fran(cis)co al(ons)o y d(ieg)o al(ons)o v(ecin)os de [...]\nde zebreros y ju(an) f(e)r(nande)z vallejo su pr(ocurad)or de la vna p(ar)te [...]\nE diputados y cofrades de la cofradia de [...]\nde xesuxp(is)to de la d(ic)ha villa de çebreros [...]\n[...] fallamos que la sent(enci)a [...]\nEn este pleito dada [...]\nde que por p(ar)te de la d(ic)ha cofradia de la san[gre]\nde xesuxp(is)to fue suplicado fue y es [...]\njusta E derecham(en)te dada [...]\n[...] la devemos confirmar y confirmamos [...]\n[...] pronunciose [...] En Vall(adoli)d a quinze de março\n[...] año de mill E qui(nient)os E ochenta E tres",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped",
+    "gap_damaged"
+   ],
+   "image_from": 4,
+   "image_to": 4
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-74491dc77d18",
+   "passage": "T-73584c29f4dc",
+   "relation": "supports",
+   "reason": "The first sentence names each party and orders the brotherhood to receive father and sons."
+  },
+  {
+   "claim": "H-f9178018009f",
+   "passage": "T-73584c29f4dc",
+   "relation": "supports",
+   "reason": "The first sentence names each party and orders the brotherhood to receive father and sons."
+  },
+  {
+   "claim": "H-2126a9159fb1",
+   "passage": "T-73584c29f4dc",
+   "relation": "supports",
+   "reason": "The first sentence names each party and orders the brotherhood to receive father and sons."
+  },
+  {
+   "claim": "H-fd0ff62f7703",
+   "passage": "T-73584c29f4dc",
+   "relation": "supports",
+   "reason": "The first sentence names each party and orders the brotherhood to receive father and sons."
+  },
+  {
+   "claim": "H-cd27dd56f357",
+   "passage": "l_rev",
+   "relation": "supports",
+   "reason": "The second sentence names the same parties and confirms the first."
+  },
+  {
+   "claim": "H-890c3f41cf79",
+   "passage": "l_rev",
+   "relation": "supports",
+   "reason": "The second sentence names the same parties and confirms the first."
+  },
+  {
+   "claim": "H-9a097d73a108",
+   "passage": "l_rev",
+   "relation": "supports",
+   "reason": "The second sentence names the same parties and confirms the first."
+  },
+  {
+   "claim": "H-46c90d3e7576",
+   "passage": "l_rev",
+   "relation": "supports",
+   "reason": "The second sentence names the same parties and confirms the first."
+  },
+  {
+   "claim": "H-c2ca258cbf69",
+   "passage": "l_rev",
+   "relation": "supports",
+   "reason": "It is given on the appeal of the brotherhood against the first sentence."
+  },
+  {
+   "claim": "H-07d6c90e8942",
+   "passage": "l_dem",
+   "relation": "supports",
+   "reason": "The claim: the brotherhood had not wanted to receive them, and so they sue."
+  },
+  {
+   "claim": "H-07d6c90e8942",
+   "passage": "T-73584c29f4dc",
+   "relation": "supports",
+   "reason": "The sentence given on that claim."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "francisco-alonso-cofradia-sangre-cebreros-1583-palabras-01/report.md",
+   "not_copied": "Only the lines tied to statements are copied."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1483,29",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5131287",
+   "type": "case_file",
+   "date": "1583-03-19",
+   "method": "image"
+  }
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "schema": 3,
+ "batch": "rgs-pedro-sanchez-gibraltar-1502-palabras-01",
+ "study": "enslaved",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "rgs-pedro-sanchez-gibraltar-1502-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "source": "s1",
+   "page": "img 1",
+   "image_from": 1,
+   "image_to": 1,
+   "text": "VII-1502-409 [stamp of the archive] [...] Pedro Sanches esclavo que fue de Gonçalo de Xi(me)na v(ezin)o desa d(ic)ha çibdad nos fizo rrelaçio(n) por su pet(içi)on q(ue) ante nos en el n(uest)ro consejo fue presentada deziendo q(ue) el d(ic)ho Gonçalo de Xi(me)na le fizo forro e libre de su p(er)sona e vienes puede aver catorze años poco mas o menos [...] tovo forma e maneras p(ar)a q(ue) le diese poder de cobrar e rresçebir çiertos vienes e fazienda q(ue) le perteneçia(n) de su padre e madre la q(ua)l d(ic)ha fazienda dis q(ue)l d(ic)ho G(onçal)o de Xi(me)na cobro por virtud del d(ic)ho poder e se la ha tenydo e tiene por fuerça e contra su voluntad",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "key": "l_u"
+  },
+  {
+   "source": "s1",
+   "page": "img 1-2",
+   "image_from": 1,
+   "image_to": 2,
+   "text": "VII-1502-409 [stamp of the archive] [...] Pedro Sanches esclavo que fue de Gonçalo de Xi(me)na v(ezin)o desa d(ic)ha çibdad nos fizo rrelaçio(n) por su pet(içi)on q(ue) ante nos en el n(uest)ro consejo fue presentada deziendo q(ue) el d(ic)ho Gonçalo de Xi(me)na le fizo forro e libre de su p(er)sona e vienes puede aver catorze años poco mas o menos [...] v(uest)ro teniente por conplazer al d(ic)ho G(onçal)o de Xi(me)na le prendio e entrego al d(ic)ho G(onçal)o de Xi(me)na dentro de la carçel desa çibdad y le echo vnos fierros a los pies e le tovo con ellos ocho dias e nueve dias e se servya del como sy fuera su esclavo",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "key": "l_v"
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-5598d6df6f57",
+   "passage": "l_u",
+   "relation": "supports",
+   "reason": "Freed about fourteen years before July 1502, so about 1488. The month (July 1502) is in the stamp of the archive. The day was not seen."
+  },
+  {
+   "claim": "H-5fb98240cbb2",
+   "passage": "l_u",
+   "relation": "supports",
+   "reason": "His old master collected what came to him from his father and mother and keeps it by force. The month (July 1502) is in the stamp of the archive. The day was not seen."
+  },
+  {
+   "claim": "H-78a2d8c2ad6c",
+   "passage": "l_u",
+   "relation": "supports",
+   "reason": "«Esclavo que fue de Gonçalo de Ximena», until he was freed about fourteen years before."
+  },
+  {
+   "claim": "H-497d603095ed",
+   "passage": "l_v",
+   "relation": "supports",
+   "reason": "He was handed over to his old master, put in irons and made to serve as a slave. The month (July 1502) is in the stamp of the archive. The day was not seen."
+  },
+  {
+   "claim": "H-b506ff5f4f57",
+   "passage": "l_v",
+   "relation": "supports",
+   "reason": "The old master put him in irons and used him as a slave. The month (July 1502) is in the stamp of the archive. The day was not seen."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "rgs-pedro-sanchez-gibraltar-1502-palabras-01/report.md",
+   "not_copied": "The lower half of image 2 and the images after it, with the date, were not read."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AGS, RGS, 1502-07, 409",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "type": "letter",
+   "date": "1502-07-27",
+   "method": "image"
+  }
+ }
+}

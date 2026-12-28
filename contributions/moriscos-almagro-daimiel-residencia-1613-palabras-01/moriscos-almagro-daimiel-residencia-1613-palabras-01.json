@@ -1,0 +1,119 @@
+{
+ "schema": 3,
+ "batch": "moriscos-almagro-daimiel-residencia-1613-palabras-01",
+ "study": "moriscos",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "moriscos-almagro-daimiel-residencia-1613-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_alm",
+   "source": "s1",
+   "page": "journal pp. 84-85, notes 48 and 68",
+   "text": "48. Cabezas de familia de la morería almagreña: Lucía Narváez\n[...]\nDiego del Castillo, Juan del Castillo y su hermano, Miguel del Castillo\n[...]\nAlonso Sánchez y su padre Miguel Sánchez, Miguel Moclín y su padre Gaspar de Narváez\n[...]\nLorenzo de Carmona y su suegro, Miguel de Toledo\n[...]\nÁlbaro Gutiérrez, Hernando de Toledo y Antón Farruz. AHN. OOMM. AHT. (Pleitos) legs. 38787, ff. 39r-41v.\n[...]\nResidencia del Campo de Calatrava, 1613. AHN. OOMM. AHT. (Pleitos), legs. 38787 y 38788",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "folio": "39r-41v"
+  },
+  {
+   "key": "l_her",
+   "source": "s1",
+   "page": "journal p. 87, note 53",
+   "text": "“En [Daimiel] 21 de março de 1613. Jhoan de Arevalo veçino desta villa marido y conjunta persona de Maria Herradora vecina desta villa.\n[...]\nIbidem, legs. 38787, ff. 94r-v.",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "folio": "94r-v"
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-c9bc261e0a6a",
+   "passage": "l_alm",
+   "relation": "supports",
+   "reason": "«Alonso Sánchez y su padre Miguel Sánchez», in the list of the heads of family of the morería of Almagro."
+  },
+  {
+   "claim": "H-fb40f0f1681c",
+   "passage": "l_alm",
+   "relation": "supports",
+   "reason": "«Alonso Sánchez y su padre Miguel Sánchez», in the list of the heads of family of the morería of Almagro."
+  },
+  {
+   "claim": "H-0f5afb9062e5",
+   "passage": "l_alm",
+   "relation": "supports",
+   "reason": "«Lorenzo de Carmona y su suegro, Miguel de Toledo», in the same list."
+  },
+  {
+   "claim": "H-e80ef157e6ca",
+   "passage": "l_alm",
+   "relation": "supports",
+   "reason": "«Lorenzo de Carmona y su suegro, Miguel de Toledo», in the same list."
+  },
+  {
+   "claim": "H-5bf0e29b69aa",
+   "passage": "l_alm",
+   "relation": "supports",
+   "reason": "«Juan del Castillo y su hermano, Miguel del Castillo», in the same list."
+  },
+  {
+   "claim": "H-f91debaa3f59",
+   "passage": "l_alm",
+   "relation": "supports",
+   "reason": "«Juan del Castillo y su hermano, Miguel del Castillo», in the same list."
+  },
+  {
+   "claim": "H-cebd27ab714d",
+   "passage": "l_alm",
+   "relation": "supports",
+   "reason": "«Miguel Moclín y su padre Gaspar de Narváez», in the same list."
+  },
+  {
+   "claim": "H-77463c9d1830",
+   "passage": "l_alm",
+   "relation": "supports",
+   "reason": "«Miguel Moclín y su padre Gaspar de Narváez», in the same list."
+  },
+  {
+   "claim": "H-9f6cc34b0f93",
+   "passage": "l_her",
+   "relation": "supports",
+   "reason": "Her husband calls her «vecina desta villa», in Daimiel on 21 March 1613."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "moriscos-almagro-daimiel-residencia-1613-palabras-01/report.md",
+   "not_copied": "The rest of the article was not copied here."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "id": "F-8b93ac5d3b7f",
+   "shelfmark": "Archivo Histórico Nacional, Órdenes Militares, Archivo Histórico de Toledo (Pleitos), leg. 38787, residencia del Campo de Calatrava",
+   "type": "case_file",
+   "date": "1613",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/3611187.pdf",
+   "method": "study"
+  }
+ }
+}

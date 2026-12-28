@@ -1,0 +1,81 @@
+{
+ "schema": 3,
+ "batch": "rgs-anton-de-rojas-1491-palabras-01",
+ "study": "itinerants",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "rgs-anton-de-rojas-1491-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "source": "s1",
+   "page": "img 1-2",
+   "image_from": 1,
+   "image_to": 2,
+   "text": "Anton de Rojas buhonero e su muger v(ecin)os desa dicha çibdad nos fisieron relaçion por su petiçion d(isiend)o que ellos fueron [rre]conçiliados por los padres ynquisidores de la dicha çibdad [...] e por ello perdieron e les fueron tomados todos sus bienes [...] no les prendades los cuerpos a ellos ni a sus fiadores",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "key": "l_e"
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-1af96de9ea7d",
+   "passage": "l_e",
+   "relation": "supports",
+   "reason": "«Ellos fueron [rre]conçiliados por los padres ynquisidores», and lost all their goods."
+  },
+  {
+   "claim": "H-61ddfad57304",
+   "passage": "l_e",
+   "relation": "supports",
+   "reason": "«Ellos fueron [rre]conçiliados por los padres ynquisidores», and lost all their goods."
+  },
+  {
+   "claim": "H-5d6ea126af26",
+   "passage": "l_e",
+   "relation": "supports",
+   "reason": "Both make the petition."
+  },
+  {
+   "claim": "H-b05a615166c1",
+   "passage": "l_e",
+   "relation": "supports",
+   "reason": "Both make the petition."
+  },
+  {
+   "claim": "H-d39818a94e94",
+   "passage": "l_e",
+   "relation": "supports",
+   "reason": "The order protects them from arrest for debts after the loss of their goods."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "rgs-anton-de-rojas-1491-palabras-01/report.md",
+   "not_copied": "The earlier copy gives no day of reading, so the day is the one on which its words were copied here."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AGS, RGS, 1491-02, 48",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/1623855",
+   "type": "case_file",
+   "date": "1491-02-14",
+   "method": "image",
+   "pares_id": "1623855"
+  }
+ }
+}

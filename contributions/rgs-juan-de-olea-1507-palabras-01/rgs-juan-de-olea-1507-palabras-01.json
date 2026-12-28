@@ -1,0 +1,120 @@
+{
+ "schema": 3,
+ "batch": "rgs-juan-de-olea-1507-palabras-01",
+ "study": "inquisition",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "rgs-juan-de-olea-1507-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "source": "s1",
+   "page": "img 1",
+   "image_from": 1,
+   "image_to": 1,
+   "text": "R.G.S. 1507-10-439 [pencil mark of the archive] [...] a vos el bachiller del Rrio my juez pesq(ui)sidor salud e gr(açi)a sepades q(ue) el conçejo e omes buenos de la villa de Espinosa de Villa gonçalo me enbiaron faser rrelaçion por su petiçion deziendo q(ue) vos estays en la d(ic)ha villa haziendo çierta pesq(ui)sa a pedimi(ent)o de Juana muger q(ue) fue de Ju(an) de Olea q(ue) fue asaeteado por los al(ca)ldes de la hermandad de la d(ic)ha villa por çierto delito q(ue) diz q(ue) avia cometido e q(ue) vos aveys prendydo o q(ue)reys prender a çiertos v(ezin)os de la d(ic)ha villa q(ue) fueron con los d(ic)hos al(ca)ldes por su mandado a los faboresçer e ayudar",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "key": "l_o"
+  },
+  {
+   "source": "s1",
+   "page": "img 1",
+   "image_from": 1,
+   "image_to": 1,
+   "text": "a vos el bachiller del Rrio my juez pesq(ui)sidor salud e gr(açi)a sepades q(ue) el conçejo e omes buenos de la villa de Espinosa de Villa gonçalo me enbiaron faser rrelaçion por su petiçion deziendo q(ue) vos estays en la d(ic)ha villa haziendo çierta pesq(ui)sa a pedimi(ent)o de Juana muger q(ue) fue de Ju(an) de Olea q(ue) fue asaeteado por los al(ca)ldes de la hermandad de la d(ic)ha villa por çierto delito q(ue) diz q(ue) avia cometido e q(ue) vos aveys prendydo o q(ue)reys prender a çiertos v(ezin)os de la d(ic)ha villa q(ue) fueron con los d(ic)hos al(ca)ldes por su mandado a los faboresçer e ayudar [...] yo tovelo por bien por q(ue) vos mando q(ue) de las personas q(ue) teneys presas por lo suso d(ic)ho solamente traygays dos dellos de los mas culpados",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "key": "l_t"
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-1bfe7f51c277",
+   "passage": "l_o",
+   "relation": "supports",
+   "reason": "«Bachiller del Rrio my juez pesquisidor». The month is only in the pencil mark of the archive."
+  },
+  {
+   "claim": "H-589f734a928d",
+   "passage": "l_o",
+   "relation": "supports",
+   "reason": "He was shot with arrows by the judges of the hermandad «por çierto delito que diz que avia cometido», before October 1507. The month is only in the pencil mark."
+  },
+  {
+   "claim": "H-6d0551dab9ac",
+   "passage": "l_o",
+   "relation": "supports",
+   "reason": "He was shot with arrows by the judges of the hermandad «por çierto delito que diz que avia cometido», before October 1507. The month is only in the pencil mark."
+  },
+  {
+   "claim": "H-78ca871c3e6e",
+   "passage": "l_o",
+   "relation": "supports",
+   "reason": "«Juana muger que fue de Juan de Olea», who was dead. The month is only in the pencil mark."
+  },
+  {
+   "claim": "H-62465d2b179f",
+   "passage": "l_o",
+   "relation": "supports",
+   "reason": "«Juana muger que fue de Juan de Olea»."
+  },
+  {
+   "claim": "H-43673a9f03e8",
+   "passage": "l_o",
+   "relation": "supports",
+   "reason": "The inquiry of the bachiller del Río is about his death."
+  },
+  {
+   "claim": "H-dee8cfa18a7d",
+   "passage": "l_o",
+   "relation": "supports",
+   "reason": "The inquiry is made at her request («a pedimiento de Juana»)."
+  },
+  {
+   "claim": "H-81f5e324ba5b",
+   "passage": "l_t",
+   "relation": "supports",
+   "reason": "The order goes to the bachiller del Río, who makes the inquiry and holds the prisoners."
+  },
+  {
+   "claim": "H-9b19204e9150",
+   "passage": "l_t",
+   "relation": "supports",
+   "reason": "The inquiry and the arrests follow the death of Juan de Olea."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "rgs-juan-de-olea-1507-palabras-01/report.md",
+   "not_copied": "Image 2, with the date and the end of the order, could not be shown."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AGS, RGS, 1507-10, 439",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "type": "royal_order",
+   "date": "1507-10",
+   "method": "image"
+  }
+ }
+}

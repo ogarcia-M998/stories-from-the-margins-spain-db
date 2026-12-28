@@ -1,0 +1,62 @@
+{
+ "schema": 3,
+ "batch": "rgs-boonero-yanguas-1501-palabras-01",
+ "study": "itinerants",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "rgs-boonero-yanguas-1501-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "source": "s1",
+   "page": "img 1",
+   "image_from": 1,
+   "image_to": 1,
+   "text": "nuestra merçed e voluntad es de mandar prender el cuerpo de Garçia de la Guardia, v(ecin)o de la çibdad de Logroño, e de ———— boonero, v(ecin)o de la v(ill)a de Sant Pedro de Yanguas",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ],
+   "key": "l_g"
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-d31b7a6c8e16",
+   "passage": "l_g",
+   "relation": "supports",
+   "reason": "The order is to arrest him."
+  },
+  {
+   "claim": "H-e496b5d86951",
+   "passage": "l_g",
+   "relation": "supports",
+   "reason": "The order is to arrest him too. A line stands in the place of his name."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "rgs-boonero-yanguas-1501-palabras-01/report.md",
+   "not_copied": "The earlier copy gives no day of reading, so the day is the one on which its words were copied here."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AGS, RGS, 1501-01, 255",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6136160",
+   "type": "case_file",
+   "date": "1501-01",
+   "method": "image",
+   "pares_id": "6136160"
+  }
+ }
+}

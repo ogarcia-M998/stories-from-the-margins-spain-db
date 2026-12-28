@@ -1,0 +1,88 @@
+{
+ "schema": 3,
+ "batch": "alonso-ropero-carnicero-malaga-1741-palabras-01",
+ "study": "moriscos",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "alonso-ropero-carnicero-malaga-1741-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_tod",
+   "source": "s1",
+   "page": "img 1, f. 1r",
+   "text": "Fiscal de Gran.da contra Alonso Ropero el Carnizero Vez.o de Malaga\nMahometano\nDos testig.s formales y Uno Revocante\nFran.co Xavier del campo de Melilla de 35 a.s preso y Recon.do q fue p.r d.ha\nInqq.on neg.o que estubo en su causa, hasta que despues de la Publicaz.on\ny en Aud.a Voluntaria de 23 de Marzo de 1741 confeso de si, y dijo con\ntra este Reo, q estando en la Puerta de la Mar, le havia oido el testigo\nal Reo llamar mui de continuo a Mahoma con las palabras de\n[...] en que se Ratifico -\nFran.co Estevan del campo de Melilla de 38 a.s preso y Recon.do p.r d.ha In\nqq.on - Estubo neg.o hasta q despues de la Publicaz.on pidio Aud.a en 9 de\nde Mayo de 1741 en que confeso de si, y dijo contra este Reo, haverlo vis\nto m.s vezes en la puerta de la Mar levantar el dedo y decir las pala\nbras de [...] y jurar p.r los s.tos de los Moros - este testigo\nen Aud.a de 1.o de Jullio revoco lo confesado en esta de 9 de Mayo [...]\n[...]\nSe Zertifica suponerse p.r el comiss.o de Malaga ser de casta de Moros\nCon lo q viene Votado &.a",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped",
+    "gap_unread"
+   ],
+   "image_from": 1,
+   "image_to": 1,
+   "folio": "1r"
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-274a6f0eaed1",
+   "passage": "l_tod",
+   "relation": "supports",
+   "reason": "\"Alonso Ropero el Carnizero\""
+  },
+  {
+   "claim": "H-8ea214036f5e",
+   "passage": "l_tod",
+   "relation": "supports",
+   "reason": "Heading: \"Mahometano\"; two formal witnesses and one who takes his words back, 1741"
+  },
+  {
+   "claim": "H-accca16109f0",
+   "passage": "l_tod",
+   "relation": "supports",
+   "reason": "\"Francisco Xavier del campo de Melilla de 35 años\", on 23 March 1741 \"dijo contra este Reo\""
+  },
+  {
+   "claim": "H-06c868223c49",
+   "passage": "l_tod",
+   "relation": "supports",
+   "reason": "\"Francisco Xavier del campo de Melilla de 35 años\", on 23 March 1741 \"dijo contra este Reo\""
+  },
+  {
+   "claim": "H-5b715d899f38",
+   "passage": "l_tod",
+   "relation": "supports",
+   "reason": "Francisco Estevan, on 9 May 1741, \"dijo contra este Reo\""
+  },
+  {
+   "claim": "H-26db584d1fe3",
+   "passage": "l_tod",
+   "relation": "supports",
+   "reason": "\"suponerse por el comissario de Malaga ser de casta de Moros\": a supposition of the commissioner"
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "alonso-ropero-carnicero-malaga-1741-palabras-01/report.md",
+   "not_copied": "The lines about the withdrawal of Francisco Estevan, and the Arabic words."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AHN, Inquisición, 3728, Exp.168",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3650630",
+   "type": "case_file",
+   "date": "1741",
+   "method": "image"
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "schema": 3,
+ "batch": "juan-pinto-rio-de-la-plata-1585-palabras-01",
+ "study": "indies",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "juan-pinto-rio-de-la-plata-1585-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_plata",
+   "source": "s1",
+   "page": "img 1-2",
+   "text": "Juan pinto de nacion Portugues y natural. De la Villa\nde abrero. Partio de sevilla en servicio de su M(agesta)d. con Juan\nortiz de çarate governador de las provincias de el Rio de la plata\nque llevava gente [...] para poblar aquella Tierra\ny se envarcaron. en el Navio Nombrado Santhiago [...]\n[...] y el dicho general con la gente que avia [...]\nse fue a poblar. a Sancta maria de los buenos ayres\ny aviendo la poblado / Mando que en un Navio,\nEl d(ic)ho Juan pinto. y otros / ocho hombres / Vinie sen a dar\naviso a su m(agesta)d. de aver hecho la dicha poblaçion",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "image_from": 1,
+   "image_to": 2
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-bb6990b081a3",
+   "passage": "l_plata",
+   "relation": "supports",
+   "reason": "He tells the voyage himself, from Seville with Ortiz de Zárate to the founding of Buenos Aires. Juan de Garay is «el dicho general» of image 1."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "juan-pinto-rio-de-la-plata-1585-palabras-01/report.md",
+   "not_copied": "All 8 images were read. Only the lines tied to statements are copied as a passage, and the report keeps other lines."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AGI, PATRONATO, 29, R.36",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/122082",
+   "type": "other",
+   "date": "1585",
+   "method": "image"
+  }
+ }
+}

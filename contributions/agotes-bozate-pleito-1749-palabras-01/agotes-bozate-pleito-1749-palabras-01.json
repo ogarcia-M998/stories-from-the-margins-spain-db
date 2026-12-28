@@ -1,0 +1,100 @@
+{
+ "schema": 3,
+ "batch": "agotes-bozate-pleito-1749-palabras-01",
+ "study": "agotes",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "agotes-bozate-pleito-1749-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_casas",
+   "source": "s1",
+   "page": "p. 498",
+   "text": "Las casas de Damborinena y de Margaritorena de Elizondo se aliaban rematadas, según la declaración de los que conocían a sus dueños, Martín de Lagarreta y Francisco de Arrieta. El antecesor de éste, Gabriel de Aguirre, había pagado 22 ducados y había defendido ardientemente su causa",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "l_red",
+   "source": "s1",
+   "page": "p. 498 and note 28",
+   "text": "frecuentemente les quitaban la mercancía que llevaban para vender en Pamplona, consistente en radas, pozadores y diversos objetos de madera\n[...]\nAna Luisa de Videgaña, se dedicaba a hacer redes de pescar en Elizondo y manifestó que tenía 80 años.",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "l_ursua",
+   "source": "s1",
+   "page": "pp. 497-499",
+   "text": "Juan de Amorena, Jerónimo de Bidegáin y otros agotes, contra Francisco y Tomás de Arrieta, Martín de Elizondo y consortes, vecinos de Elizondo, Elvetea e Irurita\n[...]\nEl de 1748, ya indicado, se refiere al pago de los gastos hechos contra los recursos promovidos por el valle de Baztán sobre derecho de vecindad y aprovechamiento.\n[...]\nLas deudas ascendían a 232 pesos, o sea, cerca de 500 ducados, cantidad que les había prestado don Lorenzo de Ursúa y Ainzoáin, Arcediano de Santa Gema, de la catedral de Pamplona ya difunto",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-dee6111e8813",
+   "passage": "l_casas",
+   "relation": "supports",
+   "reason": "The houses are those of Martín de Lagarreta and Francisco de Arrieta, in that order. Gabriel de Aguirre is «el antecesor de éste», of the last one."
+  },
+  {
+   "claim": "H-b2cb61f575bc",
+   "passage": "l_red",
+   "relation": "supports",
+   "reason": "«Manifestó que tenía 80 años»: the note belongs to the account of this suit."
+  },
+  {
+   "claim": "H-342d64d64449",
+   "passage": "l_ursua",
+   "relation": "supports",
+   "reason": "The debts of the agotes of the suit, whose heads are the two named. He had lent them the 232 pesos."
+  },
+  {
+   "claim": "H-b100fa6a80ff",
+   "passage": "l_ursua",
+   "relation": "supports",
+   "reason": "The debts of the agotes of the suit, whose heads are the two named. He had lent them the 232 pesos."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "agotes-bozate-pleito-1749-palabras-01/report.md",
+   "not_copied": "The case file was not seen. The rest of the article is in other batches."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "id": "F-93d5a8bbfcc0",
+   "shelfmark": "Archivo General de Navarra, Sección de procesos, año 1749, pend., n.º 26, escribanía Irigoyen",
+   "type": "case_file",
+   "date": "1749",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/2252673.pdf",
+   "method": "study"
+  }
+ }
+}

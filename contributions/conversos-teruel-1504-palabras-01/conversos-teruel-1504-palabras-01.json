@@ -1,0 +1,116 @@
+{
+ "schema": 3,
+ "batch": "conversos-teruel-1504-palabras-01",
+ "study": "moriscos",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "conversos-teruel-1504-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_acu",
+   "source": "s1",
+   "page": "págs. 188-197",
+   "text": "Exhibita ac humyliter presentata fuit pro parte vestri dilectoru(m) nostroru(m) Judicis Alcaldorum regitoru(m) co(n)silij et vniu(er)sitatis Ciuitatis n(ost)re Turolij Maiestati n(ost)re Incorporacio queda(m)\n[...]\nde Agarenjs prefate ciuitatis turoli nouiter ad sanctam n(ost)ram fide(m) catholicam gremiumq(ue) sancte matris eccl(es)ie cura et opere dicti Inquisitoris conuersis\n[...]\nMillesimo quingentesimo Quarto dia lunes primero del mes de abril en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados el Senyor muy Reuerendo micer Joan de loaysa Inquisidor dela heretica y apostatica\n[...]\nq(ue) el concejo e vniu(er)sidat de teruel haya de Incorporar e venir alos nueuamente conuertidos faziendo los hun concejo y vna vniuersidat\n[...]\nlaudam(us) aprobamus ratificamus",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "l_pro",
+   "source": "s1",
+   "page": "págs. 188-195",
+   "text": "Millesimo quingentesimo Quarto dia lunes primero del mes de abril en la sala del consejo dela ciutat de Teruel del Regno de arago(n) aJustados y congregados\n[...]\nItem q(ue) visto q(ue) los moros son a dios gracias expulsos desta Ciudat p(ar)a Imp(er)petuu(m) portanto es proueydo q(ue) moro alguno no pueda star habitar nj tener domicilio nj residir enesta Ciudat y en todo el termyno de aq(ue)lla sino cinco dias y el tiempo dela feria ocho dias y al tiempo del segar so pena de perder sus bienes y la p(er)sona a mercet del Rey n(uest)ro senor la qual p(er)sona ip(s)o facto sia sclauo catiuo y caydo en seruitud p(er)petua e que ninguno delos moros fugittiuos nj fijos o fijas de aq(ue)llos no pueda(n) star en Ciudat sino hun dia natural dius la dicha pena",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-6ad0c5d841f8",
+   "passage": "l_acu",
+   "relation": "supports",
+   "reason": "\"de Agarenjs prefate ciuitatis turoli nouiter ad sanctam nostram fidem [...] cura et opere dicti Inquisitoris conuersis\"; the inquisitor is Joan de Loaysa"
+  },
+  {
+   "claim": "H-018b98894ef2",
+   "passage": "l_acu",
+   "relation": "supports",
+   "reason": "The agreement is made \"en la sala del consejo dela ciutat de Teruel\" and joins the converts to \"el concejo e vniuersidat\""
+  },
+  {
+   "claim": "H-ed9209e67cde",
+   "passage": "l_acu",
+   "relation": "supports",
+   "reason": "The officials, council and \"universitas\" of Teruel present the agreement, and the king answers \"laudamus aprobamus ratificamus\""
+  },
+  {
+   "claim": "H-dca21bffc89f",
+   "passage": "l_acu",
+   "relation": "supports",
+   "reason": "The officials, council and \"universitas\" of Teruel present the agreement, and the king answers \"laudamus aprobamus ratificamus\""
+  },
+  {
+   "claim": "H-8f09257d3dba",
+   "passage": "l_pro",
+   "relation": "supports",
+   "reason": "\"Item [...] es proueydo\", one of the points agreed in the hall of the council of Teruel"
+  },
+  {
+   "claim": "H-4bf3ab65dc6b",
+   "passage": "l_pro",
+   "relation": "supports",
+   "reason": "\"Item [...] es proueydo\", one of the points agreed in the hall of the council of Teruel"
+  },
+  {
+   "claim": "H-94ecf2ed2931",
+   "passage": "l_pro",
+   "relation": "supports",
+   "reason": "\"ninguno delos moros fugittiuos nj fijos o fijas de aquellos no puedan star en Ciudat sino hun dia natural\""
+  },
+  {
+   "claim": "H-94a097d5ea19",
+   "passage": "T-4166dec3e276",
+   "relation": "supports",
+   "reason": "Their goods, \"delos fugittiuos moros / o moras olim vezinos e habitantes dela aljama de teruel\", go to the creditors or the city"
+  },
+  {
+   "claim": "H-d0da3b286391",
+   "passage": "T-a56e3a0f5ba9",
+   "relation": "supports",
+   "reason": "After the names: \"e de si generalmente algunos otros xpistianos nueuamente conuertidos\""
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "conversos-teruel-1504-palabras-01/report.md",
+   "not_copied": "What the earlier transcription did not copy. The document was not opened for this batch: the words were copied on this day from the earlier transcription."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "ACA, Cancillería, reg. 3657",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2562444",
+   "type": "register",
+   "date": "1504..1506",
+   "method": "image"
+  }
+ }
+}
