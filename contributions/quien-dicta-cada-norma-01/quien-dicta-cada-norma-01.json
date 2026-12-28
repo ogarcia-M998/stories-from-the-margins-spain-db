@@ -1,0 +1,4235 @@
+{
+ "schema": 3,
+ "batch": "quien-dicta-cada-norma-01",
+ "study": "several",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Make the database ready for the research programmes\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "quien-dicta-cada-norma-01/report.md"
+ ],
+ "sources": {
+  "f02770a8ec03e": {
+   "id": "F-02770a8ec03e",
+   "type": "register",
+   "shelfmark": "Archivo Municipal de Balmaseda (Badator), 148/023",
+   "title": "Libro de cuentas de propios de Balmaseda, 1600-1635",
+   "url": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/148/023",
+   "date": "1599..1635",
+   "method": "image"
+  },
+  "f04f2cbfe5e91": {
+   "id": "F-04f2cbfe5e91",
+   "type": "register",
+   "shelfmark": "AD Pyrénées-Atlantiques, C 1533",
+   "url": "https://earchives.le64.fr/archives-en-ligne/ark:/81221/r9843z7016d6nk/f465?context=ead::FRAD064003_IR0004_de-1547",
+   "date": "1682",
+   "method": "image"
+  },
+  "f079907df5d4b": {
+   "id": "F-079907df5d4b",
+   "type": "case_file",
+   "shelfmark": "AHN, Inquisición, 1705, Exp.6",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3562485",
+   "date": "1678..1694",
+   "method": "image"
+  },
+  "f080f85c9e478": {
+   "id": "F-080f85c9e478",
+   "type": "royal_order",
+   "shelfmark": "ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 19,34",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7340033",
+   "date": "1704-12-06..1710-08-13",
+   "method": "image"
+  },
+  "f0bdc915ff933": {
+   "id": "F-0bdc915ff933",
+   "type": "case_file",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 380,53",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/517578",
+   "date": "1525-09",
+   "method": "image"
+  },
+  "f0bef091373d1": {
+   "id": "F-0bef091373d1",
+   "type": "early_print",
+   "title": "Pragmática de 1566 sobre los moriscos de Granada",
+   "method": "study"
+  },
+  "f0bf3a11b4a14": {
+   "id": "F-0bf3a11b4a14",
+   "type": "database",
+   "shelfmark": "Badator, 3451917",
+   "url": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/getFicha?badid=3451917",
+   "date": "1649",
+   "method": "catalogue"
+  },
+  "f0c1dd1de58ab": {
+   "id": "F-0c1dd1de58ab",
+   "type": "royal_order",
+   "shelfmark": "Florencio Janer, Condición social de los moriscos de España (Madrid, 1857), doc. 129 (CXXIX), de 3-5-1611",
+   "title": "Carta real de Aranjuez, 3-5-1611",
+   "url": "https://archive.org/details/condicionsociald00jane/page/345",
+   "date": "1611-05-03",
+   "method": "ocr"
+  },
+  "f0c58d859394c": {
+   "id": "F-0c58d859394c",
+   "type": "case_file",
+   "shelfmark": "AHNOB, FRIAS, C.1622, D.18",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/13487007",
+   "date": "1535-04-15..1535-08-16",
+   "method": "catalogue"
+  },
+  "f0ccf52cfb0f0": {
+   "id": "F-0ccf52cfb0f0",
+   "type": "early_print",
+   "shelfmark": "Novísima Recopilación de las leyes de España, t. 4, Madrid, 1805, libro IX, título V, ley XI",
+   "title": "Observancia de la ley precedente, y pena de los contraventores",
+   "url": "https://archive.org/details/BRes002063/page/257/mode/1up",
+   "date": "1805",
+   "method": "image"
+  },
+  "f11a784ce7f98": {
+   "id": "F-11a784ce7f98",
+   "type": "early_print",
+   "title": "Quaderno de las leyes, Cortes de Pamplona de 1677-1678 (Zabala, 1678)",
+   "url": "https://binadi.navarra.es/registro/00007555",
+   "date": "1678",
+   "method": "image"
+  },
+  "f141ba1572967": {
+   "id": "F-141ba1572967",
+   "type": "register",
+   "shelfmark": "AGS, RGS, 1507-06, 178",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "date": "1507-06",
+   "method": "image"
+  },
+  "f182dd27c42cc": {
+   "id": "F-182dd27c42cc",
+   "type": "gazette",
+   "shelfmark": "Gaceta de la Regencia de las Españas, 1813/170",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1813/170/A01426-01426.pdf",
+   "date": "1813-12-14",
+   "method": "image"
+  },
+  "f1a64afbe3393": {
+   "id": "F-1a64afbe3393",
+   "type": "early_print",
+   "title": "Ordenanzas del Valle de Baztan, confirmadas en 1696 (impresión de 1733)",
+   "url": "https://binadi.navarra.es/registro/00008142",
+   "date": "1733",
+   "method": "image"
+  },
+  "f1c4f05492aca": {
+   "id": "F-1c4f05492aca",
+   "type": "royal_order",
+   "shelfmark": "Novísima Recopilación de las leyes del Reino de Navarra (Pamplona, 1735), t. II, lib. IV, tít. VI, ley I",
+   "title": "Ley de las Cortes de Tudela contra los gitanos",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/2252582.pdf",
+   "date": "1549",
+   "method": "study"
+  },
+  "f1cc282075ed5": {
+   "id": "F-1cc282075ed5",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1873/209",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1873/209/A01193-01193.pdf",
+   "date": "1873-07-28",
+   "method": "image"
+  },
+  "f206546158c7d": {
+   "id": "F-206546158c7d",
+   "type": "letter",
+   "shelfmark": "Boletín de la Real Academia de la Historia, 11 (1887), ed. Fita, breve de 12 de noviembre de 1496",
+   "url": "https://archive.org/details/boletndelarealac11madr/page/429/mode/1up",
+   "date": "1496-11-12",
+   "method": "study"
+  },
+  "f2119f90a4585": {
+   "id": "F-2119f90a4585",
+   "type": "register",
+   "shelfmark": "AGS, RGS, 1503-06, 351",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "date": "1503-06-16",
+   "method": "image"
+  },
+  "f22155c3ff43c": {
+   "id": "F-22155c3ff43c",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1816/113",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1816/113/A00994-00995.pdf",
+   "date": "1816-09-12",
+   "method": "image"
+  },
+  "f22f277f13790": {
+   "id": "F-22f277f13790",
+   "type": "register",
+   "shelfmark": "ACA, Cancillería, reg. 3869",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2569090",
+   "date": "1492..1515",
+   "method": "image"
+  },
+  "f23ec03b13c3b": {
+   "id": "F-23ec03b13c3b",
+   "type": "early_print",
+   "title": "Furs de València, ed. digital UJI, Cortes de 1417-18",
+   "method": "study"
+  },
+  "f24f5d3229638": {
+   "id": "F-24f5d3229638",
+   "type": "royal_order",
+   "shelfmark": "ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 24,1",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7340250",
+   "date": "1731-09-14..1731-10-01",
+   "method": "image"
+  },
+  "f25b4dbb00bd5": {
+   "id": "F-25b4dbb00bd5",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1872/061",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1872/061/A00643-00644.pdf",
+   "date": "1872-03-01",
+   "method": "image"
+  },
+  "f2667ab52894f": {
+   "id": "F-2667ab52894f",
+   "type": "gazette",
+   "shelfmark": "Gazeta de Madrid, 17-2-1809",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1809/048/A00260-00260.pdf",
+   "date": "1809-02-17",
+   "method": "ocr"
+  },
+  "f275dc50b9fcb": {
+   "id": "F-275dc50b9fcb",
+   "type": "register",
+   "shelfmark": "ACA, Cancillería, reg. 3687",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2563276",
+   "date": "1486..1497",
+   "method": "image"
+  },
+  "f27eec159edbd": {
+   "id": "F-27eec159edbd",
+   "type": "letter",
+   "shelfmark": "AHNOB, OSUNA,CT.163,D.7",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3928237",
+   "date": "1700-05-11",
+   "method": "image"
+  },
+  "f2847c4c829c3": {
+   "id": "F-2847c4c829c3",
+   "type": "royal_order",
+   "shelfmark": "AM Hernani, E-2-II-5_1, circular n.º 2 de la Diputación Provincial de Guipúzcoa",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/6697869.pdf",
+   "date": "1884-11",
+   "method": "study"
+  },
+  "f28874f5cde4e": {
+   "id": "F-28874f5cde4e",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1784/038",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1784/038/A00410-00411.pdf",
+   "date": "1784-05-11",
+   "method": "image"
+  },
+  "f28a19991c300": {
+   "id": "F-28a19991c300",
+   "type": "early_print",
+   "shelfmark": "Novísima Recopilación de las leyes de España, t. 4, Madrid, 1805, libro IX, título V, ley X",
+   "title": "Prohibición de andar por las calles los buhoneros, y de entrar en las casas vendiendo sus mercaderías",
+   "url": "https://archive.org/details/BRes002063/page/257/mode/1up",
+   "date": "1805",
+   "method": "image"
+  },
+  "f28dbaf1666a5": {
+   "id": "F-28dbaf1666a5",
+   "type": "early_print",
+   "title": "Cortes de los antiguos reinos de León y de Castilla, IV",
+   "url": "https://archive.org/details/cortesdelosantig04leonuoft",
+   "method": "ocr"
+  },
+  "f2a1f05fc56eb": {
+   "id": "F-2a1f05fc56eb",
+   "type": "register",
+   "shelfmark": "AGS, CCA, CED, 252",
+   "date": "1572",
+   "method": "image"
+  },
+  "f2c7f0ac77926": {
+   "id": "F-2c7f0ac77926",
+   "type": "book",
+   "shelfmark": "Philiph Hauser, Madrid bajo el punto de vista médico-social, tomo II, Madrid, 1902",
+   "title": "Madrid bajo el punto de vista médico-social. Segunda parte",
+   "url": "https://archive.org/details/b21358898",
+   "date": "1902",
+   "method": "ocr"
+  },
+  "f2cd31116c726": {
+   "id": "F-2cd31116c726",
+   "type": "royal_order",
+   "shelfmark": "AGS, RGS, 1515-12, 3",
+   "date": "1515-12-20",
+   "method": "image"
+  },
+  "f2db2ff35f565": {
+   "id": "F-2db2ff35f565",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1910/273",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1910/273/A00872-00873.pdf",
+   "date": "1910-09-30",
+   "method": "image"
+  },
+  "f2dca709339a8": {
+   "id": "F-2dca709339a8",
+   "type": "royal_order",
+   "shelfmark": "ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 25,40",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7340339",
+   "date": "1746-07-19..1746-08-01",
+   "method": "image"
+  },
+  "f2ebc2bbb6afa": {
+   "id": "F-2ebc2bbb6afa",
+   "type": "royal_order",
+   "shelfmark": "AHNOB, Aguilar, C.157, D.34",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/13311666",
+   "method": "catalogue"
+  },
+  "f300b20f28bf4": {
+   "id": "F-300b20f28bf4",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1821/189",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1821/189/A01037-01037.pdf",
+   "date": "1821-07-05",
+   "method": "image"
+  },
+  "f3011cb76d9ca": {
+   "id": "F-3011cb76d9ca",
+   "type": "royal_order",
+   "shelfmark": "AGS, RGS, 1502-12, 21",
+   "date": "1502-12",
+   "method": "image"
+  },
+  "f302e16ff5e69": {
+   "id": "F-302e16ff5e69",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1859/232",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1859/232/A00001-00001.pdf",
+   "date": "1859-08-20",
+   "method": "image"
+  },
+  "f31cf7d944a6f": {
+   "id": "F-31cf7d944a6f",
+   "type": "register",
+   "shelfmark": "AGS, RGS, 1514-10, 427",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "date": "1514-10-10",
+   "method": "image"
+  },
+  "f327071e02355": {
+   "id": "F-327071e02355",
+   "type": "case_file",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 2072,7",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5730931",
+   "date": "1610-04",
+   "method": "image"
+  },
+  "f35125ada60a4": {
+   "id": "F-35125ada60a4",
+   "type": "register",
+   "shelfmark": "AGS, RGS, 1506-12, 303",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "date": "1506-12-05",
+   "method": "image"
+  },
+  "f351dbac0f2c4": {
+   "id": "F-351dbac0f2c4",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1932/037",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1932/037/A00946-00946.pdf",
+   "date": "1932-02-06",
+   "method": "image"
+  },
+  "f35b6fe4066dc": {
+   "id": "F-35b6fe4066dc",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1844/3521",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1844/3521/A00001-00001.pdf",
+   "date": "1844-05-05",
+   "method": "image"
+  },
+  "f35cf89bc1e37": {
+   "id": "F-35cf89bc1e37",
+   "type": "book",
+   "title": "H.-M. Fay, Histoire de la lèpre en France. Lépreux et cagots du Sud-Ouest (1910)",
+   "url": "https://wellcomecollection.org/works/nav9wjpb",
+   "date": "1910",
+   "method": "study"
+  },
+  "f370ef0d5308e": {
+   "id": "F-370ef0d5308e",
+   "type": "article",
+   "shelfmark": "P. Hidalgo Nuchera, ¿Esclavitud o liberación?, RCHA 20 (1994)",
+   "url": "https://revistas.ucm.es/index.php/RCHA/en/article/view/RCHA9494110061A",
+   "method": "study"
+  },
+  "f38642be3c98d": {
+   "id": "F-38642be3c98d",
+   "type": "case_file",
+   "shelfmark": "AHM Ordizia, Judicial histórico, Asuntos judiciales criminales, Legajo 1, núm. 2",
+   "url": "https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/badator/002/00060",
+   "date": "1696..1700",
+   "method": "image"
+  },
+  "f398f82c40543": {
+   "id": "F-398f82c40543",
+   "type": "case_file",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 2148,17",
+   "title": "Ejecutoria del pleito de Catalina de Medrano y consortes con la provincia de Guipúzcoa",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5733416",
+   "date": "1613-12-19",
+   "method": "image"
+  },
+  "f3a5ac063c7bc": {
+   "id": "F-3a5ac063c7bc",
+   "type": "early_print",
+   "title": "Cortes de Navarra de 1724-1726 (BiNaDi 00007966)",
+   "date": "1726",
+   "method": "ocr"
+  },
+  "f3bc462f68017": {
+   "id": "F-3bc462f68017",
+   "type": "early_print",
+   "title": "Comptes consulaires de la ville de Riscle de 1441 à 1507 (Archives historiques de la Gascogne, 1886-92)",
+   "url": "https://archive.org/details/comptesconsulai00fragoog",
+   "date": "1441..1507",
+   "method": "ocr"
+  },
+  "f3bc9c1147ab9": {
+   "id": "F-3bc9c1147ab9",
+   "type": "early_print",
+   "shelfmark": "Biblioteca de la Universidad de Sevilla, A 136/048(09)",
+   "title": "Provisión del Consejo sobre las cuadrillas de ladrones de los caminos, impresa en Sevilla",
+   "url": "https://archive.org/details/A13604809",
+   "date": "1710-05-24..1710-06-12",
+   "method": "ocr"
+  },
+  "f3bd21594b997": {
+   "id": "F-3bd21594b997",
+   "type": "early_print",
+   "shelfmark": "Novísima Recopilación de las leyes de España, t. 5, Madrid, 1805, libro XII, título II, ley III",
+   "url": "https://archive.org/details/BRes002064/page/311/mode/1up",
+   "date": "1805",
+   "method": "study"
+  },
+  "f3df0cffc1547": {
+   "id": "F-3df0cffc1547",
+   "type": "register",
+   "shelfmark": "AGS, CCA, CED, 253",
+   "date": "1582",
+   "method": "image"
+  },
+  "f3e2892215212": {
+   "id": "F-3e2892215212",
+   "type": "royal_order",
+   "shelfmark": "Novísima Recopilación de las leyes del Reino de Navarra (Pamplona, 1735), t. II, lib. IV, tít. VI, ley IV",
+   "title": "Ley de las Cortes de Pamplona: que se cumpla la ley contra gitanos",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/2252582.pdf",
+   "date": "1580",
+   "method": "study"
+  },
+  "f444e47dd4dab": {
+   "id": "F-444e47dd4dab",
+   "type": "royal_order",
+   "shelfmark": "Florencio Janer, Condición social de los moriscos de España (Madrid, 1857), doc. 141 (CXLI), de 20-4-1613",
+   "title": "Cédula de Aranjuez, 20-4-1613",
+   "url": "https://archive.org/details/condicionsociald00jane/page/357",
+   "date": "1613-04-20",
+   "method": "ocr"
+  },
+  "f4592a891c30e": {
+   "id": "F-4592a891c30e",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1921/253",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1921/253/A01003-01003.pdf",
+   "date": "1921-09-10",
+   "method": "image"
+  },
+  "f46cf836fc1d0": {
+   "id": "F-46cf836fc1d0",
+   "type": "register",
+   "shelfmark": "ADPZ, Libro 2219 de acuerdos de la Sitiada",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/6697868.pdf",
+   "date": "1753..1760",
+   "method": "study"
+  },
+  "f47b972e50d59": {
+   "id": "F-47b972e50d59",
+   "type": "book",
+   "title": "F. Michel, Histoire des races maudites de la France et de l’Espagne (1847)",
+   "url": "https://euskalmemoriadigitala.eus/handle/10357/7047",
+   "date": "1847",
+   "method": "study"
+  },
+  "f489c566d8a64": {
+   "id": "F-489c566d8a64",
+   "type": "case_file",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 3458,23",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5817842",
+   "date": "1780-11-18",
+   "method": "image"
+  },
+  "f49f26fbd7724": {
+   "id": "F-49f26fbd7724",
+   "type": "register",
+   "shelfmark": "AD64, C 1533",
+   "url": "https://earchives.le64.fr/archives-en-ligne/ark:/81221/r9843z7016d6nk/f465?context=ead::FRAD064003_IR0004_de-1547",
+   "date": "1666..1710",
+   "method": "image"
+  },
+  "f4a5c5c80edd6": {
+   "id": "F-4a5c5c80edd6",
+   "type": "royal_order",
+   "shelfmark": "Archivo Municipal de Murcia, Leg. 4274, n.º 3",
+   "date": "1548-07-13",
+   "method": "image"
+  },
+  "f4ab745e64c29": {
+   "id": "F-4ab745e64c29",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1855/945",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1855/945/A00001-00001.pdf",
+   "date": "1855-08-04",
+   "method": "image"
+  },
+  "f4b2c7c2f9985": {
+   "id": "F-4b2c7c2f9985",
+   "type": "book",
+   "shelfmark": "P. de Gorosabel, Cosas memorables de Guipúzcoa, tomo I, libro II, cap. I, sección V",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/8004776.pdf",
+   "date": "1868",
+   "method": "study"
+  },
+  "f4ba96b306e96": {
+   "id": "F-4ba96b306e96",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1791/095",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1791/095/A00864-00868.pdf",
+   "date": "1791-11-29",
+   "method": "image"
+  },
+  "f4c3278802d12": {
+   "id": "F-4c3278802d12",
+   "type": "gazette",
+   "shelfmark": "Gazeta de Madrid, suplemento, 30 de septiembre de 1783",
+   "url": "https://www.boe.es/gazeta/dias/1783/09/30/pdfs/GMD-C-1783-78.pdf",
+   "date": "1783-09-30",
+   "method": "image"
+  },
+  "f4e73b9baf65d": {
+   "id": "F-4e73b9baf65d",
+   "type": "article",
+   "title": "Francesc Riera i Montserrat, «Notes sobre persecucions antixuetes a Mallorca en el segle XIX», BSAL 36 (1978), pp. 110-121",
+   "url": "https://ibdigital.uib.es/greenstone/sites/oai-site/collect/bolletiSocietatLulliana/index/assoc/BSAL_197/8v36p110.dir/BSAL_1978v36p110.pdf",
+   "date": "1978",
+   "method": "study"
+  },
+  "f5040aae96090": {
+   "id": "F-5040aae96090",
+   "type": "register",
+   "shelfmark": "AGS, RGS, 1505-10, 58",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "date": "1505-10",
+   "method": "image"
+  },
+  "f51720938b4d3": {
+   "id": "F-51720938b4d3",
+   "type": "royal_order",
+   "shelfmark": "Novísima Recopilación de las leyes del Reino de Navarra (Pamplona, 1735), t. II, lib. IV, tít. VI, ley IX",
+   "title": "Ley de las Cortes de Pamplona: galeras a los gitanos y azotes a las gitanas",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/2252582.pdf",
+   "date": "1628",
+   "method": "study"
+  },
+  "f53163940e74b": {
+   "id": "F-53163940e74b",
+   "type": "early_print",
+   "title": "Pragmáticas nuevas, Alcalá, Andrés de Angulo, 1565 (Universidad de Valladolid, U/Bc 12437)",
+   "url": "https://uvadoc.uva.es/handle/10324/43695",
+   "date": "1565",
+   "method": "image"
+  },
+  "f5525fbacf4c9": {
+   "id": "F-5525fbacf4c9",
+   "type": "letter",
+   "shelfmark": "ACA, Cancillería, reg. 3575",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2454618",
+   "date": "1500..1505",
+   "method": "image"
+  },
+  "f552ae916c63d": {
+   "id": "F-552ae916c63d",
+   "type": "article",
+   "shelfmark": "Boletín de la Real Academia de la Historia, 11 (1887), ed. Fita, edicto de 31 de marzo de 1492",
+   "title": "Edicto de los Reyes Católicos (31 marzo, 1492) desterrando de sus Estados á todos los judíos",
+   "url": "https://archive.org/details/boletndelarealac11madr/page/512/mode/1up",
+   "date": "1887",
+   "method": "study"
+  },
+  "f5747a6528a53": {
+   "id": "F-5747a6528a53",
+   "type": "royal_order",
+   "shelfmark": "ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 17,22",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7339921",
+   "date": "1695-06-12..1695-06-22",
+   "method": "image"
+  },
+  "f5886c548c92d": {
+   "id": "F-5886c548c92d",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1791/016",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1791/016/A00135-00135.pdf",
+   "date": "1791-02-25",
+   "method": "image"
+  },
+  "f5b94e1bd74ce": {
+   "id": "F-5b94e1bd74ce",
+   "type": "royal_order",
+   "shelfmark": "Cuaderno de leyes de las Cortes de Navarra de 1608",
+   "title": "Petición de las Cinco Villas contra los gitanos de Francia, y respuesta",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/2252582.pdf",
+   "date": "1608",
+   "method": "study"
+  },
+  "f5de1af613309": {
+   "id": "F-5de1af613309",
+   "type": "book",
+   "title": "Cortes del reinado de Fernando II, Acta Curiarum Regni Aragonum, XVI, vol. 1, ed. C. Monterde Albiac (2011), p. 205",
+   "url": "https://zaguan.unizar.es/record/134877/files/texto_completo.pdf",
+   "date": "1510",
+   "method": "study"
+  },
+  "f5e34be5c5156": {
+   "id": "F-5e34be5c5156",
+   "type": "article",
+   "title": "Hors, Príncipe de Viana 44-45 (1951), pp. 307 ss.",
+   "url": "https://www.culturanavarra.es/uploads/files/05-PV44-45-pagina0307.pdf",
+   "date": "1951",
+   "method": "study"
+  },
+  "f5e43aebb2287": {
+   "id": "F-5e43aebb2287",
+   "type": "case_file",
+   "shelfmark": "AHN, Consejos, L.1404, Exp.71",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5126336",
+   "date": "1814-12-02..1815-07-29",
+   "method": "image"
+  },
+  "f62a9cb70090c": {
+   "id": "F-62a9cb70090c",
+   "type": "register",
+   "shelfmark": "ACA, Cancillería, reg. 3684",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2561294",
+   "date": "1482..1507",
+   "method": "image"
+  },
+  "f632d39c2bb33": {
+   "id": "F-632d39c2bb33",
+   "type": "royal_order",
+   "shelfmark": "ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 16,50",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7339899",
+   "date": "1692-11-20",
+   "method": "image"
+  },
+  "f655e3ed75b62": {
+   "id": "F-655e3ed75b62",
+   "type": "register",
+   "shelfmark": "AD64, C 1529",
+   "url": "https://earchives.le64.fr/archives-en-ligne/ark:/81221/r9839zmgb5wqdk/f142?context=ead::FRAD064003_IR0004_de-1543",
+   "method": "image"
+  },
+  "f66968b890711": {
+   "id": "F-66968b890711",
+   "type": "letter",
+   "shelfmark": "AGS, RGS, 1508-02, 517",
+   "date": "1508-02-06?",
+   "method": "image"
+  },
+  "f67b0d69ceb51": {
+   "id": "F-67b0d69ceb51",
+   "type": "register",
+   "shelfmark": "AGS, RGS, 1508-05, 88",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "date": "1508-05",
+   "method": "image"
+  },
+  "f69c922060fd0": {
+   "id": "F-69c922060fd0",
+   "type": "case_file",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 2255,3",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5732884",
+   "date": "1618-11",
+   "method": "image"
+  },
+  "f6c2a7de5e5c7": {
+   "id": "F-6c2a7de5e5c7",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1819/152",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1819/152/A01270-01271.pdf",
+   "date": "1819-12-11",
+   "method": "image"
+  },
+  "f6da53b950ae1": {
+   "id": "F-6da53b950ae1",
+   "type": "case_file",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1762,16",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5975454",
+   "date": "1594-05-11",
+   "method": "image"
+  },
+  "f6e1725bdb8f5": {
+   "id": "F-6e1725bdb8f5",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1838/1449",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1838/1449/A00001-00001.pdf",
+   "date": "1838-11-03",
+   "method": "image"
+  },
+  "f6ebcf553fbe0": {
+   "id": "F-6ebcf553fbe0",
+   "type": "royal_order",
+   "shelfmark": "ARChV, GOBIERNO DE LA SALA DEL CRIMEN,CAJA 20,8",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12958897",
+   "date": "1807-10-30..1807-11-26",
+   "method": "image"
+  },
+  "f6ee78bcc322a": {
+   "id": "F-6ee78bcc322a",
+   "type": "case_file",
+   "shelfmark": "ARCHV, Gobierno de la Sala del Crimen, caja 26,11",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12959052",
+   "date": "1829-11-24..1829-11-28",
+   "method": "image"
+  },
+  "f704e30843e5b": {
+   "id": "F-704e30843e5b",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1902/194",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1902/194/A00199-00199.pdf",
+   "date": "1902-07-13",
+   "method": "image"
+  },
+  "f77a42f1ff13c": {
+   "id": "F-77a42f1ff13c",
+   "type": "register",
+   "shelfmark": "AGS, RGS, 1512-05, 720",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "date": "1512-05-29",
+   "method": "image"
+  },
+  "f77dcd63db872": {
+   "id": "F-77dcd63db872",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1817/087",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1817/087/A00770-00771.pdf",
+   "date": "1817-07-22",
+   "method": "image"
+  },
+  "f77fd73865c4a": {
+   "id": "F-77fd73865c4a",
+   "type": "article",
+   "title": "Alistamiento de 1795, BSAL 63 (2007), pp. 301-306",
+   "url": "https://ibdigital.uib.es/greenstone/sites/localsite/collect/bolletiSocietatLulliana/import/volums/BSAL_Tom_063.pdf",
+   "method": "study"
+  },
+  "f7828a6e3da0b": {
+   "id": "F-7828a6e3da0b",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1872/135",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1872/135/A00440-00440.pdf",
+   "date": "1872-05-14",
+   "method": "image"
+  },
+  "f7af18ed4e512": {
+   "id": "F-7af18ed4e512",
+   "type": "early_print",
+   "shelfmark": "Biblioteca de la Universidad de Sevilla, A 136/048(35)",
+   "title": "Provisión del Consejo que renueva la pragmática de 1717 contra los gitanos, copia de Sevilla",
+   "url": "https://archive.org/details/A13604835",
+   "date": "1726-10-01..1726-11-22",
+   "method": "ocr"
+  },
+  "f7ba966c01127": {
+   "id": "F-7ba966c01127",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1860/218",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1860/218/A00002-00002.pdf",
+   "date": "1860-08-05",
+   "method": "image"
+  },
+  "f7c95e85429ce": {
+   "id": "F-7c95e85429ce",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1789/019",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1789/019/A00167-00171.pdf",
+   "date": "1789-03-06",
+   "method": "image"
+  },
+  "f7de6e4ad24ed": {
+   "id": "F-7de6e4ad24ed",
+   "type": "book",
+   "shelfmark": "Boletín de la Real Academia de la Historia, 11 (1887), ed. Fita, relación de los autos de Toledo, 289-311",
+   "url": "https://archive.org/details/boletndelarealac11madr",
+   "date": "1485-05-24..1538",
+   "method": "ocr"
+  },
+  "f7ec974f7d153": {
+   "id": "F-7ec974f7d153",
+   "type": "case_file",
+   "shelfmark": "ARChV, GOBIERNO DE LA SALA DEL CRIMEN,CAJA 1,55",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12957921",
+   "date": "1806-05-09..1806-07-28",
+   "method": "image"
+  },
+  "f80f53de31b08": {
+   "id": "F-80f53de31b08",
+   "type": "register",
+   "shelfmark": "AGS, RGS, 1508-06, 402",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "date": "1508-06",
+   "method": "image"
+  },
+  "f816331022de8": {
+   "id": "F-816331022de8",
+   "type": "royal_order",
+   "shelfmark": "Florencio Janer, Condición social de los moriscos de España (Madrid, 1857), doc. 120 (CXX), de 11-10-1609",
+   "title": "Carta real a las justicias de Castilla, Madrid, 11-10-1609",
+   "url": "https://archive.org/details/condicionsociald00jane/page/338",
+   "date": "1609-10-11",
+   "method": "ocr"
+  },
+  "f81e4e738e4ab": {
+   "id": "F-81e4e738e4ab",
+   "type": "register",
+   "shelfmark": "AGS, RGS, 1515-04, 185",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "date": "1515-04",
+   "method": "image"
+  },
+  "f87e47ad6b8fe": {
+   "id": "F-87e47ad6b8fe",
+   "type": "register",
+   "shelfmark": "AGS, CCA, CED, 257",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "date": "1575..1579",
+   "method": "image"
+  },
+  "f8911a31a81d9": {
+   "id": "F-8911a31a81d9",
+   "type": "register",
+   "shelfmark": "AGS, RGS, 1502-11, 25",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "date": "1502-11-13",
+   "method": "image"
+  },
+  "f8fba358d53e7": {
+   "id": "F-8fba358d53e7",
+   "type": "article",
+   "title": "J. Moreno Casado, Los gitanos de España bajo Carlos I, Chronica Nova 4-5",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/2981943.pdf",
+   "date": "1969",
+   "method": "study"
+  },
+  "f8fbdadec2d75": {
+   "id": "F-8fbdadec2d75",
+   "type": "case_file",
+   "shelfmark": "ARCHV, Gobierno de la Sala del Crimen, caja 88,19",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12963797",
+   "date": "1827-07-04..1827-07-26",
+   "method": "image"
+  },
+  "f8fd93d07e65c": {
+   "id": "F-8fd93d07e65c",
+   "type": "early_print",
+   "shelfmark": "Novísima Recopilación de las leyes de España, t. 4, Madrid, 1805, libro IX, título V, ley XII",
+   "title": "Domicilio fixo de los buhoneros, y otros vagantes por los pueblos y ferias del Reyno",
+   "url": "https://archive.org/details/BRes002063/page/257/mode/1up",
+   "date": "1805",
+   "method": "image"
+  },
+  "f91dffb6af57f": {
+   "id": "F-91dffb6af57f",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1871/135",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1871/135/A01106-01106.pdf",
+   "date": "1871-05-15",
+   "method": "image"
+  },
+  "f92a823833682": {
+   "id": "F-92a823833682",
+   "type": "case_file",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1303,28",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6087976",
+   "date": "1574-11-30",
+   "method": "image"
+  },
+  "f968af50e9134": {
+   "id": "F-968af50e9134",
+   "type": "article",
+   "title": "C. Gil Ortega, eHumanista/Conversos 3 (2015)",
+   "date": "2015",
+   "method": "study"
+  },
+  "f980a7445d4ea": {
+   "id": "F-980a7445d4ea",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1817/060",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1817/060/A00518-00519.pdf",
+   "date": "1817-05-20",
+   "method": "image"
+  },
+  "f9a7c2794a311": {
+   "id": "F-9a7c2794a311",
+   "type": "case_file",
+   "shelfmark": "ARCHV, Gobierno de la Sala del Crimen, caja 44,2",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12961048",
+   "date": "1825-12-03..1826",
+   "method": "image"
+  },
+  "f9b9907b4e61e": {
+   "id": "F-9b9907b4e61e",
+   "type": "register",
+   "shelfmark": "AGS, RGS, 1504-03, 676",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "date": "1504-03",
+   "method": "image"
+  },
+  "f9ccaa0a61053": {
+   "id": "F-9ccaa0a61053",
+   "type": "other",
+   "title": "Enciclopèdia Catalana, Una minoria perseguida: els gitanos",
+   "method": "study"
+  },
+  "f9efa263c8d0e": {
+   "id": "F-9efa263c8d0e",
+   "type": "early_print",
+   "shelfmark": "Novísima Recopilación de las leyes de España, t. 4, Madrid, 1805, libro IX, título V, ley XIII",
+   "title": "Observancia de la ley precedente prohibitiva de la vagancia de buhoneros por el Reyno",
+   "url": "https://archive.org/details/BRes002063/page/258/mode/1up",
+   "date": "1805",
+   "method": "image"
+  },
+  "fa08660757506": {
+   "id": "F-a08660757506",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1866/275",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1866/275/A00001-00001.pdf",
+   "date": "1866-10-02",
+   "method": "image"
+  },
+  "fa1e76367638a": {
+   "id": "F-a1e76367638a",
+   "type": "royal_order",
+   "shelfmark": "Real cédula contra los gitanos, 1673",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/2921613.pdf",
+   "date": "1673-06-21..1673-07-12",
+   "method": "study"
+  },
+  "fa43b013ca644": {
+   "id": "F-a43b013ca644",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1903/034",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1903/034/A00461-00461.pdf",
+   "date": "1903-02-03",
+   "method": "image"
+  },
+  "fa63f7ea6d650": {
+   "id": "F-a63f7ea6d650",
+   "type": "catalogue",
+   "shelfmark": "ARCHV, Secretaría del Acuerdo, caja 85,3",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/543834",
+   "date": "1829",
+   "method": "catalogue"
+  },
+  "fa6ecce7c74d5": {
+   "id": "F-a6ecce7c74d5",
+   "type": "book",
+   "shelfmark": "BNE, 2/31995",
+   "title": "B. Acevedo y Huelves, Los vaqueiros de alzada en Asturias (Oviedo, 1893)",
+   "url": "https://bnedigital.bne.es/bd/es/viewer?id=d3be1bdc-8e3e-40b5-b925-f9235de07013",
+   "date": "1893",
+   "method": "ocr"
+  },
+  "fa78fb1c659a1": {
+   "id": "F-a78fb1c659a1",
+   "type": "article",
+   "title": "J. de Urquijo, «Los agotes en Guipúzcoa», RIEV 4 (1910), 149-150",
+   "url": "https://eusko-ikaskuntza.eus/en/publications/los-agotes-en-guipuzcoa/art-12506/",
+   "date": "1910",
+   "method": "study"
+  },
+  "fa7b298932df5": {
+   "id": "F-a7b298932df5",
+   "type": "case_file",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1298,58",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4794290",
+   "date": "1574-09-24",
+   "method": "image"
+  },
+  "fa81fde5323b2": {
+   "id": "F-a81fde5323b2",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1837/824",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1837/824/A00003-00004.pdf",
+   "date": "1837-03-08",
+   "method": "image"
+  },
+  "fa8b8363364a8": {
+   "id": "F-a8b8363364a8",
+   "type": "case_file",
+   "shelfmark": "AHNob, OSUNA, C.336, D.42",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5120429",
+   "date": "1629",
+   "method": "image"
+  },
+  "fab514bf92cfc": {
+   "id": "F-ab514bf92cfc",
+   "type": "early_print",
+   "title": "Memorial editado en BSAL, noviembre de 1905, nº 308",
+   "method": "ocr"
+  },
+  "fad86d081a25f": {
+   "id": "F-ad86d081a25f",
+   "type": "royal_order",
+   "shelfmark": "Florencio Janer, Condición social de los moriscos de España (Madrid, 1857), doc. 124 (CXXIV), de 30-4-1610",
+   "title": "Carta del Consejo Real sobre los niños de los moriscos de Valencia, Madrid, 30-4-1610",
+   "url": "https://archive.org/details/condicionsociald00jane/page/341",
+   "date": "1610-04-30",
+   "method": "ocr"
+  },
+  "fae34550b3628": {
+   "id": "F-ae34550b3628",
+   "type": "register",
+   "shelfmark": "ACA, Cancillería, reg. 3654",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2562441",
+   "date": "1497-05-27..1497-09-24",
+   "method": "image"
+  },
+  "faedbf8bb2a7f": {
+   "id": "F-aedbf8bb2a7f",
+   "type": "gazette",
+   "shelfmark": "Boletín Oficial del Estado, 1938/173",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1938/173/A03039-03040.pdf",
+   "date": "1938-12-20",
+   "method": "image"
+  },
+  "fb0289f916959": {
+   "id": "F-b0289f916959",
+   "type": "register",
+   "shelfmark": "ACA, REAL AUDIENCIA, Registros, 143",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3284168",
+   "date": "1729-07-29",
+   "method": "image"
+  },
+  "fb14d57666d63": {
+   "id": "F-b14d57666d63",
+   "type": "case_file",
+   "shelfmark": "AGS, RGS, 1507-12, 578",
+   "date": "1507-12",
+   "method": "image"
+  },
+  "fb49bca20ec5a": {
+   "id": "F-b49bca20ec5a",
+   "type": "case_file",
+   "shelfmark": "ARCHV, Gobierno de la Sala del Crimen, caja 25,4",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12959044",
+   "date": "1828-04-13..1830-08-31",
+   "method": "image"
+  },
+  "fb556cd0c3b97": {
+   "id": "F-b556cd0c3b97",
+   "type": "article",
+   "shelfmark": "M. Hernández Barrios, Los vaqueros de alzada de las brañas de invierno de Gozón (Ería, 2025-1)",
+   "url": "https://reunido.uniovi.es/index.php/RCG/article/view/21915/16948",
+   "date": "2025",
+   "method": "study"
+  },
+  "fb8ffe9dfa0d2": {
+   "id": "F-b8ffe9dfa0d2",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1866/349",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1866/349/A00001-00001.pdf",
+   "date": "1866-12-15",
+   "method": "image"
+  },
+  "fb9020fea2fb4": {
+   "id": "F-b9020fea2fb4",
+   "type": "register",
+   "shelfmark": "ACA, Cancillería, reg. 3644",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2562431",
+   "date": "1471..1489",
+   "method": "image"
+  },
+  "fb956f70a1bda": {
+   "id": "F-b956f70a1bda",
+   "type": "register",
+   "shelfmark": "AHNOB (Archivo Histórico de la Nobleza), SANTA CRUZ, C.87, D.1-38",
+   "title": "Cuentas, inventarios y órdenes de la casa de Santa Cruz",
+   "url": "https://pares.mcu.es/ParesBusquedas20/catalogo/description/12743064",
+   "date": "1604..1620",
+   "method": "image"
+  },
+  "fbac2b526752c": {
+   "id": "F-bac2b526752c",
+   "type": "letter",
+   "shelfmark": "AGN (Navarra), Negocios Extravagantes, carp. 21",
+   "title": "Respuesta de la Diputación al memorial en que unos gitanos pedían vecindad",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/2252582.pdf",
+   "date": "1675-07-05",
+   "method": "study"
+  },
+  "fbcfb09fc4718": {
+   "id": "F-bcfb09fc4718",
+   "type": "gazette",
+   "shelfmark": "Boletín Oficial del Estado, 1938/094",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1938/094/A01566-01573.pdf",
+   "date": "1938-10-02",
+   "method": "image"
+  },
+  "fbd21b8af5548": {
+   "id": "F-bd21b8af5548",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1861/257",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1861/257/A00001-00001.pdf",
+   "date": "1861-09-14",
+   "method": "image"
+  },
+  "fbd33076db5e9": {
+   "id": "F-bd33076db5e9",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1873/085",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1873/085/A00979-00979.pdf",
+   "date": "1873-03-26",
+   "method": "image"
+  },
+  "fbdc59a79b05b": {
+   "id": "F-bdc59a79b05b",
+   "type": "royal_order",
+   "shelfmark": "ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 25,30",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7340329",
+   "date": "1745-10-30..1745-11-08",
+   "method": "image"
+  },
+  "fc400e2584f9e": {
+   "id": "F-c400e2584f9e",
+   "type": "case_file",
+   "shelfmark": "AHN, Consejos, L.1405, Exp.127",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5154470",
+   "date": "1815-03-04..1815-03-06",
+   "method": "image"
+  },
+  "fc41f3c125579": {
+   "id": "F-c41f3c125579",
+   "type": "royal_order",
+   "shelfmark": "ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 22,20",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7340169",
+   "date": "1717-01-15..1717-06-03",
+   "method": "image"
+  },
+  "fc4cc28ccea61": {
+   "id": "F-c4cc28ccea61",
+   "type": "register",
+   "shelfmark": "AGS, RGS, 1504-08, 48",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "date": "1504-08-01",
+   "method": "image"
+  },
+  "fc73039c4e8bf": {
+   "id": "F-c73039c4e8bf",
+   "type": "register",
+   "shelfmark": "AGS, RGS, 1505-08, 98",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "date": "1505-08",
+   "method": "image"
+  },
+  "fc7b5a47bafee": {
+   "id": "F-c7b5a47bafee",
+   "type": "royal_order",
+   "shelfmark": "AGS, CCA, CED, 214",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5361989",
+   "date": "1641",
+   "method": "image"
+  },
+  "fc867c276bf97": {
+   "id": "F-c867c276bf97",
+   "type": "early_print",
+   "shelfmark": "Novísima Recopilación de las leyes de España, t. 5, Madrid, 1805, libro XII, título XXXI, ley V",
+   "title": "Cumplimiento de la ley precedente contra los vagamundos; y declaracion de los que se han de tener por tales",
+   "url": "https://archive.org/details/BRes002064/page/430/mode/1up",
+   "date": "1805",
+   "method": "image"
+  },
+  "fc90e1700b121": {
+   "id": "F-c90e1700b121",
+   "type": "case_file",
+   "shelfmark": "AHN, Inquisición, 3730, Exp.376",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3598754",
+   "date": "1766..1772",
+   "method": "image"
+  },
+  "fc9d5499848b0": {
+   "id": "F-c9d5499848b0",
+   "type": "book",
+   "title": "Cortes de los antiguos reinos de León y de Castilla, V (Madrid, 1903)",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/2981943.pdf",
+   "date": "1903",
+   "method": "study"
+  },
+  "fcca2054ae188": {
+   "id": "F-cca2054ae188",
+   "type": "other",
+   "shelfmark": "Pascual Boronat y Barrachina, Los moriscos españoles y su expulsión, t. II (Valencia, 1901), nota 26, de 23-6-1610",
+   "title": "Junta de teólogos de Lerma, 23-6-1610",
+   "url": "https://archive.org/details/losmoriscosespa02borouoft/page/293",
+   "date": "1610-06-23",
+   "method": "ocr"
+  },
+  "fcd9797c1a16b": {
+   "id": "F-cd9797c1a16b",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1935/205",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1935/205/A00808-00809.pdf",
+   "date": "1935-07-24",
+   "method": "image"
+  },
+  "fcdf238fc2c69": {
+   "id": "F-cdf238fc2c69",
+   "type": "royal_order",
+   "shelfmark": "AGS, CCA, CED, 151",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5360550",
+   "date": "1570..1573",
+   "method": "image"
+  },
+  "fcec70aecc4f3": {
+   "id": "F-cec70aecc4f3",
+   "type": "letter",
+   "shelfmark": "ACA, Cancillería, reg. 3827",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2564398",
+   "date": "1482-09-26",
+   "method": "image"
+  },
+  "fcf0ecbc641fa": {
+   "id": "F-cf0ecbc641fa",
+   "type": "royal_order",
+   "shelfmark": "Florencio Janer, Condición social de los moriscos de España (Madrid, 1857), doc. 126 (CXXVI), de 10-7-1610",
+   "title": "Cédula para que se obedezca al conde de Salazar, Aranda, 10-7-1610",
+   "url": "https://archive.org/details/condicionsociald00jane/page/343",
+   "date": "1610-07-10",
+   "method": "ocr"
+  },
+  "fcf75ef72b336": {
+   "id": "F-cf75ef72b336",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1837/882",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1837/882/A00001-00001.pdf",
+   "date": "1837-05-05",
+   "method": "image"
+  },
+  "fd084b3b6d0fd": {
+   "id": "F-d084b3b6d0fd",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1866/102",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1866/102/A00001-00001.pdf",
+   "date": "1866-04-12",
+   "method": "image"
+  },
+  "fd2b16e62cca5": {
+   "id": "F-d2b16e62cca5",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1818/005",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1818/005/A00043-00044.pdf",
+   "date": "1818-01-10",
+   "method": "image"
+  },
+  "fd31690f502ff": {
+   "id": "F-d31690f502ff",
+   "type": "case_file",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1069,34",
+   "url": "https://pares.mcu.es/ParesBusquedas20/catalogo/description/4087971",
+   "date": "1564-09..1564-10",
+   "method": "image"
+  },
+  "fd680c3d4396e": {
+   "id": "F-d680c3d4396e",
+   "type": "royal_order",
+   "shelfmark": "Novísima Recopilación de las leyes del Reino de Navarra (Pamplona, 1735), t. II, lib. IV, tít. VI, ley III",
+   "title": "Ley de las Cortes de Pamplona contra gitanos y vagabundos",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/2252582.pdf",
+   "date": "1572",
+   "method": "study"
+  },
+  "fd6f3c56e7328": {
+   "id": "F-d6f3c56e7328",
+   "type": "royal_order",
+   "shelfmark": "Florencio Janer, Condición social de los moriscos de España (Madrid, 1857), doc. 123 (CXXIII), de 19-1-1610",
+   "title": "Carta real sobre el registro y el paso por Burgos, Madrid, 19-1-1610",
+   "url": "https://archive.org/details/condicionsociald00jane/page/340",
+   "date": "1610-01-19",
+   "method": "ocr"
+  },
+  "fd85aa5a13129": {
+   "id": "F-d85aa5a13129",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1930/126",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1930/126/A00794-00794.pdf",
+   "date": "1930-05-06",
+   "method": "image"
+  },
+  "fd9191e90e2d1": {
+   "id": "F-d9191e90e2d1",
+   "type": "royal_order",
+   "shelfmark": "AGS, CCA, CED, 7",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2304548",
+   "date": "1509?",
+   "method": "image"
+  },
+  "fd9242ffe423d": {
+   "id": "F-d9242ffe423d",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1933/249",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1933/249/A01547-01548.pdf",
+   "date": "1933-09-06",
+   "method": "image"
+  },
+  "fd93613a2a956": {
+   "id": "F-d93613a2a956",
+   "type": "royal_order",
+   "title": "AHPSe, Celomar, 23834-P: real cédula de 12-4-1639 a Luis Ramírez de Arellano",
+   "date": "1639-04-12",
+   "method": "catalogue"
+  },
+  "fd966975b9740": {
+   "id": "F-d966975b9740",
+   "type": "register",
+   "shelfmark": "AD64, C 1531",
+   "url": "https://earchives.le64.fr/archives-en-ligne/ark:/81221/r9841zd1r07qhk/f55?context=ead::FRAD064003_IR0004_de-1545",
+   "date": "1604..1622",
+   "method": "image"
+  },
+  "fd9d857f888a5": {
+   "id": "F-d9d857f888a5",
+   "type": "register",
+   "shelfmark": "AGS, RGS, 1515-03, 889",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "date": "1515-03",
+   "method": "image"
+  },
+  "fda30c0bb5c92": {
+   "id": "F-da30c0bb5c92",
+   "type": "case_file",
+   "shelfmark": "ARCHV, Causas secretas, caja 33,21",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/545082",
+   "date": "1784-12-31..1807-11-23",
+   "method": "image"
+  },
+  "fda4005287900": {
+   "id": "F-da4005287900",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1866/157",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1866/157/A00001-00001.pdf",
+   "date": "1866-06-06",
+   "method": "image"
+  },
+  "fda4078da9c7a": {
+   "id": "F-da4078da9c7a",
+   "type": "case_file",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 2119,94",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5731738",
+   "date": "1612-10-01",
+   "method": "image"
+  },
+  "fdb55b99203b0": {
+   "id": "F-db55b99203b0",
+   "type": "article",
+   "title": "Florencio Idoate, «Agotes en los valles de Roncal y Baztán», Príncipe de Viana 33 (1948), pp. 489-513",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/2252673.pdf",
+   "date": "1948",
+   "method": "study"
+  },
+  "fdbc8324cdcff": {
+   "id": "F-dbc8324cdcff",
+   "type": "early_print",
+   "title": "Actas de las Cortes de Castilla, I",
+   "url": "https://archive.org/details/actasdelascortes01cast",
+   "method": "ocr"
+  },
+  "fdc3f01662146": {
+   "id": "F-dc3f01662146",
+   "type": "register",
+   "shelfmark": "AGS, RGS, 1512-08, 602",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "date": "1512-08-15?",
+   "method": "image"
+  },
+  "fe4652d5ab061": {
+   "id": "F-e4652d5ab061",
+   "type": "case_file",
+   "shelfmark": "AGN (Navarra), Procesos, VR_DOCUMENTOS, leg. 68, n.º 15",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/6697869.pdf",
+   "date": "1802",
+   "method": "study"
+  },
+  "fe53141e81549": {
+   "id": "F-e53141e81549",
+   "type": "royal_order",
+   "shelfmark": "Florencio Janer, Condición social de los moriscos de España (Madrid, 1857), doc. 133 (CXXXIII), de 29-9-1611",
+   "title": "Carta real al conde de Salazar, San Lorenzo, 29-9-1611",
+   "url": "https://archive.org/details/condicionsociald00jane/page/351",
+   "date": "1611-09-29?",
+   "method": "ocr"
+  },
+  "fe53a92438a75": {
+   "id": "F-e53a92438a75",
+   "type": "other",
+   "shelfmark": "Florencio Janer, Condición social de los moriscos de España (Madrid, 1857), doc. 117 (CXVII), de 4-9-1609",
+   "title": "Dictamen de la junta de teólogos de Valencia sobre los niños, 4-9-1609",
+   "url": "https://archive.org/details/condicionsociald00jane/page/334",
+   "date": "1609-09-04",
+   "method": "ocr"
+  },
+  "fe63ff8bbf483": {
+   "id": "F-e63ff8bbf483",
+   "type": "register",
+   "shelfmark": "AHN, Inquisición, L.320",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/1683140",
+   "date": "1528..1530",
+   "method": "image"
+  },
+  "fe80151494ef2": {
+   "id": "F-e80151494ef2",
+   "type": "early_print",
+   "shelfmark": "Traitté de paix, entre les couronnes de France et d'Espagne, conclu, arresté, et signé [...] le septiesme Nouembre mil six cent cinquante-neuf (Paris, Imprimerie Royale, 1660)",
+   "url": "https://archive.org/details/bub_gb_gGQo9qlYxI0C",
+   "date": "1660",
+   "method": "image"
+  },
+  "fe8313378cc0b": {
+   "id": "F-e8313378cc0b",
+   "type": "royal_order",
+   "shelfmark": "Real cédula de 13 de abril de 1788, que copia las de 1782 y 1785, impresa en Taronjí (1877)",
+   "url": "https://archive.org/details/algosobreelestad00taro/page/287",
+   "date": "1788-04-13",
+   "method": "ocr"
+  },
+  "fe84835b2c56c": {
+   "id": "F-e84835b2c56c",
+   "type": "royal_order",
+   "shelfmark": "Florencio Janer, Condición social de los moriscos de España (Madrid, 1857), doc. 121 (CXXI), de 14-11-1609",
+   "title": "Provisión real contra la venta de bienes raíces, Madrid, 14-11-1609",
+   "url": "https://archive.org/details/condicionsociald00jane/page/339",
+   "date": "1609-11-14",
+   "method": "ocr"
+  },
+  "feb707329c3e1": {
+   "id": "F-eb707329c3e1",
+   "type": "register",
+   "shelfmark": "AHN, CONSEJOS, 7100, Exp.38",
+   "title": "Libro de cuentas de la cofradía de Pastores de La Mota",
+   "url": "https://pares.mcu.es/ParesBusquedas20/catalogo/description/6846835",
+   "date": "1759..1789",
+   "method": "image"
+  },
+  "feb73710f93d6": {
+   "id": "F-eb73710f93d6",
+   "type": "register",
+   "shelfmark": "AGS, RGS, 1511-09, 268",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "date": "1511-09-13",
+   "method": "image"
+  },
+  "fed7ccac0ee3e": {
+   "id": "F-ed7ccac0ee3e",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1933/217",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1933/217/A00874-00877.pdf",
+   "date": "1933-08-05",
+   "method": "image"
+  },
+  "ff04b9329bea5": {
+   "id": "F-f04b9329bea5",
+   "type": "royal_order",
+   "shelfmark": "Florencio Janer, Condición social de los moriscos de España (Madrid, 1857), doc. 149 (CXLIX), de 28-9-1622",
+   "title": "Pragmática de Felipe IV, Madrid, 28-9-1622 (fragmento)",
+   "url": "https://archive.org/details/condicionsociald00jane/page/367",
+   "date": "1622-09-28",
+   "method": "ocr"
+  },
+  "ff410c983a72b": {
+   "id": "F-f410c983a72b",
+   "type": "royal_order",
+   "shelfmark": "Cuaderno de leyes de las Cortes de Navarra de 1780-1781",
+   "title": "Petición de las Cortes de Navarra contra los gitanos y respuesta de Carlos III",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/2252582.pdf",
+   "date": "1781-01-14",
+   "method": "study"
+  },
+  "ff5c4437ac319": {
+   "id": "F-f5c4437ac319",
+   "type": "royal_order",
+   "shelfmark": "ARChV, CÉDULAS Y PRAGMÁTICAS, CAJA 24,32",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7340281",
+   "date": "1738-10-08..1738-11-04",
+   "method": "image"
+  },
+  "ff71bdfe200dd": {
+   "id": "F-f71bdfe200dd",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1860/281",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1860/281/A00001-00001.pdf",
+   "date": "1860-10-07",
+   "method": "image"
+  },
+  "ff83d3905c1b6": {
+   "id": "F-f83d3905c1b6",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1834/195",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1834/195/A00827-00827.pdf",
+   "date": "1834-08-29",
+   "method": "image"
+  },
+  "ff85258a1815b": {
+   "id": "F-f85258a1815b",
+   "type": "register",
+   "shelfmark": "AGS, RGS, 1511-06, 441",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "date": "1511-06",
+   "method": "image"
+  },
+  "ff9eb692a70bf": {
+   "id": "F-f9eb692a70bf",
+   "type": "article",
+   "title": "Jiménez Estrella y Maroto Martos, «Estado, distancia y control social…», Scripta Nova VIII, 166 (2004)",
+   "url": "https://www.ub.edu/geocrit/sn/sn-166.htm",
+   "method": "study"
+  },
+  "ffe273bb4a9ec": {
+   "id": "F-fe273bb4a9ec",
+   "type": "gazette",
+   "shelfmark": "Gaceta de Madrid, 1915/314",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1915/314/A00357-00357.pdf",
+   "date": "1915-11-10",
+   "method": "image"
+  }
+ },
+ "collectives": {
+  "cortes_castilla": {
+   "description_es": "Cortes de Castilla y León: los procuradores de las ciudades, que piden al rey",
+   "description_en": "Cortes of Castile and León: the deputies of the towns, who petition the king",
+   "type": "institution",
+   "level": "background",
+   "source": "f632d39c2bb33"
+  },
+  "cortes_espana": {
+   "description_es": "Cortes de España desde 1810, con la Asamblea Nacional de 1873",
+   "description_en": "Cortes of Spain since 1810, including the National Assembly of 1873",
+   "type": "institution",
+   "level": "background",
+   "source": "f182dd27c42cc"
+  },
+  "estados_baja_navarra": {
+   "description_es": "Estados de la Baja Navarra, al norte de los Pirineos",
+   "description_en": "Estates of Lower Navarre, north of the Pyrenees",
+   "type": "institution",
+   "level": "background",
+   "source": "f04f2cbfe5e91"
+  },
+  "estados_bearne": {
+   "description_es": "Estados de Bearne",
+   "description_en": "Estates of Béarn",
+   "type": "institution",
+   "level": "background",
+   "source": "f35cf89bc1e37"
+  },
+  "cortes_aragon": {
+   "description_es": "Cortes de Aragón",
+   "description_en": "Cortes of Aragon",
+   "type": "institution",
+   "level": "background",
+   "source": "f5de1af613309"
+  },
+  "cortes_cataluna": {
+   "description_es": "Cortes de Cataluña",
+   "description_en": "Corts of Catalonia",
+   "type": "institution",
+   "level": "background",
+   "source": "f9ccaa0a61053"
+  },
+  "corona_aragon": {
+   "description_es": "La Corona de Aragón: el rey cuando manda en sus reinos",
+   "description_en": "The Crown of Aragon: the king when he rules in its kingdoms",
+   "type": "office",
+   "level": "background",
+   "source": "f22f277f13790"
+  },
+  "santa_sede": {
+   "description_es": "El papa y la Santa Sede",
+   "description_en": "The pope and the Holy See",
+   "type": "office",
+   "level": "background",
+   "source": "f206546158c7d"
+  }
+ },
+ "institutions": [
+  {
+   "collective": "cortes_castilla",
+   "kind": "estates",
+   "unit": "one_body",
+   "names": [
+    "Cortes de Castilla"
+   ]
+  },
+  {
+   "collective": "cortes_espana",
+   "kind": "estates",
+   "unit": "one_body",
+   "names": [
+    "Cortes de España"
+   ]
+  },
+  {
+   "collective": "estados_baja_navarra",
+   "kind": "estates",
+   "unit": "one_body",
+   "names": [
+    "Estados de la Baja Navarra",
+    "États de Navarre"
+   ]
+  },
+  {
+   "collective": "estados_bearne",
+   "kind": "estates",
+   "unit": "one_body",
+   "names": [
+    "Estados de Bearne"
+   ]
+  },
+  {
+   "collective": "cortes_aragon",
+   "kind": "estates",
+   "unit": "one_body",
+   "names": [
+    "Cortes de Aragón"
+   ]
+  },
+  {
+   "collective": "cortes_cataluna",
+   "kind": "estates",
+   "unit": "one_body",
+   "names": [
+    "Cortes catalanas"
+   ]
+  },
+  {
+   "collective": "corona_aragon",
+   "kind": "government",
+   "unit": "one_body",
+   "names": [
+    "Corona de Aragón"
+   ]
+  },
+  {
+   "collective": "santa_sede",
+   "kind": "other",
+   "unit": "one_body",
+   "names": [
+    "Santa Sede",
+    "el papa"
+   ]
+  },
+  {
+   "collective": "C-0e0cd924f728",
+   "kind": "town_council",
+   "unit": "one_body",
+   "names": [
+    "Villa de Burgui"
+   ]
+  },
+  {
+   "collective": "C-37535940b669",
+   "kind": "estates",
+   "unit": "one_body",
+   "names": [
+    "Valle de Roncal"
+   ]
+  }
+ ],
+ "institution_acts": [
+  {
+   "event": "E-d7984f956946",
+   "institution": "C-07c3d06a21bc",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "El Rey. Presidente y Oydores de la mi Audiencia",
+   "source": "f080f85c9e478",
+   "page": "img 4",
+   "sure": 3
+  },
+  {
+   "event": "E-44ff6b2fd0c0",
+   "institution": "C-07c3d06a21bc",
+   "person": "P-5a938ab33a5c",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "El Rey. — En la carta que os escriui á los 22 de M",
+   "source": "f0c1dd1de58ab",
+   "page": "pp. 345-346",
+   "sure": 3,
+   "note": "El nombre del rey sale de la fecha y del editor; la carta copiada dice solo «El Rey»."
+  },
+  {
+   "event": "E-94c67ce9e05b",
+   "institution": "C-07c3d06a21bc",
+   "person": "P-5a938ab33a5c",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "El Rey. — He entendido",
+   "source": "f816331022de8",
+   "page": "pp. 338-339",
+   "sure": 3,
+   "note": "El nombre del rey sale de la fecha y del editor; la carta copiada dice solo «El Rey»."
+  },
+  {
+   "event": "E-e624fc0f57cd",
+   "institution": "C-07c3d06a21bc",
+   "person": "P-5a938ab33a5c",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "El Rey. — Para excusar los fraudes que podria auer",
+   "source": "fd6f3c56e7328",
+   "page": "pp. 340-341",
+   "sure": 3,
+   "note": "El nombre del rey sale de la fecha y del editor; la carta copiada dice solo «El Rey»."
+  },
+  {
+   "event": "E-38b67055cf0a",
+   "institution": "C-07c3d06a21bc",
+   "person": "P-5a938ab33a5c",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "El Rey. — He mandado escriuir á los ministros de l",
+   "source": "fe53141e81549",
+   "page": "pp. 351-352",
+   "sure": 3,
+   "note": "El nombre del rey sale de la fecha y del editor; la carta copiada dice solo «El Rey»."
+  },
+  {
+   "event": "E-ebbad9f7a835",
+   "institution": "C-07c3d06a21bc",
+   "person": "P-5a938ab33a5c",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "El Rey. — He entendido",
+   "source": "fe84835b2c56c",
+   "page": "p. 339",
+   "sure": 3,
+   "note": "El nombre del rey sale de la fecha y del editor; la carta copiada dice solo «El Rey»."
+  },
+  {
+   "event": "E-82c2bb202a43",
+   "institution": "C-07c3d06a21bc",
+   "person": "P-5a938ab33a5c",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "El Rey. — Por quanto yo he mandado",
+   "source": "f444e47dd4dab",
+   "page": "pp. 357-359",
+   "sure": 3,
+   "note": "El nombre del rey sale de la fecha y del editor; la carta copiada dice solo «El Rey»."
+  },
+  {
+   "event": "E-116672510b0d",
+   "institution": "C-07c3d06a21bc",
+   "person": "P-5a938ab33a5c",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "El Rey.— El conde de Salazar del mi Consejo de Guerra",
+   "source": "fcf0ecbc641fa",
+   "page": "p. 343",
+   "sure": 3,
+   "note": "El nombre del rey sale de la fecha y del editor; la carta copiada dice solo «El Rey»."
+  },
+  {
+   "event": "E-a31e2bc736af",
+   "institution": "C-07c3d06a21bc",
+   "person": "P-5a938ab33a5c",
+   "role": "decided",
+   "basis": "in_the_words",
+   "words": "Su Magestad ha sido seruido de declarar",
+   "source": "fad86d081a25f",
+   "page": "p. 341",
+   "sure": 3,
+   "note": "El nombre del rey sale de la fecha; el papel dice «Su Magestad»."
+  },
+  {
+   "event": "E-ac3e7400e1cd",
+   "institution": "C-07c3d06a21bc",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "el Real orden de su Mag.d de 25 de Henero de 1695",
+   "source": "f27eec159edbd",
+   "page": "img 1",
+   "sure": 3,
+   "note": "La cita el virrey de Valencia cinco años después."
+  },
+  {
+   "event": "E-4075bece2324",
+   "institution": "C-07c3d06a21bc",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "es voluntad de S. M. que se recojan",
+   "source": "f28874f5cde4e",
+   "page": "pp. 410-411",
+   "sure": 3
+  },
+  {
+   "event": "E-ce8dba7d326e",
+   "institution": "C-07c3d06a21bc",
+   "role": "decided",
+   "basis": "in_the_words",
+   "words": "ha resuelto S. M.",
+   "source": "f28874f5cde4e",
+   "page": "pp. 410-411",
+   "sure": 3
+  },
+  {
+   "event": "E-1544bbc6f82d",
+   "institution": "C-07c3d06a21bc",
+   "person": "P-5a54c8c4c860",
+   "person_named": "D. Felipe II",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "D. Felipe II. en Madrid por pragm. de 4 de Julio de 1562",
+   "source": "f28a19991c300",
+   "sure": 3
+  },
+  {
+   "event": "E-55fc91acef9f",
+   "institution": "C-07c3d06a21bc",
+   "person": "P-5a54c8c4c860",
+   "person_named": "D. Felipe II",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "D. Felipe II. por pragm. de Mayo de 1566",
+   "source": "fc867c276bf97",
+   "sure": 3
+  },
+  {
+   "event": "E-59b0c3dcf9f1",
+   "institution": "C-07c3d06a21bc",
+   "person_named": "D. Felipe IV",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "D. Felipe IV. en Madrid por pregon de 15 de Octubre de 1657",
+   "source": "f0ccf52cfb0f0",
+   "sure": 3
+  },
+  {
+   "event": "E-627b8b10dfed",
+   "institution": "C-07c3d06a21bc",
+   "person_named": "D. Cárlos III",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "D. Cárlos III. por céd. de 2 de Agosto de 1781",
+   "source": "f8fd93d07e65c",
+   "sure": 3
+  },
+  {
+   "event": "E-ace938fbb348",
+   "institution": "C-07c3d06a21bc",
+   "person_named": "El mismo",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "El mismo por cédula de 25 de Marzo de 1783",
+   "source": "f9efa263c8d0e",
+   "sure": 3,
+   "note": "«El mismo» es Carlos III, que da la ley anterior en la recopilación."
+  },
+  {
+   "event": "E-ded731594852",
+   "institution": "C-07c3d06a21bc",
+   "role": "decided",
+   "basis": "in_the_words",
+   "words": "ocurrieron á mi Real Persona",
+   "source": "fe8313378cc0b",
+   "page": "p. 289",
+   "our_words": "El rey responde a los seis diputados que acudieron a él.",
+   "sure": 3
+  },
+  {
+   "event": "E-45d17b75f605",
+   "institution": "C-07c3d06a21bc",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "EL REY. Con el objeto de fomentar la agricultura",
+   "source": "f4ba96b306e96",
+   "page": "pp. 865-868",
+   "sure": 3
+  },
+  {
+   "event": "E-cea6873e8bdb",
+   "institution": "C-07c3d06a21bc",
+   "person": "P-5a54c8c4c860",
+   "role": "decided",
+   "basis": "in_the_words",
+   "words": "declaramos y mandamos que aora",
+   "source": "f53163940e74b",
+   "page": "ff. 3r-4r",
+   "sure": 3
+  },
+  {
+   "event": "E-9ffd1a78030c",
+   "institution": "C-07c3d06a21bc",
+   "role": "granted",
+   "basis": "in_the_words",
+   "words": "El Rey se lia servido ampliar",
+   "source": "f5886c548c92d",
+   "page": "p. 135",
+   "sure": 3,
+   "note": "«lia» es error de la lectura automática por «ha»."
+  },
+  {
+   "event": "E-364ebd0c91f0",
+   "institution": "C-07c3d06a21bc",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "Y assimismo es nuestra voluntad",
+   "source": "f632d39c2bb33",
+   "page": "img 6",
+   "sure": 3
+  },
+  {
+   "event": "E-bcc2ffc92181",
+   "institution": "C-07c3d06a21bc",
+   "person_named": "el Rey Don Phelipe Quarto",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "por otra ley que el Rey Don Phelipe Quarto, mi señor, y padre (que està en el Cielo) promulgò",
+   "source": "f632d39c2bb33",
+   "page": "img 5",
+   "sure": 3,
+   "note": "Lo dice la orden de 1692, que resume las anteriores."
+  },
+  {
+   "event": "E-233ff599471f",
+   "institution": "C-07c3d06a21bc",
+   "person": "P-5a938ab33a5c",
+   "person_named": "el señor Rey Don Phelipe Tercero",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "el señor Rey Don Phelipe Tercero, mi señor, y abuelo, promulgò",
+   "source": "f632d39c2bb33",
+   "page": "img 4",
+   "sure": 3,
+   "note": "Lo dice la orden de 1692, que resume las anteriores."
+  },
+  {
+   "event": "E-233ff599471f",
+   "institution": "cortes_castilla",
+   "role": "asked",
+   "basis": "in_the_words",
+   "words": "à peticion de el Reyno, estando junto en Cortes",
+   "source": "f632d39c2bb33",
+   "page": "img 4",
+   "sure": 3,
+   "note": "Lo dice la orden de 1692, que resume las anteriores."
+  },
+  {
+   "event": "E-97747749b256",
+   "institution": "C-07c3d06a21bc",
+   "role": "decided",
+   "basis": "in_the_words",
+   "words": "la soberana justificacion de S.M. se dignò resolver",
+   "source": "f6ebcf553fbe0",
+   "page": "img 5",
+   "sure": 3
+  },
+  {
+   "event": "E-913540ae6891",
+   "institution": "C-07c3d06a21bc",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "YO EL REY.=D. Antonio Valdés",
+   "source": "f7c95e85429ce",
+   "page": "pp. 168-171",
+   "sure": 3
+  },
+  {
+   "event": "E-2e1d38ed7741",
+   "institution": "C-07c3d06a21bc",
+   "person": "P-5a54c8c4c860",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "yo el Rey, refrendada de Juan Vazquez",
+   "source": "f87e47ad6b8fe",
+   "page": "pág. 295",
+   "sure": 3,
+   "note": "El nombre del rey sale de la fecha; el asiento dice «yo el Rey»."
+  },
+  {
+   "event": "E-03b6106c132d",
+   "institution": "C-07c3d06a21bc",
+   "person": "P-5a54c8c4c860",
+   "role": "decided",
+   "basis": "in_the_words",
+   "words": "en el nuestro consejo e consultado connos porque nuestra voluntad es",
+   "source": "f92a823833682",
+   "page": "imagen 3",
+   "sure": 3
+  },
+  {
+   "event": "E-3d048cb07faf",
+   "institution": "C-07c3d06a21bc",
+   "person_named": "Don Fernando, y Doña Isabel",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "Don Fernando, y Doña Isabel à mandar en la Pragmatica, que promulgaron el año passado de mil quatrocientos y noventa y nueve",
+   "source": "f632d39c2bb33",
+   "page": "img 4",
+   "sure": 3,
+   "note": "Lo dice la orden de 1692, que resume las anteriores."
+  },
+  {
+   "event": "E-3dfeae53c628",
+   "institution": "C-07c3d06a21bc",
+   "person_named": "Don Cárlos",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "Don Cárlos por la gracia de Dios, Rey de Castilla",
+   "source": "f4c3278802d12",
+   "page": "pp. 817-824",
+   "sure": 3
+  },
+  {
+   "event": "E-7b2cd04e531d",
+   "institution": "C-07c3d06a21bc",
+   "person": "P-292f4e652b19",
+   "person_named": "DON PHELIPE",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "DON PHELIPE POR LA GRACIA DE DIOS, REY de Castilla",
+   "source": "fc41f3c125579",
+   "page": "img 8",
+   "sure": 3
+  },
+  {
+   "event": "E-a17af5704eed",
+   "institution": "C-07c3d06a21bc",
+   "role": "decided",
+   "basis": "in_the_words",
+   "words": "el decreto de S. M. q(ue) mandaba conociese la justicia ordinaria",
+   "source": "fc90e1700b121",
+   "page": "img 3",
+   "sure": 3
+  },
+  {
+   "event": "E-2102f196c0c9",
+   "institution": "C-07c3d06a21bc",
+   "role": "confirmed",
+   "basis": "in_the_words",
+   "words": "confirmamos e aprobamos el dho capitulo y hordenança",
+   "source": "fd31690f502ff",
+   "page": "img. 12 izq.",
+   "our_words": "El rey confirma la ordenanza que hizo el mariscal de León.",
+   "sure": 3
+  },
+  {
+   "event": "E-4dc105aed9dc",
+   "institution": "C-07c3d06a21bc",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f0bdc915ff933",
+   "page": "img 5-6",
+   "our_words": "La Corona manda que las mujeres públicas vayan a la mancebía de la cofradía.",
+   "sure": 2
+  },
+  {
+   "event": "E-2d3729a2de98",
+   "institution": "C-07c3d06a21bc",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f0bef091373d1",
+   "our_words": "Es una pragmática, y las pragmáticas las da el rey.",
+   "sure": 2
+  },
+  {
+   "event": "E-a29496d9c0ce",
+   "institution": "C-07c3d06a21bc",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f0c58d859394c",
+   "page": "ficha del catálogo",
+   "our_words": "Es una real provisión: el rey manda que se elija a cuatro vaqueros.",
+   "sure": 2
+  },
+  {
+   "event": "E-a7a683a72f28",
+   "institution": "C-07c3d06a21bc",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f2119f90a4585",
+   "page": "págs. 1-2",
+   "our_words": "Los reyes piden las ordenanzas de todas las cofradías de Aranda.",
+   "sure": 2
+  },
+  {
+   "event": "E-e32d33fcb8b7",
+   "institution": "C-07c3d06a21bc",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f24f5d3229638",
+   "page": "img 9",
+   "our_words": "El rey manda registrar cada mes las casas de los gitanos.",
+   "sure": 2
+  },
+  {
+   "event": "E-0076d9b17ea6",
+   "institution": "C-07c3d06a21bc",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "f28dbaf1666a5",
+   "page": "petición 58, p. 437",
+   "our_words": "El rey responde a la petición: que se guarde la pragmática y no se cumplan las licencias en contra.",
+   "sure": 2
+  },
+  {
+   "event": "E-48211e0e1f2c",
+   "institution": "C-07c3d06a21bc",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "f28dbaf1666a5",
+   "page": "petición 146, p. 515",
+   "our_words": "El rey responde a la petición: que se guarden las leyes.",
+   "sure": 2
+  },
+  {
+   "event": "E-5bbe989d5dfb",
+   "institution": "C-07c3d06a21bc",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "f28dbaf1666a5",
+   "page": "petición 122, pp. 618-619",
+   "our_words": "El rey responde a la petición: que se guarde la pragmática y se den cartas para cumplirla.",
+   "sure": 2
+  },
+  {
+   "event": "E-ed2eb1e68ff6",
+   "institution": "C-07c3d06a21bc",
+   "role": "granted",
+   "basis": "from_the_case",
+   "source": "f28dbaf1666a5",
+   "our_words": "El rey concede la petición mientras fuere su voluntad.",
+   "sure": 2
+  },
+  {
+   "event": "E-ce8899fee44c",
+   "institution": "C-07c3d06a21bc",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "f2ebc2bbb6afa",
+   "our_words": "El rey los declara aptos para el ejército, la marina y cualquier empleo del Estado.",
+   "sure": 2
+  },
+  {
+   "event": "E-c25d3185dee7",
+   "institution": "C-07c3d06a21bc",
+   "person_named": "los Reyes Católicos",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f3011cb76d9ca",
+   "page": "img 2-3",
+   "our_words": "Los Reyes Católicos mandan salir a los súbditos del rey de Francia.",
+   "sure": 2
+  },
+  {
+   "event": "E-fc918957e8e8",
+   "institution": "C-07c3d06a21bc",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f31cf7d944a6f",
+   "our_words": "La Corona manda que haya una sola cofradía.",
+   "sure": 2
+  },
+  {
+   "event": "E-9f8c2db481e6",
+   "institution": "C-07c3d06a21bc",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f327071e02355",
+   "page": "img 4",
+   "our_words": "Es una pragmática, y las pragmáticas las da el rey.",
+   "sure": 2
+  },
+  {
+   "event": "E-2b94eb13f279",
+   "institution": "C-07c3d06a21bc",
+   "person_named": "la reina",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f35125ada60a4",
+   "page": "págs. 1, 5 y 6",
+   "our_words": "La reina manda al cónsul guardar las pragmáticas.",
+   "sure": 2
+  },
+  {
+   "event": "E-4e6430315feb",
+   "institution": "C-07c3d06a21bc",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f370ef0d5308e",
+   "page": "pp. 67-68",
+   "our_words": "Es una real cédula.",
+   "sure": 2
+  },
+  {
+   "event": "E-5c13953c4ef5",
+   "institution": "C-07c3d06a21bc",
+   "person_named": "la reina Juana",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f398f82c40543",
+   "page": "imagen 4",
+   "our_words": "La reina Juana manda salir a los conversos en seis meses.",
+   "sure": 2
+  },
+  {
+   "event": "E-8839b82ed6fb",
+   "institution": "C-07c3d06a21bc",
+   "person": "P-db015460ebb7",
+   "role": "confirmed",
+   "basis": "from_the_case",
+   "source": "f398f82c40543",
+   "page": "imagen 5",
+   "our_words": "Carlos I confirma la expulsión.",
+   "sure": 2
+  },
+  {
+   "event": "E-01029f14e568",
+   "institution": "C-07c3d06a21bc",
+   "person_named": "los Reyes Católicos",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f3bd21594b997",
+   "page": "pp. 311-312",
+   "our_words": "Los Reyes Católicos echan de Castilla a los musulmanes.",
+   "sure": 2
+  },
+  {
+   "event": "E-72662cb7c695",
+   "institution": "C-07c3d06a21bc",
+   "role": "refused",
+   "basis": "from_the_case",
+   "source": "f3df0cffc1547",
+   "page": "img. 54",
+   "our_words": "El rey no deja que los moriscos de Aragón saquen hierro.",
+   "sure": 2
+  },
+  {
+   "event": "E-d38f759a3098",
+   "institution": "C-07c3d06a21bc",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "f5040aae96090",
+   "our_words": "La Corona fija la pena en 1.200 maravedís.",
+   "sure": 2
+  },
+  {
+   "event": "E-5cb0591ec10c",
+   "institution": "C-07c3d06a21bc",
+   "person_named": "los Reyes Católicos",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f552ae916c63d",
+   "page": "pp. 512-520",
+   "our_words": "Los Reyes Católicos mandan irse a los judíos.",
+   "sure": 2
+  },
+  {
+   "event": "E-99b7593074cc",
+   "institution": "C-07c3d06a21bc",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f5747a6528a53",
+   "page": "img 7",
+   "our_words": "El rey manda registrar a los gitanos.",
+   "sure": 2
+  },
+  {
+   "event": "E-6febb9ddd0e5",
+   "institution": "C-07c3d06a21bc",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "f66968b890711",
+   "page": "págs. 1-2",
+   "our_words": "Es una tasa real de salarios.",
+   "sure": 2
+  },
+  {
+   "event": "E-267ac2710e6d",
+   "institution": "C-07c3d06a21bc",
+   "person_named": "Enrique II",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f67b0d69ceb51",
+   "page": "págs. 2-4",
+   "our_words": "Enrique II manda llevar a los leprosos a San Lázaro.",
+   "sure": 2
+  },
+  {
+   "event": "E-235f29907b90",
+   "institution": "C-07c3d06a21bc",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f77a42f1ff13c",
+   "our_words": "La Corona prohíbe a los convertidos apadrinar a otros convertidos.",
+   "sure": 2
+  },
+  {
+   "event": "E-631d547b06f4",
+   "institution": "C-07c3d06a21bc",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "f77a42f1ff13c",
+   "our_words": "La Corona aclara lo que mandó en 1511.",
+   "sure": 2
+  },
+  {
+   "event": "E-eec71504eaea",
+   "institution": "C-07c3d06a21bc",
+   "person_named": "los Reyes Católicos",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f80f53de31b08",
+   "page": "págs. 2-4",
+   "our_words": "Los Reyes Católicos mandan entregar a los leprosos a San Lázaro.",
+   "sure": 2
+  },
+  {
+   "event": "E-d9d8a7adbd3a",
+   "institution": "C-07c3d06a21bc",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f81e4e738e4ab",
+   "page": "pág. 1",
+   "our_words": "La Corona prohíbe a los alguaciles llevar convertidos armados.",
+   "sure": 2
+  },
+  {
+   "event": "E-688d1d7cf86b",
+   "institution": "C-07c3d06a21bc",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f8911a31a81d9",
+   "page": "págs. 1-2",
+   "our_words": "La Corona prohíbe llamar «tornadizos» o «moriscos» a los convertidos.",
+   "sure": 2
+  },
+  {
+   "event": "E-c5a80e6b4127",
+   "institution": "C-07c3d06a21bc",
+   "role": "other",
+   "basis": "from_the_case",
+   "source": "f9b9907b4e61e",
+   "page": "pág. 1",
+   "our_words": "Los reyes escriben al mayoral por las ordenanzas perdidas.",
+   "sure": 2,
+   "note": "Solo se leyó la primera página: no consta qué mandan."
+  },
+  {
+   "event": "E-b818fc94a210",
+   "institution": "C-07c3d06a21bc",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "fa1e76367638a",
+   "page": "p. 168",
+   "our_words": "El rey manda recoger a los niños gitanos.",
+   "sure": 2,
+   "note": "Lo dice un estudio; no se ha visto la orden."
+  },
+  {
+   "event": "E-5acc7b0bd0f1",
+   "institution": "C-07c3d06a21bc",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "fb0289f916959",
+   "page": "img 243, f. 96r",
+   "our_words": "El rey manda registrar a los gitanos de Cataluña, por provisión del Consejo de Castilla.",
+   "sure": 2
+  },
+  {
+   "event": "E-cacbab179e98",
+   "institution": "C-07c3d06a21bc",
+   "person_named": "la reina Juana",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "fb14d57666d63",
+   "page": "p. 1",
+   "our_words": "La reina Juana nombra al examinador.",
+   "sure": 2
+  },
+  {
+   "event": "E-da48c3ae7cef",
+   "institution": "C-07c3d06a21bc",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "fbdc59a79b05b",
+   "page": "img 5",
+   "our_words": "El rey manda matar a los gitanos que se hallen fuera de su pueblo.",
+   "sure": 2
+  },
+  {
+   "event": "E-bcbe96f7e655",
+   "institution": "C-07c3d06a21bc",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "fc4cc28ccea61",
+   "page": "págs. 1-2",
+   "our_words": "Los reyes mandan investigar la ordenanza de la cofradía.",
+   "sure": 2
+  },
+  {
+   "event": "E-2312fd1caf23",
+   "institution": "C-07c3d06a21bc",
+   "role": "other",
+   "basis": "from_the_case",
+   "source": "fc73039c4e8bf",
+   "our_words": "La Corona trata la libertad de estas personas.",
+   "sure": 2,
+   "note": "Solo se leyó el encabezamiento: no consta qué decide."
+  },
+  {
+   "event": "E-75231481d493",
+   "institution": "C-07c3d06a21bc",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "fc7b5a47bafee",
+   "page": "im. 0365-0366, f. 155r-v",
+   "our_words": "El rey cierra el oficio de torcedor de seda a los esclavos y a los que lo han sido.",
+   "sure": 2
+  },
+  {
+   "event": "E-cf3555c77861",
+   "institution": "C-07c3d06a21bc",
+   "person": "P-5a54c8c4c860",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "fcdf238fc2c69",
+   "page": "CCA_CED_0151_0917 a 0920",
+   "our_words": "Felipe II pide lista de los que se pueden condenar a galeras.",
+   "sure": 2
+  },
+  {
+   "event": "E-d5fcbd21ab69",
+   "institution": "C-07c3d06a21bc",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "fd9191e90e2d1",
+   "page": "CCA_CED_0007_0366, asiento 668",
+   "our_words": "La Corona manda prender a los egipcianos y entregarlos a las galeras.",
+   "sure": 2
+  },
+  {
+   "event": "E-8f8f990580e8",
+   "institution": "C-07c3d06a21bc",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "fd93613a2a956",
+   "our_words": "Es una real cédula: el rey manda reclutar para las galeras.",
+   "sure": 2
+  },
+  {
+   "event": "E-1210f651e5a2",
+   "institution": "C-07c3d06a21bc",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "fe4652d5ab061",
+   "page": "pp. 70-71 y notas 36-39",
+   "our_words": "El rey manda que los perseguidos en Francia no se refugien en España.",
+   "sure": 2,
+   "note": "Lo dice un estudio, que no da el día."
+  },
+  {
+   "event": "E-4917778a92a7",
+   "institution": "C-07c3d06a21bc",
+   "person_named": "Luis Méndez de Haro",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "fe80151494ef2",
+   "page": "portada; arts. XLII y XLIII, pp. 25-30",
+   "our_words": "El rey de España firma la paz por mano de su ministro.",
+   "sure": 2
+  },
+  {
+   "event": "E-548c65bd68a6",
+   "institution": "C-07c3d06a21bc",
+   "person_named": "Carlos III",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "fe8313378cc0b",
+   "page": "p. 296",
+   "our_words": "Carlos III los declara aptos para los oficios y la labranza.",
+   "sure": 2
+  },
+  {
+   "event": "E-5fd28bf73e25",
+   "institution": "C-07c3d06a21bc",
+   "person_named": "Felipe IV",
+   "role": "other",
+   "basis": "from_the_case",
+   "source": "ff04b9329bea5",
+   "page": "pp. 367-368",
+   "our_words": "Felipe IV reconoce el daño a las villas de cristianos viejos.",
+   "sure": 2
+  },
+  {
+   "event": "E-405e2eae5b9b",
+   "institution": "C-07c3d06a21bc",
+   "person_named": "Carlos III",
+   "role": "refused",
+   "basis": "from_the_case",
+   "source": "ff410c983a72b",
+   "page": "pp. 468-470",
+   "our_words": "Carlos III dice que no a las Cortes de Navarra.",
+   "sure": 2
+  },
+  {
+   "event": "E-4904380e3d57",
+   "institution": "C-07c3d06a21bc",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "ff85258a1815b",
+   "our_words": "La Corona manda igualar a los convertidos con los cristianos viejos en las fiestas.",
+   "sure": 2
+  },
+  {
+   "event": "E-44ef1a5ec9ab",
+   "institution": "C-07c3d06a21bc",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "ff9eb692a70bf",
+   "our_words": "Es una real provisión.",
+   "sure": 2,
+   "note": "La cita un estudio de 2004."
+  },
+  {
+   "event": "E-884cab7d14c3",
+   "institution": "C-07c3d06a21bc",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "ff9eb692a70bf",
+   "our_words": "Es una real cédula.",
+   "sure": 1,
+   "note": "Las licencias de 1564-1567 la citan de tres formas, y una es «capítulo de Cortes»."
+  },
+  {
+   "event": "E-e32d33fcb8b7",
+   "institution": "C-2802b0ebcb9f",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "Provision, despachada por los de el nuestro Consejo en catorce de Septiembre del año passado de mil setecientos y treinta y un",
+   "source": "ff5c4437ac319",
+   "page": "img 10",
+   "sure": 2,
+   "note": "El papel dice «nuestro Consejo», sin nombre. Se entiende el de Castilla por el archivo y por el escribano de cámara."
+  },
+  {
+   "event": "E-1c4557c1010f",
+   "institution": "C-2802b0ebcb9f",
+   "role": "decided",
+   "basis": "in_the_words",
+   "words": "no estimando el Consejo conveniente darles vecindad",
+   "source": "f2dca709339a8",
+   "page": "img 16",
+   "sure": 2,
+   "note": "El papel dice «nuestro Consejo», sin nombre. Se entiende el de Castilla por el archivo y por el escribano de cámara."
+  },
+  {
+   "event": "E-b983e8de406d",
+   "institution": "C-2802b0ebcb9f",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "con acuerdo de los de su Consejo",
+   "source": "f3bc9c1147ab9",
+   "page": "p. 1",
+   "sure": 2,
+   "note": "El papel dice «nuestro Consejo», sin nombre. Se entiende el de Castilla por el archivo y por el escribano de cámara."
+  },
+  {
+   "event": "E-33724a435a6a",
+   "institution": "C-2802b0ebcb9f",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "con Acuerdo de los de su Consejo",
+   "source": "f7af18ed4e512",
+   "page": "p. 19",
+   "sure": 2,
+   "note": "El papel dice «nuestro Consejo», sin nombre. Se entiende el de Castilla por el archivo y por el escribano de cámara."
+  },
+  {
+   "event": "E-83f323916230",
+   "institution": "C-2802b0ebcb9f",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "Provision, despachada por los de nuestro Consejo en quatro de Febrero del año passado de mil setecientos y veinte y siete",
+   "source": "ff5c4437ac319",
+   "page": "img 10",
+   "sure": 2,
+   "note": "El papel dice «nuestro Consejo», sin nombre. Se entiende el de Castilla por el archivo y por el escribano de cámara."
+  },
+  {
+   "event": "E-948c2307bafd",
+   "institution": "C-2802b0ebcb9f",
+   "office": "presidente del Consejo",
+   "person_named": "duque del Infantado",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "todo el Consejo se ha servido mandar por decreto de 2 de este mes",
+   "source": "f77dcd63db872",
+   "page": "pp. 770-771",
+   "sure": 3,
+   "note": "La descripción del suceso dice que es el Consejo de Castilla."
+  },
+  {
+   "event": "E-1f25438e57aa",
+   "institution": "C-2802b0ebcb9f",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f2dca709339a8",
+   "page": "img 8",
+   "our_words": "El Consejo reparte a las familias, una por cada cien vecinos.",
+   "sure": 2,
+   "note": "El papel dice «nuestro Consejo», sin nombre. Se entiende el de Castilla por el archivo y por el escribano de cámara."
+  },
+  {
+   "event": "E-d636527e722e",
+   "institution": "C-2802b0ebcb9f",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "ff5c4437ac319",
+   "page": "img 12",
+   "our_words": "El Consejo manda recoger los papeles.",
+   "sure": 2,
+   "note": "El papel dice «nuestro Consejo», sin nombre. Se entiende el de Castilla por el archivo y por el escribano de cámara."
+  },
+  {
+   "event": "E-a7f4d7c518ba",
+   "institution": "C-2802b0ebcb9f",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f141ba1572967",
+   "page": "pág. 3",
+   "our_words": "El Consejo manda que los enfermos participen en la elección.",
+   "sure": 2,
+   "note": "La carta está en el Registro General del Sello de Castilla: por eso se entiende el Consejo Real de Castilla."
+  },
+  {
+   "event": "E-afbd75cd023d",
+   "institution": "C-2802b0ebcb9f",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f2cd31116c726",
+   "page": "img 1-3",
+   "our_words": "El Consejo manda cumplir la pragmática de 1499.",
+   "sure": 2,
+   "note": "La carta está en el Registro General del Sello de Castilla: por eso se entiende el Consejo Real de Castilla."
+  },
+  {
+   "event": "E-b14ebb594645",
+   "institution": "C-2802b0ebcb9f",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "fd9d857f888a5",
+   "our_words": "El Consejo manda aplicar la ley contra cofradías nuevas.",
+   "sure": 2,
+   "note": "La carta está en el Registro General del Sello de Castilla: por eso se entiende el Consejo Real de Castilla."
+  },
+  {
+   "event": "E-09b833dd8a79",
+   "institution": "C-2802b0ebcb9f",
+   "role": "investigated",
+   "basis": "from_the_case",
+   "source": "fdc3f01662146",
+   "page": "págs. 1-3",
+   "our_words": "El Consejo pide informe.",
+   "sure": 2,
+   "note": "La carta está en el Registro General del Sello de Castilla: por eso se entiende el Consejo Real de Castilla."
+  },
+  {
+   "event": "E-2bde97de02fb",
+   "institution": "C-2802b0ebcb9f",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f4a5c5c80edd6",
+   "our_words": "El Consejo manda cumplir en Murcia la ley de 1539.",
+   "sure": 2,
+   "note": "El papel es del archivo municipal de Murcia, en Castilla: por eso se entiende el Consejo Real de Castilla."
+  },
+  {
+   "event": "E-99ddcef8f642",
+   "institution": "C-2802b0ebcb9f",
+   "role": "confirmed",
+   "basis": "from_the_case",
+   "source": "f6da53b950ae1",
+   "page": "img 3",
+   "our_words": "El Consejo repite las leyes a petición de mercaderes y caldereros.",
+   "sure": 2,
+   "note": "La provisión va copiada en una ejecutoria de Valladolid: por eso se entiende el Consejo Real de Castilla."
+  },
+  {
+   "event": "E-5acc7b0bd0f1",
+   "institution": "C-2802b0ebcb9f",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "fb0289f916959",
+   "page": "img 243, f. 96r",
+   "our_words": "Fue una real provisión del Consejo de Castilla.",
+   "sure": 2
+  },
+  {
+   "event": "E-9c85fa6d8460",
+   "institution": "C-7abdb9e07a96",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f079907df5d4b",
+   "page": "img 129",
+   "our_words": "El Consejo manda declarar desde cuándo delinquieron los difuntos.",
+   "sure": 2,
+   "note": "El papel es de la Inquisición: por eso «el Consejo» se entiende la Suprema."
+  },
+  {
+   "event": "E-b939359ab68e",
+   "institution": "C-7abdb9e07a96",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "para que se castiguen los dhos Inhabiles",
+   "source": "fe63ff8bbf483",
+   "page": "img 340",
+   "our_words": "El Consejo escribe al inquisidor de Mallorca que se castigue a los inhábiles.",
+   "sure": 2,
+   "note": "El papel es de la Inquisición: por eso «el Consejo» se entiende la Suprema."
+  },
+  {
+   "event": "E-31ddec518bcd",
+   "institution": "C-e9ba134f820d",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "edicto de grazia de la santa ynquiss(ici)on de Logroño",
+   "source": "f02770a8ec03e",
+   "page": "img 113, f. 109r",
+   "sure": 3
+  },
+  {
+   "event": "E-64cf2d342f48",
+   "institution": "C-62deaf6a11b4",
+   "office": "inquisidor",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "Inquisidor. Sabido havemos que por vuestro mandado se ha fecho pregon",
+   "source": "f5525fbacf4c9",
+   "page": "f. 43v",
+   "sure": 3
+  },
+  {
+   "event": "E-8a95dd6da933",
+   "institution": "C-4aff01bc30ba",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f7de6e4ad24ed",
+   "page": "págs. 292-294",
+   "our_words": "Los inquisidores de Toledo obligan a los rabinos a excomulgar.",
+   "sure": 2
+  },
+  {
+   "event": "E-22e545f05715",
+   "institution": "C-798a201b7039",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "El REY nuestro Señor, en medio de las gravísimas ocupaciones de su corona",
+   "source": "f22155c3ff43c",
+   "page": "pp. 994-995",
+   "our_words": "Escribe por real orden un ministro que no se nombra en lo copiado.",
+   "sure": 3
+  },
+  {
+   "event": "E-41d7ce25b6e2",
+   "institution": "C-798a201b7039",
+   "person_named": "SAGASTA",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "Madrid 28 de Febrero de 1872. SAGASTA",
+   "source": "f25b4dbb00bd5",
+   "page": "pp. 643-644",
+   "sure": 3
+  },
+  {
+   "event": "E-5471981b59f7",
+   "institution": "C-798a201b7039",
+   "person": "P-cf81d6aaff3e",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "Dado en nuestro palacio de Madrid á 16 de febrero de 1809",
+   "source": "f2667ab52894f",
+   "sure": 3,
+   "note": "Decreto de José I."
+  },
+  {
+   "event": "E-49be5a2c51dc",
+   "institution": "C-798a201b7039",
+   "office": "Ministro de la Gobernación",
+   "role": "decided",
+   "basis": "in_the_words",
+   "words": "el Ministro de la Gobernación decidió reglamentar de nuevo la prostitución",
+   "source": "f2c7f0ac77926",
+   "page": "pp. 133-134",
+   "sure": 3,
+   "note": "Lo cuenta un libro de 1902."
+  },
+  {
+   "event": "E-34bf30ab59f7",
+   "institution": "C-798a201b7039",
+   "person_named": "Merino",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "Madrid, 28 de Septiembre de 1910. Merino",
+   "source": "f2db2ff35f565",
+   "page": "pp. 872-873",
+   "sure": 3
+  },
+  {
+   "event": "E-40c2cc9264ca",
+   "institution": "C-798a201b7039",
+   "person": "P-0b98e47c1a7e",
+   "person_named": "O'Donnell",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "18 de Agosto de 1859.=O'Donnell",
+   "source": "f302e16ff5e69",
+   "page": "p. 1",
+   "sure": 3
+  },
+  {
+   "event": "E-78326cabff51",
+   "institution": "C-798a201b7039",
+   "person_named": "NICETO ALCALA-ZAMORA Y TORRES; ALVARO DE ALBORNOZ Y LIMINIANA",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "NICETO ALCALA-ZAMORA Y TORRES. El Ministro de Justicia, ALVARO DE ALBORNOZ Y LIMINIANA",
+   "source": "f351dbac0f2c4",
+   "page": "p. 946",
+   "sure": 3,
+   "note": "Firma la ley. Lo copiado no dice si la votaron las Cortes."
+  },
+  {
+   "event": "E-eccc8ffb7323",
+   "institution": "C-798a201b7039",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "De Real órden lo comunico á V. S.",
+   "source": "f35b6fe4066dc",
+   "page": "p. 1",
+   "sure": 3
+  },
+  {
+   "event": "E-af871ddf2e24",
+   "institution": "C-798a201b7039",
+   "office": "ministro",
+   "person_named": "Silió",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "S. M. el REY (q. D. g.) se ha servido disponer",
+   "source": "f4592a891c30e",
+   "page": "p. 1003",
+   "sure": 3,
+   "note": "El nombre del ministro está en la descripción del suceso, no en las palabras copiadas."
+  },
+  {
+   "event": "E-91b036712812",
+   "institution": "C-798a201b7039",
+   "office": "Ministro de la Gobernacion",
+   "person_named": "Julian de Huelves",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "Yo la Reina.=El Ministro de la Gobernacion, Julian de Huelves",
+   "source": "f4ab745e64c29",
+   "page": "p. 1",
+   "sure": 3
+  },
+  {
+   "event": "E-acf99499a630",
+   "institution": "C-798a201b7039",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "ha venido S.M. en conferirle comision",
+   "source": "f5e43aebb2287",
+   "page": "imágenes 1-9 (ff. 1573-1578)",
+   "sure": 3
+  },
+  {
+   "event": "E-ac4957f3cdeb",
+   "institution": "C-798a201b7039",
+   "role": "decided",
+   "basis": "in_the_words",
+   "words": "se ha dignado resolver en 31 de Octubre último",
+   "source": "f6c2a7de5e5c7",
+   "page": "pp. 1270-1271",
+   "sure": 3
+  },
+  {
+   "event": "E-3ecb5c1e88cc",
+   "institution": "C-798a201b7039",
+   "body_named": "MINISTERIO DE MARINA, COMERCIO Y GOBERNACION DE ULTRAMAR",
+   "person_named": "Ponzoa",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "Madrid 2 de Noviembre de 1838.=Ponzoa",
+   "source": "f6e1725bdb8f5",
+   "page": "p. 1",
+   "sure": 3
+  },
+  {
+   "event": "E-2c5feefeaaad",
+   "institution": "C-798a201b7039",
+   "role": "decided",
+   "basis": "in_the_words",
+   "words": "se ha servido S.M. resolver por punto general",
+   "source": "f6ee78bcc322a",
+   "page": "imágenes 1-9 (ff. 1-5)",
+   "sure": 3
+  },
+  {
+   "event": "E-bf16866178bc",
+   "institution": "C-798a201b7039",
+   "role": "decided",
+   "basis": "in_the_words",
+   "words": "Vengo en nombrar Vicepresidenta de la Junta del Patronato",
+   "source": "f704e30843e5b",
+   "page": "p. 199",
+   "sure": 3
+  },
+  {
+   "event": "E-49ddcc7caa9e",
+   "institution": "C-798a201b7039",
+   "person_named": "AMADEO",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "Dado en Palacio á once de Mayo de mil ochocientos setenta y dos. AMADEO",
+   "source": "f7828a6e3da0b",
+   "page": "p. 440",
+   "sure": 3
+  },
+  {
+   "event": "E-5b03a4308141",
+   "institution": "C-798a201b7039",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "se dictó por este Ministerio una Real orden",
+   "source": "ffe273bb4a9ec",
+   "page": "p. 357",
+   "sure": 3
+  },
+  {
+   "event": "E-18937c032793",
+   "institution": "C-798a201b7039",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "la Reina (Q. D. G.) ha tenido á bien mandar",
+   "source": "f7ba966c01127",
+   "page": "p. 2",
+   "sure": 3
+  },
+  {
+   "event": "E-1518646fc1b5",
+   "institution": "C-798a201b7039",
+   "person_named": "LOPEZ DE AYALA",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "27 de Abril de 1871. LOPEZ DE AYALA",
+   "source": "f91dffb6af57f",
+   "page": "p. 1106",
+   "sure": 3
+  },
+  {
+   "event": "E-00df2953590c",
+   "institution": "C-798a201b7039",
+   "role": "granted",
+   "basis": "in_the_words",
+   "words": "el Rey nuestro Señor extender la educacion de sordo-mudos, se ha servido aceptar",
+   "source": "f980a7445d4ea",
+   "page": "pp. 518-519",
+   "sure": 3
+  },
+  {
+   "event": "E-3a3c3537ea60",
+   "institution": "C-798a201b7039",
+   "office": "Ministro de Ultramar",
+   "person_named": "Alejandro Castro",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "El Ministro de Ultramar, Alejandro Castro",
+   "source": "fa08660757506",
+   "page": "p. 1",
+   "sure": 3
+  },
+  {
+   "event": "E-84ec904aa9b2",
+   "institution": "C-798a201b7039",
+   "person_named": "Maura",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "Madrid 31 de Enero de 1903. Maura",
+   "source": "fa43b013ca644",
+   "page": "p. 461",
+   "sure": 3
+  },
+  {
+   "event": "E-096706e554fc",
+   "institution": "C-798a201b7039",
+   "person_named": "Franco",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "Así lo dispongo por la presente Ley, dada en Burgos a diez de diciembre de mil novecientos treinta y ocho",
+   "source": "faedbf8bb2a7f",
+   "page": "pp. 3039-3040",
+   "sure": 3,
+   "note": "El nombre está en el título del suceso, no en las palabras copiadas."
+  },
+  {
+   "event": "E-8031654efd5a",
+   "institution": "C-798a201b7039",
+   "person_named": "CASTRO",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "Madrid 5 de Diciembre de 1866. CASTRO",
+   "source": "fb8ffe9dfa0d2",
+   "page": "p. 1",
+   "sure": 3
+  },
+  {
+   "event": "E-1d57de45b8b1",
+   "institution": "C-798a201b7039",
+   "person_named": "FRANCISCO FRANCO; Francisco Gómez Jordana y Sousa",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "FRANCISCO FRANCO. El Vicepresidente del Gobierno, Francisco Gómez Jordana y Sousa",
+   "source": "fbcfb09fc4718",
+   "page": "pp. 1566-1573",
+   "sure": 3
+  },
+  {
+   "event": "E-bffa07ae6c2f",
+   "institution": "C-798a201b7039",
+   "person": "P-0b98e47c1a7e",
+   "person_named": "O'Donnell",
+   "role": "decided",
+   "basis": "in_the_words",
+   "words": "Madrid 2 de Agosto de 1861. O'Donnell",
+   "source": "fbd21b8af5548",
+   "page": "p. 1",
+   "sure": 3
+  },
+  {
+   "event": "E-1b9f66f1db17",
+   "institution": "C-798a201b7039",
+   "office": "Ministro de Justicia",
+   "person_named": "CÁNDIDO CASANUEVA Y GORJÓN",
+   "role": "asked",
+   "basis": "in_the_words",
+   "words": "El Ministro de Justicia, CÁNDIDO CASANUEVA Y GORJÓN",
+   "source": "fcd9797c1a16b",
+   "page": "pp. 808-809",
+   "our_words": "El ministro manda el proyecto a las Cortes. No es una ley.",
+   "sure": 3
+  },
+  {
+   "event": "E-fba6ff1c3571",
+   "institution": "C-798a201b7039",
+   "person_named": "Pita",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "Madrid 3 de Mayo de 1837.=Pita",
+   "source": "fcf75ef72b336",
+   "page": "p. 1",
+   "sure": 3
+  },
+  {
+   "event": "E-e23ef4cd5ac8",
+   "institution": "C-798a201b7039",
+   "person": "P-5d684fb6cef4",
+   "person_named": "CÁNOVAS",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "Madrid 28 de Marzo de 1866. CÁNOVAS",
+   "source": "fd084b3b6d0fd",
+   "page": "p. 1",
+   "sure": 3
+  },
+  {
+   "event": "E-2428e250dc2b",
+   "institution": "C-798a201b7039",
+   "person": "P-5d684fb6cef4",
+   "person_named": "CÁNOVAS",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "Madrid 28 de Mayo de 1866. CÁNOVAS",
+   "source": "fda4005287900",
+   "page": "p. 1",
+   "sure": 3
+  },
+  {
+   "event": "E-12516fd3d250",
+   "institution": "C-798a201b7039",
+   "role": "decided",
+   "basis": "in_the_words",
+   "words": "Tratado entre S. M. el Rey de España y de las Indias, y S. M. el Rey del reino unido",
+   "source": "fd2b16e62cca5",
+   "page": "p. 43",
+   "sure": 3
+  },
+  {
+   "event": "E-0f6e545a8b61",
+   "institution": "C-798a201b7039",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "S. M. el Rey (q. D. g.) se ha servido disponer",
+   "source": "fd85aa5a13129",
+   "page": "p. 794",
+   "sure": 3
+  },
+  {
+   "event": "E-a819425b251d",
+   "institution": "C-798a201b7039",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "podrán ser reclamados por este Ministerio",
+   "source": "fd9242ffe423d",
+   "page": "pp. 1547-1548",
+   "our_words": "El reglamento habla en nombre de «este Ministerio».",
+   "sure": 3
+  },
+  {
+   "event": "E-e939b3287b72",
+   "institution": "C-798a201b7039",
+   "person_named": "NICETO ALCALA-ZAMORA Y TORRES; MANUEL AZAÑA",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "NICETO ALCALA-ZAMORA Y TORRES. El Presidente del Consejo de Ministros, MANUEL AZAÑA",
+   "source": "fed7ccac0ee3e",
+   "page": "pp. 874-877",
+   "sure": 3,
+   "note": "Firman la ley que aprobaron las Cortes."
+  },
+  {
+   "event": "E-11ee3374eeb8",
+   "institution": "C-798a201b7039",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "ha tenido á bien S. M. disponer, oido el Consejo de Estado",
+   "source": "ff71bdfe200dd",
+   "page": "p. 1",
+   "sure": 3
+  },
+  {
+   "event": "E-771f3d5a301c",
+   "institution": "C-798a201b7039",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "He dado cuenta á S. M. la Reina Gobernadora",
+   "source": "ff83d3905c1b6",
+   "page": "p. 827",
+   "sure": 3
+  },
+  {
+   "event": "E-301842d98aec",
+   "institution": "C-798a201b7039",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f9a7c2794a311",
+   "page": "imágenes 1-7 (ff. 1-4)",
+   "our_words": "El rey vuelve a las leyes antiguas contra los vagos.",
+   "sure": 2
+  },
+  {
+   "event": "E-5c85933306a4",
+   "institution": "C-798a201b7039",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "fb49bca20ec5a",
+   "page": "imágenes 17-24 (ff. 9-12)",
+   "our_words": "El rey quita a la policía el poder de castigar a las prostitutas.",
+   "sure": 2
+  },
+  {
+   "event": "E-7fc37ae4b481",
+   "institution": "C-798a201b7039",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "fb49bca20ec5a",
+   "page": "imágenes 5-8 (ff. 3-4)",
+   "our_words": "El rey manda encerrar a las jóvenes de clase inferior.",
+   "sure": 2
+  },
+  {
+   "event": "E-c49dabab70cf",
+   "institution": "C-798a201b7039",
+   "role": "granted",
+   "basis": "from_the_case",
+   "source": "fb49bca20ec5a",
+   "page": "imágenes 9-10 (f. 5)",
+   "our_words": "El rey deja que la policía persiga a las prostitutas.",
+   "sure": 2
+  },
+  {
+   "event": "E-75734f50daa7",
+   "institution": "C-798a201b7039",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "fc400e2584f9e",
+   "page": "imágenes 2-3 (f. 393)",
+   "our_words": "El rey manda recoger a unas mujeres y devolver a otras con su familia.",
+   "sure": 2
+  },
+  {
+   "event": "E-4b3f00d8d3ac",
+   "institution": "C-798a201b7039",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "fa63f7ea6d650",
+   "page": "ficha",
+   "our_words": "Es una real orden.",
+   "sure": 2
+  },
+  {
+   "event": "E-6fac2d53fb0f",
+   "institution": "cortes_espana",
+   "role": "decided",
+   "basis": "in_the_words",
+   "words": "Las Córtes han tenido á bien decretar",
+   "source": "f182dd27c42cc",
+   "page": "p. 1426",
+   "sure": 3
+  },
+  {
+   "event": "E-3b791308666b",
+   "institution": "cortes_espana",
+   "body_named": "Las Córtes Constituyentes",
+   "role": "decided",
+   "basis": "in_the_words",
+   "words": "Las Córtes Constituyentes, en uso de su soberanía, decretan y sancionan",
+   "source": "f1cc282075ed5",
+   "page": "p. 1193",
+   "sure": 3
+  },
+  {
+   "event": "E-54f0aa4377c0",
+   "institution": "cortes_espana",
+   "role": "decided",
+   "basis": "in_the_words",
+   "words": "Las Cortes, con el fin de evitar los altercados",
+   "source": "f300b20f28bf4",
+   "page": "p. 1037",
+   "sure": 3
+  },
+  {
+   "event": "E-8353a10f311a",
+   "institution": "cortes_espana",
+   "body_named": "La Asamblea Nacional",
+   "office": "Presidente",
+   "person_named": "Francisco Salmeron y Alonso",
+   "role": "decided",
+   "basis": "in_the_words",
+   "words": "La Asamblea Nacional, en uso de su soberanía, decreta y sanciona",
+   "source": "fbd33076db5e9",
+   "page": "p. 979",
+   "sure": 3
+  },
+  {
+   "event": "E-ac5bf689732f",
+   "institution": "cortes_espana",
+   "body_named": "comision de Legislacion",
+   "role": "asked",
+   "basis": "in_the_words",
+   "words": "Dictámen de la comision de Legislacion sobre abolicion de la esclavitud",
+   "source": "fa81fde5323b2",
+   "page": "pp. 3-4",
+   "our_words": "Es una propuesta de una comisión de las Cortes. No es una ley.",
+   "sure": 3
+  },
+  {
+   "event": "E-e939b3287b72",
+   "institution": "cortes_espana",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "fed7ccac0ee3e",
+   "page": "pp. 874-877",
+   "our_words": "La aprobaron las Cortes de la República.",
+   "sure": 2
+  },
+  {
+   "event": "E-0076d9b17ea6",
+   "institution": "cortes_castilla",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "f28dbaf1666a5",
+   "page": "petición 58, p. 437",
+   "our_words": "Es una petición de las Cortes.",
+   "sure": 2
+  },
+  {
+   "event": "E-48211e0e1f2c",
+   "institution": "cortes_castilla",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "f28dbaf1666a5",
+   "page": "petición 146, p. 515",
+   "our_words": "Es una petición de las Cortes.",
+   "sure": 2
+  },
+  {
+   "event": "E-5bbe989d5dfb",
+   "institution": "cortes_castilla",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "f28dbaf1666a5",
+   "page": "petición 122, pp. 618-619",
+   "our_words": "Es una petición de las Cortes.",
+   "sure": 2
+  },
+  {
+   "event": "E-6f0ce0fb4fe1",
+   "institution": "cortes_castilla",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "f28dbaf1666a5",
+   "our_words": "Es una petición de las Cortes.",
+   "sure": 2
+  },
+  {
+   "event": "E-ed2eb1e68ff6",
+   "institution": "cortes_castilla",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "f28dbaf1666a5",
+   "our_words": "Es una petición de las Cortes.",
+   "sure": 2
+  },
+  {
+   "event": "E-ce95b5ac5873",
+   "institution": "cortes_castilla",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "f8fba358d53e7",
+   "our_words": "Es una petición de las Cortes.",
+   "sure": 2
+  },
+  {
+   "event": "E-40d3ac0fd2ee",
+   "institution": "cortes_castilla",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "fc9d5499848b0",
+   "page": "petición 134, pp. 558-559 (Moreno Casado, p. 189)",
+   "our_words": "Es una petición de las Cortes.",
+   "sure": 2
+  },
+  {
+   "event": "E-f1e49c851866",
+   "institution": "cortes_castilla",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "fc9d5499848b0",
+   "page": "petición 86, p. 253 (Moreno Casado, pp. 188-189)",
+   "our_words": "Es una petición de las Cortes.",
+   "sure": 2
+  },
+  {
+   "event": "E-fca6c4a5badd",
+   "institution": "cortes_castilla",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "fdbc8324cdcff",
+   "our_words": "Es una petición de las Cortes de Madrid de 1563.",
+   "sure": 2
+  },
+  {
+   "event": "E-8d23465c7739",
+   "institution": "cortes_castilla",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "f0bef091373d1",
+   "our_words": "Las Cortes de Valladolid fijan la distancia en quince leguas.",
+   "sure": 1,
+   "note": "Según el título lo fijan las Cortes. En Castilla las Cortes piden y el rey responde: sin el texto no se sabe quién decidió."
+  },
+  {
+   "event": "E-fe2abe71b77e",
+   "institution": "cortes_castilla",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "f0bef091373d1",
+   "page": "cap. 78",
+   "our_words": "Capítulo 78 de las Cortes de Segovia.",
+   "sure": 1,
+   "note": "Según el título lo fijan las Cortes. En Castilla las Cortes piden y el rey responde: sin el texto no se sabe quién decidió."
+  },
+  {
+   "event": "E-d10e93b3fc03",
+   "institution": "C-14824ea0df38",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "f11a784ce7f98",
+   "page": "pp. 70-71",
+   "our_words": "La ley 40 empieza como pedimento de las Cortes.",
+   "sure": 2,
+   "note": "El título del suceso dice que lo prohíben las Cortes. Lo copiado es el pedimento, y no quién lo concedió."
+  },
+  {
+   "event": "E-249957523c7a",
+   "institution": "C-14824ea0df38",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "f1c4f05492aca",
+   "page": "pp. 455-456",
+   "our_words": "Lo pidieron las Cortes de Tudela.",
+   "sure": 2
+  },
+  {
+   "event": "E-16a4edddc091",
+   "institution": "C-14824ea0df38",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "f3a5ac063c7bc",
+   "our_words": "Las Cortes refuerzan la ley 40 de 1678.",
+   "sure": 2
+  },
+  {
+   "event": "E-d9df0050e418",
+   "institution": "C-14824ea0df38",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "f3e2892215212",
+   "page": "p. 458",
+   "our_words": "Las Cortes piden que nadie dé licencias a los gitanos.",
+   "sure": 2
+  },
+  {
+   "event": "E-51641259d7e2",
+   "institution": "C-14824ea0df38",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "f51720938b4d3",
+   "page": "pp. 463-464",
+   "our_words": "Las Cortes dicen que las leyes no nombran con claridad a las mujeres.",
+   "sure": 2
+  },
+  {
+   "event": "E-dcf383bfd83f",
+   "institution": "C-14824ea0df38",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "fbac2b526752c",
+   "page": "pp. 464-465",
+   "our_words": "Es la ley 20 de las Cortes de 1662.",
+   "sure": 2
+  },
+  {
+   "event": "E-7292ce7a736b",
+   "institution": "C-14824ea0df38",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "fd680c3d4396e",
+   "page": "p. 456",
+   "our_words": "Las Cortes piden que los gitanos presos trabajen en las obras reales.",
+   "sure": 2
+  },
+  {
+   "event": "E-405e2eae5b9b",
+   "institution": "C-14824ea0df38",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "ff410c983a72b",
+   "page": "pp. 468-470",
+   "our_words": "Las Cortes piden echar a los gitanos.",
+   "sure": 2
+  },
+  {
+   "event": "E-a4f640ad855f",
+   "institution": "C-14824ea0df38",
+   "role": "other",
+   "basis": "in_the_words",
+   "words": "Los tres Estados de este Reino de Navarra que estamos juntos y congregados",
+   "source": "f47b972e50d59",
+   "our_words": "Las Cortes tratan de los agotes. No consta aquí qué decidieron.",
+   "sure": 3
+  },
+  {
+   "event": "E-72662cb7c695",
+   "institution": "C-72bca07212b6",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "f3df0cffc1547",
+   "page": "img. 54",
+   "our_words": "El virrey y el Consejo proponían liberar solo el hierro.",
+   "sure": 2
+  },
+  {
+   "event": "E-a7e4c4fb1fe0",
+   "body_named": "las Cinco Villas",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "f5b94e1bd74ce",
+   "page": "pp. 462-463",
+   "our_words": "Las Cinco Villas piden poder disparar a los gitanos.",
+   "sure": 2
+  },
+  {
+   "event": "E-de7e6917d7c8",
+   "office": "virrey de Navarra",
+   "person_named": "duque de Medinaceli",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f2a1f05fc56eb",
+   "page": "img. 334",
+   "our_words": "El virrey prohíbe a los moriscos sacar metales.",
+   "sure": 2,
+   "note": "Lo cuentan los arrendatarios de las aduanas."
+  },
+  {
+   "event": "E-5ea6adeb0cc9",
+   "institution": "C-e1ce647846d5",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "esta Muy noble y muy / leal Prou.a de Guipuzcoa en su Junta",
+   "source": "f38642be3c98d",
+   "page": "img 3",
+   "sure": 3
+  },
+  {
+   "event": "E-5c13953c4ef5",
+   "institution": "C-e1ce647846d5",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "f398f82c40543",
+   "page": "imagen 4",
+   "our_words": "La provincia la pidió.",
+   "sure": 2
+  },
+  {
+   "event": "E-8839b82ed6fb",
+   "institution": "C-e1ce647846d5",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "f398f82c40543",
+   "page": "imagen 5",
+   "our_words": "La provincia pidió la confirmación.",
+   "sure": 2
+  },
+  {
+   "event": "E-1c2ba90c521e",
+   "institution": "C-e1ce647846d5",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "f4b2c7c2f9985",
+   "page": "pp. 290-292",
+   "our_words": "Las Juntas toleran a los gitanos con casa y oficio.",
+   "sure": 2
+  },
+  {
+   "event": "E-ff3261b929ec",
+   "institution": "C-e1ce647846d5",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f4b2c7c2f9985",
+   "page": "pp. 290-292",
+   "our_words": "Las Juntas mandan a los miqueletes echar a los gitanos.",
+   "sure": 2
+  },
+  {
+   "event": "E-215aeee83c42",
+   "institution": "C-e1ce647846d5",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f5e34be5c5156",
+   "page": "p. 311",
+   "our_words": "Gipuzkoa prohíbe arrendar a los agotes y manda expulsarlos.",
+   "sure": 2
+  },
+  {
+   "event": "E-a9ee32f9b25e",
+   "institution": "C-e1ce647846d5",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "fa78fb1c659a1",
+   "our_words": "Las Juntas mandan echar a gitanos y agotes.",
+   "sure": 2
+  },
+  {
+   "event": "E-d053cce5ba2a",
+   "institution": "C-e1ce647846d5",
+   "role": "other",
+   "basis": "from_the_case",
+   "source": "fa78fb1c659a1",
+   "our_words": "La provincia trata en Juntas el asunto de los agotes.",
+   "sure": 2
+  },
+  {
+   "event": "E-e83bd073d3cc",
+   "institution": "C-e1ce647846d5",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "fa78fb1c659a1",
+   "our_words": "La provincia pide dos pareceres de abogados.",
+   "sure": 2
+  },
+  {
+   "event": "E-8060dad9af60",
+   "body_named": "Diputación Provincial de Guipúzcoa",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f2847c4c829c3",
+   "page": "pp. 67-68 y 74-75",
+   "our_words": "La Diputación quiere fijar a los gitanos en un pueblo.",
+   "sure": 2
+  },
+  {
+   "event": "E-0b5441bb40fe",
+   "institution": "estados_baja_navarra",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "f04f2cbfe5e91",
+   "page": "ff. 156r y 157r",
+   "our_words": "Los Estados pagan por cada bohemio capturado.",
+   "sure": 2
+  },
+  {
+   "event": "E-9963c2e72cd9",
+   "institution": "estados_baja_navarra",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "f04f2cbfe5e91",
+   "our_words": "Los Estados se quejan de los nobles que acogen bohemios.",
+   "sure": 2
+  },
+  {
+   "event": "E-42f324ed5907",
+   "institution": "estados_baja_navarra",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "f49f26fbd7724",
+   "page": "ff. 212r-213r",
+   "our_words": "Los Estados recurren las sentencias.",
+   "sure": 2
+  },
+  {
+   "event": "E-5f47945bb600",
+   "institution": "estados_baja_navarra",
+   "role": "confirmed",
+   "basis": "from_the_case",
+   "source": "f49f26fbd7724",
+   "page": "f. 63r, v. 175",
+   "our_words": "Los Estados renuevan los reglamentos.",
+   "sure": 2
+  },
+  {
+   "event": "E-a16b41d7d037",
+   "institution": "estados_baja_navarra",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "f49f26fbd7724",
+   "page": "f. 141r-v, art. 6",
+   "our_words": "Los Estados piden prohibir la taberna a los cagots.",
+   "sure": 2
+  },
+  {
+   "event": "E-bb00bd674753",
+   "institution": "estados_baja_navarra",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "f49f26fbd7724",
+   "page": "f. 121r-v, art. 7",
+   "our_words": "Los Estados fijan multa de cien libras.",
+   "sure": 2
+  },
+  {
+   "event": "E-d706c78d8d13",
+   "institution": "estados_baja_navarra",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f49f26fbd7724",
+   "page": "f. 154r, v. 349",
+   "our_words": "Los Estados mandan cumplir los reglamentos.",
+   "sure": 2
+  },
+  {
+   "event": "E-4f612e52376f",
+   "institution": "estados_baja_navarra",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "f655e3ed75b62",
+   "page": "cap. 64, ff. 70v-71r, v. 142-143",
+   "our_words": "Los Estados prohíben a los cagots casarse fuera del grupo.",
+   "sure": 2
+  },
+  {
+   "event": "E-b89751df0eef",
+   "institution": "estados_baja_navarra",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f655e3ed75b62",
+   "page": "cap. 64",
+   "our_words": "Los Estados mandan investigar a quienes incumplan.",
+   "sure": 2
+  },
+  {
+   "event": "E-c9c95cd6569e",
+   "institution": "estados_baja_navarra",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "f655e3ed75b62",
+   "page": "cap. 64",
+   "our_words": "Los Estados prohíben a los cagots llevar armas y tener taberna.",
+   "sure": 2
+  },
+  {
+   "event": "E-6d17e52aabd4",
+   "institution": "estados_baja_navarra",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "fd966975b9740",
+   "page": "v. 55, art. 13",
+   "our_words": "Los Estados piden que se cumplan los reglamentos.",
+   "sure": 2
+  },
+  {
+   "event": "E-b64f113e099d",
+   "institution": "estados_baja_navarra",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "fd966975b9740",
+   "page": "v. 74-75, art. 13",
+   "our_words": "Los Estados piden que los magistrados paguen los daños.",
+   "sure": 2
+  },
+  {
+   "event": "E-7de098aec90d",
+   "institution": "estados_baja_navarra",
+   "office": "presidencia",
+   "person_named": "Saint-Geniés",
+   "role": "asked",
+   "basis": "in_the_words",
+   "words": "Les États sous la présidence de Saint-Geniés demandent",
+   "source": "f35cf89bc1e37",
+   "page": "pieza 113",
+   "sure": 3,
+   "note": "Son palabras del editor (Fay), que resume el documento."
+  },
+  {
+   "event": "E-5f47945bb600",
+   "body_named": "los diputados de Cize",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "f49f26fbd7724",
+   "page": "f. 63r, v. 175",
+   "our_words": "Lo piden los diputados de Cize.",
+   "sure": 2
+  },
+  {
+   "event": "E-a16b41d7d037",
+   "office": "gobernador",
+   "person_named": "duque de Gramont",
+   "role": "granted",
+   "basis": "from_the_case",
+   "source": "f49f26fbd7724",
+   "page": "f. 141r-v, art. 6",
+   "our_words": "El gobernador lo concede.",
+   "sure": 2
+  },
+  {
+   "event": "E-6d17e52aabd4",
+   "office": "gobernador",
+   "person_named": "marqués de La Force",
+   "role": "granted",
+   "basis": "from_the_case",
+   "source": "fd966975b9740",
+   "page": "v. 55, art. 13",
+   "our_words": "El gobernador lo concede.",
+   "sure": 2
+  },
+  {
+   "event": "E-1d726742b4f6",
+   "institution": "estados_bearne",
+   "role": "asked",
+   "basis": "in_the_words",
+   "words": "Requête des États de Béarn contre les cagots",
+   "source": "f35cf89bc1e37",
+   "page": "pieza 99",
+   "sure": 3,
+   "note": "Son palabras del editor (Fay). Dato de fuente única: Marca (1640)."
+  },
+  {
+   "event": "E-53f8543fdc55",
+   "body_named": "plenere cort",
+   "person_named": "Sants, abesque de Lascaar; Bernad abesque d'Oloron",
+   "role": "decided",
+   "basis": "in_the_words",
+   "words": "Sants, abesque de Lascaar, et En Bernad abesque d'Oloron en plenere cort",
+   "source": "f35cf89bc1e37",
+   "page": "pieza 97",
+   "sure": 3
+  },
+  {
+   "event": "E-ae04408772ca",
+   "institution": "corona_aragon",
+   "person_named": "Pedro el Ceremonioso",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f22f277f13790",
+   "page": "f. 122r-v",
+   "our_words": "Pedro el Ceremonioso prohíbe atar por deudas a las mujeres.",
+   "sure": 2
+  },
+  {
+   "event": "E-eed9a9ffb841",
+   "institution": "corona_aragon",
+   "person_named": "Alfonso el Magnánimo",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "f23ec03b13c3b",
+   "page": "fur [2283], pp. 7-8 del PDF",
+   "our_words": "Alfonso el Magnánimo extiende al reino un privilegio de Jaime II.",
+   "sure": 2
+  },
+  {
+   "event": "E-88cfaf35b64d",
+   "institution": "corona_aragon",
+   "person": "P-f85550849c42",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "Dada en Medina del campo a x dies del mes de febrer del any M CCCC Lxxxij yo el Re",
+   "source": "f62a9cb70090c",
+   "page": "ff. 1v-2r",
+   "sure": 3
+  },
+  {
+   "event": "E-8063a9840144",
+   "institution": "cortes_aragon",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "f5de1af613309",
+   "page": "p. 205",
+   "our_words": "Fuero de las Cortes de Monzón.",
+   "sure": 2
+  },
+  {
+   "event": "E-8063a9840144",
+   "institution": "corona_aragon",
+   "person": "P-f85550849c42",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "f5de1af613309",
+   "page": "p. 205",
+   "our_words": "Es un fuero de Fernando II.",
+   "sure": 2
+  },
+  {
+   "event": "E-4f19a627ba42",
+   "institution": "cortes_cataluna",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f9ccaa0a61053",
+   "our_words": "Las Cortes catalanas mandan expulsar a los gitanos.",
+   "sure": 2,
+   "note": "Lo dice una enciclopedia; el plazo cambia de una obra a otra."
+  },
+  {
+   "event": "E-d0b893f9ceba",
+   "institution": "corona_aragon",
+   "role": "confirmed",
+   "basis": "from_the_case",
+   "source": "fab514bf92cfc",
+   "page": "punto 28",
+   "our_words": "La Corona aprueba moderar el derecho del Sagell.",
+   "sure": 2
+  },
+  {
+   "event": "E-d0b893f9ceba",
+   "body_named": "los jurados",
+   "role": "decided",
+   "basis": "in_the_words",
+   "words": "lo resuelto por los jurados de moderar el derecho del Sagell",
+   "source": "fab514bf92cfc",
+   "page": "punto 28",
+   "sure": 3
+  },
+  {
+   "event": "E-3a57727fd3d0",
+   "institution": "corona_aragon",
+   "person_named": "Alfonso V",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "fae34550b3628",
+   "page": "pág. 199",
+   "our_words": "Alfonso V manda dónde deben estar los musulmanes presos y las prostitutas musulmanas.",
+   "sure": 2
+  },
+  {
+   "event": "E-3e30db112e71",
+   "office": "lugarteniente general",
+   "person_named": "Jaufré d’Ortosa",
+   "role": "granted",
+   "basis": "from_the_case",
+   "source": "fcec70aecc4f3",
+   "page": "f. 26v",
+   "our_words": "El lugarteniente general concede a la aljama retener y vender al esclavo convertido.",
+   "sure": 2
+  },
+  {
+   "event": "E-c1c0c12267af",
+   "institution": "corona_aragon",
+   "person": "P-f85550849c42",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "fcec70aecc4f3",
+   "page": "imágenes 62-68",
+   "our_words": "El rey declara libres a los esclavos que se bauticen.",
+   "sure": 2
+  },
+  {
+   "event": "E-8f988853a450",
+   "institution": "santa_sede",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f206546158c7d",
+   "page": "pp. 429-430",
+   "our_words": "El papa prohíbe que haya frailes de familia judía.",
+   "sure": 2
+  },
+  {
+   "event": "E-8f988853a450",
+   "person": "P-145e9c55d692",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "f206546158c7d",
+   "page": "pp. 429-430",
+   "our_words": "Lo pide Torquemada.",
+   "sure": 2
+  },
+  {
+   "event": "E-1410d66e4ad0",
+   "body_named": "sínodo de Alcalá",
+   "office": "arzobispo",
+   "person_named": "Carrillo",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "f968af50e9134",
+   "page": "pp. 151-152",
+   "our_words": "El sínodo del arzobispo Carrillo condena los dos tipos de cofradía.",
+   "sure": 2
+  },
+  {
+   "event": "E-24614edeb9ec",
+   "office": "provisores del ovispado de avila",
+   "role": "confirmed",
+   "basis": "in_the_words",
+   "words": "aprovadas por los provisores del ovispado de avila",
+   "source": "fda4078da9c7a",
+   "page": "img. 3",
+   "sure": 3
+  },
+  {
+   "event": "E-9fb49ce2f945",
+   "office": "obispo",
+   "person_named": "Antonio Piñuela y Alonso",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "encargò al Capellan mayor no permita en lo subcesibo se venda el trigo",
+   "source": "feb707329c3e1",
+   "page": "img 119, f. 57",
+   "sure": 3
+  },
+  {
+   "event": "E-6f2683961452",
+   "office": "provisor de Valladolid",
+   "role": "confirmed",
+   "basis": "from_the_case",
+   "source": "fa7b298932df5",
+   "page": "imagen 7",
+   "our_words": "El provisor aprueba el concierto y da licencia para vender.",
+   "sure": 2
+  },
+  {
+   "event": "E-c27153bd132f",
+   "body_named": "la junta de Theologos",
+   "role": "other",
+   "basis": "in_the_words",
+   "words": "En la junta de Theologos en que concurrió el comendador mayor de León",
+   "source": "fcca2054ae188",
+   "page": "pp. 293-294, nota 26",
+   "our_words": "Es un parecer para el rey. No es una orden.",
+   "sure": 3
+  },
+  {
+   "event": "E-06a868b06e01",
+   "body_named": "teólogos de Valencia",
+   "role": "other",
+   "basis": "from_the_case",
+   "source": "fe53a92438a75",
+   "page": "p. 334",
+   "our_words": "Es un parecer de teólogos para el patriarca. No es una orden.",
+   "sure": 2
+  },
+  {
+   "event": "E-c5c373184678",
+   "institution": "C-18a573550587",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "los Señores Gobernador y Alcaldes del Crímen de esta Real Chancillería",
+   "source": "f7ec974f7d153",
+   "page": "img 7",
+   "sure": 3
+  },
+  {
+   "event": "E-55aeec37b47f",
+   "institution": "C-18a573550587",
+   "role": "other",
+   "basis": "from_the_case",
+   "source": "fda30c0bb5c92",
+   "page": "imágenes 19-71 (ff. 9-29)",
+   "our_words": "Los jueces rehacen las reglas de la Galera. El Consejo no responde.",
+   "sure": 2
+  },
+  {
+   "event": "E-3586d6c9bdf4",
+   "office": "corregidor y just.a mayor destos estados",
+   "person_named": "L.do miguel naharro de aguilar y salas",
+   "role": "ordered",
+   "basis": "in_the_words",
+   "words": "Manda el s.or Correg.or desta villa y su estado",
+   "source": "fa8b8363364a8",
+   "sure": 3
+  },
+  {
+   "event": "E-8e4c507a7bde",
+   "person_named": "licenciado Zorita",
+   "role": "judged",
+   "basis": "from_the_case",
+   "source": "fa6ecce7c74d5",
+   "page": "p. 150",
+   "our_words": "Es una sentencia del licenciado Zorita.",
+   "sure": 2
+  },
+  {
+   "event": "E-9900c4d3c7fc",
+   "body_named": "Valle de Baztan",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f1a64afbe3393",
+   "page": "pp. 35-36 y 39-40",
+   "our_words": "Son ordenanzas del valle.",
+   "sure": 2
+  },
+  {
+   "event": "E-c91e144e3059",
+   "body_named": "Segura",
+   "role": "confirmed",
+   "basis": "from_the_case",
+   "source": "f0bf3a11b4a14",
+   "our_words": "Segura confirma su ordenanza.",
+   "sure": 2
+  },
+  {
+   "event": "E-2f1ff3ebf7b5",
+   "institution": "C-0e0cd924f728",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "fdb55b99203b0",
+   "our_words": "Burgui manda separar a los agotes.",
+   "sure": 2
+  },
+  {
+   "event": "E-2fae9fad02ee",
+   "institution": "C-37535940b669",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "fdb55b99203b0",
+   "our_words": "El valle obliga a los agotes a llevar un ribete amarillo.",
+   "sure": 2
+  },
+  {
+   "event": "E-3bd4ebe61c2f",
+   "body_named": "Siracusa",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "f275dc50b9fcb",
+   "page": "ff. 113v-117r",
+   "our_words": "Siracusa acuerda con Bartolomeo de Gulfo un burdel cerrado.",
+   "sure": 2
+  },
+  {
+   "event": "E-b96fd4b758b6",
+   "body_named": "Riscle",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "f3bc462f68017",
+   "page": "p. 480, art. 26",
+   "our_words": "Riscle paga el cementerio de los cristianos.",
+   "sure": 2
+  },
+  {
+   "event": "E-5c5cfcedc332",
+   "body_named": "la Sitiada",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f46cf836fc1d0",
+   "page": "pp. 39, 43 y 46",
+   "our_words": "La casa prohíbe a las gitanas tratar con las otras mujeres.",
+   "sure": 2
+  },
+  {
+   "event": "E-fc2aca252a34",
+   "body_named": "cofradía del Rosario de Lavio",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "f489c566d8a64",
+   "page": "img. 38",
+   "our_words": "La cofradía admite a los vaqueros sin darles los cargos.",
+   "sure": 2
+  },
+  {
+   "event": "E-9fcb9261fe77",
+   "body_named": "gobierno político",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f4e73b9baf65d",
+   "page": "p. 114",
+   "our_words": "El gobierno político prohíbe los desórdenes contra los llamados chuetas.",
+   "sure": 2
+  },
+  {
+   "event": "E-1d42a460bd34",
+   "body_named": "Ayuntamiento de Toledo",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "f69c922060fd0",
+   "our_words": "El Ayuntamiento propone fijar cada año el precio del cobre.",
+   "sure": 2
+  },
+  {
+   "event": "E-510da10846ee",
+   "office": "capitán general",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "f77fd73865c4a",
+   "page": "p. 306",
+   "our_words": "El capitán general deja a los de la Calle fuera del alistamiento.",
+   "sure": 2
+  },
+  {
+   "event": "E-d9d8a7adbd3a",
+   "body_named": "los jurados de Granada",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "f81e4e738e4ab",
+   "page": "pág. 1",
+   "our_words": "Lo piden los jurados de la ciudad.",
+   "sure": 2
+  },
+  {
+   "event": "E-a2a2198445fa",
+   "office": "alcaldes de Palaciosrubios",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "f8fbdadec2d75",
+   "page": "imágenes 1-10 (ff. 1-5)",
+   "our_words": "Los alcaldes piden encerrar a los mendigos.",
+   "sure": 2
+  },
+  {
+   "event": "E-6cbfb29ce40e",
+   "office": "señor de La Cabrera",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "fb556cd0c3b97",
+   "page": "p. 29, n. 71",
+   "our_words": "El señor multa a los vaqueros que riñen.",
+   "sure": 2
+  },
+  {
+   "event": "E-c5eec6533151",
+   "office": "administrador del conde de Peñalva",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "fb556cd0c3b97",
+   "page": "p. 11, n. 15",
+   "our_words": "El administrador prohíbe partir la finca con los hijos.",
+   "sure": 2
+  },
+  {
+   "event": "E-ef8a620712a5",
+   "body_named": "concejo de Daroca",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "fb9020fea2fb4",
+   "page": "pág. 173",
+   "our_words": "El concejo prohíbe a los musulmanes pastar en el monte.",
+   "sure": 2
+  },
+  {
+   "event": "E-f9a1b0185351",
+   "institution": "C-7d6f7976db58",
+   "office": "marqués",
+   "role": "ordered",
+   "basis": "from_the_case",
+   "source": "fb956f70a1bda",
+   "page": "img 18, f. 1",
+   "our_words": "El marqués ordena cómo comen los criados.",
+   "sure": 2
+  },
+  {
+   "event": "E-5bfd0eeaa48c",
+   "body_named": "Salamanca",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "fc9d5499848b0",
+   "page": "p. 185, capítulo 18",
+   "our_words": "Salamanca manda a sus procuradores pedir que se cumplan las leyes.",
+   "sure": 2
+  },
+  {
+   "event": "E-b20fa84a6e8c",
+   "body_named": "Fuenterrabía",
+   "role": "asked",
+   "basis": "from_the_case",
+   "source": "feb73710f93d6",
+   "our_words": "Fuenterrabía la pide para su archivo.",
+   "sure": 2
+  },
+  {
+   "event": "E-292634247356",
+   "body_named": "la Capilla Real de Granada",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "f0bef091373d1",
+   "our_words": "La Capilla Real de Granada aleja diez leguas de la costa a los gazís.",
+   "sure": 2
+  },
+  {
+   "event": "E-4917778a92a7",
+   "person_named": "cardenal Mazarini",
+   "role": "decided",
+   "basis": "from_the_case",
+   "source": "fe80151494ef2",
+   "page": "portada; arts. XLII y XLIII, pp. 25-30",
+   "our_words": "El cardenal Mazarini firma en nombre de Luis XIV.",
+   "sure": 2
+  }
+ ]
+}
