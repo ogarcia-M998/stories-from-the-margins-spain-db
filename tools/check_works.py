@@ -35,6 +35,9 @@ BASIS=('basis','words','told','use','sure','note_es')
 TOP={'schema','batch','created_by','created_on','model','reports','notes','corrections'}|set(FIELDS)
 CODE_OF={('works','discourse'):'discourse',('works','truth'):'truth',('works','form'):'form',('works','read'):'read',('editions','edition_kind'):'edition_kind',('editions','read_from'):'read_from',('passages','read_from'):'read_from',
  ('characters','kind'):'character.kind',('characters','sex'):'sex',('episodes','place_kind'):'place_kind',('episodes','place_role'):'place_role',('portrayals','voice_in_work'):'voice_in_work',('portrayals','name_use'):'name_use'}
+# what the words must say for "blood" and "race", in the languages of the works: Spanish, French, Catalan, Portuguese, Italian, English and German
+_B=r'sangre|\b(?:sangs?|sangues?|blood|blut)\b'
+SAYS=dict(blood=re.compile(_B,re.I),race=re.compile(r'raza|casta|semita|\b(?:races?|ra[çc]as?|razz[ae]|rassen?|castes?|s[eé]mites?)\b|'+_B,re.I))
 TABLES={'works':('works','WK'),'editions':('work_editions','WE'),'passages':('work_passages','WP'),'characters':('characters','CH'),'episodes':('episodes','EP'),'portrayals':('portrayals','PO')}
 flat=lambda s: re.sub(r'\s+',' ',re.sub(r'(?m)^>\s?','',s)).strip()
 
@@ -122,7 +125,7 @@ def check(folder):
             if a.get('sure') not in(1,2,3): E.append(f'{v}: "sure" is 1 to 3')
             if (a.get('told')=='inferred' or a.get('basis')=='other') and not a.get('note_es'): E.append(f'{v}: inferred or other: "note_es" says what leads to it')
             if a.get('told')=='in_the_name' and not x.get('group_named'): E.append(f'{v}: in_the_name: which name? "group_named"')
-            if a.get('basis') in('blood','race') and not re.search('sangre|raza|casta|semita' if a['basis']=='race' else 'sangre',a.get('words',''),re.I): E.append(f'{v}: {a["basis"]} only when the words say it. If not, "descent"')
+            if a.get('basis') in('blood','race') and not SAYS[a['basis']].search(a.get('words','')): E.append(f'{v}: {a["basis"]} only when the words say it. If not, "descent"')
         if x['sure'] not in(1,2,3) or x['found_by'] not in(1,2): E.append(f'{w}: "sure" is 1 to 3 and "found_by" is 1 or 2')
         if (x['passage'],x['words']) in seen: E.append(f'{w}: the same words are here twice')
         seen.add((x['passage'],x['words']))

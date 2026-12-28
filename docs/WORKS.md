@@ -103,7 +103,7 @@ A portrayal without `attributes` ties nothing to the name in the words quoted.
 
 Each entry has `basis` (a code of `grounds`), `words` (exact, inside `words` of the portrayal), `told` (`stated`, `in_the_name` or `inferred`), `use` (`defines`, `sign`, `proof`, `against`, `supposed` or `rejected`), `sure` (1 to 3) and `note_es`, which is required when something is inferred.
 
-`race` and `blood` are used only when the words say *raza*, *casta*, *semita* or *sangre*. The word is recorded as written, and never with today's meaning. An attribute is what members are said to be like. A basis is what makes them members. The same words can be both: "son en ellos como acidentes inseparables".
+`race` and `blood` are used only when the words say *raza*, *casta*, *semita* or *sangre*, or the same words in the language of the work, such as French *race* and *sang*. The word is recorded as written, and never with today's meaning. An attribute is what members are said to be like. A basis is what makes them members. The same words can be both: "son en ellos como acidentes inseparables".
 
 `leads` holds what was seen and not read. `corrections` keeps every value that was changed: `table`, `record`, `field`, `before`, `after`, `reason_es` and `on` (the day).
 
