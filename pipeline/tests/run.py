@@ -143,6 +143,14 @@ def the_words_tell_whether_they_name_the_person():
     batch('read',links=[dict(claim=L[0][0],passage=L[0][1],relation='supports',reason='read beside the page')]); build('--incorporate')
     assert q('select relation,decided_by from passage_links where claim_id=? and passage_id=?',*L[0][:2]).count(('supports','reader'))==1 and not q("select 1 from passage_links where relation='not_judged' and claim_id=? and passage_id=?",*L[0][:2]),'a link that nobody had judged gives way to a reader who judged it'
 @test
+def a_gap_says_why_and_leaves_when_words_come():
+    f=B+'/data/support-gaps.tsv'; go=lambda **k:open(f,'w').write('claim\tcode\treport\n'+''.join(f'{i}\t{c_}\t\n' for i,c_ in k.items() if i))
+    reset(); build(); q1=lambda s:q(s)[0][0]; yes=q1("select claim_id from passage_links where relation='supports' and claim_id is not null"); no=q1("select id from claims where standing=1 and made_by='reader' and evidence='no_transcription_yet'")
+    go(**{yes:'words_fall_short',no:'own_deduction'}); build(); assert q('select claim_id,code,decided_by from support_gaps')==[(no,'not_checked','rule')],'words take the row away, and a deduction must be marked as inferred'
+    go(**{yes:'page_says_otherwise',no:'no_copy'}); build(); assert sorted(q('select claim_id,code,decided_by from support_gaps'))==sorted([(yes,'page_says_otherwise','reader'),(no,'no_copy','rule')])
+    dec(dict(id='g',type='refute',targets=[no])); build(); assert q('select claim_id from support_gaps')==[(yes,)],'only what stands'
+    go(**{no:'no_idea'}); assert build(ok=False).returncode; go(**{'H-000000000000':'no_copy'}); assert build(ok=False).returncode
+@test
 def a_name_stands_beside_the_persons_own_words():
     reset(); build()
     again(lambda d:d['claims'].extend([c('ines','group','COM.GITANO',key='n1',speaker='judge',stance='affirms',term_unconfirmed='gitana'),c('ines','group','COM.GITANO',key='n2',speaker='scholar',stance='affirms',term_unconfirmed='gitana'),c('ines','called','la fugada',key='n3',speaker='judge',term_unconfirmed='la fugada',src='s2')])); build()
