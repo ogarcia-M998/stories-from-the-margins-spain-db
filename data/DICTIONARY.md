@@ -942,6 +942,17 @@ Words copied from a source, and nothing else: no summary, no score, no judgement
 - `read_from`: What was looked at to read them
 - `text_state`
 
+## passages_left_out
+
+Passages of a text that a reader looked at and did not take apart into who says what, with the reason. Those that are neither here nor in saying_texts are still to do: v_passages_apart counts them.
+
+- `passage_id`: The passage, of a document (T-…) or of a literary work (WP-…)
+- `why`: The reason
+- `like_id`: The passage that was taken apart in its place: one line of the same list, or the same words
+- `note_en`: More on it
+- `reader`: Who decides it
+- `read_on`: When
+
 ## penalties
 
 Punishments, one row each, so that they can be counted.
@@ -1157,6 +1168,19 @@ How a question was met. One row for each question and each answer to it. A silen
 - `reader`: Who judges it
 - `read_on`: When
 - `note_en`: Any doubt, and what the judge made of the reply
+
+## reading_pass
+
+What a reader answered to each question of the one pass over a text (docs/READING_PASS.md): filled, nothing here, or not done and why. So an empty table can be told from one that nobody looked at. A text without a row was read before the question was asked, or is still to be read again for it: v_reading_pass shows it as not_asked.
+
+- `id`: Identifier RP-…
+- `source_id`: The document
+- `work_id`: Or the literary work
+- `section`: The question
+- `answer`: filled, nothing or not_done
+- `why_en`: Why it was not done
+- `reader`: Who read it
+- `read_on`: When
 
 ## readings
 
@@ -1497,6 +1521,7 @@ Every controlled code used in the tables, with its label in both languages.
 - `label_en`: Label in English
 - `label_es`: Label in Spanish
 - `definition_en`: Definition, where the label is not enough
+- `family`: The wider heading under which a list shows this code: a code of the list named <vocabulary>_family. Empty if the list has no families
 
 ## voice_people
 
@@ -1641,6 +1666,8 @@ Novels, tales, plays, songs and the like that speak of a group. A work shows wha
 - `v_kept_twice`: Every argument and every passage about a group in a literary work, with the number of stances that rest on the same words. stances = 0: that text has not been broken down yet, or a reader left it apart. To count what is said, take these or the stances, never both.
 - `v_answers_to_rules`: How somebody answers a rule, as a reader infers it, with the plain name and that of Jesús Ibáñez in 1994, a help for whoever reads him and not a verdict. honours_not_applied has none, on purpose. It belongs to those words and never to the person.
 - `v_idea_words`: The words used for each idea, of whom they are said and with what stance.
+- `v_reading_pass`: For each document and each literary work whose words we hold, every question of the one pass and its answer: filled, nothing, not_done, or not_asked if nobody has answered. not_asked does not say that the table is empty for that text: it may have been filled before the question was put in the list. If two readings answer, the one that found something comes first.
+- `v_passages_apart`: How much of each document and each literary work has been taken apart into who says what: passages with words of the text, those taken apart, those left out with a reason, and those still to do. It says what is left of our work, and nothing about the past. The words of an archivist or a scholar are not counted.
 - `v_words_said`: THE NETWORK OF WORDS: who says what of whom, in the words of the paper, under one plain idea. One row for each idea in each quotation. made_from = text (broken down into who says what) or trait (kept in group_attributes or in a portrayal). level tells documents from literature: never add them. stance: affirms, denies, and also mocked, reported, calls_for, forbids and others. A trait against its idea has already been turned round. group_code is the group that the words name; if it is empty, they speak of the persons in subject_ids. told_by: inside whose saying the voice stands. voice_es and voice_en are the name to show, year when it spoke, and carried_by whose text brings the words to us: for a work of literature, its author. stands: own if one of those whom the paper sets apart speaks, for_them if somebody speaks on their behalf, other, or unclear. An own voice in a novel is still the work of its author. If voice_en is empty, nobody has looked at that voice yet. who_id is the person, body or character that the voice is (voice_people, how = is). It is empty if several speak, or if nobody has joined it. shown_under is the group to show it under: group_code, or if the words name none, the group where a reader put it (phrase_groups). It is empty if nobody has. about: whether the phrase speaks of the group, of these people or of one person. What is said of one person is not said of the group. A phrase put under two groups has two rows. power: what the speaker is to those spoken of. favour: whether these words favour them, as two readers judged it (judgements). Both are empty if nobody has judged the phrase. The ideas are ours, the texts are chosen, and this is no count of anything.
 - `v_voices`: Each voice of the network of words, with what is known of whoever speaks: one row for each. A voice that is a character takes the values of the character. rank_at_end and living_at_end are filled only if they change in the story. rank_words and living_words are the words that show it: if they are empty, the value rests on our summary. not_stated means that somebody looked and the text does not say. An empty value means that nobody has looked. level tells documents from literature: never add them. The voices were chosen, and this is no count of anything.
 - `v_characters_shown`: How each character of a work is shown: sex, rank and living, and how the work treats them. Apart from that, how others and they themselves speak of them: the number of phrases that favour them or not. The two may disagree, and that is worth looking at. treated_covers says whether the work was read whole. The characters are nobody real, and the works were chosen: this is no count of anything.

@@ -387,9 +387,10 @@ erDiagram
   voices ||--o{ voice_people : "voice_id"
   groups ||--o{ phrase_groups : "group_code"
   saying_texts ||--o{ unknowns : "text_id"
+  sources |o--o{ reading_pass : "source_id"
 ```
 
-No declared links: `withdrawn`, `translations`, `vocabulary`, `corrections`, `searches`, `argument_readings`, `works`, `trait_ideas`, `profiles`, `judgements`, `hypotheses`, `objections`, `decisions`, `meta`. `decisions` keeps identifiers inside its field `data`. `corrections.about`, `withdrawn.id` and `hypothesis_evidence.target_id` hold identifiers of several kinds, also of things that are no longer there.
+No declared links: `withdrawn`, `translations`, `vocabulary`, `corrections`, `searches`, `argument_readings`, `works`, `trait_ideas`, `profiles`, `judgements`, `passages_left_out`, `hypotheses`, `objections`, `decisions`, `meta`. `decisions` keeps identifiers inside its field `data`. `corrections.about`, `withdrawn.id` and `hypothesis_evidence.target_id` hold identifiers of several kinds, also of things that are no longer there.
 
 ## Reading a claim
 

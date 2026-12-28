@@ -1,0 +1,14 @@
+# Correcciones: Ángela Muñoz, 1571
+
+Hecho por claude-opus-5-6, 28 de diciembre de 2026. Quien leyó otras dos causas del mismo mes, de moriscas de la princesa de Portugal, vio que esta decía menos de lo que el papel permite. Se han comparado las palabras ya copiadas. No se ha abierto ninguna página.
+
+**Quién decide.** La absolvió el Consejo de la Inquisición, en Madrid. Antes decíamos «la Inquisición», sin más.
+
+**Dónde estuvo.** El lugar adonde la llevaron los alzados se escribe «files». Es Félix con más seguridad que antes: 80 y no 50 sobre 100.
+
+| Ficha | Campo | Antes | Ahora | Por qué |
+|---|---|---|---|---|
+| E-de0ff9906bac | institution_acts | {"event": "E-de0ff9906bac", "institution": "inquisicion", "role": "decided", "basis": "from_the_case", "source": "F-22136ea8d707", "our_words": "La Inquisición absuelve por cautela a Ángela Muñoz y le manda rezar cinco rosarios.", "sure": 2} | {"event": "E-de0ff9906bac", "institution": "C-7abdb9e07a96", "role": "decided", "basis": "in_the_words", "source": "F-22136ea8d707", "our_words": "El Consejo de la Inquisición absuelve por cautela a Ángela Muñoz y le manda rezar cinco rosarios.", "sure": 3, "words": "los ss(eñor)es del consejo de su mag(esta)d de la general Inqui(sici)on", "page": "imagen 6"} | Comparado con las palabras copiadas de 196, Exp.5: «aviendo visto los ss(eñor)es del consejo de su mag(esta)d de la general Inqui(sici)on la declaraçion hecha por angela muñoz morisca». La orden es del Consejo, y no de un tribunal sin nombre. |
+| E-de0ff9906bac | title_es | La Inquisición absuelve por cautela a Ángela Muñoz y le manda rezar cinco rosarios | El Consejo de la Inquisición absuelve por cautela a Ángela Muñoz y le manda rezar cinco rosarios | Comparado con las palabras copiadas de 196, Exp.5: «aviendo visto los ss(eñor)es del consejo de su mag(esta)d de la general Inqui(sici)on la declaraçion hecha por angela muñoz morisca». La orden es del Consejo, y no de un tribunal sin nombre. |
+| E-729127bf02fa | description_es | Estuvieron veinte días. El topónimo es inseguro (50 %). Lo cuenta ella para excusarse. | Estuvieron veinte días. El papel escribe «files». Que sea Félix no es del todo seguro (80 %): en otra causa del mismo mes «files» y «felis» son el mismo lugar. Lo cuenta ella para excusarse. | En la misma causa, el papel dice «files» (img 3-5). El de otra morisca de la princesa, del mismo mes (Inquisición Toledo 195, Exp.24, img 3-7), escribe «files» y «felis» para un mismo lugar del reino de Granada, adonde los alzados llevaron a la gente. |
+| E-729127bf02fa | place_confidence | 50 | 80 | En la misma causa, el papel dice «files» (img 3-5). El de otra morisca de la princesa, del mismo mes (Inquisición Toledo 195, Exp.24, img 3-7), escribe «files» y «felis» para un mismo lugar del reino de Granada, adonde los alzados llevaron a la gente. |

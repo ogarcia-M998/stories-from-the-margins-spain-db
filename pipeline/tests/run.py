@@ -143,6 +143,12 @@ def the_words_tell_whether_they_name_the_person():
     batch('read',links=[dict(claim=L[0][0],passage=L[0][1],relation='supports',reason='read beside the page')]); build('--incorporate')
     assert q('select relation,decided_by from passage_links where claim_id=? and passage_id=?',*L[0][:2]).count(('supports','reader'))==1 and not q("select 1 from passage_links where relation='not_judged' and claim_id=? and passage_id=?",*L[0][:2]),'a link that nobody had judged gives way to a reader who judged it'
 @test
+def every_idea_has_one_family():
+    import importlib; VO=importlib.import_module('vocabulary'); s=open(R+'/tools/vocabulary.py',encoding='utf-8').read()
+    for v,F in VO.FAMILY.items():
+        assert set(F)==set(VO.VOCAB[v]),(v,set(F)^set(VO.VOCAB[v])); assert set(F.values())==set(VO.VOCAB[v+'_family']),v
+    t=s[s.index('FAMILY=dict('):]; t=t[:t.index('\n_M=')]; import re; L=re.findall(r"='([^']*)'",t); assert len(' '.join(L).split())==len(VO.FAMILY['idea']),'an idea in two families'
+@test
 def a_gap_says_why_and_leaves_when_words_come():
     f=B+'/data/support-gaps.tsv'; go=lambda **k:open(f,'w').write('claim\tcode\treport\n'+''.join(f'{i}\t{c_}\t\n' for i,c_ in k.items() if i))
     reset(); build(); q1=lambda s:q(s)[0][0]; yes=q1("select claim_id from passage_links where relation='supports' and claim_id is not null"); no=q1("select id from claims where standing=1 and made_by='reader' and evidence='no_transcription_yet'")

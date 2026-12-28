@@ -1297,3 +1297,9 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [afirmaciones-corregidas-palabras-ya-copiadas-01](afirmaciones-corregidas-palabras-ya-copiadas-01/report.md) | 6.0.81 | Statements that were corrected and now agree with words already copied |
 | [correcciones-enlaces-17](correcciones-enlaces-17/report.md) | 6.0.81 | Corrections from the fifteenth group of the rereading |
 | [correcciones-enlaces-17-palabras-01](correcciones-enlaces-17-palabras-01/report.md) | 6.0.81 | Seven of the corrected statements and the words that carry them |
+| [dichos-pleitos-01](dichos-pleitos-01/report.md) | 6.0.82 | 46 court files taken apart whole: who speaks inside whom |
+| [dichos-sorteo-01](dichos-sorteo-01/report.md) | 6.0.82 | 102 passages drawn by lot, taken apart: who speaks inside whom |
+| [literatura-buscon-01](literatura-buscon-01/report.md) | 6.0.82 | El Buscón, read whole and taken apart |
+| [literatura-lazarillo-01](literatura-lazarillo-01/report.md) | 6.0.82 | Lazarillo de Tormes, read whole and taken apart |
+| [toledo-moriscas-princesa-portugal-01](toledo-moriscas-princesa-portugal-01/report.md) | 6.0.82 | Three morisca girls, slaves of the princess of Portugal, before the Council of the Inquisition: Madrid, July 1571 |
+| [correcciones-enlaces-18](correcciones-enlaces-18/report.md) | 6.0.82 | Corrections about Ángela Muñoz, 1571 |

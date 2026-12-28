@@ -573,6 +573,7 @@ code T! | Code
 label_en T! | Label in English
 label_es T! | Label in Spanish
 definition_en T | Definition, where the label is not enough
+family T | The wider heading under which a list shows this code: a code of the list named <vocabulary>_family. Empty if the list has no families
 @places | Places, located. All coordinates come from the memory of an AI model unless checked = 1. | pk id
 id T! | Identifier L-…
 name T! | Name today

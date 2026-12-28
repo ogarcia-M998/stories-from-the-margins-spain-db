@@ -1537,6 +1537,14 @@ other|voz ajena|Somebody else speaks of them
 unclear|no está claro|The paper or the work does not say enough"""),
 met_told_by=_v("""text|el texto|The clerk, a witness, the judge or the person's own reported words say how it was met
 reader|quien lee|Only we see it, by setting the reply beside the question"""),
+idea_family=_v("""crime|Delito y peligro|What the idea is about: harm done or feared, and being cleared of it. Not whether it praises or blames|Crime and danger
+character|Carácter|What the idea is about: how somebody behaves towards others. Not whether it praises or blames|Character
+honour|Honra y desprecio|What the idea is about: rank, blood, esteem and contempt. Not whether it praises or blames|Honour and contempt
+goods|Bienes y trabajo|What the idea is about: what somebody has and works at. Not whether it praises or blames|Wealth and work
+faith|Fe y magia|What the idea is about: belief, devotion, curses and magic. Not whether it praises or blames|Faith and magic
+freedom|Libertad y lugar|What the idea is about: being free or not, and belonging to a place or not. Not whether it praises or blames|Freedom and place
+body|Cuerpo y talento|What the idea is about: looks, wits and skill. Not whether it praises or blames|Body and talent
+suffering|Sufrimiento|What the idea is about: what somebody bears or fears. Not whether it praises or blames|Suffering"""),
 idea=_v("""thief|ladrón|Steals, or is said to live by it
 liar|embustero|Deceives, pretends to be what they are not
 beggar|mendigo|Begs
@@ -1600,6 +1608,15 @@ beautiful|hermoso|Fair of body or face
 brave|valiente|Has courage
 admired|admirado|Held up for admiration or envy"""),
 )
+# the wider heading under which a list shows each code. FAMILY[<list>][<code>] is a code of the list <list>_family. A family tells what an idea is about, not whether it praises or blames
+FAMILY=dict(idea={i:f for f,t in dict(crime='thief criminal murderer bandit harmful suspect armed rebel innocent',
+ character='honest liar good bad loyal trustworthy greedy generous brave drunk vengeful',
+ honour='infamous despised noble clean_blood tainted unworthy beast_or_thing outcast equal rustic admired',
+ goods='rich poor beggar worker idle useful',
+ faith='christian impious godkiller cursed devilish sorcerer fanatic',
+ freedom='enslaved free fugitive vagrant apart outsider',
+ body='clever dull able beautiful dirty artist',
+ suffering='wretched persecuted ill unprotected at_risk fearful').items() for i in t.split()})
 _M=VOCAB['stop_meaning']   # meanings that are put together from other codes
 for k,(en,es,d) in list(VOCAB['role'].items()): _M.setdefault('took_part_in_event_as_'+k,(f'took part in an event there, as {en}',f'intervino allí en un suceso, como {es}','Whether they were there in person is not known'))
 for k,(en,es,d) in list(VOCAB['reality'].items()): _M.setdefault('event_'+k,(f'place of an event that is {en}',f'lugar de un suceso {es}','Not an established event: it puts nobody there'))
