@@ -1,0 +1,3391 @@
+{
+ "schema": 3,
+ "batch": "correcciones-enlaces-14",
+ "study": "several",
+ "created_on": "2026-12-28",
+ "created_by": "claude",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "correcciones-enlaces-14/report.md"
+ ],
+ "sources": {
+  "s": {
+   "id": "F-ffaa14f03cca",
+   "shelfmark": "AGS, CCA, CED, 158",
+   "method": "image",
+   "type": "royal_order",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5360557"
+  }
+ },
+ "claims": [],
+ "corrections": [
+  {
+   "about": "P-a5780e6eee5d",
+   "what": "summary_es",
+   "after": "Sobrina de Juan Bautista de Molina. En junio de 1631 estaba en Sevilla, con 19 años, y esperaba licencia para pasar a Filipinas con él y con su marido.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (general-molina-criados-y-esclavo-1631-palabras-01): el 7 de junio de 1631 está en Sevilla, casada en Madrid unos cuarenta días antes. Los papeles son de la licencia para ir (img 1 y 3-6).",
+   "before": "Sobrina de Juan Bautista de Molina. Con 19 años pasó a Filipinas con él y con su marido en 1631."
+  },
+  {
+   "about": "P-c59c649be46f",
+   "what": "summary_es",
+   "after": "Testigo de Juan Castelindala en Sevilla en 1633. Estaba en la ciudad de paso, y no firmó.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (juan-castelindala-vuelta-filipinas-1633-palabras-01): «dixo q(ue) save q(ue) el susod(ic)ho. es nat(ura)l. de felipinas» lo dice de Castelindala. Del testigo dice solo «Estante en esta çiu(da)d» (img 1).",
+   "before": "Testigo de Juan Castelindala en Sevilla en 1633. Era natural de Filipinas y no firmó."
+  },
+  {
+   "about": "H-7f8c37820c5b",
+   "what": "note",
+   "after": "La declaración de Pinto pone la estancia en Río de Janeiro en agosto de un año que parece «84». El 1582 viene de otros papeles.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (juan-pinto-rio-de-la-plata-1585-palabras-01): «agosto del año passado de .84.». La segunda cifra parece un 4 (img 3)."
+  },
+  {
+   "about": "H-ccc5c7325d3a",
+   "what": "note",
+   "after": "La declaración de Pinto pone la estancia en Río de Janeiro en agosto de un año que parece «84». El 1582 viene de otros papeles.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (juan-pinto-rio-de-la-plata-1585-palabras-01): «agosto del año passado de .84.». La segunda cifra parece un 4 (img 3)."
+  },
+  {
+   "about": "H-745fa95a34c2",
+   "what": "note",
+   "after": "Sale de nuestro relato de su vida, hecho con esta fuente; no se ha copiado la frase original. La declaración de Pinto pone la estancia en Río de Janeiro en agosto de un año que parece «84». El 1582 viene de otros papeles.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (juan-pinto-rio-de-la-plata-1585-palabras-01): «agosto del año passado de .84.». La segunda cifra parece un 4 (img 3).",
+   "before": "Sale de nuestro relato de su vida, hecho con esta fuente; no se ha copiado la frase original."
+  },
+  {
+   "about": "E-0b6238044d90",
+   "what": "note",
+   "after": "La declaración de Pinto pone la estancia en Río de Janeiro en agosto de un año que parece «84». El 1582 viene de otros papeles.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (juan-pinto-rio-de-la-plata-1585-palabras-01): «agosto del año passado de .84.». La segunda cifra parece un 4 (img 3)."
+  },
+  {
+   "about": "H-e142604c07af",
+   "what": "note",
+   "after": "El papel parece dar su nombre en la imagen 700. Falta que lo lea alguien con más práctica en esta letra.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (maria-nina-de-las-emparedadas-1513-palabras-01): imagen 700, en la línea anterior a «vecino desta villa de valladolid»."
+  },
+  {
+   "about": "P-23e62c3d8386",
+   "what": "note",
+   "after": "El apellido se lee con duda: «de [¿haro?]». Tenía un beneficio en la iglesia de Nuestra Señora de la Antigua (img 700).",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (maria-nina-de-las-emparedadas-1513-palabras-01): imagen 700.",
+   "before": "Nombre dudoso; apellido no leído."
+  },
+  {
+   "about": "H-0496f4071860",
+   "what": "note",
+   "after": "Murió en Peñaranda: la orden, dirigida al alcalde mayor de la villa, dice «murio en esa Villa».",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (mencia-de-hellin-y-fonseca-cedulas-palabras-01): «murio en esa Villa», dice la orden al alcalde mayor «de la Villa de peñaranda» (img 24).",
+   "before": "El informe asocia la cédula a Peñaranda, sin aclarar si murió allí."
+  },
+  {
+   "about": "H-0496f4071860",
+   "what": "place",
+   "after": "Peñaranda",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (mencia-de-hellin-y-fonseca-cedulas-palabras-01): «murio en esa Villa», dice la orden al alcalde mayor «de la Villa de peñaranda» (img 24)."
+  },
+  {
+   "about": "H-b347c3cde65a",
+   "what": "date",
+   "after": "1578-11-25?",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (mencia-de-hellin-y-fonseca-cedulas-palabras-01): la orden de la imagen 163 es de Madrid, 25 de noviembre, y la última cifra del año parece un 8. La orden siguiente, del mismo día, habla de 1575 como año pasado (img 164).",
+   "before": "1573"
+  },
+  {
+   "about": "H-22cdb588a596",
+   "what": "date",
+   "after": "1578-11-25?",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (mencia-de-hellin-y-fonseca-cedulas-palabras-01): la orden de la imagen 163 es de Madrid, 25 de noviembre, y la última cifra del año parece un 8. La orden siguiente, del mismo día, habla de 1575 como año pasado (img 164).",
+   "before": "1573"
+  },
+  {
+   "about": "H-de3e45378994",
+   "what": "date",
+   "after": "1578-11-25?",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (mencia-de-hellin-y-fonseca-cedulas-palabras-01): la orden de la imagen 163 es de Madrid, 25 de noviembre, y la última cifra del año parece un 8. La orden siguiente, del mismo día, habla de 1575 como año pasado (img 164).",
+   "before": "1573"
+  },
+  {
+   "about": "H-5b1844969eb9",
+   "what": "date",
+   "after": "1578-11-25?",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (mencia-de-hellin-y-fonseca-cedulas-palabras-01): la orden de la imagen 163 es de Madrid, 25 de noviembre, y la última cifra del año parece un 8. La orden siguiente, del mismo día, habla de 1575 como año pasado (img 164).",
+   "before": "1573"
+  },
+  {
+   "about": "H-ea026f34b5ee",
+   "what": "date",
+   "after": "1578-11-25?",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (mencia-de-hellin-y-fonseca-cedulas-palabras-01): la orden de la imagen 163 es de Madrid, 25 de noviembre, y la última cifra del año parece un 8. La orden siguiente, del mismo día, habla de 1575 como año pasado (img 164).",
+   "before": "1573"
+  },
+  {
+   "about": "H-c8e3aa269137",
+   "what": "date",
+   "after": "1578-11-25?",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (mencia-de-hellin-y-fonseca-cedulas-palabras-01): la orden de la imagen 163 es de Madrid, 25 de noviembre, y la última cifra del año parece un 8. La orden siguiente, del mismo día, habla de 1575 como año pasado (img 164).",
+   "before": "1573"
+  },
+  {
+   "about": "E-57fc37c75ece",
+   "what": "date",
+   "after": "1578-11-25?",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (mencia-de-hellin-y-fonseca-cedulas-palabras-01): la orden de la imagen 163 es de Madrid, 25 de noviembre, y la última cifra del año parece un 8. La orden siguiente, del mismo día, habla de 1575 como año pasado (img 164).",
+   "before": "1573"
+  },
+  {
+   "about": "P-6f9cf3aaee0e",
+   "what": "summary_es",
+   "after": "Viuda morisca de Blanca (Murcia). En noviembre de 1578, según se lee mejor el año, obtuvo licencia para tener tres esclavos negros de labranza.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (mencia-de-hellin-y-fonseca-cedulas-palabras-01): la orden de la imagen 163 es de Madrid, 25 de noviembre, y la última cifra del año parece un 8. La orden siguiente, del mismo día, habla de 1575 como año pasado (img 164).",
+   "before": "Viuda morisca de Blanca (Murcia). En 1573 obtuvo licencia para tener tres esclavos negros de labranza."
+  },
+  {
+   "about": "H-c8e3aa269137",
+   "what": "stance",
+   "after": "doubts",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (mencia-de-hellin-y-fonseca-cedulas-palabras-01): «que fue del lugar de [¿blea?]» se dice del marido muerto, Diego de Espinar."
+  },
+  {
+   "about": "H-c8e3aa269137",
+   "what": "note",
+   "after": "El papel da el lugar del marido muerto, Diego de Espinar, y no el de ella. El nombre es corto y difícil: «[¿blea?]».",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (mencia-de-hellin-y-fonseca-cedulas-palabras-01): «que fue del lugar de [¿blea?]» se dice del marido muerto, Diego de Espinar."
+  },
+  {
+   "about": "H-3349181f6091",
+   "what": "value",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): 1876/240 los llama a «prestar declaracion» en la causa por robo de vasos sagrados. No los llama acusados.",
+   "before": "accused"
+  },
+  {
+   "about": "H-3349181f6091",
+   "what": "offences",
+   "before": "[{\"code\": \"robbery\", \"derived\": true, \"our_words\": \"robo de vasos sagrados en Morales de Campos\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): 1876/240 los llama a «prestar declaracion» en la causa por robo de vasos sagrados. No los llama acusados."
+  },
+  {
+   "about": "H-3349181f6091",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): 1876/240 los llama a «prestar declaracion» en la causa por robo de vasos sagrados. No los llama acusados.",
+   "before": "charged"
+  },
+  {
+   "about": "H-3349181f6091",
+   "what": "note",
+   "after": "El aviso no dice que estén acusados: los llama a declarar.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): 1876/240 los llama a «prestar declaracion» en la causa por robo de vasos sagrados. No los llama acusados."
+  },
+  {
+   "about": "H-6bd419063f0f",
+   "what": "value",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): 1876/240 los llama a «prestar declaracion» en la causa por robo de vasos sagrados. No los llama acusados.",
+   "before": "accused"
+  },
+  {
+   "about": "H-6bd419063f0f",
+   "what": "offences",
+   "before": "[{\"code\": \"robbery\", \"derived\": true, \"our_words\": \"robo de vasos sagrados\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): 1876/240 los llama a «prestar declaracion» en la causa por robo de vasos sagrados. No los llama acusados."
+  },
+  {
+   "about": "H-6bd419063f0f",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): 1876/240 los llama a «prestar declaracion» en la causa por robo de vasos sagrados. No los llama acusados.",
+   "before": "charged"
+  },
+  {
+   "about": "H-6bd419063f0f",
+   "what": "note",
+   "after": "El aviso no dice que estén acusados: los llama a declarar.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): 1876/240 los llama a «prestar declaracion» en la causa por robo de vasos sagrados. No los llama acusados."
+  },
+  {
+   "about": "H-ce71db21af8d",
+   "what": "value",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): 1876/240 los llama a «prestar declaracion» en la causa por robo de vasos sagrados. No los llama acusados.",
+   "before": "accused"
+  },
+  {
+   "about": "H-ce71db21af8d",
+   "what": "offences",
+   "before": "[{\"code\": \"robbery\", \"derived\": true, \"our_words\": \"robo de vasos sagrados\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): 1876/240 los llama a «prestar declaracion» en la causa por robo de vasos sagrados. No los llama acusados."
+  },
+  {
+   "about": "H-ce71db21af8d",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): 1876/240 los llama a «prestar declaracion» en la causa por robo de vasos sagrados. No los llama acusados.",
+   "before": "charged"
+  },
+  {
+   "about": "H-ce71db21af8d",
+   "what": "note",
+   "after": "El aviso no dice que estén acusados: los llama a declarar.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): 1876/240 los llama a «prestar declaracion» en la causa por robo de vasos sagrados. No los llama acusados."
+  },
+  {
+   "about": "H-64b31c83b833",
+   "what": "value",
+   "after": "el otro hombre de la causa: Íñigo Monreal",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): 1877/272, pp. 924-925, imprime «Iñigo Monreal». Lo nombra solo como el otro hombre de la causa.",
+   "before": "iba con: Íñigo Monacal"
+  },
+  {
+   "about": "E-87eee9de3d95",
+   "what": "(ficha nueva)",
+   "after": "{\"title_es\": \"Edicto de Écija: hurto de cuatro pollos ingleses\", \"type\": \"PROSECUTION\", \"subtype\": \"requisitoria\", \"date\": \"1877-09-29\", \"reality\": \"established\", \"level\": \"background\", \"reason\": \"une a las personas citadas en el mismo documento\", \"description_es\": \"Gaceta de Madrid, 1877/272. Buscan a una joven que vendía quincalla.\", \"source\": \"1877-272\", \"place\": \"Écija\"}",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): es la joven de Écija buscada por el hurto de pollos. El edicto de La Almunia es de otra causa."
+  },
+  {
+   "about": "H-06290bbcb01c",
+   "what": "object",
+   "before": "ev-1877-272",
+   "after": "Edicto de Écija: hurto de cuatro pollos ingleses",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): es la joven de Écija buscada por el hurto de pollos. El edicto de La Almunia es de otra causa."
+  },
+  {
+   "about": "H-3e268e39f9c9",
+   "what": "object",
+   "before": "ev-1877-291",
+   "after": "edicto de Talavera de la Reina, robo de seis mulas",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): los tres son de la causa de Talavera de la Reina por el robo de seis mulas (1877/291, p. 203). El edicto de Tuy es de otra causa."
+  },
+  {
+   "about": "H-432d06be0308",
+   "what": "object",
+   "before": "ev-1877-291",
+   "after": "edicto de Talavera de la Reina, robo de seis mulas",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): los tres son de la causa de Talavera de la Reina por el robo de seis mulas (1877/291, p. 203). El edicto de Tuy es de otra causa."
+  },
+  {
+   "about": "H-44f879dbdc3f",
+   "what": "object",
+   "before": "ev-1877-291",
+   "after": "edicto de Talavera de la Reina, robo de seis mulas",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): los tres son de la causa de Talavera de la Reina por el robo de seis mulas (1877/291, p. 203). El edicto de Tuy es de otra causa."
+  },
+  {
+   "about": "E-b1e97372e668",
+   "what": "(ficha nueva)",
+   "after": "{\"title_es\": \"Edicto de Riaza: hurto de dos reses lanares\", \"type\": \"PROSECUTION\", \"subtype\": \"requisitoria\", \"date\": \"1877-10-10\", \"reality\": \"established\", \"level\": \"background\", \"reason\": \"une a las personas citadas en el mismo documento\", \"description_es\": \"Gaceta de Madrid, 1877/294, p. 230. Edicto contra Andrés Arangüez Lozano.\", \"source\": \"1877-294\", \"place\": \"Riaza\"}",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): la página 230 trae un edicto aparte para Andrés, del 10 de octubre, por «hurto de dos reses lanares». El de las mujeres es del 9."
+  },
+  {
+   "about": "H-038bb7369d13",
+   "what": "object",
+   "before": "ev-1877-294",
+   "after": "Edicto de Riaza: hurto de dos reses lanares",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): la página 230 trae un edicto aparte para Andrés, del 10 de octubre, por «hurto de dos reses lanares». El de las mujeres es del 9."
+  },
+  {
+   "about": "H-038bb7369d13",
+   "what": "date",
+   "after": "1877-10-10",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): la página 230 trae un edicto aparte para Andrés, del 10 de octubre, por «hurto de dos reses lanares». El de las mujeres es del 9.",
+   "before": "1877-10-21"
+  },
+  {
+   "about": "H-1b490b73e6e9",
+   "what": "value",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): 1884/351, p. 707, la llama en la causa «contra Quiterio Martínez y otros». No la llama acusada.",
+   "before": "accused"
+  },
+  {
+   "about": "H-1b490b73e6e9",
+   "what": "offences",
+   "before": "[{\"code\": \"theft\", \"derived\": true, \"our_words\": \"hurto de quincalla y dinero\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): 1884/351, p. 707, la llama en la causa «contra Quiterio Martínez y otros». No la llama acusada."
+  },
+  {
+   "about": "H-1b490b73e6e9",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): 1884/351, p. 707, la llama en la causa «contra Quiterio Martínez y otros». No la llama acusada.",
+   "before": "charged"
+  },
+  {
+   "about": "H-1b490b73e6e9",
+   "what": "note",
+   "after": "El aviso no dice que estén acusados: los llama a declarar.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): 1884/351, p. 707, la llama en la causa «contra Quiterio Martínez y otros». No la llama acusada."
+  },
+  {
+   "about": "H-011370b455c3",
+   "what": "predicate",
+   "after": "native_of",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): «natural de la Casa Hospicio de la ciudad de Salamanca» (1886/342). La vecina de Salamanca es Rosa.",
+   "before": "vecino_of"
+  },
+  {
+   "about": "H-011370b455c3",
+   "what": "date",
+   "before": "1886-12-08",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): «natural de la Casa Hospicio de la ciudad de Salamanca» (1886/342). La vecina de Salamanca es Rosa. La fecha es la del papel."
+  },
+  {
+   "about": "H-011370b455c3",
+   "what": "date_said",
+   "after": "1886-12-08",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): «natural de la Casa Hospicio de la ciudad de Salamanca» (1886/342). La vecina de Salamanca es Rosa."
+  },
+  {
+   "about": "H-ad1b6a6bc9cb",
+   "what": "value",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): 1888/234, p. 549, la llama a «prestar declaración» y manda detenerla. No la llama acusada.",
+   "before": "accused"
+  },
+  {
+   "about": "H-ad1b6a6bc9cb",
+   "what": "note",
+   "after": "El aviso no dice que estén acusados: los llama a declarar.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1872-1888-palabras-01): 1888/234, p. 549, la llama a «prestar declaración» y manda detenerla. No la llama acusada."
+  },
+  {
+   "about": "H-c93f36fa6073",
+   "what": "predicate",
+   "after": "resides_in",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-01): «residente en Bayubas de Abajo» (1893/077, p. 938). De Macario dice «vecino de Bayubas».",
+   "before": "vecino_of"
+  },
+  {
+   "about": "E-e6a3390ea206",
+   "what": "(ficha nueva)",
+   "after": "{\"title_es\": \"Edicto de Villacarrillo: disparo y lesiones\", \"type\": \"PROSECUTION\", \"subtype\": \"requisitoria\", \"date\": \"1897-11-02\", \"reality\": \"established\", \"level\": \"background\", \"reason\": \"une a las personas citadas en el mismo documento\", \"description_es\": \"Gaceta de Madrid, 1897/306, p. 380. Contra Ramón Vázquez Ortega, quinquillero.\", \"source\": \"1897-306\", \"place\": \"Villacarrillo\"}",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-01): es Ramón Vázquez Ortega, procesado en Villacarrillo por «disparo y lesiones» (1897/306, p. 380)."
+  },
+  {
+   "about": "H-412e523c95e8",
+   "what": "object",
+   "before": "ev-1897-306",
+   "after": "Edicto de Villacarrillo: disparo y lesiones",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-01): es Ramón Vázquez Ortega, procesado en Villacarrillo por «disparo y lesiones» (1897/306, p. 380)."
+  },
+  {
+   "about": "H-412e523c95e8",
+   "what": "value",
+   "after": "accused",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-01): es Ramón Vázquez Ortega, procesado en Villacarrillo por «disparo y lesiones» (1897/306, p. 380).",
+   "before": "mentioned"
+  },
+  {
+   "about": "H-412e523c95e8",
+   "what": "modality",
+   "after": "charged",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-01): es Ramón Vázquez Ortega, procesado en Villacarrillo por «disparo y lesiones» (1897/306, p. 380).",
+   "before": "recorded"
+  },
+  {
+   "about": "P-c373314865ec",
+   "what": "name",
+   "after": "Ramón Vázquez Ortega",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-01): es Ramón Vázquez Ortega, procesado en Villacarrillo por «disparo y lesiones» (1897/306, p. 380)."
+  },
+  {
+   "about": "P-c373314865ec",
+   "what": "summary_es",
+   "after": "Quinquillero de Campo Cámara, vecino de Santo Tomé, de 44 años. En 1897 lo procesaron en Villacarrillo por disparo y lesiones.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-01): es Ramón Vázquez Ortega, procesado en Villacarrillo por «disparo y lesiones» (1897/306, p. 380).",
+   "before": "[nombre no leído], quinquillero, de Campo Cámara. Pareja documentada en 1897/306."
+  },
+  {
+   "about": "P-75ba3cc177d3",
+   "what": "name",
+   "after": "Pedro",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-01): «un tal Pedro» (1900/312, p. 500). «Petao» era un error del texto por máquina."
+  },
+  {
+   "about": "P-75ba3cc177d3",
+   "what": "spellings",
+   "after": "Petao",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-01): «un tal Pedro» (1900/312, p. 500). «Petao» era un error del texto por máquina."
+  },
+  {
+   "about": "H-cf27a8ff308b",
+   "what": "value",
+   "after": "iba con: un tal Pedro",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-01): «un tal Pedro» (1900/312, p. 500). «Petao» era un error del texto por máquina.",
+   "before": "iba con: el Petao"
+  },
+  {
+   "about": "H-cf27a8ff308b",
+   "what": "note",
+   "after": "El aviso habla de «rapto de dicha mujer», y no de que viajaran juntos por gusto.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-01): la página dice «rapto de dicha mujer»."
+  },
+  {
+   "about": "H-40769d49dab6",
+   "what": "note",
+   "after": "El aviso habla de «rapto de dicha mujer», y no de que viajaran juntos por gusto.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-01): la página dice «rapto de dicha mujer»."
+  },
+  {
+   "about": "H-99218adf2103",
+   "what": "stance",
+   "after": "doubts",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-01): la página dice «rapto de dicha mujer»."
+  },
+  {
+   "about": "H-99218adf2103",
+   "what": "note",
+   "after": "El aviso habla de «rapto de dicha mujer», y no de que viajaran juntos por gusto.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-01): la página dice «rapto de dicha mujer»."
+  },
+  {
+   "about": "H-499f2992c007",
+   "what": "object",
+   "before": "ev-1900-312",
+   "after": "edicto de Ramales",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-01): es de la causa de Ramales por rapto. El edicto de Murias de Paredes es de otra."
+  },
+  {
+   "about": "E-639f4c73ee62",
+   "what": "(ficha nueva)",
+   "after": "{\"title_es\": \"Edicto de Montalbán: robo a un comerciante de Hinojosa de Jarque\", \"type\": \"PROSECUTION\", \"subtype\": \"requisitoria\", \"date\": \"1902-04-07\", \"reality\": \"established\", \"level\": \"background\", \"reason\": \"une a las personas citadas en el mismo documento\", \"description_es\": \"Gaceta de Madrid, 1902/097, p. 112.\", \"source\": \"1902-097\", \"place\": \"Montalbán (Teruel)\"}",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-01): la pareja es de la causa de Montalbán, por el robo de Hinojosa de Jarque (1902/097, p. 112). Los llama «á ser oídos en justicia»."
+  },
+  {
+   "about": "H-ccef2ef5ff90",
+   "what": "object",
+   "before": "ev-1902-097",
+   "after": "Edicto de Montalbán: robo a un comerciante de Hinojosa de Jarque",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-01): la pareja es de la causa de Montalbán, por el robo de Hinojosa de Jarque (1902/097, p. 112). Los llama «á ser oídos en justicia»."
+  },
+  {
+   "about": "H-9e580977b5c3",
+   "what": "object",
+   "before": "ev-1902-097",
+   "after": "Edicto de Montalbán: robo a un comerciante de Hinojosa de Jarque",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-01): la pareja es de la causa de Montalbán, por el robo de Hinojosa de Jarque (1902/097, p. 112). Los llama «á ser oídos en justicia»."
+  },
+  {
+   "about": "H-157dd23d17a9",
+   "what": "object",
+   "before": "ev-1902-097",
+   "after": "Edicto de Montalbán: robo a un comerciante de Hinojosa de Jarque",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-01): la pareja es de la causa de Montalbán, por el robo de Hinojosa de Jarque (1902/097, p. 112). Los llama «á ser oídos en justicia»."
+  },
+  {
+   "about": "H-3571a481b977",
+   "what": "object",
+   "before": "ev-1902-097",
+   "after": "Edicto de Montalbán: robo a un comerciante de Hinojosa de Jarque",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-01): la pareja es de la causa de Montalbán, por el robo de Hinojosa de Jarque (1902/097, p. 112). Los llama «á ser oídos en justicia»."
+  },
+  {
+   "about": "H-ccef2ef5ff90",
+   "what": "note",
+   "after": "El edicto los llama «á ser oídos en justicia».",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-01): la pareja es de la causa de Montalbán, por el robo de Hinojosa de Jarque (1902/097, p. 112). Los llama «á ser oídos en justicia»."
+  },
+  {
+   "about": "H-9e580977b5c3",
+   "what": "note",
+   "after": "El edicto los llama «á ser oídos en justicia».",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-01): la pareja es de la causa de Montalbán, por el robo de Hinojosa de Jarque (1902/097, p. 112). Los llama «á ser oídos en justicia»."
+  },
+  {
+   "about": "H-157dd23d17a9",
+   "what": "note",
+   "after": "El edicto los llama «á ser oídos en justicia».",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-01): la pareja es de la causa de Montalbán, por el robo de Hinojosa de Jarque (1902/097, p. 112). Los llama «á ser oídos en justicia»."
+  },
+  {
+   "about": "H-3571a481b977",
+   "what": "note",
+   "after": "El edicto los llama «á ser oídos en justicia».",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-01): la pareja es de la causa de Montalbán, por el robo de Hinojosa de Jarque (1902/097, p. 112). Los llama «á ser oídos en justicia»."
+  },
+  {
+   "about": "E-fa9a2f030f9d",
+   "what": "(ficha nueva)",
+   "after": "{\"title_es\": \"Edicto por el hurto de caballerías en Narrillos del Álamo\", \"type\": \"PROSECUTION\", \"subtype\": \"requisitoria\", \"date\": \"1902-09-12\", \"reality\": \"established\", \"level\": \"background\", \"reason\": \"une a las personas citadas en el mismo documento\", \"description_es\": \"Gaceta de Madrid, 1902/255, p. 1108.\", \"source\": \"1902-255\", \"place\": \"Narrillos del Álamo (Ávila)\"}",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-01): es de una causa por hurto de caballerías en Narrillos del Álamo, en otro edicto (1902/255, p. 1108)."
+  },
+  {
+   "about": "H-a58330aaaf97",
+   "what": "object",
+   "before": "ev-1902-255",
+   "after": "Edicto por el hurto de caballerías en Narrillos del Álamo",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-01): es de una causa por hurto de caballerías en Narrillos del Álamo, en otro edicto (1902/255, p. 1108)."
+  },
+  {
+   "about": "H-d76f2e48c466",
+   "what": "note",
+   "after": "El aviso imprime «Paradicias». La forma que damos es lectura nuestra.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1904-1908-palabras-01): 1904/018, p. 231: «Paradicias, partido judicial de Peñaranda»."
+  },
+  {
+   "about": "E-223e6bb048a7",
+   "what": "(ficha nueva)",
+   "after": "{\"title_es\": \"Edicto de Salamanca (Audiencia): uso de cédula falsa\", \"type\": \"PROSECUTION\", \"subtype\": \"requisitoria\", \"date\": \"1904-01-18\", \"reality\": \"established\", \"level\": \"background\", \"reason\": \"une a las personas citadas en el mismo documento\", \"description_es\": \"Gaceta de Madrid, 1904/018, p. 231. Contra Domingo Carnicero García.\", \"source\": \"1904-018\", \"place\": \"Salamanca\"}",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1904-1908-palabras-01): la página procesa a Domingo Carnicero por «uso de cédula falsa». El robo es otro edicto de la misma Audiencia, contra otros siete."
+  },
+  {
+   "about": "H-ef888eaa66ee",
+   "what": "object",
+   "before": "ev-1904-018",
+   "after": "Edicto de Salamanca (Audiencia): uso de cédula falsa",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1904-1908-palabras-01): la página procesa a Domingo Carnicero por «uso de cédula falsa». El robo es otro edicto de la misma Audiencia, contra otros siete."
+  },
+  {
+   "about": "H-ef888eaa66ee",
+   "what": "offences",
+   "after": "[{\"code\": \"fraud_forgery\", \"derived\": true, \"our_words\": \"uso de cédula falsa\"}]",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1904-1908-palabras-01): la página procesa a Domingo Carnicero por «uso de cédula falsa». El robo es otro edicto de la misma Audiencia, contra otros siete.",
+   "before": "[{\"code\": \"fraud_forgery\", \"derived\": true, \"our_words\": \"cédula falsa\"}]"
+  },
+  {
+   "about": "H-106c48bf3071",
+   "what": "value",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1904-1908-palabras-01): 1904/172 dice lo mismo de los dos: «prestar declaración», con «busca, captura y detención de dichos sujetos».",
+   "before": "witness"
+  },
+  {
+   "about": "H-106c48bf3071",
+   "what": "note",
+   "after": "El edicto los llama a declarar y manda detenerlos. No los llama testigos ni acusados.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1904-1908-palabras-01): 1904/172 dice lo mismo de los dos: «prestar declaración», con «busca, captura y detención de dichos sujetos»."
+  },
+  {
+   "about": "H-9737d1b4d724",
+   "what": "value",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1904-1908-palabras-01): 1904/172 dice lo mismo de los dos: «prestar declaración», con «busca, captura y detención de dichos sujetos».",
+   "before": "accused"
+  },
+  {
+   "about": "H-9737d1b4d724",
+   "what": "offences",
+   "before": "[{\"code\": \"robbery\", \"derived\": true, \"our_words\": \"robo\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1904-1908-palabras-01): 1904/172 dice lo mismo de los dos: «prestar declaración», con «busca, captura y detención de dichos sujetos»."
+  },
+  {
+   "about": "H-9737d1b4d724",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1904-1908-palabras-01): 1904/172 dice lo mismo de los dos: «prestar declaración», con «busca, captura y detención de dichos sujetos».",
+   "before": "charged"
+  },
+  {
+   "about": "H-9737d1b4d724",
+   "what": "note",
+   "after": "El edicto los llama a declarar y manda detenerlos. No los llama testigos ni acusados.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1904-1908-palabras-01): 1904/172 dice lo mismo de los dos: «prestar declaración», con «busca, captura y detención de dichos sujetos»."
+  },
+  {
+   "about": "H-cc24320770bb",
+   "what": "note",
+   "after": "El aviso imprime «Torbajos de Arriba». La forma que damos es lectura nuestra.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1904-1908-palabras-01): 1907/130, p. 558: «Torbajos de Arriba»."
+  },
+  {
+   "about": "H-591b6bb03d51",
+   "what": "note",
+   "after": "El aviso imprime «Carriles». La forma que damos es lectura nuestra.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1904-1908-palabras-01): 1908/242, p. 901: «Carriles»."
+  },
+  {
+   "about": "E-99b9acdbfb10",
+   "what": "(ficha nueva)",
+   "after": "{\"title_es\": \"Edicto de Valverde del Camino: hurto de un jumento\", \"type\": \"PROSECUTION\", \"subtype\": \"requisitoria\", \"date\": \"1907-11-20\", \"reality\": \"established\", \"level\": \"background\", \"reason\": \"une a las personas citadas en el mismo documento\", \"description_es\": \"Gaceta de Madrid, 1907/324, p. 680.\", \"source\": \"1907-324\", \"place\": \"Valverde del Camino\"}",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1904-1908-palabras-01): es de la causa de Valverde del Camino por el hurto de un jumento (1907/324, p. 680)."
+  },
+  {
+   "about": "H-d8a59b7760f2",
+   "what": "object",
+   "before": "ev-1907-324",
+   "after": "Edicto de Valverde del Camino: hurto de un jumento",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1904-1908-palabras-01): es de la causa de Valverde del Camino por el hurto de un jumento (1907/324, p. 680)."
+  },
+  {
+   "about": "E-50c78418bc36",
+   "what": "(ficha nueva)",
+   "after": "{\"title_es\": \"Edicto de Fuentesaúco: hurto de una caballería\", \"type\": \"PROSECUTION\", \"subtype\": \"requisitoria\", \"date\": \"1908-09-25\", \"reality\": \"established\", \"level\": \"background\", \"reason\": \"une a las personas citadas en el mismo documento\", \"description_es\": \"Gaceta de Madrid, 1908/269, p. 1328.\", \"source\": \"1908-269\", \"place\": \"Fuentesaúco\"}",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1904-1908-palabras-01): es de la causa de Fuentesaúco por el hurto de una caballería (1908/269, p. 1328)."
+  },
+  {
+   "about": "H-cecd8d36ed06",
+   "what": "object",
+   "before": "ev-1908-269",
+   "after": "Edicto de Fuentesaúco: hurto de una caballería",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1904-1908-palabras-01): es de la causa de Fuentesaúco por el hurto de una caballería (1908/269, p. 1328)."
+  },
+  {
+   "about": "H-819f44317e93",
+   "what": "date",
+   "after": "1522-01-05?",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (rodrigo-de-sosa-de-fez-1522-palabras-01): el mes de la imagen 703 parece «[¿henero?]». Una orden del día 2 de ese mes tiene aún por delante la feria de mayo de 1522 (img 704).",
+   "before": "1522-07-05"
+  },
+  {
+   "about": "H-815da8920969",
+   "what": "date",
+   "after": "1522-01-05?",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (rodrigo-de-sosa-de-fez-1522-palabras-01): el mes de la imagen 703 parece «[¿henero?]». Una orden del día 2 de ese mes tiene aún por delante la feria de mayo de 1522 (img 704).",
+   "before": "1522-07-05"
+  },
+  {
+   "about": "H-96e220cf8183",
+   "what": "date",
+   "after": "1522-01-05?",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (rodrigo-de-sosa-de-fez-1522-palabras-01): el mes de la imagen 703 parece «[¿henero?]». Una orden del día 2 de ese mes tiene aún por delante la feria de mayo de 1522 (img 704).",
+   "before": "1522-07-05"
+  },
+  {
+   "about": "H-1d28112cb431",
+   "what": "date",
+   "after": "1522-01-05?",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (rodrigo-de-sosa-de-fez-1522-palabras-01): el mes de la imagen 703 parece «[¿henero?]». Una orden del día 2 de ese mes tiene aún por delante la feria de mayo de 1522 (img 704).",
+   "before": "1522-07-05"
+  },
+  {
+   "about": "H-08f3994e1bb9",
+   "what": "date",
+   "after": "1522-01-05?",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (rodrigo-de-sosa-de-fez-1522-palabras-01): el mes de la imagen 703 parece «[¿henero?]». Una orden del día 2 de ese mes tiene aún por delante la feria de mayo de 1522 (img 704).",
+   "before": "1522-07-05"
+  },
+  {
+   "about": "H-80a78e27677c",
+   "what": "date",
+   "after": "1522-01-05?",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (rodrigo-de-sosa-de-fez-1522-palabras-01): el mes de la imagen 703 parece «[¿henero?]». Una orden del día 2 de ese mes tiene aún por delante la feria de mayo de 1522 (img 704).",
+   "before": "1522-07-05"
+  },
+  {
+   "about": "H-61de065cd621",
+   "what": "date",
+   "after": "1522-01-05?",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (rodrigo-de-sosa-de-fez-1522-palabras-01): el mes de la imagen 703 parece «[¿henero?]». Una orden del día 2 de ese mes tiene aún por delante la feria de mayo de 1522 (img 704).",
+   "before": "1522-07-05"
+  },
+  {
+   "about": "H-3527e09515e6",
+   "what": "date",
+   "after": "1522-01-05?",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (rodrigo-de-sosa-de-fez-1522-palabras-01): el mes de la imagen 703 parece «[¿henero?]». Una orden del día 2 de ese mes tiene aún por delante la feria de mayo de 1522 (img 704).",
+   "before": "1522-07-05"
+  },
+  {
+   "about": "E-d236a20b97c9",
+   "what": "date",
+   "after": "1522-01-05?",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (rodrigo-de-sosa-de-fez-1522-palabras-01): el mes de la imagen 703 parece «[¿henero?]». Una orden del día 2 de ese mes tiene aún por delante la feria de mayo de 1522 (img 704).",
+   "before": "1522-07-05"
+  },
+  {
+   "about": "E-d236a20b97c9",
+   "what": "note",
+   "after": "El mes se lee con duda: antes entendimos julio, y parece enero.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (rodrigo-de-sosa-de-fez-1522-palabras-01): el mes de la imagen 703 parece «[¿henero?]». Una orden del día 2 de ese mes tiene aún por delante la feria de mayo de 1522 (img 704)."
+  },
+  {
+   "about": "H-ef47ec5ba8f9",
+   "what": "stance",
+   "after": "doubts",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (rodrigo-de-sosa-de-fez-1522-palabras-01): «hijo de un moro honbre [...] natural de la çibdad de fez»."
+  },
+  {
+   "about": "H-ef47ec5ba8f9",
+   "what": "note",
+   "after": "De Fez era el padre. De él solo se dice que se fue de casa de su padre.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (rodrigo-de-sosa-de-fez-1522-palabras-01): «hijo de un moro honbre [...] natural de la çibdad de fez»."
+  },
+  {
+   "about": "H-8b74a09a0bbb",
+   "what": "value",
+   "after": "bordadora",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir las afirmaciones con sus palabras: el encabezado de la causa dice solo «bordadora» (moriscas-feliciana-lara).",
+   "before": "bordadora o costurera"
+  },
+  {
+   "about": "H-24237e68cffe",
+   "what": "note",
+   "after": "El encabezado de la causa dice «sospechas de Judaismo». El amancebamiento sale en lo que ella cuenta.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir las afirmaciones con sus palabras: ana-gaspar-paris."
+  },
+  {
+   "about": "H-db6007148cd4",
+   "what": "note",
+   "after": "El papel pone como cargo «Honor de oficio».",
+   "cause": "omitted_context",
+   "reason": "Leído al unir las afirmaciones con sus palabras: «Honor de oficio»."
+  },
+  {
+   "about": "H-0b8f79a651bb",
+   "what": "note",
+   "after": "En la imagen 94 de Inquisición 1707, Exp.17, la ración es de una sola presa, en octubre de 1689: «desta rea dos sueldos».",
+   "cause": "omitted_context",
+   "reason": "Leído al unir las afirmaciones con sus palabras: AHN, Inquisición 1707, Exp.17, img 94."
+  },
+  {
+   "about": "P-c0410564a92a",
+   "what": "name",
+   "after": "Juan Antonio N.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir las afirmaciones con sus palabras: «Juan Antonio N.» (AHN, Inquisición 3735, Exp.374, img 9)."
+  },
+  {
+   "about": "P-8b723f17aa75",
+   "what": "name",
+   "after": "Bautista [¿Riuech?]",
+   "cause": "omitted_context",
+   "reason": "Leído al unir las afirmaciones con sus palabras: «Bautista [¿Riuech?]» (causa de Magdalena Fenollet, img 1)."
+  },
+  {
+   "about": "E-07b2da3bb4f1",
+   "what": "description_es",
+   "after": "Siete entierros de Arboucau, Bastens y Bonnegarde detrás de la iglesia, del lado de San Blas, en «su sepultura ordinaria». Las actas de los entierros no los llaman capots, menos la del 12 de mayo de 1701, que dice «Antonie montaut capote»; que la separación se debiera a eso es una inferencia.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir las afirmaciones con sus palabras: AD Gers, 5 E 362, registro 0010, vista 86.",
+   "before": "Siete entierros de Arboucau, Bastens y Bonnegarde detrás de la iglesia, del lado de San Blas, en «su sepultura ordinaria». Las actas no los llaman capots; que la separación se debiera a eso es una inferencia."
+  },
+  {
+   "about": "E-63166593eeb9",
+   "what": "note",
+   "after": "El periódico es del martes 5 de marzo y dice que fue la noche del sábado. El argumento de los apellidos lo cita el informe más antiguo del Noticiero de Soria.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir las afirmaciones con sus palabras: el informe más antiguo.",
+   "before": "El periódico es del martes 5 de marzo y dice que fue la noche del sábado."
+  },
+  {
+   "about": "H-cd88dc3fd498",
+   "what": "note",
+   "after": "La carta cuenta el hecho y no da los años 1521 a 1523: son cálculo nuestro.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir las afirmaciones con sus palabras: Gomis, 1529."
+  },
+  {
+   "about": "H-eed37e2e1d7e",
+   "what": "note",
+   "after": "La carta cuenta el hecho y no da los años 1521 a 1523: son cálculo nuestro.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir las afirmaciones con sus palabras: Gomis, 1529."
+  },
+  {
+   "about": "H-6bdfdead2840",
+   "what": "note",
+   "after": "La carta cuenta el hecho y no da los años 1521 a 1523: son cálculo nuestro.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir las afirmaciones con sus palabras: Gomis, 1529."
+  },
+  {
+   "about": "H-f95882f8cf8e",
+   "what": "note",
+   "after": "La carta cuenta el hecho y no da los años 1521 a 1523: son cálculo nuestro.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir las afirmaciones con sus palabras: Gomis, 1529."
+  },
+  {
+   "about": "H-542cbd2d8f80",
+   "what": "note",
+   "after": "Cuando se escribió la carta, en noviembre de 1508, Juan Gómez ya había muerto. La queja es por lo que hizo antes. Los alcaides de después también lo tuvieron por esclavo.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (rgs-fernando-del-rey-sevilla-1508-palabras-01): «despues q(ue) el d(ic)ho Juan Gome[s] falleçio» (img 2)."
+  },
+  {
+   "about": "H-aa81ac42ea79",
+   "what": "note",
+   "after": "El 19 de noviembre es el día del sorteo de los jornaleros. Del sorteo del esclavo la carta no da el día. La orden lo ponía en el día de la reina.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (archivos-varios-nobleza-consejos-ultramar-palabras-01): «Tambien tubo efecto en esta Capital», sin día. El 19 es el sorteo entre los jornaleros de los pueblos."
+  },
+  {
+   "about": "E-ba1c5403a44e",
+   "what": "note",
+   "after": "El 19 de noviembre es el día del sorteo de los jornaleros. Del sorteo del esclavo la carta no da el día. La orden lo ponía en el día de la reina.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (archivos-varios-nobleza-consejos-ultramar-palabras-01): «Tambien tubo efecto en esta Capital», sin día. El 19 es el sorteo entre los jornaleros de los pueblos."
+  },
+  {
+   "about": "H-a229c8794431",
+   "what": "note",
+   "after": "La palabra «seis» está tachada en el papel: la cantidad se quitó.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (archivos-varios-nobleza-consejos-ultramar-palabras-01): en el papel, la palabra «seis» delante de «Reales cada dia» está tachada (img 18)."
+  },
+  {
+   "about": "H-a229c8794431",
+   "what": "stance",
+   "after": "doubts",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (archivos-varios-nobleza-consejos-ultramar-palabras-01): en el papel, la palabra «seis» delante de «Reales cada dia» está tachada (img 18)."
+  },
+  {
+   "about": "E-f9a1b0185351",
+   "what": "description_es",
+   "after": "El marqués ordena que los criados coman juntos en dos mesas, con seis libras de vaca además de la ración y unos reales al día para principios y postres (ponía seis, y está tachado). A nadie se le da la ración para comerla en su aposento, salvo si está enfermo.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (archivos-varios-nobleza-consejos-ultramar-palabras-01): en el papel, la palabra «seis» delante de «Reales cada dia» está tachada (img 18).",
+   "before": "El marqués ordena que los criados coman juntos en dos mesas, con seis libras de vaca además de la ración y seis reales al día para principios y postres. A nadie se le da la ración para comerla en su aposento, salvo si está enfermo."
+  },
+  {
+   "about": "H-894568e4c7de",
+   "what": "value",
+   "after": "Los dos hombres han de cerrar la taberna en dos días, y Juan Fernández ha de pagarle el daño, tasado por peritos",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (catalina-de-villaverde-tabernera-toledo-1591-palabras-01): «condeno al d(ic)ho Juan fernandez a que de y pague a la d(ic)ha catalina de villaverde todos los maravedis que pareçe aver reçevido de daño» (img 4). Los dos han de cerrar.",
+   "before": "Pedro Ramírez ha de cerrar en dos días y pagarle el daño, tasado por peritos"
+  },
+  {
+   "about": "H-894568e4c7de",
+   "what": "money",
+   "after": "[{\"kind\": \"settlement\", \"amount\": \"?\", \"direction\": \"in\", \"payment\": \"owed\", \"counterpart\": \"juan-fernandez-tabernas\"}]",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (catalina-de-villaverde-tabernera-toledo-1591-palabras-01): «condeno al d(ic)ho Juan fernandez a que de y pague a la d(ic)ha catalina de villaverde todos los maravedis que pareçe aver reçevido de daño» (img 4). Los dos han de cerrar.",
+   "before": "[{\"kind\": \"settlement\", \"amount\": \"?\", \"direction\": \"in\", \"payment\": \"owed\", \"counterpart\": \"pedro-ramirez\"}]"
+  },
+  {
+   "about": "H-349ca6e604a5",
+   "what": "value",
+   "after": "defendant",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (catalina-de-villaverde-tabernera-toledo-1591-palabras-01): es uno de los dos demandados y condenados (img 2 y 4).",
+   "before": "mentioned"
+  },
+  {
+   "about": "P-f9a5689bb1fa",
+   "what": "summary_es",
+   "after": "Arrendador de doce tabernas de Toledo en 1591. Lo condenaron a pagar a Catalina de Villaverde el daño de una taberna abierta en su distrito.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (catalina-de-villaverde-tabernera-toledo-1591-palabras-01): «condeno al d(ic)ho Juan fernandez a que de y pague a la d(ic)ha catalina de villaverde todos los maravedis que pareçe aver reçevido de daño» (img 4). Los dos han de cerrar.",
+   "before": "Arrendador de doce tabernas de Toledo en 1591."
+  },
+  {
+   "about": "H-00e9da6b03b8",
+   "what": "value",
+   "after": "mentioned",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (conversos-coloma-santangel-1491-1492-palabras-01): el que manda es el rey: «yo el Rey». Santángel ya le había dado el dinero: «nos los ha dado en nuestras manos propias» (f. 75r).",
+   "before": "author"
+  },
+  {
+   "about": "H-00e9da6b03b8",
+   "what": "note",
+   "after": "Adelantó el dinero. No es autor de la orden.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (conversos-coloma-santangel-1491-1492-palabras-01): el que manda es el rey: «yo el Rey». Santángel ya le había dado el dinero: «nos los ha dado en nuestras manos propias» (f. 75r)."
+  },
+  {
+   "about": "P-5f991ae9ca33",
+   "what": "(ficha nueva)",
+   "after": "{\"name\": \"Perot Pardo i Beltran\", \"sex\": \"male\", \"level\": \"connected\", \"summary_es\": \"Nieto del caballero Perot Pardo i Sesescales, cuya memoria procesó la Inquisición. Se casó con Aldonça de Torrella, cristiana vieja.\"}",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (conversos-pardo-mallorca-palabras-01): «su nieto Perot Pardo i Beltran se casó con la cristiana vieja Aldonça de Torrella» (p. 30). El viejo caballero es «Perot Pardo i Sesescales»."
+  },
+  {
+   "about": "H-1a7aa6768b4c",
+   "what": "subject",
+   "before": "Perot Pardo (el caballero procesado)",
+   "after": "Perot Pardo i Beltran, su nieto",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (conversos-pardo-mallorca-palabras-01): «su nieto Perot Pardo i Beltran se casó con la cristiana vieja Aldonça de Torrella» (p. 30). El viejo caballero es «Perot Pardo i Sesescales»."
+  },
+  {
+   "about": "E-8a01edaff637",
+   "what": "description_es",
+   "after": "Cola Antonio Carrachiolo se oponía por su ciudad de Vico. El virrey debe permitirla si no hay causa justa en contra.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-cartas-varias-palabras-01): «su Ciudad de vico».",
+   "before": "Cola Antonio Carrachiolo se oponía por su villa de Vico. El virrey debe permitirla si no hay causa justa en contra."
+  },
+  {
+   "about": "P-2c612cc709ef",
+   "what": "spellings",
+   "after": "Cola Antonio Carrachiolo, cola antonio carrascholo",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-cartas-varias-palabras-01): así lo escribe el registro 3955."
+  },
+  {
+   "about": "E-4247a1143cb8",
+   "what": "title_es",
+   "after": "Condenan a muerte a un esclavo negro que mató junto con su amo",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-cartas-varias-palabras-01): «conhomicida ab lo dit son senyor»: mató junto con su amo. La carta es del 18 de diciembre de 1490, y cuenta la muerte como de «los anys passats». No habla de una orden. A Andreu Maçot lo da por «Incul/pat o delat dela dita mort».",
+   "before": "Condenan a muerte a un esclavo negro que mató por orden de su amo"
+  },
+  {
+   "about": "E-4247a1143cb8",
+   "what": "description_es",
+   "after": "Víctima: Joaneta, madrastra de Andreu Maçot. A Maçot también lo acusaban de esta muerte, y de hacer matar en Barcelona a su hermano Raphel. La carta es del 18 de diciembre de 1490, y la muerte es de años anteriores.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-cartas-varias-palabras-01): «conhomicida ab lo dit son senyor»: mató junto con su amo. La carta es del 18 de diciembre de 1490, y cuenta la muerte como de «los anys passats». No habla de una orden. A Andreu Maçot lo da por «Incul/pat o delat dela dita mort».",
+   "before": "Víctima: la madrastra de Andreu Maçot. Sin fecha anotada: el intervalo es el ámbito del informe."
+  },
+  {
+   "about": "E-4247a1143cb8",
+   "what": "date",
+   "after": "..1490-12-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-cartas-varias-palabras-01): «conhomicida ab lo dit son senyor»: mató junto con su amo. La carta es del 18 de diciembre de 1490, y cuenta la muerte como de «los anys passats». No habla de una orden. A Andreu Maçot lo da por «Incul/pat o delat dela dita mort».",
+   "before": "1479..1556"
+  },
+  {
+   "about": "H-b32e81ed0e0a",
+   "what": "date",
+   "after": "..1490-12-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-cartas-varias-palabras-01): «conhomicida ab lo dit son senyor»: mató junto con su amo. La carta es del 18 de diciembre de 1490, y cuenta la muerte como de «los anys passats». No habla de una orden. A Andreu Maçot lo da por «Incul/pat o delat dela dita mort».",
+   "before": "1479..1556"
+  },
+  {
+   "about": "H-d471fefd261a",
+   "what": "date",
+   "after": "..1490-12-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-cartas-varias-palabras-01): «conhomicida ab lo dit son senyor»: mató junto con su amo. La carta es del 18 de diciembre de 1490, y cuenta la muerte como de «los anys passats». No habla de una orden. A Andreu Maçot lo da por «Incul/pat o delat dela dita mort».",
+   "before": "1479..1556"
+  },
+  {
+   "about": "H-68daadc46424",
+   "what": "date",
+   "after": "..1490-12-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-cartas-varias-palabras-01): «conhomicida ab lo dit son senyor»: mató junto con su amo. La carta es del 18 de diciembre de 1490, y cuenta la muerte como de «los anys passats». No habla de una orden. A Andreu Maçot lo da por «Incul/pat o delat dela dita mort».",
+   "before": "1479..1556"
+  },
+  {
+   "about": "H-d471fefd261a",
+   "what": "value",
+   "after": "accused",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-cartas-varias-palabras-01): «conhomicida ab lo dit son senyor»: mató junto con su amo. La carta es del 18 de diciembre de 1490, y cuenta la muerte como de «los anys passats». No habla de una orden. A Andreu Maçot lo da por «Incul/pat o delat dela dita mort».",
+   "before": "mentioned"
+  },
+  {
+   "about": "P-5c4f3d67a577",
+   "what": "summary_es",
+   "after": "Hijastro de Joaneta. En 1490 lo acusaban de su muerte, junto con un esclavo negro, y de hacer matar en Barcelona a su hermano Raphel.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-cartas-varias-palabras-01): «conhomicida ab lo dit son senyor»: mató junto con su amo. La carta es del 18 de diciembre de 1490, y cuenta la muerte como de «los anys passats». No habla de una orden. A Andreu Maçot lo da por «Incul/pat o delat dela dita mort».",
+   "before": "Hijastro de una mujer a la que mató un esclavo negro por orden de su amo."
+  },
+  {
+   "about": "P-4ebf2d550a15",
+   "what": "summary_es",
+   "after": "Mató a Joaneta junto con su amo y fue condenado a muerte. La carta que lo cuenta es de diciembre de 1490.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-cartas-varias-palabras-01): «conhomicida ab lo dit son senyor»: mató junto con su amo. La carta es del 18 de diciembre de 1490, y cuenta la muerte como de «los anys passats». No habla de una orden. A Andreu Maçot lo da por «Incul/pat o delat dela dita mort».",
+   "before": "La mató por orden de su amo y fue condenado a muerte. Sin fecha anotada en el informe."
+  },
+  {
+   "about": "P-a5e858aac9f2",
+   "what": "name",
+   "after": "Joaneta",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-cartas-varias-palabras-01): «Joaneta» o «Johaneta [¿orisa?]»."
+  },
+  {
+   "about": "P-a5e858aac9f2",
+   "what": "spellings",
+   "after": "Johaneta",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-cartas-varias-palabras-01): «Joaneta» o «Johaneta [¿orisa?]»."
+  },
+  {
+   "about": "P-a5e858aac9f2",
+   "what": "summary_es",
+   "after": "Madrastra de Andreu Maçot. La mataron un esclavo negro y su amo, antes de diciembre de 1490.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-cartas-varias-palabras-01): «conhomicida ab lo dit son senyor»: mató junto con su amo. La carta es del 18 de diciembre de 1490, y cuenta la muerte como de «los anys passats». No habla de una orden. A Andreu Maçot lo da por «Incul/pat o delat dela dita mort».",
+   "before": "Muerta por un esclavo negro que obedecía a su amo."
+  },
+  {
+   "about": "E-cd02c8e3d5d8",
+   "what": "note",
+   "after": "La respuesta de que no se sabe cuánto monta es a una consulta anterior, del 23 de junio de 1679. La de 1680, según otra lectura, dice casi lo mismo: «Mientras no se apura lo que monta esta confiscacion...».",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-cartas-varias-palabras-01): Consejo de Aragón, leg. 31, n.º 265."
+  },
+  {
+   "about": "E-81bcfd65db36",
+   "what": "date",
+   "after": "1645-11-15",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-cartas-varias-palabras-01): el catálogo de PARES da el 15 de noviembre de 1645.",
+   "before": "1601..1700"
+  },
+  {
+   "about": "E-81bcfd65db36",
+   "what": "description_es",
+   "after": "Solo catálogo. El regente Blasco dio su parecer el 27 de noviembre de 1645 (leg. 889, n.º 010). Hay más en el leg. 888, n.º 277.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-cartas-varias-palabras-01): el catálogo de PARES da el 15 de noviembre de 1645.",
+   "before": "Solo catálogo; fecha no anotada, se supone del siglo XVII por el legajo."
+  },
+  {
+   "about": "H-9a39da1aaeb4",
+   "what": "value",
+   "after": "Galeras, por el bando contra esclavos en la costa; llevaba seis años cuando se fugó, y el rey le perdonó lo que faltaba",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (francisco-antonio-ali-pedro-de-campos-1645-1646-palabras-01): «hauiendo seruido en las d(ic)has galeras seis años hicisteis fuga dellas»; el rey perdona «lo que os falta de cumplir» (img 1057). No dice de cuántos años era la condena.",
+   "before": "Seis años de galeras por el bando contra esclavos en la costa; se fugó"
+  },
+  {
+   "about": "H-9a39da1aaeb4",
+   "what": "penalties",
+   "after": "[{\"kind\": \"galleys\", \"state\": \"ordered\", \"our_words\": \"galeras; no se dice por cuántos años\", \"derived\": true}]",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (francisco-antonio-ali-pedro-de-campos-1645-1646-palabras-01): «hauiendo seruido en las d(ic)has galeras seis años hicisteis fuga dellas»; el rey perdona «lo que os falta de cumplir» (img 1057). No dice de cuántos años era la condena.",
+   "before": "[{\"kind\": \"galleys\", \"amount\": \"6 year\", \"state\": \"ordered\", \"our_words\": \"Seis años de galeras por el bando contra esclavos en la costa; se fugó\", \"derived\": true}]"
+  },
+  {
+   "about": "P-238187e4acc4",
+   "what": "summary_es",
+   "after": "Antes llamado Alí. Esclavo en Málaga, condenado a galeras por el bando contra esclavos en la costa. Sirvió seis años y huyó, se bautizó, se casó y lo perdonaron hacia 1646.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (francisco-antonio-ali-pedro-de-campos-1645-1646-palabras-01): «hauiendo seruido en las d(ic)has galeras seis años hicisteis fuga dellas»; el rey perdona «lo que os falta de cumplir» (img 1057). No dice de cuántos años era la condena.",
+   "before": "Antes llamado Alí. Esclavo en Málaga, condenado a seis años de galeras por el bando contra esclavos en la costa. Huyó, se bautizó, se casó y lo perdonaron hacia 1646."
+  },
+  {
+   "about": "H-5eaf6423dd5a",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): el papel lo dice de «Samuel alias Juan Duhe», y no nombra a ningún Salomón.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-5eaf6423dd5a",
+   "what": "speaker",
+   "after": "researcher",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): el papel lo dice de «Samuel alias Juan Duhe», y no nombra a ningún Salomón."
+  },
+  {
+   "about": "H-5eaf6423dd5a",
+   "what": "basis",
+   "after": "inferred",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): lo mismo."
+  },
+  {
+   "about": "H-5eaf6423dd5a",
+   "what": "probability",
+   "after": "75",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): lo mismo."
+  },
+  {
+   "about": "H-5eaf6423dd5a",
+   "what": "note",
+   "after": "El papel lo dice de Samuel, alias Juan Duhe. Que sea Salomón es deducción nuestra.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): lo mismo."
+  },
+  {
+   "about": "H-7e730c2e4015",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): el papel lo dice de «Samuel alias Juan Duhe», y no nombra a ningún Salomón.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-7e730c2e4015",
+   "what": "speaker",
+   "after": "researcher",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): el papel lo dice de «Samuel alias Juan Duhe», y no nombra a ningún Salomón."
+  },
+  {
+   "about": "H-7e730c2e4015",
+   "what": "basis",
+   "after": "inferred",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): lo mismo."
+  },
+  {
+   "about": "H-7e730c2e4015",
+   "what": "probability",
+   "after": "75",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): lo mismo."
+  },
+  {
+   "about": "H-7e730c2e4015",
+   "what": "note",
+   "after": "El papel lo dice de Samuel, alias Juan Duhe. Que sea Salomón es deducción nuestra.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): lo mismo."
+  },
+  {
+   "about": "H-8c549b513c2c",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): el papel lo dice de «Samuel alias Juan Duhe», y no nombra a ningún Salomón.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-8c549b513c2c",
+   "what": "speaker",
+   "after": "researcher",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): el papel lo dice de «Samuel alias Juan Duhe», y no nombra a ningún Salomón."
+  },
+  {
+   "about": "H-8c549b513c2c",
+   "what": "basis",
+   "after": "inferred",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): lo mismo."
+  },
+  {
+   "about": "H-8c549b513c2c",
+   "what": "probability",
+   "after": "75",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): lo mismo."
+  },
+  {
+   "about": "H-8c549b513c2c",
+   "what": "note",
+   "after": "El papel lo dice de Samuel, alias Juan Duhe. Que sea Salomón es deducción nuestra.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): lo mismo."
+  },
+  {
+   "about": "H-f90cfd642741",
+   "what": "note",
+   "after": "El catálogo dice solo «natural y vecino de Mallorca», que puede ser la ciudad o la isla.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): «natural y vecino de Mallorca»."
+  },
+  {
+   "about": "H-abbe25c3e380",
+   "what": "note",
+   "after": "Sale de nuestro resumen de la persona, hecho con esta fuente; no se ha copiado la frase original. Las palabras copiadas dicen que lo examinaron «en el año de 72». No consta que lo oyeran otra vez en 1777.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): «en el año de 72».",
+   "before": "Sale de nuestro resumen de la persona, hecho con esta fuente; no se ha copiado la frase original."
+  },
+  {
+   "about": "E-031478d0c32a",
+   "what": "description_es",
+   "after": "Negra, acusada junto con otras en Lanzarote. La causa quedó suspensa. Dato de la ficha del catálogo; el expediente no se ha leído.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): «su causa suspensa».",
+   "before": "Negra, acusada junto con otras en Lanzarote. Dato de la ficha del catálogo; el expediente no se ha leído y no consta el resultado."
+  },
+  {
+   "about": "H-131295203b3f",
+   "what": "note",
+   "after": "El papel parece decir «Abrafaman» o «Abrajaman». «Abderramán» es del catálogo.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): img 1, línea 1."
+  },
+  {
+   "about": "H-b0f938dc2f32",
+   "what": "predicate",
+   "after": "resides_in",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): «natural de la misma ciudad» (Granada), y «residia en la villa de orce» (img 1).",
+   "before": "vecino_of"
+  },
+  {
+   "about": "H-b0f938dc2f32",
+   "what": "note",
+   "after": "Era natural de Granada. Los mandaron a Orce después de 1729, porque no podían vivir en puerto de mar.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): img 1."
+  },
+  {
+   "about": "H-7a1c3b6589f8",
+   "what": "predicate",
+   "after": "native_of",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): «natural de la Villa de Chiba».",
+   "before": "vecino_of"
+  },
+  {
+   "about": "H-bccc6b5f2412",
+   "what": "predicate",
+   "after": "native_of",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): «Natural de Villa Cañas», al margen. El catálogo dice «originario».",
+   "before": "vecino_of"
+  },
+  {
+   "about": "E-0dbbe4d2e868",
+   "what": "date",
+   "after": "1767..1768",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): el catálogo la fecha en 1767-1768, y el papel da el cargo: blasfemias heréticas. Tenía 24 años y era soltero.",
+   "before": "1478..1834"
+  },
+  {
+   "about": "E-0dbbe4d2e868",
+   "what": "note",
+   "before": "La ficha no da fecha: se pone la vida del tribunal, para no inventar otra.",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): el catálogo la fecha en 1767-1768, y el papel da el cargo: blasfemias heréticas. Tenía 24 años y era soltero."
+  },
+  {
+   "about": "E-0dbbe4d2e868",
+   "what": "description_es",
+   "after": "Por blasfemias heréticas. Tenía 24 años y era soltero. No consta el resultado.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): el catálogo la fecha en 1767-1768, y el papel da el cargo: blasfemias heréticas. Tenía 24 años y era soltero.",
+   "before": "Solo se conoce por el catálogo o por un estudio; el expediente no se ha leído y no consta el resultado."
+  },
+  {
+   "about": "H-998f01c970ff",
+   "what": "offences",
+   "after": "[{\"code\": \"blasphemy\", \"derived\": true, \"our_words\": \"blasfemias heréticas\"}]",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): el catálogo la fecha en 1767-1768, y el papel da el cargo: blasfemias heréticas. Tenía 24 años y era soltero."
+  },
+  {
+   "about": "H-f24305dfe7d8",
+   "what": "note",
+   "after": "El catálogo la llama «Eleonor Cortez». Leonor Martí es el nombre de los estudios.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): «Eleonor Cortez»."
+  },
+  {
+   "about": "H-0a6d3d12270f",
+   "what": "offences",
+   "after": "[{\"code\": \"propositions\", \"derived\": true, \"our_words\": \"Proposiciones\"}]",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): el cargo es «Proposiciones». «Vagamundo» es como lo llama (img 1).",
+   "before": "[{\"code\": \"vagrancy\", \"derived\": true, \"our_words\": \"vagabundo\"}]"
+  },
+  {
+   "about": "H-0a6d3d12270f",
+   "what": "note",
+   "after": "El papel lo llama «vagamundo», pero el cargo es otro: proposiciones, palabras contra la fe.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-alegaciones-y-procesos-varios-palabras-01): img 1."
+  },
+  {
+   "about": "H-fab9bfb0fe1b",
+   "what": "predicate",
+   "after": "native_of",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (juan-callejo-pedro-garcia-el-fuerte-1608-palabras-01): «natural de la Villa de madrid» (img 361).",
+   "before": "vecino_of"
+  },
+  {
+   "about": "H-fab9bfb0fe1b",
+   "what": "date",
+   "before": "1608-07-27",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (juan-callejo-pedro-garcia-el-fuerte-1608-palabras-01): «natural de la Villa de madrid» (img 361). La fecha es la del papel."
+  },
+  {
+   "about": "H-fab9bfb0fe1b",
+   "what": "date_said",
+   "after": "1608-07-27",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (juan-callejo-pedro-garcia-el-fuerte-1608-palabras-01): «natural de la Villa de madrid» (img 361)."
+  },
+  {
+   "about": "H-f09aa650c533",
+   "what": "stance",
+   "after": "doubts",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1841-1888-palabras-02): 1841/2517, p. 3: «Antonio Gutierrez, de S. Roman de la Llanilla de Santander, y Ramon Gil, de la Puebla de D. Fadrique»."
+  },
+  {
+   "about": "H-f09aa650c533",
+   "what": "note",
+   "after": "El aviso dice solo «de», justo después de un vecino de otro lugar. Puede ser donde vivía, y no donde nació.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1841-1888-palabras-02): 1841/2517, p. 3: «Antonio Gutierrez, de S. Roman de la Llanilla de Santander, y Ramon Gil, de la Puebla de D. Fadrique»."
+  },
+  {
+   "about": "H-808ed4dceb08",
+   "what": "stance",
+   "after": "doubts",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1841-1888-palabras-02): 1841/2517, p. 3: «Antonio Gutierrez, de S. Roman de la Llanilla de Santander, y Ramon Gil, de la Puebla de D. Fadrique»."
+  },
+  {
+   "about": "H-808ed4dceb08",
+   "what": "note",
+   "after": "la ficha escribe: San Román de la Llanilla [?] El aviso dice solo «de», justo después de un vecino de otro lugar. Puede ser donde vivía, y no donde nació.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1841-1888-palabras-02): 1841/2517, p. 3: «Antonio Gutierrez, de S. Roman de la Llanilla de Santander, y Ramon Gil, de la Puebla de D. Fadrique».",
+   "before": "la ficha escribe: San Román de la Llanilla [?]"
+  },
+  {
+   "about": "H-a2b72b64130c",
+   "what": "value",
+   "after": "parientes: hija o hijo de unos 12 años",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1841-1888-palabras-02): «su hija, como de 12 años» (1878/019, p. 167) y «su hijo, como de 12 años» (1878/278, p. 51).",
+   "before": "parientes: hija o hijo de unos 18 años"
+  },
+  {
+   "about": "H-73e478d113a7",
+   "what": "note",
+   "after": "Escrito Auseli, Oruselle, Auselle u Oselle. El aviso imprime «Auseli». La forma que damos es lectura nuestra.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1841-1888-palabras-02): 1888/281, p. 66: «natural de Auseli, partido de Becerreá, provincia de Lugo».",
+   "before": "Escrito Auseli, Oruselle, Auselle u Oselle."
+  },
+  {
+   "about": "H-95d06337ad69",
+   "what": "value",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-02): 1894/305, p. 367, los llama «á fin de recibirles declaración para acreditar el verdadero nombre del Blas ó Sebastián». La causa es contra ese hombre.",
+   "before": "accused"
+  },
+  {
+   "about": "H-95d06337ad69",
+   "what": "offences",
+   "before": "[{\"code\": \"robbery\", \"derived\": true, \"our_words\": \"robo de una pollina\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-02): 1894/305, p. 367, los llama «á fin de recibirles declaración para acreditar el verdadero nombre del Blas ó Sebastián». La causa es contra ese hombre."
+  },
+  {
+   "about": "H-95d06337ad69",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-02): 1894/305, p. 367, los llama «á fin de recibirles declaración para acreditar el verdadero nombre del Blas ó Sebastián». La causa es contra ese hombre.",
+   "before": "charged"
+  },
+  {
+   "about": "H-95d06337ad69",
+   "what": "note",
+   "after": "Los llaman para que digan el verdadero nombre del procesado, Blas o Sebastián.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-02): 1894/305, p. 367, los llama «á fin de recibirles declaración para acreditar el verdadero nombre del Blas ó Sebastián». La causa es contra ese hombre."
+  },
+  {
+   "about": "H-0daa517fd77d",
+   "what": "value",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-02): 1894/305, p. 367, los llama «á fin de recibirles declaración para acreditar el verdadero nombre del Blas ó Sebastián». La causa es contra ese hombre.",
+   "before": "accused"
+  },
+  {
+   "about": "H-0daa517fd77d",
+   "what": "offences",
+   "before": "[{\"code\": \"robbery\", \"derived\": true, \"our_words\": \"robo de una pollina\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-02): 1894/305, p. 367, los llama «á fin de recibirles declaración para acreditar el verdadero nombre del Blas ó Sebastián». La causa es contra ese hombre."
+  },
+  {
+   "about": "H-0daa517fd77d",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-02): 1894/305, p. 367, los llama «á fin de recibirles declaración para acreditar el verdadero nombre del Blas ó Sebastián». La causa es contra ese hombre.",
+   "before": "charged"
+  },
+  {
+   "about": "H-0daa517fd77d",
+   "what": "note",
+   "after": "Los llaman para que digan el verdadero nombre del procesado, Blas o Sebastián.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-02): 1894/305, p. 367, los llama «á fin de recibirles declaración para acreditar el verdadero nombre del Blas ó Sebastián». La causa es contra ese hombre."
+  },
+  {
+   "about": "H-875112caa46d",
+   "what": "value",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-02): 1894/305, p. 367, los llama «á fin de recibirles declaración para acreditar el verdadero nombre del Blas ó Sebastián». La causa es contra ese hombre.",
+   "before": "accused"
+  },
+  {
+   "about": "H-875112caa46d",
+   "what": "offences",
+   "before": "[{\"code\": \"robbery\", \"derived\": true, \"our_words\": \"robo de una pollina\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-02): 1894/305, p. 367, los llama «á fin de recibirles declaración para acreditar el verdadero nombre del Blas ó Sebastián». La causa es contra ese hombre."
+  },
+  {
+   "about": "H-875112caa46d",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-02): 1894/305, p. 367, los llama «á fin de recibirles declaración para acreditar el verdadero nombre del Blas ó Sebastián». La causa es contra ese hombre.",
+   "before": "charged"
+  },
+  {
+   "about": "H-875112caa46d",
+   "what": "note",
+   "after": "Los llaman para que digan el verdadero nombre del procesado, Blas o Sebastián.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-02): 1894/305, p. 367, los llama «á fin de recibirles declaración para acreditar el verdadero nombre del Blas ó Sebastián». La causa es contra ese hombre."
+  },
+  {
+   "about": "H-521d042fd98e",
+   "what": "value",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-02): 1894/305, p. 367, los llama «á fin de recibirles declaración para acreditar el verdadero nombre del Blas ó Sebastián». La causa es contra ese hombre.",
+   "before": "accused"
+  },
+  {
+   "about": "H-521d042fd98e",
+   "what": "offences",
+   "before": "[{\"code\": \"robbery\", \"derived\": true, \"our_words\": \"robo de una pollina\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-02): 1894/305, p. 367, los llama «á fin de recibirles declaración para acreditar el verdadero nombre del Blas ó Sebastián». La causa es contra ese hombre."
+  },
+  {
+   "about": "H-521d042fd98e",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-02): 1894/305, p. 367, los llama «á fin de recibirles declaración para acreditar el verdadero nombre del Blas ó Sebastián». La causa es contra ese hombre.",
+   "before": "charged"
+  },
+  {
+   "about": "H-521d042fd98e",
+   "what": "note",
+   "after": "Los llaman para que digan el verdadero nombre del procesado, Blas o Sebastián.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-02): 1894/305, p. 367, los llama «á fin de recibirles declaración para acreditar el verdadero nombre del Blas ó Sebastián». La causa es contra ese hombre."
+  },
+  {
+   "about": "H-1eedc37d5680",
+   "what": "note",
+   "after": "El aviso imprime «Aguilar (Murcia)». La forma que damos es lectura nuestra.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-02): 1897/244, p. 855: «natural de Aguilar (Murcia)»."
+  },
+  {
+   "about": "H-4bd9c976d724",
+   "what": "note",
+   "after": "El aviso imprime «Aguilar (Murcia)». La forma que damos es lectura nuestra.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-02): 1897/244, p. 855: «natural de Aguilar (Murcia)»."
+  },
+  {
+   "about": "H-0e5fb24d7b1f",
+   "what": "value",
+   "after": "37-40",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-02): «de treinta y siete á cuarenta años» (1897/244, p. 855).",
+   "before": "37"
+  },
+  {
+   "about": "H-e9b280aada36",
+   "what": "value",
+   "after": "37-40",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-02): «de treinta y siete á cuarenta años» (1897/244, p. 855).",
+   "before": "37"
+  },
+  {
+   "about": "H-0747e25f6fe3",
+   "what": "note",
+   "after": "El aviso imprime «Almodóvar, partido de Huesca». La forma que damos es lectura nuestra.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-02): 1898/084, p. 1030: «Almodóvar, partido de Huesca». 1904/120, de los mismos hermanos, imprime «Almudévar»."
+  },
+  {
+   "about": "H-37f360ca0420",
+   "what": "note",
+   "after": "El aviso imprime «Almodóvar, partido de Huesca». La forma que damos es lectura nuestra.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-02): 1898/084, p. 1030: «Almodóvar, partido de Huesca». 1904/120, de los mismos hermanos, imprime «Almudévar»."
+  },
+  {
+   "about": "H-66eb93908583",
+   "what": "value",
+   "after": "pordiosera ambulante",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-02): 1900/232, p. 708: «pordiosera ambulante». No habla de hojalata.",
+   "before": "vende hojadelata"
+  },
+  {
+   "about": "H-15a53be428f3",
+   "what": "note",
+   "after": "El aviso imprime «paña», que puede ser errata por «pana» o por «paño».",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-02): 1901/361, p. 1235: «pantalón de paña»."
+  },
+  {
+   "about": "H-e1ede7ec94d5",
+   "what": "object",
+   "before": "ev-1902-214",
+   "after": "edicto de Tarancón",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-02): 1902/214, p. 505, lo nombra en el edicto de Tarancón, «al efecto de ser oídos en el sumario» por el robo de las caballerías de Fabián López Álvarez."
+  },
+  {
+   "about": "H-e1ede7ec94d5",
+   "what": "value",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-02): lo mismo.",
+   "before": "witness"
+  },
+  {
+   "about": "H-1b125bc11521",
+   "what": "note",
+   "after": "la provincia la añade el investigador El aviso imprime «Casas Legas». La forma que damos es lectura nuestra.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-02): 1901/294: «Casas Legas».",
+   "before": "la provincia la añade el investigador"
+  },
+  {
+   "about": "H-2d49e150f847",
+   "what": "note",
+   "after": "la ficha escribe: Casavieja*; la provincia la añade el investigador El aviso imprime «Casas Viejas». La forma que damos es lectura nuestra.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1893-1902-palabras-02): 1901/294: «Casas Viejas».",
+   "before": "la ficha escribe: Casavieja*; la provincia la añade el investigador"
+  },
+  {
+   "about": "H-03742dc5acec",
+   "what": "date",
+   "after": "1904-08-30",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/259 imprime «16 Septiembre 1904». El edicto de Guadix es del 30 de agosto.",
+   "before": "1904-09-15"
+  },
+  {
+   "about": "H-0859ee60b12b",
+   "what": "date",
+   "after": "1904-08-30",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/259 imprime «16 Septiembre 1904». El edicto de Guadix es del 30 de agosto.",
+   "before": "1904-09-15"
+  },
+  {
+   "about": "H-17fc05989087",
+   "what": "date",
+   "after": "1904-09-16",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/259 imprime «16 Septiembre 1904».",
+   "before": "1904-09-15"
+  },
+  {
+   "about": "H-2fe0ddcce9ae",
+   "what": "date",
+   "after": "1904-08-30",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/259 imprime «16 Septiembre 1904». El edicto de Guadix es del 30 de agosto.",
+   "before": "1904-09-15"
+  },
+  {
+   "about": "H-3f7915f78b87",
+   "what": "date",
+   "after": "1904-09-16",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/259 imprime «16 Septiembre 1904».",
+   "before": "1904-09-15"
+  },
+  {
+   "about": "H-5e7f7f2c5c10",
+   "what": "date",
+   "after": "1904-08-30",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/259 imprime «16 Septiembre 1904». El edicto de Guadix es del 30 de agosto.",
+   "before": "1904-09-15"
+  },
+  {
+   "about": "H-5fef6f6b948b",
+   "what": "date",
+   "after": "1904-08-30",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/259 imprime «16 Septiembre 1904». El edicto de Guadix es del 30 de agosto.",
+   "before": "1904-09-15"
+  },
+  {
+   "about": "H-62798461be48",
+   "what": "date",
+   "after": "1904-08-30",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/259 imprime «16 Septiembre 1904». El edicto de Guadix es del 30 de agosto.",
+   "before": "1904-09-15"
+  },
+  {
+   "about": "H-6aaaf531d11f",
+   "what": "date",
+   "after": "1904-08-30",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/259 imprime «16 Septiembre 1904». El edicto de Guadix es del 30 de agosto.",
+   "before": "1904-09-15"
+  },
+  {
+   "about": "H-b590362f7f5d",
+   "what": "date",
+   "after": "1904-09-16",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/259 imprime «16 Septiembre 1904».",
+   "before": "1904-09-15"
+  },
+  {
+   "about": "H-c20fe2eaf8df",
+   "what": "date",
+   "after": "1904-09-16",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/259 imprime «16 Septiembre 1904».",
+   "before": "1904-09-15"
+  },
+  {
+   "about": "H-e52c1052cd95",
+   "what": "date",
+   "after": "1904-08-30",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/259 imprime «16 Septiembre 1904». El edicto de Guadix es del 30 de agosto.",
+   "before": "1904-09-15"
+  },
+  {
+   "about": "H-e79d95cd6661",
+   "what": "date",
+   "after": "1904-08-30",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/259 imprime «16 Septiembre 1904». El edicto de Guadix es del 30 de agosto.",
+   "before": "1904-09-15"
+  },
+  {
+   "about": "H-e7b2931ade21",
+   "what": "date",
+   "after": "1904-09-16",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/259 imprime «16 Septiembre 1904».",
+   "before": "1904-09-15"
+  },
+  {
+   "about": "H-f3baa1de3213",
+   "what": "date",
+   "after": "1904-09-16",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/259 imprime «16 Septiembre 1904».",
+   "before": "1904-09-15"
+  },
+  {
+   "about": "H-283f04ba70be",
+   "what": "date",
+   "after": "1904-10-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/298 imprime «26 Octubre 1904», y el edicto de Talavera es del 18 de octubre.",
+   "before": "1904-10-24"
+  },
+  {
+   "about": "H-2c00fa4d9e69",
+   "what": "date",
+   "after": "1904-10-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/298 imprime «26 Octubre 1904», y el edicto de Talavera es del 18 de octubre.",
+   "before": "1904-10-24"
+  },
+  {
+   "about": "H-4ffcae89c4dd",
+   "what": "date",
+   "after": "1904-10-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/298 imprime «26 Octubre 1904», y el edicto de Talavera es del 18 de octubre.",
+   "before": "1904-10-24"
+  },
+  {
+   "about": "H-58f7b3302aac",
+   "what": "date",
+   "after": "1904-10-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/298 imprime «26 Octubre 1904», y el edicto de Talavera es del 18 de octubre.",
+   "before": "1904-10-24"
+  },
+  {
+   "about": "H-5d3db8c28acd",
+   "what": "date",
+   "after": "1904-10-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/298 imprime «26 Octubre 1904», y el edicto de Talavera es del 18 de octubre.",
+   "before": "1904-10-24"
+  },
+  {
+   "about": "H-5ed00dd8955a",
+   "what": "date",
+   "after": "1904-10-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/298 imprime «26 Octubre 1904», y el edicto de Talavera es del 18 de octubre.",
+   "before": "1904-10-24"
+  },
+  {
+   "about": "H-66b25877e7db",
+   "what": "date",
+   "after": "1904-10-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/298 imprime «26 Octubre 1904», y el edicto de Talavera es del 18 de octubre.",
+   "before": "1904-10-24"
+  },
+  {
+   "about": "H-76158111fca4",
+   "what": "date",
+   "after": "1904-10-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/298 imprime «26 Octubre 1904», y el edicto de Talavera es del 18 de octubre.",
+   "before": "1904-10-24"
+  },
+  {
+   "about": "H-77fa911063cd",
+   "what": "date",
+   "after": "1904-10-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/298 imprime «26 Octubre 1904», y el edicto de Talavera es del 18 de octubre.",
+   "before": "1904-10-24"
+  },
+  {
+   "about": "H-791c7e449fe2",
+   "what": "date",
+   "after": "1904-10-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/298 imprime «26 Octubre 1904», y el edicto de Talavera es del 18 de octubre.",
+   "before": "1904-10-24"
+  },
+  {
+   "about": "H-845f187f23ff",
+   "what": "date",
+   "after": "1904-10-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/298 imprime «26 Octubre 1904», y el edicto de Talavera es del 18 de octubre.",
+   "before": "1904-10-24"
+  },
+  {
+   "about": "H-8477f16ccffa",
+   "what": "date",
+   "after": "1904-10-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/298 imprime «26 Octubre 1904», y el edicto de Talavera es del 18 de octubre.",
+   "before": "1904-10-24"
+  },
+  {
+   "about": "H-8a10df57e239",
+   "what": "date",
+   "after": "1904-10-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/298 imprime «26 Octubre 1904», y el edicto de Talavera es del 18 de octubre.",
+   "before": "1904-10-24"
+  },
+  {
+   "about": "H-92a9696d68a8",
+   "what": "date",
+   "after": "1904-10-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/298 imprime «26 Octubre 1904», y el edicto de Talavera es del 18 de octubre.",
+   "before": "1904-10-24"
+  },
+  {
+   "about": "H-9daaa0fd119e",
+   "what": "date",
+   "after": "1904-10-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/298 imprime «26 Octubre 1904», y el edicto de Talavera es del 18 de octubre.",
+   "before": "1904-10-24"
+  },
+  {
+   "about": "H-a2c0e6ea48fa",
+   "what": "date",
+   "after": "1904-10-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/298 imprime «26 Octubre 1904», y el edicto de Talavera es del 18 de octubre.",
+   "before": "1904-10-24"
+  },
+  {
+   "about": "H-c61665b68eb1",
+   "what": "date",
+   "after": "1904-10-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/298 imprime «26 Octubre 1904», y el edicto de Talavera es del 18 de octubre.",
+   "before": "1904-10-24"
+  },
+  {
+   "about": "H-cb21e6ddc0fd",
+   "what": "date",
+   "after": "1904-10-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/298 imprime «26 Octubre 1904», y el edicto de Talavera es del 18 de octubre.",
+   "before": "1904-10-24"
+  },
+  {
+   "about": "H-d4e0e8471579",
+   "what": "date",
+   "after": "1904-10-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/298 imprime «26 Octubre 1904», y el edicto de Talavera es del 18 de octubre.",
+   "before": "1904-10-24"
+  },
+  {
+   "about": "H-d79ca0e2dd44",
+   "what": "date",
+   "after": "1904-10-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/298 imprime «26 Octubre 1904», y el edicto de Talavera es del 18 de octubre.",
+   "before": "1904-10-24"
+  },
+  {
+   "about": "H-fb114725de79",
+   "what": "date",
+   "after": "1904-10-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/298 imprime «26 Octubre 1904», y el edicto de Talavera es del 18 de octubre.",
+   "before": "1904-10-24"
+  },
+  {
+   "about": "H-fe075332b3a5",
+   "what": "date",
+   "after": "1904-10-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/298 imprime «26 Octubre 1904», y el edicto de Talavera es del 18 de octubre.",
+   "before": "1904-10-24"
+  },
+  {
+   "about": "H-0351cf205a3a",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-05b82853f09d",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-07ce53d84c5d",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-0ccfeddcd58b",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-105ba7e1df22",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-22effdfc6538",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-37cb69e93f30",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-3837e883e929",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-3be13f42812f",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-3c2f4b668b94",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-4e2336d99ac6",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-4ee4f13f9e49",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-53216fb14bba",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-595fa7439f83",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-6213fe4c5644",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-6860020c07d5",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-6c142e420aa3",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-6f2c242cd06a",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-72eb33429814",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-78ce11413f38",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-7ed3df4abcd7",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-826f3decfaa1",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-8bdefb3d2fd1",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-8e7c9f0735e8",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-90cfd6b1da3d",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-916b53e551d4",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-99a681544832",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-a04080397c14",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-a40ebef9d1ff",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-b01dd392d17c",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-b1b4d5cb7c0c",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-c016caeb61ac",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-c03d7f4f320b",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-c09e74e9a213",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-c3cf3b128c2a",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-c63e559655a5",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-c89f681aede8",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-d2960abbb8f9",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-df97352ca6cc",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-e4589b3cd30d",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-eace304bdef4",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "H-f00e8b5ef558",
+   "what": "date",
+   "after": "1904-11-02",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): la cabecera de 1904/316 imprime «13 Noviembre 1904», y el edicto de Luarca es del 2 de noviembre.",
+   "before": "1904-11-11"
+  },
+  {
+   "about": "E-ed428d171aaf",
+   "what": "(ficha nueva)",
+   "after": "{\"title_es\": \"Edicto de Guadix: uso de nombre supuesto\", \"type\": \"PROSECUTION\", \"subtype\": \"requisitoria\", \"date\": \"1904-08-30\", \"reality\": \"established\", \"level\": \"background\", \"reason\": \"une a las personas citadas en el mismo documento\", \"description_es\": \"Gaceta de Madrid, 1904/259, p. 957. Contra Manuel Gutiérrez Martín.\", \"source\": \"1904-259\", \"place\": \"Guadix\"}",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): 1904/259, p. 957: es de la causa de Guadix «por uso de nombre supuesto», edicto del 30 de agosto de 1904. El de Potes llama a otro."
+  },
+  {
+   "about": "H-0859ee60b12b",
+   "what": "object",
+   "before": "ev-1904-259",
+   "after": "Edicto de Guadix: uso de nombre supuesto",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): 1904/259, p. 957: es de la causa de Guadix «por uso de nombre supuesto», edicto del 30 de agosto de 1904. El de Potes llama a otro."
+  },
+  {
+   "about": "H-0859ee60b12b",
+   "what": "offences",
+   "after": "[{\"code\": \"fraud_forgery\", \"derived\": true, \"our_words\": \"uso de nombre supuesto\"}]",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): 1904/259, p. 957: es de la causa de Guadix «por uso de nombre supuesto», edicto del 30 de agosto de 1904. El de Potes llama a otro.",
+   "before": "[{\"code\": \"other\", \"derived\": true, \"our_words\": \"uso de nombre supuesto\"}]"
+  },
+  {
+   "about": "P-1d1d801694f2",
+   "what": "summary_es",
+   "after": "Manuel Gutiérrez Martín, quincallero ó vendedor ambulante, de 20 años, natural de Motril. Buscado o procesado por: uso de nombre supuesto. Guadix, 1904-08-30.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): 1904/259, p. 957: es de la causa de Guadix «por uso de nombre supuesto», edicto del 30 de agosto de 1904. El de Potes llama a otro.",
+   "before": "Manuel Gutiérrez Martín, quincallero ó vendedor ambulante, de 20 años, natural de Motril. Buscado o procesado por: uso de nombre supuesto. Guadix, 1904-09-15."
+  },
+  {
+   "about": "H-c9a9ed172880",
+   "what": "note",
+   "after": "Otro aviso del mismo año lo llama platero (1907/008).",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1903-1922-palabras-02): 1907/008, p. 102: «platero». 1907/189, p. 95: «también quincallero como los otros»."
+  },
+  {
+   "about": "H-40216b64e5c8",
+   "what": "date",
+   "after": "..1514-08",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (rgs-esclavo-almendral-1514-palabras-01): en 1514 ella había muerto, y el esclavo lo tenía el marido, Fernando Alonso (img 1).",
+   "before": "1514-08"
+  },
+  {
+   "about": "H-40216b64e5c8",
+   "what": "note",
+   "after": "En agosto de 1514 ya había muerto. Lo tenía su marido, Fernando Alonso.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (rgs-esclavo-almendral-1514-palabras-01): en 1514 ella había muerto, y el esclavo lo tenía el marido, Fernando Alonso (img 1)."
+  },
+  {
+   "about": "E-4b8a323589bd",
+   "what": "note",
+   "after": "El insulto se lee de dos maneras: «advenedizos», forasteros, y «tornadizos», conversos. Falta comparar otra vez la imagen.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (rgs-forasteros-villa-de-pun-1511-palabras-01): dos lecturas de la misma palabra en la imagen 1."
+  },
+  {
+   "about": "H-0beeb8c3e312",
+   "what": "note",
+   "after": "El fallo los declara libres, «e no aver seydo subjetos a ninguna servidunbre». Los tenían por esclavos, siendo libres.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (rgs-isabel-de-salamanca-1511-palabras-01): «e no aver seydo subjetos a ninguna servidunbre» (img 4)."
+  },
+  {
+   "about": "H-317c72f10841",
+   "what": "note",
+   "after": "El fallo los declara libres, «e no aver seydo subjetos a ninguna servidunbre». Los tenían por esclavos, siendo libres.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (rgs-isabel-de-salamanca-1511-palabras-01): «e no aver seydo subjetos a ninguna servidunbre» (img 4)."
+  },
+  {
+   "about": "H-514c31edb6ee",
+   "what": "note",
+   "after": "El fallo los declara libres, «e no aver seydo subjetos a ninguna servidunbre». Los tenían por esclavos, siendo libres.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (rgs-isabel-de-salamanca-1511-palabras-01): «e no aver seydo subjetos a ninguna servidunbre» (img 4)."
+  },
+  {
+   "about": "H-6f7991f19079",
+   "what": "note",
+   "after": "El fallo los declara libres, «e no aver seydo subjetos a ninguna servidunbre». Los tenían por esclavos, siendo libres.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (rgs-isabel-de-salamanca-1511-palabras-01): «e no aver seydo subjetos a ninguna servidunbre» (img 4)."
+  },
+  {
+   "about": "H-80f03d58b4d0",
+   "what": "note",
+   "after": "El fallo los declara libres, «e no aver seydo subjetos a ninguna servidunbre». Los tenían por esclavos, siendo libres.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (rgs-isabel-de-salamanca-1511-palabras-01): «e no aver seydo subjetos a ninguna servidunbre» (img 4)."
+  },
+  {
+   "about": "H-d62dc8421776",
+   "what": "note",
+   "after": "El fallo los declara libres, «e no aver seydo subjetos a ninguna servidunbre». Los tenían por esclavos, siendo libres.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (rgs-isabel-de-salamanca-1511-palabras-01): «e no aver seydo subjetos a ninguna servidunbre» (img 4)."
+  },
+  {
+   "about": "H-da86fb85ba20",
+   "what": "note",
+   "after": "El fallo los declara libres, «e no aver seydo subjetos a ninguna servidunbre». Los tenían por esclavos, siendo libres.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (rgs-isabel-de-salamanca-1511-palabras-01): «e no aver seydo subjetos a ninguna servidunbre» (img 4)."
+  },
+  {
+   "about": "H-f8ec2444e356",
+   "what": "note",
+   "after": "La nombra la demanda, que dice que eran libres, y no el fallo.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (rgs-isabel-de-salamanca-1511-palabras-01): la nombra la demanda (img 1), y no el fallo (img 4)."
+  },
+  {
+   "about": "H-5c6aadfc8030",
+   "what": "note",
+   "after": "El 21 de julio es de la nota de arriba. La carta se dio un día 28, y el mes está en una página que no se pudo ver.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (rgs-isabel-lora-lepe-1514-palabras-01): «julio xxj» en la nota de arriba (img 1), y «a veynte e ocho dias del» al final (img 2)."
+  },
+  {
+   "about": "H-f79cf2f736e6",
+   "what": "note",
+   "after": "El 21 de julio es de la nota de arriba. La carta se dio un día 28, y el mes está en una página que no se pudo ver.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (rgs-isabel-lora-lepe-1514-palabras-01): «julio xxj» en la nota de arriba (img 1), y «a veynte e ocho dias del» al final (img 2)."
+  },
+  {
+   "about": "E-e552395bac56",
+   "what": "note",
+   "after": "El 21 de julio es de la nota de arriba. La carta se dio un día 28, y el mes está en una página que no se pudo ver.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (rgs-isabel-lora-lepe-1514-palabras-01): «julio xxj» en la nota de arriba (img 1), y «a veynte e ocho dias del» al final (img 2)."
+  },
+  {
+   "about": "H-11ac77196a62",
+   "what": "value",
+   "after": "Doscientos treinta maravedís diarios por sesenta días de comisión",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (rgs-asonada-luey-1506-palabras-01): «dosyentos y treynta m(a)r(avedi)s» (img 3).",
+   "before": "Doscientos cincuenta maravedís diarios por sesenta días de comisión"
+  },
+  {
+   "about": "H-11ac77196a62",
+   "what": "money",
+   "after": "[{\"kind\": \"wage\", \"amount\": \"230 maravedi\", \"direction\": \"in\", \"per\": \"day\", \"times\": 60, \"payment\": \"promised\", \"system\": \"CAS\"}]",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (rgs-asonada-luey-1506-palabras-01): «dosyentos y treynta m(a)r(avedi)s» (img 3).",
+   "before": "[{\"kind\": \"wage\", \"amount\": \"250 maravedi\", \"direction\": \"in\", \"per\": \"day\", \"times\": 60, \"payment\": \"promised\", \"system\": \"CAS\"}]"
+  },
+  {
+   "about": "E-fb1528bce5a2",
+   "what": "description_es",
+   "after": "El Ayuntamiento insinuó que algunos testigos callaban por ser deudores o socios de su padre. Bru pedía que lo declarasen «Hacendado o Ciudadano Militar y Mercader de Lonja cerrada», a cambio de treinta libras al año para los pobres de la cárcel y la galera.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-bru-cortes-1791-1793-palabras-01): lo dice Riera.",
+   "before": "El Ayuntamiento insinuó que algunos testigos callaban por ser deudores o socios de su padre. El informe no dice qué se pedía."
+  },
+  {
+   "about": "H-1335d209ca12",
+   "what": "date",
+   "after": "1673",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (archivos-varios-madrid-mancha-osuna-valencia-palabras-01): el catálogo da 1673.",
+   "before": "1670"
+  },
+  {
+   "about": "P-10705c53ba51",
+   "what": "summary_es",
+   "after": "Librera de Madrid con un expediente en el Consejo de Aragón en 1673.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (archivos-varios-madrid-mancha-osuna-valencia-palabras-01): el catálogo da 1673.",
+   "before": "Librera de Madrid con un expediente en el Consejo de Aragón en 1670."
+  },
+  {
+   "about": "H-23b597abf0d9",
+   "what": "value",
+   "after": "casa, borda y palomar",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (cagots-registros-pau-y-libros-palabras-01): «le Cagot d’Oloron nommât Joan de Nay [...] a basti une mayson et borde ond a feit un pigonnier». La capa y la espada son de «Juan de Capdevielle Cagot de Mont» (Fay, pp. 466-467).",
+   "before": "palomar, espada y capa"
+  },
+  {
+   "about": "H-23b597abf0d9",
+   "what": "note",
+   "after": "La capa y la espada son de otro hombre, Juan de Capdevielle, cagot de Mont.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (cagots-registros-pau-y-libros-palabras-01): «le Cagot d’Oloron nommât Joan de Nay [...] a basti une mayson et borde ond a feit un pigonnier». La capa y la espada son de «Juan de Capdevielle Cagot de Mont» (Fay, pp. 466-467)."
+  },
+  {
+   "about": "P-c7bb4daab354",
+   "what": "name",
+   "after": "Joan de Nay",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (cagots-registros-pau-y-libros-palabras-01): «le Cagot d’Oloron nommât Joan de Nay [...] a basti une mayson et borde ond a feit un pigonnier». La capa y la espada son de «Juan de Capdevielle Cagot de Mont» (Fay, pp. 466-467)."
+  },
+  {
+   "about": "P-c7bb4daab354",
+   "what": "summary_es",
+   "after": "Cagot de Oloron. En 1639-1640 lo denunciaban por haber hecho una casa y una borda con palomar, bienes que se suponían vedados al grupo.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (cagots-registros-pau-y-libros-palabras-01): «le Cagot d’Oloron nommât Joan de Nay [...] a basti une mayson et borde ond a feit un pigonnier». La capa y la espada son de «Juan de Capdevielle Cagot de Mont» (Fay, pp. 466-467).",
+   "before": "Tenía palomar, espada y capa en 1639-40, bienes que se suponían vedados al grupo."
+  },
+  {
+   "about": "H-0e9105767113",
+   "what": "date",
+   "after": "..1723-04",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (cagots-registros-pau-y-libros-palabras-01): las palabras encabezan una cuenta de gastos que se saldó en abril de 1723 (Fay, p. 417). 1739 es de una nota posterior en el mismo papel.",
+   "before": "1739"
+  },
+  {
+   "about": "P-f58a68013310",
+   "what": "summary_es",
+   "after": "Agot de Biarritz citado en una cuenta de gastos saldada en abril de 1723.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (cagots-registros-pau-y-libros-palabras-01): las palabras encabezan una cuenta de gastos que se saldó en abril de 1723 (Fay, p. 417). 1739 es de una nota posterior en el mismo papel.",
+   "before": "Agot de Biarritz citado en un expediente de 1739."
+  },
+  {
+   "about": "H-f9c0ae4293e8",
+   "what": "value",
+   "after": "Vitoria (Álava)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (calamocha-mallorca-almeria-montblanc-1377-1922-palabras-01): «vivió frecuentemente en Vitoria» (p. 69); en Ameyugo «vivió en su vejez» (p. 73). Era señora de Oñate.",
+   "before": "Oñati (Gipuzkoa)"
+  },
+  {
+   "about": "H-f9c0ae4293e8",
+   "what": "note",
+   "after": "Fiabilidad: el informe no marca cómo vio el estudio. Era señora de Oñate. En su vejez vivió en Ameyugo.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (calamocha-mallorca-almeria-montblanc-1377-1922-palabras-01): «vivió frecuentemente en Vitoria» (p. 69); en Ameyugo «vivió en su vejez» (p. 73). Era señora de Oñate.",
+   "before": "Fiabilidad: el informe no marca cómo vio el estudio."
+  },
+  {
+   "about": "H-e950bddeb50b",
+   "what": "note",
+   "after": "Los papeles dicen solo «Pinilla». El índice de la ficha entiende La Pinilla (Segovia). Los papeles ponen a la cuadrilla en el valle de Lozoya, donde está Pinilla del Valle.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (chancilleria-gobierno-y-oficios-palabras-01): la ficha y los papeles dicen solo «Pinilla»."
+  },
+  {
+   "about": "E-e777b5bf68b8",
+   "what": "note",
+   "after": "Fiabilidad: el informe leyó solo parte del estudio [PARTE]. La ficha de una de las dos ejecutorias dice «alcaldes de Simancas». La otra no se ha abierto.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (chancilleria-gobierno-y-oficios-palabras-01): caja 99,37: «alcaldes de Simancas (Valladolid)».",
+   "before": "Fiabilidad: el informe leyó solo parte del estudio [PARTE]."
+  },
+  {
+   "about": "C-19dddc8d6e37",
+   "what": "note",
+   "after": "La ficha del archivo dice «lugar de Cabañas Raras», y la carta solo «las Cabañas, juredicion de la villa de Ponferrada».",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (chancilleria-gobierno-y-oficios-palabras-01): caja 377,35: «lugar de Cabañas Raras»."
+  },
+  {
+   "about": "H-4da18a3df562",
+   "what": "date",
+   "after": "1508..1509",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-cancilleria-1475-1519-palabras-01): las muertes de «la major part dels mestres» vienen después de la segunda peste, «enlany seguent» (img 248).",
+   "before": "1508"
+  },
+  {
+   "about": "H-4da18a3df562",
+   "what": "note",
+   "after": "Pueden ser de 1509: la cifra del año se lee mal.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-cancilleria-1475-1519-palabras-01): las muertes de «la major part dels mestres» vienen después de la segunda peste, «enlany seguent» (img 248)."
+  },
+  {
+   "about": "H-d53eddcd8fc1",
+   "what": "date",
+   "after": "..1517-12-12",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (esclavizados-chancilleria-fichas-palabras-01): «murió al poco tiempo de la compraventa». El 12 de diciembre de 1517 es la fecha del documento.",
+   "before": "1517-12-12"
+  },
+  {
+   "about": "H-670e01e87a29",
+   "what": "value",
+   "after": "Lo vendieron por 50 ducados, y tres semanas después por 60",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (esclavizados-peralta-barros-granada-palma-manila-palabras-01): la marquesa lo vendió por 50 ducados, y tres semanas después el comprador lo vendió por 60 (p. 13).",
+   "before": "Se vendió antes del pleito; el informe no da el precio"
+  },
+  {
+   "about": "H-d71737b06a81",
+   "what": "value",
+   "after": "Dijo que a los ciegos se los miraba como a extranjeros en el mismo seno de la sociedad",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (gaceta-varios-1723-1948-palabras-01): «como extrangero en el mismo seno de la sociedad».",
+   "before": "Dijo que a los ciegos se los miraba como a extranjeros en su propio país"
+  },
+  {
+   "about": "H-b0974d387e3d",
+   "what": "value",
+   "after": "mentioned",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (gaceta-varios-1723-1948-palabras-01): la escuela era «protegida y dotada por la Real munificencia de S. M.».",
+   "before": "protector"
+  },
+  {
+   "about": "H-b0974d387e3d",
+   "what": "note",
+   "after": "Abrió la sesión con un discurso. El protector de la escuela era el rey.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (gaceta-varios-1723-1948-palabras-01): la escuela era «protegida y dotada por la Real munificencia de S. M.»."
+  },
+  {
+   "about": "H-490e7bede3de",
+   "what": "date",
+   "after": "1919-04-27..1919-05-04",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (gaceta-varios-1723-1948-palabras-01): la burra faltó la noche del 27 de abril, y el edicto es del 4 de mayo. No dice qué día huyó.",
+   "before": "1919-04"
+  },
+  {
+   "about": "P-4b86c4b8e594",
+   "what": "summary_es",
+   "after": "Gitano de unos 27 años. Entre el 27 de abril y el 4 de mayo de 1919 huyó en Torresmenudas y dejó una burra que el dueño reclamaba.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (gaceta-varios-1723-1948-palabras-01): la burra faltó la noche del 27 de abril, y el edicto es del 4 de mayo. No dice qué día huyó.",
+   "before": "Gitano de unos 27 años. En abril de 1919 huyó en Torresmenudas y dejó una burra que el dueño reclamaba."
+  },
+  {
+   "about": "H-06a5ee5c4a97",
+   "what": "date",
+   "after": "1690",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-mallorca-fichas-1614-1692-palabras-01): las fechas son las del catálogo para cada expediente.",
+   "before": "1688..1691"
+  },
+  {
+   "about": "H-91e094033399",
+   "what": "date",
+   "after": "1687..1688",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-mallorca-fichas-1614-1692-palabras-01): las fechas son las del catálogo para cada expediente.",
+   "before": "1687..1692"
+  },
+  {
+   "about": "H-74e55a4176c6",
+   "what": "date",
+   "after": "1690..1692",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-mallorca-fichas-1614-1692-palabras-01): las fechas son las del catálogo para cada expediente.",
+   "before": "1687..1692"
+  },
+  {
+   "about": "P-11a4474c82d9",
+   "what": "spellings",
+   "after": "Paralló",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-mallorca-fichas-1614-1692-palabras-01): así lo da el catálogo."
+  },
+  {
+   "about": "H-8875f50a710f",
+   "what": "value",
+   "after": "Villalengua (Zaragoza)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-toledo-murcia-sicilia-fichas-palabras-01): «natural y vecino del lugar de Villalengua»; estaba preso en la cárcel real de Daroca (img 1).",
+   "before": "Daroca (Zaragoza)"
+  },
+  {
+   "about": "H-8875f50a710f",
+   "what": "note",
+   "after": "Estaba preso en la cárcel real de Daroca.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-toledo-murcia-sicilia-fichas-palabras-01): «natural y vecino del lugar de Villalengua»; estaba preso en la cárcel real de Daroca (img 1).",
+   "before": "El informe solo dice «Daroca»: puede ser vecindad."
+  },
+  {
+   "about": "P-85117fa7226b",
+   "what": "summary_es",
+   "after": "Llamado «el Gorrión» o «Torero», de Villalengua. Estaba preso en la cárcel real de Daroca. Encausado por la Inquisición; el informe no da la fecha.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-toledo-murcia-sicilia-fichas-palabras-01): «natural y vecino del lugar de Villalengua»; estaba preso en la cárcel real de Daroca (img 1).",
+   "before": "Llamado «el Gorrión» o «Torero», de Daroca. Encausado por la Inquisición; el informe no da la fecha."
+  },
+  {
+   "about": "H-64b333afd723",
+   "what": "value",
+   "after": "profesor de medicina",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-toledo-murcia-sicilia-fichas-palabras-01): «Profesor de medicina». Repartía las estampas y cobraba dos reales por cada hermano que apuntaba. La tienda de mercería era de su compañero, Andrés de Sierra (img 1).",
+   "before": "vendedor de estampas e indulgencias"
+  },
+  {
+   "about": "H-64b333afd723",
+   "what": "note",
+   "after": "Con un compañero repartía estampas e indulgencias, y cobraba dos reales por cada hermano que apuntaba en el libro.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-toledo-murcia-sicilia-fichas-palabras-01): «Profesor de medicina». Repartía las estampas y cobraba dos reales por cada hermano que apuntaba. La tienda de mercería era de su compañero, Andrés de Sierra (img 1)."
+  },
+  {
+   "about": "P-3e343f718b02",
+   "what": "summary_es",
+   "after": "Profesor de medicina. Repartía estampas e indulgencias y cobraba dos reales por cada hermano que apuntaba. Encausado por la Inquisición en 1766.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-toledo-murcia-sicilia-fichas-palabras-01): «Profesor de medicina». Repartía las estampas y cobraba dos reales por cada hermano que apuntaba. La tienda de mercería era de su compañero, Andrés de Sierra (img 1).",
+   "before": "Vendía estampas e indulgencias. Encausado por la Inquisición en 1766."
+  },
+  {
+   "about": "H-7446a65bdbdb",
+   "what": "value",
+   "after": "Ruanes (Cáceres)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-toledo-murcia-sicilia-fichas-palabras-01): «en el lugar de Ruanes». El testigo es de Salvatierra (img 1).",
+   "before": "Ruan (Francia)"
+  },
+  {
+   "about": "H-7446a65bdbdb",
+   "what": "note",
+   "after": "Sale de nuestro resumen de la persona, hecho con esta fuente; no se ha copiado la frase original. Antes leímos mal el nombre, como Ruan de Francia. Que sea el Ruanes de Cáceres es entender nuestro.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-toledo-murcia-sicilia-fichas-palabras-01): «en el lugar de Ruanes». El testigo es de Salvatierra (img 1).",
+   "before": "Sale de nuestro resumen de la persona, hecho con esta fuente; no se ha copiado la frase original."
+  },
+  {
+   "about": "H-407cd3fb578a",
+   "what": "date",
+   "after": "1522~",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (mostrencos-galeras-y-pueblos-cedulas-camara-palabras-01): la orden es de Toledo, 11 de agosto de 1525, y el condenado llevaba ya «tres años poco mas o menos» de destierro (img 367-368).",
+   "before": "1525..1527"
+  },
+  {
+   "about": "H-e0b0360686f3",
+   "what": "date",
+   "after": "1522~",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (mostrencos-galeras-y-pueblos-cedulas-camara-palabras-01): la orden es de Toledo, 11 de agosto de 1525, y el condenado llevaba ya «tres años poco mas o menos» de destierro (img 367-368).",
+   "before": "1525..1527"
+  },
+  {
+   "about": "E-0cdecf9579da",
+   "what": "date",
+   "after": "1522~",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (mostrencos-galeras-y-pueblos-cedulas-camara-palabras-01): la orden es de Toledo, 11 de agosto de 1525, y el condenado llevaba ya «tres años poco mas o menos» de destierro (img 367-368).",
+   "before": "1525..1527"
+  },
+  {
+   "about": "E-0cdecf9579da",
+   "what": "description_es",
+   "after": "La orden que habla de su muerte es de agosto de 1525. El condenado llevaba ya unos tres años de destierro.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (mostrencos-galeras-y-pueblos-cedulas-camara-palabras-01): la orden es de Toledo, 11 de agosto de 1525, y el condenado llevaba ya «tres años poco mas o menos» de destierro (img 367-368).",
+   "before": "El informe no detalla más. Sin fecha; el intervalo se supone por la posición del libro."
+  },
+  {
+   "about": "P-53e6b29404cc",
+   "what": "summary_es",
+   "after": "Esclavo negro muerto en Úbeda, hacia 1522.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (mostrencos-galeras-y-pueblos-cedulas-camara-palabras-01): la orden es de Toledo, 11 de agosto de 1525, y el condenado llevaba ya «tres años poco mas o menos» de destierro (img 367-368).",
+   "before": "Esclavo negro muerto en Úbeda, hacia 1525-1527."
+  },
+  {
+   "about": "E-4cc75bfc0387",
+   "what": "place",
+   "after": "Yecla (Murcia)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (mostrencos-galeras-y-pueblos-cedulas-camara-palabras-01): «en la Villa de Yecla por las enemistades y bandos q(ue) se an conserbado de muchos años a esta parte entre Algunos de sus Vecinos» (img 530). Madrid, 18 de noviembre de 1670 (img 534).",
+   "before": "Cieza (Murcia)"
+  },
+  {
+   "about": "E-4cc75bfc0387",
+   "what": "date",
+   "after": "1670-11-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (mostrencos-galeras-y-pueblos-cedulas-camara-palabras-01): «en la Villa de Yecla por las enemistades y bandos q(ue) se an conserbado de muchos años a esta parte entre Algunos de sus Vecinos» (img 530). Madrid, 18 de noviembre de 1670 (img 534).",
+   "before": "1670"
+  },
+  {
+   "about": "C-413e70e86130",
+   "what": "place",
+   "after": "Yecla (Murcia)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (mostrencos-galeras-y-pueblos-cedulas-camara-palabras-01): «en la Villa de Yecla por las enemistades y bandos q(ue) se an conserbado de muchos años a esta parte entre Algunos de sus Vecinos» (img 530). Madrid, 18 de noviembre de 1670 (img 534).",
+   "before": "Cieza (Murcia)"
+  },
+  {
+   "about": "C-413e70e86130",
+   "what": "date",
+   "after": "1670-11-18",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (mostrencos-galeras-y-pueblos-cedulas-camara-palabras-01): «en la Villa de Yecla por las enemistades y bandos q(ue) se an conserbado de muchos años a esta parte entre Algunos de sus Vecinos» (img 530). Madrid, 18 de noviembre de 1670 (img 534).",
+   "before": "1670"
+  },
+  {
+   "about": "E-4cc75bfc0387",
+   "what": "title_es",
+   "after": "Cambian las penas de los bandos de Yecla por servicio en los presidios de África",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (mostrencos-galeras-y-pueblos-cedulas-camara-palabras-01): «en la Villa de Yecla por las enemistades y bandos q(ue) se an conserbado de muchos años a esta parte entre Algunos de sus Vecinos» (img 530). Madrid, 18 de noviembre de 1670 (img 534).",
+   "before": "Perdón general a las parcialidades de Cieza"
+  },
+  {
+   "about": "E-4cc75bfc0387",
+   "what": "description_es",
+   "after": "No es un perdón libre. Las penas se cambian por servir en los presidios de África, y no pueden volver a Yecla ni a veinte leguas. Antes leímos Cieza.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (mostrencos-galeras-y-pueblos-cedulas-camara-palabras-01): «en la Villa de Yecla por las enemistades y bandos q(ue) se an conserbado de muchos años a esta parte entre Algunos de sus Vecinos» (img 530). Madrid, 18 de noviembre de 1670 (img 534).",
+   "before": "Ya publicado."
+  },
+  {
+   "about": "C-413e70e86130",
+   "what": "description_es",
+   "after": "Parcialidades enfrentadas de Yecla",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (mostrencos-galeras-y-pueblos-cedulas-camara-palabras-01): «en la Villa de Yecla por las enemistades y bandos q(ue) se an conserbado de muchos años a esta parte entre Algunos de sus Vecinos» (img 530). Madrid, 18 de noviembre de 1670 (img 534).",
+   "before": "Parcialidades enfrentadas de Cieza"
+  },
+  {
+   "about": "H-f4b0a24256c3",
+   "what": "measures",
+   "after": "[{\"aspect\": \"population\", \"amount\": \"400 household\", \"origin\": \"stated\", \"words\": \"400 vezinos\"}]",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (mostrencos-galeras-y-pueblos-cedulas-camara-palabras-01): «400 vezinos» son casas, y no personas.",
+   "before": "[{\"aspect\": \"population\", \"amount\": \"400 person\", \"origin\": \"stated\", \"words\": \"400 vezinos\"}]"
+  },
+  {
+   "about": "P-c91c5c19a00a",
+   "what": "name",
+   "after": "Miguel de Biurra",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (navarra-idoate-gitanos-agotes-brujas-1558-1757-palabras-01): «Miguel de Biurra y Maria Perez de Hualde y Ezcurra, su mujer, vecinos de Lesaca, contra Juan de Zala, dueño de casa Abajarena en Lesaca, sobre injurias por llamar agote a su mujer» (Archivo de Navarra, F017/002543).",
+   "before": "Biurra"
+  },
+  {
+   "about": "P-c91c5c19a00a",
+   "what": "spellings",
+   "after": "Biurra",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (navarra-idoate-gitanos-agotes-brujas-1558-1757-palabras-01): «Miguel de Biurra y Maria Perez de Hualde y Ezcurra, su mujer, vecinos de Lesaca, contra Juan de Zala, dueño de casa Abajarena en Lesaca, sobre injurias por llamar agote a su mujer» (Archivo de Navarra, F017/002543)."
+  },
+  {
+   "about": "P-bde52db68df7",
+   "what": "name",
+   "after": "María Pérez de Hualde y Ezcurra",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (navarra-idoate-gitanos-agotes-brujas-1558-1757-palabras-01): «Miguel de Biurra y Maria Perez de Hualde y Ezcurra, su mujer, vecinos de Lesaca, contra Juan de Zala, dueño de casa Abajarena en Lesaca, sobre injurias por llamar agote a su mujer» (Archivo de Navarra, F017/002543).",
+   "before": "Hualde"
+  },
+  {
+   "about": "P-bde52db68df7",
+   "what": "spellings",
+   "after": "Hualde",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (navarra-idoate-gitanos-agotes-brujas-1558-1757-palabras-01): «Miguel de Biurra y Maria Perez de Hualde y Ezcurra, su mujer, vecinos de Lesaca, contra Juan de Zala, dueño de casa Abajarena en Lesaca, sobre injurias por llamar agote a su mujer» (Archivo de Navarra, F017/002543)."
+  },
+  {
+   "about": "P-ca617a5ee108",
+   "what": "name",
+   "after": "Juan de Zala",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (navarra-idoate-gitanos-agotes-brujas-1558-1757-palabras-01): «Miguel de Biurra y Maria Perez de Hualde y Ezcurra, su mujer, vecinos de Lesaca, contra Juan de Zala, dueño de casa Abajarena en Lesaca, sobre injurias por llamar agote a su mujer» (Archivo de Navarra, F017/002543).",
+   "before": "Zala"
+  },
+  {
+   "about": "P-ca617a5ee108",
+   "what": "spellings",
+   "after": "Zala",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (navarra-idoate-gitanos-agotes-brujas-1558-1757-palabras-01): «Miguel de Biurra y Maria Perez de Hualde y Ezcurra, su mujer, vecinos de Lesaca, contra Juan de Zala, dueño de casa Abajarena en Lesaca, sobre injurias por llamar agote a su mujer» (Archivo de Navarra, F017/002543)."
+  },
+  {
+   "about": "P-bde52db68df7",
+   "what": "sex",
+   "after": "female",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (navarra-idoate-gitanos-agotes-brujas-1558-1757-palabras-01): «Miguel de Biurra y Maria Perez de Hualde y Ezcurra, su mujer, vecinos de Lesaca, contra Juan de Zala, dueño de casa Abajarena en Lesaca, sobre injurias por llamar agote a su mujer» (Archivo de Navarra, F017/002543).",
+   "before": "male"
+  },
+  {
+   "about": "H-265b4e967ee8",
+   "what": "value",
+   "after": "marido y mujer; pleitean juntos porque a ella la llamaron agote",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (navarra-idoate-gitanos-agotes-brujas-1558-1757-palabras-01): «Miguel de Biurra y Maria Perez de Hualde y Ezcurra, su mujer, vecinos de Lesaca, contra Juan de Zala, dueño de casa Abajarena en Lesaca, sobre injurias por llamar agote a su mujer» (Archivo de Navarra, F017/002543).",
+   "before": "pleitean juntos porque los llamaron agotes"
+  },
+  {
+   "about": "H-ba5374ffbea6",
+   "what": "object",
+   "before": "biurra",
+   "after": "María Pérez de Hualde y Ezcurra",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (navarra-idoate-gitanos-agotes-brujas-1558-1757-palabras-01): «Miguel de Biurra y Maria Perez de Hualde y Ezcurra, su mujer, vecinos de Lesaca, contra Juan de Zala, dueño de casa Abajarena en Lesaca, sobre injurias por llamar agote a su mujer» (Archivo de Navarra, F017/002543)."
+  },
+  {
+   "about": "H-ba5374ffbea6",
+   "what": "note",
+   "after": "Llamó agote a María, según la demanda de su marido y de ella.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (navarra-idoate-gitanos-agotes-brujas-1558-1757-palabras-01): «Miguel de Biurra y Maria Perez de Hualde y Ezcurra, su mujer, vecinos de Lesaca, contra Juan de Zala, dueño de casa Abajarena en Lesaca, sobre injurias por llamar agote a su mujer» (Archivo de Navarra, F017/002543).",
+   "before": "Lo llamó agote, según la demanda."
+  },
+  {
+   "about": "P-c91c5c19a00a",
+   "what": "summary_es",
+   "after": "Vecino de Lesaca. En 1616 pleiteó con su mujer, María Pérez de Hualde y Ezcurra, contra Juan de Zala, que la había llamado agote a ella.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (navarra-idoate-gitanos-agotes-brujas-1558-1757-palabras-01): «Miguel de Biurra y Maria Perez de Hualde y Ezcurra, su mujer, vecinos de Lesaca, contra Juan de Zala, dueño de casa Abajarena en Lesaca, sobre injurias por llamar agote a su mujer» (Archivo de Navarra, F017/002543).",
+   "before": "Pleiteó en Lesaca en 1616 porque lo llamaron agote."
+  },
+  {
+   "about": "P-bde52db68df7",
+   "what": "summary_es",
+   "after": "Vecina de Lesaca. Juan de Zala la llamó agote, y en 1616 ella y su marido, Miguel de Biurra, pleitearon contra él. Alegaban que venía del palacio de Alsualdea, en Francia.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (navarra-idoate-gitanos-agotes-brujas-1558-1757-palabras-01): «Miguel de Biurra y Maria Perez de Hualde y Ezcurra, su mujer, vecinos de Lesaca, contra Juan de Zala, dueño de casa Abajarena en Lesaca, sobre injurias por llamar agote a su mujer» (Archivo de Navarra, F017/002543).",
+   "before": "Con Biurra pleiteó en Lesaka en 1616 por injuria de agote."
+  },
+  {
+   "about": "H-b9992c054a7f",
+   "what": "date",
+   "after": "1596-10-19",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (perdones-licencias-y-esclavos-cedulas-camara-palabras-01): la orden es de San Lorenzo, 19 de octubre de 1596 (img 749 y 751).",
+   "before": "1602~"
+  },
+  {
+   "about": "H-4616730d34b1",
+   "what": "date",
+   "after": "1596-10-19",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (perdones-licencias-y-esclavos-cedulas-camara-palabras-01): la orden es de San Lorenzo, 19 de octubre de 1596 (img 749 y 751).",
+   "before": "1602~"
+  },
+  {
+   "about": "H-4616730d34b1",
+   "what": "note",
+   "after": "El cambio por cueros está al margen, de un 7 de abril y un 20 o 30 de agosto de hacia 1603.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (perdones-licencias-y-esclavos-cedulas-camara-palabras-01): img 749."
+  },
+  {
+   "about": "H-b9992c054a7f",
+   "what": "value",
+   "after": "protomédico de las galeras de España",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (perdones-licencias-y-esclavos-cedulas-camara-palabras-01): «protomedico de n(uest)ras galeras de hespaña».",
+   "before": "doctor; sirvió en galeras"
+  },
+  {
+   "about": "P-e0f89ac481e7",
+   "what": "summary_es",
+   "after": "Médico que escribió sobre el amparo de los pobres. En 1596 recibe una licencia para sacar trigo a Portugal en pago de sus servicios, que se le cambia por cueros de Indias.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (perdones-licencias-y-esclavos-cedulas-camara-palabras-01): la orden es de San Lorenzo, 19 de octubre de 1596 (img 749 y 751).",
+   "before": "Médico que escribió sobre el amparo de los pobres. Hacia 1602 recibe una licencia para sacar trigo a Portugal en pago de sus servicios, que se le cambia por cueros de Indias."
+  },
+  {
+   "about": "E-a16f238982e5",
+   "what": "(ficha nueva)",
+   "after": "{\"title_es\": \"Edicto de Lerma: hurto de dos piezas de percal\", \"type\": \"PROSECUTION\", \"subtype\": \"requisitoria\", \"date\": \"1875-04-03\", \"reality\": \"established\", \"level\": \"background\", \"reason\": \"une a las personas citadas en el mismo documento\", \"description_es\": \"Gaceta de Madrid, 1875/101, p. 104. La causa es contra José Blanco y Blanco.\", \"source\": \"1875-101\", \"place\": \"Lerma\"}",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1852-1885-palabras-03): 1875/101, p. 104: el edicto de Lerma, del 3 de abril de 1875, lo llama «á prestar cierta declaracion en causa criminal que se sigue contra José Blanco y Blanco sobre hurto de dos piezas de percal»."
+  },
+  {
+   "about": "H-e7c2d0ff04ac",
+   "what": "object",
+   "before": "ev-1875-101",
+   "after": "Edicto de Lerma: hurto de dos piezas de percal",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1852-1885-palabras-03): 1875/101, p. 104: el edicto de Lerma, del 3 de abril de 1875, lo llama «á prestar cierta declaracion en causa criminal que se sigue contra José Blanco y Blanco sobre hurto de dos piezas de percal»."
+  },
+  {
+   "about": "H-e7c2d0ff04ac",
+   "what": "date",
+   "after": "1875-04-03",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1852-1885-palabras-03): 1875/101, p. 104: el edicto de Lerma, del 3 de abril de 1875, lo llama «á prestar cierta declaracion en causa criminal que se sigue contra José Blanco y Blanco sobre hurto de dos piezas de percal».",
+   "before": "1875-04-11"
+  },
+  {
+   "about": "H-e7c2d0ff04ac",
+   "what": "value",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1852-1885-palabras-03): 1875/101, p. 104: el edicto de Lerma, del 3 de abril de 1875, lo llama «á prestar cierta declaracion en causa criminal que se sigue contra José Blanco y Blanco sobre hurto de dos piezas de percal».",
+   "before": "accused"
+  },
+  {
+   "about": "H-e7c2d0ff04ac",
+   "what": "offences",
+   "before": "[{\"code\": \"other\", \"derived\": true, \"our_words\": \"[véase 1875/101]\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1852-1885-palabras-03): 1875/101, p. 104: el edicto de Lerma, del 3 de abril de 1875, lo llama «á prestar cierta declaracion en causa criminal que se sigue contra José Blanco y Blanco sobre hurto de dos piezas de percal»."
+  },
+  {
+   "about": "H-e7c2d0ff04ac",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1852-1885-palabras-03): 1875/101, p. 104: el edicto de Lerma, del 3 de abril de 1875, lo llama «á prestar cierta declaracion en causa criminal que se sigue contra José Blanco y Blanco sobre hurto de dos piezas de percal».",
+   "before": "charged"
+  },
+  {
+   "about": "H-e7c2d0ff04ac",
+   "what": "note",
+   "after": "El aviso no dice que estén acusados: los llama a declarar.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1852-1885-palabras-03): 1875/101, p. 104: el edicto de Lerma, del 3 de abril de 1875, lo llama «á prestar cierta declaracion en causa criminal que se sigue contra José Blanco y Blanco sobre hurto de dos piezas de percal»."
+  },
+  {
+   "about": "P-f75da53a6e29",
+   "what": "name",
+   "after": "Marcelino Baquero",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1852-1885-palabras-03): 1875/101, p. 103, imprime dos veces «Marcelino Baquero».",
+   "before": "Marcelino Raquero"
+  },
+  {
+   "about": "P-f75da53a6e29",
+   "what": "spellings",
+   "after": "Marcelino Raquero",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1852-1885-palabras-03): 1875/101, p. 103, imprime dos veces «Marcelino Baquero»."
+  },
+  {
+   "about": "P-f75da53a6e29",
+   "what": "summary_es",
+   "after": "Marcelino Baquero, quinquillero. Notificación sobre un indulto; ofendido o parte (no dicho). Daimiel, 1875-04-11.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1852-1885-palabras-03): 1875/101, p. 103, imprime dos veces «Marcelino Baquero».",
+   "before": "Marcelino Raquero, quinquillero. Notificación sobre un indulto; ofendido o parte (no dicho). Daimiel, 1875-04-11."
+  },
+  {
+   "about": "E-74e843f0ef64",
+   "what": "(ficha nueva)",
+   "after": "{\"title_es\": \"Edicto de Plasencia: hurto de una jaca\", \"type\": \"PROSECUTION\", \"subtype\": \"requisitoria\", \"date\": \"1875-09-10\", \"reality\": \"established\", \"level\": \"background\", \"reason\": \"une a las personas citadas en el mismo documento\", \"description_es\": \"Gaceta de Madrid, 1875/269, p. 869. La jaca era de Marcelino Chamorro, vecino de la Oliva.\", \"source\": \"1875-269\", \"place\": \"Plasencia\"}",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1852-1885-palabras-03): 1875/269, p. 869: el edicto de Plasencia, del 10 de septiembre de 1875, lo llama a declarar «por hurto de una jaca de Marcelino Chamorro, vecino de la Oliva»."
+  },
+  {
+   "about": "H-dc435cc000eb",
+   "what": "object",
+   "before": "ev-1875-269",
+   "after": "Edicto de Plasencia: hurto de una jaca",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1852-1885-palabras-03): 1875/269, p. 869: el edicto de Plasencia, del 10 de septiembre de 1875, lo llama a declarar «por hurto de una jaca de Marcelino Chamorro, vecino de la Oliva»."
+  },
+  {
+   "about": "H-dc435cc000eb",
+   "what": "date",
+   "after": "1875-09-10",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1852-1885-palabras-03): 1875/269, p. 869: el edicto de Plasencia, del 10 de septiembre de 1875, lo llama a declarar «por hurto de una jaca de Marcelino Chamorro, vecino de la Oliva».",
+   "before": "1875-09-26"
+  },
+  {
+   "about": "H-2dc1c649281d",
+   "what": "value",
+   "after": "mentioned",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1852-1885-palabras-03): 1874/108, p. 155, lo nombra solo como amo de Félix Domínguez.",
+   "before": "witness"
+  },
+  {
+   "about": "H-91b082e07ded",
+   "what": "value",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1852-1885-palabras-03): 1878/134, p. 421, lo llama «á prestar declaracion», porque había vendido un reloj de oro en el Café de Zaragoza.",
+   "before": "accused"
+  },
+  {
+   "about": "H-91b082e07ded",
+   "what": "offences",
+   "before": "[{\"code\": \"other\", \"derived\": true, \"our_words\": \"venta de un reloj de oro\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1852-1885-palabras-03): 1878/134, p. 421, lo llama «á prestar declaracion», porque había vendido un reloj de oro en el Café de Zaragoza."
+  },
+  {
+   "about": "H-91b082e07ded",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1852-1885-palabras-03): 1878/134, p. 421, lo llama «á prestar declaracion», porque había vendido un reloj de oro en el Café de Zaragoza.",
+   "before": "charged"
+  },
+  {
+   "about": "H-91b082e07ded",
+   "what": "note",
+   "after": "El aviso no dice que estén acusados: los llama a declarar.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1852-1885-palabras-03): 1878/134, p. 421, lo llama «á prestar declaracion», porque había vendido un reloj de oro en el Café de Zaragoza."
+  },
+  {
+   "about": "H-db4dc3bc2ad0",
+   "what": "predicate",
+   "after": "resides_in",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1852-1885-palabras-03): 1870/109, p. 3: «al criado de Pedro San Julian, quinquillero, residente hace algun tiempo en el pueblo de Sisamon».",
+   "before": "vecino_of"
+  },
+  {
+   "about": "H-db4dc3bc2ad0",
+   "what": "note",
+   "after": "La frase puede hablar del amo, Pedro San Julián.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1852-1885-palabras-03): 1870/109, p. 3."
+  },
+  {
+   "about": "H-00849b919a85",
+   "what": "value",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1887-1908-palabras-03): 1906/167, p. 1089: «á prestar declaración en la indicada causa».",
+   "before": "accused"
+  },
+  {
+   "about": "H-00849b919a85",
+   "what": "offences",
+   "before": "[{\"code\": \"theft\", \"derived\": true, \"our_words\": \"hurto de una yegua\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1887-1908-palabras-03): 1906/167, p. 1089: «á prestar declaración en la indicada causa»."
+  },
+  {
+   "about": "H-00849b919a85",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1887-1908-palabras-03): 1906/167, p. 1089: «á prestar declaración en la indicada causa».",
+   "before": "charged"
+  },
+  {
+   "about": "H-00849b919a85",
+   "what": "note",
+   "after": "El aviso no dice que estén acusados: los llama a declarar.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1887-1908-palabras-03): 1906/167, p. 1089: «á prestar declaración en la indicada causa»."
+  },
+  {
+   "about": "H-0876db516930",
+   "what": "value",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1887-1908-palabras-03): 1887/296, p. 257: «á declarar en el sumario», con orden de buscarlos y retenerlos.",
+   "before": "accused"
+  },
+  {
+   "about": "H-0876db516930",
+   "what": "offences",
+   "before": "[{\"code\": \"other\", \"derived\": true, \"our_words\": \"cuatro mulas desaparecidas en Valle Llano; pasaron el Tajo por la barca del Acebuche\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1887-1908-palabras-03): 1887/296, p. 257: «á declarar en el sumario», con orden de buscarlos y retenerlos."
+  },
+  {
+   "about": "H-0876db516930",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1887-1908-palabras-03): 1887/296, p. 257: «á declarar en el sumario», con orden de buscarlos y retenerlos.",
+   "before": "charged"
+  },
+  {
+   "about": "H-0876db516930",
+   "what": "note",
+   "after": "El aviso no dice que estén acusados: los llama a declarar.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1887-1908-palabras-03): 1887/296, p. 257: «á declarar en el sumario», con orden de buscarlos y retenerlos."
+  },
+  {
+   "about": "H-c5f334e1d81e",
+   "what": "value",
+   "after": "summoned",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1887-1908-palabras-03): 1899/010, p. 100: «á prestar declaración», porque habían estado al anochecer en la casa de pobres de Nieva.",
+   "before": "accused"
+  },
+  {
+   "about": "H-c5f334e1d81e",
+   "what": "offences",
+   "before": "[{\"code\": \"wounding\", \"derived\": true, \"our_words\": \"lesiones\"}]",
+   "after": "(quitado)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1887-1908-palabras-03): 1899/010, p. 100: «á prestar declaración», porque habían estado al anochecer en la casa de pobres de Nieva."
+  },
+  {
+   "about": "H-c5f334e1d81e",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1887-1908-palabras-03): 1899/010, p. 100: «á prestar declaración», porque habían estado al anochecer en la casa de pobres de Nieva.",
+   "before": "charged"
+  },
+  {
+   "about": "H-c5f334e1d81e",
+   "what": "note",
+   "after": "El aviso no dice que estén acusados: los llama a declarar.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1887-1908-palabras-03): 1899/010, p. 100: «á prestar declaración», porque habían estado al anochecer en la casa de pobres de Nieva."
+  },
+  {
+   "about": "H-73e01d59cbaf",
+   "what": "predicate",
+   "after": "partner_of",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1887-1908-palabras-03): 1897/087, p. 1287: «amante de aquél».",
+   "before": "spouse_of"
+  },
+  {
+   "about": "H-f8ab640166da",
+   "what": "predicate",
+   "after": "partner_of",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1887-1908-palabras-03): 1902/012, p. 175: «viviendo en compañía de una mujer llamada María».",
+   "before": "spouse_of"
+  },
+  {
+   "about": "E-aefdefe1c0b5",
+   "what": "(ficha nueva)",
+   "after": "{\"title_es\": \"Edicto de Tarancón: hurto de tres burros\", \"type\": \"PROSECUTION\", \"subtype\": \"requisitoria\", \"date\": \"1901-06-04\", \"reality\": \"established\", \"level\": \"background\", \"reason\": \"une a las personas citadas en el mismo documento\", \"description_es\": \"Gaceta de Madrid, 1901/172, p. 1160. Los burros eran de Eusebio Fernández Jiménez, de Villamayor de Santiago.\", \"source\": \"1901-172\", \"place\": \"Tarancón\"}",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1887-1908-palabras-03): 1901/172, p. 1160: es del edicto de Tarancón, del 4 de junio de 1901, por el robo de tres burros de Eusebio Fernández Jiménez, de Villamayor de Santiago."
+  },
+  {
+   "about": "H-0454f8f8e31c",
+   "what": "object",
+   "before": "ev-1901-172",
+   "after": "Edicto de Tarancón: hurto de tres burros",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1887-1908-palabras-03): 1901/172, p. 1160: es del edicto de Tarancón, del 4 de junio de 1901, por el robo de tres burros de Eusebio Fernández Jiménez, de Villamayor de Santiago."
+  },
+  {
+   "about": "H-0454f8f8e31c",
+   "what": "date",
+   "after": "1901-06-04",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1887-1908-palabras-03): 1901/172, p. 1160: es del edicto de Tarancón, del 4 de junio de 1901, por el robo de tres burros de Eusebio Fernández Jiménez, de Villamayor de Santiago.",
+   "before": "1901-06-21"
+  },
+  {
+   "about": "H-b9616c8974c7",
+   "what": "value",
+   "after": "40-44",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1887-1908-palabras-03): 1902/012, p. 175: «Como de cuarenta á cuarenta y cuarenta y cuatro años».",
+   "before": "40"
+  },
+  {
+   "about": "H-9b340f382ee9",
+   "what": "value",
+   "after": "mentioned",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1887-1908-palabras-03): 1904/059, p. 845, la nombra solo como la mujer que iba con Juan Martínez Vázquez.",
+   "before": "accused"
+  },
+  {
+   "about": "H-9b340f382ee9",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1887-1908-palabras-03): 1904/059, p. 845, la nombra solo como la mujer que iba con Juan Martínez Vázquez.",
+   "before": "charged"
+  },
+  {
+   "about": "H-0b733e715daf",
+   "what": "note",
+   "after": "El aviso imprime «Ponadina». La forma que damos es lectura nuestra.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1887-1908-palabras-03): 1906/156, p. 918: «natural de Ponadina»."
+  },
+  {
+   "about": "H-893b86623f9f",
+   "what": "note",
+   "after": "El aviso imprime «Ponadina». La forma que damos es lectura nuestra.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1887-1908-palabras-03): 1906/156, p. 918: «natural de Ponadina»."
+  },
+  {
+   "about": "E-bbdc41485b11",
+   "what": "(ficha nueva)",
+   "after": "{\"title_es\": \"Edicto de Ledesma: robo de caballerías\", \"type\": \"PROSECUTION\", \"subtype\": \"requisitoria\", \"date\": \"1907-03-14\", \"reality\": \"established\", \"level\": \"background\", \"reason\": \"une a las personas citadas en el mismo documento\", \"description_es\": \"Gaceta de Madrid, 1907/115, p. 345. Las caballerías eran de Venancio Garzón Vega y Salvador Martín García, de Pelarrodríguez.\", \"source\": \"1907-115\", \"place\": \"Ledesma\"}",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1887-1908-palabras-03): 1907/115, p. 345: el edicto de Ledesma, del 14 de marzo de 1907, los llama «á ser oídos como denunciados» por robo de caballerías."
+  },
+  {
+   "about": "H-8b931c5404a1",
+   "what": "object",
+   "before": "ev-1907-115",
+   "after": "Edicto de Ledesma: robo de caballerías",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1887-1908-palabras-03): 1907/115, p. 345: el edicto de Ledesma, del 14 de marzo de 1907, los llama «á ser oídos como denunciados» por robo de caballerías."
+  },
+  {
+   "about": "H-8b931c5404a1",
+   "what": "date",
+   "after": "1907-03-14",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1887-1908-palabras-03): 1907/115, p. 345: el edicto de Ledesma, del 14 de marzo de 1907, los llama «á ser oídos como denunciados» por robo de caballerías.",
+   "before": "1907-04-25"
+  },
+  {
+   "about": "H-8d28cb2b1454",
+   "what": "value",
+   "after": "quincallera",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1887-1908-palabras-03): 1887/228, p. 497: «Fernanda N., de naturaleza, vecindad y paradero desconocidos, de oficio quincallera».",
+   "before": "quincallera ambulante"
+  },
+  {
+   "about": "P-9edddc9e889e",
+   "what": "summary_es",
+   "after": "Fernanda Mereján, quincallera. Citada. Almadén, 1887-08-16.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (quinquilleros-gaceta-1887-1908-palabras-03): 1887/228, p. 497: «Fernanda N., de naturaleza, vecindad y paradero desconocidos, de oficio quincallera».",
+   "before": "Fernanda Mereján, quincallera ambulante. Citada. Almadén, 1887-08-16."
+  },
+  {
+   "about": "H-411de1c26b5a",
+   "what": "value",
+   "after": "affected",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (rgs-peste-1506-1516-palabras-01): la petición es «por parte del conçejo alldes omes buenos del lugar de Garçias» (img 1).",
+   "before": "petitioner"
+  },
+  {
+   "about": "H-411de1c26b5a",
+   "what": "note",
+   "after": "La petición es del concejo, los que se quedaron.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (rgs-peste-1506-1516-palabras-01): la petición es «por parte del conçejo alldes omes buenos del lugar de Garçias» (img 1)."
+  },
+  {
+   "about": "P-d8e434cf3b8e",
+   "what": "name",
+   "after": "Juan Jerónimo Cedrián",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (vagabundos-ejecutorias-penas-palabras-01): «juan geronimo cedrian veçino del lugar de tarazona» (img 3, 20, 21, 25 y 26). Soria es la ciudad del pleito.",
+   "before": "Cedrián Soria"
+  },
+  {
+   "about": "P-d8e434cf3b8e",
+   "what": "spellings",
+   "after": "Cedrián Soria",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (vagabundos-ejecutorias-penas-palabras-01): «juan geronimo cedrian veçino del lugar de tarazona» (img 3, 20, 21, 25 y 26). Soria es la ciudad del pleito."
+  },
+  {
+   "about": "P-d8e434cf3b8e",
+   "what": "summary_es",
+   "after": "Vecino de Tarazona, condenado en una ejecutoria de 1591. El informe lo lista entre las pistas sobre vagabundos.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (vagabundos-ejecutorias-penas-palabras-01): «juan geronimo cedrian veçino del lugar de tarazona» (img 3, 20, 21, 25 y 26). Soria es la ciudad del pleito.",
+   "before": "Condenado en una ejecutoria de 1591. El informe lo lista entre las pistas sobre vagabundos."
+  },
+  {
+   "about": "P-9aca85e7f10f",
+   "what": "spellings",
+   "after": "Juan Santos",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (vagabundos-ejecutorias-penas-palabras-01): las sentencias escriben siempre «Juan santos» (img 3, 4, 7 y 8). La ficha y el encabezado dicen Sánchez."
+  },
+  {
+   "about": "P-9aca85e7f10f",
+   "what": "note",
+   "after": "El informe no copia la caja ni si se le llama vagabundo. Las sentencias lo llaman Juan Santos. El apellido Sánchez es de la ficha.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (vagabundos-ejecutorias-penas-palabras-01): las sentencias escriben siempre «Juan santos» (img 3, 4, 7 y 8). La ficha y el encabezado dicen Sánchez.",
+   "before": "El informe no copia la caja ni si se le llama vagabundo."
+  },
+  {
+   "about": "H-15f385f3491c",
+   "what": "stance",
+   "after": "doubts",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (vaqueiros-chancilleria-pleitos-palabras-01): «e a vos fernando menendez de posada e a vos gonçalo de [¿vegeli?] vezino de la çiudad de oviedo» (img 27)."
+  },
+  {
+   "about": "H-15f385f3491c",
+   "what": "note",
+   "after": "«Vezino» va en singular detrás de Gonzalo, y puede decirse solo de él.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (vaqueiros-chancilleria-pleitos-palabras-01): «e a vos fernando menendez de posada e a vos gonçalo de [¿vegeli?] vezino de la çiudad de oviedo» (img 27)."
+  }
+ ]
+}
