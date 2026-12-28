@@ -1,0 +1,919 @@
+{
+ "schema": 3,
+ "batch": "vaqueiros-cantares-01",
+ "study": "vaqueiros",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "vaqueiros-cantares-01/report.md"
+ ],
+ "notes": "Personas, dictado y actuaciones. Los cantares van en works.json, en la misma carpeta. Quien los dicta, quien los escribe y la fecha van en el suceso dict.",
+ "sources": {
+  "och": {
+   "title": "Cantares vaqueiros recoyíos por Antón Ochoa (1929), ed. J. A. Fernández García, transcripción de J. Suárez López (Xixón, Muséu del Pueblu d’Asturies, 2014)",
+   "type": "book",
+   "date": "2014",
+   "method": "study",
+   "reuse": "unknown",
+   "url": "https://obesia.com/descargas/cantaresv-ast.pdf",
+   "note": "Leída entera. El enlace es de la web de un particular. De las cinco páginas a máquina de 1929 solo se ha visto una, en la foto de la p. 13. De cada cantar se copia solo el primer verso, o un trozo que se comenta, porque la edición puede tener derechos hasta 2039. La edición cambia acentos, mayúsculas y puntuación."
+  },
+  "cat": {
+   "title": "M. Cátedra Tomás, Bendito y maldito. Categorías de clasificación en el universo vaqueiro (Los Cuadernos del Norte, 35, 1985)",
+   "type": "article",
+   "date": "1985",
+   "method": "study",
+   "reuse": "link_only",
+   "url": "https://produccioncientifica.ucm.es/documentos/619ca705a08dbd1b8fa03eee",
+   "note": "El enlace abre la ficha, no el texto. Se leyó entero en un PDF."
+  },
+  "lor": {
+   "title": "R. Lorenzo, Rogelia Gayo Gayo «La Vaqueira». La primer folclorista vaqueira (Cultures, 23)",
+   "type": "article",
+   "method": "study",
+   "reuse": "link_only",
+   "url": "https://cultures.alladixital.org/pdf/16741194144.2%20Rogelia%20Gayo%20Gayo%20La%20Vaqueira.%20La%20primer%20folclorista%20vaqueira%20-%20Rafa%20Lorenzo.pdf",
+   "note": "Visto solo con una herramienta que lo resume. Falta abrir la página y comprobar cada dato."
+  }
+ },
+ "persons": {
+  "ochoa": {
+   "name": "Antón Ochoa Suárez del Otero",
+   "spellings": [
+    "Antonio Ochoa"
+   ],
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Abogado de Luarca. Administraba los bienes del marqués de Ferrera en Valdés. En 1929 escribió a máquina 51 cantares y recitados que le dictó Rogelia Gayo."
+  },
+  "nido": {
+   "name": "Honorio Martínez Nido",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Vaqueiro de Inverniego, en Valdés. Emigró a Puerto Rico en 1897. En 1949 volvió de visita, conoció a Rogelia Gayo y se llevó una copia de sus cantares.",
+   "life_story_es": "Honorio Martínez Nido nació en 1884. Era vaqueiro, de Inverniego, en Valdés. En 1897 emigró a Puerto Rico. En 1949, en uno de sus viajes a España, conoció a Rogelia Gayo. Ella le dio unas cuartillas con cantares y él se las llevó a América. Creía que los había compuesto ella. Lo contó en 1960 en el periódico Eco de Luarca. Murió en 1974."
+  },
+  "balb": {
+   "name": "Balbina Gayo",
+   "spellings": [
+    "Balbina García Gayo"
+   ],
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Tocaba la pandereta con Rogelia Gayo y la grabaron en 1952. Un libro dice que era su hija y otro autor, que era su nuera.",
+   "not_to_confuse_with": "Balbina Barrero Gancedo, que tocó en Oviedo en 1909"
+  },
+  "carm": {
+   "name": "Carmen Ardura",
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "De la braña de Busindre, en Valdés. Cantaba y tocaba las castañuelas y la sartén. La grabaron en 1952 con Rogelia Gayo."
+  },
+  "beni": {
+   "name": "Benigno Berdasco Gayo",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Hijo de Rogelia Gayo. Cantó para Alan Lomax en 1952."
+  },
+  "ramon": {
+   "name": "Ramón Berdasco Antón",
+   "sex": "male",
+   "level": "connected",
+   "aliases": [
+    "el Penu Vieyu"
+   ],
+   "summary_es": "De Aristébano. Marido de Rogelia Gayo."
+  },
+  "cele": {
+   "name": "Celestino",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Hijo de Rogelia Gayo.",
+   "note": "La fuente que vimos solo da el nombre de pila."
+  },
+  "jose": {
+   "name": "José",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Hijo de Rogelia Gayo.",
+   "note": "La fuente que vimos solo da el nombre de pila."
+  },
+  "torres": {
+   "name": "Manuel de Torres",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "En 1789 escribió a Jovellanos sobre los vaqueiros y le copió una de sus coplas, la más antigua que se conoce."
+  },
+  "nina": {
+   "descriptor": "[niña vaqueira que murió por una mordedura de culebra en 1873]",
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Murió en 1873 por una mordedura de culebra, según el libro de difuntos de su parroquia. La autora que lo cuenta no da el nombre ni el lugar."
+  }
+ },
+ "events": {
+  "dict": {
+   "title_es": "Rogelia Gayo dicta 51 cantares y recitados de los vaqueiros a un abogado de Luarca",
+   "type": "EVERYDAY",
+   "date": "1929",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "description_es": "Son 48 cantares y tres recitados, en cinco páginas a máquina. Los escribió Antón Ochoa, que administraba los bienes del marqués de Ferrera en Valdés. No consta dónde se hizo. Una copia apareció entre los papeles de su sobrino y se publicó en 2014.",
+   "source": "och",
+   "page": "p. 4",
+   "speaker": "scholar",
+   "quote": "dictaos por Rogelia Gayo a Antón Ochoa"
+  },
+  "m06": {
+   "title_es": "Los vaqueiros de alzada bailan en Madrid en las fiestas por la boda del rey",
+   "type": "EVERYDAY",
+   "date": "1906",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "description_es": "Fue la primera actuación del grupo Vaqueiros d’Alzada, que Rogelia Gayo fundó ese año. Las fiestas eran por la boda de Alfonso XIII con Victoria Eugenia de Battenberg.",
+   "source": "och",
+   "page": "p. 4",
+   "speaker": "scholar",
+   "quote": "En 1906 fundó’l grupu Vaqueiros d’Alzada"
+  },
+  "g25": {
+   "title_es": "Los vaqueiros bailan para el príncipe de Asturias",
+   "type": "EVERYDAY",
+   "date": "1925",
+   "places": [
+    {
+     "place": "Gijón (Asturias)",
+     "confidence": 55,
+     "reason": "Lo dice el pie de una foto en la edición de 2014"
+    },
+    {
+     "place": "Luarca (Asturias)",
+     "confidence": 45,
+     "reason": "Lo dice un artículo sobre Rogelia Gayo, que da el mes de agosto. Pudieron ser dos actuaciones"
+    }
+   ],
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "description_es": "Bailó el grupo de Rogelia Gayo durante la visita de Alfonso de Borbón. Una fuente dice Gijón y otra, Luarca.",
+   "source": "och",
+   "page": "cubierta",
+   "speaker": "scholar",
+   "quote": "el grupu Vaqueiros d’Alzada durante la so actuación en Xixón por mor de la visita de don Alfonso de Borbón en 1925"
+  },
+  "lom": {
+   "title_es": "Alan Lomax graba a cinco cantores y músicos vaqueiros",
+   "type": "EVERYDAY",
+   "date": "1952-11",
+   "place": "Modreiros (Valdés, Asturias)",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "description_es": "Grabó diecinueve melodías. Cantaron Rogelia Gayo, Carmen Ardura y Benigno Berdasco, y tocaron Balbina Gayo y Julia Segurola. Lomax anotó que estaban entre las mejores de su colección. Otro autor dice que visitó a Rogelia en el asilo de Luarca.",
+   "source": "och",
+   "page": "pp. 6-7",
+   "speaker": "scholar",
+   "quote": "interpretaos por Rogelia Gayo (voz), Balbina Gayo (pandereta), Carmen Ardura (voz y castañueles), Julia Segurola del Valle (payel.la) y Benigno Berdasco Gayo (voz)"
+  },
+  "tor": {
+   "title_es": "Manuel de Torres copia a Jovellanos una copla de los vaqueiros",
+   "type": "EVERYDAY",
+   "date": "1789-05-10",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "established",
+   "level": "main",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "places_affected": [
+    {
+     "place": "Principado de Asturias",
+     "confidence": 80,
+     "reason": "La copla y la carta tratan de los vaqueiros de Asturias"
+    }
+   ],
+   "description_es": "Contesta a la carta de Jovellanos sobre los vaqueiros. La copla presume de lo antiguos que son los Feitos y los Garridos. Es la más vieja que se conoce.",
+   "source": "och",
+   "page": "pp. 5-6",
+   "speaker": "scholar",
+   "quote": "Antes que Dios fuera Dios"
+  }
+ },
+ "claims": [
+  {
+   "subject": "P-f37b51532485",
+   "predicate": "takes_part_in",
+   "source": "och",
+   "page": "p. 4",
+   "object": "dict",
+   "value": "author",
+   "speaker": "scholar",
+   "quote": "dictaos por Rogelia Gayo a Antón Ochoa"
+  },
+  {
+   "subject": "ochoa",
+   "predicate": "takes_part_in",
+   "source": "och",
+   "page": "p. 4",
+   "object": "dict",
+   "value": "clerk",
+   "speaker": "scholar",
+   "quote": "dictaos por Rogelia Gayo a Antón Ochoa"
+  },
+  {
+   "subject": "P-f37b51532485",
+   "predicate": "takes_part_in",
+   "source": "och",
+   "page": "p. 4",
+   "object": "m06",
+   "value": "author",
+   "speaker": "scholar",
+   "quote": "En 1906 fundó’l grupu Vaqueiros d’Alzada"
+  },
+  {
+   "subject": "P-f37b51532485",
+   "predicate": "takes_part_in",
+   "source": "och",
+   "page": "cubierta",
+   "object": "g25",
+   "value": "author",
+   "speaker": "scholar",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 85,
+   "arguments": [
+    "+ La foto de la cubierta es de su grupo, y la edición dice que actuó ante el príncipe",
+    "- El pie de la foto no la nombra"
+   ]
+  },
+  {
+   "subject": "P-f37b51532485",
+   "predicate": "takes_part_in",
+   "source": "och",
+   "page": "p. 7",
+   "object": "lom",
+   "value": "author",
+   "speaker": "scholar",
+   "quote": "interpretaos por Rogelia Gayo (voz), Balbina Gayo (pandereta), Carmen Ardura (voz y castañueles), Julia Segurola del Valle (payel.la) y Benigno Berdasco Gayo (voz)"
+  },
+  {
+   "subject": "balb",
+   "predicate": "takes_part_in",
+   "source": "och",
+   "page": "p. 7",
+   "object": "lom",
+   "value": "author",
+   "speaker": "scholar",
+   "quote": "interpretaos por Rogelia Gayo (voz), Balbina Gayo (pandereta), Carmen Ardura (voz y castañueles), Julia Segurola del Valle (payel.la) y Benigno Berdasco Gayo (voz)"
+  },
+  {
+   "subject": "carm",
+   "predicate": "takes_part_in",
+   "source": "och",
+   "page": "p. 7",
+   "object": "lom",
+   "value": "author",
+   "speaker": "scholar",
+   "quote": "interpretaos por Rogelia Gayo (voz), Balbina Gayo (pandereta), Carmen Ardura (voz y castañueles), Julia Segurola del Valle (payel.la) y Benigno Berdasco Gayo (voz)"
+  },
+  {
+   "subject": "P-30a61d097c23",
+   "predicate": "takes_part_in",
+   "source": "och",
+   "page": "p. 7",
+   "object": "lom",
+   "value": "author",
+   "speaker": "scholar",
+   "quote": "interpretaos por Rogelia Gayo (voz), Balbina Gayo (pandereta), Carmen Ardura (voz y castañueles), Julia Segurola del Valle (payel.la) y Benigno Berdasco Gayo (voz)"
+  },
+  {
+   "subject": "beni",
+   "predicate": "takes_part_in",
+   "source": "och",
+   "page": "p. 7",
+   "object": "lom",
+   "value": "author",
+   "speaker": "scholar",
+   "quote": "interpretaos por Rogelia Gayo (voz), Balbina Gayo (pandereta), Carmen Ardura (voz y castañueles), Julia Segurola del Valle (payel.la) y Benigno Berdasco Gayo (voz)"
+  },
+  {
+   "subject": "torres",
+   "predicate": "takes_part_in",
+   "source": "och",
+   "page": "p. 5",
+   "object": "tor",
+   "value": "author",
+   "speaker": "scholar",
+   "quote": "Antes que Dios fuera Dios"
+  },
+  {
+   "subject": "P-740ace3bed7e",
+   "predicate": "takes_part_in",
+   "source": "och",
+   "page": "p. 5",
+   "object": "tor",
+   "value": "mentioned",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "E-d9742fa9f336",
+   "predicate": "occurred_at",
+   "source": "och",
+   "page": "p. 4",
+   "value": "happened",
+   "place": "Gijón (Asturias)",
+   "speaker": "scholar",
+   "status": "disputed",
+   "reason": "La edición de 2014 dice Gijón. Dos textos de la época, de 1909 y de 1925, dicen Oviedo, y nos parecen más seguros."
+  },
+  {
+   "subject": "E-d9742fa9f336",
+   "predicate": "occurred_on",
+   "source": "lor",
+   "page": "p. 125",
+   "date": "1909-09-25",
+   "speaker": "scholar",
+   "status": "disputed",
+   "reason": "Este artículo dice el 25 de septiembre y cita El Principado de ese día. Otro texto de 1925 dice el 26.",
+   "note": "No transcription: el artículo solo se pudo ver con una herramienta que lo resume. Hay que comprobarlo en la página."
+  },
+  {
+   "subject": "P-f37b51532485",
+   "predicate": "birth",
+   "source": "och",
+   "page": "p. 4",
+   "date": "1864",
+   "place": "Aristébano (Valdés, Asturias)",
+   "speaker": "scholar",
+   "status": "disputed",
+   "reason": "Otro autor cita la partida de bautismo, que da otra fecha y otro pueblo.",
+   "quote": "Rogelia Gayo (Aristébanu, Valdés, 1864 - L.luarca, 1959)"
+  },
+  {
+   "subject": "P-f37b51532485",
+   "predicate": "birth",
+   "source": "lor",
+   "page": "p. 124",
+   "key": "bau",
+   "date": "1866-06-27",
+   "place": "Caborno (Valdés, Asturias)",
+   "speaker": "scholar",
+   "status": "disputed",
+   "reason": "La edición de 2014 dice 1864 y Aristébano. Este dato viene de la partida de bautismo, que no hemos visto.",
+   "note": "No transcription: el artículo solo se pudo ver con una herramienta que lo resume. Hay que comprobarlo en la página."
+  },
+  {
+   "subject": "P-f37b51532485",
+   "predicate": "death",
+   "source": "och",
+   "page": "p. 4",
+   "date": "1959",
+   "place": "Luarca (Asturias)",
+   "speaker": "scholar",
+   "quote": "Rogelia Gayo (Aristébanu, Valdés, 1864 - L.luarca, 1959)"
+  },
+  {
+   "subject": "P-f37b51532485",
+   "predicate": "death",
+   "source": "lor",
+   "page": "p. 130",
+   "date": "1959-01-17",
+   "speaker": "scholar",
+   "note": "No transcription: el artículo solo se pudo ver con una herramienta que lo resume. Hay que comprobarlo en la página."
+  },
+  {
+   "subject": "P-f37b51532485",
+   "predicate": "occupation",
+   "source": "och",
+   "page": "p. 5",
+   "value": "Dirige un grupo de baile de vaqueiros y recoge cantares, chistes e historias",
+   "term_unconfirmed": "divulgadora del folclor vaqueiro",
+   "date": "1906..1952",
+   "date_kind": "within",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "ramon",
+   "predicate": "resides_in",
+   "source": "lor",
+   "page": "p. 124",
+   "value": "Aristébano (Valdés, Asturias)",
+   "speaker": "scholar",
+   "note": "No transcription: el artículo solo se pudo ver con una herramienta que lo resume. Hay que comprobarlo en la página."
+  },
+  {
+   "subject": "P-f37b51532485",
+   "predicate": "spouse_of",
+   "source": "lor",
+   "page": "p. 124",
+   "object": "ramon",
+   "speaker": "scholar",
+   "note": "No transcription: el artículo solo se pudo ver con una herramienta que lo resume. Hay que comprobarlo en la página."
+  },
+  {
+   "subject": "P-f37b51532485",
+   "predicate": "mother_of",
+   "source": "lor",
+   "page": "p. 124",
+   "object": "cele",
+   "speaker": "scholar",
+   "note": "No transcription: el artículo solo se pudo ver con una herramienta que lo resume. Hay que comprobarlo en la página."
+  },
+  {
+   "subject": "cele",
+   "predicate": "birth",
+   "source": "lor",
+   "page": "p. 124",
+   "date": "1891",
+   "speaker": "scholar",
+   "note": "No transcription: el artículo solo se pudo ver con una herramienta que lo resume. Hay que comprobarlo en la página."
+  },
+  {
+   "subject": "P-f37b51532485",
+   "predicate": "mother_of",
+   "source": "lor",
+   "page": "p. 124",
+   "object": "jose",
+   "speaker": "scholar",
+   "note": "No transcription: el artículo solo se pudo ver con una herramienta que lo resume. Hay que comprobarlo en la página."
+  },
+  {
+   "subject": "jose",
+   "predicate": "birth",
+   "source": "lor",
+   "page": "p. 124",
+   "date": "1895",
+   "speaker": "scholar",
+   "note": "No transcription: el artículo solo se pudo ver con una herramienta que lo resume. Hay que comprobarlo en la página."
+  },
+  {
+   "subject": "P-f37b51532485",
+   "predicate": "mother_of",
+   "source": "lor",
+   "page": "p. 124",
+   "object": "beni",
+   "speaker": "scholar",
+   "note": "No transcription: el artículo solo se pudo ver con una herramienta que lo resume. Hay que comprobarlo en la página."
+  },
+  {
+   "subject": "beni",
+   "predicate": "birth",
+   "source": "lor",
+   "page": "p. 124",
+   "date": "1896",
+   "speaker": "scholar",
+   "note": "No transcription: el artículo solo se pudo ver con una herramienta que lo resume. Hay que comprobarlo en la página."
+  },
+  {
+   "subject": "beni",
+   "predicate": "spouse_of",
+   "source": "lor",
+   "page": "p. 124",
+   "object": "balb",
+   "speaker": "scholar",
+   "note": "No transcription: el artículo solo se pudo ver con una herramienta que lo resume. Hay que comprobarlo en la página."
+  },
+  {
+   "subject": "P-f37b51532485",
+   "predicate": "mother_of",
+   "source": "och",
+   "page": "p. 7",
+   "object": "balb",
+   "speaker": "scholar",
+   "status": "disputed",
+   "reason": "Otro autor dice que Balbina era su nuera, la mujer de Benigno.",
+   "quote": "Balbina Gayo, fía de Rogelia Gayo"
+  },
+  {
+   "subject": "P-f37b51532485",
+   "predicate": "relative_of",
+   "source": "lor",
+   "page": "p. 124",
+   "object": "balb",
+   "value": "suegra",
+   "speaker": "scholar",
+   "status": "disputed",
+   "reason": "La edición de 2014 dice que Balbina era su hija.",
+   "note": "No transcription: el artículo solo se pudo ver con una herramienta que lo resume. Hay que comprobarlo en la página."
+  },
+  {
+   "subject": "P-f37b51532485",
+   "predicate": "was_in",
+   "source": "lor",
+   "page": "p. 130",
+   "value": "Luarca (Asturias)",
+   "presence": "arrived",
+   "date": "1936",
+   "why": "En el verano de 1936 se evacuó Aristébano",
+   "speaker": "scholar",
+   "note": "No transcription: el artículo solo se pudo ver con una herramienta que lo resume. Hay que comprobarlo en la página."
+  },
+  {
+   "subject": "P-f37b51532485",
+   "predicate": "resides_in",
+   "source": "lor",
+   "page": "p. 130",
+   "value": "Luarca (Asturias)",
+   "date": "1953..1959-01-17",
+   "date_kind": "duration",
+   "why": "Vivía en el asilo de Luarca",
+   "speaker": "scholar",
+   "note": "No transcription: el artículo solo se pudo ver con una herramienta que lo resume. Hay que comprobarlo en la página."
+  },
+  {
+   "subject": "P-f37b51532485",
+   "predicate": "property",
+   "source": "lor",
+   "page": "p. 128",
+   "value": "Tenía un libro a máquina de más de trescientas páginas con cantares, bailes, leyendas y chistes. Lo dio a finales de los años cuarenta y se perdió",
+   "speaker": "scholar",
+   "note": "No transcription: el artículo solo se pudo ver con una herramienta que lo resume. Hay que comprobarlo en la página."
+  },
+  {
+   "subject": "P-9eb2f5c7b9dd",
+   "predicate": "possibly_same",
+   "source": "och",
+   "page": "p. 4",
+   "object": "P-f37b51532485",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 97,
+   "arguments": [
+    "+ Rogelia Gayo, de Aristébano, fundó y dirigió el grupo de baile de los vaqueiros desde 1906",
+    "+ Dos cantares que su grupo cantó en Oviedo en 1909 son los que ella dictó en 1929",
+    "+ Actuó ante el príncipe de Asturias y ante Primo de Rivera, como la Rogelia del reportaje de 1934",
+    "- En 1909 bailó también otra Rogelia, Rogelia Redruello Acero, pero no dirigía"
+   ]
+  },
+  {
+   "subject": "ochoa",
+   "predicate": "occupation",
+   "source": "och",
+   "page": "p. 4",
+   "value": "Abogado y administrador de los bienes del marqués de Ferrera en Valdés",
+   "term": "abogáu y alministrador de los bienes del marqués de Ferrera",
+   "quote": "yera abogáu y alministrador de los bienes del marqués de Ferrera en conceyu Valdés",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "ochoa",
+   "predicate": "birth",
+   "source": "och",
+   "page": "p. 4",
+   "date": "1860",
+   "place": "Luarca (Asturias)",
+   "speaker": "scholar",
+   "note": "No transcription: la edición da solo el lugar y los dos años, entre paréntesis."
+  },
+  {
+   "subject": "ochoa",
+   "predicate": "death",
+   "source": "och",
+   "page": "p. 4",
+   "date": "1957",
+   "speaker": "scholar",
+   "note": "No transcription: la edición da solo el año, entre paréntesis."
+  },
+  {
+   "subject": "nido",
+   "predicate": "group",
+   "source": "och",
+   "page": "p. 4",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueiru",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "quote": "vaqueiru d’Inverniegu (Valdés) y emigráu pa Puerto Rico en 1897"
+  },
+  {
+   "subject": "nido",
+   "predicate": "native_of",
+   "source": "och",
+   "page": "p. 4",
+   "value": "Inverniego (Valdés, Asturias)",
+   "speaker": "scholar",
+   "quote": "vaqueiru d’Inverniegu (Valdés) y emigráu pa Puerto Rico en 1897"
+  },
+  {
+   "subject": "nido",
+   "predicate": "was_in",
+   "source": "och",
+   "page": "p. 4",
+   "value": "Puerto Rico",
+   "presence": "arrived",
+   "date": "1897",
+   "speaker": "scholar",
+   "quote": "vaqueiru d’Inverniegu (Valdés) y emigráu pa Puerto Rico en 1897"
+  },
+  {
+   "subject": "nido",
+   "predicate": "birth",
+   "source": "och",
+   "page": "p. 4",
+   "date": "1884",
+   "speaker": "scholar"
+  },
+  {
+   "subject": "nido",
+   "predicate": "death",
+   "source": "och",
+   "page": "p. 4",
+   "date": "1974",
+   "speaker": "scholar",
+   "note": "No transcription: la edición da solo el año, entre paréntesis."
+  },
+  {
+   "subject": "nido",
+   "predicate": "testimony",
+   "source": "och",
+   "page": "p. 4",
+   "value": "Contó que conoció a Rogelia Gayo en 1949 y que ella le dio unas cuartillas con los versos. Creía que los había compuesto ella",
+   "date_said": "1960-10-23",
+   "speaker": "self",
+   "modality": "alleged"
+  },
+  {
+   "subject": "carm",
+   "predicate": "vecino_of",
+   "source": "och",
+   "page": "p. 7",
+   "value": "Busindre (Valdés, Asturias)",
+   "place_confidence": 80,
+   "speaker": "scholar",
+   "quote": "Carmen Ardura, de Busindre"
+  },
+  {
+   "subject": "P-30a61d097c23",
+   "predicate": "native_of",
+   "source": "och",
+   "page": "p. 11",
+   "value": "Nera (Tineo, Asturias)",
+   "speaker": "scholar",
+   "quote": "Julia Segurola del Valle, que fora de Nera (Tinéu) y casara n’Aristébanu"
+  },
+  {
+   "subject": "P-30a61d097c23",
+   "predicate": "marriage",
+   "source": "och",
+   "page": "p. 11",
+   "place": "Aristébano (Valdés, Asturias)",
+   "speaker": "scholar",
+   "quote": "Julia Segurola del Valle, que fora de Nera (Tinéu) y casara n’Aristébanu"
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "custom",
+   "source": "cat",
+   "page": "p. 72",
+   "value": "Curan las infecciones de la mano, las espinas, con ceniza y una oración que manda a cada animal a su sitio",
+   "date": "1970~..1985",
+   "date_kind": "within",
+   "speaker": "scholar",
+   "speaker_id": "María Cátedra Tomás",
+   "note": "Lo contaron vaqueiros que la autora no nombra."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "custom",
+   "source": "cat",
+   "page": "p. 73",
+   "value": "Curan la mordedura de culebra, en personas y vacas, frotando con paja, carbón y cardos y diciendo una oración",
+   "date": "1970~..1985",
+   "date_kind": "within",
+   "speaker": "scholar",
+   "speaker_id": "María Cátedra Tomás",
+   "note": "Lo contaron vaqueiros que la autora no nombra."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "custom",
+   "source": "cat",
+   "page": "p. 75",
+   "value": "Dicen una oración para que el águila suelte el animal que se lleva",
+   "date": "1970~..1985",
+   "date_kind": "within",
+   "speaker": "scholar",
+   "speaker_id": "María Cátedra Tomás",
+   "note": "Lo contaron vaqueiros que la autora no nombra."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "custom",
+   "source": "cat",
+   "page": "p. 75",
+   "value": "Rezan a santa Bárbara para alejar las tormentas",
+   "date": "1970~..1985",
+   "date_kind": "within",
+   "speaker": "scholar",
+   "speaker_id": "María Cátedra Tomás",
+   "note": "Lo contaron vaqueiros que la autora no nombra."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "custom",
+   "source": "cat",
+   "page": "p. 76",
+   "value": "Dicen una oración para que se vaya la niebla, que esconde al lobo",
+   "date": "1970~..1985",
+   "date_kind": "within",
+   "speaker": "scholar",
+   "speaker_id": "María Cátedra Tomás",
+   "note": "Lo contaron vaqueiros que la autora no nombra."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "custom",
+   "source": "cat",
+   "page": "p. 77",
+   "value": "Rezan a san Antonio por el ganado perdido. Si quien reza se equivoca, es mala señal",
+   "date": "1970~..1985",
+   "date_kind": "within",
+   "speaker": "scholar",
+   "speaker_id": "María Cátedra Tomás",
+   "note": "Lo contaron vaqueiros que la autora no nombra."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "custom",
+   "source": "cat",
+   "page": "p. 78",
+   "value": "Dicen una oración a san Ildefonso para curar la erisipela",
+   "date": "1970~..1985",
+   "date_kind": "within",
+   "speaker": "scholar",
+   "speaker_id": "María Cátedra Tomás",
+   "note": "Lo contaron vaqueiros que la autora no nombra."
+  },
+  {
+   "subject": "C-e87c5d84acdd",
+   "predicate": "custom",
+   "source": "cat",
+   "page": "p. 70",
+   "value": "Llaman benditos o malditos a los animales, las plantas, los días y los lugares",
+   "date": "1970~..1985",
+   "date_kind": "within",
+   "speaker": "scholar",
+   "speaker_id": "María Cátedra Tomás",
+   "note": "Lo contaron vaqueiros que la autora no nombra."
+  },
+  {
+   "subject": "nina",
+   "predicate": "death",
+   "source": "cat",
+   "page": "p. 84, nota 9",
+   "date": "1873",
+   "speaker": "scholar",
+   "quote": "una ficha del año 1873 en que una pequeña vaqueira se indica muere por una mordedura de culebra"
+  },
+  {
+   "subject": "nina",
+   "predicate": "group",
+   "source": "cat",
+   "page": "p. 84, nota 9",
+   "value": "COM.VAQUEIRO",
+   "term": "vaqueira",
+   "stance": "affirms",
+   "speaker": "scholar",
+   "speaker_id": "María Cátedra Tomás",
+   "quote": "una ficha del año 1873 en que una pequeña vaqueira se indica muere por una mordedura de culebra",
+   "note": "La palabra es de la autora. No sabemos si la escribió el párroco."
+  }
+ ],
+ "corrections": [
+  {
+   "about": "P-f37b51532485",
+   "what": "name",
+   "before": "Rogelio Gayo",
+   "after": "Rogelia Gayo",
+   "cause": "identity",
+   "reason": "El periódico de La Habana escribió «Da. Rogelio Gayo». La edición de 2014 da a la directora del mismo grupo, de la misma braña, como Rogelia Gayo. La forma del periódico debe quedar como variante.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "P-f37b51532485",
+   "what": "summary_es",
+   "before": "Dirigió a los vaqueiros de alzada que bailaron en Oviedo en 1909. Era de la braña de Aristébano. El periódico la llama «Da. Rogelio»: quizá se llamaba Rogelia.",
+   "after": "Rogelia Gayo era vaqueira, de la braña de Aristébano, en Valdés. Fundó en 1906 un grupo de baile y lo dirigió en Madrid ese año y en Oviedo en 1909. En 1929 Rogelia dictó 51 cantares y recitados, y en 1952 la grabó Alan Lomax. En 1909 un periódico la llamó «Da. Rogelio» por error.",
+   "cause": "omitted_context",
+   "reason": "Ahora se sabe quién era. Se conserva todo lo que decía el resumen anterior.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "P-f37b51532485",
+   "what": "life_story_es",
+   "after": "Rogelia Gayo nació en 1864 en Aristébano, según un libro, o en 1866 en Caborno, según la partida de bautismo que cita otro autor. Se casó con Ramón Berdasco, de Aristébano, y tuvo a Celestino, José y Benigno. En 1906 fundó un grupo de baile de vaqueiros, que actuó ese año en Madrid. En 1909 lo dirigió en la fiesta de Oviedo. En 1925 el grupo bailó para el príncipe de Asturias. En 1929 dictó 51 cantares y recitados al abogado Antón Ochoa. En el verano de 1936 dejó Aristébano y bajó a Luarca. En noviembre de 1952 la grabó Alan Lomax. Pasó sus últimos años en el asilo de Luarca, y murió en 1959. Un libro suyo de más de trescientas páginas, con cantares, leyendas y chistes, se perdió.",
+   "cause": "omitted_context",
+   "reason": "El registro no tenía vida escrita.",
+   "corrected_on": "2026-12-26"
+  }
+ ],
+ "primary_sources": [
+  {
+   "source": "cat",
+   "reference": "Libro de difuntos de la parroquia de la informante, partida de 1873",
+   "stated_by": "scholar",
+   "note": "La autora no dice qué parroquia es."
+  },
+  {
+   "source": "och",
+   "reference": "Cinco páginas a máquina, 1929, copia hallada entre los papeles de Fernando Álvarez-Cascos y entregada al Muséu del Pueblu d’Asturies",
+   "stated_by": "scholar",
+   "note": "La edición no da signatura. Hay foto de una página en la p. 13."
+  },
+  {
+   "event": "tor",
+   "source": "och",
+   "reference": "Carta de Manuel de Torres a Jovellanos, Madrid, 10 de mayo de 1789, en G. M. de Jovellanos, Obras completas, IX (2005), p. 179",
+   "stated_by": "scholar",
+   "note": "No hemos podido abrir ese tomo."
+  },
+  {
+   "claim": "bau",
+   "source": "lor",
+   "reference": "Archivo Diocesano de Oviedo, libro de bautismos de San Pedro de Paredes, partida del 27 de junio de 1866",
+   "stated_by": "scholar",
+   "note": "No la hemos visto. El día puede ser el del nacimiento."
+  }
+ ],
+ "readings": [
+  {
+   "source": "och",
+   "images_read": "28 páginas",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "cat",
+   "images_read": "pp. 70-85",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "lor",
+   "images_not_read": "todo: solo se vio un resumen automático",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ],
+ "discarded": [
+  {
+   "what": "Las personas nombradas dentro de los cantares, como Manuel Rubio de La Candanosa o Xuaquina Mayo",
+   "reason": "La edición cree que algunas eran vecinos reales, pero no puede decir quiénes. Varios cantares les atribuyen cosas que nadie ha comprobado. Los nombres están en el informe."
+  },
+  {
+   "what": "Los cantares 11 y 15 como voz de los vaqueiros",
+   "reason": "Se cantaban en toda España: están en cancioneros de 1865 y 1882."
+  },
+  {
+   "what": "Los informantes actuales que la edición cita en las notas",
+   "reason": "Solo aportan variantes, y pueden ser personas vivas."
+  }
+ ],
+ "leads": [
+  {
+   "what": "Diario manuscrito de Juan Uría Ríu, con una boda de julio de 1918 en Villaseca de Laciana: cuatro cantadoras componían antes las coplas",
+   "seen_in": "F. Uría Líbano, Los cantares de boda, Revista de Folklore, 118 (1990), https://funjdiaz.net/folklore/07ficha.php?ID=1186&NUM=118",
+   "cited_work": "Juan Uría Ríu, diario manuscrito inédito",
+   "date": "1918-07",
+   "groups": [
+    "COM.VAQUEIRO"
+   ],
+   "note": "El artículo no dice que las cantadoras fueran vaqueiras: habla de influencias mutuas entre los vaqueiros y los demás campesinos."
+  },
+  {
+   "what": "Más de 150 cantares de vaqueiros en la segunda edición del libro de Acevedo y Huelves (Oviedo, 1915)",
+   "seen_in": "Notas de la edición de 2014",
+   "cited_work": "B. Acevedo y Huelves, Los vaqueiros de alzada en Asturias, 2.ª ed., 1915",
+   "date": "1915",
+   "groups": [
+    "COM.VAQUEIRO"
+   ]
+  },
+  {
+   "what": "Coplas carcelarias que nombran a gitanos, en Rodríguez Marín, Cantos populares españoles, tomo IV, números 7749, 7750 y 7762",
+   "seen_in": "Texto automático de Internet Archive, cantospopularese04rodruoft",
+   "date": "1882",
+   "groups": [
+    "COM.GITANO",
+    "LEG.PRISONER"
+   ]
+  }
+ ]
+}
