@@ -1599,6 +1599,8 @@ for k,(en,es,d) in list(VOCAB['reality'].items()): _M.setdefault('event_'+k,(f'p
 for k,(en,es,d) in list(VOCAB['predicate'].items()): _M.setdefault('place_of_'+k,(f'place noted for: {en}',f'lugar anotado para: {es}','The place goes with that statement: it does not say that the person was there'))
 for k,(en,es,d) in list(VOCAB['place_role'].items()): _M.setdefault(k,(en,es,d))
 for k,(en,es,d) in list(_M.items()): _M.setdefault('denied_'+k,('somebody denies: '+en,'alguien niega: '+es,''))
+import reading_pass as _RP   # the questions of the one pass over each text: docs/READING_PASS.md
+VOCAB.update(pass_section={x['code']:(x['code'].replace('_',' '),x['code'].replace('_',' ') if x['es']=='' else x['es'],x['en']) for x in _RP.SECTIONS},pass_answer=dict(_RP.ANSWERS),left_out=dict(_RP.LEFT))
 ONLY_SUMMARY={'reality':{'versions_differ'},'sex':{'disputed'}}   # codes the builder writes and nobody enters
 RENAMED={'level':{'core':'main','borderline':'connected','context':'background'}}
 # value of one unit in the smallest unit of its system. Ratios without a sourced check are marked in schema/SCHEMA.md

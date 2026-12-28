@@ -2,7 +2,7 @@
 
 *Written by `tools/diagram.py` from the definition of the tables. Do not edit by hand.* [En español](DIAGRAM.es.md).
 
-It has 97 tables, 1260 fields and 300 joins. 86 of the tables are published in [`data/`](../data/README.md). The other 11 belong to the working files: they are described here so that anybody can see how the database is made, but their rows are not published.
+It has 99 tables, 1276 fields and 306 joins. 88 of the tables are published in [`data/`](../data/README.md). The other 11 belong to the working files: they are described here so that anybody can see how the database is made, but their rows are not published.
 
 What each field means is in the [data dictionary](data-dictionary.md), and why the database is built this way in [SCHEMA.md](SCHEMA.md). If a field was added after the last release, it is drawn here already and its data come with the next one.
 
@@ -25,7 +25,7 @@ flowchart TB
   places["<b>Places and routes</b><br/>7 tables"]
   institutions["<b>Institutions: courts, councils, tribunals, parishes</b><br/>7 tables"]
   groups["<b>Names of groups, and the reasons given for them</b><br/>7 tables"]
-  sayings["<b>Who says what, and whether they affirm it</b><br/>16 tables"]
+  sayings["<b>Who says what, and whether they affirm it</b><br/>18 tables"]
   arguments["<b>Arguments</b><br/>4 tables"]
   works["<b>Literary works, apart from real people</b><br/>6 tables"]
   codes["<b>Codes, translations and data of the release</b><br/>3 tables"]
@@ -61,8 +61,8 @@ flowchart TB
   groups -->|5| arguments
   groups -->|6| sources
   groups -->|1| works
-  sayings -->|3| sources
-  sayings -->|13| works
+  sayings -->|6| sources
+  sayings -->|16| works
   sayings -->|5| people
   sayings -->|4| groups
   sayings -->|3| claims
@@ -1282,7 +1282,7 @@ erDiagram
 
 ### Who says what, and whether they affirm it
 
-- [`saying_texts`](data-dictionary.md#saying_texts), [`sayings`](data-dictionary.md#sayings), [`saying_roles`](data-dictionary.md#saying_roles), [`statements`](data-dictionary.md#statements), [`stances`](data-dictionary.md#stances), [`stance_records`](data-dictionary.md#stance_records), [`stance_markers`](data-dictionary.md#stance_markers), [`idea_words`](data-dictionary.md#idea_words), [`interpretations`](data-dictionary.md#interpretations), [`question_replies`](data-dictionary.md#question_replies), [`voices`](data-dictionary.md#voices), [`voice_people`](data-dictionary.md#voice_people), [`profiles`](data-dictionary.md#profiles), [`judgements`](data-dictionary.md#judgements), [`phrase_groups`](data-dictionary.md#phrase_groups), [`unknowns`](data-dictionary.md#unknowns).
+- [`saying_texts`](data-dictionary.md#saying_texts), [`sayings`](data-dictionary.md#sayings), [`saying_roles`](data-dictionary.md#saying_roles), [`statements`](data-dictionary.md#statements), [`stances`](data-dictionary.md#stances), [`stance_records`](data-dictionary.md#stance_records), [`stance_markers`](data-dictionary.md#stance_markers), [`idea_words`](data-dictionary.md#idea_words), [`interpretations`](data-dictionary.md#interpretations), [`question_replies`](data-dictionary.md#question_replies), [`voices`](data-dictionary.md#voices), [`voice_people`](data-dictionary.md#voice_people), [`profiles`](data-dictionary.md#profiles), [`judgements`](data-dictionary.md#judgements), [`phrase_groups`](data-dictionary.md#phrase_groups), [`unknowns`](data-dictionary.md#unknowns), [`reading_pass`](data-dictionary.md#reading_pass), [`passages_left_out`](data-dictionary.md#passages_left_out).
 
 ```mermaid
 erDiagram
@@ -1354,6 +1354,12 @@ erDiagram
   sayings |o..o{ unknowns : "about_id"
   statements |o..o{ unknowns : "about_id"
   stances |o..o{ unknowns : "about_id"
+  sources |o--o{ reading_pass : "source_id"
+  works |o--o{ reading_pass : "work_id"
+  passages |o..o{ passages_left_out : "passage_id"
+  work_passages |o..o{ passages_left_out : "passage_id"
+  passages |o..o{ passages_left_out : "like_id"
+  work_passages |o..o{ passages_left_out : "like_id"
   saying_texts {
     text id PK
     text batch "required"
@@ -1544,6 +1550,26 @@ erDiagram
     text what_en "required"
     text mark "required"
     text note_en
+  }
+  reading_pass {
+    text id PK
+    text source_id FK
+    text work_id FK
+    text section "required"
+    text answer "required"
+    text why_en
+    text reader "required"
+    date read_on "required"
+    text batch "not published, required"
+  }
+  passages_left_out {
+    text passage_id PK, FK
+    text why "required"
+    text like_id FK
+    text note_en
+    text reader "required"
+    date read_on "required"
+    text batch "not published, required"
   }
 ```
 
@@ -1970,6 +1996,8 @@ A field with a list of identifiers, a field that may lead to several tables, and
 | `episodes.to_ids` | `characters` |
 | `episodes.passage_ids` | `work_passages` |
 | `portrayals.about_ids` | `characters` |
+| `passages_left_out.passage_id` | `passages`, `work_passages` |
+| `passages_left_out.like_id` | `passages`, `work_passages` |
 | `saying_texts.passage_ids` | `passages` |
 | `saying_texts.work_passage_ids` | `work_passages` |
 | `saying_roles.who_id` | `entities`, `characters` |
@@ -2029,4 +2057,4 @@ Two more joins go by text and not by identifier. A field whose values are codes 
 - `life_stops`: the view `v_life_stops`, saved.
 - `life_route_steps`: the view `v_life_route_steps`, saved.
 
-The 62 views hold no data of their own and are not drawn. They are in the [data dictionary](data-dictionary.md#views).
+The 64 views hold no data of their own and are not drawn. They are in the [data dictionary](data-dictionary.md#views).
