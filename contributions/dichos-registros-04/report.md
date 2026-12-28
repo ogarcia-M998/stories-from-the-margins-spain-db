@@ -14,10 +14,10 @@ De cada documento se leyeron todos los pasajes que todavía no estaban descompue
 
 ## Lo que se ve
 
-- **Convertirse es un argumento para pedir mejor trato, y el rey lo repite.** Los nuevos convertidos del arrabal de Xàtiva (1533) y de Benifallet (1539) lo dicen de sí; y el rey al vizconde de Chelva (1502): «antes de mejor y mas bien tractados que siendo moros».
-- **A la víctima se la castiga por callar.** La hija de Pero Yuste, a quien un moro quiso tomar por fuerza, fue condenada a cuarenta azotes o veinte libras «por que no se fue a quexar». La criada que Gaspar Riart fue acusado de forzar (1484) no tiene nombre ni habla en el papel.
+- **Convertirse es un argumento para pedir mejor trato, y el rey lo repite.** Los nuevos convertidos del arrabal de Xàtiva (1533) y de Benifallet (1539) lo dicen de sí; y el rey al vizconde de Chelva (1502): «antes de mejor y mas bien tractados q(ue) siendo moros».
+- **A la víctima se la castiga por callar.** La hija de Pero Yuste, a quien un moro quiso tomar por fuerza, fue condenada a cuarenta azotes o veinte libras porque «no se fue a quexar». La criada que Gaspar Riart fue acusado de forzar (1484) no tiene nombre ni habla en el papel.
 - **El trabajo es del esclavo y el jornal del dueño.** En Ibiza (1491) se reclaman «los Jornals e treballs del dit sclau»; en Bugía (1512) el cautivo moro paga hasta los hierros que llevó.
-- **Las licencias para pedir limosna repiten una fórmula.** Hambre, sed y tormentos «por la fe de Cristo», y la pobreza de quien pide. Lo mismo dicen las de 1493, 1519, 1524, 1527 y 1534.
+- **Las licencias para pedir limosna repiten una fórmula.** Hambre, sed y tormentos «pro fide christi», y la pobreza de quien pide. Lo mismo dicen las de 1493, 1519, 1524, 1527 y 1534.
 - **De los judíos expulsados se reclama la renta.** El señor de Pertusa (1493) no habla de ellos sino de lo que pagaban.
 - **Qué hay aquí.** Los registros 53 a 79 de la lista, 42 textos. En el 74 (reparto de Mont-de-Marsan) las palabras copiadas no dicen que fueran cagots; lo dice el título del documento. No son una muestra de los archivos: son los documentos que ya estaban en la base.
 
