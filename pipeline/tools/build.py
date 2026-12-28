@@ -653,8 +653,10 @@ def compute(batches,today,known_ledger,public,av):
         t=pid(o['batch'],o['passage']); c=KEYS[o['batch']].get(o.get('claim'),o.get('claim')); e=o.get('event') and (ST_.refs(batches[o['batch']])(o['event']) or o['event'])
         if t not in psg or c and c not in claims or e and e not in evs: stop(f'{o["batch"]}: a link joins {o["passage"]} and {c or e}, and one of them does not exist (or the passage was not accepted)'); continue
         plinks.append(dict(passage_id=t,claim_id=c,event_id=e and emap[e],impact=0,relation=o['relation'],words=o.get('words'),words_en=o.get('words_en'),page=o.get('page'),decided_by='reader',reason=o['reason']))
-    low={(x['passage_id'],x['claim_id'],x['event_id']) for x in plinks if x['decided_by']=='reader' and x['relation']!='supports'}   # a reader who says that these words do not say it prevails over the rule, and over an earlier link
-    plinks=[x for x in plinks if x['decided_by']=='reader' and x['relation']!='supports' or (x['passage_id'],x.get('claim_id'),x.get('event_id')) not in low]
+    at=lambda x:(x['passage_id'],x.get('claim_id'),x.get('event_id')); read={at(x) for x in plinks if x['decided_by']=='reader' and x['relation'] in('supports','contradicts')}
+    plinks=[x for x in plinks if not(x['decided_by']=='reader' and x['relation']=='not_judged' and at(x) in read)]   # "nobody has judged it" ends when a reader does
+    low={at(x) for x in plinks if x['decided_by']=='reader' and x['relation']!='supports'}   # a reader who says that these words do not say it prevails over the rule, and over an earlier link
+    plinks=[x for x in plinks if x['decided_by']=='reader' and x['relation']!='supports' or at(x) not in low]
     for o in prim:
         c=KEYS[o['batch']].get(o.get('claim'),o.get('claim')); e=o.get('event') and (ST_.refs(batches[o['batch']])(o['event']) or o['event'])
         if c and c not in claims or e and e not in emap or any(o.get(k) and o[k] not in srcs for k in('source_id','primary_source_id')): stop(f'{o["batch"]}: primary_sources names {c or e or o["source_id"]}, which does not exist'); continue

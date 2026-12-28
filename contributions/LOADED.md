@@ -1252,3 +1252,34 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [quien-habla-14](quien-habla-14/report.md) | 6.0.79 | Who speaks in the songs of the vaqueiros |
 | [correcciones-enlaces-15](correcciones-enlaces-15/report.md) | 6.0.79 | Corrections from the twelfth and thirteenth groups of the rereading |
 | [restituciones-descripciones-01](restituciones-descripciones-01/report.md) | 6.0.79 | What a description said, and was lost from view when the name took its place |
+| [fuentes-menores-a-archivos-palabras-01](fuentes-menores-a-archivos-palabras-01/report.md) | 6.0.80 | Two papers of the Basque Country read on their images, one entry of the archive of Navarre and one note of a study: words for statements still open |
+| [fuentes-menores-a-indice-parroquial-palabras-01](fuentes-menores-a-indice-parroquial-palabras-01/report.md) | 6.0.80 | Entries of the index of the parish books of Palencia: words for statements still open |
+| [fuentes-menores-a-libros-palabras-01](fuentes-menores-a-libros-palabras-01/report.md) | 6.0.80 | Printed books and letters, and four papers of Pau published by Fay: words for statements still open |
+| [fuentes-menores-b-archivos-y-libros-palabras-01](fuentes-menores-b-archivos-y-libros-palabras-01/report.md) | 6.0.80 | Words for statements that rest on small archives and old books |
+| [fuentes-menores-c-articulos-dialnet-palabras-01](fuentes-menores-c-articulos-dialnet-palabras-01/report.md) | 6.0.80 | Words for small sources of ten articles: Moriscos, Gitanos, converts of Mallorca and vaqueiros |
+| [fuentes-menores-c-boletin-flamencologia-y-otros-palabras-01](fuentes-menores-c-boletin-flamencologia-y-otros-palabras-01/report.md) | 6.0.80 | Words for small sources: the letters of Ávila in the Boletín, the magazine of Flamenco, and articles from Lesaka to Mallorca |
+| [fuentes-menores-c-cagots-cascarots-bearn-palabras-01](fuentes-menores-c-cagots-cascarots-bearn-palabras-01/report.md) | 6.0.80 | Words for small sources on the cagots and cascarots of Béarn and Labourd, from the book of Fay |
+| [fuentes-menores-c-cagots-landas-palabras-01](fuentes-menores-c-cagots-landas-palabras-01/report.md) | 6.0.80 | Words for small sources on the cagots of the Landes and Gascony, from the book of Fay |
+| [fuentes-menores-c-cagots-michel-palabras-01](fuentes-menores-c-cagots-michel-palabras-01/report.md) | 6.0.80 | Words for Cagots and Agots in the parish books printed by Francisque Michel, 1649-1692 |
+| [fuentes-menores-c-esclavizados-canarias-palabras-01](fuentes-menores-c-esclavizados-canarias-palabras-01/report.md) | 6.0.80 | Words for small sources on enslaved people in the Canaries, from the book of the provincial archive of Tenerife |
+| [fuentes-menores-c-esclavizados-mallorca-granada-palabras-01](fuentes-menores-c-esclavizados-mallorca-granada-palabras-01/report.md) | 6.0.80 | Words for enslaved and freed people in Mallorca and Granada, sixteenth century |
+| [fuentes-menores-c-esclavizados-tarifa-palabras-01](fuentes-menores-c-esclavizados-tarifa-palabras-01/report.md) | 6.0.80 | Words for small sources on enslaved people in Tarifa, from the study of Martín Moncada |
+| [fuentes-menores-c-esclavizados-turcos-cadiz-palabras-01](fuentes-menores-c-esclavizados-turcos-cadiz-palabras-01/report.md) | 6.0.80 | Words for Turkish slaves and freed people in Cádiz, 1675-1736 |
+| [fuentes-menores-c-gitanos-prensa-tarragona-palabras-02](fuentes-menores-c-gitanos-prensa-tarragona-palabras-02/report.md) | 6.0.80 | More words for Gitanos in the newspapers of Tarragona, Reus, Valls and Tortosa, 1845-1935 |
+| [fuentes-menores-c-judios-mallorca-palabras-01](fuentes-menores-c-judios-mallorca-palabras-01/report.md) | 6.0.80 | Words for the Jews of Mallorca in deeds of 1294-1387 |
+| [fuentes-menores-c-moriscos-y-gitanos-granada-palabras-01](fuentes-menores-c-moriscos-y-gitanos-granada-palabras-01/report.md) | 6.0.80 | Words for Moriscos who held slaves and for Gitanos, sixteenth century |
+| [fuentes-menores-c-tierra-de-barros-palabras-01](fuentes-menores-c-tierra-de-barros-palabras-01/report.md) | 6.0.80 | Words for enslaved people, Moriscos and Gitanos in Tierra de Barros (Badajoz) |
+| [fuentes-menores-d-chancilleria-e-inquisicion-palabras-01](fuentes-menores-d-chancilleria-e-inquisicion-palabras-01/report.md) | 6.0.80 | Lawsuits of the Chancillería of Valladolid and trials of the Inquisition: words for statements still open |
+| [fuentes-menores-d-fichas-pares-palabras-01](fuentes-menores-d-fichas-pares-palabras-01/report.md) | 6.0.80 | Entries of the archives with their dates: words for statements still open |
+| [fuentes-menores-d-prensa-palabras-01](fuentes-menores-d-prensa-palabras-01/report.md) | 6.0.80 | Newspapers and magazines on vaqueiros, travelling sellers and others: words for statements still open |
+| [fuentes-menores-d-simancas-y-aragon-palabras-01](fuentes-menores-d-simancas-y-aragon-palabras-01/report.md) | 6.0.80 | Letters of the kings, petitions and registers of Simancas, Aragon and other archives: words for statements still open |
+| [gaceta-menores-1724-1874-palabras-01](gaceta-menores-1724-1874-palabras-01/report.md) | 6.0.80 | The words behind the statements of small notices in the Gaceta de Madrid, 1724-1874 |
+| [gaceta-menores-1875-1886-palabras-01](gaceta-menores-1875-1886-palabras-01/report.md) | 6.0.80 | The words behind the statements of small notices in the Gaceta de Madrid, 1875-1886 |
+| [gaceta-menores-1887-1899-palabras-01](gaceta-menores-1887-1899-palabras-01/report.md) | 6.0.80 | The words behind the statements of small notices in the Gaceta de Madrid, 1887-1899 |
+| [gaceta-menores-1900-1904-palabras-01](gaceta-menores-1900-1904-palabras-01/report.md) | 6.0.80 | The words behind the statements of small notices in the Gaceta de Madrid, 1900-1904 |
+| [gaceta-menores-1905-1936-palabras-01](gaceta-menores-1905-1936-palabras-01/report.md) | 6.0.80 | The words behind the statements of small notices in the Gaceta de Madrid, 1905-1936 |
+| [xuetes-viudas-1679-palabras-01](xuetes-viudas-1679-palabras-01/report.md) | 6.0.80 | The widows of the Calle of 1679, tied to their row in the table |
+| [literatura-negros-siglo-xix-01](literatura-negros-siglo-xix-01/report.md) | 6.0.80 | Four works of 1816 to 1866 about black and enslaved people |
+| [quien-habla-15](quien-habla-15/report.md) | 6.0.80 | Who speaks in those four works |
+| [gaceta-paginas-vistas-01](gaceta-paginas-vistas-01/report.md) | 6.0.80 | Six notices of the Gaceta read on the page, not by the machine |
+| [correcciones-enlaces-16](correcciones-enlaces-16/report.md) | 6.0.80 | Corrections from the fourteenth group of the rereading |

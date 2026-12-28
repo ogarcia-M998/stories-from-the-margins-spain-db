@@ -1,8 +1,8 @@
-# Where the data comes from: release 6.0.79
+# Where the data comes from: release 6.0.80
 
 *Made by `python3 tools/provenance.py`, which counts the public database and nothing else. Do not edit by hand. The same figures are in `releases/<release>/provenance.json`. [En español](PROVENANCE.es.md).*
 
-**In short.** AI models read the documents, entered them and summarised them, under human direction. **No person has compared this data with the documents as a whole.** Of the 118,319 statements entered from a reading, 59% were read on an image of the document. Of all 147,081 statements, 120,542 are linked to words copied from a source, and for 85,304 it has been judged that those words support them. For the rest you have the shelfmark, the page or image, and usually a link.
+**In short.** AI models read the documents, entered them and summarised them, under human direction. **No person has compared this data with the documents as a whole.** Of the 118,323 statements entered from a reading, 59% were read on an image of the document. Of all 147,088 statements, 121,067 are linked to words copied from a source, and for 86,215 it has been judged that those words support them. For the rest you have the shelfmark, the page or image, and usually a link.
 
 To follow one statement: `python3 tools/find.py show H-…` gives its source, its page, the words copied, who speaks and what was corrected.
 
@@ -10,9 +10,9 @@ To follow one statement: `python3 tools/find.py show H-…` gives its source, it
 
 | Statements | How many |
 |---|---|
-| all | 147,081 |
-| entered from a reading | 118,319 |
-| worked out by the program from other fields | 28,457 |
+| all | 147,088 |
+| entered from a reading | 118,323 |
+| worked out by the program from other fields | 28,460 |
 | from a decision, with its reason | 305 |
 
 ## How it was read
@@ -22,7 +22,7 @@ Only statements entered from a reading. "Read on an image" means that a model lo
 | Code in `method` | Meaning | Statements | Share |
 |---|---|---|---|
 | `image` | Read on an image of the document | 62,722 | 53% |
-| `ocr` | Read in text made by a machine (OCR) from print | 24,582 | 21% |
+| `ocr` | Read in text made by a machine (OCR) from print | 24,586 | 21% |
 | `study` | Only a modern study or edition | 19,312 | 16% |
 | `blind_rereading` | Read twice on the image, the second time without seeing the first, as the report says | 6,935 | 6% |
 | `catalogue` | Only the archive's own description | 3,654 | 3% |
@@ -34,25 +34,25 @@ Only statements entered from a reading. "Read on an image" means that a model lo
 
 | Code in `evidence` | Meaning | Statements | Share |
 |---|---|---|---|
-| `transcribed` | The words that support it are here and support it | 85,304 | 72% |
-| `described` | Words of a cataloguer, an index or a study, not of the document | 20,204 | 17% |
-| `no_transcription_yet` | No transcription yet: only the page or image | 5,920 | 5% |
-| `inferred` | Our deduction, marked as such | 4,644 | 4% |
-| `passage_not_judged` | Words of the document are linked, but nobody has judged whether they support it | 2,074 | 2% |
-| `quote_unverified` | A quotation was given, and no report at hand shows it word for word | 173 | under 1% |
+| `transcribed` | The words that support it are here and support it | 86,215 | 73% |
+| `described` | Words of a cataloguer, an index or a study, not of the document | 20,558 | 17% |
+| `no_transcription_yet` | No transcription yet: only the page or image | 5,412 | 5% |
+| `inferred` | Our deduction, marked as such | 4,645 | 4% |
+| `passage_not_judged` | Words of the document are linked, but nobody has judged whether they support it | 1,335 | 1% |
+| `quote_unverified` | A quotation was given, and no report at hand shows it word for word | 158 | under 1% |
 
-1,953 quotations are listed in `unverified_quotes`, each with the reason.
+1,950 quotations are listed in `unverified_quotes`, each with the reason.
 
 ### Both together
 
 | Read | `transcribed` | `described` | `no_transcription_yet` | `inferred` | `passage_not_judged` | `quote_unverified` |
 |---|---|---|---|---|---|---|
-| `image` | 57,221 | 457 | 1,897 | 2,134 | 949 | 64 |
-| `ocr` | 20,643 | 1,243 | 1,694 | 654 | 341 | 7 |
-| `study` | 1,086 | 15,201 | 1,099 | 1,207 | 689 | 30 |
-| `blind_rereading` | 6,202 | 41 | 358 | 233 | 49 | 52 |
-| `catalogue` | 141 | 2,895 | 441 | 132 | 25 | 20 |
-| `index` | 6 | 367 | 388 | 283 | 20 | 0 |
+| `image` | 57,505 | 459 | 1,814 | 2,134 | 749 | 61 |
+| `ocr` | 21,002 | 1,273 | 1,477 | 655 | 176 | 3 |
+| `study` | 1,320 | 15,343 | 1,059 | 1,207 | 353 | 30 |
+| `blind_rereading` | 6,229 | 41 | 347 | 233 | 38 | 47 |
+| `catalogue` | 148 | 2,952 | 398 | 132 | 7 | 17 |
+| `index` | 6 | 490 | 274 | 283 | 11 | 0 |
 | `search` | 0 | 0 | 41 | 1 | 1 | 0 |
 | `htr` | 5 | 0 | 2 | 0 | 0 | 0 |
 
@@ -60,8 +60,8 @@ Only statements entered from a reading. "Read on an image" means that a model lo
 
 | Speaker | Statements |
 |---|---|
-| named or given by kind | 76,007 |
-| nobody wrote down who says it | 42,312 |
+| named or given by kind | 76,012 |
+| nobody wrote down who says it | 42,311 |
 
 ## From which archives
 
@@ -69,7 +69,7 @@ Grouped by the first words of the shelfmark, by this program. The database has n
 
 | Archive or series | Sources | Statements | Of them, read on image |
 |---|---|---|---|
-| Gaceta de Madrid (BOE, historical collection) | 1,959 | 37,851 | 56% |
+| Gaceta de Madrid (BOE, historical collection) | 1,959 | 37,855 | 56% |
 | Everything else: books, articles, press and other archives | 1,433 | 26,999 | 8% |
 | Archivo General de Simancas | 416 | 5,806 | 92% |
 | Archivo Histórico Nacional | 398 | 14,736 | 92% |
@@ -91,9 +91,9 @@ Grouped by the first words of the shelfmark, by this program. The database has n
 |---|---|
 | `gazette` | 1,999 |
 | `case_file` | 1,160 |
-| `register` | 861 |
+| `register` | 864 |
 | `royal_order` | 319 |
-| `parish_entry` | 246 |
+| `parish_entry` | 252 |
 | `article` | 203 |
 | `press` | 190 |
 | `letter` | 149 |
@@ -101,25 +101,25 @@ Grouped by the first words of the shelfmark, by this program. The database has n
 | `catalogue` | 79 |
 | `other` | 61 |
 | `early_print` | 49 |
-| `not_stated` | 36 |
+| `not_stated` | 27 |
 | `database` | 15 |
 | `own_report` | 4 |
 
-5,030 of 5,520 have a link. 490 have only their reference. 944 documents are known only through somebody who cites them (`primary_sources`).
+5,057 of 5,520 have a link. 463 have only their reference. 944 documents are known only through somebody who cites them (`primary_sources`).
 
 ## Words copied from documents
 
 | Whose words | Taken from | Passages |
 |---|---|---|
-| `document` | `image` | 24,033 |
-| `document` | `ocr` | 9,423 |
+| `document` | `image` | 24,075 |
+| `document` | `ocr` | 9,558 |
 | `unclear` | `edition_or_study` | 4,583 |
-| `archive_staff` | `catalogue` | 1,274 |
-| `scholar` | `edition_or_study` | 1,165 |
+| `archive_staff` | `catalogue` | 1,295 |
+| `scholar` | `edition_or_study` | 1,288 |
 | `unclear` | `ocr` | 904 |
-| `document` | `edition_or_study` | 341 |
-| `archive_staff` | `index` | 197 |
-| `scholar` | `ocr` | 107 |
+| `document` | `edition_or_study` | 483 |
+| `archive_staff` | `index` | 231 |
+| `scholar` | `ocr` | 119 |
 | `unclear` | `image` | 53 |
 | `archive_staff` | `image` | 2 |
 | `archive_staff` | `search_result` | 2 |
@@ -132,7 +132,7 @@ The words of a modern edition or study belong to somebody else: only the referen
 |---|---|
 | `image` | 14,386 |
 | `indirect` | 7,187 |
-| `htr_ocr` | 4,407 |
+| `htr_ocr` | 4,408 |
 | `reread` | 51 |
 
 ## What has been checked, and by whom
@@ -145,12 +145,12 @@ The words of a modern edition or study belong to somebody else: only the referen
 
 ## Corrections
 
-6,637 corrections are kept in the table `corrections`, with the value before, the value after and the reason.
+6,795 corrections are kept in the table `corrections`, with the value before, the value after and the reason.
 
 | Cause | Corrections |
 |---|---|
-| `omitted_context` | 3,460 |
-| `wrong_inference` | 2,414 |
+| `omitted_context` | 3,520 |
+| `wrong_inference` | 2,512 |
 | `misreading` | 511 |
 | `entry` | 165 |
 | `catalogue` | 42 |
@@ -159,11 +159,11 @@ The words of a modern edition or study belong to somebody else: only the referen
 
 | Standing of statements (`status`) | Statements |
 |---|---|
-| `current` | 144,898 |
+| `current` | 144,903 |
 | `provisional` | 1,641 |
 | `corrected` | 283 |
 | `disputed` | 179 |
-| `refuted` | 66 |
+| `refuted` | 68 |
 | `overruled` | 12 |
 | `superseded` | 2 |
 
