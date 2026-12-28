@@ -7,7 +7,7 @@
  "reports": [
   "literatura-celestina-01/report.md"
  ],
- "notes": "La Celestina, taken apart: who says what of whom, and whether they affirm it. By one reader.",
+ "notes": "La Celestina, taken apart: who says what of whom, and whether they affirm it. Four texts and all the judgements by two readers.",
  "texts": [
   {
    "key": "lo-que-dice-el-autor",
@@ -17,7 +17,7 @@
     "WP-1abda4459b8d",
     "WP-55ce9f54b680"
    ],
-   "readers": 1,
+   "readers": 2,
    "read_on": "2026-12-28",
    "note_en": "Before and after the play the author speaks himself: the title page, the argument, and the verses on the Passion.",
    "sayings": [
@@ -95,6 +95,14 @@
     },
     {
      "key": "s4",
+     "relation": "are overcome by",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the mad lovers",
+     "object": "their disordered appetite"
+    },
+    {
+     "key": "s5",
      "relation": "are",
      "kind": "classed",
      "holds": "not_said",
@@ -102,7 +110,7 @@
      "object": "their God"
     },
     {
-     "key": "s5",
+     "key": "s6",
      "relation": "is made to warn of",
      "kind": "like",
      "holds": "not_said",
@@ -117,7 +125,7 @@
      ]
     },
     {
-     "key": "s6",
+     "key": "s7",
      "relation": "are",
      "kind": "like",
      "holds": "not_said",
@@ -132,7 +140,7 @@
      ]
     },
     {
-     "key": "s7",
+     "key": "s8",
      "relation": "is",
      "kind": "classed",
      "holds": "not_said",
@@ -153,7 +161,7 @@
      ]
     },
     {
-     "key": "s8",
+     "key": "s9",
      "relation": "are deceived by",
      "kind": "undergoes",
      "holds": "once",
@@ -165,7 +173,7 @@
      "object": "Celestina"
     },
     {
-     "key": "s9",
+     "key": "s10",
      "relation": "turn",
      "kind": "becomes",
      "holds": "once",
@@ -180,11 +188,11 @@
      "key": "l1",
      "kind": "link",
      "relation": "reason_for",
-     "from": "s8",
-     "to": "s9"
+     "from": "s9",
+     "to": "s10"
     },
     {
-     "key": "s10",
+     "key": "s11",
      "relation": "are",
      "kind": "like",
      "holds": "not_said",
@@ -192,7 +200,7 @@
      "object": "the hook that catches their loyalty"
     },
     {
-     "key": "s11",
+     "key": "s12",
      "relation": "spit on",
      "kind": "acts",
      "holds": "once",
@@ -207,7 +215,7 @@
      ]
     },
     {
-     "key": "s12",
+     "key": "s13",
      "relation": "drinks",
      "kind": "undergoes",
      "holds": "once",
@@ -242,27 +250,24 @@
     },
     {
      "key": "c4",
-     "saying": "y1",
+     "saying": "y0",
      "statement": "s4",
      "stance": "affirms",
-     "words": "ser su Dios"
+     "words": "vencidos en su desordenado apetito"
     },
     {
      "key": "c5",
-     "saying": "y0",
+     "saying": "y1",
      "statement": "s5",
      "stance": "affirms",
-     "words": "en auiso de los engaños de las alcahuetas",
-     "same_as": [
-      "PO-cf49d3dd26d9"
-     ]
+     "words": "ser su Dios"
     },
     {
      "key": "c6",
      "saying": "y0",
      "statement": "s6",
      "stance": "affirms",
-     "words": "malos y lisonjeros siruientes",
+     "words": "en auiso de los engaños de las alcahuetas",
      "same_as": [
       "PO-cf49d3dd26d9"
      ]
@@ -272,9 +277,9 @@
      "saying": "y0",
      "statement": "s7",
      "stance": "affirms",
-     "words": "mala y astuta muger",
+     "words": "malos y lisonjeros siruientes",
      "same_as": [
-      "PO-2ef33be7b35d"
+      "PO-cf49d3dd26d9"
      ]
     },
     {
@@ -282,9 +287,9 @@
      "saying": "y0",
      "statement": "s8",
      "stance": "affirms",
-     "words": "dos siruientes del vencido Calisto engañados",
+     "words": "mala y astuta muger",
      "same_as": [
-      "PO-82337fb12563"
+      "PO-2ef33be7b35d"
      ]
     },
     {
@@ -292,13 +297,23 @@
      "saying": "y0",
      "statement": "s9",
      "stance": "affirms",
-     "words": "tornados desleales",
+     "words": "dos siruientes del vencido Calisto engañados",
      "same_as": [
       "PO-82337fb12563"
      ]
     },
     {
      "key": "c10",
+     "saying": "y0",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "tornados desleales",
+     "same_as": [
+      "PO-82337fb12563"
+     ]
+    },
+    {
+     "key": "c11",
      "saying": "y0",
      "statement": "l1",
      "stance": "affirms",
@@ -308,16 +323,16 @@
      ]
     },
     {
-     "key": "c11",
+     "key": "c12",
      "saying": "y0",
-     "statement": "s10",
+     "statement": "s11",
      "stance": "affirms",
      "words": "presa su fidelidad con anzuelo de cobdicia y de deleyte"
     },
     {
-     "key": "c12",
+     "key": "c13",
      "saying": "y0",
-     "statement": "s11",
+     "statement": "s12",
      "stance": "affirms",
      "words": "Los falsos Iudios su faz escupieron",
      "same_as": [
@@ -325,9 +340,9 @@
      ]
     },
     {
-     "key": "c13",
+     "key": "c14",
      "saying": "y0",
-     "statement": "s12",
+     "statement": "s13",
      "stance": "affirms",
      "words": "Vinagre con hiel fue su potacion"
     }
@@ -335,7 +350,7 @@
    "interpretations": [
     {
      "key": "i1",
-     "about": "c9",
+     "about": "c10",
      "says_en": "The blame lies with the old woman, although each of the two follows his own greed",
      "why_en": "«por esta»: because of her. In the same line their loyalty is caught with greed",
      "sure": 2
@@ -4076,7 +4091,7 @@
     "WP-a7494128eee1",
     "WP-eba7e3691d5b"
    ],
-   "readers": 1,
+   "readers": 2,
    "read_on": "2026-12-28",
    "note_en": "Celestina tells Sempronio what she lives on, without shame.",
    "sayings": [
@@ -4583,7 +4598,7 @@
     "WP-ca9c2c7d0896",
     "WP-b43bc3e8ea72"
    ],
-   "readers": 1,
+   "readers": 2,
    "read_on": "2026-12-28",
    "note_en": "She commands the devil, and one page later she is afraid of being flogged.",
    "sayings": [
@@ -7162,7 +7177,7 @@
     "WP-9252f1e6446b",
     "WP-1dd5d93bb777"
    ],
-   "readers": 1,
+   "readers": 2,
    "read_on": "2026-12-28",
    "note_en": "Two girls refuse the name and the trade that Celestina offers them.",
    "sayings": [
@@ -7315,6 +7330,17 @@
     },
     {
      "key": "s5",
+     "relation": "takes Areúsa for",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Pármeno",
+     "subject_ids": [
+      "CH-f40638fc56d8"
+     ],
+     "object": "one of those women"
+    },
+    {
+     "key": "s6",
      "relation": "is one of",
      "kind": "classed",
      "holds": "not_said",
@@ -7334,7 +7360,7 @@
      "from_denied": true
     },
     {
-     "key": "s6",
+     "key": "s7",
      "relation": "is, and once was",
      "kind": "classed",
      "holds": "not_said",
@@ -7347,7 +7373,7 @@
      "object_group": "OCC.SEX_SELLER"
     },
     {
-     "key": "s7",
+     "key": "s8",
      "relation": "had",
      "kind": "tied",
      "holds": "lasting",
@@ -7358,7 +7384,7 @@
      "object": "lovers"
     },
     {
-     "key": "s8",
+     "key": "s9",
      "relation": "drove from her side",
      "kind": "acts",
      "holds": "often",
@@ -7369,7 +7395,7 @@
      "object": "old men and women, and their advice"
     },
     {
-     "key": "s9",
+     "key": "s10",
      "relation": "stays all her life",
      "kind": "like",
      "holds": "not_said",
@@ -7390,7 +7416,7 @@
      ]
     },
     {
-     "key": "s10",
+     "key": "s11",
      "relation": "will weep for",
      "kind": "undergoes",
      "holds": "not_said",
@@ -7407,7 +7433,7 @@
      ]
     },
     {
-     "key": "s11",
+     "key": "s12",
      "relation": "brings",
      "kind": "acts",
      "holds": "not_said",
@@ -7415,7 +7441,7 @@
      "object": "a sorry and laborious old age"
     },
     {
-     "key": "s12",
+     "key": "s13",
      "relation": "taught Celestina",
      "kind": "acts",
      "holds": "once",
@@ -7426,7 +7452,7 @@
      "object": "this trade"
     },
     {
-     "key": "s13",
+     "key": "s14",
      "relation": "knew after a year more than",
      "kind": "like",
      "holds": "once",
@@ -7443,7 +7469,7 @@
      ]
     },
     {
-     "key": "s14",
+     "key": "s15",
      "relation": "often surpasses",
      "kind": "acts",
      "holds": "often",
@@ -7451,7 +7477,7 @@
      "object": "the master"
     },
     {
-     "key": "s15",
+     "key": "s16",
      "relation": "is well used in",
      "kind": "like",
      "holds": "not_said",
@@ -7459,7 +7485,7 @@
      "object": "one who has no love of it"
     },
     {
-     "key": "s16",
+     "key": "s17",
      "relation": "hates",
      "kind": "like",
      "holds": "lasting",
@@ -7470,7 +7496,7 @@
      "object": "this trade"
     },
     {
-     "key": "s17",
+     "key": "s18",
      "relation": "dies for",
      "kind": "like",
      "holds": "lasting",
@@ -7484,8 +7510,8 @@
      "key": "l2",
      "kind": "link",
      "relation": "reason_for",
-     "from": "s15",
-     "to": "s16",
+     "from": "s16",
+     "to": "s17",
      "from_denied": true
     }
    ],
@@ -7525,6 +7551,13 @@
      "key": "c5",
      "saying": "y2",
      "statement": "s5",
+     "stance": "affirms",
+     "words": "aquellas que piensas"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
      "stance": "denies",
      "words": "no soy de las que publicamente esta(n) a ve(n)der sus cuerpos por dinero",
      "same_as": [
@@ -7532,28 +7565,18 @@
      ]
     },
     {
-     "key": "c6",
+     "key": "c7",
      "saying": "y2",
      "statement": "l1",
      "stance": "affirms",
      "words": "quitate alla, que no soy de aquellas que piensas"
     },
     {
-     "key": "c7",
-     "saying": "y3",
-     "statement": "s6",
-     "stance": "affirms",
-     "words": "fuy errada como tu",
-     "same_as": [
-      "PO-35a2157714e7"
-     ]
-    },
-    {
      "key": "c8",
      "saying": "y3",
      "statement": "s7",
      "stance": "affirms",
-     "words": "tuue amigos",
+     "words": "fuy errada como tu",
      "same_as": [
       "PO-35a2157714e7"
      ]
@@ -7562,13 +7585,23 @@
      "key": "c9",
      "saying": "y3",
      "statement": "s8",
+     "stance": "affirms",
+     "words": "tuue amigos",
+     "same_as": [
+      "PO-35a2157714e7"
+     ]
+    },
+    {
+     "key": "c10",
+     "saying": "y3",
+     "statement": "s9",
      "stance": "denies",
      "words": "nunca el viejo ni la vieja echaua de mi lado, ni su consejo"
     },
     {
-     "key": "c10",
+     "key": "c11",
      "saying": "y4",
-     "statement": "s9",
+     "statement": "s10",
      "stance": "affirms",
      "words": "te estaras toda tu vida hecha bestia, sin oficio ni renta",
      "same_as": [
@@ -7576,51 +7609,51 @@
      ]
     },
     {
-     "key": "c11",
-     "saying": "y4",
-     "statement": "s10",
-     "stance": "affirms",
-     "words": "lloraras la holgura de agora"
-    },
-    {
      "key": "c12",
      "saying": "y4",
      "statement": "s11",
      "stance": "affirms",
-     "words": "la mocedad ociosa acarrea la vejez arrepentida, y trabajosa"
+     "words": "lloraras la holgura de agora"
     },
     {
      "key": "c13",
      "saying": "y4",
      "statement": "s12",
      "stance": "affirms",
-     "words": "tu abuela que Dios aya, me mostraua este oficio"
+     "words": "la mocedad ociosa acarrea la vejez arrepentida, y trabajosa"
     },
     {
      "key": "c14",
      "saying": "y4",
      "statement": "s13",
      "stance": "affirms",
-     "words": "a cabo de vn año sabia mas que ella"
+     "words": "tu abuela que Dios aya, me mostraua este oficio"
     },
     {
      "key": "c15",
-     "saying": "y5",
+     "saying": "y4",
      "statement": "s14",
      "stance": "affirms",
-     "words": "al maestro sobrepuja el bue(n) discipulo"
+     "words": "a cabo de vn año sabia mas que ella"
     },
     {
      "key": "c16",
      "saying": "y5",
      "statement": "s15",
-     "stance": "denies",
-     "words": "ninguna sciencia es bien empleada en el que no le tiene aficion"
+     "stance": "affirms",
+     "words": "al maestro sobrepuja el bue(n) discipulo"
     },
     {
      "key": "c17",
      "saying": "y5",
      "statement": "s16",
+     "stance": "denies",
+     "words": "ninguna sciencia es bien empleada en el que no le tiene aficion"
+    },
+    {
+     "key": "c18",
+     "saying": "y5",
+     "statement": "s17",
      "stance": "affirms",
      "words": "yo le tengo a este oficio odio",
      "same_as": [
@@ -7628,9 +7661,9 @@
      ]
     },
     {
-     "key": "c18",
+     "key": "c19",
      "saying": "y5",
-     "statement": "s17",
+     "statement": "s18",
      "stance": "affirms",
      "words": "tu mueres tras ello",
      "same_as": [
@@ -7638,7 +7671,7 @@
      ]
     },
     {
-     "key": "c19",
+     "key": "c20",
      "saying": "y5",
      "statement": "l2",
      "stance": "affirms",
@@ -7651,7 +7684,7 @@
      "effect": "hearsay",
      "reach": [
       {
-       "stance": "c15",
+       "stance": "c16",
        "sure": "stated"
       }
      ]
@@ -7660,21 +7693,21 @@
    "interpretations": [
     {
      "key": "i1",
-     "about": "c5",
+     "about": "c6",
      "says_en": "What she denies is the public place and the coin, and not having lovers",
      "why_en": "«publicamente». She takes gifts from a friend",
      "sure": 2
     },
     {
      "key": "i2",
-     "about": "c7",
+     "about": "c8",
      "says_en": "She puts the two of them together so that Areúsa takes her advice",
      "why_en": "«como tu»",
      "sure": 3
     },
     {
      "key": "i3",
-     "about": "c17",
+     "about": "c18",
      "says_en": "The trade is that of mending and matching girls, as they have just been talking of one who has to be mended",
      "why_en": "«este oficio»",
      "sure": 3
@@ -7682,7 +7715,7 @@
    ],
    "unknowns": [
     {
-     "about": "s6",
+     "about": "s7",
      "what_en": "whether «errada» means here that she sold herself",
      "mark": "not_stated"
     }
@@ -12104,10 +12137,7 @@
   {
    "character": "CH-61f3f52a2d3b",
    "rank": "commoner",
-   "living": "learning",
-   "words": {
-    "living": "partera diez y seys años"
-   }
+   "living": "not_stated"
   },
   {
    "character": "CH-f40638fc56d8",
@@ -12191,7 +12221,7 @@
   },
   {
    "character": "CH-98f773644c10",
-   "rank": "not_stated",
+   "rank": "commoner",
    "living": "not_stated"
   },
   {
@@ -12209,8 +12239,8 @@
   },
   {
    "character": "CH-bdaca4c3425c",
-   "rank": "not_stated",
-   "living": "not_stated"
+   "rank": "commoner",
+   "living": "trade"
   },
   {
    "character": "CH-735cdd289b82",
@@ -12321,1200 +12351,1490 @@
    "record": "CH-e1fa739bf366",
    "matter": "treated",
    "reading_1": "mixed",
-   "covers": "whole"
+   "covers": "whole",
+   "reading_2": "badly",
+   "settled": "mixed",
+   "why_en": "She sells girls and dies of her own greed, and the work also lets her answer every name and has her killed while she cries for justice."
   },
   {
    "record": "CH-61f3f52a2d3b",
    "matter": "treated",
    "reading_1": "mixed",
-   "covers": "whole"
+   "covers": "whole",
+   "reading_2": "mixed"
   },
   {
    "record": "CH-f40638fc56d8",
    "matter": "treated",
    "reading_1": "badly",
-   "covers": "whole"
+   "covers": "whole",
+   "reading_2": "mixed",
+   "settled": "mixed",
+   "why_en": "His warnings prove right, and then he gives in and kills."
   },
   {
    "record": "CH-6878e60f5fb6",
    "matter": "treated",
    "reading_1": "badly",
-   "covers": "whole"
+   "covers": "whole",
+   "reading_2": "badly"
   },
   {
    "record": "CH-d5036ebde5fe",
    "matter": "treated",
    "reading_1": "neither",
-   "covers": "whole"
+   "covers": "whole",
+   "reading_2": "mixed",
+   "settled": "mixed",
+   "why_en": "She refuses the trade and mourns the old woman, and then plots the revenge that ends in a death."
   },
   {
    "record": "CH-546abb2d75ae",
    "matter": "treated",
    "reading_1": "mixed",
-   "covers": "whole"
+   "covers": "whole",
+   "reading_2": "mixed"
   },
   {
    "record": "CH-ee637bbf54ce",
    "matter": "treated",
    "reading_1": "badly",
-   "covers": "whole"
+   "covers": "whole",
+   "reading_2": "badly"
   },
   {
    "record": "CH-44874c0beeac",
    "matter": "treated",
    "reading_1": "mixed",
-   "covers": "whole"
+   "covers": "whole",
+   "reading_2": "mixed"
   },
   {
    "record": "CH-7c5a1c538004",
    "matter": "treated",
    "reading_1": "neither",
-   "covers": "whole"
+   "covers": "whole",
+   "reading_2": "neither"
   },
   {
    "record": "CH-7cdb48ee0454",
    "matter": "treated",
    "reading_1": "badly",
-   "covers": "whole"
+   "covers": "whole",
+   "reading_2": "badly"
   },
   {
    "record": "CH-33033b257942",
    "matter": "treated",
    "reading_1": "well",
-   "covers": "whole"
+   "covers": "whole",
+   "reading_2": "well"
   },
   {
    "record": "CH-b1900043ab68",
    "matter": "treated",
    "reading_1": "neither",
-   "covers": "whole"
+   "covers": "whole",
+   "reading_2": "neither"
   },
   {
    "record": "CH-e36249841428",
    "matter": "treated",
    "reading_1": "badly",
-   "covers": "whole"
+   "covers": "whole",
+   "reading_2": "mixed",
+   "settled": "mixed",
+   "why_en": "He is loyal, and easily deceived."
   },
   {
    "record": "CH-e701127d264b",
    "matter": "treated",
    "reading_1": "well",
-   "covers": "whole"
+   "covers": "whole",
+   "reading_2": "well"
   },
   {
    "record": "CH-c9d19bf4562b",
    "matter": "treated",
    "reading_1": "badly",
-   "covers": "whole"
+   "covers": "whole",
+   "reading_2": "badly"
   },
   {
    "record": "CH-4ca9771bbfd1",
    "matter": "treated",
    "reading_1": "neither",
-   "covers": "whole"
+   "covers": "whole",
+   "reading_2": "neither"
   },
   {
    "record": "CH-98f773644c10",
    "matter": "treated",
    "reading_1": "neither",
-   "covers": "whole"
+   "covers": "whole",
+   "reading_2": "neither"
   },
   {
    "record": "CH-9bff999b6921",
    "matter": "treated",
    "reading_1": "neither",
-   "covers": "whole"
+   "covers": "whole",
+   "reading_2": "neither"
   },
   {
    "record": "CH-f2c9210ac827",
    "matter": "treated",
    "reading_1": "neither",
-   "covers": "whole"
+   "covers": "whole",
+   "reading_2": "neither"
   },
   {
    "record": "CH-bdaca4c3425c",
    "matter": "treated",
    "reading_1": "neither",
-   "covers": "whole"
+   "covers": "whole",
+   "reading_2": "neither"
   },
   {
    "record": "CH-735cdd289b82",
    "matter": "treated",
    "reading_1": "neither",
-   "covers": "whole"
+   "covers": "whole",
+   "reading_2": "well",
+   "settled": "neither",
+   "why_en": "Only Areúsa speaks of them, and nothing that happens in the work confirms or denies it."
   },
   {
    "record": "CH-da920c819605",
    "matter": "treated",
    "reading_1": "badly",
-   "covers": "whole"
+   "covers": "whole",
+   "reading_2": "badly"
   },
   {
    "record": "CH-95ea7bde8780",
    "matter": "treated",
    "reading_1": "neither",
-   "covers": "whole"
+   "covers": "whole",
+   "reading_2": "neither"
   },
   {
    "record": "CH-27dcc265d8c8",
    "matter": "treated",
    "reading_1": "neither",
-   "covers": "whole"
+   "covers": "whole",
+   "reading_2": "neither"
   },
   {
    "record": "PO-8ce55da646dc",
    "matter": "power",
-   "reading_1": "tells"
+   "reading_1": "tells",
+   "reading_2": "tells"
   },
   {
    "record": "PO-8ce55da646dc",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-cf49d3dd26d9",
    "matter": "power",
-   "reading_1": "tells"
+   "reading_1": "tells",
+   "reading_2": "tells"
   },
   {
    "record": "PO-cf49d3dd26d9",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-2ef33be7b35d",
    "matter": "power",
-   "reading_1": "tells"
+   "reading_1": "tells",
+   "reading_2": "tells"
   },
   {
    "record": "PO-2ef33be7b35d",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-82337fb12563",
    "matter": "power",
-   "reading_1": "tells"
+   "reading_1": "tells",
+   "reading_2": "tells"
   },
   {
    "record": "PO-82337fb12563",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-0408c500c141",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-0408c500c141",
    "matter": "favour",
-   "reading_1": "neither"
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "good",
+   "why_en": "He claims the name with pride."
   },
   {
    "record": "PO-120c7a3d3d89",
    "matter": "power",
-   "reading_1": "tells"
+   "reading_1": "tells",
+   "reading_2": "tells"
   },
   {
    "record": "PO-120c7a3d3d89",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-74b8b6186fb8",
    "matter": "power",
-   "reading_1": "tells"
+   "reading_1": "tells",
+   "reading_2": "tells"
   },
   {
    "record": "PO-74b8b6186fb8",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-94916618b792",
    "matter": "power",
-   "reading_1": "tells"
+   "reading_1": "tells",
+   "reading_2": "beside",
+   "settled": "tells",
+   "why_en": "He speaks of all women, from what he has read. He has no dealings with Melibea."
   },
   {
    "record": "PO-94916618b792",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-0f81351bcf78",
    "matter": "power",
-   "reading_1": "tells"
+   "reading_1": "tells",
+   "reading_2": "beside",
+   "settled": "tells",
+   "why_en": "He speaks of all women, from what he has read. He has no dealings with Melibea."
   },
   {
    "record": "PO-0f81351bcf78",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-b7fd0ead82f5",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-b7fd0ead82f5",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-1274d894d75d",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-1274d894d75d",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-9d65b853c255",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-9d65b853c255",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-8cfdc38d475b",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-8cfdc38d475b",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-6787893d5005",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-6787893d5005",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-e3e5e69dc8fc",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-e3e5e69dc8fc",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-fb08ea131bd3",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-fb08ea131bd3",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-e1f717354e5a",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-e1f717354e5a",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-f174494c9044",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-f174494c9044",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-2677887bc3d1",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-2677887bc3d1",
    "matter": "favour",
-   "reading_1": "neither"
+   "reading_1": "neither",
+   "reading_2": "neither"
   },
   {
    "record": "PO-a5ff51de05ad",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-a5ff51de05ad",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-0782e4b794ed",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-0782e4b794ed",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-2564346cf41d",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-2564346cf41d",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-65c57ed2911a",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-65c57ed2911a",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-f4eaca1ce6f6",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-f4eaca1ce6f6",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-8190164006ed",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-8190164006ed",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-580137ef9aa3",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-580137ef9aa3",
    "matter": "favour",
-   "reading_1": "neither"
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "bad",
+   "why_en": "She throws the name back as an insult, although she also takes it for herself."
   },
   {
    "record": "PO-46f50e75ba47",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-46f50e75ba47",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-67eda22e980a",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "tells",
+   "settled": "self",
+   "why_en": "He is a servant with nothing of his own, and speaks of how he would rather live."
   },
   {
    "record": "PO-67eda22e980a",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-e430918204d1",
    "matter": "power",
-   "reading_1": "tells"
+   "reading_1": "tells",
+   "reading_2": "tells"
   },
   {
    "record": "PO-e430918204d1",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-cbd57a42cc87",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-cbd57a42cc87",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-b50951426f0e",
    "matter": "power",
-   "reading_1": "owner"
+   "reading_1": "owner",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "He pays her for an errand. She is not his servant."
   },
   {
    "record": "PO-b50951426f0e",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-48bb32889018",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-48bb32889018",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-f76848938e89",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-f76848938e89",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-a6009280c7f4",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-a6009280c7f4",
    "matter": "favour",
-   "reading_1": "neither"
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "neither",
+   "why_en": "She says what she lives on, and neither praises nor defends it in these words."
   },
   {
    "record": "PO-6b41a08d2619",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-6b41a08d2619",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-ba86274bc59f",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "The one spoken of is Claudina, her companion."
   },
   {
    "record": "PO-ba86274bc59f",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-1afbed6fd0e1",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-1afbed6fd0e1",
    "matter": "favour",
-   "reading_1": "neither"
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "good",
+   "why_en": "She claims the name with pride."
   },
   {
    "record": "PO-fc6db2f827c5",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-fc6db2f827c5",
    "matter": "favour",
-   "reading_1": "neither"
+   "reading_1": "neither",
+   "reading_2": "neither"
   },
   {
    "record": "PO-c4322fd2a50d",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-c4322fd2a50d",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-d04edfcd193e",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-d04edfcd193e",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-f261f669761b",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-f261f669761b",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-f34461a960d1",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-f34461a960d1",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-cf6d9569b4cb",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-cf6d9569b4cb",
    "matter": "favour",
-   "reading_1": "neither"
+   "reading_1": "neither",
+   "reading_2": "neither"
   },
   {
    "record": "PO-923e2f3581b4",
    "matter": "power",
-   "reading_1": "decides"
+   "reading_1": "decides",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "She has no office. What she can do is throw her out."
   },
   {
    "record": "PO-923e2f3581b4",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-07fa97dbc3f7",
    "matter": "power",
-   "reading_1": "decides"
+   "reading_1": "decides",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "She has no office. What she can do is throw her out."
   },
   {
    "record": "PO-07fa97dbc3f7",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-57b0389cd050",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-57b0389cd050",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-392e1a0d90ae",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-392e1a0d90ae",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-21ad887cbee6",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-21ad887cbee6",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-295fbefc30bc",
    "matter": "power",
-   "reading_1": "decides"
+   "reading_1": "decides",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "She has no office. What she can do is throw her out."
   },
   {
    "record": "PO-295fbefc30bc",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-dbb5a4153073",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-dbb5a4153073",
    "matter": "favour",
-   "reading_1": "neither"
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "neither",
+   "why_en": "She repeats what she was called, and in these words does not show her side."
   },
   {
    "record": "PO-fbe5337816b2",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-fbe5337816b2",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-e8a19b61f38d",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-e8a19b61f38d",
    "matter": "favour",
-   "reading_1": "neither"
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "good",
+   "why_en": "She praises the courage of Claudina, who feared no grave."
   },
   {
    "record": "PO-fc16e6de8be3",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-fc16e6de8be3",
    "matter": "favour",
-   "reading_1": "neither"
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "good",
+   "why_en": "She tells it as a feat of the two of them."
   },
   {
    "record": "PO-11962dd2874f",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-11962dd2874f",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "A bare fact: the trade and the years. The praise stands in other words."
   },
   {
    "record": "PO-2e9138deaf4d",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-2e9138deaf4d",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-c4ff079d4e0c",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-c4ff079d4e0c",
    "matter": "favour",
-   "reading_1": "neither"
+   "reading_1": "neither",
+   "reading_2": "neither"
   },
   {
    "record": "PO-e611fbdbb676",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-e611fbdbb676",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-d6e42ea9570b",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-d6e42ea9570b",
    "matter": "favour",
-   "reading_1": "neither"
+   "reading_1": "neither",
+   "reading_2": "neither"
   },
   {
    "record": "PO-3389df427807",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-3389df427807",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-fdc191ae8650",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-fdc191ae8650",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-68bd35ae988e",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-68bd35ae988e",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-d66e4cea0a6b",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-d66e4cea0a6b",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-7442f2dd62c9",
    "matter": "power",
-   "reading_1": "tells"
+   "reading_1": "tells",
+   "reading_2": "tells"
   },
   {
    "record": "PO-7442f2dd62c9",
    "matter": "favour",
-   "reading_1": "neither"
+   "reading_1": "neither",
+   "reading_2": "neither"
   },
   {
    "record": "PO-b5bbe6f96b3d",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-b5bbe6f96b3d",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-35a2157714e7",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-35a2157714e7",
    "matter": "favour",
-   "reading_1": "neither"
+   "reading_1": "neither",
+   "reading_2": "neither"
   },
   {
    "record": "PO-62e2b5f17bd7",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-62e2b5f17bd7",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-98d21b6c4871",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-98d21b6c4871",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-507424b3e643",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-507424b3e643",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-c9ab2b1e2528",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-c9ab2b1e2528",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-79420bb3cac6",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-79420bb3cac6",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-fc93b16dd6d5",
    "matter": "power",
-   "reading_1": "under"
+   "reading_1": "under",
+   "reading_2": "under"
   },
   {
    "record": "PO-fc93b16dd6d5",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-0259e69b2881",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-0259e69b2881",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-946fd43a5450",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "beside",
+   "why_en": "She lives among them, and her own cousin serves in the house of Melibea."
   },
   {
    "record": "PO-946fd43a5450",
    "matter": "favour",
-   "reading_1": "neither"
+   "reading_1": "neither",
+   "reading_2": "neither"
   },
   {
    "record": "PO-33c35ad01870",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-33c35ad01870",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-cbc89c89962d",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "beside",
+   "why_en": "She lives among them, and her own cousin serves in the house of Melibea."
   },
   {
    "record": "PO-cbc89c89962d",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-b9c8ad6909cd",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "beside",
+   "why_en": "She lives among them, and her own cousin serves in the house of Melibea."
   },
   {
    "record": "PO-b9c8ad6909cd",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-c2e19f6685c5",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "beside",
+   "why_en": "She lives among them, and her own cousin serves in the house of Melibea."
   },
   {
    "record": "PO-c2e19f6685c5",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-4b0e5610bd94",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "beside",
+   "why_en": "She lives among them, and her own cousin serves in the house of Melibea."
   },
   {
    "record": "PO-4b0e5610bd94",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-d11e6a8ca08a",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-d11e6a8ca08a",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-087410ace07c",
    "matter": "power",
-   "reading_1": "owner"
+   "reading_1": "owner",
+   "reading_2": "owner"
   },
   {
    "record": "PO-087410ace07c",
    "matter": "favour",
-   "reading_1": "neither"
+   "reading_1": "neither",
+   "reading_2": "neither"
   },
   {
    "record": "PO-4713d0a23f4a",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-4713d0a23f4a",
    "matter": "favour",
-   "reading_1": "neither"
+   "reading_1": "neither",
+   "reading_2": "neither"
   },
   {
    "record": "PO-57df45506ee2",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-57df45506ee2",
    "matter": "favour",
-   "reading_1": "neither"
+   "reading_1": "neither",
+   "reading_2": "neither"
   },
   {
    "record": "PO-37b63d2284e7",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-37b63d2284e7",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-792128e2b291",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-792128e2b291",
    "matter": "favour",
-   "reading_1": "neither"
+   "reading_1": "neither",
+   "reading_2": "neither"
   },
   {
    "record": "PO-2ee7ede8891a",
    "matter": "power",
-   "reading_1": "tells"
+   "reading_1": "tells",
+   "reading_2": "tells"
   },
   {
    "record": "PO-2ee7ede8891a",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-dbea1c042939",
    "matter": "power",
-   "reading_1": "under"
+   "reading_1": "under",
+   "reading_2": "under"
   },
   {
    "record": "PO-dbea1c042939",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-23786fd7b197",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-23786fd7b197",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-63f738795fb5",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-63f738795fb5",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-0246d735e535",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-0246d735e535",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-d107411098c8",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-d107411098c8",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-014764dbad52",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-014764dbad52",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-9e93f51b3f45",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-9e93f51b3f45",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-d8c9f37c694e",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-d8c9f37c694e",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-2905e02f83c4",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-2905e02f83c4",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-4cea51c3f32f",
    "matter": "power",
-   "reading_1": "tells"
+   "reading_1": "tells",
+   "reading_2": "tells"
   },
   {
    "record": "PO-4cea51c3f32f",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-297c270cb164",
    "matter": "power",
-   "reading_1": "decides"
+   "reading_1": "decides",
+   "reading_2": "decides"
   },
   {
    "record": "PO-297c270cb164",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-c6c6f092b0e9",
    "matter": "power",
-   "reading_1": "under"
+   "reading_1": "under",
+   "reading_2": "under"
   },
   {
    "record": "PO-c6c6f092b0e9",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-8e917e856622",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-8e917e856622",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-26fdd9cb84fe",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "self",
+   "settled": "beside",
+   "why_en": "The one spoken of is Celestina, with whom she lived."
   },
   {
    "record": "PO-26fdd9cb84fe",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-78b8022d4f55",
    "matter": "power",
-   "reading_1": "self"
+   "reading_1": "self",
+   "reading_2": "self"
   },
   {
    "record": "PO-78b8022d4f55",
    "matter": "favour",
-   "reading_1": "good"
+   "reading_1": "good",
+   "reading_2": "good"
   },
   {
    "record": "PO-efcb5606eebe",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-efcb5606eebe",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-899ee249bae5",
    "matter": "power",
-   "reading_1": "tells"
+   "reading_1": "tells",
+   "reading_2": "beside",
+   "settled": "tells",
+   "why_en": "He knows it only from what Sosia told him."
   },
   {
    "record": "PO-899ee249bae5",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-568da3948955",
    "matter": "power",
-   "reading_1": "tells"
+   "reading_1": "tells",
+   "reading_2": "tells"
   },
   {
    "record": "PO-568da3948955",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-d7225974ccac",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-d7225974ccac",
    "matter": "favour",
-   "reading_1": "bad"
+   "reading_1": "bad",
+   "reading_2": "bad"
   },
   {
    "record": "PO-e8cd14e7733b",
    "matter": "power",
-   "reading_1": "beside"
+   "reading_1": "beside",
+   "reading_2": "beside"
   },
   {
    "record": "PO-e8cd14e7733b",
    "matter": "favour",
-   "reading_1": "neither"
+   "reading_1": "neither",
+   "reading_2": "neither"
   }
  ],
  "placed": [
   {
-   "record": "SC-74ee60256639",
+   "record": "SC-9155b6562527",
    "words": "mala y astuta muger",
    "group": "GEN.PROCURESS",
    "about": "person"
@@ -13718,7 +14038,7 @@
    "about": "person"
   },
   {
-   "record": "SC-49a9fdf645be",
+   "record": "SC-26f073d2b0a7",
    "words": "a cabo de vn año sabia mas que ella",
    "group": "GEN.PROCURESS",
    "about": "person"

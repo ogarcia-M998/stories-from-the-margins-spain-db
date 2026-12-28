@@ -55,6 +55,29 @@ El pregón castiga a los que la mataron por «violentos matadores» (pp. 233-234
 
 La ciudad la necesita: caballeros, abades, «desde obispos hasta sacristanes» (p. 179), el embajador de Francia (p. 42), la madre que la deja a solas con su hija aunque sabe que la empicotaron (p. 84). Quien paga son otras: la criada vendida tres veces, nueve muchachas de catorce a dieciocho años, «mio era el prouecho, suyo el afan» (p. 179). La obra enseña las dos cosas a la vez.
 
+## Lo que juzgaron dos lectores
+
+El segundo lector, en el hilo del análisis del discurso, leyó las mismas fichas sin ver las respuestas del primero. Los dos son el mismo modelo de IA, así que coincidir prueba poco.
+
+| Qué se juzga | Coinciden | De |
+| --- | --- | --- |
+| Sexo | 35 | 35 |
+| Rango | 33 | 35 |
+| De qué vive | 31 | 35 |
+| Si cambia, y cómo acaba | 34 | 35 |
+| Cómo lo trata la obra | 19 | 24 |
+| Qué poder tiene quien habla sobre aquellos de quienes habla | 90 | 105 |
+| Si las palabras hablan a favor o en contra | 97 | 105 |
+
+Las diferencias se resolvieron con las reglas y no por quién leyó primero. En `sayings.json` quedan las dos lecturas y la razón.
+
+- **Areúsa y las criadas.** El segundo lector entendió que solo cuenta. Se dejó que habla desde al lado: vive entre ellas y su prima sirve en casa de Melibea.
+- **Melibea y la vieja.** El primero entendió que manda sobre ella. Se siguió al segundo: no tiene ningún oficio de justicia, y lo que puede hacer es echarla.
+- **A Celestina la obra la trata de dos maneras.** Vende muchachas y muere de su codicia, y a la vez contesta a todos y la matan mientras pide justicia. Se siguió la primera lectura.
+
+**Hay modos de vida que la lista no tiene.** Juntar amantes va como comercio, y ser partera queda sin código: en las dos cosas dudaron los dos lectores. El hilo del análisis lo ha llevado a quien cuida las listas.
+
+Además, el segundo lector desmontó desde cero cuatro textos de veinte, sacados a suerte. De ahí se añadieron dos frases: que a los locos enamorados los vence «su desordenado apetito», y que Pármeno toma a Areúsa por una de «aquellas». En lo demás dicen lo mismo.
 
 ## Rango y modo de vida
 
