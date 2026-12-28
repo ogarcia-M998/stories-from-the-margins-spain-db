@@ -1,0 +1,123 @@
+{
+ "schema": 3,
+ "batch": "gitanos-ortega-flamenco-palabras-02",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitanos-ortega-flamenco-palabras-02/report.md"
+ ],
+ "passages": [
+  {
+   "key": "fil",
+   "source": "le",
+   "page": "pp. 368-369",
+   "text": "Francisco de Paula Ortega Jiménez, nacido en 1773 en Puerto Real, contrajo matrimonio con Josefa Heredia Fernández, nacida en 1782 en La Isla de León, y tuvieron ocho hijos, uno de los cuales es el que nos interesa para esta explicación. Se trata de Antonio Ortega Heredia, nacido en 1806 en La Isla de León [...] y apodado como El Fillo",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "car",
+   "source": "le",
+   "page": "p. 370",
+   "text": "Manuel Ortega Juárez desciende por línea materna del Planeta y por la paterna de los Fillos. Su madre, Dolores Juárez Soto, era bisnieta del primero",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "gab",
+   "source": "le",
+   "page": "pp. 371-372",
+   "text": "Gabriela Ortega Feria, bailaora de postín [...] las bodas de las cuatro hijas de Gabriela con toreros. Estos fueron Ignacio Sánchez Mejías, que se casó con Lola; José Blanco Blanquito; Enrique Ortega Fernández, Cuco; Manuel Martín Gómez, Vázquez II.",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-45396c843b59",
+   "passage": "fil",
+   "relation": "supports",
+   "reason": "He and Josefa Heredia had eight children, one of them El Fillo."
+  },
+  {
+   "claim": "H-7618c77724fb",
+   "passage": "fil",
+   "relation": "supports",
+   "reason": "She and Francisco de Paula Ortega had eight children, one of them El Fillo."
+  },
+  {
+   "claim": "H-d5ae246ccc40",
+   "passage": "car",
+   "relation": "supports",
+   "reason": "«bisnieta del primero», and the first one named is El Planeta."
+  },
+  {
+   "claim": "H-6fadcf0476d0",
+   "passage": "gab",
+   "relation": "supports",
+   "reason": "Lola is one of the «cuatro hijas de Gabriela»."
+  },
+  {
+   "claim": "H-d2dc37a2f276",
+   "passage": "gab",
+   "relation": "supports",
+   "reason": "He married Lola, daughter of Gabriela."
+  },
+  {
+   "claim": "H-8e5050de9be8",
+   "passage": "gab",
+   "relation": "supports",
+   "reason": "He married one of the four daughters."
+  },
+  {
+   "claim": "H-8bf93a2feb6b",
+   "passage": "gab",
+   "relation": "supports",
+   "reason": "He married one of the four daughters."
+  },
+  {
+   "claim": "H-b1783ed35c92",
+   "passage": "gab",
+   "relation": "supports",
+   "reason": "He married one of the four daughters."
+  }
+ ],
+ "readings": [
+  {
+   "source": "le",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "gitanos-ortega-flamenco-palabras-02/report.md",
+   "not_copied": "Only the lines above were copied. The rest of the study belongs to its author."
+  }
+ ],
+ "sources": {
+  "le": {
+   "id": "F-b799d102992e",
+   "type": "article",
+   "url": "https://puertoreal.es/wp-content/uploads/2025/01/MatagordaN05.pdf",
+   "method": "study",
+   "title": "C. León Benítez, Una mirada al flamenco atlántico de Puerto Real, Matagorda 5 (2023)"
+  }
+ }
+}

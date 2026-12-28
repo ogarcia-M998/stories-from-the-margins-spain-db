@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "batch": "gitanos-ciboure-1642-1777-palabras-02",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitanos-ciboure-1642-1777-palabras-02/report.md"
+ ],
+ "passages": [
+  {
+   "key": "bap",
+   "source": "iu",
+   "page": "p. 184, n. 114",
+   "text": "La plus ancienne trace de leur présence dans ces paroisses est un acte de baptême du 13 octobre 1642 d’un enfant né de Jean et Catherine égiptianis",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "fam",
+   "source": "iu",
+   "page": "p. 184, n. 113",
+   "text": "Saint Jean de Luz et Ciboure sont les paroisses qui recèlent en plus grande partie ces gens connus sous le nom de Bohémiens; il y en a plus de cinquante familles dans ces deux paroisses [...] elles sont toutes domiciliées depuis très longtemps…, lettre du subdélégué de l’intendant pour le Labourd, Chégaray à l’intendant Dupré de Saint Maur, du 16 août 1777",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-6348560b28db",
+   "passage": "bap",
+   "relation": "supports",
+   "reason": "The child was born of «Jean et Catherine»."
+  },
+  {
+   "claim": "H-f3edabbb5b53",
+   "passage": "bap",
+   "relation": "supports",
+   "reason": "The child was born of «Jean et Catherine»."
+  },
+  {
+   "claim": "H-674e4885e6ec",
+   "passage": "bap",
+   "relation": "supports",
+   "reason": "The baptism is of 13 October 1642. The child has no name in the study."
+  },
+  {
+   "claim": "H-b78c0ec446c7",
+   "passage": "fam",
+   "relation": "supports",
+   "reason": "«plus de cinquante familles», in a letter of 1777."
+  }
+ ],
+ "readings": [
+  {
+   "source": "iu",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "gitanos-ciboure-1642-1777-palabras-02/report.md",
+   "not_copied": "Only the lines above were copied. The rest of the study belongs to its author."
+  }
+ ],
+ "sources": {
+  "iu": {
+   "id": "F-1b3b10b637c1",
+   "type": "article",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/2222148.pdf",
+   "method": "study",
+   "title": "Iura Vasconiae 3 (2006), p. 184"
+  }
+ }
+}

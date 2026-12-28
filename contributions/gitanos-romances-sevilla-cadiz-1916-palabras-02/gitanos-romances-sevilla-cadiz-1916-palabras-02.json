@@ -1,0 +1,110 @@
+{
+ "schema": 3,
+ "batch": "gitanos-romances-sevilla-cadiz-1916-palabras-02",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitanos-romances-sevilla-cadiz-1916-palabras-02/report.md"
+ ],
+ "passages": [
+  {
+   "key": "sev",
+   "source": "rom",
+   "page": "p. 64 o siguiente (el texto automático no da el número)",
+   "text": "En 1916, Don Manuel Manrique de Lara, en Sevilla, [...] En esa excursión y encuesta, Manrique halla también a Joaquina Lérida, a Diego Jiménez, a Joaquín Bermúdez y a Encarnación Rodríguez, todos ellos gitanos y excelentes romancistas. En Cádiz, [...] entra en contacto con Joaquín Jiménez, con Rosario Vega y con Gabriel Monge «El Nene», todos gitanos",
+   "words_by": "scholar",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "tor",
+   "source": "rom",
+   "page": "entre la p. 64 y la p. 69 (el texto automático no da el número)",
+   "text": "En aquellas fechas (1958), estuve una temporada en Sevilla [...] Pepe Torre — José Soto Loreto, hermano del legendario Manuel Torre — , pululaba, entonces, entre «Casa Muñiz» y la Barqueta y un día lo conocí",
+   "words_by": "scholar",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-2392451f5aa8",
+   "passage": "sev",
+   "relation": "supports",
+   "reason": "Manrique de Lara found the four in Sevilla in 1916."
+  },
+  {
+   "claim": "H-7e0fbc638eb6",
+   "passage": "sev",
+   "relation": "supports",
+   "reason": "Manrique de Lara found the four in Sevilla in 1916."
+  },
+  {
+   "claim": "H-2fa6ba684465",
+   "passage": "sev",
+   "relation": "supports",
+   "reason": "Manrique de Lara found the four in Sevilla in 1916."
+  },
+  {
+   "claim": "H-34eeff2374b5",
+   "passage": "sev",
+   "relation": "supports",
+   "reason": "Manrique de Lara found the four in Sevilla in 1916."
+  },
+  {
+   "claim": "H-ff66db70c51c",
+   "passage": "sev",
+   "relation": "supports",
+   "reason": "Manrique de Lara met the three in Cádiz, in the same search of 1916."
+  },
+  {
+   "claim": "H-bd91bd9918ba",
+   "passage": "sev",
+   "relation": "supports",
+   "reason": "Manrique de Lara met the three in Cádiz, in the same search of 1916."
+  },
+  {
+   "claim": "H-2716c4604f56",
+   "passage": "sev",
+   "relation": "supports",
+   "reason": "Manrique de Lara met the three in Cádiz, in the same search of 1916."
+  },
+  {
+   "claim": "H-6e136dbe59f6",
+   "passage": "tor",
+   "relation": "supports",
+   "reason": "The author met him in Sevilla in 1958."
+  }
+ ],
+ "readings": [
+  {
+   "source": "rom",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "gitanos-romances-sevilla-cadiz-1916-palabras-02/report.md",
+   "not_copied": "Only the lines above were copied. The rest of the study belongs to its author."
+  }
+ ],
+ "sources": {
+  "rom": {
+   "id": "F-74cd5d8bbd98",
+   "type": "article",
+   "url": "https://archive.org/stream/REVISTA_DE_FLAMENCOLOGIA-ARCHIVO/RDF_018_djvu.txt",
+   "method": "ocr",
+   "title": "L. Suárez Ávila, Reflexiones sobre la tradición atípica: el repertorio romancístico de Antonio Mairena, Revista de Flamencología 18 (2003)"
+  }
+ }
+}
