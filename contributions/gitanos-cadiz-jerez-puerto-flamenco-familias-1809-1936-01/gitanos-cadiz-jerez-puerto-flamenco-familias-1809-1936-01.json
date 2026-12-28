@@ -1,0 +1,4164 @@
+{
+ "schema": 3,
+ "batch": "gitanos-cadiz-jerez-puerto-flamenco-familias-1809-1936-01",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitanos-cadiz-jerez-puerto-flamenco-familias-1809-1936-01/report.md"
+ ],
+ "sources": {
+  "mel": {
+   "type": "article",
+   "title": "A. Barberán Reviriego, En el centenario de la muerte del gran maestro gaditano Enrique Jiménez «El Mellizo», Revista de Flamencología 24 (2006)",
+   "date": "2006",
+   "url": "https://archive.org/stream/REVISTA_DE_FLAMENCOLOGIA-ARCHIVO/RDF_024_djvu.txt",
+   "method": "ocr",
+   "note": "Leído en el texto automático de Internet Archive, que tiene errores de lectura; no comparamos cada cita con la imagen. Toma la genealogía de Félix Rodríguez, El arte en la sangre, que no hemos visto, y de partidas y padrones de Cádiz. Publica entera la petición de los empleados del matadero de 19 de diciembre de 1874 (Archivo Histórico Municipal de Cádiz, sin signatura)."
+  },
+  "car": {
+   "type": "article",
+   "title": "J. de la Plata, En el centenario de Caracol y Mairena, Revista de Flamencología 27 (2009)",
+   "date": "2009",
+   "url": "https://archive.org/stream/REVISTA_DE_FLAMENCOLOGIA-ARCHIVO/RDF_027_djvu.txt",
+   "method": "ocr",
+   "note": "Leído en el texto automático de Internet Archive, que tiene errores de lectura; no comparamos cada cita con la imagen. El artículo de Caracol salió antes en Diario de Jerez, el 23 de julio de 2009. Sigue el libro de Gabriela Ortega Gómez, Dinastías toreras de Andalucía (Sevilla, 1996), que no hemos visto."
+  },
+  "tau": {
+   "type": "article",
+   "title": "M. Ríos Ruiz, Tauroflamencología, Revista de Flamencología 27 (2009)",
+   "date": "2009",
+   "url": "https://archive.org/stream/REVISTA_DE_FLAMENCOLOGIA-ARCHIVO/RDF_027_djvu.txt",
+   "method": "ocr",
+   "note": "Leído en el texto automático de Internet Archive, que tiene errores de lectura; no comparamos cada cita con la imagen. Lista de toreros que cantaron o bailaron, sin citar documentos."
+  },
+  "lor": {
+   "type": "article",
+   "title": "L. Suárez Ávila, Chispa, fuentes, paisaje e interpretación cabal de Lorca, Revista de Flamencología 11 (2000)",
+   "date": "2000",
+   "url": "https://archive.org/stream/REVISTA_DE_FLAMENCOLOGIA-ARCHIVO/RDF_011_djvu.txt",
+   "method": "ocr",
+   "note": "Leído en el texto automático de Internet Archive, que tiene errores de lectura; no comparamos cada cita con la imagen. El autor habló con Agustín Fernández López, El Melu, en los años sesenta."
+  },
+  "rom": {
+   "type": "article",
+   "title": "L. Suárez Ávila, Reflexiones sobre la tradición atípica: el repertorio romancístico de Antonio Mairena, Revista de Flamencología 18 (2003)",
+   "date": "2003",
+   "url": "https://archive.org/stream/REVISTA_DE_FLAMENCOLOGIA-ARCHIVO/RDF_018_djvu.txt",
+   "method": "ocr",
+   "note": "Leído en el texto automático de Internet Archive, que tiene errores de lectura; no comparamos cada cita con la imagen. Para 1916 sigue las encuestas de Manuel Manrique de Lara, que están en el Archivo Menéndez Pidal y no hemos visto."
+  },
+  "jal": {
+   "type": "article",
+   "title": "L. Suárez Ávila, Jaleos, gilianas, versus bulerías, Revista de Flamencología 20 (2004)",
+   "date": "2004",
+   "url": "https://archive.org/stream/REVISTA_DE_FLAMENCOLOGIA-ARCHIVO/RDF_020_djvu.txt",
+   "method": "ocr",
+   "note": "Leído en el texto automático de Internet Archive, que tiene errores de lectura; no comparamos cada cita con la imagen."
+  },
+  "tor": {
+   "type": "article",
+   "title": "J. J. Téllez, reseña de J. de la Plata, Manuel Torre, la pena sonora, Revista de Flamencología 16 (2002)",
+   "date": "2002",
+   "url": "https://archive.org/stream/REVISTA_DE_FLAMENCOLOGIA-ARCHIVO/RDF_016_djvu.txt",
+   "method": "ocr",
+   "note": "Leído en el texto automático de Internet Archive, que tiene errores de lectura; no comparamos cada cita con la imagen. Salió antes en Diario de Cádiz, el 21 de octubre de 2002. El libro lleva las partidas de nacimiento y defunción y los padrones, y no lo hemos visto."
+  },
+  "apo": {
+   "type": "article",
+   "title": "Reseña de J. de la Plata, Los apodos de Jerez, Revista de Flamencología 10 (1999)",
+   "date": "1999",
+   "url": "https://archive.org/stream/REVISTA_DE_FLAMENCOLOGIA-ARCHIVO/RDF_010_djvu.txt",
+   "method": "ocr",
+   "note": "Leído en el texto automático de Internet Archive, que tiene errores de lectura; no comparamos cada cita con la imagen. Reseña sin firma. No hemos visto el libro."
+  },
+  "jer": {
+   "type": "article",
+   "title": "J. de la Plata, La aportación de Jerez a los orígenes de la historia del cante, Revista de Flamencología 16 (2002)",
+   "date": "2002",
+   "url": "https://archive.org/stream/REVISTA_DE_FLAMENCOLOGIA-ARCHIVO/RDF_016_djvu.txt",
+   "method": "ocr",
+   "note": "Leído en el texto automático de Internet Archive, que tiene errores de lectura; no comparamos cada cita con la imagen."
+  },
+  "soc": {
+   "type": "article",
+   "title": "A. Arrebola, Flamenco tradicional: una forma de identidad cultural de Andalucía, Revista de Flamencología 8 (1998)",
+   "date": "1998",
+   "url": "https://archive.org/stream/REVISTA_DE_FLAMENCOLOGIA-ARCHIVO/RDF_008_djvu.txt",
+   "method": "ocr",
+   "note": "Leído en el texto automático de Internet Archive, que tiene errores de lectura; no comparamos cada cita con la imagen."
+  },
+  "sol": {
+   "type": "article",
+   "title": "R. Soler Díaz, El Concierto de Cante Jondo de Cádiz de 1922, Revista de Flamencología 32 (2023)",
+   "date": "2023",
+   "url": "https://archive.org/stream/REVISTA_DE_FLAMENCOLOGIA-ARCHIVO/REVISTA_DE_FLAMENCOLOGIA-32-2023_djvu.txt",
+   "method": "ocr",
+   "note": "Leído en el texto automático de Internet Archive, que tiene errores de lectura; no comparamos cada cita con la imagen."
+  },
+  "pdo": {
+   "type": "article",
+   "title": "A. Gómez Díaz, La mujer flamenca en el etiquetado vinatero del Marco de Jerez, Revista de Flamencología 10 (1999)",
+   "date": "1999",
+   "url": "https://archive.org/stream/REVISTA_DE_FLAMENCOLOGIA-ARCHIVO/RDF_010_djvu.txt",
+   "method": "ocr",
+   "note": "Leído en el texto automático de Internet Archive. Solo usamos la nota 10."
+  },
+  "glo": {
+   "type": "article",
+   "title": "J. de la Plata, La «Argentinita» y «Las calles de Cádiz», con cuatro grandes artistas jerezanos de su tiempo, Revista de Flamencología 13 (2001)",
+   "date": "2001",
+   "url": "https://archive.org/stream/REVISTA_DE_FLAMENCOLOGIA-ARCHIVO/RDF_013_djvu.txt",
+   "method": "ocr",
+   "note": "Leído en el texto automático de Internet Archive. Solo usamos la frase citada."
+  }
+ },
+ "persons": {
+  "fj": {
+   "name": "Francisco Antonio Jiménez Rodríguez",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Empleado del matadero de Cádiz (1810-1861), padre de Enrique el Mellizo. Se casó primero con María Dolores Fernández Monje y, ya viudo, tuvo seis hijos con su cuñada Carlota antes de casarse con ella en 1852."
+  },
+  "ca": {
+   "name": "Carlota Antonia Fernández Monje",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Madre de Enrique el Mellizo (1814-1898). Crió a los hijos que su hermana María Dolores dejó al morir y se casó en 1852 con el viudo, cuando ya tenían seis hijos."
+  },
+  "md": {
+   "name": "María Dolores Fernández Monje",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Primera mujer de Francisco Antonio Jiménez Rodríguez. Nació en Cádiz en 1809 y murió allí en 1833, con 24 años, a los diez meses de nacer su hija."
+  },
+  "jm": {
+   "name": "Juana Monje",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Abuela materna de Enrique el Mellizo. Estaba empadronada en casa de su yerno, en Cádiz, tras morir su hija María Dolores en 1833."
+  },
+  "jf": {
+   "name": "José Antonio Florencio Jiménez Fernández",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Hijo de Francisco Antonio Jiménez Rodríguez y de su primera mujer. Medio hermano y primo de Enrique el Mellizo. Vivió de 1830 a 1895."
+  },
+  "mj": {
+   "name": "María Dolores Jiménez Fernández",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Hija de Francisco Antonio Jiménez Rodríguez y de su primera mujer. Nació en enero de 1833, perdió a su madre en noviembre y murió en diciembre del mismo año."
+  },
+  "mg": {
+   "name": "Manuel Jesús Jiménez Fernández",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Bailaor de Cádiz, a quien llamaban Mangoli. Era hermano de Enrique el Mellizo y dos años mayor. Bailó en Jerez en octubre de 1867.",
+   "spellings": [
+    "Mangoli",
+    "Mingoli",
+    "Manuel Jiménez"
+   ]
+  },
+  "ie": {
+   "name": "Ignacia Ezpeleta Ortega",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Nació en Cádiz en 1852. Hija de un torero y de la cantaora la Jacoba, se casó en 1874 con Enrique el Mellizo."
+  },
+  "fe": {
+   "name": "Francisco Ezpeleta Machuca",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Matador de toros de Cádiz, marido de la cantaora la Jacoba y suegro de Enrique el Mellizo."
+  },
+  "jc": {
+   "name": "Dolores María Jacoba Ortega Díaz",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cantaora de Cádiz, a quien llamaban la Jacoba. Suegra de Enrique el Mellizo. Félix Rodríguez cree que es la Dolores que canta en las Escenas andaluzas de Estébanez Calderón.",
+   "spellings": [
+    "La Jacoba",
+    "María Dolores Ortega",
+    "La Dolores"
+   ]
+  },
+  "eb": {
+   "name": "Enrique Bonfante Arnate",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cantaor y empleado del matadero de Cádiz. Se casó con Rita, hermana de Enrique el Mellizo. Con él y con el Águila hizo las alegrías de Cádiz, según Barberán.",
+   "spellings": [
+    "Enrique Bonfante"
+   ]
+  },
+  "ri": {
+   "name": "Rita, hermana de Enrique el Mellizo",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Mujer del cantaor Enrique Bonfante y madre de Enrique y Luisa, los Butrón. La fuente no da sus apellidos.",
+   "spellings": [
+    "Rita"
+   ]
+  },
+  "bu": {
+   "name": "Enrique Bonfante, Butrón",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Hijo de Enrique Bonfante y de Rita, sobrino de Enrique el Mellizo. Era flamenco, como su hermana.",
+   "spellings": [
+    "Butrón",
+    "Enrique Butrón"
+   ]
+  },
+  "bl": {
+   "name": "Luisa Bonfante, la Butrón",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Hija de Enrique Bonfante y de Rita, sobrina de Enrique el Mellizo. Era flamenca, como su hermano.",
+   "spellings": [
+    "La Butrón",
+    "Luisa Butrón"
+   ]
+  },
+  "jh": {
+   "name": "Juan Fernández, el hijo de Curro Durse",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cantaor y empleado del matadero de Cádiz en 1874. Cantó con su padre en Jerez en octubre de 1867.",
+   "spellings": [
+    "Juan Fernández",
+    "El hijo de Curro Dulce"
+   ]
+  },
+  "re": {
+   "name": "Rufina Espeleta Machuca",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Hija del torero Fernando Espeleta y madre de Juan y de Rufina Fernández, los hijos de Curro Dulce."
+  },
+  "fs": {
+   "name": "Fernando Espeleta",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Torero de Cádiz, suegro del cantaor Curro Dulce."
+  },
+  "gg": {
+   "name": "Gaspar Díaz García",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Banderillero de Cádiz, a quien llamaban Lavi, como a su padre. Trabajaba en el matadero en 1874 y dirigía la lidia de la plaza en 1886.",
+   "spellings": [
+    "Lavi",
+    "Gaspar Díaz"
+   ]
+  },
+  "gc": {
+   "name": "Gaspar Díaz Cantoral",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Matador de toros gitano de Cádiz, a quien llamaban Lavi. Hermano de Manuel y de Gabriela Díaz, y padre de tres hombres del toro.",
+   "spellings": [
+    "Lavi",
+    "Gaspar"
+   ]
+  },
+  "po": {
+   "name": "Paco de Oro",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Torero de Cádiz. Hijo y hermano de los Lavi. Se casó con Agustina Fernández, la Bizca, y fue padre de la bailaora Pepa de Oro."
+  },
+  "pe": {
+   "name": "Josefa Díaz, Pepa de Oro",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Bailaora y cantaora de Cádiz, entre los siglos XIX y XX. Hija del torero Paco de Oro.",
+   "spellings": [
+    "Pepa de Oro",
+    "Josefa Díaz"
+   ]
+  },
+  "ab": {
+   "name": "Agustina Fernández Fernández",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "A ella la llamaban la Bizca. Se casó con el torero Paco de Oro. Era hermana de los cantaores María Borrico y el Viejo de la Isla.",
+   "spellings": [
+    "La Bizca"
+   ]
+  },
+  "mb": {
+   "name": "María Fernández Piña",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cantaora de seguiriyas, a quien llamaban María Borrico. Cantó en Cádiz en 1870. Hermana del Viejo de la Isla.",
+   "spellings": [
+    "María Borrico"
+   ]
+  },
+  "vi": {
+   "name": "Pedro Fernández Piña",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cantaor de seguiriyas, a quien llamaban el Viejo de la Isla. Hermano de María Borrico y abuelo de Agustín Fernández, el Melu.",
+   "spellings": [
+    "El Viejo de la Isla",
+    "Perico Piña"
+   ]
+  },
+  "jd": {
+   "name": "José Díaz García",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Torero y empleado del matadero de Cádiz, a quien también llamaban Lavi. En 1879 el padrón lo da con 55 años y ausente, «toreando en Montevideo».",
+   "spellings": [
+    "Lavi",
+    "José Díaz"
+   ]
+  },
+  "dv": {
+   "name": "Dolores Vargas Carpio",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Jerezana, casada con el torero José Díaz García. Vivía en Cádiz en 1879.",
+   "spellings": [
+    "Dolores Vargas Carpió"
+   ]
+  },
+  "jj": {
+   "name": "José Jiménez Sánchez",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Torero de Cádiz, a quien llamaban Poncho, y empleado del matadero en 1874. Era primo de Enrique el Mellizo.",
+   "spellings": [
+    "Poncho",
+    "José Jiménez"
+   ]
+  },
+  "ml": {
+   "name": "Manuel Díaz Cantoral",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Matador de toros gitano de Cádiz (1811-1858), a quien llamaban el Lavi. Llevó de banderillero a su cuñado José Ortega, el Chicuco.",
+   "spellings": [
+    "El Lavi",
+    "Manuel Díaz, Lavi"
+   ]
+  },
+  "ga": {
+   "name": "Gabriela Díaz",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitana del barrio de Santa María de Cádiz, hermana de los toreros Lavi. En 1827 se casó con un banderillero castellano, y en el barrio le sacaron una copla."
+  },
+  "jo": {
+   "name": "José Ortega, el Chicuco",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Banderillero nacido en Santander en 1810. No era gitano. En 1827 se casó en Cádiz con la gitana Gabriela Díaz, y de ellos vienen los Ortega toreros y cantaores.",
+   "spellings": [
+    "José Ortega",
+    "Chicuco"
+   ]
+  },
+  "ag": {
+   "name": "Manuel Díaz, Agualimpia",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Torero y cantaor de Cádiz, entre los siglos XIX y XX. Era nieto del Lavi.",
+   "spellings": [
+    "Agualimpia",
+    "Manuel Díaz Agualimpia"
+   ]
+  },
+  "pt": {
+   "name": "El Pata",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cantaor de Cádiz, padre de Ignacio Espeleta y del Pollo Rubio."
+  },
+  "ig": {
+   "name": "Ignacio Espeleta",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cantaor de Cádiz, hijo del Pata. En 1932 actuó en Madrid en Las calles de Cádiz.",
+   "spellings": [
+    "Ignacio Espeleta"
+   ]
+  },
+  "pr": {
+   "name": "José Espeleta Madrugón",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Banderillero y palmero de Cádiz (1869-1907), a quien llamaban el Pollo Rubio. Murió en México. Hermano del cantaor Ignacio Espeleta.",
+   "spellings": [
+    "El Pollo Rubio"
+   ]
+  },
+  "cn": {
+   "name": "José Cantoral",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cantaor gitano del barrio de Santa María de Cádiz, cortador de carne. En 1816 venció en El Puerto a un cantaor de Utrera."
+  },
+  "eg": {
+   "name": "Enrique Ortega, tío del padre de Caracol",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cantaor de seguiriyas en la feria del Perejil de Cádiz, hacia 1886. Antonio Chacón dijo en 1922 que era tío del padre de Manolo Caracol.",
+   "spellings": [
+    "Enrique Ortega"
+   ]
+  },
+  "am": {
+   "name": "Agustín Fernández López",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Novillero, criador de gallos, cantaor y tabernero gitano de Cádiz, a quien llamaban el Melu. Nació hacia 1900. Era nieto del Viejo de la Isla.",
+   "spellings": [
+    "El Melu"
+   ]
+  },
+  "mi": {
+   "name": "Milagros Fernández López",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Bailaora de Cádiz, hermana de Agustín, el Melu. Se casó con el guitarrista Víctor Rojas Monje."
+  },
+  "vr": {
+   "name": "Víctor Rojas Monje",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Guitarrista, hermano de Pastora Imperio. Se casó con la bailaora Milagros Fernández López."
+  },
+  "rm": {
+   "name": "Ramón Medrano Fernández",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano de Sanlúcar que llevaba el carro de la carne y conocía los cantes de allí. Primo segundo de Agustín Fernández, el Melu."
+  },
+  "jn": {
+   "name": "Juan José Niño López",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano nacido en El Puerto de Santa María en 1859. En 1916 vivía en Triana y cantó sus romances a Manuel Manrique de Lara."
+  },
+  "ms": {
+   "name": "Manuel Sacramento Niño López",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cantaor y romancista gitano, hermano de Juan José Niño López. Tuvo una fragua en Triana.",
+   "spellings": [
+    "Manuel Sacramento Niño"
+   ]
+  },
+  "pn": {
+   "name": "Pedro Niño, el Brujo",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cantaor de El Puerto de Santa María, abuelo de Juan José Niño López. Se llevó a la familia a Sevilla y puso fragua en Triana.",
+   "spellings": [
+    "Pedro Niño",
+    "El Brujo"
+   ]
+  },
+  "jl": {
+   "name": "Joaquina Lérida",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitana que cantó romances en Sevilla a Manuel Manrique de Lara, en la encuesta de 1916."
+  },
+  "dj": {
+   "name": "Diego Jiménez, romancista",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano que cantó romances en Sevilla a Manuel Manrique de Lara, en la encuesta de 1916.",
+   "spellings": [
+    "Diego Jiménez"
+   ]
+  },
+  "jb": {
+   "name": "Joaquín Bermúdez",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano que cantó romances en Sevilla a Manuel Manrique de Lara, en la encuesta de 1916."
+  },
+  "er": {
+   "name": "Encarnación Rodríguez, romancista",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitana que cantó romances en Sevilla a Manuel Manrique de Lara, en la encuesta de 1916.",
+   "spellings": [
+    "Encarnación Rodríguez"
+   ]
+  },
+  "jq": {
+   "name": "Joaquín Jiménez, romancista",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano que cantó romances en Cádiz a Manuel Manrique de Lara, en la encuesta de 1916.",
+   "spellings": [
+    "Joaquín Jiménez"
+   ]
+  },
+  "rv": {
+   "name": "Rosario Vega",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitana que cantó romances en Cádiz a Manuel Manrique de Lara, en la encuesta de 1916."
+  },
+  "gm": {
+   "name": "Gabriel Monge, el Nene",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano que cantó romances en Cádiz a Manuel Manrique de Lara, en la encuesta de 1916.",
+   "spellings": [
+    "Gabriel Monge"
+   ]
+  },
+  "fx": {
+   "name": "Félix Serrano Medrano",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cantaor y carnicero gitano, nacido en Sanlúcar en 1879. Lo llamaban Félix de Sanlúcar, Potajón o el de la Culqueja. En 1922 no le dejaron concursar en Granada porque había cobrado por cantar.",
+   "spellings": [
+    "Potajón",
+    "El Carnicero",
+    "Félix de Sanlúcar",
+    "El de la Culqueja"
+   ]
+  },
+  "fr": {
+   "name": "Perico Frascola",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cantaor de seguiriyas y tonás de la zona de Sanlúcar. Fue maestro de Félix Serrano Medrano."
+  },
+  "mt": {
+   "name": "Manuel Soto Loreto, Manuel Torre",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cantaor gitano, nacido en Jerez en 1878 y muerto en Sevilla en 1933. Su apodo venía de su padre. No se casó y tuvo hijos con dos mujeres.",
+   "spellings": [
+    "Manuel Torre",
+    "Manuel de Soto y Loreto",
+    "Manuel Torres",
+    "Niño de Jerez",
+    "El Hijo de Torre"
+   ]
+  },
+  "jt": {
+   "name": "Juan Torre",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Padre de Manuel Torre y de Pepe Torre. Era matarife y venía de Algeciras. Lo llamaban Torre por alto, y fue maestro de cante de su hijo.",
+   "spellings": [
+    "Torre"
+   ]
+  },
+  "lo": {
+   "name": "Joaquín Loreto Vargas",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cantaor y pescadero de Jerez, a quien llamaban Lacherna o la Chema. Era tío materno de Manuel Torre y uno de sus maestros. Cantó en Jerez en 1867.",
+   "spellings": [
+    "Joaquín Lacherna",
+    "La Chema",
+    "Joaquín Loreto"
+   ]
+  },
+  "pp": {
+   "name": "José Soto Loreto, Pepe Torre",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cantaor jerezano que vivía en Sevilla, hermano de Manuel Torre. En 1958 cantó un romance antiguo a Luis Suárez Ávila.",
+   "spellings": [
+    "Pepe Torre"
+   ]
+  },
+  "at": {
+   "name": "Antonia Torres, la Gamba",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Bailaora. Tuvo dos hijos varones con Manuel Torre.",
+   "spellings": [
+    "La Gamba"
+   ]
+  },
+  "ml2": {
+   "name": "María Loreto Reyes",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "A ella la llamaban Mariquita. Tuvo cinco hijas con Manuel Torre, y quedó coja en uno de los partos.",
+   "spellings": [
+    "Mariquita"
+   ]
+  },
+  "fg": {
+   "name": "El Feongo",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Hermano de María Loreto Reyes, la mujer con quien Manuel Torre tuvo cinco hijas."
+  },
+  "t1": {
+   "name": "Tomasa, hija de Manuel Torre",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Hija de Manuel Torre y de María Loreto Reyes. En 2002 ya había muerto.",
+   "spellings": [
+    "Tomasa"
+   ]
+  },
+  "t3": {
+   "name": "Amparo, hija de Manuel Torre",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Hija de Manuel Torre y de María Loreto Reyes. En 2002 ya había muerto.",
+   "spellings": [
+    "Amparo"
+   ]
+  },
+  "t4": {
+   "name": "Consuelo, hija de Manuel Torre",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Hija de Manuel Torre y de María Loreto Reyes. En 2002 ya había muerto.",
+   "spellings": [
+    "Consuelo"
+   ]
+  },
+  "t5": {
+   "name": "Gabriela, hija de Manuel Torre",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Hija de Manuel Torre y de María Loreto Reyes. En 2002 ya había muerto.",
+   "spellings": [
+    "Gabriela"
+   ]
+  },
+  "vm": {
+   "name": "Tío Vicente Macarrón",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cantaor de Jerez, hermano de Juan Macarrón. Juan de la Plata cree que fue el padre de la bailaora Juana la Macarrona.",
+   "spellings": [
+    "Vicente Macarrón"
+   ]
+  },
+  "jv": {
+   "name": "Tío Juan Macarrón",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Cantaor de Jerez, hermano de Vicente Macarrón.",
+   "spellings": [
+    "Juan Macarrón"
+   ]
+  },
+  "jw": {
+   "name": "Juana Vargas, la Macarrona",
+   "sex": "female",
+   "level": "connected",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Bailaora de Jerez, una de las tres viejas gitanas que bailaron en Las calles de Cádiz con Fernanda Antúnez y la Malena.",
+   "spellings": [
+    "Juana la Macarrona",
+    "La Macarrona"
+   ]
+  }
+ },
+ "claims": [
+  {
+   "subject": "P-dfe785c84962",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "modality": "recorded",
+   "quote": "un gitano iletrado pero con tanta música dentro como para que en Inglaterra se le haya comparado en su campo, con Mozart en el suyo: un Falla analfabeto, pero no menos perdurable",
+   "speaker": "scholar",
+   "speaker_id": "Fernando Quiñones en Diario de Cádiz, 13 de enero de 1997, citado por Antonio Barberán Reviriego",
+   "term": "gitano",
+   "stance": "affirms"
+  },
+  {
+   "subject": "P-dfe785c84962",
+   "predicate": "birth",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "quote": "Francisco Antonio Enrique Jiménez Fernández (a) «El Mellizo», nació en la gaditana calle Mirador nB 24 (hoy 29), enclavada en pleno corazón del Barrio de Santa María, el día uno de diciembre de 1848",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1848-12-01",
+   "place": "Cádiz"
+  },
+  {
+   "subject": "P-dfe785c84962",
+   "predicate": "death",
+   "source": "mel",
+   "page": "entre la p. 26 y la p. 28",
+   "quote": "Enrique falleció el 30 de mayo de 1.906 aquejado de una tuberculosis pulmonar",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1906-05-30",
+   "place": "Cádiz"
+  },
+  {
+   "subject": "P-dfe785c84962",
+   "predicate": "occupation",
+   "value": "empleado del matadero",
+   "source": "mel",
+   "page": "p. 14",
+   "modality": "recorded",
+   "quote": "De Enrique Jiménez «El Mellizo», conocíamos a ciencia cierta que fue empleado de la Casa de Matanzas, por así atestiguarlo en las partidas de matrimonio y nacimiento de sus hijos",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "term": "empleado de la Casa de Matanzas"
+  },
+  {
+   "subject": "P-dfe785c84962",
+   "predicate": "occupation",
+   "value": "puntillero",
+   "source": "mel",
+   "page": "entre la p. 18 y la p. 19",
+   "modality": "recorded",
+   "quote": "figura como puntillero de Manuel «Hermosilla». Plaza de Cádiz",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "term": "puntillero",
+   "date": "1877-06-26"
+  },
+  {
+   "subject": "P-dfe785c84962",
+   "predicate": "other",
+   "value": "Tuberculosis pulmonar",
+   "source": "mel",
+   "page": "entre la p. 26 y la p. 28",
+   "modality": "recorded",
+   "quote": "Enrique falleció el 30 de mayo de 1.906 aquejado de una tuberculosis pulmonar",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1906"
+  },
+  {
+   "subject": "P-a04527cff401",
+   "predicate": "godparent_of",
+   "object": "P-dfe785c84962",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Sus padrinos de bautizo fueron Enrique Ortega Díaz «Ortega el Viejo» y Carlota Feria Ruiz",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1848-12"
+  },
+  {
+   "subject": "P-c5f278dd8ecb",
+   "predicate": "godparent_of",
+   "object": "P-dfe785c84962",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Sus padrinos de bautizo fueron Enrique Ortega Díaz «Ortega el Viejo» y Carlota Feria Ruiz",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1848-12"
+  },
+  {
+   "subject": "fj",
+   "predicate": "father_of",
+   "object": "P-dfe785c84962",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Sus padres se llamaron Francisco Antonio Jiménez Rodríguez, empleado del matadero, (Cádiz 22/02/1810 -12/04/1861) y Carlota Antonia Fernández Monje (20/01/181418/11/1898)",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "ca",
+   "predicate": "mother_of",
+   "object": "P-dfe785c84962",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Sus padres se llamaron Francisco Antonio Jiménez Rodríguez, empleado del matadero, (Cádiz 22/02/1810 -12/04/1861) y Carlota Antonia Fernández Monje (20/01/181418/11/1898)",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "fj",
+   "predicate": "birth",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "quote": "Sus padres se llamaron Francisco Antonio Jiménez Rodríguez, empleado del matadero, (Cádiz 22/02/1810 -12/04/1861) y Carlota Antonia Fernández Monje (20/01/181418/11/1898)",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1810-02-22",
+   "place": "Cádiz"
+  },
+  {
+   "subject": "fj",
+   "predicate": "death",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "quote": "Sus padres se llamaron Francisco Antonio Jiménez Rodríguez, empleado del matadero, (Cádiz 22/02/1810 -12/04/1861) y Carlota Antonia Fernández Monje (20/01/181418/11/1898)",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1861-04-12"
+  },
+  {
+   "subject": "fj",
+   "predicate": "occupation",
+   "value": "empleado del matadero",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "modality": "recorded",
+   "quote": "Sus padres se llamaron Francisco Antonio Jiménez Rodríguez, empleado del matadero, (Cádiz 22/02/1810 -12/04/1861) y Carlota Antonia Fernández Monje (20/01/181418/11/1898)",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "term": "empleado del matadero"
+  },
+  {
+   "subject": "ca",
+   "predicate": "birth",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "quote": "Sus padres se llamaron Francisco Antonio Jiménez Rodríguez, empleado del matadero, (Cádiz 22/02/1810 -12/04/1861) y Carlota Antonia Fernández Monje (20/01/181418/11/1898)",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1814-01-20"
+  },
+  {
+   "subject": "ca",
+   "predicate": "death",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "quote": "Sus padres se llamaron Francisco Antonio Jiménez Rodríguez, empleado del matadero, (Cádiz 22/02/1810 -12/04/1861) y Carlota Antonia Fernández Monje (20/01/181418/11/1898)",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1898-11-18"
+  },
+  {
+   "subject": "fj",
+   "predicate": "spouse_of",
+   "object": "md",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Su padre anteriormente estuvo casado con una hermana de Carlota, llamada María Dolores Fernández Monje, nacida en Cádiz el día 14 de octubre de 1809 y fallecida en la misma Capital en fecha 2 de noviembre de 1833 a la edad de 24 años",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "ca",
+   "predicate": "sibling_of",
+   "object": "md",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Su padre anteriormente estuvo casado con una hermana de Carlota, llamada María Dolores Fernández Monje, nacida en Cádiz el día 14 de octubre de 1809 y fallecida en la misma Capital en fecha 2 de noviembre de 1833 a la edad de 24 años",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "md",
+   "predicate": "birth",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "quote": "Su padre anteriormente estuvo casado con una hermana de Carlota, llamada María Dolores Fernández Monje, nacida en Cádiz el día 14 de octubre de 1809 y fallecida en la misma Capital en fecha 2 de noviembre de 1833 a la edad de 24 años",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1809-10-14",
+   "place": "Cádiz"
+  },
+  {
+   "subject": "md",
+   "predicate": "death",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "quote": "Su padre anteriormente estuvo casado con una hermana de Carlota, llamada María Dolores Fernández Monje, nacida en Cádiz el día 14 de octubre de 1809 y fallecida en la misma Capital en fecha 2 de noviembre de 1833 a la edad de 24 años",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1833-11-02",
+   "place": "Cádiz"
+  },
+  {
+   "subject": "fj",
+   "predicate": "father_of",
+   "object": "jf",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Del primer matrimonio hubo dos hijos; José Antonio Florencio (7/11/ 1830-16/7/1895) y María Dolores (23/01/1833 2/12/1833)",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "md",
+   "predicate": "mother_of",
+   "object": "jf",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Del primer matrimonio hubo dos hijos; José Antonio Florencio (7/11/ 1830-16/7/1895) y María Dolores (23/01/1833 2/12/1833)",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "jf",
+   "predicate": "birth",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "quote": "Del primer matrimonio hubo dos hijos; José Antonio Florencio (7/11/ 1830-16/7/1895) y María Dolores (23/01/1833 2/12/1833)",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1830-11-07"
+  },
+  {
+   "subject": "jf",
+   "predicate": "death",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "quote": "Del primer matrimonio hubo dos hijos; José Antonio Florencio (7/11/ 1830-16/7/1895) y María Dolores (23/01/1833 2/12/1833)",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1895-07-16"
+  },
+  {
+   "subject": "jf",
+   "predicate": "sibling_of",
+   "object": "P-dfe785c84962",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Del primer matrimonio hubo dos hijos; José Antonio Florencio (7/11/ 1830-16/7/1895) y María Dolores (23/01/1833 2/12/1833)",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "note": "Medio hermanos por el padre. Sus madres eran hermanas."
+  },
+  {
+   "subject": "fj",
+   "predicate": "father_of",
+   "object": "mj",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Del primer matrimonio hubo dos hijos; José Antonio Florencio (7/11/ 1830-16/7/1895) y María Dolores (23/01/1833 2/12/1833)",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "md",
+   "predicate": "mother_of",
+   "object": "mj",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Del primer matrimonio hubo dos hijos; José Antonio Florencio (7/11/ 1830-16/7/1895) y María Dolores (23/01/1833 2/12/1833)",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "mj",
+   "predicate": "birth",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "quote": "Del primer matrimonio hubo dos hijos; José Antonio Florencio (7/11/ 1830-16/7/1895) y María Dolores (23/01/1833 2/12/1833)",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1833-01-23"
+  },
+  {
+   "subject": "mj",
+   "predicate": "death",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "quote": "Del primer matrimonio hubo dos hijos; José Antonio Florencio (7/11/ 1830-16/7/1895) y María Dolores (23/01/1833 2/12/1833)",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1833-12-02"
+  },
+  {
+   "subject": "mj",
+   "predicate": "sibling_of",
+   "object": "P-dfe785c84962",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Del primer matrimonio hubo dos hijos; José Antonio Florencio (7/11/ 1830-16/7/1895) y María Dolores (23/01/1833 2/12/1833)",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "note": "Medio hermanos por el padre. Sus madres eran hermanas."
+  },
+  {
+   "subject": "jf",
+   "predicate": "sibling_of",
+   "object": "mj",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Del primer matrimonio hubo dos hijos; José Antonio Florencio (7/11/ 1830-16/7/1895) y María Dolores (23/01/1833 2/12/1833)",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "jm",
+   "predicate": "mother_of",
+   "object": "md",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "la suegra del padre del Mellizo, Juana Monje que aparece empadronada en el domicilio de Francisco Antonio",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "jm",
+   "predicate": "mother_of",
+   "object": "ca",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "la suegra del padre del Mellizo, Juana Monje que aparece empadronada en el domicilio de Francisco Antonio",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "note": "Se deduce de que Carlota era hermana de María Dolores, a cuya madre llama la fuente suegra del padre."
+  },
+  {
+   "subject": "jm",
+   "predicate": "relative_of",
+   "object": "fj",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "la suegra del padre del Mellizo, Juana Monje que aparece empadronada en el domicilio de Francisco Antonio",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "value": "suegra"
+  },
+  {
+   "subject": "jm",
+   "predicate": "resides_in",
+   "value": "Cádiz",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "modality": "recorded",
+   "quote": "la suegra del padre del Mellizo, Juana Monje que aparece empadronada en el domicilio de Francisco Antonio",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "ca",
+   "predicate": "relative_of",
+   "object": "jf",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "esto pudo provocar que su hermana Carlota y la suegra del padre del Mellizo, Juana Monje que aparece empadronada en el domicilio de Francisco Antonio se tuvieran que hacer cargo de dichos hijos",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "value": "tía y madrastra"
+  },
+  {
+   "subject": "fj",
+   "predicate": "spouse_of",
+   "object": "ca",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Cuando los padres del Mellizo contraen matrimonio, -no sin problemas-, en lecha 28 de diciembre de 1852, ya tenían ambos 6 hijos en el mundo",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1852-12-28",
+   "note": "Ya tenían seis hijos cuando se casaron. La fuente dice «no sin problemas» y no los explica. Ella era hermana de la primera mujer."
+  },
+  {
+   "subject": "mg",
+   "predicate": "sibling_of",
+   "object": "P-dfe785c84962",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "su hermano Manuel Jesús (a) «Mangoli», dos años mayor que Enrique y «bailaor»",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "fj",
+   "predicate": "father_of",
+   "object": "mg",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "su hermano Manuel Jesús (a) «Mangoli», dos años mayor que Enrique y «bailaor»",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "ca",
+   "predicate": "mother_of",
+   "object": "mg",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "su hermano Manuel Jesús (a) «Mangoli», dos años mayor que Enrique y «bailaor»",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "mg",
+   "predicate": "occupation",
+   "value": "bailaor",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "modality": "recorded",
+   "quote": "su hermano Manuel Jesús (a) «Mangoli», dos años mayor que Enrique y «bailaor»",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "term": "bailaor"
+  },
+  {
+   "subject": "mg",
+   "predicate": "was_in",
+   "value": "Jerez de la Frontera (Cádiz)",
+   "source": "mel",
+   "page": "entre la p. 7 y la p. 11",
+   "modality": "recorded",
+   "quote": "bailando uno que le decían El Mingoli (Nota: o « Mangoli », de nombre Manuel Jiménez Fernández, hermano de Enrique El Mellizo)",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1867-10"
+  },
+  {
+   "subject": "P-dfe785c84962",
+   "predicate": "spouse_of",
+   "object": "ie",
+   "source": "mel",
+   "page": "entre la p. 7 y la p. 11",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "contrajo matrimonio el día 8 de febrero de 1874 con Ignacia Ezpeleta Ortega, nacida en Cádiz el 30 de octubre de 1852, hija del matador de toros Francisco Ezpeleta Machuca y de la cantaora Dolores María Jacoba Ortega Díaz (a) «La Jacoba»",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1874-02-08"
+  },
+  {
+   "subject": "fe",
+   "predicate": "father_of",
+   "object": "ie",
+   "source": "mel",
+   "page": "entre la p. 7 y la p. 11",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "contrajo matrimonio el día 8 de febrero de 1874 con Ignacia Ezpeleta Ortega, nacida en Cádiz el 30 de octubre de 1852, hija del matador de toros Francisco Ezpeleta Machuca y de la cantaora Dolores María Jacoba Ortega Díaz (a) «La Jacoba»",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "jc",
+   "predicate": "mother_of",
+   "object": "ie",
+   "source": "mel",
+   "page": "entre la p. 7 y la p. 11",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "contrajo matrimonio el día 8 de febrero de 1874 con Ignacia Ezpeleta Ortega, nacida en Cádiz el 30 de octubre de 1852, hija del matador de toros Francisco Ezpeleta Machuca y de la cantaora Dolores María Jacoba Ortega Díaz (a) «La Jacoba»",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "fe",
+   "predicate": "spouse_of",
+   "object": "jc",
+   "source": "mel",
+   "page": "entre la p. 7 y la p. 11",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "contrajo matrimonio el día 8 de febrero de 1874 con Ignacia Ezpeleta Ortega, nacida en Cádiz el 30 de octubre de 1852, hija del matador de toros Francisco Ezpeleta Machuca y de la cantaora Dolores María Jacoba Ortega Díaz (a) «La Jacoba»",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "ie",
+   "predicate": "birth",
+   "source": "mel",
+   "page": "entre la p. 7 y la p. 11",
+   "quote": "contrajo matrimonio el día 8 de febrero de 1874 con Ignacia Ezpeleta Ortega, nacida en Cádiz el 30 de octubre de 1852, hija del matador de toros Francisco Ezpeleta Machuca y de la cantaora Dolores María Jacoba Ortega Díaz (a) «La Jacoba»",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1852-10-30",
+   "place": "Cádiz"
+  },
+  {
+   "subject": "fe",
+   "predicate": "occupation",
+   "value": "matador de toros",
+   "source": "mel",
+   "page": "entre la p. 7 y la p. 11",
+   "modality": "recorded",
+   "quote": "contrajo matrimonio el día 8 de febrero de 1874 con Ignacia Ezpeleta Ortega, nacida en Cádiz el 30 de octubre de 1852, hija del matador de toros Francisco Ezpeleta Machuca y de la cantaora Dolores María Jacoba Ortega Díaz (a) «La Jacoba»",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "term": "matador de toros"
+  },
+  {
+   "subject": "jc",
+   "predicate": "occupation",
+   "value": "cantaora",
+   "source": "mel",
+   "page": "entre la p. 7 y la p. 11",
+   "modality": "recorded",
+   "quote": "contrajo matrimonio el día 8 de febrero de 1874 con Ignacia Ezpeleta Ortega, nacida en Cádiz el 30 de octubre de 1852, hija del matador de toros Francisco Ezpeleta Machuca y de la cantaora Dolores María Jacoba Ortega Díaz (a) «La Jacoba»",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "term": "cantaora"
+  },
+  {
+   "subject": "ie",
+   "predicate": "mother_of",
+   "object": "P-e8264511d8fe",
+   "source": "mel",
+   "page": "entre la p. 7 y la p. 11",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "De este Matrimonio nacieron los siguientes hijos: Francisco Antonio (23/ 12/1874-7/4/1936) (a) «Antonio el Mellizo», Enrique (15/2/1877-17/9/1929) «Hermosilla» y María Carlota (4/11/1889-19/09/1907)",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "P-e8264511d8fe",
+   "predicate": "birth",
+   "source": "mel",
+   "page": "entre la p. 7 y la p. 11",
+   "quote": "De este Matrimonio nacieron los siguientes hijos: Francisco Antonio (23/ 12/1874-7/4/1936) (a) «Antonio el Mellizo», Enrique (15/2/1877-17/9/1929) «Hermosilla» y María Carlota (4/11/1889-19/09/1907)",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1874-12-23"
+  },
+  {
+   "subject": "P-e8264511d8fe",
+   "predicate": "death",
+   "source": "mel",
+   "page": "entre la p. 7 y la p. 11",
+   "quote": "De este Matrimonio nacieron los siguientes hijos: Francisco Antonio (23/ 12/1874-7/4/1936) (a) «Antonio el Mellizo», Enrique (15/2/1877-17/9/1929) «Hermosilla» y María Carlota (4/11/1889-19/09/1907)",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1936-04-07"
+  },
+  {
+   "subject": "ie",
+   "predicate": "mother_of",
+   "object": "P-d462efd3b3ad",
+   "source": "mel",
+   "page": "entre la p. 7 y la p. 11",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "De este Matrimonio nacieron los siguientes hijos: Francisco Antonio (23/ 12/1874-7/4/1936) (a) «Antonio el Mellizo», Enrique (15/2/1877-17/9/1929) «Hermosilla» y María Carlota (4/11/1889-19/09/1907)",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "P-d462efd3b3ad",
+   "predicate": "birth",
+   "source": "mel",
+   "page": "entre la p. 7 y la p. 11",
+   "quote": "De este Matrimonio nacieron los siguientes hijos: Francisco Antonio (23/ 12/1874-7/4/1936) (a) «Antonio el Mellizo», Enrique (15/2/1877-17/9/1929) «Hermosilla» y María Carlota (4/11/1889-19/09/1907)",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1877-02-15"
+  },
+  {
+   "subject": "P-d462efd3b3ad",
+   "predicate": "death",
+   "source": "mel",
+   "page": "entre la p. 7 y la p. 11",
+   "quote": "De este Matrimonio nacieron los siguientes hijos: Francisco Antonio (23/ 12/1874-7/4/1936) (a) «Antonio el Mellizo», Enrique (15/2/1877-17/9/1929) «Hermosilla» y María Carlota (4/11/1889-19/09/1907)",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1929-09-17"
+  },
+  {
+   "subject": "ie",
+   "predicate": "mother_of",
+   "object": "P-6cc15ed1b216",
+   "source": "mel",
+   "page": "entre la p. 7 y la p. 11",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "De este Matrimonio nacieron los siguientes hijos: Francisco Antonio (23/ 12/1874-7/4/1936) (a) «Antonio el Mellizo», Enrique (15/2/1877-17/9/1929) «Hermosilla» y María Carlota (4/11/1889-19/09/1907)",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "P-6cc15ed1b216",
+   "predicate": "birth",
+   "source": "mel",
+   "page": "entre la p. 7 y la p. 11",
+   "quote": "De este Matrimonio nacieron los siguientes hijos: Francisco Antonio (23/ 12/1874-7/4/1936) (a) «Antonio el Mellizo», Enrique (15/2/1877-17/9/1929) «Hermosilla» y María Carlota (4/11/1889-19/09/1907)",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1889-11-04"
+  },
+  {
+   "subject": "P-6cc15ed1b216",
+   "predicate": "death",
+   "source": "mel",
+   "page": "entre la p. 7 y la p. 11",
+   "quote": "De este Matrimonio nacieron los siguientes hijos: Francisco Antonio (23/ 12/1874-7/4/1936) (a) «Antonio el Mellizo», Enrique (15/2/1877-17/9/1929) «Hermosilla» y María Carlota (4/11/1889-19/09/1907)",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1907-09-19"
+  },
+  {
+   "subject": "P-e8264511d8fe",
+   "predicate": "sibling_of",
+   "object": "P-d462efd3b3ad",
+   "source": "mel",
+   "page": "entre la p. 7 y la p. 11",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "De este Matrimonio nacieron los siguientes hijos: Francisco Antonio (23/ 12/1874-7/4/1936) (a) «Antonio el Mellizo», Enrique (15/2/1877-17/9/1929) «Hermosilla» y María Carlota (4/11/1889-19/09/1907)",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "P-e8264511d8fe",
+   "predicate": "sibling_of",
+   "object": "P-6cc15ed1b216",
+   "source": "mel",
+   "page": "entre la p. 7 y la p. 11",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "De este Matrimonio nacieron los siguientes hijos: Francisco Antonio (23/ 12/1874-7/4/1936) (a) «Antonio el Mellizo», Enrique (15/2/1877-17/9/1929) «Hermosilla» y María Carlota (4/11/1889-19/09/1907)",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "P-d462efd3b3ad",
+   "predicate": "sibling_of",
+   "object": "P-6cc15ed1b216",
+   "source": "mel",
+   "page": "entre la p. 7 y la p. 11",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "De este Matrimonio nacieron los siguientes hijos: Francisco Antonio (23/ 12/1874-7/4/1936) (a) «Antonio el Mellizo», Enrique (15/2/1877-17/9/1929) «Hermosilla» y María Carlota (4/11/1889-19/09/1907)",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "jc",
+   "predicate": "relative_of",
+   "object": "P-dfe785c84962",
+   "source": "mel",
+   "page": "entre la p. 7 y la p. 11",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "hay que destacar con respecto a la suegra del Mellizo, la cantaora «La Jacoba»",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "value": "suegra"
+  },
+  {
+   "subject": "eb",
+   "predicate": "spouse_of",
+   "object": "ri",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Enrique Bonfante Arnate, el cual era cuñado de Enrique «El Mellizo», toda vez que contrajo matrimonio con otra hermana de este, llamada Rita",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "ri",
+   "predicate": "sibling_of",
+   "object": "P-dfe785c84962",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Enrique Bonfante Arnate, el cual era cuñado de Enrique «El Mellizo», toda vez que contrajo matrimonio con otra hermana de este, llamada Rita",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "eb",
+   "predicate": "relative_of",
+   "object": "P-dfe785c84962",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Enrique Bonfante Arnate, el cual era cuñado de Enrique «El Mellizo», toda vez que contrajo matrimonio con otra hermana de este, llamada Rita",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "value": "cuñado"
+  },
+  {
+   "subject": "fj",
+   "predicate": "father_of",
+   "object": "ri",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Enrique Bonfante Arnate, el cual era cuñado de Enrique «El Mellizo», toda vez que contrajo matrimonio con otra hermana de este, llamada Rita",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "note": "Se deduce de que la fuente la llama hermana de Enrique el Mellizo."
+  },
+  {
+   "subject": "eb",
+   "predicate": "father_of",
+   "object": "bu",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Sus hijos fueron conocidos en los ambientes flamencos como Enrique «Butrón» y Luisa «La Butrón»",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "ri",
+   "predicate": "mother_of",
+   "object": "bu",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Sus hijos fueron conocidos en los ambientes flamencos como Enrique «Butrón» y Luisa «La Butrón»",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "eb",
+   "predicate": "father_of",
+   "object": "bl",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Sus hijos fueron conocidos en los ambientes flamencos como Enrique «Butrón» y Luisa «La Butrón»",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "ri",
+   "predicate": "mother_of",
+   "object": "bl",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Sus hijos fueron conocidos en los ambientes flamencos como Enrique «Butrón» y Luisa «La Butrón»",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "bu",
+   "predicate": "sibling_of",
+   "object": "bl",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Sus hijos fueron conocidos en los ambientes flamencos como Enrique «Butrón» y Luisa «La Butrón»",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "jj",
+   "predicate": "relative_of",
+   "object": "P-dfe785c84962",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "José Jiménez Sánchez, era primo del Mellizo y llegó a ser un afamado torero, conocido en el mundo taurino con el apodo de «Poncho»",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "value": "primo"
+  },
+  {
+   "subject": "jj",
+   "predicate": "occupation",
+   "value": "torero",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "modality": "recorded",
+   "quote": "José Jiménez Sánchez, era primo del Mellizo y llegó a ser un afamado torero, conocido en el mundo taurino con el apodo de «Poncho»",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "term": "torero"
+  },
+  {
+   "subject": "P-dfe785c84962",
+   "predicate": "occupation",
+   "value": "empleado del matadero",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "modality": "recorded",
+   "quote": "Ignacio Espeleta, Juan Junco, Antonio Pérez, Gaspar Díaz, Antonio Barco, ENRIQUE JIMENEZ, Idelfonso Fernández, Antonio García Ripoll, Antonio Jiménez, José Jiménez, Antonio Jiménez y Enrique Bonfante",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1874-12-19",
+   "term_unconfirmed": "mozo, ayudante, aprendiz o dependiente",
+   "note": "Firma la petición de aguinaldo de los empleados del matadero de Cádiz. El Ayuntamiento contestó «no ha lugar»."
+  },
+  {
+   "subject": "gg",
+   "predicate": "occupation",
+   "value": "empleado del matadero",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "modality": "recorded",
+   "quote": "Ignacio Espeleta, Juan Junco, Antonio Pérez, Gaspar Díaz, Antonio Barco, ENRIQUE JIMENEZ, Idelfonso Fernández, Antonio García Ripoll, Antonio Jiménez, José Jiménez, Antonio Jiménez y Enrique Bonfante",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1874-12-19",
+   "term_unconfirmed": "mozo, ayudante, aprendiz o dependiente",
+   "note": "Firma la petición de aguinaldo de los empleados del matadero de Cádiz. El Ayuntamiento contestó «no ha lugar»."
+  },
+  {
+   "subject": "jj",
+   "predicate": "occupation",
+   "value": "empleado del matadero",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "modality": "recorded",
+   "quote": "Ignacio Espeleta, Juan Junco, Antonio Pérez, Gaspar Díaz, Antonio Barco, ENRIQUE JIMENEZ, Idelfonso Fernández, Antonio García Ripoll, Antonio Jiménez, José Jiménez, Antonio Jiménez y Enrique Bonfante",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1874-12-19",
+   "term_unconfirmed": "mozo, ayudante, aprendiz o dependiente",
+   "note": "Firma la petición de aguinaldo de los empleados del matadero de Cádiz. El Ayuntamiento contestó «no ha lugar»."
+  },
+  {
+   "subject": "eb",
+   "predicate": "occupation",
+   "value": "empleado del matadero",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "modality": "recorded",
+   "quote": "Ignacio Espeleta, Juan Junco, Antonio Pérez, Gaspar Díaz, Antonio Barco, ENRIQUE JIMENEZ, Idelfonso Fernández, Antonio García Ripoll, Antonio Jiménez, José Jiménez, Antonio Jiménez y Enrique Bonfante",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1874-12-19",
+   "term_unconfirmed": "mozo, ayudante, aprendiz o dependiente",
+   "note": "Firma la petición de aguinaldo de los empleados del matadero de Cádiz. El Ayuntamiento contestó «no ha lugar»."
+  },
+  {
+   "subject": "jh",
+   "predicate": "occupation",
+   "value": "empleado del matadero",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "modality": "recorded",
+   "quote": "Juan Valle, Francisco Peralta, Manuel Rodríguez, José Vara, Joaquín Vidal, Juan Fernández",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1874-12-19",
+   "term_unconfirmed": "mozo, ayudante, aprendiz o dependiente",
+   "note": "Firma la petición de aguinaldo de los empleados del matadero de Cádiz. Barberán identifica a este Juan Fernández con el hijo de Curro Durse."
+  },
+  {
+   "subject": "re",
+   "predicate": "mother_of",
+   "object": "jh",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "El señalado como Juan Fernández, no es otro que el hijo de Rufina Espeleta Machuca, hija del afamado torero Fernando Espeleta y de Francisco de Paula Fernández Bohiga, nacido en Cádiz el 15/04/1823",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "P-69642130edf4",
+   "predicate": "father_of",
+   "object": "jh",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "El señalado como Juan Fernández, no es otro que el hijo de Rufina Espeleta Machuca, hija del afamado torero Fernando Espeleta y de Francisco de Paula Fernández Bohiga, nacido en Cádiz el 15/04/1823",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "fs",
+   "predicate": "father_of",
+   "object": "re",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "El señalado como Juan Fernández, no es otro que el hijo de Rufina Espeleta Machuca, hija del afamado torero Fernando Espeleta y de Francisco de Paula Fernández Bohiga, nacido en Cádiz el 15/04/1823",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "re",
+   "predicate": "spouse_of",
+   "object": "P-69642130edf4",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 88,
+   "arguments": [
+    "+ Son padre y madre de Juan Fernández.",
+    "+ La hija de Curro Dulce se llama Rufina Fernández Espeleta, con el nombre y el apellido de ella.",
+    "- La frase no dice que estuvieran casados."
+   ],
+   "quote": "El señalado como Juan Fernández, no es otro que el hijo de Rufina Espeleta Machuca, hija del afamado torero Fernando Espeleta y de Francisco de Paula Fernández Bohiga, nacido en Cádiz el 15/04/1823"
+  },
+  {
+   "subject": "re",
+   "predicate": "mother_of",
+   "object": "P-9dabcad331a8",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 93,
+   "arguments": [
+    "+ Rufina lleva el nombre y el primer apellido de Rufina Espeleta Machuca.",
+    "+ Su padre es Curro Dulce, padre también del otro hijo de ella.",
+    "- La fuente solo nombra a la madre al hablar de Juan."
+   ],
+   "quote": "casado con Rufina Fernández Espeleta, hija de Curro Durse",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "jh",
+   "predicate": "sibling_of",
+   "object": "P-9dabcad331a8",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 94,
+   "arguments": [
+    "+ La fuente llama a los dos hijos de Curro Durse.",
+    "+ Coinciden los dos apellidos.",
+    "- Ningún texto los llama hermanos."
+   ],
+   "quote": "casado con Rufina Fernández Espeleta, hija de Curro Durse"
+  },
+  {
+   "subject": "re",
+   "predicate": "sibling_of",
+   "object": "fe",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 82,
+   "arguments": [
+    "+ Coinciden los dos apellidos, Espeleta y Machuca, que son poco comunes.",
+    "+ Los dos son de familias de toreros de Cádiz y de la misma generación.",
+    "- Ninguna fuente que hayamos leído los llama hermanos.",
+    "- También podrían ser primos si dos hermanos se casaron con dos hermanas."
+   ],
+   "quote": "El señalado como Juan Fernández, no es otro que el hijo de Rufina Espeleta Machuca, hija del afamado torero Fernando Espeleta y de Francisco de Paula Fernández Bohiga, nacido en Cádiz el 15/04/1823"
+  },
+  {
+   "subject": "P-69642130edf4",
+   "predicate": "birth",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "quote": "El señalado como Juan Fernández, no es otro que el hijo de Rufina Espeleta Machuca, hija del afamado torero Fernando Espeleta y de Francisco de Paula Fernández Bohiga, nacido en Cádiz el 15/04/1823",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1823-04-15",
+   "place": "Cádiz",
+   "note": "La frase es larga y deja dudas, pero la fecha parece ser la de Francisco de Paula Fernández Bohiga, Curro Durse."
+  },
+  {
+   "subject": "P-69642130edf4",
+   "predicate": "called",
+   "value": "Francisco de Paula Fernández Bohiga",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "modality": "recorded",
+   "quote": "El señalado como Juan Fernández, no es otro que el hijo de Rufina Espeleta Machuca, hija del afamado torero Fernando Espeleta y de Francisco de Paula Fernández Bohiga, nacido en Cádiz el 15/04/1823",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "term": "Francisco de Paula Fernández Bohiga",
+   "stance": "affirms"
+  },
+  {
+   "subject": "P-69642130edf4",
+   "predicate": "called",
+   "value": "Curro Durse",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "modality": "recorded",
+   "quote": "por la afición flamenca como «Curro Durse» el cual fue un reputado maestro flamenco, equiparable en importancia a El Mellizo",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "term": "Curro Durse",
+   "stance": "affirms"
+  },
+  {
+   "subject": "fs",
+   "predicate": "occupation",
+   "value": "torero",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "modality": "recorded",
+   "quote": "El señalado como Juan Fernández, no es otro que el hijo de Rufina Espeleta Machuca, hija del afamado torero Fernando Espeleta y de Francisco de Paula Fernández Bohiga, nacido en Cádiz el 15/04/1823",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "term": "torero"
+  },
+  {
+   "subject": "jh",
+   "predicate": "was_in",
+   "value": "Jerez de la Frontera (Cádiz)",
+   "source": "mel",
+   "page": "entre la p. 7 y la p. 11",
+   "modality": "recorded",
+   "quote": "El espectáculo se abrió con la actuación de Juan Fernández, conocido por el hijo de Curro Dulce, quien cantó EL POLO, LA CAÑA y seguiriyas",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1867-10"
+  },
+  {
+   "subject": "jh",
+   "predicate": "occupation",
+   "value": "cantaor",
+   "source": "mel",
+   "page": "entre la p. 7 y la p. 11",
+   "modality": "recorded",
+   "quote": "El espectáculo se abrió con la actuación de Juan Fernández, conocido por el hijo de Curro Dulce, quien cantó EL POLO, LA CAÑA y seguiriyas",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1867-10",
+   "term_unconfirmed": "cantó"
+  },
+  {
+   "subject": "gc",
+   "predicate": "father_of",
+   "object": "gg",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Gaspar Díaz García «Lavi», hijo del torero Gaspar Díaz Cantoral «Lavi». Fue un famoso banderillero",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "gg",
+   "predicate": "occupation",
+   "value": "banderillero",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "modality": "recorded",
+   "quote": "Gaspar Díaz García «Lavi», hijo del torero Gaspar Díaz Cantoral «Lavi». Fue un famoso banderillero",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "term": "banderillero"
+  },
+  {
+   "subject": "gc",
+   "predicate": "occupation",
+   "value": "torero",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "modality": "recorded",
+   "quote": "Gaspar Díaz García «Lavi», hijo del torero Gaspar Díaz Cantoral «Lavi». Fue un famoso banderillero",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "term": "torero"
+  },
+  {
+   "subject": "gg",
+   "predicate": "sibling_of",
+   "object": "po",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Su hermano fue el célebre Paco de Oro el cual contrajo matrimonio con Agustina Fernández Fernández «La bizca» hermana de los cantaores María Borrico y El Viejo de la Isla",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "po",
+   "predicate": "spouse_of",
+   "object": "ab",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Su hermano fue el célebre Paco de Oro el cual contrajo matrimonio con Agustina Fernández Fernández «La bizca» hermana de los cantaores María Borrico y El Viejo de la Isla",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "ab",
+   "predicate": "sibling_of",
+   "object": "mb",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Su hermano fue el célebre Paco de Oro el cual contrajo matrimonio con Agustina Fernández Fernández «La bizca» hermana de los cantaores María Borrico y El Viejo de la Isla",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "ab",
+   "predicate": "sibling_of",
+   "object": "vi",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Su hermano fue el célebre Paco de Oro el cual contrajo matrimonio con Agustina Fernández Fernández «La bizca» hermana de los cantaores María Borrico y El Viejo de la Isla",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "jd",
+   "predicate": "sibling_of",
+   "object": "po",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "José Díaz García «Lavi», también fue torero y a su vez estuvo empleado en el Matadero. Hermano de Paco de Oro y de Gaspar «Lavi»",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "jd",
+   "predicate": "sibling_of",
+   "object": "gg",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "José Díaz García «Lavi», también fue torero y a su vez estuvo empleado en el Matadero. Hermano de Paco de Oro y de Gaspar «Lavi»",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "jd",
+   "predicate": "occupation",
+   "value": "torero",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "modality": "recorded",
+   "quote": "José Díaz García «Lavi», también fue torero y a su vez estuvo empleado en el Matadero. Hermano de Paco de Oro y de Gaspar «Lavi»",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "term": "torero"
+  },
+  {
+   "subject": "gc",
+   "predicate": "father_of",
+   "object": "po",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Su hermano fue el célebre Paco de Oro el cual contrajo matrimonio con Agustina Fernández Fernández «La bizca» hermana de los cantaores María Borrico y El Viejo de la Isla",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "note": "Se deduce de que era hermano de Gaspar Díaz García."
+  },
+  {
+   "subject": "gc",
+   "predicate": "father_of",
+   "object": "jd",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "José Díaz García «Lavi», también fue torero y a su vez estuvo empleado en el Matadero. Hermano de Paco de Oro y de Gaspar «Lavi»",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "note": "Se deduce de que era hermano de Gaspar Díaz García y lleva sus dos apellidos."
+  },
+  {
+   "subject": "jd",
+   "predicate": "spouse_of",
+   "object": "dv",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "En el padrón de habitantes de Cádiz aparece en 1879 con una edad de 55 años y casado con la jerezana Dolores Vargas Carpió",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1879"
+  },
+  {
+   "subject": "jd",
+   "predicate": "age",
+   "value": "55",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "modality": "recorded",
+   "quote": "En el padrón de habitantes de Cádiz aparece en 1879 con una edad de 55 años y casado con la jerezana Dolores Vargas Carpió",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1879"
+  },
+  {
+   "subject": "dv",
+   "predicate": "native_of",
+   "value": "Jerez de la Frontera (Cádiz)",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "modality": "recorded",
+   "quote": "En el padrón de habitantes de Cádiz aparece en 1879 con una edad de 55 años y casado con la jerezana Dolores Vargas Carpió",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "jd",
+   "predicate": "resides_in",
+   "value": "Cádiz",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "modality": "recorded",
+   "quote": "En el padrón de habitantes de Cádiz aparece en 1879 con una edad de 55 años y casado con la jerezana Dolores Vargas Carpió",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1879"
+  },
+  {
+   "subject": "jd",
+   "predicate": "was_in",
+   "value": "Montevideo (Uruguay)",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "modality": "recorded",
+   "quote": "Al margen aparece una diligencia que dice «Ausente toreando en Montevideo»",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1879"
+  },
+  {
+   "subject": "vi",
+   "predicate": "sibling_of",
+   "object": "mb",
+   "source": "mel",
+   "page": "entre la p. 7 y la p. 11",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "También participaron en dicha Verbena el Viejo de la Isla, hermano de Mana Borrico",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  },
+  {
+   "subject": "mb",
+   "predicate": "was_in",
+   "value": "Cádiz",
+   "source": "mel",
+   "page": "entre la p. 7 y la p. 11",
+   "modality": "recorded",
+   "quote": "Verbena de los Ángeles, inaugurada por Tomas el Nitri en 1870, en la segunda velada cantó María Borrico",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1870"
+  },
+  {
+   "subject": "P-f9a0a670cf01",
+   "predicate": "birth",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "quote": "El firmante José Ortega, Feria de segundo apellido, no es otro que «El Aguila» nacido en Cádiz el 14 de febrero de 1849",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1849-02-14",
+   "place": "Cádiz"
+  },
+  {
+   "subject": "P-f9a0a670cf01",
+   "predicate": "occupation",
+   "value": "portero del matadero",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "modality": "recorded",
+   "quote": "Cuatro años antes y en calidad de porteros de la Casa de Matanzas encontramos los siguientes nombres: José Díaz, Ricardo Malagote, José Ortega y Agustín Ruival",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1870",
+   "term": "porteros"
+  },
+  {
+   "subject": "eg",
+   "predicate": "relative_of",
+   "object": "P-f95ead845dc2",
+   "source": "mel",
+   "page": "entre la p. 23 y la p. 24",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Allí cantaba por seguiriyas Enrique Ortega, tío del padre de ese niño Caracolito y el Mellizo",
+   "speaker": "witness",
+   "speaker_id": "Antonio Chacón, entrevistado en El Liberal de Sevilla el 9 de julio de 1922",
+   "value": "tío"
+  },
+  {
+   "subject": "eg",
+   "predicate": "tied_to",
+   "object": "P-dfe785c84962",
+   "source": "mel",
+   "page": "entre la p. 23 y la p. 24",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Allí cantaba por seguiriyas Enrique Ortega, tío del padre de ese niño Caracolito y el Mellizo",
+   "speaker": "witness",
+   "speaker_id": "Antonio Chacón, entrevistado en El Liberal de Sevilla el 9 de julio de 1922",
+   "value": "cantaban juntos en la feria del Perejil",
+   "date": "1886"
+  },
+  {
+   "subject": "eg",
+   "predicate": "sibling_of",
+   "object": "P-f9a0a670cf01",
+   "source": "mel",
+   "page": "entre la p. 23 y la p. 24",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 80,
+   "arguments": [
+    "+ Chacón lo llama tío del padre de Caracol, y ese padre es hijo de José Ortega Feria.",
+    "+ Otro artículo de la revista habla de un Enrique el Gordo, distinto de Enrique el Gordo Viejo, entre los mayores de Caracol.",
+    "- Podría ser tío abuelo, o tío por parte de madre."
+   ],
+   "quote": "Allí cantaba por seguiriyas Enrique Ortega, tío del padre de ese niño Caracolito y el Mellizo"
+  },
+  {
+   "subject": "cn",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "mel",
+   "page": "p. 13",
+   "modality": "recorded",
+   "quote": "José Cantoral, gitano de pura estirpe, gaditano del Barrio de Santa María",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "term": "gitano",
+   "stance": "affirms"
+  },
+  {
+   "subject": "cn",
+   "predicate": "native_of",
+   "value": "Cádiz",
+   "source": "mel",
+   "page": "p. 13",
+   "modality": "recorded",
+   "quote": "José Cantoral, gitano de pura estirpe, gaditano del Barrio de Santa María",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "note": "Juanelo lo hacía de Jerez, según el mismo artículo."
+  },
+  {
+   "subject": "cn",
+   "predicate": "occupation",
+   "value": "cortador de carne",
+   "source": "mel",
+   "page": "p. 13",
+   "modality": "recorded",
+   "quote": "De profesión «cortador de carne», el cual en 1816 dejó «fuera de combate» a un bonísimo cantaor",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "term": "cortador de carne",
+   "date": "1816"
+  },
+  {
+   "subject": "ml",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "car",
+   "page": "p. 33",
+   "modality": "recorded",
+   "quote": "con ese nombre se enroló de banderillero en la cuadrilla de Manuel Díaz “La vi”, el hombre que hablaba con los toros, mientras los toreaba, que ese sí que era gitano, como su hermano Gaspar, ambos matadores de toros, y de Cádiz",
+   "speaker": "scholar",
+   "speaker_id": "Gabriela Ortega Gómez, citada por Juan de la Plata",
+   "term": "gitano",
+   "stance": "affirms"
+  },
+  {
+   "subject": "gc",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "car",
+   "page": "p. 33",
+   "modality": "recorded",
+   "quote": "con ese nombre se enroló de banderillero en la cuadrilla de Manuel Díaz “La vi”, el hombre que hablaba con los toros, mientras los toreaba, que ese sí que era gitano, como su hermano Gaspar, ambos matadores de toros, y de Cádiz",
+   "speaker": "scholar",
+   "speaker_id": "Gabriela Ortega Gómez, citada por Juan de la Plata",
+   "term": "gitano",
+   "stance": "affirms"
+  },
+  {
+   "subject": "ga",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "car",
+   "page": "p. 33",
+   "modality": "recorded",
+   "quote": "“José Ortega no era gitano, era castellano; los gitanos del barrio de Santa María le cantaban a Gabriela Díaz esta copla: “Por la chamarra de seda / te fuiste de la cabeza, ;/ siendo tú gitana pura, / te volviste montañesa’’",
+   "speaker": "scholar",
+   "speaker_id": "una copla de los gitanos del barrio de Santa María, citada por Gabriela Ortega Gómez",
+   "term": "gitana",
+   "stance": "affirms"
+  },
+  {
+   "subject": "jo",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "car",
+   "page": "p. 33",
+   "modality": "recorded",
+   "quote": "“José Ortega no era gitano, era castellano; los gitanos del barrio de Santa María le cantaban a Gabriela Díaz esta copla: “Por la chamarra de seda / te fuiste de la cabeza, ;/ siendo tú gitana pura, / te volviste montañesa’’",
+   "speaker": "scholar",
+   "speaker_id": "Gabriela Ortega Gómez, citada por Juan de la Plata",
+   "term": "gitano",
+   "stance": "denies"
+  },
+  {
+   "subject": "jo",
+   "predicate": "called",
+   "value": "castellano",
+   "source": "car",
+   "page": "p. 33",
+   "modality": "recorded",
+   "quote": "“José Ortega no era gitano, era castellano; los gitanos del barrio de Santa María le cantaban a Gabriela Díaz esta copla: “Por la chamarra de seda / te fuiste de la cabeza, ;/ siendo tú gitana pura, / te volviste montañesa’’",
+   "speaker": "scholar",
+   "speaker_id": "Gabriela Ortega Gómez, citada por Juan de la Plata",
+   "term": "castellano",
+   "stance": "affirms"
+  },
+  {
+   "subject": "ml",
+   "predicate": "sibling_of",
+   "object": "gc",
+   "source": "car",
+   "page": "p. 33",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "con ese nombre se enroló de banderillero en la cuadrilla de Manuel Díaz “La vi”, el hombre que hablaba con los toros, mientras los toreaba, que ese sí que era gitano, como su hermano Gaspar, ambos matadores de toros, y de Cádiz",
+   "speaker": "scholar",
+   "speaker_id": "Gabriela Ortega Gómez, citada por Juan de la Plata"
+  },
+  {
+   "subject": "ml",
+   "predicate": "employer_of",
+   "object": "jo",
+   "source": "car",
+   "page": "p. 33",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "con ese nombre se enroló de banderillero en la cuadrilla de Manuel Díaz “La vi”, el hombre que hablaba con los toros, mientras los toreaba, que ese sí que era gitano, como su hermano Gaspar, ambos matadores de toros, y de Cádiz",
+   "speaker": "scholar",
+   "speaker_id": "Gabriela Ortega Gómez, citada por Juan de la Plata",
+   "value": "matador y banderillero de su cuadrilla"
+  },
+  {
+   "subject": "jo",
+   "predicate": "spouse_of",
+   "object": "ga",
+   "source": "car",
+   "page": "p. 33",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "el Chicuco se enamoró de Gabriela Díaz, hermana de los toreros, casándose con ella en 1827",
+   "speaker": "scholar",
+   "speaker_id": "Gabriela Ortega Gómez, citada por Juan de la Plata",
+   "date": "1827"
+  },
+  {
+   "subject": "ga",
+   "predicate": "sibling_of",
+   "object": "ml",
+   "source": "car",
+   "page": "p. 33",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "el Chicuco se enamoró de Gabriela Díaz, hermana de los toreros, casándose con ella en 1827",
+   "speaker": "scholar",
+   "speaker_id": "Gabriela Ortega Gómez, citada por Juan de la Plata"
+  },
+  {
+   "subject": "ga",
+   "predicate": "sibling_of",
+   "object": "gc",
+   "source": "car",
+   "page": "p. 33",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "el Chicuco se enamoró de Gabriela Díaz, hermana de los toreros, casándose con ella en 1827",
+   "speaker": "scholar",
+   "speaker_id": "Gabriela Ortega Gómez, citada por Juan de la Plata"
+  },
+  {
+   "subject": "jo",
+   "predicate": "birth",
+   "source": "car",
+   "page": "p. 33",
+   "quote": "fue banderillero y nació en Santander, en 1810",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Gabriela Ortega Gómez, citada por Juan de la Plata",
+   "date": "1810",
+   "place": "Santander (Cantabria)"
+  },
+  {
+   "subject": "jo",
+   "predicate": "occupation",
+   "value": "banderillero",
+   "source": "car",
+   "page": "p. 33",
+   "modality": "recorded",
+   "quote": "fue banderillero y nació en Santander, en 1810",
+   "speaker": "scholar",
+   "speaker_id": "Gabriela Ortega Gómez, citada por Juan de la Plata",
+   "term": "banderillero"
+  },
+  {
+   "subject": "jo",
+   "predicate": "father_of",
+   "object": "P-3d399972a90c",
+   "source": "car",
+   "page": "p. 33",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "De este matrimonio de montañés y gitana, nacieron cuatro hijos y una hija, saliendo todos los varones banderilleros como el padre; siendo el más famoso de todos Francisco Javier Ortega Díaz “Cuco”",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Gabriela Ortega Gómez, citada por Juan de la Plata",
+   "note": "El libro de Gabriela Ortega lo llama Francisco Javier, y el artículo de Matagorda, Francisco de Asís. El apodo, el oficio y los apellidos coinciden."
+  },
+  {
+   "subject": "ga",
+   "predicate": "mother_of",
+   "object": "P-3d399972a90c",
+   "source": "car",
+   "page": "p. 33",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "De este matrimonio de montañés y gitana, nacieron cuatro hijos y una hija, saliendo todos los varones banderilleros como el padre; siendo el más famoso de todos Francisco Javier Ortega Díaz “Cuco”",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Gabriela Ortega Gómez, citada por Juan de la Plata"
+  },
+  {
+   "subject": "ml",
+   "predicate": "relative_of",
+   "object": "P-3d399972a90c",
+   "source": "car",
+   "page": "p. 33",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "toreó en las cuadrillas de su tío El Lavi, El Chiclanero, El Tato y Frascuelo",
+   "speaker": "scholar",
+   "speaker_id": "Gabriela Ortega Gómez, citada por Juan de la Plata",
+   "value": "tío"
+  },
+  {
+   "subject": "jo",
+   "predicate": "father_of",
+   "object": "P-a04527cff401",
+   "source": "car",
+   "page": "p. 33",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 93,
+   "arguments": [
+    "+ La fuente da a José Ortega y Gabriela Díaz cuatro hijos banderilleros y una hija. El otro artículo da exactamente cuatro hermanos banderilleros y una hermana, Ortega Díaz de apellidos.",
+    "+ El Cuco, hijo de los dos según esta fuente, es hermano de Enrique según la otra.",
+    "- La fuente solo nombra a uno de los hijos.",
+    "- Dice que José nació en 1810 y se casó en 1827, con 17 años."
+   ],
+   "quote": "De este matrimonio de montañés y gitana, nacieron cuatro hijos y una hija, saliendo todos los varones banderilleros como el padre; siendo el más famoso de todos Francisco Javier Ortega Díaz “Cuco”",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "ga",
+   "predicate": "mother_of",
+   "object": "P-a04527cff401",
+   "source": "car",
+   "page": "p. 33",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 93,
+   "arguments": [
+    "+ La fuente da a José Ortega y Gabriela Díaz cuatro hijos banderilleros y una hija. El otro artículo da exactamente cuatro hermanos banderilleros y una hermana, Ortega Díaz de apellidos.",
+    "+ El Cuco, hijo de los dos según esta fuente, es hermano de Enrique según la otra.",
+    "- La fuente solo nombra a uno de los hijos.",
+    "- Dice que José nació en 1810 y se casó en 1827, con 17 años."
+   ],
+   "quote": "De este matrimonio de montañés y gitana, nacieron cuatro hijos y una hija, saliendo todos los varones banderilleros como el padre; siendo el más famoso de todos Francisco Javier Ortega Díaz “Cuco”",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "jo",
+   "predicate": "father_of",
+   "object": "P-b02cb775759a",
+   "source": "car",
+   "page": "p. 33",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 93,
+   "arguments": [
+    "+ La fuente da a José Ortega y Gabriela Díaz cuatro hijos banderilleros y una hija. El otro artículo da exactamente cuatro hermanos banderilleros y una hermana, Ortega Díaz de apellidos.",
+    "+ El Cuco, hijo de los dos según esta fuente, es hermano de Manuel según la otra.",
+    "- La fuente solo nombra a uno de los hijos.",
+    "- Dice que José nació en 1810 y se casó en 1827, con 17 años."
+   ],
+   "quote": "De este matrimonio de montañés y gitana, nacieron cuatro hijos y una hija, saliendo todos los varones banderilleros como el padre; siendo el más famoso de todos Francisco Javier Ortega Díaz “Cuco”",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "ga",
+   "predicate": "mother_of",
+   "object": "P-b02cb775759a",
+   "source": "car",
+   "page": "p. 33",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 93,
+   "arguments": [
+    "+ La fuente da a José Ortega y Gabriela Díaz cuatro hijos banderilleros y una hija. El otro artículo da exactamente cuatro hermanos banderilleros y una hermana, Ortega Díaz de apellidos.",
+    "+ El Cuco, hijo de los dos según esta fuente, es hermano de Manuel según la otra.",
+    "- La fuente solo nombra a uno de los hijos.",
+    "- Dice que José nació en 1810 y se casó en 1827, con 17 años."
+   ],
+   "quote": "De este matrimonio de montañés y gitana, nacieron cuatro hijos y una hija, saliendo todos los varones banderilleros como el padre; siendo el más famoso de todos Francisco Javier Ortega Díaz “Cuco”",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "jo",
+   "predicate": "father_of",
+   "object": "P-95dd46722ba4",
+   "source": "car",
+   "page": "p. 33",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 93,
+   "arguments": [
+    "+ La fuente da a José Ortega y Gabriela Díaz cuatro hijos banderilleros y una hija. El otro artículo da exactamente cuatro hermanos banderilleros y una hermana, Ortega Díaz de apellidos.",
+    "+ El Cuco, hijo de los dos según esta fuente, es hermano de Gabriel según la otra.",
+    "- La fuente solo nombra a uno de los hijos.",
+    "- Dice que José nació en 1810 y se casó en 1827, con 17 años."
+   ],
+   "quote": "De este matrimonio de montañés y gitana, nacieron cuatro hijos y una hija, saliendo todos los varones banderilleros como el padre; siendo el más famoso de todos Francisco Javier Ortega Díaz “Cuco”",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "ga",
+   "predicate": "mother_of",
+   "object": "P-95dd46722ba4",
+   "source": "car",
+   "page": "p. 33",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 93,
+   "arguments": [
+    "+ La fuente da a José Ortega y Gabriela Díaz cuatro hijos banderilleros y una hija. El otro artículo da exactamente cuatro hermanos banderilleros y una hermana, Ortega Díaz de apellidos.",
+    "+ El Cuco, hijo de los dos según esta fuente, es hermano de Gabriel según la otra.",
+    "- La fuente solo nombra a uno de los hijos.",
+    "- Dice que José nació en 1810 y se casó en 1827, con 17 años."
+   ],
+   "quote": "De este matrimonio de montañés y gitana, nacieron cuatro hijos y una hija, saliendo todos los varones banderilleros como el padre; siendo el más famoso de todos Francisco Javier Ortega Díaz “Cuco”",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "jo",
+   "predicate": "father_of",
+   "object": "P-2a995757b024",
+   "source": "car",
+   "page": "p. 33",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 93,
+   "arguments": [
+    "+ La fuente da a José Ortega y Gabriela Díaz cuatro hijos banderilleros y una hija. El otro artículo da exactamente cuatro hermanos banderilleros y una hermana, Ortega Díaz de apellidos.",
+    "+ El Cuco, hijo de los dos según esta fuente, es hermano de Cristina según la otra.",
+    "- La fuente solo nombra a uno de los hijos.",
+    "- Dice que José nació en 1810 y se casó en 1827, con 17 años."
+   ],
+   "quote": "De este matrimonio de montañés y gitana, nacieron cuatro hijos y una hija, saliendo todos los varones banderilleros como el padre; siendo el más famoso de todos Francisco Javier Ortega Díaz “Cuco”",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "ga",
+   "predicate": "mother_of",
+   "object": "P-2a995757b024",
+   "source": "car",
+   "page": "p. 33",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 93,
+   "arguments": [
+    "+ La fuente da a José Ortega y Gabriela Díaz cuatro hijos banderilleros y una hija. El otro artículo da exactamente cuatro hermanos banderilleros y una hermana, Ortega Díaz de apellidos.",
+    "+ El Cuco, hijo de los dos según esta fuente, es hermano de Cristina según la otra.",
+    "- La fuente solo nombra a uno de los hijos.",
+    "- Dice que José nació en 1810 y se casó en 1827, con 17 años."
+   ],
+   "quote": "De este matrimonio de montañés y gitana, nacieron cuatro hijos y una hija, saliendo todos los varones banderilleros como el padre; siendo el más famoso de todos Francisco Javier Ortega Díaz “Cuco”",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "jc",
+   "predicate": "sibling_of",
+   "object": "P-a04527cff401",
+   "source": "mel",
+   "page": "entre la p. 7 y la p. 11",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 62,
+   "arguments": [
+    "+ Los dos se apellidan Ortega Díaz y son cantaores de Cádiz de la misma época.",
+    "+ El barrio y el matadero eran los mismos, y Enrique fue padrino del futuro yerno de ella.",
+    "- La fuente dice que José Ortega y Gabriela Díaz tuvieron una sola hija, y esa parece ser Cristina.",
+    "- Barberán no la llama hermana de Enrique."
+   ],
+   "quote": "contrajo matrimonio el día 8 de febrero de 1874 con Ignacia Ezpeleta Ortega, nacida en Cádiz el 30 de octubre de 1852, hija del matador de toros Francisco Ezpeleta Machuca y de la cantaora Dolores María Jacoba Ortega Díaz (a) «La Jacoba»"
+  },
+  {
+   "subject": "ml",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "tau",
+   "page": "p. 68",
+   "modality": "recorded",
+   "quote": "El Lavi, de nombre Manuel Díaz Cantoral. Cádiz, 18111858. Matador de toros gitano que cantó en público en algunas ocasiones",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Ríos Ruiz",
+   "term": "gitano",
+   "stance": "affirms"
+  },
+  {
+   "subject": "ml",
+   "predicate": "birth",
+   "source": "tau",
+   "page": "p. 68",
+   "quote": "El Lavi, de nombre Manuel Díaz Cantoral. Cádiz, 18111858. Matador de toros gitano que cantó en público en algunas ocasiones",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Ríos Ruiz",
+   "date": "1811",
+   "place": "Cádiz"
+  },
+  {
+   "subject": "ml",
+   "predicate": "death",
+   "source": "tau",
+   "page": "p. 68",
+   "quote": "El Lavi, de nombre Manuel Díaz Cantoral. Cádiz, 18111858. Matador de toros gitano que cantó en público en algunas ocasiones",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Ríos Ruiz",
+   "date": "1858"
+  },
+  {
+   "subject": "ml",
+   "predicate": "occupation",
+   "value": "matador de toros",
+   "source": "tau",
+   "page": "p. 68",
+   "modality": "recorded",
+   "quote": "El Lavi, de nombre Manuel Díaz Cantoral. Cádiz, 18111858. Matador de toros gitano que cantó en público en algunas ocasiones",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Ríos Ruiz",
+   "term": "Matador de toros"
+  },
+  {
+   "subject": "ml",
+   "predicate": "relative_of",
+   "object": "ag",
+   "source": "tau",
+   "page": "p. 68",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Este torero, nieto de El Lavi, al decir del cantaor Aurelio de Cádiz, ejecutaba con calidad los corridos o romances, las cantiñas y gilianas",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Ríos Ruiz",
+   "value": "abuelo",
+   "note": "La fuente dice «El Lavi», que en esta lista es Manuel. Pero también llamaban Lavi a su hermano Gaspar."
+  },
+  {
+   "subject": "ag",
+   "predicate": "occupation",
+   "value": "torero",
+   "source": "tau",
+   "page": "p. 68",
+   "modality": "recorded",
+   "quote": "Este torero, nieto de El Lavi, al decir del cantaor Aurelio de Cádiz, ejecutaba con calidad los corridos o romances, las cantiñas y gilianas",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Ríos Ruiz",
+   "term": "torero"
+  },
+  {
+   "subject": "pr",
+   "predicate": "sibling_of",
+   "object": "ig",
+   "source": "tau",
+   "page": "p. 68",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "El Pollo Rubio. Cádiz, 1869-México, 1907. De nombre José Espeleta Madrugón. Banderrillero. Hermano del cantaor Ignacio Espeleta",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Ríos Ruiz"
+  },
+  {
+   "subject": "pr",
+   "predicate": "birth",
+   "source": "tau",
+   "page": "p. 68",
+   "quote": "El Pollo Rubio. Cádiz, 1869-México, 1907. De nombre José Espeleta Madrugón. Banderrillero. Hermano del cantaor Ignacio Espeleta",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Ríos Ruiz",
+   "date": "1869",
+   "place": "Cádiz"
+  },
+  {
+   "subject": "pr",
+   "predicate": "death",
+   "source": "tau",
+   "page": "p. 68",
+   "quote": "El Pollo Rubio. Cádiz, 1869-México, 1907. De nombre José Espeleta Madrugón. Banderrillero. Hermano del cantaor Ignacio Espeleta",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Ríos Ruiz",
+   "date": "1907",
+   "place": "México"
+  },
+  {
+   "subject": "pr",
+   "predicate": "occupation",
+   "value": "banderillero",
+   "source": "tau",
+   "page": "p. 68",
+   "modality": "recorded",
+   "quote": "El Pollo Rubio. Cádiz, 1869-México, 1907. De nombre José Espeleta Madrugón. Banderrillero. Hermano del cantaor Ignacio Espeleta",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Ríos Ruiz",
+   "term": "Banderrillero"
+  },
+  {
+   "subject": "ig",
+   "predicate": "occupation",
+   "value": "cantaor",
+   "source": "tau",
+   "page": "p. 68",
+   "modality": "recorded",
+   "quote": "El Pollo Rubio. Cádiz, 1869-México, 1907. De nombre José Espeleta Madrugón. Banderrillero. Hermano del cantaor Ignacio Espeleta",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Ríos Ruiz",
+   "term": "cantaor"
+  },
+  {
+   "subject": "pt",
+   "predicate": "father_of",
+   "object": "ig",
+   "source": "jal",
+   "page": "entre la p. 16 y la p. 18",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "El Pata y sus hijos Ignacio Espeleta y El Pollo Rubio",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "pt",
+   "predicate": "father_of",
+   "object": "pr",
+   "source": "jal",
+   "page": "entre la p. 16 y la p. 18",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "El Pata y sus hijos Ignacio Espeleta y El Pollo Rubio",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "pt",
+   "predicate": "relative_of",
+   "object": "fe",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 55,
+   "arguments": [
+    "+ Los Espeleta de Cádiz forman una familia de toreros y cantaores, según Barberán.",
+    "+ En 1874 un Ignacio Espeleta trabaja en el matadero junto al yerno de Francisco.",
+    "- Ninguna fuente que hayamos leído dice qué parentesco había.",
+    "- No sabemos el nombre de pila del Pata."
+   ],
+   "quote": "Pablo Jiménez, Guillermo Rodríguez, Ignacio Espeleta",
+   "value": "de la misma familia Espeleta"
+  },
+  {
+   "subject": "ig",
+   "predicate": "was_in",
+   "value": "Madrid",
+   "source": "lor",
+   "page": "entre la p. 7 y la p. 12",
+   "modality": "recorded",
+   "quote": "En él figuran nada menos que Ignacio Espeleta, El Niño Gloria, Rafael Ortega, Juana La Macarrona, La Malena, La Geroma",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "date": "1932"
+  },
+  {
+   "subject": "pe",
+   "predicate": "birth",
+   "place": "Cádiz",
+   "source": "pdo",
+   "page": "nota 10",
+   "quote": "Josefa Díaz, Pepa de Oro (Cádiz, siglos XIX-XX), bailaora y cantaora, hija del matador Paco de Oro",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Ana Gómez Díaz"
+  },
+  {
+   "subject": "po",
+   "predicate": "father_of",
+   "object": "pe",
+   "source": "pdo",
+   "page": "nota 10",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Josefa Díaz, Pepa de Oro (Cádiz, siglos XIX-XX), bailaora y cantaora, hija del matador Paco de Oro",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Ana Gómez Díaz"
+  },
+  {
+   "subject": "pe",
+   "predicate": "occupation",
+   "value": "bailaora y cantaora",
+   "source": "pdo",
+   "page": "nota 10",
+   "modality": "recorded",
+   "quote": "Josefa Díaz, Pepa de Oro (Cádiz, siglos XIX-XX), bailaora y cantaora, hija del matador Paco de Oro",
+   "term": "bailaora y cantaora",
+   "speaker": "scholar",
+   "speaker_id": "Ana Gómez Díaz"
+  },
+  {
+   "subject": "am",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "lor",
+   "page": "entre la p. 7 y la p. 12",
+   "modality": "recorded",
+   "quote": "Había nacido en Cádiz, en una familia gitana, como Dios manda. Por Fernández descendía de su abuelo Pedro Fernández Piña, \"El Viejo de la Isla \", y su tía abuela fue María Fernández Piña, \"María Borrico \"",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "term": "familia gitana",
+   "stance": "affirms"
+  },
+  {
+   "subject": "am",
+   "predicate": "birth",
+   "source": "lor",
+   "page": "entre la p. 7 y la p. 12",
+   "quote": "Había nacido en Cádiz, en una familia gitana, como Dios manda. Por Fernández descendía de su abuelo Pedro Fernández Piña, \"El Viejo de la Isla \", y su tía abuela fue María Fernández Piña, \"María Borrico \"",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "place": "Cádiz"
+  },
+  {
+   "subject": "am",
+   "predicate": "other",
+   "value": "Decía que había conocido a Federico García Lorca",
+   "source": "lor",
+   "page": "entre la p. 7 y la p. 12",
+   "modality": "recorded",
+   "quote": "Agustín decía que conoció a Lorca. Yo no sé si sería verdad o no",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "vi",
+   "predicate": "relative_of",
+   "object": "am",
+   "source": "lor",
+   "page": "entre la p. 7 y la p. 12",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Había nacido en Cádiz, en una familia gitana, como Dios manda. Por Fernández descendía de su abuelo Pedro Fernández Piña, \"El Viejo de la Isla \", y su tía abuela fue María Fernández Piña, \"María Borrico \"",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "value": "abuelo"
+  },
+  {
+   "subject": "mb",
+   "predicate": "relative_of",
+   "object": "am",
+   "source": "lor",
+   "page": "entre la p. 7 y la p. 12",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Había nacido en Cádiz, en una familia gitana, como Dios manda. Por Fernández descendía de su abuelo Pedro Fernández Piña, \"El Viejo de la Isla \", y su tía abuela fue María Fernández Piña, \"María Borrico \"",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "value": "tía abuela"
+  },
+  {
+   "subject": "vi",
+   "predicate": "relative_of",
+   "object": "mi",
+   "source": "lor",
+   "page": "antes de la p. 13",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Su hermana Milagros, bailaora, se casó con el guitarrista Víctor Rojas Monje, hermano de Pastora Imperio",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "value": "abuelo",
+   "note": "Se deduce de que Milagros era hermana de Agustín."
+  },
+  {
+   "subject": "am",
+   "predicate": "relative_of",
+   "object": "rm",
+   "source": "lor",
+   "page": "antes de la p. 13",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Por Fernández, era primo segundo de Ramón Medrano Fernández, gitano, concesionario del carro de la carne, que conocía toda la escuela de cantes de Sanlúcar",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "value": "primo segundo"
+  },
+  {
+   "subject": "rm",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "lor",
+   "page": "antes de la p. 13",
+   "modality": "recorded",
+   "quote": "Por Fernández, era primo segundo de Ramón Medrano Fernández, gitano, concesionario del carro de la carne, que conocía toda la escuela de cantes de Sanlúcar",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "term": "gitano",
+   "stance": "affirms"
+  },
+  {
+   "subject": "am",
+   "predicate": "sibling_of",
+   "object": "mi",
+   "source": "lor",
+   "page": "antes de la p. 13",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Su hermana Milagros, bailaora, se casó con el guitarrista Víctor Rojas Monje, hermano de Pastora Imperio",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "mi",
+   "predicate": "spouse_of",
+   "object": "vr",
+   "source": "lor",
+   "page": "antes de la p. 13",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Su hermana Milagros, bailaora, se casó con el guitarrista Víctor Rojas Monje, hermano de Pastora Imperio",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "vr",
+   "predicate": "sibling_of",
+   "object": "P-b1cef2bf9bff",
+   "source": "lor",
+   "page": "antes de la p. 13",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Su hermana Milagros, bailaora, se casó con el guitarrista Víctor Rojas Monje, hermano de Pastora Imperio",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "mi",
+   "predicate": "occupation",
+   "value": "bailaora",
+   "source": "lor",
+   "page": "antes de la p. 13",
+   "modality": "recorded",
+   "quote": "Su hermana Milagros, bailaora, se casó con el guitarrista Víctor Rojas Monje, hermano de Pastora Imperio",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "term": "bailaora"
+  },
+  {
+   "subject": "vr",
+   "predicate": "occupation",
+   "value": "guitarrista",
+   "source": "lor",
+   "page": "antes de la p. 13",
+   "modality": "recorded",
+   "quote": "Su hermana Milagros, bailaora, se casó con el guitarrista Víctor Rojas Monje, hermano de Pastora Imperio",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "term": "guitarrista"
+  },
+  {
+   "subject": "P-61f1b3b3f520",
+   "predicate": "mother_of",
+   "object": "vr",
+   "source": "lor",
+   "page": "antes de la p. 13",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Su hermana Milagros, bailaora, se casó con el guitarrista Víctor Rojas Monje, hermano de Pastora Imperio",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "note": "Se deduce de que era hermano de Pastora Imperio, hija de Rosario la Mejorana, y lleva los apellidos Rojas Monje."
+  },
+  {
+   "subject": "P-61f1b3b3f520",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "lor",
+   "page": "entre la p. 2 y la p. 6",
+   "modality": "recorded",
+   "quote": "inspirado en un episodio de la vida de Rosario \"La Mejorana\", gitana de Cádiz, bailaora genial y madre de Pastora Imperio",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "term": "gitana",
+   "stance": "affirms"
+  },
+  {
+   "subject": "am",
+   "predicate": "occupation",
+   "value": "tabernero y tratante de gallos",
+   "source": "lor",
+   "page": "antes de la p. 13",
+   "modality": "recorded",
+   "quote": "Agustín, novillero, criador y exportador de gallos de pelea, cantaor y dueño de una taberna",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "term": "dueño de una taberna"
+  },
+  {
+   "subject": "jn",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "lor",
+   "page": "antes de la p. 13",
+   "modality": "recorded",
+   "quote": "Juan José Niño López, el mayor romancista andaluz, gitano, nacido en El Puerto en 1859 y hermano de otro romancista y rancio cantaor: Manuel Sacramento Niño López",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "term": "gitano",
+   "stance": "affirms"
+  },
+  {
+   "subject": "jn",
+   "predicate": "birth",
+   "source": "lor",
+   "page": "antes de la p. 13",
+   "quote": "Juan José Niño López, el mayor romancista andaluz, gitano, nacido en El Puerto en 1859 y hermano de otro romancista y rancio cantaor: Manuel Sacramento Niño López",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "date": "1859",
+   "place": "El Puerto de Santa María (Cádiz)"
+  },
+  {
+   "subject": "jn",
+   "predicate": "sibling_of",
+   "object": "ms",
+   "source": "lor",
+   "page": "antes de la p. 13",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Juan José Niño López, el mayor romancista andaluz, gitano, nacido en El Puerto en 1859 y hermano de otro romancista y rancio cantaor: Manuel Sacramento Niño López",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "ms",
+   "predicate": "occupation",
+   "value": "cantaor",
+   "source": "lor",
+   "page": "antes de la p. 13",
+   "modality": "recorded",
+   "quote": "Juan José Niño López, el mayor romancista andaluz, gitano, nacido en El Puerto en 1859 y hermano de otro romancista y rancio cantaor: Manuel Sacramento Niño López",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "term": "cantaor"
+  },
+  {
+   "subject": "pn",
+   "predicate": "relative_of",
+   "object": "jn",
+   "source": "rom",
+   "page": "p. 64 o siguiente",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "desde que Pedro Niño «El Brujo», el cantaor portuense, su abuelo, decide marchar a Sevilla, pnmeroa la Puerta Osario y luego a la Huerta del Carmen, en Tnana, donde puso fragua",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "value": "abuelo"
+  },
+  {
+   "subject": "pn",
+   "predicate": "relative_of",
+   "object": "ms",
+   "source": "rom",
+   "page": "p. 64 o siguiente",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "desde que Pedro Niño «El Brujo», el cantaor portuense, su abuelo, decide marchar a Sevilla, pnmeroa la Puerta Osario y luego a la Huerta del Carmen, en Tnana, donde puso fragua",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "value": "abuelo",
+   "note": "Se deduce de que Manuel Sacramento era hermano de Juan José."
+  },
+  {
+   "subject": "pn",
+   "predicate": "resides_in",
+   "value": "Triana, Sevilla",
+   "source": "rom",
+   "page": "p. 64 o siguiente",
+   "modality": "recorded",
+   "quote": "desde que Pedro Niño «El Brujo», el cantaor portuense, su abuelo, decide marchar a Sevilla, pnmeroa la Puerta Osario y luego a la Huerta del Carmen, en Tnana, donde puso fragua",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "pn",
+   "predicate": "occupation",
+   "value": "herrero",
+   "source": "rom",
+   "page": "p. 64 o siguiente",
+   "modality": "recorded",
+   "quote": "desde que Pedro Niño «El Brujo», el cantaor portuense, su abuelo, decide marchar a Sevilla, pnmeroa la Puerta Osario y luego a la Huerta del Carmen, en Tnana, donde puso fragua",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "term_unconfirmed": "puso fragua"
+  },
+  {
+   "subject": "pn",
+   "predicate": "native_of",
+   "value": "El Puerto de Santa María (Cádiz)",
+   "source": "rom",
+   "page": "p. 64 o siguiente",
+   "modality": "recorded",
+   "quote": "desde que Pedro Niño «El Brujo», el cantaor portuense, su abuelo, decide marchar a Sevilla, pnmeroa la Puerta Osario y luego a la Huerta del Carmen, en Tnana, donde puso fragua",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "jn",
+   "predicate": "resides_in",
+   "value": "Triana, Sevilla",
+   "source": "rom",
+   "page": "p. 64 o siguiente",
+   "modality": "recorded",
+   "quote": "encuentra al más completo romancista andaluz, a Juan José Niño López, gitano nacido en El Puerto de Santa María, en 1859, y estante allí",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "date": "1916"
+  },
+  {
+   "subject": "jl",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "rom",
+   "page": "p. 64 o siguiente",
+   "modality": "recorded",
+   "quote": "halla también a Joaquina Lérida, a Diego Jiménez, a Joaquín Bermúdez y a Encarnación Rodríguez, todos ellos gitanos y excelentes romancistas",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1916"
+  },
+  {
+   "subject": "jl",
+   "predicate": "was_in",
+   "value": "Sevilla",
+   "source": "rom",
+   "page": "p. 64 o siguiente",
+   "modality": "recorded",
+   "quote": "halla también a Joaquina Lérida, a Diego Jiménez, a Joaquín Bermúdez y a Encarnación Rodríguez, todos ellos gitanos y excelentes romancistas",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "date": "1916"
+  },
+  {
+   "subject": "dj",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "rom",
+   "page": "p. 64 o siguiente",
+   "modality": "recorded",
+   "quote": "halla también a Joaquina Lérida, a Diego Jiménez, a Joaquín Bermúdez y a Encarnación Rodríguez, todos ellos gitanos y excelentes romancistas",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1916"
+  },
+  {
+   "subject": "dj",
+   "predicate": "was_in",
+   "value": "Sevilla",
+   "source": "rom",
+   "page": "p. 64 o siguiente",
+   "modality": "recorded",
+   "quote": "halla también a Joaquina Lérida, a Diego Jiménez, a Joaquín Bermúdez y a Encarnación Rodríguez, todos ellos gitanos y excelentes romancistas",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "date": "1916"
+  },
+  {
+   "subject": "jb",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "rom",
+   "page": "p. 64 o siguiente",
+   "modality": "recorded",
+   "quote": "halla también a Joaquina Lérida, a Diego Jiménez, a Joaquín Bermúdez y a Encarnación Rodríguez, todos ellos gitanos y excelentes romancistas",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1916"
+  },
+  {
+   "subject": "jb",
+   "predicate": "was_in",
+   "value": "Sevilla",
+   "source": "rom",
+   "page": "p. 64 o siguiente",
+   "modality": "recorded",
+   "quote": "halla también a Joaquina Lérida, a Diego Jiménez, a Joaquín Bermúdez y a Encarnación Rodríguez, todos ellos gitanos y excelentes romancistas",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "date": "1916"
+  },
+  {
+   "subject": "er",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "rom",
+   "page": "p. 64 o siguiente",
+   "modality": "recorded",
+   "quote": "halla también a Joaquina Lérida, a Diego Jiménez, a Joaquín Bermúdez y a Encarnación Rodríguez, todos ellos gitanos y excelentes romancistas",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1916"
+  },
+  {
+   "subject": "er",
+   "predicate": "was_in",
+   "value": "Sevilla",
+   "source": "rom",
+   "page": "p. 64 o siguiente",
+   "modality": "recorded",
+   "quote": "halla también a Joaquina Lérida, a Diego Jiménez, a Joaquín Bermúdez y a Encarnación Rodríguez, todos ellos gitanos y excelentes romancistas",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "date": "1916"
+  },
+  {
+   "subject": "jq",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "rom",
+   "page": "p. 64 o siguiente",
+   "modality": "recorded",
+   "quote": "Mannque entra en contacto con Joaquín Jiménez, con Rosario Vega y con Gabriel Monge «El Nene», todos gitanos y portadores de una magnifica tradición romancistica",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1916"
+  },
+  {
+   "subject": "jq",
+   "predicate": "was_in",
+   "value": "Cádiz",
+   "source": "rom",
+   "page": "p. 64 o siguiente",
+   "modality": "recorded",
+   "quote": "Mannque entra en contacto con Joaquín Jiménez, con Rosario Vega y con Gabriel Monge «El Nene», todos gitanos y portadores de una magnifica tradición romancistica",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "date": "1916"
+  },
+  {
+   "subject": "rv",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "rom",
+   "page": "p. 64 o siguiente",
+   "modality": "recorded",
+   "quote": "Mannque entra en contacto con Joaquín Jiménez, con Rosario Vega y con Gabriel Monge «El Nene», todos gitanos y portadores de una magnifica tradición romancistica",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1916"
+  },
+  {
+   "subject": "rv",
+   "predicate": "was_in",
+   "value": "Cádiz",
+   "source": "rom",
+   "page": "p. 64 o siguiente",
+   "modality": "recorded",
+   "quote": "Mannque entra en contacto con Joaquín Jiménez, con Rosario Vega y con Gabriel Monge «El Nene», todos gitanos y portadores de una magnifica tradición romancistica",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "date": "1916"
+  },
+  {
+   "subject": "gm",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "rom",
+   "page": "p. 64 o siguiente",
+   "modality": "recorded",
+   "quote": "Mannque entra en contacto con Joaquín Jiménez, con Rosario Vega y con Gabriel Monge «El Nene», todos gitanos y portadores de una magnifica tradición romancistica",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "term": "gitanos",
+   "stance": "affirms",
+   "date": "1916"
+  },
+  {
+   "subject": "gm",
+   "predicate": "was_in",
+   "value": "Cádiz",
+   "source": "rom",
+   "page": "p. 64 o siguiente",
+   "modality": "recorded",
+   "quote": "Mannque entra en contacto con Joaquín Jiménez, con Rosario Vega y con Gabriel Monge «El Nene», todos gitanos y portadores de una magnifica tradición romancistica",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "date": "1916"
+  },
+  {
+   "subject": "fx",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "sol",
+   "page": "pp. 12-13",
+   "modality": "recorded",
+   "quote": "Este cantaor gitano nació en Sanlúcar de Barrameda en 1879—un año antes que Manuel Torres—, y fue discípulo de Perico Frascola",
+   "speaker": "scholar",
+   "speaker_id": "Ramón Soler Díaz",
+   "term": "gitano",
+   "stance": "affirms"
+  },
+  {
+   "subject": "fx",
+   "predicate": "birth",
+   "source": "sol",
+   "page": "pp. 12-13",
+   "quote": "Este cantaor gitano nació en Sanlúcar de Barrameda en 1879—un año antes que Manuel Torres—, y fue discípulo de Perico Frascola",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Ramón Soler Díaz",
+   "date": "1879",
+   "place": "Sanlúcar de Barrameda (Cádiz)"
+  },
+  {
+   "subject": "fr",
+   "predicate": "teacher_of",
+   "object": "fx",
+   "source": "sol",
+   "page": "pp. 12-13",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Este cantaor gitano nació en Sanlúcar de Barrameda en 1879—un año antes que Manuel Torres—, y fue discípulo de Perico Frascola",
+   "speaker": "scholar",
+   "speaker_id": "Ramón Soler Díaz"
+  },
+  {
+   "subject": "fx",
+   "predicate": "occupation",
+   "value": "carnicero",
+   "source": "sol",
+   "page": "pp. 12-13",
+   "modality": "recorded",
+   "quote": "Félix alternaba su oficio de carnicero con el cante cuando había ocasión",
+   "speaker": "scholar",
+   "speaker_id": "Ramón Soler Díaz",
+   "term": "carnicero"
+  },
+  {
+   "subject": "fx",
+   "predicate": "other",
+   "value": "No le dejaron concursar en el Concurso de Cante Jondo de Granada, porque había cobrado por cantar en fiestas",
+   "source": "sol",
+   "page": "pp. 12-13",
+   "modality": "recorded",
+   "quote": "Automáticamente vetaron su participación. Félix tenía entonces 43 años",
+   "speaker": "scholar",
+   "speaker_id": "Ramón Soler Díaz",
+   "date": "1922"
+  },
+  {
+   "subject": "fx",
+   "predicate": "tied_to",
+   "object": "mt",
+   "source": "sol",
+   "page": "pp. 12-13",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Al llegar a Granada el sanluqueño saludó a Manuel Torres pues se conocían de las fiestas compartidas en Sevilla",
+   "speaker": "scholar",
+   "speaker_id": "Ramón Soler Díaz",
+   "value": "conocidos de cantar en las mismas fiestas",
+   "date": "1922"
+  },
+  {
+   "subject": "fx",
+   "predicate": "resides_in",
+   "value": "Sevilla",
+   "source": "jal",
+   "page": "entre la p. 4 y la p. 8",
+   "modality": "recorded",
+   "quote": "La llegada a Triana del enciclopédico gitano sanluqueño Félix",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "P-b83c5f856abb",
+   "predicate": "called",
+   "value": "Antonio Fernández",
+   "source": "jal",
+   "page": "entre la p. 4 y la p. 8",
+   "modality": "recorded",
+   "quote": "de El Planeta (Antonio Fernández, gaditano)",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "term": "Antonio Fernández",
+   "stance": "affirms",
+   "note": "Otros autores lo llaman de otra manera. No decidimos."
+  },
+  {
+   "subject": "mt",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "soc",
+   "page": "entre la p. 17 y la p. 18",
+   "modality": "recorded",
+   "quote": "Manuel Torre, un gitano de porte faraónico, apasionado y violento, no sabía leer ni escribir",
+   "speaker": "scholar",
+   "speaker_id": "Alfredo Arrebola",
+   "term": "gitano",
+   "stance": "affirms"
+  },
+  {
+   "subject": "mt",
+   "predicate": "birth",
+   "source": "tor",
+   "page": "p. 104",
+   "quote": "La familia paterna de Manuel Soto -apodado Torre al igual que su padre, que ejercía como \"matarifeera de Algeciras y la materna de Jerez. El nació el 5 de diciembre de 1878",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Juan José Téllez",
+   "date": "1878-12-05",
+   "place": "Jerez de la Frontera (Cádiz)"
+  },
+  {
+   "subject": "mt",
+   "predicate": "death",
+   "source": "tor",
+   "page": "p. 105 o siguiente",
+   "quote": "Sevilla, donde muere a 21 de julio de 1933",
+   "modality": "recorded",
+   "speaker": "scholar",
+   "speaker_id": "Juan José Téllez",
+   "date": "1933-07-21",
+   "place": "Sevilla"
+  },
+  {
+   "subject": "jt",
+   "predicate": "father_of",
+   "object": "mt",
+   "source": "tor",
+   "page": "p. 104",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "La familia paterna de Manuel Soto -apodado Torre al igual que su padre, que ejercía como \"matarifeera de Algeciras y la materna de Jerez. El nació el 5 de diciembre de 1878",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Juan José Téllez"
+  },
+  {
+   "subject": "jt",
+   "predicate": "occupation",
+   "value": "matarife",
+   "source": "tor",
+   "page": "p. 104",
+   "modality": "recorded",
+   "quote": "La familia paterna de Manuel Soto -apodado Torre al igual que su padre, que ejercía como \"matarifeera de Algeciras y la materna de Jerez. El nació el 5 de diciembre de 1878",
+   "speaker": "scholar",
+   "speaker_id": "Juan José Téllez",
+   "term_unconfirmed": "matarife"
+  },
+  {
+   "subject": "jt",
+   "predicate": "native_of",
+   "value": "Algeciras (Cádiz)",
+   "source": "tor",
+   "page": "p. 104",
+   "modality": "recorded",
+   "quote": "La familia paterna de Manuel Soto -apodado Torre al igual que su padre, que ejercía como \"matarifeera de Algeciras y la materna de Jerez. El nació el 5 de diciembre de 1878",
+   "speaker": "scholar",
+   "speaker_id": "Juan José Téllez",
+   "note": "La fuente dice que la familia del padre era de Algeciras."
+  },
+  {
+   "subject": "at",
+   "predicate": "partner_of",
+   "object": "mt",
+   "source": "tor",
+   "page": "p. 105 o siguiente",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Murió soltero, pero tuvo hijos reconocidos con dos mujeres, la bailaora Antonia Torres «La Gamba», con quien tuvo sus dos únicos varones",
+   "speaker": "scholar",
+   "speaker_id": "Juan José Téllez"
+  },
+  {
+   "subject": "at",
+   "predicate": "occupation",
+   "value": "bailaora",
+   "source": "tor",
+   "page": "p. 105 o siguiente",
+   "modality": "recorded",
+   "quote": "Murió soltero, pero tuvo hijos reconocidos con dos mujeres, la bailaora Antonia Torres «La Gamba», con quien tuvo sus dos únicos varones",
+   "speaker": "scholar",
+   "speaker_id": "Juan José Téllez",
+   "term": "bailaora"
+  },
+  {
+   "subject": "ml2",
+   "predicate": "partner_of",
+   "object": "mt",
+   "source": "tor",
+   "page": "p. 105 o siguiente",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "así como María Loreto Reyes, conocida por Mariquita y hermana del «Feongo», qué quedó coja tras el parto de una de sus cinco hijas: Tomasa, María, Amparo, Consuelo y Gabriela, de las que sólo sobrevive la segunda",
+   "speaker": "scholar",
+   "speaker_id": "Juan José Téllez"
+  },
+  {
+   "subject": "ml2",
+   "predicate": "sibling_of",
+   "object": "fg",
+   "source": "tor",
+   "page": "p. 105 o siguiente",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "así como María Loreto Reyes, conocida por Mariquita y hermana del «Feongo», qué quedó coja tras el parto de una de sus cinco hijas: Tomasa, María, Amparo, Consuelo y Gabriela, de las que sólo sobrevive la segunda",
+   "speaker": "scholar",
+   "speaker_id": "Juan José Téllez"
+  },
+  {
+   "subject": "mt",
+   "predicate": "father_of",
+   "object": "t1",
+   "source": "tor",
+   "page": "p. 105 o siguiente",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "así como María Loreto Reyes, conocida por Mariquita y hermana del «Feongo», qué quedó coja tras el parto de una de sus cinco hijas: Tomasa, María, Amparo, Consuelo y Gabriela, de las que sólo sobrevive la segunda",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Juan José Téllez"
+  },
+  {
+   "subject": "ml2",
+   "predicate": "mother_of",
+   "object": "t1",
+   "source": "tor",
+   "page": "p. 105 o siguiente",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "así como María Loreto Reyes, conocida por Mariquita y hermana del «Feongo», qué quedó coja tras el parto de una de sus cinco hijas: Tomasa, María, Amparo, Consuelo y Gabriela, de las que sólo sobrevive la segunda",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Juan José Téllez"
+  },
+  {
+   "subject": "mt",
+   "predicate": "father_of",
+   "object": "t3",
+   "source": "tor",
+   "page": "p. 105 o siguiente",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "así como María Loreto Reyes, conocida por Mariquita y hermana del «Feongo», qué quedó coja tras el parto de una de sus cinco hijas: Tomasa, María, Amparo, Consuelo y Gabriela, de las que sólo sobrevive la segunda",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Juan José Téllez"
+  },
+  {
+   "subject": "ml2",
+   "predicate": "mother_of",
+   "object": "t3",
+   "source": "tor",
+   "page": "p. 105 o siguiente",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "así como María Loreto Reyes, conocida por Mariquita y hermana del «Feongo», qué quedó coja tras el parto de una de sus cinco hijas: Tomasa, María, Amparo, Consuelo y Gabriela, de las que sólo sobrevive la segunda",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Juan José Téllez"
+  },
+  {
+   "subject": "mt",
+   "predicate": "father_of",
+   "object": "t4",
+   "source": "tor",
+   "page": "p. 105 o siguiente",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "así como María Loreto Reyes, conocida por Mariquita y hermana del «Feongo», qué quedó coja tras el parto de una de sus cinco hijas: Tomasa, María, Amparo, Consuelo y Gabriela, de las que sólo sobrevive la segunda",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Juan José Téllez"
+  },
+  {
+   "subject": "ml2",
+   "predicate": "mother_of",
+   "object": "t4",
+   "source": "tor",
+   "page": "p. 105 o siguiente",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "así como María Loreto Reyes, conocida por Mariquita y hermana del «Feongo», qué quedó coja tras el parto de una de sus cinco hijas: Tomasa, María, Amparo, Consuelo y Gabriela, de las que sólo sobrevive la segunda",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Juan José Téllez"
+  },
+  {
+   "subject": "mt",
+   "predicate": "father_of",
+   "object": "t5",
+   "source": "tor",
+   "page": "p. 105 o siguiente",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "así como María Loreto Reyes, conocida por Mariquita y hermana del «Feongo», qué quedó coja tras el parto de una de sus cinco hijas: Tomasa, María, Amparo, Consuelo y Gabriela, de las que sólo sobrevive la segunda",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Juan José Téllez"
+  },
+  {
+   "subject": "ml2",
+   "predicate": "mother_of",
+   "object": "t5",
+   "source": "tor",
+   "page": "p. 105 o siguiente",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "así como María Loreto Reyes, conocida por Mariquita y hermana del «Feongo», qué quedó coja tras el parto de una de sus cinco hijas: Tomasa, María, Amparo, Consuelo y Gabriela, de las que sólo sobrevive la segunda",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Juan José Téllez"
+  },
+  {
+   "subject": "t1",
+   "predicate": "sibling_of",
+   "object": "t3",
+   "source": "tor",
+   "page": "p. 105 o siguiente",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "así como María Loreto Reyes, conocida por Mariquita y hermana del «Feongo», qué quedó coja tras el parto de una de sus cinco hijas: Tomasa, María, Amparo, Consuelo y Gabriela, de las que sólo sobrevive la segunda",
+   "speaker": "scholar",
+   "speaker_id": "Juan José Téllez"
+  },
+  {
+   "subject": "t1",
+   "predicate": "sibling_of",
+   "object": "t4",
+   "source": "tor",
+   "page": "p. 105 o siguiente",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "así como María Loreto Reyes, conocida por Mariquita y hermana del «Feongo», qué quedó coja tras el parto de una de sus cinco hijas: Tomasa, María, Amparo, Consuelo y Gabriela, de las que sólo sobrevive la segunda",
+   "speaker": "scholar",
+   "speaker_id": "Juan José Téllez"
+  },
+  {
+   "subject": "t1",
+   "predicate": "sibling_of",
+   "object": "t5",
+   "source": "tor",
+   "page": "p. 105 o siguiente",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "así como María Loreto Reyes, conocida por Mariquita y hermana del «Feongo», qué quedó coja tras el parto de una de sus cinco hijas: Tomasa, María, Amparo, Consuelo y Gabriela, de las que sólo sobrevive la segunda",
+   "speaker": "scholar",
+   "speaker_id": "Juan José Téllez"
+  },
+  {
+   "subject": "t3",
+   "predicate": "sibling_of",
+   "object": "t4",
+   "source": "tor",
+   "page": "p. 105 o siguiente",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "así como María Loreto Reyes, conocida por Mariquita y hermana del «Feongo», qué quedó coja tras el parto de una de sus cinco hijas: Tomasa, María, Amparo, Consuelo y Gabriela, de las que sólo sobrevive la segunda",
+   "speaker": "scholar",
+   "speaker_id": "Juan José Téllez"
+  },
+  {
+   "subject": "t3",
+   "predicate": "sibling_of",
+   "object": "t5",
+   "source": "tor",
+   "page": "p. 105 o siguiente",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "así como María Loreto Reyes, conocida por Mariquita y hermana del «Feongo», qué quedó coja tras el parto de una de sus cinco hijas: Tomasa, María, Amparo, Consuelo y Gabriela, de las que sólo sobrevive la segunda",
+   "speaker": "scholar",
+   "speaker_id": "Juan José Téllez"
+  },
+  {
+   "subject": "t4",
+   "predicate": "sibling_of",
+   "object": "t5",
+   "source": "tor",
+   "page": "p. 105 o siguiente",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "así como María Loreto Reyes, conocida por Mariquita y hermana del «Feongo», qué quedó coja tras el parto de una de sus cinco hijas: Tomasa, María, Amparo, Consuelo y Gabriela, de las que sólo sobrevive la segunda",
+   "speaker": "scholar",
+   "speaker_id": "Juan José Téllez"
+  },
+  {
+   "subject": "P-dfe785c84962",
+   "predicate": "relative_of",
+   "object": "mt",
+   "source": "tor",
+   "page": "p. 104",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 22,
+   "arguments": [
+    "+ La tradición lo llamaba tío de Manuel Torre, y este pasó veinte días en su casa de Cádiz.",
+    "- Juan de la Plata, que buscó las partidas y los padrones, dice que el parentesco no está probado.",
+    "- La familia paterna de Manuel era de Algeciras y la materna de Jerez.",
+    "- Llamar tío a un cantaor mayor era una forma de respeto."
+   ],
+   "quote": "de quien se dice que era tío del jerezano; parentesco no probado; pero sí es muy posible que existiera una gran amistad, una relación casi de familia",
+   "value": "tío"
+  },
+  {
+   "subject": "P-dfe785c84962",
+   "predicate": "tied_to",
+   "object": "mt",
+   "source": "tor",
+   "page": "p. 104",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "de quien se dice que era tío del jerezano; parentesco no probado; pero sí es muy posible que existiera una gran amistad, una relación casi de familia",
+   "speaker": "scholar",
+   "speaker_id": "Juan José Téllez",
+   "value": "amistad, casi de familia",
+   "note": "La fuente lo da por muy posible, no por seguro."
+  },
+  {
+   "subject": "lo",
+   "predicate": "relative_of",
+   "object": "mt",
+   "source": "apo",
+   "page": "entre la p. 109 y la p. 110",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "adjudica a Joaquín Loreto Vargas, hermano de la madre de Manuel Torre, y uno de los primeros maestros de éste, junto con su padre Juan Torre",
+   "speaker": "scholar",
+   "speaker_id": "Revista de Flamencología",
+   "value": "tío materno"
+  },
+  {
+   "subject": "lo",
+   "predicate": "teacher_of",
+   "object": "mt",
+   "source": "apo",
+   "page": "entre la p. 109 y la p. 110",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "adjudica a Joaquín Loreto Vargas, hermano de la madre de Manuel Torre, y uno de los primeros maestros de éste, junto con su padre Juan Torre",
+   "speaker": "scholar",
+   "speaker_id": "Revista de Flamencología"
+  },
+  {
+   "subject": "jt",
+   "predicate": "teacher_of",
+   "object": "mt",
+   "source": "apo",
+   "page": "entre la p. 109 y la p. 110",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "adjudica a Joaquín Loreto Vargas, hermano de la madre de Manuel Torre, y uno de los primeros maestros de éste, junto con su padre Juan Torre",
+   "speaker": "scholar",
+   "speaker_id": "Revista de Flamencología"
+  },
+  {
+   "subject": "lo",
+   "predicate": "occupation",
+   "value": "pescadero",
+   "source": "apo",
+   "page": "entre la p. 109 y la p. 110",
+   "modality": "recorded",
+   "quote": "Joaquín Loreto era pescadero y \"Cherna\" es el nombre de un pescado",
+   "speaker": "scholar",
+   "speaker_id": "Revista de Flamencología",
+   "term": "pescadero"
+  },
+  {
+   "subject": "lo",
+   "predicate": "was_in",
+   "value": "Jerez de la Frontera (Cádiz)",
+   "source": "mel",
+   "page": "antes de la p. 7",
+   "modality": "recorded",
+   "quote": "jerezano Joaquín Loreto. más conocido por Joaquín Lacherna",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1867-10"
+  },
+  {
+   "subject": "pp",
+   "predicate": "sibling_of",
+   "object": "mt",
+   "source": "rom",
+   "page": "entre la p. 64 y la p. 69",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Pepe Torre — José Soto Loreto, hermano del legendario Manuel Torre —",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila"
+  },
+  {
+   "subject": "jt",
+   "predicate": "father_of",
+   "object": "pp",
+   "source": "rom",
+   "page": "entre la p. 64 y la p. 69",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Pepe Torre — José Soto Loreto, hermano del legendario Manuel Torre —",
+   "tie_kind": "birth",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "note": "Se deduce de que era hermano de Manuel Torre y lleva sus dos apellidos."
+  },
+  {
+   "subject": "lo",
+   "predicate": "relative_of",
+   "object": "pp",
+   "source": "rom",
+   "page": "entre la p. 64 y la p. 69",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "Pepe Torre — José Soto Loreto, hermano del legendario Manuel Torre —",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "value": "tío materno",
+   "note": "Se deduce de que era hermano de Manuel Torre, con los mismos dos apellidos."
+  },
+  {
+   "subject": "pp",
+   "predicate": "was_in",
+   "value": "Sevilla",
+   "source": "rom",
+   "page": "entre la p. 64 y la p. 69",
+   "modality": "recorded",
+   "quote": "Pepe Torre — José Soto Loreto, hermano del legendario Manuel Torre —",
+   "speaker": "scholar",
+   "speaker_id": "Luis Suárez Ávila",
+   "date": "1958"
+  },
+  {
+   "subject": "vm",
+   "predicate": "sibling_of",
+   "object": "jv",
+   "source": "jer",
+   "page": "p. 55 o siguiente",
+   "basis": "written",
+   "modality": "recorded",
+   "quote": "los hermanos Tío Juan y Tío Vicente Macarrón uno de ellos, Vicente lo más seguro, padre de la célebre bailaora, Juana la Macarrona",
+   "speaker": "scholar",
+   "speaker_id": "Juan de la Plata"
+  },
+  {
+   "subject": "vm",
+   "predicate": "father_of",
+   "object": "jw",
+   "source": "jer",
+   "page": "p. 55 o siguiente",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 80,
+   "arguments": [
+    "+ Juan de la Plata lo da por lo más seguro.",
+    "+ Ella llevaba el apodo de los Macarrón.",
+    "- El mismo autor deja abierto que el padre fuera Juan."
+   ],
+   "quote": "los hermanos Tío Juan y Tío Vicente Macarrón uno de ellos, Vicente lo más seguro, padre de la célebre bailaora, Juana la Macarrona",
+   "tie_kind": "birth"
+  },
+  {
+   "subject": "jv",
+   "predicate": "relative_of",
+   "object": "jw",
+   "source": "jer",
+   "page": "p. 55 o siguiente",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 80,
+   "arguments": [
+    "+ Si el padre fue Vicente, Juan era su tío.",
+    "- El autor no excluye que el padre fuera él."
+   ],
+   "quote": "los hermanos Tío Juan y Tío Vicente Macarrón uno de ellos, Vicente lo más seguro, padre de la célebre bailaora, Juana la Macarrona",
+   "value": "tío"
+  },
+  {
+   "subject": "jw",
+   "predicate": "group",
+   "value": "COM.GITANO",
+   "source": "glo",
+   "page": "p. 33",
+   "modality": "recorded",
+   "quote": "lleva como figuras destacadas a tres viejas glorias gitanas del mejor baile flamenco: Juana la Macarrona, La Malena y Fernanda Antúnez",
+   "speaker": "scholar",
+   "speaker_id": "Juan de la Plata",
+   "term": "gitanas",
+   "stance": "affirms"
+  },
+  {
+   "subject": "gg",
+   "predicate": "was_in",
+   "value": "Cádiz",
+   "source": "mel",
+   "page": "p. 14",
+   "modality": "recorded",
+   "quote": "Los que suscriben, mozos, ayudantes, aprendices y dependientes de la casa de Matanzas de esta Ciudad",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1874-12-19"
+  },
+  {
+   "subject": "jj",
+   "predicate": "was_in",
+   "value": "Cádiz",
+   "source": "mel",
+   "page": "p. 14",
+   "modality": "recorded",
+   "quote": "Los que suscriben, mozos, ayudantes, aprendices y dependientes de la casa de Matanzas de esta Ciudad",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1874-12-19"
+  },
+  {
+   "subject": "eb",
+   "predicate": "was_in",
+   "value": "Cádiz",
+   "source": "mel",
+   "page": "p. 14",
+   "modality": "recorded",
+   "quote": "Los que suscriben, mozos, ayudantes, aprendices y dependientes de la casa de Matanzas de esta Ciudad",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1874-12-19"
+  },
+  {
+   "subject": "jh",
+   "predicate": "was_in",
+   "value": "Cádiz",
+   "source": "mel",
+   "page": "p. 14",
+   "modality": "recorded",
+   "quote": "Los que suscriben, mozos, ayudantes, aprendices y dependientes de la casa de Matanzas de esta Ciudad",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego",
+   "date": "1874-12-19"
+  },
+  {
+   "subject": "gc",
+   "predicate": "native_of",
+   "value": "Cádiz",
+   "source": "car",
+   "page": "p. 33",
+   "modality": "recorded",
+   "quote": "con ese nombre se enroló de banderillero en la cuadrilla de Manuel Díaz “La vi”, el hombre que hablaba con los toros, mientras los toreaba, que ese sí que era gitano, como su hermano Gaspar, ambos matadores de toros, y de Cádiz",
+   "speaker": "scholar",
+   "speaker_id": "Gabriela Ortega Gómez, citada por Juan de la Plata"
+  },
+  {
+   "subject": "ga",
+   "predicate": "resides_in",
+   "value": "Cádiz",
+   "source": "car",
+   "page": "p. 33",
+   "modality": "recorded",
+   "quote": "“José Ortega no era gitano, era castellano; los gitanos del barrio de Santa María le cantaban a Gabriela Díaz esta copla: “Por la chamarra de seda / te fuiste de la cabeza, ;/ siendo tú gitana pura, / te volviste montañesa’’",
+   "speaker": "scholar",
+   "speaker_id": "Gabriela Ortega Gómez, citada por Juan de la Plata",
+   "note": "El barrio de Santa María es de Cádiz."
+  },
+  {
+   "subject": "ag",
+   "predicate": "native_of",
+   "value": "Cádiz",
+   "source": "tau",
+   "page": "p. 68",
+   "modality": "recorded",
+   "quote": "Agualimpia. Cádiz, siglos XIX-XX. De nombre Manuel Díaz",
+   "speaker": "scholar",
+   "speaker_id": "Manuel Ríos Ruiz"
+  },
+  {
+   "subject": "jw",
+   "predicate": "native_of",
+   "value": "Jerez de la Frontera (Cádiz)",
+   "source": "glo",
+   "page": "p. 33",
+   "modality": "recorded",
+   "quote": "Juana la Macarrona, La Malena y Fernanda Antúnez, las tres jerezanas",
+   "speaker": "scholar",
+   "speaker_id": "Juan de la Plata"
+  },
+  {
+   "subject": "eg",
+   "predicate": "was_in",
+   "value": "Cádiz",
+   "source": "mel",
+   "page": "entre la p. 23 y la p. 24",
+   "modality": "recorded",
+   "quote": "Allí cantaba por seguiriyas Enrique Ortega, tío del padre de ese niño Caracolito y el Mellizo",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Chacón, entrevistado en El Liberal de Sevilla el 9 de julio de 1922",
+   "date": "1886"
+  },
+  {
+   "subject": "eb",
+   "predicate": "other",
+   "value": "Tomado por Barberán como uno de los tres autores del cante por alegrías de Cádiz",
+   "source": "mel",
+   "page": "entre la p. 15 y la p. 17",
+   "modality": "recorded",
+   "quote": "a este cantaor le debemos conjuntamente con Enrique El Mellizo y Enrique Bonfante, la creación del cante que actualmente conocemos por Alegrías de Cádiz",
+   "speaker": "scholar",
+   "speaker_id": "Antonio Barberán Reviriego"
+  }
+ ]
+}

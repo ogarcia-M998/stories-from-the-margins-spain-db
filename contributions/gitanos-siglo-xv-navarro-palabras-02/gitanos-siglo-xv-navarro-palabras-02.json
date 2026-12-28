@@ -1,0 +1,129 @@
+{
+ "schema": 3,
+ "batch": "gitanos-siglo-xv-navarro-palabras-02",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitanos-siglo-xv-navarro-palabras-02/report.md"
+ ],
+ "passages": [
+  {
+   "key": "mir",
+   "source": "navarro",
+   "page": "p. 112",
+   "text": "El 2 de julio de 1480 se pagaron 3 sueldos jaqueses al prohombre del concejo Gonzalo Torres por el viaje que hizo hasta La Mata [...] El motivo de ese viaje era negociar con un grupo de bohemianos para que no fueran a Mirambel sino a Tronchón [...] También ese mismo día hubo que pagar 1 sueldo y 6 dineros a otro vecino, Juan Camarillas, para que llevara a una mujer bohemiana desde Mirambel a Cantavieja. [...] la historia de esos bohemianos como parte integrante de la minoría gitana en los países de la Corona de Aragón",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "ala",
+   "source": "navarro",
+   "page": "p. 119",
+   "text": "el rey ordenó al justicia de Alagón el 26 de mayo de 1425 que procurase recuperar unos perros que le habían robado al conde Tomás en dicha población",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "tor",
+   "source": "navarro",
+   "page": "p. 120",
+   "text": "el 1 de julio de 1477 se encarceló a un miembro de la comitiva del citado conde Martín por un asesinato que había cometido cuatro años antes en Tortosa",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "lle",
+   "source": "navarro",
+   "page": "p. 120",
+   "text": "el 30 de septiembre de 1482 un vecino de Lleida denunció las amenazas de muerte que lanzaron contra él uns boemians que venuts a la present ciutat, moguts per lo sperit maligne, no tement Déu ni la correcció temporal, los cuales le habían robado 8 libras en monedas",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-f4f7a5632d6c",
+   "passage": "mir",
+   "relation": "supports",
+   "reason": "«bohemianos», who are «parte integrante de la minoría gitana», on 2 July 1480."
+  },
+  {
+   "claim": "H-eb8d589173f4",
+   "passage": "mir",
+   "relation": "supports",
+   "reason": "The statement is that they were bound for Tronchón: «para que no fueran a Mirambel sino a Tronchón»."
+  },
+  {
+   "claim": "H-0f60b06bb034",
+   "passage": "mir",
+   "relation": "supports",
+   "reason": "The person has no name in the source: «una mujer bohemiana», in the same accounts of July 1480."
+  },
+  {
+   "claim": "H-407947af9381",
+   "passage": "ala",
+   "relation": "supports",
+   "reason": "The theft of the dogs is told as a fact."
+  },
+  {
+   "claim": "H-a33c2dc2e445",
+   "passage": "ala",
+   "relation": "supports",
+   "reason": "«le habían robado al conde Tomás»."
+  },
+  {
+   "claim": "H-d85981c6cb62",
+   "passage": "tor",
+   "relation": "supports",
+   "reason": "The man was put in prison for the killing in Tortosa."
+  },
+  {
+   "claim": "H-12345d6bb515",
+   "passage": "lle",
+   "relation": "supports",
+   "reason": "The «boemians» are those accused in the complaint."
+  }
+ ],
+ "readings": [
+  {
+   "source": "navarro",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "gitanos-siglo-xv-navarro-palabras-02/report.md",
+   "not_copied": "Only the lines above were copied. The rest of the study belongs to its author."
+  }
+ ],
+ "sources": {
+  "navarro": {
+   "id": "F-1240a4eff339",
+   "type": "article",
+   "url": "https://zaguan.unizar.es/record/134877/files/texto_completo.pdf",
+   "method": "study",
+   "title": "G. Navarro Espinach, La historia de los gitanos en la Edad Media (2022), pp. 112-126"
+  }
+ }
+}

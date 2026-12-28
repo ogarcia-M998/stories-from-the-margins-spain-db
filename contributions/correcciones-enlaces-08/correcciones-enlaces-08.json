@@ -1,0 +1,85 @@
+{
+ "schema": 3,
+ "batch": "correcciones-enlaces-08",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-28",
+ "created_by": "claude",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "correcciones-enlaces-08/report.md"
+ ],
+ "sources": {
+  "s": {
+   "id": "F-4942746d29b2",
+   "shelfmark": "AHN, Inquisición, 3733,Exp.258",
+   "type": "case_file",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3703780",
+   "method": "image"
+  }
+ },
+ "claims": [],
+ "corrections": [
+  {
+   "about": "E-75d212e530da",
+   "what": "description_es",
+   "after": "Los autos empiezan el 7 de diciembre. En la pared estaban escritos los nombres Ruiz y Melo bajo un círculo.",
+   "cause": "misreading",
+   "reason": "Leído al copiar entero el expediente (curtade-quinquillero-murcia-1718-1721-01, AHN, Inquisición, 3733, Exp.258): la cifra está hecha como el 7 de «1720» en la línea siguiente.",
+   "before": "Los autos empiezan el 2 de diciembre. En la pared estaban escritos los nombres Ruiz y Melo bajo un círculo."
+  },
+  {
+   "about": "H-b283a93893e1",
+   "what": "value",
+   "after": "mentioned",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (curtade-quinquillero-murcia-1718-1721-01, AHN, Inquisición, 3733, Exp.258): el papel lo nombra, y no lo acusa.",
+   "before": "accused"
+  },
+  {
+   "about": "H-b283a93893e1",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (curtade-quinquillero-murcia-1718-1721-01, AHN, Inquisición, 3733, Exp.258): el papel lo nombra, y no lo acusa.",
+   "before": "charged"
+  },
+  {
+   "about": "H-b283a93893e1",
+   "what": "note",
+   "after": "Nadie lo acusa ante el tribunal. Un testigo dice que fue cómplice de Curtade, que está preso.",
+   "cause": "omitted_context",
+   "reason": "Leído al copiar entero el expediente (curtade-quinquillero-murcia-1718-1721-01, AHN, Inquisición, 3733, Exp.258): Nadie lo acusa ante el tribunal. Un testigo dice que fue cómplice de Curtade, que está preso."
+  },
+  {
+   "about": "H-9697e268d311",
+   "what": "value",
+   "after": "mentioned",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (curtade-quinquillero-murcia-1718-1721-01, AHN, Inquisición, 3733, Exp.258): el papel lo nombra, y no lo acusa.",
+   "before": "accused"
+  },
+  {
+   "about": "H-9697e268d311",
+   "what": "modality",
+   "after": "recorded",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (curtade-quinquillero-murcia-1718-1721-01, AHN, Inquisición, 3733, Exp.258): el papel lo nombra, y no lo acusa.",
+   "before": "charged"
+  },
+  {
+   "about": "H-9697e268d311",
+   "what": "note",
+   "after": "Nadie los acusa ante el tribunal. Curtade cuenta que buscaron el dinero con él. Uno había muerto y el otro se había ido a Francia.",
+   "cause": "omitted_context",
+   "reason": "Leído al copiar entero el expediente (curtade-quinquillero-murcia-1718-1721-01, AHN, Inquisición, 3733, Exp.258): Nadie los acusa ante el tribunal. Curtade cuenta que buscaron el dinero con él. Uno había muerto y el otro se había ido a Francia."
+  },
+  {
+   "about": "P-5af8697053b7",
+   "what": "note",
+   "after": "uno de los dos había muerto Esta ficha reúne a los dos hermanos Morel. Cada uno tiene también la suya: P-3618439a7325 (el que había muerto) y P-fb3e78d6d6d1. No es un tercer hermano.",
+   "cause": "omitted_context",
+   "reason": "Leído al copiar entero el expediente (curtade-quinquillero-murcia-1718-1721-01, AHN, Inquisición, 3733, Exp.258): los hermanos eran dos.",
+   "before": "uno de los dos había muerto"
+  }
+ ]
+}

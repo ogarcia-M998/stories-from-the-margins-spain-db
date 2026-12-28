@@ -1,0 +1,992 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-69",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-69/report.md"
+ ],
+ "notes": "Claims already in the database joined to the words of four lawsuits: Alonso de Baambre (1579-1581), Isabel Zorrilla (1581-1583), Catalina de Toro and her children (1582-1586), and the price of a man declared free by the inquisitors of Córdoba (1494). No person, event or claim is new. See report.md.",
+ "sources": {
+  "baa": {
+   "id": "F-d6388a2cf8e2",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1440,14",
+   "type": "case_file",
+   "date": "1581-05-05",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4976889",
+   "method": "image"
+  },
+  "zor": {
+   "id": "F-6a342f9a154a",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1484,24",
+   "type": "case_file",
+   "date": "1583-04-27",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5139446",
+   "method": "image"
+  },
+  "tor": {
+   "id": "F-2ac7bf12265e",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1554,34",
+   "type": "case_file",
+   "date": "1586",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5355352",
+   "method": "image"
+  },
+  "cor": {
+   "id": "F-8c9dfac51a5a",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 75,21",
+   "type": "case_file",
+   "date": "1494-10",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/497020",
+   "method": "image"
+  }
+ },
+ "passages": [
+  {
+   "key": "baa_dur",
+   "source": "baa",
+   "page": "images 2, 5",
+   "text": "en la dicha çiudad de avila a diez y siete dias del mes de otubre del año passado de mill e quinientos y setenta y nuebe años ante el dicho dotor briçuela alcalde mayor en la dicha çiudad pareçio luis de aguilar[?] […] estando haziendo audiençia publica en la dicha valladolid a veynte y un dias[?] del mes de abril deste presente año de mill e quinientos ochenta y un años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "baa_rev",
+   "source": "baa",
+   "page": "image 5",
+   "text": "en el pleito que es entre el liçençiado gaona clerigo cura del lugar de castudiello[?] e pedro de burboa[?] su procurador de la una parte e françisco perez como curador ad liten de alonso de baambre morisco de los del rreyno de granada e bartolome de arbide[?] su procurador de la otra fallamos que la sentençia difinitiva en este dicho pleito dada e pronunçiada por algunos de nos los oydores desta rreal audiençia de su magestad de que por parte del dicho liçençiado gaona clerigo fue suplicado fue y es buena justa e derechamente dada […] la devemos confirmar y confirmamos e no hazemos condenaçion de costas e por esta nuestra sentençia difinitiva en grado de rrebista ansi lo pronunçiamos e mandamos el liçençiado pedro diez de tudanca el liçençiado don juan de acuña el liçençiado françisco de albornoz[?] la qual dicha sentençia que de suso va yncorporada fue dada e pronunçiada por los dichos nuestro presidente e oydores estando haziendo audiençia publica en la dicha valladolid a veynte y un dias[?] del mes de abril deste presente año de mill e quinientos ochenta y un años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "baa_dep",
+   "source": "baa",
+   "page": "images 2-3",
+   "text": "en la dicha çiudad de avila a diez y siete dias del mes de otubre del año passado de mill e quinientos y setenta y nuebe años ante el dicho dotor briçuela alcalde mayor en la dicha çiudad pareçio luis de aguilar[?] […] el dicho señor alcalde mayor mando al dicho alonso de baambre este en deposito en poder e casa del dicho luis de aguilar[?] el qual se le entrego para que le tenga en el dicho deposito fasta que otra cossa se le mande y el dicho luis de aguilar[?] le rresçibio en el dicho deposito",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "zor_dur",
+   "source": "zor",
+   "page": "images 2, 4",
+   "text": "en la dicha billa de balla dollid a siete dias del mes de setienbre del año pasado de mil e quinientos e ochenta e un años ante el liçençiado toro del castillo teniente de nuestro corregidor en la dicha billa paresçio el dicho galaz de burgos […] en la dicha billa de ballado llid a beynte[?] y tres dias del mes de marzo deste presente año de mil y quinientos e ochenta e tres años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "zor_her",
+   "source": "zor",
+   "page": "images 2-3",
+   "text": "en ballado llid a siete dias del mes de setienbre de mil e quinientos y ochenta y un años bisto este proçeso e autos del e la dicha ysabel çorrilla morisca por el muy magnifico señor liçençiado toro del castillo teniente de corregidor en esta dicha billa por su magestad = dixo que mandaba e mando que la dicha ysabel zorrilla se buelba en casa de la dicha doña ysabel gomez enrriquez su ama para que la sirba como asta aqui con que se notifique a la dicha doña ysabel tengo en deposito e fiel encomienda a la dicha ysabel çorrilla sin la trasponer […] teniendo la dicha acusada en deposito a ysabel zorrilla su esclaba e abiendosele notificado no la yziese malos tratamientos en el ynterin quel dicho pleyto se acababa açerca de su libertad despues aca la suso dicha abia errado en anbos a dos carrillos no lo estando la dicha esclaba […] por la aber herrado en la cara la dicha doña ysabel gomez enrriquez siendo la dicha ysabel çorrilla persona libre y estando la mandada que no yçiese ningun mal tratamyento a la dicha ysabel zorrilla despues de aber pedido su libertad […] fue dada y pronunçiada por el dicho liçençiado armenteros nuestro corregidor de la dicha billa de ballado llid estando haziendo audiençia publica en ella a beynte[?] e quatro dias del mes de abril de mil e quinientos y ochenta e dos años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "tor_dem",
+   "source": "tor",
+   "page": "images 2-3",
+   "text": "en la dicha villa de vallid a treinta e un dias del mes de jullio[?] del año pasado de mill e quinientos e ochenta e dos años estando los dichos nuestro presidente e oydores haziendo audiençia publica pareçio lucas ximenez en nonbre de catalina de toro e presento ante ellos una petiçion e demanda […] siendo su parte esclava de françisco de toro vezino de la villa de olmedo difunto por su testamento avia mandado a su parte a leonor de toro su hija con que no se pudiese vender ni enajenar e que en caso que la vendiese quedase libre desde el mismo punto que la vendiese […] juan de toro su hijo[?] como su heredero avia vendido a su parte a la dicha juana de torres e despues de muerta la dicha juana de torres el dicho liçençiado marquez su testamentario teniendo su parte dos hijos e una hija avidos e multiplicados e conçevidos despues que el dicho juan de toro avia bendido a su parte el dicho liçençiado marquez avia vendido a ysabel al dicho juan rodriguez muñoz e a juanico al dicho juan bautista de salinas e a juanico[?] al dicho françisco martin del canpo hijos",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "tor_sen",
+   "source": "tor",
+   "page": "images 3-5",
+   "text": "teniendo su parte dos hijos e una hija avidos e multiplicados e conçevidos despues que el dicho juan de toro avia bendido a su parte el dicho liçençiado marquez avia vendido a ysabel al dicho juan rodriguez muñoz e a juanico al dicho juan bautista de salinas e a juanico[?] al dicho françisco martin del canpo […] debemos declarar e declaramos a la dicha catalina de toro e ysabel e juanico sus hijos por personas libres e no esclavas […] a treçe dias del mes de nobiembre del año pasado de mill e quinientos y ochenta e quatro años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "cor_sto",
+   "source": "cor",
+   "page": "images 2-3",
+   "text": "el dicho Andres de Morales, parte contraria, avia vendido al dicho su parte vn esclavo de color loro que avia por nonbre Johan [Perdido?], e que el dicho su parte lo avia tenido çierto tienpo fasta que lo avia vendido a vn Benito Sanches, vezino de la villa de Bujalançe, e que el dicho Benito Sanches lo avia tornado a vender a Françisco de Tamayo, vezino asy mismo de la dicha villa de Bujalançe, e estando en poder de la muger del dicho Françisco Tamayo, el dicho esclavo diz que avia [tachado: tornado (…)] rreclamado libertad ante los [tachado: señores] rreverendos ynquisidores, e avia dicho ser libre e ser de las personas que por nos se [rremitian?] conçe[der?] [e] dado libertad, por aver seydo de ereje la dicha cabsa […] Los quales dichos ynquisidores, por su sentençia, avian declarado el dicho esclavo ser persona libre, e le avian dado su carta de sentençia e libertad en forma […] octubre de 1494",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "cor_alc",
+   "source": "cor",
+   "page": "images 3-5",
+   "text": "Los quales dichos ynquisidores, por su sentençia, avian declarado el dicho esclavo ser persona libre, e le avian dado su carta de sentençia e libertad en forma […] pronunçiando e declarando la rrelaçion de suso por él en nonbre del dicho su parte fecha ser e aver pasado asy, por su sentençia difinitiva o por otra que para ello le conpliese condepnase al dicho parte contraria en los dichos dose mill maravedis […] fallo que el dicho Antonio de Cordova provo bien, a[saz?] cunplidamente, su yntençion, segund que provar devia, en quanto tocava a la declaraçion que de yuso faria mençion, e que devia dar e dava la yntençion del dicho abtor por bien provada. En consequençia de lo qual, que devia condepnar e condepnava al dicho Andres de Morales en los syete mill declarados por el dicho Antonio de Cordova, que los diese e pagase desde el dia de la data desta su sentençia fasta nueve dias primeros siguientes […] octubre de 1494",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "cor_ten",
+   "source": "cor",
+   "page": "images 5-7",
+   "text": "del dicho Andres de Morales aver mal apellado, e el dicho liçençiado Pedro de Mercado aver bien e justa mente sentençiado e pronunçiado, lo asy que devia faser e fecho[?]. Devolvia[?] la dicha cabsa al dicho liçençiado para que llegase la dicha su sentençia a devida execuçion con efecto […] avia mandado executar la dicha sentençia. E avn no guardando la forma del derecho en la dicha execuçion, le avia vendido quatro bueyes de arada, por lo qual el dicho su parte avia perdido su labrança […] octubre de 1494",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-036e9360d567",
+   "passage": "baa_dep",
+   "relation": "supports",
+   "reason": "The document names the one who judges it or is to judge it."
+  },
+  {
+   "claim": "H-04fc32d7a3bb",
+   "passage": "T-7066d1ffe62a",
+   "relation": "supports",
+   "reason": "Luis de Aguilar himself says it to the judge."
+  },
+  {
+   "claim": "H-06dc00ee6120",
+   "passage": "T-73bf1e9ee07a",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-1b37fc8f329a",
+   "passage": "T-7066d1ffe62a",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-1e9ad443c575",
+   "passage": "T-c0fc24342c2e",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-2093796cf78b",
+   "passage": "T-ff1c5a1d90b0",
+   "relation": "supports",
+   "reason": "The document names the one who judges it or is to judge it."
+  },
+  {
+   "claim": "H-2113f13ff45d",
+   "passage": "T-ff1c5a1d90b0",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-26cb6e5f58d0",
+   "passage": "baa_dur",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-35dc12d8404a",
+   "passage": "T-360750acb0be",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-387713d01467",
+   "passage": "T-ff1c5a1d90b0",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-4ab1dfc86e4d",
+   "passage": "T-7066d1ffe62a",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-56d16f482caa",
+   "passage": "baa_rev",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-575f8591d0d8",
+   "passage": "T-c0fc24342c2e",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-592323c7c4f8",
+   "passage": "T-c0fc24342c2e",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-5a9c98063fd9",
+   "passage": "T-360750acb0be",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-75a8a7b97984",
+   "passage": "T-ff1c5a1d90b0",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-784533901803",
+   "passage": "T-ff1c5a1d90b0",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-7a79f8822878",
+   "passage": "baa_dep",
+   "relation": "supports",
+   "reason": "«La dicha çiudad» is Ávila, named at the start of the paper."
+  },
+  {
+   "claim": "H-7e12e7c44366",
+   "passage": "T-73bf1e9ee07a",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-8616bb5b20ef",
+   "passage": "baa_rev",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-870b07ab709c",
+   "passage": "T-7066d1ffe62a",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-8a8a3cc2c6d3",
+   "passage": "T-b80e4f7618f9",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-99fd2258f0dd",
+   "passage": "T-b80e4f7618f9",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-9fee3178dfd5",
+   "passage": "T-73bf1e9ee07a",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-a670ae571a47",
+   "passage": "T-360750acb0be",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-aa45d086a1ea",
+   "passage": "T-c0fc24342c2e",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-ab88734cd9a2",
+   "passage": "baa_dep",
+   "relation": "supports",
+   "reason": "The document tells what this person did for them."
+  },
+  {
+   "claim": "H-d2c70dc78336",
+   "passage": "T-b80e4f7618f9",
+   "relation": "supports",
+   "reason": "His master says it, to keep him a slave."
+  },
+  {
+   "claim": "H-d8b73670e0f2",
+   "passage": "T-73bf1e9ee07a",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-f5dacc1b15e7",
+   "passage": "baa_rev",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-f6a22b83db4d",
+   "passage": "T-73bf1e9ee07a",
+   "relation": "supports",
+   "reason": "The judge saw him: «por su aspecto pareçio ser menor de catorze años». His uncle says sixteen."
+  },
+  {
+   "claim": "H-05ce7fddb981",
+   "passage": "T-3ea09ca5642f",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-17ecc4f92392",
+   "passage": "T-cc1f81b9cc10",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-19d2d6cda872",
+   "passage": "T-c1e20bb57335",
+   "relation": "supports",
+   "reason": "The document names the one who judges it or is to judge it."
+  },
+  {
+   "claim": "H-1e1680a6be69",
+   "passage": "T-cc1f81b9cc10",
+   "relation": "supports",
+   "reason": "«La dicha billa» is Valladolid, named at the start of the paper."
+  },
+  {
+   "claim": "H-247ee5158950",
+   "passage": "T-308a7b405eed",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-307505dd41ad",
+   "passage": "zor_dur",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-4adc5298b6b2",
+   "passage": "T-c1e20bb57335",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-50b9f6682473",
+   "passage": "zor_her",
+   "relation": "supports",
+   "reason": "She was branded after the order that placed her in deposit, and before the sentence that punishes it."
+  },
+  {
+   "claim": "H-5a3ae04254bc",
+   "passage": "T-308a7b405eed",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-60701bc8b8dc",
+   "passage": "T-c1e20bb57335",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-6124ca109032",
+   "passage": "T-8be2c0d9cae4",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-6f10da57caea",
+   "passage": "T-c1e20bb57335",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-719bd9ddcfeb",
+   "passage": "T-02d4e803f096",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-7258b0b348cb",
+   "passage": "T-02d4e803f096",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-74daaf87c867",
+   "passage": "T-8be2c0d9cae4",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-7b685be528ed",
+   "passage": "T-308a7b405eed",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-96aa7d6f8847",
+   "passage": "T-c1e20bb57335",
+   "relation": "supports",
+   "reason": "Her mistress says it, to keep her a slave. The judges did not believe it."
+  },
+  {
+   "claim": "H-9cad871876fd",
+   "passage": "T-8be2c0d9cae4",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-a72cdbe10c03",
+   "passage": "T-8be2c0d9cae4",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-aff6c0af8fdd",
+   "passage": "T-c1e20bb57335",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-b2ceddb876e0",
+   "passage": "T-8be2c0d9cae4",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-c4d933c2b9f0",
+   "passage": "T-8be2c0d9cae4",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-c7d8bc2b79a0",
+   "passage": "T-02d4e803f096",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-c915f90f9f1c",
+   "passage": "T-3ea09ca5642f",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-cb787f3851ca",
+   "passage": "T-c1e20bb57335",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-cd4047e90432",
+   "passage": "T-8be2c0d9cae4",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-d71fb8311cb8",
+   "passage": "T-02d4e803f096",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-df9df23f7ddb",
+   "passage": "T-cc1f81b9cc10",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-e72d4774eb05",
+   "passage": "T-3ea09ca5642f",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-e7431a9ad15a",
+   "passage": "T-02d4e803f096",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-f6cce0cf8ecf",
+   "passage": "T-8be2c0d9cae4",
+   "relation": "supports",
+   "reason": "Galaz de Burgos says it, for her."
+  },
+  {
+   "claim": "H-fd4c69cacc3f",
+   "passage": "T-cc1f81b9cc10",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-ff1d365002be",
+   "passage": "T-308a7b405eed",
+   "relation": "supports",
+   "reason": "«Esta billa» is Valladolid, where the corregidor gives the sentence."
+  },
+  {
+   "claim": "H-ff6aa9fe4461",
+   "passage": "T-8be2c0d9cae4",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-142b70080e0d",
+   "passage": "T-db4f560659dc",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-1dea8ea2a6f4",
+   "passage": "T-9fe38e14e27c",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-1f8c34bd3974",
+   "passage": "T-6faa48fe6be7",
+   "relation": "supports",
+   "reason": "Catalina says it in her claim, through her attorney."
+  },
+  {
+   "claim": "H-25b31fe222bb",
+   "passage": "T-ffcafc409eee",
+   "relation": "supports",
+   "reason": "His attorney says that he possessed him, bought at public auction."
+  },
+  {
+   "claim": "H-2b47e47044da",
+   "passage": "tor_dem",
+   "relation": "supports",
+   "reason": "It happened before the day on which Catalina brought her claim."
+  },
+  {
+   "claim": "H-32d2cfcbe72d",
+   "passage": "tor_sen",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-33be94a6bc1c",
+   "passage": "T-a075d11635ae",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-345d95a1d564",
+   "passage": "T-3dc92b6fa4ca",
+   "relation": "supports",
+   "reason": "Catalina says it in her claim, through her attorney."
+  },
+  {
+   "claim": "H-3550c77e11ba",
+   "passage": "T-dc2d90213289",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-39b04b7a9e73",
+   "passage": "T-3dc92b6fa4ca",
+   "relation": "supports",
+   "reason": "Catalina says it in her claim, through her attorney."
+  },
+  {
+   "claim": "H-3eb522ce19e9",
+   "passage": "T-9fe38e14e27c",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-51cd882703cd",
+   "passage": "T-d5b06ff36191",
+   "relation": "supports",
+   "reason": "Juan Rodríguez Muñoz says that he had sold Isabel to her. Catalina answers that it is a trick."
+  },
+  {
+   "claim": "H-55e88e3c83ce",
+   "passage": "T-6faa48fe6be7",
+   "relation": "supports",
+   "reason": "Catalina says it in her claim, through her attorney."
+  },
+  {
+   "claim": "H-5bb76f34eff6",
+   "passage": "T-dc2d90213289",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-68e419a36fbc",
+   "passage": "T-6faa48fe6be7",
+   "relation": "supports",
+   "reason": "Catalina says it in her claim, through her attorney."
+  },
+  {
+   "claim": "H-6e5d76984555",
+   "passage": "T-3dc92b6fa4ca",
+   "relation": "supports",
+   "reason": "Catalina says it in her claim, through her attorney."
+  },
+  {
+   "claim": "H-6f93b87bd39d",
+   "passage": "T-6faa48fe6be7",
+   "relation": "supports",
+   "reason": "Catalina says it in her claim, through her attorney."
+  },
+  {
+   "claim": "H-7b529f959b15",
+   "passage": "T-ebdd8b879d0e",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-7e979cf54125",
+   "passage": "T-6faa48fe6be7",
+   "relation": "supports",
+   "reason": "Catalina says it in her claim, through her attorney."
+  },
+  {
+   "claim": "H-80addb92a785",
+   "passage": "T-9fe38e14e27c",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-843d6b4c9485",
+   "passage": "tor_dem",
+   "relation": "supports",
+   "reason": "It happened before the day on which Catalina brought her claim."
+  },
+  {
+   "claim": "H-90b04a6d12e2",
+   "passage": "tor_dem",
+   "relation": "supports",
+   "reason": "It happened before the day on which Catalina brought her claim."
+  },
+  {
+   "claim": "H-963e1d1510ae",
+   "passage": "T-58035fef4436",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-a0a5c85b001d",
+   "passage": "T-3dc92b6fa4ca",
+   "relation": "supports",
+   "reason": "Catalina says it in her claim, through her attorney."
+  },
+  {
+   "claim": "H-a3fa4b64dbd3",
+   "passage": "T-3dc92b6fa4ca",
+   "relation": "supports",
+   "reason": "Catalina says it in her claim, through her attorney."
+  },
+  {
+   "claim": "H-a6122006ed9d",
+   "passage": "T-15b8bf5768d0",
+   "relation": "supports",
+   "reason": "Catalina says it in her claim, through her attorney."
+  },
+  {
+   "claim": "H-a98ab31e38e4",
+   "passage": "T-15b8bf5768d0",
+   "relation": "supports",
+   "reason": "Catalina says it in her claim, through her attorney."
+  },
+  {
+   "claim": "H-af4f231808f1",
+   "passage": "T-dc2d90213289",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-b25d6577cef2",
+   "passage": "T-964bc53dc37e",
+   "relation": "supports",
+   "reason": "Salinas says that a simple prohibition in a will was not enough in law to prevent the sale."
+  },
+  {
+   "claim": "H-c2a30dca1604",
+   "passage": "T-3dc92b6fa4ca",
+   "relation": "supports",
+   "reason": "Catalina says it in her claim, through her attorney."
+  },
+  {
+   "claim": "H-c601be6491cc",
+   "passage": "T-6faa48fe6be7",
+   "relation": "supports",
+   "reason": "Catalina says it in her claim, through her attorney."
+  },
+  {
+   "claim": "H-cb83bbda826f",
+   "passage": "T-3dc92b6fa4ca",
+   "relation": "supports",
+   "reason": "The word «hijo» is a doubtful reading. The paper also says that he was her heir."
+  },
+  {
+   "claim": "H-d875974544d3",
+   "passage": "T-6faa48fe6be7",
+   "relation": "supports",
+   "reason": "Catalina says it in her claim, through her attorney."
+  },
+  {
+   "claim": "H-e18cfb2cd32a",
+   "passage": "T-6faa48fe6be7",
+   "relation": "supports",
+   "reason": "Catalina says it in her claim, through her attorney."
+  },
+  {
+   "claim": "H-e3646cef10f8",
+   "passage": "T-9fe38e14e27c",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-ec513ac56fbe",
+   "passage": "T-6faa48fe6be7",
+   "relation": "supports",
+   "reason": "Catalina says it in her claim, through her attorney."
+  },
+  {
+   "claim": "H-02eafb10a232",
+   "passage": "cor_alc",
+   "relation": "supports",
+   "reason": "It happened before the date of this paper, October 1494."
+  },
+  {
+   "claim": "H-045816a861a9",
+   "passage": "T-29493b1a8826",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-04c04316e6cb",
+   "passage": "T-6c598892c94e",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-193722acd249",
+   "passage": "cor_sto",
+   "relation": "supports",
+   "reason": "It happened before the date of this paper, October 1494."
+  },
+  {
+   "claim": "H-1c7e596e69e1",
+   "passage": "cor_ten",
+   "relation": "supports",
+   "reason": "It happened before the date of this paper, October 1494."
+  },
+  {
+   "claim": "H-302f043a050b",
+   "passage": "T-6c598892c94e",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-357804763dc1",
+   "passage": "T-a873532ffd23",
+   "relation": "supports",
+   "reason": "The document names the one who goes to law, and for whom."
+  },
+  {
+   "claim": "H-3600cbc54e2e",
+   "passage": "T-6c598892c94e",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-376cc852f586",
+   "passage": "cor_sto",
+   "relation": "supports",
+   "reason": "It happened before the date of this paper, October 1494."
+  },
+  {
+   "claim": "H-3c7f09d350f5",
+   "passage": "T-6c598892c94e",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-4e5a2c201463",
+   "passage": "T-6c598892c94e",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-5e1aa1c20812",
+   "passage": "T-29493b1a8826",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-5e8bd6b5c1fb",
+   "passage": "T-6c598892c94e",
+   "relation": "supports",
+   "reason": "Antonio de Córdoba says it. Andrés de Morales denies that he sold him."
+  },
+  {
+   "claim": "H-5f67d63dd3d0",
+   "passage": "T-6c598892c94e",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-65b7d5a546dc",
+   "passage": "T-6c598892c94e",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-6b58a80b68bf",
+   "passage": "T-6c598892c94e",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-879cb5d32498",
+   "passage": "T-690fa2d2445a",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-8c6c761654c3",
+   "passage": "T-6c598892c94e",
+   "relation": "supports",
+   "reason": "The man himself claimed his freedom before the inquisitors, as Antonio de Córdoba tells it."
+  },
+  {
+   "claim": "H-93ec628818ab",
+   "passage": "T-690fa2d2445a",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-9d79ab90e3d0",
+   "passage": "T-6c598892c94e",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-9f31ee29a5c6",
+   "passage": "T-6c598892c94e",
+   "relation": "supports",
+   "reason": "Antonio de Córdoba says it. Andrés de Morales denies that he sold him."
+  },
+  {
+   "claim": "H-a45f6362d2b2",
+   "passage": "T-6c598892c94e",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-a4ea72f8d67d",
+   "passage": "T-6c598892c94e",
+   "relation": "supports",
+   "reason": "Antonio de Córdoba says it. Andrés de Morales denies that he sold him."
+  },
+  {
+   "claim": "H-a90fea7b4755",
+   "passage": "T-6c598892c94e",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-acc0ca9bff22",
+   "passage": "cor_alc",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-b1981441b1e9",
+   "passage": "T-3115d432137c",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-ca6c3c2bc93f",
+   "passage": "cor_sto",
+   "relation": "supports",
+   "reason": "It happened before the date of this paper, October 1494."
+  },
+  {
+   "claim": "H-d86448a8dd86",
+   "passage": "T-6c598892c94e",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-daa239f06da0",
+   "passage": "T-690fa2d2445a",
+   "relation": "supports",
+   "reason": "The document names the one who goes to law, and for whom."
+  },
+  {
+   "claim": "H-e191eb65859a",
+   "passage": "T-6c598892c94e",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-e62afe8281cb",
+   "passage": "T-6c598892c94e",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-f12d090aeead",
+   "passage": "T-6c598892c94e",
+   "relation": "supports",
+   "reason": "Antonio de Córdoba says it. Andrés de Morales denies that he sold him."
+  },
+  {
+   "claim": "H-f3b9f87a2b0b",
+   "passage": "T-6c598892c94e",
+   "relation": "supports",
+   "reason": "Antonio de Córdoba says it. Andrés de Morales denies that he sold him."
+  },
+  {
+   "claim": "H-f488a85f641a",
+   "passage": "T-6c598892c94e",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-fc6e9cce71e0",
+   "passage": "T-a873532ffd23",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-fd93fd6b08f1",
+   "passage": "cor_sto",
+   "relation": "supports",
+   "reason": "It happened before the date of this paper, October 1494."
+  }
+ ]
+}

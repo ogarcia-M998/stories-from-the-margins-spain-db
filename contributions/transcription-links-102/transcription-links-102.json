@@ -1,0 +1,128 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-102",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-102/report.md"
+ ],
+ "notes": "Three executory letters of the Chancery of Valladolid (1579-1587) looked at again in the image, where our copy left a doubt. No person, event or claim is new. See report.md.",
+ "sources": {
+  "cer": {
+   "id": "F-cfd8defea519",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1599,12",
+   "type": "case_file",
+   "date": "1587-12-19",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5406632",
+   "method": "image"
+  },
+  "baa": {
+   "id": "F-d6388a2cf8e2",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1440,14",
+   "type": "case_file",
+   "date": "1581-05-05",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4976889",
+   "method": "image"
+  },
+  "jfe": {
+   "id": "F-92a823833682",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1303,28",
+   "type": "case_file",
+   "date": "1574-11-30",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6087976",
+   "method": "image"
+  }
+ },
+ "passages": [
+  {
+   "key": "cer_cat",
+   "source": "cer",
+   "page": "img. 5",
+   "text": "devo de condenar e condeno a los dichos maria rrubia de cerezedo e mayor muger que fue de pedro cerredo e catalina muger de alonso feito e juan martinez por si e como procurador de los sobredichos todos vecinos y estantes en la braña de cerecedo a que dentro de seis dias paguen a los dichos garcia menendez de paredes de yerbo y a diego garcia de tremado todo lo que se averiguare rrentar e merecer de rrenta",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "baa_day",
+   "source": "baa",
+   "page": "imagen 2 y 3",
+   "text": "en la dicha çiudad de avila a diez y siete dias del mes de otubre del año passado de mill e quinientos y setenta y nuebe años […] e despues de lo suso dicho en la dicha çiudad de avila este dicho dia mes y año suso dicho por ante el dicho señor alcalde mayor e por ante mi el dicho escrivano pareçio presente un moço morisco […] e despues de lo suso dicho luego yncontinente este dicho dia mes y año suso dicho el dicho señor alcalde mayor mando al dicho alonso de baambre este en deposito en poder e casa del dicho luis de aguilar",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "normalised",
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "jfe_day",
+   "source": "jfe",
+   "page": "imagen 3, página derecha",
+   "text": "la qual dicha sentençia se dio e pronunçio por el dicho alcalde en la dicha villa de valladolid a veynte[?] dias del mes de agosto del año passado de mill e quinientos e setenta y tres años la qual pareçe se notifico a los procuradores de las dichas partes en sus personas",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "normalised"
+   ]
+  },
+  {
+   "key": "jfe_cor",
+   "source": "jfe",
+   "page": "imagen 3, página derecha",
+   "text": "mando al dicho conde de andrada luego que con esta mi sentençia fuere rrequerido dexe y entregue al corregidor desta villa o su lugarteniente al dicho juan fernandez para que […] della conforme a la ynstruçion que su magestad çerca dello tiene dada e por esta mi sentençia difinitiva assi lo pronunçio e mando",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "normalised",
+    "gap_not_explained"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-110ae9d0a73c",
+   "passage": "cer_cat",
+   "relation": "supports",
+   "reason": "The sentence condemns her by the name of her husband."
+  },
+  {
+   "claim": "H-b7dec935e4d2",
+   "passage": "cer_cat",
+   "relation": "supports",
+   "reason": "The first sentence of the lawsuit condemns her with the others."
+  },
+  {
+   "claim": "H-384f059a632f",
+   "passage": "cer_cat",
+   "relation": "supports",
+   "reason": "The sentence falls on those who live in the braña."
+  },
+  {
+   "claim": "H-f78190195950",
+   "passage": "baa_day",
+   "relation": "supports",
+   "reason": "The deposit is of «this said day, month and year», and the day named before it is 17 October 1579."
+  },
+  {
+   "claim": "H-27adad973ed5",
+   "passage": "jfe_day",
+   "relation": "supports",
+   "reason": "The sentence says the town where it was given."
+  },
+  {
+   "claim": "H-c7b009abe5a3",
+   "passage": "jfe_cor",
+   "relation": "supports",
+   "reason": "The count must hand the boy over in that town."
+  }
+ ]
+}

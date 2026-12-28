@@ -1,0 +1,5318 @@
+{
+ "schema": 3,
+ "sources": {
+  "F-072f6ee08789": {
+   "id": "F-072f6ee08789",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1505,43",
+   "type": "case_file",
+   "pares_id": "5200912",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5200912",
+   "method": "image"
+  },
+  "F-4c17ee3641ef": {
+   "id": "F-4c17ee3641ef",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1425,30",
+   "type": "case_file",
+   "pares_id": "4944565",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4944565",
+   "method": "image"
+  },
+  "F-d6388a2cf8e2": {
+   "id": "F-d6388a2cf8e2",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1440,14",
+   "type": "case_file",
+   "pares_id": "4976889",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4976889",
+   "method": "image"
+  }
+ },
+ "batch": "bases-y-lecturas-argumentos-02",
+ "study": "several",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "bases-y-lecturas-argumentos-02/report.md"
+ ],
+ "notes": "On what ground each new argument of the freedom lawsuits counts somebody as a slave, or not; and every argument that names a group, read for this question, also when it gives no ground. Readings proposed by an AI, checked by nobody",
+ "claims": [
+  {
+   "subject": "P-0af187f96954",
+   "predicate": "possibly_same",
+   "object": "P-ce965128a6b9",
+   "source": "F-4c17ee3641ef",
+   "page": "imagen 11",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 90,
+   "arguments": [
+    "+ mismo nombre, con otra grafía (Frezilla, Frechilla), y mismo oficio: procurador ante la Chancillería de Valladolid",
+    "+ los años coinciden: 1579 a 1581, y 1580",
+    "- ningún documento leído los une"
+   ]
+  },
+  {
+   "subject": "P-4a18bb00114a",
+   "predicate": "possibly_same",
+   "object": "P-6c3e496ff779",
+   "source": "F-072f6ee08789",
+   "page": "imagen 6",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 70,
+   "arguments": [
+    "+ mismo nombre, poco corriente, y mismo oficio: procurador ante la Chancillería de Valladolid",
+    "- hay veintisiete años entre 1584 y 1611, y podría ser un hijo del mismo nombre",
+    "- ningún documento leído los une"
+   ]
+  },
+  {
+   "subject": "P-2b51da8a89d9",
+   "predicate": "possibly_same",
+   "object": "P-edb296df3a8b",
+   "source": "F-d6388a2cf8e2",
+   "page": "imagen 4",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "basis": "inferred",
+   "probability": 70,
+   "arguments": [
+    "+ mismo nombre, poco corriente, y mismo oficio: procurador ante la Chancillería de Valladolid",
+    "- hay diecisiete años entre 1581 y 1598",
+    "- en la carta de 1581 el apellido se lee con duda"
+   ]
+  }
+ ],
+ "corrections": [
+  {
+   "about": "P-edf495d4751c",
+   "what": "summary_es",
+   "before": "Regidor de Valladolid, nombrado defensor de los moriscos menores. En 1573 pidió la libertad de Luis y Francisco con su madre, María Serón. De 1578 a 1583 pidió como administrador de los moriscos la libertad de Luis Hernández, Miguel García, Inés de Ladrote e Isabel Zorrilla.",
+   "after": "Regidor de Valladolid, nombrado defensor de los moriscos menores. En 1573 pidió la libertad de Luis y Francisco con su madre, María Serón. De 1578 a 1583 pidió como administrador de los moriscos la libertad de Luis Hernández, Miguel García, Inés de Ladrote e Isabel Zorrilla. Pidió también, por medio de otros pleitos de 1573 a 1587, la de Hernandillo, Andrés del Río, los hermanos Gaspar y Catalina, y Pedro de Carmona.",
+   "cause": "omitted_context",
+   "reason": "Se añaden los cuatro pleitos de pleitos-libertad-moriscos-03 que pidió él: ejecutorias 1298,58 (1573), 1466,47 (1575), 1423,19 (1578) y 1636,24 (1587). Lo anterior se conserva entero.",
+   "corrected_on": "2026-12-27"
+  }
+ ],
+ "group_bases": [
+  {
+   "argument": "AG-5f1d7e53119d",
+   "source": "F-4d4f0a0dd498",
+   "page": "img. 2",
+   "words": "ser muy muchacho y no poder thener la hedad que se subjetava a cautiberio",
+   "speaker": "litigant",
+   "speaker_name": "Galaz de Burgos, administrador de los moriscos",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-4f8c20aef950",
+   "source": "F-4d4f0a0dd498",
+   "page": "img. 3",
+   "words": "avido y ganado de justa guerra",
+   "speaker": "lawyer",
+   "speaker_name": "Pedro de Miranda Salón, por su procurador",
+   "group": "LEG.ENSLAVED",
+   "basis": "capture",
+   "told": "stated",
+   "use": "defines",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-fde2cb3e6a79",
+   "source": "F-4d4f0a0dd498",
+   "page": "img. 3",
+   "words": "con buena fee y titulo de conpra",
+   "speaker": "lawyer",
+   "speaker_name": "Pedro de Miranda Salón, por su procurador",
+   "group": "LEG.ENSLAVED",
+   "basis": "sale",
+   "told": "stated",
+   "use": "defines",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-d8abc0a6493c",
+   "source": "F-4d4f0a0dd498",
+   "page": "img. 3",
+   "words": "al tienpo que fue cautibo en la guerra de granada thenia mas de treçe años",
+   "speaker": "lawyer",
+   "speaker_name": "Pedro de Miranda Salón, por su procurador",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-9dd2bbe88b33",
+   "source": "F-4d4f0a0dd498",
+   "page": "img. 3",
+   "words": "no podia ser despojado de su posesion hasta que fuese bençido por sentençia",
+   "speaker": "lawyer",
+   "speaker_name": "Pedro de Miranda Salón, por su procurador",
+   "group": "LEG.ENSLAVED",
+   "basis": "legal_status",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-9c95e4ee7322",
+   "source": "F-96542297295c",
+   "page": "img. 2",
+   "words": "hera de hedad de ocho años y conforme a nuestras prematicas no avia podido ser captivo",
+   "speaker": "lawyer",
+   "speaker_name": "Miguel de Santa Ana, por su procurador Diego Hernández",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-3255f5b479f8",
+   "source": "F-96542297295c",
+   "page": "img. 2",
+   "words": "al tienpo que avia sido captivo hera de mas de doçe años",
+   "speaker": "lawyer",
+   "speaker_name": "Antonio del Águila Revenga, por su procurador",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-a353ff393367",
+   "source": "F-96542297295c",
+   "page": "img. 3",
+   "words": "captivo en la segunda rrevelion que avian hecho los moriscos",
+   "speaker": "lawyer",
+   "speaker_name": "Antonio del Águila Revenga, por su procurador",
+   "group": "LEG.ENSLAVED",
+   "basis": "capture",
+   "told": "stated",
+   "use": "defines",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-0beb7ff2f4f2",
+   "source": "F-96542297295c",
+   "page": "img. 3",
+   "words": "de qualquier hedad fuesen captivos y esclavos",
+   "speaker": "lawyer",
+   "speaker_name": "Antonio del Águila Revenga, por su procurador",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "rejected",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-8faa02fa7f5e",
+   "source": "F-96542297295c",
+   "page": "img. 3",
+   "words": "no hera de mas hedad de ocho años",
+   "speaker": "lawyer",
+   "speaker_name": "Miguel de Santa Ana, por su procurador Diego Hernández",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-faf89b7f5861",
+   "source": "F-96542297295c",
+   "page": "img. 3",
+   "words": "estava obligado a provar clara y abiertamente[?] la livertad",
+   "speaker": "lawyer",
+   "speaker_name": "Antonio del Águila Revenga, por su procurador Tomás de Angulo [?]",
+   "group": "LEG.ENSLAVED",
+   "basis": "legal_status",
+   "told": "inferred",
+   "use": "proof",
+   "sure": 2,
+   "found_by": 1,
+   "note": "The gist of the plea: in possession as a slave, so the proof falls on him."
+  },
+  {
+   "argument": "AG-b3a0253c8360",
+   "source": "F-96542297295c",
+   "page": "img. 3",
+   "words": "el vando que se avia dado para que todos fuesen esclavos en la dicha guerra",
+   "speaker": "lawyer",
+   "speaker_name": "Antonio del Águila Revenga, por su procurador Tomás de Angulo [?]",
+   "group": "LEG.ENSLAVED",
+   "basis": "capture",
+   "told": "stated",
+   "use": "defines",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-cb0d6aea1eb7",
+   "source": "F-96542297295c",
+   "page": "img. 3",
+   "words": "no aver avido tal livro de baptismo ni averse hallado en la yglesia",
+   "speaker": "lawyer",
+   "speaker_name": "Antonio del Águila Revenga, por su procurador Tomás de Angulo [?]",
+   "group": "LEG.ENSLAVED",
+   "basis": "document",
+   "told": "stated",
+   "use": "rejected",
+   "sure": 3,
+   "found_by": 1,
+   "note": "The certificate of baptism that was to prove the age."
+  },
+  {
+   "argument": "AG-36f68db46315",
+   "source": "F-96542297295c",
+   "page": "img. 4",
+   "words": "aunque fueran muy fidedignos no concluian pues solamente deçian que por el aspecto pareçia la poca hedad",
+   "speaker": "lawyer",
+   "speaker_name": "Antonio del Águila Revenga, por su procurador Tomás de Angulo [?]",
+   "group": "LEG.ENSLAVED",
+   "basis": "body",
+   "told": "stated",
+   "use": "rejected",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-52d2dcdbcc96",
+   "source": "F-96542297295c",
+   "page": "img. 4",
+   "words": "avia sido tomado en la rrevelion que avian hecho los moriscos",
+   "speaker": "lawyer",
+   "speaker_name": "Antonio del Águila Revenga, por su procurador Tomás de Angulo [?]",
+   "group": "LEG.ENSLAVED",
+   "basis": "capture",
+   "told": "stated",
+   "use": "defines",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-fc47af90b76b",
+   "source": "F-4c17ee3641ef",
+   "page": "img. 4",
+   "words": "siendo niño chiquito de hedad de siete u ocho años",
+   "speaker": "lawyer",
+   "speaker_name": "Miguel Rodríguez, por su curador Juan de Ribera",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-b90ba2057221",
+   "source": "F-4c17ee3641ef",
+   "page": "img. 4",
+   "words": "en tan tierna hedad no havian podido delinquir",
+   "speaker": "lawyer",
+   "speaker_name": "Miguel Rodríguez, por su curador Juan de Ribera",
+   "group": "LEG.ENSLAVED",
+   "basis": "allegiance",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1,
+   "note": "Too young to have committed the offence."
+  },
+  {
+   "argument": "AG-065d03738d16",
+   "source": "F-4c17ee3641ef",
+   "page": "img. 10",
+   "words": "al tienpo de su cautiberio hera menor de los diez años e medio que dispone la prematica",
+   "speaker": "judge",
+   "speaker_name": "El licenciado Sierra, teniente de corregidor de Zamora, sentencia",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-1f162434d2a6",
+   "source": "F-d6388a2cf8e2",
+   "page": "img. 2",
+   "words": "ser al presente de hedad de diez y seis años como pareçia por su aspecto",
+   "speaker": "litigant",
+   "speaker_name": "Luis de Aguilar [?], tío de Alonso",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-0b696153c776",
+   "source": "F-d6388a2cf8e2",
+   "page": "img. 3",
+   "words": "el qual avia conprado teniendo el hedad de catorze años",
+   "speaker": "litigant",
+   "speaker_name": "El licenciado Gaona",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-0b696153c776",
+   "source": "F-d6388a2cf8e2",
+   "page": "img. 3",
+   "words": "el qual avia conprado",
+   "speaker": "litigant",
+   "speaker_name": "El licenciado Gaona",
+   "group": "LEG.ENSLAVED",
+   "basis": "sale",
+   "told": "stated",
+   "use": "defines",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-bc449da1d95a",
+   "source": "F-d6388a2cf8e2",
+   "page": "img. 3",
+   "words": "no tenia aun diez años cunplidos como pareçia en su aspeto",
+   "speaker": "lawyer",
+   "speaker_name": "Alonso de Baambre, por su curador Francisco Pérez",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-bc449da1d95a",
+   "source": "F-d6388a2cf8e2",
+   "page": "img. 3",
+   "words": "como pareçia en su aspeto",
+   "speaker": "lawyer",
+   "speaker_name": "Alonso de Baambre, por su curador Francisco Pérez",
+   "group": "LEG.ENSLAVED",
+   "basis": "body",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-b0f98c37f7db",
+   "source": "F-d6388a2cf8e2",
+   "page": "img. 3",
+   "words": "tenia e poseia con justo y [buen] titulo de compra",
+   "speaker": "litigant",
+   "speaker_name": "El licenciado Gaona",
+   "group": "LEG.ENSLAVED",
+   "basis": "sale",
+   "told": "stated",
+   "use": "defines",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-68090d3076f8",
+   "source": "F-d6388a2cf8e2",
+   "page": "img. 4",
+   "words": "tenia la hedad que se rrequeria conforme a nuestras prematicas rreales para ser cautibo",
+   "speaker": "lawyer",
+   "speaker_name": "El licenciado Gaona, por su procurador Pedro de Burboa",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-0795f2215b0f",
+   "source": "F-8860fe2f9890",
+   "page": "img. 3",
+   "words": "por ser el dicho miguel garçia menor de diez años al tienpo que le avian cautivado",
+   "speaker": "litigant",
+   "speaker_name": "Galaz de Burgos, defensor de Miguel García",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-5152ef631599",
+   "source": "F-8860fe2f9890",
+   "page": "img. 3",
+   "words": "seria el dicho miguel garçia de treze a catorze años",
+   "speaker": "litigant",
+   "speaker_name": "Jerónimo López, declaración bajo juramento",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-8ecd248d1f1a",
+   "source": "F-8860fe2f9890",
+   "page": "img. 3",
+   "words": "hera esclavo de los rrebelados del dicho rreino de granada",
+   "speaker": "litigant",
+   "speaker_name": "Jerónimo López, declaración bajo juramento",
+   "group": "LEG.ENSLAVED",
+   "basis": "allegiance",
+   "told": "stated",
+   "use": "defines",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-a9a577b06195",
+   "source": "F-8860fe2f9890",
+   "page": "img. 3",
+   "words": "niño pequeño de tres o quatro años y no mas",
+   "speaker": "litigant",
+   "speaker_name": "Galaz de Burgos, defensor de Miguel García",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-ca24aa7280c6",
+   "source": "F-8860fe2f9890",
+   "page": "img. 3",
+   "words": "se provava por vista del dicho miguel garçia",
+   "speaker": "litigant",
+   "speaker_name": "Galaz de Burgos, defensor de Miguel García",
+   "group": "LEG.ENSLAVED",
+   "basis": "body",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-bf185b2d8649",
+   "source": "F-8860fe2f9890",
+   "page": "img. 4",
+   "words": "quando avia sido cautivado hera mayor de diez años",
+   "speaker": "lawyer",
+   "speaker_name": "Jerónimo López, por su procurador Antonio Hernández",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-e02c5519309f",
+   "source": "F-8860fe2f9890",
+   "page": "img. 4",
+   "words": "deçian e declaraban el dicho miguel garçia ser de hedad de asta ocho años",
+   "speaker": "litigant",
+   "speaker_name": "Galaz de Burgos, defensor de Miguel García",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-257441f6ac8d",
+   "source": "F-6a342f9a154a",
+   "page": "img. 2",
+   "words": "hera menor de hedad de siete años como parezia a la dicha sazon por su aspeto",
+   "speaker": "litigant",
+   "speaker_name": "Galaz de Burgos, curador de Isabel Zorrilla",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-257441f6ac8d",
+   "source": "F-6a342f9a154a",
+   "page": "img. 2",
+   "words": "como parezia a la dicha sazon por su aspeto",
+   "speaker": "litigant",
+   "speaker_name": "Galaz de Burgos, curador de Isabel Zorrilla",
+   "group": "LEG.ENSLAVED",
+   "basis": "body",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-a2b7bcf340e0",
+   "source": "F-6a342f9a154a",
+   "page": "img. 3",
+   "words": "tenia mas la dicha ysabel zorrilla mas de doze años",
+   "speaker": "lawyer",
+   "speaker_name": "Doña Isabel Gómez Enríquez, por su procurador Andrés de Vallejo",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-3c35f399f427",
+   "source": "F-6a342f9a154a",
+   "page": "img. 3",
+   "words": "abia sido cautiba de buena guerra",
+   "speaker": "lawyer",
+   "speaker_name": "Doña Francisca de Bozmediano, por su procurador",
+   "group": "LEG.ENSLAVED",
+   "basis": "capture",
+   "told": "stated",
+   "use": "defines",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-6fc16c5ea885",
+   "source": "F-6a342f9a154a",
+   "page": "img. 4",
+   "words": "tal se presumia de derecho",
+   "speaker": "lawyer",
+   "speaker_name": "Isabel Zorrilla, por su procurador Laurián de Xerez",
+   "group": "LEG.ENSLAVED",
+   "basis": "other",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1,
+   "note": "The presumption of law: a person is free unless proved otherwise."
+  },
+  {
+   "argument": "AG-0dbd54e0ee50",
+   "source": "F-a5e41b9b264e",
+   "page": "img. 2",
+   "words": "al tienpo que le abian cautibado el hera de hedad de siete años",
+   "speaker": "litigant",
+   "speaker_name": "Diego García",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-5973fe9106ba",
+   "source": "F-a5e41b9b264e",
+   "page": "img. 3",
+   "words": "hera ya moço de mas de doçe años",
+   "speaker": "lawyer",
+   "speaker_name": "El capitán Juan de Castellanos, por su procurador",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-65b6cde25244",
+   "source": "F-a5e41b9b264e",
+   "page": "img. 3",
+   "words": "estaba peleando e ofendiendo a los xpianos como los demas moriscos",
+   "speaker": "lawyer",
+   "speaker_name": "El capitán Juan de Castellanos, por su procurador",
+   "group": "LEG.ENSLAVED",
+   "basis": "allegiance",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-34f86dfdf97f",
+   "source": "F-a5e41b9b264e",
+   "page": "img. 3",
+   "words": "por su aspeto e probanças e conforme al tienpo que fue cautibo en aquella sazon hera menor de hedad de diez años",
+   "speaker": "judge",
+   "speaker_name": "El licenciado Valdespino, alcalde mayor de Toledo, sentencia",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-34f86dfdf97f",
+   "source": "F-a5e41b9b264e",
+   "page": "img. 3",
+   "words": "por su aspeto e probanças",
+   "speaker": "judge",
+   "speaker_name": "El licenciado Valdespino, alcalde mayor de Toledo, sentencia",
+   "group": "LEG.ENSLAVED",
+   "basis": "body",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-cca5ac329f84",
+   "source": "F-072f6ee08789",
+   "page": "img. 3",
+   "words": "muy menor de diez años y medio",
+   "speaker": "lawyer",
+   "speaker_name": "Luis García, por su curador Estevan de las Fraguas",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-1bda2eee433b",
+   "source": "F-072f6ee08789",
+   "page": "img. 4",
+   "words": "siendo mayor de doçe años",
+   "speaker": "lawyer",
+   "speaker_name": "Agustín Treviño, por su procurador",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-1bda2eee433b",
+   "source": "F-072f6ee08789",
+   "page": "img. 4",
+   "words": "abia sido preso y cautivo en la guerra",
+   "speaker": "lawyer",
+   "speaker_name": "Agustín Treviño, por su procurador",
+   "group": "LEG.ENSLAVED",
+   "basis": "capture",
+   "told": "stated",
+   "use": "defines",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-6e95c5031a31",
+   "source": "F-072f6ee08789",
+   "page": "img. 4",
+   "words": "se avian bendido en publica almoneda por bienes y açienda nuestra",
+   "speaker": "lawyer",
+   "speaker_name": "Agustín Treviño, por su procurador",
+   "group": "LEG.ENSLAVED",
+   "basis": "sale",
+   "told": "stated",
+   "use": "defines",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-543c4f839c34",
+   "source": "F-072f6ee08789",
+   "page": "img. 4",
+   "words": "asidas en la dicha guerra en tan tierrna hedad las prematicas rreales davan por ningunas quales quier bentas",
+   "speaker": "lawyer",
+   "speaker_name": "Luis García, por su curador Estevan de las Fraguas",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-543c4f839c34",
+   "source": "F-072f6ee08789",
+   "page": "img. 4",
+   "words": "davan por ningunas quales quier bentas",
+   "speaker": "lawyer",
+   "speaker_name": "Luis García, por su curador Estevan de las Fraguas",
+   "group": "LEG.ENSLAVED",
+   "basis": "sale",
+   "told": "stated",
+   "use": "rejected",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-e4567b5dadac",
+   "source": "F-072f6ee08789",
+   "page": "img. 6",
+   "words": "hera de los moriscos rrevellados del rreino de granada y como tal avia sido cautivo",
+   "speaker": "lawyer",
+   "speaker_name": "Agustín Treviño, por su procurador Antonio de Perlines",
+   "group": "LEG.ENSLAVED",
+   "basis": "allegiance",
+   "told": "stated",
+   "use": "defines",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-72ff56e943c1",
+   "source": "F-072f6ee08789",
+   "page": "img. 6",
+   "words": "hera mayor de diez años y medio de hedad de honçe o doçe años",
+   "speaker": "lawyer",
+   "speaker_name": "Agustín Treviño, por su procurador Antonio de Perlines",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-8d0d1b42a270",
+   "source": "F-072f6ee08789",
+   "page": "img. 7",
+   "words": "ser de hedad de nueve años al tiempo y quando le avian cautivado",
+   "speaker": "lawyer",
+   "speaker_name": "Luis García, por su procurador Gabriel de Vargas",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-0fd8bb211650",
+   "source": "F-1cfc2e6af2d9",
+   "page": "img. 2",
+   "words": "uno de los mas prinçipales que nos sirvieron en la dicha rreduçion de los moriscos alzados",
+   "speaker": "litigant",
+   "speaker_name": "Galaz de Burgos, defensor de Inés de Ladrote",
+   "group": "LEG.ENSLAVED",
+   "basis": "allegiance",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-fb55454be2c1",
+   "source": "F-1cfc2e6af2d9",
+   "page": "img. 2",
+   "words": "la abian hurtado soldados de poder de la dicha su madre",
+   "speaker": "litigant",
+   "speaker_name": "Galaz de Burgos, defensor de Inés de Ladrote",
+   "group": "LEG.ENSLAVED",
+   "basis": "capture",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1,
+   "note": "Stolen by soldiers, not taken in the war."
+  },
+  {
+   "argument": "AG-7221ad5e3d0f",
+   "source": "F-1cfc2e6af2d9",
+   "page": "img. 3",
+   "words": "tan niña de la dicha hedad e no poder ser esclava conforme a la nuestra prematica",
+   "speaker": "litigant",
+   "speaker_name": "Galaz de Burgos, defensor de Inés de Ladrote",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-a0123b0228f6",
+   "source": "F-1cfc2e6af2d9",
+   "page": "img. 3",
+   "words": "no avia sido hurtada como en contrario se dezia sino ganada de buena guerra",
+   "speaker": "lawyer",
+   "speaker_name": "Doña María del Castillo, por su procurador Gaspar Bravo",
+   "group": "LEG.ENSLAVED",
+   "basis": "capture",
+   "told": "stated",
+   "use": "defines",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-3cea5e0a31a1",
+   "source": "F-1cfc2e6af2d9",
+   "page": "img. 3",
+   "words": "tenia mas de nuebe años y medio y ansi no podia pretender libertad",
+   "speaker": "lawyer",
+   "speaker_name": "Doña María del Castillo, por su procurador Gaspar Bravo",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-b7a5a6c097b2",
+   "source": "F-c895f1f9512e",
+   "page": "img. 2",
+   "words": "entonçes hera niño pequeño y de hedad que no avia podido ser cautibo",
+   "speaker": "lawyer",
+   "speaker_name": "Hernando de Alfaraz, por su curador Juan Gutiérrez de la Cruz",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-93620f9944fd",
+   "source": "F-c895f1f9512e",
+   "page": "img. 3",
+   "words": "como constava de aquella scritura de compra y benta",
+   "speaker": "litigant",
+   "speaker_name": "El licenciado Olías de la Cruz",
+   "group": "LEG.ENSLAVED",
+   "basis": "document",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-93620f9944fd",
+   "source": "F-c895f1f9512e",
+   "page": "img. 3",
+   "words": "compra y benta",
+   "speaker": "litigant",
+   "speaker_name": "El licenciado Olías de la Cruz",
+   "group": "LEG.ENSLAVED",
+   "basis": "sale",
+   "told": "stated",
+   "use": "defines",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-c6351c21deed",
+   "source": "F-c895f1f9512e",
+   "page": "img. 3",
+   "words": "ni que al [tienpo?] que fue cautivo fuese de tan poca hedad",
+   "speaker": "lawyer",
+   "speaker_name": "Pedro Moreno Vallejo, por su procurador Rodrigo Sánchez",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1,
+   "note": "The speaker denies that he was so young."
+  },
+  {
+   "argument": "AG-8b6bc9f94e9e",
+   "source": "F-03f8a26a5888",
+   "page": "img. 2",
+   "words": "por ser como sera tan muchacha como estava rreferido",
+   "speaker": "litigant",
+   "speaker_name": "Benito Sánchez, berberisco, por sí y por Isabel Bautista",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-4ffd9e05d426",
+   "source": "F-03f8a26a5888",
+   "page": "img. 3",
+   "words": "la avia avido de buena guerra",
+   "speaker": "litigant",
+   "speaker_name": "Jerónimo Hurtado",
+   "group": "LEG.ENSLAVED",
+   "basis": "capture",
+   "told": "stated",
+   "use": "defines",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-4ffd9e05d426",
+   "source": "F-03f8a26a5888",
+   "page": "img. 3",
+   "words": "en hedad que segun leyes e prematicas",
+   "speaker": "litigant",
+   "speaker_name": "Jerónimo Hurtado",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-5acb385a73c5",
+   "source": "F-03f8a26a5888",
+   "page": "img. 3",
+   "words": "aquello hera publico e notorio",
+   "speaker": "litigant",
+   "speaker_name": "Jerónimo Hurtado",
+   "group": "LEG.ENSLAVED",
+   "basis": "reputation",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-e56205379d34",
+   "source": "F-03f8a26a5888",
+   "page": "img. 3",
+   "words": "es de lugar rrebelado",
+   "speaker": "litigant",
+   "speaker_name": "Fernando de Vega [?], carta de venta",
+   "group": "LEG.ENSLAVED",
+   "basis": "birthplace",
+   "told": "stated",
+   "use": "defines",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-e56205379d34",
+   "source": "F-03f8a26a5888",
+   "page": "img. 3",
+   "words": "lugar rrebelado contra la magestad rreal",
+   "speaker": "litigant",
+   "speaker_name": "Fernando de Vega [?], carta de venta",
+   "group": "LEG.ENSLAVED",
+   "basis": "allegiance",
+   "told": "stated",
+   "use": "defines",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-b4e8525670f3",
+   "source": "F-03f8a26a5888",
+   "page": "img. 4",
+   "words": "tenia diez y siete años poco mas o menos y asi no avia lugar lo que pretendia",
+   "speaker": "lawyer",
+   "speaker_name": "Jerónimo Hurtado, por su procurador Juan de Carrión",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-e6ae70f26b66",
+   "source": "F-ecfcf96eabc5",
+   "page": "img. 2",
+   "words": "la dicha su menor e su padre estaban de paz en el dicho rreyno de granada",
+   "speaker": "lawyer",
+   "speaker_name": "Catalina de Carvajal, por su curador Antonio de Hermosa",
+   "group": "LEG.ENSLAVED",
+   "basis": "allegiance",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-6123a3ad48fe",
+   "source": "F-ecfcf96eabc5",
+   "page": "img. 2",
+   "words": "no tenya hedad en que ubiese dolo ny maliçia",
+   "speaker": "lawyer",
+   "speaker_name": "Catalina de Carvajal, por su curador Antonio de Hermosa",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-c682ffd64dda",
+   "source": "F-ecfcf96eabc5",
+   "page": "img. 3",
+   "words": "hera esclava de su parte e de ella tenya titulo de quien se la podia dar",
+   "speaker": "lawyer",
+   "speaker_name": "Doña Isabel de Porras, por su procurador Melchor Ramírez",
+   "group": "LEG.ENSLAVED",
+   "basis": "sale",
+   "told": "stated",
+   "use": "defines",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-436f286d9cec",
+   "source": "F-ecfcf96eabc5",
+   "page": "img. 3",
+   "words": "ny que fuese de los moriscos que estaban de paz y no rrebelados",
+   "speaker": "lawyer",
+   "speaker_name": "Doña Isabel de Porras, por su procurador Melchor Ramírez",
+   "group": "LEG.ENSLAVED",
+   "basis": "allegiance",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1,
+   "note": "The speaker denies that she was one of the peaceful ones."
+  },
+  {
+   "argument": "AG-e4c6b8370753",
+   "source": "F-ecfcf96eabc5",
+   "page": "img. 3",
+   "words": "tenya la hedad que deçia sino mucho mas",
+   "speaker": "lawyer",
+   "speaker_name": "Doña Isabel de Porras, por su procurador Melchor Ramírez",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-6e56dcdbcaac",
+   "source": "F-ecfcf96eabc5",
+   "page": "img. 3",
+   "words": "la presunçion estaba por la dicha su parte",
+   "speaker": "lawyer",
+   "speaker_name": "Doña Isabel de Porras, por su procurador Melchor Ramírez",
+   "group": "LEG.ENSLAVED",
+   "basis": "legal_status",
+   "told": "inferred",
+   "use": "proof",
+   "sure": 2,
+   "found_by": 1,
+   "note": "The presumption is said to favour the owner."
+  },
+  {
+   "argument": "AG-ef2a30f1e329",
+   "source": "F-ecfcf96eabc5",
+   "page": "img. 3",
+   "words": "la venta y conpra que de ella se hiço en este pleito presentada aver de ser y ser nynguna",
+   "speaker": "judge",
+   "speaker_name": "El licenciado Galarza, teniente de corregidor de Valladolid, sentencia",
+   "group": "LEG.ENSLAVED",
+   "basis": "sale",
+   "told": "stated",
+   "use": "rejected",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-24454de24585",
+   "source": "F-85eb7f87ac64",
+   "page": "img. 2",
+   "words": "entonçes no tenia mas de veynte meses o veynte y tres",
+   "speaker": "litigant",
+   "speaker_name": "Galaz de Burgos, administrador de los moriscos, por Pedro de Carmona",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-dc4503c7fab6",
+   "source": "F-85eb7f87ac64",
+   "page": "img. 2",
+   "words": "el suso dicho no avia sido cautibo sino quitado a sus padres",
+   "speaker": "litigant",
+   "speaker_name": "Galaz de Burgos, administrador de los moriscos, por Pedro de Carmona",
+   "group": "LEG.ENSLAVED",
+   "basis": "capture",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-2dbab66f332e",
+   "source": "F-85eb7f87ac64",
+   "page": "img. 2",
+   "words": "sin justo titulo",
+   "speaker": "litigant",
+   "speaker_name": "Galaz de Burgos, administrador de los moriscos, por Pedro de Carmona",
+   "group": "LEG.ENSLAVED",
+   "basis": "sale",
+   "told": "inferred",
+   "use": "against",
+   "sure": 2,
+   "found_by": 1,
+   "note": "No valid title: neither bought nor won in a way that makes him a slave."
+  },
+  {
+   "argument": "AG-1229d6939c12",
+   "source": "F-85eb7f87ac64",
+   "page": "img. 3",
+   "words": "era mas de catorçe años",
+   "speaker": "lawyer",
+   "speaker_name": "El general Diego Flores de Valdés, por su procurador Juan Sánchez",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-1229d6939c12",
+   "source": "F-85eb7f87ac64",
+   "page": "img. 3",
+   "words": "pareçia por su aspecto",
+   "speaker": "lawyer",
+   "speaker_name": "El general Diego Flores de Valdés, por su procurador Juan Sánchez",
+   "group": "LEG.ENSLAVED",
+   "basis": "body",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-da4c50f7e496",
+   "source": "F-85eb7f87ac64",
+   "page": "img. 3",
+   "words": "por no tener ni aver podido tener dolo ni maliçia por ser menor de diez años",
+   "speaker": "lawyer",
+   "speaker_name": "Pedro de Carmona, por su procurador Juan de Monroy",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-99a621582acd",
+   "source": "F-85eb7f87ac64",
+   "page": "img. 3",
+   "words": "el dicho pedro de carmona hera moço de catorze años",
+   "speaker": "lawyer",
+   "speaker_name": "Antón Gómez, vecino de Sevilla, que lo vendió, por su procurador Gonzalo Jiménez",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-719b85fd7a37",
+   "source": "F-2e1e22ffb8e1",
+   "page": "img. 2",
+   "words": "niños y menores de nuebe años al tienpo que se cautibaron no son ni pueden ser esclabos",
+   "speaker": "litigant",
+   "speaker_name": "Galaz de Burgos, defensor de los moriscos, por Gaspar y Catalina",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-4702bd2100e3",
+   "source": "F-542e3e485021",
+   "page": "img. 2",
+   "words": "no abia hedad perfeta ni tenia juiçio ni discreçion para cometer aleve",
+   "speaker": "lawyer",
+   "speaker_name": "Rafael Hernández, por su procurador Francisco Sánchez",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-f244f7ee55b4",
+   "source": "F-542e3e485021",
+   "page": "img. 3",
+   "words": "tenia mucha mas hedad de lo que deçia",
+   "speaker": "lawyer",
+   "speaker_name": "Blas López de Mella, por su procurador Juan de Velasco",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-7fabdb0c75d8",
+   "source": "F-542e3e485021",
+   "page": "img. 3",
+   "words": "tirando muchas pedradas en las ocasiones y rrefriegas que se ofreçian",
+   "speaker": "lawyer",
+   "speaker_name": "Blas López de Mella, por su procurador Juan de Velasco",
+   "group": "LEG.ENSLAVED",
+   "basis": "allegiance",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-68f0d875377c",
+   "source": "F-542e3e485021",
+   "page": "img. 3",
+   "words": "hera de hedad de mas de treçe años",
+   "speaker": "lawyer",
+   "speaker_name": "Blas López de Mella, por su procurador Juan de Velasco",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-68f0d875377c",
+   "source": "F-542e3e485021",
+   "page": "img. 3",
+   "words": "ansi constaba por la fee del baptismo",
+   "speaker": "lawyer",
+   "speaker_name": "Blas López de Mella, por su procurador Juan de Velasco",
+   "group": "LEG.ENSLAVED",
+   "basis": "document",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-3c8d758df560",
+   "source": "F-542e3e485021",
+   "page": "img. 3",
+   "words": "se abia juntado sienpre con las quadrillas de los moriscos de la dicha rrebelion",
+   "speaker": "lawyer",
+   "speaker_name": "Blas López de Mella, por su procurador Juan de Velasco",
+   "group": "LEG.ENSLAVED",
+   "basis": "allegiance",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-3a333c2af387",
+   "source": "F-d31b319fc6af",
+   "page": "img. 2",
+   "words": "por ser de la dicha hedad",
+   "speaker": "lawyer",
+   "speaker_name": "Cecilia Ramos, por su curador Francisco Martínez",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-3a333c2af387",
+   "source": "F-d31b319fc6af",
+   "page": "img. 2",
+   "words": "abida tenida y tratada por libre y no esclava",
+   "speaker": "lawyer",
+   "speaker_name": "Cecilia Ramos, por su curador Francisco Martínez",
+   "group": "LEG.ENSLAVED",
+   "basis": "reputation",
+   "told": "stated",
+   "use": "against",
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-eec8ea8cdbec",
+   "source": "F-d31b319fc6af",
+   "page": "img. 2",
+   "words": "su parte la avia conprado en publica almoneda",
+   "speaker": "lawyer",
+   "speaker_name": "Catalina de Mendizábal, por su procurador Diego de Fuenpinilla [?]",
+   "group": "LEG.ENSLAVED",
+   "basis": "sale",
+   "told": "stated",
+   "use": "defines",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-b80f9215ae6c",
+   "source": "F-d31b319fc6af",
+   "page": "img. 3",
+   "words": "por averse rrebelado contra mi corona rreal avian sido los dichos moriscos dados por esclavos",
+   "speaker": "lawyer",
+   "speaker_name": "Catalina de Mendizábal, por su procurador Diego de Fuenpinilla [?]",
+   "group": "LEG.ENSLAVED",
+   "basis": "allegiance",
+   "told": "stated",
+   "use": "defines",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-0ed3c81b49ac",
+   "source": "F-d31b319fc6af",
+   "page": "img. 3",
+   "words": "hedad que al presente tiene que son mas de treinta años no podia goçar del previlegio",
+   "speaker": "lawyer",
+   "speaker_name": "Catalina de Mendizábal, por su procurador Diego de Fuenpinilla [?]",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-4c7c508ccd93",
+   "source": "F-d31b319fc6af",
+   "page": "img. 3",
+   "words": "pareçia por su aspecto",
+   "speaker": "lawyer",
+   "speaker_name": "Catalina de Mendizábal, por su procurador Pedro de Salazar",
+   "group": "LEG.ENSLAVED",
+   "basis": "body",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-c984fdb100cb",
+   "source": "F-8cc6a1eae456",
+   "page": "img. 2",
+   "words": "siendo niño de siete e ocho años por lo qual conforme a la nuestra prematica rreal era libre",
+   "speaker": "litigant",
+   "speaker_name": "Galaz de Burgos, administrador de los moriscos, por Andrés del Río",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-72b1ff076e49",
+   "source": "F-8cc6a1eae456",
+   "page": "img. 3",
+   "words": "seria de ocho años quando fue cautivo",
+   "speaker": "litigant",
+   "speaker_name": "Andrés del Río, declaración ante el corregidor",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-7008ccb91161",
+   "source": "F-8cc6a1eae456",
+   "page": "img. 3",
+   "words": "era de edad de mas de onze años",
+   "speaker": "lawyer",
+   "speaker_name": "Juan de Aranda Gumiel, por su procurador Andrés de Granada",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-7008ccb91161",
+   "source": "F-8cc6a1eae456",
+   "page": "img. 3",
+   "words": "tal avia pareçido por su aspeto",
+   "speaker": "lawyer",
+   "speaker_name": "Juan de Aranda Gumiel, por su procurador Andrés de Granada",
+   "group": "LEG.ENSLAVED",
+   "basis": "body",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-3fced52e0343",
+   "source": "F-8cc6a1eae456",
+   "page": "img. 3",
+   "words": "los que tuviesen mas edad de diez años y medio[?] saliesen fuera del rreyno de granada",
+   "speaker": "lawyer",
+   "speaker_name": "Juan de Aranda Gumiel, por su procurador Andrés de Granada",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-cba8d5c09c5b",
+   "source": "F-8cc6a1eae456",
+   "page": "img. 3",
+   "words": "menor de la edad contenida en la dicha prematica quando fue cautibo",
+   "speaker": "judge",
+   "speaker_name": "El licenciado Noguerol, teniente de corregidor de Valladolid, sentencia",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-374a059bef7a",
+   "source": "F-8cc6a1eae456",
+   "page": "img. 4",
+   "words": "era mayor de doze años quando se avia cautibado",
+   "speaker": "lawyer",
+   "speaker_name": "Juan de Aranda Gumiel, por su procurador Lucas Jiménez",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-0b4837d85b42",
+   "source": "F-58927274c3f9",
+   "page": "img. 2",
+   "words": "siendo pequeño de hedad de hasta çinco e seys años",
+   "speaker": "lawyer",
+   "speaker_name": "García, por su curador Juan Román",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-92016f68903d",
+   "source": "F-58927274c3f9",
+   "page": "img. 3",
+   "words": "hera esclavo preso en justa guerra",
+   "speaker": "lawyer",
+   "speaker_name": "Mateo López, por su procurador Bartolomé Sánchez",
+   "group": "LEG.ENSLAVED",
+   "basis": "capture",
+   "told": "stated",
+   "use": "defines",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-7a287ef57d6e",
+   "source": "F-58927274c3f9",
+   "page": "img. 3",
+   "words": "demostrava ser de mucha mas hedad de lo que por su pedimiento diçia",
+   "speaker": "lawyer",
+   "speaker_name": "Mateo López, por su procurador Bartolomé Sánchez",
+   "group": "LEG.ENSLAVED",
+   "basis": "body",
+   "told": "inferred",
+   "use": "proof",
+   "sure": 2,
+   "found_by": 1,
+   "note": "The gist: strength and judgement show more years."
+  },
+  {
+   "argument": "AG-3cdbde9499d0",
+   "source": "F-58927274c3f9",
+   "page": "img. 3",
+   "words": "quella ansimismo lo avia conprado de que se ynferia prueva de la dicha servidunbre",
+   "speaker": "lawyer",
+   "speaker_name": "Mateo López, por su procurador Bartolomé Sánchez",
+   "group": "LEG.ENSLAVED",
+   "basis": "sale",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-2f99ffac5aea",
+   "source": "F-58927274c3f9",
+   "page": "img. 3",
+   "words": "avia quando avia sido tomado en la dicha rrevelion hasta seys o siete años y no mas",
+   "speaker": "lawyer",
+   "speaker_name": "García, por su curador Juan Román",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-44ddcdea4e11",
+   "source": "F-58927274c3f9",
+   "page": "img. 3",
+   "words": "muchos de hedad del dicho su menor solian tener discreçion",
+   "speaker": "lawyer",
+   "speaker_name": "García, por su curador Juan Román",
+   "group": "LEG.ENSLAVED",
+   "basis": "body",
+   "told": "inferred",
+   "use": "rejected",
+   "sure": 2,
+   "found_by": 1,
+   "note": "That a boy is strong and has judgement does not prove his age."
+  },
+  {
+   "argument": "AG-e917a3e8a24c",
+   "source": "F-58927274c3f9",
+   "page": "img. 4",
+   "words": "al tienpo que avia sido cautivo hera mayor de hedad de honze años",
+   "speaker": "lawyer",
+   "speaker_name": "Mateo López, por su procurador Juan de Paredes",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-6d1f5eecdd36",
+   "source": "F-58927274c3f9",
+   "page": "img. 4",
+   "words": "aunque por su espeto pareçiese moço",
+   "speaker": "lawyer",
+   "speaker_name": "Catalina Jiménez, por su procurador Mateo de Frechilla",
+   "group": "LEG.ENSLAVED",
+   "basis": "body",
+   "told": "stated",
+   "use": "rejected",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-6d1f5eecdd36",
+   "source": "F-58927274c3f9",
+   "page": "img. 4",
+   "words": "en efecto tenia mucha mas hedad",
+   "speaker": "lawyer",
+   "speaker_name": "Catalina Jiménez, por su procurador Mateo de Frechilla",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-dc2bf63439b9",
+   "source": "F-58927274c3f9",
+   "page": "img. 4",
+   "words": "avia sido adulto en la dicha rrevelion",
+   "speaker": "lawyer",
+   "speaker_name": "Catalina Jiménez, por su procurador Mateo de Frechilla",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-1f3e4331e28a",
+   "source": "F-a7b298932df5",
+   "page": "img. 3",
+   "words": "hera esclavo por abersele bendido por tal el dicho grabiel de linares",
+   "speaker": "litigant",
+   "speaker_name": "Don Pedro Carrillo",
+   "group": "LEG.ENSLAVED",
+   "basis": "sale",
+   "told": "stated",
+   "use": "defines",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-5cf804ca62f5",
+   "source": "F-a7b298932df5",
+   "page": "img. 5",
+   "words": "que es abido de buena guerra",
+   "speaker": "litigant",
+   "speaker_name": "Gabriel de Linares y don Pedro Carrillo, escritura de concierto",
+   "group": "LEG.ENSLAVED",
+   "basis": "capture",
+   "told": "stated",
+   "use": "defines",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-c4033d01e4bf",
+   "source": "F-a7b298932df5",
+   "page": "img. 5",
+   "words": "no pueda ynobar ny alterar esta scriptura ny sea bisto tener libertad el dicho esclavo en qual quier edad",
+   "speaker": "litigant",
+   "speaker_name": "Gabriel de Linares y don Pedro Carrillo, escritura de concierto",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "rejected",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-62189adf82d7",
+   "source": "F-a7b298932df5",
+   "page": "img. 7",
+   "words": "de tal hedad",
+   "speaker": "litigant",
+   "speaker_name": "Galaz de Burgos, por Hernandillo, segundo escrito",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-62189adf82d7",
+   "source": "F-a7b298932df5",
+   "page": "img. 7",
+   "words": "pareçia por su aspeto",
+   "speaker": "litigant",
+   "speaker_name": "Galaz de Burgos, por Hernandillo, segundo escrito",
+   "group": "LEG.ENSLAVED",
+   "basis": "body",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-28189b327bba",
+   "source": "F-a7b298932df5",
+   "page": "img. 10",
+   "words": "esclavo desde su naçimiento",
+   "speaker": "lawyer",
+   "speaker_name": "Gabriel de Linares, por su procurador Juan López",
+   "group": "LEG.ENSLAVED",
+   "basis": "birthplace",
+   "told": "stated",
+   "use": "defines",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-28189b327bba",
+   "source": "F-a7b298932df5",
+   "page": "img. 10",
+   "words": "de si y de sus padres",
+   "speaker": "lawyer",
+   "speaker_name": "Gabriel de Linares, por su procurador Juan López",
+   "group": "LEG.ENSLAVED",
+   "basis": "descent",
+   "told": "stated",
+   "use": "defines",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-f960941ed1a5",
+   "source": "F-a7b298932df5",
+   "page": "img. 10",
+   "words": "hera morisco de los del rreyno de granada ny en berdad se podia probar",
+   "speaker": "lawyer",
+   "speaker_name": "Gabriel de Linares, por su procurador Juan López",
+   "group": "LEG.ENSLAVED",
+   "basis": "birthplace",
+   "told": "inferred",
+   "use": "rejected",
+   "sure": 2,
+   "found_by": 1,
+   "note": "That he is no morisco of Granada: so the law that frees the children is not for him."
+  },
+  {
+   "argument": "AG-7f2888acc99f",
+   "source": "F-a7b298932df5",
+   "page": "img. 10",
+   "words": "hera mayor de diez y seys años",
+   "speaker": "lawyer",
+   "speaker_name": "Gabriel de Linares, por su procurador Juan López",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "proof",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-420c99840a1d",
+   "source": "F-a7b298932df5",
+   "page": "img. 11",
+   "words": "al tienpo que le cautibaron hera de hedad de siete o ocho años",
+   "speaker": "litigant",
+   "speaker_name": "Galaz de Burgos, por Hernandillo, apelación",
+   "group": "LEG.ENSLAVED",
+   "basis": "age",
+   "told": "stated",
+   "use": "against",
+   "sure": 3,
+   "found_by": 1
+  }
+ ],
+ "group_attributes": [
+  {
+   "argument": "AG-fd7ca8a568e8",
+   "source": "F-d6388a2cf8e2",
+   "page": "img. 3",
+   "words": "costunbre suya diziendo que los cautibaban siendo menores de diez años",
+   "speaker": "litigant",
+   "speaker_name": "El licenciado Gaona",
+   "group": "REL.MORISCO",
+   "what_es": "Que tienen por costumbre decir que los cautivaron con menos de diez años",
+   "what_en": "That it is their habit to say that they were taken when under ten",
+   "told": "stated",
+   "stance": "affirmed",
+   "of_whom": "all",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-b4aa06ac206e",
+   "source": "F-d6388a2cf8e2",
+   "page": "img. 3",
+   "words": "con sus deudos e parientes los quales de hordinario se perjudicavan",
+   "speaker": "litigant",
+   "speaker_name": "El licenciado Gaona",
+   "group": "REL.MORISCO",
+   "what_es": "Que sus parientes suelen jurar en falso",
+   "what_en": "That their relatives commonly swear falsely",
+   "told": "stated",
+   "stance": "affirmed",
+   "of_whom": "these",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-9d9dcee58aaf",
+   "source": "F-6a342f9a154a",
+   "page": "img. 3",
+   "words": "porque no se le fuese por ser como era fugitiba",
+   "speaker": "lawyer",
+   "speaker_name": "Doña Isabel Gómez Enríquez, por su procurador Andrés de Vallejo",
+   "group": "LEG.ENSLAVED",
+   "what_es": "Que es fugitiva",
+   "what_en": "That she runs away",
+   "told": "stated",
+   "stance": "affirmed",
+   "of_whom": "these",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-4df57568de38",
+   "source": "F-6a342f9a154a",
+   "page": "img. 4",
+   "words": "era fuxitiba pues no era esclaba",
+   "speaker": "lawyer",
+   "speaker_name": "Isabel Zorrilla, por su procurador Laurián de Xerez",
+   "group": "LEG.ENSLAVED",
+   "what_es": "Que es fugitiva",
+   "what_en": "That she runs away",
+   "told": "stated",
+   "stance": "denied",
+   "of_whom": "these",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-6d1f5eecdd36",
+   "source": "F-58927274c3f9",
+   "page": "img. 4",
+   "words": "hera rrevexo e aunque por su espeto pareçiese moço en efecto tenia mucha mas hedad",
+   "speaker": "lawyer",
+   "speaker_name": "Catalina Jiménez, por su procurador Mateo de Frechilla",
+   "group": "LEG.ENSLAVED",
+   "what_es": "Que es enano y mayor de lo que parece",
+   "what_en": "That he is a dwarf and older than he looks",
+   "told": "stated",
+   "stance": "affirmed",
+   "of_whom": "these",
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "argument": "AG-c0718a891d77",
+   "source": "F-542e3e485021",
+   "page": "img. 3",
+   "words": "hera capaz de qualquiera trayçion",
+   "speaker": "lawyer",
+   "speaker_name": "Blas López de Mella, por su procurador Juan de Velasco",
+   "group": "REL.MORISCO",
+   "what_es": "Que era capaz de cualquier traición",
+   "what_en": "That he was capable of any treason",
+   "told": "stated",
+   "stance": "affirmed",
+   "of_whom": "these",
+   "sure": 3,
+   "found_by": 1
+  }
+ ],
+ "group_consequences": [
+  {
+   "argument": "AG-0a8dd7fb48ef",
+   "source": "F-96542297295c",
+   "page": "img. 4",
+   "words": "heran ynteresados y personas de su propia naçion",
+   "speaker": "lawyer",
+   "speaker_name": "Antonio del Águila Revenga, por su procurador Tomás de Angulo [?]",
+   "group": "REL.MORISCO",
+   "domain": "institutional_access",
+   "direction": "worsens",
+   "told": "stated",
+   "stance": "asserted",
+   "sure": 2,
+   "found_by": 1,
+   "note": "The words say «of their own nation»: the witnesses are moriscos, and are refused for it and for their interest."
+  },
+  {
+   "argument": "AG-5e98bf0e2bf6",
+   "source": "F-6a342f9a154a",
+   "page": "img. 3",
+   "words": "eran moriscos e tales personas a quien no se debia dar credito",
+   "speaker": "lawyer",
+   "speaker_name": "Doña Isabel Gómez Enríquez, por su procurador Andrés de Vallejo",
+   "group": "REL.MORISCO",
+   "domain": "institutional_access",
+   "direction": "worsens",
+   "told": "stated",
+   "stance": "asserted",
+   "sure": 3,
+   "found_by": 1,
+   "note": "The word of moriscos is refused in court because they are moriscos."
+  },
+  {
+   "argument": "AG-279caa679fe4",
+   "source": "F-6a342f9a154a",
+   "page": "img. 4",
+   "words": "heran moriscos e tales personas a quien no se les debia dar fe ni credito",
+   "speaker": "lawyer",
+   "speaker_name": "Doña Isabel Gómez Enríquez, por su procurador Andrés de Vallejo",
+   "group": "REL.MORISCO",
+   "domain": "institutional_access",
+   "direction": "worsens",
+   "told": "stated",
+   "stance": "asserted",
+   "sure": 3,
+   "found_by": 1,
+   "note": "The word of moriscos is refused in court because they are moriscos."
+  },
+  {
+   "argument": "AG-54640d494fb7",
+   "source": "F-072f6ee08789",
+   "page": "img. 6",
+   "words": "ser de los moriscos del rreino de granada no avian podido testificar",
+   "speaker": "lawyer",
+   "speaker_name": "Agustín Treviño, por su procurador Antonio de Perlines",
+   "group": "REL.MORISCO",
+   "domain": "institutional_access",
+   "direction": "worsens",
+   "told": "stated",
+   "stance": "asserted",
+   "sure": 3,
+   "found_by": 1,
+   "note": "The word of moriscos is refused in court because they are moriscos."
+  },
+  {
+   "argument": "AG-59546c458495",
+   "source": "F-1cfc2e6af2d9",
+   "page": "img. 4",
+   "words": "heran moriscos del dicho rreino de granada",
+   "speaker": "litigant",
+   "speaker_name": "Doña María del Castillo, contra los testigos",
+   "group": "REL.MORISCO",
+   "domain": "institutional_access",
+   "direction": "worsens",
+   "told": "stated",
+   "stance": "asserted",
+   "sure": 3,
+   "found_by": 1,
+   "note": "The word of moriscos is refused in court because they are moriscos."
+  },
+  {
+   "argument": "AG-e55b8651bde7",
+   "source": "F-03f8a26a5888",
+   "page": "img. 4",
+   "words": "heran todos moriscos del rreino de granada",
+   "speaker": "lawyer",
+   "speaker_name": "Jerónimo Hurtado, por su procurador Juan de Carrión",
+   "group": "REL.MORISCO",
+   "domain": "institutional_access",
+   "direction": "worsens",
+   "told": "stated",
+   "stance": "asserted",
+   "sure": 3,
+   "found_by": 1,
+   "note": "The word of moriscos is refused in court because they are moriscos."
+  },
+  {
+   "argument": "AG-e97c14b6d911",
+   "source": "F-85eb7f87ac64",
+   "page": "img. 3",
+   "words": "heran moriscos del rreyno de granada e parientes del dicho esclavo y personas baxas a quien no se devia creer",
+   "speaker": "lawyer",
+   "speaker_name": "El general Diego Flores de Valdés, por su procurador Juan Sánchez",
+   "group": "REL.MORISCO",
+   "domain": "institutional_access",
+   "direction": "worsens",
+   "told": "stated",
+   "stance": "asserted",
+   "sure": 3,
+   "found_by": 1,
+   "note": "The word of moriscos is refused in court because they are moriscos."
+  },
+  {
+   "argument": "AG-60af185d549d",
+   "source": "F-8cc6a1eae456",
+   "page": "img. 4",
+   "words": "por ser moriscos deudos e parientes del dicho andres del rrio",
+   "speaker": "lawyer",
+   "speaker_name": "Juan de Aranda Gumiel, por su procurador Lucas Jiménez",
+   "group": "REL.MORISCO",
+   "domain": "institutional_access",
+   "direction": "worsens",
+   "told": "stated",
+   "stance": "asserted",
+   "sure": 3,
+   "found_by": 1,
+   "note": "The word of moriscos is refused in court because they are moriscos."
+  },
+  {
+   "argument": "AG-9e789651701c",
+   "source": "F-6a342f9a154a",
+   "page": "img. 3",
+   "words": "no abia ley que lo proybiese",
+   "speaker": "lawyer",
+   "speaker_name": "Doña Isabel Gómez Enríquez, por su procurador Andrés de Vallejo",
+   "group": "LEG.ENSLAVED",
+   "domain": "life_body",
+   "direction": "worsens",
+   "told": "inferred",
+   "stance": "asserted",
+   "sure": 2,
+   "found_by": 1,
+   "note": "The owner says that no law forbids branding a slave of her own."
+  },
+  {
+   "argument": "AG-934644a07b58",
+   "source": "F-6a342f9a154a",
+   "page": "img. 4",
+   "words": "aunque no obiera auto no podia errar a persona libre",
+   "speaker": "lawyer",
+   "speaker_name": "Isabel Zorrilla, por su procurador Laurián de Xerez",
+   "group": "LEG.ENSLAVED",
+   "domain": "life_body",
+   "direction": "worsens",
+   "told": "stated",
+   "stance": "contested",
+   "sure": 2,
+   "found_by": 1,
+   "note": "A free person may not be branded, even without an order: the branding stands on the name of slave."
+  }
+ ],
+ "basis_readings": [
+  {
+   "argument": "AG-00f5907a5fac",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-01cbf2adeb14",
+   "source": "F-e21b62e2ceeb",
+   "group": "ORI.INDIGENOUS",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-02502d12c5e2",
+   "source": "F-92a823833682",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-026ce577af88",
+   "source": "F-1ad3fc8f5e72",
+   "group": "LEG.NOT_VECINO",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-0293baff84f0",
+   "source": "F-49f26fbd7724",
+   "group": "COM.AGOTE",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-02de84ca8eae",
+   "source": "F-d745c97429a6",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-03779dcd8a68",
+   "source": "F-03c4a60fe5a4",
+   "group": "COM.GITANO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-03858189b40d",
+   "source": "F-66576fb4d56e",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-03864b6ded6c",
+   "source": "F-88546c5e8d14",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-053e29108223",
+   "source": "F-db1ab53f63d7",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-0646d370a0fe",
+   "source": "F-1ad3fc8f5e72",
+   "group": "LEG.NOT_VECINO",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-065d03738d16",
+   "source": "F-4c17ee3641ef",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-0795f2215b0f",
+   "source": "F-8860fe2f9890",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-083a3619ff73",
+   "source": "F-49f26fbd7724",
+   "group": "COM.AGOTE",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-0845dec408c7",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-0903f28c3476",
+   "source": "F-2b51e3e00e14",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-09495c104927",
+   "source": "F-d745c97429a6",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-09b6d1f933cc",
+   "source": "F-199ad7e08a38",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-0adc1302e5e9",
+   "source": "F-e21b62e2ceeb",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-0b29752f8041",
+   "source": "F-db1ab53f63d7",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-0b696153c776",
+   "source": "F-d6388a2cf8e2",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-0beb7ff2f4f2",
+   "source": "F-96542297295c",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-0c849641aab1",
+   "source": "F-e21b62e2ceeb",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-0cbf87ae05f5",
+   "source": "F-2ac7bf12265e",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-0ce18b933c43",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-0ce23b31fa6d",
+   "source": "F-87e47ad6b8fe",
+   "group": "ORI.BERBERISCO",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-0d1a5384025d",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-0d6699997fcb",
+   "source": "F-4716e9012f39",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-0da1ec2e1f19",
+   "source": "F-6479c44c9900",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-0dbd54e0ee50",
+   "source": "F-a5e41b9b264e",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-0dfe7f8d21e3",
+   "source": "F-ddeac9c7e1ec",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-0fd8bb211650",
+   "source": "F-1cfc2e6af2d9",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-0fd8bb211650",
+   "source": "F-1cfc2e6af2d9",
+   "group": "REL.MORISCO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-106fa2dfc553",
+   "source": "F-c771794804f1",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-1114fc4da948",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-13cf0c3e5e6f",
+   "source": "F-6a91a95dc9fe",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-144504476d37",
+   "source": "F-92a823833682",
+   "group": "REL.MORISCO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-15c72e4d0828",
+   "source": "F-6a91a95dc9fe",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-161cfc04f921",
+   "source": "F-4716e9012f39",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-1806132beb08",
+   "source": "F-d745c97429a6",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-182d3695c988",
+   "source": "F-7e4fa7e85a24",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-18b93e3ec841",
+   "source": "F-00d5142f41f6",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-19785223539c",
+   "source": "F-e21b62e2ceeb",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-1a615946f329",
+   "source": "F-199ad7e08a38",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-1bb0da0d397f",
+   "source": "F-ef4ee2082ba5",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-1bda2eee433b",
+   "source": "F-072f6ee08789",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-1dc251102e07",
+   "source": "F-4716e9012f39",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-1e3589a2ed60",
+   "source": "F-7e4fa7e85a24",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-1f162434d2a6",
+   "source": "F-d6388a2cf8e2",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-1f5a20b503ae",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-1fb6ad00b01b",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-202504787d7c",
+   "source": "F-00d5142f41f6",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-20c1f7dfd545",
+   "source": "F-4716e9012f39",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-21554534f2de",
+   "source": "F-c771794804f1",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-233ba8f902d1",
+   "source": "F-6a91a95dc9fe",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-242efec661c3",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-2505e4e21bc1",
+   "source": "F-d745c97429a6",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-257441f6ac8d",
+   "source": "F-6a342f9a154a",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-25f29554bcdc",
+   "source": "F-6a91a95dc9fe",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-27684f5bc0fb",
+   "source": "F-4716e9012f39",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-278bd62de54f",
+   "source": "F-d745c97429a6",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-279caa679fe4",
+   "source": "F-6a342f9a154a",
+   "group": "REL.MORISCO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-2855640411c7",
+   "source": "F-92a823833682",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-2855640411c7",
+   "source": "F-92a823833682",
+   "group": "REL.MORISCO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-28e7f14bdd9b",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-294033f5fa2d",
+   "source": "F-ef4ee2082ba5",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-29af6c8c9761",
+   "source": "F-cfd8defea519",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-2b4251c20a46",
+   "source": "F-5fcbfa56e1d8",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-2ca4f3cc9846",
+   "source": "F-2ac7bf12265e",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-2d2f180866f3",
+   "source": "F-4716e9012f39",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-2d89be6033dc",
+   "source": "F-6479c44c9900",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-2e4dcc680d3e",
+   "source": "F-6c490cb33d92",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-2e63461ca191",
+   "source": "F-cfd8defea519",
+   "group": "COM.VAQUEIRO",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-2eb2ea3c7bd3",
+   "source": "F-ddeac9c7e1ec",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-2ef132adee36",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-2f147fef0eed",
+   "source": "F-88546c5e8d14",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-2f549b490bcf",
+   "source": "F-00d5142f41f6",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-2f549b490bcf",
+   "source": "F-00d5142f41f6",
+   "group": "REL.MORISCO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-2fc3f4749815",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-302b1e22ed9c",
+   "source": "F-87e47ad6b8fe",
+   "group": "ORI.BERBERISCO",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-304f578508e4",
+   "source": "F-cfd8defea519",
+   "group": "COM.VAQUEIRO",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-30b64a2cb125",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-313792d2744a",
+   "source": "F-6a91a95dc9fe",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-31e7910e58e5",
+   "source": "F-92a823833682",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-320dfe8a8e58",
+   "source": "F-7e7db2d1279b",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-3253fe0ab295",
+   "source": "F-1fbd3029c5b2",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-3255f5b479f8",
+   "source": "F-96542297295c",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-33033901f5ac",
+   "source": "F-4716e9012f39",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-3331846da70e",
+   "source": "F-66576fb4d56e",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-333dbaac90eb",
+   "source": "F-7e4fa7e85a24",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-3372907ecbe4",
+   "source": "F-db1ab53f63d7",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-341d5c9731d3",
+   "source": "F-63805eb554d9",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-34f86dfdf97f",
+   "source": "F-a5e41b9b264e",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-367294a7ea2e",
+   "source": "F-88546c5e8d14",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-36f68db46315",
+   "source": "F-96542297295c",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-37260bb3aba3",
+   "source": "F-66576fb4d56e",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-39669c89be14",
+   "source": "F-cfd8defea519",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-3c35f399f427",
+   "source": "F-6a342f9a154a",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-3cea5e0a31a1",
+   "source": "F-1cfc2e6af2d9",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-3d340d8e7fa4",
+   "source": "F-db1ab53f63d7",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-3e4da4ac69b1",
+   "source": "F-1ad3fc8f5e72",
+   "group": "LEG.NOT_VECINO",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-3f23fb9fc9bb",
+   "source": "F-4716e9012f39",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-3faf922a6e55",
+   "source": "F-6c490cb33d92",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-41b87e17cea6",
+   "source": "F-199ad7e08a38",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-4206331bce93",
+   "source": "F-87e47ad6b8fe",
+   "group": "ORI.BERBERISCO",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-430bbe348291",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-45b125d19896",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.GITANO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-45f3068a70c1",
+   "source": "F-1fbd3029c5b2",
+   "group": "REL.MORISCO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-46d4d3f3a2e1",
+   "source": "F-92a823833682",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-4770f2246208",
+   "source": "F-8ff795c35372",
+   "group": "COM.GITANO",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-47ed5b3483c4",
+   "source": "F-87e47ad6b8fe",
+   "group": "REL.MORISCO",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-487c9a2211c0",
+   "source": "F-88546c5e8d14",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-48ed5de5abbf",
+   "source": "F-6479c44c9900",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-4a5dbbfffcdf",
+   "source": "F-8ff795c35372",
+   "group": "COM.GITANO",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-4ca6374c4742",
+   "source": "F-1fbd3029c5b2",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-4caab9595472",
+   "source": "F-e21b62e2ceeb",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-4d053bd39546",
+   "source": "F-2b51e3e00e14",
+   "group": "REL.MORISCO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-4df57568de38",
+   "source": "F-6a342f9a154a",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-4e0eb93c0b04",
+   "source": "F-88546c5e8d14",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-4e537b59aa25",
+   "source": "F-7e4fa7e85a24",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-4f0b0326d6ec",
+   "source": "F-49f26fbd7724",
+   "group": "COM.AGOTE",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-4f8c20aef950",
+   "source": "F-4d4f0a0dd498",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-4f9486ac079b",
+   "source": "F-6a342f9a154a",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-50a4b6e955d2",
+   "source": "F-2ac7bf12265e",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-51362e318e7a",
+   "source": "F-199ad7e08a38",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-5152ef631599",
+   "source": "F-8860fe2f9890",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-52d2dcdbcc96",
+   "source": "F-96542297295c",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-52d2dcdbcc96",
+   "source": "F-96542297295c",
+   "group": "REL.MORISCO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-52f87f9fa383",
+   "source": "F-00d5142f41f6",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-53a07d28bee7",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-53b7d56e9c37",
+   "source": "F-60daeee84db1",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-53bde78aeaf2",
+   "source": "F-e8313378cc0b",
+   "group": "COM.XUETA",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-541e803cca5f",
+   "source": "F-199ad7e08a38",
+   "group": "REL.MORISCO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-543c4f839c34",
+   "source": "F-072f6ee08789",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-54640d494fb7",
+   "source": "F-072f6ee08789",
+   "group": "REL.MORISCO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-54bd97132109",
+   "source": "F-88546c5e8d14",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-56d50ebb262b",
+   "source": "F-7e4fa7e85a24",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-570f870e93d7",
+   "source": "F-92a823833682",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-57eb5d8f0bbd",
+   "source": "F-66576fb4d56e",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-59546c458495",
+   "source": "F-1cfc2e6af2d9",
+   "group": "REL.MORISCO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-5973fe9106ba",
+   "source": "F-a5e41b9b264e",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-5a694c7905af",
+   "source": "F-4716e9012f39",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-5c9c6f791dc8",
+   "source": "F-6479c44c9900",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-5d94f7fa6de9",
+   "source": "F-92a823833682",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-5df47ff84f55",
+   "source": "F-6c490cb33d92",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-5e961c1adf41",
+   "source": "F-60daeee84db1",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-5e98bf0e2bf6",
+   "source": "F-6a342f9a154a",
+   "group": "REL.MORISCO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-5f1d7e53119d",
+   "source": "F-4d4f0a0dd498",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-5f7d314f2689",
+   "source": "F-00d5142f41f6",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-5f8d39bffde3",
+   "source": "F-2b51e3e00e14",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-6023f20383d4",
+   "source": "F-92a823833682",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-60bf6f492db9",
+   "source": "F-03c4a60fe5a4",
+   "group": "COM.GITANO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-616c9c7ab9fc",
+   "source": "F-4716e9012f39",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-61d4c4a8bd6d",
+   "source": "F-9c5066201f07",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-63567cb2f64a",
+   "source": "F-60daeee84db1",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-6419babd8918",
+   "source": "F-88546c5e8d14",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-65b6cde25244",
+   "source": "F-a5e41b9b264e",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-65b6cde25244",
+   "source": "F-a5e41b9b264e",
+   "group": "REL.MORISCO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-65f4f6ac01c3",
+   "source": "F-cfd8defea519",
+   "group": "COM.VAQUEIRO",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-68090d3076f8",
+   "source": "F-d6388a2cf8e2",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-686656c0e3f7",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-68822c6681e4",
+   "source": "F-60daeee84db1",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-698859d9a8b0",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-6a4716043f3e",
+   "source": "F-88546c5e8d14",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-6c027d5c8576",
+   "source": "F-ef4ee2082ba5",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-6c3a7e338a7e",
+   "source": "F-03c4a60fe5a4",
+   "group": "MOV.VAGRANT",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-6c3b1bbaf57d",
+   "source": "F-4716e9012f39",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-6d2fd979d8d1",
+   "source": "F-8ff795c35372",
+   "group": "COM.GITANO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-6e95c5031a31",
+   "source": "F-072f6ee08789",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-6fc16c5ea885",
+   "source": "F-6a342f9a154a",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-701a771560f4",
+   "source": "F-4716e9012f39",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-710083d18c6c",
+   "source": "F-4716e9012f39",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-7221ad5e3d0f",
+   "source": "F-1cfc2e6af2d9",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-7278473a704c",
+   "source": "F-bb3e0e866b4b",
+   "group": "COM.XUETA",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-72ff56e943c1",
+   "source": "F-072f6ee08789",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-760993ae3576",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-7661dffeb642",
+   "source": "F-1fbd3029c5b2",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-7687b5430f05",
+   "source": "F-4716e9012f39",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-76e5effc2ca3",
+   "source": "F-7e7db2d1279b",
+   "group": "LEG.NOT_VECINO",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-77093ae8abfd",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-7739bef962cc",
+   "source": "F-4716e9012f39",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-774715c37c8c",
+   "source": "F-ea2a7e599d1b",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-776fe05de7be",
+   "source": "F-00d5142f41f6",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-777182044ae8",
+   "source": "F-63805eb554d9",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-78b3044df39b",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-791601b75d6f",
+   "source": "F-9c5066201f07",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-796b090cf038",
+   "source": "F-92a823833682",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-7a5c39517930",
+   "source": "F-4716e9012f39",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-7af3d582d1ef",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-7c60ffd888a6",
+   "source": "F-9c5066201f07",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-7cd7a362a08b",
+   "source": "F-e21b62e2ceeb",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-7e37395ff94c",
+   "source": "F-7e4fa7e85a24",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-7e7617a4267a",
+   "source": "F-4716e9012f39",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-82e97111e328",
+   "source": "F-92a823833682",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-82e97111e328",
+   "source": "F-92a823833682",
+   "group": "REL.MORISCO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-83b4a6b140ca",
+   "source": "F-c771794804f1",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-889aa63448ff",
+   "source": "F-66576fb4d56e",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-89c4238045ce",
+   "source": "F-88546c5e8d14",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-8ad1e79e02d5",
+   "source": "F-bb3e0e866b4b",
+   "group": "COM.XUETA",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-8d0d1b42a270",
+   "source": "F-072f6ee08789",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-8d89794a76b7",
+   "source": "F-63805eb554d9",
+   "group": "COM.VAQUEIRO",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-8e2ab854f22b",
+   "source": "F-d745c97429a6",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-8e39593e11ad",
+   "source": "F-c771794804f1",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-8e7b0f1c611c",
+   "source": "F-88546c5e8d14",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-8e7b0f1c611c",
+   "source": "F-88546c5e8d14",
+   "group": "REL.MORISCO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-8ecd248d1f1a",
+   "source": "F-8860fe2f9890",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-8f34a442b8dc",
+   "source": "F-4716e9012f39",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-8f921c7c4f8f",
+   "source": "F-e21b62e2ceeb",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-8faa02fa7f5e",
+   "source": "F-96542297295c",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-90454b7c52a7",
+   "source": "F-d745c97429a6",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-90d55b457264",
+   "source": "F-4716e9012f39",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-913d260d21c1",
+   "source": "F-4716e9012f39",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-9251c80f384b",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-9254e6ed700a",
+   "source": "F-60daeee84db1",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-92ad00bfeaf5",
+   "source": "F-49f26fbd7724",
+   "group": "COM.AGOTE",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-9346c24a3ef4",
+   "source": "F-60daeee84db1",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-93a0c2cd71b6",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-9454780f0b4a",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-94b5e0c43d83",
+   "source": "F-9c5066201f07",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-954fd7f98f94",
+   "source": "F-4716e9012f39",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-963d70b71456",
+   "source": "F-6a91a95dc9fe",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-982f0e090e59",
+   "source": "F-ddeac9c7e1ec",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-9840c8e928c6",
+   "source": "F-2ac7bf12265e",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-98f824e5bda1",
+   "source": "F-4716e9012f39",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-9979274f6626",
+   "source": "F-6a91a95dc9fe",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-9b25b96258ae",
+   "source": "F-63805eb554d9",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-9c95e4ee7322",
+   "source": "F-96542297295c",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-9cdd4e1f669a",
+   "source": "F-ddeac9c7e1ec",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-9d1015c0b928",
+   "source": "F-d4c86f7676d2",
+   "group": "COM.GITANO",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-9d30bda11780",
+   "source": "F-6a91a95dc9fe",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-9d749ceae136",
+   "source": "F-03c4a60fe5a4",
+   "group": "COM.GITANO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-9dd2bbe88b33",
+   "source": "F-4d4f0a0dd498",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-a0123b0228f6",
+   "source": "F-1cfc2e6af2d9",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-a024d5ce1d45",
+   "source": "F-4716e9012f39",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-a0b79d085645",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-a27e03418833",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-a2b71510bbb7",
+   "source": "F-e21b62e2ceeb",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-a2b7bcf340e0",
+   "source": "F-6a342f9a154a",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-a353ff393367",
+   "source": "F-96542297295c",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-a353ff393367",
+   "source": "F-96542297295c",
+   "group": "REL.MORISCO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-a59ce51483a1",
+   "source": "F-6479c44c9900",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-a5cb15208759",
+   "source": "F-4716e9012f39",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-a64d11528c21",
+   "source": "F-2ac7bf12265e",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-a7fbde43e628",
+   "source": "F-e21b62e2ceeb",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-a9a577b06195",
+   "source": "F-8860fe2f9890",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-aa227d3c600c",
+   "source": "F-66576fb4d56e",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-acad47678b1e",
+   "source": "F-e21b62e2ceeb",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-adfc4cafb075",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-ae77f05ed5df",
+   "source": "F-5fcbfa56e1d8",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-af0f751f7cca",
+   "source": "F-2191a9da057d",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-b0f98c37f7db",
+   "source": "F-d6388a2cf8e2",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-b3a0253c8360",
+   "source": "F-96542297295c",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-b3d69df5d58c",
+   "source": "F-2b51e3e00e14",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-b3e7cec282b6",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-b6e0feac9ec1",
+   "source": "F-9c5066201f07",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-b73a21cb437d",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-b90ba2057221",
+   "source": "F-4c17ee3641ef",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-b99a4f659773",
+   "source": "F-199ad7e08a38",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-ba0831dfc914",
+   "source": "F-6a342f9a154a",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-ba60a713dbf1",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-ba7af9a5aabb",
+   "source": "F-6479c44c9900",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-bb351f364d75",
+   "source": "F-2b51e3e00e14",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-bbce3f6cec9c",
+   "source": "F-2b51e3e00e14",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-bc449da1d95a",
+   "source": "F-d6388a2cf8e2",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-bcfc8c040323",
+   "source": "F-87e47ad6b8fe",
+   "group": "ORI.BERBERISCO",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-bddfd10f11e4",
+   "source": "F-db1ab53f63d7",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-bf185b2d8649",
+   "source": "F-8860fe2f9890",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-c1ac224e69ca",
+   "source": "F-2ac7bf12265e",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-c34154fd44e2",
+   "source": "F-c771794804f1",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-c41d4bcdc779",
+   "source": "F-6a91a95dc9fe",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-c504517ac548",
+   "source": "F-d4c86f7676d2",
+   "group": "COM.GITANO",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-c5efddb2f9ea",
+   "source": "F-e21b62e2ceeb",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-ca0259f3a3b9",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-ca24aa7280c6",
+   "source": "F-8860fe2f9890",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-caaf95809c41",
+   "source": "F-db1ab53f63d7",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-cb0d6aea1eb7",
+   "source": "F-96542297295c",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-cca5ac329f84",
+   "source": "F-072f6ee08789",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-ccbdea4a12c8",
+   "source": "F-ef4ee2082ba5",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-ce7fc33b1b51",
+   "source": "F-199ad7e08a38",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-d1311038da29",
+   "source": "F-e21b62e2ceeb",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-d1a34d26a9c4",
+   "source": "F-2191a9da057d",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-d357fb418281",
+   "source": "F-49f26fbd7724",
+   "group": "COM.AGOTE",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-d4023dff9d23",
+   "source": "F-072f6ee08789",
+   "group": "REL.MORISCO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-d599e409d189",
+   "source": "F-4716e9012f39",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-d680c739877b",
+   "source": "F-00d5142f41f6",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-d680c739877b",
+   "source": "F-00d5142f41f6",
+   "group": "REL.MORISCO",
+   "result": "unclear",
+   "words_seen": "all_we_hold",
+   "found_by": 1,
+   "note": "«Works of a morisco of the rebellion»: it may be conduct that makes the name, or only a way to say that he fought."
+  },
+  {
+   "argument": "AG-d6958309473b",
+   "source": "F-7e7db2d1279b",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-d83097e47fd2",
+   "source": "F-03c4a60fe5a4",
+   "group": "COM.GITANO",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-d8abc0a6493c",
+   "source": "F-4d4f0a0dd498",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-d8f2078df1a9",
+   "source": "F-66576fb4d56e",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-da334423db73",
+   "source": "F-87e47ad6b8fe",
+   "group": "REL.MORISCO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-dac0e37f3033",
+   "source": "F-6a91a95dc9fe",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-db312c8d557b",
+   "source": "F-e21b62e2ceeb",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-db3616a2b7df",
+   "source": "F-7e4fa7e85a24",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-db6cd8cb4653",
+   "source": "F-4716e9012f39",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-de40e12aa71c",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-de8f1e2ee84d",
+   "source": "F-199ad7e08a38",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-ded0ce2614dc",
+   "source": "F-4716e9012f39",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-ded4723945fe",
+   "source": "F-ddeac9c7e1ec",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-dedca42af55b",
+   "source": "F-ea2a7e599d1b",
+   "group": "COM.VAQUEIRO",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-df3513b124c3",
+   "source": "F-6479c44c9900",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-dfae76a8f9ec",
+   "source": "F-6a91a95dc9fe",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-e02c5519309f",
+   "source": "F-8860fe2f9890",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-e0a383e94eaa",
+   "source": "F-4716e9012f39",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-e4567b5dadac",
+   "source": "F-072f6ee08789",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-e4567b5dadac",
+   "source": "F-072f6ee08789",
+   "group": "REL.MORISCO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-e734f6593ae4",
+   "source": "F-03c4a60fe5a4",
+   "group": "COM.GITANO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-e7709f428d2a",
+   "source": "F-92a823833682",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-ea19b44c71f8",
+   "source": "F-7e4fa7e85a24",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-ea221da8876c",
+   "source": "F-6479c44c9900",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-eb244a0fdeda",
+   "source": "F-5fcbfa56e1d8",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-ebe6d388529a",
+   "source": "F-63805eb554d9",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-edea5f740099",
+   "source": "F-e21b62e2ceeb",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-efd44f72e8a1",
+   "source": "F-00d5142f41f6",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-f03bbe5d23e3",
+   "source": "F-e21b62e2ceeb",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-f189197e54ac",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-f2b84ff96b65",
+   "source": "F-6c490cb33d92",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-f318a3912bd5",
+   "source": "F-66576fb4d56e",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-f3e829a6a2ec",
+   "source": "F-1ad3fc8f5e72",
+   "group": "COM.VAQUEIRO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-f505a2d0c3c6",
+   "source": "F-e21b62e2ceeb",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-f5554b229fe1",
+   "source": "F-db1ab53f63d7",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-f5d66ad8e93a",
+   "source": "F-d6388a2cf8e2",
+   "group": "REL.MORISCO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-f892b353ea9f",
+   "source": "F-66576fb4d56e",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-f95a69a2f721",
+   "source": "F-1ad3fc8f5e72",
+   "group": "LEG.NOT_VECINO",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-fa00a69849fb",
+   "source": "F-e21b62e2ceeb",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-fa7828240080",
+   "source": "F-8ff795c35372",
+   "group": "COM.GITANO",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-faeea57503b0",
+   "source": "F-4716e9012f39",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-faf89b7f5861",
+   "source": "F-96542297295c",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-fb55454be2c1",
+   "source": "F-1cfc2e6af2d9",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-fb863fd95eb0",
+   "source": "F-05fbdf7d228f",
+   "group": "COM.XUETA",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-fbb9a25cd618",
+   "source": "F-e8313378cc0b",
+   "group": "COM.XUETA",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-fc47af90b76b",
+   "source": "F-4c17ee3641ef",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-fc87215858f2",
+   "source": "F-2191a9da057d",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-fd7adf7cc6d1",
+   "source": "F-e21b62e2ceeb",
+   "group": "ORI.INDIGENOUS",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-fde2cb3e6a79",
+   "source": "F-4d4f0a0dd498",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-fdfd237b9814",
+   "source": "F-00d5142f41f6",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-ff05e2a3df7a",
+   "source": "F-88546c5e8d14",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-ff15918a927a",
+   "source": "F-1fbd3029c5b2",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-b7a5a6c097b2",
+   "source": "F-c895f1f9512e",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-93620f9944fd",
+   "source": "F-c895f1f9512e",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-c6351c21deed",
+   "source": "F-c895f1f9512e",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-8b6bc9f94e9e",
+   "source": "F-03f8a26a5888",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-4ffd9e05d426",
+   "source": "F-03f8a26a5888",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-5acb385a73c5",
+   "source": "F-03f8a26a5888",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-e56205379d34",
+   "source": "F-03f8a26a5888",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-b4e8525670f3",
+   "source": "F-03f8a26a5888",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-e55b8651bde7",
+   "source": "F-03f8a26a5888",
+   "group": "REL.MORISCO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-e6ae70f26b66",
+   "source": "F-ecfcf96eabc5",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-6123a3ad48fe",
+   "source": "F-ecfcf96eabc5",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-c682ffd64dda",
+   "source": "F-ecfcf96eabc5",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-436f286d9cec",
+   "source": "F-ecfcf96eabc5",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-436f286d9cec",
+   "source": "F-ecfcf96eabc5",
+   "group": "REL.MORISCO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-e4c6b8370753",
+   "source": "F-ecfcf96eabc5",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-6e56dcdbcaac",
+   "source": "F-ecfcf96eabc5",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-ef2a30f1e329",
+   "source": "F-ecfcf96eabc5",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-24454de24585",
+   "source": "F-85eb7f87ac64",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-dc4503c7fab6",
+   "source": "F-85eb7f87ac64",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-2dbab66f332e",
+   "source": "F-85eb7f87ac64",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-1aa5e830bd01",
+   "source": "F-85eb7f87ac64",
+   "group": "REL.MORISCO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-1229d6939c12",
+   "source": "F-85eb7f87ac64",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-e97c14b6d911",
+   "source": "F-85eb7f87ac64",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-e97c14b6d911",
+   "source": "F-85eb7f87ac64",
+   "group": "REL.MORISCO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-da4c50f7e496",
+   "source": "F-85eb7f87ac64",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-99a621582acd",
+   "source": "F-85eb7f87ac64",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-719b85fd7a37",
+   "source": "F-2e1e22ffb8e1",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-4702bd2100e3",
+   "source": "F-542e3e485021",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-f244f7ee55b4",
+   "source": "F-542e3e485021",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-7fabdb0c75d8",
+   "source": "F-542e3e485021",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-93c9e09de144",
+   "source": "F-542e3e485021",
+   "group": "REL.MORISCO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-68f0d875377c",
+   "source": "F-542e3e485021",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-3c8d758df560",
+   "source": "F-542e3e485021",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-3c8d758df560",
+   "source": "F-542e3e485021",
+   "group": "REL.MORISCO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-3a333c2af387",
+   "source": "F-d31b319fc6af",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-eec8ea8cdbec",
+   "source": "F-d31b319fc6af",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-b80f9215ae6c",
+   "source": "F-d31b319fc6af",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-b80f9215ae6c",
+   "source": "F-d31b319fc6af",
+   "group": "REL.MORISCO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-0ed3c81b49ac",
+   "source": "F-d31b319fc6af",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-4c7c508ccd93",
+   "source": "F-d31b319fc6af",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-14689113eed5",
+   "source": "F-d31b319fc6af",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-c984fdb100cb",
+   "source": "F-8cc6a1eae456",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-2575bef50ffa",
+   "source": "F-8cc6a1eae456",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-72b1ff076e49",
+   "source": "F-8cc6a1eae456",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-7008ccb91161",
+   "source": "F-8cc6a1eae456",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-3fced52e0343",
+   "source": "F-8cc6a1eae456",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-cba8d5c09c5b",
+   "source": "F-8cc6a1eae456",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-374a059bef7a",
+   "source": "F-8cc6a1eae456",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-60af185d549d",
+   "source": "F-8cc6a1eae456",
+   "group": "REL.MORISCO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-0b4837d85b42",
+   "source": "F-58927274c3f9",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-92016f68903d",
+   "source": "F-58927274c3f9",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-7a287ef57d6e",
+   "source": "F-58927274c3f9",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-3cdbde9499d0",
+   "source": "F-58927274c3f9",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-2f99ffac5aea",
+   "source": "F-58927274c3f9",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-44ddcdea4e11",
+   "source": "F-58927274c3f9",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-e917a3e8a24c",
+   "source": "F-58927274c3f9",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-6d1f5eecdd36",
+   "source": "F-58927274c3f9",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-dc2bf63439b9",
+   "source": "F-58927274c3f9",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-1f3e4331e28a",
+   "source": "F-a7b298932df5",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-5cf804ca62f5",
+   "source": "F-a7b298932df5",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-c4033d01e4bf",
+   "source": "F-a7b298932df5",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-62189adf82d7",
+   "source": "F-a7b298932df5",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-28189b327bba",
+   "source": "F-a7b298932df5",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-f960941ed1a5",
+   "source": "F-a7b298932df5",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-f960941ed1a5",
+   "source": "F-a7b298932df5",
+   "group": "REL.MORISCO",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-7f2888acc99f",
+   "source": "F-a7b298932df5",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-420c99840a1d",
+   "source": "F-a7b298932df5",
+   "group": "LEG.ENSLAVED",
+   "result": "said",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  },
+  {
+   "argument": "AG-4154b851a8b1",
+   "source": "F-a7b298932df5",
+   "group": "LEG.ENSLAVED",
+   "result": "silent",
+   "words_seen": "all_we_hold",
+   "found_by": 1
+  }
+ ]
+}

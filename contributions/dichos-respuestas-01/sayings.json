@@ -1,0 +1,2026 @@
+{
+ "schema": 1,
+ "batch": "dichos-respuestas-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-27",
+ "reports": [
+  "dichos-respuestas-01/report.md"
+ ],
+ "model": "claude-opus-5-6",
+ "notes": "Ocho textos breves para probar cómo se responde a una pregunta y a una orden. Los desglosó un solo lector. El valor de cada respuesta lo dieron dos lectores por separado en la prueba, salvo donde se dice.",
+ "texts": [
+  {
+   "key": "juan-frances-toledo-1561-1568",
+   "passages": [
+    "T-42b50ef596aa",
+    "T-2ee9e05e9b08",
+    "T-4c302f54575c",
+    "T-9cfda676f5ee"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "Four passages of one file, from two arrests: June 1561 (the first two) and July 1568 (f. 19; the last, on f. 24, has no date in the passage). Only the first question is written. What the clerk noted of his looks and speech is left out.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerks of the Inquisition of Toledo"
+      }
+     ]
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan",
+       "id": "P-565d3fe78773"
+      },
+      {
+       "role": "addressee",
+       "who": "not named: whoever asks for the Inquisition of Toledo"
+      }
+     ],
+     "words": "Ju(an) y no mas",
+     "obtained": "confession"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "not named: whoever asks for the Inquisition of Toledo"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan",
+       "id": "P-565d3fe78773"
+      }
+     ],
+     "words": "de donde es natural"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan",
+       "id": "P-565d3fe78773"
+      },
+      {
+       "role": "addressee",
+       "who": "not named: whoever asks for the Inquisition of Toledo"
+      }
+     ],
+     "words": "de todo el mundo y que no conoçio padre ni madre ni sabe de donde es ni que edad ti(en)e",
+     "answers": "y2"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "not named: the inquisitors of Toledo"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan",
+       "id": "P-565d3fe78773"
+      }
+     ],
+     "words": "que no diga mas disparates ni trate de la confission ni de otras cosas y que se vaya como loco"
+    },
+    {
+     "key": "y5",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "not named: whoever decides for the Inquisition of Toledo"
+      }
+     ],
+     "words": "que le lleven y le den dos dozenas de açotes atado en el patio"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "not_said",
+     "subject": "Juan",
+     "object": "Ju(an), and nothing more",
+     "subject_ids": [
+      "P-565d3fe78773"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Juan",
+     "object": "?",
+     "subject_ids": [
+      "P-565d3fe78773"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Juan",
+     "object": "the whole world",
+     "subject_ids": [
+      "P-565d3fe78773"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "knew",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan",
+     "object": "his father and mother",
+     "subject_ids": [
+      "P-565d3fe78773"
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan",
+     "object": "where he is from",
+     "subject_ids": [
+      "P-565d3fe78773"
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan",
+     "object": "his age",
+     "subject_ids": [
+      "P-565d3fe78773"
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "answers to the purpose",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-565d3fe78773"
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "is judged",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Juan",
+     "object": "mad",
+     "subject_ids": [
+      "P-565d3fe78773"
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "goes away as",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan",
+     "object": "a madman",
+     "subject_ids": [
+      "P-565d3fe78773"
+     ]
+    },
+    {
+     "key": "s10",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan",
+     "object": "more disparates",
+     "subject_ids": [
+      "P-565d3fe78773"
+     ]
+    },
+    {
+     "key": "s11",
+     "relation": "treats of",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan",
+     "object": "confession or other things",
+     "subject_ids": [
+      "P-565d3fe78773"
+     ]
+    },
+    {
+     "key": "s12",
+     "relation": "is willing to answer",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan",
+     "subject_ids": [
+      "P-565d3fe78773"
+     ]
+    },
+    {
+     "key": "s13",
+     "relation": "is given",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Juan",
+     "object": "two dozen lashes, tied up in the courtyard",
+     "subject_ids": [
+      "P-565d3fe78773"
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s12",
+     "to": "s13",
+     "from_denied": true,
+     "to_denied": false
+    },
+    {
+     "key": "s14",
+     "relation": "avoids answering out of",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan",
+     "object": "malice, as a vellaco",
+     "subject_ids": [
+      "P-565d3fe78773"
+     ],
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "maliçia y de vellaco"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Ju(an) y no mas"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "de donde es natural"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "de todo el mundo"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no conoçio padre ni madre"
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "ni sabe de donde es"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "ni que edad ti(en)e"
+    },
+    {
+     "key": "c7",
+     "saying": "y0",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "no respondio cosa a proposito"
+    },
+    {
+     "key": "c8",
+     "saying": "y0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "por tal fue juzgado"
+    },
+    {
+     "key": "c9",
+     "saying": "y4",
+     "statement": "s9",
+     "stance": "calls_for",
+     "words": "que se vaya como loco"
+    },
+    {
+     "key": "c10",
+     "saying": "y4",
+     "statement": "s10",
+     "stance": "forbids",
+     "words": "que no diga mas disparates"
+    },
+    {
+     "key": "c11",
+     "saying": "y4",
+     "statement": "s11",
+     "stance": "forbids",
+     "words": "ni trate de la confission ni de otras cosas"
+    },
+    {
+     "key": "c12",
+     "saying": "y0",
+     "statement": "s12",
+     "stance": "denies",
+     "words": "no quiso responder"
+    },
+    {
+     "key": "c13",
+     "saying": "y5",
+     "statement": "s13",
+     "stance": "calls_for",
+     "words": "que le lleven y le den dos dozenas de açotes atado en el patio"
+    },
+    {
+     "key": "c14",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "por que no quiso responder"
+    },
+    {
+     "key": "c15",
+     "saying": "y0",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "por mas que le fue preg(unta)do no respondio a proposito"
+    },
+    {
+     "key": "c16",
+     "saying": "y0",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "pareçio que lo hazia de maliçia y de vellaco"
+    }
+   ],
+   "markers": [
+    {
+     "words": "pareçio",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c16",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "text",
+     "says_en": "The same way of not answering is taken in turn for madness, for disobedience and for malice.",
+     "why_en": "«como loco» in 1561; «por que no quiso responder» in July 1568; «de maliçia y de vellaco» some folios later. Against: he may not have behaved in the same way each time, and the clerks give only their judgement of it.",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "text",
+     "what_en": "what he was asked in 1568, and what he said in 1561 that was not to the purpose",
+     "mark": "not_read",
+     "note_en": "the passages do not hold it"
+    },
+    {
+     "about": "c14",
+     "what_en": "whether the reason is the clerk's or part of the order",
+     "mark": "undecided"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y2",
+     "answer": "y3",
+     "met": "cannot_say",
+     "told_by": "text",
+     "words": "ni sabe de donde es",
+     "note_en": "He first says «de todo el mundo», which leaves the question without what it asks. The other reading is `beside`."
+    },
+    {
+     "asked_en": "not told: what he was asked in June 1561",
+     "asked": "Juan",
+     "asked_id": "P-565d3fe78773",
+     "asker": "not named: the inquisitors of Toledo",
+     "met": "beside",
+     "told_by": "text",
+     "words": "no respondio cosa a proposito",
+     "note_en": "June 1561. The judges take him for mad and let him go."
+    },
+    {
+     "asked_en": "not told: what he was asked on 11 July 1568",
+     "asked": "Juan",
+     "asked_id": "P-565d3fe78773",
+     "asker": "not named: the inquisitors of Toledo",
+     "met": "wont_say",
+     "told_by": "text",
+     "words": "no quiso responder",
+     "note_en": "July 1568. The judges have him whipped for it."
+    },
+    {
+     "asked_en": "not told: what he was asked again and again, later in the file",
+     "asked": "Juan",
+     "asked_id": "P-565d3fe78773",
+     "asker": "not named: the inquisitors of Toledo",
+     "met": "beside",
+     "told_by": "text",
+     "words": "no respondio a proposito",
+     "note_en": "The judges take it for malice. It was not in the trial of the 20 replies: one reader."
+    }
+   ]
+  },
+  {
+   "key": "reinal-marin-1763",
+   "passages": [
+    "T-1000133b9bda"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "Only the talk between the soldier Marín and Reinal is broken down, as Marín tells it. What he heard before, and what Matías Muñoz declares, is left out.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "not named: whoever wrote the summary of the case"
+      }
+     ]
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Diego José Marín",
+       "id": "P-87a71143f4a7"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Zaragoza"
+      }
+     ],
+     "words": "para mas asegurarse, entró en conversacion con el reo, le dijo q(ue) devia de estar mui enfadado aquella tarde, pues profirió d(ic)has propos(icio)nes y respondió el reo q(ue) las avia d(ic)ho, por estar alli encerrado, é inpaciente de ello: q(ue) le reconvino el dec(laran)te si savia q(ue) aquello era pecado, y q(ue) no lo devia decir? y el reo calló",
+     "obtained": "unasked"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Diego José Marín",
+       "id": "P-87a71143f4a7"
+      },
+      {
+       "role": "addressee",
+       "who": "Miguel Reinal",
+       "id": "P-d8c629c7ca01"
+      }
+     ],
+     "words": "devia de estar mui enfadado aquella tarde, pues profirió d(ic)has propos(icio)nes"
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Miguel Reinal",
+       "id": "P-d8c629c7ca01"
+      },
+      {
+       "role": "addressee",
+       "who": "Diego José Marín",
+       "id": "P-87a71143f4a7"
+      }
+     ],
+     "words": "las avia d(ic)ho, por estar alli encerrado, é inpaciente de ello",
+     "answers": "y2"
+    },
+    {
+     "key": "y4",
+     "inside": "y1",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Diego José Marín",
+       "id": "P-87a71143f4a7"
+      },
+      {
+       "role": "addressee",
+       "who": "Miguel Reinal",
+       "id": "P-d8c629c7ca01"
+      }
+     ],
+     "words": "si savia q(ue) aquello era pecado, y q(ue) no lo devia decir?"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was",
+     "kind": "like",
+     "holds": "once",
+     "subject": "Miguel Reinal",
+     "object": "very angry that afternoon",
+     "subject_ids": [
+      "P-d8c629c7ca01"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Miguel Reinal",
+     "object": "those propositions",
+     "subject_ids": [
+      "P-d8c629c7ca01"
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s1",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s3",
+     "relation": "was shut in there, and impatient at it",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Miguel Reinal",
+     "subject_ids": [
+      "P-d8c629c7ca01"
+     ]
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s2",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "saying it",
+     "object": "a sin"
+    },
+    {
+     "key": "s5",
+     "relation": "knew",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Miguel Reinal",
+     "subject_ids": [
+      "P-d8c629c7ca01"
+     ],
+     "object_statement": "s4"
+    },
+    {
+     "key": "s6",
+     "relation": "says it",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Miguel Reinal",
+     "subject_ids": [
+      "P-d8c629c7ca01"
+     ],
+     "norm": "banned"
+    },
+    {
+     "key": "s7",
+     "relation": "fell silent",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Miguel Reinal",
+     "subject_ids": [
+      "P-d8c629c7ca01"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "devia de estar mui enfadado aquella tarde"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "profirió d(ic)has propos(icio)nes"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "pues profirió"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "las avia d(ic)ho"
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "estar alli encerrado, é inpaciente de ello"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "por estar alli encerrado"
+    },
+    {
+     "key": "c7",
+     "saying": "y4",
+     "statement": "s5",
+     "stance": "questions",
+     "words": "si savia q(ue) aquello era pecado"
+    },
+    {
+     "key": "c8",
+     "saying": "y4",
+     "statement": "s6",
+     "stance": "questions",
+     "words": "q(ue) no lo devia decir?"
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "el reo calló"
+    }
+   ],
+   "markers": [
+    {
+     "words": "devia de",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c1",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y4",
+     "says_en": "Marín reproaches him, more than he asks.",
+     "why_en": "«le reconvino», and what he asks takes for granted that it is a sin.",
+     "sure": 3
+    }
+   ],
+   "replies": [
+    {
+     "question": "y4",
+     "met": "silent",
+     "told_by": "text",
+     "words": "el reo calló",
+     "note_en": "Marín tells it. He draws nothing from the silence."
+    }
+   ]
+  },
+  {
+   "key": "mujer-de-alonso-garcia-1773",
+   "passages": [
+    "T-fd195902fadd"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "A notification from hut to hut. That she was asked her name is not written: it follows from «no quiso decir su nombre».",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "not named: the clerk who carries out the notification"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the wife of Alonso García",
+       "id": "P-490939ad9cf6"
+      }
+     ],
+     "words": "ser Mujer del expresado Alonso Garcia",
+     "obtained": "not_stated"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the wife of Alonso García",
+       "id": "P-490939ad9cf6"
+      }
+     ],
+     "words": "se hallaba ausente y que no bendria en termino de tres Dias, y que viniendo a dicha Braña se lo haria saber"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is willing to say",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the wife of Alonso García",
+     "object": "her name",
+     "subject_ids": [
+      "P-490939ad9cf6"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is the wife of",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the woman in the hut",
+     "object": "Alonso García",
+     "subject_ids": [
+      "P-490939ad9cf6"
+     ],
+     "object_ids": [
+      "P-69032523f7ff"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Alonso García",
+     "object": "away",
+     "subject_ids": [
+      "P-69032523f7ff"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "comes back within",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Alonso García",
+     "object": "three days",
+     "subject_ids": [
+      "P-69032523f7ff"
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "comes to the braña",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Alonso García",
+     "subject_ids": [
+      "P-69032523f7ff"
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "lets him know it",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the wife of Alonso García",
+     "subject_ids": [
+      "P-490939ad9cf6"
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s5",
+     "to": "s6",
+     "from_denied": false,
+     "to_denied": false
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no quiso decir su nombre"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "ser Mujer del expresado Alonso Garcia"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "se hallaba ausente"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no bendria en termino de tres Dias"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "conditional",
+     "words": "viniendo a dicha Braña"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "conditional",
+     "words": "se lo haria saber"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "viniendo a dicha Braña se lo haria saber"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "c1",
+     "what_en": "why she does not want to say her name",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "asked_en": "her name",
+     "asked": "the wife of Alonso García",
+     "asked_id": "P-490939ad9cf6",
+     "asker": "not named: the clerk who carries out the notification",
+     "met": "wont_say",
+     "told_by": "text",
+     "words": "no quiso decir su nombre",
+     "note_en": "She gives the name of her husband. The clerk goes on and draws nothing from it."
+    }
+   ]
+  },
+  {
+   "key": "andres-del-rio-1575",
+   "passages": [
+    "T-ab75dbf5e68f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "Only the questions put to him, and the first of what he adds. Who sold him to whom afterwards, and the lawsuit, are left out.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "whoever writes the writ for the Crown"
+      }
+     ]
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "not named: whoever takes the declaration for the corregidor of Valladolid"
+      },
+      {
+       "role": "addressee",
+       "who": "Andrés del Río",
+       "id": "P-a8ec4fef0cd1"
+      }
+     ],
+     "words": "si es morisco del rreyno de granada"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Andrés del Río",
+       "id": "P-a8ec4fef0cd1"
+      },
+      {
+       "role": "addressee",
+       "who": "not named: whoever takes the declaration for the corregidor of Valladolid"
+      }
+     ],
+     "words": "dixo que si preguntado",
+     "answers": "y1",
+     "obtained": "inquiry"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "not named: whoever takes the declaration for the corregidor of Valladolid"
+      },
+      {
+       "role": "addressee",
+       "who": "Andrés del Río",
+       "id": "P-a8ec4fef0cd1"
+      }
+     ],
+     "words": "si fue cautivo al tienpo del levantamiento e rrevelion del dicho rreyno"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Andrés del Río",
+       "id": "P-a8ec4fef0cd1"
+      },
+      {
+       "role": "addressee",
+       "who": "not named: whoever takes the declaration for the corregidor of Valladolid"
+      }
+     ],
+     "words": "que si e que le cautivo el capitan gasca[?] e que a siete años conplidos que le cautivo la conpania de soldados del dicho capitan",
+     "answers": "y3"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Andrés del Río",
+     "object": "morisco del rreyno de granada",
+     "subject_ids": [
+      "P-a8ec4fef0cd1"
+     ],
+     "object_group": "REL.MORISCO"
+    },
+    {
+     "key": "s2",
+     "relation": "was made a captive at the rising of the kingdom of Granada",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Andrés del Río",
+     "subject_ids": [
+      "P-a8ec4fef0cd1"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "made a captive of",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "captain Gasca [?]",
+     "object": "Andrés del Río",
+     "subject_ids": [
+      "P-a63e6f83f9d2"
+     ],
+     "object_ids": [
+      "P-a8ec4fef0cd1"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "made a captive of, seven full years ago",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the company of soldiers of that captain",
+     "object": "Andrés del Río",
+     "object_ids": [
+      "P-a8ec4fef0cd1"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "si es morisco del rreyno de granada"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "dixo que si"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "si fue cautivo al tienpo del levantamiento"
+    },
+    {
+     "key": "c4",
+     "saying": "y4",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "que si"
+    },
+    {
+     "key": "c5",
+     "saying": "y4",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "le cautivo el capitan gasca[?]"
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "a siete años conplidos que le cautivo la conpania de soldados del dicho capitan"
+    }
+   ],
+   "left_apart": [
+    {
+     "id": "AG-c984fdb100cb",
+     "why_en": "It is the plea of Galaz de Burgos, in a part of the passage that is not broken down here."
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "answer": "y2",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "y3",
+     "answer": "y4",
+     "met": "answered",
+     "told_by": "reader",
+     "note_en": "Not in the trial of the 20 replies: one reader."
+    }
+   ]
+  },
+  {
+   "key": "casta-de-48-personas-malaga-1741",
+   "passages": [
+    "T-51f2cbdd8f67"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "The question is a request for a report, and the one who does not answer is an official of the Inquisition itself.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "not named: whoever wrote the summary of the case"
+      }
+     ]
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "not named: the Inquisition"
+      },
+      {
+       "role": "addressee",
+       "who": "the commissioner in Málaga",
+       "id": "P-1e54b3542e67"
+      }
+     ],
+     "words": "Informe de la casta de 48 personas"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are of the casta of",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "48 people",
+     "object": "?",
+     "amount": "48"
+    },
+    {
+     "key": "s2",
+     "relation": "answers about the prisoner of this case",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the commissioner in Málaga",
+     "subject_ids": [
+      "P-1e54b3542e67"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "are of the casta of",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "all of the 48",
+     "object": "moros",
+     "amount": "all"
+    },
+    {
+     "key": "s4",
+     "relation": "takes for granted",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the commissioner in Málaga",
+     "subject_ids": [
+      "P-1e54b3542e67"
+     ],
+     "object_statement": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "Informe de la casta de 48 personas"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no respondia"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "al parecer dando p(o)r supuesto ser todos de casta de Moros"
+    }
+   ],
+   "markers": [
+    {
+     "words": "al parecer",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c3",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "c2",
+     "what_en": "whether the commissioner kept quiet on purpose or only left this person out",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "silent",
+     "told_by": "text",
+     "words": "no respondia",
+     "note_en": "The other reading is `not_told`: a report that leaves somebody out is not a person who stays quiet. The summary reads into the gap that all were of that casta."
+    }
+   ]
+  },
+  {
+   "key": "felipe-antic-edad-1616",
+   "passages": [
+    "T-12489e3108cf"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "The end of a declaration: the signature and the age. That he was asked his age is not written.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "not named: the clerk of the declaration"
+      }
+     ]
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Felipe Antic",
+       "id": "P-a94c370080ce"
+      },
+      {
+       "role": "addressee",
+       "who": "not named: whoever takes the declaration"
+      }
+     ],
+     "words": "no saver, sino en tagalo",
+     "obtained": "inquiry"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "signed the declaration",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Felipe Antic",
+     "subject_ids": [
+      "P-a94c370080ce"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "knows how to sign",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Felipe Antic",
+     "subject_ids": [
+      "P-a94c370080ce"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "knows how to sign in",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Felipe Antic",
+     "object": "tagalo",
+     "subject_ids": [
+      "P-a94c370080ce"
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s2",
+     "to": "s3",
+     "from_denied": true,
+     "to_denied": false
+    },
+    {
+     "key": "s4",
+     "relation": "signed in",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Felipe Antic",
+     "object": "tagalo",
+     "subject_ids": [
+      "P-a94c370080ce"
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "was able to say",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Felipe Antic",
+     "object": "his age",
+     "subject_ids": [
+      "P-a94c370080ce"
+     ],
+     "norm": "can"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no firmó"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no saver"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "sino en tagalo"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "no saver, sino en tagalo"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "así firmó en tagalo"
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "No supo dezir su edad"
+    }
+   ],
+   "replies": [
+    {
+     "asked_en": "his age",
+     "asked": "Felipe Antic",
+     "asked_id": "P-a94c370080ce",
+     "met": "cannot_say",
+     "told_by": "text",
+     "words": "No supo dezir su edad"
+    }
+   ]
+  },
+  {
+   "key": "comision-contra-gitanos-gormaz-berlanga-1651",
+   "passages": [
+    "T-6424829fbaed"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "Two answers to one commission on two days running, 15 and 16 March 1651, before two notaries. Titles, witnesses and signatures are left out.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Pedro López Rillado (?), in Gormaz"
+      },
+      {
+       "role": "writer",
+       "who": "Juan Zapata (?), in Berlanga"
+      }
+     ]
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Jerónimo de Cárdeno y Saucedo, alcalde mayor of Gormaz",
+       "id": "P-9c5d8891f1e1"
+      }
+     ],
+     "words": "la obe decia con el rrespeto debito besso y puso sobre su cabeça y quanto a su cumplimiento se use della sin e[x]ceder y si favor y ayuda se le ubiere menester esta Presto de darla"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Francisco del Campo, corregidor of Berlanga",
+       "id": "P-3fecff225efb"
+      },
+      {
+       "role": "addressee",
+       "who": "Gabriel López de Salas",
+       "id": "P-d1e7114b03c4"
+      }
+     ],
+     "words": "la obedecia como carta del Rey nuestro s.or y la beso y puso sobre su caueça y en quanto a su cumplimien to no a lugar por quanto por la certificacion de la prorrogacion de termino consta haverse Restringido la dicha Comiss.on a la villa de Caracena y su termino y Jurisdicion y no a mas"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "obeys",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the alcalde mayor of Gormaz",
+     "object": "the commission of the Council",
+     "subject_ids": [
+      "P-9c5d8891f1e1"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "kissed and put on his head",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the alcalde mayor of Gormaz",
+     "object": "the commission of the Council",
+     "subject_ids": [
+      "P-9c5d8891f1e1"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is used, without going beyond it",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the commission"
+    },
+    {
+     "key": "s4",
+     "relation": "is needed",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "favour and help"
+    },
+    {
+     "key": "s5",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the alcalde mayor of Gormaz",
+     "object": "favour and help",
+     "subject_ids": [
+      "P-9c5d8891f1e1"
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s4",
+     "to": "s5",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s6",
+     "relation": "obeys",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the corregidor of Berlanga",
+     "object": "the commission, as a letter of the King",
+     "subject_ids": [
+      "P-3fecff225efb"
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "kissed and put on his head",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the corregidor of Berlanga",
+     "object": "the commission, as a letter of the King",
+     "subject_ids": [
+      "P-3fecff225efb"
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "is carried out in Berlanga",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the commission",
+     "norm": "may"
+    },
+    {
+     "key": "s9",
+     "relation": "was restricted to",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the commission",
+     "object": "the town of Caracena and its district and jurisdiction"
+    },
+    {
+     "key": "s10",
+     "relation": "reaches beyond Caracena",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the commission"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s9",
+     "to": "s8",
+     "from_denied": false,
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "la obe decia con el rrespeto debito"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "besso y puso sobre su cabeça"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "quanto a su cumplimiento se use della sin e[x]ceder"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "conditional",
+     "words": "si favor y ayuda se le ubiere menester"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "conditional",
+     "words": "esta Presto de darla"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "si favor y ayuda se le ubiere menester esta Presto de darla"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "la obedecia como carta del Rey nuestro s.or"
+    },
+    {
+     "key": "c8",
+     "saying": "y0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "la beso y puso sobre su caueça"
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "en quanto a su cumplimien to no a lugar"
+    },
+    {
+     "key": "c10",
+     "saying": "y2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "haverse Restringido la dicha Comiss.on a la villa de Caracena y su termino y Jurisdicion"
+    },
+    {
+     "key": "c11",
+     "saying": "y2",
+     "statement": "s10",
+     "stance": "denies",
+     "words": "y no a mas"
+    },
+    {
+     "key": "c12",
+     "saying": "y2",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "por quanto por la certificacion"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "says_en": "The alcalde of Gormaz lets the commission be used and offers his help.",
+     "why_en": "«se use della» and «esta Presto de darla». Against: «sin e[x]ceder» also sets a limit.",
+     "sure": 3,
+     "rule_en": "the commission of the royal Council against gitanos, given to Gabriel López de Salas",
+     "response": "accepts",
+     "how": [
+      "carries_out"
+     ],
+     "words": "quanto a su cumplimiento se use della"
+    },
+    {
+     "key": "i2",
+     "about": "y2",
+     "says_en": "The corregidor of Berlanga honours the commission as a letter of the King and does not let it be applied there.",
+     "why_en": "He says that he obeys it, and «en quanto a su cumplimien to no a lugar». Against taking it for a manoeuvre: his reason is that the commission had been limited to Caracena, and he may simply be right.",
+     "sure": 3,
+     "rule_en": "the commission of the royal Council against gitanos, given to Gabriel López de Salas",
+     "response": "honours_not_applied",
+     "words": "en quanto a su cumplimien to no a lugar"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "c10",
+     "what_en": "whether the extension of the term limits the commission to Caracena, as he says",
+     "mark": "not_read"
+    }
+   ]
+  },
+  {
+   "key": "merced-del-cementerio-huete-1503",
+   "passages": [
+    "T-d080831c98b8"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "Only the quarrel over the grant is broken down: the answer of the judge, the plea of the comendador and what the Council orders. The grant itself, copied inside the letter, and the plea of Osorio are left out. The answers of the judge and of the comendador reach us through Osorio, who is against the comendador.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Fernando and Isabel, king and queen"
+      },
+      {
+       "role": "writer",
+       "who": "Juan Ramírez, clerk of the chamber"
+      },
+      {
+       "role": "addressee",
+       "who": "the corregidor or judge of Huete, and his alcalde"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Osorio",
+       "id": "P-fb4d8d5a98d0"
+      },
+      {
+       "role": "addressee",
+       "who": "the king and queen"
+      }
+     ],
+     "words": "él vos / requirio con la dicha çedula / para que la cunpliesedes e fiziesedes / guardar e conplir, e por vos / fue respondido que estavades / presto de la conplir; e diz que el / comendador del monesterio de nuestra / señora Santa Maria de la Merçed de la dicha çibdad se opuso / contra la dicha merçed diziendo que la dicha çedula era ganada / con relaçion no verdadera, callada la verdad, porque los / moros de la dicha çibdad, antes que se convertiesen a nuestra / santa fee catolica, diz que avian hecho donaçion / del dicho honsario e haçuelas al dicho monesterio, / e por virtud della el dicho monesterio tenia e poseya / el dicho honsario e haçuelas, e que aquellas estavan / junto con la dicha casa, e que los dichos moros lo tenian con / çiertas condiçiones tributarias al dicho monesteryo, / e que por esto la dicha çedula era de obedeçer e no[n] / conplir; a cuya cabsa diz que lo contenido en la dicha / çedula no a avido efebto"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the corregidor or judge of Huete, or his alcalde"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan Osorio",
+       "id": "P-fb4d8d5a98d0"
+      }
+     ],
+     "words": "estavades / presto de la conplir"
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the comendador of the monastery of la Merced of Huete",
+       "id": "P-28230139b518"
+      }
+     ],
+     "words": "la dicha çedula era ganada / con relaçion no verdadera, callada la verdad, porque los / moros de la dicha çibdad, antes que se convertiesen a nuestra / santa fee catolica, diz que avian hecho donaçion / del dicho honsario e haçuelas al dicho monesterio, / e por virtud della el dicho monesterio tenia e poseya / el dicho honsario e haçuelas, e que aquellas estavan / junto con la dicha casa, e que los dichos moros lo tenian con / çiertas condiçiones tributarias al dicho monesteryo, / e que por esto la dicha çedula era de obedeçer e no[n] / conplir"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is carried out",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the cedula of the queen"
+    },
+    {
+     "key": "s2",
+     "relation": "was won with an untrue account, hiding the truth",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the cedula of the queen"
+    },
+    {
+     "key": "s3",
+     "relation": "had given to the monastery",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the moros of Huete, before they became Christians",
+     "object": "the burial ground and the haçuelas",
+     "subject_group": "REL.MUSLIM"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s2",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s4",
+     "relation": "is obeyed",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the cedula of the queen",
+     "norm": "must"
+    },
+    {
+     "key": "s5",
+     "relation": "is carried out",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the cedula of the queen",
+     "norm": "must"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s5",
+     "from_denied": false,
+     "to_denied": true
+    },
+    {
+     "key": "s6",
+     "relation": "were common goods of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "the burial ground and the haçuelas",
+     "object": "the moros of Huete",
+     "object_group": "REL.MUSLIM"
+    },
+    {
+     "key": "l3",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s6",
+     "to": "s1",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s7",
+     "relation": "has had effect",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "what the cedula of the queen holds"
+    },
+    {
+     "key": "l4",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s5",
+     "to": "s7",
+     "from_denied": true,
+     "to_denied": true
+    },
+    {
+     "key": "s8",
+     "relation": "is ready to carry out",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the judge of Huete",
+     "object": "the cedula of the queen"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "estavades / presto de la conplir"
+    },
+    {
+     "key": "c2",
+     "saying": "y3",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "era ganada / con relaçion no verdadera, callada la verdad"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "antes que se convertiesen a nuestra / santa fee catolica, diz que avian hecho donaçion / del dicho honsario e haçuelas al dicho monesterio"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "porque los / moros de la dicha çibdad"
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "la dicha çedula era de obedeçer"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "e no[n] / conplir"
+    },
+    {
+     "key": "c7",
+     "saying": "y3",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "por esto la dicha çedula era de obedeçer e no[n] / conplir"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "lo contenido en la dicha / çedula no a avido efebto"
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "l4",
+     "stance": "affirms",
+     "words": "a cuya cabsa"
+    },
+    {
+     "key": "c10",
+     "saying": "y0",
+     "statement": "s6",
+     "stance": "conditional",
+     "words": "sy asy / es que los dichos honsario e haçuelas eran bienes comunes / de los dichos moros"
+    },
+    {
+     "key": "c11",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "la guardedes / e cunplades e fagades guardar e conplir"
+    },
+    {
+     "key": "c12",
+     "saying": "y0",
+     "statement": "l3",
+     "stance": "affirms",
+     "words": "sy asy / es que los dichos honsario e haçuelas eran bienes comunes / de los dichos moros"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y3",
+     "says_en": "The comendador grants that the cedula must be obeyed, and holds that it is not to be carried out.",
+     "why_en": "«era de obedeçer e no[n] / conplir» says both in so many words. Against: his reason attacks how the grant was won, so it could also be read as questioning its ground. And only his opponent tells it.",
+     "sure": 3,
+     "rule_en": "the cedula of the queen that gives Juan Osorio the burial ground of the moros of Huete, 28 June 1503",
+     "response": "honours_not_applied",
+     "words": "la dicha çedula era de obedeçer e no[n] / conplir"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y3",
+     "what_en": "the comendador's own words",
+     "mark": "not_read",
+     "note_en": "we have them only as his opponent tells them"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3526 @@
+{
+ "schema": 3,
+ "batch": "cigarreras-presidiarios-expositos-gaceta-1809-1845-56",
+ "study": "several",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "cigarreras-presidiarios-expositos-gaceta-1809-1845-56/report.md"
+ ],
+ "sources": {
+  "paz09": {
+   "shelfmark": "Gaceta de Madrid, 1809/061",
+   "type": "gazette",
+   "date": "1809-03-02",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1809/061/A00332-00332.pdf",
+   "method": "image"
+  },
+  "inq09": {
+   "shelfmark": "Gaceta de Madrid, 1809/067",
+   "type": "gazette",
+   "date": "1809-03-08",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1809/067/A00355-00355.pdf",
+   "method": "image"
+  },
+  "sor16": {
+   "shelfmark": "Gaceta de Madrid, 1816/012",
+   "type": "gazette",
+   "date": "1816-01-27",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1816/012/A00093-00094.pdf",
+   "method": "image"
+  },
+  "mis16": {
+   "shelfmark": "Gaceta de Madrid, 1816/113",
+   "type": "gazette",
+   "date": "1816-09-12",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1816/113/A00994-00995.pdf",
+   "method": "image"
+  },
+  "sor25": {
+   "shelfmark": "Gaceta de Madrid, 1825/069",
+   "type": "gazette",
+   "date": "1825-06-09",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1825/069/A00278-00278.pdf",
+   "method": "image"
+  },
+  "gra39": {
+   "shelfmark": "Gaceta de Madrid, 1839/1573",
+   "type": "gazette",
+   "date": "1839-03-07",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1839/1573/A00001-00001.pdf",
+   "method": "image"
+  },
+  "cor39": {
+   "shelfmark": "Gaceta de Madrid, 1839/1612",
+   "type": "gazette",
+   "date": "1839-04-15",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1839/1612/A00001-00001.pdf",
+   "method": "image"
+  },
+  "cig43": {
+   "shelfmark": "Gaceta de Madrid, 1843/3248",
+   "type": "gazette",
+   "date": "1843-08-13",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1843/3248/A00002-00002.pdf",
+   "method": "image"
+  },
+  "vag44": {
+   "shelfmark": "Gaceta de Madrid, 1844/3477",
+   "type": "gazette",
+   "date": "1844-03-22",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1844/3477/A00003-00003.pdf",
+   "method": "image"
+  },
+  "cue44": {
+   "shelfmark": "Gaceta de Madrid, 1844/3649",
+   "type": "gazette",
+   "date": "1844-09-10",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1844/3649/A00002-00002.pdf",
+   "method": "image"
+  },
+  "cig45": {
+   "shelfmark": "Gaceta de Madrid, 1845/3892",
+   "type": "gazette",
+   "date": "1845-05-11",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1845/3892/A00001-00001.pdf",
+   "method": "image"
+  },
+  "soc45": {
+   "shelfmark": "Gaceta de Madrid, 1845/3924",
+   "type": "gazette",
+   "date": "1845-06-12",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1845/3924/A00002-00002.pdf",
+   "method": "image"
+  },
+  "cue45": {
+   "shelfmark": "Gaceta de Madrid, 1845/3981",
+   "type": "gazette",
+   "date": "1845-08-08",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1845/3981/A00002-00002.pdf",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "nav": {
+   "name": "María Navarro",
+   "level": "main",
+   "summary_es": "Maestra de la fábrica de cigarros de Valencia. Murió en 1845, cuando todas huían de un fuego que no existía. Vivía en la plaza del Paraíso.",
+   "sex": "female"
+  },
+  "gim": {
+   "name": "Manuela Gimeno",
+   "level": "main",
+   "summary_es": "Trabajadora de la fábrica de cigarros de Valencia. Murió en 1845, cuando todas huían de un fuego que no existía. La lista dice que era del Cementerio nuevo.",
+   "sex": "female"
+  },
+  "agu": {
+   "name": "Josefa Aguilar",
+   "level": "main",
+   "summary_es": "Trabajadora de la fábrica de cigarros de Valencia. Murió en 1845, cuando todas huían de un fuego que no existía. Era de Alboraya.",
+   "sex": "female"
+  },
+  "tor": {
+   "name": "Mariana Torres",
+   "level": "main",
+   "summary_es": "Trabajadora de la fábrica de cigarros de Valencia. Murió en 1845, cuando todas huían de un fuego que no existía. La lista dice que era de Monte-Olivete.",
+   "sex": "female"
+  },
+  "hem": {
+   "name": "Mariana Hernández",
+   "level": "main",
+   "summary_es": "Trabajadora de la fábrica de cigarros de Valencia. Murió en 1845, cuando todas huían de un fuego que no existía. Era del Cabañal. Su hermana Francisca murió con ella.",
+   "sex": "female"
+  },
+  "hef": {
+   "name": "Francisca Hernández",
+   "level": "main",
+   "summary_es": "Trabajadora de la fábrica de cigarros de Valencia. Murió en 1845, cuando todas huían de un fuego que no existía. Era del Cabañal. Su hermana Mariana murió con ella.",
+   "sex": "female"
+  },
+  "seb": {
+   "name": "Josefa Seba",
+   "level": "main",
+   "summary_es": "Trabajadora de la fábrica de cigarros de Valencia. Murió en 1845, cuando todas huían de un fuego que no existía. Vivía en la calle del Monte Sacro. Dejó una hija de dos años.",
+   "sex": "female"
+  },
+  "cri": {
+   "name": "Gertrudis Cristóbal",
+   "level": "main",
+   "summary_es": "Trabajadora de la fábrica de cigarros de Valencia. Murió en 1845, cuando todas huían de un fuego que no existía. Era de Cuarte.",
+   "sex": "female"
+  },
+  "gen": {
+   "name": "Josefa Genovés",
+   "level": "main",
+   "summary_es": "Trabajadora de la fábrica de cigarros de Valencia. Murió en 1845, cuando todas huían de un fuego que no existía. La lista dice que era de San Juan de la Ribera.",
+   "sex": "female"
+  },
+  "per": {
+   "name": "Francisca Peralta",
+   "level": "main",
+   "summary_es": "Trabajadora de la fábrica de cigarros de Valencia. Murió en 1845, cuando todas huían de un fuego que no existía. Era de Alboraya.",
+   "sex": "female"
+  },
+  "roy": {
+   "name": "María Royo",
+   "level": "main",
+   "summary_es": "Trabajadora de la fábrica de cigarros de Valencia. Murió en 1845, cuando todas huían de un fuego que no existía. La lista dice que era del molino de Vera.",
+   "sex": "female"
+  },
+  "sie": {
+   "name": "Teresa Sierra",
+   "level": "main",
+   "summary_es": "Trabajadora de la fábrica de cigarros de Valencia. Murió en 1845, cuando todas huían de un fuego que no existía. Era de Burjasot.",
+   "sex": "female"
+  },
+  "bal": {
+   "name": "Ángela Ballester",
+   "level": "main",
+   "summary_es": "Trabajadora de la fábrica de cigarros de Valencia. Murió en 1845, cuando todas huían de un fuego que no existía. Era del camino del Cabañal.",
+   "sex": "female"
+  },
+  "ann": {
+   "name": "Ángela Navarro",
+   "level": "main",
+   "summary_es": "Trabajadora de la fábrica de cigarros de Valencia. Murió en 1845, cuando todas huían de un fuego que no existía. Era del camino del Grao.",
+   "sex": "female"
+  },
+  "ver": {
+   "name": "Josefa Vergara",
+   "level": "main",
+   "summary_es": "Trabajadora de la fábrica de cigarros de Valencia. Murió en 1845, cuando todas huían de un fuego que no existía. Era de Cuarte.",
+   "sex": "female"
+  },
+  "yg": {
+   "name": "Salvadora Gimeno",
+   "level": "main",
+   "summary_es": "Trabajadora de la fábrica de cigarros de Valencia. Resultó herida en la escalera en 1845.",
+   "sex": "female"
+  },
+  "yy": {
+   "name": "María Yemes",
+   "level": "main",
+   "summary_es": "Trabajadora de la fábrica de cigarros de Valencia. Resultó herida en la escalera en 1845.",
+   "sex": "female"
+  },
+  "yb": {
+   "name": "Vicenta Burgos",
+   "level": "main",
+   "summary_es": "Trabajadora de la fábrica de cigarros de Valencia. Resultó herida en la escalera en 1845.",
+   "sex": "female"
+  },
+  "yv": {
+   "name": "Vicenta Marco",
+   "level": "main",
+   "summary_es": "Trabajadora de la fábrica de cigarros de Valencia. Resultó herida en la escalera en 1845. Su hermana también.",
+   "sex": "female"
+  },
+  "yt": {
+   "name": "Teresa Marco",
+   "level": "main",
+   "summary_es": "Trabajadora de la fábrica de cigarros de Valencia. Resultó herida en la escalera en 1845. Su hermana también.",
+   "sex": "female"
+  },
+  "ye": {
+   "name": "María Estebe",
+   "level": "main",
+   "summary_es": "Trabajadora de la fábrica de cigarros de Valencia. Resultó herida en la escalera en 1845.",
+   "sex": "female"
+  },
+  "ym": {
+   "name": "Teresa Martí",
+   "level": "main",
+   "summary_es": "Trabajadora de la fábrica de cigarros de Valencia. Resultó herida en la escalera en 1845.",
+   "sex": "female"
+  },
+  "yo": {
+   "name": "Vicenta Orien",
+   "level": "main",
+   "summary_es": "Trabajadora de la fábrica de cigarros de Valencia. Resultó herida en la escalera en 1845.",
+   "sex": "female"
+  },
+  "lop": {
+   "name": "José López",
+   "level": "connected",
+   "summary_es": "Médico. Pasaba junto a la fábrica de cigarros de Valencia en 1845 y fue el primero en atender a las mujeres.",
+   "sex": "male"
+  },
+  "fit": {
+   "name": "Pascuala Fita",
+   "level": "main",
+   "summary_es": "Viuda de más de 60 años. Vivía de lo que ganaba su hija, que murió en la fábrica de cigarros de Valencia en 1845.",
+   "sex": "female"
+  },
+  "ter": {
+   "name": "Rosa Teruel",
+   "level": "main",
+   "summary_es": "Viuda. En 1845 perdió a una hija en la fábrica de cigarros de Valencia y la otra seguía en el hospital.",
+   "sex": "female"
+  },
+  "nin": {
+   "descriptor": "Hija de Josefa Seba",
+   "sex": "female",
+   "level": "main",
+   "summary_es": "Tenía dos años cuando murió su madre en la fábrica de cigarros de Valencia, en 1845. Tenía padre y abuelos."
+  },
+  "psb": {
+   "descriptor": "Padre de la hija de Josefa Seba",
+   "sex": "male",
+   "level": "main",
+   "summary_es": "Militar. En 1845 quedó con una hija de dos años al morir Josefa Seba."
+  },
+  "mon": {
+   "name": "Marqués de Montartal",
+   "level": "connected",
+   "summary_es": "Presidió en 1845 la comisión que ayudó a las familias de las cigarreras muertas en Valencia.",
+   "sex": "male"
+  },
+  "bel": {
+   "name": "Vicente Bernal",
+   "level": "connected",
+   "summary_es": "Juez de Valencia. En 1845 investigaba las muertes en la fábrica de cigarros.",
+   "sex": "male"
+  },
+  "dub": {
+   "name": "Bernardino Dubós",
+   "level": "connected",
+   "summary_es": "Profesor del hospital de Valencia. Atendió a las cigarreras heridas en 1845.",
+   "sex": "male"
+  },
+  "iba": {
+   "name": "Vicente Ibáñez",
+   "level": "main",
+   "summary_es": "Lo llamaban «el zapaterillo». En 1843 golpeó a dos trabajadoras de la fábrica de cigarros de Valencia y lo detuvieron.",
+   "sex": "male",
+   "aliases": [
+    "el zapaterillo"
+   ]
+  },
+  "son": {
+   "name": "Marquesa de la Sonora",
+   "level": "connected",
+   "summary_es": "En 1809 presidía la junta de señoras que cuidaba a los niños abandonados de Madrid.",
+   "sex": "female"
+  },
+  "vil": {
+   "name": "Vicente Villanova",
+   "level": "connected",
+   "summary_es": "Rector del colegio de sordos de Madrid en 1825.",
+   "sex": "male"
+  },
+  "ser": {
+   "name": "Francisco Serradilla",
+   "level": "main",
+   "summary_es": "Alumno sordo del colegio de Madrid. En 1825 firmó con otros tres una carta de gracias al rey.",
+   "sex": "male"
+  },
+  "ros": {
+   "name": "Pedro Celestino Ros",
+   "level": "main",
+   "summary_es": "Alumno sordo del colegio de Madrid. En 1825 firmó con otros tres una carta de gracias al rey.",
+   "sex": "male"
+  }
+ },
+ "collectives": {
+  "op": {
+   "description_es": "Trabajadoras de la fábrica de cigarros de Valencia, 1843-1845",
+   "type": "work_crew",
+   "place": "Valencia",
+   "source": "cig45",
+   "page": "p. 1"
+  },
+  "p39": {
+   "description_es": "Presos enviados a construir las carreteras de Granada a Motril y a Málaga, 1839",
+   "type": "people_named_together",
+   "place": "Granada",
+   "source": "gra39",
+   "page": "p. 1"
+  },
+  "q39": {
+   "description_es": "Presos que debían construir la carretera de Córdoba a Antequera, 1839",
+   "type": "people_named_together",
+   "place": "Córdoba",
+   "source": "cor39",
+   "page": "p. 1"
+  },
+  "q44": {
+   "description_es": "Presos llevados en cuerda de Barcelona al canal de Castilla, 1844-1845",
+   "type": "people_named_together",
+   "place": "Barcelona",
+   "source": "cue44",
+   "page": "p. 2"
+  },
+  "va": {
+   "description_es": "Personas llamadas vagas y malentretenidas en A Coruña, Lugo y Ourense, 1844",
+   "type": "people_named_together",
+   "place": "La Coruña",
+   "source": "vag44",
+   "page": "p. 3"
+  },
+  "pz": {
+   "description_es": "Niños abandonados y niñas del colegio de la Paz de Madrid, 1809",
+   "type": "people_named_together",
+   "place": "Madrid",
+   "source": "paz09",
+   "page": "p. 332"
+  },
+  "mi": {
+   "description_es": "Niños abandonados y pobres de las casas de misericordia de España, 1816",
+   "type": "people_named_together",
+   "place": "España",
+   "source": "mis16",
+   "page": "pp. 994-995"
+  },
+  "so": {
+   "description_es": "Alumnos del colegio de sordos de Madrid, 1816-1825",
+   "type": "people_named_together",
+   "place": "Madrid",
+   "source": "sor16",
+   "page": "pp. 93-94"
+  }
+ },
+ "events": {
+  "c45": {
+   "title_es": "Quince trabajadoras mueren en la escalera de la fábrica de cigarros de Valencia",
+   "type": "CATASTROPHE",
+   "date": "1845-05-03",
+   "place": "Valencia",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Alguien gritó que había fuego. Ardía una confitería de la calle del Mar, no la fábrica. Unas 2.000 mujeres corrieron a la única escalera que se usaba y las primeras cayeron en el rellano. La otra escalera estaba cerrada y no se usaba, porque en parte del entresuelo vivían soldados.",
+   "source": "cig45",
+   "page": "p. 1",
+   "speaker": "administration",
+   "groups": [],
+   "impacts": [
+    {
+     "group_code": "COM.OTHER",
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "disaster",
+     "basis": "text",
+     "scope_ordered": "locality",
+     "target": "Trabajadoras de la fábrica de cigarros de Valencia"
+    }
+   ]
+  },
+  "s45": {
+   "title_es": "Reparten limosnas a las familias de las cigarreras muertas en Valencia",
+   "type": "RELIEF",
+   "date": "1845-05-28",
+   "place": "Valencia",
+   "place_role": "happened",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "El dinero venía de una colecta. Dos viudas recibían 800 reales cada una, porque una vivía sola y la otra había perdido a una hija y tenía a la segunda en el hospital. La parte de la hija de Josefa Seba, de dos años, iba a una caja de ahorros. Un juez investigaba lo ocurrido.",
+   "source": "soc45",
+   "page": "p. 2",
+   "speaker": "administration",
+   "groups": [
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "POV.POOR",
+     "domain": "property",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ]
+  },
+  "a43": {
+   "title_es": "Las cigarreras de Valencia se rebelan contra cinco maestras nuevas",
+   "type": "OWN_ACTION",
+   "date": "1843-08-07",
+   "place": "Valencia",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "La junta de gobierno había puesto a las maestras. Las trabajadoras decían que unas llevaban mala vida y que otras no pisaban la fábrica desde hacía más de nueve años. Primero les silbaban al salir. Pararon cuando las maestras se fueron de los talleres.",
+   "source": "cig43",
+   "page": "p. 2",
+   "speaker": "administration",
+   "groups": [],
+   "impacts": [
+    {
+     "group_code": "COM.OTHER",
+     "domain": "occupation",
+     "direction": "mixed",
+     "mechanism": "refuse",
+     "basis": "text",
+     "scope_ordered": "locality",
+     "target": "Trabajadoras de la fábrica de cigarros de Valencia"
+    }
+   ]
+  },
+  "v43": {
+   "title_es": "Un hombre insulta y golpea a trabajadoras de la fábrica de cigarros de Valencia",
+   "type": "VIOLENCE",
+   "date": "1843-08-07",
+   "place": "Valencia",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Tenía que ver con una de las maestras nuevas. Maltrató a dos mujeres y sacó un estoque contra las demás. La guardia lo detuvo.",
+   "source": "cig43",
+   "page": "p. 2",
+   "speaker": "administration",
+   "groups": [],
+   "impacts": [
+    {
+     "group_code": "COM.OTHER",
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "attack",
+     "basis": "text",
+     "scope_ordered": "locality",
+     "target": "Trabajadoras de la fábrica de cigarros de Valencia"
+    }
+   ]
+  },
+  "g39": {
+   "title_es": "Mandan a 3.000 presos a construir las carreteras de Granada a Motril y a Málaga",
+   "type": "MEASURE",
+   "date": "1839-02-27",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Serían 1.500 presos en cada carretera, con 500 soldados para vigilarlos. El ejército contestó que no tenía hombres, y pidieron que los vigilara la Milicia Nacional.",
+   "source": "gra39",
+   "page": "p. 1",
+   "speaker": "administration",
+   "groups": [
+    "LEG.PRISONER"
+   ],
+   "impacts": [
+    {
+     "group_code": "LEG.PRISONER",
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "force_labour",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Granada"
+    },
+    {
+     "place": "Motril"
+    },
+    {
+     "place": "Málaga"
+    }
+   ]
+  },
+  "o39": {
+   "title_es": "Mandan de 500 a 600 presos a construir la carretera de Córdoba a Málaga",
+   "type": "MEASURE",
+   "date": "1839-04-12",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Antes habían prometido hasta 2.000. El Gobierno no quiso dar presos a un contratista, porque otras veces los habían tratado mal. Los vigilarían soldados, vecinos armados o la Milicia Nacional.",
+   "source": "cor39",
+   "page": "p. 1",
+   "speaker": "administration",
+   "groups": [
+    "LEG.PRISONER"
+   ],
+   "impacts": [
+    {
+     "group_code": "LEG.PRISONER",
+     "domain": "occupation",
+     "direction": "worsens",
+     "mechanism": "force_labour",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Córdoba"
+    },
+    {
+     "place": "Antequera"
+    },
+    {
+     "place": "Málaga"
+    }
+   ]
+  },
+  "u44": {
+   "title_es": "Salen de Barcelona 160 presos en cuerda hacia el canal de Castilla",
+   "type": "MEASURE",
+   "date": "1844-09-04",
+   "place": "Barcelona",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "La noticia es de una sola frase. No dice sus nombres, sus condenas ni qué iban a hacer allí.",
+   "source": "cue44",
+   "page": "p. 2",
+   "speaker": "administration",
+   "groups": [
+    "LEG.PRISONER"
+   ],
+   "impacts": [
+    {
+     "group_code": "LEG.PRISONER",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ]
+  },
+  "u45": {
+   "title_es": "Otra cuerda de presos sale de Barcelona hacia el canal de Castilla y el presidio de Madrid",
+   "type": "MEASURE",
+   "date": "1845-08-02",
+   "place": "Barcelona",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Los que sabían tejer iban al presidio modelo de Madrid. El periódico dice que los presos de Barcelona temían el canal más que nada, por la mala comida y la dureza del trato. Admite que puede haber exageración.",
+   "source": "cue45",
+   "page": "p. 2",
+   "speaker": "administration",
+   "groups": [
+    "LEG.PRISONER"
+   ],
+   "impacts": [
+    {
+     "group_code": "LEG.PRISONER",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ]
+  },
+  "w44": {
+   "title_es": "El general de Galicia manda detener a los vagos de A Coruña, Lugo y Ourense",
+   "type": "MEASURE",
+   "date": "..1844-03-16",
+   "place": "La Coruña",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Un periódico lo aplaude y escribe que así se librarían de miles de «patriotas». Dice que el jefe político de Pontevedra también se ocupaba de ello.",
+   "source": "vag44",
+   "page": "p. 3",
+   "speaker": "administration",
+   "groups": [],
+   "impacts": [
+    {
+     "group_code": "MOV.VAGRANT",
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "La Coruña"
+    },
+    {
+     "place": "Lugo"
+    },
+    {
+     "place": "Orense"
+    }
+   ],
+   "date_kind": "within"
+  },
+  "r09": {
+   "title_es": "José Bonaparte manda tela para vestir a las niñas del colegio de la Paz de Madrid",
+   "type": "RELIEF",
+   "date": "1809-03-01",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "La sarga saldría de los almacenes reales de Guadalajara. También era para las maestras y las amas. Una junta de señoras cuidaba la casa.",
+   "source": "paz09",
+   "page": "p. 332",
+   "speaker": "administration",
+   "groups": [
+    "LEG.FOUNDLING"
+   ],
+   "places_affected": [
+    {
+     "place": "Madrid"
+    }
+   ],
+   "impacts": [
+    {
+     "group_code": "LEG.FOUNDLING",
+     "domain": "property",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ]
+  },
+  "i09": {
+   "title_es": "Una renta que cobraba la Inquisición pasa a los niños abandonados de Madrid",
+   "type": "MEASURE",
+   "date": "1809-03-03",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Era la renta de un canónigo de la catedral de Toledo. José Bonaparte ya había cerrado la Inquisición, y la casa de expósitos casi no tenía dinero.",
+   "source": "inq09",
+   "page": "p. 355",
+   "speaker": "administration",
+   "groups": [
+    "LEG.FOUNDLING"
+   ],
+   "impacts": [
+    {
+     "group_code": "LEG.FOUNDLING",
+     "domain": "property",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Madrid"
+    },
+    {
+     "place": "Toledo"
+    }
+   ]
+  },
+  "m16": {
+   "title_es": "El rey encarga a los obispos vigilar las casas de expósitos y de misericordia",
+   "type": "RULE",
+   "date": "1816-09",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "La orden dice que la guerra había arruinado casi todas esas casas. Los obispos tenían que ponerse de acuerdo con los directores antes de cambiar nada.",
+   "source": "mis16",
+   "page": "pp. 994-995",
+   "speaker": "administration",
+   "groups": [
+    "LEG.FOUNDLING",
+    "POV.POOR"
+   ],
+   "impacts": [
+    {
+     "group_code": "LEG.FOUNDLING",
+     "domain": "property",
+     "direction": "undetermined",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    },
+    {
+     "group_code": "POV.POOR",
+     "domain": "property",
+     "direction": "undetermined",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "kingdom"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "España"
+    }
+   ]
+  },
+  "v16": {
+   "title_es": "El rey visita por sorpresa el colegio de sordos de Madrid",
+   "type": "EVERYDAY",
+   "date": "1816-01-13",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Los más pequeños probaban a hacer sonidos. Los mayores hablaban, hacían cuentas en voz alta y analizaban frases. Todos eran chicos: el rey dijo que faltaba enseñar también a las niñas.",
+   "source": "sor16",
+   "page": "pp. 93-94",
+   "speaker": "administration",
+   "groups": [
+    "HEA.DISABILITY"
+   ],
+   "impacts": [
+    {
+     "group_code": "HEA.DISABILITY",
+     "domain": "honour",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ]
+  },
+  "l25": {
+   "title_es": "Cuatro alumnos sordos escriben al rey para darle las gracias",
+   "type": "OWN_ACTION",
+   "date": "1825-06-02",
+   "place": "Madrid",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "description_es": "En enero el rey había dado al colegio 15.000 reales más al año, y después otros 5.000 por su santo. La carta dice que antes de tener colegio los sordos «solo en su figura pertenecian al linage humano». La firma también el rector, que quizá la escribió.",
+   "source": "sor25",
+   "page": "p. 278",
+   "speaker": "administration",
+   "groups": [
+    "HEA.DISABILITY"
+   ],
+   "impacts": [
+    {
+     "group_code": "HEA.DISABILITY",
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "assist",
+     "basis": "text",
+     "scope_ordered": "locality"
+    }
+   ]
+  },
+  "b25": {
+   "title_es": "El rey elige a Bernardo Aguiló para un beneficio de la catedral de Mallorca",
+   "type": "GRACE",
+   "date": "..1825-06-08",
+   "place": "Madrid",
+   "place_role": "decided",
+   "reality": "ordered",
+   "level": "main",
+   "description_es": "Era uno de los cuatro puestos libres. La noticia no lo separa de los otros tres ni dice que fuera de familia chueta. Según otro libro, se lo quitaron ese mismo mes.",
+   "source": "sor25",
+   "page": "p. 278",
+   "speaker": "administration",
+   "groups": [
+    "COM.XUETA"
+   ],
+   "impacts": [
+    {
+     "group_code": "COM.XUETA",
+     "domain": "institutional_access",
+     "direction": "eases",
+     "mechanism": "admit",
+     "basis": "text",
+     "scope_ordered": "person"
+    }
+   ],
+   "places_affected": [
+    {
+     "place": "Mallorca"
+    }
+   ],
+   "date_kind": "within"
+  }
+ },
+ "claims": [
+  {
+   "subject": "op",
+   "predicate": "takes_part_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "se lanzaron á la única escalera practicable que sirve de salida á los talleres",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "c45",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "op",
+   "predicate": "size",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "no permite bajen por ella 2,000 mugeres en un solo instante",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "present",
+     "amount": "2000 person",
+     "origin": "stated",
+     "words": "2,000 mugeres"
+    }
+   ],
+   "note": "El periódico habla de 2.000 mujeres en la escalera",
+   "modality": "recorded"
+  },
+  {
+   "subject": "op",
+   "predicate": "other",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "las que aseguraban ardian los pisos, suponiendo alguna que los pies le abrasaban",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Creyeron que los suelos ardían",
+   "modality": "recorded"
+  },
+  {
+   "subject": "op",
+   "predicate": "other",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "descerrajando la puerta de la otra escalera sin uso, porque en parte del cuarto entresuelo se hallaba acuartelada una compañía de la guarnicion de infantería",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "La segunda escalera estaba cerrada, porque servía para el alojamiento de los soldados",
+   "modality": "recorded"
+  },
+  {
+   "subject": "nav",
+   "predicate": "takes_part_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Doña María Navarro, maestra de Valencia, plaza del Paraiso",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "c45",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "nav",
+   "predicate": "death",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Doña María Navarro, maestra de Valencia, plaza del Paraiso",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Murió en la fábrica de cigarros de Valencia",
+   "modality": "recorded",
+   "note": "Está en la lista «Operarias muertas»"
+  },
+  {
+   "subject": "nav",
+   "predicate": "occupation",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Doña María Navarro, maestra de Valencia, plaza del Paraiso",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Maestra de la fábrica de cigarros",
+   "term_unconfirmed": "Maestra de la fábrica de cigarros",
+   "modality": "recorded",
+   "note": "La lista las llama «Operarias»"
+  },
+  {
+   "subject": "nav",
+   "predicate": "member_of",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Doña María Navarro, maestra de Valencia, plaza del Paraiso",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "op",
+   "modality": "recorded"
+  },
+  {
+   "subject": "nav",
+   "predicate": "resides_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Doña María Navarro, maestra de Valencia, plaza del Paraiso",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Valencia",
+   "note": "La lista solo dice «de». Se entiende que vivía allí",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gim",
+   "predicate": "takes_part_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Manuela Gimeno, del Cementerio nuevo",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "c45",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "gim",
+   "predicate": "death",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Manuela Gimeno, del Cementerio nuevo",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Murió en la fábrica de cigarros de Valencia",
+   "modality": "recorded",
+   "note": "Está en la lista «Operarias muertas»"
+  },
+  {
+   "subject": "gim",
+   "predicate": "occupation",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Manuela Gimeno, del Cementerio nuevo",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Cigarrera",
+   "term_unconfirmed": "Cigarrera",
+   "modality": "recorded",
+   "note": "La lista las llama «Operarias»"
+  },
+  {
+   "subject": "gim",
+   "predicate": "member_of",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Manuela Gimeno, del Cementerio nuevo",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "op",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gim",
+   "predicate": "other",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Manuela Gimeno, del Cementerio nuevo",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "La lista da su barrio o lugar: Cementerio nuevo",
+   "modality": "recorded"
+  },
+  {
+   "subject": "agu",
+   "predicate": "takes_part_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Josefa Aguilar, de Alboraya",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "c45",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "agu",
+   "predicate": "death",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Josefa Aguilar, de Alboraya",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Murió en la fábrica de cigarros de Valencia",
+   "modality": "recorded",
+   "note": "Está en la lista «Operarias muertas»"
+  },
+  {
+   "subject": "agu",
+   "predicate": "occupation",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Josefa Aguilar, de Alboraya",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Cigarrera",
+   "term_unconfirmed": "Cigarrera",
+   "modality": "recorded",
+   "note": "La lista las llama «Operarias»"
+  },
+  {
+   "subject": "agu",
+   "predicate": "member_of",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Josefa Aguilar, de Alboraya",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "op",
+   "modality": "recorded"
+  },
+  {
+   "subject": "agu",
+   "predicate": "resides_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Josefa Aguilar, de Alboraya",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Alboraya",
+   "note": "La lista solo dice «de». Se entiende que vivía allí",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tor",
+   "predicate": "takes_part_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Mariana Torres, de Monte-Olivete",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "c45",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "tor",
+   "predicate": "death",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Mariana Torres, de Monte-Olivete",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Murió en la fábrica de cigarros de Valencia",
+   "modality": "recorded",
+   "note": "Está en la lista «Operarias muertas»"
+  },
+  {
+   "subject": "tor",
+   "predicate": "occupation",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Mariana Torres, de Monte-Olivete",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Cigarrera",
+   "term_unconfirmed": "Cigarrera",
+   "modality": "recorded",
+   "note": "La lista las llama «Operarias»"
+  },
+  {
+   "subject": "tor",
+   "predicate": "member_of",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Mariana Torres, de Monte-Olivete",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "op",
+   "modality": "recorded"
+  },
+  {
+   "subject": "tor",
+   "predicate": "other",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Mariana Torres, de Monte-Olivete",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "La lista da su barrio o lugar: Monte-Olivete",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hem",
+   "predicate": "takes_part_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Mariana y Francisca Hernandez, hermanas, del Cabañal",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "c45",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "hem",
+   "predicate": "death",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Mariana y Francisca Hernandez, hermanas, del Cabañal",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Murió en la fábrica de cigarros de Valencia",
+   "modality": "recorded",
+   "note": "Está en la lista «Operarias muertas»"
+  },
+  {
+   "subject": "hem",
+   "predicate": "occupation",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Mariana y Francisca Hernandez, hermanas, del Cabañal",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Cigarrera",
+   "term_unconfirmed": "Cigarrera",
+   "modality": "recorded",
+   "note": "La lista las llama «Operarias»"
+  },
+  {
+   "subject": "hem",
+   "predicate": "member_of",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Mariana y Francisca Hernandez, hermanas, del Cabañal",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "op",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hem",
+   "predicate": "other",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Mariana y Francisca Hernandez, hermanas, del Cabañal",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "La lista da su barrio o lugar: Cabañal",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hef",
+   "predicate": "takes_part_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Mariana y Francisca Hernandez, hermanas, del Cabañal",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "c45",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "hef",
+   "predicate": "death",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Mariana y Francisca Hernandez, hermanas, del Cabañal",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Murió en la fábrica de cigarros de Valencia",
+   "modality": "recorded",
+   "note": "Está en la lista «Operarias muertas»"
+  },
+  {
+   "subject": "hef",
+   "predicate": "occupation",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Mariana y Francisca Hernandez, hermanas, del Cabañal",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Cigarrera",
+   "term_unconfirmed": "Cigarrera",
+   "modality": "recorded",
+   "note": "La lista las llama «Operarias»"
+  },
+  {
+   "subject": "hef",
+   "predicate": "member_of",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Mariana y Francisca Hernandez, hermanas, del Cabañal",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "op",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hef",
+   "predicate": "other",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Mariana y Francisca Hernandez, hermanas, del Cabañal",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "La lista da su barrio o lugar: Cabañal",
+   "modality": "recorded"
+  },
+  {
+   "subject": "seb",
+   "predicate": "takes_part_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Josefa Seba, de Valencia, calle del Monte Sacro",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "c45",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "seb",
+   "predicate": "death",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Josefa Seba, de Valencia, calle del Monte Sacro",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Murió en la fábrica de cigarros de Valencia",
+   "modality": "recorded",
+   "note": "Está en la lista «Operarias muertas»"
+  },
+  {
+   "subject": "seb",
+   "predicate": "occupation",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Josefa Seba, de Valencia, calle del Monte Sacro",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Cigarrera",
+   "term_unconfirmed": "Cigarrera",
+   "modality": "recorded",
+   "note": "La lista las llama «Operarias»"
+  },
+  {
+   "subject": "seb",
+   "predicate": "member_of",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Josefa Seba, de Valencia, calle del Monte Sacro",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "op",
+   "modality": "recorded"
+  },
+  {
+   "subject": "seb",
+   "predicate": "resides_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Josefa Seba, de Valencia, calle del Monte Sacro",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Valencia",
+   "note": "La lista solo dice «de». Se entiende que vivía allí",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cri",
+   "predicate": "takes_part_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Gertrudis Cristobal, de Cuarte",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "c45",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "cri",
+   "predicate": "death",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Gertrudis Cristobal, de Cuarte",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Murió en la fábrica de cigarros de Valencia",
+   "modality": "recorded",
+   "note": "Está en la lista «Operarias muertas»"
+  },
+  {
+   "subject": "cri",
+   "predicate": "occupation",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Gertrudis Cristobal, de Cuarte",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Cigarrera",
+   "term_unconfirmed": "Cigarrera",
+   "modality": "recorded",
+   "note": "La lista las llama «Operarias»"
+  },
+  {
+   "subject": "cri",
+   "predicate": "member_of",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Gertrudis Cristobal, de Cuarte",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "op",
+   "modality": "recorded"
+  },
+  {
+   "subject": "cri",
+   "predicate": "other",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Gertrudis Cristobal, de Cuarte",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "La lista da su barrio o lugar: Cuarte",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gen",
+   "predicate": "takes_part_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Josefa Genovés, de San Juan de la Ribera",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "c45",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "gen",
+   "predicate": "death",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Josefa Genovés, de San Juan de la Ribera",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Murió en la fábrica de cigarros de Valencia",
+   "modality": "recorded",
+   "note": "Está en la lista «Operarias muertas»"
+  },
+  {
+   "subject": "gen",
+   "predicate": "occupation",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Josefa Genovés, de San Juan de la Ribera",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Cigarrera",
+   "term_unconfirmed": "Cigarrera",
+   "modality": "recorded",
+   "note": "La lista las llama «Operarias»"
+  },
+  {
+   "subject": "gen",
+   "predicate": "member_of",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Josefa Genovés, de San Juan de la Ribera",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "op",
+   "modality": "recorded"
+  },
+  {
+   "subject": "gen",
+   "predicate": "other",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Josefa Genovés, de San Juan de la Ribera",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "La lista da su barrio o lugar: San Juan de la Ribera",
+   "modality": "recorded"
+  },
+  {
+   "subject": "per",
+   "predicate": "takes_part_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Francisca Peralta, de Alboraya",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "c45",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "per",
+   "predicate": "death",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Francisca Peralta, de Alboraya",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Murió en la fábrica de cigarros de Valencia",
+   "modality": "recorded",
+   "note": "Está en la lista «Operarias muertas»"
+  },
+  {
+   "subject": "per",
+   "predicate": "occupation",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Francisca Peralta, de Alboraya",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Cigarrera",
+   "term_unconfirmed": "Cigarrera",
+   "modality": "recorded",
+   "note": "La lista las llama «Operarias»"
+  },
+  {
+   "subject": "per",
+   "predicate": "member_of",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Francisca Peralta, de Alboraya",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "op",
+   "modality": "recorded"
+  },
+  {
+   "subject": "per",
+   "predicate": "resides_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Francisca Peralta, de Alboraya",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Alboraya",
+   "note": "La lista solo dice «de». Se entiende que vivía allí",
+   "modality": "recorded"
+  },
+  {
+   "subject": "roy",
+   "predicate": "takes_part_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "María Royo, del molino de Vera",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "c45",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "roy",
+   "predicate": "death",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "María Royo, del molino de Vera",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Murió en la fábrica de cigarros de Valencia",
+   "modality": "recorded",
+   "note": "Está en la lista «Operarias muertas»"
+  },
+  {
+   "subject": "roy",
+   "predicate": "occupation",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "María Royo, del molino de Vera",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Cigarrera",
+   "term_unconfirmed": "Cigarrera",
+   "modality": "recorded",
+   "note": "La lista las llama «Operarias»"
+  },
+  {
+   "subject": "roy",
+   "predicate": "member_of",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "María Royo, del molino de Vera",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "op",
+   "modality": "recorded"
+  },
+  {
+   "subject": "roy",
+   "predicate": "other",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "María Royo, del molino de Vera",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "La lista da su barrio o lugar: molino de Vera",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sie",
+   "predicate": "takes_part_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Teresa Sierra, de Burjasot",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "c45",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "sie",
+   "predicate": "death",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Teresa Sierra, de Burjasot",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Murió en la fábrica de cigarros de Valencia",
+   "modality": "recorded",
+   "note": "Está en la lista «Operarias muertas»"
+  },
+  {
+   "subject": "sie",
+   "predicate": "occupation",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Teresa Sierra, de Burjasot",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Cigarrera",
+   "term_unconfirmed": "Cigarrera",
+   "modality": "recorded",
+   "note": "La lista las llama «Operarias»"
+  },
+  {
+   "subject": "sie",
+   "predicate": "member_of",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Teresa Sierra, de Burjasot",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "op",
+   "modality": "recorded"
+  },
+  {
+   "subject": "sie",
+   "predicate": "resides_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Teresa Sierra, de Burjasot",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Burjasot",
+   "note": "La lista solo dice «de». Se entiende que vivía allí",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bal",
+   "predicate": "takes_part_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Angela Ballester, del camino del Cabañal",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "c45",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "bal",
+   "predicate": "death",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Angela Ballester, del camino del Cabañal",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Murió en la fábrica de cigarros de Valencia",
+   "modality": "recorded",
+   "note": "Está en la lista «Operarias muertas»"
+  },
+  {
+   "subject": "bal",
+   "predicate": "occupation",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Angela Ballester, del camino del Cabañal",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Cigarrera",
+   "term_unconfirmed": "Cigarrera",
+   "modality": "recorded",
+   "note": "La lista las llama «Operarias»"
+  },
+  {
+   "subject": "bal",
+   "predicate": "member_of",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Angela Ballester, del camino del Cabañal",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "op",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bal",
+   "predicate": "other",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Angela Ballester, del camino del Cabañal",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "La lista da su barrio o lugar: camino del Cabañal",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ann",
+   "predicate": "takes_part_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Angela Navarro, del camino del Grao",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "c45",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "ann",
+   "predicate": "death",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Angela Navarro, del camino del Grao",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Murió en la fábrica de cigarros de Valencia",
+   "modality": "recorded",
+   "note": "Está en la lista «Operarias muertas»"
+  },
+  {
+   "subject": "ann",
+   "predicate": "occupation",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Angela Navarro, del camino del Grao",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Cigarrera",
+   "term_unconfirmed": "Cigarrera",
+   "modality": "recorded",
+   "note": "La lista las llama «Operarias»"
+  },
+  {
+   "subject": "ann",
+   "predicate": "member_of",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Angela Navarro, del camino del Grao",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "op",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ann",
+   "predicate": "other",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Angela Navarro, del camino del Grao",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "La lista da su barrio o lugar: camino del Grao",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ver",
+   "predicate": "takes_part_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Josefa Vergara, de Cuarte",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "c45",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "ver",
+   "predicate": "death",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Josefa Vergara, de Cuarte",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Murió en la fábrica de cigarros de Valencia",
+   "modality": "recorded",
+   "note": "Está en la lista «Operarias muertas»"
+  },
+  {
+   "subject": "ver",
+   "predicate": "occupation",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Josefa Vergara, de Cuarte",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Cigarrera",
+   "term_unconfirmed": "Cigarrera",
+   "modality": "recorded",
+   "note": "La lista las llama «Operarias»"
+  },
+  {
+   "subject": "ver",
+   "predicate": "member_of",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Josefa Vergara, de Cuarte",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "op",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ver",
+   "predicate": "other",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Josefa Vergara, de Cuarte",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "La lista da su barrio o lugar: Cuarte",
+   "modality": "recorded"
+  },
+  {
+   "subject": "hem",
+   "predicate": "sibling_of",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Mariana y Francisca Hernandez, hermanas, del Cabañal",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "hef",
+   "modality": "recorded"
+  },
+  {
+   "subject": "yg",
+   "predicate": "takes_part_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Salvadora Gimeno",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "c45",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "yg",
+   "predicate": "health",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Salvadora Gimeno",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Herida por golpes en la escalera",
+   "note": "Está en la lista de «contusas»",
+   "modality": "recorded"
+  },
+  {
+   "subject": "yg",
+   "predicate": "occupation",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Salvadora Gimeno",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Cigarrera",
+   "term_unconfirmed": "Cigarrera",
+   "modality": "recorded"
+  },
+  {
+   "subject": "yg",
+   "predicate": "member_of",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Salvadora Gimeno",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "op",
+   "modality": "recorded"
+  },
+  {
+   "subject": "yy",
+   "predicate": "takes_part_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "María Yemes",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "c45",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "yy",
+   "predicate": "health",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "María Yemes",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Herida por golpes en la escalera",
+   "note": "Está en la lista de «contusas»",
+   "modality": "recorded"
+  },
+  {
+   "subject": "yy",
+   "predicate": "occupation",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "María Yemes",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Cigarrera",
+   "term_unconfirmed": "Cigarrera",
+   "modality": "recorded"
+  },
+  {
+   "subject": "yy",
+   "predicate": "member_of",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "María Yemes",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "op",
+   "modality": "recorded"
+  },
+  {
+   "subject": "yb",
+   "predicate": "takes_part_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Vicenta Burgos",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "c45",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "yb",
+   "predicate": "health",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Vicenta Burgos",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Herida por golpes en la escalera",
+   "note": "Está en la lista de «contusas»",
+   "modality": "recorded"
+  },
+  {
+   "subject": "yb",
+   "predicate": "occupation",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Vicenta Burgos",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Cigarrera",
+   "term_unconfirmed": "Cigarrera",
+   "modality": "recorded"
+  },
+  {
+   "subject": "yb",
+   "predicate": "member_of",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Vicenta Burgos",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "op",
+   "modality": "recorded"
+  },
+  {
+   "subject": "yv",
+   "predicate": "takes_part_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Vicenta y Teresa Marco, hermanas",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "c45",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "yv",
+   "predicate": "health",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Vicenta y Teresa Marco, hermanas",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Herida por golpes en la escalera",
+   "note": "Está en la lista de «contusas»",
+   "modality": "recorded"
+  },
+  {
+   "subject": "yv",
+   "predicate": "occupation",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Vicenta y Teresa Marco, hermanas",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Cigarrera",
+   "term_unconfirmed": "Cigarrera",
+   "modality": "recorded"
+  },
+  {
+   "subject": "yv",
+   "predicate": "member_of",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Vicenta y Teresa Marco, hermanas",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "op",
+   "modality": "recorded"
+  },
+  {
+   "subject": "yt",
+   "predicate": "takes_part_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Vicenta y Teresa Marco, hermanas",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "c45",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "yt",
+   "predicate": "health",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Vicenta y Teresa Marco, hermanas",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Herida por golpes en la escalera",
+   "note": "Está en la lista de «contusas»",
+   "modality": "recorded"
+  },
+  {
+   "subject": "yt",
+   "predicate": "occupation",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Vicenta y Teresa Marco, hermanas",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Cigarrera",
+   "term_unconfirmed": "Cigarrera",
+   "modality": "recorded"
+  },
+  {
+   "subject": "yt",
+   "predicate": "member_of",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Vicenta y Teresa Marco, hermanas",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "op",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ye",
+   "predicate": "takes_part_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "María Estebe",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "c45",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "ye",
+   "predicate": "health",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "María Estebe",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Herida por golpes en la escalera",
+   "note": "Está en la lista de «contusas»",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ye",
+   "predicate": "occupation",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "María Estebe",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Cigarrera",
+   "term_unconfirmed": "Cigarrera",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ye",
+   "predicate": "member_of",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "María Estebe",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "op",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ym",
+   "predicate": "takes_part_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Teresa Martí",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "c45",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "ym",
+   "predicate": "health",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Teresa Martí",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Herida por golpes en la escalera",
+   "note": "Está en la lista de «contusas»",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ym",
+   "predicate": "occupation",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Teresa Martí",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Cigarrera",
+   "term_unconfirmed": "Cigarrera",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ym",
+   "predicate": "member_of",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Teresa Martí",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "op",
+   "modality": "recorded"
+  },
+  {
+   "subject": "yo",
+   "predicate": "takes_part_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Vicenta Orien",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "c45",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "calamity"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "yo",
+   "predicate": "health",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Vicenta Orien",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Herida por golpes en la escalera",
+   "note": "Está en la lista de «contusas»",
+   "modality": "recorded"
+  },
+  {
+   "subject": "yo",
+   "predicate": "occupation",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Vicenta Orien",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Cigarrera",
+   "term_unconfirmed": "Cigarrera",
+   "modality": "recorded"
+  },
+  {
+   "subject": "yo",
+   "predicate": "member_of",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Vicenta Orien",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "op",
+   "modality": "recorded"
+  },
+  {
+   "subject": "yv",
+   "predicate": "sibling_of",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "Vicenta y Teresa Marco, hermanas",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "yt",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lop",
+   "predicate": "occupation",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "El médico D. José Lopez, que casualmente pasaba",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "value": "Médico",
+   "term_unconfirmed": "Médico",
+   "modality": "recorded"
+  },
+  {
+   "subject": "lop",
+   "predicate": "takes_part_in",
+   "source": "cig45",
+   "page": "p. 1",
+   "quote": "El médico D. José Lopez, que casualmente pasaba por las inmediaciones, fue el primero que se presentó",
+   "date": "1845-05-03",
+   "speaker": "administration",
+   "object": "c45",
+   "value": "protector",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fit",
+   "predicate": "takes_part_in",
+   "source": "soc45",
+   "page": "p. 2",
+   "quote": "las viudas Pascuala Fita y Rosa Teruel la cantidad de 800 rs. vn. á cada una",
+   "date": "1845-05-28",
+   "speaker": "administration",
+   "object": "s45",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fit",
+   "predicate": "marital_status",
+   "source": "soc45",
+   "page": "p. 2",
+   "quote": "las viudas Pascuala Fita y Rosa Teruel la cantidad de 800 rs. vn. á cada una",
+   "date": "1845-05-28",
+   "speaker": "administration",
+   "value": "viuda",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fit",
+   "predicate": "property",
+   "source": "soc45",
+   "page": "p. 2",
+   "quote": "las viudas Pascuala Fita y Rosa Teruel la cantidad de 800 rs. vn. á cada una",
+   "date": "1845-05-28",
+   "speaker": "administration",
+   "value": "Le asignaron 800 reales de limosna",
+   "money": [
+    {
+     "kind": "alms",
+     "amount": "800 real",
+     "system": "CAS.VELLON",
+     "direction": "in"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "ter",
+   "predicate": "takes_part_in",
+   "source": "soc45",
+   "page": "p. 2",
+   "quote": "las viudas Pascuala Fita y Rosa Teruel la cantidad de 800 rs. vn. á cada una",
+   "date": "1845-05-28",
+   "speaker": "administration",
+   "object": "s45",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ter",
+   "predicate": "marital_status",
+   "source": "soc45",
+   "page": "p. 2",
+   "quote": "las viudas Pascuala Fita y Rosa Teruel la cantidad de 800 rs. vn. á cada una",
+   "date": "1845-05-28",
+   "speaker": "administration",
+   "value": "viuda",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ter",
+   "predicate": "property",
+   "source": "soc45",
+   "page": "p. 2",
+   "quote": "las viudas Pascuala Fita y Rosa Teruel la cantidad de 800 rs. vn. á cada una",
+   "date": "1845-05-28",
+   "speaker": "administration",
+   "value": "Le asignaron 800 reales de limosna",
+   "money": [
+    {
+     "kind": "alms",
+     "amount": "800 real",
+     "system": "CAS.VELLON",
+     "direction": "in"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "fit",
+   "predicate": "age",
+   "source": "soc45",
+   "page": "p. 2",
+   "quote": "la Fita se halla en la edad de mas de 60 años",
+   "date": "1845-05-28",
+   "speaker": "administration",
+   "value": "más de 60 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fit",
+   "predicate": "condition",
+   "source": "soc45",
+   "page": "p. 2",
+   "quote": "mas de 60 años, sola, achacosa",
+   "date": "1845-05-28",
+   "speaker": "administration",
+   "codes": [
+    "household.alone"
+   ],
+   "value": "Vivía sola y enferma",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fit",
+   "predicate": "health",
+   "source": "soc45",
+   "page": "p. 2",
+   "quote": "mas de 60 años, sola, achacosa",
+   "date": "1845-05-28",
+   "speaker": "administration",
+   "value": "Achacosa",
+   "modality": "recorded"
+  },
+  {
+   "subject": "fit",
+   "predicate": "other",
+   "source": "soc45",
+   "page": "p. 2",
+   "quote": "no contaba con otro auxilio mas que el corto producto del trabajo de su infortunada hija",
+   "date": "1845-05-28",
+   "speaker": "administration",
+   "value": "Vivía del trabajo de una hija que murió en la fábrica",
+   "note": "El informe no dice cuál de las muertas era su hija",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ter",
+   "predicate": "other",
+   "source": "soc45",
+   "page": "p. 2",
+   "quote": "la Teruel la de haber sido víctima una de sus hijas, y la otra existir aun en el hospital enferma",
+   "date": "1845-05-28",
+   "speaker": "administration",
+   "value": "Una hija suya murió en la fábrica y la otra seguía en el hospital",
+   "note": "El informe no dice cómo se llamaban las hijas",
+   "modality": "recorded"
+  },
+  {
+   "subject": "seb",
+   "predicate": "mother_of",
+   "source": "soc45",
+   "page": "p. 2",
+   "quote": "la niña de dos años que ha dejado Josefa Seba",
+   "date": "1845-05-28",
+   "speaker": "administration",
+   "object": "nin",
+   "tie_kind": "birth",
+   "modality": "recorded"
+  },
+  {
+   "subject": "psb",
+   "predicate": "father_of",
+   "source": "soc45",
+   "page": "p. 2",
+   "quote": "tiene padre y abuelos",
+   "date": "1845-05-28",
+   "speaker": "administration",
+   "object": "nin",
+   "tie_kind": "birth",
+   "modality": "recorded"
+  },
+  {
+   "subject": "nin",
+   "predicate": "age",
+   "source": "soc45",
+   "page": "p. 2",
+   "quote": "la niña de dos años que ha dejado Josefa Seba",
+   "date": "1845-05-28",
+   "speaker": "administration",
+   "value": "2 años",
+   "modality": "recorded"
+  },
+  {
+   "subject": "nin",
+   "predicate": "takes_part_in",
+   "source": "soc45",
+   "page": "p. 2",
+   "quote": "hija de la difunta Josefa Seba, se ponga en la caja de ahorros",
+   "date": "1845-05-28",
+   "speaker": "administration",
+   "object": "s45",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "nin",
+   "predicate": "other",
+   "source": "soc45",
+   "page": "p. 2",
+   "quote": "colegio de niños de San Vicente ó Beneficencia para el caso de no poder ser mantenida y educada por su padre y abuelos",
+   "date": "1845-05-28",
+   "speaker": "administration",
+   "value": "Si su padre y sus abuelos no podían criarla, iría a un colegio o a la Beneficencia",
+   "modality": "recorded"
+  },
+  {
+   "subject": "psb",
+   "predicate": "occupation",
+   "source": "soc45",
+   "page": "p. 2",
+   "quote": "su padre y abuelos, el primero por ser militar",
+   "date": "1845-05-28",
+   "speaker": "administration",
+   "value": "Militar",
+   "term_unconfirmed": "Militar",
+   "modality": "recorded"
+  },
+  {
+   "subject": "op",
+   "predicate": "takes_part_in",
+   "source": "soc45",
+   "page": "p. 2",
+   "quote": "las familias de las cigarreras que fallecieron el dia 3 del corriente",
+   "date": "1845-05-28",
+   "speaker": "administration",
+   "object": "s45",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mon",
+   "predicate": "takes_part_in",
+   "source": "soc45",
+   "page": "p. 2",
+   "quote": "El marques de Montartal, presidente",
+   "date": "1845-05-28",
+   "speaker": "administration",
+   "object": "s45",
+   "value": "author",
+   "modality": "recorded"
+  },
+  {
+   "subject": "bel",
+   "predicate": "takes_part_in",
+   "source": "soc45",
+   "page": "p. 2",
+   "quote": "D. Vicente Bernal, juez de primera instancia de esta ciudad",
+   "date": "1845-05-28",
+   "speaker": "administration",
+   "object": "s45",
+   "value": "mentioned",
+   "modality": "recorded"
+  },
+  {
+   "subject": "dub",
+   "predicate": "takes_part_in",
+   "source": "soc45",
+   "page": "p. 2",
+   "quote": "D. Bernardino Dubós, hecha á la comision",
+   "date": "1845-05-28",
+   "speaker": "administration",
+   "object": "s45",
+   "value": "protector",
+   "modality": "recorded"
+  },
+  {
+   "subject": "op",
+   "predicate": "takes_part_in",
+   "source": "cig43",
+   "page": "p. 2",
+   "quote": "ayer mañana se sublevaron las cigarreras",
+   "date": "1843-08-07",
+   "speaker": "administration",
+   "object": "a43",
+   "value": "author",
+   "modality": "recorded"
+  },
+  {
+   "subject": "op",
+   "predicate": "takes_part_in",
+   "source": "cig43",
+   "page": "p. 2",
+   "quote": "se propasó hasta maltratar á dos de ellas",
+   "date": "1843-08-07",
+   "speaker": "administration",
+   "object": "v43",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "ill_treatment"
+    },
+    {
+     "code": "threat"
+    },
+    {
+     "code": "insult"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "op",
+   "predicate": "other",
+   "source": "cig43",
+   "page": "p. 2",
+   "quote": "si se promoviese otro desórden, las causantes serán despedidas sin distincion",
+   "date": "1843-08-07",
+   "speaker": "administration",
+   "value": "Las amenazaron con despedirlas si volvían a protestar",
+   "modality": "recorded"
+  },
+  {
+   "subject": "op",
+   "predicate": "testimony",
+   "source": "cig43",
+   "page": "p. 2",
+   "quote": "algunas de las nuevas maestras eran de conducta relajada, y otras no habian concurrido al establecimiento en mas de nueve años",
+   "date": "1843-08-07",
+   "speaker": "witness",
+   "value": "Decían que las maestras nuevas no eran dignas o no trabajaban allí",
+   "speaker_id": "not named in the report",
+   "modality": "recorded"
+  },
+  {
+   "subject": "iba",
+   "predicate": "takes_part_in",
+   "source": "cig43",
+   "page": "p. 2",
+   "quote": "se llama Vicente Ibañez (alias el zapaterillo)",
+   "date": "1843-08-07",
+   "speaker": "administration",
+   "object": "v43",
+   "value": "accused",
+   "modality": "recorded"
+  },
+  {
+   "subject": "iba",
+   "predicate": "other",
+   "source": "cig43",
+   "page": "p. 2",
+   "quote": "El arrestado que la guardia condujo al hospital se llama Vicente Ibañez",
+   "date": "1843-08-07",
+   "speaker": "administration",
+   "value": "Lo llevaron preso al hospital",
+   "modality": "recorded"
+  },
+  {
+   "subject": "iba",
+   "predicate": "other",
+   "source": "cig43",
+   "page": "p. 2",
+   "quote": "haberse presentado el interesado con una de ellas",
+   "date": "1843-08-07",
+   "speaker": "administration",
+   "value": "Tenía relación con una de las maestras nuevas",
+   "note": "El periódico lo llama «el interesado con una de ellas» y no explica más",
+   "modality": "recorded"
+  },
+  {
+   "subject": "p39",
+   "predicate": "takes_part_in",
+   "source": "gra39",
+   "page": "p. 1",
+   "quote": "para custodiar los 1500 presidiarios destinados á las obras",
+   "date": "1839-02-27",
+   "speaker": "administration",
+   "object": "g39",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "p39",
+   "predicate": "group",
+   "source": "gra39",
+   "page": "p. 1",
+   "quote": "para custodiar los 1500 presidiarios destinados á las obras",
+   "date": "1839-02-27",
+   "speaker": "administration",
+   "value": "LEG.PRISONER",
+   "term": "presidiarios",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "p39",
+   "predicate": "size",
+   "source": "gra39",
+   "page": "p. 1",
+   "quote": "para custodiar los 1500 presidiarios destinados á las obras",
+   "date": "1839-02-27",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "affected",
+     "amount": "1500 person",
+     "origin": "stated",
+     "words": "1500 presidiarios"
+    }
+   ],
+   "note": "En la carretera de Granada a Motril",
+   "modality": "recorded"
+  },
+  {
+   "subject": "p39",
+   "predicate": "size",
+   "source": "gra39",
+   "page": "p. 1",
+   "quote": "el camino de Granada á Málaga con otros 1500 presidiarios",
+   "date": "1839-02-27",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "affected",
+     "amount": "1500 person",
+     "origin": "stated",
+     "words": "otros 1500 presidiarios"
+    }
+   ],
+   "note": "En la carretera de Granada a Málaga",
+   "modality": "recorded"
+  },
+  {
+   "subject": "p39",
+   "predicate": "other",
+   "source": "gra39",
+   "page": "p. 1",
+   "quote": "reunir sucesivamente los confinados en Granada",
+   "date": "1839-03-02",
+   "speaker": "administration",
+   "value": "Los iban reuniendo en Granada por tandas",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q39",
+   "predicate": "takes_part_in",
+   "source": "cor39",
+   "page": "p. 1",
+   "quote": "se empleen en los trabajos de 500 á 600 presidiarios",
+   "date": "1839-04-12",
+   "speaker": "administration",
+   "object": "o39",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q39",
+   "predicate": "group",
+   "source": "cor39",
+   "page": "p. 1",
+   "quote": "se empleen en los trabajos de 500 á 600 presidiarios",
+   "date": "1839-04-12",
+   "speaker": "administration",
+   "value": "LEG.PRISONER",
+   "term": "presidiarios",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q39",
+   "predicate": "other",
+   "source": "cor39",
+   "page": "p. 1",
+   "quote": "no se concederan presidiarios, porque una triste y reiterada experiencia ha dado á conocer que en nuestra situacion actual no puede adoptarse este medio sin grave peligro de ver ultrajada la humanidad",
+   "date": "1839-04-12",
+   "speaker": "administration",
+   "value": "El Gobierno reconoce que con los contratistas los presos sufrían malos tratos",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q39",
+   "predicate": "other",
+   "source": "cor39",
+   "page": "p. 1",
+   "quote": "Para ello se facilitó el auxilio de 1500 á 2000 presidiarios",
+   "date": "1839-04-12",
+   "speaker": "administration",
+   "value": "Eran de 500 a 600; primero habían ofrecido de 1.500 a 2.000",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q44",
+   "predicate": "takes_part_in",
+   "source": "cue44",
+   "page": "p. 2",
+   "quote": "ha salido una cuerda de presidiarios para el canal de Castilla con 160 penados",
+   "date": "1844-09-04",
+   "speaker": "administration",
+   "object": "u44",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q44",
+   "predicate": "group",
+   "source": "cue44",
+   "page": "p. 2",
+   "quote": "ha salido una cuerda de presidiarios para el canal de Castilla con 160 penados",
+   "date": "1844-09-04",
+   "speaker": "administration",
+   "value": "LEG.PRISONER",
+   "term": "presidiarios",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q44",
+   "predicate": "size",
+   "source": "cue44",
+   "page": "p. 2",
+   "quote": "ha salido una cuerda de presidiarios para el canal de Castilla con 160 penados",
+   "date": "1844-09-04",
+   "speaker": "administration",
+   "measures": [
+    {
+     "aspect": "affected",
+     "amount": "160 person",
+     "origin": "stated",
+     "words": "160 penados"
+    }
+   ],
+   "modality": "recorded"
+  },
+  {
+   "subject": "q44",
+   "predicate": "takes_part_in",
+   "source": "cue45",
+   "page": "p. 2",
+   "quote": "Hoy ha salido una cuerda de presidarios para el canal de Castilla",
+   "date": "1845-08-02",
+   "speaker": "administration",
+   "object": "u45",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q44",
+   "predicate": "other",
+   "source": "cue45",
+   "page": "p. 2",
+   "quote": "se trata á aquellos infelices con excesiva dureza: podrá haber exageracion en estas noticias",
+   "date": "1845-08-02",
+   "speaker": "press",
+   "value": "Se decía que en el canal trataban a los presos con mucha dureza",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q44",
+   "predicate": "testimony",
+   "source": "cue45",
+   "page": "p. 2",
+   "quote": "nada temen tanto los confinados al presidio de esta plaza como ir destinados al canal de Castilla",
+   "date": "1845-08-02",
+   "speaker": "press",
+   "value": "Lo que más temían era que los mandaran al canal",
+   "modality": "recorded"
+  },
+  {
+   "subject": "q44",
+   "predicate": "other",
+   "source": "cue45",
+   "page": "p. 2",
+   "quote": "algunos penados conocedores de la industria de tejer con destino al presidio-modelo de Madrid",
+   "date": "1845-08-02",
+   "speaker": "press",
+   "value": "A los que sabían tejer los mandaban a Madrid",
+   "modality": "recorded"
+  },
+  {
+   "subject": "va",
+   "predicate": "takes_part_in",
+   "source": "vag44",
+   "page": "p. 3",
+   "quote": "procuren la aprehension de toda clase de vagos y gente mal entretenida",
+   "date": "1844-03-16",
+   "speaker": "administration",
+   "object": "w44",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "va",
+   "predicate": "called",
+   "source": "vag44",
+   "page": "p. 3",
+   "quote": "procuren la aprehension de toda clase de vagos y gente mal entretenida",
+   "date": "1844-03-16",
+   "speaker": "administration",
+   "term": "vagos y gente mal entretenida",
+   "value": "Los llamaban vagos y gente malentretenida",
+   "modality": "recorded"
+  },
+  {
+   "subject": "va",
+   "predicate": "called",
+   "source": "vag44",
+   "page": "p. 3",
+   "quote": "bastante á librarnos de algunos miles de patriotas",
+   "date": "1844-03-16",
+   "speaker": "press",
+   "term": "patriotas",
+   "value": "El periódico los llama patriotas, al parecer con burla",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pz",
+   "predicate": "takes_part_in",
+   "source": "paz09",
+   "page": "p. 332",
+   "quote": "las sargas que se necesiten para vestir completamente las niñas, maestras y amas",
+   "date": "1809-03-01",
+   "speaker": "administration",
+   "object": "r09",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pz",
+   "predicate": "group",
+   "source": "paz09",
+   "page": "p. 332",
+   "quote": "la junta encargada de cuidar de los niños expósitos y niñas del colegio de la Paz",
+   "date": "1809-03-01",
+   "speaker": "administration",
+   "value": "LEG.FOUNDLING",
+   "term": "niños expósitos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "son",
+   "predicate": "takes_part_in",
+   "source": "paz09",
+   "page": "p. 332",
+   "quote": "señora marquesa de la Sonora, presidente de la junta",
+   "date": "1809-03-01",
+   "speaker": "administration",
+   "object": "r09",
+   "value": "protector",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pz",
+   "predicate": "takes_part_in",
+   "source": "inq09",
+   "page": "p. 355",
+   "quote": "á los gastos del extinguido tribunal de la Inquisicion, se dé á la casa de Expósitos de Madrid",
+   "date": "1809-03-03",
+   "speaker": "administration",
+   "object": "i09",
+   "value": "beneficiary",
+   "modality": "recorded"
+  },
+  {
+   "subject": "pz",
+   "predicate": "other",
+   "source": "inq09",
+   "page": "p. 355",
+   "quote": "ser mui escasos los fondos de la casa de niños Expósitos de esta corte",
+   "date": "1809-03-03",
+   "speaker": "administration",
+   "value": "La casa tenía muy poco dinero",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mi",
+   "predicate": "takes_part_in",
+   "source": "mis16",
+   "page": "pp. 994-995",
+   "quote": "velen sobre el régimen gubernativo y económico de las casas de Misericordia y Expósitos de su diócesi",
+   "date": "1816-09",
+   "speaker": "administration",
+   "object": "m16",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mi",
+   "predicate": "group",
+   "source": "mis16",
+   "page": "pp. 994-995",
+   "quote": "recomendables moradas de la infancia abandonada, ó de la humanidad infeliz",
+   "date": "1816-09",
+   "speaker": "administration",
+   "value": "LEG.FOUNDLING",
+   "term": "infancia abandonada",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mi",
+   "predicate": "group",
+   "source": "mis16",
+   "page": "pp. 994-995",
+   "quote": "al paso que la indigencia se alimenta, trabajando",
+   "date": "1816-09",
+   "speaker": "administration",
+   "value": "POV.POOR",
+   "term": "indigencia",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "mi",
+   "predicate": "other",
+   "source": "mis16",
+   "page": "pp. 994-995",
+   "quote": "apenas hay casa de Misericordia que no se haya resentido de tan funesta época en sus rentas",
+   "date": "1816-09",
+   "speaker": "administration",
+   "value": "La guerra había arruinado casi todas sus casas",
+   "modality": "recorded"
+  },
+  {
+   "subject": "so",
+   "predicate": "takes_part_in",
+   "source": "sor16",
+   "page": "pp. 93-94",
+   "quote": "Oyeron á los niños pequeños formar los ruidos, y articular los sonidos de las cifras",
+   "date": "1816-01-13",
+   "speaker": "administration",
+   "object": "v16",
+   "value": "affected",
+   "modality": "recorded"
+  },
+  {
+   "subject": "so",
+   "predicate": "group",
+   "source": "sor16",
+   "page": "pp. 93-94",
+   "quote": "visitar el colegio de Sordo-mudos la tarde del sábado 13",
+   "date": "1816-01-13",
+   "speaker": "administration",
+   "value": "HEA.DISABILITY",
+   "term": "Sordo-mudos",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "so",
+   "predicate": "other",
+   "source": "sor16",
+   "page": "pp. 93-94",
+   "quote": "los mas adelantados, que pronunciaban palabras, y en voz ajustaban cuentas",
+   "date": "1816-01-13",
+   "speaker": "administration",
+   "value": "Los mayores hablaban y hacían cuentas en voz alta",
+   "modality": "recorded"
+  },
+  {
+   "subject": "so",
+   "predicate": "other",
+   "source": "sor16",
+   "page": "pp. 93-94",
+   "quote": "la humanidad estaba á medio socorrer, si no se extendia el beneficio á las niñas Sordo-mudas",
+   "date": "1816-01-13",
+   "speaker": "administration",
+   "value": "Las niñas sordas todavía no recibían esa enseñanza",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-5f631b55a8a0",
+   "predicate": "occupation",
+   "source": "sor16",
+   "page": "pp. 93-94",
+   "quote": "trazado y puesto en egecucion por D. Tiburcio Hernandez, director de ella",
+   "date": "1816-01-13",
+   "speaker": "administration",
+   "value": "Director de la enseñanza de los sordos",
+   "term_unconfirmed": "Director de la enseñanza de los sordos",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-5f631b55a8a0",
+   "predicate": "takes_part_in",
+   "source": "sor16",
+   "page": "pp. 93-94",
+   "quote": "trazado y puesto en egecucion por D. Tiburcio Hernandez, director de ella",
+   "date": "1816-01-13",
+   "speaker": "administration",
+   "object": "v16",
+   "value": "protector",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vil",
+   "predicate": "takes_part_in",
+   "source": "sor25",
+   "page": "p. 278",
+   "quote": "Vicente Villanova, rector",
+   "date": "1825-06-02",
+   "speaker": "administration",
+   "object": "l25",
+   "value": "signatory",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vil",
+   "predicate": "occupation",
+   "source": "sor25",
+   "page": "p. 278",
+   "quote": "Vicente Villanova, rector",
+   "date": "1825-06-02",
+   "speaker": "administration",
+   "value": "Rector del colegio de sordos",
+   "term_unconfirmed": "Rector del colegio de sordos",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ser",
+   "predicate": "takes_part_in",
+   "source": "sor25",
+   "page": "p. 278",
+   "quote": "Francisco Serradilla, sordo-mudo",
+   "date": "1825-06-02",
+   "speaker": "administration",
+   "object": "l25",
+   "value": "signatory",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ser",
+   "predicate": "group",
+   "source": "sor25",
+   "page": "p. 278",
+   "quote": "Francisco Serradilla, sordo-mudo",
+   "date": "1825-06-02",
+   "speaker": "self",
+   "value": "HEA.DISABILITY",
+   "term": "sordo-mudo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ser",
+   "predicate": "condition",
+   "source": "sor25",
+   "page": "p. 278",
+   "quote": "Francisco Serradilla, sordo-mudo",
+   "date": "1825-06-02",
+   "speaker": "administration",
+   "codes": [
+    "literacy.signs"
+   ],
+   "value": "Firmó la carta",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ser",
+   "predicate": "member_of",
+   "source": "sor25",
+   "page": "p. 278",
+   "quote": "Francisco Serradilla, sordo-mudo",
+   "date": "1825-06-02",
+   "speaker": "administration",
+   "object": "so",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vil",
+   "predicate": "tied_to",
+   "source": "sor25",
+   "page": "p. 278",
+   "quote": "asi lo espera el rector, y lo anhelan los mismos niños que firman",
+   "date": "1825-06-02",
+   "speaker": "administration",
+   "object": "ser",
+   "tie_kind": "care",
+   "value": "Rector del colegio donde estudiaba",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-36aa8e4edf2b",
+   "predicate": "takes_part_in",
+   "source": "sor25",
+   "page": "p. 278",
+   "quote": "Manuel Colon, sordo-mudo",
+   "date": "1825-06-02",
+   "speaker": "administration",
+   "object": "l25",
+   "value": "signatory",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-36aa8e4edf2b",
+   "predicate": "group",
+   "source": "sor25",
+   "page": "p. 278",
+   "quote": "Manuel Colon, sordo-mudo",
+   "date": "1825-06-02",
+   "speaker": "self",
+   "value": "HEA.DISABILITY",
+   "term": "sordo-mudo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-36aa8e4edf2b",
+   "predicate": "condition",
+   "source": "sor25",
+   "page": "p. 278",
+   "quote": "Manuel Colon, sordo-mudo",
+   "date": "1825-06-02",
+   "speaker": "administration",
+   "codes": [
+    "literacy.signs"
+   ],
+   "value": "Firmó la carta",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-36aa8e4edf2b",
+   "predicate": "member_of",
+   "source": "sor25",
+   "page": "p. 278",
+   "quote": "Manuel Colon, sordo-mudo",
+   "date": "1825-06-02",
+   "speaker": "administration",
+   "object": "so",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vil",
+   "predicate": "tied_to",
+   "source": "sor25",
+   "page": "p. 278",
+   "quote": "asi lo espera el rector, y lo anhelan los mismos niños que firman",
+   "date": "1825-06-02",
+   "speaker": "administration",
+   "object": "P-36aa8e4edf2b",
+   "tie_kind": "care",
+   "value": "Rector del colegio donde estudiaba",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ros",
+   "predicate": "takes_part_in",
+   "source": "sor25",
+   "page": "p. 278",
+   "quote": "Pedro Celestino Ros, sordo-mudo",
+   "date": "1825-06-02",
+   "speaker": "administration",
+   "object": "l25",
+   "value": "signatory",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ros",
+   "predicate": "group",
+   "source": "sor25",
+   "page": "p. 278",
+   "quote": "Pedro Celestino Ros, sordo-mudo",
+   "date": "1825-06-02",
+   "speaker": "self",
+   "value": "HEA.DISABILITY",
+   "term": "sordo-mudo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ros",
+   "predicate": "condition",
+   "source": "sor25",
+   "page": "p. 278",
+   "quote": "Pedro Celestino Ros, sordo-mudo",
+   "date": "1825-06-02",
+   "speaker": "administration",
+   "codes": [
+    "literacy.signs"
+   ],
+   "value": "Firmó la carta",
+   "modality": "recorded"
+  },
+  {
+   "subject": "ros",
+   "predicate": "member_of",
+   "source": "sor25",
+   "page": "p. 278",
+   "quote": "Pedro Celestino Ros, sordo-mudo",
+   "date": "1825-06-02",
+   "speaker": "administration",
+   "object": "so",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vil",
+   "predicate": "tied_to",
+   "source": "sor25",
+   "page": "p. 278",
+   "quote": "asi lo espera el rector, y lo anhelan los mismos niños que firman",
+   "date": "1825-06-02",
+   "speaker": "administration",
+   "object": "ros",
+   "tie_kind": "care",
+   "value": "Rector del colegio donde estudiaba",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-9993fd774547",
+   "predicate": "takes_part_in",
+   "source": "sor25",
+   "page": "p. 278",
+   "quote": "Josef Masip, sordo-mudo",
+   "date": "1825-06-02",
+   "speaker": "administration",
+   "object": "l25",
+   "value": "signatory",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-9993fd774547",
+   "predicate": "group",
+   "source": "sor25",
+   "page": "p. 278",
+   "quote": "Josef Masip, sordo-mudo",
+   "date": "1825-06-02",
+   "speaker": "self",
+   "value": "HEA.DISABILITY",
+   "term": "sordo-mudo",
+   "stance": "affirms",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-9993fd774547",
+   "predicate": "condition",
+   "source": "sor25",
+   "page": "p. 278",
+   "quote": "Josef Masip, sordo-mudo",
+   "date": "1825-06-02",
+   "speaker": "administration",
+   "codes": [
+    "literacy.signs"
+   ],
+   "value": "Firmó la carta",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-9993fd774547",
+   "predicate": "member_of",
+   "source": "sor25",
+   "page": "p. 278",
+   "quote": "Josef Masip, sordo-mudo",
+   "date": "1825-06-02",
+   "speaker": "administration",
+   "object": "so",
+   "modality": "recorded"
+  },
+  {
+   "subject": "vil",
+   "predicate": "tied_to",
+   "source": "sor25",
+   "page": "p. 278",
+   "quote": "asi lo espera el rector, y lo anhelan los mismos niños que firman",
+   "date": "1825-06-02",
+   "speaker": "administration",
+   "object": "P-9993fd774547",
+   "tie_kind": "care",
+   "value": "Rector del colegio donde estudiaba",
+   "modality": "recorded"
+  },
+  {
+   "subject": "so",
+   "predicate": "testimony",
+   "source": "sor25",
+   "page": "p. 278",
+   "quote": "solo en su figura pertenecian al linage humano",
+   "date": "1825-06-02",
+   "speaker": "self",
+   "value": "Escriben que sin escuela a los sordos solo se les tenía por humanos en su aspecto",
+   "modality": "recorded"
+  },
+  {
+   "subject": "so",
+   "predicate": "other",
+   "source": "sor25",
+   "page": "p. 278",
+   "quote": "demostraciones mas expresivas de su mudo lenguage",
+   "date": "1825-06-02",
+   "speaker": "administration",
+   "value": "Hablaban por señas",
+   "modality": "recorded"
+  },
+  {
+   "subject": "P-2f9433533245",
+   "predicate": "takes_part_in",
+   "source": "sor25",
+   "page": "p. 278",
+   "quote": "D. Pedro Josef Vallespir y D. Bernardo Aguiló y Forteta",
+   "date": "1825-06-08",
+   "speaker": "administration",
+   "object": "b25",
+   "value": "beneficiary",
+   "note": "La Gaceta escribe «Forteta» y no «María». Es la misma persona por el puesto, el lugar y las fechas",
+   "modality": "recorded"
+  }
+ ],
+ "primary_sources": [],
+ "leads": [
+  {
+   "what": "Lista de los repartos a las familias de las cigarreras muertas, en el Boletín de la Sociedad Económica de Valencia, 1845: tiene que decir quién era hija o hermana de quién",
+   "groups": [],
+   "place": "Valencia",
+   "seen_in": "Gaceta de Madrid, 1845/3924, p. 2"
+  },
+  {
+   "what": "Sumario del juez Vicente Bernal sobre las muertes en la fábrica de cigarros de Valencia, mayo de 1845",
+   "groups": [],
+   "place": "Valencia",
+   "seen_in": "Gaceta de Madrid, 1845/3924, p. 2"
+  },
+  {
+   "what": "Memoria de Antonio Moreno González sobre las enfermedades en la Inclusa y el colegio de la Paz de Madrid, 1844: el final está en la p. 3 de este número y el principio en números anteriores",
+   "groups": [
+    "LEG.FOUNDLING"
+   ],
+   "place": "Madrid",
+   "seen_in": "Gaceta de Madrid, 1844/3652, p. 3"
+  },
+  {
+   "what": "Noticia de la muerte de José Lee, a quien llaman rey de los gitanos de Inglaterra, 1844",
+   "groups": [
+    "COM.GITANO"
+   ],
+   "place": "Madrid",
+   "seen_in": "Gaceta de Madrid, 1844/3652, p. 3"
+  }
+ ],
+ "readings": [
+  {
+   "source": "paz09",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "inq09",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "sor16",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "mis16",
+   "images_read": "1-2",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "sor25",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "gra39",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "cor39",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "cig43",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "vag44",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "cue44",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "cig45",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "soc45",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "cue45",
+   "images_read": "1",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ]
+}

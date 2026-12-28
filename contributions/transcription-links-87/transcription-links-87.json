@@ -1,0 +1,1254 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-87",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-87/report.md"
+ ],
+ "notes": "Joins claims already in the database to the words of two reports of the Instituto de Reformas Sociales on the miners of Riotinto (1913) and Vizcaya (1904). No person, event or claim is new. See report.md.",
+ "sources": {
+  "r": {
+   "id": "F-66e13505b35a",
+   "shelfmark": "Instituto de Reformas Sociales, Memoria sobre las condiciones del trabajo en las minas de Riotinto, Madrid, 1913",
+   "title": "Memoria sobre las condiciones del trabajo en las minas de Riotinto",
+   "type": "book",
+   "date": "1913",
+   "url": "https://archive.org/details/memoriaredactad00segugoog",
+   "method": "ocr"
+  },
+  "v": {
+   "id": "F-5566e49ada13",
+   "shelfmark": "Instituto de Reformas Sociales, Informe referente á las minas de Vizcaya, Madrid, 1904",
+   "title": "Informe referente á las minas de Vizcaya",
+   "type": "book",
+   "date": "1904",
+   "url": "https://archive.org/details/informereferent00spagoog",
+   "method": "ocr"
+  }
+ },
+ "passages": [
+  {
+   "key": "r_vol",
+   "source": "r",
+   "page": "pp. 100-101",
+   "text": "El pueblo de Riotinto está asentado en un cerro de mineral. Buena parte del barrio alto, inmediata á lo que hoy se llama corta del Sur ó filón Sur, ha desaparecido; los vecinos actuales señalan en el hondo y extenso espacio banqueado, en profundo hoyo, de esta corta Sur, los lugares en que estuvieron situados la plaza y calles inmediatas. […] quitando con barrenos los edificios, del mismo modo que en las otras cortas se quita el escombro ó el mineral.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "r_pag",
+   "source": "r",
+   "page": "pp. 100-101",
+   "text": "hemos pagado, sin embargo, á todo dueño de edificio lo que le vale lo edificado, pagos que han subido á 1.741.659 pesetas.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "r_cas",
+   "source": "r",
+   "page": "pp. 103-104",
+   "text": "Hay alcobas estrechas que carecen de ventilación y sirven de paso de unas á otras habitaciones. Para aumentar su número, los obreros han construído, por su cuenta, cocinas, retretes y aun alguna alcoba en los pequeños patios.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "r_des",
+   "source": "r",
+   "page": "pp. 122-129",
+   "text": "en su odio á los obreros asociados, los despide, para admitir á gentes reclutadas en otras poblaciones y hasta en Portugal […] El Sr. Moreno remitió á la Comisión una lista de despedidos, en que figuran 127; el último de ellos, D. Martín Moreno, dijo que no debía considerársele despedido, pues el Director le había suspendido de trabajo durante algunos días, pero reponiéndole […] De los 126 restantes de la lista, uno de ellos, Antonio Gil Saldaña, trabajaba en el departamento de piritas, y otro, Manuel Ramírez, en la corta de “San Dionisio”. Los demás, hasta 124, en el filón Norte.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "r_emp",
+   "source": "r",
+   "page": "pp. 122-129",
+   "text": "Siendo más de 15.000 los obreros que en la mina trabajan",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "r_dir",
+   "source": "r",
+   "page": "pp. 122-129",
+   "text": "increpó el Director de la Compañía al obrero minero D. Martín Moreno, propagador de la especie del despido, censurándole que dijera tal cosa cuando sabía que no era exacta, añadiendo: “Tráigame usted mañana á todos esos despedidos y serán colocados”",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "r_sil",
+   "source": "r",
+   "page": "p. 141; pp. 140-141",
+   "text": "Silva acudió al Tribunal industrial de Valverde del Camino, presidido por el Juez de instrucción y compuesto de tres Vocales patronos y tres obreros. […] El Tribunal industrial falló, en 21 de Diciembre de 1913, á favor de Silva. La Compañía no cumplió la sentencia, y el obrero presentó al Tribunal el correspondiente escrito de reclamación, que no había sido resuelto á la fecha en que la Comisión abandonó á Riotinto.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "r_viu",
+   "source": "r",
+   "page": "p. 141",
+   "text": "Como caso de reclamación injusta contra la Compañía puede citarse el siguiente: una viuda tiene la desgracia de perder á su hijo, víctima de accidente del trabajo; acude á la Compañía en demanda de indemnización, y aquélla le dice que no le corresponde, con arreglo á la Ley, porque no es sexagenaria, circunstancia exigida por el art. 10 de la Ley de 30 de Enero de 1900; pero que, no obstante, la Compañía le daría la de dos años de salario que corresponde á las sexagenarias, pagándoselo por partes, para evitar consumiese el total de una vez. La interesada, que no parecía sufrir necesidades extremas, denunció ante la Comisión el hecho, denostando á la Compañía.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "r_acc",
+   "source": "r",
+   "page": "p. 144",
+   "text": "en 1911 no llegaron á conocimiento del Instituto de Reformas Sociales más que 21 accidentes, de ellos 14 mortales, siendo así que los datos tomados directamente de las oficinas de la Compañía por la Comisión arrojan las cifras respectivas de 3.023 y 24. Y en 1912 solamente se comunicó al Instituto haber ocurrido 3 accidentes, de ellos 2 de muerte, siendo así que esos números eran, respectivamente, 3.270 y 20.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "r_her",
+   "source": "r",
+   "page": "pp. 155-157",
+   "text": "Francisco Silva se vió desamparado de la Compañía por consultar con otros médicos […] Fructuoso Valera sufrió un esguince arrastrando un toral, y no se le reconoció derecho á la indemnización […] Agustín Toral Navarro, trabajando en un horno de mata introdujo la pierna en un reposador, sufriendo quemadura extensa. Tiene la piel de la pierna eritematosa, siente aún molestias y cansancio, y, sin embargo, se le dió de alta, aunque no tenía fuerzas para andar. […] Juan Díaz Martínez se presentó con un pie vendado, caminando con muletas, quejándose de cojera á consecuencia de un traumatismo sufrido como barrenero; de haber sido asistido en los hospitales de la Compañía en Riotinto y Huelva, sin haberse curado, siendo amenazado de que se le iba á amputar el pie, y habiendo tenido necesidad de ir á Sevilla á consultar con médicos de esta población.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "r_hrn",
+   "source": "r",
+   "page": "pp. 37-38; pp. 155-157",
+   "text": "A obreros que marchaban con licencia de unos días, al regresar y recomenzar el trabajo se les hacía firmar la declaración de padecer de hernias desarrolladas, no teniéndolas. […] Dieron á la Comisión una lista de 99 obreros que se hallaban en este caso, y que aseguran no están herniados.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "r_mal",
+   "source": "r",
+   "page": "pp. 163-170",
+   "text": "Son maltratados por los Ingenieros, capataces, encargados, etcétera, que les reprenden, les castigan, suspendiéndoles de trabajo y jornal por uno ó más días.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "r_cap",
+   "source": "r",
+   "page": "pp. 163-170",
+   "text": "algún capataz que agredió á uno de sus obreros en forma violenta",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "r_sal",
+   "source": "r",
+   "page": "pp. 22-24",
+   "text": "teniendo, á este efecto, que saltar de uno á otro estando el tren en marcha, operación peligrosa, productora de frecuentes accidentes mortales",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "r_mue",
+   "source": "r",
+   "page": "pp. 24-26",
+   "text": "eran obligados á permanecer en los muelles las horas de jornada, por si llegaban torales y era preciso descargarlos.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "r_mor",
+   "source": "r",
+   "page": "pp. 33-35",
+   "text": "Dióse audiencia, en el Ayuntamiento, á una Comisión de obreros de Riotinto, presidida por Martín Moreno, obrero minero, secretario de la Comisión, compuesta por los Sres. Bascuñana y Navarro, que vino á Madrid, en Mayo, á gestionar del Ministro de la Gobernación se atendiese á los obreros de las minas. Martín Moreno expuso que había gran número de obreros asociados: próximamente 4.000 en Riotinto, 4.600 en Nerva, 1.500 en Campillo, 1.000 en Zalamea y otros 1.000 en Huelva.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "r_nav",
+   "source": "r",
+   "page": "p. 35",
+   "text": "presidida por D. Manuel Navarro, periodista é industrial (según dijo), antiguo obrero de la Compañía, despedido hace veinte años.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "r_zal",
+   "source": "r",
+   "page": "p. 36",
+   "text": "La Comisión oyó á un grupo de obreros residentes en Zalamea, conducidos por D. Antonio Cañizares. Este señor presentó como ejemplo de la falta de consideración de la Compañía para sus obreros al niño Francisco Domínguez, de Zalamea, de quince años, que trabajaba como pinche en el filón Norte, en una excavadora, despedido recientemente á pesar de ser con su jornal de 7 reales el único sostén de su familia.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "r_gas",
+   "source": "r",
+   "page": "pp. 37-38",
+   "text": "el aire se hace irrespirable por las emanaciones de ácido sulfuroso procedente de los hornos y convertidores Bessemer.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "r_hor",
+   "source": "r",
+   "page": "pp. 37-38",
+   "text": "Han de introducirse en el interior del convertidor, para trabajar, á las veinticuatro horas de apagado, cuando todavía conserva muy elevada temperatura.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "r_mie",
+   "source": "r",
+   "page": "pp. 39-41",
+   "text": "uno de los obreros expresó su temor de represalias por parte de los contratistas si sus declaraciones, á presencia de los encargados y de algún otro obrero afecto á ellos, les era desfavorable.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "r_pin",
+   "source": "r",
+   "page": "pp. 39-41",
+   "text": "Informaron unos pinches, jóvenes de diez y siete á diez y ocho años, con jornal de 12 reales, declarándose también opuestos al sistema de laboreo por medio de contratistas. Barreneros portugueses que trabajan con los contratistas don Cayetano Estévez y D. Francisco Rodríguez en labores subterráneas (Contramina de “San Dionisio”). — En un todo conformes con lo manifestado por los obreros españoles.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "r_est",
+   "source": "r",
+   "page": "p. 41",
+   "text": "D. Marcos Estévez Diz, el cual lleva trabajando en las minas de Riotinto cuarenta años, primeramente de obrero, y desde hace unos siete años de contratista en “San Dionisio”. Cuenta actualmente con 135 á 140 obreros",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "r_hue",
+   "source": "r",
+   "page": "pp. 7-9",
+   "text": "En los primeros días del mes de Abril se inició la referida huelga por obreros del muelle de dicha Compañía llamados toraleros, encargados de la descarga de las planchas de cobre fundido que dicha Sociedad remite para su embarque. Fundaban los operarios su petición en que antes se les abonaba por la Compañía 0,75 pesetas por tonelada de descarga, después lo rebajó á 0,50, y en la actualidad les abonaba sólo 0,25, por lo cual pedían aumento hasta 0,50 por tonelada; y no habiendo accedido á esta petición la Compañía, se declararon en huelga los ocho operarios encargados de ese servicio. Á éstos siguieron, por solidaridad, los encargados de la descarga de mineral de carbón; y al cabo de unos días, ó sea el 5 de Abril, acordaron volver todos al trabajo",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "r_hu2",
+   "source": "r",
+   "page": "pp. 7-9",
+   "text": "se inició en Riotinto otra, originada por haber despedido la Compañía á cinco obreros, llegando al paro, próximamente, 3.000, por solidaridad con los despedidos.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_sab",
+   "source": "v",
+   "page": "pp. 94-103",
+   "text": "En algunas de las casas visitadas, el estado de limpieza de las ropas de cama era verdaderamente lamentable; según informes de tres barreneros, con quienes los comisionados hablaron en Galdames, aquellas ropas se mudan, cuando más, una vez al mes.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_pan",
+   "source": "v",
+   "page": "pp. 94-103",
+   "text": "También es muy frecuente ver pendientes del techo unos garabatos, de hierro ó de madera, y en ellos, clavados, los trozos de pan, procedimiento que usan los obreros, tanto para saber cuál es el que corresponde á cada cual, como con el fin de endurecerle y disminuir de tal modo el consumo de este alimento.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_tas",
+   "source": "v",
+   "page": "pp. 105-108",
+   "text": "Los únicos alimentos de esta clase son el tasajo y el tocino; el tasajo es carne salada de vaca […] República Argentina; se come cruda, que es lo general, ó cocida, incorporándola en pequeñas cantidades á los demás alimentos.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_cal",
+   "source": "v",
+   "page": "pp. 105-108",
+   "text": "Los obreros de Gallarta dijeron á la Comisión que los alimentos en la zona minera, no solamente son peores […] sino que son mucho más caros",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_pro",
+   "source": "v",
+   "page": "pp. 9-13",
+   "text": "Los obreros vizcaínos están en exigua minoría, hasta el punto de que bien puede afirmarse, sin temor á incurrir en equivocación, que más del 70 por 100 de los operarios que trabajan en las minas proceden en su mayor parte de las provincias de Coruña, Lugo, Orense, Pontevedra, León, Soria, Oviedo, Palencia, Zamora, Salamanca y Burgos, siendo las seis primeras las que proporcionan el mayor contingente.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_amb",
+   "source": "v",
+   "page": "pp. 9-13",
+   "text": "éstos permanecen allí uno, dos, tres años, muchos nada más que algunos meses […] el segundo no permanece en la comarca más que el tiempo preciso, pensando constantemente en marcharse á su país, tan pronto como reúna algún ahorro ó la buena suerte le depare medios menos penosos de ganarse la vida.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_cam",
+   "source": "v",
+   "page": "pp. 9-13",
+   "text": "como no tiene casa, ingresa en los alojamientos de los capataces, razón por la cual éstos le consideran más, por el beneficio que les produce, que al que por tener su hogar y familia no puede reportarles, bajo este respecto, ganancia alguna.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_igu",
+   "source": "v",
+   "page": "pp. 9-13",
+   "text": "al preguntar á tres ó cuatro obreros de la mina Lorenza, en Cotorrio, cuál era el plazo por ellos preferido para el cobro del jornal, respondió uno de ellos: — Eso, pregúntenselo ustedes á los peones ambulantes. — ¿Ustedes están avecindados aquí? — Sí, señor. Por eso nos es igual.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_tie",
+   "source": "v",
+   "page": "pp. 121-124",
+   "text": "El patrono, por sí, ó por mediación de una persona de su confianza, se convierte en comerciante, llevando los alimentos á los lugares de la explotación, y poniendo al frente de la tienda donde se expenden á otra persona, que, por lo general, suele ser el encargado de la mina ó un capataz. […] Los que con aquéllos conferenciaron en Gallarta, aseguraron que en Ortuella existían cuatro tiendas obligatorias, calculándose que en ellas se surten más de cuatrocientos trabajadores. Los de una mina de La Orconera dijeron también que en los altos de Mendívil había una cantina de esta clase; los de la mina Confianza, en Cotorrio, manifestaron que, aun cuando á ellos no se les obligaba á comprar en tienda determinada, sabían que en la comarca existían tiendas obligatorias, en las cuales llevaban una participación los encargados y los capataces; y, por último, los operarios de la mina Elvira dijeron que se ven en la necesidad de comprar en la cantina del encargado, porque no hay otra tienda de comestibles hasta La Arboleda.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_muc",
+   "source": "v",
+   "page": "pp. 13-15",
+   "text": "En la comarca de Cotorrio ha preguntado á varios muchachos, mayores de diez años y menores de diez y seis, ocupados en el arranque del mineral y en los lavaderos, y unánimemente han respondido éstos que las horas de trabajo que tienen en invierno son diez y media y trece en el verano, ó sean las mismas que, según queda consignado, trabajan los obreros adultos.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_mar",
+   "source": "v",
+   "page": "pp. 303-308",
+   "text": "Vicente Martínez. — Como individuo de la comisión nombrada en el mitin del día pasado (dice) para recabar de los patronos el pago semanal, debo dar cuenta de los trabajos realizados por la referida comisión. […] le hemos pedido que reuniera á los patronos para arreglar la cuestión del pago á los obreros de las minas por períodos de siete días […] Vista vuestra insistencia en seguir la huelga, en mantener la lucha, sed tenaces, que se ha de resolver el conflicto por vosotros",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_per",
+   "source": "v",
+   "page": "pp. 303-308",
+   "text": "Facundo Perezagua. — Altamente repugnante y altamente inhumana y soberbia es la conducta seguida por el Círculo Minero con los obreros de las minas en esta ocasión. […] Os aconsejo que no os dejéis llevar de los impulsos del corazón; que predomine la circunspección sobre el corazón, la cabeza sobre el corazón, nada de arrebatos; cabeza y corazón.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_man",
+   "source": "v",
+   "page": "pp. 303-308",
+   "text": "Manuel Pérez. — Aconseja persistir en la huelga; que no se trabe lucha con la Guardia civil, que está al lado de la burguesía, y precaución y prudencia.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_zap",
+   "source": "v",
+   "page": "pp. 308-309",
+   "text": "Deseoso de solucionar en breve plazo el conflicto que pone en peligro la riqueza y vida fabril de esta industriosa provincia, y enterado de las pretensiones que directamente me han expuesto los obreros mineros y de las manifestaciones que a la vez me han hecho los patronos, quienes siempre han estado dispuestos á efectuar el pago á sus obreros en la forma que éstos desearen al reanudar los trabajos, he resuelto, como arbitro de las diferencias surgidas entre unos y otros, y después de apreciar las circunstancias que hasta ahora habían impedido llegar á un acuerdo, lo siguiente: […] Desde el 1.º de Enero de 1904, el pago á los obreros mineros se hará por semanas vencidas. […] Por ningún concepto se obligará á los obreros á que duerman en locales determinados, ni tampoco serán impelidos directa ni indirectamente á proveerse en tiendas fijas. […] situadas en las zonas mineras",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_h90",
+   "source": "v",
+   "page": "pp. 31-33",
+   "text": "Las causas de esta huelga fueron principalmente los albergues y las cantinas obligatorias, y después las horas de trabajo […] Los trabajadores despedidos celebraron al día siguiente (13 de Mayo) una reunión en La Arboleda, y en ella se convino en convocar un mitin en Ortuella, al que asistió numerosa concurrencia, acordándose la huelga general, y parar á la fuerza, si era preciso, los trabajos en toda la zona. […] El mismo día, y en vista de que los huelguistas pasaban de 21.000, hubo necesidad de declarar el estado de guerra, y disponer que el General Loma, con la fuerza de su mando, se dirigiese á Bilbao con objeto de conjurar el conflicto; á pesar de lo cual, el día 16, muchos huelguistas, persistiendo en su actitud, conseguían parar el trabajo en diferentes puntos de la capital, Olaveaga, fábricas de la Ría y muelles de carga y descarga. Según los datos oficiales, hubo, con motivo de la huelga, un muerto y numerosos heridos. […] El día 20 de Mayo, ó sea ocho días después de iniciada la huelga, publicó el Capitán General una alocución á los obreros, dándoles noticia de las bases acordadas, con lo que, por entonces, quedó terminado el asunto.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_s90",
+   "source": "v",
+   "page": "pp. 31-33",
+   "text": "Los obreros, por fin, expusieron sus pretensiones, que fueron las mismas que más arriba quedan indicadas, y, después de varias entrevistas que el General Loma celebró con los patronos, acordáronse las bases del arreglo, que fueron las siguientes: 1.ª Que los patronos concederían á los obreros libertad de habitar donde más les conviniese. […] El día 20 de Mayo, ó sea ocho días después de iniciada la huelga, publicó el Capitán General una alocución á los obreros, dándoles noticia de las bases acordadas, con lo que, por entonces, quedó terminado el asunto.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_h92",
+   "source": "v",
+   "page": "pp. 31-33",
+   "text": "el día 21 de Enero del año mencionado, se declararon en huelga los obreros del término de La Arboleda, en San Salvador del Valle, pidiendo modificación respecto de la forma en que venía haciéndose la carga del mineral en las vagonetas […] los operarios de La Arboleda, en donde el movimiento había tenido su origen, mantuvieron su actitud hasta el día 16, fecha en la cual solicitaron de los patronos la vuelta á las labores en las mismas condiciones en que las hacían antes de la huelga, que, como se ve, no tuvo resultado favorable para los obreros.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_p03",
+   "source": "v",
+   "page": "pp. 35-36",
+   "text": "El 14 de Agosto de 1903, los Presidentes y Secretarios del partido socialista obrero de las agrupaciones de La Arboleda, Gallarta, Las Carreras, San Julián de Musques y Ortuella, en nombre de las Sociedades de obreros mineros de Vizcaya, remitieron una exposición á los propietarios de minas […] sostenían que este mal tendría remedio, en parte, si los trabajadores pudieran hacer sus compras con dinero en mano, quedando en condiciones de abastecerse donde les conviniera, lo cual no era posible mientras se siguiese el sistema de cobrar las pagas á los diez, quince y hasta veinte días después de vencidos los meses. […] suplicando á los propietarios que, desde el mes de Septiembre, ordenasen el pago del jornal por semanas.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_h03",
+   "source": "v",
+   "page": "pp. 38-43",
+   "text": "se celebró un mitin muy numeroso en San Julián de Musques, y en él se acordó el paro general de los trabajos. […] la huelga iba en aumento; el citado día 19, numerosos grupos de obreros se presentaron en el distrito de Galdames, y en las minas Escarpada, Tardía, Berango, Adela y Julia, obligando al paro de los trabajos. […] insistir en la huelga y ser prudentes ante la fuerza armada, que iba á llegar de un momento á otro.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_gal",
+   "source": "v",
+   "page": "pp. 38-43",
+   "text": "El efecto de esta negativa pudo observarse al siguiente día 24, en el mitin que se celebró en la plaza de Gallarta, y al que asistieron unos cuatro mil trabajadores. […] El primer obrero que usó de la palabra (el cual formaba parte de la comisión arriba mencionada) dio cuenta de las gestiones de la misma, quejándose de que los patronos no hubiesen querido tratar con aquélla, y sosteniendo que, demostrada la prudencia de la clase obrera (pues no era por su culpa si no se había llegado á la transacción), procedía cruzarse de brazos, insistir en la huelga y ser prudentes ante la fuerza armada",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_neg",
+   "source": "v",
+   "page": "pp. 38-43; pp. 303-308",
+   "text": "quejándose de que los patronos no hubiesen querido tratar con aquélla, y sosteniendo que, demostrada la prudencia de la clase obrera (pues no era por su culpa si no se había llegado á la transacción), procedía cruzarse de brazos, insistir en la huelga […] pagar á los obreros como desean, y volveríamos al trabajo",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_bil",
+   "source": "v",
+   "page": "pp. 38-43",
+   "text": "El 29, llegó de Burgos el General Sr. Zappino con un regimiento de artillería de montaña, y la presencia de nuevas tropas en la capital apaciguó los desórdenes anteriores",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_dia",
+   "source": "v",
+   "page": "pp. 55-57",
+   "text": "calcúlase que los dias útiles de trabajo en las labores que se verifican al aire libre son, á lo más, veinticuatro en cada mes; muchas veces, sobre todo en el invierno, no llegan á esta cifra, y aun de ella hay que desquitar los dias en que solamente se trabaja media jornada, á causa de que si á última hora de la mañana ó primera de la tarde comienza á llover, los obreros se retiran á sus casas",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_dor",
+   "source": "v",
+   "page": "pp. 94-103",
+   "text": "Los operarios de la mina José, en Cotorrio, dijeron á los comisionados que los capataces obligaban á vivir en sus casas, mientras había sitio disponible, y solamente después de estar ocupadas dejaban á los obreros en libertad de buscar otros albergues. […] En cada cama duermen siempre dos obreros, y, según informes recibidos de algunos trabajadores, cuando uno de aquéllos enferma, no se cambia al compañero de lugar, sino que se le obliga á ocupar el mismo.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_zon",
+   "source": "v",
+   "page": "pp. 94-103",
+   "text": "Los obreros que conferenciaron en Gallarta con los comisionados, afirmaron que en toda la zona minera pasan de doscientas las casas, propiedad de los patronos, que, alquiladas por capataces ú otras personas relacionadas con aquéllos, sirven de alojamiento á los operarios de las minas. […] En cada cama duermen siempre dos obreros",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_ped",
+   "source": "v",
+   "page": "pp. 94-103",
+   "text": "se daban casos de patronas que, mediante una cantidad, que nunca era inferior á 50 pesetas, se encargaban de buscar y obtener colocaciones á los que van en busca de trabajo, extremo que los comisionados no pudieron comprobar, á pesar de hacer la pregunta correspondiente en todas las minas que visitaron.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_plz",
+   "source": "v",
+   "page": "pp. 38-43; pp. 303-308",
+   "text": "el mitin que se celebró en la plaza de Gallarta, y al que asistieron unos cuatro mil trabajadores. […] Vicente Martínez. — Como individuo de la comisión nombrada en el mitin del día pasado […] Facundo Perezagua. — Altamente […] Manuel Pérez. — Aconseja",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-003ec57f53cc",
+   "passage": "r_mor",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-01490296e070",
+   "passage": "r_cas",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-02305e5b96db",
+   "passage": "r_zal",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-03692dc7d91c",
+   "passage": "r_zal",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-0a9b710a9e07",
+   "passage": "r_acc",
+   "relation": "supports",
+   "reason": "The commission took the figures from the offices of the company."
+  },
+  {
+   "claim": "H-1b611a2d6b01",
+   "passage": "r_hu2",
+   "relation": "supports",
+   "reason": "The governor of Huelva says it."
+  },
+  {
+   "claim": "H-24ac4f911ca4",
+   "passage": "r_des",
+   "relation": "supports",
+   "reason": "The dismissed say it. The director denied that anybody had been dismissed."
+  },
+  {
+   "claim": "H-301b858c2948",
+   "passage": "r_nav",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-491da74432f4",
+   "passage": "r_pin",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-4e367fc7fe1b",
+   "passage": "r_est",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-5215626d34b6",
+   "passage": "r_pag",
+   "relation": "supports",
+   "reason": "The company says it."
+  },
+  {
+   "claim": "H-526aca1745e7",
+   "passage": "r_mor",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-644f120b848f",
+   "passage": "r_vol",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-6a62708ab977",
+   "passage": "r_sil",
+   "relation": "supports",
+   "reason": "The document names the one against whom the suit goes."
+  },
+  {
+   "claim": "H-6ef702fb7b8e",
+   "passage": "r_des",
+   "relation": "supports",
+   "reason": "The dismissed say it. The director denied that anybody had been dismissed."
+  },
+  {
+   "claim": "H-707c1b5429f0",
+   "passage": "r_cap",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-7214b4bd3b11",
+   "passage": "r_mor",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-77e038e4e74a",
+   "passage": "r_hrn",
+   "relation": "supports",
+   "reason": "The document names the one who complained."
+  },
+  {
+   "claim": "H-79f650ebae2c",
+   "passage": "r_her",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-7b7f90d1318e",
+   "passage": "r_vol",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-7f8f8876b4ab",
+   "passage": "r_her",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-82b6b57ddf9f",
+   "passage": "r_pin",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-85d507a98004",
+   "passage": "r_her",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-889f44ed2a17",
+   "passage": "r_dir",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-932996641a69",
+   "passage": "r_des",
+   "relation": "supports",
+   "reason": "The dismissed say it. The director denied that anybody had been dismissed."
+  },
+  {
+   "claim": "H-936aeb13f965",
+   "passage": "r_zal",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-9d22def3c9f2",
+   "passage": "r_sal",
+   "relation": "supports",
+   "reason": "The railway men say it."
+  },
+  {
+   "claim": "H-9d2c5c918b9b",
+   "passage": "r_emp",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-a097fa755bba",
+   "passage": "r_her",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-a33ac7c8e0d5",
+   "passage": "r_her",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-a6ad4cfd3234",
+   "passage": "r_des",
+   "relation": "supports",
+   "reason": "The dismissed say it. The director denied that anybody had been dismissed."
+  },
+  {
+   "claim": "H-b0791f7b2e85",
+   "passage": "r_vol",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-ba1f6ce28748",
+   "passage": "r_mal",
+   "relation": "supports",
+   "reason": "It is what the workers complained of."
+  },
+  {
+   "claim": "H-bbe8df9927eb",
+   "passage": "r_hue",
+   "relation": "supports",
+   "reason": "The governor of Huelva says it."
+  },
+  {
+   "claim": "H-be59038abe7a",
+   "passage": "r_acc",
+   "relation": "supports",
+   "reason": "The commission took the figures from the offices of the company."
+  },
+  {
+   "claim": "H-c21fae8f44bf",
+   "passage": "r_hue",
+   "relation": "supports",
+   "reason": "The governor of Huelva says it."
+  },
+  {
+   "claim": "H-c7469d7aad8e",
+   "passage": "r_acc",
+   "relation": "supports",
+   "reason": "The commission took the figures from the offices of the company."
+  },
+  {
+   "claim": "H-ca8d4fd01041",
+   "passage": "r_sil",
+   "relation": "supports",
+   "reason": "The document names the one who goes to law, and for whom."
+  },
+  {
+   "claim": "H-d073a7b596c1",
+   "passage": "r_gas",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-d41c9ea8d4c2",
+   "passage": "r_her",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-d5ca8e07f40b",
+   "passage": "r_hu2",
+   "relation": "supports",
+   "reason": "The governor of Huelva says it."
+  },
+  {
+   "claim": "H-de052f6dd6d7",
+   "passage": "r_mie",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-e24b69848baf",
+   "passage": "r_mor",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-e9f62c5e30b4",
+   "passage": "r_des",
+   "relation": "supports",
+   "reason": "The dismissed say it. The director denied that anybody had been dismissed."
+  },
+  {
+   "claim": "H-eaeb5a9a32e9",
+   "passage": "r_sil",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-ed90105ab793",
+   "passage": "r_viu",
+   "relation": "supports",
+   "reason": "The document names the one who complained."
+  },
+  {
+   "claim": "H-f0f0aa91e121",
+   "passage": "r_viu",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-f9884292f232",
+   "passage": "r_mor",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-fa85a215f257",
+   "passage": "r_mue",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-fef52461c25a",
+   "passage": "r_hor",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-0760be2f5e1e",
+   "passage": "v_h90",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-0d8a6388a488",
+   "passage": "v_mar",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-151c88829068",
+   "passage": "v_zon",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-179a41eb6786",
+   "passage": "v_plz",
+   "relation": "supports",
+   "reason": "The square of Gallarta is where the meeting was held, and the appendix gives the speeches of these men."
+  },
+  {
+   "claim": "H-25aa589c0cc5",
+   "passage": "v_p03",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-263be47217c5",
+   "passage": "v_man",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-2c92454a732f",
+   "passage": "v_s90",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-2e9d3d4c2250",
+   "passage": "v_h90",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-3baec994dac0",
+   "passage": "v_dia",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-3c584c1019d2",
+   "passage": "v_tie",
+   "relation": "supports",
+   "reason": "The workers say it. Those of seven mines said that nobody made them buy."
+  },
+  {
+   "claim": "H-465f1609e7a6",
+   "passage": "v_amb",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-470d530208c1",
+   "passage": "v_plz",
+   "relation": "supports",
+   "reason": "The square of Gallarta is where the meeting was held, and the appendix gives the speeches of these men."
+  },
+  {
+   "claim": "H-4d268e87a8cc",
+   "passage": "v_per",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-58fa18ca56fd",
+   "passage": "v_sab",
+   "relation": "supports",
+   "reason": "Three drillers of Galdames say it."
+  },
+  {
+   "claim": "H-59c01e35bc6f",
+   "passage": "v_s90",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-640518230330",
+   "passage": "v_h90",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-6930fb1f5d87",
+   "passage": "v_h03",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-6b4ff5432f87",
+   "passage": "v_h90",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-6d3e0e26907c",
+   "passage": "v_muc",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-700759648ff7",
+   "passage": "v_p03",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-7244d3e5b15d",
+   "passage": "v_plz",
+   "relation": "supports",
+   "reason": "The square of Gallarta is where the meeting was held, and the appendix gives the speeches of these men."
+  },
+  {
+   "claim": "H-747a3a68af20",
+   "passage": "v_zap",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-788f817b40f9",
+   "passage": "v_mar",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-7ce646e07040",
+   "passage": "v_s90",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-860e090c539e",
+   "passage": "v_h92",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-8c508963fcd6",
+   "passage": "v_tie",
+   "relation": "supports",
+   "reason": "The workers say it. Those of seven mines said that nobody made them buy."
+  },
+  {
+   "claim": "H-8dacf33b7938",
+   "passage": "v_neg",
+   "relation": "supports",
+   "reason": "A speaker says it in the meeting of Gallarta."
+  },
+  {
+   "claim": "H-91daf78671a6",
+   "passage": "v_per",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-9353699e6dc0",
+   "passage": "v_s90",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-936788df2ab2",
+   "passage": "v_h92",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-93d68d558ef9",
+   "passage": "v_pan",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-94cbca30a389",
+   "passage": "v_pro",
+   "relation": "supports",
+   "reason": "The book names the four provinces of Galicia."
+  },
+  {
+   "claim": "H-96e5e91b6d8d",
+   "passage": "v_dor",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-9f486ed0340e",
+   "passage": "v_zap",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-a41ee4592a1c",
+   "passage": "v_gal",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-b21b1d3374e6",
+   "passage": "v_muc",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-b7fe7a016e0a",
+   "passage": "v_cal",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-c34d0537c789",
+   "passage": "v_cam",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-c38814f3f43a",
+   "passage": "v_h92",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-c9cb94b2dd19",
+   "passage": "v_s90",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-ca247eeffc1b",
+   "passage": "v_tas",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-d171a354efd4",
+   "passage": "v_mar",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-da7717547ac6",
+   "passage": "v_gal",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-dff49b266a85",
+   "passage": "v_man",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-e56b723ce0bb",
+   "passage": "v_h03",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-e5be562193ed",
+   "passage": "v_zap",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-ecc90aa8c9a3",
+   "passage": "v_bil",
+   "relation": "supports",
+   "reason": "The report has the general come to the capital."
+  },
+  {
+   "claim": "H-ed9ace143692",
+   "passage": "v_ped",
+   "relation": "supports",
+   "reason": "The workers of Gallarta say it to the commission."
+  },
+  {
+   "claim": "H-f6000cf545dc",
+   "passage": "v_igu",
+   "relation": "supports",
+   "reason": "The paper says it."
+  }
+ ]
+}

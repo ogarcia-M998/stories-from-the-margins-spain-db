@@ -1,0 +1,3306 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-63",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-63/report.md"
+ ],
+ "notes": "Claims already in the database joined to the words of forty-three papers, almost all of them numbers of the Gaceta de Madrid, 1467-1938, that earlier batches had copied. No person, event or claim is new. See report.md.",
+ "sources": {
+  "mah": {
+   "id": "F-f51e226767ec",
+   "shelfmark": "Gaceta de Madrid, 1819/083",
+   "type": "gazette",
+   "date": "1819-07-10",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1819/083/A00686-00689.pdf",
+   "method": "image"
+  },
+  "val": {
+   "id": "F-a8cee874283c",
+   "shelfmark": "Gaceta de Madrid, 1857/1779",
+   "type": "gazette",
+   "date": "1857-11-18",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1857/1779/A00001-00001.pdf",
+   "method": "image"
+  },
+  "lep": {
+   "id": "F-a3d089b6599c",
+   "shelfmark": "Gaceta de Madrid, 1787/024",
+   "type": "gazette",
+   "date": "1787-03-23",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1787/024/A00197-00198.pdf",
+   "method": "image"
+  },
+  "orb": {
+   "id": "F-8e028b17a92b",
+   "shelfmark": "Gaceta de Madrid, 1818/070",
+   "type": "gazette",
+   "date": "1818-06-11",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1818/070/A00576-00578.pdf",
+   "method": "image"
+  },
+  "gal": {
+   "id": "F-695fe7c50359",
+   "shelfmark": "Gaceta de Madrid, 1855/901",
+   "type": "gazette",
+   "date": "1855-06-21",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1855/901/A00004-00004.pdf",
+   "method": "image"
+  },
+  "cay": {
+   "id": "F-4f0cef981829",
+   "shelfmark": "Gaceta de Madrid, 1884/251",
+   "type": "gazette",
+   "date": "1884-09-07",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1884/251/A00806-00806.pdf",
+   "method": "image"
+  },
+  "fpo": {
+   "id": "F-3e2cee31b6ad",
+   "shelfmark": "Gaceta de Madrid, 1868/318",
+   "type": "gazette",
+   "date": "1868-11-13",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1868/318/A00013-00014.pdf",
+   "method": "image"
+  },
+  "bau": {
+   "id": "F-f421a7323e16",
+   "shelfmark": "Gaceta de Madrid, 1844/3522",
+   "type": "gazette",
+   "date": "1844-05-06",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1844/3522/A00002-00002.pdf",
+   "method": "image"
+  },
+  "ler": {
+   "id": "F-e46a21a3a392",
+   "shelfmark": "Gaceta de Madrid, 1864/035",
+   "type": "gazette",
+   "date": "1864-02-04",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1864/035/A00002-00002.pdf",
+   "method": "image"
+  },
+  "kru": {
+   "id": "F-a04cd11a46cd",
+   "shelfmark": "Gaceta de Madrid, 1901/058",
+   "type": "gazette",
+   "date": "1901-02-27",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1901/058/A00860-00862.pdf",
+   "method": "image"
+  },
+  "cie": {
+   "id": "F-5df8fa61c772",
+   "shelfmark": "Gaceta de Madrid, 1844/3736",
+   "type": "gazette",
+   "date": "1844-12-06",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1844/3736/A00001-00002.pdf",
+   "method": "image"
+  },
+  "hab": {
+   "id": "F-f693ab0c1ca2",
+   "shelfmark": "Gaceta de Madrid, 1845/4123",
+   "type": "gazette",
+   "date": "1845-12-28",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1845/4123/A00001-00002.pdf",
+   "method": "image"
+  },
+  "eli": {
+   "id": "F-e8bac093f584",
+   "shelfmark": "Gaceta de Madrid, 1860/124",
+   "type": "gazette",
+   "date": "1860-05-03",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1860/124/A00001-00001.pdf",
+   "method": "image"
+  },
+  "rub": {
+   "id": "F-c9acb71f99dc",
+   "shelfmark": "Gaceta de Madrid, 1865/204",
+   "type": "gazette",
+   "date": "1865-07-23",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1865/204/A00003-00004.pdf",
+   "method": "image"
+  },
+  "ali": {
+   "id": "F-b942772145ef",
+   "shelfmark": "Gaceta de Madrid, 1887/296",
+   "type": "gazette",
+   "date": "1887-10-23",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1887/296/A00254-00258.pdf",
+   "method": "image"
+  },
+  "odo": {
+   "id": "F-2037d3f78b30",
+   "shelfmark": "Gaceta de Madrid, 1844/3662",
+   "type": "gazette",
+   "date": "1844-09-23",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1844/3662/A00003-00003.pdf",
+   "method": "image"
+  },
+  "led": {
+   "id": "F-a11d87eef823",
+   "shelfmark": "Gaceta de Madrid, 1862/196",
+   "type": "gazette",
+   "date": "1862-07-15",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1862/196/A00004-00004.pdf",
+   "method": "image"
+  },
+  "nod": {
+   "id": "F-8dc9e4c16ff3",
+   "shelfmark": "Gaceta de Madrid, 1808/062",
+   "type": "gazette",
+   "date": "1808-06-20",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1808/062/A00609-00610.pdf",
+   "method": "image"
+  },
+  "noc": {
+   "id": "F-16f4b1b77baf",
+   "shelfmark": "Gaceta de Madrid, 1808/083",
+   "type": "gazette",
+   "date": "1808-07-11",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1808/083/A00782-00782.pdf",
+   "method": "image"
+  },
+  "nov": {
+   "id": "F-8db4ba4b6842",
+   "shelfmark": "Gaceta de Madrid, 1808/100",
+   "type": "gazette",
+   "date": "1808-07-28",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1808/100/A00917-00918.pdf",
+   "method": "image"
+  },
+  "noj": {
+   "id": "F-46713d2d94bb",
+   "shelfmark": "Gaceta de Madrid, 1808/105",
+   "type": "gazette",
+   "date": "1808-08-02",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1808/105/A00958-00958.pdf",
+   "method": "image"
+  },
+  "zam": {
+   "id": "F-5fa456d7bd3b",
+   "shelfmark": "Gaceta de Madrid, 1800/008",
+   "type": "gazette",
+   "date": "1800-01-28",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1800/008/A00074-00074.pdf",
+   "method": "image"
+  },
+  "hur": {
+   "id": "F-2497f25c19e4",
+   "shelfmark": "Gaceta de Madrid, 1922/201",
+   "type": "gazette",
+   "date": "1922-07-20",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1922/201/A00229-00230.pdf",
+   "method": "image"
+  },
+  "cub": {
+   "id": "F-b738a387ad8c",
+   "shelfmark": "Gaceta de Madrid, 1854/468",
+   "type": "gazette",
+   "date": "1854-04-13",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1854/468/A00001-00002.pdf",
+   "method": "image"
+  },
+  "bcn": {
+   "id": "F-75b72f6d642b",
+   "shelfmark": "Gaceta de Madrid, 1846/4447",
+   "type": "gazette",
+   "date": "1846-11-17",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1846/4447/A00003-00003.pdf",
+   "method": "image"
+  },
+  "inc": {
+   "id": "F-6ec2edaced4f",
+   "shelfmark": "Gaceta de Madrid, 1842/2672",
+   "type": "gazette",
+   "date": "1842-02-02",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1842/2672/A00003-00003.pdf",
+   "method": "image"
+  },
+  "gir": {
+   "id": "F-6bbd9f82e5e0",
+   "shelfmark": "Gaceta de Madrid, 1803/043",
+   "type": "gazette",
+   "date": "1803-05-31",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1803/043/A00449-00449.pdf",
+   "method": "image"
+  },
+  "neg": {
+   "id": "F-4ba96b306e96",
+   "shelfmark": "Gaceta de Madrid, 1791/095",
+   "type": "gazette",
+   "date": "1791-11-29",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1791/095/A00864-00868.pdf",
+   "method": "image"
+  },
+  "sam": {
+   "id": "F-4a87cbc4522d",
+   "shelfmark": "Gaceta de Madrid, 1860/067",
+   "type": "gazette",
+   "date": "1860-03-07",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1860/067/A00004-00004.pdf",
+   "method": "image"
+  },
+  "mel": {
+   "id": "F-2cc12a2cca98",
+   "shelfmark": "Gaceta de Madrid, 1858/125",
+   "type": "gazette",
+   "date": "1858-05-05",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1858/125/A00004-00004.pdf",
+   "method": "image"
+  },
+  "grn": {
+   "id": "F-28874f5cde4e",
+   "shelfmark": "Gaceta de Madrid, 1784/038",
+   "type": "gazette",
+   "date": "1784-05-11",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1784/038/A00410-00411.pdf",
+   "method": "image"
+  },
+  "bil": {
+   "id": "F-fe23f0453205",
+   "shelfmark": "Gaceta de Madrid, 1819/119",
+   "type": "gazette",
+   "date": "1819-09-28",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1819/119/A00976-00977.pdf",
+   "method": "image"
+  },
+  "vag": {
+   "id": "F-cd9797c1a16b",
+   "shelfmark": "Gaceta de Madrid, 1935/205",
+   "type": "gazette",
+   "date": "1935-07-24",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1935/205/A00808-00809.pdf",
+   "method": "image"
+  },
+  "fra": {
+   "id": "F-bcfb09fc4718",
+   "shelfmark": "Boletín Oficial del Estado, 1938/094",
+   "type": "gazette",
+   "date": "1938-10-02",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1938/094/A01566-01573.pdf",
+   "method": "image"
+  },
+  "alb": {
+   "id": "F-a39bdfb33f46",
+   "shelfmark": "Gaceta de Madrid, 1800/027",
+   "type": "gazette",
+   "date": "1800-04-04",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1800/027/A00280-00281.pdf",
+   "method": "image"
+  },
+  "lib": {
+   "id": "F-7f47d8b9ee3d",
+   "shelfmark": "Gaceta de Madrid, 1915/173",
+   "type": "gazette",
+   "date": "1915-06-22",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1915/173/A00762-00764.pdf",
+   "method": "image"
+  },
+  "jac": {
+   "id": "F-6f2f3fc5f92b",
+   "shelfmark": "Gaceta de Madrid, 1881/343",
+   "type": "gazette",
+   "date": "1881-12-09",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1881/343/A00586-00586.pdf",
+   "method": "image"
+  },
+  "neo": {
+   "id": "F-6a726a1bcc6c",
+   "shelfmark": "Gaceta de Madrid, 1857/1524",
+   "type": "gazette",
+   "date": "1857-03-08",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1857/1524/A00004-00004.pdf",
+   "method": "image"
+  },
+  "sev": {
+   "id": "F-53b5af4f4375",
+   "shelfmark": "Gaceta de Madrid, 1846/4430",
+   "type": "gazette",
+   "date": "1846-10-31",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1846/4430/A00001-00002.pdf",
+   "method": "image"
+  },
+  "dep": {
+   "id": "F-44809d0ebc55",
+   "shelfmark": "Gaceta de Madrid, 1877/175",
+   "type": "gazette",
+   "date": "1877-06-24",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1877/175/A00839-00839.pdf",
+   "method": "image"
+  },
+  "asi": {
+   "id": "F-228386dbbe8c",
+   "shelfmark": "Gaceta de Madrid, 1847/4497",
+   "type": "gazette",
+   "date": "1847-01-06",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1847/4497/A00001-00002.pdf",
+   "method": "image"
+  },
+  "cig": {
+   "id": "F-1e9aa4a6967d",
+   "shelfmark": "Gaceta de Madrid, 1845/3924",
+   "type": "gazette",
+   "date": "1845-06-12",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1845/3924/A00002-00002.pdf",
+   "method": "image"
+  },
+  "arm": {
+   "id": "F-b914575ced68",
+   "shelfmark": "Arxiu del Regne de Mallorca, C-142, promesa de matrimonio",
+   "type": "register",
+   "date": "1467-04-14",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/2672913.pdf",
+   "method": "ocr"
+  },
+  "vig": {
+   "id": "F-607ac4b5cfe3",
+   "shelfmark": "Registros de la parroquia de Le Vignau, bautismo de Pierre de Hustaillon, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "type": "parish_entry",
+   "date": "1679-09",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr"
+  },
+  "enc": {
+   "id": "F-2a15f5a546e4",
+   "shelfmark": "Parroquia de Encarnación, genealogía Aguilera Ávila (figura 3)",
+   "type": "register",
+   "date": "1779..1822",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/7550942.pdf",
+   "method": "ocr"
+  }
+ },
+ "passages": [
+  {
+   "key": "mah_jud",
+   "source": "mah",
+   "page": "pp. 686-689",
+   "text": "La junta superior de sanidad de Mahon, con fecha 14 de Junio próximo anterior, ha dirigido á la suprema del reino el oficio siguiente: “Ilmo. Sr.: El adjunto impreso instruirá á V. I. del desagradable suceso acaecido en este Real lazareto el dia 8 del corriente […] El dia 6 del corriente fondeó en Cala-Taulera la bombarda Masauda, su capitan Hamet Benali Marroquin, en lastre, y con 29 pasageros hebreos procedentes de Argel en nueve dias de navegacion, en cuya capital morian del mal de peste de 25 á 30 personas cada dia, á tenor de lo expresado en su patente sanitaria. El 7 se desembarcaron los pasageros en Cala-Taulera, donde no existia otro barco que la bombarda, y fueron colocados en una de las divisiones del departamento de patente apestada, sin haberse manifestado ningun enfermo hasta la mañana del 8, en que uno de ellos llamado Abraham Mergent se declaró con alguna indisposicion, que atribuia al fuerte mareo que habia sufrido en el viage. Desde luego fue separado de los demas pasageros con un asistente, y colocados en otra division del propio departamento, se le recetaron los medicamentos que se consideraron propios para su restablecimiento; pero agravándose la dolencia por momentos falleció el paciente á las cuatro y media de la tarde del mismo dia. Al amanecer del 9 fue reconocido é inspeccionado el cadáver bajo las precauciones convenientes por el médico consultor D. Joaquin Carreras, el del lazareto D. Jorge Alzina, y el cirujano interino del mismo D. Juan Camps y Mercadal […] Real Lazareto y Junio 9 de 1819.=Dr. Joaquin Carreras.=Dr. Jorge Alzina.=Juan Camps.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "mah_sar",
+   "source": "mah",
+   "page": "pp. 686-689",
+   "text": "Mahon 14 de Junio de 1819.=Miguel de Sarachaga.=Ilmo. Sr. D. Bernardo Riega, presidente de la junta suprema de Sanidad del reino.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "val_gem",
+   "source": "val",
+   "page": "p. 1",
+   "text": "Resultando que en 28 de Febrero de 1853, Doña Ana Fernandez de Castro, con instruccion de su esposo Don José Elías de Entralgo, firmó un documento con el fin de hacer constar que en la noche del 13 de aquel mes la entregó su esclava María Eugenia 25 pesos aplicados á la libertad del hijo que tuviere en el seno; y que resultando que en la madrugada del 14 dió á luz dos negritas, quedaba con efecto libre por la expresada cantidad la primera que nació, á quien se la daria el nombre de Juana, y la segunda, que se llamaría Valentina, sujeta á cautiverio y servidumbre miéntras no hiciese lo mismo que con la otra",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "val_dem",
+   "source": "val",
+   "page": "p. 1",
+   "text": "entabló demanda en 28 de Enero de 1856 contra D. Antonio Moreno, á quien habia sido vendida por Entralgo la negra Valentina, sobre que se le condenase á que dentro de tercero dia otorgara la carta de ahorro de dicha negrita, fundándose en que ámbos gemelos debieron haber obtenido su libertad en virtud de la entrega de los 25 pesos hecha por su madre",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "val_abs",
+   "source": "val",
+   "page": "p. 1",
+   "text": "pronunciándose en 7 de Marzo de 1856 por la Alcaldía quinta de la Habana auto definitivo absolviendo á D. José Elías de Entralgo de la demanda que proponia el Síndico Procurador general segundo á nombre de la sierva María Eugenia por su hija Valentina",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "val_fal",
+   "source": "val",
+   "page": "p. 1",
+   "text": "entabló demanda en 28 de Enero de 1856 contra D. Antonio Moreno, á quien habia sido vendida por Entralgo la negra Valentina […] Fallamos, que debemos declarar y declaramos haber lugar al recurso de casacion interpuesto por el Síndico Procurador general segundo de la Habana, y mandamos que se cancele la obligacion otorgada por el mismo á nombre de la negrita Valentina. […] Madrid, 12 de Noviembre de 1857",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "lep_bar",
+   "source": "lep",
+   "page": "pp. 197-198",
+   "text": "Barbastro 20 de Febrero. Con motivo de la epidemia de tercianas malignas que empezó á padecer esta ciudad el año de 1783 se estableció en ella á 19 de Enero de 85 una Junta de Caridad compuesta de su Obispo, Corregidor, é individuos de ámbos Cabildos, de lo restante del Clero, y de varios ciudadanos, cuya ocupacion ha sido entender con el mayor esmero en las necesidades de los pobres enfermos que perecian por falta de alimento, y no poderse acomodar todos en el Hospital, procurándoles todo alivio, y visitándolos por medio de dos comisarios en sus camas ó chozas, registrando hasta sus miserables hogares y pucheros, con el fin de averiguar la buena inversion de las limosnas que se les suministraban. A este efecto se les han distribuido diariamente las raciones competentes de carne y pan, y por algun tiempo de tocino y garbanzos para su sustento, habiendo llegado en algunas ocasiones hasta 128 los enfermos que en sus casas eran así socorridos",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "lep_ant",
+   "source": "lep",
+   "page": "pp. 197-198",
+   "text": "Castroxeriz 25 de Febrero. En la Real Casa-Hospital de S. Antonio Abad, situada extramuros de esta villa, se recibiéron desde el año de 1780 hasta el de 86 inclusive 163 enfermos de ámbos sexôs dolientes de enfermedades análogas al fuego sacro llamado vulgarmente de S. Anton; de los quales solo falleciéron 3. A uno de estos últimos, á quien se juzgó desde luego incurable, y por lo mismo no habian querido admitirlo en ningun Hospital, á causa de estar todo ulcerado y gangrenado con llagas, se le mantuvo por mas de 3 meses hasta su fallecimiento. Hoy existe una pobre viuda tambien reputada incurable, y tratada en los mismos términos",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "lep_nev",
+   "source": "lep",
+   "page": "pp. 197-198",
+   "text": "de resultas de la nevada del presente año, en que no se podia trabajar, ha socorrido esta casa á 10 familias de Villaquiran de la Puebla, lugar próxîmo á ella, con el pan y menestras necesarias para su manutencion, ascendiendo dicha limosna á 300 panes de á dos libras y media, y 8 fanegas de legumbres",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "orb_cor",
+   "source": "orb",
+   "page": "pp. 576-577",
+   "text": "Se ha recibido de Mogador una declaracion ó manifestacion que ha hecho el cautivo Josef Orbeas, reducida á decir que es natural de Aspomasturia, de edad de 31 años, y casado en Bilbao; que navegaba de contramaestre en el bergantin nombrado María Crispina, en el cual salió de Olaviaga el 23 de Abril de 1816, con destino al Grao de Valencia, y carga de sardinas. Desembarcadas estas, y no teniendo cargamento de retorno, tocaron en Alicante y Málaga para proporcionársele, y efectivamente en el último puerto cargaron el bergantin los Sres. Mauri hermanos con 300 cajas de jabon, 30 pipas de aceite y 100 botas de vino por cuenta de D. Pedro Oravarie; y habiendo salido de Málaga, fondearon en Gibraltar para esperar viento favorable, á fin de continuar su navegacion. Verificado asi, llegaron despues de tres dias de navegacion al cabo de S. Vicente, donde avistaron una goleta insurgente, que estaba al costado de un bergantin ingles saqueándole, despues de lo que se vino para el bergantin español, y habiéndole disparado tres fusilazos, arriada la bandera americana que tenia, é izada una tricolor de insurgentes, mandó la lancha con cuatro hombres y dos oficiales, que entraron en el bergantin, descerrajando, y abriendo y tomando cuanto les parecia. Hecho esto, y embarcados en la lancha el capitan del bergantin, llamado D. Mariano Alcatena con todos los papeles, y asimismo los marineros Gabriel Alcatena, Mateo Ariñana, Juan Bautista Zavala y Juan Zavala, fueron conducidos á la goleta insurgente, quedando el declarante solo en el bergantin; y marinado este con cuatro hombres y un cabo de presa, hicieron derrota para el Sur, quedando la goleta en su crucero",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "orb_ven",
+   "source": "orb",
+   "page": "pp. 576-577",
+   "text": "salió de Olaviaga el 23 de Abril de 1816, con destino al Grao de Valencia […] se embarcaron todos, incluso el declarante, y abordaron á tierra, en la que al momento fueron cautivados por los árabes, y conducidos á un parage llamado Haimenes, donde fueron vendidos por cinco camellos cada uno. El que declara fue llevado al cabo de siete dias á otro parage llamado Bonamer, donde le tuvieron 23 meses, de los que siete estuvo con cadena para que no se huyese, y por fin fue rescatado y conducido á Mogador, adonde llegó el dia 15 de Marzo último",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "gal_ham",
+   "source": "gal",
+   "page": "p. 4",
+   "text": "Los inmigrados gallegos no fueron solicitados; apénas hubo una escasísima demanda de trabajo, y el Sr. Feijóo tuvo que retener en su poder la mayor parte, y el Estado hubo de hacer grandes sacrificios para acudir á su ocupacion. Funesto y desgraciado resultado, hijo quizás de la precipitacion con que se procedió en el negocio. Y mas funesto, mas desgraciado aun si cabe que para la empresa y para el Estado, lo fue para los inmigrados, para los infelices gallegos, que huyendo del hambre se vieron trasladados á extrañas tierras y climas no saludables, donde diezmados en su número por la epidemia y las contingencias precisas del viaje y aclimatacion, hubieron de echar bien pronto de menos el triste vivir á que estaban acostumbrados en los ruinosos valles de su pais natal […] la aflictiva condicion á que naturalmente se veia reducido desde luego el colono, cuyo trabajo era vendido á una tercera persona por un jornal desproporcionalmente inferior al del trabajador libre, y que no llegaba á una mitad del que gana ordinariamente el obrero esclavo",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "gal_dic",
+   "source": "gal",
+   "page": "p. 4",
+   "text": "opina que las Córtes se hallan en el caso de resolver: 1.º Que se declare la libertad del inmigrado á continuar ó no bajo las condiciones de la contrata celebrada con el Sr. Feijóo, la cual será rescindida á su eleccion. […] Palacio de las Córtes 18 de Junio de 1855.=José Arias Uria.=Pedro Bayarri.=Daniel Carballo, Secretario.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "cay_pet",
+   "source": "cay",
+   "page": "p. 806",
+   "text": "Que en 17 de Setiembre de 1876, la morena Cayetana, perteneciente á D. Camilo Feijóo Sotomayor, se presentó al Síndico del Ayuntamiento de Colón solicitando le otorgase su carta de libertad, mediante la entrega que verificaba de 936 pesos en billetes, que le facilitó su madre; cantidad que fué remitida en libranzas á la Habana, donde se hallaba el Sr. Feijóo, cuyas libranzas por encontrarse éste concursado fueron agregadas al concurso: Que en 10 de Agosto de 1878 acudió la morena Cayetana al Gobernador general, pidiendo se le extendiese la carta de libertad que había solicitado hacía dos años, y que se le entregaran, si no todos los jornales devengados como criandera en la Casa de Beneficencia, la mitad al menos, para poder atender á la lactancia de su hijo, y remitida la instancia á informe del Sr. Síndico cuarto, visto este, en un todo conforme con lo manifestado por dicha esclava, añadiendo además que en el mismo caso se encontraban las morenas Rosa, Dolores y Clotilde, del mismo concurso, oído también el Consejo de Administración de la Isla, se resolvió por el Gobierno general en 7 de Octubre de 1878 “que las libranzas entregadas por Dolores, Rosa, Cayetana y Clotilde sirvan para proporcionarles desde luego su libertad ó coartación, pues ese derecho tan protegido por las leyes no puede quedar sujeto á los trámites dilatados de un juicio universal de concurso de acreedores, cuya larga duración es proverbial",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "cay_val",
+   "source": "cay",
+   "page": "p. 806",
+   "text": "Considerando que las libranzas entregadas por Rosa, Dolores, Cayetana y Clotilde para alcanzar su libertad con el valor que representaban, fueron expedidas por los Administradores de una de las fincas de D. Camilo Feijóo á favor de varios de sus trabajadores en pago de sus salarios, y que los dueños de estas libranzas las endosaron á Rosa, Dolores, Cayetana y Clotilde, con lo que pasaron al dominio de éstas",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "cay_amo",
+   "source": "cay",
+   "page": "p. 806",
+   "text": "presentó demanda contenciosa ante el Consejo de Administración de la Isla de Cuba en 7 de Enero de 1878 el Licenciado D. Luis Piña, en nombre de D. Camilo Feijóo",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "cay_rey",
+   "source": "cay",
+   "page": "p. 806",
+   "text": "Que en 17 de Setiembre de 1876, la morena Cayetana, perteneciente á D. Camilo Feijóo Sotomayor, se presentó al Síndico del Ayuntamiento de Colón solicitando le otorgase su carta de libertad […] Vengo en revocar la sentencia dictada por el Consejo de Administración de la Isla de Cuba en 26 de Octubre de 1880, y declarar firme y subsistente el acuerdo del Gobernador general de dicha Isla de 7 de Octubre de 1878, favorable á la libertad de Rosa, Dolores, Cayetana y Clotilde, pertenecientes al concurso de D. Camilo Feijóo y Sotomayor. Dado en Palacio á primero de Abril de mil ochocientos ochenta y cuatro",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "fpo_igu",
+   "source": "fpo",
+   "page": "pp. 2-4",
+   "text": "Art. 16. Disfrutarán iguales derechos para todos los efectos de ley los indígenas sometidos á España, los nacionales y los extranjeros que se avecinden y arraiguen en dichas posesiones. […] Art. 29. Para el servicio y construccion de obras públicas, se restablece en la Colonia la prestacion personal ineludible, con arreglo á las cláusulas que determinará el Reglamento. […] Madrid 12 de Noviembre de 1868. El Ministro de Ultramar, Adelardo Lopez de Ayala.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "fpo_qui",
+   "source": "fpo",
+   "page": "pp. 13-14",
+   "text": "á los quincalleros Donato Martinez Valcárcel y Joaquín Ruiz, ambulantes, sin domicilio fijo",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "bau_cer",
+   "source": "bau",
+   "page": "p. 2",
+   "text": "La augusta ceremonia principió á las nueve y media de su mañana á la puerta del mismo templo por las oraciones y exorcismos que en tales casos se acostumbran, precediendo la indicacion de los nombres para los dos catecúmenos hecha por SS. MM., y á instancia del Excmo. Sr. Patriarca, que hacia de celebrante. Al mayor (Quir), y de quien fue madrina S. M. la Reina Isabel, se le llamó desde luego Felipe José Maria de los Desamparados Fernando Cristino; al menor (Yegüe), sacado de pila por S. M. la Reina Madre, se le puso Santiago José María de los Desamparados Fernando Cristino. No obstante que á nombre de SS. MM. ejercian las veces de padrinos los Excmos. Sres. conde de Santa Coloma y duque de la Roca, tuvimos el placer de contemplar la edificacion y recogimiento con que las augustas Personas, asi como S. A., presenciaban los mencionados ritos á la entrada de la Real capilla. Acto continuo, y despues de conducidos los catecúmenos á la fuente bautismal, colocada inmediato á la Real tribuna, recibieron el santo y noble carácter de cristianos.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "bau_con",
+   "source": "bau",
+   "page": "p. 2",
+   "text": "El mismo Sr. patriarca les administró el sacramento de la Confirmacion, haciendo veces de padrinos los Excmos. Sres. marqueses de Malpica y conde de Corres. Se celebró en seguida una solemne misa, en la que los dos neófitos recibieron la sagrada Eucaristía",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "bau_vis",
+   "source": "bau",
+   "page": "p. 2",
+   "text": "En seguida SS. MM. y A. se dignaron admitir á su Real presencia á los dos nuevos cristianos Felipe y Santiago, acompañados de su director D. Gerónimo Usera, primer capellan de la expedicion á las islas del Golfo de Guinea, de D. José Mariano Vallejo, como encargado en parte de la instruccion de aquellos, y de los dos capellanes destinados á la misma expedicion, el licenciado D. Vicente Arias y doctor D. Juan Vazquez Cotrofe. Las augustas Personas se sintieron vivamente conmovidas cuando al dirigirles el primero la palabra les habló de la mision de que estaban encargados, dignándose hacer varias preguntas á sus nuevos ahijados, encargándoles muy particularmente S. M. la Reina Madre que procurasen á su vuelta á las islas el ilustrar á sus familias con la fe de Jesucristo.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "ler_mue",
+   "source": "ler",
+   "page": "p. 2",
+   "text": "En el expediente en que el Gobernador de la provincia de Lérida ha negado al Juez de primera instancia de la capital la autorizacion que solicitó para procesar á D. Javier de Landa, conserge de la casa de dementes, del cual resulta: Que el mozo de dicha casa, al abrir el dia 20 de Agosto último, á las cinco de la mañana, uno de los dormitorios, se encontró el cadáver del enajenado Ramon Sanguet al pié de su mismo lecho, muerto en un arrebato de locura por Antonio Clarico: Que instruidas las oportunas diligencias en averiguacion de este hecho, aparece que la noche anterior, despues de haber pasado el Consejo la visita acostumbrada, Antonio Clarico se arrojó sobre el Sanguet y le causó la muerte por medio de la sofocacion y á golpes: Que Clarico en su declaracion expuso que el haber muerto á Sanguet fué porque á su entrada en el establecimiento le habia dicho que dentro de seis meses no quedaria ningun loco, y porque aquella noche se habia levantado dos veces para matarle",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "ler_dec",
+   "source": "ler",
+   "page": "p. 2",
+   "text": "En el expediente en que el Gobernador de la provincia de Lérida ha negado al Juez de primera instancia de la capital la autorizacion que solicitó para procesar á D. Javier de Landa, conserge de la casa de dementes, del cual resulta: Que el mozo de dicha casa, al abrir el dia 20 de Agosto último, á las cinco de la mañana, uno de los dormitorios, se encontró el cadáver del enajenado Ramon Sanguet al pié de su mismo lecho, muerto en un arrebato de locura por Antonio Clarico […] Que el Juzgado le declaró irresponsable y mandó encerrarlo en el mismo establecimiento, segun auto definitivo, el que elevado á la aprobacion de la Audiencia de Barcelona, dicha Superioridad lo dejó sin efecto, mandando comprenda en el proceso al encargado de la casa de dementes […] Vengo en confirmar la negativa del Gobernador de Lérida. Dado en Palacio á diez y nueve de Enero de mil ochocientos sesenta y cuatro",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "ler_con",
+   "source": "ler",
+   "page": "p. 2",
+   "text": "Que en su virtud el Juzgado tomó á D. Javier Landa la correspondiente declaracion indagatoria, en la que expuso que para cuidar y vigilar la casa de dementes, compuesta de cuatro salas y cinco cuartos para los furiosos, está él solo con un mozo; que todas las noches hacian una visita á las nueve y media y otra por la mañana temprano; que no tenia ningun reglamento porque regirse, y que la noche del 20, en que sucedió la desgracia, ni él, ni el mozo, ni su familia sintieron el más leve ruido, porque los enajenados de la sala donde sucedió la desgracia no se movieron",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "kru_rac",
+   "source": "kru",
+   "page": "p. 847",
+   "text": "Pliego de condiciones bajo las cuales se saca á subasta el suministro de víveres para los trabajadores morenos, operarios y krumanes contratados por el Negociado de Obras públicas de la colonia de Fernando Poo. […] Cada ración se compondrá de 700 gramos de arroz rangoón, más 300 de carne salada y 92 mililitros de ron común, pudiendo ser sustituídos los 300 gramos de carne salada por 200 de pescado salado y los 700 gramos de arroz por 2.000 de frutos del país, así como los 92 mililitros de ron común por 45 de aceite de oliva, si bien esta sustitución no podrá ser hecha más que á los trabajadores que lo solicitaren.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "cie_ber",
+   "source": "cie",
+   "page": "pp. 1-2",
+   "text": "Hoy hemos asistido á los exámenes de niños ciegos que, conforme estaba anunciado, se han verificado en San Cayetano […] reciba asimismo nuestros parabienes el director D. Jaime Bruno Berenguer por el acierto con que dirige su clase: sus conocimientos merecerán poderse ensayar en mas vasto campo.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "hab_sor",
+   "source": "hab",
+   "page": "p. 1",
+   "text": "En la tarde del dia 10 del corriente hemos tenido el gusto de hallarnos en una reunion, á la que concurrieron el licenciado D. Antonio Hernandez Blancas con su alumno, un sordo-mudo, jóven, que cuenta con una cómoda subsistencia, que ofrece un cerebro bien organizado, y que lanza frecuentemente aquellos destellos de inteligencia y de talento con que parece haber dotado la naturaleza á estos seres para compensar en cierta manera la dolorosa privacion de dos sentidos importantes",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "hab_flo",
+   "source": "hab",
+   "page": "p. 1",
+   "text": "Ayer 26 á las diez y media de la mañana fue asaltado en una de las calles mas públicas de esta capital D. Tiburcio de las Cabadas Torriente, dependiente de la casa de Torriente, hermanos, por el negro libre Florentino Calzadilla ó Mena, vecino del barrio de Chavez. El agresor se apoderó de un saco en que Torriente conducia 1366 ps. fs. 3 rs.; pero detenido á viva fuerza por el acometido, que pidió auxilio con esforzada resolucion, pudo impedirse la fuga del ladron, y se dió lugar á que cayese en manos de la justicia. Preso el negro en el acto, y concluido el sumario en tres horas, le hemos visto sufrir esta misma mañana á las nueve 150 azotes en el mismo lugar donde con tanto escándalo y publicidad habia cometido el crímen […] La suerte de ellos seria sin duda la del criminal que acabamos de ver por las calles de la Habana, expuesto á la espectacion pública bajo el látigo del verdugo.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "eli_ven",
+   "source": "eli",
+   "page": "p. 1",
+   "text": "Resultando que en 12 de Febrero de 1838 Carolina A Elsted con su marido y Curador vendió una esclava llamada Federica Luisa, y dos hijos de esta llamados Alejandro y José á María Leazar: Resultando que esta, en documento cuya fecha es en San Thomas á 10 de Junio de 1839, firmado por ella y dos testigos, reconoció haber vendido y entregado en propiedad al enunciado Canales los dos [?] negritos de la otorgante José Eliquen y José, el primero [?] como de cinco años y el segundo de dos, en precio y cantidad de 210 pesos fuertes, que la vendedora confesó en el mismo documento haber recibido de contado",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "eli_bar",
+   "source": "eli",
+   "page": "p. 1",
+   "text": "las declaraciones de tres testigos que afirmaron conocer al moreno de que se trata, el uno desde 1839, el otro desde 1840 y el otro desde 1841, conviniendo los tres en que siempre le habian considerado esclavo de Canales, mediante que como tal era tenido en los buques en que navegaba",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "eli_can",
+   "source": "eli",
+   "page": "p. 1",
+   "text": "la de Canales pidió que se declarase que José Eliquen era su esclavo, que lo habia comprado y que se dispusiera que le fuese entregado con los jornales",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "eli_lib",
+   "source": "eli",
+   "page": "p. 1",
+   "text": "en la sentencia definitiva, dictada en primera instancia en 31 de Octubre de 1857, se declaró sin lugar la demanda entablada por Canales, y en su consecuencia libre de toda servidumbre y en el pleno goce de su libertad civil á José Alejandro ó Eliquen",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "eli_fal",
+   "source": "eli",
+   "page": "p. 1",
+   "text": "En la villa y corte de Madrid, á 26 de Abril de 1860, en los autos seguidos en el Juzgado de primera instancia de la ciudad y en la Audiencia de Puerto-Rico entre D. Antonio Canales, vecino de Arroyo, y el Procurador Síndico del Ayuntamiento de la expresada ciudad sobre la libertad del moreno José Eliquen […] dictada en primera instancia en 31 de Octubre de 1857, se declaró sin lugar la demanda entablada por Canales […] Fallamos que debemos declarar y declaramos no haber lugar al expresado recurso de casacion interpuesto por la parte del esclavo José Eliquen",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "rub_bau",
+   "source": "rub",
+   "page": "p. 4",
+   "text": "Anteayer tuvo lugar en la parroquia de San Martin el bautizo del hebreo Ruben Toledano, el cual en este acto como en el de la Confirmacion, ha sido apadrinado por el Sermo. Sr. Infante D. Francisco de Paula, y en su nombre por el Excmo. é Ilmo. Sr. D. Angel Paz y Membiela, siendo testigos el Sr. Capellan D. José Laviña, y los caballeros del hábito de Santiago D. Rafael Paz y D. Angel Alvarez y Cuéllar. El Ilmo. Sr. Obispo auxiliar le suministró los referidos Sacramentos, y concluido el acto se dirigió al pueblo para exhortarle con el ejemplo presente á las prácticas del Catolicismo. El nuevo católico ha recibido por primer nombre el de Francisco de Paula, y son de interés algunas de las circunstancias que en él concurren: pertenece á una familia acomodada que reside en Orán; el conocimiento profundo de la antigua ley le condujo á estudiar la nueva, y adquirir por sí mismo la certeza del Nuevo Testamento. Así que, siendo rabino, sus predicaciones llegaron á hacerse sospechosas á los otros, concluyendo el gran rabino por inhabilitarle en su cargo: esto no fué obstáculo á la realizacion de su pensamiento, ántes por el contrario, abandonando su familia y su fortuna, se vino á España á vivir de la caridad católica, y ser bautizado como lo ha sido",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "ali_lep",
+   "source": "ali",
+   "page": "p. 251",
+   "text": "Resultando de las averiguaciones hechas respecto al primer extremo, que puede deducirse que la lepra, conocida desde fines del siglo pasado en Denia y Pego, adonde fué importada, se propagó á Parcent, desde donde se extiende hace más de treinta años á los pueblos inmediatos y aun á la provincia de Valencia, sin decrecer por eso en los puntos que primera ó sucesivamente invadió, y que aunque generalmente se niega el contagio de esta enfermedad, los numerosos casos que existen en la marina, y la marcha y modo de propagación, inclinan á los Facultativos de aquellas localidades á creer que esta causa ha sido la más poderosa para que el mal adquiera el desarrollo que hoy tiene",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "ali_fam",
+   "source": "ali",
+   "page": "p. 251",
+   "text": "Considerando que la investigación exacta de este importante asunto, encomendada á los Médicos titulares, tropieza con graves dificultades, porque éstos, al declarar la verdad y denunciar á los leprosos, quedan expuestos á los rencores de las familias de estos enfermos",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "ali_cod",
+   "source": "ali",
+   "page": "p. 251",
+   "text": "del Doctor Don Oswaldo Codina, que recientemente solicitó y obtuvo autorización para recorrer con carácter oficial y por su cuenta el Marquesado de Denia y estudiar los casos de lepra que allí encontrase, que consideran como único remedio para evitar el desarrollo de la enfermedad, la construcción de una leprosería donde se cuide y aisle permanentemente á los leprosos",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "ali_dat",
+   "source": "ali",
+   "page": "p. 251",
+   "text": "según manifestó el Gobernador en 16 de Diciembre de 1878, la Diputación provincial haciendo un penoso esfuerzo, se hallaba dispuesta á levantar el edificio y á proveer á su instalación con el concurso de los pueblos de la comarca invadida […] Madrid 20 de Octubre de 1887. León y Castillo.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "odo_esc",
+   "source": "odo",
+   "page": "p. 3",
+   "text": "Demostrada por la experiencia la necesidad de adoptar medidas que á la vez conduzcan á mantener la esclavitud en obediencia y respeto, y regularizar el sistema que debe regir en su gobierno interior, he dispuesto, despues de haber oido al asesor segundo de este gobierno, y conformándome con lo propuesto por la junta de fomento, que por todos los dueños de fincas rurales, sus administradores y mayorales se observen las reglas siguientes […] 2.ª Dichos amos, usando en toda su plenitud de la autoridad domínica que les conceden las leyes sobre sus siervos como el único medio de mantenerlos en subordinacion, dispondrán que por cualquiera de dichos empleados se les dé el alimento, vestido y asistencia en sus enfermedades que á su prudente arbitrio estimen conveniente, como asimismo que á dichos siervos se les castigue cuando delincan con azotes ó prisiones en el número y por el tiempo que el empleado encargado considere conforme á las instrucciones que para cada caso haya recibido del amo […] Habana y Mayo 31 de 1844.=Leopoldo O’Donnell. Gobierno superior civil",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "odo_lib",
+   "source": "odo",
+   "page": "p. 3",
+   "text": "1.º Los negros emancipados existentes en la isla se recogerán por el Gobierno tan luego como se hallen en el caso de hacer uso de su libertad por haber terminado su enseñanza é instruccion civil y religiosa, á fin de proporcionarles embarque y salida de este territorio en el modo y forma que resuelva S. M., á quien se dará cuenta. 2.º Se hará una averiguacion general de los hombres de color libres que existan en la isla y no tengan oficio, propiedad ó modo de vivir conocido, á fin de que sean juzgados por el tribunal privativo de vagos como perjudiciales á la sociedad. 3.º En un término corto dado serán expulsados los hombres de color libres procedentes de cualquier otro pais. 4.º Tendrá puntual y rigoroso cumplimiento la prohibicion que existe de permitir el desembarco de ningun hombre de color libre ó esclavo. […] 6.º Se observará exactamente la prohibicion de las reuniones de gentes de color sin permiso de la respectiva autoridad local, corrigiendo con severidad cualquiera falta que cometan contra los blancos. […] Dios guarde á V. muchos años. Habana y Mayo 31 de 1844.=Leopoldo O’Donnell.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "led_bau",
+   "source": "led",
+   "page": "p. 4",
+   "text": "Hoy á las seis de la tarde tendrá lugar, en el santuario de Atocha la solemne ceremonia de bautizo de los hermanos israelitas Emilio, Victorine y Desire de Leda, de edad de 20, 22 y 24 años. Serán padrinos SS. MM., y en sn [sic] nombre la señora Duquesa de Humanes, Dama de S. M. la REINA. Administrará el Santo Sacramento del Bautismo el Reverendo Patriarca de las Indias.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "led_pre",
+   "source": "led",
+   "page": "pp. 2-3",
+   "text": "Resúmen del estado demostrativo de las reclusas existentes en el año 1861, clasificadas por delitos. Existencia para 1862: Sellos públicos 1. Idem particulares 3. Moneda 16. Billetes de Banco 6. Documentos públicos y oficiales 2. Pasaportes y certificados 1. Falso testimonio 33. Contra la religion 1. Rebelion 1. Sedicion 3. Contra la Autoridad 16. Resistencia y desobediencia 10. Abusos contra particulares 1. Robos 422. Hurtos 1.100. Usurpacion 4. Defraudaciones 28. Estafas y otros engaños 59. Incendios y otros estragos 13. Sustraccion de menores 5. Abandono de niños 7. Allanamiento de morada 1. Amenazas y coacciones 1. Homicidio 115. Infanticidio 70. Aborto 4. Lesiones corporales 35. Duelo 3. Adulterio 19. Violacion 7. Estupro 4. Rapto 1. Calumnia 2. Injuria 4. Suposicion de partos y usurpacion de estado civil 3. Celebracion de matrimonios ilegales 1. Vagancia y mendicidad 10. Juegos y rifas 4. Imprudencia temeraria 3. Induccion á desercion 1. Encubridores de desercion 1. Total 2.021.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "nod_t",
+   "source": "nod",
+   "page": "p. 610",
+   "text": "Nodrizas. Francisca Blanco, casada, de edad de 25 años, solicita una cria para su casa ó la de los padres: tiene leche de 2 meses, y personas que la abonen. Vive calle de S. Dámaso, núm. 4. María Caballero, viuda, de edad de 28 años, solicita ponerse á criar dentro ó fuera de su casa: tiene personas que la abonen. Vive calle de la Paloma, núm. 1, casa de la Cruz. María Sanchez, viuda, de edad de 28 años, solicita una cria para casa de los padres: tiene leche de 4 meses. Dará los informes correspondientes el cirujano que vive calle del Aguila, núm. 15.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "noc_muc",
+   "source": "noc",
+   "page": "p. 782",
+   "text": "Se necesita un muchacho de edad de 13 á 14 años, que tenga principios de escribir y contar, y esté algo decente, aunque sea con ropa corta: se le dará cama, comida y cena, con tal de que sirva para sentar la cuenta al mozo de compra y á la lavandera, haga algunos recados, y sea fiel",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "noc_nod",
+   "source": "noc",
+   "page": "p. 782",
+   "text": "Nodrizas. Rosa Maurel, viuda, solicita cria para su casa ó la de los padres: tiene leche de 3 meses, y personas que la abonen. Vive en la calle de Calatrava, núm. 20, quarto segundo, frente á la capilla del Cristo de las Maravillas. Teresa Alvarez, casada, solicita cria para su casa: tiene leche de 4 meses, y personas que la abonen. Vive en la calle de S. Bernabé á la órden Tercera, casa de Castro, núm. 4, quarto tercero. Isidora Villar, casada, de edad de 19 años, solicita una cria para su casa: tiene leche de 3 semanas, y personas que la abonen. Vive en la calle de S. Anton, núm. 16, quarto principal.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "nov_t",
+   "source": "nov",
+   "page": "p. 918",
+   "text": "Nodrizas. Dominga Valle, viuda, de edad de 28 años, solicita una cria para su casa ó la de los padres: tiene leche de 8 meses, y personas que la abonen. Dará razon Don Gregorio San Juan, que vive en la calle de Embaxadores, frente á la pastelería, casa del mirador, quarto principal. Una jóven, viuda, de edad de 22 años, solicita una cria para en casa de los padres: tiene leche de 9 meses. Darán razon en el parque, á la parte de abaxo, casa del carretero del Rei. María Sanchez, viuda, de edad de 26 años, solicita ponerse á criar: tiene leche de 5 meses, y personas que la abonen: no tendrá reparo en salir de esta corte á qualquier lugar hasta la distancia de 10 ó 12 leguas. Vive en la calle del Aguila, casa sin número, entre el 2 y 3.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "noj_t",
+   "source": "noj",
+   "page": "p. 958",
+   "text": "Gerónima Velasco, viuda, de edad de 34 años, desea colocarse con unos señores ó un matrimonio que pasen á Cádiz, Sevilla ó Badajoz: sabe guisar, coser y aplanchar, y está instruida en el manejo de una casa: tiene personas que la abonen. Vive en la calle de Buena-vista, núm. 37, quarto segundo. […] Polonia Nicolasa Parrilla, de edad de 30 años, solicita entrar á servir con un señor sacerdote ó con 2 señores solos. Darán razon en la calle de S. Ildefonso, número 7, quarto tercero interior.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "zam_t",
+   "source": "zam",
+   "page": "p. 74",
+   "text": "Desde entónces el expresado Corregidor ha puesto la mayor diligencia en la execucion de la costosa obra de la casa, que ha sido necesaria; y despues, desde Enero de 1798 en el cobro y buena asistencia de los expósitos de la diócesis, en el recogimiento de pobres de ámbos sexôs y mugeres de mal vivir, y en el establecimiento de fábricas: y hasta fin del año próxîmo de 1799 el estado de dicho hospicio y casa de expósitos es el siguiente: en el departamento de expósitos se han recibido 166 de ámbos sexôs, de los quales han muerto 28, exîsten 138 que se lactan en la casa y fuera de ella. Se han recogido 122 niños y jóvenes de uno y otro sexô desamparados, de padres conocidos: y de estos habiendo fallecido uno, se han puesto á servir y á oficio 43, y quedan en el hospicio 78. En la galera, incorporada con dicho hospicio en departamento separado, se han recibido 52 mugeres de mala nota; y habiéndose entregado las 43 con mandamiento judicial á sus padres y maridos, que las han pedido, quedan exîstentes 9 en dicho departamento",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "hur_raz",
+   "source": "hur",
+   "page": "pp. 229-230",
+   "text": "Artículo primero. Bajo el Patronato de S. M. el Rey se crea una Institución de Beneficencia dedicada a remediar las singulares necesidades de la comarca de Las Hurdes. […] c) Asumir la protección de los individuos o familias que salgan de Las Hurdes para instalarse en otras regiones españolas o que vayan de éstas a aquélla para constituir colonias que renueven la raza y exploten las riquezas naturales.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "hur_con",
+   "source": "hur",
+   "page": "pp. 229-230",
+   "text": "Vengo en nombrar Consiliarios del Real Patronato de Las Hurdes a don Pedro Segura Sáenz, Obispo de Coria, con la calidad de Vicepresidente; don Luis de Silva y Carvajal, Duque de Miranda, con la de Tesorero; D. Gregorio Marañón, D. José Goyanes, don Santiago Pérez Argemí, D. Luis Hoyos Sáinz y D. Amós Salvador y Carreras. Dado en Palacio a diez y ocho de Julio de mil novecientos veintidós.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "hur_min",
+   "source": "hur",
+   "page": "pp. 229-230",
+   "text": "Señor: La generosa iniciativa de V. M. de llevar a la desdichada comarca de Las Hurdes su consuelo personal y el poderoso estímulo que para todos los organismos del Estado representa tal alto ejemplo, es conveniente que no se esterilice por caer en el olvido o por ser incongruentes o inconexas las medidas que se lleven a cabo para mejorar la condición moral y física de los habitantes de aquel país […] Madrid, 18 de Julio de 1922. Señor: A L. R. P. de V. M., Vicente de Piniés.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "cub_hij",
+   "source": "cub",
+   "page": "pp. 1-2",
+   "text": "promoviendo los matrimonios entre sus esclavos, fomenten por su propio interés la reproduccion de esta raza indispensable […] Madrid 22 de Marzo de 1854.=Señora.=A L. R. P. de V. M.=El Conde de San Luis. […] Art. 6.º El producto de este impuesto ingresará desde luego en Mis Cajas Reales, y se invertirá en tres premios iguales, que anualmente deberán adjudicarse; uno al propietario de mas de 50 esclavos, que proporcionalmente hayan tenido durante el año mayor número de hijos legítimos ó legitimados",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "cub_col",
+   "source": "cub",
+   "page": "pp. 2-4",
+   "text": "Artículo 1.º Los particulares que quieran introducir por su cuenta en la Isla de Cuba colonos españoles, chinos ó yucatecos, podrán hacerlo desde este dia y por espacio de dos años, sujetándose á las condiciones establecidas en este reglamento. […] Novena. Una cláusula concebida en estos términos: “Yo N. N. me conformo con el salario estipulado, aunque sé y me consta que es mucho mayor el que ganan los jornaleros libres y los esclavos en la Isla de Cuba, porque esta diferencia la juzgo compensada con las otras ventajas que ha de proporcionarme mi patrono, y son las que aparecen de este contrato. […] Luis José Sartorius.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "cub_reg",
+   "source": "cub",
+   "page": "pp. 4-6",
+   "text": "Vengo en aprobar el siguiente reglamento que deberá observarse en la Isla de Cuba para la formacion de los padrones y de un registro civil de los esclavos. […] Art. 2.º En estos padrones se anotarán con la debida claridad y exactitud los nombres de los empadronados, su sexo, su nacion, su edad, si se supiere, y si no, la que representaren; el nombre de los padres, si fuere conocido; su estado, su oficio y sus señas personales, y por último, el nombre, profesion y domicilio del dueño. […] Dado en Palacio á veinte y dos de Marzo de mil ochocientos cincuenta y cuatro.=Está rubricado de la Real mano.=El Presidente del Consejo de Ministros-Luis José Sartorius.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "bcn_t",
+   "source": "bcn",
+   "page": "p. 3",
+   "text": "En la mañana del viernes de la semana pasada el M. I. señor gefe superior político visitó prolija y detenidamente, durante el largo espacio de mas de una hora y media, el edificio que ocupa la penitenciaría de mugeres, antes nacional casa galera, y quedó agradablemente sorprendido del buen órden, aseo interior y perfecta administracion que reina en este establecimiento, no cesando de tributar justísimos elogios á los señores que componen la junta protectora y al celoso director D. Jaime Rull. Se enteró con escrupulosa minuciosidad del método de vida que llevan las penadas, reconoció por sí propio todas las cuadras y dormitorios, asi como la cocina y despensa para juzgar de la buena calidad de los alimentos. Vió con sumo placer las diferentes clases de industria á que aquellas se dedican, principalmente á la de tejer, hilar cáñamo y hacer calceta; y que las pequeñas ganancias que de ellas reditúa cada una las divide en tres partes iguales; una para ser colocada en la caja de ahorros, pudiéndola retirar en el dia en que consiga su libertad; otra para atender á sus gastos particulares, y la última, que queda en poder del director, para la compra de las prendas del vestuario y calzado de que pueden necesitar. De este fondo vió que se estaban elaborando blusas de indiana, camisas de lienzo y enaguas de tela de algodon, todo para el uso de las propias reclusas. […] habiéndose enterado del estado ruinoso en que se encuentra una de las cuadras del edificio, y de que hasta ahora han sido desatendidas todas las reclamaciones que se han hecho sobre el particular",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "inc_t",
+   "source": "inc",
+   "page": "p. 3",
+   "text": "Inclusa nacional y colegio reunido de niñas de la Paz. Estado comparativo de las entradas y salidas de criaturas en dicho establecimiento en los años desde 1838 á 1841, con las que han fallecido dentro y fuera de los mismos. Años. Sexos. Entradas. Salidas: Muertos en la casa. Idem fuera de ella. A colegios y prohijados. Criaturas que se han salvado. | 1838: Varones 803, 675, 202, 80. Hembras 747, 576, 182, 78. Totales 1550, 1251, 384, 158. Salvado 73. | 1839: Varones 680, 458, 160, 67. Hembras 670, 414, 152, 51. Totales 1350, 872, 312, 118. Salvado 284. | 1840: Varones 675, 439, 196, 20. Hembras 622, 371, 188, 68. Totales 1297, 810, 384, 88. Salvado 191. | 1841: Varones 673, 210, 240, 33. Hembras 664, 180, 238, 70. Totales 1337, 390, 478, 103. Salvado 572. | Madrid 24 de Enero de 1842.=El vocal secretario interino de la junta municipal, José María Caballero.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "gir_t",
+   "source": "gir",
+   "page": "p. 449",
+   "text": "El R. D. Bartolomé Planella, Cura clavero de esta santa iglesia, en virtud de comision de este Ilmo. Obispo, bautizó en la mañana del 19 de Marzo último dos negros propios de Benito Calsada, patron, de la villa de S. Feliu de Guixols; el uno de Angola, de 18 años de edad, y el otro de Mozambique, de 21. […] Al primero, cuyo padrino fué D. Narciso de Bargués y de Caramany, se le diéron los nombres de Joaquin, Narciso y Joseph; y al segundo, de quien lo fué D. Joseph de Pastors y de Mercader, los de Damian, Joseph y Narciso.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "neg_com",
+   "source": "neg",
+   "page": "pp. 865-868",
+   "text": "1. Todo vasallo mio avecindado ó residente en España ó Indias podrá pasar en embarcacion propia ó fletada de su cuenta á qualquiera puerto extrangero de América en busca de Negros con el fin de comprarlos, é introducirlos en los Vireynatos de Santa Fe y Buenos Ayres, Capitanía General de Carácas, é Islas de Santo Domingo, Cuba y Puerto-Rico.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "neg_muj",
+   "source": "neg",
+   "page": "pp. 865-868",
+   "text": "9. Será del arbitrio del comerciante el llevar el número de varones ó hembras que considere conducente para la provision del parage á donde dirige su cargamento, aunque iguale ó exceda el de las últimas al de los primeros; permitiéndole igual facultad en órden á castas, edades y calidades de los Negros, pues estas cosas han de quedar al cuidado del comprador y vendedor, sin que los Comisarios de Negros puedan impedir la entrada y venta de otros que los contagiados; á cuyo solo punto se ceñirán, obligando á los introductores á que vuelvan á extraer dichos Negros contagiados.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "sam_t",
+   "source": "sam",
+   "page": "p. 4",
+   "text": "Hoy á las nueve y media el Sr. Vicario eclesiástico de Madrid conferirá los santos sacramentos del bautismo y comunion en la parroquia de San Martin al hebreo Samuel Toledano, que cumple en el mismo dia la edad de 36 años, y recibirá los nombres de Vicente Tomás.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "mel_t",
+   "source": "mel",
+   "page": "p. 4",
+   "text": "El 14 por la mañana estuvieron á pique de perecer á la vista de esta plaza ocho moros y seis judíos que tripulaban un karabo excesivamente cargado de cueros, pasas y cera. Afortunadamente luego que el filántropo Brigadier Gobernador señor Morcillo tuvo noticia del riesgo, mandó salir el lanchon en auxilio de los ya desesperados moros; y los tripulantes del buque español, excediendo á toda esperanza, salvaron el karabo; y esta gente, corriendo un peligro extraordinario, perdiendo el timon y yendo á parar á las islas Chafarinas, resolvieron salvar á los pobres moros ó perecer junto con ellos. Los moros pertenecen á la kabila de Benisicar, la misma que dias ántes nos insultó con su cañon […] Los judíos quedaron en Chafarinas, y los moros llegaron el 15 á esta plaza remolcados por el lanchon, y han regresado despues á su tierra.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "grn_lep",
+   "source": "grn",
+   "page": "pp. 410-411",
+   "text": "para atajar los progresos que hacen en estos Reynos de Andalucía las enfermedades contagiosas de lepra, cancro y úlceras corrosivas (casi desconocidas en las demas Provincias […] todo enfermo de cancro y úlceras corrosivas, que no tuviese facultades para curarse con entera separacion del vecindario, sea conducido por cuenta de los Propios y Arbitrios de los mismos pueblos al hospital de S. Lázaro de esta Capital, ó al de Málaga; y que lo mismo se execute con los leprosos, aunque puedan curarse con la insinuada separacion, sin perjuicio de observarse la costumbre, donde la hubiere, de costearse estas curaciones de cuenta de los mismos pueblos",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "grn_tin",
+   "source": "grn",
+   "page": "pp. 410-411",
+   "text": "es voluntad de S. M. que se recojan todos los tiñosos en este hospital sin permitirles salgan de él hasta estar buenos, y que se les nombre y destine un maestro que les enseñe la doctrina christiana y las primeras letras sin perjuicio de su aplicacion á algun oficio útil, que deberán aprender en la misma casa, para que por este medio no anden vagando por las calles, contaminando á otros muchachos de la misma enfermedad, y contrayendo las malas costumbres cosrespondientes [sic] á la holgazanería y suciedad en que viven",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "bil_t",
+   "source": "bil",
+   "page": "pp. 976-977",
+   "text": "El dia 7 de este mes se celebraron en el salon consistorial, con presencia de las autoridades y de un numeroso concurso, exámenes públicos por el profesor de sordo-mudos D. Juan Francisco de Gali, de dos sordo-mudos de nacimiento, una niña y un niño, la niña de diez años de edad con año y medio de instruccion, llamada Doña Manuela de Ventades, hija única de Don Pedro de Ventades, abogado, natural de la villa de Munguía en el mismo señorío de Vizcaya; la que preguntada por su maestro sobre los artículos de la fe, respondió completamente por escrito y de palabra: declinó, conjugó, dijo de donde era, cómo se llaman ella y su maestro, el nombre de sus padres y parientes, y designó una infinidad de objetos, articulando con toda claridad. El niño, de edad de siete años, y con siete meses de instruccion, dijo de palabra todo el alfabeto, las partes del cuerpo humano, y una infinidad de objetos que se le presentaron á la vista: es hijo de D. Juan de Bastérrechea, del comercio de Bilbao, y natural de la misma villa",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "vag_ley",
+   "source": "vag",
+   "page": "pp. 808-809",
+   "text": "PROYECTO DE LEY. Artículo único. Se modifica la Ley de 4 de Agosto de 1933 denominada de Vagos y Maleantes, según se expresa a continuación: A) Al artículo 2.º se adicionará este párrafo: 11. Podrán asimismo ser declarados peligrosos como antisociales los que en sus actividades y propagandas sociales, reiteradamente, inciten a la ejecución de delitos de terrorismo o de atraco y los que públicamente glorifiquen o enaltezcan la comisión de dichos delitos. B) Al artículo 6.º se agregará este párrafo: 10. Los peligrosos antisociales serán sometidos a las siguientes medidas: Internado en establecimiento de custodia. Obligación de residir en determinado lugar. Sumisión y vigilancia. Madrid, 17 de Julio de 1935. El Ministro de Justicia, CÁNDIDO CASANUEVA Y GORJÓN.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "vag_mal",
+   "source": "vag",
+   "page": "pp. 808-809",
+   "text": "de pastorcillo analfabeto, que hasta los veinte años cumple su oficio por las serranías de Guadalupe, se transforma en uno de los valores más destacados del Magisterio nacional. Después, y previo reñido concurso-oposición celebrado en Madrid el año 1924, pasa a conquistar las montañas hurdanas, revelándose en ellas como el formidable, entusiasta, completo y eficaz modelo del Maestro rural.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "vag_viu",
+   "source": "vag",
+   "page": "pp. 808-809",
+   "text": "se concede a su viuda, doña Josefa Gallardo Rosado, la pensión anual vitalicia de 3.000 pesetas […] Madrid, 21 de Julio de 1935. El Ministro de Trabajo, Sanidad y Previsión, FEDERICO SALMÓN AMORÍN.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "fra_pro",
+   "source": "fra",
+   "page": "pp. 1566-1573",
+   "text": "Artículo veintitrés.—Los indígenas no emancipados no podrán realizar por sí solos los actos siguientes: a) Enajenar bienes inmuebles. b) Entregar ni recibir dinero a préstamo con garantía de inmuebles. c) Constituir Derechos Reales sobre cualquier clase de bienes. d) Verificar transacciones ni contraer compromisos sobre bienes inmuebles. e) Comparecer en juicio cuando la otra parte sea un europeo o un indígena emancipado y en todos aquellos actos ante Juzgados y Tribunales que exijan plena capacidad jurídica. f) Contraer obligaciones de carácter personal cuya cuantía sea superior a quinientas pesetas. […] Cuando un indígena tenga que concertar una operación que envuelva cualquiera de los actos anteriores, lo pondrá en conocimiento del Patronato solicitando su autorización.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "fra_pre",
+   "source": "fra",
+   "page": "pp. 1566-1573",
+   "text": "g) Las dos terceras partes de las cantidades que, como salarios o gratificaciones, devenguen los presos y penados durante su estancia en la cárcel, por los trabajos que realicen en el período de reclusión.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "fra_jui",
+   "source": "fra",
+   "page": "pp. 1566-1573",
+   "text": "Artículo treinta.—Sin perjuicio de lo que antecede, en las cuestiones que surjan entre indígenas no emancipados, el Patronato se limitará a informarles de sus respectivos derechos dejándoles en plena libertad para que acudan a los Tribunales competentes.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "fra_voc",
+   "source": "fra",
+   "page": "pp. 1566-1573",
+   "text": "Artículo catorce.—Los Vocales electivos, que designará el Gobernador General serán cuatro: dos Representantes de la Agricultura, Industria y Comercio y dos indígenas emancipados, con preferencia los que pertenezcan a las razas aborígenes, con arraigo, prestigio e independencia económica.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "fra_ema",
+   "source": "fra",
+   "page": "pp. 1566-1573",
+   "text": "La acción del Patronato se extiende a todos los indígenas expresados, excepto a los que por su grado de cultura, educación y moralidad hayan obtenido carta de emancipación individual o pertenezcan a una familia que por su formación, independencia económica y costumbres, la obtengan familiar, siempre que viva el cabeza de familia y se encuentren bajo su protección y amparo.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "fra_bat",
+   "source": "fra",
+   "page": "pp. 1566-1573",
+   "text": "Artículo segundo.—Tendrá su domicilio en la capitalidad de los Territorios españoles del Golfo de Guinea, con Delegaciones en todos los puntos donde se considere necesario, y una filial en Bata, autónoma dentro de los límites que en el presente Estatuto se le señalan.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "alb_esc",
+   "source": "alb",
+   "page": "pp. 280-281",
+   "text": "El Sacerdote D. Juan Albert y Martí, movido de una vivísima compasion hácia aquellos infelices, empezó á instruirse en este arte con la lectura de las obras del Abate l’Epée, y principalmente del español D. Lorenzo Hervás, quien en su tránsito y mansion de algunos meses en esta ciudad completó su instruccion, y le estimuló y alentó á abrir escuela pública gratuita, recorriendo ámbos todas las casas en que podian averiguar habia algun sordo-mudo, con el fin de atraerlos á dicha enseñanza. […] presentáronse la mayor parte de los sordo-mudos á la escuela que abrió el Sr. Albert; y faltándole lugar cómodo y capaz, por motivo de la afluencia de los concurrentes",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "alb_diz",
+   "source": "alb",
+   "page": "pp. 280-281",
+   "text": "Inmediatamente empezáron los sordo-mudos mas adelantados, en número de 10, á explicar el catecismo y varios puntos de gramática castellana, escrito todo y repartido en grandes cartones colocados á vista de todos, con este método: uno de los sordo-mudos con una varilla iba señalando sucesivamente las palabras escritas en los cartones, y á cada una de ellas el mudo destinado para la explicacion, con señas muy claras y en que no cabia equivocacion, manifestaba el sentido de aquella voz. Concluido este exercicio, que turnó por todos, se les insinuó que escribiesen lo mismo que habian explicado; como en efecto así lo practicáron, notándolo cada uno en su pizarra con elegantes caractéres.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "alb_pob",
+   "source": "alb",
+   "page": "pp. 280-281",
+   "text": "se espera que con los auxîlios gratuitos de algunas personas amantes del bien público, compadecidas de las cortas ó ningunas facultades del enunciado profesor, podrá darse solidez y permanencia á tan provechoso establecimiento.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "lib_con",
+   "source": "lib",
+   "page": "pp. 762-764",
+   "text": "Convenio entre Su Majestad Católica el Rey de España y el Excmo. Señor Presidente de la República de Liberia, para el reclutamiento de braceros en la República de Liberia, para trabajar en la colonia de Fernando Póo. Reunidos en el Palacio del Poder ejecutivo en la ciudad de Monrovia, de la República de Liberia, Su Excelencia don Angel Barrera y Luyando, Gobernador general de las Posesiones españolas del Golfo de Guinea, condecorado con la Placa y Cruz de San Hermenegildo, etc., etc., Plenipotenciario de Su Majestad Católica el Rey de España, y Su Excelencia el Honorable C. D. B. King, Gran Cruz de la Orden de la Redención de Africa, etc., etc., Secretario de Estado de la República de Liberia. Ambos, en posesión de plenos poderes, han acordado los siguientes artículos de este Convenio […] Dado en Monrovia el 22 de Mayo de 1914.=Angel Barrera, rubricado, Ministro Plenipotenciario.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "lib_tie",
+   "source": "lib",
+   "page": "pp. 762-764",
+   "text": "Artículo 6. A todos los compromisos de los braceros se les fijará un máximum de tiempo de dos años y un mínimum de un año",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "lib_fin",
+   "source": "lib",
+   "page": "pp. 762-764",
+   "text": "Artículo 8. No se podrán reclutar braceros en Liberia para trabajar en Fernando Póo en determinadas fincas.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "lib_mue",
+   "source": "lib",
+   "page": "pp. 762-764",
+   "text": "Artículo 21. En el caso del fallecimiento de un bracero, y al publicarse en el Boletín Oficial, el Cónsul de Liberia podrá recoger en Curaduría los alcances y efectos del fallecido, los que remitirá al Departamento de Estado de Liberia, para ser entregados á la familia de aquél.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "jac_jac",
+   "source": "jac",
+   "page": "p. 586",
+   "text": "llame á sí el expediente incoado (de que trata el acta ya referida), con motivo de la reclamacion producida por la patrocinada Jacinta, de D. Leandro Calderin, en queja de malos tratamientos por parte de su patrono, y de que éste no le abona las cantidades que le corresponden como coartada, ni la satisface el estipendio prevenido por la ley; y examinándolo detenidamente, cuide de que se administre justicia […] Madrid 2 de Diciembre de 1881",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "jac_tom",
+   "source": "jac",
+   "page": "p. 586",
+   "text": "sesion celebrada en 10 de Febrero de este año por la Junta de Patronato de Santiago de Cuba […] la expresada Junta no se ajustó á la ley, encomendando el menor Tomás al Maestro Valverde, sino que debió oficiar al Juez de primera instancia á fin de que le proveyese de un curador […] Madrid 2 de Diciembre de 1881",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "neo_t",
+   "source": "neo",
+   "page": "p. 4",
+   "text": "Los cuatro negritos naturales de Fernando Póo, que han venido en compañía del Sr. D. Miguel Martinez y Sanz, jefe y director de la mision católica en el golfo de Guinea, tanto por su aspecto como por su amable naturalidad, predisponen á su favor, y dan una idea ventajosa de los súbditos españoles que habitan en aquel remoto pais. Aunque criados en los bosques sin cultura ni educacion, léjos de presentar en sus acciones la ferocidad que es propia de los salvajes, parece que desean el trato de gentes, pues saludan con mucha cortesía, y se manifiestan atentos y agradecidos siempre que se les dirige la palabra, sirviéndoles tambien, digámoslo así, de recomendacion su figura esbelta y la fisonomia, que á pesar del color atezado es bastante agradable. Habiéndolos instruido el Sr. D. Miguel Martinez por medio del idioma inglés y de algunas expresiones españolas, que ya comprenden, en los misterios más principales de nuestra santa Religion, parece no tardarán en recibir las aguas del bautismo; y creemos, segun la grande perspicacia y el talento que manifiestan, podrán en poco tiempo adquirir la ilustracion de que carecen, para contribuir despues á la civilizacion de sus compatriotas.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "sev_men",
+   "source": "sev",
+   "page": "pp. 1-2",
+   "text": "A las once de la mañana del dia 24, las puertas del asilo de San Fernando dieron entrada á una multitud de gente que iba á examinar por sí misma lo que pocos dias antes habiamos dicho. Alli vimos todo lo mas florido y elegante de esta hermosa capital, que con la mayor solicitud recorria todos los ángulos del magnífico edificio, que poco tiempo antes estaba completamente abandonado, y que ya habia llegado el dia de recoger en su seno á infinitos mendigos que cruzaban las calles enmedio de la desnudez y miseria.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "sev_mat",
+   "source": "sev",
+   "page": "pp. 1-2",
+   "text": "tuvo lugar la apertura del asilo de maternidad, institucion tan benéfica, que á mas de encubrir con solícita caridad los efectos de la humana flaqueza, es un correctivo contra los crímenes que la desesperacion hacia cometer á las incautas víctimas de extravíos deplorables. […] damos las gracias al señor gefe político, á la respetable y cristiana señora Doña Manuela Moreno de Sopranis y á cuantas personas han contribuido á realizar en Sevilla esa institucion benéfica.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "dep_vue",
+   "source": "dep",
+   "page": "p. 839",
+   "text": "En vista del expediente instruido en este Ministerio, á instancia de varios deportados cubanos autorizados para regresar á esa isla, en solicitud de que se les abone su pasaje por cuenta del Estado, fundándose en que carecen de recursos, como lo acredita la circunstancia de hallarse percibiendo la asignacion de una peseta y 50 céntimos diarios que el Gobierno les señaló en concepto de socorro, el Poder Ejecutivo de la República se ha servido declarar en favor de los indivíduos que se encuentren en la expresada situacion el derecho á ser trasportados á esa isla en los vapores-correos trasatlánticos en pasaje de tercera clase por el precio de la tarifa particular de la Empresa, con la rebaja del 25 por 100 aceptada por la misma.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "dep_soc",
+   "source": "dep",
+   "page": "p. 839",
+   "text": "en el decreto del Gobernador general de la isla de Cuba levantando los destierros y embargos gubernativos, aprobado por Real órden de 25 de Mayo último, publicada en la Gaceta de 26 del mismo mes, los deportados políticos por órden de dicha Autoridad residentes en la Península é islas adyacentes pueden ya regresar á su país cuando les convenga; S. M. el Rey (Q. D. G.) ha tenido á bien disponer que cesen desde 1.º de Julio próximo de devengarse los socorros hasta ahora concedidos á dichos deportados",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "asi_muj",
+   "source": "asi",
+   "page": "pp. 1-2",
+   "text": "Daremos tambien el estado de las mugeres, cuyo número alcanza á 86. Excusamos decir nada sobre los beneficios que reporta la moral estando recogidas estas mugeres en el asilo, porque hay muchas jóvenes á quienes su edad, la escasa educacion y falta de recursos las ponia al borde de la prostitucion, con mengua de la sociedad que no habia atendido á tan urgentes necesidades. Ancianas, 61. Jóvenes, 25.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "asi_reg",
+   "source": "asi",
+   "page": "pp. 1-2",
+   "text": "1.ª A la entrada del individuo lo conducirá un portero á la comisaría, donde se filiará; y en seguida, conducido por el mismo, lo presentará al encargado del personal, quien inmediatamente lo mandará pelar, afeitar y asear, entregándole la ropa, la que anotará en su registro para hacerle cargo de ella y su cuidado, agregando el individuo á la brigada á que corresponde. […] 4.ª Media hora despues de la citada al desayuno entrará cada uno en su respectivo taller, en el que, ejercitado en el trabajo que se le haya señalado, permanecerá hasta las doce, no permitiendo el encargado de él que los operarios inviertan tiempo en ninguna clase de distraccion, ni menos salgan fuera de él, á no ser cosa urgente; exigiéndole, en caso de permitirle su salida, su pronto regreso.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "asi_sev",
+   "source": "asi",
+   "page": "pp. 1-2",
+   "text": "Sevilla, agradeciendo en su justo valor tan desinteresados y beneficiosos esfuerzos, no olvidará nunca la gran parte que en ellos han tomado los Sres. D. Melchor Ordoñez y D. José María Ibarra. No podemos dejar de citar al Sr. D. Martin Lérida, mayor del presidio peninsular, á cuyo celo é inteligencia ha sido confiado el arreglo del personal, y á él es debido el buen órden que se observa en los talleres.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "cig_fam",
+   "source": "cig",
+   "page": "p. 2",
+   "text": "Reunida por el M. I. Sr. marques de Montartal la comision nombrada por la sociedad para la averiguacion de los nombres de las muertas en la catástrofe ocurrida el 3 del actual en la fábrica de cigarros de esta capital […] La sociedad observará se adjudican á las viudas Pascuala Fita y Rosa Teruel la cantidad de 800 rs. vn. á cada una, excediendo de la asignada á las demas interesadas 207 rs. vn.: las razones de justicia que la comision ha tenido para hacer esta diferencia lo han sido que la Fita se halla en la edad de mas de 60 años, sola, achacosa, y no contaba con otro auxilio mas que el corto producto del trabajo de su infortunada hija; y la Teruel la de haber sido víctima una de sus hijas, y la otra existir aun en el hospital enferma.",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "cig_nin",
+   "source": "cig",
+   "page": "p. 2",
+   "text": "Aunque la niña de dos años que ha dejado Josefa Seba aparecerá al ver de algunos la mas necesitada por su corta edad, y por ella deber ser clasificada en las de mayor cantidad, la comision ha tenido presente, al fijar la que figura en la nota de distribucion, que tiene padre y abuelos, que sus necesidades en el dia son muy pocas […] Que la cantidad asignada á la niña de dos años, hija de la difunta Josefa Seba, se ponga en la caja de ahorros",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "cig_dub",
+   "source": "cig",
+   "page": "p. 2",
+   "text": "segun relacion de uno de los profesores del establecimiento, D. Bernardino Dubós, hecha á la comision, siendo completa al oir á los Sres. D. Vicente Romero, director, y D. Ramon Vidal, visitador, haberse restablecido totalmente todas las que fueron conducidas á él mas ó menos estropeadas, debido todo al celo, asiduidad, cuidado y tino del expresado profesor Sr. Dubós",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "arm_pro",
+   "source": "arm",
+   "page": "ff. 36-37 (article, pp. 24-26)",
+   "text": "ego, Galcerandus de Santangel, oriundus civitatis Valencie, filius honorabili Ludovici de Santangel, mercatoris, civis dicte civitatis Valencie […] ego Graciosa, domicella, filia honorabili Petri Pardo, quondam, mercatoris, civis Maioricarum […] actento tercio et quarto consanguinitatum gradibus quibus nos invicem sumus conjunti […] mille libri regalium Maioricarum minutorum, videlicet inter peccunias et res mobiles et inmobiles ac iura et actiones michi pertinentes ex bonis paternis",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "arm_tes",
+   "source": "arm",
+   "page": "ff. 36-37 (article, pp. 24-26)",
+   "text": "Testes rogati huius rei sunt honorabilis Georgius Gual, canonicis et decanus Sedis. Johannes Valsecha, mercator civis et Matheus Martorel, scriptor Maioricarum",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "vig_t",
+   "source": "vig",
+   "page": "pp. 140-141, n. 3",
+   "text": "Baptême. — A Hustaillon, le 5e jour du mois de septembre 1679, est nay, et a esté baptisé dans l'église paroissialle du Vignau, Pierre de Hustaillon, fils légitime de Jean Hustaillon et de Catherine Hustaillon, mariés, gens de labeur; parrain a esté Pierre de Hustaillon, et marrine Françoise de Labarrere; présents à ce Jean et autre Jean de Hustaillon, les susdits gens de labeur, habitants dudit Vignau, etc.",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "enc_mar",
+   "source": "enc",
+   "page": "pp. 105-106",
+   "text": "María de la Luz Dávila (mulata libre) contrajo nupcias en 1799 con Dionicio Aguilera (mulato libre)",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "enc_ign",
+   "source": "enc",
+   "page": "pp. 105-106",
+   "text": "contrajo segundas nupcias (1796), ahora como mestizo, para casarse con Ignacia Estrada (española)",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-05e91227fde9",
+   "passage": "mah_jud",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-0ae449d7c769",
+   "passage": "mah_jud",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-45813ad7fa89",
+   "passage": "mah_jud",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-5c9d60b6a0a9",
+   "passage": "mah_jud",
+   "relation": "supports",
+   "reason": "The document ends with the signature."
+  },
+  {
+   "claim": "H-82d53f1b9ce2",
+   "passage": "mah_jud",
+   "relation": "supports",
+   "reason": "The document ends with the signature."
+  },
+  {
+   "claim": "H-892f04ac64a7",
+   "passage": "mah_jud",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-d333f9296662",
+   "passage": "mah_jud",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-deb05f17e855",
+   "passage": "mah_jud",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-e7f0b0234c93",
+   "passage": "mah_jud",
+   "relation": "supports",
+   "reason": "The document ends with the signature."
+  },
+  {
+   "claim": "H-f71a73f8b90e",
+   "passage": "mah_jud",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-f8125c0bbee3",
+   "passage": "mah_sar",
+   "relation": "supports",
+   "reason": "The document ends with the signature."
+  },
+  {
+   "claim": "H-f9330641bb7b",
+   "passage": "mah_jud",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-07eb15bcd23a",
+   "passage": "val_gem",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-1050d3f7c873",
+   "passage": "val_gem",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-4742d2da2f0f",
+   "passage": "val_gem",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-4c196f868380",
+   "passage": "val_gem",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-84be8cb757ac",
+   "passage": "val_abs",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-a0d139cdcdef",
+   "passage": "val_fal",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-dc8f039fd618",
+   "passage": "val_dem",
+   "relation": "supports",
+   "reason": "He had sold her, and so he had been her master."
+  },
+  {
+   "claim": "H-e3da2ab59d64",
+   "passage": "val_fal",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-ea86bcd342e6",
+   "passage": "val_fal",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-f1eeac8e51b6",
+   "passage": "val_fal",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-0a8ef6bbd366",
+   "passage": "lep_bar",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-1ea73f60f586",
+   "passage": "lep_ant",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-2e6cf545bb2d",
+   "passage": "lep_nev",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-35d41137a1d5",
+   "passage": "lep_ant",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-587aaf4f03fd",
+   "passage": "lep_nev",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-5c55e5eca61c",
+   "passage": "lep_nev",
+   "relation": "supports",
+   "reason": "They could not work, and lived on the alms of the house."
+  },
+  {
+   "claim": "H-73d9d7c20ccc",
+   "passage": "lep_ant",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-8d6f26e1d3a6",
+   "passage": "lep_ant",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-8e096f92b6ce",
+   "passage": "lep_ant",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-a1eed132d8b1",
+   "passage": "lep_bar",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-bcc9723ce3ce",
+   "passage": "lep_ant",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-e4dfc40f0f02",
+   "passage": "lep_ant",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-15f3a2e5aa4e",
+   "passage": "orb_ven",
+   "relation": "supports",
+   "reason": "The ship left in April 1816, and he came to Mogador «el dia 15 de Marzo último», in a paper of June 1818."
+  },
+  {
+   "claim": "H-2e647254c86c",
+   "passage": "orb_cor",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-3a5ec2dfe3fb",
+   "passage": "orb_cor",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-3d12f2048fb5",
+   "passage": "orb_cor",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-534c939b6d89",
+   "passage": "orb_cor",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-5e1747b1760d",
+   "passage": "orb_cor",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-5e3f54a17856",
+   "passage": "orb_cor",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-6d9fb9d5e03e",
+   "passage": "orb_cor",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-7e72580ba6ad",
+   "passage": "orb_cor",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-adcfee2b56f4",
+   "passage": "orb_ven",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-b52dea7d1659",
+   "passage": "orb_cor",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-ee3571a23cac",
+   "passage": "orb_cor",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-1f6656787264",
+   "passage": "gal_dic",
+   "relation": "supports",
+   "reason": "The document ends with the signature."
+  },
+  {
+   "claim": "H-2a5da614e76b",
+   "passage": "gal_dic",
+   "relation": "supports",
+   "reason": "The document ends with the signature."
+  },
+  {
+   "claim": "H-c4fb58f3fb5e",
+   "passage": "gal_ham",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-c5b7596de271",
+   "passage": "gal_ham",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-c9342e3d6aca",
+   "passage": "gal_dic",
+   "relation": "supports",
+   "reason": "The document ends with the signature."
+  },
+  {
+   "claim": "H-cbc2bb7086b4",
+   "passage": "gal_ham",
+   "relation": "supports",
+   "reason": "The Galicians worked under the contract of his company."
+  },
+  {
+   "claim": "H-feb47473cfb5",
+   "passage": "gal_dic",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-01f31869d818",
+   "passage": "cay_pet",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-076d66adc189",
+   "passage": "cay_pet",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-162f0997ba31",
+   "passage": "cay_val",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-18d924451a8f",
+   "passage": "cay_rey",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-57e418909220",
+   "passage": "cay_pet",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-9280a7f901a9",
+   "passage": "cay_amo",
+   "relation": "supports",
+   "reason": "The document names the one who goes to law, and for whom."
+  },
+  {
+   "claim": "H-b947c441ccfb",
+   "passage": "cay_val",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-bd762bda72f0",
+   "passage": "cay_val",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-c5033917b9e2",
+   "passage": "cay_pet",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-e82b4e7c1fcf",
+   "passage": "cay_pet",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-39cc248f3936",
+   "passage": "fpo_igu",
+   "relation": "supports",
+   "reason": "The document ends with the signature."
+  },
+  {
+   "claim": "H-d25edacf9936",
+   "passage": "fpo_igu",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-dd642ced49ca",
+   "passage": "fpo_qui",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-e4417c5b5063",
+   "passage": "fpo_qui",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-ee7314bd3594",
+   "passage": "fpo_igu",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-4383d5dcf0ef",
+   "passage": "bau_cer",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-487d1498f587",
+   "passage": "bau_vis",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-7e853026fb91",
+   "passage": "bau_con",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-9ecbe58caea9",
+   "passage": "bau_vis",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-a2a681ad2496",
+   "passage": "bau_vis",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-b8a52b2de0e3",
+   "passage": "bau_con",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-e5702cfce3e2",
+   "passage": "bau_cer",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-21670bff625f",
+   "passage": "ler_mue",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-482987717fe0",
+   "passage": "ler_dec",
+   "relation": "supports",
+   "reason": "The paper, of January 1864, says «el dia 20 de Agosto último»."
+  },
+  {
+   "claim": "H-6c849ec7fbff",
+   "passage": "ler_mue",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-6e84b2f55d52",
+   "passage": "ler_dec",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-9c5185d7f266",
+   "passage": "ler_con",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-aee7f9ea48e9",
+   "passage": "ler_dec",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-b3017c1ff6e2",
+   "passage": "ler_mue",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-b5e99a0dd8ee",
+   "passage": "ler_mue",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-c82559f08a64",
+   "passage": "ler_mue",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-db9e26029a88",
+   "passage": "ler_mue",
+   "relation": "supports",
+   "reason": "The death and the case were in the city."
+  },
+  {
+   "claim": "H-f364d915b47e",
+   "passage": "ler_mue",
+   "relation": "supports",
+   "reason": "The paper, of January 1864, says «el dia 20 de Agosto último»."
+  },
+  {
+   "claim": "H-181e235b6be2",
+   "passage": "kru_rac",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-6461f476508f",
+   "passage": "kru_rac",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-10192bbb4010",
+   "passage": "cie_ber",
+   "relation": "supports",
+   "reason": "The document tells what this person did for them."
+  },
+  {
+   "claim": "H-3a990ea69301",
+   "passage": "cie_ber",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-0a2dd776eb11",
+   "passage": "hab_flo",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-26b8aafdcb08",
+   "passage": "hab_sor",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-61e8da198fb5",
+   "passage": "hab_flo",
+   "relation": "supports",
+   "reason": "He is «vecino del barrio de Chavez», and the city is named at the end."
+  },
+  {
+   "claim": "H-8deee7a4ecbc",
+   "passage": "hab_flo",
+   "relation": "supports",
+   "reason": "The document names the one who complained."
+  },
+  {
+   "claim": "H-b2f6051b3b35",
+   "passage": "hab_sor",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-bf903579223b",
+   "passage": "hab_flo",
+   "relation": "supports",
+   "reason": "The paper tells the part that they had in it."
+  },
+  {
+   "claim": "H-165c1da8db91",
+   "passage": "eli_ven",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-26e43449d8d4",
+   "passage": "eli_bar",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-2848b6d74d00",
+   "passage": "eli_fal",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-32fcf63f2f5f",
+   "passage": "eli_ven",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-4c054df05491",
+   "passage": "eli_fal",
+   "relation": "supports",
+   "reason": "The document names the one who goes to law, and for whom."
+  },
+  {
+   "claim": "H-502555abac54",
+   "passage": "eli_ven",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-7b513d095c10",
+   "passage": "eli_ven",
+   "relation": "supports",
+   "reason": "The paper writes her name Leazar and Legar."
+  },
+  {
+   "claim": "H-8000025af4a7",
+   "passage": "eli_ven",
+   "relation": "supports",
+   "reason": "The paper writes her name Leazar and Legar."
+  },
+  {
+   "claim": "H-e42959502e03",
+   "passage": "eli_lib",
+   "relation": "supports",
+   "reason": "The paper gives the sentence."
+  },
+  {
+   "claim": "H-e5538055b107",
+   "passage": "eli_fal",
+   "relation": "supports",
+   "reason": "The paper gives the sentence."
+  },
+  {
+   "claim": "H-fc034aa0a80d",
+   "passage": "eli_can",
+   "relation": "supports",
+   "reason": "The document names the one who goes to law, and for whom."
+  },
+  {
+   "claim": "H-e8da1e9f691d",
+   "passage": "rub_bau",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-370c85583a22",
+   "passage": "ali_fam",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-6568cc10962a",
+   "passage": "ali_dat",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-9eb0cbcced7c",
+   "passage": "ali_cod",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-cfbaf21c417e",
+   "passage": "ali_lep",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-001d89b6b404",
+   "passage": "odo_lib",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-2ec647a8cbe8",
+   "passage": "odo_esc",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-5e888fd0d2c9",
+   "passage": "odo_lib",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-8b17232836f1",
+   "passage": "odo_lib",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-a0c8ded81ad6",
+   "passage": "odo_esc",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-d1ca6f06da49",
+   "passage": "odo_esc",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-da35f0bcd9ea",
+   "passage": "odo_lib",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-e2e8e4b0329c",
+   "passage": "odo_lib",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-ebfec3d0c5b8",
+   "passage": "odo_esc",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-16e85797d2a7",
+   "passage": "led_bau",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-17c9751dc6bb",
+   "passage": "led_pre",
+   "relation": "supports",
+   "reason": "The paper tells the part that they had in it."
+  },
+  {
+   "claim": "H-54e41e0a51d9",
+   "passage": "led_bau",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-a0f3df8bf766",
+   "passage": "led_bau",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-282db372c05c",
+   "passage": "nod_t",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-4669fead19cd",
+   "passage": "nod_t",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-c3b878c8d17b",
+   "passage": "nod_t",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-e4190d6cdb59",
+   "passage": "nod_t",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-e9dd32a5554e",
+   "passage": "nod_t",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-0a108ad76d61",
+   "passage": "noc_nod",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-287a58dfa5eb",
+   "passage": "noc_nod",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-57d3e3b8a0c3",
+   "passage": "noc_nod",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-aeeaeed48d66",
+   "passage": "noc_nod",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-d13305449c81",
+   "passage": "noc_nod",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-d5f10209097e",
+   "passage": "noc_muc",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-402d09b1d9ad",
+   "passage": "nov_t",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-520995ae1b0e",
+   "passage": "nov_t",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-5710f77ce623",
+   "passage": "nov_t",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-e7f93a21da39",
+   "passage": "nov_t",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-f0e9e66ccee7",
+   "passage": "nov_t",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-5233a3ddb9ce",
+   "passage": "noj_t",
+   "relation": "supports",
+   "reason": "She asks for a house where she can serve."
+  },
+  {
+   "claim": "H-7b3a44b15176",
+   "passage": "noj_t",
+   "relation": "supports",
+   "reason": "She asks for a house where she can serve."
+  },
+  {
+   "claim": "H-ab0230e7e75a",
+   "passage": "noj_t",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-bf3c2ec5f933",
+   "passage": "noj_t",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-023eced068eb",
+   "passage": "zam_t",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-2643047dcd3e",
+   "passage": "zam_t",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-3cbb995555be",
+   "passage": "zam_t",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-7fc2cc80b4c0",
+   "passage": "zam_t",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-f93d6545f1fd",
+   "passage": "zam_t",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-2e8fba0f4789",
+   "passage": "hur_con",
+   "relation": "supports",
+   "reason": "The document tells what this person did for them."
+  },
+  {
+   "claim": "H-3217f0f14ea3",
+   "passage": "hur_con",
+   "relation": "supports",
+   "reason": "The document tells what this person did for them."
+  },
+  {
+   "claim": "H-47c95c9389d2",
+   "passage": "hur_con",
+   "relation": "supports",
+   "reason": "The document tells what this person did for them."
+  },
+  {
+   "claim": "H-4a60efabb78b",
+   "passage": "hur_con",
+   "relation": "supports",
+   "reason": "The document tells what this person did for them."
+  },
+  {
+   "claim": "H-4b993e932bee",
+   "passage": "hur_raz",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-658b1ad9d743",
+   "passage": "hur_con",
+   "relation": "supports",
+   "reason": "The document tells what this person did for them."
+  },
+  {
+   "claim": "H-76379d6648aa",
+   "passage": "hur_min",
+   "relation": "supports",
+   "reason": "The document ends with the signature."
+  },
+  {
+   "claim": "H-8cb3db491a65",
+   "passage": "hur_con",
+   "relation": "supports",
+   "reason": "The document tells what this person did for them."
+  },
+  {
+   "claim": "H-9aa7fba7981f",
+   "passage": "hur_con",
+   "relation": "supports",
+   "reason": "The document tells what this person did for them."
+  },
+  {
+   "claim": "H-e521ede05318",
+   "passage": "hur_raz",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-0f936a74164f",
+   "passage": "cub_col",
+   "relation": "supports",
+   "reason": "The document ends with the signature."
+  },
+  {
+   "claim": "H-1a90713c1cde",
+   "passage": "cub_col",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-45a3d598d1f9",
+   "passage": "cub_hij",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-65f2a080b052",
+   "passage": "cub_reg",
+   "relation": "supports",
+   "reason": "The document ends with the signature."
+  },
+  {
+   "claim": "H-bc4477bfb291",
+   "passage": "cub_reg",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-c442914a1b7e",
+   "passage": "cub_hij",
+   "relation": "supports",
+   "reason": "He signs with his title: he was the count of San Luis."
+  },
+  {
+   "claim": "H-f87da994ddc1",
+   "passage": "cub_hij",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-fad104f6f038",
+   "passage": "cub_col",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-0a410554ee3c",
+   "passage": "bcn_t",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-0bb8ef12fb9b",
+   "passage": "bcn_t",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-173df5bef5e6",
+   "passage": "bcn_t",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-5af8824313fe",
+   "passage": "bcn_t",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-cc2a45e3f6be",
+   "passage": "bcn_t",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-3ba63a3ce20c",
+   "passage": "inc_t",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-42562007a576",
+   "passage": "inc_t",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-7576a972be55",
+   "passage": "inc_t",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-824d6a6e8ec0",
+   "passage": "inc_t",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-ad7a3376de42",
+   "passage": "inc_t",
+   "relation": "supports",
+   "reason": "The number is the sum of the four years of the table."
+  },
+  {
+   "claim": "H-c5b553d48f44",
+   "passage": "inc_t",
+   "relation": "supports",
+   "reason": "The number is the sum of the four years of the table."
+  },
+  {
+   "claim": "H-da881c86ec2f",
+   "passage": "inc_t",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-e554af826e6a",
+   "passage": "inc_t",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-ef58a626c84b",
+   "passage": "inc_t",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-008b2c851402",
+   "passage": "gir_t",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-0d1ca7bc47b5",
+   "passage": "gir_t",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-0dfbdb19791d",
+   "passage": "gir_t",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-1025ad923199",
+   "passage": "gir_t",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-3e7f120f1de4",
+   "passage": "gir_t",
+   "relation": "supports",
+   "reason": "The news, of May 1803, says «19 de Marzo último»."
+  },
+  {
+   "claim": "H-fa4bec05a095",
+   "passage": "gir_t",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-3f4e4399f595",
+   "passage": "neg_com",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-4256ec94eb21",
+   "passage": "neg_muj",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-7438b72452bb",
+   "passage": "neg_com",
+   "relation": "supports",
+   "reason": "The law says «Islas de Santo Domingo»."
+  },
+  {
+   "claim": "H-980d4ab09955",
+   "passage": "neg_com",
+   "relation": "supports",
+   "reason": "The law says «Capitanía General de Carácas»."
+  },
+  {
+   "claim": "H-ed2a1f381a9d",
+   "passage": "neg_muj",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-a57134cd5caa",
+   "passage": "sam_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-aa7b4581523c",
+   "passage": "sam_t",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-28f0c1e17191",
+   "passage": "mel_t",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-b117afd88fe8",
+   "passage": "mel_t",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-e4adfee5ff52",
+   "passage": "mel_t",
+   "relation": "supports",
+   "reason": "The document tells what this person did for them."
+  },
+  {
+   "claim": "H-f369d70a18f9",
+   "passage": "mel_t",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-3ab4bb126fab",
+   "passage": "grn_tin",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-3b652be6cf64",
+   "passage": "grn_lep",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-ba625d9f00b5",
+   "passage": "grn_lep",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-06f6e2bab8e6",
+   "passage": "bil_t",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-488a3d9f6a6b",
+   "passage": "bil_t",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-9d641f318d55",
+   "passage": "bil_t",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-9fb504337c54",
+   "passage": "bil_t",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-06f0c2b89426",
+   "passage": "vag_viu",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-2cd72cbb7aea",
+   "passage": "vag_mal",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-3d74f66b8337",
+   "passage": "vag_ley",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-6e44994f7cac",
+   "passage": "vag_ley",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-c9652af5100a",
+   "passage": "vag_viu",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-f8900ebd05d2",
+   "passage": "vag_ley",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-0c6134e5bf28",
+   "passage": "fra_voc",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-28c9053b7aea",
+   "passage": "fra_pro",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-411111235e96",
+   "passage": "fra_bat",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-53f87b17a3fa",
+   "passage": "fra_pro",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-5bc236e28093",
+   "passage": "fra_ema",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-d7a87ad1f460",
+   "passage": "fra_jui",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-ec5fe44dfa90",
+   "passage": "fra_bat",
+   "relation": "supports",
+   "reason": "The law says «los Territorios españoles del Golfo de Guinea»."
+  },
+  {
+   "claim": "H-fc100cc05d44",
+   "passage": "fra_pre",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-309fb84e96bf",
+   "passage": "alb_diz",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-96b52db77d4e",
+   "passage": "alb_pob",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-9c58a0c117ee",
+   "passage": "alb_esc",
+   "relation": "supports",
+   "reason": "The document tells what this person did for them."
+  },
+  {
+   "claim": "H-e3e0c53cc69b",
+   "passage": "alb_esc",
+   "relation": "supports",
+   "reason": "The document tells what this person did for them."
+  },
+  {
+   "claim": "H-e99c1b0be107",
+   "passage": "alb_esc",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-074b990afe87",
+   "passage": "lib_tie",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-1018f5785e3c",
+   "passage": "lib_con",
+   "relation": "supports",
+   "reason": "The document ends with the signature."
+  },
+  {
+   "claim": "H-1815954fd27b",
+   "passage": "lib_con",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-1ce4a56bcff3",
+   "passage": "lib_con",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-579679d21859",
+   "passage": "lib_mue",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-5b054da65f31",
+   "passage": "lib_con",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-7fdaf4d971a3",
+   "passage": "lib_con",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-e3184943d090",
+   "passage": "lib_fin",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-1243acc5511b",
+   "passage": "jac_jac",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-60abcf8eb1dc",
+   "passage": "jac_tom",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-6b865e04e5e4",
+   "passage": "jac_jac",
+   "relation": "supports",
+   "reason": "She is «coartada»."
+  },
+  {
+   "claim": "H-9b5cfd51a055",
+   "passage": "jac_jac",
+   "relation": "supports",
+   "reason": "She is «la patrocinada Jacinta, de D. Leandro Calderin»."
+  },
+  {
+   "claim": "H-b3002c7b75fd",
+   "passage": "jac_tom",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-b8815e20dc98",
+   "passage": "jac_jac",
+   "relation": "supports",
+   "reason": "The document names the one who complained."
+  },
+  {
+   "claim": "H-f75f9305df44",
+   "passage": "jac_jac",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-f96956eb69b9",
+   "passage": "jac_jac",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-125e15c68635",
+   "passage": "neo_t",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-2183da9063e5",
+   "passage": "neo_t",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-49358df5ea3e",
+   "passage": "neo_t",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-8d650f44edfa",
+   "passage": "neo_t",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-9fec542451bd",
+   "passage": "neo_t",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-04f0bc4edf4b",
+   "passage": "sev_mat",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-499bbce78d29",
+   "passage": "sev_mat",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-9e3cd86d4016",
+   "passage": "sev_mat",
+   "relation": "supports",
+   "reason": "The document tells what this person did for them."
+  },
+  {
+   "claim": "H-f2636e1ed0c4",
+   "passage": "sev_men",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-570ecb54748d",
+   "passage": "dep_soc",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-b772abba16b2",
+   "passage": "dep_soc",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-f26431020ec0",
+   "passage": "dep_soc",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-f776af163a28",
+   "passage": "dep_vue",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-0b14d55c2d4d",
+   "passage": "asi_muj",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-401915bdb473",
+   "passage": "asi_reg",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-4b1c25978c90",
+   "passage": "asi_reg",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-89a6d97d6741",
+   "passage": "asi_sev",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-d1d28b6d91fb",
+   "passage": "asi_reg",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-e5d7598de776",
+   "passage": "asi_sev",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-f2eb7037499b",
+   "passage": "asi_sev",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-09a8f88c9581",
+   "passage": "cig_nin",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-1665cf2e3e60",
+   "passage": "cig_fam",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-623044f0049d",
+   "passage": "cig_fam",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-7ab98d74f885",
+   "passage": "cig_nin",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-877b8df0a2bd",
+   "passage": "cig_nin",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-9eb6a8fec6ca",
+   "passage": "cig_dub",
+   "relation": "supports",
+   "reason": "The document tells what this person did for them."
+  },
+  {
+   "claim": "H-f35077289c18",
+   "passage": "cig_fam",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-fcc03ccb5df2",
+   "passage": "cig_fam",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-044ef3629bdc",
+   "passage": "arm_tes",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-257be9b4caf7",
+   "passage": "arm_tes",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-3464ae6c701b",
+   "passage": "arm_tes",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-8fcd2395f19f",
+   "passage": "arm_pro",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-9023c54ee6be",
+   "passage": "arm_pro",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-a1e1408e152b",
+   "passage": "arm_pro",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-ae3213ccb8d2",
+   "passage": "arm_pro",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-b69980eee589",
+   "passage": "arm_tes",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-11d84b12a3b8",
+   "passage": "vig_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-290cd27d472c",
+   "passage": "vig_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-315fcc18c647",
+   "passage": "vig_t",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-4a5b9b3748ad",
+   "passage": "vig_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-519b7ffe4ff7",
+   "passage": "vig_t",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-6265266da204",
+   "passage": "vig_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-67ea38405f9a",
+   "passage": "vig_t",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-78cfcfc77bdc",
+   "passage": "vig_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-800ca84b0ac1",
+   "passage": "vig_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-cc32b317c9c4",
+   "passage": "vig_t",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-e33bddb70990",
+   "passage": "vig_t",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-daff7797fe1c",
+   "passage": "enc_ign",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-f0dbd82ab9ef",
+   "passage": "enc_mar",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  }
+ ]
+}

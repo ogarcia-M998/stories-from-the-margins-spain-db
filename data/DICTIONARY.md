@@ -88,6 +88,10 @@ One occasion on which somebody gives reasons: a claim, an answer, a ruling, a pe
 - `place_id`: Where, if the place is in our list
 - `answers`: Identifiers of the texts that it replies to or decides on
 - `reasons`: Only for decisions read whole: whether they give reasons. Nobody guesses a reason that is not given
+- `discourse`: In what setting the words were used: not the trade of the speaker, nor the kind of book where we read them. Empty until somebody has read the text for it
+- `discourse_sure`: How clear the setting is, 1 to 3
+- `discourse_why_es`: Why this setting, in Spanish
+- `discourse_why_en`: The same, in English
 - `asks_es`: What the speaker wants, in Spanish
 - `asks_en`: The same, in English
 - `note_es`: Note, in Spanish
@@ -115,6 +119,22 @@ One reason, claim, denial, request or order that turns on somebody belonging to 
 - `found_by`: How many independent readers found it, 1 or 2
 - `differences`: Where two readers did not agree, both answers
 - `note_es`: Note, in Spanish
+
+## basis_readings
+
+Which mentions of a group were read to find on what basis it is defined, and what the reading gave, also when the words do not say. One row for each mention. It is the total against which group_bases can be counted: a mention without a row here has not been read for this.
+
+- `claim_id`: The claim in which the group is named
+- `event_id`: The event in which it is named, such as a law
+- `argument_id`: The argument in which it is named
+- `source_id`: The document
+- `group_code`: The group, by our code
+- `group_named`: The name that the speaker uses, as written
+- `result`: said, silent or unclear
+- `words_seen`: How much was read to say so
+- `same_words_as`: Another claim resting on the same words, where the rows of group_bases stand. Several people named in one line share one ground: count it once
+- `found_by`: How many independent readers read it
+- `note`: Note
 
 ## cases
 
@@ -150,6 +170,28 @@ Charges, endings, punishments and harms in one list: the view v_cases, saved.
 - `speaker`
 - `voice`
 - `stance`
+
+## characters
+
+Those who appear in a work. Never persons of the database.
+
+- `id`: Identifier CH-…
+- `batch`: File it came in
+- `position`: Order in the file
+- `work_id`: The work
+- `name`: Name as the work gives it, or a description
+- `other_names`: Other names in the work
+- `kind`: Invented, or a real person put into a fiction
+- `sex`: As the work presents them
+- `age`: Age, in the words of the work
+- `groups`: The groups that the work gives them: {code, word, said_by, passage_id}
+- `summary_es`: Who they are in the work, in Spanish. Ours
+- `summary_en`: The same, in English
+- `pages`: Where they appear
+- `turns_out_es`: What the work reveals at the end, in Spanish
+- `turns_out_en`: The same, in English
+- `real_person_id`: The person of the database they are taken from. Only a pointer: what the work tells never enters that person's record
+- `real_person_basis_es`: Who makes the identification, and how sure it is
 
 ## claim_codes
 
@@ -197,8 +239,11 @@ The centre of the database. One row = one source says one thing about a person, 
 - `date_end`: End, as entered
 - `date_end_to`: Latest end
 - `date_said`: When it was said, if that is not the date of the fact
+- `said_from`: Earliest date on which it was said
+- `said_to`: Latest date
 - `date_as_written`: The date as the document gives it, when it counts the year or the days otherwise. date is then the same day in OUR reckoning (year from 1 January)
 - `calendar`: How the document counts, when it is not the ordinary way. It explains date_as_written: date is already converted
+- `date_basis`: How the date is known. Empty = whoever entered it did not say
 - `sequence`: Order in the speaker's own account, when the stays have no dates, or of the stops of a journey
 - `presence`: On was_in, resides_in and stays_in: what the source says about being there. Empty = simply that they were, or lived, there
 - `journey`: Name shared by the stops of ONE journey that the source tells. Without it, two places are joined only by us, in order of date
@@ -274,6 +319,30 @@ Every person, event and collective in one list, so that any claim can point to a
 - `id`: Identifier: P- person, E- event, C- collective. If two are joined, the one that was public first stays, and records or versions says where the other went
 - `kind`: person, event or collective
 - `label`: Name, title or description to show
+
+## episodes
+
+What happens in a work, in order. Never events of the database.
+
+- `id`: Identifier EP-…
+- `batch`: File it came in
+- `position`: Order in the file
+- `work_id`: The work
+- `story_order`: Order in the story
+- `title_es`: Title, in Spanish. Ours
+- `title_en`: The same, in English
+- `what_es`: What happens, in Spanish. Ours
+- `what_en`: The same, in English
+- `by_ids`: Characters who do it
+- `to_ids`: Characters to whom it is done
+- `acts`: What kind of act, with the codes used for real events, so that both can be compared and never added
+- `place`: Place, as the work gives it
+- `place_kind`: Whether the place exists
+- `place_role`: Whether the scene happens there or is only told
+- `place_id`: The place in our list, only if it is real. For a map of its own
+- `story_time`: Time inside the story. Never a date of history
+- `pages`: Where in the edition
+- `passage_ids`: Passages of work_passages that tell it
 
 ## event_groups
 
@@ -365,6 +434,78 @@ One event, after joining versions judged to be the same event. A SUMMARY: date, 
 - `n_versions`: Versions joined
 - `response`: Answer to a petition, if known
 
+## group_attributes
+
+A trait or a deed that a speaker ties to those who bear the name of a group: that they steal, that they are clean, that they dance. It is neither what makes somebody one of them (group_bases) nor what should be done with them (group_consequences). To deny a trait is not to deny the name.
+
+- `claim_id`: The claim in which it is said
+- `event_id`: The event in which it is said, such as a law
+- `argument_id`: The argument in which it is said
+- `source_id`: The document
+- `page`: Where in the document
+- `group_code`: The group, by our code. Empty if our list has none
+- `group_named`: The name that the speaker uses, as written. Empty if they use none
+- `what_es`: The trait, in a few plain words, in Spanish. Ours
+- `what_en`: The same, in English
+- `words`: The exact words
+- `told`: Whether the words tie it to the name, or a reader does
+- `stance`: What the speaker does with it: affirms, denies, mocks or reports it
+- `of_whom`: Of the whole group, not of all, or only of these people. Always there when it is denied
+- `speaker`: Who says it
+- `speaker_name`: Name or description of whoever says it
+- `sure`: 1 to 3: how clear it is that the words say this
+- `found_by`: How many independent readers found it
+- `note`: Note
+
+## group_bases
+
+On what basis somebody defines a group, or says that a person is one of it: blood, trade, way of life… One row for each basis, so one act can have several. It is what that speaker says, never what the group was. What WE conclude is not here: it stays in claims.grounds, with the speaker researcher.
+
+- `claim_id`: The claim in which it is said
+- `event_id`: The event in which it is said, such as a law
+- `argument_id`: The argument in which it is said
+- `source_id`: The document
+- `page`: Where in the document
+- `group_code`: The group, by our code. Empty if our list has none for the name, such as "castellano"
+- `group_named`: The name that the speaker uses, as written. Empty if they use none
+- `basis`: What the definition rests on
+- `words`: The exact words
+- `told`: Whether the words say it, the name carries it, or a reader deduced it
+- `use`: What the speaker does with it: it defines, it is a sign, it proves, or it is rejected
+- `speaker`: Who says it
+- `speaker_name`: Name or description of whoever says it
+- `sure`: 1 to 3: how clear it is that the words say this
+- `found_by`: How many independent readers found it
+- `note`: Note
+
+## group_consequences
+
+What a speaker says must follow, or orders, because somebody is called by the name of a group. It is the second half of group_bases: basis to name, and name to consequence. No row means that nobody noted one, not that there was none.
+
+- `id`: Identifier GC-…
+- `claim_id`: The claim in which it is said
+- `event_id`: The event in which it is said, such as a law
+- `argument_id`: The argument in which it is said
+- `source_id`: The document
+- `page`: Where in the document
+- `group_code`: The group, by our code. Empty if our list has none, or if a joined name ("xitano e bagabundo") takes two
+- `group_named`: The name that the speaker uses, as written
+- `domain`: What part of life it touches. Empty if the words do not say: "castigado"
+- `direction`: Whether the consequence itself is for worse or for better, also when it is contested or undone
+- `words`: The exact words
+- `told`: Whether the words tie it to the name, or a reader does
+- `stance`: Asserted, contested or undone
+- `even_if`: 1 if the name is granted only for the sake of argument. Never an admission
+- `undoes_id`: The consequence that this one takes back
+- `basis_words`: The words of the ground to which the document itself ties it, if it does
+- `speaker`: Who says it here
+- `speaker_name`: Name or description of whoever says it
+- `act_by`: Who did the act, when the speaker only tells it
+- `only_known_from_this_side`: 1 if we know it only through a party with an interest in it
+- `sure`: 1 to 3: how clear it is that the words say this
+- `found_by`: How many independent readers found it
+- `note`: Note
+
 ## groups
 
 Names that sources apply to people. A name applied, never an essence.
@@ -388,6 +529,148 @@ What a person is said to have suffered, in an event or during a stay.
 - `code`: Harm
 - `words`: Words of the source, found inside a quotation
 - `our_words`: The same in our words, or words that could not be confirmed
+
+## idea_words
+
+The word with which a text says an idea, as written.
+
+- `text_id`: The text
+- `statement_id`: The statement
+- `idea`: The idea
+- `word`: The word, as written
+
+## institution_acts
+
+Which institution, through which office and which person, did what in an event or a claim. basis says how we know that it was that body: its words, the case, only the town, or a guess from the shelfmark.
+
+- `id`: Identifier IA-…
+- `claim_id`: The claim it is about
+- `event_id`: Or the event
+- `institution_id`: The institution. Empty if only its officer is named
+- `body_named`: The body, as the source writes it
+- `office`: The office of whoever acted, as written: juez de instrucción interino
+- `person_id`: Whoever acted for it, if in persons
+- `person_named`: Or the name, as written
+- `role`: What it did
+- `basis`: How we know that it was this body
+- `source_id`: Source
+- `page`: Where in the source
+- `words`: The words of the source
+- `our_words`: What the source says, in our words
+- `sure`: 3 the source says it outright, 2 it follows, 1 doubtful
+- `note`: Note
+
+## institution_mentions
+
+Where our records already named an institution in words or by its identifier: the speaker of a claim, who decided, who caused an effect. The program writes it, by comparing those words with institution_names, letter by letter without accents.
+
+- `institution_id`: The institution
+- `field`: In which field
+- `record_id`: The claim, or the effect (event_impacts)
+- `words`: The words that named it. Empty if it was the identifier
+
+## institution_names
+
+The names under which our records mention an institution, so that the same body is found under all of them.
+
+- `collective_id`: The institution
+- `name`: The name, as written
+- `search_key`: The name without accents or capitals
+
+## institution_powers
+
+What an institution could do to somebody, claimed that it could, or was told that it could not, each with its source. It is not a list of what it did: that is in v_institution_effects.
+
+- `id`: Identifier IP-…
+- `institution_id`: The institution
+- `power`: What it could do
+- `stance`: Whether it has it, claims it or is denied it
+- `over_whom`: To whom
+- `limits`: With what limit
+- `date_text`: When, as entered
+- `date_from`: Earliest date
+- `date_to`: Latest date
+- `date_kind`: What a range means
+- `date_end`: End, as entered
+- `date_end_to`: Latest end
+- `rule_event_id`: The rule that it rests on
+- `source_id`: Who says so
+- `page`: Where in the source
+- `words`: The words of the source
+- `our_words`: What the source says, in our words
+- `sure`: 3 the source says it outright, 2 it follows, 1 doubtful
+- `note`: Note
+
+## institution_relations
+
+Whom an institution answered to, where its appeals went, what it was a section of, where it sat, over what territory and in what matters it could act. Each with its source and its dates.
+
+- `id`: Identifier IR-…
+- `institution_id`: The institution
+- `relation`: What it is to the other
+- `other_id`: The other institution
+- `place_id`: The town of its seat, or its territory
+- `place_text`: The place, as entered
+- `matter`: The matters or persons it could act on
+- `date_text`: When it was so, as entered
+- `date_from`: Earliest date
+- `date_to`: Latest date
+- `date_kind`: What a range means
+- `date_end`: End, as entered
+- `date_end_to`: Latest end
+- `event_id`: The event that brought it about
+- `source_id`: Who says so
+- `page`: Where in the source
+- `words`: The words of the source
+- `our_words`: What the source says, in our words
+- `sure`: 3 the source says it outright, 2 it follows from what it says, 1 doubtful
+- `note`: Note
+
+## institutions
+
+What a collective is as an institution: a court, a council, a tribunal, a parish. It adds to the row of collectives and has the same identifier, so a body never has two. Whom it answered to, where it sat and what it could do are in institution_relations and institution_powers, each with its source.
+
+- `collective_id`: The body, in collectives
+- `kind`: What kind of institution
+- `unit`: One body, or a whole that we cannot tell apart
+- `note`: Note
+
+## interpretations
+
+What a reader infers and the words do not say: irony, what is hinted at, how somebody answers a rule. It is signed, it is never a stance, and another reader may say the opposite in another row.
+
+- `id`: Identifier SI-…
+- `text_id`: The text
+- `position`: Order in the text
+- `about_id`: The saying, statement or stance that it speaks of
+- `says_en`: What the reader thinks
+- `why_en`: What in the words leads to it
+- `sure`: 1 a guess, 2 likely, 3 almost sure
+- `rule_en`: If it says how somebody answers a rule: which rule
+- `response`: How they answer it. It belongs to these words and never to the person
+- `accepts_how`: Only if response is accepts: in what way they leave the rule standing. One answer can do two of them. Empty if nobody has looked
+- `words`: The exact words that show the answer
+- `reader`: Who infers it
+- `read_on`: When
+- `state`: Whether a person has accepted it
+- `checked_by`: The person who accepted or rejected it
+- `checked_on`: When
+
+## judgements
+
+What a reader judges of a phrase (the power of the speaker over those spoken of, and whether the words favour them) or of a character (how the work treats it). It is our judgement and not a fact of the text, so each matter has one value, the readings it comes from, and the reason if they differ. What other characters say of somebody is in the phrases, apart from how the work treats them.
+
+- `id`: Identifier JD-…
+- `record_id`: The stance (SC-…), portrayal (PO-…), claim, event or argument that keeps the phrase, or the character (CH-…)
+- `words`: The phrase, as v_words_said has it, if the record may keep several. Empty for a stance, a portrayal and a character
+- `matter`: What is judged
+- `value`: One code of the list of that matter: judgement_power, judgement_favour or judgement_treated
+- `reading_1`: What the first reader answered
+- `reading_2`: What the second answered, without seeing the first. Both are automatic readers so far
+- `covers`: Only for treated: whether the work was read whole
+- `why_en`: Why it was settled so, if they differ
+- `reader`: Who settles it
+- `read_on`: When
 
 ## life_clashes
 
@@ -629,6 +912,7 @@ Which passage each statement rests on. The link is our judgement; the passage is
 - `words`: The part of the passage that matters here
 - `words_en`: English translation of that part, ours
 - `page`: Page as cited with the claim
+- `names_person`: Whether those words name the person the claim is about: in_words, in_passage (they do not, but the rest of the passage does) or not_named (the name stands elsewhere in the document, or only in our report). Worked out by a program from the names we know, so an odd spelling can pass for not_named. Empty if the claim is not about a person. It is no judgement on the claim
 
 ## passage_locations
 
@@ -706,6 +990,40 @@ One row per person, after joining the records judged to be the same person. A su
 - `disputed`: 1 if some claim about the person is disputed
 - `life_id`: The joined life this record belongs to, if any. To count human beings, count COALESCE(life_id, id): the records of one life are then one
 
+## phrase_groups
+
+Under which group a phrase of the network of words is shown, and whether it speaks of the group or only of a person. A reader decides it, because many phrases speak of somebody without naming a group. It is for showing and finding: it puts nobody in a group, and what a person is called is in the claims.
+
+- `id`: Identifier PG-…
+- `record_id`: The stance, claim, event, argument or portrayal that keeps the phrase: record_id of v_words_said
+- `words`: The words of the phrase, as v_words_said has them
+- `group_code`: The group under which it is shown. A phrase may be under more than one
+- `about`: Whether it speaks of the group or of a person
+- `why_en`: Why, if it is not plain
+- `reader`: Who decides it
+- `read_on`: When
+
+## place_names
+
+The names that a place has had, each with the document that gives it and the date. The name of today is in places.
+
+- `id`: Identifier PN-…
+- `place_id`: Place. Empty if it is not located yet
+- `place_text`: The place, as entered
+- `name`: The name, letter by letter as the source gives it
+- `language`: Language of the name (ISO 639-3)
+- `kind`: What kind of name it is
+- `date_text`: When it was used, as entered. 1512 = it is found in 1512, and says nothing of the years around it
+- `date_from`: Earliest date
+- `date_to`: Latest date
+- `date_kind`: What a range means
+- `date_end`: End, as entered
+- `date_end_to`: Latest end
+- `source_id`: Who says so
+- `page`: Where in the source
+- `words`: The words of the source
+- `note`: Note
+
 ## place_readings
 
 Several possible places for one claim, or a place that goes against the shared list of wordings.
@@ -715,6 +1033,41 @@ Several possible places for one claim, or a place that goes against the shared l
 - `place_id`: Place located
 - `confidence`: 0 to 100
 - `reason`: Why
+
+## place_relations
+
+What a place was part of, who ruled it, and which court or bishopric it belonged to, each with its source and its dates. province, region and country in the table places are those of today: these are those of the time.
+
+- `id`: Identifier PR-…
+- `place_id`: Place. Empty if it is not located yet
+- `place_text`: The place, as entered
+- `relation`: What it is to the other
+- `other_place_id`: The larger territory, the earlier site, the other place
+- `other_text`: The other place, as entered
+- `collective_id`: Or the court, lord, chapter or other body
+- `date_text`: When it was so, as entered. 1659-11-07.. = from that day on; 1512 = it was so in 1512, and nothing more
+- `date_from`: Earliest date
+- `date_to`: Latest date. Empty with a date_from = nothing here says when it ended
+- `date_kind`: What a range means
+- `date_end`: End, as entered
+- `date_end_to`: Latest end
+- `event_id`: The event that brought it about: a treaty, a sale, a division
+- `source_id`: Who says so
+- `page`: Where in the source
+- `words`: The words of the source
+- `our_words`: What the source says, in our words, if they cannot be copied
+- `sure`: 3 the source says it outright, 2 it follows from what it says, 1 doubtful
+- `note`: Note
+
+## place_wordings
+
+Each name of a place used in the claims, and where it was located, unless a claim says otherwise in place_readings.
+
+- `wording`: As entered
+- `n`: Times used
+- `place_id`: Place
+- `confidence`: 0 to 100; empty = no doubt was recorded
+- `reason`: Why it could not be located, or why there is doubt
 
 ## places
 
@@ -731,6 +1084,32 @@ Places, located. All coordinates come from the memory of an AI model unless chec
 - `radius_km`: How far the point may be from the truth, or from the edge of a large place
 - `checked`: 1 if checked against a gazetteer
 
+## portrayals
+
+One thing that a work says about somebody because of the group, or about the group, with the exact words and whoever says them.
+
+- `id`: Identifier PO-…
+- `batch`: File it came in
+- `position`: Order in the file
+- `work_id`: The work
+- `passage_id`: Where the words stand
+- `words`: The exact words
+- `voice_in_work`: Author, narrator or character: three different voices
+- `speaker_id`: The character who speaks
+- `speaker_es`: Who speaks, if they have no record
+- `about_ids`: Characters of whom it is said
+- `groups`: Groups of whom it is said
+- `group_named`: The name used, as written. Empty if none is there
+- `race_word`: The word raza or its forms, as written. Empty if it is not there
+- `name_use`: What the speaker does with the name
+- `attributes`: What is tied to the name: what_es, what_en, words, stance (attribute_stance), of_whom (attribute_of), note_es
+- `bases`: On what basis these words define the group: basis (grounds), words, told (basis_told), use (basis_use), sure, note_es
+- `gist_es`: One plain sentence, in Spanish. Ours
+- `gist_en`: The same, in English
+- `sure`: 1 to 3: how clear it is that the words say this
+- `found_by`: How many independent readers found it, 1 or 2
+- `note_es`: Note, in Spanish
+
 ## primary_sources
 
 The document behind what we read, when we read a study, a web page or a catalogue entry that cites it: which document it is, and who says so. With a claim or an event, it backs that one; with neither, everything that rests on the source. It is a reference, not a reading: nobody of ours has seen that document unless primary_source_id has claims read in its image.
@@ -744,6 +1123,53 @@ The document behind what we read, when we read a study, a web page or a catalogu
 - `url`: Its address, if it has one that opens the document or its record
 - `stated_by`: Who gives the reference: scholar, cataloguer, press, or researcher when it is us who found it
 - `note`: How far it was checked, or what is missing in the reference
+
+## profiles
+
+Sex, rank and living of a character or of a voice, as the text shows them: exactly one value for each, or two if it changes. A literary voice that is a character has none of its own: it shares that of the character. In a document it belongs to the voice in that document, because the same person may be enslaved in one paper and free in another. A name never gives a rank or a living.
+
+- `id`: Identifier PF-…
+- `about_id`: The character (CH-…) or the voice (VO-…)
+- `aspect`: Which of the three. The sex of a character is in characters
+- `phase`: Whether the value holds all through, when they first appear, or at the end
+- `value`: One code of the list of that aspect: profile_sex, profile_rank or profile_living
+- `words`: The exact words that show it. If it is empty and a value is given, it rests on our summary of the work or the document
+- `why_en`: Why, if it is not plain
+- `reader`: Who judges it
+- `read_on`: When
+
+## question_replies
+
+How a question was met. One row for each question and each answer to it. A silence has a question and no answer, so it can be found here and nowhere else. A question without a row has not been looked at: it says nothing about the reply.
+
+- `id`: Identifier SQ-…
+- `text_id`: The text
+- `position`: Order in the text
+- `question_id`: The question, or the words with which somebody is pressed to speak. Empty if the paper tells how a question was met and never writes the question: then asked_en says what was asked
+- `asked_en`: What was asked, in English and as far as the words show. Never empty if question_id is
+- `asker`: Who asked, if the text says so. Only if question_id is empty: otherwise the roles of the question say it
+- `asked`: Who was asked. As asker, and never empty if question_id is
+- `asked_who_id`: The person or collective of the database who was asked, or a character of a work (CH-…). As asker
+- `answer_id`: The saying that answers it. Empty if no words of an answer are in the text
+- `met`: How it was met, about the main thing asked
+- `told_by`: Whether the text says how it was met, or only the reader sees it
+- `words`: The exact words that say how it was met. Never empty if told_by is text
+- `reader`: Who judges it
+- `read_on`: When
+- `note_en`: Any doubt, and what the judge made of the reply
+
+## readings
+
+Which images of a source were read, which were not, and what was not found there. With this, a silence can count.
+
+- `source_id`: Source
+- `images_read`: Images, folios or pages read
+- `images_not_read`: Those left unread
+- `not_found`: What was looked for and does not appear
+- `copied`: How much of the document we copied. It is not text_state, which only says whether the public copy shows the words. Empty = nobody noted it
+- `not_copied`: Which part was not copied, and what it holds
+- `reader`: Kind of reader
+- `read_on`: Date
 
 ## redirects
 
@@ -785,6 +1211,67 @@ The steps between places: the view v_route_steps, saved.
 - `from_claim_id`
 - `to_claim_id`
 
+## rules_invoked
+
+A rule that somebody leans on in a document: a law, a privilege, a statute, a custom. What it orders is told as the one who invokes it tells it. That somebody invokes a rule does not show that it existed, that it said so, or that it was obeyed.
+
+- `claim_id`: The claim in which it is invoked
+- `event_id`: The event in which it is invoked, if it is not in a claim
+- `source_id`: The document in which it is invoked
+- `page`: Where in the document
+- `rule`: Which rule: kind, who gave it, date, as far as the document says
+- `rule_event_id`: The rule itself, if it is one of our events
+- `rule_source_id`: The document or edition of the rule itself, if we have it
+- `given_as`: How the document gives it: copied, summarised, only named
+- `rule_read`: Whether we have read the rule itself
+- `words`: What it orders, in the words of the document that invokes it
+- `our_words`: What it orders, in our words
+- `invoked_by`: Who invokes it
+- `invoked_by_name`: Name or description of whoever invokes it
+- `only_known_from_this_side`: 1 if we know the rule only because this party, with an interest in the case, cites it
+- `note`: Note
+
+## saying_roles
+
+Who takes part in a saying, and how.
+
+- `saying_id`: The saying
+- `role`: What they do in it
+- `position`: Order among those with the same role
+- `who`: As the reader names them, in English, with the names as written
+- `who_id`: A person, a collective or an event of the database, or a character of a work (CH-…), who is nobody real
+- `who_group`: The group, if the words speak of it as a whole
+
+## saying_texts
+
+A text that a reader has broken down into who says what: one or more passages read together. docs/SAYINGS.md explains these tables. Nothing here is a claim of the database, and no count of claims, people or events may read it: it is another reading of words that are already there.
+
+- `id`: Identifier ST-…
+- `batch`: File it came in
+- `position`: Order in the file
+- `source_id`: The document. Empty for a literary work
+- `edition_id`: The edition of a literary work. Empty for a document
+- `passage_ids`: Passages of the document, in order
+- `work_passage_ids`: Passages of the edition, in order
+- `readers`: How many readers broke it down separately before it was agreed
+- `reader`: Who signs the agreed reading
+- `read_on`: When
+- `note_en`: What was hard, what is left out, and what was decided by whom
+
+## sayings
+
+Somebody says something to somebody. A new saying begins when the voice, the listener or the force changes.
+
+- `id`: Identifier SY-…
+- `text_id`: The text
+- `position`: Order in the text
+- `inside_id`: The saying that tells this one. Empty only for the outermost voice, and each text has one
+- `words`: Exact words that open it. Empty if the voice shows only in the heading of the document
+- `force`: What the speaker does by saying it
+- `obtained`: How these words were got from the speaker. On the main saying only
+- `grammatical_voice`: Who says I or we. On the outermost saying only
+- `answers_id`: The question, or the words, that this saying answers. Empty if it answers nothing, or if what it answers is not in the text
+
 ## searches
 
 Searches made, also those that found nothing, and how much was read. Without them a blank area looks like an absence, and a wave of reading looks like a wave of persecution.
@@ -801,8 +1288,36 @@ Searches made, also those that found nothing, and how much was read. Without the
 - `units_total`: Units in that series and period (issues, files, folios); empty = unknown
 - `units_read`: Units read; empty = unknown
 - `units_with_findings`: Units in which something was found; empty = unknown
+- `chosen_by`: How what was looked at was chosen: by a word, in order, at random, because something pointed there. Empty = nobody has said yet; not_known = asked, and nobody noted it
+- `unit`: What one unit is in the three counts: an issue, an image, a file
+- `count_note`: What is not known of the counts, and why
 - `status`: How it ended
 - `limits`: Limits of the search
+
+## source_makers
+
+Which institution made a paper, asked for it, published it or keeps it. It is not who speaks in it: the writ of a court carries the words of both sides.
+
+- `source_id`: The paper
+- `institution_id`: The institution
+- `kind`: Only its kind, if we do not know which one
+- `role`: What it had to do with the paper
+- `basis`: How we know
+- `words`: The words that say it
+- `sure`: 3 the paper says it, 2 it follows, 1 doubtful
+- `note`: Note
+
+## source_remarks
+
+What somebody, or we, say about a document: that it is forged, misdated, a copy of another; notes from reading it.
+
+- `source_id`: Document
+- `kind`: What is said of it
+- `value`: Detail
+- `other_source_id`: The document it is a copy of
+- `words`: Words of whoever says it
+- `speaker`: Who says it. Empty = a note of ours
+- `reason`: Reasons
 
 ## sources
 
@@ -813,12 +1328,73 @@ One document, book or notice, by its reference. Nothing here is a judgement of o
 - `title`: Title. Often a description given by the archive or by us, not the document's own
 - `type`: Kind of source
 - `date`: Date; if readers date it differently, the range that holds them all
+- `date_from`: Earliest date that the date allows. Worked out from it
+- `date_to`: Latest date
 - `url`: Web address
 - `pares_id`: Identifier in PARES, the portal of the Spanish archives
 - `variants`: Other ways its reference has been written in our reports
 - `reuse`: On what terms its words may be published
 - `credit`: The credit line the archive or publisher asks for
 - `found_by`: The search that led to it. Empty = nobody noted it
+
+## stance_markers
+
+A word such as "it seems" that weakens or strengthens a stance.
+
+- `id`: Identifier SK-…: one word that reaches several stances has several rows
+- `text_id`: The text
+- `words`: The word, exact
+- `effect`: What it does
+- `stance_id`: The stance that it touches
+- `reach`: Whether it surely touches it
+
+## stance_records
+
+What another table of the database already keeps of a stance: an argument, a passage of a literary work, or the event that it tells. Nothing is said twice: it is one thing, kept twice.
+
+- `stance_id`: The stance
+- `record_id`: Identifier of the other record: AG-… (arguments), PO-… (portrayals) or E-… (events)
+- `how`: same: the two rest on the same words, so never add them. tells: this voice tells that event, and other voices may tell it otherwise
+- `text_id`: The text
+
+## stances
+
+What a saying does with a statement: affirms it, denies it, puts it in an "if", orders it… One statement may have many, from different voices. Different voices that disagree both stay.
+
+- `id`: Identifier SC-…
+- `text_id`: The text
+- `position`: Order in the text
+- `saying_id`: Who says it, and to whom
+- `statement_id`: What is said
+- `stance`: Yes, no, inside an if, asked, left open, or let it be so. calls_for and forbids direct somebody: they are not truth values
+- `words`: The exact words. They stand letter by letter in one of the passages
+- `claim_id`: The claim of the database that rests on the same words and says the same, if somebody has compared them. The two are one thing said once: never add them
+
+## statements
+
+One thing that can be said, apart from who says it and from whether they say yes or no. Two sayings about the same thing meet here. The main denial is never here: it is the stance. A statement is not true because it is in this table.
+
+- `id`: Identifier SM-…, made from what it says: equal parts give one statement. Each belongs to its document or edition, unless it speaks of somebody identified and says something that can be compared: only those can be shared by several documents
+- `scope`: The document or edition that it belongs to. Empty if it can be shared
+- `subject`: Of whom or what, in English. Names, and words that class people, as written
+- `subject_ids`: Persons, collectives or events of the database, or characters (CH-…)
+- `subject_group`: The group that the words name as a whole. It puts nobody in it
+- `subject_statement_id`: If the subject is another statement
+- `relation`: The verb or the tie. In a link, a code of statement_link
+- `object`: What is said, or the other end of the tie
+- `object_ids`: As subject_ids
+- `object_group`: As subject_group
+- `object_statement_id`: If the object is another statement: she said that…
+- `kind`: What kind of thing is said. DOES is acts, undergoes or becomes. IS is called, tied or like
+- `holds`: How long or how firmly the words say that it holds. Empty in a link
+- `norm`: Only if the text tells of a rule, a permission, a power or a capacity. Empty in a link
+- `amount`: How many of the subject: a code of statement_amount, or a number. Empty in a link
+- `pieces`: When, where, how, with what, for what, except
+- `ideas`: Ideas that it uses, such as thief or poor. The word as written is in idea_words
+- `from_id`: A link: its first end. Empty if the text asks for it
+- `from_denied`: A link: 1 if the first end is taken as denied
+- `to_id`: A link: its second end. Empty if the text asks for it
+- `to_denied`: A link: 1 if the second end is taken as denied
 
 ## stops
 
@@ -862,6 +1438,17 @@ The places of each person, group and event: the view v_stops, saved.
 - `voice`
 - `stands`
 
+## trait_ideas
+
+The idea under which a reader puts a trait that another table keeps (group_attributes, or the attributes of portrayals), so that it can be set beside the words of the texts broken down. The trait stays where it is.
+
+- `record_id`: The claim, event, argument or portrayal that keeps the trait
+- `words`: The exact words of the trait, as kept there. Together with record_id they say which trait
+- `idea`: The idea. Ours
+- `against`: 1 if the trait says the contrary of the idea: "they do not live cleanly", under honest
+- `reader`: Who chose the idea
+- `read_on`: When
+
 ## translations
 
 English for the free Spanish texts of the tables, by the Spanish text itself, so that it serves wherever that text stands. What is not here has not been translated: show the Spanish, marked as Spanish. Titles and summaries have their own columns _en, which win.
@@ -869,6 +1456,18 @@ English for the free Spanish texts of the tables, by the Spanish text itself, so
 - `text_es`: Text in Spanish, exactly as in the table
 - `text_en`: English
 - `status`: Who has read it
+
+## unknowns
+
+What the text leaves unanswered, and why. An empty field says nothing: this table says that somebody looked.
+
+- `id`: Identifier SU-…
+- `text_id`: The text
+- `position`: Order in the text
+- `about_id`: The text, saying, statement or stance
+- `what_en`: What is not known
+- `mark`: Why
+- `note_en`: More on it
 
 ## unverified_quotes
 
@@ -889,6 +1488,93 @@ Every controlled code used in the tables, with its label in both languages.
 - `label_en`: Label in English
 - `label_es`: Label in Spanish
 - `definition_en`: Definition, where the label is not enough
+
+## voice_people
+
+Who a voice is, among the persons, the bodies and the characters that have a record. What is true of somebody (sex, living, rank) is kept once, on that record, and all the voices joined to it share it: «Daniel» and «Daniel Morton» are two voices and one character. Without a row, nobody has joined the voice, or it is nobody in particular, such as a narrator.
+
+- `voice_id`: The voice
+- `who_id`: The person (P-…) or body (C-…), or the character of the same work (CH-…)
+- `how`: Whether it is they who speak, one of several, whoever carries the words, or the one they speak for
+- `why_en`: Why we hold them to be the same, if it is not plain
+- `reader`: Who decides it
+- `read_on`: When
+
+## voices
+
+A name in both languages for each voice in the network of words, and where it stands: whether it is one of those whom the paper sets apart, somebody who speaks for them, or somebody else. It belongs to one speaker in one document or work. The name as the reader or the paper has it stays in its own table. Nothing here puts anybody in a group.
+
+- `id`: Identifier VO-…
+- `source_id`: The document. Empty for a literary work
+- `work_id`: The literary work. Empty for a document
+- `speaker`: Who speaks, letter by letter as v_words_said has it
+- `name_es`: The name to show, in Spanish
+- `name_en`: The same, in English
+- `stands`: Where the voice stands with respect to those whom the paper or the work sets apart
+- `year`: The year of the words, if it is known. Empty for a literary work
+- `through_es`: Whose text carries these words to us, if it is not their own: a royal writ that copies the lawsuit. In Spanish
+- `through_en`: The same, in English
+- `why_en`: Why it stands there, if it is not plain
+- `reader`: Who judges it
+- `read_on`: When
+
+## work_editions
+
+The copy of a work that was opened.
+
+- `id`: Identifier WE-…
+- `batch`: File it came in
+- `position`: Order in the file
+- `work_id`: The work
+- `title`: Title of the book, as printed
+- `place`: Place of printing
+- `printer`: Printer or publisher
+- `year`: Year printed on it
+- `edition_kind`: First, later, collected, facsimile, modern
+- `url`: Link that opens it
+- `page_images_es`: How a page is found among the images, in Spanish
+- `opened_on`: When it was opened
+- `read_from`: Image, or text read by a machine
+- `reuse`: Whether its text may be copied
+- `holder`: Who keeps the copy
+- `note_es`: Note, in Spanish
+
+## work_passages
+
+Words copied from an edition of a work.
+
+- `id`: Identifier WP-…
+- `batch`: File it came in
+- `position`: Order in the file
+- `edition_id`: The edition
+- `page`: Page or folio
+- `image`: Image. 0 if the edition is known only by its text
+- `text`: The words, letter by letter
+- `read_from`: ocr means that nobody has looked at the image yet
+
+## works
+
+Novels, tales, plays, songs and the like that speak of a group. A work shows what was written, and not what happened. Nobody and nothing in these six tables is a person, an event, a claim or a source of the database, and no figure or network may mix them.
+
+- `id`: Identifier WK-…
+- `batch`: File it came in
+- `position`: Order in the file
+- `title`: Title
+- `part_of`: The book it belongs to
+- `author`: Author, as we write the name
+- `form`: Kind of work
+- `language`: Language
+- `written`: When it was written, as we write the date
+- `first_printed`: When it was first printed
+- `dates_note_es`: Note about the dates, in Spanish
+- `truth`: Whether the work presents what it tells as invented or as true
+- `discourse`: In what setting the words were used
+- `read`: How much of it was read
+- `read_note_es`: Exactly what was read, in Spanish
+- `groups`: Groups that the work speaks of
+- `summary_es`: Summary, in Spanish. Ours
+- `summary_en`: The same, in English
+- `refers_to`: Records of the database that the work is about, each with its reason: {id, why_es}
 
 ## Views
 
@@ -916,12 +1602,38 @@ Every controlled code used in the tables, with its label in both languages.
 - `v_co_accused`: Pairs of people accused in the same case, once each. It does not show that they knew each other.
 - `v_by_sex_and_group`: Women and men who carry the same name, compared: charges, endings, punishments, harms, money and situations, each with its denominator, one reading area at a time. people_with_the_name = everybody of that sex who carries it in this database; sources_on_them = documents behind them. named_by says whose label it is. area = the reading campaign through which the person first came in: compare women and men inside one area, because we read different papers in each. Fewer women in the papers does not mean that fewer women were affected.
 - `v_kin_without_the_name`: Kin of people who carry a group name, who do not carry it themselves in anything we have read. Wives known only through their husbands are here. It does NOT say that the name belonged to them.
+- `v_group_bases`: ON WHAT BASIS EACH SPEAKER DEFINES A GROUP, one row for each basis. said_by tells the speaker of the document (speaker) from a modern scholar or cataloguer (modern) and from us (us): never count them together. words is empty where only a code was noted, before December 2026. A name without a row has no basis noted yet: that is not the same as a speaker who gives none.
+- `v_basis_readings`: HOW OFTEN THE WORDS SAY ON WHAT BASIS, one row for each mention of a group that was read for this. Count silent as an answer. A mention that is not here was not read: never count it as silent. bases holds the grounds found, with what the speaker does with each. Several rows can rest on the same words: count said_in to count each statement once. These are the papers somebody kept and we read, not all that were said.
+- `v_basis_name_consequence`: FROM THE GROUND TO THE NAME AND TO WHAT FOLLOWS, one row for each consequence and each basis of the same name said in the same place. tied_by = document when the document itself ties that ground to the consequence; us when only we set the two side by side; empty when no basis of that name was noted there. Rows multiply when a text has several of each: count consequence_id, never rows.
+- `v_group_attributes`: WHAT IS SAID OF THOSE WHO BEAR A NAME, in the documents and in literature, one row for each trait and group. level tells them apart: never add them up, for a character of a novel is not a witness. stance is what that speaker does with the trait; it says nothing of whether it was true.
+- `v_denials`: WHAT IS DENIED, in four kinds that must not be mixed: name (the name does not apply), ground (the reason given for the name), trait (the name stands, and what is said of those who bear it is rejected), treatment (what should follow from the name is rejected). level tells documents from literature. A denial is somebody's word, and shows neither that they were nor that they were not.
 - `v_sex_as_reason`: Where a speaker gives being a woman or a man as a reason, with the other reasons beside it; and where somebody argues that it was one (gender_reading). found_in tells them apart. case_id groups rows from one case.
 - `v_claim_evidence`: Each claim beside the words it rests on, in the whole passage and in the part that matters, with where they stand, whether they were read again and which reading is preferred. Start here to check a claim.
 - `v_to_transcribe`: What is missing in the source layer, document by document: claims whose words nobody has copied, quotations to confirm, and claims read in an image with no page. Those with most claims first.
+- `v_sources`: Each document with how close we have come to it, whether somebody contests it, and what rests on it. A source with no claims was read and gave nothing.
 - `v_untranslated`: Free Spanish texts that a page would show and that have no English yet, by field. n = different texts.
 - `v_six_questions`: One row for each event, question and answer: 1 set_apart_by_institution, 2 set_apart_by_community, 3 own_name (a participant accepts a name, in the paper that puts them in the event), 4 name_refused (the same, denying it or its grounds), 5 took_part_or_let_in (admitted, recognised, exempted, or a wage, trade, loan, rent, dowry or annuity), 6 neither. Every event has at least six rows, so count events with COUNT(DISTINCT event_id), never rows. not_stated means that nothing here answers the question, and never no. In 1 and 2, either (a guild or confraternity), other_author (an owner, an employer, other) and author_not_stated stand under both questions: do not add 1 and 2. yes_under_constraint: coercion is filled. In 6 there is no yes, because a program cannot tell: nothing_recorded (concerns = life) or only_a_name (only a name and no effect: somebody has to read it). found_in and ref_id lead to the row that answers
 - `v_group_reading`: For each group and each voice that gives the name (named_by): how many sources give it, how each was read at best (on image, in automatic text, or sources_not_opened = known only through a study, a catalogue, an index or a search), and how many people and collectives carry it. NEVER add rows: one source and one person can stand under several voices. Sources, passages, people and collectives are four measures. passages_in_those_sources counts all their copied passages, not only those with the name. first_date and last_date are the dates of the names, not the span of the group. More sources for one group may only mean that more was kept, put online or read. Always show named_by
+- `v_place_history`: What is recorded of each place through time: its names, and what it was part of, who ruled it, which court or bishopric it belonged to. One row for each name or relation, each with its source. Where nothing is recorded there is no row, and that says nothing about the place.
+- `v_place_at`: For each dated place in the record of somebody, a collective or an event: what that place was part of, who ruled it, which court or bishopric it belonged to AT THAT DATE. A village takes what is recorded of the county that it was part of: steps says how many relations were followed, and relation_ids which. holds is the weakest of them all. Two rows with the same relation and different others are two rulers, or two sources that disagree. No row = nothing recorded for that date, never that nobody ruled there.
+- `v_times`: EVERY DATE of the database in one shape. time_of keeps apart three times that must never be mixed: when the thing happened (historical), when it was said or written down (documentary), and when we read or corrected it (research). what says what the date is of; record_id is the row it comes from and about_id who or what it dates. precision is worked out from the two limits. Claims without a date are not here. A claim that does not stand is here, with standing = 0. NEVER count rows as facts: one event can have several dated claims.
+- `v_institutions`: Each institution in one row: its kind, its place, whom it answered to and where it sat as far as a source here says so, and how much of the database rests on it. papers_made_sure counts only papers that say who made them; papers_made_guess, those that we assign by their shelfmark. Never add the counts: one act can be told by several sources.
+- `v_source_institution`: The institution that made each paper: one row for each paper and body. basis = from_the_shelfmark is a guess and must be shown as one. It is not who speaks in the paper. A paper without a row has no maker entered.
+- `v_institution_acts`: Everything that an institution is recorded as doing, in one shape: the acts read for this purpose (institution_acts) and the mentions found in the fields of claims and effects (institution_mentions). record_id is the act, the claim or the effect. A claim with voice of an institution is something it said, and never proof that it is true.
+- `v_institution_effects`: From the institution to whom it touched: which body took part in an event, by which rule if one was invoked, and what is recorded there of each person (charge, ending, punishment, harm) or of a group (effect). It says that both are recorded in one event. Whether the body itself decided the punishment is said by role: summoned and spoke do not mean that it did.
+- `v_naming_and_power`: For each time that somebody of the period names a person or a collective, what the voice that names could do and what is recorded as happening to the one who is named, in the same paper. institution is known only where a record names it. charged and suffered are what the same source tells of the same person: they came together, and nothing here says that the name was the cause. nothing_recorded never means that nothing happened.
+- `v_stances`: One row for each stance: the words, who speaks, inside whose saying, what is said and whether they affirm it, deny it, put it in an if, call for or forbid it. who and what are in English, words as written. does_or_is is worked out from kind. These are not claims: never add them to claims.
+- `v_statement_voices`: Statements on which more than one stance is taken: who affirms and who denies the same thing. One row for each stance.
+- `v_questions_answers`: Each thing said in an answer, beside the question or the words that it answers. brought_by_asker is 1 if whoever asked had already put the same statement: the idea is theirs, and the answer only takes it or refuses it. met: how the question was met, if somebody has looked. A silence has no answer, so it is only in v_questions_met.
+- `v_questions_met`: How each question was met, silences too: who asks whom, the words of both, and how the text or the reader says that it was met. question_id is empty if the paper never writes the question. To count questions, use DISTINCT COALESCE(question_id,id): one question can have several answers. Only questions that somebody has looked at are here.
+- `v_tellings`: Each voice that tells an event, with its words: two rows of one event are two accounts of one deed. reality is that of the event, and stance is what this voice says. Only texts that have been broken down are here.
+- `v_name_beside_own_words`: The name that somebody else gives a person, beside each thing that the person says of themselves in the same document. It only puts them side by side: it does not say that one answers the other. own_is_a_name is 1 if what they say of themselves is a name or a group too. If a person has only 0, that is what we recorded, and not proof that they said nothing about the name. speaker = self says whose words they are and not who wrote them down. words and passage are empty where no words have been joined to the claim yet. Each name is repeated for each thing said: count claims with DISTINCT.
+- `v_kept_twice`: Every argument and every passage about a group in a literary work, with the number of stances that rest on the same words. stances = 0: that text has not been broken down yet, or a reader left it apart. To count what is said, take these or the stances, never both.
+- `v_answers_to_rules`: How somebody answers a rule, as a reader infers it, with the plain name and that of Jesús Ibáñez in 1994, a help for whoever reads him and not a verdict. honours_not_applied has none, on purpose. It belongs to those words and never to the person.
+- `v_idea_words`: The words used for each idea, of whom they are said and with what stance.
+- `v_words_said`: THE NETWORK OF WORDS: who says what of whom, in the words of the paper, under one plain idea. One row for each idea in each quotation. made_from = text (broken down into who says what) or trait (kept in group_attributes or in a portrayal). level tells documents from literature: never add them. stance: affirms, denies, and also mocked, reported, calls_for, forbids and others. A trait against its idea has already been turned round. group_code is the group that the words name; if it is empty, they speak of the persons in subject_ids. told_by: inside whose saying the voice stands. voice_es and voice_en are the name to show, year when it spoke, and carried_by whose text brings the words to us: for a work of literature, its author. stands: own if one of those whom the paper sets apart speaks, for_them if somebody speaks on their behalf, other, or unclear. An own voice in a novel is still the work of its author. If voice_en is empty, nobody has looked at that voice yet. who_id is the person, body or character that the voice is (voice_people, how = is). It is empty if several speak, or if nobody has joined it. shown_under is the group to show it under: group_code, or if the words name none, the group where a reader put it (phrase_groups). It is empty if nobody has. about: whether the phrase speaks of the group, of these people or of one person. What is said of one person is not said of the group. A phrase put under two groups has two rows. power: what the speaker is to those spoken of. favour: whether these words favour them, as two readers judged it (judgements). Both are empty if nobody has judged the phrase. The ideas are ours, the texts are chosen, and this is no count of anything.
+- `v_voices`: Each voice of the network of words, with what is known of whoever speaks: one row for each. A voice that is a character takes the values of the character. rank_at_end and living_at_end are filled only if they change in the story. rank_words and living_words are the words that show it: if they are empty, the value rests on our summary. not_stated means that somebody looked and the text does not say. An empty value means that nobody has looked. level tells documents from literature: never add them. The voices were chosen, and this is no count of anything.
+- `v_characters_shown`: How each character of a work is shown: sex, rank and living, and how the work treats them. Apart from that, how others and they themselves speak of them: the number of phrases that favour them or not. The two may disagree, and that is worth looking at. treated_covers says whether the work was read whole. The characters are nobody real, and the works were chosen: this is no count of anything.
 - `v_life_stops`: SAVED also as the table life_stops. The stops of every joined life in one order: who_id is the life (V-…) and person_id says which of its persons each stop belongs to. The rest as in v_stops. Each person keeps the order of its own stops: one without a date stays right after the stop it follows there. On one same day, what had already happened by then (..date) comes before what happened on it. A person without a life is only in v_stops.
 - `v_life_route_steps`: SAVED also as the table life_route_steps. The steps between the stops of a joined life, worked out as in v_route_steps. rests_on_join = 1 where the step goes from one person of the life to another: no source tells that stretch, it rests on our joining, so draw it differently.
 - `v_evidence_profile`: What each claim rests on: one row for each claim and six questions, each with its own answer. source_access: how near the reader came to the document. transcription: whether its words are copied, and compared. relation: whether somebody judged that the words support it. statement: who says it and with what force (stated, reported, contested, our_inference, modern_author, force_not_noted). identity: whether the person is one record. coordinates: where its point on the map comes from. There is no single score, on purpose. It does not say whether the claim is right. Filter by standing = 1
@@ -1301,7 +2013,6 @@ SELECT shelfmark,type,claims,without_words,image_claims_without_page FROM v_to_t
 These need columns about how we work, which only matter to whoever works on the database:
 
 - v_event_versions
-- v_sources
 - v_joins
 - Events whose sources disagree
 - Inside one community: who is charged, punished, harmed or paid

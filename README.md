@@ -23,7 +23,7 @@ This repository contains the ongoing work of documenting people, families, event
    - Events (especially those that produce or reinforce marginality)  
    - Genealogical and probabilistic links  
    - Detailed primary-source references  
-   See [docs/SCHEMA.md](docs/SCHEMA.md).
+   See [docs/SCHEMA.md](docs/SCHEMA.md) and the [diagram](docs/DIAGRAM.md).
 
 3. **Methodology**  
    Systematic extraction from digitized primary sources (protocols, inquisitorial records, parish books, account books, etc.) using multi-agent AI workflows, followed by critical verification and structuring.
@@ -33,16 +33,16 @@ This repository contains the ongoing work of documenting people, families, event
    - Open, queryable dataset  
    - Clear documentation of uncertainty and source criticism
 
-### The database today: release 6.0.52
+### The database today: release 6.0.77
 
 | | |
 |---|---|
-| People | 18,809 (17,462 with a name) |
-| Events | 6,547 |
-| Statements, each with its source | 113,876 |
-| Sources | 4,566 |
-| Passages copied from documents | 15,491 |
-| Sums of money | 2,487 |
+| People | 26,012 (24,551 with a name) |
+| Events | 7,446 |
+| Statements, each with its source | 146,890 |
+| Sources | 5,509 |
+| Passages copied from documents | 39,984 |
+| Sums of money | 2,633 |
 
 People appear with their full names, as the sources give them.
 
@@ -57,7 +57,7 @@ An AI-assisted historical research corpus whose claims can be traced to their so
 - It is what we have read, not a sample of the past. A rise in one decade may be a rise in our reading.
 - A group name is what somebody called somebody. It does not say what the person was, and a surname proves nothing.
 - Documents were read, entered and summarised by AI models under human direction. No person has checked most of it. The fields `verification`, `evidence`, `assumed` and `derived` say how far each row can be trusted.
-- Most statements have no transcription yet: 44,327 are linked to words copied from a source, and for 21,615 it has been judged that those words support them. How everything was read is counted in [docs/PROVENANCE.md](docs/PROVENANCE.md).
+- Most statements have no transcription yet: 116,051 are linked to words copied from a source, and for 90,984 it has been judged that those words support them. How everything was read is counted in [docs/PROVENANCE.md](docs/PROVENANCE.md).
 - Summaries are in Spanish. The labels of the codes are in Spanish and English.
 - Coordinates come from an AI model and have not been checked.
 
@@ -65,8 +65,8 @@ An AI-assisted historical research corpus whose claims can be traced to their so
 
 - `data/` → the database: one SQLite file, the same tables as JSON Lines, a graph, and a dictionary. Start with [data/README.md](data/README.md)
 - `prompts/` → [complete instructions, for an AI model or a person](prompts/README.md), to find and add people, events, groups, places and sources
-- `docs/` → [how the database is built and why](docs/SCHEMA.md), [how each thing is entered](docs/EXTRACTION_GUIDE.md), [what to do in doubt](docs/DECISION_RULES.md), [every field and code](docs/data-dictionary.md), and the [theoretical framework](docs/THEORETICAL_FRAMEWORK.md) with its [authors and terms](docs/AUTHORS_AND_TERMS.md), both also [in Spanish](docs/THEORETICAL_FRAMEWORK.es.md). [What is missing and why](docs/BLANK_SPACES.md), also [in Spanish](docs/BLANK_SPACES.es.md). [What a word says and what it does](docs/SAYING_AND_DOING.md), on how to read a quotation, also [in Spanish](docs/SAYING_AND_DOING.es.md)
-- `tools/` → `find.py` looks things up in the database; `check_batch.py` checks new material; `no_worse.py` checks that a change loses nothing; `verify_release.py` checks that your copy is whole; `provenance.py` counts how everything was read; `uncertainty.py` says what each claim, person or event rests on; `anomalies.py` looks for contradictions in the whole database; `blind_sample.py` draws records to be read again; `check_places.py` compares coordinates with a gazetteer. They need only Python 3
+- `docs/` → [how the database is built and why](docs/SCHEMA.md), [how each thing is entered](docs/EXTRACTION_GUIDE.md), [what to do in doubt](docs/DECISION_RULES.md), [every field and code](docs/data-dictionary.md), a [diagram of every table, field and join](docs/DIAGRAM.md), also [in Spanish](docs/DIAGRAM.es.md), and the [theoretical framework](docs/THEORETICAL_FRAMEWORK.md) with its [authors and terms](docs/AUTHORS_AND_TERMS.md), both also [in Spanish](docs/THEORETICAL_FRAMEWORK.es.md). [What is missing and why](docs/BLANK_SPACES.md), also [in Spanish](docs/BLANK_SPACES.es.md). [How to read a silence](docs/SILENCES.md), also [in Spanish](docs/SILENCES.es.md). [How novels, plays and songs are recorded](docs/WORKS.md), apart from real people and events, also [in Spanish](docs/WORKS.es.md). [Who says what, and whether they affirm it or deny it](docs/SAYINGS.md), also [in Spanish](docs/SAYINGS.es.md). [What a word says and what it does](docs/SAYING_AND_DOING.md), on how to read a quotation, also [in Spanish](docs/SAYING_AND_DOING.es.md)
+- `tools/` → `find.py` looks things up in the database; `check_batch.py` checks new material; `no_worse.py` checks that a change loses nothing; `verify_release.py` checks that your copy is whole; `provenance.py` counts how everything was read; `diagram.py` draws every table and join; `uncertainty.py` says what each claim, person or event rests on; `anomalies.py` looks for contradictions in the whole database; `blind_sample.py` draws records to be read again; `check_places.py` compares coordinates with a gazetteer. They need only Python 3
 - `pipeline/` → [the program that builds the database](pipeline/README.md), with its tests
 - `releases/` → [what each release holds and the result of its checks](releases/README.md), for programs and for people
 - How it is made and how far it can be repeated: [building a release](docs/BUILDING_A_RELEASE.md), [history of the schema](docs/SCHEMA_HISTORY.md), [how sure it is](docs/UNCERTAINTY.md), also [in Spanish](docs/UNCERTAINTY.es.md), [where the data comes from](docs/PROVENANCE.md), also [in Spanish](docs/PROVENANCE.es.md), [how AI models read, enter and correct](docs/AI_METHOD.md), also [in Spanish](docs/AI_METHOD.es.md)
@@ -90,4 +90,4 @@ The design has passed through five rounds of critical review. The data keeps gro
 Words copied from archives and books keep the terms of whoever holds them.
 
 ### Citation
-If you use this work, please cite the repository and acknowledge the project “Stories from the Margins – Spain”, release 6.0.52. For a single fact, cite its source (shelfmark and page) and its identifier `H-…`.
+If you use this work, please cite the repository and acknowledge the project “Stories from the Margins – Spain”, release 6.0.77. For a single fact, cite its source (shelfmark and page) and its identifier `H-…`.

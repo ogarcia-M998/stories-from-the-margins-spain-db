@@ -1,12 +1,12 @@
 """Controlled vocabularies, version 3. VOCAB[list][code] = (label_en, label_es, definition_en or None).
-Line: code|label in Spanish|definition in English. The English label is the code without underscores.
+Line: code|label in Spanish|definition in English. The English label is the code without underscores, unless a fourth part gives another.
 A code may be added, with a definition. Renaming one needs a migration. Groups live in schema/groups.json."""
 import json,os
 GROUPS=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../schema/groups.json'),encoding='utf-8'))['groups']
 def _v(t):
     o={}
     for l in t.strip().split('\n'):
-        c,es,d=(x.strip() for x in l.split('|')); o[c]=(c.replace('_',' ').lower(),es,d or None)
+        c,es,d,*en=(x.strip() for x in l.split('|')); o[c]=(en[0] if en else c.replace('_',' ').lower(),es,d or None)
     return o
 LIFE="""birth|nacimiento|
 baptism|bautismo|
@@ -126,6 +126,14 @@ not_stated|no consta|"""),
 reaches_us=_v("""copied|copiado|The text itself is there
 retold|contado por otro|Somebody else reports it: "he said that…"
 not_stated|no consta|"""),
+discourse=_v("""legal|legal|Courts, and the making of general rules: laws, petitions to the Cortes, ordinances. A paper copied into a lawsuit too
+administrative|administrativo|The crown and its officers dealing with one case
+religious|religioso|Sermons, catechisms, letters and writings of the Church
+scholarly|erudito|Studies and treatises
+press|prensa y debate público|Press and public debate, pamphlets too
+literary|literario|Novels, tales, plays, poems, sketches
+oral|oral|Songs, sayings and tales passed on by word of mouth
+private|privado|Letters and papers not meant for others"""),
 argument_text_kind=_v("""petition|petición|
 claim|demanda|
 answer|contestación|
@@ -140,9 +148,11 @@ deed|escritura|
 testament|testamento|
 power_of_attorney|poder|"""),
 reasons_given=_v("""given|las da|The decision gives its reasons
-none_given|no da ninguna|The decision was read whole and gives no reason"""),
+none_given|no da ninguna|The decision was read whole and gives no reason
+left_out_by_edition|la edición la quita|What we read is an edition or a summary that leaves the reasons out. The document may give them: say in the note which edition it is"""),
 argument_kind=_v("""origin|origen|Birth, descent, homeland
 character|carácter o costumbres|Habits, language, way of living
+offence|delito o condena|An offence charged to the person, or a punishment already received: theft, flight, rebellion, galleys, banishment broken. Also when it is denied. The damage or danger itself is harm
 comparison|comparación|
 harm|daño o peligro|Danger or damage, to them or by them
 status|condición|Free, enslaved, resident, a body or not
@@ -150,6 +160,63 @@ right|derecho|Custom, possession, title, proof, law
 worth|valía|Honour, religion as merit
 measure|medida|What should be done
 motive|motivo|Why somebody does it"""),
+work_form=_v("""novel|novela|A long story in prose
+short_novel|novela corta|A short novel, as those of Cervantes
+tale|cuento o leyenda|A short story or legend
+play|teatro|Written to be performed
+poem|poema|In verse, to be read
+song|canción|In verse, to be sung
+sketch|cuadro de costumbres|A picture of customs
+essay|ensayo|An essay with literary aim
+other|otra|Another form: say which in the note"""),
+work_truth=_v("""fiction|ficción|The work is presented as invented
+presented_as_true|dice que ocurrió|The work says that it happened
+mixed|mezcla|Invented things mixed with things presented as true"""),
+work_read=_v("""whole|entera|Read whole
+part|en parte|Read in part: the note says which
+not_opened|sin abrir|Not opened"""),
+work_read_from=_v("""image|imagen|Read on the image of the page
+ocr|texto de máquina|Read in a text made by a machine, and nobody has looked at the image yet"""),
+edition_kind=_v("""first|primera|First edition
+later|posterior|A later edition of its time
+collected|obras reunidas|In collected works
+facsimile|facsímil|A facsimile
+modern|moderna|A modern edition
+unknown|no se sabe|Not known"""),
+character_kind=_v("""fictional|inventado|Invented by the work
+real_person_in_fiction|persona real en una ficción|Somebody who existed, as the work imagines them
+presented_as_real|la obra dice que existe|The work tells of them as somebody who exists or existed. It is what the work claims, and nobody has checked it: a real person whom we have found goes in real_person_id
+unclear|no está claro|The work does not let us know"""),
+character_sex=_v("""male|hombre|A man
+female|mujer|A woman
+unknown|no se dice|Not said
+group|grupo|Several people together"""),
+work_place_kind=_v("""real|real|The place exists
+invented|inventado|The place is invented
+not_located|sin localizar|We do not know which place it is"""),
+work_place_role=_v("""set_there|ocurre allí|The scene happens there
+told_of|se cuenta|Somebody tells of it"""),
+voice_in_work=_v("""author|autor|The author, in their own name
+narrator|narrador|The voice that tells the story
+character|personaje|A character. It is not what the author thought
+stage_direction|acotación|A stage direction
+lyric|voz lírica|The voice of a poem or song
+quoted_text|texto citado|A text quoted inside the work"""),
+name_use=_v("""applied|aplicado a otros|The speaker puts others under the name, or in the group without saying the name
+claimed|asumido|The speaker takes it for themselves, or speaks as one of the group
+denied|negado|The speaker denies the name itself, and not something tied to it
+given_up|abandonado|The speaker gives it up
+mocked|burlado|The speaker mocks the name itself, and not something tied to it
+replaced|cambiado por otro|The speaker puts another word in the place of the name
+forbidden|prohibido|Somebody forbids the use of the name
+untouched|sin tocar|The words do nothing with the name"""),
+attribute_stance=_v("""affirmed|afirmado|The speaker ties it to the name
+denied|negado|The speaker says that it is false. The name can stand
+mocked|burlado|The speaker mocks it, or those who believe it
+reported|contado|The speaker tells that others say it, without taking it up"""),
+attribute_of=_v("""all|de todo el grupo|Of every one of the group. If denied: none of them is so
+not_all|no de todos|Denied of every one, and so granted of some
+these|solo de estas personas|Only of those spoken of"""),
 argument_side=_v("""for|a favor|Of those to whom the name is applied
 against|en contra|Against those to whom the name is applied
 neither|ni a favor ni en contra|
@@ -246,7 +313,7 @@ threat_of_torture|amenaza de tormento|
 torture|tormento|
 other|otra|"""),
 stance=_v("""affirms|afirma|The speaker applies the name
-denies|niega|The speaker rejects it. The opposite word, if given, goes in contrast
+denies|niega|The speaker rejects that the name applies. The opposite word, if given, goes in contrast. To reject only a trait tied to the name, or what should follow from it, is not this
 doubts|duda|
 disputes_grounds|impugna el motivo|Does not discuss the name, or the charge, but rejects the reason given for it
 reports|refiere|Repeats what others say
@@ -267,6 +334,7 @@ complainant|denunciante|
 claimant|demandante|Sues or claims in a civil suit
 defendant|demandado|Is sued in a civil suit
 witness|testigo|
+summoned|citado|Called by a court or an authority, and the paper does not say in what capacity: «para la práctica de cierta diligencia». They may be a witness, a party, a relative or under suspicion, and nobody has said which
 judge|juez|A person or an office
 enforcer|ejecutor|
 protector|protector|
@@ -274,6 +342,7 @@ beneficiary|beneficiario|
 author|autor|
 signatory|firmante|Party to a contract
 clerk|escribano|Writes the statement down. The words are those of whoever speaks
+countersigner|refrendador|Signs an order of the king, or of another authority, after them and because of their office (refrendar), so that it holds. Not the clerk who writes it down, and not a party to a contract
 mentioned|mencionado|"""),
 event_type=_v("""RULE|norma|Pragmatic, general order, ordinance, statute
 MEASURE|medida|Expulsion, levy, distribution, confiscation, registration
@@ -321,7 +390,53 @@ unknown|sin saber|A range whose meaning nobody recorded"""),
 calendar=_v("""julian|juliano|Old calendar in a place or at a date where the new one was already used elsewhere
 year_from_christmas|año de la Natividad|The year begins on 25 December
 year_from_incarnation|año de la Encarnación|The year begins on 25 March
+year_from_easter|año desde Pascua|The year begins at Easter, as in most of France until the 1560s
+gregorian|gregoriano|The new calendar, said where it is not to be expected: "new style"
+spanish_era|era hispánica|Counted from 38 BC: the year of the document is ours plus 38
+islamic|calendario islámico|Years of the Hegira
+hebrew|calendario hebreo|Years from the Creation
+republican|calendario republicano francés|France, 1793 to 1805
 other|otro|See date_as_written"""),
+date_basis=_v("""stated|la dice el documento|The document gives the date of the fact
+from_the_paper|es la del documento|The document tells the fact without a date, and we took the date of the document
+from_an_age|sale de una edad|Worked out from an age or a number of years
+from_other_facts|sale de otros hechos|Placed before or after something else that has a date
+from_a_study|la da un estudio|A modern study gives it, and we have not seen on what grounds"""),
+time_of=_v("""historical|del hecho|When the thing happened or was so
+documentary|del documento|When it was said or written down
+research|de la investigación|When we read it or corrected it"""),
+time_what=_v("""happened|ocurrió|An event
+was_so|era así|Something said of a person, a collective or an event
+born|nació|Birth or baptism
+died|murió|Death or burial
+name_used|se usaba el nombre|The name of a place
+held|estuvo en vigor|A tie of a place with a territory, a power, a court or a bishopric
+said|se dijo|
+written|se escribió|A document, or a text inside it
+printed|se imprimió|The edition of a work
+read|se leyó|We, a document
+corrected|se corrigió|We, an error of ours"""),
+time_precision=_v("""day|día|
+month|mes|
+year|año|
+range|entre dos fechas|
+open|solo un límite|Before a date, or from a date on
+none|sin fecha|"""),
+place_name_kind=_v("""in_a_document|como la escribe un documento|
+official|nombre oficial|The one that the authority used at that date
+local|como la llaman allí|In the language of the place
+other_language|en otra lengua|
+former|nombre antiguo|No longer in use"""),
+place_relation=_v("""part_of|es parte de|Lies inside a larger territory: a village in a county, a county in a kingdom
+ruled_by|bajo el dominio de|The crown, state or lord that ruled there
+court_district_of|distrito de|The court whose district it was in
+diocese_of|diócesis de|The bishopric it belonged to
+continues|continúa a|The same community, on another site or under another name
+split_from|se separó de|
+same_as|quizá el mismo que|Two entries of ours that may be one place"""),
+holds_at=_v("""yes|sí|The date of the fact falls whole inside the time of the relation
+since|desde entonces|It began before the fact, and nothing here says when it ended
+perhaps|quizá|They overlap only in part, or one of the two has no sure limits"""),
 starter=_v("""self|la propia persona|
 kin|parientes|
 neighbour|vecinos|
@@ -331,14 +446,15 @@ higher_order|orden superior|
 routine|rutina|visit, census, levy
 unknown|sin saber|"""),
 domain=_v("""liberty|libertad|
-life_body|vida y cuerpo|
+life_body|vida y cuerpo||life and body
 property|bienes|
 residence|residencia|
 occupation|oficio|
 worship|culto|
 family|familia|
 honour|honor|
-institutional_access|acceso a instituciones|"""),
+institutional_access|acceso a instituciones|
+customs|modo de vida|How they may dress, speak, call themselves or live: an order to leave the dress of the egipcianos|way of life"""),
 direction=_v("""worsens|agrava|
 eases|alivia|
 maintains|mantiene|
@@ -369,25 +485,58 @@ exempt|eximir|Frees somebody from a rule, a tax, a charge or a punishment that w
 recognise|reconocer|An authority declares that they have a right, a status or a neighbourhood, or that a name does not apply to them
 assist|asistir|Gives help: food, shelter, money, care, ransom, legal help
 admit|admitir|Lets them in where they were or could be kept out: a town, a guild, a brotherhood, an office, a convent"""),
-grounds=_v("""descent|ascendencia|
-religion|religión|
-residence|residencia|
-way_of_life|modo de vida|
-occupation|oficio|
+grounds=_v("""descent|ascendencia|Parents, forebears, lineage
+blood|sangre|Blood that is clean, stained or mixed, or that passes something on
+race|raza o casta|The speaker says raza or casta, or tells of kinds of people told apart by nature. The word has meant different things: read it in the quotation, and never put today's meaning into it
+nation|nación o país|The people or country that they are said to come from, also long ago, or being foreign
+birthplace|nacimiento|The place where the person was born
+religion|religión|Faith, baptism, rites
+culture|cultura o costumbres|Customs, ceremonies, food, music, marriages: what they do in common
 language|lengua|
 dress|traje|
-body|cuerpo|
-document|documento|
-reputation|fama|
+way_of_life|modo de vida|How they live: moving about, without a fixed home, without a master
+residence|residencia|Where they live or are allowed to live
+occupation|oficio|The trade, or having none
+conduct|conducta|Things that they are said to do
+character|carácter|A nature, vice or virtue that is laid to all of them
 colour|color|
-birthplace|nacimiento|
+body|cuerpo|
 illness|enfermedad|
-conduct|conducta|
 sex|sexo|A speaker gives being a woman or a man as the reason, in words of the text
 age|edad|
 poverty|pobreza|
 widowhood_or_marriage|viudez o matrimonio|
-honour|honra|"""),
+legal_status|condición legal|Enslaved, freed, free, resident, subject
+allegiance|lealtad|Being loyal or a rebel, an enemy or a subject; taken in a just war or not
+company|compañía|Whom they live or travel with
+endogamy|matrimonio entre ellos|They marry or mix only among themselves, or are kept apart from the rest
+upbringing|crianza|Who brought them up, whatever their birth
+contact|contacto|Touching or being near one of the group is said to make somebody one
+divine_curse|maldición divina|God is said to have cursed or marked them
+reputation|fama|What people say or hold them to be
+document|documento|
+honour|honra|
+capture|captura|Taken in war, at sea or in a raid: "de buena guerra". What makes somebody a slave or a captive for this speaker
+sale|compra, venta o herencia|Bought, sold, given or inherited. What makes somebody a slave for this speaker
+other|otra cosa|None of these. The note says what"""),
+basis_reading=_v("""said|dicho|The words say, carry in the name or let a reader see on what basis. Its rows are in group_bases
+silent|callado|The words were read for this, and they use the name without a word of why. It is an answer, not a gap
+unclear|dudoso|Something in the words may be a basis, and it cannot be told. The note says what"""),
+words_seen=_v("""all_we_hold|todo lo que tenemos|Every word that the database holds of that passage. The document itself may say more
+around_the_name|alrededor del nombre|Only the lines around the name. The rest of the passage may say it
+whole_document|todo el documento|The whole document was read for this"""),
+basis_told=_v("""stated|dicho|The words say that this is what makes them so, or how they are known
+in_the_name|en el nombre|The name itself says it: "cristiano nuevo", "de color negro". "Gitano" or "morisco" does not say one
+inferred|deducido|A reader sees it in what the words tell. The words do not say it"""),
+consequence_stance=_v("""asserted|afirmada|The speaker says that it follows, or orders it because of the name
+contested|discutida|The speaker says that it does not follow, or must not
+undone|deshecha|A later act takes it back. undoes says which"""),
+basis_use=_v("""defines|define|This makes somebody one of the group
+sign|señal|By this they are recognised
+proof|prueba|Brought to show that somebody is one of them
+against|en contra|Brought to show that somebody is NOT one of them: born in these kingdoms, so not a gitano
+supposed|solo supuesto|Granted only for the sake of argument: "even if he were one". Never an admission
+rejected|rechazado|The speaker says that this does NOT make somebody one of the group"""),
 response=_v("""granted|concedida|
 denied|denegada|
 partial|parcial|
@@ -461,7 +610,10 @@ SIC|Sicilia|
 SAR|Cerdeña|
 NAV|Navarra|
 POR|Portugal|
-PESO|Indias (pesos)|"""),
+PESO|Indias (pesos)|
+TOURNOIS|Francia, tornesa|France, livres tournois: 1 livre = 20 sous = 240 deniers
+PARISIS|Francia, parisina|France, livres parisis: 1 livre = 20 sous = 240 deniers
+FRANC|Francia, francos|France since 1795: 1 franc = 100 centimes"""),
 per=_v("""day|día|
 week|semana|
 month|mes|
@@ -780,6 +932,21 @@ passage_not_judged|hay texto, sin comprobar|Words of the document stand beside t
 quote_unverified|cita sin confirmar|A quotation was offered but could not be confirmed
 no_transcription_yet|sin transcripción aún|Read, but the report only paraphrases it
 inferred|inferido|No document says it: we deduce it"""),
+chosen_by=_v("""word|por palabras|What the searched words brought up. It finds only what we name
+sequence|por orden|One after another, whatever they hold: the images of a box, the issues of a year
+random|al azar|Drawn by lot. The only kind that can say how common something was
+reference|por una cita|Because another document, a study or a catalogue pointed there
+not_known|no se sabe|Nobody noted how they were chosen"""),
+extent_copied=_v("""whole|entero|The whole document was copied
+extract|extracto|Some passages were copied, word for word. not_copied says what is missing
+summary|resumen|Nothing was copied word for word: what we keep is in our own words. not_copied says what was left out
+nothing|nada|It was read, and nothing of it was kept"""),
+rule_given=_v("""copied|copiada|The document that invokes it copies it, whole or in part
+summarised|resumida|It says in its own words what the rule orders
+named_only|solo nombrada|It names the rule and does not say what it orders"""),
+rule_read=_v("""read|leída|We have read the rule itself, in another document or in an edition
+not_read|no leída|We know it only through whoever invokes it
+not_found|buscada y no hallada|We looked for the rule itself and did not find it"""),
 search_status=_v("""searched_found|buscado y hallado|
 searched_not_found|buscado y no hallado|
 partial|parcial|Only part of what exists was searched
@@ -834,10 +1001,14 @@ differs|difiere|differing_words required"""),
 relation=_v("""supports|apoya|The words say what the claim says: a reader judged it, or the words of the claim stand in them
 not_judged|sin comprobar|The words come from the same place in the document. Nobody has checked that they say what the claim says
 contradicts|contradice|"""),
+names_person=_v("""in_words|en las palabras|The quoted words name the person
+in_passage|en el pasaje|The quoted words do not name the person, but the rest of the copied passage does
+not_named|sin nombrar|Neither the words nor the passage name the person. Who it is comes from elsewhere in the document, or only from our report"""),
 claim_relation=_v("""superseded_by|sustituido por|the first was so until the second took its place
 rests_on|se apoya en|the first is deduced from the second
 rival_of|rival de|two versions of the same thing
-same_statement|misma declaración|one statement written down twice, by two clerks or in two copies"""),
+same_statement|misma declaración|one statement written down twice, by two clerks or in two copies
+answers|responde a|the first is what somebody answers to the second: a question, a charge or an order"""),
 unverified=_v("""not_shown_as_quotation|no aparece como cita|The words are in the report, but not marked as somebody else's
 in_the_row_of_another_source|en la fila de otra fuente|The words are quoted in the report, but under the reference of another document
 not_literal|no es literal|The report does not have these exact words
@@ -975,6 +1146,107 @@ concerns_because=_v("""charge|un cargo|One of the 17 charges for what people bel
 measure|una medida|An effect aimed at a group
 name_in_source|un nombre que da una fuente|A paper, a scholar or a catalogue gives a group name to somebody the event is about, or the words copied from its document have it
 name_our_reading|un nombre que ponemos nosotros|The group name is there only by our own reading"""),
+institution_kind=_v("""inquisition_council|Consejo de la Inquisición|The Suprema, above the tribunals
+inquisition_tribunal|tribunal de la Inquisición|One of its district courts
+royal_council|consejo real|A council that advised, judged or governed for the king: of Castile, of Aragon, of the Indies, of War
+high_court|chancillería o audiencia|A court of appeal
+trial_court|juzgado|The court of a town or district that tried a case first
+local_justice|justicia local|A corregidor, alcalde, veguer, baile or other officer who judged in a town
+military_court|tribunal militar|
+church_court|tribunal eclesiástico|The court of a bishop or his vicar
+bishopric|obispado|The bishop, his chapter and his offices, when not judging
+parish|parroquia|
+religious_house|convento u orden|
+town_council|concejo o ayuntamiento|
+provincial_body|autoridad provincial|
+estates|Cortes o juntas|An assembly of estates, valleys or provinces, and its standing committee
+chancery|cancillería o registro|The office that wrote, sealed or registered the king's letters
+treasury|hacienda|Whoever counted or collected for the crown, a town or a tribunal
+house_of_trade|casa de contratación|
+government|Gobierno|
+police|policía o Guardia Civil|
+prison|cárcel|
+hospital|hospital|
+school|colegio o seminario|
+guild|gremio|
+confraternity|cofradía|
+notary|escribano o notario|
+lordship|señorío|A lord and his officers
+press|prensa|
+company|empresa|An employer, a mine, a theatre
+association|asociación|
+other|otra|"""),
+institution_unit=_v("""one_body|una sola|One body that can be pointed to: the tribunal of Toledo, the council of Rentería
+system|un conjunto|Several bodies that acted as one, when the paper does not say which: the Inquisition as a whole
+unsure|sin saber|"""),
+institution_relation=_v("""answers_to|responde ante|The body above it, which could order it or ask it for accounts
+appeals_go_to|se apela ante|Whoever hears the appeals against it
+section_of|es parte de|A chamber, office or prison of a larger body
+seat_at|tiene su sede en|The town where it sat. A relation, because a court moves, and because its own papers often do not say where it sits
+jurisdiction_over|tiene jurisdicción sobre|The territory it could act in
+jurisdiction_in|entiende de|The matters or persons it could act on: matters of faith, thefts, the clergy
+continues|continúa a|The same office under another name or after a reform
+split_from|se separó de|
+works_with|actúa con|Two bodies that do a thing together, neither above the other"""),
+power=_v("""summon|citar|
+search_and_arrest|buscar y prender|
+hold_in_prison|tener preso|
+question|interrogar|
+torture|dar tormento|
+judge|juzgar|
+hear_appeals|ver apelaciones|
+sentence_to_death|condenar a muerte|
+sentence_to_galleys_or_labour|condenar a galeras o trabajos|
+flog_or_shame|azotar o avergonzar en público|
+banish|desterrar|
+fine|multar|
+confiscate|confiscar bienes|
+tax|cobrar impuestos|
+register_people|hacer listas de personas|
+inspect|visitar e inspeccionar|
+make_rules|dictar normas|
+forbid_a_way_of_life|prohibir un modo de vida|Dress, language, trade, roaming, living together
+admit_or_exclude|admitir o excluir|From a town, office, trade, church or brotherhood
+license|dar licencia|
+declare_who_somebody_is|declarar qué es alguien|Its word made somebody an Old Christian, a neighbour, a gitano or a slave before the law
+free|dejar libre|From prison or slavery
+pardon|perdonar|
+absolve|absolver|Of a charge, or of a sin
+relieve|socorrer|
+take_children|quitar los hijos|
+other|otro|"""),
+power_stance=_v("""has|lo tiene|The source gives it this power, or shows it being used without dispute
+claims|lo pretende|The body says that it may, and nobody else says so here
+denied|se lo niegan|A party, a rule or a higher body says that it may not
+taken_away|se lo quitan|It had it until then"""),
+institution_role=_v("""summoned|citó|Called or looked for somebody
+charged|acusó|
+investigated|investigó|
+judged|juzgó|Tried the case. It says nothing of the end
+decided|decidió|Gave the sentence, order or ruling
+confirmed|confirmó|A higher body that upheld it
+overturned|revocó|
+ordered|ordenó|
+carried_out|ejecutó|
+granted|concedió|
+refused|denegó|
+asked|pidió|The body is the one that asks, complains or goes to law
+was_asked|recibió la petición|
+protected|protegió|
+spoke|habló|The words of the claim are its own
+wrote_down|lo puso por escrito|
+other|otro|"""),
+act_basis=_v("""in_the_words|está en las palabras|The words of the source name the body or its officer
+from_the_case|por la causa|The source does not say it there: it is the body that was dealing with the case
+from_the_seat|por la sede|We know only the town where it was decided
+from_the_shelfmark|por la signatura|A guess from the series that keeps the paper, without the paper saying so"""),
+maker_role=_v("""made|hizo el papel|The body whose office wrote it
+made_for|se hizo para|The body that asked for it or received it
+published|lo publicó|
+keeps|lo guarda|The archive that has it today"""),
+mention_field=_v("""speaker|quien habla|
+decided_by|quien decide|
+effect_agent|quien causa el efecto|"""),
 agent_kind=_v("""crown|corona|
 court|tribunal|
 inquisition|Inquisición|
@@ -1060,7 +1332,15 @@ province|provincia|
 sea|mar|
 building|edificio|
 mountain|monte|
-river|río|"""))
+river|río|
+county|condado|
+duchy|ducado|
+lordship|señorío|
+parish|parroquia|
+department|departamento|
+diocese|diócesis|
+empire|imperio|
+colony|colonia|"""))
 MONEY_OUT={'tax','fine','seizure','loss','expense','costs'}; MONEY_NEEDS_DIRECTION={'rent','annuity','annuity_capital','loan','price','settlement'}; MONEY_NO_DIRECTION={'other','trade','price_of_person','freedom_price'}
 WAY_OF_LIFE={'vagrancy','sodomy','bigamy','concubinage','adultery','procuring','prostitution','cross_dressing','sorcery','witchcraft','false_sanctity','judaizing','secret_islam','protestantism','propositions','blasphemy','heresy_other'}   # charges for what people believed, were or how they lived, not for harm to somebody
 SEXUAL={'sexual_force','sexual_attempt','sexual_deceit','sexual_other','forced_prostitution'}
@@ -1080,6 +1360,239 @@ MODERN={'cataloguer','scholar','researcher'}   # not voices of the period
 TIME_UNITS={'day','week','month','year'}; ASPECT_UNITS={'duration':TIME_UNITS,'repetition':{'occurrence'},'territory':{'place','league','authority'}}
 PARENT_KINDS={'birth','adoptive','foster','step'}
 VOCAB.update(MORE_VOCAB)
+VOCAB.update(   # sayings, statements and stances: docs/SAYINGS.md
+saying_force=_v("""tells|cuenta|Says how things are, were or will be. Answers and accusations too
+asks|pregunta|Wants to know
+orders|ordena|Has or claims the power to be obeyed
+requests|pide|Asks for something without that power
+promises|promete|Binds itself to something
+threatens|amenaza|Announces a harm if something is done or not done
+exclaims|exclama|A cry, a curse, an insult"""),
+saying_role=_v("""speaker|quien habla|Whose voice it is
+composer|quien compone|Made the words, for a voice that may be another's
+writer|quien escribe|Wrote them down
+for_whom|en nombre de quién|On whose behalf or in whose favour they are said
+addressee|a quién se dirige|To whom they are said"""),
+obtained=_v("""inquiry|averiguación|Witnesses, informers, visits
+examination|examen|Conduct measured against a norm
+confession|confesión|The person is made to speak of themself
+unasked|por iniciativa propia|A petition, plea or letter of their own
+not_stated|no consta|The words do not show it"""),
+grammatical_voice=_v("""yo|yo|First person singular
+we_group|nosotros, un grupo|The we of a group of people
+we_office|nosotros, un cargo|The we of a king, a bishop or a court
+nobody|nadie|No first person in the words"""),
+statement_kind=_v("""called|se le llama|IS. The words say what name somebody has, uses or is given: calls herself, is known as, «se dizen»
+classed|es de una clase|IS. Somebody is put in a kind of people: a people, a faith, an estate, a colour. Whoever says it puts them there
+becomes|pasa a ser|DOES. Turns into, starts or stops being or doing something
+undergoes|le ocurre|DOES. Something happens to the subject
+acts|hace|DOES. The subject does, says or behaves
+tied|está ligado|IS. A tie or a situation: son of, owes to, lives in, holds an office, is a member of a confraternity or a company
+like|es así|IS. A quality, a condition, a state of mind
+link|enlace|Joins two statements
+unclear|no está claro|None fits, or two fit equally"""),
+holds=_v("""once|una vez|HOW OFTEN. One deed or one occasion
+often|a menudo|HOW OFTEN. A habit, or something repeated. Never by itself a trait of birth
+for_now|por ahora|HOW LONG. Has begun and can end
+lasting|duradero|HOW LONG. Presented as stable, with no end in view
+by_nature|por naturaleza|WHY IT HOLDS. The words present it as born, inseparable or destined. It goes before the others
+not_said|no se dice|The words do not show it, or it would have to be argued"""),
+norm=_v("""none|ninguna|No rule, permission, power or capacity is told
+must|debe|A duty that the text tells. Denied: need not
+may|está permitido|A permission that the text tells. Denied: it is not allowed, and the words do not say whether a ban exists
+banned|está prohibido|An express ban that the text tells: prohibited, vedado, that nobody dare. Denied: there is no such ban
+power|tiene facultad|The legal power to do something so that it holds. Denied: it has no effect, which is not the same as forbidden
+can|es capaz|A capacity. Denied: is unable"""),
+statement_amount=_v("""none|no se dice|The words give no amount of the subject
+all|todos|Every one. Denied: not all
+some|algunos|At least one. Denied: nobody
+one|uno|One
+several|varios|More than one, many too"""),
+statement_stance=_v("""affirms|afirma|Says that it is so
+denies|niega|Says that it is not so
+conditional|en condicional|Stands inside an "if". The speaker says neither that it is so nor that it is not. Never a suspicion or an admission
+questions|pregunta|Asks whether, who or why
+leaves_open|deja abierto|Tells it without saying whether it is so
+calls_for|pide que sea|DIRECTS. Orders, asks for or wants it done. Says nothing about whether it is so
+forbids|prohíbe|DIRECTS. Orders or asks that it is not done. A ban that somebody only tells is norm = banned"""),
+stance_record_how=_v("""same|lo mismo|The other record rests on the same words: one thing, kept twice
+tells|cuenta|This voice tells that event"""),
+statement_link=_v("""reason_for|es razón de|The first is given as the reason of the second
+even_if|aunque|The second holds although the first does
+instead_of|en lugar de|The first is put in the place of the second
+follows|viene después|The first comes after the second in time
+contradicts|contradice|They cannot both be so
+explains|explica|The first makes the second clear
+example_of|es ejemplo de|The first is one case of the second
+more_exact_than|es más exacto que|The first says the second with more detail
+compares|compara|The one is set beside the other as alike
+condition_for|es condición de|If the first, then the second. Whoever affirms it affirms the tie, and neither end
+purpose_of|es el fin de|The first is what the second is done for
+contrasts|contrasta|But: the one is set against the other
+fulfils|cumple|The first is done in fulfilment of the second"""),
+marker_effect=_v("""weakens|debilita|It seems, perhaps, hardly
+strengthens|refuerza|In truth, a hundred times
+hearsay|de oídas|Told by others, or a name only repeated
+contrary_to_fact|contrario al hecho|Said of a case that the speaker holds to be false"""),
+marker_reach=_v("""stated|seguro|It surely covers that stance
+open|abierto|The words allow that it does and that it does not"""),
+unknown_mark=_v("""not_stated|no consta|The document does not say it
+illegible|ilegible|It is there and cannot be read
+undecided|sin decidir|The words allow more than one answer
+not_read|no leído|It is in a part that was not read or copied"""),
+rule_response=_v("""accepts|la acepta|Leaves the rule standing: obeys it, says that it does not reach them, or begs for milder treatment. accepts_how says which. Ibáñez: conversa
+honours_not_applied|la honra y no la aplica|Says that the order is respected or obeyed, and that it is not to be carried out here, for whatever reason. Neither obeying nor refusing. No name of Ibáñez is put on it
+refuses|la rechaza|Does not comply, or turns its values round, without honouring it. Ibáñez in 1994: perversa. In 1979 that word means a game that needs the rule
+questions_ground|cuestiona su fundamento|Attacks its reason, or the right to make it. Ibáñez: subversiva
+shows_impossible|muestra que no se puede cumplir|Shows that nobody can obey it, or that obeying leaves one guilty anyway. Ibáñez: reversiva
+cannot_tell|no se puede saber|There is an answer to a rule, and it is not clear which"""),
+rule_accepts=_v("""carries_out|la cumple|Does what the rule orders, or helps to
+asks_mercy|pide clemencia|Asks for mercy, permission or an exception, or makes the fault small
+outside_it|dice que no le alcanza|Says that the rule does not reach this person or this deed
+other|de otro modo|Leaves the rule standing in none of these ways"""),
+question_met=_v("""answered|respondida|What was asked is given, also if whoever asks does not believe it, or if more is added
+beside|respuesta que no viene al caso|Something is said, and what was asked is still not given
+cannot_say|no sabe o no puede|They say, or the text says, that they do not know or are not able
+wont_say|no quiere responder|They say, or the text says, that they do not want to answer
+silent|calla|The text says that they said nothing, and speaks neither of will nor of ability
+not_told|no se cuenta|The text gives no reply, and does not say that they stayed quiet. It is no silence of theirs"""),
+phrase_about=_v("""group|del grupo|Of the group: of all or some of those who bear the name, or of something tied to them, such as their goods or what is done to them
+these|de estas personas|Of several people, and not of the group
+person|de una persona|Of one person, and not of the group"""),
+profile_aspect=_v("""sex|sexo|Whether a man, a woman or several people speak
+rank|condición|The standing that the text gives, in the order of its time
+living|de qué vive|What they live from, in the text"""),
+profile_phase=_v("""all_through|siempre|The same from beginning to end
+at_first|al aparecer|How they first appear
+at_end|al final|How they end, or who they turn out to be when the truth comes out"""),
+profile_sex=_v("""male|hombre|A man. Also an office that only men could hold then: king, judge, soldier, priest
+female|mujer|A woman
+group|varias personas|Several people, or a body such as a city or a court
+not_stated|no se dice|The text does not show it
+no_sex|no tiene|Nobody in particular speaks: a text, an animal, the voice of a narrator"""),
+profile_rank=_v("""enslaved|en esclavitud|Held as a slave at that moment
+freed|liberto|Was a slave and is free now
+ruler|soberano|King, queen, prince of a ruling house, sultan
+clergy|clero|Priest, friar, nun, bishop, lay brother
+noble|nobleza|Title, knight, gentleman, or a noble line told in the text. "Don" alone is not enough
+commoner|pueblo llano|None of the above, and the text shows them living by trade, service, work, arms or begging, in a lesser office, or rich without nobility. Theft alone gives no rank
+mixed|varias|A group whose members have different ranks
+not_stated|no se dice|A person or a group, and the text shows none of these
+no_rank|no tiene|Not a person: a city, a court, the voice of a narrator or a song, God, an animal, a text"""),
+profile_living=_v("""office|cargo|Rules, judges, governs, or is paid by the crown or a town. Also whoever accuses for it
+arms|armas|Soldier, captain, guard
+church|Iglesia|Lives from the Church
+learning|letras|Writer, poet, doctor, notary, advocate for a client, scholar
+trade|comercio|Buys and sells, keeps a shop or an inn, smuggles, lends
+carrying|transporte|Boat, mules, carts, messages
+craft|oficio manual|Makes or repairs things
+land|campo|Field or herd
+service|servicio|Serves in a house or for a master. Also a foreman
+show|espectáculo|Dances, sings, tells fortunes
+property|rentas|Rents, an estate, inherited money
+begging|limosna|Begs
+taking|robo|Robbery, theft, piracy
+slave_work|trabajo en esclavitud|Enslaved, and the text shows no other work
+kept|en casa de los suyos|The text shows them living in the house of family or husband. To be named as a wife or mother is not enough
+mixed|varias cosas|A group that lives from different things, none above the others
+not_stated|no se dice|A person or a group, and the text does not show it
+no_living|no tiene|Not a person, as in no_rank"""),
+judgement_matter=_v("""power|poder|What the speaker is to those spoken of, in the act of saying these words
+favour|a favor o en contra|How the speaker shows those spoken of, by these words in this place
+treated|trato en la obra|How the work as a whole treats this character"""),
+judgement_power=_v("""self|de sí mismo|Speaks of themselves, or of a group to which they belong
+owner|amo|Owns them, or is their master or employer
+decides|decide|Can order, judge, punish, arrest or free them, or makes law about them
+asks_power|pide al poder|Accuses, reports, petitions or pleads about them before somebody who decides, for or against
+under|depende|Serves them, is held by them or depends on them
+beside|al lado|Lives, works, deals, loves, travels or fights beside or against them, with no power given by office
+tells|cuenta|Only tells or studies: narrator, author, scholar, collector
+not_stated|no se dice|The text does not show it"""),
+judgement_favour=_v("""good|a favor|Praises, defends, pities as wronged, denies a charge, asks for something for them, or claims the name with pride
+bad|en contra|Blames, insults, mocks, suspects, belittles, or gives a harmful trait or a ban as deserved
+mixed|las dos cosas|Both, each in its own words, and neither only a step to the other
+neither|ni lo uno ni lo otro|Names, describes or tells without praising or blaming
+cannot_tell|no se puede saber|Praise and blame are both possible, and the text does not settle it"""),
+judgement_treated=_v("""well|bien|Shown as admirable, wronged or in the right
+badly|mal|Shown as harmful, ridiculous or in the wrong
+mixed|las dos cosas|Clearly both
+neither|ni lo uno ni lo otro|Only passes by, or has a function and no judgement
+cannot_tell|no se puede saber|There are signs both ways that do not settle it"""),
+judgement_covers=_v("""whole|la obra entera|The whole work was read
+part|una parte|Only a part of the work was read, and the judgement is about that part"""),
+voice_person=_v("""is|es|The voice is this person, this body or this character
+one_of|es una de ellas|Several speak together, or a body does, and this is one of them
+through|lleva la voz|Carries the words of the voice because it is their task, such as an attorney who signs the petition
+for|habla por|The voice speaks in the name of this person, who does not speak here"""),
+voice_stands=_v("""own|voz propia|One of those whom that paper or work sets apart speaks, or their husband, wife or child. It says who speaks and puts nobody in a group: whoever answers "we are no gitanos" is an own voice too
+for_them|en su favor|Somebody else speaks for them because it is their task: an attorney, a protector
+other|voz ajena|Somebody else speaks of them
+unclear|no está claro|The paper or the work does not say enough"""),
+met_told_by=_v("""text|el texto|The clerk, a witness, the judge or the person's own reported words say how it was met
+reader|quien lee|Only we see it, by setting the reply beside the question"""),
+idea=_v("""thief|ladrón|Steals, or is said to live by it
+liar|embustero|Deceives, pretends to be what they are not
+beggar|mendigo|Begs
+idle|ocioso|Does not work
+bad|malo|Morally bad, with no more said
+trustworthy|de fiar|Keeps secrets, tells the truth
+clever|listo|Sharp, cunning, ahead of their years
+dull|torpe|Foolish, slow
+fanatic|fanático|Blind in belief
+free|libre|Nobody's slave, or not bound
+enslaved|esclavo|Held as a slave
+poor|pobre|Lacks what is needed to live
+rich|rico|Has plenty
+wretched|desdichado|Unhappy, wretched, unlucky
+unprotected|desamparado|Without refuge or defence
+outcast|paria|Shut out, set apart
+noble|hidalgo|Of noble condition
+clean_blood|limpio de sangre|Without the descent that the speaker counts as a stain
+unworthy|indigno|Does not deserve something
+despised|tenido en poco|Held in contempt by others
+rustic|rústico|Coarse, of the country
+vagrant|vagabundo|Goes from place to place with no home
+criminal|delincuente|Commits crimes, with no more said
+bandit|bandolero|Robs on the roads, or is outside the law
+harmful|dañino|Hurts others or the kingdom
+rebel|rebelde|Does not obey, defies the law
+infamous|infame|Without honour
+tainted|contagiado|Spoken of as a disease, an infection or a stain that passes on
+sorcerer|hechicero|Works magic or tells the future
+honest|honrado|Lives decently and keeps the law
+innocent|inocente|Has done nothing to be punished for
+able|capaz|Fit for something, such as work
+worker|trabajador|Lives by their own work
+armed|armado|Carries weapons
+ill|enfermo|Spoken of as sick
+cursed|maldito|Under a curse, damned
+persecuted|perseguido|Hunted or oppressed
+christian|buen cristiano|A good Christian|good Christian
+fearful|temeroso|Lives in fear
+artist|artista|Sings, plays or creates
+outsider|forastero|From elsewhere, or with no homeland
+loyal|leal|Faithful, grateful or true to their own
+devilish|endiablado|Of the devil
+apart|vive aparte|Keeps to their own, or is kept apart|keeps apart
+murderer|asesino|Kills, or is said to
+generous|generoso|Gives freely
+greedy|codicioso|Wants too much
+useful|útil|Brings profit to others or to the land
+dirty|sucio|Dirty
+suspect|sospechoso|Not trusted
+drunk|bebedor|Drinks too much|drunkard
+fugitive|fugitivo|Has run away|runaway
+impious|impío|Against God or the Church
+godkiller|deicida|Killed Christ|killer of Christ
+vengeful|vengativo|Bears grudges
+good|bueno|Morally good, with no more said
+at_risk|en peligro|Lives in danger, or with their life at stake
+beast_or_thing|animal o cosa|Called a dog, another animal or a thing, or likened to one|beast or thing
+equal|igual|As much a person as anybody, or of the same worth
+beautiful|hermoso|Fair of body or face
+brave|valiente|Has courage
+admired|admirado|Held up for admiration or envy"""),
+)
 _M=VOCAB['stop_meaning']   # meanings that are put together from other codes
 for k,(en,es,d) in list(VOCAB['role'].items()): _M.setdefault('took_part_in_event_as_'+k,(f'took part in an event there, as {en}',f'intervino allí en un suceso, como {es}','Whether they were there in person is not known'))
 for k,(en,es,d) in list(VOCAB['reality'].items()): _M.setdefault('event_'+k,(f'place of an event that is {en}',f'lugar de un suceso {es}','Not an established event: it puts nobody there'))
@@ -1089,5 +1602,5 @@ for k,(en,es,d) in list(_M.items()): _M.setdefault('denied_'+k,('somebody denies
 ONLY_SUMMARY={'reality':{'versions_differ'},'sex':{'disputed'}}   # codes the builder writes and nobody enters
 RENAMED={'level':{'core':'main','borderline':'connected','context':'background'}}
 # value of one unit in the smallest unit of its system. Ratios without a sourced check are marked in schema/SCHEMA.md
-UNITS={'CAS':('maravedi',{'maravedi':1,'real':34,'ducado':375}),'CAS.PLATA':('maravedi',{'maravedi':1,'real':34}),'CAS.VELLON':('maravedi',{'maravedi':1,'real':34}),
+UNITS={'TOURNOIS':('denier',{'denier':1,'sou':12,'livre':240}),'PARISIS':('denier',{'denier':1,'sou':12,'livre':240}),'FRANC':('centime',{'centime':1,'franc':100}),'CAS':('maravedi',{'maravedi':1,'real':34,'ducado':375}),'CAS.PLATA':('maravedi',{'maravedi':1,'real':34}),'CAS.VELLON':('maravedi',{'maravedi':1,'real':34}),
  **{s:('dinero',{'dinero':1,'sueldo':12,'libra':240}) for s in('MALL','BCN','VAL','JAQ','SAR')},'PESO':('tomin',{'tomin':1,'peso':8})}

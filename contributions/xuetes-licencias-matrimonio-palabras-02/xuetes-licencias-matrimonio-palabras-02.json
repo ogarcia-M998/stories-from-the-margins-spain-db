@@ -1,0 +1,94 @@
+{
+ "schema": 3,
+ "batch": "xuetes-licencias-matrimonio-palabras-02",
+ "study": "xuetas",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "xuetes-licencias-matrimonio-palabras-02/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l4023846",
+   "source": "ar",
+   "page": "row 3/3/1821, Artà",
+   "text": "Este buscador muestra la fecha en que se obtuvo la licencia matrimonial, por tanto, el matrimonio puede haberse efectuado posteriormente. [...] Fecha | Parroquia | Marido | Mujer [...] 3/3/1821 | Artà | Aloisi Fuster | Elisabet Fortesa",
+   "words_by": "archive_staff",
+   "read_from": "index",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "l686a556",
+   "source": "ar",
+   "page": "row 24/12/1844, Sant Nicolau",
+   "text": "Este buscador muestra la fecha en que se obtuvo la licencia matrimonial, por tanto, el matrimonio puede haberse efectuado posteriormente. [...] Fecha | Parroquia | Marido | Mujer [...] 24/12/1844 | Sant Nicolau | Pau Tarongí | Catalina Bonnín",
+   "words_by": "archive_staff",
+   "read_from": "index",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "lea815eb",
+   "source": "ar",
+   "page": "row 12/9/1857, Artà",
+   "text": "Este buscador muestra la fecha en que se obtuvo la licencia matrimonial, por tanto, el matrimonio puede haberse efectuado posteriormente. [...] Fecha | Parroquia | Marido | Mujer [...] 12/9/1857 | Artà | Francesc Segura | Elisabet Fuster",
+   "words_by": "archive_staff",
+   "read_from": "index",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-4023846d9e1a",
+   "passage": "l4023846",
+   "relation": "supports",
+   "reason": "The row gives the couple, the parish and the day of the licence to marry. The wedding itself may be later, as the page says."
+  },
+  {
+   "claim": "H-686a5566b7d4",
+   "passage": "l686a556",
+   "relation": "supports",
+   "reason": "The row gives the couple, the parish and the day of the licence to marry. The wedding itself may be later, as the page says."
+  },
+  {
+   "claim": "H-ea815ebdd4ea",
+   "passage": "lea815eb",
+   "relation": "supports",
+   "reason": "The row gives the couple, the parish and the day of the licence to marry. The wedding itself may be later, as the page says."
+  }
+ ],
+ "readings": [
+  {
+   "source": "ar",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "xuetes-licencias-matrimonio-palabras-02/report.md",
+   "not_copied": "All the other rows of the index."
+  }
+ ],
+ "sources": {
+  "ar": {
+   "id": "F-a685d0517014",
+   "title": "Buscador de licencias matrimoniales del Archivo Diocesano de Mallorca",
+   "type": "database",
+   "method": "index",
+   "url": "https://arxiudigital.maioricasacra.org/matrimonios.php?IDIOMA=es"
+  }
+ }
+}

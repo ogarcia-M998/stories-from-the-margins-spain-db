@@ -4,6 +4,8 @@ Some areas of the map are almost empty, and there are groups about whom we say v
 
 *Figures from release 6.0.28 of the database (25 December 2026). The database grows every few days, so some gaps may already have been filled.*
 
+For the silences inside a document that we did read, see [how to read a silence](SILENCES.md).
+
 ## Five different reasons
 
 They should not be confused, because each has a different remedy, and one or two have none.

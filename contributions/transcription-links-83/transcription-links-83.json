@@ -1,0 +1,472 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-83",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-83/report.md"
+ ],
+ "notes": "Joins claims already in the database to the words of two papers of the Archivo General de Indias: the inquiry of San José de Oruña, Trinidad, against the Caribs (1612), and the inquiry of the people of Penonomé, Panama, on their services (1613-1618). No person, event or claim is new. See report.md.",
+ "sources": {
+  "s": {
+   "id": "F-0d3e1310fd91",
+   "shelfmark": "AGI, SANTO_DOMINGO, 179, R.4, N.74",
+   "type": "case_file",
+   "date": "1612..1615",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/400934",
+   "method": "image"
+  },
+  "n": {
+   "id": "F-0483e006ebd3",
+   "shelfmark": "AGI, PANAMA, 17, R.2, N.17",
+   "type": "case_file",
+   "date": "1613..1618",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/380752",
+   "method": "image"
+  }
+ },
+ "passages": [
+  {
+   "key": "s_auq",
+   "source": "s",
+   "page": "image 52",
+   "text": "ba en compañia del d(ic)ho Alonso Fernandez de Puga y llevavan ocho piraguas cargadas de frutos de la tierra y en su compañia yban por todos treze soldados y un fraile y una muger y un muchacho español […] los quales solamente se escaparon todo lo demas perescio en manos de los d(ic)hos caribes y este t(estig)o desde el puerto de Auquire a donde susedio esto y su compañero Andres Arias estubieron diez y siete[?] dias caminando siempre por peñascos y por montañas con grandisimos travajos hasta que fue Dios servido sacallos a tierra donde hallaron yndios amigos de la costa de Paria",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s_ano",
+   "source": "s",
+   "page": "images 20-21",
+   "text": "propio año que fue de seysientos y tres […] solos dos soldados se escaparon, todo lo demas peresçio",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s_mar",
+   "source": "s",
+   "page": "image 32",
+   "text": "vn frayle dominico y vna muger llamada Maria Albares […] y se lleuaron a la d(ic)ha muger y a vn muchacho español de edad de treze años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "n_rop",
+   "source": "n",
+   "page": "image 30",
+   "text": "yndios de la dha prouinzia de cocle se dieron / de paz […] de cañamazo e achas e machetes",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "n_muj",
+   "source": "n",
+   "page": "images 47-49",
+   "text": "sus mugeres […] matalotaje […] pasaran muchos trauajos por falta de mantenimiento",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "n_cap",
+   "source": "n",
+   "page": "images 47-49",
+   "text": "capitan, alferes y sargento de sus naturales […] un vez(in)o del dho pueblo llamado greg(ori)o ci[t]araua",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "n_bay",
+   "source": "n",
+   "page": "image 40",
+   "text": "sirviendo de cargueros e rrastreros muy onrradam(en)te e con mucho [cuidado?] q(ue) tuvieron en la guerra y el general Pedro de Ortega Valençia los queria mucho y los onrraua viendo quan bien acudian a servir de soldados por auer aprendido a pelear con las armas q(ue) los españoles peleauan",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-0889e227fafb",
+   "passage": "s_auq",
+   "relation": "supports",
+   "reason": "Arias Nieto says it. He was one of the two who escaped."
+  },
+  {
+   "claim": "H-0de3c0c8e613",
+   "passage": "s_ano",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-0f4e681b589c",
+   "passage": "T-2d998afe940c",
+   "relation": "supports",
+   "reason": "The governor writes it to the king. The number comes from black people whom the Caribs had sold."
+  },
+  {
+   "claim": "H-145ac5d1675c",
+   "passage": "s_auq",
+   "relation": "supports",
+   "reason": "Arias Nieto says it. He was one of the two who escaped."
+  },
+  {
+   "claim": "H-181da7832948",
+   "passage": "s_mar",
+   "relation": "supports",
+   "reason": "Pedro Navarro says it, and he had it from Arias Nieto and Andrés Arias."
+  },
+  {
+   "claim": "H-1c63184e09de",
+   "passage": "T-7563eac6d438",
+   "relation": "supports",
+   "reason": "Arias Nieto says it. He was one of the two who escaped."
+  },
+  {
+   "claim": "H-1fb7aa22b1a9",
+   "passage": "T-9518ee14805e",
+   "relation": "supports",
+   "reason": "Arias Nieto says it. He was one of the two who escaped."
+  },
+  {
+   "claim": "H-29e2dca42561",
+   "passage": "T-9518ee14805e",
+   "relation": "supports",
+   "reason": "Arias Nieto says it. He was one of the two who escaped."
+  },
+  {
+   "claim": "H-3091dc0bd10a",
+   "passage": "T-1a4a94d20551",
+   "relation": "supports",
+   "reason": "The governor says it of himself."
+  },
+  {
+   "claim": "H-31ff843ea542",
+   "passage": "T-9b11871b8eaa",
+   "relation": "supports",
+   "reason": "It is a rumour, told by one witness."
+  },
+  {
+   "claim": "H-35a4805b3fb2",
+   "passage": "T-1a4a94d20551",
+   "relation": "supports",
+   "reason": "The governor says it of himself."
+  },
+  {
+   "claim": "H-3e86fedaddd9",
+   "passage": "T-7563eac6d438",
+   "relation": "supports",
+   "reason": "Arias Nieto says it. He was one of the two who escaped."
+  },
+  {
+   "claim": "H-4072503aa0a9",
+   "passage": "T-5bcd4594dc83",
+   "relation": "supports",
+   "reason": "Pedro Navarro says it."
+  },
+  {
+   "claim": "H-532177c62d8b",
+   "passage": "T-2d998afe940c",
+   "relation": "supports",
+   "reason": "The governor writes it to the king. The number comes from black people whom the Caribs had sold."
+  },
+  {
+   "claim": "H-6c9247d395f9",
+   "passage": "T-10e56edc8399",
+   "relation": "supports",
+   "reason": "It is one of the questions put to the witnesses."
+  },
+  {
+   "claim": "H-725a42c85315",
+   "passage": "T-2d998afe940c",
+   "relation": "supports",
+   "reason": "The governor writes it to the king. The number comes from black people whom the Caribs had sold."
+  },
+  {
+   "claim": "H-726335336eb9",
+   "passage": "T-7563eac6d438",
+   "relation": "supports",
+   "reason": "Arias Nieto says it. He was one of the two who escaped."
+  },
+  {
+   "claim": "H-82709130c384",
+   "passage": "T-ed1da406e441",
+   "relation": "supports",
+   "reason": "Arias Nieto says it. He was one of the two who escaped."
+  },
+  {
+   "claim": "H-85abbc1ce863",
+   "passage": "T-2d998afe940c",
+   "relation": "supports",
+   "reason": "The governor writes it to the king. The number comes from black people whom the Caribs had sold."
+  },
+  {
+   "claim": "H-86af2f297005",
+   "passage": "T-e98a73b4b845",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-88fceb3b84cc",
+   "passage": "s_auq",
+   "relation": "supports",
+   "reason": "Arias Nieto says it. He was one of the two who escaped."
+  },
+  {
+   "claim": "H-a80086be24ae",
+   "passage": "T-5bcd4594dc83",
+   "relation": "supports",
+   "reason": "Pedro Navarro says it."
+  },
+  {
+   "claim": "H-a825efbdaf71",
+   "passage": "T-2d998afe940c",
+   "relation": "supports",
+   "reason": "The governor writes it to the king. The number comes from black people whom the Caribs had sold."
+  },
+  {
+   "claim": "H-ab5e4216c440",
+   "passage": "T-7563eac6d438",
+   "relation": "supports",
+   "reason": "Arias Nieto says it. He was one of the two who escaped. Two other witnesses say that the woman and the boy were taken away alive."
+  },
+  {
+   "claim": "H-aec707bc73a7",
+   "passage": "T-7563eac6d438",
+   "relation": "supports",
+   "reason": "Arias Nieto says it. He was one of the two who escaped."
+  },
+  {
+   "claim": "H-b885d1603f2f",
+   "passage": "s_mar",
+   "relation": "supports",
+   "reason": "Pedro Navarro says it, and he had it from Arias Nieto and Andrés Arias."
+  },
+  {
+   "claim": "H-bd4f420f24bc",
+   "passage": "T-7563eac6d438",
+   "relation": "supports",
+   "reason": "Arias Nieto says it. He was one of the two who escaped."
+  },
+  {
+   "claim": "H-bf363f210d5b",
+   "passage": "s_mar",
+   "relation": "supports",
+   "reason": "Pedro Navarro says it, and he had it from Arias Nieto and Andrés Arias."
+  },
+  {
+   "claim": "H-c292a09fd56b",
+   "passage": "s_auq",
+   "relation": "supports",
+   "reason": "Arias Nieto says it. He was one of the two who escaped."
+  },
+  {
+   "claim": "H-c2d769e4fcaf",
+   "passage": "T-9e92b9a74fdc",
+   "relation": "supports",
+   "reason": "Arias Nieto says it."
+  },
+  {
+   "claim": "H-c4bcd02c6547",
+   "passage": "T-7563eac6d438",
+   "relation": "supports",
+   "reason": "Arias Nieto says it. He was one of the two who escaped."
+  },
+  {
+   "claim": "H-c9c58bb2c985",
+   "passage": "T-7563eac6d438",
+   "relation": "supports",
+   "reason": "Arias Nieto says it. He was one of the two who escaped."
+  },
+  {
+   "claim": "H-cca6d20f8547",
+   "passage": "T-9e92b9a74fdc",
+   "relation": "supports",
+   "reason": "Arias Nieto says it."
+  },
+  {
+   "claim": "H-d4715c007b32",
+   "passage": "T-2d998afe940c",
+   "relation": "supports",
+   "reason": "The governor writes it to the king. The number comes from black people whom the Caribs had sold."
+  },
+  {
+   "claim": "H-dd7b7bb3bdf5",
+   "passage": "T-7563eac6d438",
+   "relation": "supports",
+   "reason": "Arias Nieto says it. He was one of the two who escaped. Two other witnesses say that the woman and the boy were taken away alive."
+  },
+  {
+   "claim": "H-ec50b3c1d935",
+   "passage": "T-2d998afe940c",
+   "relation": "supports",
+   "reason": "The governor writes it to the king. The number comes from black people whom the Caribs had sold."
+  },
+  {
+   "claim": "H-090991196429",
+   "passage": "T-9021ad178724",
+   "relation": "supports",
+   "reason": "Andrés Hurtado de la Rúa says it."
+  },
+  {
+   "claim": "H-17bd115f2fe3",
+   "passage": "n_cap",
+   "relation": "supports",
+   "reason": "Francisco Gómez de Soto says it."
+  },
+  {
+   "claim": "H-1d52cb33b236",
+   "passage": "T-9021ad178724",
+   "relation": "supports",
+   "reason": "Andrés Hurtado de la Rúa says it."
+  },
+  {
+   "claim": "H-26573b77f8b6",
+   "passage": "T-7a949695e3fe",
+   "relation": "supports",
+   "reason": "Alonso García Sedeño says it. He went as ensign. He remembers only the name of this one among the dead."
+  },
+  {
+   "claim": "H-2913c02e8900",
+   "passage": "T-9021ad178724",
+   "relation": "supports",
+   "reason": "Andrés Hurtado de la Rúa says it."
+  },
+  {
+   "claim": "H-3ac97813b986",
+   "passage": "n_cap",
+   "relation": "supports",
+   "reason": "Francisco Gómez de Soto says it."
+  },
+  {
+   "claim": "H-3cb50d884876",
+   "passage": "n_rop",
+   "relation": "supports",
+   "reason": "Cristóbal González de Salazar says it."
+  },
+  {
+   "claim": "H-44ff099403b4",
+   "passage": "T-0444531a9883",
+   "relation": "supports",
+   "reason": "Cristóbal de Mendoza says it."
+  },
+  {
+   "claim": "H-504f18abaaf4",
+   "passage": "T-7a949695e3fe",
+   "relation": "supports",
+   "reason": "Alonso García Sedeño says it. He went as ensign. He remembers only the name of this one among the dead."
+  },
+  {
+   "claim": "H-5af0f9c07f18",
+   "passage": "n_muj",
+   "relation": "supports",
+   "reason": "Francisco Gómez de Soto says it."
+  },
+  {
+   "claim": "H-5bb7db957ec1",
+   "passage": "n_cap",
+   "relation": "supports",
+   "reason": "Francisco Gómez de Soto says it."
+  },
+  {
+   "claim": "H-6202d081f568",
+   "passage": "T-7a949695e3fe",
+   "relation": "supports",
+   "reason": "Alonso García Sedeño says it. He went as ensign."
+  },
+  {
+   "claim": "H-8a53f10c09ac",
+   "passage": "T-9021ad178724",
+   "relation": "supports",
+   "reason": "Andrés Hurtado de la Rúa says it."
+  },
+  {
+   "claim": "H-8c03dd7149ec",
+   "passage": "T-15960fe27f30",
+   "relation": "supports",
+   "reason": "Cristóbal de Mendoza says it."
+  },
+  {
+   "claim": "H-912e0e383c4f",
+   "passage": "T-cedec01520bf",
+   "relation": "supports",
+   "reason": "The document names who asked for it."
+  },
+  {
+   "claim": "H-a5d143024a48",
+   "passage": "T-c0c9144693d8",
+   "relation": "supports",
+   "reason": "Cristóbal González de Salazar says it."
+  },
+  {
+   "claim": "H-aa74e1937b95",
+   "passage": "T-9021ad178724",
+   "relation": "supports",
+   "reason": "Andrés Hurtado de la Rúa says it."
+  },
+  {
+   "claim": "H-c077b94a8cea",
+   "passage": "T-c0c9144693d8",
+   "relation": "supports",
+   "reason": "Cristóbal González de Salazar says it."
+  },
+  {
+   "claim": "H-dc341dad362e",
+   "passage": "T-7a949695e3fe",
+   "relation": "supports",
+   "reason": "Alonso García Sedeño says it. He went as ensign."
+  },
+  {
+   "claim": "H-ebdf22022259",
+   "passage": "n_muj",
+   "relation": "supports",
+   "reason": "Francisco Gómez de Soto says it."
+  },
+  {
+   "claim": "H-f7b29ffa2898",
+   "passage": "T-7a949695e3fe",
+   "relation": "supports",
+   "reason": "Alonso García Sedeño says it. He went as ensign."
+  },
+  {
+   "claim": "H-ff1b4ffe3419",
+   "passage": "T-c0c9144693d8",
+   "relation": "supports",
+   "reason": "Cristóbal González de Salazar says it."
+  },
+  {
+   "claim": "H-ffe872c4f5e1",
+   "passage": "n_bay",
+   "relation": "supports",
+   "reason": "Sebastián Carrillo de Quintanilla says it."
+  }
+ ]
+}

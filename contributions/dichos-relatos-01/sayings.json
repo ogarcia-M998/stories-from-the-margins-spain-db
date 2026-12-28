@@ -1,0 +1,718 @@
+{
+ "schema": 1,
+ "batch": "dichos-relatos-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-27",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "dichos-relatos-01/report.md"
+ ],
+ "notes": "Dos hechos contados por más de una voz, para probar el enlace con los hechos. Leído por un solo lector.",
+ "texts": [
+  {
+   "key": "naraval-sayas-1893",
+   "passages": [
+    "T-4e85c770d8de"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "Only the sentence about the clothes is broken down. The page goes on to say what else was kept from the vaqueiros in church, and how they were buried.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "En la parroquia de Naraval ocurría",
+     "force": "tells",
+     "voice": "nobody",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Bernardo Acevedo y Huelves"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the vaqueiras",
+     "relation": "cross",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the beam that served as a fence in the church of Naraval",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s2",
+     "subject": "the vaqueiras",
+     "relation": "mix with",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the aldeanas",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s3",
+     "subject": "the aldeanas of Naraval",
+     "relation": "cut",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the clothes of the vaqueiras",
+     "object_group": "COM.VAQUEIRO",
+     "pieces": {
+      "with": "a penknife or scissors"
+     }
+    },
+    {
+     "key": "s4",
+     "subject": "the aldeanas of Naraval",
+     "relation": "join by sewing",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the skirts of the vaqueiras",
+     "object_group": "COM.VAQUEIRO",
+     "pieces": {
+      "how often": "more often than they cut them"
+     }
+    },
+    {
+     "key": "s5",
+     "subject": "the vaqueiras",
+     "relation": "strive to cross",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the beam",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s6",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s1",
+     "to": "s3"
+    },
+    {
+     "key": "s7",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s1",
+     "to": "s4"
+    },
+    {
+     "key": "s8",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s2",
+     "to": "s3"
+    },
+    {
+     "key": "s9",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s2",
+     "to": "s4"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "conditional",
+     "words": "si las vaqueiras transpasaban la viga"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "conditional",
+     "words": "y se mezclaban con las aldeanas"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "éstas solían cortar les la ropa con navaja ó tijeras",
+     "tells": [
+      "E-01c2c19f52d0"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "lo que era más frecuente, unirlas cosiéndoles las sayas",
+     "tells": [
+      "E-01c2c19f52d0"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "en lo que siempre lian puesto gran empeño"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "si las vaqueiras transpasaban la viga que servía de va lla, en lo que siempre lian puesto gran empeño, y se mezclaban con las aldeanas, éstas solían cortar les la ropa"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "unirlas cosiéndoles las sayas"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "y se mezclaban con las aldeanas, éstas solían cortar les la ropa"
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "y se mezclaban con las aldeanas, éstas solían cortar les la ropa con navaja ó tijeras, y, lo que era más frecuente, unirlas"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s3",
+     "what_en": "whether the articles of 1945 and 1957, which name no place, tell this same custom of Naraval",
+     "mark": "undecided",
+     "note_en": "What they tell is alike, and they do not say where they take it from"
+    },
+    {
+     "about": "y1",
+     "what_en": "how the author knows it",
+     "mark": "not_stated"
+    },
+    {
+     "about": "s3",
+     "what_en": "when it happened",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "la-espina-pleito-1776",
+   "passages": [
+    "T-3ee6d42158b5"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "What the lawsuit of 1776 says, as Acevedo copies it in 1893. The quotation that he opens at «contraviniendo» is never closed, so the end of it is not certain. The order of the seats, the widow who lit her candle again and the exclamation of the author are not broken down.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "se acreditó asimismo que",
+     "force": "tells",
+     "voice": "nobody",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Bernardo Acevedo y Huelves"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "words": "contraviniendo á esa costumbre y posesión, don Manuel Rodriguez Armesto",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "not named: what was proved in the lawsuit"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "words": "Vaqueros son aquellos que viven en las alzadas",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pedro Rubio Cuatrines and consorts",
+       "id": "P-1efb15660f88"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Manuel Rodriguez Armesto",
+     "relation": "assigned a grave inside the capilla mayor to",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Francisco Lopez",
+     "subject_ids": [
+      "P-4ff3021f805d"
+     ],
+     "object_ids": [
+      "P-08f6d7ac93aa"
+     ],
+     "pieces": {
+      "when": "at the end of 1774"
+     }
+    },
+    {
+     "key": "s2",
+     "relation": "goes against",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "the custom and possession of who sits and is buried where",
+     "subject_statement": "s1"
+    },
+    {
+     "key": "s3",
+     "subject": "Francisco Lopez",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "vaquero",
+     "subject_ids": [
+      "P-08f6d7ac93aa"
+     ],
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s4",
+     "subject": "the widow of Francisco Lopez",
+     "relation": "go and put the candle on",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the same grave",
+     "subject_ids": [
+      "P-da4098f0de82"
+     ],
+     "norm": "may"
+    },
+    {
+     "key": "s5",
+     "subject": "other vaqueras",
+     "relation": "came forward to put their candles inside",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the capilla mayor",
+     "subject_group": "COM.VAQUEIRO",
+     "pieces": {
+      "how": "following her example, and vying with each other"
+     }
+    },
+    {
+     "key": "s6",
+     "subject": "the forebears of the other vaqueras",
+     "relation": "are buried in",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "the body of the old church",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s7",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s6",
+     "to": "s5"
+    },
+    {
+     "key": "s8",
+     "subject": "Pedro Rubio Cuatrines and consorts",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "vaqueiros de alzada",
+     "subject_ids": [
+      "P-1efb15660f88"
+     ],
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s9",
+     "subject": "vaqueros",
+     "relation": "live in",
+     "kind": "tied",
+     "holds": "often",
+     "object": "the alzadas",
+     "subject_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s10",
+     "subject": "vaqueros",
+     "relation": "move from their brañas to",
+     "kind": "acts",
+     "holds": "often",
+     "object": "others that they have, and to the puertos",
+     "subject_group": "COM.VAQUEIRO",
+     "pieces": {
+      "with": "their families and all their means of living",
+      "the houses": "they leave the doors closed"
+     }
+    },
+    {
+     "key": "s11",
+     "subject": "what is told of the vaqueros",
+     "relation": "is found in",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "Pedro Rubio Cuatrines and consorts",
+     "object_ids": [
+      "P-1efb15660f88"
+     ]
+    },
+    {
+     "key": "s12",
+     "subject": "Pedro Rubio Cuatrines and consorts",
+     "relation": "have",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "a fixed residence",
+     "subject_ids": [
+      "P-1efb15660f88"
+     ],
+     "pieces": {
+      "how": "in the same way as the hidalgos"
+     }
+    },
+    {
+     "key": "s13",
+     "subject": "Pedro Rubio Cuatrines and consorts",
+     "relation": "work",
+     "kind": "acts",
+     "holds": "often",
+     "object": "their lands",
+     "subject_ids": [
+      "P-1efb15660f88"
+     ]
+    },
+    {
+     "key": "s14",
+     "subject": "Pedro Rubio Cuatrines and consorts",
+     "relation": "pay",
+     "kind": "acts",
+     "holds": "often",
+     "object": "tithes",
+     "subject_ids": [
+      "P-1efb15660f88"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "señaló sepultura á Francisco Lopez, vaquero, dentro de la capilla mayor",
+     "tells": [
+      "E-4be02cc02e42"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "contraviniendo á esa costumbre y posesión"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Francisco Lopez, vaquero",
+     "claim": "H-6bc124131fc7"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "permitiendo que su viuda vaya sobre la misma sepultura á poner la vela",
+     "tells": [
+      "E-4be02cc02e42"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "se adelantaron á poner sus velas, también dentro de la capilla mayor, otras vaqueras"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "estar sus antepasados sepultados en el cuerpo de la iglesia antigua"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "sin embargo de estar sus antepasados sepultados"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "que eran vaqueiros de alzada",
+     "claim": "H-21b02c9abbd3"
+    },
+    {
+     "key": "c9",
+     "saying": "y3",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "negaron en este pleito que lo fuesen",
+     "claim": "H-6ba3dc6f81ff"
+    },
+    {
+     "key": "c10",
+     "saying": "y3",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "Vaqueros son aquellos que viven en las alzadas"
+    },
+    {
+     "key": "c11",
+     "saying": "y3",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "se levantan de sus brañas á otras que tienen distintas, y á puertos, y llevan consigo sus familias y todo modo de vivir"
+    },
+    {
+     "key": "c12",
+     "saying": "y3",
+     "statement": "s11",
+     "stance": "denies",
+     "words": "Nada de lo cual se verifica en el Pedro Rubio y consortes"
+    },
+    {
+     "key": "c13",
+     "saying": "y3",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "tienen, en la propia forma que los idalgos, su residencia fija"
+    },
+    {
+     "key": "c14",
+     "saying": "y3",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "hacen sus labranzas"
+    },
+    {
+     "key": "c15",
+     "saying": "y3",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "pagan diezmos"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c9",
+     "says_en": "They do not say that vaqueros may sit and be buried with the rest. They say that they are not vaqueros.",
+     "why_en": "They define the name by the way of living and show that theirs is another. In these words nothing is said against the custom itself.",
+     "sure": 2,
+     "rule_en": "the custom that keeps the vaqueros behind the others in church",
+     "response": "accepts",
+     "words": "Nada de lo cual se verifica en el Pedro Rubio y consortes",
+     "how": [
+      "outside_it"
+     ]
+    },
+    {
+     "key": "i2",
+     "about": "c1",
+     "says_en": "The grave is told as a fault of the priest.",
+     "why_en": "It is opened with «contraviniendo á esa costumbre y posesión».",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y2",
+     "what_en": "which side or which witnesses said it",
+     "mark": "not_stated",
+     "note_en": "Only «se acreditó»"
+    },
+    {
+     "about": "s6",
+     "what_en": "where the quotation of the lawsuit ends and the author speaks again",
+     "mark": "undecided"
+    }
+   ]
+  },
+  {
+   "key": "la-espina-muniz-1925",
+   "passages": [
+    "T-19d3b1f5a315"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "A sentence of an article of 1925. It is the other account of the grave of La Espina.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "D. Manuel Rodríguez Armesto, párroco de La Espina",
+     "force": "tells",
+     "voice": "nobody",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Benigno Muñiz"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Manuel Rodríguez Armesto",
+     "relation": "assigned a grave of hidalgo to",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the body of a vaqueiro",
+     "subject_ids": [
+      "P-4ff3021f805d"
+     ],
+     "object_group": "COM.VAQUEIRO",
+     "pieces": {
+      "when": "in 1774"
+     }
+    },
+    {
+     "key": "s2",
+     "subject": "Manuel Rodríguez Armesto",
+     "relation": "is parish priest of",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "La Espina",
+     "subject_ids": [
+      "P-4ff3021f805d"
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "Manuel Rodríguez Armesto",
+     "relation": "had the pendón carried in the religious feasts by",
+     "kind": "acts",
+     "holds": "often",
+     "object": "Domingo Riesgo",
+     "subject_ids": [
+      "P-4ff3021f805d"
+     ],
+     "object_ids": [
+      "P-61c4f5cd0975"
+     ],
+     "pieces": {
+      "how long": "eighteen years running"
+     }
+    },
+    {
+     "key": "s4",
+     "subject": "the responsos",
+     "relation": "began with",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the graves of the brañeros",
+     "object_group": "COM.VAQUEIRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "señaló en 1774 sepultura de hidalgo al cadáver de un vaqueiro",
+     "tells": [
+      "E-4be02cc02e42"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "párroco de La Espina"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "hizo que Domingo Riesgo llevase el pendón en las fiestas religiosas, diez y ocho años seguidos",
+     "tells": [
+      "E-4be02cc02e42"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "empezaban los responsos por las sepulturas de los brañeros",
+     "tells": [
+      "E-4be02cc02e42"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "The grave is told as an honour done to the vaqueiros.",
+     "why_en": "It stands in one list with the pendón and the responsos, and nothing is said of a custom broken or of a lawsuit.",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s1",
+     "what_en": "who the vaqueiro was",
+     "mark": "not_stated",
+     "note_en": "The lawsuit of 1776 names Francisco Lopez"
+    },
+    {
+     "about": "y1",
+     "what_en": "where the author takes it from",
+     "mark": "not_stated"
+    }
+   ]
+  }
+ ]
+}

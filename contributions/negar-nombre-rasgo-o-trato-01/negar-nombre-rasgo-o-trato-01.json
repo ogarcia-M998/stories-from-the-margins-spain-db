@@ -1,0 +1,246 @@
+{
+ "schema": 3,
+ "batch": "negar-nombre-rasgo-o-trato-01",
+ "study": "several",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "negar-nombre-rasgo-o-trato-01/report.md"
+ ],
+ "notes": "Every denial of a group name in the legal and documentary part, read again: is it the name, a trait or a treatment that is denied? The readings are proposed by an AI, checked by nobody",
+ "sources": {
+  "idoate": {
+   "id": "F-6f5a03ef3010",
+   "shelfmark": "Archivo General de Navarra, Sección de procesos, pend., año 1613, fajo 3.º, n.º 14, escribanía Zunzarren, pleito de los Borra y los Acós",
+   "type": "case_file",
+   "date": "1613",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/2252673.pdf",
+   "method": "study",
+   "note": "No hemos visto el papel. F. Idoate (Príncipe de Viana, 1948) lo resume y copia algunas palabras."
+  }
+ },
+ "claims": [
+  {
+   "subject": "P-23f018ba4503",
+   "predicate": "group",
+   "value": "COM.AGOTE",
+   "source": "idoate",
+   "page": "según Idoate, pp. 495-496",
+   "modality": "recorded",
+   "quote": "Había casado con Catalina Borra, no agote",
+   "term_unconfirmed": "agote",
+   "stance": "denies",
+   "speaker": "scholar",
+   "speaker_id": "Florencio Idoate"
+  }
+ ],
+ "corrections": [
+  {
+   "about": "H-e3489644458d",
+   "what": "term",
+   "before": "Pragmaticas, ni registro",
+   "cause": "entry",
+   "corrected_on": "2026-12-26",
+   "reason": "No es un nombre de grupo: es el trato que rechazan. Pasa a group_consequences, como consecuencia discutida. La negación del nombre sigue: decían estar declarados por españoles."
+  },
+  {
+   "about": "H-e3489644458d",
+   "what": "contrast",
+   "after": "Españoles",
+   "cause": "entry",
+   "corrected_on": "2026-12-26",
+   "reason": "Es el nombre que oponen: «estaban declarados por Españoles» (img 11)."
+  },
+  {
+   "about": "H-c63275217413",
+   "what": "term_unconfirmed",
+   "before": "castellano viejo",
+   "cause": "entry",
+   "corrected_on": "2026-12-26",
+   "reason": "No es el nombre negado, sino el que Luis Fernández Valiente opone. Pasa a contrast."
+  },
+  {
+   "about": "H-c63275217413",
+   "what": "contrast",
+   "after": "castellano viejo",
+   "cause": "entry",
+   "corrected_on": "2026-12-26",
+   "reason": "«manifestó tener papeles en que está declarado por castellano viejo»."
+  },
+  {
+   "about": "H-6bb407c781f2",
+   "what": "term_unconfirmed",
+   "before": "raza privilegiada",
+   "cause": "entry",
+   "corrected_on": "2026-12-26",
+   "reason": "No es el nombre negado, sino el que se le opone: «V., de raza privilegiada; yo de raza aborrecida». Pasa a contrast."
+  },
+  {
+   "about": "H-6bb407c781f2",
+   "what": "contrast",
+   "after": "raza privilegiada",
+   "cause": "entry",
+   "corrected_on": "2026-12-26",
+   "reason": "«V., de raza privilegiada; yo de raza aborrecida» (p. 142)."
+  },
+  {
+   "about": "H-58289c4fc2b6",
+   "what": "term_unconfirmed",
+   "before": "no agote",
+   "cause": "entry",
+   "corrected_on": "2026-12-26",
+   "reason": "Idoate escribe «no agote» de la mujer, Catalina Borra, y no de Guillem de Elizalde. De él solo da a entender que lo era: esa afirmación sigue, sin palabra propia."
+  }
+ ],
+ "group_bases": [
+  {
+   "claim": "H-e3489644458d",
+   "source": "F-2dca709339a8",
+   "page": "img 11",
+   "speaker": "litigant",
+   "speaker_name": "Las familias de los Monges, de Jerez de la Frontera",
+   "sure": 3,
+   "group": "COM.GITANO",
+   "basis": "birthplace",
+   "words": "siendo naturales, y vecinos de ella, y sus Padres, y Abuelos",
+   "told": "stated",
+   "use": "against",
+   "note": "The paper does not say \"because they are not gitanos\". It says that these things keep them out of the pragmatics on gitanos."
+  },
+  {
+   "claim": "H-e3489644458d",
+   "source": "F-2dca709339a8",
+   "page": "img 11",
+   "speaker": "litigant",
+   "speaker_name": "Las familias de los Monges, de Jerez de la Frontera",
+   "sure": 3,
+   "group": "COM.GITANO",
+   "basis": "residence",
+   "words": "siendo naturales, y vecinos de ella, y sus Padres, y Abuelos",
+   "told": "stated",
+   "use": "against",
+   "note": "The paper does not say \"because they are not gitanos\". It says that these things keep them out of the pragmatics on gitanos."
+  },
+  {
+   "claim": "H-e3489644458d",
+   "source": "F-2dca709339a8",
+   "page": "img 11",
+   "speaker": "litigant",
+   "speaker_name": "Las familias de los Monges, de Jerez de la Frontera",
+   "sure": 3,
+   "group": "COM.GITANO",
+   "basis": "document",
+   "words": "por repetidos Despachos estaban declarados por Españoles",
+   "told": "stated",
+   "use": "against",
+   "note": "The paper does not say \"because they are not gitanos\". It says that these things keep them out of the pragmatics on gitanos."
+  },
+  {
+   "claim": "H-aab0d1dfa116",
+   "source": "F-2dca709339a8",
+   "page": "img 12",
+   "speaker": "administration",
+   "speaker_name": "La ciudad de Jerez de la Frontera",
+   "sure": 3,
+   "group": "COM.GITANO",
+   "basis": "document",
+   "words": "estaban declarados por Castellanos viejos",
+   "told": "stated",
+   "use": "against",
+   "note": "The paper does not say \"because they are not gitanos\". It says that these things keep them out of the pragmatics on gitanos."
+  },
+  {
+   "claim": "H-aab0d1dfa116",
+   "source": "F-2dca709339a8",
+   "page": "img 12",
+   "speaker": "administration",
+   "speaker_name": "La ciudad de Jerez de la Frontera",
+   "sure": 3,
+   "group": "COM.GITANO",
+   "basis": "occupation",
+   "words": "pues eran aplicados à dicho oficio de Herreros, labor, y cultura de los Campos",
+   "told": "stated",
+   "use": "against",
+   "note": "The paper does not say \"because they are not gitanos\". It says that these things keep them out of the pragmatics on gitanos."
+  },
+  {
+   "claim": "H-aab0d1dfa116",
+   "source": "F-2dca709339a8",
+   "page": "img 12",
+   "speaker": "administration",
+   "speaker_name": "La ciudad de Jerez de la Frontera",
+   "sure": 3,
+   "group": "COM.GITANO",
+   "basis": "dress",
+   "words": "sin vestir trages de Gitanos, hablar en su lengua, ni acompañarse con ellos",
+   "told": "stated",
+   "use": "against",
+   "group_named": "Gitanos",
+   "note": "The paper does not say \"because they are not gitanos\". It says that these things keep them out of the pragmatics on gitanos."
+  },
+  {
+   "claim": "H-aab0d1dfa116",
+   "source": "F-2dca709339a8",
+   "page": "img 12",
+   "speaker": "administration",
+   "speaker_name": "La ciudad de Jerez de la Frontera",
+   "sure": 3,
+   "group": "COM.GITANO",
+   "basis": "language",
+   "words": "sin vestir trages de Gitanos, hablar en su lengua, ni acompañarse con ellos",
+   "told": "stated",
+   "use": "against",
+   "group_named": "Gitanos",
+   "note": "The paper does not say \"because they are not gitanos\". It says that these things keep them out of the pragmatics on gitanos."
+  },
+  {
+   "claim": "H-aab0d1dfa116",
+   "source": "F-2dca709339a8",
+   "page": "img 12",
+   "speaker": "administration",
+   "speaker_name": "La ciudad de Jerez de la Frontera",
+   "sure": 3,
+   "group": "COM.GITANO",
+   "basis": "company",
+   "words": "sin vestir trages de Gitanos, hablar en su lengua, ni acompañarse con ellos",
+   "told": "stated",
+   "use": "against",
+   "group_named": "Gitanos",
+   "note": "The paper does not say \"because they are not gitanos\". It says that these things keep them out of the pragmatics on gitanos."
+  }
+ ],
+ "group_consequences": [
+  {
+   "claim": "H-e3489644458d",
+   "source": "F-2dca709339a8",
+   "page": "img 11",
+   "speaker": "litigant",
+   "speaker_name": "Las familias de los Monges, de Jerez de la Frontera",
+   "sure": 3,
+   "group": "COM.GITANO",
+   "direction": "worsens",
+   "words": "no debian ser comprehendidos en las Pragmaticas, ni registro",
+   "told": "stated",
+   "stance": "contested",
+   "basis_words": "por repetidos Despachos estaban declarados por Españoles",
+   "note": "They reject what is done with gitanos, the pragmatics and the register. These words do not hold the name."
+  },
+  {
+   "claim": "H-aab0d1dfa116",
+   "source": "F-2dca709339a8",
+   "page": "img 12",
+   "speaker": "administration",
+   "speaker_name": "La ciudad de Jerez de la Frontera",
+   "sure": 3,
+   "group": "COM.GITANO",
+   "domain": "residence",
+   "direction": "worsens",
+   "words": "nos sirviessemos mandar suspender su salida de aquella Ciudad",
+   "told": "stated",
+   "stance": "contested",
+   "basis_words": "pues eran aplicados à dicho oficio de Herreros, labor, y cultura de los Campos, sin vestir trages de Gitanos, hablar en su lengua, ni acompañarse con ellos",
+   "note": "The city asks that they are not expelled. The Council tells it."
+  }
+ ]
+}

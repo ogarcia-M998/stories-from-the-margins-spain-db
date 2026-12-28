@@ -1,0 +1,101 @@
+{
+ "schema": 3,
+ "batch": "xuetes-confiscaciones-1678-1684-palabras-02",
+ "study": "xuetas",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "xuetes-confiscaciones-1678-1684-palabras-02/report.md"
+ ],
+ "passages": [
+  {
+   "key": "cas",
+   "source": "ca",
+   "page": "p. 188",
+   "text": "El marqués de la Casta, virrey de Mallorca, comunicó -el 13 de marzo- al protonotario del Consejo de Aragón que los bienes de los 44 conversos que por entonces la Inquisición tenía recluidos en sus cárceles ascendían a 400.000 libras.",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "ocr_corrected"
+   ]
+  },
+  {
+   "key": "mem",
+   "source": "ca",
+   "page": "p. 189",
+   "text": "el memorial del conde de Montenegro que, enumerando los bienes confiscados, advertía de la amenaza que se cernía sobre el Reino [...] el Reino de Mallorca envió al conde de Montenegro y de Montoro a la Corte. Éste, tras efectuar el balance de los bienes confiscados y proponer el destino de una parte de ellos, afirmó",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "ocr_corrected",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "nav",
+   "source": "ca",
+   "page": "p. 192",
+   "text": "También podemos encontrar la \"ayuda de costa\" solicitada por el conde de Montenegro y demás armadores de Mallorca, efectuada en este mismo año de 1684, para la compra de tres bajeles. Si bien se solicitaban 50.000 pesos, argumentando que era la cantidad que correspondía al tercio del total, no obstante sólo se pagaron 36.666 pesos",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "ocr_corrected"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-2c97fe333f06",
+   "passage": "cas",
+   "relation": "supports",
+   "reason": "He sent the news of the 44 prisoners and the 400.000 pounds."
+  },
+  {
+   "claim": "H-9e459b17ad24",
+   "passage": "mem",
+   "relation": "supports",
+   "reason": "The memorial is his, with the count of the goods and what to do with them."
+  },
+  {
+   "claim": "H-807f4c792a3b",
+   "passage": "nav",
+   "relation": "supports",
+   "reason": "36.666 pesos were paid for the three ships he and the others had asked for, in 1684."
+  },
+  {
+   "claim": "H-d7b32167fc31",
+   "passage": "nav",
+   "relation": "supports",
+   "reason": "He and the other shipowners were paid 36.666 pesos."
+  }
+ ],
+ "readings": [
+  {
+   "source": "ca",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "xuetes-confiscaciones-1678-1684-palabras-02/report.md",
+   "not_copied": "Only the lines above were copied. The rest of the study belongs to its author."
+  }
+ ],
+ "sources": {
+  "ca": {
+   "id": "F-13d102662948",
+   "type": "article",
+   "url": "https://revistes.ub.edu/index.php/pedralbes/article/download/37810/36367/96802",
+   "method": "study",
+   "title": "Casanova Todolí, Confiscación de bienes a judaizantes…, Pedralbes 14 (1994), pp. 187-198"
+  }
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "batch": "gitanos-salamanca-1542-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-26",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitanos-salamanca-1542-01/report.md"
+ ],
+ "notes": "Un solo lector, sobre la edición de 1903.",
+ "texts": [
+  {
+   "key": "p86",
+   "source": "F-c9d5499848b0",
+   "images": [
+    253
+   ],
+   "speaker": "Los procuradores de las Cortes de Valladolid",
+   "composed_by": "not_stated",
+   "reaches_us": "copied",
+   "kind": "petition",
+   "to_whom": "el rey",
+   "date": "1542",
+   "place": "Valladolid",
+   "asks_es": "Que se cumpla la pragmática y no se den licencias.",
+   "asks_en": "That the order be applied and no licences be given.",
+   "note_es": "El número de imagen es el de la página del libro. En la BNE es la imagen 256. No da ninguna razón."
+  },
+  {
+   "key": "p86r",
+   "source": "F-c9d5499848b0",
+   "images": [
+    253
+   ],
+   "speaker": "El rey, respuesta a la petición",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "kind": "order",
+   "to_whom": "las Cortes",
+   "date": "1542",
+   "place": "Valladolid",
+   "answers": [
+    "p86"
+   ],
+   "reasons": "none_given",
+   "note_es": "El número de imagen es el de la página del libro. En la BNE es la imagen 256."
+  }
+ ],
+ "arguments": [
+  {
+   "key": "p86a",
+   "text": "p86",
+   "source": "F-c9d5499848b0",
+   "image": 253,
+   "words": "que si les diere que sea obedescida y no cumplida",
+   "gist_es": "Si se da una licencia a los gitanos, que no se cumpla.",
+   "gist_en": "If a licence is given to the gitanos, it should not be carried out.",
+   "group_named": "gitanos",
+   "kind": "measure",
+   "side": "against",
+   "act": "asks",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "p86ra",
+   "text": "p86r",
+   "source": "F-c9d5499848b0",
+   "image": 253,
+   "words": "mandamos que se den las provisiones necesarias para ello",
+   "gist_es": "El rey manda dar las órdenes que hagan falta para cumplirlo.",
+   "gist_en": "The king orders that the necessary orders be given to apply it.",
+   "kind": "measure",
+   "side": "against",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  }
+ ],
+ "links": [
+  {
+   "from": "p86ra",
+   "to": "p86a",
+   "kind": "answers",
+   "basis": "stated",
+   "found_by": 1
+  }
+ ],
+ "readings": []
+}

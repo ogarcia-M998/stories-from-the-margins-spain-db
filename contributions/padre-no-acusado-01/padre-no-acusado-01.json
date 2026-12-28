@@ -1,0 +1,59 @@
+{
+ "schema": 3,
+ "batch": "padre-no-acusado-01",
+ "study": "quinquis",
+ "created_on": "2026-12-27",
+ "created_by": "claude",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "padre-no-acusado-01/report.md"
+ ],
+ "sources": {
+  "s1": {
+   "id": "F-97bd59b6908c",
+   "shelfmark": "Gaceta de Madrid, 1907/327",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1907/327/A00716-00719.pdf",
+   "type": "gazette",
+   "method": "ocr"
+  }
+ },
+ "claims": [
+  {
+   "key": "padre",
+   "subject": "P-0698519abe19",
+   "predicate": "takes_part_in",
+   "object": "E-94a1aaa40788",
+   "value": "affected",
+   "source": "s1",
+   "speaker": "judge",
+   "modality": "recorded",
+   "quote": "comparezca en el Juzgado de instrucción de esta capital con objeto de que preste declaración y se le ofrezca la causa que me hallo instruyendo por consecuencia de la muerte desu hijo Felipe Hernández Nieto"
+  }
+ ],
+ "corrections": [
+  {
+   "about": "H-3a5009ebaaa4",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "wrong_inference",
+   "reason": "El juez lo llama para que declare y «se le ofrezca la causa» por la muerte de su hijo: es el padre del muerto, y no el acusado. Su papel queda en la clave padre."
+  },
+  {
+   "about": "P-0698519abe19",
+   "what": "summary_es",
+   "before": "Manuel Hernández Frías, hojalatero, natural de Guijo de Galisteo. Buscado o procesado por: muerte de su hijo. Salamanca, 1907-11-23.",
+   "after": "Manuel Hernández Frías, hojalatero, natural de Guijo de Galisteo. En un anuncio publicado el 1907-11-23, el juez de Salamanca lo llamó para que declarase y se le ofreciera la causa por la muerte de su hijo, Felipe Hernández Nieto.",
+   "cause": "wrong_inference",
+   "reason": "El juez lo llama para que declare y «se le ofrezca la causa» por la muerte de su hijo: es el padre del muerto, y no el acusado."
+  }
+ ],
+ "links": [
+  {
+   "claim": "padre",
+   "passage": "T-9088cf456f17",
+   "relation": "supports",
+   "reason": "El anuncio lo llama como padre del muerto."
+  }
+ ]
+}

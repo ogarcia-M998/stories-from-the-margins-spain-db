@@ -51,11 +51,19 @@ In 1761 Melchora Fernández Jiménez, a prisoner of the Inquisition, said that s
 
 And what it does not show yet, outside those eight documents:
 
-- **The question.** There is a way to mark that something was asked, and no statement uses it so far. No field says to whom somebody was speaking.
+- **The question.** There is a way to mark that something was asked and to join each answer to it. Its first use is the [Días family, Castellón, 1739](../contributions/preguntas-respuestas-castellon-1739-01/report.md). No field says to whom somebody was speaking.
 - **The hand.** The clerk of an event can be named, but nothing ties the clerk to the words.
 - **The effect.** No field ties a word to what followed.
 
 *Checked in release 6.0.41 (25 December 2026).*
+
+**Since 27 December 2026** there is a place for three of these things, and so far only a few texts use it ([how](SAYINGS.md)):
+
+- **To whom somebody speaks**, who asked, and who brought the idea up: the one who asked or the one who answered.
+- **The hand:** who wrote the words down is kept apart from who said them.
+- **The same event told by several voices**, each with its own words.
+
+The effect of a word still has no field there.
 
 ## What we do not do
 

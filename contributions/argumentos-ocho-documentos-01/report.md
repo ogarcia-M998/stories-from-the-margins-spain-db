@@ -731,3 +731,6 @@ Cada línea lleva la clave, la paráfrasis, las palabras del documento, la image
 
 - `a031` Ella y la madre de Pedro eran las dos esclavas de la reina de Joló. «fue compañera de la madre del dicho Pedro de Mendoça, y que ambas eran esclabas de la rreyna de Jolo» (img. 12; origen, afirma, en contra; contesta a a021)
 
+## Añadido el 27 de diciembre de 2026
+
+En el documento de 1545, la orden de soltar a los hombres (`1545-a005`) solo estaba unida a lo que las mujeres ofrecen (`1545-a003`). Ahora también lo está a su ruego: que son «mugeres pobres y sin refugio ninguno, y a peligro de perderse» (`1545-a002`). Sin ese enlace, el ruego parecía no tener respuesta. La orden habla de «clemencia y piedad» y no nombra el peligro, así que el enlace es deducción nuestra. No se ha leído ningún documento nuevo.

@@ -3,7 +3,7 @@
 Marginalia records lives, communities and events at the margins of society in Spain and its empire. This page explains the choices behind the design.
 
 - Every table and field: [data dictionary](data-dictionary.md).
-- How the tables connect: [diagram](diagram.md).
+- How the tables connect: [diagram of every table, field and join](../../docs/DIAGRAM.md), also [in Spanish](../../docs/DIAGRAM.es.md).
 - Working examples: [queries](QUERIES.md).
 - How to enter data: [extraction guide](EXTRACTION_GUIDE.md), [decision rules](DECISION_RULES.md) and [allowed keys](batch-keys.md).
 - How to join, refute or withdraw: [decisions](decisions.md).
@@ -26,7 +26,7 @@ Nothing is deleted when it turns out to be wrong, and three things are kept apar
 
 The documents and their words are kept away from everything we say about them, so that anyone can check us or read the evidence differently. Every table belongs to one layer, and the [data dictionary](data-dictionary.md) says which:
 
-1. **Sources.** `sources` lists the documents and on what terms their words may be published (`reuse`). `v_sources` shows how close we have come to each: its image, an automatic text, a study, or only a catalogue entry. `readings` lists what was read and what was not.
+1. **Sources.** `sources` lists the documents and on what terms their words may be published (`reuse`). `v_sources` shows how close we have come to each: its image, an automatic text, a study, or only a catalogue entry. `readings` lists what was read and what was not, and how much of it was copied.
 2. **Passages.** `passages` holds words copied from a document and nothing else. No summary, no score, no modern spelling of ours. `words_by` says whose words they are, because the entry in an archive catalogue is not the document. `passage_locations` says on which folios and images they stand and who read them. `passage_checks` records each second reading, whether it was blind, what differed and which reading is preferred.
 3. **Statements.** `claims` and the tables around it: what we say that the sources say.
 4. **Analysis.** Joined persons, summaries, links, inferred ties and hypotheses.
@@ -38,6 +38,8 @@ A passage is never edited or deleted. Its identifier depends on its letters, and
 `term` and every field called `words` pass a stricter test: the words must be quoted as the words of **that** document, not of another one in the same report. What does not pass it is in `term_unconfirmed` and `our_words`. About 2,000 names and most charges from the gazette are there today: the report gives the word, but does not show it between marks beside its document.
 
 That a passage is linked to a claim does not mean that it proves it. `passage_links.relation` is `supports` only when a reader has judged so, or when the very words of the claim stand in the passage. The rest are `not_judged`.
+
+`names_person` tells whether the quoted words name the person of the claim, only the rest of the passage does, or neither. A claim can be true with `not_named`: a list or a heading says elsewhere who it is. But the words alone do not show it, so say so when you quote them. A program works it out, and an odd spelling can escape it. When a reader finds that some words do not say what the claim says, that link becomes `not_judged` with the reason, and prevails over the rule.
 
 Two limits. Nearly all readings from images were made by an AI model, not by a palaeographer, and `reader` says so. And the test proves that we copied our reports faithfully, not that the first reading was right: for that, go back to the image.
 
@@ -81,6 +83,26 @@ Most of these papers were written by courts, officials and priests. We cannot tr
 
 There is no single score of confidence. Whether the text is read correctly, whether it means that, and whether this is the same person are separate questions, with separate fields. They are estimates. None of them measures whether the thing happened. Do not multiply them.
 
+## Who had the power: institutions
+
+A court, a council or a parish is a collective like any other, so that it can be a party, speak, or have members. What makes it an institution stands in a row of `institutions` **with the same identifier**. There is no second list of bodies, and so nobody has to say that two entries are one.
+
+Five questions are kept apart, because a source may answer one and be silent about the rest:
+
+| Question | Where | What it needs |
+|---|---|---|
+| What was it? | `institutions`: kind, and whether it is one body or a whole that we cannot tell apart (`system`) | |
+| Whom did it answer to, where did it sit, over what could it act? | `institution_relations` | A source and a date for each step. A seat is a relation, because courts move |
+| What could it do? | `institution_powers`: it has the power, claims it, or is told that it does not have it | The words of the source |
+| What did it do, through which officer? | `institution_acts`, tied to an event or to a claim | `basis`: the words name it, or we know it from the case, from the town, or only from the shelfmark |
+| Who wrote this paper? | `source_makers` | The same `basis`. **It is not who speaks in it**: the writ of a court carries the words of both sides |
+
+- **A guess from the shelfmark is marked as a guess.** `from_the_shelfmark` can never be sure 3.
+- **A kind is enough when the body is not known.** A parish book whose parish nobody has entered gets `source_makers.kind = parish`, and no invented parish.
+- **The words already entered count.** `institution_names` holds the names that our records use. The program compares them, letter by letter, with who speaks, who decided and who caused an effect, and writes `institution_mentions`. No old claim is changed.
+- `v_institution_effects` goes from the body to whom it touched. `v_naming_and_power` puts beside each name given to somebody **what the voice that names could do** and what is recorded as happening to the one who is named. Neither says that the one caused the other.
+- What it does not say: that an institution without rows did nothing. It means that nobody has read it for this.
+
 ## A group is a name that somebody applies
 
 `groups` holds names such as agote, xueta, gitano or morisco, each with a definition and with what it does not include. A claim with predicate `group` means that a speaker applied that name to a person. Every view that counts groups says who named: the period, a scholar, a cataloguer or us. It does not mean that the person "was" that. If the person denied it, the denial is another claim. A surname, a trade or a parent never gives anyone a group.
@@ -107,9 +129,76 @@ Ties between people carry a `basis`. *Written* means that a source states the ti
 
 ## The reasons that documents give
 
+**On what basis a speaker defines a group** goes in `group_bases`: blood, trade, way of life, religion and others, one row for each, with the exact words, and also when the speaker rejects it. The view `v_group_bases` puts beside it the older `grounds`, which have no words, and says in `said_by` whether the speaker of the document, a modern scholar or we say it. Never count the three together. Most names have no basis noted: that is our gap, and not a speaker who gives none.
+
+**What a speaker says must follow from the name** goes in `group_consequences`. The view `v_basis_name_consequence` joins ground, name and consequence, and says in `tied_by` whether the document ties them or only we do.
+
+**When the words do not say on what basis**, that is noted too. `basis_readings` has one row for each mention read for this, with `said`, `silent` or `unclear`. The view `v_basis_readings` is where to count: of so many mentions read, so many give a ground. A mention without a row has not been read, and is never counted as silent.
+
+**What a speaker says of those who bear the name** goes in `group_attributes`: a trait or a deed, affirmed, denied, mocked or reported. The view `v_group_attributes` puts the documents and the literary works side by side, each with its level. The view `v_denials` keeps four denials apart: of the name, of the ground, of a trait and of the treatment.
+
+**A rule that somebody invokes** goes in `rules_invoked`: which rule, what it orders as that speaker tells it, whether the document copies, summarises or only names it, and whether we have read the rule itself. It is not proof that the rule existed or said so.
+
 A document may call somebody a slave or a vaquero, and it may also argue: this woman was born free, those men pay their taxes. Four tables keep those reasons apart from what happened and from what people were called. `argument_texts` holds each occasion on which somebody speaks. `arguments` holds each reason, with its exact words. `argument_links` says which one answers, settles or repeats which other. `argument_readings` holds what a reader thinks an argument does, with what speaks against it and whether a person has accepted it.
 
+The view `v_name_beside_own_words` puts the name that somebody else gives a person beside what that person says of themselves in the same document. It does not say that one answers the other. If nothing they say is about the name, that is what we recorded, and not proof that they said nothing.
+
+**Literary works** stand apart from all of this. `works`, `work_editions`, `work_passages`, `characters`, `episodes` and `portrayals` keep what a novel, a play or a song says about a group, who says it in the work, and what happens in the story. A character is not a person, a scene is not an event, and the book is not one of our `sources`, so nothing invented enters a count, a map of events or a network. If a character is taken from a real person, `real_person_id` points to them, and their record does not change.
+
+**Who says what, and whether they say yes or no to it**, has tables of its own. `sayings` holds each time that somebody speaks, one inside another. `statements` holds what can be said, apart from who says it. `stances` joins the two: this saying affirms or denies that statement, puts it in an "if", asks it, leaves it open, calls for it or forbids it, in these words. `stance_markers` holds words such as "it seems", `idea_words` the word used for an idea, `interpretations` what a signed reader infers, `question_replies` how each question was met, silences too, and `unknowns` what the text leaves open. `saying_texts` says which passages were read, and by how many readers. They read again passages that are already here, so they are never counted with `claims`; `stances.claim_id` joins the two where they say the same. [SAYINGS.md](../../docs/SAYINGS.md) gives the rules.
+
 An argument is always somebody's. It is never a fact, it gives nobody a group, and no count of people or events looks at it. Their number measures nothing: a long lawsuit has many and a short letter has few. The build refuses an argument whose words are not, letter by letter, in a passage of its document. In the files that contributions bring, the fields are called `source`, `text`, `from`, `to`, `on` and `speaker`: here they are `source_id`, `text_id`, `from_id`, `to_id`, `argument_ids` and `speaker_label`. [ARGUMENTS.md](../../docs/ARGUMENTS.md) gives the rules.
+
+## The tables not told above
+
+Every table and every join is drawn in the diagram. These have not been named yet on this page:
+
+- `entities` lists persons, events and collectives together, so that a claim can point to any of them. `redirects` leads from every old identifier of a person to the one in use.
+- `claim_links` says how one claim depends on another. `place_readings` holds the possible places of a claim that could be in more than one, and `place_wordings` every name that the claims give to a place, with how many times, where we put it and why we could not when we could not.
+- `primary_sources` names the document behind a study or a catalogue entry that we read instead of it. It is a reference, not a reading. `source_remarks` holds what somebody says about a document: that it is forged, misdated or a copy.
+- `corrections` keeps every error found in the data, with the value before, the value after and the reason.
+- `saying_roles` says who takes part in a saying, and how. `stance_records` joins a stance to what another table already keeps of it: an argument, a passage of a work or an event.
+- `trait_ideas` puts a trait kept in `group_attributes`, or in a portrayal, under one plain idea. The view `v_words_said` then sets those traits beside the words of the texts broken down: who says what of whom, in which words, and whether they affirm it. The ideas are ours and the texts are chosen, so it counts nothing. `voices` gives each speaker of that view a name in both languages, and says whether it is one of those whom the paper sets apart, somebody who speaks for them, or somebody else. `voice_people` joins a speaker to the person or the character that it is. `profiles` gives sex, rank and living as the text shows them, one value each, and `judgements` what readers judge: the power of the speaker, whether the words favour those spoken of, and how a work treats a character. `phrase_groups` says under which group a phrase is shown when its words name none, and whether it speaks of the group or of one person. It puts nobody in a group.
+- `cases` puts charges, endings, punishments and harms in one list, and `event_sizes` gives the lowest and the highest figure for each event. They are the views `v_cases` and `v_event_size_range`, saved.
+- `vocabulary` holds every code with its labels, and `meta` the release, the licence and the warnings.
+
+`claims.voice` is worked out when the public copy is made: whether the word is of the period, of the period but told by a modern study, of a modern scholar, ours, or not recorded.
+
+## Places through time
+
+`places` holds each place once, with its name, province, region and country **of today**. What it was called, what it was part of and who ruled it changed, so each of those is a row of its own, with its dates and its document:
+
+- **`place_names`**: a name that the place had, in which language, and whether it is the one of a document, of the authority, of the people there or an old one.
+- **`place_relations`**: what the place was `part_of`, by whom it was `ruled_by`, which court or bishopric it belonged to (`court_district_of`, `diocese_of`), which earlier place it `continues`, from which it `split_from`. The other end is a place, or a collective such as a court or a lord. If an event brought it about, a treaty or a sale, the row names it.
+
+**A date says no more than the document.** `1512` means that it was so in 1512. `1659-11-07..` means from that day on. The years in between two documents stay empty, and nobody fills them.
+
+The view `v_place_history` lists all that is recorded of a place. The view `v_place_at` takes each dated place in somebody's life, or in an event, and says who ruled it **at that date**. A town takes what is recorded of the county that it was part of, so a treaty about a county is entered once, on the county. `holds` says how far it can be trusted: `yes`, `since` (it began before, and nothing here says when it ended) or `perhaps`.
+
+There are no old borders drawn on a map. We have no source for their lines that can be published, and a line drawn by guessing would look like a fact.
+
+## One shape for every date
+
+The database keeps three times that must not be mixed: when something happened (`historical`), when it was said or written down (`documentary`), and when we read or corrected it (`research`). Each stays in the table where it belongs. The view `v_times` puts them all in one shape, one row for each date: what it dates, its two limits, how exact it is (`precision`), how the range is to be read (`date_kind`), and the calendar and the words of the document.
+
+`date_basis` says how the date of a claim is known: the document states it, we took the date of the paper, we worked it out from an age, we placed it before or after something else, or a study gives it. It is empty where whoever entered it did not say.
+
+`date_from` and `date_to` are always in our reckoning. `calendar` has codes for the ways of counting that the papers use, those of France included: the year from Easter, and the republican calendar.
+
+## What is general and what belongs to Spain
+
+The database is about Spain and its empire. Its structure is not tied to them: a case from France enters by the same tables and the same steps, and a test of the program (`a_case_from_france_enters_like_any_other`) enters one, invented, every time that something changes. There is no project or country above the rest, and none is needed: a case has places, and a place has a country.
+
+| Part | Would it serve for another country? |
+|---|---|
+| Sources, passages, claims and their details, people and joined lives, events, places and routes, sayings, arguments, literary works | Yes, as it is |
+| Names of groups, their grounds and consequences, and the impact of events | Yes. They describe how somebody is set apart, wherever it happens. The list in `groups` is the one of these papers |
+| Codes of money | One for each kingdom. Those of France are there (`TOURNOIS`, `PARISIS`, `FRANC`). Another country adds its own beside them |
+| Predicates such as `vecino_of` | It names an institution of these kingdoms. Elsewhere `resides_in` and `status` serve |
+| Checks that know a date, such as the years of the Inquisition or the end of slavery | They look at the country of the place, and are silent about others |
+| `claim_trades`, and the program that compares a claim with its words | They know words in Spanish, Catalan and Latin. In another language they judge nothing, so nothing false comes out, and a reader has to look |
+| `sources.pares_id`, and the rules of `names.loose_key` for old spellings | No. They serve the Spanish archives and the languages of these papers |
+| `places.province`, `region` and `country` | They are those of today, for any country. Who ruled there at the time is in `place_relations` |
 
 ## Identifiers
 
@@ -129,6 +218,8 @@ The amount is kept as the source counts it. The builder also works out a figure 
 | Castile, silver and vellón (`CAS.PLATA`, `CAS.VELLON`) | 1 real = 34 maravedís; ducado not converted | the ratio of the real, yes |
 | Mallorca, Barcelona, Valencia, Aragon, Sardinia (`MALL`, `BCN`, `VAL`, `JAQ`, `SAR`) | 1 libra = 20 sueldos = 240 dineros | **no** |
 | Indies (`PESO`) | 1 peso = 8 tomines | **no** |
+| France, of Tours and of Paris (`TOURNOIS`, `PARISIS`) | 1 livre = 20 sous = 240 deniers. The two are not added together | **no** |
+| France since 1795 (`FRANC`) | 1 franc = 100 centimes | **no** |
 | Naples, Sicily, Navarre, Portugal (`NAP`, `SIC`, `NAV`, `POR`) | none: the amount stays as written | not applicable |
 
 Castilian sums in reales or ducados before 1497 are not converted. Sums in reales from 1620 on are marked uncertain.
@@ -165,7 +256,7 @@ Three questions stay open, and [the queries](QUERIES.md) give each one its denom
 
 Every person appears with the names that the papers give, in every table and in the public copy: accused, victims, witnesses and children alike. This is a rule of the project (Óscar, 24 December 2026). Nothing is covered, and no program looks for names to hide.
 
-What is published is made by `tools/export_public.py`, from a list of tables and columns. It leaves out how we work (batches, reports, corrections, leads, discarded readings) and the text of modern editions and studies, which belongs to somebody else: there only the reference leaves. Every row and every identifier is the same as here.
+What is published is made by `tools/export_public.py`, from a list of tables and columns. It leaves out how we work (batches, reports, leads, discarded readings) and the text of modern editions and studies, which belongs to somebody else: there only the reference leaves. Every row and every identifier is the same as here.
 
 ## Languages
 
@@ -186,6 +277,7 @@ Some questions of the framework have no field. An empty answer to them means tha
 | Compared with whom? | `event_impacts.compared_with`, new and empty so far. A name used as a comparison is `stance: compares` on the claim `group` (one row today) |
 | How did we find the document? | `sources.found_by`, filled only for the gazette notices |
 | Under which crown was a place at that date? | Nothing. `places` gives today's province and country. Perpignan before and after 1659 is the same place |
+| Which court or office stood above which, and over what territory? | `institution_relations`, since 27 December 2026, with a source for each step. It is short so far: the appeals to Valladolid, and a few tribunals under the Suprema. For the rest `cases.office` gives the court in words for two cases in five, most of them deduced from the judge of the case, or knowing only the town of the court |
 | Why did they move, stay or leave? | `why` on a place, with its speaker. New and empty |
 | Was the ordinary law applied or set aside? | The claim `law_applied`, with its speaker. New and empty |
 | Who gained? | `agent` says who did it. `collected_by`, who took the money. Nothing else |
@@ -214,4 +306,4 @@ Some fields exist and are empty in this build, because the papers were read befo
 - `date` is in our reckoning: the year begins on 1 January. If the document counts otherwise, its own words are in `date_as_written`. Days before October 1582 are Julian, as written. **Nobody noted the style of the year in the data entered so far**: 1,247 exact days between 1 January and 24 March before 1700 may be a year out (STATUS says how to list them).
 - `hypotheses` holds our own explanations, each with its rivals and, in `hypothesis_evidence`, what speaks for and against. A third of those pieces point to an event or a person; the rest are remarks about studies, or about our own search.
 - Two in five of the people entered as convicted have no row in `penalties`: their sentence is told only in the description of the event. Counts of punishments are a floor.
-- `searches` says what was looked through, and how many units were read where we know it. Where it is empty, a wave of cases may be only a wave of reading.
+- `searches` says what was looked through, and how many units were read where we know it. `chosen_by` says how what was looked at was chosen: only what was drawn at random, or read in order from end to end, can say how common something was. Where it is empty, a wave of cases may be only a wave of reading.

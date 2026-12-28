@@ -1,0 +1,407 @@
+{
+ "schema": 3,
+ "batch": "rosellon-soberania-1493-1659-01",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "claude",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "rosellon-soberania-1493-1659-01/report.md"
+ ],
+ "sources": {
+  "tr": {
+   "shelfmark": "Traitté de paix, entre les couronnes de France et d'Espagne, conclu, arresté, et signé [...] le septiesme Nouembre mil six cent cinquante-neuf (Paris, Imprimerie Royale, 1660)",
+   "type": "early_print",
+   "date": "1660",
+   "method": "image",
+   "url": "https://archive.org/details/bub_gb_gGQo9qlYxI0C",
+   "reuse": "free",
+   "note": "Ejemplar con sello de la Biblioteca Nazionale Vittorio Emanuele de Roma. La página 26 es la imagen n33. Leídas en la imagen la portada, el extracto del Consejo y las págs. 1, 2, 23-31, 35-39, 78 y 79."
+  }
+ },
+ "events": {
+  "treaty": {
+   "title_es": "Tratado de paz entre Francia y España en la isla de los Faisanes: el Rosellón pasa a Francia",
+   "title_en": "Treaty of peace between France and Spain on the island of Faisans: Roussillon passes to France",
+   "type": "RULE",
+   "subtype": "tratado de paz",
+   "date": "1659-11-07",
+   "date_basis": "stated",
+   "date_as_written": "le septiesme Nouembre mil six cent cinquante-neuf",
+   "place": "Isla de los Faisanes (río Bidasoa)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Rosellón (Francia)"
+    },
+    {
+     "place": "Conflent (Francia)"
+    },
+    {
+     "place": "Cerdaña (Girona)"
+    },
+    {
+     "place": "Cataluña (España)"
+    }
+   ],
+   "reality": "established",
+   "level": "background",
+   "source": "tr",
+   "page": "portada; arts. XLII y XLIII, pp. 25-30",
+   "description_es": "El cardenal Mazarini y don Luis Méndez de Haro («Dom Louis Mendez de Haro») firman la paz en nombre de Luis XIV y Felipe IV. El rey de España renuncia para siempre al condado y veguería del Rosellón y al del Conflent, que quedan unidos a la Corona de Francia. Cataluña y la Cerdaña quedan para España, salvo los lugares que unos comisarios declaren del otro lado de los Pirineos. El artículo LV deja volver a los catalanes con sus bienes, pero cada rey puede señalar dónde vivir a quienes no quiera de vuelta.",
+   "description_en": "Cardinal Mazarini and Don Luis Méndez de Haro («Dom Louis Mendez de Haro») sign the peace in the name of Louis XIV and Philip IV. The king of Spain gives up for ever the county and viguerie of Roussillon and that of Conflent, which are joined to the Crown of France. Catalonia and Cerdanya stay with Spain, except the places that commissioners declare to be on the other side of the Pyrenees. Article LV lets the Catalans return to their goods, but each king may tell those whom he does not want back where to live."
+  }
+ },
+ "readings": [
+  {
+   "source": "tr",
+   "images_read": "portada (n4), n6-n9, n30-n38, n42-n46, n85, n86",
+   "images_not_read": "las demás de las 107",
+   "not_found": "El nombre de Perpiñán: no está en las páginas leídas, ni en el texto automático del resto, que tiene muchos errores",
+   "reader": "ai_model",
+   "read_on": "2026-12-27"
+  }
+ ],
+ "place_names": [
+  {
+   "place": "Rosellón (Francia)",
+   "name": "Roussillon",
+   "language": "fra",
+   "kind": "in_a_document",
+   "date": "1659-11-07",
+   "source": "tr",
+   "page": "p. 26"
+  },
+  {
+   "place": "Conflent (Francia)",
+   "name": "Conflans",
+   "language": "fra",
+   "kind": "in_a_document",
+   "date": "1659-11-07",
+   "source": "tr",
+   "page": "p. 26"
+  },
+  {
+   "place": "Cerdaña (Girona)",
+   "name": "Cerdaña",
+   "language": "fra",
+   "kind": "in_a_document",
+   "date": "1659-11-07",
+   "source": "tr",
+   "page": "p. 26"
+  },
+  {
+   "place": "Cataluña (España)",
+   "name": "Catalogne",
+   "language": "fra",
+   "kind": "in_a_document",
+   "date": "1659-11-07",
+   "source": "tr",
+   "page": "p. 26"
+  },
+  {
+   "place": "Cataluña (España)",
+   "name": "Catalongne",
+   "language": "fra",
+   "kind": "in_a_document",
+   "date": "1659-11-07",
+   "source": "tr",
+   "page": "p. 37"
+  },
+  {
+   "place": "Rosellón (Francia)",
+   "name": "Rossello",
+   "language": "cat",
+   "kind": "in_a_document",
+   "date": "1503-10-08",
+   "source": "F-3af0b672be8d",
+   "page": "pág. 44"
+  },
+  {
+   "place": "Cerdaña (Girona)",
+   "name": "Cerdanya",
+   "language": "cat",
+   "kind": "in_a_document",
+   "date": "1503-10-08",
+   "source": "F-3af0b672be8d",
+   "page": "pág. 44"
+  },
+  {
+   "place": "Rosellón (Francia)",
+   "name": "rossellon",
+   "language": "spa",
+   "kind": "in_a_document",
+   "date": "1555-07-08",
+   "source": "F-5b328ea5096b",
+   "page": "págs. 267-268"
+  },
+  {
+   "place": "Cerdaña (Girona)",
+   "name": "Cerdeña",
+   "language": "spa",
+   "kind": "in_a_document",
+   "date": "1555-07-08",
+   "source": "F-5b328ea5096b",
+   "page": "págs. 267-268",
+   "note": "Así en la copia. Es la Cerdaña del Pirineo, junto al Rosellón, y no la isla."
+  },
+  {
+   "place": "Cataluña (España)",
+   "name": "Cathaluña",
+   "language": "spa",
+   "kind": "in_a_document",
+   "date": "1555-07-08",
+   "source": "F-5b328ea5096b",
+   "page": "págs. 267-268"
+  }
+ ],
+ "place_relations": [
+  {
+   "place": "Rosellón (Francia)",
+   "relation": "ruled_by",
+   "other_place": "Francia",
+   "date": "1659-11-07..",
+   "source": "tr",
+   "page": "art. XLIII, p. 27",
+   "sure": 3,
+   "event": "treaty",
+   "note": "El impreso repite «de».",
+   "words": "demeureront irreuocablement & à tousiours, par le present Traitté de Paix, vnis & incorporez à la Couronne de de France"
+  },
+  {
+   "place": "Conflent (Francia)",
+   "relation": "ruled_by",
+   "other_place": "Francia",
+   "date": "1659-11-07..",
+   "source": "tr",
+   "page": "art. XLIII, p. 27",
+   "sure": 2,
+   "event": "treaty",
+   "note": "Menos los lugares que los comisarios declarasen del lado de España.",
+   "words": "demeureront irreuocablement & à tousiours, par le present Traitté de Paix, vnis & incorporez à la Couronne de de France"
+  },
+  {
+   "place": "Cerdaña (Girona)",
+   "relation": "ruled_by",
+   "other_place": "España",
+   "date": "1659-11-07..",
+   "source": "tr",
+   "page": "art. XLII, p. 26",
+   "sure": 2,
+   "event": "treaty",
+   "note": "Menos los lugares que los comisarios declarasen del lado de Francia.",
+   "words": "Et demeureront au Seigneur Roy Catholique, le Comté & Viguerie de Cerdaña"
+  },
+  {
+   "place": "Cataluña (España)",
+   "relation": "ruled_by",
+   "other_place": "España",
+   "date": "1659-11-07..",
+   "source": "tr",
+   "page": "art. XLII, p. 26",
+   "sure": 3,
+   "event": "treaty",
+   "words": "tout le Principat de Catalogne",
+   "our_words": "Queda para el rey de España todo el principado de Cataluña."
+  },
+  {
+   "place": "Rosellón (Francia)",
+   "relation": "ruled_by",
+   "other_place": "España",
+   "date": "1659-11-07",
+   "source": "tr",
+   "page": "art. XLIII, p. 27",
+   "sure": 2,
+   "event": "treaty",
+   "note": "Era suyo hasta ese día. El tratado no dice desde cuándo, y no se pone un comienzo. Los ejércitos de Francia lo ocupaban ya durante la guerra (art. XLII).",
+   "words": "tous autres droits qui ont cy-deuant appartenu audit Seigneur Roy Catholique"
+  },
+  {
+   "place": "Rosellón (Francia)",
+   "relation": "ruled_by",
+   "other_place": "Corona de Aragón",
+   "date": "1493-10-31",
+   "source": "F-71144bf2abb7",
+   "page": "págs. 452-453",
+   "sure": 3,
+   "words": "Comitatus Rossilionis et Ceritanie nostri predicti(?)",
+   "our_words": "El rey Fernando llama suyo el condado de Rosellón y Cerdaña."
+  },
+  {
+   "place": "Cerdaña (Girona)",
+   "relation": "ruled_by",
+   "other_place": "Corona de Aragón",
+   "date": "1493-10-31",
+   "source": "F-71144bf2abb7",
+   "page": "págs. 452-453",
+   "sure": 3,
+   "words": "Comitatus Rossilionis et Ceritanie nostri predicti(?)",
+   "our_words": "El rey Fernando llama suyo el condado de Rosellón y Cerdaña."
+  },
+  {
+   "place": "Rosellón (Francia)",
+   "relation": "ruled_by",
+   "other_place": "Corona de Aragón",
+   "date": "1496-02-12",
+   "source": "F-c31ee877e157",
+   "page": "págs. 403-406",
+   "sure": 3,
+   "words": "Gerenti vero vices gubernatoris nostri generalis procuratorique regio comitatuum predictorum Rossilionis et Ceritanie",
+   "our_words": "El rey Fernando manda a su gobernador y a su procurador en los condados."
+  },
+  {
+   "place": "Cerdaña (Girona)",
+   "relation": "ruled_by",
+   "other_place": "Corona de Aragón",
+   "date": "1496-02-12",
+   "source": "F-c31ee877e157",
+   "page": "págs. 403-406",
+   "sure": 3,
+   "words": "Gerenti vero vices gubernatoris nostri generalis procuratorique regio comitatuum predictorum Rossilionis et Ceritanie",
+   "our_words": "El rey Fernando manda a su gobernador y a su procurador en los condados."
+  },
+  {
+   "place": "Rosellón (Francia)",
+   "relation": "ruled_by",
+   "other_place": "Corona de Aragón",
+   "date": "1503-10-08",
+   "source": "F-3af0b672be8d",
+   "page": "pág. 44",
+   "sure": 3,
+   "words": "loctin(en)t de portantveus de general gouernador enlos comdats de Rossello e Cerdanya",
+   "our_words": "El rey tiene un lugarteniente de gobernador en los condados."
+  },
+  {
+   "place": "Cerdaña (Girona)",
+   "relation": "ruled_by",
+   "other_place": "Corona de Aragón",
+   "date": "1503-10-08",
+   "source": "F-3af0b672be8d",
+   "page": "pág. 44",
+   "sure": 3,
+   "words": "loctin(en)t de portantveus de general gouernador enlos comdats de Rossello e Cerdanya",
+   "our_words": "El rey tiene un lugarteniente de gobernador en los condados."
+  },
+  {
+   "place": "Rosellón (Francia)",
+   "relation": "ruled_by",
+   "other_place": "Corona de Aragón",
+   "date": "1511-05-20",
+   "source": "F-e005749ba752",
+   "page": "págs. 109-110",
+   "sure": 3,
+   "words": "de tots los dits principat de cathalunya e comdats de rossello e cerdanya",
+   "our_words": "El lugarteniente general del rey destierra del principado y de los condados."
+  },
+  {
+   "place": "Cerdaña (Girona)",
+   "relation": "ruled_by",
+   "other_place": "Corona de Aragón",
+   "date": "1511-05-20",
+   "source": "F-e005749ba752",
+   "page": "págs. 109-110",
+   "sure": 3,
+   "words": "de tots los dits principat de cathalunya e comdats de rossello e cerdanya",
+   "our_words": "El lugarteniente general del rey destierra del principado y de los condados."
+  },
+  {
+   "place": "Cataluña (España)",
+   "relation": "ruled_by",
+   "other_place": "Corona de Aragón",
+   "date": "1511-05-20",
+   "source": "F-e005749ba752",
+   "page": "págs. 109-110",
+   "sure": 3,
+   "words": "de tots los dits principat de cathalunya e comdats de rossello e cerdanya",
+   "our_words": "El lugarteniente general del rey destierra del principado y de los condados."
+  },
+  {
+   "place": "Rosellón (Francia)",
+   "relation": "ruled_by",
+   "other_place": "Corona de Aragón",
+   "date": "1527-12-20",
+   "source": "F-9c845cd57c3c",
+   "page": "págs. 348-349",
+   "sure": 3,
+   "words": "In principatu Cathalonie et comitatibus Rossilionis et Ceritanie predictis",
+   "our_words": "Carlos V manda a sus oficiales en el principado y los condados."
+  },
+  {
+   "place": "Cerdaña (Girona)",
+   "relation": "ruled_by",
+   "other_place": "Corona de Aragón",
+   "date": "1527-12-20",
+   "source": "F-9c845cd57c3c",
+   "page": "págs. 348-349",
+   "sure": 3,
+   "words": "In principatu Cathalonie et comitatibus Rossilionis et Ceritanie predictis",
+   "our_words": "Carlos V manda a sus oficiales en el principado y los condados."
+  },
+  {
+   "place": "Cataluña (España)",
+   "relation": "ruled_by",
+   "other_place": "Corona de Aragón",
+   "date": "1527-12-20",
+   "source": "F-9c845cd57c3c",
+   "page": "págs. 348-349",
+   "sure": 3,
+   "words": "In principatu Cathalonie et comitatibus Rossilionis et Ceritanie predictis",
+   "our_words": "Carlos V manda a sus oficiales en el principado y los condados."
+  },
+  {
+   "place": "Rosellón (Francia)",
+   "relation": "ruled_by",
+   "other_place": "Corona de Aragón",
+   "date": "1555-07-08",
+   "source": "F-5b328ea5096b",
+   "page": "págs. 267-268",
+   "sure": 3,
+   "words": "capitanes generales de su magestad en los reynos de aragon valencia y principado de Cathaluña y condados de rossellon y Cerdeña",
+   "our_words": "El rey tiene capitanes generales en el principado y los condados."
+  },
+  {
+   "place": "Cerdaña (Girona)",
+   "relation": "ruled_by",
+   "other_place": "Corona de Aragón",
+   "date": "1555-07-08",
+   "source": "F-5b328ea5096b",
+   "page": "págs. 267-268",
+   "sure": 3,
+   "words": "capitanes generales de su magestad en los reynos de aragon valencia y principado de Cathaluña y condados de rossellon y Cerdeña",
+   "our_words": "El rey tiene capitanes generales en el principado y los condados."
+  },
+  {
+   "place": "Cataluña (España)",
+   "relation": "ruled_by",
+   "other_place": "Corona de Aragón",
+   "date": "1555-07-08",
+   "source": "F-5b328ea5096b",
+   "page": "págs. 267-268",
+   "sure": 3,
+   "words": "capitanes generales de su magestad en los reynos de aragon valencia y principado de Cathaluña y condados de rossellon y Cerdeña",
+   "our_words": "El rey tiene capitanes generales en el principado y los condados."
+  },
+  {
+   "place": "Perpiñán (Francia)",
+   "relation": "part_of",
+   "other_place": "Rosellón (Francia)",
+   "date": "1494-05-17",
+   "source": "F-0d5123d69fd4",
+   "page": "págs. 166-169",
+   "sure": 1,
+   "words": "In recuperacione comitatuum predictorum",
+   "our_words": "El tutor de una huérfana de Perpiñán recuperó su herencia allí al recuperarse los condados. No dice en cuál de los dos está la villa."
+  },
+  {
+   "place": "Perpiñán (Francia)",
+   "relation": "part_of",
+   "other_place": "Rosellón (Francia)",
+   "date": "1527-12-20",
+   "source": "F-9c845cd57c3c",
+   "page": "págs. 348-349",
+   "sure": 1,
+   "words": "In dictis principatu et comitatibus constitutis et constituendis et eorum locatenentibus et signanter baiulo nostro fidelissime ville perpiniani",
+   "our_words": "El baile de Perpiñán es uno de los oficiales del principado y los condados. No dice en cuál de los tres está la villa."
+  }
+ ]
+}

@@ -1,0 +1,617 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-78",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-78/report.md"
+ ],
+ "notes": "Joins claims already in the database to the words of the book of patients of the hospital of Arahal (1797-1832) and of the trial of Úrsula Forteza before the Inquisition of Mallorca (1694-1695). No person, event or claim is new. See report.md.",
+ "sources": {
+  "h": {
+   "id": "F-b8c4b6a7d439",
+   "shelfmark": "Archivo de la Santa Caridad y Misericordia de Arahal, Leg. 17",
+   "type": "register",
+   "date": "1796..1833",
+   "url": "https://archive.org/details/ahhm-leg.-17_202407",
+   "method": "image"
+  },
+  "u": {
+   "id": "F-074b5d9d60ad",
+   "shelfmark": "AHN, Inquisición, 1713, Exp.13",
+   "title": "Proceso de Úrsula Forteza",
+   "type": "case_file",
+   "date": "1694",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3560185",
+   "method": "image"
+  }
+ },
+ "passages": [
+  {
+   "key": "h_ber",
+   "source": "h",
+   "page": "n250 (f. 125)",
+   "text": "n.º 5. Juan Antonio Berreguero hedad 80 años de estado viudo hijo de otro Juan y de Fran(cis)ca Lopez natural de Osuna Arzobispado de Sevilla: Entró enfermo en 5 de Julio de 1830. Nota. Esta filiacion se puso imitada a la que el dió verbalmente otra vez que estubo enfermo en este Hospital el año de 1825 segun aparece en este livro al folio 112 en la 3.ª partida en el n.º 6 p(o)r no se le ha podido tomar la filiacion en esta enfermedad por padecer un toque de perlesia que le impedia ablar, y entro sin hella y continuo de la misma manera hasta su fallecimiento […] Murio en 9 de Julio de 1830",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "h_gar",
+   "source": "h",
+   "page": "n250 (f. 125)",
+   "text": "Felipe Garcia hedad 40 años casado con Feliciana Baron hijo de Pedro y el nombre de su Madre no lo pudo decir por lo fatigado que le tenia la gravedad de su enfermedad, natural de Nijar obispado de Armeria: Entró enfermo en 13 de Julio de 1830 […] Murió en 14 de Julio de 1830. Dada la fé de muerto en 20 de Julio de 1830",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "h_sic",
+   "source": "h",
+   "page": "n258",
+   "text": "Certificó el enfermo ser verdad esta filiacion y que su Madre se llam[aba] Fr[an(cis)ca] R[...]ez",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "h_mar",
+   "source": "h",
+   "page": "f. 20r, n318",
+   "text": "Antonio Martín hedad 40 años natural de Dalias Reyno de Granada de estado Casado con Maria. Entró enf(erm)o en 7 de Diz(iembr)e de 1816 […] Esta filiacion fué tomada de un compañero suyo n(atura)l de Arcolea Reyno de Granada y se llamaba Thomas Linares. p(o)r el Enf(erm)o entró sin habla",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "h_gal",
+   "source": "h",
+   "page": "f. 10v, n299",
+   "text": "Alonso Galvez de hedad de 54 años natural de Murcia de estado Casado Entró Enfermo en 23 de Nov(iembr)e de 1814 […] estas señas s[e] sacaron por u[n pa]saporte q(u)e ten[ia en] su poder p(o)r v[enir] sin habla",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "h_gra",
+   "source": "h",
+   "page": "n344",
+   "text": "Fué llevado á Sevilla p(ar)a que tome las unciones mercuriales",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "u_ent",
+   "source": "u",
+   "page": "images 7-8",
+   "text": "de mediana estatura, algo morena, cara larga, ojos negros, y cexas negras, cavellos negros, y cria una niña de dos messes y dias, y su vestido es un jubon de erbaxe [?] amuzo [?], vasquiña de lista azul, rebosillo blanco, camissa de brinete de Genoba, y çapatos negros = la niña trahee vestido de lista azul = un colchon de lista, una sabana, una almoada, con dos fundas blancas, una canista de la muchacha, y seis paños, para la susodicha, y en su persona no se halló cossa alg(un)a de las prohibidas, mas que quatro votones de plata con piedras coloradas en la camissa que no se le quitaron […] seis juegos de trapos […] tres gonalletas […] una de indiana, otra de cordellate, y otra de lana, y dos trapos mas de lana",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "u_lee",
+   "source": "u",
+   "page": "images 16, 19",
+   "text": "que save algo de leher y escribir, y todo lo hace con trabajo y mal, y se lo enseñó Balthasar Aguiló, de off(ici)o platero, vecino de la confess(an)te, y que no ha estudiado facultad alg(un)a […] alguna ropa que hay en su cassa para la niña, y un librito del Padre Villacastin, que tambien tenia en su cassa, para leher",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "u_cas",
+   "source": "u",
+   "page": "images 94-95",
+   "text": "quando la dha Ursula Forteza, se cassó con el dho Gabriel Pomar, que habra de dos, para tres años, á lo que le parece, habló Jayme Mas, Alcayde de las Carceles Secretas, de este S(an)to off(ici)o, aora diff(un)to al declarante, para que mediasse, y facilitasse dho cassamiento, con dha Ursula Forteza […] esta circunstancia, era la que la inclinaba mas, porque estaba en propossito, y ressolucion, de no cassarse con hombre alguno que hubiesse sido reconciliado",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "u_cla",
+   "source": "u",
+   "page": "images 102-103",
+   "text": "que estando un dia la declarante, delante de la Puerta, de la Cassa, de dha Ursula Forteza, su vecina, y hablando con ella […] dixo, dha Ursula á la declarante, que Honofre Cortes de Augustin, la havia imbiado un clavel, y ella, lo havia despreciado, y no querido recibirle",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "u_bul",
+   "source": "u",
+   "page": "images 118-120",
+   "text": "Hallé en una arca de dha Cassa, y dentro una caxuela, donde habia havido confitura, dos Bulas de la S(an)ta Cruçada, escritas en el nombre de dha Ursula Forteza",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-0013bdc11fab",
+   "passage": "T-c74d41121c6a",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-04823343ac3b",
+   "passage": "T-6b71d3952a7b",
+   "relation": "supports",
+   "reason": "«Este Hospital» is the hospital of Arahal, whose book it is."
+  },
+  {
+   "claim": "H-073e0b5b1f31",
+   "passage": "T-6b71d3952a7b",
+   "relation": "supports",
+   "reason": "«Este Hospital» is the hospital of Arahal, whose book it is."
+  },
+  {
+   "claim": "H-101b184fc3aa",
+   "passage": "T-1ae17b6901f3",
+   "relation": "supports",
+   "reason": "«Este Hospital» is the hospital of Arahal, whose book it is."
+  },
+  {
+   "claim": "H-1038deb14234",
+   "passage": "T-f87af059418a",
+   "relation": "supports",
+   "reason": "His companion Carlos Mendes says it."
+  },
+  {
+   "claim": "H-128f58abce73",
+   "passage": "T-70ca5f05b1e8",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-18190d39816f",
+   "passage": "T-977064846e48",
+   "relation": "supports",
+   "reason": "«Este Hospital» is the hospital of Arahal, whose book it is."
+  },
+  {
+   "claim": "H-19bcb2127c86",
+   "passage": "h_gal",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-253881efa06b",
+   "passage": "T-1ae17b6901f3",
+   "relation": "supports",
+   "reason": "«Este Hospital» is the hospital of Arahal, whose book it is."
+  },
+  {
+   "claim": "H-2c49b7539545",
+   "passage": "h_gra",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-311b388545a7",
+   "passage": "h_mar",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-3dc5de86b17b",
+   "passage": "h_ber",
+   "relation": "supports",
+   "reason": "«Este Hospital» is the hospital of Arahal, whose book it is."
+  },
+  {
+   "claim": "H-3e38fae7b5c9",
+   "passage": "T-70ca5f05b1e8",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-449fab4fca2b",
+   "passage": "T-4471b48250cf",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-50e5ac57d9d5",
+   "passage": "T-fccfe0a37953",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-5dce9d9bffbb",
+   "passage": "h_gar",
+   "relation": "supports",
+   "reason": "«Este Hospital» is the hospital of Arahal, whose book it is."
+  },
+  {
+   "claim": "H-6271fb5c0095",
+   "passage": "T-65ad7a8d0acb",
+   "relation": "supports",
+   "reason": "His companions say it, and he confirmed it when he could speak."
+  },
+  {
+   "claim": "H-62b6a1aff652",
+   "passage": "T-4249f9271c03",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-62ed310ef0ff",
+   "passage": "T-ad6f56649e53",
+   "relation": "supports",
+   "reason": "«Este Hospital» is the hospital of Arahal, whose book it is."
+  },
+  {
+   "claim": "H-66a642c4ea52",
+   "passage": "T-c8b99cbcc34e",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-676e2339fb25",
+   "passage": "h_gal",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-67e1b0a8d5ae",
+   "passage": "h_ber",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-681bac38e2e2",
+   "passage": "T-65ad7a8d0acb",
+   "relation": "supports",
+   "reason": "His companions say it, and he confirmed it when he could speak."
+  },
+  {
+   "claim": "H-68fd35b1aa8c",
+   "passage": "T-dbf8014f3b39",
+   "relation": "supports",
+   "reason": "«Este Hospital» is the hospital of Arahal, whose book it is."
+  },
+  {
+   "claim": "H-71162916c883",
+   "passage": "T-c74d41121c6a",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-7985bf273080",
+   "passage": "h_mar",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-79989609b080",
+   "passage": "h_ber",
+   "relation": "supports",
+   "reason": "«Este Hospital» is the hospital of Arahal, whose book it is."
+  },
+  {
+   "claim": "H-7cbc1a259696",
+   "passage": "T-4471b48250cf",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-9112f30e6753",
+   "passage": "h_gal",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-934d34888324",
+   "passage": "T-1ae17b6901f3",
+   "relation": "supports",
+   "reason": "«Este Hospital» is the hospital of Arahal, whose book it is."
+  },
+  {
+   "claim": "H-95a318cf8b73",
+   "passage": "T-c29c788b214a",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-995c7a665996",
+   "passage": "h_gar",
+   "relation": "supports",
+   "reason": "«Este Hospital» is the hospital of Arahal, whose book it is."
+  },
+  {
+   "claim": "H-a2d0f5217e46",
+   "passage": "T-4471b48250cf",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-a819233debbd",
+   "passage": "T-4471b48250cf",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-b13465de7edd",
+   "passage": "h_mar",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-b31f4e188b59",
+   "passage": "T-977064846e48",
+   "relation": "supports",
+   "reason": "«Este Hospital» is the hospital of Arahal, whose book it is."
+  },
+  {
+   "claim": "H-bc3884e52216",
+   "passage": "h_gar",
+   "relation": "supports",
+   "reason": "«Este Hospital» is the hospital of Arahal, whose book it is."
+  },
+  {
+   "claim": "H-bc9b460b4f42",
+   "passage": "T-4249f9271c03",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-be38a3a7e485",
+   "passage": "T-1ae17b6901f3",
+   "relation": "supports",
+   "reason": "«Este Hospital» is the hospital of Arahal, whose book it is."
+  },
+  {
+   "claim": "H-c28c5df6c964",
+   "passage": "T-4471b48250cf",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-c79178d60c6a",
+   "passage": "T-6b71d3952a7b",
+   "relation": "supports",
+   "reason": "«Este Hospital» is the hospital of Arahal, whose book it is."
+  },
+  {
+   "claim": "H-cd77af5157b2",
+   "passage": "T-84f30e554bcc",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-d4959f56a079",
+   "passage": "T-6b71d3952a7b",
+   "relation": "supports",
+   "reason": "«Este Hospital» is the hospital of Arahal, whose book it is."
+  },
+  {
+   "claim": "H-d6e984466479",
+   "passage": "T-da41b6b65c60",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-d6e9a85501c1",
+   "passage": "T-0d6ba8c8e6b5",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-da33d24ca411",
+   "passage": "T-0d6ba8c8e6b5",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-dc80c3b7b6cb",
+   "passage": "h_gra",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-e36faef9306c",
+   "passage": "T-977064846e48",
+   "relation": "supports",
+   "reason": "«Este Hospital» is the hospital of Arahal, whose book it is."
+  },
+  {
+   "claim": "H-e40fbf6fd62c",
+   "passage": "h_mar",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-eeebb45542ac",
+   "passage": "h_sic",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-f03185a3f2b0",
+   "passage": "T-ad6f56649e53",
+   "relation": "supports",
+   "reason": "«Este Hospital» is the hospital of Arahal, whose book it is."
+  },
+  {
+   "claim": "H-f07a19bbc395",
+   "passage": "h_gal",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-f2c3eb73ea95",
+   "passage": "T-4471b48250cf",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-f9d414fdb548",
+   "passage": "h_mar",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-fbffc3f067df",
+   "passage": "T-f87af059418a",
+   "relation": "supports",
+   "reason": "His companion Carlos Mendes says it."
+  },
+  {
+   "claim": "H-0c12770b93b3",
+   "passage": "u_ent",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-11e1c1ccc393",
+   "passage": "u_cla",
+   "relation": "supports",
+   "reason": "Beatriz Segura, the neighbour, says it."
+  },
+  {
+   "claim": "H-124195e31575",
+   "passage": "T-198c2c204581",
+   "relation": "supports",
+   "reason": "Úrsula Forteza says it of her uncle Juan Bautista."
+  },
+  {
+   "claim": "H-2efda0011eec",
+   "passage": "u_cas",
+   "relation": "supports",
+   "reason": "Doctor Nadal Roger says it, a witness whom the accused proposed."
+  },
+  {
+   "claim": "H-365ce3cad449",
+   "passage": "u_bul",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-3fd4ca122865",
+   "passage": "u_ent",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-52c40cfd557e",
+   "passage": "u_cla",
+   "relation": "supports",
+   "reason": "Beatriz Segura, the neighbour, says it."
+  },
+  {
+   "claim": "H-57ec5d62eaef",
+   "passage": "T-4aad546052e6",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-5c959410a061",
+   "passage": "u_lee",
+   "relation": "supports",
+   "reason": "Úrsula Forteza says it."
+  },
+  {
+   "claim": "H-7341bf76ef40",
+   "passage": "u_cla",
+   "relation": "supports",
+   "reason": "Beatriz Segura, the neighbour, says it."
+  },
+  {
+   "claim": "H-7ba98c31cdea",
+   "passage": "T-a92b88cadc00",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-985daaa51129",
+   "passage": "T-5bcfc1fe05fe",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-a6dde1520195",
+   "passage": "u_cla",
+   "relation": "supports",
+   "reason": "Beatriz Segura, the neighbour, says it."
+  },
+  {
+   "claim": "H-bb622bdde93a",
+   "passage": "u_ent",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-cfb7c5e4cac0",
+   "passage": "u_lee",
+   "relation": "supports",
+   "reason": "Úrsula Forteza says it."
+  },
+  {
+   "claim": "H-d016bd943e4b",
+   "passage": "u_ent",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-e3615457f18d",
+   "passage": "u_cas",
+   "relation": "supports",
+   "reason": "Doctor Nadal Roger says it, a witness whom the accused proposed."
+  },
+  {
+   "claim": "H-ec841377aded",
+   "passage": "T-3ede761745a6",
+   "relation": "supports",
+   "reason": "Her lawyer says it."
+  },
+  {
+   "claim": "H-f81e2428abea",
+   "passage": "u_lee",
+   "relation": "supports",
+   "reason": "Úrsula Forteza says it."
+  },
+  {
+   "claim": "H-f848d3c1bd15",
+   "passage": "u_cla",
+   "relation": "supports",
+   "reason": "Beatriz Segura, the neighbour, says it."
+  }
+ ]
+}

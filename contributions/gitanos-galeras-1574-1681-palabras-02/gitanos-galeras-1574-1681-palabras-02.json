@@ -1,0 +1,104 @@
+{
+ "schema": 3,
+ "batch": "gitanos-galeras-1574-1681-palabras-02",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitanos-galeras-1574-1681-palabras-02/report.md"
+ ],
+ "passages": [
+  {
+   "key": "rel",
+   "source": "ga",
+   "page": "pp. 94-95",
+   "text": "Según una cédula de 25 de febrero y 11 de agosto de 1573 [...] Un año después, el rey escribió al marqués de Santa Cruz para pedirle la relación de los que todavía seguían cumpliendo esta pena. [...] El marqués de Santa Cruz comunicó que en las galeras había 59 gitanos, 27 de los cuales estaban condenados a seis años al remo desde el mes de abril de 1573",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "abe",
+   "source": "ga",
+   "page": "pp. 101-102",
+   "text": "tenemos noticias de dos gitanos que se dirigieron al rey para suplicarle que conmutara sus penas de galeras [...] Sebastián y Manuel Abendaño eran naturales de Aranda de Duero y estaban presos en la cárcel de Palencia, desde donde enviaron un memorial en noviembre de 1681 [...] habían sido condenados a seis años de galeras a causa del proceso que formó contra ellos el corregidor de Palencia en la [...] Chancillería de Valladolid por decir que eran gitanos y hablar la lengua jerigonza.",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-38cf68de6b62",
+   "passage": "rel",
+   "relation": "supports",
+   "reason": "They are the 59 men of the account."
+  },
+  {
+   "claim": "H-eb9c4427abca",
+   "passage": "rel",
+   "relation": "supports",
+   "reason": "«59 gitanos», in the account asked for a year after 1573."
+  },
+  {
+   "claim": "H-25b743671323",
+   "passage": "abe",
+   "relation": "supports",
+   "reason": "He is one of the «dos gitanos», condemned «por decir que eran gitanos»."
+  },
+  {
+   "claim": "H-92d0f068e008",
+   "passage": "abe",
+   "relation": "supports",
+   "reason": "He is one of the «dos gitanos», condemned «por decir que eran gitanos»."
+  },
+  {
+   "claim": "H-8fc93ecc03d7",
+   "passage": "abe",
+   "relation": "supports",
+   "reason": "Condemned to six years in the galleys for this reason."
+  },
+  {
+   "claim": "H-c70b286783a0",
+   "passage": "abe",
+   "relation": "supports",
+   "reason": "Condemned to six years in the galleys for this reason."
+  },
+  {
+   "claim": "H-beaed0bdb418",
+   "passage": "abe",
+   "relation": "supports",
+   "reason": "One trial was made «contra ellos», the two together."
+  }
+ ],
+ "readings": [
+  {
+   "source": "ga",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "gitanos-galeras-1574-1681-palabras-02/report.md",
+   "not_copied": "Only the lines above were copied. The rest of the study belongs to its author."
+  }
+ ],
+ "sources": {
+  "ga": {
+   "id": "F-958fb190dc3d",
+   "type": "article",
+   "url": "https://revistas.uned.es/index.php/ETFIV/article/view/3466",
+   "method": "study",
+   "title": "M. H. Sánchez Ortega, «Los gitanos condenados como galeotes», ETF IV 18-19 (2005-06)"
+  }
+ }
+}

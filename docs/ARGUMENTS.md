@@ -31,7 +31,9 @@ A lawsuit usually holds several texts: a claim, an answer, a ruling. A petition 
 | `kind` | `petition` `claim` `answer` `reply` `appeal` `ruling` `order` `letter` `report` `statement` `deed` `testament` `power_of_attorney` |
 | `date`, `place` | When and where |
 | `answers` | The texts that it replies to or decides on |
-| `reasons` | For decisions read whole: `given` or `none_given`. A decision without reasons is recorded as that, and nobody guesses the reason |
+| `reasons` | For decisions read whole: `given` or `none_given`. If what we read is an edition or summary that leaves the reasons out: `left_out_by_edition`, and which edition in the note. A decision without reasons is recorded as that, and nobody guesses the reason |
+| `discourse` | In what setting the words were used: `legal` `administrative` `religious` `scholarly` `press` `literary` `oral` `private`. [The same list](WORKS.md#the-level-of-the-discourse) as for literary works. It is never worked out from the kind of source: leave it empty until somebody has read the text for it |
+| `discourse_sure`, `discourse_why_es`, `discourse_why_en` | How clear that setting is, 1 to 3, and why. Both go with `discourse` |
 | `asks_es`, `asks_en` | What the speaker wants |
 
 ### `arguments`: one reason, claim, denial, request or order
@@ -43,7 +45,7 @@ It turns on somebody belonging to a group, or on what follows from it, and could
 | `text`, `source`, `image`, `words` | Where it is, and the exact words |
 | `gist_es`, `gist_en` | A paraphrase in one plain sentence |
 | `group_named` | The name that the text uses, as it writes it. Empty if it names none |
-| `kind` | What the reason rests on: `origin` (birth, descent, homeland), `character` (habits, language, way of living), `comparison`, `harm` (danger or damage, to them or by them), `status` (free, slave, resident, a body or not), `right` (custom, possession, title, proof, law), `worth` (honour, religion as merit), `measure` (what should be done), `motive` (why somebody does it) |
+| `kind` | What the reason rests on: `origin` (birth, descent, homeland), `character` (habits, language, way of living), `offence` (an offence charged to the person, or a punishment already received: theft, flight, rebellion, galleys, broken banishment; also when it is denied), `comparison`, `harm` (danger or damage, to them or by them), `status` (free, slave, resident, a body or not), `right` (custom, possession, title, proof, law), `worth` (honour, religion as merit), `measure` (what should be done), `motive` (why somebody does it) |
 | `side` | `for` or `against` those to whom the name is applied, in this dispute. Or `neither`, or `unclear` |
 | `act` | `states` (also when it denies), `doubts`, `asks`, `orders` |
 | `even_if` | `true` if it is said only for the sake of argument: "even if he were a gitano". It is never an admission |

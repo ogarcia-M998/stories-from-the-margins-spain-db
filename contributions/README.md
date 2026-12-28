@@ -9,6 +9,8 @@ contributions/
     <area>-<topic>-NN.json   the same, entered field by field
     places.json    only if there are places that the database does not know
     arguments.json only if the work records arguments: docs/ARGUMENTS.md, checked with tools/check_arguments.py
+    works.json     only if the work records literary works: docs/WORKS.md, checked with tools/check_works.py
+    sayings.json   only if the work breaks texts down into who says what: docs/SAYINGS.md, checked with tools/check_sayings.py
     lives.json     only if several people of the database are probably one (see prompts/recipes.md)
 ```
 

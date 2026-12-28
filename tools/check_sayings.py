@@ -1,0 +1,78 @@
+#!/usr/bin/env python3
+"""Checks texts broken down into who says what.   python3 tools/check_sayings.py [--show] contributions/<folder> [another folder…]
+It reads <folder>/sayings.json. docs/SAYINGS.md explains every field. It says whether the file is well formed, whether every quotation stands letter
+by letter in its passage, and whether everything it points to is in the database. It cannot say whether a text was well understood.
+A passage may also come in a batch of the same folder. --show prints each text in plain lines, to compare it with the words."""
+import sys,os,json,glob
+HERE=os.path.dirname(os.path.abspath(__file__)); BASE=os.path.dirname(HERE); sys.path.insert(0,HERE)
+from lib import hid,source_key
+import find,sayings as SY,passages as PS
+def check(folder):
+    """-> (errors, notes, tables, the file)"""
+    p=folder if folder.endswith('.json') else os.path.join(folder,'sayings.json')
+    try: j=json.load(open(p,encoding='utf-8'))
+    except (OSError,ValueError) as x: return [f'{p}: {x}'],[],None,None
+    P={r['id']:(r['source_id'],r['text']) for r in find.q('SELECT id,source_id,text FROM passages')}; Q={r['id']:(r['edition_id'],r['text']) for r in find.q('SELECT id,edition_id,text FROM work_passages')}; E=[]
+    for f in glob.glob(os.path.join(os.path.dirname(p),'*.json')):   # passages that wait in the same folder
+        d=json.load(open(f,encoding='utf-8'))
+        if not isinstance(d,dict) or not isinstance(d.get('sources'),dict): continue
+        for x in d.get('passages') or []:
+            o=d['sources'].get(x.get('source')) or {}; s=o.get('id') or (o and hid('F',source_key(o)))   # a new document has no identifier yet: this is the one it will be given
+            if s: t=PS.clean(x['text']); P[hid('T',s,t)]=(s,t)
+    ids=find.identifiers()|{r[0] for r in find.q('SELECT id FROM characters')}; there=lambda i:i if i in ids else None
+    old=SY.kept(P,Q,find.q('SELECT id,source_id,words FROM arguments'),[dict(r) for r in find.q('SELECT id,passage_id,words,attributes FROM portrayals')])
+    old['traits']=SY.traits([dict(r) for r in find.q('SELECT claim_id,event_id,argument_id,words FROM group_attributes')],[dict(r) for r in find.q('SELECT id,attributes FROM portrayals')])
+    T,e,A=SY.rows_of(j,there,P,Q,there,old); E+=e
+    if T['phrase_groups']: E+=SY.misplaced(T,{(a['id'],a['words']) for a in T['stances']}|{(r['id'],r['words']) for r in find.q('SELECT id,words FROM stances')},old['traits'])
+    if T['voice_people'] or T['profiles'] or T['judgements']:
+        key=lambda r:r.get('id') or (r['voice_id'],r['who_id'])
+        def has(t): own={key(r) for r in T[t]}; return [dict(r,batch='the database') for r in map(dict,find.q(f'SELECT * FROM {t}')) if key(r) not in own] if find.q(f"SELECT 1 FROM sqlite_master WHERE name='{t}'") else []   # a table may be newer than this copy, and this file may already be in it
+        V_={r['id']:r for r in has('voices')+T['voices']}; ties=has('voice_people')+T['voice_people']; two=lambda s:{r[0]:r[1] for r in find.q(s)}; ch=two('SELECT id,work_id FROM characters')
+        E+=SY.nobody(ties,{i:r['work_id'] for i,r in V_.items()},ch)
+        E+=SY.unfounded(T['profiles'],T['judgements'],dict(old,voices={i:r['source_id'] or r['work_id'] for i,r in V_.items()},joined={r['voice_id']:r['who_id'] for r in ties if r['how']=='is'},characters=ch,read=two('SELECT id,read FROM works'),sexes=two('SELECT id,sex FROM persons'),
+            said=SY.passages_of(P,Q,two('SELECT id,work_id FROM work_editions')),stances={r[0] for r in find.q('SELECT id FROM stances')}|{a['id'] for a in T['stances']},portrayals={r[0] for r in find.q('SELECT id FROM portrayals')}))
+    if T['voices']:
+        works={r[0]:r[1] for r in find.q('SELECT id,work_id FROM work_editions')}; rows=lambda t:[dict(r) for r in find.q(f'SELECT * FROM {t}')]
+        known=SY.speakers(T,works)|SY.speakers({t:rows(t) for t in('saying_texts','sayings','saying_roles')},works)|SY.tellers(rows('group_attributes'),[dict(r) for r in find.q('SELECT p.*,h.name FROM portrayals p LEFT JOIN characters h ON h.id=p.speaker_id')])
+        E+=[f'nobody called "{r["speaker"]}" speaks in {r["source_id"] or r["work_id"]}' for r in T['voices'] if (r['source_id'] or r['work_id'],r['speaker']) not in known]
+    for r in j.get('reports') or []:
+        if not os.path.isfile(os.path.join(BASE,'contributions',str(r))): E.append(f'the report {r} is not there')
+    if os.path.basename(p)=='sayings.json' and j.get('batch')!=os.path.basename(os.path.dirname(os.path.abspath(p))): E.append('"batch" is the name of the folder')
+    return E,A,T,j
+def show(T):
+    S={s['id']:s for s in SY.join([T])['statements']}; say={y['id']:y for y in T['sayings']}; mark={}; also={}
+    for r in T['stance_records']: also.setdefault(r['stance_id'],[]).append(f'{r["how"]} {r["record_id"]}')
+    for m in T['stance_markers']: mark.setdefault(m['stance_id'],[]).append(f'{m["effect"]} «{m["words"]}»'+(' (?)' if m['reach']=='open' else ''))
+    who=lambda y,r='speaker':', '.join(x['who'] for x in T['saying_roles'] if x['saying_id']==y and x['role']==r)
+    def plain(i,no=False):
+        if not i: return '?'
+        s=S[i]
+        if s['kind']=='link': return f'[{plain(s["from_id"],s["from_denied"])}] {s["relation"]} [{plain(s["to_id"],s["to_denied"])}]'
+        end=lambda e:s.get(e) or (s.get(e+'_statement_id') and f'({plain(s[e+"_statement_id"])})') or ''
+        return ('NOT: ' if no else '')+' '.join(x for x in(end('subject'),{'none':''}.get(s['norm'],s['norm']),s['relation'],end('object')) if x)+(' {'+', '.join(f'{k}: {v}' for k,v in s['pieces'].items())+'}' if s['pieces'] else '')
+    for t in T['saying_texts']:
+        print(f'\n{t["id"]}  {t["source_id"] or t["edition_id"]}')
+        for y in T['sayings']:
+            if y['text_id']!=t['id']: continue
+            to=who(y['id'],'addressee'); up=y['inside_id']; print(f'  {who(y["id"]) or who(y["id"],"writer") or who(y["id"],"composer")} {y["force"]}'+(f' to {to}' if to else '')+(f' (told by {who(up) or who(up,"writer")})' if up else '')+(f'   answers «{(say[y["answers_id"]]["words"] or "")[:60]}»' if y['answers_id'] else ''))
+            for a in T['stances']:
+                if a['saying_id']==y['id']: s=S[a['statement_id']]; print(f'    {a["stance"]:<11} {plain(s["id"])}   '+' '.join(x for x in(s['kind'],s.get('holds'),s.get('amount') if s.get('amount')!='none' else '') if x)+f'   «{a["words"]}»'+(f'   {"; ".join(mark[a["id"]])}' if a['id'] in mark else '')+(f'   = {", ".join(also[a["id"]])}' if a['id'] in also else ''))
+        for r in T['interpretations']:
+            if r['text_id']==t['id']: print(f'    READER ({r["sure"]}) {r["says_en"]}'+(f' [{r["response"]}{" ("+", ".join(r["accepts_how"])+")" if r["accepts_how"] else ""}: {r["rule_en"]}]' if r['response'] else ''))
+        for r in T['question_replies']:
+            if r['text_id']==t['id']: print(f'    QUESTION {"«"+(say[r["question_id"]]["words"] or "")[:60]+"»" if r["question_id"] else "not written: "+r["asked_en"]+", asked of "+r["asked"]}: {r["met"]}'+(f', by «{(say[r["answer_id"]]["words"] or "")[:60]}»' if r['answer_id'] else '')+(f' (the text: «{r["words"]}»)' if r['told_by']=='text' else ' (seen by the reader)'))
+        for r in T['unknowns']:
+            if r['text_id']==t['id']: print(f'    UNKNOWN ({r["mark"]}) {r["what_en"]}')
+if __name__=='__main__':
+    F=[a for a in sys.argv[1:] if a!='--show']
+    if not F: sys.exit(__doc__)
+    bad=0
+    for f in F:
+        E,A,T,j=check(f); bad+=len(E); print(f)
+        for e in E: print('  ERROR ',e)
+        for a in A: print('  note  ',a)
+        if T and not E:
+            print('  '+', '.join(f'{len(v)} {k}' for k,v in T.items()))
+            if '--show' in sys.argv: show(T)
+        print(f'  {len(E)} errors, {len(A)} notes')
+    sys.exit(1 if bad else 0)

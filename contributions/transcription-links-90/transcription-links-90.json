@@ -1,0 +1,5433 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-90",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-90/report.md"
+ ],
+ "notes": "Judges 2597 claims whose words were already linked without judgement: 511 are stated by them. No person, event or claim is new. See report.md.",
+ "sources": {
+  "s1": {
+   "id": "F-63cdc6348ff5",
+   "shelfmark": "Dote de Diego y testamento de Bartolomé de Tubilleja, Agüimes, 1579",
+   "type": "register",
+   "date": "1579",
+   "url": "https://www.bienmesabe.org/uploads/publicaciones/ESCLAVOS-EN-EL-SENORIO-DE-AGUIMES-67121daeeec1d.pdf",
+   "method": "study"
+  },
+  "s2": {
+   "id": "F-e19d2db02ec1",
+   "shelfmark": "Venta de Inés Perera, Las Palmas, 1777",
+   "type": "register",
+   "date": "1777",
+   "url": "https://www.bienmesabe.org/uploads/publicaciones/ESCLAVOS-EN-EL-SENORIO-DE-AGUIMES-67121daeeec1d.pdf",
+   "method": "study"
+  },
+  "s3": {
+   "id": "F-ce4bb2bda4fc",
+   "shelfmark": "Parroquia de Santa Ana de Archidona, libro 1.º de Bautismos (1517-1532)",
+   "type": "register",
+   "date": "1517..1532",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5924133.pdf",
+   "method": "study"
+  },
+  "s4": {
+   "id": "F-1b30938eec48",
+   "shelfmark": "Registros de la parroquia de Saint-Vincent de Séméac, bautismo de Guillaume de Labarrère, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "type": "parish_entry",
+   "date": "1649-06-12",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr"
+  },
+  "s5": {
+   "id": "F-23c4c7935a0f",
+   "shelfmark": "Registros de la parroquia de Andoins, bautismo de Isabeau de Costet, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "type": "parish_entry",
+   "date": "1659-03-25",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr"
+  },
+  "s6": {
+   "id": "F-2d0c972beee4",
+   "shelfmark": "Registros de la parroquia de Andoins, bautismo de Pierre de Sarthou, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "type": "parish_entry",
+   "date": "1659-08",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr"
+  },
+  "s7": {
+   "id": "F-349dae932b0f",
+   "shelfmark": "Registros de la parroquia de Saint-Vincent de Séméac, bautismo de Bernard de Labarrère, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "type": "parish_entry",
+   "date": "1653-12-27",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr"
+  },
+  "s8": {
+   "id": "F-3fb588e9211b",
+   "shelfmark": "Registros de la parroquia de Saint-Vincent de Séméac, bautismo de Anne Baradet, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "type": "parish_entry",
+   "date": "1671-03-12",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr"
+  },
+  "s9": {
+   "id": "F-4e1ae590d90b",
+   "shelfmark": "Registros de la parroquia de Le Vignau, entierro de Jeanne de Salies, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "type": "parish_entry",
+   "date": "1685-05-23",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr"
+  },
+  "s10": {
+   "id": "F-55ed4acac87a",
+   "shelfmark": "Registros de la parroquia de Saint-Vincent de Séméac, bautismo de Anne de Labarrère, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "type": "parish_entry",
+   "date": "1669-03-13",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr"
+  },
+  "s11": {
+   "id": "F-7c3c314bbcb0",
+   "shelfmark": "Registros de la parroquia de Le Vignau, boda de Joseph Hustaillon y Catherine Hustaillon, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "type": "parish_entry",
+   "date": "1685-11-27",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr"
+  },
+  "s12": {
+   "id": "F-80b7321e58e0",
+   "shelfmark": "Registros de la parroquia de Le Vignau, nacimiento de Joseph Hustaillon, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "type": "parish_entry",
+   "date": "1728-07-26",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr"
+  },
+  "s13": {
+   "id": "F-84c5e59cec1a",
+   "shelfmark": "Registros de la parroquia de Saint-Vincent de Séméac, bautismo de Pierre de Labarrère, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "type": "parish_entry",
+   "date": "1659-05-04",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr"
+  },
+  "s14": {
+   "id": "F-af5fc3793dc2",
+   "shelfmark": "Registros de la parroquia de Caubios, bautismo de Pierre Testarrouge, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "type": "parish_entry",
+   "date": "1692-10-12",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr"
+  },
+  "s15": {
+   "id": "F-ced536fa3637",
+   "shelfmark": "Registros de la parroquia de Saint-Vincent de Séméac, bautismo de Marie de Labarrère, editado por F. Michel, Histoire des races maudites de la France et de l’Espagne (París, 1847), I",
+   "type": "parish_entry",
+   "date": "1660..1666",
+   "url": "https://archive.org/stream/histoiredesrace01frangoog/histoiredesrace01frangoog_djvu.txt",
+   "method": "ocr"
+  },
+  "s16": {
+   "id": "F-02f43ca4e286",
+   "shelfmark": "Libros de bautismo de la parroquia de Villalba de los Barros, C.C.S.A., película 478",
+   "type": "register",
+   "date": "1545..1613",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/3852059.pdf",
+   "method": "study"
+  },
+  "s17": {
+   "id": "F-388fbe42123e",
+   "shelfmark": "Archivo parroquial de Santa Marta, expediente de matrimonio de Antonio González y María Vivas",
+   "type": "case_file",
+   "date": "1737-02-12",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/3852059.pdf",
+   "method": "study"
+  },
+  "s18": {
+   "id": "F-436dc69e08f7",
+   "shelfmark": "Archivo Municipal de Almendralejo, Escribanía de Alonso Ortiz Cabezas 1630 (1630)",
+   "type": "register",
+   "date": "1630",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/3852059.pdf",
+   "method": "study"
+  },
+  "s19": {
+   "id": "F-6771c439cd46",
+   "shelfmark": "Libros de bautismo de la parroquia de Aceuchal, confirmados de 1652",
+   "type": "register",
+   "date": "1652",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/3852059.pdf",
+   "method": "study"
+  },
+  "s20": {
+   "id": "F-7b4c33d795e3",
+   "shelfmark": "Libros de bautismo de la parroquia de Solana de los Barros, libro 3 (1698-1759), C.C.S.A., película 483",
+   "type": "register",
+   "date": "1706-01-24..1709-01-24",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/3852059.pdf",
+   "method": "study"
+  },
+  "s21": {
+   "id": "F-dfa4c88938c5",
+   "shelfmark": "Archivo Municipal de Almendralejo, Escribanía de Alonso Ortiz Cabezas 1652 (1652)",
+   "type": "register",
+   "date": "1652-06-26",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/3852059.pdf",
+   "method": "study"
+  },
+  "s22": {
+   "id": "F-fcc108e0d7a2",
+   "shelfmark": "Archivo Municipal de Almendralejo, Diego de Robles 1665 (1665)",
+   "type": "register",
+   "date": "1665-12-09..1665-12-18",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/3852059.pdf",
+   "method": "study"
+  },
+  "s23": {
+   "id": "F-6f9151484061",
+   "shelfmark": "Arxiu de Can Vivot (Palma), Llibre de albarans de Msr. Gaspar de Villalonga, compras de esclavos",
+   "type": "register",
+   "date": "1534..1549",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5395321.pdf",
+   "method": "study"
+  },
+  "s24": {
+   "id": "F-e5ed3ed000c2",
+   "shelfmark": "Arxiu del Regne de Mallorca, Protocols, 373, venta de Sebastiana Albertí",
+   "type": "register",
+   "date": "1565",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5395321.pdf",
+   "method": "study"
+  },
+  "s25": {
+   "id": "F-0057951d6e48",
+   "shelfmark": "Registro parroquial de Ciboure, bautismo de Joannis Gratien, 28-10-1769",
+   "type": "register",
+   "date": "1769-10-28",
+   "url": "https://archive.org/stream/b24877736/b24877736_djvu.txt",
+   "method": "ocr"
+  },
+  "s26": {
+   "id": "F-067fbc38eb0c",
+   "shelfmark": "Registro parroquial de San Juan de Luz, bautismo de Martin, 7-11-1699",
+   "type": "register",
+   "date": "1699-11-07",
+   "url": "https://archive.org/stream/b24877736/b24877736_djvu.txt",
+   "method": "ocr"
+  },
+  "s27": {
+   "id": "F-09570bcbd68a",
+   "shelfmark": "Registro parroquial de Ciboure, bautismo de Arnaud de Hoste, 10-12-1707",
+   "type": "register",
+   "date": "1707-12-10",
+   "url": "https://archive.org/stream/b24877736/b24877736_djvu.txt",
+   "method": "ocr"
+  },
+  "s28": {
+   "id": "F-1ae4a0708a05",
+   "shelfmark": "Registro parroquial de Ciboure, bautismo de Jean Hillun, 23-12-1779",
+   "type": "register",
+   "date": "1779-12-23",
+   "url": "https://archive.org/stream/b24877736/b24877736_djvu.txt",
+   "method": "ocr"
+  },
+  "s29": {
+   "id": "F-2b1982554376",
+   "shelfmark": "Registro parroquial de Ciboure, matrimonio de Bernard Bergave, 28-9-1751",
+   "type": "register",
+   "date": "1751-09-28",
+   "url": "https://archive.org/stream/b24877736/b24877736_djvu.txt",
+   "method": "ocr"
+  },
+  "s30": {
+   "id": "F-4310e4ace486",
+   "shelfmark": "Registro parroquial de Ciboure, matrimonio de Jean de Bernardo, 22-11-1742",
+   "type": "register",
+   "date": "1742-11-22",
+   "url": "https://archive.org/stream/b24877736/b24877736_djvu.txt",
+   "method": "ocr"
+  },
+  "s31": {
+   "id": "F-58d6128c1e9d",
+   "shelfmark": "Registro parroquial de Ciboure, bautismo de Jean d’Etcheto, 16-4-1708",
+   "type": "register",
+   "date": "1708-04-16",
+   "url": "https://archive.org/stream/b24877736/b24877736_djvu.txt",
+   "method": "ocr"
+  },
+  "s32": {
+   "id": "F-623ac213d3a4",
+   "shelfmark": "Registro parroquial de Ciboure, funeral de Pedro Franciscon, 15-11-1779",
+   "type": "register",
+   "date": "1779-11-15",
+   "url": "https://archive.org/stream/b24877736/b24877736_djvu.txt",
+   "method": "ocr"
+  },
+  "s33": {
+   "id": "F-74c671c22302",
+   "shelfmark": "Registro parroquial de Ciboure, matrimonio de Domingo de Cambo, 9-1-1736",
+   "type": "register",
+   "date": "1736-01-09",
+   "url": "https://archive.org/stream/b24877736/b24877736_djvu.txt",
+   "method": "ocr"
+  },
+  "s34": {
+   "id": "F-77cf12d5ee32",
+   "shelfmark": "Registro parroquial de Ciboure, bautismo de Joannis, 13-10-1642",
+   "type": "register",
+   "date": "1642-10-13",
+   "url": "https://archive.org/stream/b24877736/b24877736_djvu.txt",
+   "method": "ocr"
+  },
+  "s35": {
+   "id": "F-892dea4ece6d",
+   "shelfmark": "Registro parroquial de San Juan de Luz, bautismo de Bertrand, 8-4-1715",
+   "type": "register",
+   "date": "1715-04-08",
+   "url": "https://archive.org/stream/b24877736/b24877736_djvu.txt",
+   "method": "ocr"
+  },
+  "s36": {
+   "id": "F-a7f2d82f10ac",
+   "shelfmark": "Registro parroquial de Ciboure, matrimonio de Domingo Elçaudy, 14-1-1777",
+   "type": "register",
+   "date": "1777-01-14",
+   "url": "https://archive.org/stream/b24877736/b24877736_djvu.txt",
+   "method": "ocr"
+  },
+  "s37": {
+   "id": "F-ce1abe721a57",
+   "shelfmark": "Registro parroquial de Ciboure, sepultura de Marie d’Itubie, 19-4-1709",
+   "type": "register",
+   "date": "1709-04-19",
+   "url": "https://archive.org/stream/b24877736/b24877736_djvu.txt",
+   "method": "ocr"
+  },
+  "s38": {
+   "id": "F-e52886b1bb36",
+   "shelfmark": "Registro parroquial de Ciboure, sepultura de Paillo Hiragoyen, 14-12-1779",
+   "type": "register",
+   "date": "1779-12-14",
+   "url": "https://archive.org/stream/b24877736/b24877736_djvu.txt",
+   "method": "ocr"
+  },
+  "s39": {
+   "id": "F-fecec59c2696",
+   "shelfmark": "Archivo de San Juan de Luz, FF 12, recuento de bohemios",
+   "type": "register",
+   "date": "1769-09-18",
+   "url": "https://archive.org/stream/b24877736/b24877736_djvu.txt",
+   "method": "ocr"
+  },
+  "s40": {
+   "id": "F-2695b97d552a",
+   "shelfmark": "Archivo Histórico Provincial de Cádiz (AHPC), Protocolos notariales de Puerto Real, leg. 41, s/f, 20 de abril de 1627",
+   "type": "register",
+   "date": "1627-04-20",
+   "url": "https://puertoreal.es/webs/Revista-Matagorda/N04-Art03.pdf",
+   "method": "study"
+  },
+  "s41": {
+   "id": "F-83e69802f130",
+   "shelfmark": "Archivo Histórico Provincial de Cádiz (AHPC), Protocolos notariales de Puerto Real, leg. 43, 25 de abril de 1629",
+   "type": "register",
+   "date": "1629-04-25",
+   "url": "https://puertoreal.es/webs/Revista-Matagorda/N04-Art03.pdf",
+   "method": "study"
+  },
+  "s42": {
+   "id": "F-cd056eea7c9b",
+   "shelfmark": "Archivo Municipal de Puerto Real (AMPR), leg. 1205-0, expedientes de datas de tierras, exp. 55, diciembre de 1752",
+   "type": "case_file",
+   "date": "1752-12-17",
+   "url": "https://puertoreal.es/webs/Revista-Matagorda/N04-Art03.pdf",
+   "method": "study"
+  },
+  "s43": {
+   "id": "F-08cf371657b7",
+   "shelfmark": "Archivo Histórico Provincial de Santa Cruz de Tenerife, Protocolos Notariales, signatura 1.417",
+   "type": "register",
+   "date": "1768-12-06",
+   "url": "https://dialnet.unirioja.es/descarga/libro/354286.pdf",
+   "method": "study"
+  },
+  "s44": {
+   "id": "F-349d27f279a9",
+   "shelfmark": "Archivo Histórico Provincial de Santa Cruz de Tenerife, Protocolos notariales, leg. 3.810",
+   "type": "register",
+   "date": "1714-08-02",
+   "url": "https://dialnet.unirioja.es/descarga/libro/354286.pdf",
+   "method": "study"
+  },
+  "s45": {
+   "id": "F-60ae8be51746",
+   "shelfmark": "Archivo Histórico Provincial de Santa Cruz de Tenerife, Protocolos notariales, leg. 3.450",
+   "type": "register",
+   "date": "1704-05-20",
+   "url": "https://dialnet.unirioja.es/descarga/libro/354286.pdf",
+   "method": "study"
+  },
+  "s46": {
+   "id": "F-7729e1140728",
+   "shelfmark": "Archivo Histórico Provincial de Santa Cruz de Tenerife, Protocolos Notariales, signatura 2.027",
+   "type": "register",
+   "date": "1521-11-01",
+   "url": "https://dialnet.unirioja.es/descarga/libro/354286.pdf",
+   "method": "study"
+  },
+  "s47": {
+   "id": "F-7f73353b6faa",
+   "shelfmark": "Archivo Histórico Provincial de Santa Cruz de Tenerife, Protocolos notariales, leg. 110",
+   "type": "register",
+   "date": "1724-08-23",
+   "url": "https://dialnet.unirioja.es/descarga/libro/354286.pdf",
+   "method": "study"
+  },
+  "s48": {
+   "id": "F-a6ad7b628bd5",
+   "shelfmark": "Archivo Histórico Provincial de Santa Cruz de Tenerife, Protocolos Notariales, signatura 67",
+   "type": "register",
+   "date": "1608-08-16",
+   "url": "https://dialnet.unirioja.es/descarga/libro/354286.pdf",
+   "method": "study"
+  },
+  "s49": {
+   "id": "F-b69b2d69d68a",
+   "shelfmark": "Archivo Histórico Provincial de Santa Cruz de Tenerife, Protocolos notariales, leg. 560",
+   "type": "register",
+   "date": "1771-04-09",
+   "url": "https://dialnet.unirioja.es/descarga/libro/354286.pdf",
+   "method": "study"
+  },
+  "s50": {
+   "id": "F-b74f891508a0",
+   "shelfmark": "Archivo Histórico Provincial de Santa Cruz de Tenerife, Protocolos notariales, leg. 1.593 (29 de diciembre de 1753)",
+   "type": "register",
+   "date": "1753-12-29",
+   "url": "https://dialnet.unirioja.es/descarga/libro/354286.pdf",
+   "method": "study"
+  },
+  "s51": {
+   "id": "F-bbf74b4bcd82",
+   "shelfmark": "Archivo Histórico Provincial de Santa Cruz de Tenerife, Protocolos notariales, leg. 3.038",
+   "type": "register",
+   "date": "1697-07-23",
+   "url": "https://dialnet.unirioja.es/descarga/libro/354286.pdf",
+   "method": "study"
+  },
+  "s52": {
+   "id": "F-c92ed0199417",
+   "shelfmark": "Archivo Histórico Provincial de Santa Cruz de Tenerife, Protocolos notariales, leg. 1.593 (26 de diciembre de 1753)",
+   "type": "register",
+   "date": "1753-12-26",
+   "url": "https://dialnet.unirioja.es/descarga/libro/354286.pdf",
+   "method": "study"
+  },
+  "s53": {
+   "id": "F-ef02371ea6ce",
+   "shelfmark": "Archivo Histórico Provincial de Santa Cruz de Tenerife, Protocolos notariales, leg. 753",
+   "type": "register",
+   "date": "1805-04-06",
+   "url": "https://dialnet.unirioja.es/descarga/libro/354286.pdf",
+   "method": "study"
+  },
+  "s54": {
+   "id": "F-516932ca83c7",
+   "shelfmark": "Archivo Municipal de Requena, 2897, actas del concejo",
+   "type": "register",
+   "date": "1598-09-01",
+   "url": "https://www.requena.es/sites/www.requena.es/files/Departamentos/cultura/publicaciones/oleana/Oleana35/35_01GITANOSENREQUENA_ILatorre.pdf",
+   "method": "study"
+  },
+  "s55": {
+   "id": "F-e900eeef30e8",
+   "shelfmark": "Inquisición de Cuenca, huida de Gaetano Bustamante y su familia",
+   "type": "case_file",
+   "date": "1714-07",
+   "url": "https://www.requena.es/sites/www.requena.es/files/Departamentos/cultura/publicaciones/oleana/Oleana35/35_01GITANOSENREQUENA_ILatorre.pdf",
+   "method": "study"
+  },
+  "s56": {
+   "id": "F-0dcdbd4b6f16",
+   "shelfmark": "Archivo Histórico Provincial de Cádiz, Protocolos Cádiz, lib. 715, y 3763 (1713)",
+   "type": "register",
+   "date": "1713",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5923362.pdf",
+   "method": "study"
+  },
+  "s57": {
+   "id": "F-d4228624fcb4",
+   "shelfmark": "Archivo Histórico Provincial de Cádiz, Protocolos Cádiz, lib. 5331 (1736)",
+   "type": "register",
+   "date": "1736",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5923362.pdf",
+   "method": "study"
+  },
+  "s58": {
+   "id": "F-032ed35e4c0e",
+   "shelfmark": "Archivo de Protocolos Notariales de Algeciras, caja 973 (1659, venta de Inés)",
+   "type": "register",
+   "date": "1659",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5785141.pdf",
+   "method": "study"
+  },
+  "s59": {
+   "id": "F-2aadfedd4dcd",
+   "shelfmark": "Archivo Diocesano de Cádiz, Expedientes matrimoniales de Tarifa, caja 5009 (1714), viudedad de Sebastiana de Piña",
+   "type": "register",
+   "date": "1714",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5785141.pdf",
+   "method": "study"
+  },
+  "s60": {
+   "id": "F-591c424d21bd",
+   "shelfmark": "Archivo de Protocolos Notariales de Algeciras, caja 992 (1667)",
+   "type": "register",
+   "date": "1667-04",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5785141.pdf",
+   "method": "study"
+  },
+  "s61": {
+   "id": "F-5c47e6dd9e1d",
+   "shelfmark": "Archivo Diocesano de Cádiz, Expedientes matrimoniales de Tarifa, caja 5005 (1686)",
+   "type": "register",
+   "date": "1686",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5785141.pdf",
+   "method": "study"
+  },
+  "s62": {
+   "id": "F-5ec74f6d378f",
+   "shelfmark": "Archivo parroquial de San Mateo de Tarifa, libro 18 de bautismos (1745)",
+   "type": "register",
+   "date": "1745",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5785141.pdf",
+   "method": "study"
+  },
+  "s63": {
+   "id": "F-9012380f49e5",
+   "shelfmark": "Archivo Diocesano de Cádiz, Expedientes matrimoniales de Tarifa, caja 5006 (1693)",
+   "type": "register",
+   "date": "1693",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5785141.pdf",
+   "method": "study"
+  },
+  "s64": {
+   "id": "F-950ad8056e48",
+   "shelfmark": "Archivo parroquial de San Mateo de Tarifa, libro 10 de matrimonios (1762)",
+   "type": "register",
+   "date": "1762",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5785141.pdf",
+   "method": "study"
+  },
+  "s65": {
+   "id": "F-9a4e5f95ed93",
+   "shelfmark": "Archivo Diocesano de Cádiz, Expedientes matrimoniales de Tarifa, caja 5025 (1785)",
+   "type": "register",
+   "date": "1785-11",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5785141.pdf",
+   "method": "study"
+  },
+  "s66": {
+   "id": "F-a44251f037ec",
+   "shelfmark": "Archivo Diocesano de Cádiz, Expedientes matrimoniales de Tarifa, caja 5006 (1694)",
+   "type": "register",
+   "date": "1694",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5785141.pdf",
+   "method": "study"
+  },
+  "s67": {
+   "id": "F-ab4260ea59fc",
+   "shelfmark": "Archivo de Protocolos Notariales de Algeciras, caja 994 (1695)",
+   "type": "register",
+   "date": "1695",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5785141.pdf",
+   "method": "study"
+  },
+  "s68": {
+   "id": "F-b6096069344b",
+   "shelfmark": "Biblioteca de la Universidad de Sevilla, Fondo Antiguo, ms. A 332/106",
+   "title": "Libro de los cautivos christianos que mueren en esta ciudad de Mequines desde el año 1684",
+   "type": "other",
+   "date": "1684..1779",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5785141.pdf",
+   "method": "study"
+  },
+  "s69": {
+   "id": "F-bc3e5bb2fc54",
+   "shelfmark": "Archivo de Protocolos Notariales de Algeciras, caja 1011 (1576)",
+   "type": "register",
+   "date": "1576",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5785141.pdf",
+   "method": "study"
+  },
+  "s70": {
+   "id": "F-c386dc7b4b65",
+   "shelfmark": "Archivo Diocesano de Cádiz, Expedientes matrimoniales de Tarifa, caja 5009 (1717)",
+   "type": "register",
+   "date": "1717",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5785141.pdf",
+   "method": "study"
+  },
+  "s71": {
+   "id": "F-d3ba9d190712",
+   "shelfmark": "Archivo de Protocolos Notariales de Algeciras, caja 994 (1698)",
+   "type": "register",
+   "date": "1698",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5785141.pdf",
+   "method": "study"
+  },
+  "s72": {
+   "id": "F-da4f86416760",
+   "shelfmark": "Archivo Diocesano de Cádiz, Expedientes matrimoniales de Tarifa, caja 5005 (1684)",
+   "type": "register",
+   "date": "1684",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5785141.pdf",
+   "method": "study"
+  },
+  "s73": {
+   "id": "F-fa7bb8f7e45c",
+   "shelfmark": "Archivo de Protocolos Notariales de Algeciras, caja 1058 (1664)",
+   "type": "register",
+   "date": "1664",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5785141.pdf",
+   "method": "study"
+  },
+  "s74": {
+   "id": "F-0989aec3c9fa",
+   "shelfmark": "Archivo Histórico Provincial de Santa Cruz de Tenerife, Protocolos Notariales, signatura 608",
+   "type": "register",
+   "date": "1527-07-23",
+   "url": "https://dialnet.unirioja.es/descarga/libro/354286.pdf",
+   "method": "study"
+  },
+  "s75": {
+   "id": "F-19544f9fea0d",
+   "shelfmark": "Archivo Histórico Diocesano de San Cristóbal de La Laguna, Solterías y viudedades, legajo 4",
+   "type": "case_file",
+   "date": "1727",
+   "url": "https://dialnet.unirioja.es/descarga/libro/354286.pdf",
+   "method": "study"
+  },
+  "s76": {
+   "id": "F-1b9564949cac",
+   "shelfmark": "Archivo Histórico Provincial de Santa Cruz de Tenerife, Protocolos notariales, leg. 1.114",
+   "type": "register",
+   "date": "1743-01-25",
+   "url": "https://dialnet.unirioja.es/descarga/libro/354286.pdf",
+   "method": "study"
+  },
+  "s77": {
+   "id": "F-21dcc13535cc",
+   "shelfmark": "Censo de Adeje de 1779",
+   "type": "register",
+   "date": "1779",
+   "url": "https://dialnet.unirioja.es/descarga/libro/354286.pdf",
+   "method": "study"
+  },
+  "s78": {
+   "id": "F-2e8030ab5ac2",
+   "shelfmark": "Archivo Histórico Provincial de Santa Cruz de Tenerife, Protocolos Notariales, signatura 609",
+   "type": "register",
+   "date": "1527-02-18..1527-03-02",
+   "url": "https://dialnet.unirioja.es/descarga/libro/354286.pdf",
+   "method": "study"
+  },
+  "s79": {
+   "id": "F-2ec1f7756844",
+   "shelfmark": "Archivo Histórico Provincial de Santa Cruz de Tenerife, Protocolos notariales, leg. 1.582",
+   "type": "register",
+   "date": "1730-04-14",
+   "url": "https://dialnet.unirioja.es/descarga/libro/354286.pdf",
+   "method": "study"
+  },
+  "s80": {
+   "id": "F-5b9268fada1c",
+   "shelfmark": "Archivo Histórico Provincial de Santa Cruz de Tenerife, Protocolos Notariales, signatura 1.239",
+   "type": "register",
+   "date": "1633-12-20",
+   "url": "https://dialnet.unirioja.es/descarga/libro/354286.pdf",
+   "method": "study"
+  },
+  "s81": {
+   "id": "F-74134351ab50",
+   "shelfmark": "Archivo Histórico Provincial de Santa Cruz de Tenerife, Protocolos Notariales, signatura 177",
+   "type": "register",
+   "date": "1505-12-03",
+   "url": "https://dialnet.unirioja.es/descarga/libro/354286.pdf",
+   "method": "study"
+  },
+  "s82": {
+   "id": "F-a5978612a1d3",
+   "shelfmark": "Archivo Histórico Provincial de Santa Cruz de Tenerife, Protocolos Notariales, signatura 372",
+   "type": "register",
+   "date": "1508-09-18",
+   "url": "https://dialnet.unirioja.es/descarga/libro/354286.pdf",
+   "method": "study"
+  },
+  "s83": {
+   "id": "F-ed8627e6178e",
+   "shelfmark": "Archivo Histórico Provincial de Santa Cruz de Tenerife, Protocolos notariales, leg. 1.587",
+   "type": "register",
+   "date": "1741-11-19",
+   "url": "https://dialnet.unirioja.es/descarga/libro/354286.pdf",
+   "method": "study"
+  },
+  "s84": {
+   "id": "F-f1b300a10daf",
+   "shelfmark": "Archivo Histórico Provincial de Santa Cruz de Tenerife, Protocolos Notariales, signatura 607-B",
+   "type": "register",
+   "date": "1526-12-31",
+   "url": "https://dialnet.unirioja.es/descarga/libro/354286.pdf",
+   "method": "study"
+  },
+  "s85": {
+   "id": "F-380e09eed83f",
+   "shelfmark": "Testamento de Ana Marín, de Vélez Blanco",
+   "type": "register",
+   "date": "1501..1568",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/9229435.pdf",
+   "method": "study"
+  },
+  "s86": {
+   "id": "F-dbcdfab7e92a",
+   "shelfmark": "Granada, archivo de la parroquia de Santa Ana, libros de bautismos y desposorios",
+   "type": "register",
+   "date": "1549..1559",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/9229435.pdf",
+   "method": "study"
+  },
+  "s87": {
+   "id": "F-68777b947087",
+   "title": "A. Barberán Reviriego, En el centenario de la muerte del gran maestro gaditano Enrique Jiménez «El Mellizo», Revista de Flamencología 24 (2006)",
+   "type": "article",
+   "date": "2006",
+   "url": "https://archive.org/stream/REVISTA_DE_FLAMENCOLOGIA-ARCHIVO/RDF_024_djvu.txt",
+   "method": "ocr"
+  },
+  "s88": {
+   "id": "F-2fb287f0f1eb",
+   "title": "Constitucions fetes per la reina dona Germana com a lloctinent general de Ferran II en la sisena cort (Barcelona, 1512), lib. VII, tít. 2",
+   "type": "early_print",
+   "date": "1512",
+   "url": "https://zaguan.unizar.es/record/134877/files/texto_completo.pdf",
+   "method": "study"
+  },
+  "s89": {
+   "id": "F-5de1af613309",
+   "title": "Cortes del reinado de Fernando II, Acta Curiarum Regni Aragonum, XVI, vol. 1, ed. C. Monterde Albiac (2011), p. 205",
+   "type": "book",
+   "date": "1510",
+   "url": "https://zaguan.unizar.es/record/134877/files/texto_completo.pdf",
+   "method": "study"
+  },
+  "s90": {
+   "id": "F-1040fc7673f0",
+   "shelfmark": "Archivo de los Bajos Pirineos (Pau), E 1919, f.º 45 (1-1384): arriendo del molino de Baccarau",
+   "type": "register",
+   "date": "1384-01",
+   "url": "https://archive.org/stream/b24877736/b24877736_djvu.txt",
+   "method": "ocr"
+  },
+  "s91": {
+   "id": "F-299a940c2bb7",
+   "shelfmark": "Archivo de los Bajos Pirineos (Pau), E 1596, f.º 13 (10-5-1391): promesa de Peyrolet, de Lucq",
+   "type": "register",
+   "date": "1391-05-10",
+   "url": "https://archive.org/stream/b24877736/b24877736_djvu.txt",
+   "method": "ocr"
+  }
+ },
+ "passages": [
+  {
+   "key": "s1_1",
+   "source": "s1",
+   "page": "book pp. 14 and 19",
+   "text": "manda que Polonia, su esclava morisca […] y otro de siete años llamado Manuel",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s1_2",
+   "source": "s1",
+   "page": "book pp. 14 and 19",
+   "text": "manda que Polonia, su esclava morisca […] uno de dieciocho años llamado Martín, otro de diez años llamado Juan Antonio",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s2_3",
+   "source": "s2",
+   "page": "book pp. 12-13",
+   "text": "vendió a Cayetana Paula Talavera, la esclava Inés Perera, de estado honesto, vecina de Las Palmas, de color moreno […] llevándose una nieta llamada María, de cuatro años, hija de Bárbara Pérez, también su esclava",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s3_4",
+   "source": "s3",
+   "page": "journal pp. 33-35",
+   "text": "Tabla 5. Moriscos de Archidona (1517-1532), por orden cronológico de aparición. […] Casado con Isabel Fernández y padres de Diego (1530). Figura junto a Isabel Partal como padrino en bautizos en 1528 y 1530.",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s3_5",
+   "source": "s3",
+   "page": "journal pp. 33-35",
+   "text": "Tabla 5. Moriscos de Archidona (1517-1532), por orden cronológico de aparición. […] Leonor Fernández, también madrina en 1529 y 1530 y figurando como su esposa. Padres de Rodrigo (1522) y Luis (1530) aunque no consta el nombre de la madre.",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s3_6",
+   "source": "s3",
+   "page": "journal pp. 33-35",
+   "text": "Tabla 5. Moriscos de Archidona (1517-1532), por orden cronológico de aparición. […] Zacarías (hijo de Roquime) y padrino en 1529. Padre de Alonso (1522) y Leonor (1529).",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s3_7",
+   "source": "s3",
+   "page": "journal pp. 33-35",
+   "text": "Tabla 5. Moriscos de Archidona (1517-1532), por orden cronológico de aparición. […] Casado con María de Morales y padres de María (1528), Pedro (1529), Fernando (1530) y Domingo (1532).",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s3_8",
+   "source": "s3",
+   "page": "journal pp. 33-35",
+   "text": "Tabla 5. Moriscos de Archidona (1517-1532), por orden cronológico de aparición. […] Toribio, morisco Desconocemos con quien casó. Padre de Hernando (1522).",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s3_9",
+   "source": "s3",
+   "page": "journal pp. 33-35",
+   "text": "Tabla 5. Moriscos de Archidona (1517-1532), por orden cronológico de aparición. […] Rodrigo de Baena, morisco Casado con Leonor Fernández (también morisca) y padres de Alonso (1525).",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s3_10",
+   "source": "s3",
+   "page": "journal pp. 33-35",
+   "text": "Tabla 5. Moriscos de Archidona (1517-1532), por orden cronológico de aparición. […] Casado con Catalina de Aguilar antes de 1517, cuando consta como padrino junto a su esposa (y también en 1524). Padres de Pedro (1529) y Francisco (1532). Ella actúa de madrina en 1530.",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s3_11",
+   "source": "s3",
+   "page": "journal pp. 33-35",
+   "text": "Tabla 5. Moriscos de Archidona (1517-1532), por orden cronológico de aparición. […] Casado con Beatriz García y padres de Leonor (1530).",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s3_12",
+   "source": "s3",
+   "page": "journal pp. 33-35",
+   "text": "Tabla 5. Moriscos de Archidona (1517-1532), por orden cronológico de aparición. […] Casado con Leonor Domínguez y padres de Francisco (1517). Actúa de padrino en 1519 y 1520.",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s3_13",
+   "source": "s3",
+   "page": "journal pp. 33-35",
+   "text": "Tabla 5. Moriscos de Archidona (1517-1532), por orden cronológico de aparición. […] Casado con Elvira de Priego, y padres de Juan (1521) y Diego (1530) constando la madre sólo en el caso del segundo.",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s3_14",
+   "source": "s3",
+   "page": "journal pp. 33-35",
+   "text": "Tabla 5. Moriscos de Archidona (1517-1532), por orden cronológico de aparición. […] Casado con Juana Fernández y padres de Isabel (1530).",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s3_15",
+   "source": "s3",
+   "page": "journal pp. 33-35",
+   "text": "Tabla 5. Moriscos de Archidona (1517-1532), por orden cronológico de aparición. […] Rodrigo Alonso, cristiano nuevo Casado con María Fernández; actuando su mujer de madrina en un bautizo en 1529. Padres de Francisco (1530).",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s3_16",
+   "source": "s3",
+   "page": "journal pp. 33-35",
+   "text": "Tabla 5. Moriscos de Archidona (1517-1532), por orden cronológico de aparición. […] Casado con Inés Ximénez y padres de María (1532).",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s3_17",
+   "source": "s3",
+   "page": "journal pp. 33-35",
+   "text": "Tabla 5. Moriscos de Archidona (1517-1532), por orden cronológico de aparición. […] Alonso Domínguez, cristiano nuevo Casado con María de Çúñiga y padres de Baltasar (1530). El actúa de padrino en un bautizo en 1529.",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s4_18",
+   "source": "s4",
+   "page": "según Michel, I, p. 95, n. 1",
+   "text": "Le 12 juin 1649, a été baptisé Guillaume de Labarrère, Capot, de Seméac, fils à Jean de Labarrère et à Gailhardine de Mocau, mariés; parrain Guilhaume et Anne de Labarrère. Le saint sacrement a été conféré par moi. Signé: J. Furé, prêtre.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s5_19",
+   "source": "s5",
+   "page": "según Michel, I, p. 101, n. 1",
+   "text": "Le 25 mars 1659, par moi soubs-signé a esté baptisée Isabeau de Costet, Capot, d'Andoins, filhe de Pierre de Segau et de Marie de Costet, sa femme; parrain ... de Segau, et marraine Isabeau sa femme; par moy, Signé: Cassou Félix, curé d'Andoins.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s6_20",
+   "source": "s6",
+   "page": "según Michel, I, p. 101, n. 1",
+   "text": "aoust 1659, par moy soubs-signé a esté baptisé Pierre de Sarthou, d'Oilhon, fils légitime de Jean du Sarthou et de Marguoy de Rabbas, sa femme; parrain Gassiot ... du lieu de Sedzère, et marraine sa femme, Capots; avons imposé audit enfant le nom de Pierre, et moy, Signé: Cassou Félix, curé d'Andoins.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s7_21",
+   "source": "s7",
+   "page": "según Michel, I, p. 95, n. 1",
+   "text": "Le 27 décembre 1653, a été baptisé Bernard de Labarrère, Capot, de Seméac, fils à Jean de Labarrère et à Goualhardine de Mocau, mariés; parrains Bernard et Pierre de Mocau, frères, du lieu de Lalongue. Ledit Pierre a fait tenir l'enfant au fond du baptême, et substitué à sa place Catherine de Labarrère, sœur de l'enfant baptisé. Le sacrement, etc.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s8_22",
+   "source": "s8",
+   "page": "según Michel, I, p. 96, n. 1",
+   "text": "L'an de notre Seigneur 1671, et le 12e jour du mois de mars, je, Arnaud de Lacaze, prêtre, recteur de cette église Saint-Vincent du présent lieu de Seméac, ay baptisé une fille née le jour susdit et de Pierre Baradet, de la paroisse de Saint-Jean-Poudge, et de Catherine de Marlet, mariés, Capots du présent lieu de Seméac, à qui on a imposé le nom d'Anne; le parrain a été Pierre de Lafourcade, de Blachon, et la marraine Anne d'Arruau, mariés, du présent lieu de Seméac. Signé: Lacaze.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s9_23",
+   "source": "s9",
+   "page": "según Michel, I, p. 141, n. 3",
+   "text": "Décès. — Le 23e jour du mois de may 1685, a été enterrée dans le cimetière de l'église paroissialle du Vignau, et décéda la nuit précédente Jeanne de Salies, quand vivait femme de labeur, âgée de 30 ans ou environ, habitante dudit Vignau; présents à ce Pierre et Jean Hustaillon, charpentiers, habitants aussi dudit Vignau, etc.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s10_24",
+   "source": "s10",
+   "page": "según Michel, I, p. 96, n. 1",
+   "text": "Le treizième mars mil six cent soixante-neuf, a été baptisée Anne de Labarrère, fille à Jouandoudet de Labarrère, Capot, et Marie Deubayle, sa femme; parrains Pierre de Lafourcade et ... Darricau, sa femme, tous de Seméac, etc.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s11_25",
+   "source": "s11",
+   "page": "según Michel, I, p. 141, n. 3",
+   "text": "Le 27e jour de novembre 1685, ont consenti mariage Joseph Hustaillon, charpentier, capot, âgé de 30 ans ou environ, avec Catherine Hustaillon, capote, fille de labeur, âgée de 30 ans ou environ, tous deux habitants d'Aurandet et paroissiens du Vignau; ledit Hustaillon assisté de Jean Claverie et de Catherine Hustaillon, ses cousins, et ladite Hustaillon assistée aussi de Pierre Hustaillon et de Françoise Labarrere, ses père et mère, en présence des mêmes témoins que dessus, etc.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s12_26",
+   "source": "s12",
+   "page": "según Michel, I, p. 141, n. 3",
+   "text": "Naissance. — Le 26e juillet 1728, naquit Joseph Hustaillon, fils légitime à Pierre Nanux et à Jeanne Hustaillon, mariés; parrain et marrine, Jean et Jeanne Hustaillon, etc. Signé: Saint-Martin, curé du Vignau.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s13_27",
+   "source": "s13",
+   "page": "según Michel, I, p. 95, n. 1",
+   "text": "Le 4 mai 1659, a été baptisé Pierre de Labarrère, dit Crestiaa, de Seméac, fils à Jean de Labarrère et Marie de Labarthe, mariés; parrains Pierre de Labarthe, de Bentayou, et Catherine Duplaa, mariés, etc.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s14_28",
+   "source": "s14",
+   "page": "según Michel, I, p. 98, n. 1",
+   "text": "Le 12 octobre 1692, j'ai baptisé un garçon né de Jean Testarrouge et de Marie du Chrestia, de Doua[…], sa femme, et on lui a imposé le nom de Pierre. Parrain a été Pascal de Testarrouge, et la marraine Suzanne de Testarrouge, habitante à Bournos.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s15_29",
+   "source": "s15",
+   "page": "según Michel, I, pp. 95-96, n. 1",
+   "text": "Le vingt-huitième décembre mil six cent soixante, a été baptisée Marie de Labarrère, fille à Jean de Labarrère et Marie de Labaille, Capots, […] de Seméac; parrains Jean Duplaa et Marie […] lieu de […]",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s15_30",
+   "source": "s15",
+   "page": "según Michel, I, p. 96, n. 1",
+   "text": "L'an de notre Seigneur 1666, et le 30e jour du mois de novembre, je, Arnaud de Lacaze, prêtre, recteur de cette église Saint-Vincent du présent lieu de Seméac, ay baptisé une fille née le 30 novembre et de Jean de Labarrère, de Seméac, et de Marie de Labache, de la parroisse de Bentayou, mariés, Capots, à laquelle on a imposé le nom de Marie; le parrain a été Mathieu Duplaa, de la paroisse de Sansons, la marraine Anne de Lafon, de la paroisse de Simacourbe, mariés. Signé: Lacaze.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s16_31",
+   "source": "s16",
+   "page": "p. 77",
+   "text": "en Villalba de los Barros, hemos documentado al menos tres matrimonios entre negros: uno, formado Juan Martín y Francisca que en 1545 bautizaron a su hija María […] otro formado por el esclavo Domingo Guerrero y una liberta llamada Catalina Martín que bautizaron a su hija María en 1613",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s16_32",
+   "source": "s16",
+   "page": "p. 77",
+   "text": "otro formado por el esclavo Domingo Guerrero y una liberta llamada Catalina Martín que bautizaron a su hija María en 1613 […] tres matrimonios entre negros",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s16_33",
+   "source": "s16",
+   "page": "p. 77",
+   "text": "en Villalba de los Barros, hemos documentado al menos tres matrimonios entre negros: uno, formado Juan Martín y Francisca que en 1545 bautizaron a su hija María […] Otro compuesto por Francisco, esclavo de Francisco Vázquez Melgar, y Catalina Márquez, que también debía ser esclava pues transmitió dicha condición a su hija Catalina, bautizada en 1612",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s17_34",
+   "source": "s17",
+   "page": "pp. 64-65 y 76-77",
+   "text": "A principios de 1737 Antonio González y María Vivas, esclavos de Juan Rodríguez Diosdado, vecino de Santa Marta, pidieron licencia para casarse con toda brevedad y secreto, pues temían que si éste se enteraba intentaría impedírselos o los vendería",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s17_35",
+   "source": "s17",
+   "page": "pp. 64-65 y 76-77",
+   "text": "A principios de 1737 Antonio González y María Vivas, esclavos de Juan Rodríguez Diosdado, vecino de Santa Marta, pidieron licencia para casarse con toda brevedad y secreto, pues temían que si éste se enteraba intentaría impedírselos o los vendería […] el 24 de julio de 1730 bautizó a su hijo Manuel y el 4 de diciembre de 1735 a Rosalía. Probablemente el padre de los niños era el esclavo Antonio González con quien finalmente se desposaría en 1737",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s18_36",
+   "source": "s18",
+   "page": "fols. 85r-86v; estudio, p. 70, n. 55",
+   "text": "el 20 de febrero de 1630 Pedro Rodríguez de León, vecino de Badajoz, dio poderes a Juan Rodríguez Márquez para vender a su esclava Eufemia y a su hijo en esa ciudad o en Sevilla o donde quisiese […] al final ni en Badajoz ni en Sevilla sino en Almendralejo donde formalizó su venta al regidor perpetuo Alonso Macías Fernández",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s19_37",
+   "source": "s19",
+   "page": "p. 80, n. 73",
+   "text": "En 1652: Ana esclava de Juan Lavado, Alberto, hijo de Magdalena, esclava de Juan Lavado […] en Aceuchal en 1577, 1599, 1608, 1613, 1628 y 1652 se confirmaron 30 esclavos",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s20_38",
+   "source": "s20",
+   "page": "f. 16r; estudio, pp. 73, 79 y 82",
+   "text": "Pedro, hijo de María de los Ángeles, esclava de Pedro Sánchez Notario, le eché el agua en casa por algún peligro […] También María Ángeles quiso mitigar el dolor de la pérdida, bautizando a otro hijo suyo con el mismo nombre poco más de dos años después, concretamente el 24 de enero de 1709",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s21_39",
+   "source": "s21",
+   "page": "fols. 38r-38v; estudio, p. 83, n. 83",
+   "text": "liberó a su esclava mulata Juana Cano, de catorce años, porque tiene ruego, amor y voluntad por haber nacido en su casa y criado le quiere dar libertad […] Era hija de Ana, una esclava mulata que había comprado por 1700 reales el 29 de abril de 1637",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s22_40",
+   "source": "s22",
+   "page": "fols. 361r-361v y 415r-415v; estudio, p. 83, n. 83",
+   "text": "Juan Ruiz Nieto y Pedro Esteban Nieto Guerrero formalizaron una carta de ahorría a favor de Diego y Fernando Ortiz […] su prima hermana, María Esteban de Nieto, esposa de Pedro Martín Rengel, los quería liberar pero murió finalmente abintestata",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s23_41",
+   "source": "s23",
+   "page": "ff. 5v ss.; journal pp. 98-99",
+   "text": "he comprat vn bort de Mn. Pere Abrí Catlar anomenat Joan Babtista de nació de moros per preu de sexanta sinch £",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s24_42",
+   "source": "s24",
+   "page": "ff. 12 and 30v, and 374, f. 19v; journal p. 77, note 7",
+   "text": "la liberta Sebastiana Albertí se vende –me ipsam– al médico Mre. Llorenç Fe por 84 £ […] el comprador la vende el mismo día y por la misma cantidad a Llorenç Soler, de Felanitx",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s25_43",
+   "source": "s25",
+   "page": "book p. 606",
+   "text": "a été baptisé par moi Curé soussigné Joannis gratien fils de Predo gratien et de Catalina Carricaburu sa femme […] Le parrein Joannis Daguerre et la marreine Marie Etcheberry",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s26_44",
+   "source": "s26",
+   "page": "book p. 656",
+   "text": "esté martin d’arristoy munier d’ustabourou […] la marreine joanne de Maçonde",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s26_45",
+   "source": "s26",
+   "page": "book p. 656",
+   "text": "Baptême d’un enfant bouhem. — Le septième jour du mois de novembre […] martin.... dont nous ignorons le pere la mere marie d’etcheberry",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s27_46",
+   "source": "s27",
+   "page": "book p. 604",
+   "text": "Bapt. cascarot. — Le dixième décembre 1707 a esté baptizé Arnaud de Hoste fils de Jean Pierre de Hoste bohémien marinier et de Garauna d’Harostéguy sa femme […] parrain Arnaud de Labatut la Marreine marie d’Iturbide",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s28_47",
+   "source": "s28",
+   "page": "book p. 606",
+   "text": "baptisé Jean hillun fils de dominique hillun et marie Saint Pée sa femme […] le parrain Jean Sempé oncle maternel et la marreine marie hirieder",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s28_48",
+   "source": "s28",
+   "page": "book p. 606",
+   "text": "baptisé Jean hillun fils de dominique hillun et marie Saint Pée sa femme",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s29_49",
+   "source": "s29",
+   "page": "book p. 657",
+   "text": "Suzanne Montero fille de Pierre Montero et de Marie Larralde sa femme bohème de Ciboure […] Michel de Saint-Pé cousin de l’épouse",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s29_50",
+   "source": "s29",
+   "page": "book p. 657",
+   "text": "Bernard Bergave fils de Jean dit Guichon Bergave et de Marie d’Etcheverry sa femme Bohême de Saint-Jean-de-Luz […] Suzanne Montero fille de Pierre Montero et de Marie Larralde sa femme bohème de Ciboure",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s29_51",
+   "source": "s29",
+   "page": "book p. 657",
+   "text": "Bernard Bergave fils de Jean dit Guichon Bergave et de Marie d’Etcheverry sa femme Bohême de Saint-Jean-de-Luz […] en présence de Jean Okhinbettch et de Jean Daguerre cousin et amy de l’Epoux",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s30_52",
+   "source": "s30",
+   "page": "book p. 605",
+   "text": "Jean de Bernardo fils de Bertrand de Bernardo et de Marie d’Etcheberry […] Marie D’aiherre fille de Jean de Larralde et de Suzanne d’Etcheverry",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s31_53",
+   "source": "s31",
+   "page": "book p. 604",
+   "text": "Estienne Etcheto et de Marie d’Iturbide conioins né le seizième du courant […] le parrein Mons. Jean de Cazavielle qui l’a fait tenir à martin Demaçague et la marreine madame De Garro qui l’a fait aussi tenir à Marie Daguerre sa femme de chambre",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s32_54",
+   "source": "s32",
+   "page": "book p. 606",
+   "text": "Service M. Catalin cascaroturen Sennarra. — Le quinzième novembre mil sept cent soixante dix neuf […] pedro franciscon dit gratien mari de catalin carricabourou embarqué de bayonne sur le corsaire laudacieuse",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s32_55",
+   "source": "s32",
+   "page": "book p. 606",
+   "text": "pedro franciscon dit gratien mari de catalin carricabourou embarqué de bayonne sur le corsaire laudacieuse […] monsieur Sepé à St Jean en terre neuve décédé dans les prisons",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s33_56",
+   "source": "s33",
+   "page": "book p. 604-605",
+   "text": "entre Domingo de Cambo, et Joanna d’Urthubie […] Marsans Munduteguy neveu de l’époux et Miguelcho d’Urthubie père de l’épouse",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s33_57",
+   "source": "s33",
+   "page": "book p. 604-605",
+   "text": "Mariage bohème. — Le neuvième Janvier mil sept cent trente six […] entre Domingo de Cambo, et Joanna d’Urthubie",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s34_58",
+   "source": "s34",
+   "page": "book p. 604",
+   "text": "Joannes de Haristeguy rector hujus ecclesiæ baptizavj infantem natum ex Joannem et Catarina Egiptianis […] patrini fuerunt Joannis de Haraneder et Maria de Sorhainder",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s35_59",
+   "source": "s35",
+   "page": "book p. 656-657",
+   "text": "fils de marie duhart Bohémiéne demeurante a la meterie de moleressenea […] Bertrand de Laborda maistre cordonnier sieur de farihitunea et la maraine marie de musturio",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s36_60",
+   "source": "s36",
+   "page": "book p. 605",
+   "text": "Mariage bohémien. — Le quatorze janvier mil sept cent soixante dix sept […] Domingo Elçaudy fils de fù pierre Elçaudy et de Catherine Carricat",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s36_61",
+   "source": "s36",
+   "page": "book p. 605",
+   "text": "Domingo Elçaudy fils de fù pierre Elçaudy et de Catherine Carricat […] Jean official, et Jean Capaindeguy qui a cy signé",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s36_62",
+   "source": "s36",
+   "page": "book p. 605",
+   "text": "Domingo Elçaudy fils de fù pierre Elçaudy et de Catherine Carricat […] fille de fù Bernard Ditchelet et de Marie Etcheverry",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s37_63",
+   "source": "s37",
+   "page": "book p. 604",
+   "text": "Sépulture bohémienne. — Le Dix-neufieme auril 1709 a esté enterrée Marie d’Itubie […] decede hier après avoir receu les sacrements",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s38_64",
+   "source": "s38",
+   "page": "book p. 606",
+   "text": "Sepult. paillo cascarota. — Le quatorzième décembre mil sept cens soixante dix neuf […] paillo hiragoyen mari de Catherine",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s39_65",
+   "source": "s39",
+   "page": "book pp. 657-658",
+   "text": "Nombre de Bohémiens qui sont à Saint-Jean-de-Luz de l’aveu de Marie Meharra […] Joan Detcheverry",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s39_66",
+   "source": "s39",
+   "page": "book pp. 657-658",
+   "text": "Nombre de Bohémiens qui sont à Saint-Jean-de-Luz de l’aveu de Marie Meharra […] Martin Dolelo",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s40_67",
+   "source": "s40",
+   "page": "según el estudio, p. 70",
+   "text": "parecieron presentes Sebastián de Heredia, gitano vecino de la ciudad de Jerez de la Frontera, en la collación de San Miguel, estante en esta villa, en la una parte y de la otra Sebastián Vicente // vecino de esta villa como su fiador, y dijeron el dicho Sebastián de Heredia que se obligaba y obligó de hacer en esta villa dos danzas, con seis mujeres y dos hombres y un justillo, tambor y flauta y panderetes, la una por el día de la Cruz, dos de este mes de mayo que vendrá de este año y la otra por el día del Corpus Christi adelante, bien hechas con su dicha gente que va declarada, esto se obligó de hacer por treinta ducados que esta villa y su mayordomo le ha de pagar",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s41_68",
+   "source": "s41",
+   "page": "ff. 51r-52r, según el estudio, p. 70, n. 7",
+   "text": "pareció presente Juan de Heredia, gitano, vecino de la ciudad de Jerez y Francisco Suárez, gitano, también vecino de dicha ciudad, estantes en esta villa ambos a dos de mancomún insolidum se obligaron de hacer y que harán una danza para el día del Corpus Christi que vendrá de este año, con seis gitanas y dos gitanos y un justillo, y otra persona que toque el atabal de manera que han de ser diez personas para que hagan la dicha danza, con sus panderetas, atabales y vihuelas y un justillo, con sus vejigas; y si acaso bailasen a tambor y flauta vendrán seis mujeres y dos hombres",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s42_69",
+   "source": "s42",
+   "page": "según el estudio, p. 94",
+   "text": "Manuel de Ortega, vecino de esta villa y maestro herrero (…) dice que habiéndosele concedido licencia por la Real Justicia de esta dicha villa, construyó una casa de madera para herrería en el caño del Trocadero",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s43_70",
+   "source": "s43",
+   "page": "ff. 137r-139v; ed. pp. 123-131",
+   "text": "vinieron a mi consignacion en la goleta ynglesa nombrada la Maria, su capitan Eduardo Fleming, que vino del Senegal […] don Enrique Mc Carrik vecino y del comercio, de este puerto de Santa Cruz",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s43_71",
+   "source": "s43",
+   "page": "ff. 137r-139v; ed. pp. 123-131",
+   "text": "vna esclava de color negro bosal llamada en su idioma Musa, de edad de trece años poco más o menos […] vinieron a mi consignacion en la goleta ynglesa nombrada la Maria, su capitan Eduardo Fleming, que vino del Senegal",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s44_72",
+   "source": "s44",
+   "page": "p. 37",
+   "text": "para que le vendiera un esclavo de color pardo llamado Lorenzo, de 22 años, que había comprado en Lanzarote a Juan González Sepúlveda […] en 1714 el alférez Pedro Hernández Peniche da su poder a Martín Pérez de Anda, próximo viaje a La Guaira",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s45_73",
+   "source": "s45",
+   "page": "p. 35",
+   "text": "le vendiera una esclava parda, María de Santa Polonia, de 36 años, comprada a Rosa Agustina Librados hacía dos años, a su paisano Juan Fernández Ascanio […] En el Realejo de Abajo en 1704 el beneficiado Gonzalo Díaz de Chaves dio poder al regidor Gonzalo Machado de la Guardia",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s46_74",
+   "source": "s46",
+   "page": "ff. 222r-222v; ed. pp. 61-63",
+   "text": "Bastian Gallego sastre, estante en esta ysla vn esclavo mio mulato […] Pedro de Lozada, veçino de esta ysla de Thenerife",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s47_75",
+   "source": "s47",
+   "page": "pp. 35-36",
+   "text": "En 1724 el Sargento Mayor de Gran Canaria Francisco Amoreto y Manrique vendió por 106 pesos al capitán […] cisco Romero para su embarque para La Habana, uno negro de 18 años, Juan de Terol",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s47_76",
+   "source": "s47",
+   "page": "pp. 35-36",
+   "text": "uno negro de 18 años, Juan de Terol, comprado al Alférez Miguel Suárez, vecino de esa isla […] En 1724 el Sargento Mayor de Gran Canaria Francisco Amoreto y Manrique vendió por 106 pesos al capitán",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s48_77",
+   "source": "s48",
+   "page": "f. 12r; ed. pp. 101-103",
+   "text": "vn esclauo del dicho mi parte, yndio de la Yndia de Portugal, nonbrado Simeon, de hedad de veynte y çinco años poco más o menos, con vnas señales sobre la frente […] bendo a Luys Nuñez de Gobea, vezino de la dicha cibdad de Lisboa, estante en esta cibdad",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s48_78",
+   "source": "s48",
+   "page": "f. 12r; ed. pp. 101-103",
+   "text": "vn esclauo del dicho mi parte, yndio de la Yndia de Portugal, nonbrado Simeon, de hedad de veynte y çinco años poco más o menos, con vnas señales sobre la frente […] en nonbre y en boz de Juan Lopez, vezino de la cibdad de Lisboa",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s49_79",
+   "source": "s49",
+   "page": "p. 37",
+   "text": "uno negro, José Antonio, de 37 años. Lo tenía en su poder desde hacía 2 años y lo había heredado de Sebastián Sánchez, su padre […] En 1771 José Sánchez Izquierdo traspasa a Juan de la Vega Arredondo, vecino de Caracas, por 290 pesos",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s50_80",
+   "source": "s50",
+   "page": "p. 36",
+   "text": "por Antonio Estévez Oramas con poder de su dueño, el clérigo Diego del Carmen, de Alonso de Candelaria, de color pardo de 22 años, oficial de cantero […] la venta en 1753 por 2.000 reales al capitán José de Cala y Vergara, próximo a ausentarse para La Habana",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s51_81",
+   "source": "s51",
+   "page": "p. 35",
+   "text": "Lázaro, de color negro, de 24, hijo de una esclava suya llamada Lucrecia […] En 1697 el marqués de La Florida, Francisco Calderón del Hoyo dio poder al Alférez Diego Francisco Sánchez, próximo a salir desde Garachico, para vender dos de ellos",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s52_82",
+   "source": "s52",
+   "page": "p. 37",
+   "text": "En 1753 Bartolomé Antonio Montañés, vecino de Santa Cruz, vende al capitán Antonio José Eduardo uno negro, Antonio Nicolás, de 24 años […] adquirido a Ana Josefa Fernández del Castillo, viuda de Patricio Fisimón. Lo había adquirido 15 años antes a Gerardo Morphy",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s53_83",
+   "source": "s53",
+   "page": "p. 38",
+   "text": "En 1805 el santacrucero Bernardo Rodríguez vende por 250 pesos a Manuel Ruiz de Gaona, del comercio de Buenos Aires, a Úrsula Antonia, una esclava criolla parda de 31 años, bautizada en la parroquia de San Pedro de Vilaflor […] que había obtenido por compra a Andrés Hernández Espinosa",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s54_84",
+   "source": "s54",
+   "page": "h. 504 and 513-514; journal p. 15",
+   "text": "fianza de vecindad del alpargatero Pedro del Hoyo a favor de los gitanos Gaspar de Malla […] Luis de Malla y Montero Maldonado",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s55_85",
+   "source": "s55",
+   "page": "journal p. 18, after Alabau Montoya (2014)",
+   "text": "la pareja de Gaetano Bustamante y Beatriz Montoya que dos veces moraron en Requena […] En el lote iba la tía María Montoya",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s56_86",
+   "source": "s56",
+   "page": "fol. 715; estudio, pp. 11-12",
+   "text": "El marido de Catalina Josepha, turca, se embarcó de repostero en la almiranta de la flota partida en 1712, llevando géneros por valor de 40 pesos […] natural de Bosnia en Turquía, donde habrá 31 años poco más o menos que me cautivaron las armas imperiales y fui traída a esta ciudad donde me compro D. Juan de Amaya vecino y corredor de lonja en ella",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s57_87",
+   "source": "s57",
+   "page": "fol. 15; estudio, pp. 10-11",
+   "text": "María Josepha, también turca, se casó con Francisco Joseph, de cuyo matrimonio nació Francisco (fallecido a los seis días) […] algunos testamentos dieciochescos redactados por libertos procedentes del Imperio Otomano",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s57_88",
+   "source": "s57",
+   "page": "fol. 15; estudio, pp. 10-11",
+   "text": "María Josepha, también turca, se casó con Francisco Joseph, de cuyo matrimonio nació Francisco (fallecido a los seis días) […] contrajo matrimonio con Nicolás de los Reyes, de cuya unión tuvo a Ana, Marisa, Félix y Francisco, todos ellos muertos durante la edad pupilar",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s57_89",
+   "source": "s57",
+   "page": "fol. 15; estudio, pp. 10-11",
+   "text": "contrajo matrimonio con Nicolás de los Reyes, de cuya unión tuvo a Ana, Marisa, Félix y Francisco, todos ellos muertos durante la edad pupilar […] Volvió a casarse por tercera vez con Manuel Utero, enlace que se produjo, según su testamento, 24 años atrás, naciendo del mismo sus hijos Agustina María (muerta a los diez años) y Félix (a los siete)",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s57_90",
+   "source": "s57",
+   "page": "fol. 15; estudio, pp. 10-11",
+   "text": "Volvió a casarse por tercera vez con Manuel Utero, enlace que se produjo, según su testamento, 24 años atrás, naciendo del mismo sus hijos Agustina María (muerta a los diez años) y Félix (a los siete) […] María Josepha, por su parte, era propietaria, junto con su marido Manuel Utero, de una tienda de ropa y comestibles",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s58_91",
+   "source": "s58",
+   "page": "f. 57; estudio, p. 14",
+   "text": "Juan Ruiz, de Loja, estante en Tarifa que vende a Inés esclava de buen cuerpo de unos 40 años, color membrillo cocho, en 1.200 reales de vellón, la cual había comprado pocos días antes en Jerez […] siendo su nuevo propietario Juan Buñuelo, mercader, propietario de una fragata",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s59_92",
+   "source": "s59",
+   "page": "p. 29",
+   "text": "Por expediente matrimonial de su viuda Sebastiana de Piña para casarse en 1714 con el gibraltareño Sebastián Cobo […] el religioso Diego de los Ángeles a su regreso de África fue a la casa de la declarante y le entregó la certificación de haber muerto",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s60_93",
+   "source": "s60",
+   "page": "f. 147; estudio, p. 11",
+   "text": "pida se me entregue un esclavo que se me huyó de mi casa y servicio, mulato, nombrado Joseph de edad hasta 20 años cejijunto con dos señales de hierro entrecejas […] Isabel Moriano, vda. de Juan Lozano, vecina de Tarifa, otorga poder a Lázaro Loaysa, vecino de Jerez de la Frontera",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s61_94",
+   "source": "s61",
+   "page": "p. 17",
+   "text": "Este Lázaro de Arcos (Tarifa, 1642-1705) era armador de barcos de pesca y de transporte y figura en 1672 […] capitán general de Guatemala y de José de Arcos Moreno (Tarifa, 1711) abogado y catedrático de la Universidad de Zaragoza",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s61_95",
+   "source": "s61",
+   "page": "p. 17",
+   "text": "Joan natural de Mostagan en el reino del Turco (Argel) y Mª Luz de Arcila reino de Muley Ismail (Marruecos); el casamiento se celebró el 26 de diciembre de aquel año, figurando los contrayentes como “cristianos nuevos” […] Este Lázaro de Arcos (Tarifa, 1642-1705) era armador de barcos de pesca y de transporte y figura en 1672",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s62_96",
+   "source": "s62",
+   "page": "f. 55v; estudio, p. 23",
+   "text": "Nicolás del Mármol, natural de Arcos, donde nació en 1707 hijo de Beatriz María, esclava de Juan del Mármol y comprado por el capitán tarifeño Miguel Aragón Serrano […] casó en 1737 en la parroquia de S. Mateo con Inés López, libertina",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s63_97",
+   "source": "s63",
+   "page": "p. 14",
+   "text": "José de Iglesias y Francisca, esclavos de color pardo de Juana de Lara buscaron refugio en casa del antiguo dueño del contrayente […] nuestra ama se ha disgustado y pretende embarazar nuestro matrimonio y nos fue preciso salirnos de su casa e irnos a casa del capitán D. Juan de Piedrabuena, donde estamos para poder conseguirlo",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s64_98",
+   "source": "s64",
+   "page": "f. 9v; estudio, p. 24",
+   "text": "Juan de Lara, hijo de Francisco, libertino de Dª Josefa de Lara, con Francisca de León, hija de Xtobal de León y María Muñoz, libertina […] el cura de San Mateo de Tarifa celebra en 1762 el matrimonio de",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s65_99",
+   "source": "s65",
+   "page": "pp. 24-25",
+   "text": "Francisco Robles, de 40 años, padre de una niña, declara que se encontraba preso por haber sido sorprendido en casa de Juana de León, de 30 años, a la que había dado palabra de matrimonio […] le dio curso por considerar “justa y racional la causa del disenso” paterno y no concedía la licencia solicitada",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s66_100",
+   "source": "s66",
+   "page": "p. 14",
+   "text": "llegó a mí Magdalena María esclava de D. Gabriel de Quintanilla y me dijo le acompañase a la casa de Juan Alfaro para que desde allí se efectuase el matrimonio conmigo […] cumpliendo la palabra que le había dado porque el dicho su amo y mi ama no gustaban de ello",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s66_101",
+   "source": "s66",
+   "page": "p. 14",
+   "text": "Fco. Lopez de nación berberisco esclavo de Dª María Espigado vda. del alférez Pedro Lopez […] llegó a mí Magdalena María esclava de D. Gabriel de Quintanilla y me dijo le acompañase a la casa de Juan Alfaro para que desde allí se efectuase el matrimonio conmigo",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s67_102",
+   "source": "s67",
+   "page": "f. 189; estudio, p. 21",
+   "text": "por quanto la dicha Francisca de su matrimonio con Antonio, esclavo difunto, tiene un niño Mateo de 5 años y una niña Antonia de 1 año, lo que declaro son mis esclavos […] a mi hija Francisca le dejo mi esclavita menor Antonia",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s67_103",
+   "source": "s67",
+   "page": "f. 189; estudio, p. 21",
+   "text": "por quanto la dicha Francisca de su matrimonio con Antonio, esclavo difunto, tiene un niño Mateo de 5 años y una niña Antonia de 1 año, lo que declaro son mis esclavos […] su amo Pedro de Lara y Castillo, quien debía dinero a su propia esclava Francisca “por préstamo de 11 pesos y 10 reales” le concede la libertad en el momento de otorgar testamento",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s68_104",
+   "source": "s68",
+   "page": "pp. 27-30",
+   "text": "Gerónimo Pineda, casado con Leonor Quintero, en 1687, “a manos del Rey, sin recibir los santos sacramentos” […] los tarifeños que murieron en Mequinez o alrededores fueron",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s68_105",
+   "source": "s68",
+   "page": "pp. 27-30",
+   "text": "los tarifeños que murieron en Mequinez o alrededores fueron […] Diego Villalba, casado con Josefa de Agreda, en 1707",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s68_106",
+   "source": "s68",
+   "page": "pp. 27-30",
+   "text": "los tarifeños que murieron en Mequinez o alrededores fueron […] Diego Buñuelo, negro, en 1684, esclavo que debió ser de algún mercader tarifeño de este apellido",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s69_107",
+   "source": "s69",
+   "page": "f. 101; estudio, p. 12",
+   "text": "María de Robles, viuda de Juan de Arcos, sobrino nieto del alcaide Alfonso de Arcos, otorga testamento en Tarifa […] entre los bienes que deja a sus hijos Baltasar y Bartolomé figura “Joan mi esclavo de color negro”",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s70_108",
+   "source": "s70",
+   "page": "p. 19",
+   "text": "la traspasó a Mª Morales, quien por muerte la dejó a su hijo Francisco, presbítero, y éste la dejó libre […] Mª Ana, hija de moro, bautizada, fue traída a Tarifa por el sargento Juan Gaspar a los diez años de edad, en virtud de empeño que hizo su padre por 40 pesos",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s70_109",
+   "source": "s70",
+   "page": "p. 19",
+   "text": "Mª Ana, hija de moro, bautizada, fue traída a Tarifa por el sargento Juan Gaspar a los diez años de edad, en virtud de empeño que hizo su padre por 40 pesos […] Pretende casarse con el cocinero portugués Francisco de Olivera, quien después de servir con las tropas del duque de Osuna se afincó un año antes en Tarifa con el confitero Francisco de Córdoba",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s71_110",
+   "source": "s71",
+   "page": "f. 460; estudio, pp. 11-12",
+   "text": "Beatriz dio poder a su hijo el clérigo Pedro de Ribera para su recuperación y pago de los gastos producidos por dicho esclavo […] cuando Francisco Solano, de 40 años y mulato con una anilla en la oreja, huyó de la casa de su dueña Beatriz Palomino en Tarifa y fue localizado en Alcalá de los Gazules, donde estaba encarcelado",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s72_111",
+   "source": "s72",
+   "page": "pp. 23-24",
+   "text": "Mª de la Luz, berberisca de 44 años, natural de Tafilafet y esclava del Dr. Ávila y Amaya desde que la llevaron a Tarifa veinte años antes, bautizada hacía dos años y en tratos de casarse con el libertino Esteban Silvestre […] nio un año antes, en cuya virtud comía, bebía y dormía en su casa, no la cumplía",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s72_112",
+   "source": "s72",
+   "page": "pp. 23-24",
+   "text": "Mª de la Luz, berberisca de 44 años, natural de Tafilafet y esclava del Dr. Ávila y Amaya desde que la llevaron a Tarifa veinte años antes, bautizada hacía dos años y en tratos de casarse con el libertino Esteban Silvestre […] pidió al Alguacil mayor prendieran a su prometido porque habiéndole dado palabra de matrimo",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s73_113",
+   "source": "s73",
+   "page": "f. 11; estudio, p. 11",
+   "text": "130 reses vacunas en el Ejido, una mora esclava llamada fatima, 1 caballo y los muebles de casa […] que se remonta a su abuelo Gaspar Doncel “Barbarroja”, el viejo –en Tarifa desde la concordia de 1536 , y en el siglo XVII continuaron su hijo Juan Doncel y el yerno de este Pedro Doncel",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s74_114",
+   "source": "s74",
+   "page": "ff. 509v-510v; ed. pp. 77-81",
+   "text": "otorgo e conosco que ahorro e doy por libre e quito, agora e para syempre jamas, a vos, Andres, morisco, mi esclavo, de hedad de veynte e çinco o treynta años […] Fernandez, vezino de esta ysla de Tenerife",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s75_115",
+   "source": "s75",
+   "page": "p. 33",
+   "text": "El casamiento del zapatero negro Nicolás Antonio de la Cruz en Santa Cruz de Tenerife en 1727 […] amonestaciones con Josefa María, liberta, criada del capitán Luis Tomás Baulen de Ponte, hija de Alejandro José, difunto, y de Esperanza María, “todos de color negro y vecinos de La Laguna”",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s76_116",
+   "source": "s76",
+   "page": "p. 39",
+   "text": "dos pardos, Agustín Pérez de 35 y Baltasar de los Reyes de 45, embarcados por Juan Domingo de Franchy, administrador de los almojarifazgos […] Fueron traspasados por 450 pesos al maestre José Antonio de Uque Osorio",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s77_117",
+   "source": "s77",
+   "page": "pp. 32-33",
+   "text": "Las nupcias con esclavas de estos libertos no eran nada raras, como se puede apreciar en el censo de Adeje de 1779 […] En su Casa Fuerte dos de ellas, María y Josefa Peña, de 46 y 43 años, están",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s78_118",
+   "source": "s78",
+   "page": "ff. 76r-77v; ed. pp. 69-75",
+   "text": "yo Juan Duarte, mayordomo de la muy magnífica señora doña Juana de Masieres",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s79_119",
+   "source": "s79",
+   "page": "p. 35",
+   "text": "En 1730 dos esclavos, Antonia Bernarda, mulata de 39 años y su hijo José Miguel […] venderlos por 2.650 reales a Diego Calderín, vecino del Realejo “con la condición de extraerlos fuera de estas islas",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s79_120",
+   "source": "s79",
+   "page": "p. 35",
+   "text": "venderlos por 2.650 reales a Diego Calderín, vecino del Realejo “con la condición de extraerlos fuera de estas islas […] su hijo José Miguel de 19 a 20",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s79_121",
+   "source": "s79",
+   "page": "p. 35",
+   "text": "El presbítero Cristóbal Padilla, vecino de Lanzarote, los había heredado de sus padres […] su hijo José Miguel de 19 a 20",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s79_122",
+   "source": "s79",
+   "page": "p. 35",
+   "text": "En 1730 dos esclavos, Antonia Bernarda, mulata de 39 años y su hijo José Miguel […] El presbítero Cristóbal Padilla, vecino de Lanzarote, los había heredado de sus padres",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s80_123",
+   "source": "s80",
+   "page": "ff. 451r-452v; ed. pp. 109-115",
+   "text": "una esclaua mia mulata llamada Juana, que la ube de Beatris Martin mi agüela, y la pongo con Ana Francisca biuda y doradora vezina de esta dicha ciudad",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s80_124",
+   "source": "s80",
+   "page": "ff. 451r-452v; ed. pp. 109-115",
+   "text": "una esclaua mia mulata llamada Juana, que la ube de Beatris Martin mi agüela, y la pongo con Ana Francisca biuda y doradora vezina de esta dicha ciudad […] rresidente en el convento de esta ciudad de San Cristoual",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s81_125",
+   "source": "s81",
+   "page": "f. 24v; ed. p. 47",
+   "text": "vendio al dicho Gonzalo del Castillo vna esclaua s[u]ya con vn s[u] fi[jo], que asymismo anda alçada, muger del dicho Nofca, que se llama Catalina",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s82_126",
+   "source": "s82",
+   "page": "ff. 49r-50r; ed. pp. 49-53",
+   "text": "yo don Enrique, natural de esta ysla de Thenerife e vesino de la dicha ysla, hijo del rrey que fue de Anaga, asy como denunçiador de los guanches libres que fueron vendidos por catiuos en esta dicha ysla […] hago e ordeno e establezco por procurador a vos Anton de Ortega, procurador de causas en la dicha ysla",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s83_127",
+   "source": "s83",
+   "page": "p. 38",
+   "text": "sus 3 hijas y sus 2 esclavos, María Candelaria, negra de 40 años y su hijo, José del Sacramento, de 10 […] En 1741 Francisca Javiera Tinoco, mujer del capitán Juan Acosta Hurtado, vecina de La Laguna es reclamada por su marido, ausente en La Habana desde hacía ocho años",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s84_128",
+   "source": "s84",
+   "page": "escritura 487; ed. pp. 65-67",
+   "text": "yo de [v]o[s] conpré vn esclavo blanco, que ha nonbre Francisco, de hedad de veynte e çinco años",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s85_129",
+   "source": "s85",
+   "page": "journal p. 320, note 14, after N. Cabrillana, Almería morisca, p. 139",
+   "text": "además de que es muy buena mujer ha criado mis hijos, y con toda lealtad ha hecho muchos y muy buenos servicios […] Ana Marín, de Vélez Blanco, decía de su esclava Inés",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s86_130",
+   "source": "s86",
+   "page": "journal p. 320",
+   "text": "Juan Latino, un esclavo negro de misterioso origen […] servir al Duque de Sessa, nieto del Gran Capitán, obtuvo la libertad en 1538",
+   "words_by": "unclear",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s87_131",
+   "source": "s87",
+   "page": "antes de la p. 7",
+   "text": "esto pudo provocar que su hermana Carlota y la suegra del padre del Mellizo, Juana Monje que aparece empadronada en el domicilio de Francisco Antonio se tuvieran que hacer cargo de dichos hijos",
+   "words_by": "unclear",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s88_132",
+   "source": "s88",
+   "page": "lib. VII, tít. 2",
+   "text": "per ésser molts en nombre e coadiuvar e cobrir los uns als altres llurs mals fets",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s89_133",
+   "source": "s89",
+   "page": "p. 205",
+   "text": "los exiliamos e desterramos perpetuamente del dicho regno",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s90_134",
+   "source": "s90",
+   "page": "book p. 584",
+   "text": "Guilhemet deu Portau deu casteg de Pardies e Peyrolet deu dijt loc […] Guilhemet de Portau et Peyrolet crestias de Pardies autorisent la vente du moulin Baccarau",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s91_135",
+   "source": "s91",
+   "page": "book p. 627",
+   "text": "Peyrolet, crestiaa de Luc, prometo, autreya es obliga a Berdolet, crestiaa de Luc, cum procurador deus crestiaas de las obres deu casteg de Montaner […] e s’en sera entrat tenir saub arrest en la tor deudit casteg",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-505e4d35e730",
+   "passage": "T-5ee4f23cb4a2",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-ec90d17cd6ba",
+   "passage": "T-b4cacd7bb16a",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-14d9076d4ebb",
+   "passage": "T-b4cacd7bb16a",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-3d227e2eeb74",
+   "passage": "T-0f33085195c3",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-ef755e9f6a49",
+   "passage": "T-3417296ab3ab",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-cafce7dedc3e",
+   "passage": "T-73254eab857a",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-c259fa6508be",
+   "passage": "T-9eca028cd652",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-913bae73666c",
+   "passage": "T-ac44b22f852a",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-89ea6236a598",
+   "passage": "T-d5cba6a9a391",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-83d1e45c695d",
+   "passage": "T-ab40aa0dde2b",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-303c77818828",
+   "passage": "T-9a2f02d0bd1d",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-3e72282a461c",
+   "passage": "T-9a2f02d0bd1d",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-b8d284ca1e77",
+   "passage": "T-14098c7e0a3d",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-d2c2c2b149c0",
+   "passage": "T-de3890e5a0e1",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-c3dc38be2dfa",
+   "passage": "s1_1",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-779e12d79726",
+   "passage": "T-77aad1b8b42a",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-531d237bceb5",
+   "passage": "s1_2",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-f9f093e1cfa5",
+   "passage": "T-fb09aa95e8b9",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-c6f6fee4ab8c",
+   "passage": "T-1dde1c04a8f8",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-3708bd51217c",
+   "passage": "T-a9c01f00ee78",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-a9c9195d8e27",
+   "passage": "T-503bb12e0f9a",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-6d82d366c2ef",
+   "passage": "s2_3",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-b598e5ecf0e6",
+   "passage": "T-ca5c130f9877",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-34efde2804b5",
+   "passage": "T-075eecf0dc57",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-7d964c5d87df",
+   "passage": "s3_4",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-c9b2f19c7011",
+   "passage": "s3_5",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-aa60f722326d",
+   "passage": "s3_5",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-e68016048ec1",
+   "passage": "s3_6",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-72739b49f60a",
+   "passage": "s3_6",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-32fc5d83e9ff",
+   "passage": "T-2b43b2a30c9a",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-d2cdf62d5450",
+   "passage": "T-2b43b2a30c9a",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-f96632469494",
+   "passage": "T-2b43b2a30c9a",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-c3d034892c8f",
+   "passage": "s3_7",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-c0c0e6bfcb6d",
+   "passage": "s3_7",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-ff6fff18c363",
+   "passage": "s3_7",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-0640c450f38f",
+   "passage": "s3_7",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-ea8dc055bc8e",
+   "passage": "T-37c73c565400",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-9db186e8c31c",
+   "passage": "s3_8",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-776e24842bf4",
+   "passage": "s3_9",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-9bcb3c38ddae",
+   "passage": "T-55d667619af7",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-781ec2b2ec1f",
+   "passage": "T-6f44fd7b8a41",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-55f40313b7f7",
+   "passage": "T-6f44fd7b8a41",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-b7659a2c8114",
+   "passage": "T-6f44fd7b8a41",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-d721d6748a40",
+   "passage": "s3_10",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-43477e7b1190",
+   "passage": "s3_10",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-3d81b5461ce7",
+   "passage": "s3_11",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-8bed3f84a245",
+   "passage": "T-8edfc6b9db0c",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-871757ba505a",
+   "passage": "s3_12",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-a07d59b7a09b",
+   "passage": "T-a28d16abfbc0",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-5976652b99c8",
+   "passage": "s3_13",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-b85481131ab7",
+   "passage": "s3_13",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-5bfd98fdd5a2",
+   "passage": "T-d409f0a865da",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-a54596d4d14e",
+   "passage": "s3_14",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-591595ed15d4",
+   "passage": "s3_15",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-f4dcd5d762d8",
+   "passage": "T-e09921ef6629",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-4e238d632da9",
+   "passage": "s3_16",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-80e6a33e75c3",
+   "passage": "T-e6a46d4168ff",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-5f8dffc44b0f",
+   "passage": "T-e9d210885653",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-79541d5e0bde",
+   "passage": "s3_17",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-59829d40bfca",
+   "passage": "s4_18",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-912c43a9becf",
+   "passage": "s4_18",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-425ceabb60b2",
+   "passage": "s4_18",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-0130326e695f",
+   "passage": "s4_18",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-a7b022c6a99e",
+   "passage": "s4_18",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-363ec98eb09c",
+   "passage": "s4_18",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-bbcf483b786b",
+   "passage": "s4_18",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-8c74a3c3007c",
+   "passage": "T-6b68ca6e8c5a",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-4411cc01912b",
+   "passage": "s4_18",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-a99c6e7a0572",
+   "passage": "s5_19",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-8dfdbdb6a586",
+   "passage": "s5_19",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-de0c04cd02ee",
+   "passage": "s5_19",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-22f8e8201a74",
+   "passage": "s5_19",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-b4c127a153b8",
+   "passage": "s5_19",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-23c362c58119",
+   "passage": "T-2b6cc9574baa",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-5018293b228e",
+   "passage": "T-dc1fdd887a0d",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-3cc81e40b3ea",
+   "passage": "s6_20",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-ff34f87e5390",
+   "passage": "T-e26b1757fa10",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-906c103de8b8",
+   "passage": "s6_20",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-07ec515db057",
+   "passage": "s6_20",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-9fb6b166ad9c",
+   "passage": "s6_20",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-f78eaa66f135",
+   "passage": "s7_21",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-c9b09b2b5175",
+   "passage": "s7_21",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-1b0ef8743fb5",
+   "passage": "s7_21",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-2df53570dff7",
+   "passage": "s7_21",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-b8e2ac0ebb88",
+   "passage": "s7_21",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-7153fdb46739",
+   "passage": "s7_21",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-fdc3f1ffcee4",
+   "passage": "s7_21",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-f0dd0472a892",
+   "passage": "s7_21",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-44e2121cdec9",
+   "passage": "s7_21",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-1d8c1e4a3ca5",
+   "passage": "s8_22",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-bc337761b4fe",
+   "passage": "s8_22",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-43a0fafa1e0c",
+   "passage": "s8_22",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-23d4998e3529",
+   "passage": "s8_22",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-2b57c34085b4",
+   "passage": "s8_22",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-13542fb0c58e",
+   "passage": "s8_22",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-04b145b07da3",
+   "passage": "T-dfb68e492da4",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-2f99c727e452",
+   "passage": "T-a4f7b087f91c",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-da016790414d",
+   "passage": "s9_23",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-bc5bcb86f9e2",
+   "passage": "s9_23",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-1e0c99ab0f2b",
+   "passage": "s9_23",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-e431bee61b4f",
+   "passage": "T-8dd4e6ffc85c",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-a41f2167ed6b",
+   "passage": "s10_24",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-3a9092b49cca",
+   "passage": "s10_24",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-0eba85578c7a",
+   "passage": "s10_24",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-2bd89eca60f7",
+   "passage": "s10_24",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-24ca8d33cf9a",
+   "passage": "s10_24",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-0b6d32d30d70",
+   "passage": "s10_24",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-c6b79d9bb86e",
+   "passage": "s10_24",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-534b2dbad300",
+   "passage": "T-1766686b8e0b",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-136cddb993de",
+   "passage": "T-03c899eddacd",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-ed50861c1f52",
+   "passage": "T-03c899eddacd",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-d1ceefedfda8",
+   "passage": "s11_25",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-317db706c43b",
+   "passage": "T-03c899eddacd",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-7c15ac0ae014",
+   "passage": "s11_25",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-12c5b3fba4a2",
+   "passage": "s11_25",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-2235ccabc0e9",
+   "passage": "s11_25",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-81b13961711b",
+   "passage": "s11_25",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-ec9001655c0a",
+   "passage": "T-69ee167c0b90",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-75042ec757a4",
+   "passage": "s11_25",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-17f388602163",
+   "passage": "s11_25",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-01016a24dc5b",
+   "passage": "s11_25",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-16e41292d823",
+   "passage": "s11_25",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-92f8c895d60e",
+   "passage": "s11_25",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-241860da5812",
+   "passage": "T-84a618e92f14",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-0a57a743d00d",
+   "passage": "s12_26",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-ef7386e4e625",
+   "passage": "s12_26",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-931d54c2fd97",
+   "passage": "s12_26",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-040c6d0eadba",
+   "passage": "s12_26",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-b836302ea178",
+   "passage": "s12_26",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-a625e80e16bc",
+   "passage": "T-f03876ccf163",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-30e514a3af20",
+   "passage": "s12_26",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-aff8cf9d3e77",
+   "passage": "s12_26",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-ac911e944691",
+   "passage": "s13_27",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-79657fb66c5e",
+   "passage": "s13_27",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-2b0d445fa1cd",
+   "passage": "s13_27",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-516261c5a0d2",
+   "passage": "s13_27",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-ce1ac02df8ac",
+   "passage": "s13_27",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-2494f46ac8a0",
+   "passage": "T-ee7498b95b1a",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-dfd2ef4a8581",
+   "passage": "s13_27",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-759a30934fba",
+   "passage": "T-48e91e03fba6",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-87a3996df3ba",
+   "passage": "s14_28",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-75fe565fdcbe",
+   "passage": "s14_28",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-892f2335df72",
+   "passage": "s14_28",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-f7b76e60fe45",
+   "passage": "s14_28",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-3058f3bf481d",
+   "passage": "s14_28",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-772ed0d2940d",
+   "passage": "T-602416a21083",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-b5cdae105260",
+   "passage": "T-10854a09c4c0",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-f950bae52051",
+   "passage": "s15_29",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-c53c366843a2",
+   "passage": "s15_29",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-fdbee5adcabc",
+   "passage": "s15_29",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-be77f9913285",
+   "passage": "s15_29",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-402e7be83ac2",
+   "passage": "T-81a3dfc740a8",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-b7dd1acbe705",
+   "passage": "s15_30",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-0a9b6194a473",
+   "passage": "s15_30",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-9b161cf61678",
+   "passage": "T-835374317214",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-05ad642cc784",
+   "passage": "T-835374317214",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-c35f55c6b14d",
+   "passage": "s15_30",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-5a0069413db0",
+   "passage": "s15_30",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-8d347fdb34d3",
+   "passage": "T-85d18e1c9da6",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-c26951dae7ba",
+   "passage": "T-001a0d3c5666",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-fba930693154",
+   "passage": "s16_31",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-6b746a2bee58",
+   "passage": "s16_31",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-8a8620668537",
+   "passage": "s16_32",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-16db713827cc",
+   "passage": "s16_31",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-f4b426cf515a",
+   "passage": "s16_33",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-aa75d30e5f3a",
+   "passage": "s16_33",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-bb63bf17eebf",
+   "passage": "s16_33",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-a5f54a301fa0",
+   "passage": "s16_33",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-2b9f2f642330",
+   "passage": "s16_33",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-086d3a2e77d0",
+   "passage": "T-4c8a867eb84b",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-e704d2461717",
+   "passage": "T-b2e6f4321017",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-461672a4a40d",
+   "passage": "T-b2e6f4321017",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-7fd7784fe41a",
+   "passage": "T-b2e6f4321017",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-a38960bc817e",
+   "passage": "T-b2e6f4321017",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-43c01b4b2472",
+   "passage": "s17_34",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-2c2fea65d8ad",
+   "passage": "s17_35",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-25e91383306a",
+   "passage": "s17_35",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-4c2326e6c556",
+   "passage": "s17_35",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-3e79f362ee19",
+   "passage": "s18_36",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-2eb8137bf436",
+   "passage": "s19_37",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-f1f18347f30c",
+   "passage": "s19_37",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-c018cdb38e02",
+   "passage": "s19_37",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-1bba798ee290",
+   "passage": "s19_37",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-52fc39d4e2d5",
+   "passage": "s20_38",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-eb5914cf694b",
+   "passage": "s21_39",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-4025b8f803f9",
+   "passage": "s22_40",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-ed0e017b0ab8",
+   "passage": "s22_40",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-7af8ca8e4068",
+   "passage": "T-7463a7f9dc95",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-cd14b2399d33",
+   "passage": "T-7463a7f9dc95",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-a6c89714122b",
+   "passage": "T-7463a7f9dc95",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-e0ee41289f30",
+   "passage": "T-7463a7f9dc95",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-636bf99e957a",
+   "passage": "T-078055f1a192",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-47cf8a199c0c",
+   "passage": "T-1f2735543dda",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-28c33383a781",
+   "passage": "s23_41",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-8beda3e6f325",
+   "passage": "T-e34a0ab039ef",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-a73ed315d8ec",
+   "passage": "T-4aec99802a78",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-dbfa7ff18bb4",
+   "passage": "T-08b08d785f24",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-e358a4b592c7",
+   "passage": "T-16362a0df50b",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-7867f5ace2f2",
+   "passage": "T-31b158b693e5",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-51bc4b2b29bf",
+   "passage": "T-9238cbd8cf5d",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-d45e290fdb35",
+   "passage": "T-daa18cef98ed",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-268fb5e0eb53",
+   "passage": "s24_42",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-81ce8487cebb",
+   "passage": "T-523f65140361",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-16bf45bf2761",
+   "passage": "T-e51e4b0bed74",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-d2e65b24c6f0",
+   "passage": "T-98b41f6aca67",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-e4c45054ccb4",
+   "passage": "T-98b41f6aca67",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-497db25dd01c",
+   "passage": "T-de5646af7986",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-b784c812c120",
+   "passage": "T-62a53bf8849f",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-197daa5f3202",
+   "passage": "T-f154869c72ed",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-25661b9f82b1",
+   "passage": "T-f154869c72ed",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-9d1002e27e38",
+   "passage": "T-f154869c72ed",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-b5ea053089c8",
+   "passage": "T-f154869c72ed",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-a2a702f5c452",
+   "passage": "T-191e08eb5568",
+   "relation": "supports",
+   "reason": "The paper gives the sentence."
+  },
+  {
+   "claim": "H-3e0a39508a71",
+   "passage": "T-55e960069ad5",
+   "relation": "supports",
+   "reason": "The paper gives the sentence."
+  },
+  {
+   "claim": "H-33712e7bf919",
+   "passage": "T-8330a8d8a4a6",
+   "relation": "supports",
+   "reason": "The paper gives the sentence."
+  },
+  {
+   "claim": "H-47f98e4a58b1",
+   "passage": "T-b66db527d53a",
+   "relation": "supports",
+   "reason": "The paper gives the sentence."
+  },
+  {
+   "claim": "H-90948cac268e",
+   "passage": "T-1c1e48861dd1",
+   "relation": "supports",
+   "reason": "The paper gives the sentence."
+  },
+  {
+   "claim": "H-14c0fc85a542",
+   "passage": "T-627982e49905",
+   "relation": "supports",
+   "reason": "The paper gives the sentence."
+  },
+  {
+   "claim": "H-aeb978e7e0a3",
+   "passage": "T-ae6ba1e6575c",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-f75a3d3827bf",
+   "passage": "T-228957754f9b",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-45d79ae75e18",
+   "passage": "T-3732d6653088",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-af4cb6fd0368",
+   "passage": "s25_43",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-12b9d2e858a2",
+   "passage": "s25_43",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-3e193274f323",
+   "passage": "T-0206105fee9f",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-45a9549937b6",
+   "passage": "s26_44",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-7a30927f7807",
+   "passage": "s26_45",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-75d485489e7b",
+   "passage": "s26_44",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-479fa92dcdde",
+   "passage": "s27_46",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-05b6ea612bad",
+   "passage": "s27_46",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-d345b55ab0ad",
+   "passage": "s28_47",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-9eddbd3a8a52",
+   "passage": "s28_48",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-585d2af087fa",
+   "passage": "s28_47",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-54834c851789",
+   "passage": "s29_49",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-56664e2c7309",
+   "passage": "s29_50",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-2f330cbb572b",
+   "passage": "T-8271356ed34a",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-0307114d61e6",
+   "passage": "s29_51",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-6109a039b128",
+   "passage": "s29_51",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-5e5c76d717c2",
+   "passage": "T-648d234301fb",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-1b83b2a162cd",
+   "passage": "s30_52",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-2a324aa57f3d",
+   "passage": "T-7584d0956fd8",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-514f41818eb3",
+   "passage": "s31_53",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-c243525c6fdb",
+   "passage": "T-61823a2eee91",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-0bbe99d238bb",
+   "passage": "s31_53",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-54c7016783b6",
+   "passage": "s32_54",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-9002a52c0cb2",
+   "passage": "s32_55",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-f812c7dc0755",
+   "passage": "s33_56",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-5114ba331604",
+   "passage": "s33_56",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-01f12b1e46cb",
+   "passage": "s33_57",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-f1226e26e64f",
+   "passage": "T-035ebcc6ff03",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-a9e4293cfdd8",
+   "passage": "s34_58",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-dce1b421bcc1",
+   "passage": "T-39f48e72bce5",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-8d5842afd08d",
+   "passage": "T-39f48e72bce5",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-5c704fce75af",
+   "passage": "s35_59",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-5ce19740fdd2",
+   "passage": "s36_60",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-05c5e3ace5c8",
+   "passage": "s36_61",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-961a87e4852d",
+   "passage": "s36_62",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-be4e986ae236",
+   "passage": "s36_62",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-8b25dec37cbd",
+   "passage": "T-33bc8910bba3",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-877deaf0b4a8",
+   "passage": "s37_63",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-763c01f97355",
+   "passage": "s38_64",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-4178a62a53f7",
+   "passage": "T-0fbec92ee78c",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-e210d12ac18a",
+   "passage": "s39_65",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-ec09accd740f",
+   "passage": "s39_66",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-8c3c3dcaef4c",
+   "passage": "T-240ee77e15a9",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-efa055c2fd73",
+   "passage": "s40_67",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-a0dae94f7eb7",
+   "passage": "T-1c5bc2895fb7",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-9f8759e41abe",
+   "passage": "T-2b4185912934",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-d003bb049dbb",
+   "passage": "T-39d330baae46",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-ba7582e66632",
+   "passage": "T-4169ab9cb22b",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-d57200e331e1",
+   "passage": "T-5860762b3178",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-230163335f71",
+   "passage": "T-64a3bf4c899c",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-2dc35c24eeae",
+   "passage": "T-9a0833e0e4cb",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-8f5e30462e25",
+   "passage": "T-c4b4e3b2401c",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-44f83867d1d9",
+   "passage": "T-ee8922475fb8",
+   "relation": "supports",
+   "reason": "The paper tells first what had happened before, and what came of it."
+  },
+  {
+   "claim": "H-18d1dde721a7",
+   "passage": "T-ee8922475fb8",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-ca68045edeca",
+   "passage": "s41_68",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-b577c5ac1d07",
+   "passage": "s41_68",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-7d226d419228",
+   "passage": "s41_68",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-fd144bfcc225",
+   "passage": "s41_68",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-11653f31efc2",
+   "passage": "s42_69",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-2c49f6233127",
+   "passage": "T-98c7e11b5043",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-41700eb99a17",
+   "passage": "T-b280c3d71e2c",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-f76340c662ef",
+   "passage": "T-b4813b0324b6",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-09e189c05bf6",
+   "passage": "T-f92477c1bb53",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-c7b96af4cd5a",
+   "passage": "T-5692f2738220",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-8624c1119926",
+   "passage": "T-b3fd7779f1f2",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-c5e082e2a99f",
+   "passage": "T-6d6b09e9c61e",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-0692e9f1dafe",
+   "passage": "T-ea129a74998e",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-2af82450d5a3",
+   "passage": "T-9b52d89cdd09",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-2239ce907a8d",
+   "passage": "T-a3afebd0927f",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-f6ccc30c25ff",
+   "passage": "T-ad001846561d",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-4db17e935ee5",
+   "passage": "T-048915e03032",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-748504655209",
+   "passage": "T-ed719fdfaf05",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-1d9b6352ec79",
+   "passage": "T-676fe525c1a6",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-ea2bbb43e8ae",
+   "passage": "T-86156f3c8f30",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-4c6cf5d6cc6a",
+   "passage": "T-bb265f0bee3e",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-0b67f3e3bc76",
+   "passage": "T-eb46930d1d35",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-f912ab16d67d",
+   "passage": "T-eebcb11e38f8",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-318155888ee3",
+   "passage": "T-6a9d262b65aa",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-d898026eb2a4",
+   "passage": "T-f847d5052928",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-2ba9dbb0bda4",
+   "passage": "T-f847d5052928",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-b80f7ca82261",
+   "passage": "T-1b2bacf80720",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-b8be0434f75c",
+   "passage": "T-64b798450e5c",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-19db4a09a288",
+   "passage": "T-64b798450e5c",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-bcf4156daef9",
+   "passage": "T-64b798450e5c",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-311c0b72774f",
+   "passage": "T-cabbd6bec3a1",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-b478cad57cf9",
+   "passage": "T-2bdd808d1c1d",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-9dbcd9476dd3",
+   "passage": "T-8be6b19b9e55",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-0035185e3187",
+   "passage": "s43_70",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-245ea31154bc",
+   "passage": "s43_71",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-354999df7f39",
+   "passage": "T-f47919a897eb",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-145ee385326f",
+   "passage": "T-bd40d29a0a11",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-3d04228859a2",
+   "passage": "T-33934c20c934",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-69b38352c9cb",
+   "passage": "s44_72",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-b4e503db9fe1",
+   "passage": "T-feae2ac834ab",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-baf7c19a6ca8",
+   "passage": "T-d613c72afbb5",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-e2597c00f4ae",
+   "passage": "T-d613c72afbb5",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-d660de6c0a7a",
+   "passage": "s45_73",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-4e9d4944458f",
+   "passage": "s46_74",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-34f5b1fbf15b",
+   "passage": "s47_75",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-89686c37fc8a",
+   "passage": "s47_76",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-4588cc3c33a6",
+   "passage": "s48_77",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-917083e1e399",
+   "passage": "s48_78",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-fbf7190655c5",
+   "passage": "T-dd078caf3662",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-55e3a78e577c",
+   "passage": "s49_79",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-700e76e8d5a4",
+   "passage": "T-c02326963819",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-db57f4ac01d9",
+   "passage": "T-c02326963819",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-a03a9b8b9c53",
+   "passage": "s50_80",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-f6d70a743d5e",
+   "passage": "s51_81",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-c9ac4817b59f",
+   "passage": "T-ba026035ab4f",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-e951432cab07",
+   "passage": "s52_82",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-d6babbffd86a",
+   "passage": "s52_82",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-ca09593a6714",
+   "passage": "T-c5ec97a9d7cc",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-052692341bc4",
+   "passage": "T-c5ec97a9d7cc",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-132d71a162cc",
+   "passage": "T-696d7c38ac01",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-c2123706609a",
+   "passage": "T-696d7c38ac01",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-8e7ccdb14264",
+   "passage": "T-6553ed485ac0",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-ee0f567f915a",
+   "passage": "T-6335bbbf73d8",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-cc92a6ef3a34",
+   "passage": "T-6335bbbf73d8",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-cd9e5bb83eec",
+   "passage": "T-e9cb2ff4f8bf",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-d6f0e1e9a706",
+   "passage": "T-e9cb2ff4f8bf",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-6a631664288a",
+   "passage": "T-e9cb2ff4f8bf",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-d12a920b4353",
+   "passage": "T-e9cb2ff4f8bf",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-c14c2d0a4133",
+   "passage": "s53_83",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-12ad8fe9ecab",
+   "passage": "T-be32905c590a",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-436a0e11aeb2",
+   "passage": "T-be32905c590a",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-ae7339d12f1d",
+   "passage": "T-ce4404f1c39f",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-36f98ecb3292",
+   "passage": "T-ce4404f1c39f",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-43e6ed003c86",
+   "passage": "s54_84",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-66117a707f21",
+   "passage": "s54_84",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-64b2d79f403b",
+   "passage": "T-62465b90243e",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-a7094bde783f",
+   "passage": "T-ec1855ea57a3",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-89f156c768fd",
+   "passage": "s55_85",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-c12528b7b36e",
+   "passage": "s55_85",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-6b55762fb6db",
+   "passage": "T-2293694c70fc",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-beee4bc337f8",
+   "passage": "T-248cc455524b",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-d8b66ea35a8c",
+   "passage": "T-248cc455524b",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-7c77f8609676",
+   "passage": "T-288a6e7d177c",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-28b72a78d037",
+   "passage": "T-3b7bc091e349",
+   "relation": "supports",
+   "reason": "The paper gives the sentence."
+  },
+  {
+   "claim": "H-b815e8e3fa8b",
+   "passage": "T-4ae57770d2c4",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-d78d467ba7fb",
+   "passage": "T-54613d0bff14",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-cd4477d525fc",
+   "passage": "T-7245f4bfe283",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-1620ced3da0e",
+   "passage": "T-936bd5017e04",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-1d39f986c2aa",
+   "passage": "T-9e707ee167df",
+   "relation": "supports",
+   "reason": "The paper gives the sentence."
+  },
+  {
+   "claim": "H-0447e6eb80b2",
+   "passage": "T-d126ed60e26f",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-a288f7728222",
+   "passage": "T-d126ed60e26f",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-89c4759ce52a",
+   "passage": "s56_86",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-4a94ecaf82d1",
+   "passage": "T-10d97b6de09b",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-a83b8f649239",
+   "passage": "T-6ff6bac37759",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-26818f1bce2a",
+   "passage": "T-07e86392ef8b",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-1fbc9f165488",
+   "passage": "T-c321830bb254",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-9cd44103be99",
+   "passage": "T-5048ca57428e",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-98dbbc1f428b",
+   "passage": "s57_87",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-0573ac505d9f",
+   "passage": "s57_88",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-351e2edf6e58",
+   "passage": "s57_88",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-4afc56d134f6",
+   "passage": "s57_88",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-78e239202700",
+   "passage": "s57_88",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-6eda97261fb9",
+   "passage": "s57_88",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-728a36a21c47",
+   "passage": "s57_88",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-a40ed7a6e8ab",
+   "passage": "s57_88",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-f53e68608614",
+   "passage": "s57_89",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-a919f31d8a93",
+   "passage": "s57_90",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-9a3f7a24ce4a",
+   "passage": "s57_90",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-84febc2c707f",
+   "passage": "s58_91",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-4eb41c49af81",
+   "passage": "T-e759a5bf4aab",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-ab63fdcc17c3",
+   "passage": "T-04d05603d504",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-584f4319953a",
+   "passage": "T-4632769766d5",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-0924ad422825",
+   "passage": "T-8421c2fe440d",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-c9f85456734a",
+   "passage": "s59_92",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-40533059e475",
+   "passage": "s60_93",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-94b6ebdf187c",
+   "passage": "T-a5d98d25e128",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-e14de9b62922",
+   "passage": "s61_94",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-5d6c5a0aaf76",
+   "passage": "s61_95",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-504b208f9825",
+   "passage": "s62_96",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-7f97b74e1ebe",
+   "passage": "s63_97",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-01d6032d6af5",
+   "passage": "s63_97",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-03dddb7dd6f5",
+   "passage": "s63_97",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-fca86a51e4d9",
+   "passage": "s64_98",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-0f4aa22ed889",
+   "passage": "s65_99",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-47b8da6f766e",
+   "passage": "T-f56dbaa04e6d",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-b39169a51392",
+   "passage": "s66_100",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-d7311b3172c9",
+   "passage": "s66_101",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-9c494f898e56",
+   "passage": "s67_102",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-27838a4ecffc",
+   "passage": "T-de7ec17e0009",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-e16baba5ea51",
+   "passage": "T-de7ec17e0009",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-a4c214bf1341",
+   "passage": "s67_103",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-e95a547e4dd1",
+   "passage": "s67_103",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-9b44515f274c",
+   "passage": "s68_104",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-889d6b67d0ae",
+   "passage": "s68_104",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-415c7e482785",
+   "passage": "s68_105",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-8df53a5b302c",
+   "passage": "s68_105",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-b1903d785e91",
+   "passage": "s68_106",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-2faa6d6992e9",
+   "passage": "s68_106",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-7a50883660e9",
+   "passage": "T-16b805bef11f",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-158f32fc6e0f",
+   "passage": "s69_107",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-47b057b29df7",
+   "passage": "s70_108",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-9327ca9c6879",
+   "passage": "s70_109",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-9bd3682e327a",
+   "passage": "T-7fa98db90f49",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-196cb4590b95",
+   "passage": "s71_110",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-830c8842d48a",
+   "passage": "s72_111",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-1ada355963b8",
+   "passage": "s72_112",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-7e968a5b6603",
+   "passage": "T-8018cd0dd9ee",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-74289abc5fb3",
+   "passage": "s73_113",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-36ee1e15ea6a",
+   "passage": "T-6b0a582319dc",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-2f39972a0be0",
+   "passage": "T-2db8abef1869",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-15faea5a364e",
+   "passage": "T-03c79b2a04ad",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-4bb66c6b4c61",
+   "passage": "T-03c79b2a04ad",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-75c785e1ad62",
+   "passage": "s74_114",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-664c19b185bb",
+   "passage": "s75_115",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-c7f3b989e687",
+   "passage": "s76_116",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-7c8ecbc79d50",
+   "passage": "T-e91c2270a51c",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-890f5c86604e",
+   "passage": "s77_117",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-ec2d06add1a3",
+   "passage": "s77_117",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-e4e6c5ad8b4e",
+   "passage": "s78_118",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-45ce56654133",
+   "passage": "s79_119",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-f111b0549a53",
+   "passage": "s79_120",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-1d46abd29f12",
+   "passage": "s79_121",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-8740f4220ead",
+   "passage": "s79_122",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-cb6e5ec0b290",
+   "passage": "s80_123",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-74a24f83531d",
+   "passage": "s80_123",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-9b63355616eb",
+   "passage": "s80_124",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-1c19b5c0a79b",
+   "passage": "s80_124",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-1e7927cc612f",
+   "passage": "s81_125",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-9a8ca055791f",
+   "passage": "s82_126",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-226577bceb8f",
+   "passage": "T-2626745160f1",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-cbea3dab005c",
+   "passage": "T-7f9a06cee051",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-0b5f343c2d73",
+   "passage": "s83_127",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-579388594c51",
+   "passage": "s83_127",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-16ac69e11a43",
+   "passage": "s84_128",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-e6163d2ff15c",
+   "passage": "s85_129",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-5504624fa4e8",
+   "passage": "T-57ae58966463",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-28beb2bcc65a",
+   "passage": "T-b3b8c37253f9",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-68346cd6d9a7",
+   "passage": "T-b3b8c37253f9",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-3c215ad960c5",
+   "passage": "T-4782bdedb874",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-5ca93384366b",
+   "passage": "T-18550d1ac310",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-e9075cbeb47b",
+   "passage": "T-638a96fbc8d7",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-286157040297",
+   "passage": "T-638a96fbc8d7",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-089f17c0360b",
+   "passage": "T-638a96fbc8d7",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-cb09fe058084",
+   "passage": "T-9f1b5b8451db",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-67f9f7764a16",
+   "passage": "T-ca13c8ea2a40",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-00a25dce58ff",
+   "passage": "s86_130",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-7650871733a4",
+   "passage": "T-4d83ba3ce3e5",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-353fc75dfbb0",
+   "passage": "T-4d83ba3ce3e5",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-c52c693e9618",
+   "passage": "T-4d83ba3ce3e5",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-b5e7b2586848",
+   "passage": "T-4d83ba3ce3e5",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-26737475413c",
+   "passage": "T-4d83ba3ce3e5",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-b5c792d56e3f",
+   "passage": "T-89b63a9d1520",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-598faed5dd4c",
+   "passage": "T-89b63a9d1520",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-29da5b725431",
+   "passage": "T-a0db0a95776c",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-72f729bd3e32",
+   "passage": "T-a0db0a95776c",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-cf2d3773c38c",
+   "passage": "T-a0db0a95776c",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-830de4761113",
+   "passage": "T-c1641b76848e",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-6f4be414671d",
+   "passage": "T-d6e8dc4789c9",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-544c8d1617ba",
+   "passage": "T-b1476843003f",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-10046eb6bfa1",
+   "passage": "T-0fb7d6cf184a",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-f637511a4b8f",
+   "passage": "T-264ed5201e61",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-98345d56f0e7",
+   "passage": "T-264ed5201e61",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-024449eb2b09",
+   "passage": "T-264ed5201e61",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-65dca8829b77",
+   "passage": "s87_131",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-52c373b42b1e",
+   "passage": "T-b40503f3dbfc",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-221b43b159a1",
+   "passage": "T-4175e0131b67",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-39b7d3fa7e1b",
+   "passage": "T-4175e0131b67",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-f56cbf95a45f",
+   "passage": "T-4175e0131b67",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-bd6827538183",
+   "passage": "T-e7e19753e213",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-782ad50394d1",
+   "passage": "s88_132",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-8218b04784d6",
+   "passage": "T-a466e15157cc",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-3fc76adb6be4",
+   "passage": "s89_133",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-8188f80532ce",
+   "passage": "T-7e1429519154",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-0d0a9c349e68",
+   "passage": "T-7e1429519154",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-c69f00846acd",
+   "passage": "T-512947f4a2d7",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-36afb58c9ee3",
+   "passage": "T-656973eafc40",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-abd89fc19b60",
+   "passage": "T-bf0e8de7e19c",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-61a610988723",
+   "passage": "T-bf0e8de7e19c",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-c3e13e520736",
+   "passage": "T-bf0e8de7e19c",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-c008e815dea5",
+   "passage": "T-bf0e8de7e19c",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-462fe0bcde83",
+   "passage": "T-2726d239a244",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-66cebc69a6e4",
+   "passage": "T-579e70710814",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-ac93d17dc191",
+   "passage": "T-5ccf72b08ecb",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-d77681dddb7f",
+   "passage": "T-c30388a8893b",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-1b49d41e6c21",
+   "passage": "T-efb747061387",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-21be179c62a1",
+   "passage": "s90_134",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-3a8ececd8d27",
+   "passage": "T-86b85e56cbc7",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-3ea0843b971d",
+   "passage": "s91_135",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-7454cbd64538",
+   "passage": "T-4e4a927d58bd",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-d15a3152fa05",
+   "passage": "T-13510830d19d",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-cc2dd52053b9",
+   "passage": "T-13510830d19d",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-3bc00dd28fb1",
+   "passage": "T-5a8a2ad2f630",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-a4c3cf8e14cd",
+   "passage": "T-6f057685038c",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-0f1747bd0785",
+   "passage": "T-737cbcfe90e5",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-85828f7b5309",
+   "passage": "T-6052b462d0c8",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-19bfc19508c6",
+   "passage": "T-6052b462d0c8",
+   "relation": "supports",
+   "reason": "The paper says it."
+  }
+ ]
+}

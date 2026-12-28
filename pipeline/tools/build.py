@@ -6,7 +6,7 @@
 Tables, columns, types and links come from schema_def.py; the logic of each value is here. The order of the files never changes the result."""
 import functools,sys,os,glob,sqlite3,shutil,collections,csv,tempfile,datetime,copy,time
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-from lib import *; import vocabulary as V, schema_def as D, stamp as ST_, passages as PS, arguments as ARG_, support as SU, trades as TR
+from lib import *; import vocabulary as V, schema_def as D, stamp as ST_, passages as PS, arguments as ARG_, works as WO_, sayings as SY_, support as SU, trades as TR
 from validate import validate,check_life
 DD=collections.defaultdict; MIN,MAX='0000-01-01','9999-12-31'
 class Stop(Exception): pass
@@ -21,7 +21,7 @@ def check_decision(x):
     E+=[f'missing "{k}"' for k in NEEDS[t]+('id','decided_on','author') if x.get(k) in(None,'',[])]
     E+=[f'unknown key "{k}"' for k in x if k not in MAY and k not in NEEDS[t]]
     for k in('ids','targets','records'):
-        if x.get(k) is not None and not(isinstance(x[k],list) and all(isinstance(i,str) and ANY_ID.fullmatch(i) for i in x[k])): E.append(k+' must be a list of identifiers')
+        if x.get(k) is not None and not(isinstance(x[k],list) and all(isinstance(i,str) and (ANY_ID.fullmatch(i) or t=='withdraw' and k=='targets' and re.fullmatch(r'[A-Z]{2}-[0-9a-f]{12}',i)) for i in x[k])): E.append(k+' must be a list of identifiers')
     if t in KIND_OF and not E:
         if any(i[0]!=KIND_OF[t] for i in x['ids']): E.append(f'{t} takes identifiers {KIND_OF[t]}-…')
         if len(set(x['ids']))<2: E.append('two different identifiers at least')
@@ -152,7 +152,7 @@ def compute(batches,today,known_ledger,public,av):
         if x['type']=='withdraw':
             for i in x.get('targets') or []: gone[i]=x
     # --- read the blocks
-    records,evs,cols,srcs,raw,remarks={}, {}, {}, {}, DD(list), []; corr,nov,disc,leads,readings,given,links_,checks_,objs,prim=[],[],[],[],[],[],[],[],[],[]; REP={}; KEYS={}; left=DD(list)
+    records,evs,cols,srcs,raw,remarks={}, {}, {}, {}, DD(list), []; corr,nov,disc,leads,readings,given,links_,checks_,objs,prim,sea_,ruls,gbas,gcon,gatt,brea,plnm,plrl,inst,irel,ipow,iact,smak=[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[]; REP={}; KEYS={}; left=DD(list)
     for l in names_:
         d=batches[l]; F=d.get('sources') or {}; ref=ST_.refs(d); src=ST_.sources(d); inf=d['reports']; REP[l]=inf; out=wb.get(l)
         for z in('sources',)+tuple(IDS.values()):
@@ -186,6 +186,22 @@ def compute(batches,today,known_ledger,public,av):
         leads+=[dict(o,date_text=o.get('date'),batch=l) for o in d.get('leads') or []]; readings+=[dict(o,source_id=src(o['source']),batch=l) for o in d.get('readings') or []]
         remarks+=[dict(o,source_id=src(o['source']),other_source_id=src(o['other_source']) if o.get('other_source') else None,batch=l) for o in d.get('source_remarks') or []]
         prim+=[dict(o,source_id=src(o['source']),primary_source_id=src(o['primary_source']) if o.get('primary_source') else None,batch=l) for o in d.get('primary_sources') or []]
+        sea_+=[dict(o,batch=l) for o in d.get('searches') or []]
+        ruls+=[dict(o,source_id=src(o['source']),rule_source_id=src(o['rule_source']) if o.get('rule_source') else None,only_known_from_this_side=int(bool(o.get('only_known_from_this_side'))),batch=l) for o in d.get('rules_invoked') or []]
+        for k_,L_ in(('place_names',plnm),('place_relations',plrl)):
+            for n,o in enumerate(d.get(k_) or []):
+                f1,f2=parse_date(o.get('date')); _,g2=parse_date(o.get('date_end')); L_.append(dict(o,id=hid('PN' if k_=='place_names' else 'PR',l,o.get('key') or n),source_id=src(o['source']),date_text=o.get('date'),date_from=f1,date_to=f2,date_end_to=g2,batch=l))
+        for k_,L_,p_ in(('institutions',inst,None),('institution_relations',irel,'IR'),('institution_powers',ipow,'IP'),('institution_acts',iact,'IA'),('source_makers',smak,None)):
+            for n,o in enumerate(d.get(k_) or []):
+                x=dict(o,batch=l)
+                if p_: f1,f2=parse_date(o.get('date')); _,g2=parse_date(o.get('date_end')); x.update(id=hid(p_,l,o.get('key') or n),date_text=o.get('date'),date_from=f1,date_to=f2,date_end_to=g2)
+                if o.get('source'): x['source_id']=src(o['source'])
+                L_.append(x)
+        gbas+=[dict(o,source_id=src(o['source']),group_code=o.get('group'),argument_id=o.get('argument'),found_by=o.get('found_by') or 1,batch=l) for o in d.get('group_bases') or []]
+        gatt+=[dict(o,source_id=src(o['source']),group_code=o.get('group'),argument_id=o.get('argument'),found_by=o.get('found_by') or 1,batch=l) for o in d.get('group_attributes') or []]
+        brea+=[dict(o,source_id=src(o['source']),group_code=o.get('group'),argument_id=o.get('argument'),found_by=o.get('found_by') or 1,batch=l) for o in d.get('basis_readings') or []]
+        GC=lambda n,o,l=l:hid('GC',l,o.get('key') or n); by_=dict((o['key'],GC(n,o)) for n,o in enumerate(d.get('group_consequences') or []) if o.get('key'))
+        gcon+=[dict(o,id=GC(n,o),source_id=src(o['source']),group_code=o.get('group'),argument_id=o.get('argument'),even_if=int(bool(o.get('even_if'))),only_known_from_this_side=int(bool(o.get('only_known_from_this_side'))),undoes_id=by_.get(o.get('undoes')),found_by=o.get('found_by') or 1,batch=l) for n,o in enumerate(d.get('group_consequences') or [])]
         corr+=[dict(c,about=ref(c['about']) or c['about'],batch=l) for c in d.get('corrections') or []]; nov+=[dict(c,about=ref(c['about']),batch=l) for c in d.get('novelty') or []]; disc+=[dict(c,batch=l) for c in d.get('discarded') or []]
         objs+=[dict(o,id=hid('O',l,n)) for n,o in enumerate(d.get('objections') or [])]
     halt()
@@ -196,6 +212,8 @@ def compute(batches,today,known_ledger,public,av):
         if len(ks)>1: stop(f'source {i} has different references: '+'; '.join(f'"{k}" in {", ".join(sorted(set(v))[:3])}' for k,v in sorted(ks.items()))+'. Correct them all with tools/correct.py')
         f=lambda k:next((o[k] for _,o in R if o.get(k)),None)
         q.update({k:f(k) for k in('shelfmark','title','type','url','pares_id','credit','found_by')},reuse=f('reuse') or 'unknown',date=date_union([o.get('date') for _,o in R]))
+        try: q['date_from'],q['date_to']=parse_date(q['date'])
+        except ValueError: q['date_from']=q['date_to']=None
         if not q['url'] and q['pares_id'] and str(q['pares_id']).isdigit(): q['url']='https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/'+str(q['pares_id'])   # its record in the catalogue
         q['variants']=sorted({o['shelfmark'] for _,o in R if o.get('shelfmark')}-{q['shelfmark']})
         ps={str(o['pares_id']) for _,o in R if o.get('pares_id')}
@@ -209,11 +227,13 @@ def compute(batches,today,known_ledger,public,av):
                 df=[k for k in sorted(set(c)|set(L[0][1])) if c.get(k)!=L[0][1].get(k)]
                 stop(f'claim {i} says different things in {L[0][0]} and {l} ({", ".join(df)}). Correct both with tools/correct.py')
         l,c,h=L[0]; q=h['predicate']; v=None if h.get('value') is None else str(h['value'])
-        f1,f2=parse_date(h.get('date')); _,g2=parse_date(h.get('date_end')); assumed=list(h.get('assumed') or [])
-        x=dict(c,id=i,source_id=c['source'],value=v,batch=l,made_by='reader',date_text=h.get('date'),date_from=f1,date_to=f2,date_end_to=g2,status=h.get('status','current'),exclude_from_dates=int(bool(h.get('exclude_from_dates'))))
-        for k in('superseded_by','rests_on','rival_of','same_statement'):
+        f1,f2=parse_date(h.get('date')); _,g2=parse_date(h.get('date_end')); said_=parse_date(h.get('date_said')); assumed=list(h.get('assumed') or [])
+        x=dict(c,id=i,source_id=c['source'],value=v,batch=l,made_by='reader',date_text=h.get('date'),date_from=f1,date_to=f2,date_end_to=g2,said_from=said_[0],said_to=said_[1],status=h.get('status','current'),exclude_from_dates=int(bool(h.get('exclude_from_dates'))))
+        for k in('superseded_by','rests_on','rival_of','same_statement','answers','answered_by'):
             for bl,_,hh in L:
-                for t in hh.get(k) or []: seen_links.append((i,k,KEYS[bl].get(t) or ST_.refs(batches[bl])(t) or t))
+                for t in hh.get(k) or []:
+                    j=KEYS[bl].get(t) or ST_.refs(batches[bl])(t) or t
+                    seen_links.append((j,'answers',i) if k=='answered_by' else (i,k,j))   # written on the question or on the answer, it is one link
         if not h.get('modality'): x['modality']='deduced' if h.get('basis')=='inferred' else 'recorded'; assumed.append('modality')
         if q=='group' and not h.get('stance'): x['stance']='affirms'; assumed.append('stance')
         if q in V.TIES and not h.get('basis'):   # with a probability somebody estimated it: nobody read it
@@ -237,7 +257,7 @@ def compute(batches,today,known_ledger,public,av):
         claims[i]=dict(dict(id=i,subject=ver,predicate=pred,source_id=o.get('source_id'),page=o.get('page'),method=o.get('method'),modality={'alleged':'alleged','ordered':'ordered'}.get(o.get('reality'),'recorded') if pred!='reality_is' else 'recorded',assumed=['modality'],speaker=o.get('speaker') or 'not_recorded',speaker_id=o.get('speaker_ref'),speaker_name=None if o.get('speaker_ref') else o.get('speaker_id'),status=o.get('status','current') if o.get('status') in V.OUR_ERROR else 'current',reason=o.get('note') if o.get('status') in V.OUR_ERROR else None,exclude_from_dates=0,batch=o['batch'],made_by='builder',date_from=f1,date_to=f2,date_end_to=g2,reading_confidence=o.get('reading_confidence'),interpretation_confidence=o.get('interpretation_confidence')),**k)
     for i,o in evs.items():
         a,b=parse_date(o['date']); dk=o.get('date_kind') or('unknown' if '..' in o['date'] and a and b else None)
-        made(i,'occurred_on',0,o,date_text=o['date'],date_end=o.get('date_end'),date_kind=dk,date_as_written=o.get('date_as_written'),calendar=o.get('calendar'))
+        made(i,'occurred_on',0,o,date_text=o['date'],date_end=o.get('date_end'),date_kind=dk,date_as_written=o.get('date_as_written'),calendar=o.get('calendar'),date_basis=o.get('date_basis'))
         if o.get('place') or o.get('places'): r,s=place_role(o); made(i,'occurred_at',0,o,value=r,place_text=o.get('place') or ' o '.join(x['place'] for x in o['places']),place_words=o.get('place_words'),place_confidence=o.get('place_confidence'),places=o.get('places'),assumed=sorted(['modality']+(s or [])))
         if o.get('place_affected'): made(i,'occurred_at',1,o,value='took_effect',place_text=o['place_affected'])
         for x in o.get('places_affected') or []:   # one claim for each place that a decision reached. With a reason, it is ours and not the paper's
@@ -357,6 +377,41 @@ def compute(batches,today,known_ledger,public,av):
         if h.get('places'): h['place_id']=None; preads+=[dict(claim_id=h['id'],place_text=x['place'],place_id=geo(x['place']),confidence=x.get('confidence'),reason=x.get('reason')) for x in h['places']]
         elif s and h.get('place_confidence') is None: h['place_confidence']=entry(s).get('confidence')
         if h.get('place_confidence') is not None and h['place_confidence']<40: h['place_id']=None   # a doubtful place keeps its coordinates, with the doubt beside them; an improbable one does not
+    for o in plnm+plrl:
+        t,RF=o['place'],ST_.refs(batches[o['batch']]); spot=lambda s:(s,LG[s]['name']) if s in LG else (geo(s),s)
+        o['place_id'],o['place_text']=spot(t)
+        if o['source_id'] not in srcs: stop(f'{o["batch"]}: a name or a relation of the place {t} names a source that does not exist: {o["source_id"]}'); continue
+        if o.get('other_place'): o['other_place_id'],o['other_text']=spot(o['other_place'])
+        for k,m in(('collective',cmap),('event',emap)):
+            if o.get(k):
+                j=RF(o[k]) or o[k]
+                if j not in m: stop(f'{o["batch"]}: place_relations names something that does not exist: {o[k]}'); continue
+                o[k+'_id']=m[j]
+    inst_={}; iname={}; inames=[]
+    for t_,L_ in(('institutions',inst),('institution_relations',irel),('institution_powers',ipow),('institution_acts',iact),('source_makers',smak)):
+        for o in L_:
+            RF=ST_.refs(batches[o['batch']])
+            if o.get('source_id') and o['source_id'] not in srcs: stop(f'{o["batch"]}: {t_} names a source that does not exist: {o["source_id"]}')
+            for k,c_,m in(('collective','collective_id',cmap),('institution','institution_id',cmap),('other','other_id',cmap),('event','event_id',emap),('rule_event','rule_event_id',emap),('person','person_id',None)):
+                if o.get(k):
+                    j=RF(o[k]) or o[k]; j=R(j) if m is None else m.get(j)
+                    if not j or m is None and not exists(j): stop(f'{o["batch"]}: {t_} names something that does not exist: {o[k]}'); continue
+                    o[c_]=j
+            if o.get('claim'): o['claim_id']=KEYS[o['batch']].get(o['claim'],o['claim'])
+            if o.get('place'): o['place_id'],o['place_text']=(o['place'],LG[o['place']]['name']) if o['place'] in LG else (geo(o['place']),o['place'])
+            if o.get('over'): o['over_whom']=o['over']
+            if o.get('claim_id') and o['claim_id'] not in claims: stop(f'{o["batch"]}: {t_} names a claim that does not exist: {o["claim_id"]}')
+            if t_=='institutions':
+                z=inst_.setdefault(o['collective_id'],o)
+                if z is not o and(z['kind'],z['unit'])!=(o['kind'],o['unit']): stop(f'{o["batch"]}: {o["collective_id"]} is already {z["kind"]}, {z["unit"]} in {z["batch"]}, and here {o["kind"]}, {o["unit"]}')
+                for s in o.get('names') or []:
+                    q=norm(s); who=iname.setdefault(q,o['collective_id'])
+                    if who!=o['collective_id']: stop(f'{o["batch"]}: the name "{s}" belongs to two institutions, {who} and {o["collective_id"]}')
+                    elif not any(y['collective_id']==who and y['name']==s for y in inames): inames.append(dict(collective_id=who,name=s,search_key=q,batch=o['batch']))
+            else:
+                for c_ in('institution_id','other_id'):
+                    if o.get(c_) and o[c_] not in inst_: stop(f'{o["batch"]}: {t_}: {o[c_]} is not in institutions: say there what kind of body it is')
+    inst=list(inst_.values())
     # --- does it stand?
     clinks=sorted({(a,k,R(b) if ID.fullmatch(b) else b) for a,k,b in seen_links}); rests=DD(list); [rests[a].append(b) for a,k,b in clinks if k=='rests_on']
     ok_ver=lambda T,i:T[i].get('status','current') not in V.OUR_ERROR;   # a first trial that a second one replaced, or a law later revoked, did happen
@@ -548,7 +603,7 @@ def compute(batches,today,known_ledger,public,av):
     PASSING=lambda g:g[:4] in('LEG.','HEA.','POV.') or g in('REL.PENANCED','MOV.FUGITIVE')   # a state that begins and ends: it goes on an event only if the dates meet
     carry=DD(set); [carry[h['subject']].add(h['value']) for h in claims.values() if h['predicate']=='group' and h['standing'] and h['stance']=='affirms']
     for e in ev2:
-        c=e['id']; here=set().union(*[carry[h['subject']] for h in byP[c] if h['predicate']=='takes_part_in' and h['standing'] and h['value'] not in('judge','enforcer','witness','mentioned','protector')] or [set()])
+        c=e['id']; here=set().union(*[carry[h['subject']] for h in byP[c] if h['predicate']=='takes_part_in' and h['standing'] and h['value'] not in('judge','enforcer','witness','summoned','mentioned','protector')] or [set()])
         for i in e['_m']:
             for g in as_l(evs[i].get('absent_groups')): eg[c,g]='absence'
             for n,z in enumerate(evs[i].get('impacts') or []):
@@ -556,7 +611,7 @@ def compute(batches,today,known_ledger,public,av):
                 if z.get('group_code'): eg[c,z['group_code']]='impact'
             for g in as_l(evs[i].get('groups')): eg.setdefault((c,g),'participant' if g in here else 'our_reading')
         # what a paper of this event calls those it is about, when nobody had put the group on the event. In a wanted notice the witness is somebody it looks for
-        about={h['subject'] for h in byP[c] if h['predicate']=='takes_part_in' and h['standing'] and h.get('stance')!='denies' and h['value'] not in('judge','enforcer','mentioned','protector','signatory')+(() if e.get('subtype')=='requisitoria' else ('witness',))}; own={evs[i].get('source_id') for i in e['_m']}|{h['source_id'] for h in byP[c]}
+        about={h['subject'] for h in byP[c] if h['predicate']=='takes_part_in' and h['standing'] and h.get('stance')!='denies' and h['value'] not in('judge','enforcer','mentioned','protector','signatory','countersigner')+(() if e.get('subtype')=='requisitoria' else ('witness','summoned'))}; own={evs[i].get('source_id') for i in e['_m']}|{h['source_id'] for h in byP[c]}
         for h in [h for s in sorted(about) for h in byP[s] if h['subject']==s and h['predicate']=='group' and h['standing'] and h['stance']=='affirms' and h.get('speaker') not in('researcher','scholar') and h.get('modality')!='deduced' and h.get('basis')!='inferred' and (h.get('said_in')==c or h['source_id'] and h['source_id'] in own and (not PASSING(h['value']) or h.get('date_from') and e.get('date_from') and h['date_from'][:4]<=(e.get('date_end_to') or e.get('date_to') or e['date_from'])[:4] and (h.get('date_end_to') or h.get('date_to') or h['date_from'])[:4]>=e['date_from'][:4]))]: eg.setdefault((c,h['value']),'named_in_its_papers')
         VO_=['period','period_as_reported','modern','not_recorded','ours']; who={h['subject'] for h in byP[c] if h['predicate']=='takes_part_in' and h['standing']}
         for (e_,g),b in [x for x in eg.items() if x[0][0]==c]:   # the best voice behind the name, in this event
@@ -569,7 +624,7 @@ def compute(batches,today,known_ledger,public,av):
         off_[c]=off&V.WAY_OF_LIFE
         e['concerns']='marginalisation' if any(b!='our_reading' or g[:4]!='OCC.' for (e_,g),b in eg.items() if e_==c and (b=='impact' or g[:4]!='OCC.')) or off&V.WAY_OF_LIFE else 'life'
     for c in corr+nov:
-        if c['about'][:2]=='T-': continue   # a passage: looked for when the passages are ready
+        if c['about'][:2]=='T-' or ARG_ID.fullmatch(c['about']): continue   # a passage, or an argument: looked for when they are ready
         if not exists(c['about']): stop(f'correction or novelty in {c["batch"]} about {c["about"]}, which does not exist'); continue
         c['about']=R(c['about'])
     halt()
@@ -598,10 +653,26 @@ def compute(batches,today,known_ledger,public,av):
         t=pid(o['batch'],o['passage']); c=KEYS[o['batch']].get(o.get('claim'),o.get('claim')); e=o.get('event') and (ST_.refs(batches[o['batch']])(o['event']) or o['event'])
         if t not in psg or c and c not in claims or e and e not in evs: stop(f'{o["batch"]}: a link joins {o["passage"]} and {c or e}, and one of them does not exist (or the passage was not accepted)'); continue
         plinks.append(dict(passage_id=t,claim_id=c,event_id=e and emap[e],impact=0,relation=o['relation'],words=o.get('words'),words_en=o.get('words_en'),page=o.get('page'),decided_by='reader',reason=o['reason']))
+    low={(x['passage_id'],x['claim_id'],x['event_id']) for x in plinks if x['decided_by']=='reader' and x['relation']!='supports'}   # a reader who says that these words do not say it prevails over the rule, and over an earlier link
+    plinks=[x for x in plinks if x['decided_by']=='reader' and x['relation']!='supports' or (x['passage_id'],x.get('claim_id'),x.get('event_id')) not in low]
     for o in prim:
         c=KEYS[o['batch']].get(o.get('claim'),o.get('claim')); e=o.get('event') and (ST_.refs(batches[o['batch']])(o['event']) or o['event'])
         if c and c not in claims or e and e not in emap or any(o.get(k) and o[k] not in srcs for k in('source_id','primary_source_id')): stop(f'{o["batch"]}: primary_sources names {c or e or o["source_id"]}, which does not exist'); continue
         o.update(claim_id=c,event_id=e and emap[e])
+    for o in ruls:
+        c=KEYS[o['batch']].get(o.get('claim'),o.get('claim')); RF=ST_.refs(batches[o['batch']]); e,g=[o.get(k) and (RF(o[k]) or o[k]) for k in('event','rule_event')]
+        if c and c not in claims or any(x and x not in emap for x in(e,g)) or any(o.get(k) and o[k] not in srcs for k in('source_id','rule_source_id')): stop(f'{o["batch"]}: rules_invoked names a claim, event or source that does not exist: {o["rule"][:60]}'); continue
+        o.update(claim_id=c,event_id=e and emap[e],rule_event_id=g and emap[g])
+    for o in gbas+gcon+gatt+brea:
+        c=KEYS[o['batch']].get(o.get('claim'),o.get('claim')); e=o.get('event') and (ST_.refs(batches[o['batch']])(o['event']) or o['event'])
+        if c and c not in claims or e and e not in emap or o['source_id'] not in srcs: stop(f'{o["batch"]}: group_bases, group_consequences, group_attributes or basis_readings names a claim, event or source that does not exist: {(o.get("words") or str(o))[:60]}'); continue
+        o.update(claim_id=c,event_id=e and emap[e])
+    said_b={(o['claim_id'] or o['event_id'] or o['argument_id']) for o in gbas if o.get('claim_id') or o.get('event_id') or o.get('argument_id')}; once_b=collections.Counter()
+    for o in brea:
+        s=o.get('same_words_as'); s=o['same_words_as']=KEYS[o['batch']].get(s,s); a=o.get('claim_id') or o.get('event_id') or o['argument_id']; once_b[a,o['group_code'],o.get('group_named')]+=1
+        if s and s not in claims: stop(f'{o["batch"]}: basis_readings, same_words_as names a claim that does not exist: {s}')
+        elif o['result']=='said' and (s or a) not in said_b: stop(f'{o["batch"]}: basis_readings says "said" for {s or a}, and group_bases has no row for it')
+    [stop(f'basis_readings: {a} was read {n} times for the same group. One row, and found_by says how many read it') for (a,_,_),n in once_b.items() if n>1]
     checks=list(disk[2])
     for o in checks_:
         q={z:pid(o['batch'],o[k]) for z,k in(('passage_id','passage'),('second_passage_id','second_passage'),('preferred_passage_id','preferred')) if o.get(k)}
@@ -612,10 +683,12 @@ def compute(batches,today,known_ledger,public,av):
     for x in plinks:
         if x.get('decided_by')=='rule' and x.get('claim_id') and x['claim_id'] in claims and not SU.said(x['words'],dict(claims[x['claim_id']],offences=claims[x['claim_id']].get('offences')),lb): x['relation']='not_judged'
     unver=[dict({k:v for k,v in x.items() if k!='where'},claim_id=x['where'].get('claim_id'),event_id=x['where'].get('event_id')) for x in unver]; plinks=[json.loads(x) for x in sorted({json.dumps({k:v for k,v in x.items() if k!='_v'},sort_keys=True,ensure_ascii=False) for x in plinks})]
+    NW=DD(list); [NW[x['person_id']].append(x['wording']) for x in names]; pn={p['id']:p['name'] for p in pers}
+    for x in plinks: g=x.get('claim_id') and claims[x['claim_id']]['subject'] if x.get('claim_id') in claims else None; x['names_person']=SU.names_whom(x['words'],psg[x['passage_id']]['text'],[pn[g],*NW[g]]) if g in pn else None
     LK=DD(list); LE=DD(list); LN=DD(list); [LK[x['claim_id']].append(x['passage_id']) if x.get('claim_id') else LE[x['event_id']].append((x['passage_id'],x['words'])) for x in plinks if x['relation']=='supports']; [LN[x['claim_id']].append(x['passage_id']) for x in plinks if x['relation']=='not_judged']; UN={x['claim_id'] for x in unver}; UE={x['event_id'] for x in unver}
     for h in claims.values():
         EV_=LE[h['subject']] if h['made_by']=='builder' else []; L=LK[h['id']] or [p for p,w in EV_ if SU.said(w,h,lb) or h['predicate']=='occurred_on' and h['date_from'] and int(h['date_from'][:4]) in SU.numbers(w)]; near=LN[h['id']] or EV_; un=h['id'] in UN or h['made_by']=='builder' and h['subject'] in UE
-        h['evidence']='inferred' if h.get('basis')=='inferred' or not h.get('source_id') or h['modality']=='deduced' and h.get('speaker')=='researcher' else ('transcribed' if any(psg[p]['words_by']=='document' for p in L) else 'described') if L else 'passage_not_judged' if near else 'quote_unverified' if un else 'no_transcription_yet'
+        h['evidence']='inferred' if h.get('basis')=='inferred' or not h.get('source_id') or h['modality']=='deduced' and h.get('speaker')=='researcher' else ('transcribed' if any(psg[p]['words_by']=='document' for p in L) else 'described') if L else 'passage_not_judged' if near else 'quote_unverified' if un else 'inferred' if h['modality']=='deduced' and h.get('speaker')!='scholar' else 'no_transcription_yet'
     again={x[k] for x in checks if x['result'] in('agrees','differs') for k in('passage_id','second_passage_id') if x.get(k)}; rr={claims[i]['subject'] for i,L in list(LK.items())+list(LN.items()) if set(L)&again}
     for p in pers: m=p['_mets']; p['verification']='reread' if p['id'] in rr else 'image' if m&{'image','blind_rereading'} else 'htr_ocr' if m&{'htr','ocr'} else 'indirect'
     # --- the name of a group in a passage copied from the document of the event, when nobody has noted who says it
@@ -665,7 +738,9 @@ def compute(batches,today,known_ledger,public,av):
             t=x.get('target')
             if t and not exists(t) and t not in gone: stop(f'hypothesis {h["id"]} rests on {t}, which does not exist')
             hev.append(dict(hypothesis_id=h['id'],side=x['side'],target_id=t and R(t),text=x.get('text'),fallen=int(bool(t) and (t in gone or t in claims and not claims[t]['standing'] or R(t) in ev_ok and not ev_ok[R(t)]))))
-    sea=folder('searches')
+    sea=folder('searches')+[{k:v for k,v in s.items() if k!='batch'} for s in sea_]
+    for i,n_ in collections.Counter(s.get('id') for s in sea).items():
+        if n_>1: stop(f'search {i}: the identifier is used {n_} times. Give the new one another')
     for s in sea:
         for k in s:
             if k not in {c['name'] for c in D.TABLES['searches']['columns']}|{'period'}: stop(f'search {s.get("id")}: unknown key {k}')
@@ -676,7 +751,14 @@ def compute(batches,today,known_ledger,public,av):
     [stop(f'correction in {c["batch"]} about the passage {c["about"]}, which does not exist') for c in corr if c['about'][:2]=='T-' and c['about'] not in psg]
     # --- arguments: the reasons that the documents give
     said_in_=collections.defaultdict(list); [said_in_[x['source_id']].append(x['text']) for x in psg.values()]
-    ARG,argcor,bad_=ARG_.rows(BASE+'data',lambda i:R(i) if R(i) in PP else None,lambda i:i if i in srcs else None,lambda s:geo(s),said_in_); [stop(m) for m in bad_]; corr=list(corr)+argcor
+    known_places_={x['id'] for x in pl['places']}
+    corr=list(corr)+WO_.corrections(BASE+'data'); WORK,bad_=WO_.rows(BASE+'data',lambda i:i if i in srcs or i in known_places_ else R(i) if exists(R(i)) else None); [stop(m) for m in bad_]
+    ARG,argcor,bad_=ARG_.rows(BASE+'data',lambda i:R(i) if R(i) in PP else None,lambda i:i if i in srcs else None,lambda s:geo(s),said_in_); [stop(m) for m in bad_]; known_a={x['id'] for t in list(ARG)[:2] for x in (ARG[t] if isinstance(ARG,dict) else t)}
+    # --- sayings: texts broken down into who says what. Never counted with the claims
+    char_={x['id'] for x in WORK['characters']}; names_of_={x['id']:x['name'] for x in WORK['characters']}; p_={i:(x['source_id'],x['text']) for i,x in psg.items()}; w_={x['id']:(x['edition_id'],x['text']) for x in WORK['work_passages']}
+    SAY,saycor,bad_=SY_.rows(BASE+'data',lambda i:i if i in char_ else R(i) if exists(R(i)) else None,p_,w_,lambda i:i if i in claims else None,dict(SY_.kept(p_,w_,ARG['arguments'],WORK['portrayals']),traits=SY_.traits([dict(claim_id=o.get('claim_id'),event_id=o.get('event_id'),argument_id=o.get('argument_id'),words=o['words']) for o in gatt],WORK['portrayals']),tellers=SY_.tellers([dict(source_id=o.get('source_id'),speaker=o['speaker'],speaker_name=o.get('speaker_name')) for o in gatt],[dict(p,name=names_of_.get(p.get('speaker_id'))) for p in WORK['portrayals']]),work_of={x['id']:x['work_id'] for x in WORK['work_editions']},characters={x['id']:x['work_id'] for x in WORK['characters']},read={x['id']:x.get('read') for x in WORK['works']},sexes={x['id']:x['sex'] for x in pers},portrayals={x['id'] for x in WORK['portrayals']})); [stop(m) for m in bad_]
+    [stop(f'correction in {c["batch"]} about {c["about"]}, and no argument or text has that identifier') for c in corr if ARG_ID.fullmatch(c['about']) and c['about'] not in known_a]; corr=list(corr)+argcor+saycor
+    [stop(f'{o["batch"]}: group_bases, group_consequences, group_attributes or basis_readings names {o["argument_id"]}, and no argument has that identifier') for o in gbas+gcon+gatt+brea if o['argument_id'] and o['argument_id'] not in known_a]
     # --- ledger: nothing disappears in silence
     now_={}
     for i,h in claims.items():
@@ -685,15 +767,15 @@ def compute(batches,today,known_ledger,public,av):
     now_.update({i:sha([q['shelfmark'],q['title'],q['type'],q['date'],q['url'],q['pares_id'],q['reuse']]) for i,q in srcs.items()}); now_.update({i:sha({k:x.get(k) for k in PS.CORE}) for i,x in list(disk[0].items())+[(x['id'],x) for x in new['passages']]}); now_.update({'R-'+os.path.basename(p)[:-3]:'-' for p in glob.glob(PS.FROZEN+'*.md')})
     now_.update({'W-'+i[2:]:'-' for i in disk[4]}); now_.update({'O-'+sha([o.get(k) for k in('passage_id',)+PS.PLACE]):'-' for o in list(disk[1])+list(new['locations'])})
     now_.update({'L-'+sha([x.get('claim_id') or x.get('event_id'),x['passage_id'],'supports' if x['relation']=='not_judged' else x['relation']]):'-' for x in plinks if x.get('claim_id')})
-    now_.update({x['id']:sha(x) for L_ in ARG.values() for x in L_})
+    now_.update({x['id']:sha(x) for L_ in [*ARG.values(),*WORK.values(),*[SAY[t] for t in('saying_texts','sayings','stances','interpretations','question_replies','voices','profiles','judgements','phrase_groups')]] for x in L_})   # not the statements: their identifiers are made from what they say, so a corrected one is another
     for i in list(known_ledger):
         if i in now_:
             if i[0]=='T' and known_ledger[i] not in('0',now_[i]): stop(f'passage {i} has been changed: passages are never edited (a better reading is another passage; a reader\'s decision goes in passages/words-by)')
         elif i[0]=='F':
             if i not in gone: left[i].append(('source',None)); gone[i]=dict(id=None,reason='No batch in force cites it',decided_on=None)
-        elif i[0]=='L': av.append(['link_to_passage_gone',i])
-        elif i[0]=='W': stop(f'T-{i[2:]} was withdrawn, and the line that says so has gone from data/passages/withdrawn: bring it back, or the bad passage returns')
-        elif i[0]=='O': stop(f'a location of a passage has been changed or deleted ({i}): rows are only added to data/passages/locations')
+        elif i[:2]=='L-': av.append(['link_to_passage_gone',i])
+        elif i[:2]=='W-': stop(f'T-{i[2:]} was withdrawn, and the line that says so has gone from data/passages/withdrawn: bring it back, or the bad passage returns')
+        elif i[:2]=='O-': stop(f'a location of a passage has been changed or deleted ({i}): rows are only added to data/passages/locations')
         elif i not in gone: stop(f'{i} has disappeared'+(': a frozen report is missing' if i[0]=='R' else ': bring it back, or enter a decision withdraw that names it and says why'))
     halt()
     changed=sorted(i for i,h in now_.items() if known_ledger.get(i,h) not in(h,'0'))
@@ -702,12 +784,19 @@ def compute(batches,today,known_ledger,public,av):
     sp=lambda e:PP[e]['label'] if e in PP else next((c['description_es'] for c in col2 if c['id']==e),e)
     for e in ev2: e['speaker_name']=sp(e['_sp']) if e['_sp'] and ID.fullmatch(str(e['_sp'])) else e['_sp']
     lit=collections.Counter(h['place_text'] for h in claims.values() if h.get('place_text')); lit.update(c['place'] for c in cols.values() if c.get('place')); lit.update(x['place_text'] for x in preads)
+    def called_(v):   # the institution that a field names: by its identifier, or by one of its names, letter by letter without accents or a first article
+        q=norm(v or ''); return v if v in inst_ else iname.get(q) or iname.get(re.sub('^(la|el|los|las) ','',q))
+    imen=[]
+    for f_,L_,k_,i_ in(('speaker',claims.values(),'speaker',None),('decided_by',claims.values(),'decided_by',None),('effect_agent',imp,'agent',None)):
+        for h in L_:
+            v=(h.get('speaker_id') or h.get('speaker_name')) if f_=='speaker' else h.get(k_); j=called_(v) if v else None
+            if j: imen.append(dict(institution_id=j,field=f_,record_id=str(h['id']),words=None if v==j else v))
     ROWS=dict(entities=[dict(id=p['id'],kind='person',label=p['label']) for p in pers]+[dict(id=e['id'],kind='event',label=e['title_es']) for e in ev2]+[dict(id=c['id'],kind='collective',label=c['description_es']) for c in col2],
-     persons=pers,**ARG,lives=lives,life_persons=lpers,life_clashes=lcl,records=[dict(f,id=i,person_id=pmap[i]) for i,f in records.items()],names=names,events=ev2,
+     persons=pers,**ARG,**WORK,**SAY,lives=lives,life_persons=lpers,life_clashes=lcl,records=[dict(f,id=i,person_id=pmap[i]) for i,f in records.items()],names=names,events=ev2,
      versions=[dict(o,id=i,entity_id=emap[i],speaker_name=o.get('speaker_id'),status=o.get('status','current')) for i,o in evs.items()]+[dict(o,id=i,entity_id=cmap[i],title_es=o['description_es'],description_es=None,speaker_name=o.get('speaker_id'),status=o.get('status','current')) for i,o in cols.items()],
      event_groups=[dict(event_id=e,group_code=g,basis=b,named_by=en_[e,g]) for (e,g),b in eg.items()],event_impacts=imp,collectives=col2,claims=list(claims.values()),claim_links=[dict(claim_id=a,relation=k,other_id=b) for a,k,b in clinks if a in claims],place_readings=preads,
-     money=money,measures=meas,claim_codes=codes,claim_trades=trd,translations=list(tra.values()),offences=offs,outcomes=outs,penalties=pens,harms=harms,sources=list(srcs.values()),source_remarks=remarks,primary_sources=prim,passages=list(psg.values()),passage_locations=locs,passage_checks=checks,readings=readings,passage_links=plinks,unverified_quotes=unver,
-     withdrawn=[dict(id=i,kind=left[i][0][0] if left.get(i) else {'P':'person','E':'event','C':'collective','H':'claim','F':'source','T':'passage'}[i[0]],reason=x['reason'],by_decision=x['id'],withdrawn_on=x['decided_on']) for i,x in gone.items()]+[dict(id=i,kind='passage',code=x['code'],reason=x['reason'],text=disk[0][i]['text'],withdrawn_on=x['withdrawn_on']) for i,x in wd.items() if i not in gone],
+     money=money,measures=meas,claim_codes=codes,claim_trades=trd,translations=list(tra.values()),offences=offs,outcomes=outs,penalties=pens,harms=harms,sources=list(srcs.values()),source_remarks=remarks,primary_sources=prim,rules_invoked=ruls,place_names=plnm,place_relations=plrl,institutions=inst,institution_names=inames,institution_relations=irel,institution_powers=ipow,institution_acts=iact,institution_mentions=imen,source_makers=smak,group_bases=gbas,group_consequences=gcon,group_attributes=gatt,basis_readings=brea,passages=list(psg.values()),passage_locations=locs,passage_checks=checks,readings=readings,passage_links=plinks,unverified_quotes=unver,
+     withdrawn=[dict(id=i,kind='reading' if i[1]!='-' else left[i][0][0] if left.get(i) else {'P':'person','E':'event','C':'collective','H':'claim','F':'source','T':'passage'}[i[0]],reason=x['reason'],by_decision=x['id'],withdrawn_on=x['decided_on']) for i,x in gone.items()]+[dict(id=i,kind='passage',code=x['code'],reason=x['reason'],text=disk[0][i]['text'],withdrawn_on=x['withdrawn_on']) for i,x in wd.items() if i not in gone],
      groups=[dict(g,code=k) for k,g in V.GROUPS.items()],vocabulary=[dict(vocabulary=v,code=c,label_en=x[0],label_es=x[1],definition_en=x[2]) for v,L_ in V.VOCAB.items() for c,x in L_.items()],places=pl['places'],place_wordings=[dict(wording=k,n=n,place_id=geo(k),confidence=entry(k).get('confidence'),reason=entry(k).get('reason') or (pl.get('not_located') or {}).get(k)) for k,n in lit.items()],
      corrections=corr,novelty=nov,discarded=disc,searches=sea,leads=leads,hypotheses=hyp,hypothesis_evidence=hev,objections=objs,batches=[{k:v for k,v in batches[l].items() if k in('batch','study','created_on','created_by','model','reports','notes')} for l in names_],
      decisions=[dict({k:x.get(k) for k in('id','type','decided_on','author','probability','reason')},data=x,in_force=int(not any(x is y for y in cut_) and x['id'] not in blocked)) for x in all_dec+auto],meta=[dict(key=k,value=v if isinstance(v,str) else json.dumps(v,ensure_ascii=False)) for k,v in rel.items()]+[dict(key='schema',value='3'),dict(key='fingerprint',value=sha(now_))])

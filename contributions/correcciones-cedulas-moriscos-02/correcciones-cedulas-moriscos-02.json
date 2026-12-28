@@ -1,0 +1,2240 @@
+{
+ "schema": 3,
+ "batch": "correcciones-cedulas-moriscos-02",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "claude",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "correcciones-cedulas-moriscos-02/report.md"
+ ],
+ "sources": {
+  "c257": {
+   "id": "F-87e47ad6b8fe",
+   "shelfmark": "AGS, CCA, CED, 257",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "type": "royal_order",
+   "date": "1575..1579",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "esc-padilla": {
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "descriptor": "esclavo morisco de Gil Antón de Padilla, de diecisiete años, Málaga, 1575",
+   "summary_es": "Esclavo morisco, natural del reino de Granada, en casa de un capellán de Málaga. La cédula no dice su nombre."
+  },
+  "alvaro": {
+   "name": "Álvaro",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "descriptor": "muchacho morisco comprado en la guerra por Bernardino Monsoro, Málaga, 1576-1577",
+   "summary_es": "Muchacho morisco del reino de Granada, comprado en la guerra por Bernardino Monsoro, de Málaga, que lo tenía en su casa aprendiendo oficio. Tenía siete años en 1576."
+  },
+  "juanm": {
+   "name": "Juan",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "descriptor": "muchacho morisco comprado en la guerra por Bernardino Monsoro, Málaga, 1576-1577",
+   "summary_es": "Muchacho morisco del reino de Granada, comprado en la guerra por Bernardino Monsoro, de Málaga, que lo tenía en su casa aprendiendo oficio. Tenía cinco años en 1576."
+  },
+  "adrian": {
+   "name": "Adrián",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "descriptor": "muchacho morisco comprado en la guerra por Bernardino Monsoro, Málaga, 1576-1577",
+   "summary_es": "Muchacho morisco del reino de Granada, comprado en la guerra por Bernardino Monsoro, de Málaga, que lo tenía en su casa aprendiendo oficio.",
+   "note": "Lectura dudosa del nombre."
+  },
+  "esc-serrano": {
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "descriptor": "esclavo morisco de Pedro Serrano, regidor de Alcalá la Real, 1577",
+   "summary_es": "Esclavo morisco del reino de Granada. La cédula no dice su nombre."
+  },
+  "dcordova": {
+   "name": "Diego de Córdova",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "descriptor": "hijo de Mayor Núñez, de Ujíjar",
+   "spellings": [
+    "Diego de Cordova"
+   ],
+   "summary_es": "Hijo de Mayor Núñez, de Ujíjar. Sirvió al rey en la rebelión y lo cautivó un capitán moro, según su madre."
+  },
+  "ger-aranda": {
+   "name": "Gerónimo de Aranda",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "descriptor": "hijo de Lope Johá, 1579",
+   "summary_es": "Hijo de Lope Johá. En enero de 1579 el rey les dejó a los tres llevar armas como cristianos viejos."
+  },
+  "mig-aranda": {
+   "name": "Miguel de Aranda",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "several"
+   ],
+   "descriptor": "hijo de Lope Johá, 1579",
+   "summary_es": "Hijo de Lope Johá. En enero de 1579 el rey les dejó a los tres llevar armas como cristianos viejos."
+  },
+  "ftorrijos": {
+   "name": "Francisco de Torrijos",
+   "sex": "male",
+   "level": "connected",
+   "study": [
+    "several"
+   ],
+   "descriptor": "padre de Gerónimo de Torrijos, de Pliego",
+   "spellings": [
+    "Fran(cis)co de Torrijos"
+   ],
+   "summary_es": "Natural de Pliego. Él y su hijo Gerónimo tenían ejecutoria de cristianos viejos."
+  }
+ },
+ "collectives": {
+  "murcia": {
+   "description_es": "Ciudad de Murcia, que pide moriscos para la seda",
+   "source": "c257",
+   "type": "town_council",
+   "level": "background",
+   "place": "Murcia",
+   "date": "1576-04-11"
+  },
+  "baeza": {
+   "description_es": "Ciudad de Baeza, que pide conservar quince casas de moriscos",
+   "source": "c257",
+   "type": "town_council",
+   "level": "background",
+   "place": "Baeza (Jaén)",
+   "date": "1576-04-11"
+  }
+ },
+ "events": {
+  "monsoro77": {
+   "title_es": "El rey deja a Bernardino Monsoro servirse un tiempo de los tres muchachos moriscos, sin perjuicio de su derecho a la libertad",
+   "type": "MEASURE",
+   "date": "1577-05",
+   "source": "c257",
+   "page": "pág. 360",
+   "quote": "sin perjuiçio del derecho que los d(ic)hos moriscos puedan tener a su libertad",
+   "reality": "established",
+   "level": "main",
+   "place": "Aranjuez (Madrid)",
+   "place_role": "decided",
+   "place_affected": "Málaga",
+   "groups": [
+    "REL.MORISCO"
+   ],
+   "response": "granted",
+   "description_es": "Dice que los ha criado, que les tiene afición y que los tiene aprendiendo oficio. La copia no recoge el día de mayo."
+  },
+  "ubeda6": {
+   "title_es": "El rey deja en Úbeda seis casas de moriscos, tintoreros de seda y otros oficiales",
+   "type": "MEASURE",
+   "date": "1576-04-11",
+   "source": "c257",
+   "page": "págs. 177-178",
+   "quote": "las d(ic)has seis casas de tintoreros de seda y otros offiçiales queden por agora en la d(ic)ha ciudad",
+   "reality": "established",
+   "level": "main",
+   "place": "El Pardo (Madrid)",
+   "place_role": "decided",
+   "place_affected": "Úbeda (Jaén)",
+   "groups": [
+    "REL.MORISCO"
+   ],
+   "response": "granted",
+   "description_es": "La ciudad dice que sin ellos han venido en quiebra las rentas de la seda y la mercería."
+  },
+  "baeza15": {
+   "title_es": "El rey deja en Baeza a quince casas de moriscos y a los esclavos",
+   "type": "MEASURE",
+   "date": "1576-04-11",
+   "source": "c257",
+   "page": "págs. 178-179",
+   "quote": "an quedado 15 casas dellos",
+   "reality": "established",
+   "level": "main",
+   "place": "El Pardo (Madrid)",
+   "place_role": "decided",
+   "place_affected": "Baeza (Jaén)",
+   "groups": [
+    "REL.MORISCO"
+   ],
+   "response": "granted",
+   "description_es": "La ciudad dice que venden baratas sus mercancías y se contentan con poca ganancia, y que los esclavos son pacíficos y sirven con fidelidad."
+  }
+ },
+ "claims": [
+  {
+   "key": "pa-g",
+   "subject": "esc-padilla",
+   "predicate": "group",
+   "source": "c257",
+   "page": "págs. 140-141",
+   "method": "image",
+   "quote": "el tiene vn esclavo de los del reyno de Granada, de hedad de diez y siete años",
+   "value": "REL.MORISCO",
+   "speaker": "master",
+   "speaker_id": "P-2fcacd4001c9",
+   "modality": "alleged",
+   "date": "1575-12-30",
+   "stance": "affirms"
+  },
+  {
+   "key": "pa-e",
+   "subject": "esc-padilla",
+   "predicate": "group",
+   "source": "c257",
+   "page": "págs. 140-141",
+   "method": "image",
+   "quote": "el tiene vn esclavo de los del reyno de Granada, de hedad de diez y siete años",
+   "value": "LEG.ENSLAVED",
+   "term": "esclavo",
+   "speaker": "master",
+   "speaker_id": "P-2fcacd4001c9",
+   "modality": "alleged",
+   "date": "1575-12-30",
+   "stance": "affirms"
+  },
+  {
+   "key": "pa-a",
+   "subject": "esc-padilla",
+   "predicate": "age",
+   "source": "c257",
+   "page": "págs. 140-141",
+   "method": "image",
+   "quote": "de hedad de diez y siete años",
+   "value": "17",
+   "speaker": "master",
+   "speaker_id": "P-2fcacd4001c9",
+   "modality": "alleged",
+   "date": "1575-12-30"
+  },
+  {
+   "key": "pa-m",
+   "subject": "P-2fcacd4001c9",
+   "predicate": "master_of",
+   "source": "c257",
+   "page": "págs. 140-141",
+   "method": "image",
+   "quote": "el tiene vn esclavo de los del reyno de Granada, de hedad de diez y siete años",
+   "object": "esc-padilla",
+   "speaker": "master",
+   "speaker_id": "P-2fcacd4001c9",
+   "modality": "alleged",
+   "date": "1575-12-30"
+  },
+  {
+   "key": "pa-p",
+   "subject": "esc-padilla",
+   "predicate": "takes_part_in",
+   "source": "c257",
+   "page": "págs. 140-141",
+   "method": "image",
+   "quote": "el tiene vn esclavo de los del reyno de Granada, de hedad de diez y siete años",
+   "object": "E-35a3ce397800",
+   "value": "affected",
+   "speaker": "administration"
+  },
+  {
+   "key": "pa-o",
+   "subject": "P-2fcacd4001c9",
+   "predicate": "occupation",
+   "source": "c257",
+   "page": "págs. 140-141",
+   "method": "image",
+   "quote": "capellan en la yglesia mayor",
+   "value": "capellán de la iglesia mayor de Málaga",
+   "term": "capellan",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1575-12-30"
+  },
+  {
+   "key": "lu-m",
+   "subject": "P-0f5f9e16be92",
+   "predicate": "guardian_of",
+   "source": "c257",
+   "page": "pág. 197",
+   "method": "image",
+   "quote": "lo a criado en su casa",
+   "object": "P-6a6f11a20f92",
+   "speaker": "litigant",
+   "speaker_id": "P-0f5f9e16be92",
+   "modality": "alleged",
+   "date_said": "1576-05-19"
+  },
+  {
+   "key": "lu-p",
+   "subject": "P-6a6f11a20f92",
+   "predicate": "takes_part_in",
+   "source": "c257",
+   "page": "pág. 197",
+   "method": "image",
+   "quote": "tiene vn muchacho morisco q(ue) se llama Luis",
+   "object": "E-89731d254c31",
+   "value": "affected",
+   "speaker": "administration"
+  },
+  {
+   "key": "lu-g",
+   "subject": "P-6a6f11a20f92",
+   "predicate": "group",
+   "source": "c257",
+   "page": "pág. 197",
+   "method": "image",
+   "quote": "tiene vn muchacho morisco q(ue) se llama Luis",
+   "value": "REL.MORISCO",
+   "term": "muchacho morisco",
+   "speaker": "administration",
+   "modality": "alleged",
+   "date": "1576-05-19",
+   "stance": "affirms"
+  },
+  {
+   "key": "lu-v",
+   "subject": "P-0f5f9e16be92",
+   "predicate": "vecino_of",
+   "source": "c257",
+   "page": "pág. 197",
+   "method": "image",
+   "quote": "doña Teresa de Naxera, vezina desa ciudad",
+   "value": "Málaga",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1576-05-19"
+  },
+  {
+   "key": "alvaro-g",
+   "subject": "alvaro",
+   "predicate": "group",
+   "source": "c257",
+   "page": "pág. 360",
+   "method": "image",
+   "quote": "conpro tres muchachos moriscos de los naturales del",
+   "value": "REL.MORISCO",
+   "term": "muchachos moriscos",
+   "date": "1577-05",
+   "speaker": "master",
+   "speaker_id": "P-ca71be18d2ba",
+   "modality": "alleged",
+   "stance": "affirms"
+  },
+  {
+   "key": "alvaro-b",
+   "subject": "P-ca71be18d2ba",
+   "predicate": "master_of",
+   "source": "c257",
+   "page": "pág. 360",
+   "method": "image",
+   "quote": "vno llamado Alvaro",
+   "object": "alvaro",
+   "date_said": "1577-05",
+   "speaker": "master",
+   "speaker_id": "P-ca71be18d2ba",
+   "modality": "alleged"
+  },
+  {
+   "key": "alvaro-c",
+   "subject": "alvaro",
+   "predicate": "member_of",
+   "source": "c257",
+   "page": "pág. 360",
+   "method": "image",
+   "quote": "vno llamado Alvaro",
+   "object": "C-a34088d120ba",
+   "speaker": "administration"
+  },
+  {
+   "key": "alvaro-p",
+   "subject": "alvaro",
+   "predicate": "takes_part_in",
+   "source": "c257",
+   "page": "pág. 360",
+   "method": "image",
+   "quote": "vno llamado Alvaro",
+   "object": "monsoro77",
+   "value": "affected",
+   "speaker": "administration"
+  },
+  {
+   "key": "juanm-g",
+   "subject": "juanm",
+   "predicate": "group",
+   "source": "c257",
+   "page": "pág. 360",
+   "method": "image",
+   "quote": "conpro tres muchachos moriscos de los naturales del",
+   "value": "REL.MORISCO",
+   "term": "muchachos moriscos",
+   "date": "1577-05",
+   "speaker": "master",
+   "speaker_id": "P-ca71be18d2ba",
+   "modality": "alleged",
+   "stance": "affirms"
+  },
+  {
+   "key": "juanm-b",
+   "subject": "P-ca71be18d2ba",
+   "predicate": "master_of",
+   "source": "c257",
+   "page": "pág. 360",
+   "method": "image",
+   "quote": "los otros dos Juan y Adrian(?)",
+   "object": "juanm",
+   "date_said": "1577-05",
+   "speaker": "master",
+   "speaker_id": "P-ca71be18d2ba",
+   "modality": "alleged"
+  },
+  {
+   "key": "juanm-c",
+   "subject": "juanm",
+   "predicate": "member_of",
+   "source": "c257",
+   "page": "pág. 360",
+   "method": "image",
+   "quote": "los otros dos Juan y Adrian(?)",
+   "object": "C-a34088d120ba",
+   "speaker": "administration"
+  },
+  {
+   "key": "juanm-p",
+   "subject": "juanm",
+   "predicate": "takes_part_in",
+   "source": "c257",
+   "page": "pág. 360",
+   "method": "image",
+   "quote": "los otros dos Juan y Adrian(?)",
+   "object": "monsoro77",
+   "value": "affected",
+   "speaker": "administration"
+  },
+  {
+   "key": "adrian-g",
+   "subject": "adrian",
+   "predicate": "group",
+   "source": "c257",
+   "page": "pág. 360",
+   "method": "image",
+   "quote": "conpro tres muchachos moriscos de los naturales del",
+   "value": "REL.MORISCO",
+   "term": "muchachos moriscos",
+   "date": "1577-05",
+   "speaker": "master",
+   "speaker_id": "P-ca71be18d2ba",
+   "modality": "alleged",
+   "stance": "affirms"
+  },
+  {
+   "key": "adrian-b",
+   "subject": "P-ca71be18d2ba",
+   "predicate": "master_of",
+   "source": "c257",
+   "page": "pág. 360",
+   "method": "image",
+   "quote": "los otros dos Juan y Adrian(?)",
+   "object": "adrian",
+   "date_said": "1577-05",
+   "speaker": "master",
+   "speaker_id": "P-ca71be18d2ba",
+   "modality": "alleged"
+  },
+  {
+   "key": "adrian-c",
+   "subject": "adrian",
+   "predicate": "member_of",
+   "source": "c257",
+   "page": "pág. 360",
+   "method": "image",
+   "quote": "los otros dos Juan y Adrian(?)",
+   "object": "C-a34088d120ba",
+   "speaker": "administration"
+  },
+  {
+   "key": "adrian-p",
+   "subject": "adrian",
+   "predicate": "takes_part_in",
+   "source": "c257",
+   "page": "pág. 360",
+   "method": "image",
+   "quote": "los otros dos Juan y Adrian(?)",
+   "object": "monsoro77",
+   "value": "affected",
+   "speaker": "administration"
+  },
+  {
+   "key": "mo-p",
+   "subject": "P-ca71be18d2ba",
+   "predicate": "takes_part_in",
+   "source": "c257",
+   "page": "pág. 360",
+   "method": "image",
+   "quote": "por parte de Bernardino Monsero, vezino desa ciudad",
+   "object": "monsoro77",
+   "value": "petitioner",
+   "speaker": "administration"
+  },
+  {
+   "key": "se-g",
+   "subject": "esc-serrano",
+   "predicate": "group",
+   "source": "c257",
+   "page": "pág. 355",
+   "method": "image",
+   "quote": "tiene vn esclavo morisco de los de se reyno",
+   "value": "REL.MORISCO",
+   "term": "esclavo morisco",
+   "speaker": "master",
+   "speaker_id": "P-3091a4d64e3f",
+   "modality": "alleged",
+   "date": "1577-05-05",
+   "stance": "affirms"
+  },
+  {
+   "key": "se-e",
+   "subject": "esc-serrano",
+   "predicate": "group",
+   "source": "c257",
+   "page": "pág. 355",
+   "method": "image",
+   "quote": "tiene vn esclavo morisco de los de se reyno",
+   "value": "LEG.ENSLAVED",
+   "term": "esclavo",
+   "speaker": "master",
+   "speaker_id": "P-3091a4d64e3f",
+   "modality": "alleged",
+   "date": "1577-05-05",
+   "stance": "affirms"
+  },
+  {
+   "key": "se-m",
+   "subject": "P-3091a4d64e3f",
+   "predicate": "master_of",
+   "source": "c257",
+   "page": "pág. 355",
+   "method": "image",
+   "quote": "tiene vn esclavo morisco de los de se reyno",
+   "object": "esc-serrano",
+   "speaker": "master",
+   "speaker_id": "P-3091a4d64e3f",
+   "modality": "alleged",
+   "date": "1577-05-05"
+  },
+  {
+   "key": "se-p",
+   "subject": "esc-serrano",
+   "predicate": "takes_part_in",
+   "source": "c257",
+   "page": "pág. 355",
+   "method": "image",
+   "quote": "tiene vn esclavo morisco de los de se reyno",
+   "object": "E-01b1396dcc89",
+   "value": "affected",
+   "speaker": "administration"
+  },
+  {
+   "key": "se-o",
+   "subject": "P-3091a4d64e3f",
+   "predicate": "occupation",
+   "source": "c257",
+   "page": "pág. 355",
+   "method": "image",
+   "quote": "vezino y regidor de la ciudad de Alcala la Real",
+   "value": "regidor de Alcalá la Real",
+   "term": "regidor",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date": "1577-05-05"
+  },
+  {
+   "key": "mu-p",
+   "subject": "murcia",
+   "predicate": "takes_part_in",
+   "source": "c257",
+   "page": "págs. 179-180",
+   "method": "image",
+   "quote": "por parte de la d(ic)ha ciudad de Murçia nos ha sido echa relaçion",
+   "object": "E-244031c69102",
+   "value": "petitioner",
+   "speaker": "administration"
+  },
+  {
+   "key": "ub-p",
+   "subject": "C-65f3368f5ef5",
+   "predicate": "takes_part_in",
+   "source": "c257",
+   "page": "págs. 177-178",
+   "method": "image",
+   "quote": "por parte de la ciudad de Vbeda nos ha sido echa relaçion",
+   "object": "ubeda6",
+   "value": "petitioner",
+   "speaker": "administration"
+  },
+  {
+   "key": "ba-p",
+   "subject": "baeza",
+   "predicate": "takes_part_in",
+   "source": "c257",
+   "page": "págs. 178-179",
+   "method": "image",
+   "quote": "la ciudad de Baeça",
+   "object": "baeza15",
+   "value": "petitioner",
+   "speaker": "administration"
+  },
+  {
+   "key": "ra-f",
+   "subject": "P-d215a7435969",
+   "predicate": "father_of",
+   "source": "c257",
+   "page": "pág. 455",
+   "method": "image",
+   "quote": "Alonso Ramon y Luys Ramon, su hijo",
+   "object": "P-4339a09e6e87",
+   "speaker": "litigant",
+   "modality": "alleged",
+   "date_said": "1577-12-13"
+  },
+  {
+   "key": "ra-o",
+   "subject": "P-4339a09e6e87",
+   "predicate": "occupation",
+   "source": "c257",
+   "page": "pág. 455",
+   "method": "image",
+   "quote": "por ser el d(ic)ho Luys Ramon ortelano",
+   "value": "hortelano",
+   "term": "ortelano",
+   "speaker": "litigant",
+   "modality": "alleged",
+   "date": "1577-12-13"
+  },
+  {
+   "key": "dc-m",
+   "subject": "P-f9c340a940bc",
+   "predicate": "mother_of",
+   "source": "c257",
+   "page": "págs. 30-32",
+   "method": "image",
+   "quote": "Diego de Cordova su hijo",
+   "object": "dcordova",
+   "date_said": "1575-08-05",
+   "speaker": "family",
+   "speaker_id": "P-f9c340a940bc",
+   "modality": "alleged"
+  },
+  {
+   "key": "dc-c",
+   "subject": "dcordova",
+   "predicate": "group",
+   "source": "c257",
+   "page": "págs. 30-32",
+   "method": "image",
+   "quote": "fue captivo de vn capitan moro",
+   "value": "LEG.CAPTIVE",
+   "term": "captivo",
+   "date": "1568..1571",
+   "date_kind": "unknown",
+   "speaker": "family",
+   "speaker_id": "P-f9c340a940bc",
+   "modality": "alleged",
+   "stance": "affirms"
+  },
+  {
+   "key": "ger-aranda-f",
+   "subject": "P-bdee1453248e",
+   "predicate": "father_of",
+   "source": "c257",
+   "page": "págs. 579-580",
+   "method": "image",
+   "quote": "Ger(oni)mo y Miguel de Aranda, v(uest)ros hijos",
+   "object": "ger-aranda",
+   "speaker": "administration",
+   "date_said": "1579-01"
+  },
+  {
+   "key": "ger-aranda-c",
+   "subject": "ger-aranda",
+   "predicate": "member_of",
+   "source": "c257",
+   "page": "págs. 579-580",
+   "method": "image",
+   "quote": "Ger(oni)mo y Miguel de Aranda, v(uest)ros hijos",
+   "object": "C-6f56b63be477",
+   "speaker": "administration"
+  },
+  {
+   "key": "ger-aranda-p",
+   "subject": "ger-aranda",
+   "predicate": "takes_part_in",
+   "source": "c257",
+   "page": "págs. 579-580",
+   "method": "image",
+   "quote": "Ger(oni)mo y Miguel de Aranda, v(uest)ros hijos",
+   "object": "E-67ee766ee8b4",
+   "value": "beneficiary",
+   "speaker": "administration"
+  },
+  {
+   "key": "mig-aranda-f",
+   "subject": "P-bdee1453248e",
+   "predicate": "father_of",
+   "source": "c257",
+   "page": "págs. 579-580",
+   "method": "image",
+   "quote": "Miguel de Aranda, v(uest)ros hijos",
+   "object": "mig-aranda",
+   "speaker": "administration",
+   "date_said": "1579-01"
+  },
+  {
+   "key": "mig-aranda-c",
+   "subject": "mig-aranda",
+   "predicate": "member_of",
+   "source": "c257",
+   "page": "págs. 579-580",
+   "method": "image",
+   "quote": "Miguel de Aranda, v(uest)ros hijos",
+   "object": "C-6f56b63be477",
+   "speaker": "administration"
+  },
+  {
+   "key": "mig-aranda-p",
+   "subject": "mig-aranda",
+   "predicate": "takes_part_in",
+   "source": "c257",
+   "page": "págs. 579-580",
+   "method": "image",
+   "quote": "Miguel de Aranda, v(uest)ros hijos",
+   "object": "E-67ee766ee8b4",
+   "value": "beneficiary",
+   "speaker": "administration"
+  },
+  {
+   "key": "ft-f",
+   "subject": "ftorrijos",
+   "predicate": "father_of",
+   "source": "c257",
+   "page": "pág. 550",
+   "method": "image",
+   "quote": "Ger(oni)mo de Torrijos, hijo de Fran(cis)co de Torrijos",
+   "object": "P-46d910d157b9",
+   "speaker": "litigant",
+   "modality": "alleged",
+   "date_said": "1578"
+  }
+ ],
+ "passages": [
+  {
+   "key": "joha",
+   "source": "c257",
+   "page": "págs. 579-580",
+   "text": "[Margen: Joha] […] Por quanto por p(ar)te de vos Lope Joha, de los naturales del n(uest)ro reyno de Granada, nos ha sido hecha rel(aci)on que por haver […] se conbertido a n(uest)ra santa fee catholica antes que la d(ic)ha ciudad se ganase […] v(uest)ro padre fuistes declarado […] por xpistiano viejo […] mandar que se os guarde la d(ic)ha […] a vos y a Ger(oni)mo y Miguel de Aranda, v(uest)ros hijos, ansi en lo de las armas como en todo lo demas de que gozan los christianos viejos, y nos […] por os hazer m(erce)d lo havemos tenido por bien, y por la presente mandamos a los del n(uest)ro cons(ej)o, presidentes y oydores de las n(uest)ras audiençias […] que guarden y cumplan y hagan guardar y cumplir a vos el d(ic)ho Lope Joha y a los d(ic)hos Ger(oni)mo y Miguel de Aranda, v(uest)ros hijos […] y conforme a ella os dexen y consientan tener y traer armas y gozar de las franquezas que gozan los que son christianos viejos en quanto al traer de las d(ic)has armas […] de enero 1579 a(ño)s, yo el Rey, refrendada de Ju(an) Vazquez, señalada de Fuenmayor y Lievana",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "mayor",
+   "source": "c257",
+   "page": "págs. 30-32",
+   "text": "[Margen: Mayor Nuñez] […] Don Pedro de Deça, pressidente de la n(uest)ra audi(enci)a y chançilleria q(ue) resside en la ciudad de Gr(ana)da, por p(ar)te de Mayor Nuñez, biuda, vez(in)a q(ue) fue de Vxixar de las Alpuxarras de esse rey(no), nos ha ssido hecha relaçion q(ue) al t(iem)po de la rebelion del mataron a vn her(ma)no suyo q(ue) havia seido […] alguazil del d(ic)ho lugar mas de diez a(ño)s, y a ella y a vna her(ma)na y dos sobrinas suyas les tomaron toda su haz(ien)da en cantidad de mas de quatro mill du(cado)s, y q(ue) Diego de Cordova su hijo al t(iem)po de la d(ic)ha rebelion nos sirvio […] y que seruiendo(?) en lo suso d(ic)ho fue captivo de vn capitan moro llamado el Barahazi(?) […] de los pobladores, y el d(ic)ho su hijo los rescapto […] suplicandonos que […] fuesemos servido de mandar que se le de del pan que se reparte en el Ospital Real desa ciudad y se le señale vna cassa en el Albayzin en q(ue) pueda vivir […] del Pardo a cinco de agosto de 1575 a(ño)s, yo el rey, ref(renda)da de Juan Vazq(ue)z, sin señal",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "monsero2",
+   "source": "c257",
+   "page": "pág. 360",
+   "text": "[Margen: Monsero] […] N(uest)ro corregi(d)or o juez de residençia de la ciudad de Malaga, o v(uest)ro lugar teniente, en la ciudad de Malaga, por parte de Bernardino Monsero, vezino desa ciudad, nos ha sido echa relaçion que en la guerra de se reyno conpro tres muchachos moriscos de los naturales del, el vno llamado Alvaro, y los otros dos Juan y Adrian(?), que el mayor dellos es de diez(?) años, y que por haverlos criado en su casa les tiene afiçion […] a que son domesticos y los tiene bien dotrinados y puestos a deprender offiçio, fuesemos servido mandar no sean sacados de sa ciudad […] esten en esa d(ic)ha ciudad en casa del d(ic)ho Bernardino Monsero para que se pueda servir dellos por el d(ic)ho tienpo, sin perjuiçio del derecho que los d(ic)hos moriscos puedan tener a su libertad […] fecha en Aranjuez a […] de mayo de 1577 a(ño)s, yo el Rey, refrendada de Juan Vazquez, sin señal",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "murcia",
+   "source": "c257",
+   "page": "págs. 179-180",
+   "text": "[Margen: la ciudad de Murçia] […] n(uest)ro co(rr)egidor de las çiudades de Murçia, Lorca y Cartagena, por parte de la d(ic)ha ciudad de Murçia nos ha sido echa relaçion […] ay neçesidad preçisa de que se provea y mande que en ella aya numero conpetente de moriscos para la cria y fabrica de la d(ic)ha seda, que sean a lo menos de quinientas casas, porque de otra manera ni los vezinos de la d(ic)ha ciudad podran vivir y no se cobraran n(uest)ras rentas reales […] os mandamos que por agora y hasta que otra cosa se provea sobreseais en sacar los moriscos que estan alistados en la d(ic)ha ciudad, dando orden que se tenga muy particular quenta con ellos para que no se vayan y ausenten […] del Pardo a onze de abril de 1576 a(ño)s, yo el Rey, refrendada de Juan Vazquez, sin señal",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "najera",
+   "source": "c257",
+   "page": "pág. 197",
+   "text": "[Margen: nasera] […] N(uest)ro corregidor o juez de residençia de la ciudad de Malaga, o v(uest)ro lugarteniente en el d(ic)ho off(ici)o, por parte de doña Teresa de Naxera, vezina desa ciudad, nos ha sido hecha relaçion quen ella tiene vn muchacho morisco q(ue) se llama Luis, de hedad de trece o quinze años, algo coxo de vna pierna, y que por que lo a criado en su casa le es afiçionada y dessea tenelle siempre consigo en essa ciudad […] fecha en Aranjuez a diez y nueve de mayo de mill y quinientos y setenta y seis a(ño)s, yo el Rey, refrendada de Juan Vazquez, sin señal",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "padilla17",
+   "source": "c257",
+   "page": "págs. 140-141",
+   "text": "[Margen: padilla] […] Nuestro corregidor o juez de residencia de la ciudad de Malaga, o v(uest)ro lugarteniente en el d(ic)ho officio, por parte de Gil Anton de Padilla, capellan en la yglesia mayor de sa d(ic)ha ciudad, nos a sido hecha relacion que el tiene vn esclavo de los del reyno de Granada, de hedad de diez y siete años, el qual el ha industriado en las cosas de la fe, y por hallarle bien inclinado en ellas se le haze conciencia desamparalle, suplicandonos fuesemos servido de darle licencia para que lo pueda tener en esa d(ic)ha ciudad en su servicio y casa, dando fianças de que no se yra ni ausentara della, y que si se fuere dara vn esclavo para que nos sirva en las galeras de galeote al remo sin sueldo […] haveis dar a la parte del d(ic)ho Gil Anton de Padilla, para que la traiga y presente ante nos […] fecha en San Lorenço a treynta de diz(iembr)e de mil y quinientos y setenta y cinco años, yo el Rey, refrendada de Juan Vazquez, sin señal",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "ramon",
+   "source": "c257",
+   "page": "pág. 455",
+   "text": "[Margen: Ramon] […] All(cald)e mayor de la villa de Alcala de Henares, por p(ar)te de Alonso Ramon y Luys Ramon, su hijo, de los naturales del n(uest)ro reyno de Granada y de los que estan avezindados en el lugar de Peçuela, de la juri(sdici)on de Sevilla, nos ha sido hecha relaçi(o)n que a causa de no haver en que travajar en el d(ic)ho lugar, por ser el d(ic)ho Luys Ramon ortelano, y sustentar de su travajo a los d(ic)hos sus padres, que son biejos, pasan estrema neçesidad y mueren de ambre […] lo qual havemos tenido por bien, y por la presente os m(andam)os que deis liç(enci)a a los d(ic)hos Alonso Ramon y Luys Ramon, su hijo, para que del d(ic)ho lugar se vayan a vivir a essa villa con sus mug(e)res y hijos […] fecha en Madrid a 13 de diziembre de 1577 a(ño)s, yo el Rey, refr(enda)da de Juan Vazquez, y señalada de Fuenmayor y Fran(cis)co Hernandez",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "serrano",
+   "source": "c257",
+   "page": "pág. 355",
+   "text": "[Margen: Serrano] […] por parte de Pedro Serrano Alferez(?), vezino y regidor de la ciudad de Alcala la Real, nos ha sido echa relaçion que el tiene vn esclavo morisco de los de se reyno […] teniendo consideraçion a que el esta viejo y enfermo […] os encargamos proveais que dando el d(ic)ho Pedro Serrano fianças legas, llanas y abonadas […] por tienpo de dos años […] de Aranjuez a çinco de mayo de 1577 a(ño)s, yo el Rey, refrendada de Juan Vazquez, sin señal",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "torrijos",
+   "source": "c257",
+   "page": "pág. 550",
+   "text": "[Margen: Torrijos] […] por parte de Ger(oni)mo de Torrijos, hijo de Fran(cis)co de Torrijos, naturales de la villa de Pliego y vezinos de sa d(ic)ha ciudad, nos ha sido hecha rel(aci)on […] diziendo q(ue) estavan contra vando por ser de los naturales de se d(ic)ho rey(no) […] los quales, hechas las diligençias neçesarias, por provarse ser xpistianos viejos los dieron por libres en vista y en grado de revista, y carta executoria dello, y q(ue) estando quietos y paçificos […] bolvistes a mandar q(ue) prendiesen al d(ic)ho Ger(oni)mo de Torrijos, como se hizo, y lo estuvo çinco meses, sin hazerle cargo ni tomarle su confesion […] de 1578 a(ño)s, yo el Rey, refr(enda)da de Ju(an) Vazq(ue)z, sin señal",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "ubeda",
+   "page": "págs. 177-178",
+   "text": "[Margen: la ciudad de Vbeda] […] por parte de la ciudad de Vbeda nos ha sido echa relaçion que todas las vezes que se an sacado della los moriscos libres naturales dese reyno que havia en ella […] an quedado seis casas dellos, que son vnos tintoreros de seda y otros offiçiales q(ue) viven en las plazas publicas de la d(ic)ha ciudad, hasta que vltimamente se an sacado estas seis casas con las demas que en ella havia, por cuya causa las rentas de la seda y merceria […] an venido en quiebra notable […] havemos tenido por bien, y os encargamos proveais que las d(ic)has seis casas de tintoreros de seda y otros offiçiales queden por agora en la d(ic)ha ciudad […] del Pardo, a onze de abril de 1576 años, yo el Rey, refrendada de Juan Vazquez, sin señal",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ],
+   "source": "c257"
+  },
+  {
+   "key": "baeza15",
+   "page": "págs. 178-179",
+   "text": "[Margen: la ciudad de Baeça] […] an quedado 15 casas dellos con liçencia de 15 dias para disponer de sus haziendas, los quales son de mucho provecho a los vezinos de la d(ic)ha ciudad, porque venden varatas sus mercaderias y que en todo lo que tratan se contentan con muy moderada ganançia […] havemoslo tenido por bien […] los d(ic)hos esclavos, contra los quales nunca se ha allado que ayan echo cosa mal echa, antes son todos muy pacificos y sirven muy bien y con mucha fidelidad",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ],
+   "source": "c257"
+  }
+ ],
+ "links": [
+  {
+   "claim": "pa-g",
+   "passage": "padilla17",
+   "words": "el tiene vn esclavo de los del reyno de Granada, de hedad de diez y siete años",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "pa-e",
+   "passage": "padilla17",
+   "words": "el tiene vn esclavo de los del reyno de Granada, de hedad de diez y siete años",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "pa-a",
+   "passage": "padilla17",
+   "words": "de hedad de diez y siete años",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "pa-m",
+   "passage": "padilla17",
+   "words": "el tiene vn esclavo de los del reyno de Granada, de hedad de diez y siete años",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "pa-p",
+   "passage": "padilla17",
+   "words": "el tiene vn esclavo de los del reyno de Granada, de hedad de diez y siete años",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "pa-o",
+   "passage": "padilla17",
+   "words": "capellan en la yglesia mayor",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "lu-m",
+   "passage": "najera",
+   "words": "lo a criado en su casa",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "lu-p",
+   "passage": "najera",
+   "words": "tiene vn muchacho morisco q(ue) se llama Luis",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "lu-g",
+   "passage": "najera",
+   "words": "tiene vn muchacho morisco q(ue) se llama Luis",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "lu-v",
+   "passage": "najera",
+   "words": "doña Teresa de Naxera, vezina desa ciudad",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "alvaro-g",
+   "passage": "monsero2",
+   "words": "conpro tres muchachos moriscos de los naturales del",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "alvaro-b",
+   "passage": "monsero2",
+   "words": "vno llamado Alvaro",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "alvaro-c",
+   "passage": "monsero2",
+   "words": "vno llamado Alvaro",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "alvaro-p",
+   "passage": "monsero2",
+   "words": "vno llamado Alvaro",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "juanm-g",
+   "passage": "monsero2",
+   "words": "conpro tres muchachos moriscos de los naturales del",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "juanm-b",
+   "passage": "monsero2",
+   "words": "los otros dos Juan y Adrian(?)",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "juanm-c",
+   "passage": "monsero2",
+   "words": "los otros dos Juan y Adrian(?)",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "juanm-p",
+   "passage": "monsero2",
+   "words": "los otros dos Juan y Adrian(?)",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "adrian-g",
+   "passage": "monsero2",
+   "words": "conpro tres muchachos moriscos de los naturales del",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "adrian-b",
+   "passage": "monsero2",
+   "words": "los otros dos Juan y Adrian(?)",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "adrian-c",
+   "passage": "monsero2",
+   "words": "los otros dos Juan y Adrian(?)",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "adrian-p",
+   "passage": "monsero2",
+   "words": "los otros dos Juan y Adrian(?)",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "mo-p",
+   "passage": "monsero2",
+   "words": "por parte de Bernardino Monsero, vezino desa ciudad",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "se-g",
+   "passage": "serrano",
+   "words": "tiene vn esclavo morisco de los de se reyno",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "se-e",
+   "passage": "serrano",
+   "words": "tiene vn esclavo morisco de los de se reyno",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "se-m",
+   "passage": "serrano",
+   "words": "tiene vn esclavo morisco de los de se reyno",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "se-p",
+   "passage": "serrano",
+   "words": "tiene vn esclavo morisco de los de se reyno",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "se-o",
+   "passage": "serrano",
+   "words": "vezino y regidor de la ciudad de Alcala la Real",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "mu-p",
+   "passage": "murcia",
+   "words": "por parte de la d(ic)ha ciudad de Murçia nos ha sido echa relaçion",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "ub-p",
+   "passage": "ubeda",
+   "words": "por parte de la ciudad de Vbeda nos ha sido echa relaçion",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "ba-p",
+   "passage": "baeza15",
+   "words": "la ciudad de Baeça",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "ra-f",
+   "passage": "ramon",
+   "words": "Alonso Ramon y Luys Ramon, su hijo",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "ra-o",
+   "passage": "ramon",
+   "words": "por ser el d(ic)ho Luys Ramon ortelano",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "dc-m",
+   "passage": "mayor",
+   "words": "Diego de Cordova su hijo",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "dc-c",
+   "passage": "mayor",
+   "words": "fue captivo de vn capitan moro",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "ger-aranda-f",
+   "passage": "joha",
+   "words": "Ger(oni)mo y Miguel de Aranda, v(uest)ros hijos",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "ger-aranda-c",
+   "passage": "joha",
+   "words": "Ger(oni)mo y Miguel de Aranda, v(uest)ros hijos",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "ger-aranda-p",
+   "passage": "joha",
+   "words": "Ger(oni)mo y Miguel de Aranda, v(uest)ros hijos",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "mig-aranda-f",
+   "passage": "joha",
+   "words": "Miguel de Aranda, v(uest)ros hijos",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "mig-aranda-c",
+   "passage": "joha",
+   "words": "Miguel de Aranda, v(uest)ros hijos",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "mig-aranda-p",
+   "passage": "joha",
+   "words": "Miguel de Aranda, v(uest)ros hijos",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  },
+  {
+   "claim": "ft-f",
+   "passage": "torrijos",
+   "words": "Ger(oni)mo de Torrijos, hijo de Fran(cis)co de Torrijos",
+   "relation": "supports",
+   "reason": "Lo dice la cédula."
+  }
+ ],
+ "corrections": [
+  {
+   "about": "P-2fcacd4001c9",
+   "what": "summary_es",
+   "after": "Capellán de la iglesia mayor de Málaga. En diciembre de 1575 pidió quedarse con su esclavo morisco, de diecisiete años, «por hallarle bien inclinado» en la fe.",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 140: «el tiene vn esclavo de los del reyno de Granada, de hedad de diez y siete años».",
+   "before": "Morisco joven retenido por otros con argumentos de afecto o de doctrina."
+  },
+  {
+   "about": "E-35a3ce397800",
+   "what": "title_es",
+   "after": "Gil Antón de Padilla, capellán de Málaga, pide quedarse con su esclavo morisco de diecisiete años",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 140-141: «que el tiene vn esclavo».",
+   "before": "Retienen a un muchacho morisco, Gil Antón de Padilla, por afecto o doctrina"
+  },
+  {
+   "about": "E-35a3ce397800",
+   "what": "date",
+   "after": "1575-12-30",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 140-141: «a treynta de diz(iembr)e de mil y quinientos y setenta y cinco».",
+   "before": "1575-12~"
+  },
+  {
+   "about": "E-35a3ce397800",
+   "what": "description_es",
+   "after": "Dice que lo ha enseñado en la fe y que «se le haze conciencia desamparalle». Ofrece fianza, y dar un esclavo para galeras si huye. La cédula no dice el nombre del muchacho.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 140-141.",
+   "before": "Solo visto por encima; el informe no dice quién lo reclama. Fecha aproximada, por la página del libro."
+  },
+  {
+   "about": "P-0f5f9e16be92",
+   "what": "summary_es",
+   "after": "Doña Teresa, vecina de Málaga. En 1576 pidió dos veces quedarse con Luis, un muchacho morisco criado en su casa.",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 197 y 284: «doña Teresa de Naxera, vezina desa ciudad […] tiene vn muchacho morisco q(ue) se llama Luis».",
+   "before": "Morisca joven retenida por otros con argumentos de afecto o de doctrina."
+  },
+  {
+   "about": "P-6a6f11a20f92",
+   "what": "summary_es",
+   "after": "Muchacho morisco de trece a quince años, algo cojo de una pierna, criado en casa de doña Teresa de Nájera en Málaga. En octubre de 1576 el rey dejó que siguiera con ella y la sirviera dos años más.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 197 y 284: «doña Teresa de Naxera, vezina desa ciudad […] tiene vn muchacho morisco q(ue) se llama Luis».",
+   "before": "Muchacho morisco, cojo, retenido por otros con argumentos de afecto o de doctrina."
+  },
+  {
+   "about": "E-89731d254c31",
+   "what": "title_es",
+   "after": "Doña Teresa de Nájera pide quedarse en Málaga con Luis, muchacho morisco criado en su casa",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 197 y 284: «doña Teresa de Naxera, vezina desa ciudad […] tiene vn muchacho morisco q(ue) se llama Luis».",
+   "before": "Retienen a la joven morisca Teresa de Nájera, por afecto o doctrina"
+  },
+  {
+   "about": "E-89731d254c31",
+   "what": "date",
+   "after": "1576-05-19",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 197: «fecha en Aranjuez a diez y nueve de mayo».",
+   "before": "1576-05~"
+  },
+  {
+   "about": "E-89731d254c31",
+   "what": "description_es",
+   "after": "Dice que le tiene afición y desea tenerlo siempre consigo. La copia no recoge lo que se manda en mayo; en octubre el rey se lo concedió por dos años.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 197.",
+   "before": "Solo visto por encima; el informe no dice quién lo reclama. Fecha aproximada, por la página del libro."
+  },
+  {
+   "about": "E-a09f8dba3e57",
+   "what": "title_es",
+   "after": "El rey deja a doña Teresa de Nájera tener dos años más a Luis, muchacho morisco",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 197 y 284: «doña Teresa de Naxera, vezina desa ciudad […] tiene vn muchacho morisco q(ue) se llama Luis».",
+   "before": "Retienen a un muchacho morisco, Luis, por afecto o doctrina"
+  },
+  {
+   "about": "E-a09f8dba3e57",
+   "what": "date",
+   "after": "1576-10",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 284: «de otubre de 1576»; el día no está en la copia.",
+   "before": "1576-05..1576-10"
+  },
+  {
+   "about": "E-a09f8dba3e57",
+   "what": "page",
+   "after": "pág. 284",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 284: la de la pág. 197 es otra cédula, de mayo.",
+   "before": "págs. 197 y 284"
+  },
+  {
+   "about": "E-a09f8dba3e57",
+   "what": "description_es",
+   "after": "Ha de dar fianza. Mientras, Luis la sirve. Es la segunda cédula sobre el muchacho: la primera es de mayo de 1576 (pág. 197).",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 284.",
+   "before": "Solo visto por encima; el informe no dice quién lo reclama. Fecha aproximada, por la página del libro."
+  },
+  {
+   "about": "P-ca71be18d2ba",
+   "what": "summary_es",
+   "after": "Vecino de Málaga que compró en la guerra a tres muchachos moriscos, Álvaro, Juan y Adrián. En 1576 y 1577 pidió que no se los quitaran.",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 218 y 360: «en la guerra de se reyno conpro tres muchachos moriscos de los naturales del».",
+   "before": "Morisco joven retenido por otros con argumentos de afecto o de doctrina."
+  },
+  {
+   "about": "E-424d319ec6c9",
+   "what": "title_es",
+   "after": "Bernardino Monsoro pide que no saquen de Málaga a los tres muchachos moriscos que compró en la guerra",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 218 y 360: «en la guerra de se reyno conpro tres muchachos moriscos de los naturales del».",
+   "before": "Retienen a un muchacho morisco, Bernardino Monsoro, por afecto o doctrina"
+  },
+  {
+   "about": "E-424d319ec6c9",
+   "what": "date",
+   "after": "1576-07",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 218: la cédula es de julio de 1576.",
+   "before": "1576-06~"
+  },
+  {
+   "about": "E-424d319ec6c9",
+   "what": "description_es",
+   "after": "Álvaro tenía siete años y Juan cinco. En mayo de 1577 volvió a pedirlo.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 218.",
+   "before": "Solo visto por encima; el informe no dice quién lo reclama. Fecha aproximada, por la página del libro."
+  },
+  {
+   "about": "P-3091a4d64e3f",
+   "what": "summary_es",
+   "after": "Vecino y regidor de Alcalá la Real, viejo y enfermo. En mayo de 1577 el rey le dejó tener dos años más a su esclavo morisco.",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 355: «Pedro Serrano Alferez(?), vezino y regidor de la ciudad de Alcala la Real […] tiene vn esclavo morisco».",
+   "before": "Morisco joven retenido por otros con argumentos de afecto o de doctrina."
+  },
+  {
+   "about": "E-01b1396dcc89",
+   "what": "title_es",
+   "after": "El rey deja al regidor Pedro Serrano tener dos años más en Alcalá la Real a su esclavo morisco",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 355: «Pedro Serrano Alferez(?), vezino y regidor de la ciudad de Alcala la Real […] tiene vn esclavo morisco».",
+   "before": "Retienen a un muchacho morisco, Pedro Serrano, por afecto o doctrina"
+  },
+  {
+   "about": "E-01b1396dcc89",
+   "what": "date",
+   "after": "1577-05-05",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 355: «de Aranjuez a çinco de mayo de 1577».",
+   "before": "1577~"
+  },
+  {
+   "about": "E-01b1396dcc89",
+   "what": "description_es",
+   "after": "Con fianza, por estar él viejo y enfermo. La cédula no dice el nombre del esclavo.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 355.",
+   "before": "Solo visto por encima; el informe no dice quién lo reclama. Fecha aproximada, por la página del libro."
+  },
+  {
+   "about": "H-af9ce606a3ff",
+   "what": "value",
+   "after": "petitioner",
+   "cause": "misreading",
+   "reason": "Es quien pide quedarse con el muchacho, no el muchacho.",
+   "before": "victim"
+  },
+  {
+   "about": "H-8df1cec5aed6",
+   "what": "value",
+   "after": "petitioner",
+   "cause": "misreading",
+   "reason": "Es quien pide quedarse con el muchacho, no el muchacho.",
+   "before": "victim"
+  },
+  {
+   "about": "H-86fb2892489c",
+   "what": "value",
+   "after": "petitioner",
+   "cause": "misreading",
+   "reason": "Es quien pide quedarse con el muchacho, no el muchacho.",
+   "before": "victim"
+  },
+  {
+   "about": "H-b5f6e66e4bcb",
+   "what": "value",
+   "after": "petitioner",
+   "cause": "misreading",
+   "reason": "Es quien pide quedarse con el muchacho, no el muchacho.",
+   "before": "victim"
+  },
+  {
+   "about": "E-244031c69102",
+   "what": "title_es",
+   "after": "Murcia pide al menos quinientas casas de moriscos para la seda y el rey suspende la saca de los registrados",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 179-180: la petición es de «la ciudad de Murçia», «que sean a lo menos de quinientas casas».",
+   "before": "Úbeda pide hasta quinientas casas de moriscos para la seda y el rey suspende la saca de los registrados"
+  },
+  {
+   "about": "E-244031c69102",
+   "what": "place_affected",
+   "after": "Murcia",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 179-180: la petición es de «la ciudad de Murçia», «que sean a lo menos de quinientas casas».",
+   "before": "Úbeda (Jaén)"
+  },
+  {
+   "about": "E-244031c69102",
+   "what": "page",
+   "after": "págs. 179-180",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 179-180: la petición es de «la ciudad de Murçia», «que sean a lo menos de quinientas casas».",
+   "before": "págs. 177-180"
+  },
+  {
+   "about": "E-244031c69102",
+   "what": "date",
+   "after": "1576-04-11",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 179-180: «del Pardo a onze de abril de 1576».",
+   "before": "1576-04"
+  },
+  {
+   "about": "C-65f3368f5ef5",
+   "what": "description_es",
+   "after": "Ciudad de Úbeda, que pide conservar seis casas de moriscos",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 179-180: la petición es de «la ciudad de Murçia», «que sean a lo menos de quinientas casas».",
+   "before": "Ciudad de Úbeda, que pide moriscos para la seda"
+  },
+  {
+   "about": "P-d215a7435969",
+   "what": "summary_es",
+   "after": "Morisco avecindado en Peçuela, de la jurisdicción de Sevilla, viejo. En 1577 pidió pasar a Alcalá de Henares con su hijo Luis, que lo mantenía.",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 455: «Alonso Ramon y Luys Ramon, su hijo», «avezindados en el lugar de Peçuela, de la juri(sdici)on de Sevilla».",
+   "before": "Pidió en 1577 pasar con Luis Ramón a Alcalá de Henares, porque sus padres morían de hambre en un lugar de Sevilla."
+  },
+  {
+   "about": "P-4339a09e6e87",
+   "what": "summary_es",
+   "after": "Hortelano morisco avecindado en Peçuela, de la jurisdicción de Sevilla. Mantenía a sus padres, viejos. En 1577 el rey le dejó pasar a Alcalá de Henares con ellos, su mujer y sus hijos.",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 455: «Alonso Ramon y Luys Ramon, su hijo», «avezindados en el lugar de Peçuela, de la juri(sdici)on de Sevilla».",
+   "before": "Pidió en 1577 pasar con Alonso Ramón a Alcalá de Henares desde un lugar de Sevilla. Uno de los dos era hortelano."
+  },
+  {
+   "about": "H-7602f96d5e34",
+   "what": "value",
+   "after": "Peçuela, jurisdicción de Sevilla",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 455: «Alonso Ramon y Luys Ramon, su hijo», «avezindados en el lugar de Peçuela, de la juri(sdici)on de Sevilla».",
+   "before": "Sevilla"
+  },
+  {
+   "about": "H-7602f96d5e34",
+   "what": "date",
+   "after": "1577-12-13",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 455: «Alonso Ramon y Luys Ramon, su hijo», «avezindados en el lugar de Peçuela, de la juri(sdici)on de Sevilla».",
+   "before": "1577"
+  },
+  {
+   "about": "H-35f75405f52b",
+   "what": "value",
+   "after": "Peçuela, jurisdicción de Sevilla",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 455: «Alonso Ramon y Luys Ramon, su hijo», «avezindados en el lugar de Peçuela, de la juri(sdici)on de Sevilla».",
+   "before": "Sevilla"
+  },
+  {
+   "about": "H-35f75405f52b",
+   "what": "date",
+   "after": "1577-12-13",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 455: «Alonso Ramon y Luys Ramon, su hijo», «avezindados en el lugar de Peçuela, de la juri(sdici)on de Sevilla».",
+   "before": "1577"
+  },
+  {
+   "about": "C-7a091c55bc8e",
+   "what": "description_es",
+   "after": "Alonso Ramón y su mujer, padres de Luis Ramón, viejos y sin qué comer",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 455: «Alonso Ramon y Luys Ramon, su hijo», «avezindados en el lugar de Peçuela, de la juri(sdici)on de Sevilla».",
+   "before": "Padres de Alonso y Luis Ramón, que mueren de hambre"
+  },
+  {
+   "about": "E-79eb020b4f7a",
+   "what": "description_es",
+   "after": "Son padre e hijo. Luis es hortelano, no halla trabajo en Peçuela y mantiene a sus padres, viejos. El rey les da licencia para irse a Alcalá de Henares con sus mujeres e hijos.",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 455.",
+   "before": "Dicen que sus padres mueren de hambre. El informe no da la respuesta."
+  },
+  {
+   "about": "H-8611594623ba",
+   "what": "value",
+   "after": "hortelano",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 265: «Juan Martinez de Baeça, ortelano».",
+   "before": "[dudoso] sastre"
+  },
+  {
+   "about": "H-8611594623ba",
+   "what": "term",
+   "after": "ortelano",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 265: «Juan Martinez de Baeça, ortelano»."
+  },
+  {
+   "about": "P-f1ff88320eff",
+   "what": "summary_es",
+   "after": "Hortelano morisco avecindado en Pozuelo (lectura dudosa). En 1576 pidió pasar a Alcalá de Henares con su mujer y sus hijos por falta de trabajo.",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 265: «Juan Martinez de Baeça, ortelano».",
+   "before": "Morisco, quizá sastre, que pidió cambiar de lugar por falta de trabajo."
+  },
+  {
+   "about": "E-7d663214ba76",
+   "what": "date",
+   "after": "1576-08-15",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 265: «a 15 de agosto de 1576».",
+   "before": "1576-08~"
+  },
+  {
+   "about": "E-7d663214ba76",
+   "what": "description_es",
+   "after": "Está en Pozuelo (lectura dudosa) y pide pasar a Alcalá de Henares con su mujer y sus hijos. La copia no recoge la respuesta.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 265.",
+   "before": "Pide el cambio por falta de trabajo. El informe no recoge la respuesta. Fecha aproximada, por la página del libro."
+  },
+  {
+   "about": "E-48de2e1a62c5",
+   "what": "description_es",
+   "after": "Lo cuenta él. Fecha aproximada, por la página del libro. Él y su padre, Francisco de Torrijos, eran naturales de Pliego. Los habían dado por libres dos veces, por probar que eran cristianos viejos. Lo prendieron otra vez sin hacerle cargo ni tomarle confesión.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 550.",
+   "before": "Lo cuenta él. Fecha aproximada, por la página del libro."
+  },
+  {
+   "about": "E-d65cbf6ef431",
+   "what": "date",
+   "after": "1575-08-09",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 56-57: «a nueve de agosto de 1575».",
+   "before": "1575~"
+  },
+  {
+   "about": "E-d65cbf6ef431",
+   "what": "description_es",
+   "after": "Vivía en Jaén con su familia desde tres años antes del levantamiento (lectura con hueco), y por eso lo habían dejado fuera del bando.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 56-57.",
+   "before": "Solo visto por encima."
+  },
+  {
+   "about": "P-7d3fe6b813f8",
+   "what": "summary_es",
+   "after": "Natural del reino de Granada, vecino de Jaén desde antes del levantamiento. En 1575 alegó que no era de los desterrados y que lo habían dejado fuera del bando.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 56-57.",
+   "before": "Alegó ante el rey, hacia 1575, que no era de los desterrados."
+  },
+  {
+   "about": "H-b2b8d1519a08",
+   "what": "value",
+   "after": "Almonací, reino de Granada",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 479: «vezino de Almonaci(?) en ese reyno».",
+   "before": "Almuñécar (Granada)"
+  },
+  {
+   "about": "H-b2b8d1519a08",
+   "what": "note",
+   "after": "Lectura dudosa. Antes se había entendido Almuñécar, que sigue siendo posible.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 479: «vezino de Almonaci(?) en ese reyno»."
+  },
+  {
+   "about": "E-1069f9961b85",
+   "what": "description_es",
+   "after": "Iba con dos machos. Estuvo a punto de morir y logró soltarse. Lo cuenta él. Falta por leer la página siguiente. Se soltó a los quince días, porque lo querían ahorcar. Después sirvió de espía y entregó atados a diecinueve moros que habían ido a su casa a pedirle trigo.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 479.",
+   "before": "Iba con dos machos. Estuvo a punto de morir y logró soltarse. Lo cuenta él. Falta por leer la página siguiente."
+  },
+  {
+   "about": "E-12a1e02fe06b",
+   "what": "date",
+   "after": "1576-07",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 216-217: «de julio de 1576»; el día no está en la copia.",
+   "before": "1576-06~"
+  },
+  {
+   "about": "E-12a1e02fe06b",
+   "what": "description_es",
+   "after": "Está en Valverde y pide pasar a Alcalá de Henares, porque él, su mujer y sus hijos no pueden ganar de comer. La copia no recoge la respuesta.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 216-217.",
+   "before": "Pide el cambio por falta de trabajo. El informe no recoge la respuesta. Fecha aproximada, por la página del libro."
+  },
+  {
+   "about": "E-bca3276eb6d8",
+   "what": "date",
+   "after": "1576-07",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 215-216: la cédula es de julio de 1576.",
+   "before": "1576-06~"
+  },
+  {
+   "about": "E-bca3276eb6d8",
+   "what": "description_es",
+   "after": "Está en un lugar de la jurisdicción de Madrid y pide pasar a Alcalá de Henares con sus padres, su mujer y sus hijos. El rey pide informe.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 215-216.",
+   "before": "Pide el cambio por falta de trabajo. El informe no recoge la respuesta. Fecha aproximada, por la página del libro."
+  },
+  {
+   "about": "E-114f802d1aae",
+   "what": "date",
+   "after": "1575-08-05",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 30-32: es la fecha de la cédula.",
+   "before": "1575~"
+  },
+  {
+   "about": "E-06e0e55d592e",
+   "what": "date",
+   "after": "1575-08-05",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 32-34: es la fecha de la cédula.",
+   "before": "1575-08"
+  },
+  {
+   "about": "E-b25f4bce8981",
+   "what": "date",
+   "after": "1575-09-20",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 66-68: es la fecha de la cédula.",
+   "before": "1575~"
+  },
+  {
+   "about": "E-4c0fd1c1954f",
+   "what": "date",
+   "after": "1575-11-21",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 123-125: es la fecha de la cédula.",
+   "before": "1575-11"
+  },
+  {
+   "about": "E-0b784eab29fd",
+   "what": "date",
+   "after": "1576-02-05",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 153-155: es la fecha de la cédula.",
+   "before": "1576-02"
+  },
+  {
+   "about": "E-a970273b813e",
+   "what": "date",
+   "after": "1576-02-20",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 158: es la fecha de la cédula.",
+   "before": "1576-02~"
+  },
+  {
+   "about": "E-788fb8fb768b",
+   "what": "date",
+   "after": "1576-02-20",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 158: es la fecha de la cédula.",
+   "before": "1576-02~"
+  },
+  {
+   "about": "E-4674aaa4cab6",
+   "what": "date",
+   "after": "1576-02-20",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 160: es la fecha de la cédula.",
+   "before": "1576-02~"
+  },
+  {
+   "about": "E-1492a3cf369c",
+   "what": "date",
+   "after": "1576-02-20",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 166-167: es la fecha de la cédula.",
+   "before": "1576"
+  },
+  {
+   "about": "E-af7137363a21",
+   "what": "date",
+   "after": "1576-07-07",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 239: es la fecha de la cédula.",
+   "before": "1576-07~"
+  },
+  {
+   "about": "E-7875f9b6d310",
+   "what": "date",
+   "after": "1576-12-27",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 319-320: es la fecha de la cédula.",
+   "before": "1576~"
+  },
+  {
+   "about": "E-66d6cd53fc74",
+   "what": "date",
+   "after": "1577-05-30",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 363: es la fecha de la cédula.",
+   "before": "1577-05"
+  },
+  {
+   "about": "E-e21470a26e96",
+   "what": "date",
+   "after": "1578-09-17",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 548: es la fecha de la cédula.",
+   "before": "1578~"
+  },
+  {
+   "about": "E-71ad1b81e376",
+   "what": "date",
+   "after": "1578-03",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 493: la cédula es de marzo de 1578; el día no está en la copia.",
+   "before": "1578~"
+  },
+  {
+   "about": "E-86531449d941",
+   "what": "title_es",
+   "after": "El rey hace volver a Güéjar y Pinillos a dos moriscos que conocían las lindes y las acequias",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 455-456: «proveais que se traigan a los d(ic)hos lugares de Quexar y Pinillos los d(ic)hos Anton M(art)in(e)z de Mendoça y Sevastian Oleylas».",
+   "before": "Cuatro moriscos vuelven a Güéjar y Pinillos para enseñar lindes y acequias a los pobladores"
+  },
+  {
+   "about": "E-86531449d941",
+   "what": "description_es",
+   "after": "Los nuevos pobladores no conocían el terreno. La fecha se deduce de la página del libro. Antes habían ido cuatro por tiempo limitado y se habían vuelto: Sebastián y Domingo Oleylas, de Pinillos, y Antón Martínez de Mendoza y Domingo Martínez, de Güéjar. Ahora se manda traer otra vez a Antón Martínez de Mendoza y a Sebastián Oleylas.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 455-456: «proveais que se traigan a los d(ic)hos lugares de Quexar y Pinillos los d(ic)hos Anton M(art)in(e)z de Mendoça y Sevastian Oleylas».",
+   "before": "Los nuevos pobladores no conocían el terreno. La fecha se deduce de la página del libro."
+  },
+  {
+   "about": "H-b7d9ac193cee",
+   "what": "value",
+   "after": "mentioned",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 455-456: «proveais que se traigan a los d(ic)hos lugares de Quexar y Pinillos los d(ic)hos Anton M(art)in(e)z de Mendoça y Sevastian Oleylas».",
+   "before": "beneficiary"
+  },
+  {
+   "about": "H-3075ac01e43e",
+   "what": "value",
+   "after": "mentioned",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 455-456: «proveais que se traigan a los d(ic)hos lugares de Quexar y Pinillos los d(ic)hos Anton M(art)in(e)z de Mendoça y Sevastian Oleylas».",
+   "before": "beneficiary"
+  },
+  {
+   "about": "P-a305bcf3bba0",
+   "what": "summary_es",
+   "after": "Morisco, antiguo vecino de Pinillos. Lo llevaron por un tiempo a Güéjar y Pinillos porque los nuevos pobladores no conocían las lindes ni las acequias, y se volvió. El rey mandó traerlo otra vez.",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 455-456: «proveais que se traigan a los d(ic)hos lugares de Quexar y Pinillos los d(ic)hos Anton M(art)in(e)z de Mendoça y Sevastian Oleylas».",
+   "before": "Morisco devuelto a Güéjar y Pinillos porque los nuevos pobladores no conocían las lindes ni las acequias."
+  },
+  {
+   "about": "P-78c2d187af66",
+   "what": "summary_es",
+   "after": "Morisco, antiguo vecino de Pinillos. Lo llevaron por un tiempo a Güéjar y Pinillos porque los nuevos pobladores no conocían las lindes ni las acequias, y se volvió. La cédula que manda traer otra vez a dos de los cuatro no lo nombra entre ellos.",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 455-456: «proveais que se traigan a los d(ic)hos lugares de Quexar y Pinillos los d(ic)hos Anton M(art)in(e)z de Mendoça y Sevastian Oleylas».",
+   "before": "Morisco devuelto a Güéjar y Pinillos porque los nuevos pobladores no conocían las lindes ni las acequias."
+  },
+  {
+   "about": "P-2d88f0c3e291",
+   "what": "summary_es",
+   "after": "Morisco, antiguo vecino de Güéjar. Lo llevaron por un tiempo a Güéjar y Pinillos porque los nuevos pobladores no conocían las lindes ni las acequias, y se volvió. El rey mandó traerlo otra vez.",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 455-456: «proveais que se traigan a los d(ic)hos lugares de Quexar y Pinillos los d(ic)hos Anton M(art)in(e)z de Mendoça y Sevastian Oleylas».",
+   "before": "Morisco devuelto a Güéjar y Pinillos porque los nuevos pobladores no conocían las lindes ni las acequias."
+  },
+  {
+   "about": "P-ae18d4c688c7",
+   "what": "summary_es",
+   "after": "Morisco, antiguo vecino de Güéjar. Lo llevaron por un tiempo a Güéjar y Pinillos porque los nuevos pobladores no conocían las lindes ni las acequias, y se volvió. La cédula que manda traer otra vez a dos de los cuatro no lo nombra entre ellos.",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 455-456: «proveais que se traigan a los d(ic)hos lugares de Quexar y Pinillos los d(ic)hos Anton M(art)in(e)z de Mendoça y Sevastian Oleylas».",
+   "before": "Morisco devuelto a Güéjar y Pinillos porque los nuevos pobladores no conocían las lindes ni las acequias."
+  },
+  {
+   "about": "E-289e7fa4d49d",
+   "what": "description_es",
+   "after": "Con su mujer e hijos, para mostrarlo a oficiales cristianos viejos. Se había ido a Jaén por su voluntad, sin que lo mandara ningún bando. Tenía sesenta años.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 254.",
+   "before": "Con su mujer e hijos, para mostrarlo a oficiales cristianos viejos."
+  },
+  {
+   "about": "P-22cd838d7000",
+   "what": "name",
+   "after": "Rodrigo de Moreta, padre de Luis de Moreta",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 597: «benefiçiado R(odrig)o de Moreta, clerigo»."
+  },
+  {
+   "about": "P-22cd838d7000",
+   "what": "note",
+   "after": "En la cédula: «benefiçiado R(odrig)o de Moreta, clerigo».",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 597."
+  },
+  {
+   "about": "P-c52818ed7ee6",
+   "what": "name",
+   "after": "María, cristiana nueva, madre de Luis de Moreta",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 597: «Maria de […] su madre, xpiana nueva»."
+  },
+  {
+   "about": "P-c52818ed7ee6",
+   "what": "note",
+   "after": "En la cédula: «Maria de […] su madre, xpiana nueva».",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 597."
+  },
+  {
+   "about": "E-b1377c44aa46",
+   "what": "description_es",
+   "after": "Solo visto por encima; el informe no dice qué pedía. Fecha aproximada, por la página del libro. Es vecino de Orce (lectura dudosa). Lo dejaron allí por ser hijo de clérigo, y ahora unos que le quieren mal lo molestan porque su madre es cristiana nueva. Pide que lo declaren cristiano viejo.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 597.",
+   "before": "Solo visto por encima; el informe no dice qué pedía. Fecha aproximada, por la página del libro."
+  },
+  {
+   "about": "E-67ee766ee8b4",
+   "what": "description_es",
+   "after": "La lectura del apellido es dudosa. Los hijos son Gerónimo y Miguel de Aranda. Lope alega que los suyos se convirtieron antes de ganarse la ciudad y que lo declararon cristiano viejo.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 579-580.",
+   "before": "La lectura del apellido es dudosa."
+  },
+  {
+   "about": "E-114f802d1aae",
+   "what": "title_es",
+   "after": "Mayor Núñez, viuda de Ujíjar, pide pan y una casa en el Albaicín",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 30-32: «se le de del pan que se reparte en el Ospital Real desa ciudad y se le señale vna cassa en el Albayzin».",
+   "before": "Cédula sobre Mayor Núñez, viuda de Ujíjar"
+  },
+  {
+   "about": "E-114f802d1aae",
+   "what": "description_es",
+   "after": "En la rebelión le mataron a un hermano, alguacil del lugar más de diez años, y a ella, a una hermana y a dos sobrinas les quitaron más de cuatro mil ducados. La copia no recoge lo que se manda.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 30-32.",
+   "before": "Solo visto por encima; falta saber qué pedía y qué se resolvió."
+  },
+  {
+   "about": "P-f9c340a940bc",
+   "what": "summary_es",
+   "after": "Viuda de Ujíjar. En la rebelión mataron a su hermano y le quitaron la hacienda. En agosto de 1575 pidió pan del Hospital Real de Granada y una casa en el Albaicín.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 30-32.",
+   "before": "Viuda de Ujíjar que aparece en una cédula de 1575. El informe no dice qué pedía."
+  },
+  {
+   "about": "E-b25f4bce8981",
+   "what": "title_es",
+   "after": "Juan de Ayala, natural de Azamor, pide seguir en Marbella, donde vive hace más de cuarenta años",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 66-68: «ha mas de quarenta que reside en la dicha ciudad de Marvella».",
+   "before": "Cédula sobre Juan de Ayala, de Azamor, vecino de Marbella desde niño"
+  },
+  {
+   "about": "E-b25f4bce8981",
+   "what": "description_es",
+   "after": "Tiene más de setenta años. Vino niño, antes de 1521, y se hizo cristiano. Casó a una hija con un cristiano viejo, y cuando los moros cautivaron al yerno lo rescató con su hacienda. La copia no recoge lo que se manda.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 66-68.",
+   "before": "Solo visto por encima; falta saber qué pedía y qué se resolvió."
+  },
+  {
+   "about": "E-4674aaa4cab6",
+   "what": "title_es",
+   "after": "Alonso González el Page, de Vélez-Blanco, pide que le dejen vivir allí, llevar armas y recobrar sus bienes",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 160: «para que pueda vivir en la villa de Velez el Blanco y traer armas y le sean bueltos todos sus bienes».",
+   "before": "Cédula sobre Alonso González el Page, que capturó a un turco"
+  },
+  {
+   "about": "E-4674aaa4cab6",
+   "what": "description_es",
+   "after": "Se crió al servicio de don Diego Fajardo y cautivó él mismo a uno de los turcos principales de unas galeotas. Le habían quitado la hacienda en nombre del rey. La copia no recoge lo que se manda.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 160.",
+   "before": "Solo visto por encima."
+  },
+  {
+   "about": "P-2dca7d9775bf",
+   "what": "summary_es",
+   "after": "Vecino de Vélez-Blanco, natural del reino de Granada, criado de don Diego Fajardo. Cautivó a un turco de unas galeotas. En 1576 pidió recobrar sus bienes.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 160.",
+   "before": "En una cédula de 1576 consta que capturó a un turco."
+  },
+  {
+   "about": "E-d3dfa012cd5b",
+   "what": "description_es",
+   "after": "Solo visto por encima; el informe no recoge la decisión. El presidente Deza informa de que no es natural del reino y de que se le trataba como cristiano viejo. La cédula es de septiembre de 1577.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 410.",
+   "before": "Solo visto por encima; el informe no recoge la decisión."
+  },
+  {
+   "about": "E-a970273b813e",
+   "what": "description_es",
+   "after": "Está en Cáceres con su mujer y sus hijos y no tiene en qué ganar de comer. El rey le da la licencia.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 158.",
+   "before": "Pide el cambio por falta de trabajo. El informe no recoge la respuesta. Fecha aproximada, por la página del libro."
+  },
+  {
+   "about": "E-788fb8fb768b",
+   "what": "description_es",
+   "after": "Él y su mujer son viejos y no pueden trabajar; en Yepes tienen dos hijos que los sustentarán. El rey le da la licencia.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 158.",
+   "before": "Pide el cambio por falta de trabajo. El informe no recoge la respuesta. Fecha aproximada, por la página del libro."
+  },
+  {
+   "about": "P-233426ab5001",
+   "what": "summary_es",
+   "after": "Morisco viejo que en 1576 obtuvo licencia para irse a Yepes con su mujer, donde dos hijos los sustentarían.",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 158.",
+   "before": "Morisco que pidió mudarse a Yepes con sus hijos porque no hallaba trabajo."
+  },
+  {
+   "about": "E-788fb8fb768b",
+   "what": "title_es",
+   "after": "Luis Enríquez Aboacín obtiene licencia para irse a Yepes, donde viven dos hijos suyos",
+   "cause": "misreading",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 158: «adonde tienen dos hijos que los sustentaran».",
+   "before": "Luis Enríquez Aboacín pide mudarse a Yepes con sus hijos"
+  },
+  {
+   "about": "E-a970273b813e",
+   "what": "title_es",
+   "after": "Francisco Panadero obtiene licencia para irse de Cáceres a Toledo con su familia",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 158: «lo qual havemos tenido por bien».",
+   "before": "Francisco Panadero pide mudarse a Toledo con sus hijos"
+  },
+  {
+   "about": "E-71ad1b81e376",
+   "what": "description_es",
+   "after": "La vista rápida no recoge la respuesta. La fecha se deduce de la página del libro. Dicen que en Griñón hay muchas casas de moriscos y no hallan trabajo, y que en Torrejón no hay ninguna.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 493.",
+   "before": "La vista rápida no recoge la respuesta. La fecha se deduce de la página del libro."
+  },
+  {
+   "about": "E-66d6cd53fc74",
+   "what": "description_es",
+   "after": "El informe no da la respuesta del rey. Vive en Granada con licencia, como conocedor de la Antequeruela. No tiene hijos ni bienes.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 363.",
+   "before": "El informe no da la respuesta del rey."
+  },
+  {
+   "about": "E-7875f9b6d310",
+   "what": "description_es",
+   "after": "Según ella, los dejaron allí sus padres y hermanos. Fecha aproximada por el lugar en el libro; el informe no la da. Los parientes de la esclava estaban en Albacete. De lo que se hallara, una parte sería para la cámara del rey.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 319-320.",
+   "before": "Según ella, los dejaron allí sus padres y hermanos. Fecha aproximada por el lugar en el libro; el informe no la da."
+  },
+  {
+   "about": "E-1845cefb4c94",
+   "what": "description_es",
+   "after": "Cédula ya citada en estudios sobre los mudéjares murcianos. Se las habían quitado en 1569, menos las espadas. Alegan que sus pasados se convirtieron por su voluntad. El rey manda devolvérselas.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 226.",
+   "before": "Cédula ya citada en estudios sobre los mudéjares murcianos."
+  },
+  {
+   "about": "E-8c25978cdd5e",
+   "what": "description_es",
+   "after": "Petición parecida a la de Pliego. Alegan que sus pasados se convirtieron por su voluntad. Les habían dejado solo las espadas.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), pág. 317.",
+   "before": "Petición parecida a la de Pliego."
+  },
+  {
+   "about": "E-dd5e446017f0",
+   "what": "description_es",
+   "after": "Dicen que la seda sustentaba a más de cuarenta mil personas, que de cuatro mil telares quedan menos de mil y de quinientos tornos, menos de cien. Son cifras de parte y chocan con otro informe de 1575, que habla de 25 telares. La petición es del 13 de noviembre de 1575.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 118-119.",
+   "before": "Dicen que la seda sustentaba a más de cuarenta mil personas, que de cuatro mil telares quedan menos de mil y de quinientos tornos, menos de cien. Son cifras de parte y chocan con otro informe de 1575, que habla de 25 telares."
+  },
+  {
+   "about": "E-6fe29cb698b6",
+   "what": "description_es",
+   "after": "Mientras use el oficio. Lo había pedido ya en noviembre de 1575: pagaba alquiler por su propia casa.",
+   "cause": "omitted_context",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), págs. 120-121.",
+   "before": "Mientras use el oficio."
+  },
+  {
+   "about": "H-00adee615ebd",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), la cédula dice que estaba o quedó en Granada, no que fuera vecino.",
+   "before": "alleged"
+  },
+  {
+   "about": "H-00adee615ebd",
+   "what": "speaker",
+   "after": "researcher",
+   "cause": "wrong_inference",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), la cédula dice que estaba o quedó en Granada, no que fuera vecino.",
+   "before": "litigant"
+  },
+  {
+   "about": "H-c233cc56ead2",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), la cédula dice que estaba o quedó en Granada, no que fuera vecino.",
+   "before": "alleged"
+  },
+  {
+   "about": "H-c233cc56ead2",
+   "what": "speaker",
+   "after": "researcher",
+   "cause": "wrong_inference",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), la cédula dice que estaba o quedó en Granada, no que fuera vecino.",
+   "before": "litigant"
+  },
+  {
+   "about": "H-cec952472819",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), la cédula dice que estaba o quedó en Granada, no que fuera vecino.",
+   "before": "alleged"
+  },
+  {
+   "about": "H-cec952472819",
+   "what": "speaker",
+   "after": "researcher",
+   "cause": "wrong_inference",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), la cédula dice que estaba o quedó en Granada, no que fuera vecino.",
+   "before": "litigant"
+  },
+  {
+   "about": "H-da72bb19de63",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), la cédula dice que estaba o quedó en Granada, no que fuera vecino.",
+   "before": "alleged"
+  },
+  {
+   "about": "H-da72bb19de63",
+   "what": "speaker",
+   "after": "researcher",
+   "cause": "wrong_inference",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), la cédula dice que estaba o quedó en Granada, no que fuera vecino.",
+   "before": "litigant"
+  },
+  {
+   "about": "H-306042ad4038",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), la cédula no lo dice de esta persona con esas palabras.",
+   "before": "alleged"
+  },
+  {
+   "about": "H-306042ad4038",
+   "what": "speaker",
+   "after": "researcher",
+   "cause": "wrong_inference",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), la cédula no lo dice de esta persona con esas palabras.",
+   "before": "administration"
+  },
+  {
+   "about": "H-8058142f0936",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), la cédula no lo dice de esta persona con esas palabras.",
+   "before": "alleged"
+  },
+  {
+   "about": "H-8058142f0936",
+   "what": "speaker",
+   "after": "researcher",
+   "cause": "wrong_inference",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), la cédula no lo dice de esta persona con esas palabras.",
+   "before": "administration"
+  },
+  {
+   "about": "H-21723aacd42b",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), esta cédula dice «los tres juezes» sin nombrarlos; los nombres están en las cédulas vecinas.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-21723aacd42b",
+   "what": "speaker",
+   "after": "researcher",
+   "cause": "wrong_inference",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), esta cédula dice «los tres juezes» sin nombrarlos; los nombres están en las cédulas vecinas."
+  },
+  {
+   "about": "H-9179681e28aa",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), esta cédula dice «los tres juezes» sin nombrarlos; los nombres están en las cédulas vecinas.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-9179681e28aa",
+   "what": "speaker",
+   "after": "researcher",
+   "cause": "wrong_inference",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), esta cédula dice «los tres juezes» sin nombrarlos; los nombres están en las cédulas vecinas."
+  },
+  {
+   "about": "H-e1e9029a406e",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), esta cédula dice «los tres juezes» sin nombrarlos; los nombres están en las cédulas vecinas.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-e1e9029a406e",
+   "what": "speaker",
+   "after": "researcher",
+   "cause": "wrong_inference",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), esta cédula dice «los tres juezes» sin nombrarlos; los nombres están en las cédulas vecinas."
+  },
+  {
+   "about": "H-c5ae9186c96a",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), la cédula no dice que la madre viviera en Alcalá la Real.",
+   "before": "alleged"
+  },
+  {
+   "about": "H-c5ae9186c96a",
+   "what": "speaker",
+   "after": "researcher",
+   "cause": "wrong_inference",
+   "reason": "Leído en la imagen por quien copia los documentos (transcription-links-51), la cédula no dice que la madre viviera en Alcalá la Real.",
+   "before": "litigant"
+  },
+  {
+   "about": "E-cadb9516d8e5",
+   "what": "description_es",
+   "after": "Concede. Son Diego de Santo Domingo y Juan Serrano, que les había dado don Juan de Austria. El bando mandaba sacar del reino a los esclavos de más de catorce años. La cédula es del 14 de diciembre de 1571; el mes está corregido sobre la línea en el propio libro.",
+   "cause": "omitted_context",
+   "reason": "Visto otra vez en la imagen el 27 de diciembre de 2026 por quien copia los documentos. AGS, CCA, CED, 260, pág. 162: «Fecha en Madrid a catorce de dizienbre 1571 años».",
+   "before": "Concede. Son Diego de Santo Domingo y Juan Serrano, que les había dado don Juan de Austria. El bando mandaba sacar del reino a los esclavos de más de catorce años. La copia no recoge el día de la cédula."
+  },
+  {
+   "about": "E-2ce4a54cb742",
+   "what": "description_es",
+   "after": "En lugar de los cincuenta esclavos ofrecidos. Concede. La renta de cien mil maravedís al año es del 28 de octubre de 1571. La exención de impuestos es del mismo día. La orden de rescatar a los ocho es del 24 de octubre (la palabra está abreviada).",
+   "cause": "omitted_context",
+   "reason": "Visto otra vez en la imagen el 27 de diciembre de 2026 por quien copia los documentos. AGS, CCA, CED, 260, págs. 149-150: «de Madrid a veinte y q(uat)ro de otubre de 1571».",
+   "before": "En lugar de los cincuenta esclavos ofrecidos. Concede. La renta de cien mil maravedís al año es del 28 de octubre de 1571."
+  },
+  {
+   "about": "E-cffaae58508c",
+   "what": "description_es",
+   "after": "Don Juan de Austria le había dado para vivir unas casas en Granada que fueron de Felipe Venegas, morisco de los alzados, y ahora tratan de quitárselas. Pide que se le dejen. El rey no decide: manda al duque de Arcos tratarlo con el presidente de Granada y enviar informe.",
+   "cause": "omitted_context",
+   "reason": "Visto otra vez en la imagen el 27 de diciembre de 2026 por quien copia los documentos. AGS, CCA, CED, 260, págs. 112-113: «para que se vea y provea lo que combenga».",
+   "before": "Don Juan de Austria le había dado para vivir unas casas en Granada que fueron de Felipe Venegas, morisco de los alzados, y ahora tratan de quitárselas. Pide que se le dejen. La copia no recoge lo que se manda."
+  },
+  {
+   "about": "H-d48fff70f62e",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "misreading",
+   "reason": "Gil Antón de Padilla es el amo. El morisco es su esclavo."
+  },
+  {
+   "about": "H-00e2eee74528",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "misreading",
+   "reason": "Teresa de Nájera es quien pide quedarse con el muchacho. El morisco es Luis."
+  },
+  {
+   "about": "H-20b0e3537c97",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "misreading",
+   "reason": "Bernardino Monsoro es quien compró a los muchachos. Los moriscos son ellos."
+  },
+  {
+   "about": "H-c599e96d4154",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "misreading",
+   "reason": "Pedro Serrano es el amo. El morisco es su esclavo."
+  },
+  {
+   "about": "H-538a5db09ba5",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "misreading",
+   "reason": "Las quinientas casas las pidió Murcia, no Úbeda."
+  },
+  {
+   "about": "H-03efddda627f",
+   "what": "status",
+   "before": "current",
+   "after": "corrected",
+   "cause": "misreading",
+   "reason": "La cédula dice que Luis es hijo de Alonso."
+  }
+ ]
+}

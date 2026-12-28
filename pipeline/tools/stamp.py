@@ -11,7 +11,7 @@ def content(h,ref,src):
         pass
     o['money']=[{k:(ref(v) or v) if k in('counterpart','collected_by') else v for k,v in m.items()} for m in o.get('money') or []]
     o['measures']=[{k:(ref(v) or v) if k=='out_of_id' else v for k,v in m.items()} for m in o.get('measures') or []]
-    for k in('superseded_by','rests_on','rival_of','same_statement'): o.pop(k,None)
+    for k in('superseded_by','rests_on','rival_of','same_statement','answers','answered_by'): o.pop(k,None)
     return {k:v for k,v in o.items() if v not in(None,'',[],{})}
 def refs(d):
     T={k:o.get('id') for z in IDS.values() for k,o in (d.get(z) or {}).items()}

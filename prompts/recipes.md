@@ -48,6 +48,20 @@ With a name, without a name, and one who only passes through the papers.
  {"subject":"lavanderas","predicate":"size","source":"juicio","page":"img 7","speaker":"witness","speaker_id":"vecina","modality":"alleged","measures":[{"aspect":"present","amount":"20~ person","origin":"stated"}]}]}
 ```
 
+## An institution, its officers and what it did
+
+```json
+{"collectives":{"justicia":{"description_es":"Justicia de Toledo: su corregidor, su alcalde mayor y sus tenientes","type":"office","place":"Toledo","source":"juicio"},
+ "audiencia":{"description_es":"Real Audiencia y Chancillería de Valladolid","type":"office","place":"Valladolid","source":"juicio"}},
+"institutions":[{"collective":"justicia","kind":"local_justice","unit":"system"},{"collective":"audiencia","kind":"high_court","unit":"one_body","names":["Chancillería de Valladolid"]}],
+"institution_relations":[{"institution":"justicia","relation":"appeals_go_to","other":"audiencia","date":"1625","source":"juicio","page":"f. 12r","words":"vino en grado de apelacion de ante el alcalde mayor en la ciudad de Toledo","sure":3}],
+"institution_powers":[{"institution":"audiencia","power":"free","stance":"has","over":"Una mujer tenida por esclava","date":"1625","source":"juicio","page":"f. 12r","words":"declaramos por libre a la dicha Catalina","sure":3}],
+"institution_acts":[{"event":"causa","institution":"justicia","office":"alcalde mayor","person_named":"el doctor Gago","role":"judged","basis":"in_the_words","source":"juicio","page":"f. 12r","words":"el doctor Gago, alcalde mayor en la ciudad de Toledo","sure":3}],
+"source_makers":[{"source":"juicio","institution":"audiencia","role":"made","basis":"from_the_shelfmark","sure":2}]}
+```
+
+Look first whether the body is here (`find.py`), and use its `C-…`. The institution is that same collective: do not enter a second one. In a city with several courts, if the paper does not say which, enter `"unit":"unsure"`. The words of the example are invented: copy those of your document.
+
 ## An event
 
 One for each act. The place always with its role. `reality` says if it is established or only alleged.
@@ -134,6 +148,23 @@ A place that `find.py place` does not know: write it all the same, and add it to
  "not_located":{"El Villar":"Hay muchos y la ficha no da pista"}}
 ```
 
+### What a place was called, and who ruled it
+
+Two lists of the batch. The date is the one that the document allows: `1625` says that it was so in 1625, `1625..` that it was so from then on. Enter what a document says of a whole territory on the territory, and join each town to it with `part_of`, if a document says that too.
+
+```json
+{"place_names":[
+ {"place":"Lorca (Murcia)","name":"Lorca","language":"spa","kind":"in_a_document","date":"1625","source":"juicio","page":"img 8"}],
+ "place_relations":[
+ {"place":"Lorca (Murcia)","relation":"part_of","other_place":"Reino de Murcia","date":"1625","source":"juicio","page":"img 8","our_words":"El papel pone Lorca en el reino de Murcia","sure":3}]}
+```
+
+With a court, a lord or a chapter write `"collective":"…"` in place of `other_place`. If a treaty or a sale brought it about, `"event":"…"`. If two documents disagree, enter both.
+
+### A case from outside Spain
+
+It enters in the same way, with no other step. The place goes with its country in brackets, `Dax (Francia)`. The money goes with its system: `TOURNOIS`, `PARISIS` or `FRANC` for France. Words stay in their own language. The program does not compare French words with the claims that rest on them, so a second reader has to do it. If the people are not in the list of groups, do not put them under the nearest Spanish name: enter the word that the document gives them with `called`, and propose the group in your report. It is added in `pipeline/schema/groups.json`.
+
 ## Birth, age, marriage, children, death
 
 The subject **is** the predicate of the object: Lucía is the mother of the girl.
@@ -208,10 +239,37 @@ With `event` or `claim` it backs only that one. If the document is already here,
 ## What was read, what was not, and what is only a lead
 
 ```json
-{"readings":[{"source":"juicio","images_read":"1-12","images_not_read":"13-39","reader":"ai_model","read_on":"2026-12-24"}],
+{"readings":[{"source":"juicio","images_read":"1-12","images_not_read":"13-39","copied":"extract","not_copied":"Las respuestas de los testigos 3 a 9","reader":"ai_model","read_on":"2026-12-24"}],
 "discarded":[{"what":"Otra Lucía, de Cádiz","reason":"Solo coincide el nombre"}],
 "leads":[{"what":"Pleito de una lavandera liberta en Murcia, 1618","seen_in":"Buscador de PARES, solo el título","date":"1618","place":"Murcia"}]}
 ```
+
+`copied` says how much of the document you copied: `whole`, `extract`, `summary` or `nothing`. With an extract or a summary, `not_copied` says what is missing.
+
+## A search, and how much was read
+
+```json
+{"searches":[{"id":"lavanderas-murcia-1600-1650","question":"Lavanderas libertas ante los jueces de Murcia","where_searched":"Archivo Municipal de Murcia, pleitos","period":"1600..1650","chosen_by":"sequence","unit":"pleito","units_total":412,"units_read":60,"units_with_findings":2,"status":"partial","limits":"Leídos los 60 primeros"}]}
+```
+
+If you do not know how many there are, or how many you read, leave the number out and say so in `count_note`. A search that found nothing is entered too. The example is invented.
+
+## On what basis somebody defines a group
+
+```json
+{"group_bases":[{"claim":"alegato","source":"juicio","page":"f. 12r","group":"COM.GITANO","group_named":"gitanos","basis":"way_of_life","words":"son gitanos los que andan sin casa","told":"stated","use":"defines","speaker":"litigant","sure":3},
+{"claim":"alegato","source":"juicio","page":"f. 12r","group":"COM.GITANO","group_named":"gitanos","basis":"descent","words":"y no por ser hijos de gitanos","told":"stated","use":"rejected","speaker":"litigant","sure":3}]}
+```
+
+One row for each basis, always with the exact words. The words of the example are invented. Two people of one lawsuit may define the same group in two ways: that disagreement is what we want to see.
+
+## A rule that somebody invokes
+
+```json
+{"rules_invoked":[{"claim":"alegato","source":"juicio","page":"f. 12r","rule":"Privilegio de la villa, de fecha que no se dice","given_as":"summarised","our_words":"Que los vecinos no paguen portazgo","rule_read":"not_read","invoked_by":"litigant","only_known_from_this_side":true}]}
+```
+
+The document says that somebody leaned on the rule. It does not show that the rule existed or that it said so. When you have read the rule itself, name its document in `rule_source`.
 
 ## One life from several records
 
@@ -234,3 +292,11 @@ Put it in the file `lives.json` of your folder:
 ## The reasons that a document gives
 
 A lawsuit or a petition may argue: she was born free, they have no trade, their grandparents already grazed there. Those reasons go in a file of their own, `arguments.json`, in the same folder as the batch, with the exact words, who gives them and which other reason they answer. [docs/ARGUMENTS.md](../docs/ARGUMENTS.md) explains it, and `python3 tools/check_arguments.py contributions/<folder>` checks it. An argument is never a fact and gives nobody a group: what happened and what somebody was called still go in the batch as events and claims.
+
+## A novel, a tale, a play or a song
+
+What a literary work says about a group goes in `works.json`, in a folder with its report, and never in the batch: not as a person, an event, a claim or a source. It keeps the work, the edition that was opened, the characters, what happens to them and the exact words with who says them. [docs/WORKS.md](../docs/WORKS.md) explains it, and `python3 tools/check_works.py contributions/<folder>` checks it. If the work names a real person of the database, link the character with `real_person` and leave the record of the person as it is.
+
+## Who says what, and whether they say yes
+
+A petition tells what somebody else said, and a judge repeats it. To keep those voices apart, break the text down in `sayings.json`, in the same folder: who speaks inside whose words, what can be said, and whether they affirm it, deny it, put it in an "if" or order it. [docs/SAYINGS.md](../docs/SAYINGS.md) explains it, and `python3 tools/check_sayings.py --show contributions/<folder>` checks it. It never replaces the claims of the batch, and is not added to them.

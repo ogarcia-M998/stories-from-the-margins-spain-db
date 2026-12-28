@@ -1,0 +1,32 @@
+{
+ "schema": 3,
+ "batch": "correccion-argumento-diego-moreno-01",
+ "study": "enslaved",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-26",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "correccion-argumento-diego-moreno-01/report.md"
+ ],
+ "notes": "Corrige la paráfrasis de un argumento. No se ha leído ningún documento nuevo.",
+ "corrections": [
+  {
+   "about": "E-7c9489e35c22",
+   "what": "argument AG-982f0e090e59, gist_es",
+   "before": "El testamento no lo nombra, pero el arcediano mandó de palabra a su hermano que lo hiciera libre.",
+   "after": "El testamento no lo nombra, pero el arcediano había mandado a su hermano que lo hiciera libre.",
+   "cause": "wrong_inference",
+   "reason": "El texto dice «abia mandado», y no dice cómo. «De palabra» era deducción nuestra. Lo avisó otro lector, que leyó lo mismo en la imagen 5. Antes decía: «El testamento no lo nombra, pero el arcediano mandó de palabra a su hermano que lo hiciera libre.»",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "E-7c9489e35c22",
+   "what": "argument AG-982f0e090e59, gist_en",
+   "before": "The will does not name him, but the archdeacon told his brother to set him free.",
+   "after": "The will does not name him, but the archdeacon had ordered his brother to set him free.",
+   "cause": "wrong_inference",
+   "reason": "El texto dice «abia mandado», y no dice cómo. «De palabra» era deducción nuestra. Lo avisó otro lector, que leyó lo mismo en la imagen 5. Antes decía: «The will does not name him, but the archdeacon told his brother to set him free.»",
+   "corrected_on": "2026-12-26"
+  }
+ ]
+}

@@ -1,0 +1,424 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-81",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-81/report.md"
+ ],
+ "notes": "Joins claims already in the database to the words of two trials of the Inquisition of Mallorca: Rafael Agustín Pomar (1688-1691), with what it copies on the flight of 7 March 1688, and Francisco José Tarongí, tried in his absence (1688-1692). No person, event or claim is new. See report.md.",
+ "sources": {
+  "p": {
+   "id": "F-6d7dc73e3df1",
+   "shelfmark": "AHN, Inquisición, 1709, Exp.3",
+   "type": "case_file",
+   "date": "1688..1690",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3564867",
+   "method": "image"
+  },
+  "t": {
+   "id": "F-6c09c5cde7be",
+   "shelfmark": "AHN, Inquisición, 1711, Exp.20",
+   "title": "Proceso de Francisco José Tarongí",
+   "type": "case_file",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3568481",
+   "method": "image"
+  }
+ },
+ "passages": [
+  {
+   "key": "p_cap",
+   "source": "p",
+   "page": "images 20-21",
+   "text": "Nicolas Vuils de nacion Ingles, capitan del navio, llamado el [C]erne [?] […] que el, y otros amigos hasta quinze, o diez y seys personas se querian embarcar a Inglalaterra, a ver muchos amigos que tenian en aquellos Reynos, y que si el declarante los queria llevar le darian quinientos pesos por el flete, y que para las provisiones, el dinero necessario, pero que les havia de guardar secreto […] con mucho gusto […] con tal que truxesen patentes de sanidad y no se fuessen fugitivos por haver hecho alguna muerte",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "p_bor",
+   "source": "p",
+   "page": "images 23-24",
+   "text": "entre ocho, y nueue de la noche vio la luz ensendida en dho Lazareto, y imbio las dos lanchas de su navio [...] que eran muchedumbre de personas [...] le parece serian veinte poco mas, o menos, y que immediatamente se entraron a su camara, porque llovia mucho, y pidiendoles la patente de sanidad dixeron que no la traian, y que importava poco el traerla o, no, y mandandoles, que se saliesen del navio porque no podia llevarlos sin ella, se llegaron a offrecer, porque levantase las ancoras, y se hiciesse a la vela, hasta dos mil de a ocho, y replicandoles que por ningun interes los podia llevar, sin dha patente […] las mugeres ivan faxadas, y llevavan mucho peso, que en juizio de dhos marineros, era cosa de oro, o, plata",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "p_aju",
+   "source": "p",
+   "page": "images 200-206",
+   "text": "porque este no havia sido reconciliado le dieron comission paraque ajustase vna embarcacion […] tampoco en haver el ajustado el flete del navio con dho Capitan, como con effecto lo havia ajustado, y havia hido al navio para tratarlo […] quinientos pesos",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "p_med",
+   "source": "p",
+   "page": "images 14-15",
+   "text": "por medio de Raphael Valls y vn hijo suyo",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "p_moy",
+   "source": "p",
+   "page": "images 11-13",
+   "text": "en casa de Honofre Cortes hijo de Agustin Cortes mayor, se quexava vna muger dando muchas voces [...] entró en dhas casas dho Picó saltando por vna pared, y halló con dha muger, que se llamava Isabel Moya, y Cortes V(iud)a y reconoció que estava herida en vn braço, y preguntandole quien la havia herido dixo que no lo sabia, y que le parecia que la havian herido Bruxas que andavan por la casa […] se havian ydo en dicha noche, y que no sabia adonde",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "p_cap2",
+   "source": "p",
+   "page": "images 25-28",
+   "text": "y le dixeron si queria a extra muros de la Ciudad a comer vn cardo, y haviendoles dho que si, salieron todos quatro por la puerta pintada, y fueron a vn pinar que estava junto al combento de la Real […] por librarse de vn falso testigo […] podian ir a Argel, o, Inglaterra, o, Olanda",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "p_jai",
+   "source": "p",
+   "page": "images 247-249",
+   "text": "Jayme Esclavo de Jayme Mas Alcayde de las carceles secretas de este S(an)to off(ici)o, vecino de esta Ciudad de nacion Africano, y que nació en el camino, quando cautivaron a su madre, de edad de dies y siete o, dies, y ocho años […] al amanecer despues de haverse ido las guardas […] entendiendo el confessante, que no obrava mal, antes bien que hacia servicio al Sto officio, y que facilitava las confeciones",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "p_med2",
+   "source": "p",
+   "page": "images 250-251",
+   "text": "vn par de medias de hiladillo pagissas, diciendole que en viendolas dha Isabel Pomar su madre, las conoceria […] no obstante no lo quiso creher [...] antes bien le dixo que todo era engaño, y mentira",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "p_hue",
+   "source": "p",
+   "page": "images 199-206, 261",
+   "text": "por ser huerfanos, y sobrinos de dha su madre los tenia en su casa […] si entravan entonces Fran(cis)co y Magdalena mudavan de conversacion, por que no lo supiessen",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "t_enf",
+   "source": "t",
+   "page": "images 156-157",
+   "text": "enfermedad de desesperacion, que parecia estava como loco […] por ser muy amigo suyo",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-03fde8ed5c26",
+   "passage": "p_hue",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls and Rafael Agustín Pomar say it."
+  },
+  {
+   "claim": "H-0de75c0e0044",
+   "passage": "p_moy",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-1d38b76ad9a6",
+   "passage": "p_moy",
+   "relation": "supports",
+   "reason": "The document names the one who complained."
+  },
+  {
+   "claim": "H-261aa0a0083d",
+   "passage": "p_hue",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls and Rafael Agustín Pomar say it."
+  },
+  {
+   "claim": "H-26bfb1a6c085",
+   "passage": "p_med",
+   "relation": "supports",
+   "reason": "Rafael Agustín Pomar says it."
+  },
+  {
+   "claim": "H-4683da5fcc45",
+   "passage": "p_moy",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-4e759bb4bc88",
+   "passage": "p_hue",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls and Rafael Agustín Pomar say it."
+  },
+  {
+   "claim": "H-57017071a987",
+   "passage": "p_aju",
+   "relation": "supports",
+   "reason": "He says it of himself."
+  },
+  {
+   "claim": "H-57f62b3d1dab",
+   "passage": "p_hue",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls and Rafael Agustín Pomar say it."
+  },
+  {
+   "claim": "H-67d139d64e76",
+   "passage": "p_moy",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-77a00c07e84b",
+   "passage": "p_hue",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls and Rafael Agustín Pomar say it."
+  },
+  {
+   "claim": "H-79996d00d643",
+   "passage": "p_bor",
+   "relation": "supports",
+   "reason": "The English captain says it on the next day. He did not confirm it later, because he had sailed."
+  },
+  {
+   "claim": "H-83ca2674ce2c",
+   "passage": "T-2ebe422f33c5",
+   "relation": "supports",
+   "reason": "It comes from mouth to mouth: Isabel Bonnín tells it, and Pomar repeats it."
+  },
+  {
+   "claim": "H-8acd4693ee62",
+   "passage": "T-2aefb0ee8f8f",
+   "relation": "supports",
+   "reason": "The English captain says it on the next day. He did not confirm it later, because he had sailed."
+  },
+  {
+   "claim": "H-8e6db05c7666",
+   "passage": "p_jai",
+   "relation": "supports",
+   "reason": "Jaime says it of himself."
+  },
+  {
+   "claim": "H-8ed0b166ed43",
+   "passage": "p_hue",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls and Rafael Agustín Pomar say it."
+  },
+  {
+   "claim": "H-94089660874f",
+   "passage": "p_med2",
+   "relation": "supports",
+   "reason": "Jaime says it."
+  },
+  {
+   "claim": "H-a200b6646156",
+   "passage": "p_cap",
+   "relation": "supports",
+   "reason": "The English captain says it on the next day. He did not confirm it later, because he had sailed."
+  },
+  {
+   "claim": "H-a5484edcd6c5",
+   "passage": "p_cap2",
+   "relation": "supports",
+   "reason": "Onofre Cortés says it of himself."
+  },
+  {
+   "claim": "H-a881fbac1ebf",
+   "passage": "T-25ff34628aba",
+   "relation": "supports",
+   "reason": "He says it of his own family."
+  },
+  {
+   "claim": "H-b993ed5f00ce",
+   "passage": "p_bor",
+   "relation": "supports",
+   "reason": "The English captain says it on the next day. He did not confirm it later, because he had sailed."
+  },
+  {
+   "claim": "H-c048a76a5529",
+   "passage": "p_hue",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls and Rafael Agustín Pomar say it."
+  },
+  {
+   "claim": "H-c1d9d51c995f",
+   "passage": "T-27cd2cae4197",
+   "relation": "supports",
+   "reason": "Rafael Agustín Pomar says it of his cousin."
+  },
+  {
+   "claim": "H-c34f609e8d03",
+   "passage": "p_moy",
+   "relation": "supports",
+   "reason": "She is found alone in the house of Onofre Cortés."
+  },
+  {
+   "claim": "H-ca087588a8a3",
+   "passage": "T-16a005052e93",
+   "relation": "supports",
+   "reason": "Rafael Agustín Pomar says it, in the list of those who went on board."
+  },
+  {
+   "claim": "H-e0b666d01936",
+   "passage": "p_hue",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls and Rafael Agustín Pomar say it."
+  },
+  {
+   "claim": "H-e9cd05fe2d36",
+   "passage": "p_jai",
+   "relation": "supports",
+   "reason": "Jaime says it of himself."
+  },
+  {
+   "claim": "H-ff9df78e6e59",
+   "passage": "p_jai",
+   "relation": "supports",
+   "reason": "Jaime says it of himself."
+  },
+  {
+   "claim": "H-0266f3febbd5",
+   "passage": "T-d386bc723968",
+   "relation": "supports",
+   "reason": "Rafael Benito Tarongí tells what he had heard in the jail."
+  },
+  {
+   "claim": "H-1c784457ca96",
+   "passage": "T-30e29adb9d44",
+   "relation": "supports",
+   "reason": "He says it of himself."
+  },
+  {
+   "claim": "H-1f0f9dd197cf",
+   "passage": "T-d386bc723968",
+   "relation": "supports",
+   "reason": "Rafael Benito Tarongí tells what he had heard in the jail."
+  },
+  {
+   "claim": "H-33a65db53b53",
+   "passage": "T-cede81c57f96",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-4e37a1edcf50",
+   "passage": "T-5a1d8bedd87f",
+   "relation": "supports",
+   "reason": "One prisoner says it of another."
+  },
+  {
+   "claim": "H-55e81ff198dd",
+   "passage": "T-e290ccc9c1ba",
+   "relation": "supports",
+   "reason": "It is hearsay, and it is said of the two brothers together."
+  },
+  {
+   "claim": "H-57ab19d44bc7",
+   "passage": "t_enf",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-88951efd4119",
+   "passage": "T-8646521fd30b",
+   "relation": "supports",
+   "reason": "It is hearsay."
+  },
+  {
+   "claim": "H-bffb14101c9a",
+   "passage": "T-e290ccc9c1ba",
+   "relation": "supports",
+   "reason": "It is hearsay, and it is said of the two brothers together."
+  },
+  {
+   "claim": "H-c8892967ae16",
+   "passage": "T-d386bc723968",
+   "relation": "supports",
+   "reason": "Rafael Benito Tarongí tells what he had heard in the jail."
+  },
+  {
+   "claim": "H-cbea1c57ce95",
+   "passage": "T-5a1d8bedd87f",
+   "relation": "supports",
+   "reason": "One prisoner says it of another."
+  },
+  {
+   "claim": "H-cefb78ae44b7",
+   "passage": "T-8646521fd30b",
+   "relation": "supports",
+   "reason": "It is hearsay."
+  },
+  {
+   "claim": "H-d29c73b1574a",
+   "passage": "T-5a1d8bedd87f",
+   "relation": "supports",
+   "reason": "One prisoner says it of another."
+  },
+  {
+   "claim": "H-d3ac10aa35ad",
+   "passage": "T-8646521fd30b",
+   "relation": "supports",
+   "reason": "It is hearsay."
+  },
+  {
+   "claim": "H-dceca722fc3c",
+   "passage": "T-cede81c57f96",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-e2ff07a02064",
+   "passage": "T-bf77ffb7b6c9",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-f1fd839ac001",
+   "passage": "T-5a1d8bedd87f",
+   "relation": "supports",
+   "reason": "One prisoner says it of another."
+  }
+ ]
+}

@@ -4,6 +4,8 @@ En el mapa hay zonas casi vacías, y hay grupos de los que apenas contamos nada.
 
 *Cifras de la versión 6.0.28 de la base (25 de diciembre de 2026). La base crece cada pocos días, así que algunos huecos pueden haberse llenado ya.*
 
+Para los silencios dentro de un documento que sí leímos, ver [cómo leer un silencio](SILENCES.es.md).
+
 ## Cinco razones distintas
 
 Conviene no confundirlas, porque cada una se arregla de otra manera, y alguna no tiene arreglo.

@@ -19,8 +19,8 @@ def shorter(a,b): return bool(a) and len(str(b or ''))<min(0.8*len(str(a)),len(s
 SAYS={'claims':('subject','predicate','object','value','stance','modality','speaker','grounds','basis','on_behalf_of','heard_from','said_in','decided_by','alternative_reading'),'event_impacts':('group_code','domain','direction','mechanism','grounds','speaker'),'persons':('sex',),'events':('type','reality'),'passages':('text','words_by')}
 # Tables whose rows hang from something: {table: (owner, what tells one row from another)}. No owner may have fewer rows than before
 HANGS={'names':('person_id','wording'),'versions':('entity_id',None),'event_impacts':('event_id',None),'claim_links':('claim_id','relation'),'place_readings':('claim_id','place_text'),'money':('claim_id','kind'),'measures':('claim_id','aspect'),'claim_codes':('claim_id','code'),'offences':('claim_id','code'),'outcomes':('claim_id','code'),'penalties':('claim_id','kind'),'harms':('claim_id','code'),'source_remarks':('source_id','kind'),'primary_sources':('source_id',None),'passage_locations':('passage_id',None),'readings':('source_id',None),'hypothesis_evidence':('hypothesis_id',None),'novelty':('about',None),'event_groups':('event_id','group_code'),'claim_trades':('claim_id','code')}
-WHOLE=('records','collectives','groups','vocabulary','places','place_wordings','corrections','discarded','searches','leads','hypotheses','batches','decisions','passage_links','stops','route_steps','event_sizes','cases','by_sex_and_group','group_counts')   # these may not shrink by more than one row in a hundred, and the lists of our own work by none
-NEVER=('corrections','searches','leads','hypotheses','batches','decisions','groups','vocabulary','discarded')
+WHOLE=('records','collectives','groups','vocabulary','places','place_wordings','corrections','discarded','searches','rules_invoked','place_names','place_relations','institutions','institution_names','institution_relations','institution_powers','institution_acts','source_makers','group_bases','group_consequences','group_attributes','basis_readings','saying_texts','sayings','statements','stances','stance_records','stance_markers','idea_words','trait_ideas','interpretations','question_replies','voices','voice_people','profiles','judgements','phrase_groups','unknowns','leads','hypotheses','batches','decisions','passage_links','stops','route_steps','event_sizes','cases','by_sex_and_group','group_counts')   # these may not shrink by more than one row in a hundred, and the lists of our own work by none
+NEVER=('corrections','searches','rules_invoked','place_names','place_relations','institutions','institution_names','institution_relations','institution_powers','institution_acts','source_makers','group_bases','group_consequences','group_attributes','basis_readings','saying_texts','sayings','stances','interpretations','question_replies','voices','voice_people','profiles','judgements','phrase_groups','leads','hypotheses','batches','decisions','groups','vocabulary','discarded')
 def compare(old,new):
     """-> list of losses between two copies of the database"""
     import collections
@@ -39,12 +39,13 @@ def compare(old,new):
         for i,a in A.items():
             z=Z.get(i)
             if not z:
-                if i not in moved: bad.append(f'{t}: {i} is gone')
+                if i in moved or t=='event_impacts' and 'impacts' in told[(old.execute('SELECT event_id FROM event_impacts WHERE id=?',(i,)).fetchone() or [None])[0]]: continue   # an effect that no source says may go, when a correction of that event says why
+                bad.append(f'{t}: {i} is gone')
                 continue
             for f in k[1:]:
                 if f=='method':
                     if RANK.get(z[f],0)<RANK.get(a[f],0): bad.append(f'{i}: it rested on {a[f]} and now on {z[f]}')
-                elif a[f] not in(None,'') and z[f] in(None,''): bad.append(f'{i}: {f} was "{str(a[f])[:60]}" and is empty')
+                elif a[f] not in(None,'') and z[f] in(None,'') and f not in told[i]: bad.append(f'{i}: {f} was "{str(a[f])[:60]}" and is empty')
                 elif f=='label' and not a.get('name') and z.get('name') and str(a[f]).strip('[]') in str(z.get('not_to_confuse_with') or ''): pass   # a person without a name has got one, and the old description is kept
                 elif f in TEXTS.get(t,()) and shorter(a[f],z[f]): bad.append(f'{i}: {f} went from {len(str(a[f]))} to {len(str(z[f]))} letters')
                 elif f in says and a[f]!=z[f] and a[f] not in(None,'','unknown') and moved.get(a[f])!=z[f] and not told[i] and not told[subject.get(i)]: bad.append(f'{i}: {f} was "{str(a[f])[:40]}" and is "{str(z[f])[:40]}", and no correction says so')

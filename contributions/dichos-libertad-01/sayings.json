@@ -1,0 +1,2109 @@
+{
+ "schema": 1,
+ "batch": "dichos-libertad-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-27",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "dichos-libertad-01/report.md"
+ ],
+ "notes": "Pleitos en que se discute si alguien es libre o esclavo, de 1511 a 1632, y un certificado de 1829. Pasajes que ya estaban en la base. Un solo lector.",
+ "texts": [
+  {
+   "key": "alonso-el-negro-1519",
+   "passages": [
+    "T-5666060d2995",
+    "T-1eee6ec57710",
+    "T-4d9abe5c7118"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "Three pages of the writ. The steps of the lawsuit, the bail and the terms for proof are not broken down.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "e por los dichos mis presidente e oydores",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Crown"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "words": "fallamos que el mandamiento en este dicho pleito dado",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the judges of the Chancery of Valladolid"
+      },
+      {
+       "role": "addressee",
+       "who": "Pedro del Peso and Alonso el negro"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "words": "suplicava de la dicha sentençia",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "whoever petitions for Pedro del Peso"
+      },
+      {
+       "role": "for_whom",
+       "who": "Pedro del Peso"
+      },
+      {
+       "role": "addressee",
+       "who": "the judges of the Chancery of Valladolid"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Alonso el negro",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a free person",
+     "subject_ids": [
+      "P-3322bb00c492"
+     ],
+     "ideas": [
+      {
+       "idea": "free",
+       "word": "libre"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "Alonso el negro",
+     "relation": "is subject to",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "any servitude",
+     "subject_ids": [
+      "P-3322bb00c492"
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "Alonso el negro",
+     "relation": "is let out of",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the gaol",
+     "subject_ids": [
+      "P-3322bb00c492"
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "Pedro del Peso",
+     "relation": "sues again about",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the freedom of Alonso"
+    },
+    {
+     "key": "s5",
+     "subject": "Alonso el negro",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a slave of Diego de Vera",
+     "subject_ids": [
+      "P-3322bb00c492"
+     ],
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclavo"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "Alonso el negro",
+     "relation": "is held as",
+     "kind": "called",
+     "holds": "often",
+     "object": "a slave by all who knew him",
+     "subject_ids": [
+      "P-3322bb00c492"
+     ],
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclavo"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "subject": "Alonso el negro",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a slave of Pedro del Peso",
+     "subject_ids": [
+      "P-3322bb00c492"
+     ],
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclavo"
+      }
+     ]
+    },
+    {
+     "key": "s8",
+     "subject": "Alonso el negro",
+     "relation": "is treated as",
+     "kind": "undergoes",
+     "holds": "often",
+     "object": "a slave",
+     "subject_ids": [
+      "P-3322bb00c492"
+     ],
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclavo"
+      }
+     ]
+    },
+    {
+     "key": "s9",
+     "subject": "Alonso el negro",
+     "relation": "fled from",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Ávila",
+     "subject_ids": [
+      "P-3322bb00c492"
+     ],
+     "ideas": [
+      {
+       "idea": "fugitive",
+       "word": "huyera"
+      }
+     ]
+    },
+    {
+     "key": "s10",
+     "subject": "Diego de Vera",
+     "relation": "bought",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Alonso el negro as a slave",
+     "pieces": {
+      "where": "Tripoli",
+      "for how much": "thirty doblas"
+     }
+    },
+    {
+     "key": "s11",
+     "subject": "Alonso el negro",
+     "relation": "proved",
+     "kind": "acts",
+     "holds": "once",
+     "object": "that he was free",
+     "subject_ids": [
+      "P-3322bb00c492"
+     ]
+    },
+    {
+     "key": "s12",
+     "subject": "Alonso el negro",
+     "relation": "has been in",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "possession of freedom",
+     "subject_ids": [
+      "P-3322bb00c492"
+     ]
+    },
+    {
+     "key": "s13",
+     "subject": "having been held as a slave",
+     "relation": "is enough to prove",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "that Alonso is a slave"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "declaramos al dicho alonso el negro por persona libre",
+     "same_as": [
+      "AG-39d92444f8af"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no subjeta a servidunbre alguna",
+     "same_as": [
+      "AG-39d92444f8af"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "sea suelto libremente e syn costa alguna de la dicha carçel"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "forbids",
+     "words": "para que agora ni de aqui adelante no pida ni demande mas al dicho alonso el negro sobre razon de la dicha su libertad"
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "estando en la çibdad de bugia tubiera e tenia por su esclavo al dicho alonso el negro"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "por tal esclavo fuera tenido e avido de todos aquellos que le conosçieran",
+     "same_as": [
+      "AG-333dbaac90eb"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y3",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "el dicho su parte le resçibiera por su esclavo"
+    },
+    {
+     "key": "c8",
+     "saying": "y3",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "trataban como a esclavo"
+    },
+    {
+     "key": "c9",
+     "saying": "y3",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "huyera de la dicha çibdad de avila"
+    },
+    {
+     "key": "c10",
+     "saying": "y3",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "conprara al dicho alonso el negro en la dicha çibdad de tripol por esclavo por treynta doblas",
+     "same_as": [
+      "AG-4e537b59aa25"
+     ]
+    },
+    {
+     "key": "c11",
+     "saying": "y3",
+     "statement": "s11",
+     "stance": "denies",
+     "words": "la dicha parte contraria no probara ser libre"
+    },
+    {
+     "key": "c12",
+     "saying": "y3",
+     "statement": "s12",
+     "stance": "denies",
+     "words": "ni aver estado en ningund tienpo en posesyon de libre"
+    },
+    {
+     "key": "c13",
+     "saying": "y3",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "aquello solo bastava para tener probada el dicho su parte su yntençion",
+     "same_as": [
+      "AG-c1337f0d9bf0"
+     ]
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y3",
+     "what_en": "what Alonso himself says",
+     "mark": "not_read",
+     "note_en": "The pages with his own petition are not in these passages"
+    }
+   ]
+  },
+  {
+   "key": "ysabel-de-salamanca-1511",
+   "passages": [
+    "T-b54f7a80beda"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "The sentence. The steps of the lawsuit are not broken down.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "los dichos mis alcaldes ovieron el dicho pleito por concluso",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Crown"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "words": "Fallamos, atentos los abtos e meritos del proçeso",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the alcaldes of the Crown"
+      },
+      {
+       "role": "addressee",
+       "who": "Ysabel de Salamanca and the heirs of Pero de Chaves"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Ysabel de Salamanca, negra, and her children",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a free person",
+     "subject_ids": [
+      "P-6fcac925cd5c"
+     ],
+     "ideas": [
+      {
+       "idea": "free",
+       "word": "libres"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "Ysabel de Salamanca, negra, and her children",
+     "relation": "have been subject to",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "any servitude",
+     "subject_ids": [
+      "P-6fcac925cd5c"
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "Ysabel de Salamanca",
+     "relation": "proved",
+     "kind": "acts",
+     "holds": "once",
+     "object": "what she asked for herself and her children",
+     "subject_ids": [
+      "P-6fcac925cd5c"
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "Ysabel de Salamanca, negra, and her children",
+     "relation": "are set free by",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "whoever holds them",
+     "subject_ids": [
+      "P-6fcac925cd5c"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "a los dichos sus fijos ser libres"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no aver seydo subjetos a ninguna servidunbre",
+     "same_as": [
+      "AG-2765de24a1ce"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "la dicha Ysabel de Salamanca provo bien e cunplidamente la demanda",
+     "same_as": [
+      "AG-18a201878a88"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "los pongan luego en libertad",
+     "same_as": [
+      "AG-b7db806589a7"
+     ]
+    }
+   ],
+   "left_apart": [
+    {
+     "id": "AG-94b090abc1e0",
+     "why_en": "It speaks of the proof and not of what she or he is."
+    }
+   ]
+  },
+  {
+   "key": "catalina-gonzalez-1632",
+   "passages": [
+    "T-d8e1a849d50a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "The petition of the man who bought her. He argues that she is free to get his money back. The price, the bail and the orders of the deputy are not broken down.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "dixo quera anssi",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "whoever writes the writ for the Crown"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "words": "el dicho acusado, con po[co] temor de Dios",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "whoever petitions for the man who bought Catalina"
+      },
+      {
+       "role": "for_whom",
+       "who": "the man who bought Catalina"
+      },
+      {
+       "role": "addressee",
+       "who": "the deputy corregidor of Segovia"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y2",
+     "words": "por decir quera libre",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Catalina"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Catalina, negra, from Monicongo",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a free person",
+     "subject_ids": [
+      "P-056670d69fc6"
+     ],
+     "ideas": [
+      {
+       "idea": "free",
+       "word": "libre"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "Catalina, negra, from Monicongo",
+     "relation": "was sold as",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a slave",
+     "subject_ids": [
+      "P-056670d69fc6"
+     ],
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "exclava"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "those born where Catalina was born",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "free"
+    },
+    {
+     "key": "s4",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s1"
+    },
+    {
+     "key": "s5",
+     "subject": "France",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "slaves or captives"
+    },
+    {
+     "key": "s6",
+     "subject": "Catalina, negra, from Monicongo",
+     "relation": "is free in",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "France",
+     "subject_ids": [
+      "P-056670d69fc6"
+     ],
+     "ideas": [
+      {
+       "idea": "free",
+       "word": "libre"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "subject": "Catalina, negra, from Monicongo",
+     "relation": "wants to",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "serve",
+     "subject_ids": [
+      "P-056670d69fc6"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y3",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "quera libre"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "la qual avia bendido por exclava siendo libre",
+     "same_as": [
+      "AG-cbb3a8b7c19e"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "siendo libre, porque donde navan [nacían ?] lo eran",
+     "same_as": [
+      "AG-cbb3a8b7c19e"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "porque donde navan [nacían ?] lo eran",
+     "same_as": [
+      "AG-cbb3a8b7c19e"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "siendo libre, porque donde navan [nacían ?] lo eran",
+     "same_as": [
+      "AG-cbb3a8b7c19e"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "de Francia, donde no avia esclavos ni cautibos",
+     "same_as": [
+      "AG-7a5c39517930"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "siendo libre en Francia avia de sser lo tanbien en Espana",
+     "same_as": [
+      "AG-42053691e785"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "no queria sservir la dicha negra",
+     "same_as": [
+      "AG-242c4f10ffdd"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "s1",
+     "says_en": "The buyer defends her freedom because it wins him his money back, and not for her.",
+     "why_en": "He also says that her lawsuit is «muy en perjuicio de ssu parte», and asks for the price and damages.",
+     "sure": 3
+    }
+   ],
+   "left_apart": [
+    {
+     "id": "AG-069b8244e88b",
+     "why_en": "It speaks of the price, the contract or the damages, which are not broken down."
+    },
+    {
+     "id": "AG-9c7e949e779b",
+     "why_en": "It speaks of the price, the contract or the damages, which are not broken down."
+    },
+    {
+     "id": "AG-a5e8372244e7",
+     "why_en": "It speaks of the price, the contract or the damages, which are not broken down."
+    }
+   ]
+  },
+  {
+   "key": "juan-negro-1567",
+   "passages": [
+    "T-9cfa3d9b00f8"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "The first sentence. Holes in the paper cut some words.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "dio y pronunçio en el sentençia difinitiba del tenor siguiente",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "whoever writes the writ for the Crown"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "words": "fallo quel dicho juan negro probo bien y cunplidamente su pedimiento",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the alcalde ordinario"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan negro and Lope García de Zuazo"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Juan negro",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "a slave of Lope García de Zuazo",
+     "subject_ids": [
+      "P-2dba0f3b4d72"
+     ],
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclabo"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "Juan negro",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a free person",
+     "subject_ids": [
+      "P-2dba0f3b4d72"
+     ],
+     "ideas": [
+      {
+       "idea": "free",
+       "word": "libre"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "Juan negro",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a captive",
+     "subject_ids": [
+      "P-2dba0f3b4d72"
+     ],
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "cativo"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "Lope García de Zuazo",
+     "relation": "disturbs",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the freedom of Juan negro",
+     "pieces": {
+      "on pain of": "100,000 maravedis"
+     }
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "juan negro esclabo que fue de lope garçia de çuazo"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "declaro el dicho juan negro ser honbre libre"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no cativo"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "forbids",
+     "words": "no le perturbe en la dicha su libertad"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "por que sea notorio a todos como el dicho juan negro es libre",
+     "same_as": [
+      "AG-256ffd242420"
+     ]
+    }
+   ],
+   "left_apart": [
+    {
+     "id": "AG-4e4e8d5385e4",
+     "why_en": "It speaks of the proof and not of what she or he is."
+    }
+   ]
+  },
+  {
+   "key": "diego-moreno-1611",
+   "passages": [
+    "T-65c27fa27942",
+    "T-444d096eea4f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "Two pages: his petition, the answer of the man who holds him, and the last sentence. What is said of the will of Juan de Hinestrosa is broken down only in part.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "por el dicho tiniente de corregidor fue mandado dar treslado",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "whoever writes the writ for the Crown"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "words": "quel dicho frai miculas altamirano le abia elexido y tomado por suyo",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Diego Moreno, through whoever petitions for him"
+      },
+      {
+       "role": "addressee",
+       "who": "the deputy corregidor"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "words": "quel dicho tiniente le abia de asolber y dar por libre de la dicha demanda",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Diego de Frías Carvajal"
+      },
+      {
+       "role": "addressee",
+       "who": "the deputy corregidor"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y1",
+     "words": "fallamos atento las nuebas probansas",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the judges of the Chancery of Valladolid"
+      },
+      {
+       "role": "addressee",
+       "who": "Diego de Frías Carvajal and Diego Moreno"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "friar Nicolás Altamirano",
+     "relation": "gave freedom to",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Diego Moreno"
+    },
+    {
+     "key": "s2",
+     "subject": "Diego Moreno",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a free person",
+     "subject_ids": [
+      "P-fdadd223c2d1"
+     ],
+     "ideas": [
+      {
+       "idea": "free",
+       "word": "libre"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the sale of Diego Moreno",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "void"
+    },
+    {
+     "key": "s4",
+     "subject": "Diego Moreno",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a slave of Diego de Frías Carvajal",
+     "subject_ids": [
+      "P-fdadd223c2d1"
+     ],
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclabo"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "anybody",
+     "relation": "made free",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Diego Moreno"
+    },
+    {
+     "key": "s6",
+     "subject": "Diego Moreno",
+     "relation": "is subject to",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "any servitude",
+     "subject_ids": [
+      "P-fdadd223c2d1"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "le abia dado libertad",
+     "same_as": [
+      "AG-9cdd4e1f669a"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "le declarase por libre"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "la benta abia sido nula",
+     "same_as": [
+      "AG-8d93cf4dc637"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "quel dicho negro era esclabo suyo"
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "nadie le abia echo libre",
+     "same_as": [
+      "AG-ded4723945fe"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "declaramos al dicho diego moreno por onbre libre",
+     "same_as": [
+      "AG-d5f7a50634b3"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y4",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "no suxeto a serbidunbre alguna",
+     "same_as": [
+      "AG-d5f7a50634b3"
+     ]
+    }
+   ],
+   "left_apart": [
+    {
+     "id": "AG-05ff3b29cca2",
+     "why_en": "It speaks of the price, the contract or the damages, which are not broken down."
+    },
+    {
+     "id": "AG-982f0e090e59",
+     "why_en": "It speaks of the will, which is not broken down."
+    },
+    {
+     "id": "AG-b396b56dbe0a",
+     "why_en": "It speaks of what a friar may own, which is not broken down."
+    }
+   ]
+  },
+  {
+   "key": "esclava-de-cardoso-1516",
+   "passages": [
+    "T-a41229d5f93c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "The buyer asks for his money back. The writ speaks of her as goods, and she says nothing in it.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "Sepades que pleito vino ante los oidores",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Crown"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "words": "quel dicho liçençiado Cardoso le avia bendido una esclaba negra",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Diego de Ribera, apothecary"
+      },
+      {
+       "role": "addressee",
+       "who": "the deputy corregidor of Salamanca"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y2",
+     "words": "gela hubiera dado por sana e no viçiosa ni borracha",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Francisco Cardoso, physician"
+      },
+      {
+       "role": "addressee",
+       "who": "Diego de Ribera"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "a negra slave sold by Francisco Cardoso",
+     "relation": "is sold as",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "a slave",
+     "subject_ids": [
+      "P-8c2c1acb8bb0"
+     ],
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclaba"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "a negra slave sold by Francisco Cardoso",
+     "relation": "is",
+     "kind": "like",
+     "holds": "often",
+     "object": "a drunkard",
+     "subject_ids": [
+      "P-8c2c1acb8bb0"
+     ],
+     "ideas": [
+      {
+       "idea": "drunk",
+       "word": "borracha"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "a negra slave sold by Francisco Cardoso",
+     "relation": "is",
+     "kind": "like",
+     "holds": "often",
+     "object": "given to vice",
+     "subject_ids": [
+      "P-8c2c1acb8bb0"
+     ],
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "viçiosa"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "a negra slave sold by Francisco Cardoso",
+     "relation": "is worth",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "nothing",
+     "subject_ids": [
+      "P-8c2c1acb8bb0"
+     ],
+     "ideas": [
+      {
+       "idea": "despised",
+       "word": "no balia nada"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "le avia bendido una esclaba negra por presçio de doze mill maravedis"
+    },
+    {
+     "key": "c2",
+     "saying": "y3",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no viçiosa ni borracha"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no viçiosa ni borracha"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "hera borracha e tenia otras tachas encubiertas"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "la dicha esclaba no balia nada"
+    }
+   ]
+  },
+  {
+   "key": "miguel-garcia-1581",
+   "passages": [
+    "T-c5ae32bd1aa6"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "One page: the man who holds him and the administrator of the moriscos. The deed of sale and the steps are not broken down.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "por el dicho alcalde visto rrezibio las dichas partes a prueva",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "whoever writes the writ for the Crown"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "words": "el dicho miguel garçia hera esclavo de los rrebelados",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Gerónimo López"
+      },
+      {
+       "role": "addressee",
+       "who": "the alcalde"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "words": "siendo el dicho miguel garçia morisco del dicho rreino niño pequeño",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Galaz de Burgos, administrator of the moriscos of Granada"
+      },
+      {
+       "role": "for_whom",
+       "who": "Miguel García"
+      },
+      {
+       "role": "addressee",
+       "who": "the alcalde"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Miguel García, morisco",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a slave",
+     "subject_ids": [
+      "P-3bfdc742d645"
+     ],
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclavo"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "Miguel García, morisco",
+     "relation": "was",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "thirteen or fourteen years old at the rising",
+     "subject_ids": [
+      "P-3bfdc742d645"
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "Miguel García, morisco",
+     "relation": "was",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "a small child of three or four at the rising",
+     "subject_ids": [
+      "P-3bfdc742d645"
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "Miguel García, morisco",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a free person",
+     "subject_ids": [
+      "P-3bfdc742d645"
+     ],
+     "ideas": [
+      {
+       "idea": "free",
+       "word": "libre"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s4"
+    },
+    {
+     "key": "s6",
+     "subject": "moriscos taken captive under ten and a half",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "free",
+     "subject_group": "REL.MORISCO",
+     "ideas": [
+      {
+       "idea": "free",
+       "word": "libres"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "el dicho miguel garçia hera esclavo de los rrebelados del dicho rreino de granada",
+     "same_as": [
+      "AG-8ecd248d1f1a"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "seria el dicho miguel garçia de treze a catorze años",
+     "same_as": [
+      "AG-5152ef631599"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "niño pequeño de tres o quatro años y no mas",
+     "same_as": [
+      "AG-a9a577b06195"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "de la hedad que dicho tenia hera libre"
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "siendo como hera el dicho tienpo el dicho miguel garçia de la hedad que dicho tenia hera libre"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "estava declarado ser libres los moriscos que ubiesen sido cautibos menores de diez años e medio"
+    }
+   ],
+   "left_apart": [
+    {
+     "id": "AG-ca24aa7280c6",
+     "why_en": "It speaks of the proof and not of what she or he is."
+    }
+   ]
+  },
+  {
+   "key": "alonso-de-baambre-1581",
+   "passages": [
+    "T-ff1c5a1d90b0"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "The master is a priest. His plea that only the Church may judge him is not broken down.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "por el dicho alcalde mayor se mando dar treslado a la otra parte",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "whoever writes the writ for the Crown"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "words": "sin enbargo de lo en contrario pedido",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the licenciado Gaona, priest"
+      },
+      {
+       "role": "addressee",
+       "who": "the alcalde mayor of Ávila"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "words": "fallo que el dicho liçençiado gaona no provo su yntençion",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Briçuela, alcalde mayor of Ávila"
+      },
+      {
+       "role": "addressee",
+       "who": "Gaona and Alonso de Baambre"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y2",
+     "words": "los cautibaban siendo menores de diez años",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the moriscos, as Gaona tells it"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Alonso de Baambre, morisco",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a slave of the licenciado Gaona",
+     "subject_ids": [
+      "P-11f60e918609"
+     ],
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclavo"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "moriscos",
+     "relation": "have the custom of",
+     "kind": "acts",
+     "holds": "often",
+     "object": "saying that they were taken captive under ten",
+     "subject_group": "REL.MORISCO"
+    },
+    {
+     "key": "s3",
+     "subject": "the relatives of moriscos",
+     "relation": "swear falsely",
+     "kind": "acts",
+     "holds": "often",
+     "subject_group": "REL.MORISCO",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "se perjudicavan"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "moriscos",
+     "relation": "are taken captive under",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "ten years of age",
+     "subject_group": "REL.MORISCO"
+    },
+    {
+     "key": "s5",
+     "subject": "Alonso de Baambre, morisco",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a free person",
+     "subject_ids": [
+      "P-11f60e918609"
+     ],
+     "ideas": [
+      {
+       "idea": "free",
+       "word": "libre"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "Alonso de Baambre, morisco",
+     "relation": "is subject to",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "servitude",
+     "subject_ids": [
+      "P-11f60e918609"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "sirbiendose del como de su esclavo que hera"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "costunbre suya diziendo que los cautibaban siendo menores de diez años",
+     "same_as": [
+      "AG-fd7ca8a568e8"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "sus deudos e parientes los quales de hordinario se perjudicavan",
+     "same_as": [
+      "AG-b4aa06ac206e"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y4",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "los cautibaban siendo menores de diez años",
+     "same_as": [
+      "AG-fd7ca8a568e8"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "declaro por honbre libre al dicho alonso de baambre morisco",
+     "same_as": [
+      "AG-f5d66ad8e93a"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "no subgeto a serbidunbre"
+    }
+   ],
+   "left_apart": [
+    {
+     "id": "AG-5bd73e9493e9",
+     "why_en": "It speaks of the proof and not of what she or he is."
+    },
+    {
+     "id": "AG-b0f98c37f7db",
+     "why_en": "It speaks of the price, the contract or the damages, which are not broken down."
+    },
+    {
+     "id": "AG-cead0d7b649c",
+     "why_en": "It speaks of which court may judge, which is not broken down."
+    },
+    {
+     "id": "AG-f088bcfbb5a6",
+     "why_en": "It speaks of the proof and not of what she or he is."
+    }
+   ]
+  },
+  {
+   "key": "ysabel-zorrilla-1583",
+   "passages": [
+    "T-3ea09ca5642f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "The two last petitions and the first sentence of the Chancery. She had been branded in the face. The fines are not broken down.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "el dicho pleyto fue abido por concluso",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "whoever writes the writ for the Crown"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "words": "suplicaba de la sentençia dada por nuestros oydores",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Andrés de Vallejo"
+      },
+      {
+       "role": "for_whom",
+       "who": "doña Isabel Gómez Enríquez"
+      },
+      {
+       "role": "addressee",
+       "who": "the judges of the Chancery of Valladolid"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "words": "la sentençia en el dicho pleyto dada por algunos de nuestros oydores abia sido y era buena",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Laurián de Xerez"
+      },
+      {
+       "role": "for_whom",
+       "who": "Ysabel Zorrilla"
+      },
+      {
+       "role": "addressee",
+       "who": "the judges of the Chancery of Valladolid"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Ysabel Zorrilla, morisca",
+     "relation": "can be declared",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "free",
+     "subject_ids": [
+      "P-f330ccc0b77d"
+     ],
+     "norm": "may",
+     "ideas": [
+      {
+       "idea": "free",
+       "word": "libre"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the witnesses, who are moriscos",
+     "relation": "deserve",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "belief",
+     "ideas": [
+      {
+       "idea": "trustworthy",
+       "word": "fe ni credito"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "Ysabel Zorrilla, morisca",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a runaway",
+     "subject_ids": [
+      "P-f330ccc0b77d"
+     ],
+     "ideas": [
+      {
+       "idea": "fugitive",
+       "word": "fuxitiba"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "Ysabel Zorrilla, morisca",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a slave of Isabel Gómez Enríquez",
+     "subject_ids": [
+      "P-f330ccc0b77d"
+     ],
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclaba"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "Ysabel Zorrilla, morisca",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a free person",
+     "subject_ids": [
+      "P-f330ccc0b77d"
+     ],
+     "ideas": [
+      {
+       "idea": "free",
+       "word": "libre"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "doña Isabel Gómez Enríquez",
+     "relation": "brands",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Ysabel Zorrilla, morisca",
+     "pieces": {
+      "how": "as a slave, although she is free"
+     }
+    },
+    {
+     "key": "s7",
+     "subject": "Ysabel Zorrilla, morisca",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a slave",
+     "subject_ids": [
+      "P-f330ccc0b77d"
+     ],
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclaba"
+      }
+     ]
+    },
+    {
+     "key": "s8",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s7",
+     "to": "s3",
+     "from_denied": true,
+     "to_denied": true
+    },
+    {
+     "key": "s9",
+     "subject": "Ysabel Zorrilla, morisca",
+     "relation": "is presumed by law",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "free",
+     "subject_ids": [
+      "P-f330ccc0b77d"
+     ]
+    },
+    {
+     "key": "s10",
+     "subject": "anybody",
+     "relation": "brands",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "a free person",
+     "norm": "may"
+    },
+    {
+     "key": "s11",
+     "subject": "any law",
+     "relation": "forbids",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "branding her"
+    },
+    {
+     "key": "s12",
+     "subject": "Ysabel Zorrilla, morisca",
+     "relation": "received",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "much harm from the mark on her face",
+     "subject_ids": [
+      "P-f330ccc0b77d"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no podia ser declarada por libre"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "moriscos e tales personas a quien no se les debia dar fe ni credito",
+     "same_as": [
+      "AG-279caa679fe4"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "porque era fuxitiba"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "por solo aber su parte errado a su esclaba",
+     "same_as": [
+      "AG-4f9486ac079b"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "su parte era libre e ansi lo tenia probado"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "errar a su parte a mo[do] de esclaba siendo libre"
+    },
+    {
+     "key": "c7",
+     "saying": "y3",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "no era esclaba",
+     "same_as": [
+      "AG-4df57568de38"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "ques era fuxitiba pues no era esclaba",
+     "same_as": [
+      "AG-4df57568de38"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y3",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "fuxitiba pues no era esclaba",
+     "same_as": [
+      "AG-4df57568de38"
+     ]
+    },
+    {
+     "key": "c10",
+     "saying": "y3",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "tal se presumia de derecho",
+     "same_as": [
+      "AG-6fc16c5ea885"
+     ]
+    },
+    {
+     "key": "c11",
+     "saying": "y3",
+     "statement": "s10",
+     "stance": "denies",
+     "words": "aunque no obiera auto no podia errar a persona libre",
+     "same_as": [
+      "AG-934644a07b58"
+     ]
+    },
+    {
+     "key": "c12",
+     "saying": "y2",
+     "statement": "s11",
+     "stance": "denies",
+     "words": "no abia ley que lo proybiese",
+     "same_as": [
+      "AG-9e789651701c"
+     ]
+    },
+    {
+     "key": "c13",
+     "saying": "y3",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "la señal en la cara su parte abia rresçibido mucho daño"
+    }
+   ],
+   "left_apart": [
+    {
+     "id": "AG-0894c887b487",
+     "why_en": "It confirms the earlier sentence, whose words are not in this passage."
+    },
+    {
+     "id": "AG-e80a7b3bb184",
+     "why_en": "It speaks of what the earlier order said, which is not broken down."
+    }
+   ]
+  },
+  {
+   "key": "pablo-segalas-1829",
+   "passages": [
+    "T-39c88add6927"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-27",
+   "note_en": "One line of a certificate.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "words": "Pablo Segalás Quinquillero",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "whoever signs the certificate"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Pablo Segalás, quinquillero",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "of good life, repute and habits",
+     "subject_ids": [
+      "P-2e8496b697db"
+     ],
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "de buena vida"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "es Sugeto de buena vida, fama y costumbres"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y1",
+     "what_en": "who signs it",
+     "mark": "not_read"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,445 @@
+{
+ "schema": 3,
+ "batch": "correcciones-enlaces-11",
+ "study": "several",
+ "created_on": "2026-12-28",
+ "created_by": "claude",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "correcciones-enlaces-11/report.md"
+ ],
+ "sources": {
+  "s": {
+   "type": "register",
+   "url": "https://puertoreal.es/webs/Revista-Matagorda/N04-Art03.pdf",
+   "method": "study",
+   "shelfmark": "Archivo Municipal de Puerto Real (AMPR), Secretaría General, Estadística, padrones y censos, Padrón de gitanos, leg. 221-2, padrón de 13 de abril de 1785",
+   "id": "F-3fa4eb20f987"
+  }
+ },
+ "claims": [],
+ "corrections": [
+  {
+   "about": "H-07bb563f64fd",
+   "what": "date",
+   "after": "1785-04-13",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (gitanos-puerto-real-palabras-02): el padrón de 1783 dice solo «Leonor de diez y siete años» (p. 102). La palabra está en el de 1785: «Leonor de diez y nueve años, soltera» (p. 106).",
+   "before": "1783-11-17"
+  },
+  {
+   "about": "H-07bb563f64fd",
+   "what": "page",
+   "after": "transcripción, p. 106",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (gitanos-puerto-real-palabras-02): el padrón de 1783 dice solo «Leonor de diez y siete años» (p. 102). La palabra está en el de 1785: «Leonor de diez y nueve años, soltera» (p. 106).",
+   "before": "transcripción, p. 102"
+  },
+  {
+   "about": "H-07bb563f64fd",
+   "what": "source",
+   "before": "Archivo Municipal de Puerto Real (AMPR), Secretaría General, Estadística, padrones y censos, Padrón de gitanos, leg. 221-2, padrón de 17 de noviembre de 1783",
+   "after": "Archivo Municipal de Puerto Real (AMPR), Secretaría General, Estadística, padrones y censos, Padrón de gitanos, leg. 221-2, padrón de 13 de abril de 1785",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (gitanos-puerto-real-palabras-02): el padrón de 1783 dice solo «Leonor de diez y siete años» (p. 102). La palabra está en el de 1785: «Leonor de diez y nueve años, soltera» (p. 106)."
+  },
+  {
+   "about": "H-07bb563f64fd",
+   "what": "quote",
+   "after": "Leonor de diez y nueve años, soltera",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras del estudio (gitanos-puerto-real-palabras-02): el padrón de 1783 dice solo «Leonor de diez y siete años» (p. 102). La palabra está en el de 1785: «Leonor de diez y nueve años, soltera» (p. 106)."
+  },
+  {
+   "about": "H-eb24d7e1540f",
+   "what": "value",
+   "after": "trece o catorce personas",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (guipuzcoa-procesos-palabras-02): el dueño del caserío dijo «que en total habría unos trece o catorce personas de quadrilla» (p. 306).",
+   "before": "14 personas"
+  },
+  {
+   "about": "H-eb24d7e1540f",
+   "what": "measures",
+   "before": "14 person",
+   "after": "13..14 person",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (guipuzcoa-procesos-palabras-02): el dueño del caserío dijo «que en total habría unos trece o catorce personas de quadrilla» (p. 306)."
+  },
+  {
+   "about": "H-1cc41fa32493",
+   "what": "note",
+   "after": "El árbol genealógico del estudio da 1459. En la nota d, el autor escribe que puso ese año por error en la primera versión, y no dice cuál es el bueno.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras del estudio (chuetas-montaner-palabras-02): p. 174, nota d.",
+   "before": "Lo leímos en el árbol genealógico del estudio. Una nota del autor pone en duda la fecha de 1459, que había dado antes."
+  },
+  {
+   "about": "H-1cc41fa32493",
+   "what": "exclude_from_dates",
+   "after": "True",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras del estudio (chuetas-montaner-palabras-02): el propio autor da la fecha por equivocada (p. 174, nota d)."
+  },
+  {
+   "about": "H-97534e61cc13",
+   "what": "value",
+   "after": "Se ahogó en diciembre de 1590, al hundirse el puente de Piedigrotta, donde desembarcaba el virrey",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (chuetas-montaner-palabras-02): el autor da el puente de Piedigrotta, el desembarco del virrey y el 15 de diciembre de 1590 (pp. 152-153 y 164), y no nombra la ciudad.",
+   "before": "Se ahogó en Palermo en diciembre de 1590, al hundirse el puente donde desembarcaba el virrey"
+  },
+  {
+   "about": "H-97534e61cc13",
+   "what": "note",
+   "after": "Antes escribimos «en Palermo». El estudio no nombra la ciudad del puente. El banco de su familia estaba en Palermo, y la ciudad era una deducción nuestra.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras del estudio (chuetas-montaner-palabras-02): el autor da el puente de Piedigrotta, el desembarco del virrey y el 15 de diciembre de 1590 (pp. 152-153 y 164), y no nombra la ciudad."
+  },
+  {
+   "about": "H-33c0f5672594",
+   "what": "date_basis",
+   "after": "from_other_facts",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras del estudio (gitanos-navarra-1802-palabras-02): Idoate no da fecha a las prisiones (p. 454). Las cuenta después de una carta que fecha el 11 de octubre de 1802."
+  },
+  {
+   "about": "H-33c0f5672594",
+   "what": "note",
+   "after": "No transcription: solo lo conocemos por el resumen del estudio. El año es seguro y el mes lo deducimos. El estudio cuenta las prisiones después de una carta que fecha el 11 de octubre de 1802.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras del estudio (gitanos-navarra-1802-palabras-02): Idoate no da fecha a las prisiones (p. 454). Las cuenta después de una carta que fecha el 11 de octubre de 1802.",
+   "before": "No transcription: solo lo conocemos por el resumen del estudio."
+  },
+  {
+   "about": "H-6e791fdda580",
+   "what": "date_basis",
+   "after": "from_other_facts",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras del estudio (gitanos-navarra-1802-palabras-02): Idoate no da fecha a las prisiones (p. 454). Las cuenta después de una carta que fecha el 11 de octubre de 1802."
+  },
+  {
+   "about": "H-6e791fdda580",
+   "what": "note",
+   "after": "El año es seguro y el mes lo deducimos. El estudio cuenta las prisiones después de una carta que fecha el 11 de octubre de 1802.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras del estudio (gitanos-navarra-1802-palabras-02): Idoate no da fecha a las prisiones (p. 454). Las cuenta después de una carta que fecha el 11 de octubre de 1802."
+  },
+  {
+   "about": "H-9fccc04e85e3",
+   "what": "date_basis",
+   "after": "from_other_facts",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras del estudio (gitanos-navarra-1802-palabras-02): Idoate no da fecha a las prisiones (p. 454). Las cuenta después de una carta que fecha el 11 de octubre de 1802."
+  },
+  {
+   "about": "H-9fccc04e85e3",
+   "what": "note",
+   "after": "El año es seguro y el mes lo deducimos. El estudio cuenta las prisiones después de una carta que fecha el 11 de octubre de 1802.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras del estudio (gitanos-navarra-1802-palabras-02): Idoate no da fecha a las prisiones (p. 454). Las cuenta después de una carta que fecha el 11 de octubre de 1802."
+  },
+  {
+   "about": "H-d2085fd2436d",
+   "what": "date_basis",
+   "after": "from_other_facts",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras del estudio (gitanos-navarra-1802-palabras-02): Idoate no da fecha a las prisiones (p. 454). Las cuenta después de una carta que fecha el 11 de octubre de 1802."
+  },
+  {
+   "about": "H-d2085fd2436d",
+   "what": "note",
+   "after": "No transcription: solo lo conocemos por el resumen del estudio. El año es seguro y el mes lo deducimos. El estudio cuenta las prisiones después de una carta que fecha el 11 de octubre de 1802.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras del estudio (gitanos-navarra-1802-palabras-02): Idoate no da fecha a las prisiones (p. 454). Las cuenta después de una carta que fecha el 11 de octubre de 1802.",
+   "before": "No transcription: solo lo conocemos por el resumen del estudio."
+  },
+  {
+   "about": "H-ec872d9e5ec9",
+   "what": "note",
+   "after": "No transcription: solo lo conocemos por el resumen del estudio. Sus palabras son «Gorrene de Bozate»: puede ser donde vivía o de donde era.",
+   "cause": "omitted_context",
+   "reason": "Leído al enlazar las palabras del estudio (gitanos-navarra-1802-palabras-02): el estudio no dice cuál de las dos cosas.",
+   "before": "No transcription: solo lo conocemos por el resumen del estudio."
+  },
+  {
+   "about": "H-9b45445a68f5",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. La madre sale de otra tabla y del árbol.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-9b45445a68f5",
+   "what": "speaker",
+   "after": "researcher",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. La madre sale de otra tabla y del árbol.",
+   "before": "clergy"
+  },
+  {
+   "about": "H-2896c7d88d3f",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. La madre sale de otra tabla y del árbol.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-2896c7d88d3f",
+   "what": "speaker",
+   "after": "researcher",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. La madre sale de otra tabla y del árbol.",
+   "before": "clergy"
+  },
+  {
+   "about": "H-eee1016e7f79",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. La madre sale de otra tabla y del árbol.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-eee1016e7f79",
+   "what": "speaker",
+   "after": "researcher",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. La madre sale de otra tabla y del árbol.",
+   "before": "clergy"
+  },
+  {
+   "about": "H-f833a721cc64",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. La madre sale de otra tabla y del árbol.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-f833a721cc64",
+   "what": "speaker",
+   "after": "researcher",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. La madre sale de otra tabla y del árbol.",
+   "before": "clergy"
+  },
+  {
+   "about": "H-18aeee131803",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. La madre sale de otra tabla y del árbol.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-18aeee131803",
+   "what": "speaker",
+   "after": "researcher",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. La madre sale de otra tabla y del árbol.",
+   "before": "clergy"
+  },
+  {
+   "about": "H-3ae7e5dabc61",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. La madre sale de otra tabla y del árbol.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-3ae7e5dabc61",
+   "what": "speaker",
+   "after": "researcher",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. La madre sale de otra tabla y del árbol.",
+   "before": "clergy"
+  },
+  {
+   "about": "H-3c88f99d3b69",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. La madre sale de otra tabla y del árbol.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-3c88f99d3b69",
+   "what": "speaker",
+   "after": "researcher",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. La madre sale de otra tabla y del árbol.",
+   "before": "clergy"
+  },
+  {
+   "about": "H-aec6c2738272",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. La madre sale de otra tabla y del árbol.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-aec6c2738272",
+   "what": "speaker",
+   "after": "researcher",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. La madre sale de otra tabla y del árbol.",
+   "before": "clergy"
+  },
+  {
+   "about": "H-d9529fbbf77a",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. La madre sale de otra tabla y del árbol.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-d9529fbbf77a",
+   "what": "speaker",
+   "after": "researcher",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. La madre sale de otra tabla y del árbol.",
+   "before": "clergy"
+  },
+  {
+   "about": "H-f833a721cc64",
+   "what": "basis",
+   "before": "written",
+   "after": "inferred",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. El matrimonio sale de la tabla IV y el árbol da las hijas y los hijos."
+  },
+  {
+   "about": "H-f833a721cc64",
+   "what": "probability",
+   "after": "95",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. El matrimonio sale de la tabla IV y el árbol da las hijas y los hijos."
+  },
+  {
+   "about": "H-2896c7d88d3f",
+   "what": "basis",
+   "before": "written",
+   "after": "inferred",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. El matrimonio sale de la tabla IV y el árbol da las hijas y los hijos."
+  },
+  {
+   "about": "H-2896c7d88d3f",
+   "what": "probability",
+   "after": "95",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. El matrimonio sale de la tabla IV y el árbol da las hijas y los hijos."
+  },
+  {
+   "about": "H-9b45445a68f5",
+   "what": "basis",
+   "before": "written",
+   "after": "inferred",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. El matrimonio sale de la tabla IV y el árbol da las hijas y los hijos."
+  },
+  {
+   "about": "H-9b45445a68f5",
+   "what": "probability",
+   "after": "95",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. El matrimonio sale de la tabla IV y el árbol da las hijas y los hijos."
+  },
+  {
+   "about": "H-eee1016e7f79",
+   "what": "basis",
+   "before": "written",
+   "after": "inferred",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. El matrimonio sale de la tabla IV y el árbol da las hijas y los hijos."
+  },
+  {
+   "about": "H-eee1016e7f79",
+   "what": "probability",
+   "after": "95",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. El matrimonio sale de la tabla IV y el árbol da las hijas y los hijos."
+  },
+  {
+   "about": "H-3ae7e5dabc61",
+   "what": "basis",
+   "before": "written",
+   "after": "inferred",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. El matrimonio sale de la tabla IV y el árbol da las hijas y los hijos."
+  },
+  {
+   "about": "H-3ae7e5dabc61",
+   "what": "probability",
+   "after": "95",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. El matrimonio sale de la tabla IV y el árbol da las hijas y los hijos."
+  },
+  {
+   "about": "H-18aeee131803",
+   "what": "basis",
+   "before": "written",
+   "after": "inferred",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. El matrimonio sale de la tabla IV y el árbol da las hijas y los hijos."
+  },
+  {
+   "about": "H-18aeee131803",
+   "what": "probability",
+   "after": "95",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. El matrimonio sale de la tabla IV y el árbol da las hijas y los hijos."
+  },
+  {
+   "about": "H-3c88f99d3b69",
+   "what": "basis",
+   "before": "written",
+   "after": "inferred",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. El matrimonio sale de la tabla IV y el árbol da las hijas y los hijos."
+  },
+  {
+   "about": "H-3c88f99d3b69",
+   "what": "probability",
+   "after": "95",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. El matrimonio sale de la tabla IV y el árbol da las hijas y los hijos."
+  },
+  {
+   "about": "H-aec6c2738272",
+   "what": "basis",
+   "before": "written",
+   "after": "inferred",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. El matrimonio sale de la tabla IV y el árbol da las hijas y los hijos."
+  },
+  {
+   "about": "H-aec6c2738272",
+   "what": "probability",
+   "after": "95",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. El matrimonio sale de la tabla IV y el árbol da las hijas y los hijos."
+  },
+  {
+   "about": "H-d9529fbbf77a",
+   "what": "basis",
+   "before": "written",
+   "after": "inferred",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. El matrimonio sale de la tabla IV y el árbol da las hijas y los hijos."
+  },
+  {
+   "about": "H-d9529fbbf77a",
+   "what": "probability",
+   "after": "95",
+   "cause": "wrong_inference",
+   "reason": "Leído al enlazar las palabras del estudio (moriscos-hornachos-tablas-y-arboles-02): la tabla de bautismos nombra solo al padre. El matrimonio sale de la tabla IV y el árbol da las hijas y los hijos."
+  }
+ ]
+}

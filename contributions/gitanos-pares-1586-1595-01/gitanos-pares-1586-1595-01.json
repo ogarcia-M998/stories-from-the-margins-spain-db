@@ -1,0 +1,2232 @@
+{
+ "schema": 3,
+ "batch": "gitanos-pares-1586-1595-01",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-26",
+ "created_by": "Claude, for the project Stories from the margins",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitanos-pares-1586-1595-01/report.md"
+ ],
+ "sources": {
+  "s_za": {
+   "shelfmark": "Valladolid, Archivo de la Real Chancillería, REGISTRO DE EJECUTORIAS, CAJA 1650, 35",
+   "type": "case_file",
+   "date": "1589-09-25",
+   "pares_id": "5491100",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5491100",
+   "method": "image"
+  },
+  "s_so": {
+   "shelfmark": "Valladolid, Archivo de la Real Chancillería, REGISTRO DE EJECUTORIAS, CAJA 1800, 4",
+   "type": "case_file",
+   "date": "1595-12",
+   "pares_id": "6042047",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/6042047",
+   "method": "image"
+  }
+ },
+ "persons": {
+  "cma": {
+   "descriptor": "el capitán Malla",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano que en 1586 llevaba una compañía por la tierra de Aranda de Duero. Lo perseguía un corregidor con orden del rey. El papel no da su nombre de pila."
+  },
+  "xca": {
+   "descriptor": "[gitano escondido en una casa de Zazuar, 1586]",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "En septiembre de 1586 entró huyendo en una casa de Zazuar. El corregidor pidió que lo prendieran, y los vecinos dijeron que no lo encontraban."
+  },
+  "asd": {
+   "name": "Francisco de Santo Domingo",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Alcalde de Zazuar en 1586. El corregidor de Aranda lo multó por no ayudarle a prender a unos gitanos. En 1589 la Chancillería de Valladolid lo absolvió."
+  },
+  "ape": {
+   "name": "Andrés Pérez",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Alcalde de Zazuar en 1586. El corregidor de Aranda lo multó, menos que a los otros, por no ayudarle a prender a unos gitanos. En 1589 lo absolvieron."
+  },
+  "aca": {
+   "name": "Andrés Cabrero",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Alcalde de la hermandad de Zazuar en 1586. El corregidor de Aranda lo multó por no ayudarle a prender a unos gitanos. En 1589 lo absolvieron."
+  },
+  "tmu": {
+   "name": "Tomás Muñoz",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Procurador de Zazuar en 1586. Dijo al corregidor de Aranda que allí no mandaba. Este lo multó, y en 1589 lo absolvieron."
+  },
+  "jto": {
+   "name": "Juan de Torres",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Escribano de Zazuar. En 1586 tenía dos jarras y una taza de plata de unos gitanos. Dijo que las había encontrado. Pagó una multa, pero se libró del destierro."
+  },
+  "mto": {
+   "descriptor": "[la mujer de Juan de Torres, escribano de Zazuar, 1586]",
+   "sex": "female",
+   "level": "connected",
+   "summary_es": "Enseñó a los vecinos, con su marido, la plata de unos gitanos que él tenía en casa. El papel no dice su nombre."
+  },
+  "vpi": {
+   "name": "Valdés Pino",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Licenciado, corregidor de Aranda de Duero y de Sepúlveda. En 1586 tenía orden del rey de perseguir a los gitanos y a quienes los ayudaban."
+  },
+  "jro": {
+   "name": "Juan Rodríguez",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Alguacil del corregidor de Aranda. En 1586 acusó en su nombre a los vecinos de Zazuar que no quisieron prender a unos gitanos."
+  },
+  "fme": {
+   "name": "Francisco de Mendoza",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano. En 1595 lo condenaron en Medinaceli a seis años de galeras por ir de feria en feria robando burros. En Valladolid le cambiaron las galeras por cien azotes."
+  },
+  "she": {
+   "name": "Sebastián de Heredia",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano. En 1595 lo condenaron en Medinaceli a seis años de galeras por ir de feria en feria robando burros. En Valladolid le cambiaron las galeras por cien azotes."
+  },
+  "ghe": {
+   "name": "Gabriel Hernández",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano. En 1595 lo condenaron en Medinaceli a seis años de galeras por ir de feria en feria robando burros. La Chancillería de Valladolid lo absolvió."
+  },
+  "fhe": {
+   "name": "Francisco Hernández",
+   "sex": "male",
+   "level": "main",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Gitano ya anciano. En 1595 lo condenaron en Medinaceli a cien azotes y a salir del reino para siempre. No recurrió con los otros, y no sabemos qué fue de él."
+  },
+  "spe": {
+   "name": "Sotomayor de Peralta",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Licenciado y alcalde mayor de Medinaceli. En septiembre de 1595 condenó a cuatro gitanos por ir de feria en feria robando burros."
+  },
+  "bar": {
+   "name": "Barrientos",
+   "sex": "male",
+   "level": "connected",
+   "summary_es": "Doctor y juez de apelaciones del duque de Medinaceli. En 1595 confirmó las galeras a tres gitanos. La Chancillería dijo que no podía juzgarlos."
+  }
+ },
+ "collectives": {
+  "cpa": {
+   "description_es": "La compañía del capitán Malla, 1586",
+   "type": "people_named_together",
+   "sex": "mixed",
+   "place": "Zazuar (Burgos)",
+   "date": "1586-09",
+   "level": "main",
+   "source": "s_za",
+   "page": "img 2"
+  }
+ },
+ "events": {
+  "z1": {
+   "title_es": "La compañía gitana del capitán Malla huye del corregidor de Aranda y entra en Zazuar",
+   "type": "PROSECUTION",
+   "date": "..1586-09-09",
+   "description_es": "Al corregidor se le resistieron y se dispersaron. Entró en Zazuar tras ellos y pidió ayuda, y los alcaldes le dijeron que allí no mandaba. Aun así prendió a algunos y se los llevó a Aranda. Otros escaparon.",
+   "source": "s_za",
+   "reality": "established",
+   "level": "main",
+   "page": "img 3",
+   "place": "Zazuar (Burgos)",
+   "place_role": "happened",
+   "places_affected": [
+    {
+     "place": "Zazuar (Burgos)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "confine",
+     "basis": "text",
+     "target": "Los gitanos presos",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "dispossess",
+     "basis": "text",
+     "target": "La compañía del capitán Malla",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 92,
+   "interpretation_confidence": 93,
+   "date_kind": "unknown"
+  },
+  "z2": {
+   "title_es": "El corregidor de Aranda multa a cinco vecinos de Zazuar por no ayudarle a prender a unos gitanos",
+   "type": "PROSECUTION",
+   "date": "1586-11-26",
+   "description_es": "Eran los dos alcaldes, el alcalde de la hermandad, el procurador y el escribano. A este lo desterró además dos años, por esconder plata de los gitanos.",
+   "source": "s_za",
+   "reality": "established",
+   "level": "main",
+   "page": "img 13",
+   "place": "Aranda de Duero (Burgos)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Zazuar (Burgos)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Los cinco vecinos"
+    },
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "target": "Juan de Torres"
+    }
+   ],
+   "reading_confidence": 92,
+   "interpretation_confidence": 93
+  },
+  "z3": {
+   "title_es": "El corregidor de Aranda prohíbe a Zazuar acoger a gitanos que vayan en compañía",
+   "type": "RULE",
+   "date": "1586-11-26",
+   "description_es": "Solo podrían pasar de camino, con un papel fechado del pueblo donde fueran vecinos. Tampoco podían hacerse vecinos sin haber vivido antes allí y con permiso del concejo. La pena era de cien mil maravedís.",
+   "source": "s_za",
+   "reality": "established",
+   "level": "main",
+   "page": "img 12",
+   "place": "Aranda de Duero (Burgos)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Zazuar (Burgos)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "prohibit",
+     "basis": "text",
+     "target": "Los gitanos que llegaran a Zazuar",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 92,
+   "interpretation_confidence": 93
+  },
+  "z4": {
+   "title_es": "La Chancillería de Valladolid absuelve a los vecinos de Zazuar, menos al escribano",
+   "type": "PROSECUTION",
+   "date": "1589-02-08",
+   "description_es": "Anuló la sentencia de Aranda para cuatro de ellos. A Juan de Torres le dejó la multa y las costas, y le quitó el destierro. El pueblo había dicho que el corregidor no mandaba allí.",
+   "source": "s_za",
+   "reality": "established",
+   "level": "main",
+   "page": "img 17",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Zazuar (Burgos)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "eases",
+     "mechanism": "recognise",
+     "basis": "text",
+     "target": "Cuatro vecinos de Zazuar"
+    },
+    {
+     "domain": "property",
+     "direction": "maintains",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Juan de Torres"
+    }
+   ],
+   "reading_confidence": 92,
+   "interpretation_confidence": 93
+  },
+  "z5": {
+   "title_es": "La Chancillería confirma en revista lo que decidió sobre los vecinos de Zazuar",
+   "type": "PROSECUTION",
+   "date": "1589-07-04",
+   "description_es": "Los dos lados habían recurrido, y no cambió nada importante.",
+   "source": "s_za",
+   "reality": "established",
+   "level": "main",
+   "page": "img 20",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Zazuar (Burgos)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "property",
+     "direction": "maintains",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Juan de Torres"
+    }
+   ],
+   "reading_confidence": 92,
+   "interpretation_confidence": 93
+  },
+  "s1": {
+   "title_es": "El alcalde mayor de Medinaceli condena a galeras a tres gitanos, y a azotes y destierro a un anciano",
+   "type": "PROSECUTION",
+   "date": "1595-09-19?",
+   "description_es": "Los acusaban de ir de feria en feria robando burros. Mandó vender las siete bestias que llevaban, y cumplir la sentencia aunque recurrieran.",
+   "source": "s_so",
+   "reality": "established",
+   "level": "main",
+   "page": "img 2",
+   "place": "Medinaceli (Soria)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Medinaceli (Soria)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "force_labour",
+     "basis": "text",
+     "target": "Francisco de Mendoza, Sebastián de Heredia y Gabriel Hernández",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Francisco Hernández",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "residence",
+     "direction": "worsens",
+     "mechanism": "relocate",
+     "basis": "text",
+     "target": "Francisco Hernández",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "property",
+     "direction": "worsens",
+     "mechanism": "dispossess",
+     "basis": "text",
+     "target": "Los cuatro gitanos",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 92,
+   "interpretation_confidence": 93
+  },
+  "s2": {
+   "title_es": "El juez del duque de Medinaceli confirma las galeras para los tres gitanos y les quita la vergüenza pública",
+   "type": "PROSECUTION",
+   "date": "1595-09-26",
+   "description_es": "Lo decidió en una semana. De las siete bestias solo se venderían para las costas las que fueran suyas. El dinero de las demás esperaría un mes, por si aparecía el dueño.",
+   "source": "s_so",
+   "reality": "established",
+   "level": "main",
+   "page": "img 3",
+   "place": "Medinaceli (Soria)",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Medinaceli (Soria)"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "force_labour",
+     "basis": "text",
+     "target": "Francisco de Mendoza, Sebastián de Heredia y Gabriel Hernández",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 92,
+   "interpretation_confidence": 93
+  },
+  "s3": {
+   "title_es": "La Chancillería de Valladolid libra de galeras a tres gitanos, absuelve a uno y manda azotar a los otros dos",
+   "type": "PROSECUTION",
+   "date": "1595-12-06",
+   "description_es": "Dijo que el juez del duque no podía juzgar el caso. A Mendoza y a Heredia les puso cien azotes en lugar de las galeras. A los tres les mandó quedarse en el pueblo donde fueran vecinos. No dice cuál era.",
+   "source": "s_so",
+   "reality": "established",
+   "level": "main",
+   "page": "img 4",
+   "place": "Valladolid",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Medinaceli (Soria)"
+    },
+    {
+     "place": "Soria"
+    }
+   ],
+   "groups": [
+    "COM.GITANO"
+   ],
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "eases",
+     "mechanism": "protect",
+     "basis": "text",
+     "target": "Francisco de Mendoza, Sebastián de Heredia y Gabriel Hernández",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "life_body",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "basis": "text",
+     "target": "Francisco de Mendoza y Sebastián de Heredia",
+     "group_code": "COM.GITANO"
+    },
+    {
+     "domain": "residence",
+     "direction": "mixed",
+     "mechanism": "relocate",
+     "basis": "text",
+     "target": "Los tres",
+     "group_code": "COM.GITANO"
+    }
+   ],
+   "reading_confidence": 92,
+   "interpretation_confidence": 93
+  }
+ },
+ "claims": [
+  {
+   "subject": "z3",
+   "predicate": "threatens",
+   "source": "s_za",
+   "page": "img 13",
+   "quote": "so pena de cien mill maravedis",
+   "value": "A Zazuar, si acogía a gitanos",
+   "modality": "ruled",
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "threatened",
+     "our_words": "cien mil maravedís",
+     "amount": "100000 maravedi"
+    }
+   ],
+   "speaker": "judge"
+  },
+  {
+   "subject": "z2",
+   "predicate": "responds_to",
+   "source": "s_za",
+   "page": "img 3",
+   "quote": "pidiendo favor a la justicia de la dicha villa e alcaldes de la hermandad no se la avian querido dar",
+   "object": "z1",
+   "speaker": "judge"
+  },
+  {
+   "subject": "z4",
+   "predicate": "revokes",
+   "source": "s_za",
+   "page": "img 17",
+   "quote": "debemos de rebocar e rebocamos su juizio e sentencia del dicho corregidor",
+   "object": "z2",
+   "value": "part",
+   "speaker": "judge"
+  },
+  {
+   "subject": "z4",
+   "predicate": "revokes",
+   "source": "s_za",
+   "page": "img 17",
+   "quote": "la damos por ninguna e de ningun balor y efeto. E haciendo justicia",
+   "object": "z3",
+   "value": "whole",
+   "speaker": "judge"
+  },
+  {
+   "subject": "z5",
+   "predicate": "follows",
+   "source": "s_za",
+   "page": "img 20",
+   "quote": "fueron y son buenas, justas e derechamente dadas e pronunciadas",
+   "object": "z4",
+   "speaker": "judge"
+  },
+  {
+   "subject": "cma",
+   "predicate": "group",
+   "source": "s_za",
+   "page": "img 3",
+   "quote": "a tienpo que benia en seguimiento de la conpañia de el capitan Mala, gitano, a prender los, se le avian resistido e huido al tienpo de prender",
+   "value": "COM.GITANO",
+   "term": "gitano",
+   "stance": "affirms",
+   "date": "1586-09",
+   "speaker": "judge"
+  },
+  {
+   "subject": "cma",
+   "predicate": "called",
+   "source": "s_za",
+   "page": "img 3",
+   "quote": "a tienpo que benia en seguimiento de la conpañia de el capitan Mala, gitano, a prender los, se le avian resistido e huido al tienpo de prender",
+   "value": "capitán Malla",
+   "term": "capitan Mala",
+   "date": "1586-09",
+   "speaker": "judge"
+  },
+  {
+   "subject": "cma",
+   "predicate": "takes_part_in",
+   "source": "s_za",
+   "page": "img 3",
+   "quote": "a tienpo que benia en seguimiento de la conpañia de el capitan Mala, gitano, a prender los, se le avian resistido e huido al tienpo de prender",
+   "object": "z1",
+   "value": "affected",
+   "speaker": "judge"
+  },
+  {
+   "subject": "cma",
+   "predicate": "was_in",
+   "source": "s_za",
+   "page": "img 3",
+   "quote": "a tienpo que benia en seguimiento de la conpañia de el capitan Mala, gitano, a prender los, se le avian resistido e huido al tienpo de prender",
+   "value": "Zazuar (Burgos)",
+   "date": "1586-09",
+   "speaker": "judge"
+  },
+  {
+   "subject": "cpa",
+   "predicate": "group",
+   "source": "s_za",
+   "page": "img 5",
+   "quote": "una conpañia de xitanos avian hecho e hazian en la dicha villa e comarca",
+   "value": "COM.GITANO",
+   "term": "xitanos",
+   "stance": "affirms",
+   "date": "1586-09",
+   "speaker": "judge"
+  },
+  {
+   "subject": "cma",
+   "predicate": "member_of",
+   "source": "s_za",
+   "page": "img 3",
+   "quote": "la conpañia de el capitan Mala, gitano",
+   "object": "cpa",
+   "value": "Era su capitán",
+   "date": "1586-09",
+   "speaker": "judge"
+  },
+  {
+   "subject": "cpa",
+   "predicate": "takes_part_in",
+   "source": "s_za",
+   "page": "img 5",
+   "quote": "por ser tales ladrones",
+   "object": "z1",
+   "value": "accused",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "ladrones"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "cpa",
+   "predicate": "property",
+   "source": "s_za",
+   "page": "img 7",
+   "quote": "las dos xarras de plata e taçon que tenia ocultadas",
+   "value": "Dos jarras y una taza de plata, que acabaron en manos del escribano de Zazuar",
+   "date": "1586-09",
+   "speaker": "judge"
+  },
+  {
+   "subject": "cpa",
+   "predicate": "other",
+   "source": "s_za",
+   "page": "img 10",
+   "quote": "que sacasse los presos e los bienes e los llebasse a la villa de Aranda de Duero, como en efeto lo avia hecho",
+   "value": "El procurador de Zazuar no negó que el corregidor los prendiera allí: dijo que le dejaron llevarse a los presos y sus bienes",
+   "date": "1586-09",
+   "speaker": "lawyer",
+   "on_behalf_of": "asd",
+   "modality": "alleged"
+  },
+  {
+   "subject": "xca",
+   "predicate": "group",
+   "source": "s_za",
+   "page": "img 6",
+   "quote": "aviendo metido un xitano viendo en una casa",
+   "value": "COM.GITANO",
+   "term": "xitano",
+   "stance": "affirms",
+   "date": "1586-09",
+   "speaker": "judge"
+  },
+  {
+   "subject": "xca",
+   "predicate": "takes_part_in",
+   "source": "s_za",
+   "page": "img 6",
+   "quote": "antes avian dicho que no le allavan, aviendole bisto entrar en la dicha cassa",
+   "object": "z1",
+   "value": "affected",
+   "speaker": "prosecutor",
+   "modality": "alleged"
+  },
+  {
+   "subject": "xca",
+   "predicate": "was_in",
+   "source": "s_za",
+   "page": "img 6",
+   "quote": "antes avian dicho que no le allavan, aviendole bisto entrar en la dicha cassa",
+   "value": "Zazuar (Burgos)",
+   "date": "1586-09",
+   "speaker": "prosecutor",
+   "modality": "alleged"
+  },
+  {
+   "subject": "xca",
+   "predicate": "tied_to",
+   "source": "s_za",
+   "page": "img 2",
+   "object": "cma",
+   "value": "Seguramente iba en la compañía del capitán Malla",
+   "tie_kind": "other",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 85,
+   "arguments": [
+    "El corregidor perseguía a esa compañía cuando lo vieron entrar en la casa",
+    "El papel no dice expresamente que fuera de ella"
+   ]
+  },
+  {
+   "subject": "asd",
+   "predicate": "vecino_of",
+   "source": "s_za",
+   "page": "img 4",
+   "quote": "contra Andres Perez e Francisco de Santo Domingo, alcaldes hordinarios de la villa de Zazuar, e contra Tomas Muñoz, procurador general e vezino del dicho lugar, e contra Juan de Torres, escribano, e Andres Cabrero, alcalde de la hermandad",
+   "value": "Zazuar (Burgos)",
+   "date": "1586",
+   "speaker": "prosecutor"
+  },
+  {
+   "subject": "asd",
+   "predicate": "occupation",
+   "source": "s_za",
+   "page": "img 4",
+   "quote": "contra Andres Perez e Francisco de Santo Domingo, alcaldes hordinarios de la villa de Zazuar, e contra Tomas Muñoz, procurador general e vezino del dicho lugar, e contra Juan de Torres, escribano, e Andres Cabrero, alcalde de la hermandad",
+   "value": "alcalde",
+   "term": "alcaldes hordinarios",
+   "date": "1586",
+   "speaker": "prosecutor"
+  },
+  {
+   "subject": "asd",
+   "predicate": "takes_part_in",
+   "source": "s_za",
+   "page": "img 13",
+   "quote": "al dicho Francisco de Santo Domingo en dos mill maravedis",
+   "object": "z2",
+   "value": "convicted",
+   "offences": [
+    {
+     "code": "disobedience",
+     "our_words": "no ayudar a la justicia a prender a los gitanos"
+    }
+   ],
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "convicted"
+    },
+    {
+     "code": "revoked"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "changed",
+     "our_words": "dos mil maravedís",
+     "amount": "2000 maravedi"
+    },
+    {
+     "kind": "costs",
+     "state": "changed",
+     "our_words": "dos días del sueldo del juez y sus ayudantes"
+    }
+   ],
+   "speaker": "judge"
+  },
+  {
+   "subject": "asd",
+   "predicate": "takes_part_in",
+   "source": "s_za",
+   "page": "img 17",
+   "quote": "debemos de absolver e absolvemos a los dichos Andres Perez e sus consortes arriva declarados",
+   "object": "z4",
+   "value": "accused",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "acquitted"
+    }
+   ],
+   "speaker": "judge"
+  },
+  {
+   "subject": "asd",
+   "predicate": "takes_part_in",
+   "source": "s_za",
+   "page": "img 21",
+   "quote": "las debemos de confirmar e confirmamos",
+   "object": "z5",
+   "value": "accused",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "acquitted"
+    }
+   ],
+   "speaker": "judge"
+  },
+  {
+   "subject": "ape",
+   "predicate": "vecino_of",
+   "source": "s_za",
+   "page": "img 4",
+   "quote": "contra Andres Perez e Francisco de Santo Domingo, alcaldes hordinarios de la villa de Zazuar, e contra Tomas Muñoz, procurador general e vezino del dicho lugar, e contra Juan de Torres, escribano, e Andres Cabrero, alcalde de la hermandad",
+   "value": "Zazuar (Burgos)",
+   "date": "1586",
+   "speaker": "prosecutor"
+  },
+  {
+   "subject": "ape",
+   "predicate": "occupation",
+   "source": "s_za",
+   "page": "img 4",
+   "quote": "contra Andres Perez e Francisco de Santo Domingo, alcaldes hordinarios de la villa de Zazuar, e contra Tomas Muñoz, procurador general e vezino del dicho lugar, e contra Juan de Torres, escribano, e Andres Cabrero, alcalde de la hermandad",
+   "value": "alcalde",
+   "term": "alcaldes hordinarios",
+   "date": "1586",
+   "speaker": "prosecutor"
+  },
+  {
+   "subject": "ape",
+   "predicate": "takes_part_in",
+   "source": "s_za",
+   "page": "img 13",
+   "quote": "al dicho Andres Perez, por no aver tenido tanta culpa, en seiscientos maravedis para la camara de su magestad, y en un dia de salario",
+   "object": "z2",
+   "value": "convicted",
+   "offences": [
+    {
+     "code": "disobedience",
+     "our_words": "no ayudar a la justicia a prender a los gitanos"
+    }
+   ],
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "convicted"
+    },
+    {
+     "code": "revoked"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "changed",
+     "our_words": "seiscientos maravedís",
+     "amount": "600 maravedi"
+    },
+    {
+     "kind": "costs",
+     "state": "changed",
+     "our_words": "un día del sueldo del juez y sus ayudantes"
+    }
+   ],
+   "speaker": "judge"
+  },
+  {
+   "subject": "ape",
+   "predicate": "takes_part_in",
+   "source": "s_za",
+   "page": "img 17",
+   "quote": "debemos de absolver e absolvemos a los dichos Andres Perez e sus consortes arriva declarados",
+   "object": "z4",
+   "value": "accused",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "acquitted"
+    }
+   ],
+   "speaker": "judge"
+  },
+  {
+   "subject": "ape",
+   "predicate": "takes_part_in",
+   "source": "s_za",
+   "page": "img 21",
+   "quote": "las debemos de confirmar e confirmamos",
+   "object": "z5",
+   "value": "accused",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "acquitted"
+    }
+   ],
+   "speaker": "judge"
+  },
+  {
+   "subject": "aca",
+   "predicate": "vecino_of",
+   "source": "s_za",
+   "page": "img 4",
+   "quote": "contra Andres Perez e Francisco de Santo Domingo, alcaldes hordinarios de la villa de Zazuar, e contra Tomas Muñoz, procurador general e vezino del dicho lugar, e contra Juan de Torres, escribano, e Andres Cabrero, alcalde de la hermandad",
+   "value": "Zazuar (Burgos)",
+   "date": "1586",
+   "speaker": "prosecutor"
+  },
+  {
+   "subject": "aca",
+   "predicate": "occupation",
+   "source": "s_za",
+   "page": "img 4",
+   "quote": "contra Andres Perez e Francisco de Santo Domingo, alcaldes hordinarios de la villa de Zazuar, e contra Tomas Muñoz, procurador general e vezino del dicho lugar, e contra Juan de Torres, escribano, e Andres Cabrero, alcalde de la hermandad",
+   "value": "alcalde de la hermandad, que perseguía los delitos del campo",
+   "term": "alcalde de la hermandad",
+   "date": "1586",
+   "speaker": "prosecutor"
+  },
+  {
+   "subject": "aca",
+   "predicate": "takes_part_in",
+   "source": "s_za",
+   "page": "img 13",
+   "quote": "al dicho Andres Cabrero en mill maravedis de pena",
+   "object": "z2",
+   "value": "convicted",
+   "offences": [
+    {
+     "code": "disobedience",
+     "our_words": "no ayudar a la justicia a prender a los gitanos"
+    }
+   ],
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "convicted"
+    },
+    {
+     "code": "revoked"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "changed",
+     "our_words": "mil maravedís",
+     "amount": "1000 maravedi"
+    },
+    {
+     "kind": "costs",
+     "state": "changed",
+     "our_words": "un día del sueldo del juez y sus ayudantes"
+    }
+   ],
+   "speaker": "judge"
+  },
+  {
+   "subject": "aca",
+   "predicate": "takes_part_in",
+   "source": "s_za",
+   "page": "img 17",
+   "quote": "debemos de absolver e absolvemos a los dichos Andres Perez e sus consortes arriva declarados",
+   "object": "z4",
+   "value": "accused",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "acquitted"
+    }
+   ],
+   "speaker": "judge"
+  },
+  {
+   "subject": "aca",
+   "predicate": "takes_part_in",
+   "source": "s_za",
+   "page": "img 21",
+   "quote": "las debemos de confirmar e confirmamos",
+   "object": "z5",
+   "value": "accused",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "acquitted"
+    }
+   ],
+   "speaker": "judge"
+  },
+  {
+   "subject": "tmu",
+   "predicate": "vecino_of",
+   "source": "s_za",
+   "page": "img 4",
+   "quote": "contra Andres Perez e Francisco de Santo Domingo, alcaldes hordinarios de la villa de Zazuar, e contra Tomas Muñoz, procurador general e vezino del dicho lugar, e contra Juan de Torres, escribano, e Andres Cabrero, alcalde de la hermandad",
+   "value": "Zazuar (Burgos)",
+   "date": "1586",
+   "speaker": "prosecutor"
+  },
+  {
+   "subject": "tmu",
+   "predicate": "occupation",
+   "source": "s_za",
+   "page": "img 4",
+   "quote": "contra Andres Perez e Francisco de Santo Domingo, alcaldes hordinarios de la villa de Zazuar, e contra Tomas Muñoz, procurador general e vezino del dicho lugar, e contra Juan de Torres, escribano, e Andres Cabrero, alcalde de la hermandad",
+   "value": "procurador del pueblo",
+   "term": "procurador general",
+   "date": "1586",
+   "speaker": "prosecutor"
+  },
+  {
+   "subject": "tmu",
+   "predicate": "takes_part_in",
+   "source": "s_za",
+   "page": "img 13",
+   "quote": "al dicho Tomas Muñoz en dos mill maravedis e dos dias de salario",
+   "object": "z2",
+   "value": "convicted",
+   "offences": [
+    {
+     "code": "disobedience",
+     "our_words": "no ayudar a la justicia a prender a los gitanos"
+    }
+   ],
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "convicted"
+    },
+    {
+     "code": "revoked"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "changed",
+     "our_words": "dos mil maravedís",
+     "amount": "2000 maravedi"
+    },
+    {
+     "kind": "costs",
+     "state": "changed",
+     "our_words": "dos días del sueldo del juez y sus ayudantes"
+    }
+   ],
+   "speaker": "judge"
+  },
+  {
+   "subject": "tmu",
+   "predicate": "takes_part_in",
+   "source": "s_za",
+   "page": "img 17",
+   "quote": "debemos de absolver e absolvemos a los dichos Andres Perez e sus consortes arriva declarados",
+   "object": "z4",
+   "value": "accused",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "acquitted"
+    }
+   ],
+   "speaker": "judge"
+  },
+  {
+   "subject": "tmu",
+   "predicate": "takes_part_in",
+   "source": "s_za",
+   "page": "img 21",
+   "quote": "las debemos de confirmar e confirmamos",
+   "object": "z5",
+   "value": "accused",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "acquitted"
+    }
+   ],
+   "speaker": "judge"
+  },
+  {
+   "subject": "jto",
+   "predicate": "vecino_of",
+   "source": "s_za",
+   "page": "img 4",
+   "quote": "contra Andres Perez e Francisco de Santo Domingo, alcaldes hordinarios de la villa de Zazuar, e contra Tomas Muñoz, procurador general e vezino del dicho lugar, e contra Juan de Torres, escribano, e Andres Cabrero, alcalde de la hermandad",
+   "value": "Zazuar (Burgos)",
+   "date": "1586",
+   "speaker": "prosecutor"
+  },
+  {
+   "subject": "jto",
+   "predicate": "occupation",
+   "source": "s_za",
+   "page": "img 4",
+   "quote": "contra Andres Perez e Francisco de Santo Domingo, alcaldes hordinarios de la villa de Zazuar, e contra Tomas Muñoz, procurador general e vezino del dicho lugar, e contra Juan de Torres, escribano, e Andres Cabrero, alcalde de la hermandad",
+   "value": "escribano",
+   "term": "escribano",
+   "date": "1586",
+   "speaker": "prosecutor"
+  },
+  {
+   "subject": "jto",
+   "predicate": "takes_part_in",
+   "source": "s_za",
+   "page": "img 13",
+   "quote": "le condeno en tres mill maravedis de pena, aplicados en la forma susodicha, camara e gastos, y en tres dias de salario",
+   "object": "z2",
+   "value": "convicted",
+   "offences": [
+    {
+     "code": "disobedience",
+     "our_words": "no ayudar a la justicia a prender a los gitanos"
+    },
+    {
+     "code": "other",
+     "our_words": "esconder plata de los gitanos"
+    }
+   ],
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "confirmed",
+     "our_words": "tres mil maravedís",
+     "amount": "3000 maravedi"
+    },
+    {
+     "kind": "costs",
+     "state": "confirmed",
+     "our_words": "tres días del sueldo del juez y sus ayudantes"
+    }
+   ],
+   "speaker": "judge"
+  },
+  {
+   "subject": "jto",
+   "predicate": "takes_part_in",
+   "source": "s_za",
+   "page": "img 21",
+   "quote": "las debemos de confirmar e confirmamos",
+   "object": "z5",
+   "value": "convicted",
+   "modality": "ruled",
+   "offences": [
+    {
+     "code": "disobedience",
+     "our_words": "lo mismo"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "speaker": "judge"
+  },
+  {
+   "subject": "jto",
+   "predicate": "takes_part_in",
+   "source": "s_za",
+   "page": "img 13",
+   "quote": "E condeno le mas en dos años de destierro de la dicha villa de Çaçuar e desta de Aranda",
+   "object": "z2",
+   "value": "convicted",
+   "offences": [
+    {
+     "code": "other",
+     "our_words": "esconder plata de los gitanos"
+    }
+   ],
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "convicted"
+    },
+    {
+     "code": "revoked"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "banishment",
+     "state": "changed",
+     "our_words": "dos años de destierro de Zazuar y de Aranda. La Chancillería se lo quitó",
+     "amount": "2 year"
+    }
+   ],
+   "speaker": "judge"
+  },
+  {
+   "subject": "jto",
+   "predicate": "takes_part_in",
+   "source": "s_za",
+   "page": "img 18",
+   "quote": "en quanto por ella le condeno en maravedis e costas, juzgo e pronuncio bien",
+   "object": "z4",
+   "value": "convicted",
+   "modality": "ruled",
+   "offences": [
+    {
+     "code": "other",
+     "our_words": "esconder plata de los gitanos"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "fine",
+     "state": "confirmed",
+     "our_words": "tres mil maravedís",
+     "amount": "3000 maravedi"
+    },
+    {
+     "kind": "costs",
+     "state": "confirmed",
+     "our_words": "las costas"
+    }
+   ],
+   "speaker": "judge"
+  },
+  {
+   "subject": "jto",
+   "predicate": "other",
+   "source": "s_za",
+   "page": "img 19",
+   "quote": "avian visto muchas personas a quien las avia enseñado el e su muger, sin encubrirlas",
+   "value": "Según él, encontró la plata y la enseñó a mucha gente, él y su mujer. El fiscal decía que la escondió y que solo la sacó por miedo al juez",
+   "date": "1586",
+   "speaker": "lawyer",
+   "on_behalf_of": "jto",
+   "modality": "alleged"
+  },
+  {
+   "subject": "jto",
+   "predicate": "spouse_of",
+   "source": "s_za",
+   "page": "img 19",
+   "quote": "que las avian visto muchas personas a quien las avia enseñado el e su muger",
+   "object": "mto",
+   "speaker": "lawyer",
+   "on_behalf_of": "jto"
+  },
+  {
+   "subject": "tmu",
+   "predicate": "other",
+   "source": "s_za",
+   "page": "img 11",
+   "quote": "como tal procurador estava obligado a defender la jurisdicion de la dicha villa",
+   "value": "Defendió que el corregidor no podía mandar en Zazuar, porque era corregidor de Aranda y allí no tenía autoridad",
+   "date": "1586",
+   "speaker": "lawyer",
+   "on_behalf_of": "tmu",
+   "modality": "alleged"
+  },
+  {
+   "subject": "vpi",
+   "predicate": "occupation",
+   "source": "s_za",
+   "page": "img 3",
+   "quote": "corregidor de la dicha villa de Aranda e Sepulveda, e juez de comision contra los xitanos e personas que los avian reçetado",
+   "value": "corregidor y juez con encargo especial contra los gitanos",
+   "term": "juez de comision contra los xitanos",
+   "date": "1586-09-09",
+   "speaker": "judge"
+  },
+  {
+   "subject": "vpi",
+   "predicate": "takes_part_in",
+   "source": "s_za",
+   "page": "img 3",
+   "quote": "corregidor de la dicha villa de Aranda e Sepulveda, e juez de comision contra los xitanos e personas que los avian reçetado",
+   "object": "z1",
+   "value": "enforcer",
+   "speaker": "judge"
+  },
+  {
+   "subject": "vpi",
+   "predicate": "takes_part_in",
+   "source": "s_za",
+   "page": "img 14",
+   "quote": "sentencia fue dada e pronunciada por el dicho nuestro corregidor en la dicha villa de Aranda, e juez pesquisidor contra los xitanos",
+   "object": "z2",
+   "value": "judge",
+   "speaker": "judge"
+  },
+  {
+   "subject": "vpi",
+   "predicate": "takes_part_in",
+   "source": "s_za",
+   "page": "img 12",
+   "quote": "los devo de condenar e condeno a que de aqui adelante no acoxan ni recepten en la dicha villa de Çaçuar",
+   "object": "z3",
+   "value": "author",
+   "speaker": "judge"
+  },
+  {
+   "subject": "jro",
+   "predicate": "takes_part_in",
+   "source": "s_za",
+   "page": "img 4",
+   "quote": "Juan Rodriguez, alguacil de la dicha comision e fiscal nonbrado para el dicho negocio",
+   "object": "z2",
+   "value": "complainant",
+   "speaker": "judge"
+  },
+  {
+   "subject": "jro",
+   "predicate": "occupation",
+   "source": "s_za",
+   "page": "img 4",
+   "quote": "Juan Rodriguez, alguacil de la dicha comision",
+   "value": "alguacil",
+   "term": "alguacil",
+   "date": "1586",
+   "speaker": "judge"
+  },
+  {
+   "subject": "cma",
+   "predicate": "possibly_same",
+   "source": "s_za",
+   "page": "img 2",
+   "object": "P-fbd2d2e5f951",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 45,
+   "arguments": [
+    "Los dos se llamaban Malla y los dos mandaban una cuadrilla de gitanos, en 1586 y en 1590",
+    "El de 1590 estaba en Navarra, a unos doscientos kilómetros",
+    "El papel de Zazuar no da el nombre de pila, y había varios gitanos Malla en esos años"
+   ]
+  },
+  {
+   "subject": "cma",
+   "predicate": "possibly_same",
+   "source": "s_za",
+   "page": "img 2",
+   "object": "P-13beae95e66a",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 25,
+   "arguments": [
+    "Los dos se llamaban Malla, y eran gitanos perseguidos con cinco años de diferencia",
+    "Al de Requena no lo llaman capitán, y el nombre de pila del de Zazuar no se sabe"
+   ]
+  },
+  {
+   "subject": "cma",
+   "predicate": "possibly_same",
+   "source": "s_za",
+   "page": "img 2",
+   "object": "P-3cb154efac9b",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 12,
+   "arguments": [
+    "Los dos se llamaban Malla, y este entró forzado en Almadén en 1589",
+    "Ningún papel los une: solo coinciden el apellido y los años"
+   ]
+  },
+  {
+   "subject": "s2",
+   "predicate": "follows",
+   "source": "s_so",
+   "page": "img 3",
+   "quote": "es justa y a derecho conforme, por lo qual devemos de confirmar y confirmamos la dicha sentencia",
+   "object": "s1",
+   "speaker": "judge"
+  },
+  {
+   "subject": "s3",
+   "predicate": "revokes",
+   "source": "s_so",
+   "page": "img 4",
+   "quote": "Y en todo lo demas en la dicha sentencia contenido la debemos de revocar y rebocamos",
+   "object": "s1",
+   "value": "part",
+   "speaker": "judge"
+  },
+  {
+   "subject": "s3",
+   "predicate": "revokes",
+   "source": "s_so",
+   "page": "img 4",
+   "quote": "por defeto de juresdicion, la sentencia en esta caussa dada e pronunciada por el doctor Barrientos, juez de apelaciones del duque de Medinaceli",
+   "object": "s2",
+   "value": "whole",
+   "speaker": "judge"
+  },
+  {
+   "subject": "fme",
+   "predicate": "group",
+   "source": "s_so",
+   "page": "img 2",
+   "quote": "contra los dichos Francisco de Mendoça y Sebastian de Heredia y Gabriel Hernandez e Francisco Hernandez, xitanos",
+   "value": "COM.GITANO",
+   "term": "xitanos",
+   "stance": "affirms",
+   "date": "1595-09",
+   "speaker": "judge"
+  },
+  {
+   "subject": "fme",
+   "predicate": "takes_part_in",
+   "source": "s_so",
+   "page": "img 2",
+   "quote": "les acussa andar bagando de en feria en feria, hurtando jumentos y otras cossas",
+   "object": "s1",
+   "value": "accused",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "hurtando jumentos y otras cossas"
+    },
+    {
+     "code": "other",
+     "words": "andar bagando de en feria en feria"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "fme",
+   "predicate": "property",
+   "source": "s_so",
+   "page": "img 3",
+   "quote": "las vestias que se les a allado sean vendidas para las costas",
+   "value": "Le quitaron, a él y a los otros tres, siete bestias para venderlas",
+   "date": "1595-09",
+   "speaker": "judge"
+  },
+  {
+   "subject": "she",
+   "predicate": "group",
+   "source": "s_so",
+   "page": "img 2",
+   "quote": "contra los dichos Francisco de Mendoça y Sebastian de Heredia y Gabriel Hernandez e Francisco Hernandez, xitanos",
+   "value": "COM.GITANO",
+   "term": "xitanos",
+   "stance": "affirms",
+   "date": "1595-09",
+   "speaker": "judge"
+  },
+  {
+   "subject": "she",
+   "predicate": "takes_part_in",
+   "source": "s_so",
+   "page": "img 2",
+   "quote": "les acussa andar bagando de en feria en feria, hurtando jumentos y otras cossas",
+   "object": "s1",
+   "value": "accused",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "hurtando jumentos y otras cossas"
+    },
+    {
+     "code": "other",
+     "words": "andar bagando de en feria en feria"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "she",
+   "predicate": "property",
+   "source": "s_so",
+   "page": "img 3",
+   "quote": "las vestias que se les a allado sean vendidas para las costas",
+   "value": "Le quitaron, a él y a los otros tres, siete bestias para venderlas",
+   "date": "1595-09",
+   "speaker": "judge"
+  },
+  {
+   "subject": "ghe",
+   "predicate": "group",
+   "source": "s_so",
+   "page": "img 2",
+   "quote": "contra los dichos Francisco de Mendoça y Sebastian de Heredia y Gabriel Hernandez e Francisco Hernandez, xitanos",
+   "value": "COM.GITANO",
+   "term": "xitanos",
+   "stance": "affirms",
+   "date": "1595-09",
+   "speaker": "judge"
+  },
+  {
+   "subject": "ghe",
+   "predicate": "takes_part_in",
+   "source": "s_so",
+   "page": "img 2",
+   "quote": "les acussa andar bagando de en feria en feria, hurtando jumentos y otras cossas",
+   "object": "s1",
+   "value": "accused",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "hurtando jumentos y otras cossas"
+    },
+    {
+     "code": "other",
+     "words": "andar bagando de en feria en feria"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "ghe",
+   "predicate": "property",
+   "source": "s_so",
+   "page": "img 3",
+   "quote": "las vestias que se les a allado sean vendidas para las costas",
+   "value": "Le quitaron, a él y a los otros tres, siete bestias para venderlas",
+   "date": "1595-09",
+   "speaker": "judge"
+  },
+  {
+   "subject": "fhe",
+   "predicate": "group",
+   "source": "s_so",
+   "page": "img 2",
+   "quote": "contra los dichos Francisco de Mendoça y Sebastian de Heredia y Gabriel Hernandez e Francisco Hernandez, xitanos",
+   "value": "COM.GITANO",
+   "term": "xitanos",
+   "stance": "affirms",
+   "date": "1595-09",
+   "speaker": "judge"
+  },
+  {
+   "subject": "fhe",
+   "predicate": "takes_part_in",
+   "source": "s_so",
+   "page": "img 2",
+   "quote": "les acussa andar bagando de en feria en feria, hurtando jumentos y otras cossas",
+   "object": "s1",
+   "value": "accused",
+   "offences": [
+    {
+     "code": "theft",
+     "words": "hurtando jumentos y otras cossas"
+    },
+    {
+     "code": "other",
+     "words": "andar bagando de en feria en feria"
+    }
+   ],
+   "modality": "charged",
+   "speaker": "judge"
+  },
+  {
+   "subject": "fhe",
+   "predicate": "property",
+   "source": "s_so",
+   "page": "img 3",
+   "quote": "las vestias que se les a allado sean vendidas para las costas",
+   "value": "Le quitaron, a él y a los otros tres, siete bestias para venderlas",
+   "date": "1595-09",
+   "speaker": "judge"
+  },
+  {
+   "subject": "fme",
+   "predicate": "takes_part_in",
+   "source": "s_so",
+   "page": "img 3",
+   "quote": "sean llevados a las galeras de su magestad, donde sirban al remo y sin sueldo alguno por tienpo y espacio de cada seis años",
+   "object": "s1",
+   "value": "convicted",
+   "offences": [
+    {
+     "code": "theft",
+     "our_words": "hurtando jumentos y otras cossas"
+    },
+    {
+     "code": "other",
+     "our_words": "andar bagando de en feria en feria"
+    }
+   ],
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "convicted"
+    },
+    {
+     "code": "not_final"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "public_shame",
+     "state": "changed",
+     "our_words": "a la vergüenza por las calles de Medinaceli, sobre una bestia de carga"
+    },
+    {
+     "kind": "galleys",
+     "state": "changed",
+     "our_words": "seis años de galeras, al remo y sin sueldo",
+     "amount": "6 year"
+    },
+    {
+     "kind": "confiscation",
+     "state": "ordered",
+     "our_words": "venta de las bestias, para las costas y para el rey"
+    },
+    {
+     "kind": "costs",
+     "state": "ordered",
+     "our_words": "las costas"
+    }
+   ],
+   "speaker": "judge"
+  },
+  {
+   "subject": "fme",
+   "predicate": "takes_part_in",
+   "source": "s_so",
+   "page": "img 3",
+   "quote": "de verguença no se execute en ellos, mas de tan solamente la pena de galeras",
+   "object": "s2",
+   "value": "convicted",
+   "offences": [
+    {
+     "code": "theft",
+     "our_words": "hurtando jumentos y otras cossas"
+    },
+    {
+     "code": "other",
+     "our_words": "andar bagando de en feria en feria"
+    }
+   ],
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "convicted"
+    },
+    {
+     "code": "revoked"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "galleys",
+     "state": "changed",
+     "our_words": "seis años de galeras",
+     "amount": "6 year"
+    }
+   ],
+   "speaker": "judge"
+  },
+  {
+   "subject": "fme",
+   "predicate": "was_in",
+   "source": "s_so",
+   "page": "img 2",
+   "quote": "presos en la carcel publica desa dicha ciudad",
+   "value": "Soria",
+   "date": "1595",
+   "speaker": "judge"
+  },
+  {
+   "subject": "fme",
+   "predicate": "other",
+   "source": "s_so",
+   "page": "img 3",
+   "quote": "que todos por su aspecto son de hedad",
+   "value": "El juez calculó por su aspecto que ya tenía edad para las galeras",
+   "date": "1595-09",
+   "speaker": "judge"
+  },
+  {
+   "subject": "she",
+   "predicate": "takes_part_in",
+   "source": "s_so",
+   "page": "img 3",
+   "quote": "sean llevados a las galeras de su magestad, donde sirban al remo y sin sueldo alguno por tienpo y espacio de cada seis años",
+   "object": "s1",
+   "value": "convicted",
+   "offences": [
+    {
+     "code": "theft",
+     "our_words": "hurtando jumentos y otras cossas"
+    },
+    {
+     "code": "other",
+     "our_words": "andar bagando de en feria en feria"
+    }
+   ],
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "convicted"
+    },
+    {
+     "code": "not_final"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "public_shame",
+     "state": "changed",
+     "our_words": "a la vergüenza por las calles de Medinaceli, sobre una bestia de carga"
+    },
+    {
+     "kind": "galleys",
+     "state": "changed",
+     "our_words": "seis años de galeras, al remo y sin sueldo",
+     "amount": "6 year"
+    },
+    {
+     "kind": "confiscation",
+     "state": "ordered",
+     "our_words": "venta de las bestias, para las costas y para el rey"
+    },
+    {
+     "kind": "costs",
+     "state": "ordered",
+     "our_words": "las costas"
+    }
+   ],
+   "speaker": "judge"
+  },
+  {
+   "subject": "she",
+   "predicate": "takes_part_in",
+   "source": "s_so",
+   "page": "img 3",
+   "quote": "de verguença no se execute en ellos, mas de tan solamente la pena de galeras",
+   "object": "s2",
+   "value": "convicted",
+   "offences": [
+    {
+     "code": "theft",
+     "our_words": "hurtando jumentos y otras cossas"
+    },
+    {
+     "code": "other",
+     "our_words": "andar bagando de en feria en feria"
+    }
+   ],
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "convicted"
+    },
+    {
+     "code": "revoked"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "galleys",
+     "state": "changed",
+     "our_words": "seis años de galeras",
+     "amount": "6 year"
+    }
+   ],
+   "speaker": "judge"
+  },
+  {
+   "subject": "she",
+   "predicate": "was_in",
+   "source": "s_so",
+   "page": "img 2",
+   "quote": "presos en la carcel publica desa dicha ciudad",
+   "value": "Soria",
+   "date": "1595",
+   "speaker": "judge"
+  },
+  {
+   "subject": "she",
+   "predicate": "other",
+   "source": "s_so",
+   "page": "img 3",
+   "quote": "que todos por su aspecto son de hedad",
+   "value": "El juez calculó por su aspecto que ya tenía edad para las galeras",
+   "date": "1595-09",
+   "speaker": "judge"
+  },
+  {
+   "subject": "ghe",
+   "predicate": "takes_part_in",
+   "source": "s_so",
+   "page": "img 3",
+   "quote": "sean llevados a las galeras de su magestad, donde sirban al remo y sin sueldo alguno por tienpo y espacio de cada seis años",
+   "object": "s1",
+   "value": "convicted",
+   "offences": [
+    {
+     "code": "theft",
+     "our_words": "hurtando jumentos y otras cossas"
+    },
+    {
+     "code": "other",
+     "our_words": "andar bagando de en feria en feria"
+    }
+   ],
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "convicted"
+    },
+    {
+     "code": "revoked"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "public_shame",
+     "state": "changed",
+     "our_words": "a la vergüenza por las calles de Medinaceli, sobre una bestia de carga"
+    },
+    {
+     "kind": "galleys",
+     "state": "changed",
+     "our_words": "seis años de galeras, al remo y sin sueldo",
+     "amount": "6 year"
+    },
+    {
+     "kind": "confiscation",
+     "state": "ordered",
+     "our_words": "venta de las bestias, para las costas y para el rey"
+    },
+    {
+     "kind": "costs",
+     "state": "ordered",
+     "our_words": "las costas"
+    }
+   ],
+   "speaker": "judge"
+  },
+  {
+   "subject": "ghe",
+   "predicate": "takes_part_in",
+   "source": "s_so",
+   "page": "img 3",
+   "quote": "de verguença no se execute en ellos, mas de tan solamente la pena de galeras",
+   "object": "s2",
+   "value": "convicted",
+   "offences": [
+    {
+     "code": "theft",
+     "our_words": "hurtando jumentos y otras cossas"
+    },
+    {
+     "code": "other",
+     "our_words": "andar bagando de en feria en feria"
+    }
+   ],
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "convicted"
+    },
+    {
+     "code": "revoked"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "galleys",
+     "state": "changed",
+     "our_words": "seis años de galeras",
+     "amount": "6 year"
+    }
+   ],
+   "speaker": "judge"
+  },
+  {
+   "subject": "ghe",
+   "predicate": "was_in",
+   "source": "s_so",
+   "page": "img 2",
+   "quote": "presos en la carcel publica desa dicha ciudad",
+   "value": "Soria",
+   "date": "1595",
+   "speaker": "judge"
+  },
+  {
+   "subject": "ghe",
+   "predicate": "other",
+   "source": "s_so",
+   "page": "img 3",
+   "quote": "que todos por su aspecto son de hedad",
+   "value": "El juez calculó por su aspecto que ya tenía edad para las galeras",
+   "date": "1595-09",
+   "speaker": "judge"
+  },
+  {
+   "subject": "fme",
+   "predicate": "takes_part_in",
+   "source": "s_so",
+   "page": "img 4",
+   "quote": "les sean dados a cada uno dellos cient açotes publicamente",
+   "object": "s3",
+   "value": "convicted",
+   "offences": [
+    {
+     "code": "theft",
+     "our_words": "hurtando jumentos y otras cossas"
+    },
+    {
+     "code": "other",
+     "our_words": "andar bagando de en feria en feria"
+    }
+   ],
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "flogging",
+     "state": "ordered",
+     "our_words": "cien azotes en público",
+     "amount": "100 lash"
+    },
+    {
+     "kind": "public_shame",
+     "state": "confirmed",
+     "our_words": "a la vergüenza por las calles"
+    },
+    {
+     "kind": "costs",
+     "state": "confirmed",
+     "our_words": "las costas"
+    }
+   ],
+   "speaker": "judge"
+  },
+  {
+   "subject": "fme",
+   "predicate": "other",
+   "source": "s_so",
+   "page": "img 5",
+   "quote": "de aqui adelante guarden su becindad",
+   "value": "La Chancillería le mandó no salir del pueblo donde fuera vecino. No dice cuál era",
+   "date": "1595-12-06",
+   "speaker": "judge"
+  },
+  {
+   "subject": "she",
+   "predicate": "takes_part_in",
+   "source": "s_so",
+   "page": "img 4",
+   "quote": "les sean dados a cada uno dellos cient açotes publicamente",
+   "object": "s3",
+   "value": "convicted",
+   "offences": [
+    {
+     "code": "theft",
+     "our_words": "hurtando jumentos y otras cossas"
+    },
+    {
+     "code": "other",
+     "our_words": "andar bagando de en feria en feria"
+    }
+   ],
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "convicted"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "flogging",
+     "state": "ordered",
+     "our_words": "cien azotes en público",
+     "amount": "100 lash"
+    },
+    {
+     "kind": "public_shame",
+     "state": "confirmed",
+     "our_words": "a la vergüenza por las calles"
+    },
+    {
+     "kind": "costs",
+     "state": "confirmed",
+     "our_words": "las costas"
+    }
+   ],
+   "speaker": "judge"
+  },
+  {
+   "subject": "she",
+   "predicate": "other",
+   "source": "s_so",
+   "page": "img 5",
+   "quote": "de aqui adelante guarden su becindad",
+   "value": "La Chancillería le mandó no salir del pueblo donde fuera vecino. No dice cuál era",
+   "date": "1595-12-06",
+   "speaker": "judge"
+  },
+  {
+   "subject": "ghe",
+   "predicate": "takes_part_in",
+   "source": "s_so",
+   "page": "img 5",
+   "quote": "absolbemos al dicho Graviel Hernandez, y le damos por libre y quito",
+   "object": "s3",
+   "value": "accused",
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "acquitted"
+    }
+   ],
+   "speaker": "judge"
+  },
+  {
+   "subject": "ghe",
+   "predicate": "other",
+   "source": "s_so",
+   "page": "img 5",
+   "quote": "al qual mandamos de aqui adelante guarde su becindad",
+   "value": "La Chancillería le mandó no salir del pueblo donde fuera vecino. No dice cuál era",
+   "date": "1595-12-06",
+   "speaker": "judge"
+  },
+  {
+   "subject": "fhe",
+   "predicate": "takes_part_in",
+   "source": "s_so",
+   "page": "img 3",
+   "quote": "al dicho Francisco Hernandez le sean dados cien açotes, y executada esta pena, atento su ancianidad, salga desterrado de todos los reynos",
+   "object": "s1",
+   "value": "convicted",
+   "offences": [
+    {
+     "code": "theft",
+     "our_words": "hurtando jumentos y otras cossas"
+    },
+    {
+     "code": "other",
+     "our_words": "andar bagando de en feria en feria"
+    }
+   ],
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "convicted"
+    },
+    {
+     "code": "no_known_end"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "flogging",
+     "state": "ordered",
+     "our_words": "cien azotes",
+     "amount": "100 lash"
+    },
+    {
+     "kind": "public_shame",
+     "state": "ordered",
+     "our_words": "a la vergüenza por las calles de Medinaceli"
+    },
+    {
+     "kind": "banishment",
+     "state": "ordered",
+     "our_words": "destierro del reino para siempre"
+    },
+    {
+     "kind": "confiscation",
+     "state": "ordered",
+     "our_words": "venta de las bestias, para las costas y para el rey"
+    }
+   ],
+   "speaker": "judge"
+  },
+  {
+   "subject": "fhe",
+   "predicate": "takes_part_in",
+   "source": "s_so",
+   "page": "img 3",
+   "quote": "es justa y a derecho conforme, por lo qual devemos de confirmar y confirmamos la dicha sentencia",
+   "object": "s2",
+   "value": "convicted",
+   "offences": [
+    {
+     "code": "theft",
+     "our_words": "hurtando jumentos y otras cossas"
+    },
+    {
+     "code": "other",
+     "our_words": "andar bagando de en feria en feria"
+    }
+   ],
+   "modality": "ruled",
+   "outcomes": [
+    {
+     "code": "convicted"
+    },
+    {
+     "code": "no_known_end"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "flogging",
+     "state": "confirmed",
+     "our_words": "cien azotes",
+     "amount": "100 lash"
+    },
+    {
+     "kind": "banishment",
+     "state": "confirmed",
+     "our_words": "destierro del reino para siempre"
+    }
+   ],
+   "speaker": "judge"
+  },
+  {
+   "subject": "fhe",
+   "predicate": "age",
+   "source": "s_so",
+   "page": "img 3",
+   "quote": "atento su ancianidad",
+   "value": "Anciano. Por eso no lo mandaron a galeras",
+   "date": "1595-09",
+   "speaker": "judge"
+  },
+  {
+   "subject": "fme",
+   "predicate": "travels_with",
+   "source": "s_so",
+   "page": "img 2",
+   "quote": "les acussa andar bagando de en feria en feria, hurtando jumentos y otras cossas",
+   "object": "she",
+   "modality": "alleged",
+   "speaker": "prosecutor",
+   "date": "1595"
+  },
+  {
+   "subject": "fme",
+   "predicate": "travels_with",
+   "source": "s_so",
+   "page": "img 2",
+   "quote": "les acussa andar bagando de en feria en feria, hurtando jumentos y otras cossas",
+   "object": "ghe",
+   "modality": "alleged",
+   "speaker": "prosecutor",
+   "date": "1595"
+  },
+  {
+   "subject": "she",
+   "predicate": "travels_with",
+   "source": "s_so",
+   "page": "img 2",
+   "quote": "les acussa andar bagando de en feria en feria, hurtando jumentos y otras cossas",
+   "object": "ghe",
+   "modality": "alleged",
+   "speaker": "prosecutor",
+   "date": "1595"
+  },
+  {
+   "subject": "fhe",
+   "predicate": "travels_with",
+   "source": "s_so",
+   "page": "img 2",
+   "quote": "contra los dichos Francisco de Mendoça y Sebastian de Heredia y Gabriel Hernandez e Francisco Hernandez, xitanos",
+   "object": "fme",
+   "modality": "alleged",
+   "speaker": "prosecutor",
+   "date": "1595"
+  },
+  {
+   "subject": "fhe",
+   "predicate": "travels_with",
+   "source": "s_so",
+   "page": "img 2",
+   "quote": "contra los dichos Francisco de Mendoça y Sebastian de Heredia y Gabriel Hernandez e Francisco Hernandez, xitanos",
+   "object": "she",
+   "modality": "alleged",
+   "speaker": "prosecutor",
+   "date": "1595"
+  },
+  {
+   "subject": "fhe",
+   "predicate": "travels_with",
+   "source": "s_so",
+   "page": "img 2",
+   "quote": "contra los dichos Francisco de Mendoça y Sebastian de Heredia y Gabriel Hernandez e Francisco Hernandez, xitanos",
+   "object": "ghe",
+   "modality": "alleged",
+   "speaker": "prosecutor",
+   "date": "1595"
+  },
+  {
+   "subject": "fhe",
+   "predicate": "tied_to",
+   "source": "s_so",
+   "page": "img 2",
+   "object": "ghe",
+   "value": "Quizá parientes: mismo apellido, y presos juntos",
+   "tie_kind": "other",
+   "basis": "inferred",
+   "modality": "deduced",
+   "speaker": "researcher",
+   "probability": 50,
+   "arguments": [
+    "Los dos se apellidan Hernández, eran gitanos e iban juntos",
+    "Uno era anciano y el otro no: podrían ser padre e hijo",
+    "Hernández es un apellido muy corriente, y el papel no dice que fueran familia"
+   ]
+  },
+  {
+   "subject": "spe",
+   "predicate": "takes_part_in",
+   "source": "s_so",
+   "page": "img 3",
+   "quote": "La qual dicha sentencia por el dicho alcalde mayor fue dada e pronunciada en la dicha villa de Medinaceli",
+   "object": "s1",
+   "value": "judge",
+   "speaker": "judge"
+  },
+  {
+   "subject": "bar",
+   "predicate": "takes_part_in",
+   "source": "s_so",
+   "page": "img 4",
+   "quote": "La qual dicha sentencia por el dicho juez de apelaciones fue dada e pronunciada en la dicha villa de Medinaceli",
+   "object": "s2",
+   "value": "judge",
+   "speaker": "judge"
+  }
+ ],
+ "readings": [
+  {
+   "source": "s_za",
+   "images_read": "1-22, todas",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  },
+  {
+   "source": "s_so",
+   "images_read": "1-5, todas. Solo se conserva el primer pliego",
+   "reader": "ai_model",
+   "read_on": "2026-12-26"
+  }
+ ]
+}

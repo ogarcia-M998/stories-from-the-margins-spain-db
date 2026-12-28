@@ -7,18 +7,19 @@ A file can name a text or an argument of another file as <batch>/<key>."""
 import sys,os,glob,json,re
 HERE=os.path.dirname(os.path.abspath(__file__)); BASE=os.path.dirname(HERE); sys.path.insert(0,HERE)
 from lib import hid,parse_date
-import find
+import find,vocabulary as V_
 CODES={
+ 'discourse':tuple(V_.VOCAB['discourse']),   # the list that literary works use too
  'text.kind':('petition','claim','answer','reply','appeal','ruling','order','letter','report','statement','deed','testament','power_of_attorney'),
  'composed_by':('party','lawyer','authority','not_stated'), 'reaches_us':('copied','retold','not_stated'),
- 'reasons':('given','none_given'),
- 'argument.kind':('origin','character','comparison','harm','status','right','worth','measure','motive'),
+ 'reasons':('given','none_given','left_out_by_edition'),
+ 'argument.kind':('origin','character','offence','comparison','harm','status','right','worth','measure','motive'),
  'side':('for','against','neither','unclear'), 'act':('states','doubts','asks','orders'),
  'link.kind':('answers','decides_on','takes_up'), 'basis':('stated','inferred'),
  'level':('document_tells','words_show','cannot_tell'), 'state':('proposal','accepted','rejected')}
 # (required, optional)
 FIELDS={
- 'texts':(('key','source','images','speaker','composed_by','reaches_us','kind'),('speaker_persons','for_whom','to_whom','date','place','answers','reasons','asks_es','asks_en','note_es','note_en')),
+ 'texts':(('key','source','images','speaker','composed_by','reaches_us','kind'),('speaker_persons','for_whom','to_whom','date','place','answers','reasons','discourse','discourse_sure','discourse_why_es','discourse_why_en','asks_es','asks_en','note_es','note_en')),
  'arguments':(('key','text','source','image','words','gist_es','kind','side','act','even_if','sure','found_by'),('gist_en','group_named','differences','note_es')),
  'links':(('from','to','kind','basis','found_by'),('note_es',)),
  'misreadings':(('source','image','before','after','reason'),()),
@@ -29,7 +30,7 @@ def passages():
     """(source, image) -> texts, from the batches; and source -> texts, from the database"""
     P={}; D={}
     for p in glob.glob(os.path.join(BASE,'contributions','*','*.json')):
-        if os.path.basename(p) in('places.json','lives.json','arguments.json'): continue
+        if os.path.basename(p) in('places.json','lives.json','arguments.json','works.json','sayings.json'): continue
         try: j=json.load(open(p,encoding='utf-8'))
         except ValueError: continue
         S=j.get('sources') if isinstance(j,dict) else None
@@ -64,7 +65,7 @@ def check(folder):
             w=f'{z}.{x.get("key",n)}'
             E+=[f'{w}: missing "{k}"' for k in must if x.get(k) in(None,'',[])]
             E+=[f'{w}: unknown field "{k}"' for k in x if k not in must+may]
-            for k,c in(('kind',{'texts':'text.kind','arguments':'argument.kind','links':'link.kind'}.get(z)),('composed_by',)*2,('reaches_us',)*2,('side',)*2,('act',)*2,('basis',)*2,('level',)*2,('state',)*2,('reasons',)*2):
+            for k,c in(('kind',{'texts':'text.kind','arguments':'argument.kind','links':'link.kind'}.get(z)),('composed_by',)*2,('reaches_us',)*2,('side',)*2,('act',)*2,('basis',)*2,('level',)*2,('state',)*2,('reasons',)*2,('discourse',)*2):
                 if c and k in x and x[k] not in CODES[c]: E.append(f'{w}: {k} "{x[k]}" is not one of {", ".join(CODES[c])}')
             if x.get('date'):
                 try: parse_date(x['date'])
@@ -83,6 +84,8 @@ def check(folder):
     src={r[0] for r in find.db().execute('SELECT id FROM sources')}; per={r[0] for r in find.db().execute('SELECT id FROM persons')}; said=set()
     for k,x in T.items():
         if k not in mine: continue
+        if x.get('discourse') and not(x.get('discourse_sure') in(1,2,3) and x.get('discourse_why_es')): E.append(f'texts.{k}: "discourse" needs discourse_sure, 1 to 3, and discourse_why_es')
+        if not x.get('discourse') and (x.get('discourse_sure') or x.get('discourse_why_es')): E.append(f'texts.{k}: discourse_sure and discourse_why_es go with "discourse"')
         if x['source'] not in src: E.append(f'texts.{k}: {x["source"]} is not in the database')
         E+=[f'texts.{k}: the person {i} is not in the database' for i in x.get('speaker_persons',[]) if i not in per]
         E+=[f'texts.{k}: answers "{t}", which is not here' for t in x.get('answers',[]) if t not in T or t==k]

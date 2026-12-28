@@ -1,0 +1,911 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-80",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-80/report.md"
+ ],
+ "notes": "Joins claims already in the database to the words of two trials of the Inquisition: Juan, a French beggar tried in Toledo between 1561 and 1570, and Rafael Joaquín Valls, tried for the second time in Mallorca in 1723-1724. No person, event or claim is new. See report.md.",
+ "sources": {
+  "j": {
+   "id": "F-01e326349119",
+   "shelfmark": "AHN, Inquisición, 38, Exp.41",
+   "type": "case_file",
+   "date": "1561..1570",
+   "url": "https://pares.mcu.es/ParesBusquedas20/catalogo/description/4398375",
+   "method": "image"
+  },
+  "v": {
+   "id": "F-dd02f61ac04d",
+   "shelfmark": "AHN, Inquisición, 1715, Exp.5",
+   "title": "Proceso de Rafael Joaquín Valls, con su Discurso",
+   "type": "case_file",
+   "date": "1706..1723",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3561408",
+   "method": "image"
+  }
+ },
+ "passages": [
+  {
+   "key": "j_san",
+   "source": "j",
+   "page": "images 60-63",
+   "text": "en la villa de los Santos de la Humosa camara de la dignidad arçobispal de Toledo a [...] dias del mes de ag(ost)o […] hombre mendicante que en su persona [...] pareçe françes […] es françes y que se llama Ju(an) […] Va en remision preso con unos grillos el y su confesion",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "j_eda",
+   "source": "j",
+   "page": "images 60-62",
+   "text": "çinquenta o çin(cuent)a y ocho o sesenta poco mas o menos",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "j_alt",
+   "source": "j",
+   "page": "images 12, 38",
+   "text": "un hombre alto viejo françes […] dixo que le paresçia al hombre contenido en su dicho aunque hera entonçes mas gordo",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "j_61c",
+   "source": "j",
+   "page": "images 20, 29",
+   "text": "Contra Juan gascon pobre. Preso en 20 de junio 1561 a(ño)s. Suelto por mente capto en 23 de junio por la mañana […] Fue traydo el dho preso por dos hombres de Tembleque en veinte de junio de 1561 a(ño)s y se les dieron nueve reales",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "j_61t",
+   "source": "j",
+   "page": "images 22-28",
+   "text": "un hombre forastero y estrangero destos Reinos de Castilla fue preso [...] por que dizen aver dho çiertas palabras en ofensa de dios n(uest)ro señor y contra su santa fee catolica",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "j_una",
+   "source": "j",
+   "page": "image 17",
+   "text": "dixo que si que porque tenia unas blancas le tuvieron aqui preso y se las tomaron […] que devia entonçes tener çinq(uen)ta R(eale)s y que abra tres años poco mas o menos que estuvo aqui",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "j_din",
+   "source": "j",
+   "page": "image 16",
+   "text": "diez y seis R(eale)s y m(edi)o y nueve m(a)r(avedí)s",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "j_bol",
+   "source": "j",
+   "page": "images 60-62",
+   "text": "diez y ocho r(eale)s y tres [...] en una bolsa de cuero",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "j_voto",
+   "source": "j",
+   "page": "images 4, 57",
+   "text": "mandaron que en este proçeso no se proceda mas adelante por defecto del subjetto. Y le sean dados çinq(uen)ta açotes en las carçeles. Y sea desterrado de todo el distrito deste s(an)to off(ici)o perpetuamente y no lo quebrante so pena de dozi(ent)os açotes [...] publicam(en)te por las calles desta çiudad […] Açotado en las carçeles a 2 de abril 1569",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "j_200",
+   "source": "j",
+   "page": "image 86",
+   "text": "dozientos açotes por las calles pu(blica)s desta çiudad en forma e que guarde el destierro que le esta puesto so p(en)a de otros doz(ient)os açotes y que sirva al remo en galeras perpetuamente",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "j_get",
+   "source": "j",
+   "page": "image 68",
+   "text": "rezevi del lizenziado Salazar medico a Juan Conpañero gascon preso en mi casa oy martes que se contaron veynte de marzo por el Santo Ofizio",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "j_rui",
+   "source": "j",
+   "page": "image 11",
+   "text": "Ju(an) Ruiz, françes de çerca de Burdeos, el qual es pobre […] en lengua françesa […] que no avia confesado ni traya çedula e que no avia menester confesar con gentes sino con dios e que avia muy poquito que avia venido de françia",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_vue",
+   "source": "v",
+   "page": "ff. 136r-136v, images 273-274",
+   "text": "fui condenado á siete Años de Galera, y que cumplidos bolviera á Mallorca á resumir el habito, y carceleria en la Casa de la Penitencia […] Yo cumpli los siete Años de Galera […] encontré al Patron Juan Llager Cathalan (que vive en esta) preguntele si avia ocasion para esta […] que es del Patron Honorat Gelabert Mallorquin con quien me embarq(u)é y llegué á esta por primeros de Junio de 1698. y luego me presente al S(an)to Tribunal y dandome el Sambenito dormia las Noches en la Carcel de la Penitencia, y los Domingos iba á la Cathedral",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_arm",
+   "source": "v",
+   "page": "f. 136v, image 274",
+   "text": "solamente un Xabequillo del Patron Juan Armengual que iba á Menorca, determiné embarcarme con él, y ir á Menorca […] dexé d(ic)ha Embarcacion, y me fuí á Valencia",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_mac",
+   "source": "v",
+   "page": "ff. 136v-137r, images 274-275",
+   "text": "alcansada la gracia de la Inqq(uisici)on Gen(era)l por Medio del Capitan Miguel Macur[a?] […] se me quitó el Sambenito, y lo demas se me Commutó en algunas devociones Espirituales",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_con",
+   "source": "v",
+   "page": "f. 137r, image 275",
+   "text": "Despues de pocos dias vino mi Muger alquilamos una tienda, y yo entré en Casa del S(eñ)or Conrrado por Escrivano del Deposito Real […] en la mia era mi Muger con dos Criaturas una á los pechos, y la otra muy pequeña que sobrado tenia en Cuydar de la tienda",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_tie",
+   "source": "v",
+   "page": "f. 138r, image 277",
+   "text": "ahora que ya eramos sobrados en la tienda, como eran Yo, mi Muger, mis hijas ya grandes, un Sobrino, y á vezes dos",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_pre",
+   "source": "v",
+   "page": "f. 138v, image 278",
+   "text": "Sucedió despues el ir á Mahon por lo de la presa, Yo, y Morrud eligidos de los Mercaderes de la Calle, y de Conrrado donde fuimos con mi Suegro (cuia Christiandad es bien notoria)",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_cob",
+   "source": "v",
+   "page": "f. 138v, image 278",
+   "text": "Llegados á esta Yo bolvi á Casa de Conrrado donde assisti de la misma suerte asta el Año de 1712. que me imbió á Mahon por Cobrar de los Ingleses, donde estuve mas de tres Meses",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_mor",
+   "source": "v",
+   "page": "ff. 138v-139r, images 278-279",
+   "text": "me imbió á Mahon por Cobrar de los Ingleses […] que no le vi mas asta el ultimo Momento, que estavamos para subir en las Cavalgaduras para ir á Ciutadela, que entró la Muger del Maestro fran(cis)co fabregues, en Cuia Casa Yo avia vivido, y me persuadió dexasse entrar á Morrud que no se atrevia sin mi licencia, y intercediendo los demas le dexé entrar. Tomome por las manos, y me dixo le perdonasse de no averse casado con mi Sobrina. Yo le Respondi: hombre Dios te perdone, no sabemos lo que es Ventura, que mi Sobrina está muy bien Casada y estimada de su Marido",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_pin",
+   "source": "v",
+   "page": "ff. 139r, 140r, images 279, 281",
+   "text": "aun por las Calles Cerca de la de Casa Rafael Piña, donde el vivia no passava […] Rafael Piña el Platero que estando presso, y queriendole Castigar los Inglesses por aver Comprado de un Soldado Ingles unas Cucharas de Plata ó tenedor hurtadas de su Capitan, Solo con hablar Yo al Governador Ingles luego fué suelto, sin costarle Ni Una blanca",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_tre",
+   "source": "v",
+   "page": "f. 140r, image 281",
+   "text": "y todos de Mahon que aviendo tres hombres por Campaña pregonados Muertos, ó Vivos, por Unas Riñas, ó Muertes que hizieron solo con hablarme el P(adre) fr(ay) fran(cis)co Ximenes Religioso Carmelita, que allá era mi Confessor paraq(ue) me empeñasse Con el Governador Ingles que les perdonasse luego que hablé al Governador, me Respondió al instante: Usted melo pide ya estan perdonados; hizeles Venir, fui Con ellos al Gov(erna)dor, bezaronle la Mano, y quedaron libres sin Costarles, Ni un Maravedi",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_pan",
+   "source": "v",
+   "page": "f. 139v, image 280",
+   "text": "me eligieron los Ingleses por Comis(ari)o del Pan de Municion de Ciudadela",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_bom",
+   "source": "v",
+   "page": "ff. 82r, 140v, images 165, 282",
+   "text": "temiendo el bombardeo que se decia habria […] quando tuve á Mis hijas en Menorca en el año de 1715. que entraron las Armas de N(uest)ro Rey Felipe Quinto en esta",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_bel",
+   "source": "v",
+   "page": "f. 141v, image 284",
+   "text": "teniendo en todos los portales de mi Casa diferentes imagenes de Santos, encima del Portal de la tienda Un quadro de San Vicente ferrer, Con sus bandas de Esculptura muy bien Compuesto, y adornado Como en qualquiera Iglesia Con su Lampara encendida todas las Noches […] por Navidad tener el S(an)to Misterio de Belen Con el Nacimiento tambien Compuesto, y Vistoso, que la Ciudad se despoblava para Venir á Verlo, gastando en Sera, azeyte, y demas mas de dies pessos Cada Año",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_fir",
+   "source": "v",
+   "page": "f. 142v, image 286",
+   "text": "esto es quanto puedo dezir […] digo ahora Con mi entero Juizio delante N(uest)ro S(eñ)or Jesu Christo […] desde el Año de 1691. que sali de estas Carceles, he sido Verdadero Christiano […] y lo firmo= Rafael Joachin Valls=",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "v_nun",
+   "source": "v",
+   "page": "ff. 142r-142v, images 285-286",
+   "text": "he sido, y soy Verdadero Christiano Catholico Romano, y que Nunca he sabido Ni se en que Consiste la Ley de Moyses",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-083ea189234e",
+   "passage": "T-4c302f54575c",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-0d27bf14ae32",
+   "passage": "j_200",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-153d6f294d62",
+   "passage": "j_una",
+   "relation": "supports",
+   "reason": "He says it of himself."
+  },
+  {
+   "claim": "H-1653d1a3156b",
+   "passage": "T-8deeba79760d",
+   "relation": "supports",
+   "reason": "The claim is that he denied it."
+  },
+  {
+   "claim": "H-31ee342f1844",
+   "passage": "j_get",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-35f261fcb0bd",
+   "passage": "T-ba8e84b06c58",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-3767d1051428",
+   "passage": "j_get",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-38519ee36795",
+   "passage": "T-f53b8dac6028",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-38bbfa6afaf1",
+   "passage": "T-7330b342c087",
+   "relation": "supports",
+   "reason": "The paper gives the charge."
+  },
+  {
+   "claim": "H-3ad526d0a917",
+   "passage": "j_voto",
+   "relation": "supports",
+   "reason": "The paper gives the sentence."
+  },
+  {
+   "claim": "H-4299ec2d92f9",
+   "passage": "T-d32b633f4daf",
+   "relation": "supports",
+   "reason": "The paper gives the sentence."
+  },
+  {
+   "claim": "H-47fe98ff2204",
+   "passage": "j_bol",
+   "relation": "supports",
+   "reason": "Another small sum stood after the eighteen reales, and was not read."
+  },
+  {
+   "claim": "H-5ac0aa814ea5",
+   "passage": "T-bb5ab1645e95",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-5af99580b12c",
+   "passage": "j_eda",
+   "relation": "supports",
+   "reason": "The page is hard to read here."
+  },
+  {
+   "claim": "H-654f4b9e4c7b",
+   "passage": "j_61t",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-714f94a7e0fe",
+   "passage": "j_alt",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-7bcbf9e1bce2",
+   "passage": "j_rui",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-7cb95254f181",
+   "passage": "T-4c302f54575c",
+   "relation": "supports",
+   "reason": "The paper gives the sentence."
+  },
+  {
+   "claim": "H-7d95c760347d",
+   "passage": "j_voto",
+   "relation": "supports",
+   "reason": "The paper tells the part that they had in it."
+  },
+  {
+   "claim": "H-85a70355b480",
+   "passage": "T-bb5ab1645e95",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-8b8142738673",
+   "passage": "j_200",
+   "relation": "supports",
+   "reason": "The paper gives the sentence."
+  },
+  {
+   "claim": "H-8fb7513736cf",
+   "passage": "j_san",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-8fd28091c996",
+   "passage": "j_get",
+   "relation": "supports",
+   "reason": "The document tells that this person did it or was to carry it out."
+  },
+  {
+   "claim": "H-930e0d8b7e9b",
+   "passage": "T-652a3d9d26a7",
+   "relation": "supports",
+   "reason": "He says it of himself."
+  },
+  {
+   "claim": "H-a4f36b732f7d",
+   "passage": "j_voto",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-ad14b6f4f1c7",
+   "passage": "j_61c",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-ada1b7da7629",
+   "passage": "j_din",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-b6499ad4878d",
+   "passage": "T-9cfda676f5ee",
+   "relation": "supports",
+   "reason": "The claim is that the tribunal denied it, and these are its words."
+  },
+  {
+   "claim": "H-cfb523508710",
+   "passage": "j_get",
+   "relation": "supports",
+   "reason": "The bailiff of Getafe writes the receipt, and calls it his house."
+  },
+  {
+   "claim": "H-d053895e62c0",
+   "passage": "j_san",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-deeb18821e29",
+   "passage": "T-17b3d0d8db7d",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-e6a6be5d3f1e",
+   "passage": "j_200",
+   "relation": "supports",
+   "reason": "The paper tells the part that they had in it."
+  },
+  {
+   "claim": "H-f9a97b60c9ca",
+   "passage": "T-d32b633f4daf",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-042d95477090",
+   "passage": "T-91dd370704cd",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-09d22b17f764",
+   "passage": "T-2d3445c41c56",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-0ef113605819",
+   "passage": "T-343d18fbe863",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-131cab42b5d4",
+   "passage": "v_bom",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-1d4dc3245d28",
+   "passage": "T-2d3445c41c56",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-20a2e9bed33c",
+   "passage": "v_pin",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-21808061febc",
+   "passage": "v_pre",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-240be91ce067",
+   "passage": "v_mor",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence. «Morrut» is Gabriel Cortés."
+  },
+  {
+   "claim": "H-2b00a6bcc430",
+   "passage": "T-709edce4b25b",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-3931c901cefe",
+   "passage": "v_pan",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-3f83303ceec8",
+   "passage": "T-2d3445c41c56",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-41a5614bff54",
+   "passage": "T-2d3445c41c56",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-4557accdf9bb",
+   "passage": "v_pin",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-4a0a5eb5f33c",
+   "passage": "v_mor",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence. «Morrut» is Gabriel Cortés."
+  },
+  {
+   "claim": "H-4b00f83caffe",
+   "passage": "v_fir",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-4d3e95fa6673",
+   "passage": "T-2d3445c41c56",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-5a4657ccff9e",
+   "passage": "v_pre",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-6155b7c10521",
+   "passage": "v_tre",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-6282359cc46f",
+   "passage": "v_pin",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-63d42fcf008c",
+   "passage": "v_tre",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-649a15d6f7c9",
+   "passage": "v_vue",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-649d4ace7a6d",
+   "passage": "v_pin",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-65a513cdedaf",
+   "passage": "v_pin",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-6c5d078619dc",
+   "passage": "v_pan",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-6d1571ba9497",
+   "passage": "v_vue",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-73d207a7eac9",
+   "passage": "v_mor",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence. «Morrut» is Gabriel Cortés."
+  },
+  {
+   "claim": "H-74daafb492a9",
+   "passage": "v_pan",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-75967a8279f5",
+   "passage": "v_tre",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-78cfe174f12f",
+   "passage": "T-ffdd768813b7",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-7d4b50dec066",
+   "passage": "v_vue",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-7e4e8a3d0a60",
+   "passage": "v_arm",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-81dde6599c2f",
+   "passage": "T-2d3445c41c56",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-888b0c1e87af",
+   "passage": "v_vue",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-8d3bdd034524",
+   "passage": "T-2d3445c41c56",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-940e536961cf",
+   "passage": "v_mor",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence. «Morrut» is Gabriel Cortés."
+  },
+  {
+   "claim": "H-95975fc0aeff",
+   "passage": "T-e70bd55839ef",
+   "relation": "supports",
+   "reason": "The inquisitor reads it to him from his first trial."
+  },
+  {
+   "claim": "H-a38391462aa7",
+   "passage": "T-f01664be0a01",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-a5a42a3a296f",
+   "passage": "T-2d3445c41c56",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-a971482c85d0",
+   "passage": "v_vue",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-ac5640b85599",
+   "passage": "v_pre",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-b0dc0afca8dc",
+   "passage": "T-b8d1b0b85471",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-bd52761a7ded",
+   "passage": "T-b8d1b0b85471",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-be92a35391fa",
+   "passage": "v_tie",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-c62acd4ebc73",
+   "passage": "v_nun",
+   "relation": "supports",
+   "reason": "The claim is that he denied it."
+  },
+  {
+   "claim": "H-caadda0c5db4",
+   "passage": "v_con",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-d1db784b97ed",
+   "passage": "v_mac",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-d1e2b7ec4415",
+   "passage": "v_con",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-dcd3570b9345",
+   "passage": "v_tre",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-e2e536108a5d",
+   "passage": "v_tre",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-e38754221337",
+   "passage": "T-2ba8db1bbf16",
+   "relation": "supports",
+   "reason": "The archive calls him so."
+  },
+  {
+   "claim": "H-e42313e7e77c",
+   "passage": "v_vue",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-e5c99369f337",
+   "passage": "v_bel",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-e6887719e5c2",
+   "passage": "v_mor",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence. «Morrut» is Gabriel Cortés."
+  },
+  {
+   "claim": "H-ea0c9602259b",
+   "passage": "v_vue",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-ecc4dfae0a95",
+   "passage": "v_tre",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-eec1103bb6c6",
+   "passage": "v_vue",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-ef249f07c97d",
+   "passage": "v_cob",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-efea728b51f1",
+   "passage": "v_pre",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  },
+  {
+   "claim": "H-fb81d4dfcebf",
+   "passage": "v_cob",
+   "relation": "supports",
+   "reason": "Rafael Joaquín Valls says it in his own defence."
+  }
+ ]
+}

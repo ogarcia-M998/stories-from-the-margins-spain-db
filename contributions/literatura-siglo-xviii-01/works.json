@@ -1,0 +1,4193 @@
+{
+ "schema": 1,
+ "batch": "literatura-siglo-xviii-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-28",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "literatura-siglo-xviii-01/report.md"
+ ],
+ "notes": "Four eighteenth-century prose works in which an author gives an opinion: two printed letters by Feijoo, the life that Torres Villarroel wrote about himself, and fragments by Melendez Valdes on begging (dated 1802, printed 1821). They are kept as discourse. What they tell of real events is what they say, not a fact of the database.",
+ "works": [
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "title": "Reconvenciones caritativas á los Profesores de la Ley de Moysés, en respuesta á un Judio de Bayona de Francia (Cartas eruditas, y curiosas, tomo III, carta VIII)",
+   "author": "Benito Jerónimo Feijoo",
+   "form": "essay",
+   "language": "es",
+   "truth": "presented_as_true",
+   "discourse": "literary",
+   "read": "whole",
+   "groups": [
+    "REL.JEW",
+    "LEG.ENSLAVED",
+    "REL.MUSLIM"
+   ],
+   "read_note_es": "Leída entera en imagen, pp. 85-118. Las citas en latín no se han traducido.",
+   "dates_note_es": "No se ha visto cuándo la escribió. Esta edición es de 1774 y se llama «nueva impresion». La carta XV del mismo tomo habla de «este año proximo de 1745».",
+   "summary_es": "Un judío de Bayona ha escrito a Feijoo: se queja de que los españoles aborrecen a los judíos y pide que se reconozca el bien que hacen a los cautivos en Berbería. Feijoo le contesta con cortesía. Dice que ama a las personas y detesta su religión. Niega que tengan cola, que huelan mal, que sus médicos maten a uno de cada cinco enfermos y que tengan costumbre de matar niños cristianos. Pero admite casos sueltos, defiende la expulsión de 1492, los llama adictos al dinero, ataca el Talmud y explica diecisiete siglos de opresión como castigo por la muerte de Cristo.",
+   "summary_en": "A Jew of Bayonne has written to Feijoo: he complains that Spaniards hate the Jews, and asks for the good they do to captives in Barbary to be recognised. Feijoo answers politely. He says that he loves the persons and detests their religion. He denies that they have tails, that they smell bad, that their physicians kill one patient in five, and that they have a custom of killing Christian children. But he admits single cases, defends the expulsion of 1492, calls them addicted to money, attacks the Talmud, and explains seventeen centuries of oppression as a punishment for the death of Christ."
+  },
+  {
+   "key": "feijoo-contra-la-pretendida-multitud-de-hechiceros",
+   "title": "Contra la pretendida multitud de Hechiceros (Cartas eruditas, y curiosas, tomo III, carta XV)",
+   "author": "Benito Jerónimo Feijoo",
+   "form": "essay",
+   "language": "es",
+   "truth": "presented_as_true",
+   "discourse": "literary",
+   "read": "part",
+   "groups": [
+    "DIS.SORCERY",
+    "ORI.INDIGENOUS"
+   ],
+   "read_note_es": "Leídas en imagen las pp. 156-161. No se ha leído el final, que sigue con los engaños del abad Brigalier.",
+   "dates_note_es": "La carta habla de «este año proximo de 1745», cuando salió el «Orinoco Ilustrado».",
+   "summary_es": "Un lector le ha escrito para probarle que hay muchos hechiceros, con el cuento de una hechicera del Tirol y de un mago de Ingolstad. Feijoo contesta que hay poquísimos: casi todos son embusteros que quieren que los teman. Pone de ejemplo a los piaches del Orinoco, según el misionero Gumilla.",
+   "summary_en": "A reader has written to prove to him that there are many sorcerers, with the story of a sorceress of the Tyrol and of a magician of Ingolstadt. Feijoo answers that there are very few: almost all are tricksters who want to be feared. His example is the piaches of the Orinoco, according to the missionary Gumilla."
+  },
+  {
+   "key": "torres-villarroel-vida",
+   "title": "Vida, ascendencia, nacimiento, crianza y aventuras del Dr. D. Diego de Torres Villarroel, escrita por él mismo",
+   "author": "Diego de Torres Villarroel",
+   "form": "other",
+   "language": "es",
+   "truth": "presented_as_true",
+   "discourse": "literary",
+   "read": "part",
+   "groups": [
+    "DIS.SORCERY",
+    "POV.POOR"
+   ],
+   "read_note_es": "Leídas en imagen las pp. 4-7, 16-18, 31-33, 35-39 y 122-125. Del resto solo se han buscado palabras en el texto por máquina.",
+   "dates_note_es": "Esta edición es de 1792. No se ha visto cuándo se escribió ni la primera edición.",
+   "summary_es": "Un catedrático de matemáticas de Salamanca, que hacía almanaques, cuenta su vida. La gente lo toma por medio brujo. Él se ríe de las brujas y de quien las teme. Cuenta sin vergüenza que viene de libreros y tenderos, y dice que la raza de los hombres es una sola, porque todos vienen de Adán.",
+   "summary_en": "A professor of mathematics at Salamanca, who made almanacs, tells his life. People take him for half a wizard. He laughs at witches and at those who fear them. He tells without shame that he comes from booksellers and shopkeepers, and says that the race of men is only one, because all come from Adam."
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "title": "Fragmentos de un discurso sobre la mendiguez, dirigido á un Ministro en el año de 1802 desde la ciudad de Zamora (Discursos forenses)",
+   "author": "Juan Meléndez Valdés",
+   "form": "essay",
+   "language": "es",
+   "truth": "presented_as_true",
+   "discourse": "literary",
+   "read": "part",
+   "groups": [
+    "MOV.BEGGAR",
+    "MOV.VAGRANT",
+    "POV.POOR",
+    "POV.ORPHAN",
+    "DIS.BANDIT"
+   ],
+   "read_note_es": "Leídas en imagen las pp. 273-292. No se han visto en imagen las últimas páginas de los fragmentos ni el resto del libro.",
+   "dates_note_es": "El título dice que lo dirigió a un ministro en 1802. Se imprimió en 1821.",
+   "summary_es": "El poeta, que vive en Zamora, da las gracias a un ministro por dejar entrar en el hospicio a diez niños abandonados que él había recogido. Con ese motivo escribe contra la mendicidad. Pinta a los mendigos como gente sin patria, sucia, viciosa y contagiosa, y pide que se prohíba la limosna y se los haga trabajar. Critica también los hospicios, duros y mal llevados, y se compadece de los niños mendigos, a los que llama los seres más miserables de la tierra.",
+   "summary_en": "The poet, who is living in Zamora, thanks a minister for letting into the poorhouse ten abandoned children whom he had taken in. On that occasion he writes against begging. He paints beggars as people without a country, dirty, vicious and contagious, and asks for alms to be banned and for them to be put to work. He also criticises the poorhouses, harsh and badly run, and pities the child beggars, whom he calls the most miserable beings on earth."
+  }
+ ],
+ "editions": [
+  {
+   "key": "fei8-1774",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "title": "Cartas eruditas, y curiosas, en que, por la mayor parte, se continúa el designio del Theatro Critico Universal. Tomo tercero. Nueva impresion",
+   "place": "Madrid",
+   "printer": "Imprenta Real de la Gazeta, a costa de la Real Compañía de Impresores, y Libreros",
+   "year": "1774",
+   "edition_kind": "later",
+   "url": "https://archive.org/details/cartaserudtasyc02feijgoog",
+   "page_images_es": "p. 85 = imagen 149; siempre 64 más",
+   "opened_on": "2026-12-28",
+   "read_from": "image",
+   "reuse": "free",
+   "holder": "Oxford University (Taylor Institution Library)",
+   "note_es": "La portada dice M.DCC.LXXIV. La ficha del archivo dice 1773."
+  },
+  {
+   "key": "fei15-1774",
+   "work": "feijoo-contra-la-pretendida-multitud-de-hechiceros",
+   "title": "Cartas eruditas, y curiosas, en que, por la mayor parte, se continúa el designio del Theatro Critico Universal. Tomo tercero. Nueva impresion",
+   "place": "Madrid",
+   "printer": "Imprenta Real de la Gazeta, a costa de la Real Compañía de Impresores, y Libreros",
+   "year": "1774",
+   "edition_kind": "later",
+   "url": "https://archive.org/details/cartaserudtasyc02feijgoog",
+   "page_images_es": "p. 156 = imagen 220; siempre 64 más",
+   "opened_on": "2026-12-28",
+   "read_from": "image",
+   "reuse": "free",
+   "holder": "Oxford University (Taylor Institution Library)",
+   "note_es": "La portada dice M.DCC.LXXIV. La ficha del archivo dice 1773."
+  },
+  {
+   "key": "tor-1792",
+   "work": "torres-villarroel-vida",
+   "title": "Vida, ascendencia, nacimiento, crianza y aventuras del Dr. D. Diego de Torres Villarroel, Catedrático de Prima de Matemáticas en la Universidad de Salamanca. Escrita por él mismo",
+   "place": "Madrid",
+   "printer": "Imprenta de González",
+   "year": "1792",
+   "edition_kind": "unknown",
+   "url": "https://archive.org/details/vidaascendencia00villgoog",
+   "page_images_es": "p. 36 = imagen 42; siempre seis más",
+   "opened_on": "2026-12-28",
+   "read_from": "image",
+   "reuse": "free",
+   "holder": "Oxford University (Taylor Institution Library)"
+  },
+  {
+   "key": "mel-1821",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "title": "Discursos forenses de D. Juan Melendez Valdés",
+   "place": "Madrid",
+   "printer": "Imprenta Nacional",
+   "year": "1821",
+   "edition_kind": "unknown",
+   "url": "https://archive.org/details/discursosforens00valdgoog",
+   "page_images_es": "p. 278 = imagen 284; siempre seis más",
+   "opened_on": "2026-12-28",
+   "read_from": "image",
+   "reuse": "free",
+   "holder": "University of Michigan"
+  }
+ ],
+ "passages": [
+  {
+   "key": "fei8-85",
+   "edition": "fei8-1774",
+   "page": "p. 85",
+   "image": 149,
+   "text": "En respuesta á un Judio de Bayona de Francia.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-86",
+   "edition": "fei8-1774",
+   "page": "p. 86",
+   "image": 150,
+   "text": "todos los hombres debemos contemplarnos como hermanos, separando mentalmente los vicios, y errores de las personas para constituir aquellos, objeto de nuestra displicencia, como estas de nuestro amor.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-86b",
+   "edition": "fei8-1774",
+   "page": "p. 86",
+   "image": 150,
+   "text": "los señores Españoles aborrecen el Pueblo de Israel mas que otra ninguna Nacion del Mundo",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-86c",
+   "edition": "fei8-1774",
+   "page": "p. 86",
+   "image": 150,
+   "text": "los Profesores de la Ley de Moysés, despues de su dispersion por las Naciones, constituyen Secta, ó Partido, pero no Pueblo; pues no hay en el Mundo Pueblo alguno, que se pueda decir de Hebreos, ó Judios; siendo cierto, que los que hay en varios Pueblos siempre son una pequeña parte respecto del todo; y que sean pocos, ó muchos, nunca dexan de ser considerados como forasteros.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-87",
+   "edition": "fei8-1774",
+   "page": "p. 87",
+   "image": 151,
+   "text": "Yo conozco, que V. md. usa de las voces de Pueblo de Israel por el buen sonido que tienen, como relativas á aquel tiempo, en que esta expresion era muy honorifica, como designativa de una Nacion mas favorecida de Dios que todas las demás del Mundo.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-88",
+   "edition": "fei8-1774",
+   "page": "p. 88",
+   "image": 152,
+   "text": "las expulsiones, y malos tratamientos, que en diferentes tiempos han padecido los Judios en España, juntamente con el desprecio, que acá se hace de la Nacion Judayca, dán motivo á V. md. para la suposicion que hace.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-88b",
+   "edition": "fei8-1774",
+   "page": "p. 88",
+   "image": 152,
+   "text": "mas otras sin motivo alguno, mas que la ojeriza comun á la Nacion Judayca.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-89",
+   "edition": "fei8-1774",
+   "page": "p. 89",
+   "image": 153,
+   "text": "la horrible matanza que hicieron los Alemanes en los Judios el año de 1348, por la pretextada aprehension de que la peste, que entonces se padeció, provenia de que los Judios habian envenenado las aguas de fuentes, y pozos.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-90",
+   "edition": "fei8-1774",
+   "page": "p. 90",
+   "image": 154,
+   "text": "En esta sazon, dice, los Navarros, por tener los Reyes flacos, se alborotaron, y como gente sin dueño se encarnizaron en los Judios, que moraban en aquel Reyno; en particular en Estella cargó tanto la tempestad, que degollaron diez mil de ellos.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-91",
+   "edition": "fei8-1774",
+   "page": "p. 91",
+   "image": 155,
+   "text": "en la expulsion, que se hizo en España de los Judios, unicamente intervino el motivo de zelo por nuestra Religion.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-92",
+   "edition": "fei8-1774",
+   "page": "p. 92",
+   "image": 156,
+   "text": "El Rey de España usó de su derecho expeliendolos; porque todo Principe Catholico le tiene para no permitir en su Reyno otra Religion que la suya.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-92b",
+   "edition": "fei8-1774",
+   "page": "p. 92",
+   "image": 156,
+   "text": "toda la displicencia, que los Judios experimentan en los Españoles, tiene por objeto, no su Nacion, sino su Religion.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-93",
+   "edition": "fei8-1774",
+   "page": "p. 93",
+   "image": 157,
+   "text": "Otros Reyes, por amar el dinero de los Judios, no se embarazan en que crean lo que quisieren; y que los admitan, que los rechacen, todo es á fin de chuparles el jugo nutricio.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-93b",
+   "edition": "fei8-1774",
+   "page": "p. 93",
+   "image": 157,
+   "text": "Atestiguo (dice V. md.) con los Cautivos, que vienen de Berberia, los beneficios que por lo general reciben entre aquellos Barbaros de los Hebreos Españoles, comprandolos á los Moros para librarlos de las Mazmorras en que los meten, y del tyranico trato que les dán, trayendolos á su casa, poniendolos á su mesa, &c.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-94",
+   "edition": "fei8-1774",
+   "page": "p. 94",
+   "image": 158,
+   "text": "En suma el Moro de peor condicion, salvo el caso de uno, ú otro rapto de ira, cuida de la vida, y salud de su esclavo Christiano, como acá se cuida de la de un caballo, ú otra bestia, en cuya posesion se utiliza su dueño.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-94b",
+   "edition": "fei8-1774",
+   "page": "p. 94",
+   "image": 158,
+   "text": "los Moros son hombres como nosotros; y no serían hombres, sino bestias, sino les inspirase algun afecto amoroso la gracia, el buen modo, la buena indole, la buena presencia, y sobre todo la habilidad, y buen entendimiento de este, ó aquel esclavo.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-95",
+   "edition": "fei8-1774",
+   "page": "p. 95",
+   "image": 159,
+   "text": "los Judios son por lo comun para el trato civil mas racionales, y tienen el entendimiento mas cultivado que los Moros.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-95b",
+   "edition": "fei8-1774",
+   "page": "p. 95",
+   "image": 159,
+   "text": "conocí á uno, que habia sido Cautivo en Argél, donde despues de ser succesivamente esclavo de tres Moros, fue comprado por un Judio, de quien habia sido tratado mucho mas benigna, y amorosamente que de los Moros.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-96",
+   "edition": "fei8-1774",
+   "page": "p. 96",
+   "image": 160,
+   "text": "eran un Judio, llamado Sinaam Smirco, y un Turco, llamado Haidin Calamanos.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-96b",
+   "edition": "fei8-1774",
+   "page": "p. 96",
+   "image": 160,
+   "text": "y segunda vez halló apoyo en el Capitan Turco, como contradicion en el Judio, á cuya generosa piedad debieron dos veces la vida los quince mil Christianos de Tunez, como una vez los diez mil de la Goleta.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-96c",
+   "edition": "fei8-1774",
+   "page": "p. 96",
+   "image": 160,
+   "text": "La Religion no influye en el temperamento, cuya existencia en el sugeto precede á la Religion. Asi se vén en las Religiones falsas sugetos de indole generosa; como en la verdadera algunos de corazon feróz, y sanguinario.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-96d",
+   "edition": "fei8-1774",
+   "page": "p. 96",
+   "image": 160,
+   "text": "No ignora V. md. que la Nacion Judayca está notada generalmente de muy adicta al interés pecuniario.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-97",
+   "edition": "fei8-1774",
+   "page": "p. 97",
+   "image": 161,
+   "text": "qué sé yo si tal vez se comprará alguno con animo de pervertirle.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-98",
+   "edition": "fei8-1774",
+   "page": "p. 98",
+   "image": 162,
+   "text": "El vulgacho, arrebatado de un impetuoso furor, cometió aquellas violencias; y el vulgacho solo, no solo sin la aprobacion, ó permision de los Principes, ó Magistrados, ni Civiles, ni Eclesiasticos, mas siempre improbando estos el hecho, y aun castigandolo, quando las circunstancias lo permitian.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-98b",
+   "edition": "fei8-1774",
+   "page": "p. 98",
+   "image": 162,
+   "text": "En el de Lisboa del año 1506 padecieron el ultimo suplicio muchos de los amotinados, y entre ellos dos Religiosos, que con una Cruz delante del populacho furioso le iban capitaneando",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-101",
+   "edition": "fei8-1774",
+   "page": "p. 101",
+   "image": 165,
+   "text": "De este mal entendido zelo religioso del Vulgo han nacido muchas ridiculas opiniones, con que los de una Religion pretenden infamar, ó hacer odiosos, y despreciables á los de otra, quales son las de que V. md. se quexa en su Carta, inventada para dár á la Nacion Judayca un caracter especial de horror, y abominacion.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-101b",
+   "edition": "fei8-1774",
+   "page": "p. 101",
+   "image": 165,
+   "text": "impugno, como error vulgar, el que los Judios tienen cola; y en el numero siguiente demuestro, á mi parecer con evidencia, ser falso lo que tan comunmente se dice que los Medicos Judios quintan; esto es, de cada cinco Christianos enfermos, para quienes son llamados, matan uno.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-101c",
+   "edition": "fei8-1774",
+   "page": "p. 101",
+   "image": 165,
+   "text": "condeno tambien con Thomás Brown, como falsa, la noticia de que todos los Judios exhalan mal olor.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-102",
+   "edition": "fei8-1774",
+   "page": "p. 102",
+   "image": 166,
+   "text": "No entraré jamás en que entre los Judios haya estatuto, ó costumbre autorizada de matar los Christianos que pueden haber á las manos, ó de hacer ese sacrificio, que se dice, por la Semana Santa. Lo primero, porque es increíble que toda una Nacion, y no Nacion barbara, pues habita, y conversa con tantas Naciones bien cultivadas, ni por error, ni por ferocidad haya convenido en tan horrible establecimiento.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-102b",
+   "edition": "fei8-1774",
+   "page": "p. 102",
+   "image": 166,
+   "text": "Pero asiento á que esta maldad se ha practicado algunas veces por particulares individuos de la Nacion Judayca, porque algunos hechos de estos se han justificado bastantemente.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-102c",
+   "edition": "fei8-1774",
+   "page": "p. 102",
+   "image": 166,
+   "text": "El caso fue, que un Judio, llamado Rafaél Levi, hurtó un niño Christiano; y luego que empezaron á aparecer indicios contra él, dispuso, que llevando el niño á una selva, alli le matasen, y destrozasen, de modo, que pareciese haber sido despedazado por alguna fiera. Pero convencióse enteramente el robo, y el homicidio, y Rafaél Levi fue quemado vivo.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-103",
+   "edition": "fei8-1774",
+   "page": "p. 103",
+   "image": 167,
+   "text": "por el grande odio, que la Plebe Christiana profesa á los Judios, á que es consiguiente igual inclinacion á calumniarlos, una gran parte, ó la mayor de aquellos odiosos hechos fuese impostura, y no realidad.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-104",
+   "edition": "fei8-1774",
+   "page": "p. 104",
+   "image": 168,
+   "text": "confesó despues en presencia del Obispo, y de otras personas fidedignas, que él mismo habia ensangrentado la Hostia, y forjado la calumnia por el odio que tenia á los Judios.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-104b",
+   "edition": "fei8-1774",
+   "page": "p. 104",
+   "image": 168,
+   "text": "y el Pueblo, suponiendo, sin mas examen, que de los sacrilegos golpes del Judio habia resultado la sangre, se arrojó sobre los Judios, y mató á muchos. Pero las personas de mas juicio, añade el Autor, juzgaron que mas se hacia esto por pillar sus bienes, que por vengar el pretendido sacrilegio.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-104c",
+   "edition": "fei8-1774",
+   "page": "p. 104",
+   "image": 168,
+   "text": "el testimonio de un Judio, y aun de mil Judios, en la materia es de ningun peso",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-108",
+   "edition": "fei8-1774",
+   "page": "p. 108",
+   "image": 172,
+   "text": "los Rabinos antiguos, que existieron en los nueve, ó diez primeros siglos del Christianismo, fueron unos hombres ignorantes, credulos, supersticiosos, que adoptaban como tradiciones legitimas los mas ridiculos cuentos de viejas",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-109",
+   "edition": "fei8-1774",
+   "page": "p. 109",
+   "image": 173,
+   "text": "Fue este un hombre de extraordinaria capacidad, de quien Vosio afirma, que fue eminente en la Literatura Hebrayca, en la Jurisprudencia, y en la Medicina tambien, y en la Matematica",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-109b",
+   "edition": "fei8-1774",
+   "page": "p. 109",
+   "image": 173,
+   "text": "pero los Judios Españoles estuvieron de su parte, ó yá por pasion nacional, porque este famoso Rabino fue natural de Cordoba; ó yá porque los Rabinos Españoles eran en aquel tiempo mucho mas habiles que los de las demás Naciones",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-111",
+   "edition": "fei8-1774",
+   "page": "p. 111",
+   "image": 175,
+   "text": "de tal modo detesto sus errores, que al mismo tiempo amo las personas; porque ¿qué otro motivo sino este amor podria inducirme á ser su Apologista contra aquellas imposturas?",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-112",
+   "edition": "fei8-1774",
+   "page": "p. 112",
+   "image": 176,
+   "text": "en ninguna manera los despreciemos, ó insultemos porque ván descaminados; antes cariñosamente procuremos llamarlos á nuestra compañia, y atraherlos á la senda de la verdad",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-114",
+   "edition": "fei8-1774",
+   "page": "p. 114",
+   "image": 178,
+   "text": "representaron sus Profesores á los ojos de todo el Mundo como hombres ridiculos, y halucinados.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-115",
+   "edition": "fei8-1774",
+   "page": "p. 115",
+   "image": 179,
+   "text": "Diez y siete siglos há que está viviendo la Nacion Hebréa en la mas miserable opresion, que hasta ahora padeció gente alguna; dispersos por el Mundo, sin poder formar siquiera alguna pequeña República; aborrecidos, y despreciados como gente vilisima; arrojados ignominiosamente, yá de esta region, yá de aquella; cargados de graves exacciones, y ceñida su libertad con severisimas leyes, donde son consentidos.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei8-115b",
+   "edition": "fei8-1774",
+   "page": "p. 115",
+   "image": 179,
+   "text": "quanto padecen los Judios, se debe mirar como castigo de la muerte que dieron al Salvador, y de su obstinacion en no reconocerla injusta.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei15-156",
+   "edition": "fei15-1774",
+   "page": "p. 156",
+   "image": 220,
+   "text": "La hechicera de una Aldéa del Tiról, y el Magico de Ingolstad, de que le dió noticia un Viagero",
+   "read_from": "image"
+  },
+  {
+   "key": "fei15-157",
+   "edition": "fei15-1774",
+   "page": "p. 157",
+   "image": 221,
+   "text": "tanto creo el vuelo de la hechicera, y la burla que hizo el Magico al Viandante de desaparecerle los platos de la mesa, con lo demás que me refiere de uno, y otro, como las aventuras de Amadis de Gaula, y de Don Belianis de Grecia.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei15-157b",
+   "edition": "fei15-1774",
+   "page": "p. 157",
+   "image": 221,
+   "text": "yo no niego, que haya hechiceros: solo digo, que estos son rarisimos",
+   "read_from": "image"
+  },
+  {
+   "key": "fei15-158",
+   "edition": "fei15-1774",
+   "page": "p. 158",
+   "image": 222,
+   "text": "aun los pobres paysanos de por acá, conser mucho menos estupidos, lo son muchas veces, teniendo por hechiceros á los embusteros, que quieren persuadirlos que lo son.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei15-159",
+   "edition": "fei15-1774",
+   "page": "p. 159",
+   "image": 223,
+   "text": "los que creen en ellos ser hechiceros, no son otra cosa, que unos bribones, que se hacen temer, y respetar con ese embuste.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei15-159b",
+   "edition": "fei15-1774",
+   "page": "pp. 159-160",
+   "image": 223,
+   "text": "Estos Indios, dice, son los mas diestros, y aun creo que son los inventores de la Maraca, que se ha introducido tambien en otras Naciones; y se reduce á un embustero, que se introduce á Medico: hace creer á los Indios, que habla con el demonio, y por su medio sabe si ha de morir, ó no el enfermo.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei15-160",
+   "edition": "fei15-1774",
+   "page": "p. 160",
+   "image": 224,
+   "text": "confesó de plano el Indio su flaqueza, y el embuste con que engañaba á los Indios, para ganar de comer.",
+   "read_from": "image"
+  },
+  {
+   "key": "fei15-161",
+   "edition": "fei15-1774",
+   "page": "p. 161",
+   "image": 225,
+   "text": "en París una muger, llamada la Voisin, fue tenida de aquel gran Pueblo por hechicer insigne",
+   "read_from": "image"
+  },
+  {
+   "key": "tor-16",
+   "edition": "tor-1792",
+   "page": "pp. 16-17",
+   "image": 22,
+   "text": "La pobreza, la mocedad, lo desentonado de mi aprehension, lo ridículo de mi estudio, mis almanaques, mis coplas y mis enemigos me han hecho hombre de novela, un estudianton extravagante, y un Escolar entre brujo y astrólogo, con visos de diablo, y perspectivas de hechicero.",
+   "read_from": "image"
+  },
+  {
+   "key": "tor-32",
+   "edition": "tor-1792",
+   "page": "p. 32",
+   "image": 38,
+   "text": "y quedó pobre, viejo, y sin el recurso á sus libros y tareas.",
+   "read_from": "image"
+  },
+  {
+   "key": "tor-36",
+   "edition": "tor-1792",
+   "page": "p. 36",
+   "image": 42,
+   "text": "no dudo que en registrando mas rincones se encontrará mas basura y mas limpieza; pero ni lo mas sucio me dará bascas, ni lo mas relamido me hará saborear con gula reprehensible.",
+   "read_from": "image"
+  },
+  {
+   "key": "tor-36b",
+   "edition": "tor-1792",
+   "page": "p. 36",
+   "image": 42,
+   "text": "Mi afrenta ó mi respeto estan colgados solamente de mis obras y de mis palabras: los que se murieron nada me han dexado",
+   "read_from": "image"
+  },
+  {
+   "key": "tor-37",
+   "edition": "tor-1792",
+   "page": "p. 37",
+   "image": 43,
+   "text": "Los hombres todos somos unos: á todos nos rodea una misma carne, nos cubren unos mismos elementos, nos alienta una misma alma, nos afligen unas mismas enfermedades, nos asaltan unos mismos apetitos, y nos arranca del mundo la muerte.",
+   "read_from": "image"
+  },
+  {
+   "key": "tor-38",
+   "edition": "tor-1792",
+   "page": "p. 38",
+   "image": 44,
+   "text": "Nuestra raza no es mas que una: todos nos derivamos de Adan. El arbol mas copetudo tiene muchos pedazos en las zapaterias, algunos zoquetes en las cardas, y muchos estillones y mendrugos en las horcas y los tablados: y al reves, el tronco mas rudo tiene muchas estatuas en los tronos, algunos oráculos en los tribunales, y muchas imágenes en los templos.",
+   "read_from": "image"
+  },
+  {
+   "key": "tor-38b",
+   "edition": "tor-1792",
+   "page": "pp. 38-39",
+   "image": 44,
+   "text": "no siendo Hidalgo, ni Caballero, sino Villanchon redondo, segun se reconoce por los quatro costados que he descosido al sayo de mi alcurnia",
+   "read_from": "image"
+  },
+  {
+   "key": "tor-122",
+   "edition": "tor-1792",
+   "page": "p. 122",
+   "image": 128,
+   "text": "Las brujas, las hechiceras, los duendes, los espiritados, y sus relaciones, historias y chistes me arrullan, me entretienen, y me sacan al semblante una burlona risa en vez de introducirme el miedo y el espanto.",
+   "read_from": "image"
+  },
+  {
+   "key": "tor-122b",
+   "edition": "tor-1792",
+   "page": "p. 122",
+   "image": 128,
+   "text": "traigo siempre en mi bolsillo un doblon de á ocho, que en esta era vale mas de trescientos reales, para dárselo á quien me quiera hechizar, ó regalársele á una bruja",
+   "read_from": "image"
+  },
+  {
+   "key": "tor-123",
+   "edition": "tor-1792",
+   "page": "p. 123",
+   "image": 129,
+   "text": "las travesuras que he oido á los historiadores crédulos de mi tiempo todas han salido embustes: yo no he visto nada, y he andado á monteria de brujos, duendes y hechiceros lo mas de mi vida.",
+   "read_from": "image"
+  },
+  {
+   "key": "tor-124",
+   "edition": "tor-1792",
+   "page": "p. 124",
+   "image": 130,
+   "text": "los Actos de Fe que se han celebrado en los Santos Tribunales de la Inquisicion, en los que regularmente se castigan mas majaderos, tontos y delinqüentes en el primer Mandamiento de la Ley de Dios, que brujos y hechiceros",
+   "read_from": "image"
+  },
+  {
+   "key": "mel-273",
+   "edition": "mel-1821",
+   "page": "p. 273",
+   "image": 279,
+   "text": "con ocasion de darle gracias por haber conseguido de él una orden para que fueran admitidos en aquel Hospicio diez niños desvalidos que habia recogido el autor.",
+   "read_from": "image"
+  },
+  {
+   "key": "mel-273b",
+   "edition": "mel-1821",
+   "page": "p. 273",
+   "image": 279,
+   "text": "Tales como estos, á quien dicen en latin validos mendicantes, de que non viene ningun pro á la tierra, que non tan solamente fuesen echados de ella, mas aun que si seyendo sanos de sus miembros pidiesen por Dios, que non les diesen limosna porque escarmentasen et tornasen á facer bien viviendo de su trabajo.",
+   "read_from": "image"
+  },
+  {
+   "key": "mel-275",
+   "edition": "mel-1821",
+   "page": "p. 275",
+   "image": 281,
+   "text": "su régimen por lo comun es duro y como abandonado á manos subalternas, á quienes mueve á obrar el interes, no el zelo, de lo cual resulta en mucha parte el odio con que se los mira por los pobres",
+   "read_from": "image"
+  },
+  {
+   "key": "mel-276",
+   "edition": "mel-1821",
+   "page": "p. 276",
+   "image": 282,
+   "text": "reciban como deben indistintamente al anciano inútil, al estropeado, al niño, á cualquiera miserable que implore sus socorros, puesto que todos tienen á ellos unos mismos derechos",
+   "read_from": "image"
+  },
+  {
+   "key": "mel-278",
+   "edition": "mel-1821",
+   "page": "p. 278",
+   "image": 284,
+   "text": "Sin patria, sin residencia fija, sin consideracion ni miramiento alguno, sin freno de ninguna autoridad, mudando de domicilio segun su antojo, y en la mas completa libertad, ó mas bien insubordinacion é independencia, ni son vecinos de pueblo alguno, ni súbditos de ninguna autoridad, ni profesan la religion sino en el nombre",
+   "read_from": "image"
+  },
+  {
+   "key": "mel-278b",
+   "edition": "mel-1821",
+   "page": "p. 278",
+   "image": 284,
+   "text": "Dados al vino y á un asqueroso desaseo, y durmiendo en pajares y cuadras mezclados y revueltos unos con otros, no conocen la honestidad ni la decencia",
+   "read_from": "image"
+  },
+  {
+   "key": "mel-279",
+   "edition": "mel-1821",
+   "page": "p. 279",
+   "image": 285,
+   "text": "De la mendiguez á la ratería y el robo no hay sino un paso, y otro del robo hasta el suplicio: ¿y cuántos no han parado en él ó en los presidios que tuvieron su aprendizaje de mendigos? Los hijos toman de los padres esta vida corrompida y libre, y con ella la inmoralidad y la mentira.",
+   "read_from": "image"
+  },
+  {
+   "key": "mel-279b",
+   "edition": "mel-1821",
+   "page": "p. 279",
+   "image": 285,
+   "text": "estas cuadrillas de vagos andrajosos, que con sus alaridos, su palidez, sus importunidades nos persiguen sin cesar, golpean continuamente nuestros cerrojos, y en ninguna parte nos dejan respirar",
+   "read_from": "image"
+  },
+  {
+   "key": "mel-280",
+   "edition": "mel-1821",
+   "page": "p. 280",
+   "image": 286,
+   "text": "quién no creerá ver sobre un mismo suelo dos diferentes pueblos, uno de ciudadanos, y otro de siervos degradados?",
+   "read_from": "image"
+  },
+  {
+   "key": "mel-281",
+   "edition": "mel-1821",
+   "page": "p. 281",
+   "image": 287,
+   "text": "A no ser en rarísimos casos el mendigo es siempre un hombre sin economía ni conducta, que ha disipado en vicios cuanto ganó",
+   "read_from": "image"
+  },
+  {
+   "key": "mel-281b",
+   "edition": "mel-1821",
+   "page": "p. 281",
+   "image": 287,
+   "text": "no es bien acreedor al desprecio general, y aun á la execracion? y este tal, precisado á vivir de los auxilios de todos, colgado como un siervo de su mano y de su caridad, no será vil por sus desarreglos anteriores y estado actual?",
+   "read_from": "image"
+  },
+  {
+   "key": "mel-281c",
+   "edition": "mel-1821",
+   "page": "p. 281",
+   "image": 287,
+   "text": "Asi pues, las máximas de que el pobre es una imagen viva del Redentor; la pobreza Dios la amó; pobre de Jesucristo; pobre, pero honrado, aplicadas á la mendiguez por la ignorancia ó una caridad irreflexiva, la fomentan, la canonizan, y producen en la sociedad las consecuencias mas fatales.",
+   "read_from": "image"
+  },
+  {
+   "key": "mel-282",
+   "edition": "mel-1821",
+   "page": "p. 282",
+   "image": 288,
+   "text": "la mendiguez es una plaga de la sociedad que la degrada y la destruye, y que el que la autoriza con sus limosnas indiscretas es un mal ciudadano",
+   "read_from": "image"
+  },
+  {
+   "key": "mel-282b",
+   "edition": "mel-1821",
+   "page": "p. 282",
+   "image": 288,
+   "text": "para no robárselas con nuestro descuido al verdadero necesitado repartiéndolas entre borrachos y perdidos",
+   "read_from": "image"
+  },
+  {
+   "key": "mel-283",
+   "edition": "mel-1821",
+   "page": "p. 283",
+   "image": 289,
+   "text": "Desterrémosla de nuestro suelo, y declarémosla infame con las célebres repúblicas de Lacedemonia y Atenas (c): condenémosla á trabajos públicos, como lo hacian en Roma sus Censores, ó á esclavitud perpetua, cual sus Emperadores lo mandaron despues",
+   "read_from": "image"
+  },
+  {
+   "key": "mel-284",
+   "edition": "mel-1821",
+   "page": "pp. 283-284",
+   "image": 289,
+   "text": "vedemos rigurosamente la limosna indiscreta de puerta y calle, cebo de la pereza, cual lo son los cadáveres de las aves de rapiña",
+   "read_from": "image"
+  },
+  {
+   "key": "mel-284b",
+   "edition": "mel-1821",
+   "page": "p. 284",
+   "image": 290,
+   "text": "el alimentar á un vagabundo por una compasion mal acordada, tampoco se distingue á los ojos de la sana razon y la política de tener como asalariado á un malhechor, que vive á costa de los pasageros que despoja",
+   "read_from": "image"
+  },
+  {
+   "key": "mel-285",
+   "edition": "mel-1821",
+   "page": "p. 285",
+   "image": 291,
+   "text": "mantiene á los pordioseros en un estado de fuerzas degradadas, ó mas bien de enfermedad habitual, conocida por el nombre de fiebre de cárceles y hospitales, que su amarillez, su aspecto estenuado, su dificultad en el movimiento y accion, el fetor de su aliento, su postracion, su canicie y vejez anticipadas, manifiestan bastantemente",
+   "read_from": "image"
+  },
+  {
+   "key": "mel-286",
+   "edition": "mel-1821",
+   "page": "p. 286",
+   "image": 292,
+   "text": "sin resolucion para acogerse al hospital cuando se ven enfermos, ó no siéndoles facil su admision, ni sabiendo solicitarla como los mendigos adultos, no guardando por último ni orden ni regla sobre nada en su absoluta imprevision y pueril ignorancia, estas criaturas son en mi juicio los seres mas miserables que viven sobre la haz de la tierra.",
+   "read_from": "image"
+  },
+  {
+   "key": "mel-286b",
+   "edition": "mel-1821",
+   "page": "pp. 286-287",
+   "image": 292,
+   "text": "No asi estos infelices, cuyos bárbaros padres ó los abandonan sin piedad, ó los dejan vagar desnudos y hambrientos por las calles, espuestos dia y noche á los mayores riesgos y á todo el rigor de las estaciones y los tiempos, ó haciendo con ellos una especulacion aun mas impía, los obligan á que los traigan á la noche una cierta limosna, los pellizcan y hacen llorar, y aun llegan hasta el horror de estropearlos para que esciten mas la compasion",
+   "read_from": "image"
+  },
+  {
+   "key": "mel-287",
+   "edition": "mel-1821",
+   "page": "p. 287",
+   "image": 293,
+   "text": "Yo he visto con dolor á muchos que parecian cadáveres y en una verdadera consuncion, en que muy luego debieron perecer; muchos se hallaron muertos por las calles y plazas ó en los caminos públicos",
+   "read_from": "image"
+  },
+  {
+   "key": "mel-288",
+   "edition": "mel-1821",
+   "page": "p. 288",
+   "image": 294,
+   "text": "La atmósfera pestilencial que la rodea corre de calle en calle, y de una en otra casa con el pordiosero que la exhala.",
+   "read_from": "image"
+  },
+  {
+   "key": "mel-289",
+   "edition": "mel-1821",
+   "page": "p. 289",
+   "image": 295,
+   "text": "en esta, en Salamanca, y donde se acordó el recogerlos, á fin de poderlos cuidar con mas esmero, y hacerlos, si era posible, laboriosos, aunque se los reunió en grandes edificios, fue sin embargo indispensable darles luego libertad, por el justo recelo de un contagio.",
+   "read_from": "image"
+  },
+  {
+   "key": "mel-289b",
+   "edition": "mel-1821",
+   "page": "p. 289",
+   "image": 295,
+   "text": "mi espíritu se abate y entristece cercado de tanto miserable estenuado y lleno de laceria, y he temblado mas de una vez por mi salud.",
+   "read_from": "image"
+  }
+ ],
+ "characters": [
+  {
+   "key": "fei8-bayona",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "name": "el judío de Bayona",
+   "kind": "presented_as_real",
+   "sex": "male",
+   "summary_es": "Escribe a Feijoo desde Bayona de Francia, por medio del mercader Lázaro Suárez. Ha leído sus libros y a Flavio Josefo. Feijoo copia frases de su carta. No da su nombre.",
+   "summary_en": "He writes to Feijoo from Bayonne in France, through the merchant Lázaro Suárez. He has read his books and Flavius Josephus. Feijoo copies phrases from his letter. He does not give his name.",
+   "pages": "pp. 85-118",
+   "groups": [
+    {
+     "code": "REL.JEW",
+     "word": "Judio",
+     "said_by": "el título de la carta",
+     "passage": "fei8-85"
+    }
+   ]
+  },
+  {
+   "key": "fei8-sinaam",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "name": "Sinaam Smirco",
+   "kind": "presented_as_real",
+   "sex": "male",
+   "summary_es": "Capitán de Barbarroja, judío. Se opone a que maten a los esclavos cristianos de La Goleta y de Túnez, según los historiadores que cita Feijoo.",
+   "summary_en": "A captain of Barbarossa and a Jew. He opposes the killing of the Christian slaves of La Goulette and Tunis, according to the historians whom Feijoo cites.",
+   "pages": "pp. 95-96",
+   "groups": [
+    {
+     "code": "REL.JEW",
+     "word": "Judio",
+     "said_by": "Feijoo",
+     "passage": "fei8-96"
+    }
+   ]
+  },
+  {
+   "key": "fei8-levi",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "name": "Rafaél Levi",
+   "kind": "presented_as_real",
+   "sex": "male",
+   "summary_es": "Quemado vivo en Metz en 1669 por el robo y la muerte de un niño, según las «Causas célebres» de Gayot de Pitaval.",
+   "summary_en": "Burnt alive at Metz in 1669 for the theft and death of a child, according to the \"Causes célèbres\" of Gayot de Pitaval.",
+   "pages": "p. 102",
+   "groups": [
+    {
+     "code": "REL.JEW",
+     "word": "Judio",
+     "said_by": "Feijoo",
+     "passage": "fei8-102c"
+    }
+   ]
+  },
+  {
+   "key": "fei8-maimonides",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "name": "Moysés Maymonides",
+   "kind": "presented_as_real",
+   "sex": "male",
+   "summary_es": "Rabino, natural de Córdoba. Feijoo lo alaba como hombre de extraordinaria capacidad y lamenta que muriera en su religión.",
+   "summary_en": "A rabbi, born in Córdoba. Feijoo praises him as a man of extraordinary ability and regrets that he died in his religion.",
+   "pages": "pp. 109-110",
+   "groups": [
+    {
+     "code": "REL.JEW",
+     "word": "Rabino",
+     "said_by": "Feijoo",
+     "passage": "fei8-109b"
+    }
+   ]
+  },
+  {
+   "key": "fei8-cautivo",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "name": "el cautivo de Argel",
+   "kind": "presented_as_real",
+   "sex": "male",
+   "summary_es": "Feijoo dice que lo conoció. Fue esclavo de tres moros y después de un judío, que lo trató mejor.",
+   "summary_en": "Feijoo says that he knew him. He was the slave of three Moors and then of a Jew, who treated him better.",
+   "pages": "p. 95",
+   "groups": [
+    {
+     "code": "LEG.ENSLAVED",
+     "word": "esclavo",
+     "said_by": "Feijoo",
+     "passage": "fei8-95b"
+    }
+   ]
+  },
+  {
+   "key": "fei8-comprador",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "name": "el judío que compró al cautivo",
+   "kind": "presented_as_real",
+   "sex": "male",
+   "summary_es": "Compra en Argel a un cautivo cristiano y lo trata con benignidad. Sin nombre.",
+   "summary_en": "In Algiers he buys a Christian captive and treats him kindly. No name.",
+   "pages": "p. 95",
+   "groups": [
+    {
+     "code": "REL.JEW",
+     "word": "Judio",
+     "said_by": "Feijoo",
+     "passage": "fei8-95b"
+    }
+   ]
+  },
+  {
+   "key": "fei8-sacerdote",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "name": "el sacerdote de Heirmburg",
+   "kind": "presented_as_real",
+   "sex": "male",
+   "summary_es": "Mancha de sangre una hostia, culpa a un judío y lo confiesa después ante el obispo. Lo cuenta Feijoo, que sigue a Fleury.",
+   "summary_en": "He stains a host with blood, blames a Jew, and later confesses it before the bishop. Told by Feijoo, following Fleury.",
+   "pages": "pp. 103-104"
+  },
+  {
+   "key": "fei15-tirol",
+   "work": "feijoo-contra-la-pretendida-multitud-de-hechiceros",
+   "name": "la hechicera del Tirol",
+   "kind": "unclear",
+   "sex": "female",
+   "summary_es": "De una aldea. Un viajero contó que volaba. Feijoo lo cree tanto como los libros de caballerías.",
+   "summary_en": "From a village. A traveller told that she flew. Feijoo believes it as much as he believes the books of chivalry.",
+   "pages": "pp. 156-157",
+   "groups": [
+    {
+     "code": "DIS.SORCERY",
+     "word": "hechicera",
+     "said_by": "el viajero, según Feijoo",
+     "passage": "fei15-156"
+    }
+   ]
+  },
+  {
+   "key": "fei15-piache",
+   "work": "feijoo-contra-la-pretendida-multitud-de-hechiceros",
+   "name": "el piache descubierto",
+   "kind": "presented_as_real",
+   "sex": "male",
+   "summary_es": "Médico de los indios del Orinoco. Un flamenco, Francisco Eglin, lo sorprende fingiendo la voz del demonio. Lo hacía «para ganar de comer».",
+   "summary_en": "A healer of the Indians of the Orinoco. A Fleming, Francisco Eglin, catches him faking the voice of the devil. He did it \"to earn his food\".",
+   "pages": "p. 160",
+   "groups": [
+    {
+     "code": "ORI.INDIGENOUS",
+     "word": "Indio",
+     "said_by": "el padre Gumilla, citado por Feijoo",
+     "passage": "fei15-160"
+    }
+   ]
+  },
+  {
+   "key": "fei15-voisin",
+   "work": "feijoo-contra-la-pretendida-multitud-de-hechiceros",
+   "name": "la Voisin",
+   "kind": "presented_as_real",
+   "sex": "female",
+   "summary_es": "Mujer de París tenida por hechicera. Vendía una espada que decía encantada y hacía creer que sabía los secretos de todas las familias.",
+   "summary_en": "A woman of Paris taken for a sorceress. She sold a sword that she said was enchanted and made people believe that she knew the secrets of every family.",
+   "pages": "p. 161",
+   "groups": [
+    {
+     "code": "DIS.SORCERY",
+     "word": "hechicer",
+     "said_by": "el pueblo de París, según Feijoo",
+     "passage": "fei15-161"
+    }
+   ]
+  },
+  {
+   "key": "tor-torres",
+   "work": "torres-villarroel-vida",
+   "name": "Diego de Torres Villarroel",
+   "kind": "presented_as_real",
+   "sex": "male",
+   "summary_es": "El autor, que cuenta su propia vida. Catedrático de Prima de Matemáticas en Salamanca. Cobró un sueldo por un título postizo de visitador de los estancos y lo dio a su padre.",
+   "summary_en": "The author, telling his own life. Professor of mathematics at Salamanca. He drew a salary for a sham title of inspector of the tobacco shops and gave it to his father.",
+   "pages": "todo el libro",
+   "groups": [
+    {
+     "code": "DIS.SORCERY",
+     "word": "entre brujo y astrólogo",
+     "said_by": "la gente, según el autor",
+     "passage": "tor-16"
+    }
+   ]
+  },
+  {
+   "key": "tor-padre",
+   "work": "torres-villarroel-vida",
+   "name": "el padre de Torres",
+   "kind": "presented_as_real",
+   "sex": "male",
+   "summary_es": "Librero de Salamanca. Procurador del común en la guerra con Portugal; por servir a la ciudad descuidó la tienda y acabó pobre.",
+   "summary_en": "A bookseller of Salamanca. Attorney of the commons during the war with Portugal; through serving the city he neglected the shop and ended up poor.",
+   "pages": "pp. 31-35",
+   "groups": [
+    {
+     "code": "POV.POOR",
+     "word": "pobre",
+     "said_by": "el autor",
+     "passage": "tor-32"
+    }
+   ]
+  },
+  {
+   "key": "mel-diez",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "name": "los diez niños recogidos",
+   "kind": "presented_as_real",
+   "sex": "group",
+   "summary_es": "Niños desvalidos que Meléndez recoge en Zamora y que entran en el hospicio por orden de un ministro.",
+   "summary_en": "Helpless children whom Meléndez takes in at Zamora and who enter the poorhouse by order of a minister.",
+   "pages": "p. 273",
+   "groups": [
+    {
+     "code": "POV.ORPHAN",
+     "word": "niños desvalidos",
+     "said_by": "el título de los fragmentos",
+     "passage": "mel-273"
+    }
+   ]
+  },
+  {
+   "key": "mel-ninos",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "name": "los niños mendigos",
+   "kind": "presented_as_real",
+   "sex": "group",
+   "summary_es": "Andan desnudos y hambrientos, piden para sus padres o están solos. Algunos llegan mutilados. Meléndez dice que vio a muchos como cadáveres.",
+   "summary_en": "They go naked and hungry, beg for their parents or are alone. Some have been maimed. Meléndez says that he saw many who looked like corpses.",
+   "pages": "pp. 285-287",
+   "groups": [
+    {
+     "code": "MOV.BEGGAR",
+     "word": "pordioseros",
+     "said_by": "Meléndez",
+     "passage": "mel-285"
+    }
+   ]
+  },
+  {
+   "key": "mel-melendez",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "name": "Juan Meléndez Valdés",
+   "kind": "presented_as_real",
+   "sex": "male",
+   "summary_es": "El autor. Reparte pan y dinero por las parroquias como miembro de la junta de beneficencia, y teme contagiarse.",
+   "summary_en": "The author. He hands out bread and money in the parishes as a member of the charity board, and is afraid of catching a disease.",
+   "pages": "pp. 273, 287-289"
+  }
+ ],
+ "episodes": [
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-e01",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "order": 1,
+   "title_es": "La queja del judío de Bayona",
+   "title_en": "The complaint of the Jew of Bayonne",
+   "what_es": "Un judío escribe a Feijoo. Se queja del odio de los españoles y de las fábulas sobre los suyos, y defiende el Talmud.",
+   "what_en": "A Jew writes to Feijoo. He complains of the hatred of the Spaniards and of the fables about his people, and defends the Talmud.",
+   "place": "Bayona",
+   "place_kind": "real",
+   "place_role": "told_of",
+   "pages": "pp. 85-88, 101, 104",
+   "place_id": "L-bayona-francia",
+   "by": [
+    "fei8-bayona"
+   ],
+   "passages": [
+    "fei8-86b"
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-e02",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "order": 2,
+   "title_es": "La matanza de Estella",
+   "title_en": "The massacre of Estella",
+   "what_es": "Los navarros se amotinan y matan a los judíos del reino. Mariana habla de diez mil muertos en Estella; Feijoo no se lo cree, porque el pueblo era pequeño.",
+   "what_en": "The people of Navarre rise and kill the Jews of the kingdom. Mariana speaks of ten thousand dead in Estella; Feijoo does not believe it, because the town was small.",
+   "place": "Estella",
+   "place_kind": "real",
+   "place_role": "told_of",
+   "pages": "p. 90",
+   "place_id": "L-estella-navarra",
+   "acts": [
+    "attack"
+   ],
+   "passages": [
+    "fei8-90"
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-e03",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "order": 3,
+   "title_es": "El motín de Lisboa",
+   "title_en": "The riot of Lisbon",
+   "what_es": "En 1506 el pueblo de Lisboa ataca a los judíos. Dos religiosos lo guían con una cruz. Después ejecutan a muchos de los amotinados.",
+   "what_en": "In 1506 the people of Lisbon attack the Jews. Two friars lead them with a cross. Many of the rioters are executed afterwards.",
+   "place": "Lisboa",
+   "place_kind": "real",
+   "place_role": "told_of",
+   "pages": "pp. 90, 98",
+   "place_id": "L-lisboa-portugal",
+   "acts": [
+    "attack",
+    "punish"
+   ],
+   "passages": [
+    "fei8-98b"
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-e04",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "order": 4,
+   "title_es": "La expulsión de España",
+   "title_en": "The expulsion from Spain",
+   "what_es": "Los Reyes Católicos echan a los judíos de sus reinos en 1492. Feijoo dice que fue solo por la religión y que tenían derecho.",
+   "what_en": "The Catholic Monarchs throw the Jews out of their kingdoms in 1492. Feijoo says that it was only for religion and that they had the right to do it.",
+   "place": "España",
+   "place_kind": "real",
+   "place_role": "told_of",
+   "pages": "pp. 91-92",
+   "place_id": "L-espana-espana",
+   "acts": [
+    "relocate"
+   ],
+   "passages": [
+    "fei8-91",
+    "fei8-92"
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-e05",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "order": 5,
+   "title_es": "Sinaam salva a los esclavos cristianos",
+   "title_en": "Sinaam saves the Christian slaves",
+   "what_es": "Barbarroja quiere matar a los esclavos cristianos de La Goleta y luego a los de Túnez. El capitán judío se opone las dos veces y los salva.",
+   "what_en": "Barbarossa wants to kill the Christian slaves of La Goulette and then those of Tunis. The Jewish captain opposes it both times and saves them.",
+   "place": "La Goleta y Túnez",
+   "place_kind": "real",
+   "place_role": "told_of",
+   "pages": "pp. 95-96",
+   "place_id": "L-tunez-tunez",
+   "by": [
+    "fei8-sinaam"
+   ],
+   "acts": [
+    "protect"
+   ],
+   "passages": [
+    "fei8-96b"
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-e06",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "order": 6,
+   "title_es": "Un judío compra a un cautivo",
+   "title_en": "A Jew buys a captive",
+   "what_es": "En Argel un judío compra a un cristiano que ha sido esclavo de tres moros, y lo trata mejor que ellos.",
+   "what_en": "In Algiers a Jew buys a Christian who has been the slave of three Moors, and treats him better than they did.",
+   "place": "Argel",
+   "place_kind": "real",
+   "place_role": "told_of",
+   "pages": "p. 95",
+   "place_id": "L-argel-argelia",
+   "by": [
+    "fei8-comprador"
+   ],
+   "to": [
+    "fei8-cautivo"
+   ],
+   "acts": [
+    "enslave"
+   ],
+   "passages": [
+    "fei8-95b"
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-e07",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "order": 7,
+   "title_es": "La muerte de Rafaél Levi",
+   "title_en": "The death of Rafaél Levi",
+   "what_es": "En 1669 condenan a un judío de Metz por robar y matar a un niño, y lo queman vivo. Feijoo da el caso por probado, pero dice que no consta que el robo fuese para matarlo.",
+   "what_en": "In 1669 a Jew of Metz is condemned for stealing and killing a child, and is burnt alive. Feijoo takes the case as proved, but says that the record does not show that the theft was meant for killing.",
+   "place": "Metz",
+   "place_kind": "real",
+   "place_role": "told_of",
+   "pages": "p. 102",
+   "to": [
+    "fei8-levi"
+   ],
+   "acts": [
+    "accuse",
+    "punish"
+   ],
+   "passages": [
+    "fei8-102c"
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-e08",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "order": 8,
+   "title_es": "La hostia manchada",
+   "title_en": "The stained host",
+   "what_es": "Hacia 1338 un sacerdote moja en sangre una hostia y culpa a un judío. Lo confiesa ante el obispo. Poco después, en Pulca, corre otra acusación igual y el pueblo mata a muchos judíos.",
+   "what_en": "About 1338 a priest wets a host with blood and blames a Jew. He confesses it before the bishop. Soon after, in Pulca, there is another such accusation and the people kill many Jews.",
+   "place": "Heirmburg y Pulca, diócesis de Pasau",
+   "place_kind": "real",
+   "place_role": "told_of",
+   "pages": "pp. 103-104",
+   "by": [
+    "fei8-sacerdote"
+   ],
+   "acts": [
+    "accuse",
+    "attack"
+   ],
+   "passages": [
+    "fei8-104",
+    "fei8-104b"
+   ]
+  },
+  {
+   "key": "feijoo-contra-la-pretendida-multitud-de-hechiceros-e01",
+   "work": "feijoo-contra-la-pretendida-multitud-de-hechiceros",
+   "order": 1,
+   "title_es": "El piache descubierto",
+   "title_en": "The piache found out",
+   "what_es": "Un flamenco sorprende a un piache que finge hablar con el demonio, y el indio lo confiesa.",
+   "what_en": "A Fleming catches a piache pretending to talk to the devil, and the Indian confesses.",
+   "place": "el Orinoco",
+   "place_kind": "real",
+   "place_role": "told_of",
+   "pages": "p. 160",
+   "to": [
+    "fei15-piache"
+   ],
+   "acts": [
+    "accuse"
+   ],
+   "passages": [
+    "fei15-160"
+   ]
+  },
+  {
+   "key": "torres-villarroel-vida-e01",
+   "work": "torres-villarroel-vida",
+   "order": 1,
+   "title_es": "La ruina del librero",
+   "title_en": "The ruin of the bookseller",
+   "what_es": "Nombran al padre procurador del común, y cuida de los almacenes y de la tropa mientras la tienda se arruina. Con la paz le quitan el sueldo y queda pobre.",
+   "what_en": "The father is named attorney of the commons, and looks after the stores and the troops while the shop goes to ruin. With the peace his salary is stopped and he is left poor.",
+   "place": "Salamanca",
+   "place_kind": "real",
+   "place_role": "set_there",
+   "pages": "pp. 31-32",
+   "place_id": "L-salamanca-salamanca",
+   "to": [
+    "tor-padre"
+   ],
+   "acts": [],
+   "passages": [
+    "tor-32"
+   ]
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-e01",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "order": 1,
+   "title_es": "Diez niños entran en el hospicio",
+   "title_en": "Ten children enter the poorhouse",
+   "what_es": "Meléndez recoge a diez niños desvalidos y consigue de un ministro que los admitan en el hospicio de Zamora.",
+   "what_en": "Meléndez takes in ten helpless children and obtains from a minister that they be admitted to the poorhouse of Zamora.",
+   "place": "Zamora",
+   "place_kind": "real",
+   "place_role": "set_there",
+   "pages": "p. 273",
+   "by": [
+    "mel-melendez"
+   ],
+   "to": [
+    "mel-diez"
+   ],
+   "acts": [
+    "assist"
+   ],
+   "passages": [
+    "mel-273"
+   ],
+   "place_id": "L-zamora-zamora"
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-e02",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "order": 2,
+   "title_es": "Encerrados y sueltos",
+   "title_en": "Locked up and set free",
+   "what_es": "En Zamora, en Salamanca y en otros sitios encierran a los mendigos en edificios grandes para cuidarlos y hacerlos trabajar. Por miedo al contagio los sueltan. En Zamora mueren dos cocineros, el capellán y dos criados.",
+   "what_en": "In Zamora, Salamanca and elsewhere the beggars are shut up in large buildings to be looked after and put to work. For fear of contagion they are set free. In Zamora two cooks, the chaplain and two servants die.",
+   "place": "Zamora y Salamanca",
+   "place_kind": "real",
+   "place_role": "set_there",
+   "pages": "p. 289",
+   "acts": [
+    "confine",
+    "assist"
+   ],
+   "passages": [
+    "mel-289"
+   ]
+  }
+ ],
+ "portrayals": [
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p01",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-85",
+   "words": "un Judio de Bayona de Francia",
+   "voice_in_work": "author",
+   "about": [
+    "fei8-bayona"
+   ],
+   "name_use": "applied",
+   "gist_es": "El título llama judío a quien le ha escrito.",
+   "gist_en": "The title calls the man who has written to him a Jew.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "Judio",
+   "groups": [
+    "REL.JEW"
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p02",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-86",
+   "words": "todos los hombres debemos contemplarnos como hermanos",
+   "voice_in_work": "author",
+   "about": [
+    "fei8-bayona"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Dice que todos los hombres son hermanos, también los de otra religión: se rechaza el error y se ama a la persona.",
+   "gist_en": "He says that all men are brothers, also those of another religion: one rejects the error and loves the person.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "hermanos",
+     "stance": "affirmed",
+     "what_es": "son hermanos de los cristianos",
+     "what_en": "they are brothers of the Christians"
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p03",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-86b",
+   "words": "aborrecen el Pueblo de Israel mas que otra ninguna Nacion del Mundo",
+   "voice_in_work": "quoted_text",
+   "about": [
+    "fei8-bayona"
+   ],
+   "name_use": "claimed",
+   "gist_es": "El judío de Bayona llama a los suyos «Pueblo de Israel» y dice que en España los aborrecen más que a nadie.",
+   "gist_en": "The Jew of Bayonne calls his own \"People of Israel\" and says that in Spain they are hated more than anybody.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "fei8-bayona",
+   "group_named": "Pueblo de Israel",
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "aborrecen",
+     "stance": "affirmed",
+     "what_es": "los españoles los aborrecen",
+     "what_en": "Spaniards hate them"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "descent",
+     "words": "Pueblo de Israel",
+     "told": "inferred",
+     "use": "defines",
+     "sure": 2,
+     "note_es": "El nombre viene de Israel; el texto no lo explica así."
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p04",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-86c",
+   "words": "constituyen Secta, ó Partido, pero no Pueblo",
+   "voice_in_work": "author",
+   "about": [
+    "fei8-bayona"
+   ],
+   "name_use": "replaced",
+   "gist_es": "Feijoo le quita el nombre de pueblo y pone «secta» o «partido».",
+   "gist_en": "Feijoo takes away the name of people and puts \"sect\" or \"party\".",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "Pueblo",
+   "groups": [
+    "REL.JEW"
+   ],
+   "bases": [
+    {
+     "basis": "religion",
+     "words": "Secta",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p05",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-86c",
+   "words": "que sean pocos, ó muchos, nunca dexan de ser considerados como forasteros",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "untouched",
+   "gist_es": "Vivan donde vivan, y sean cuantos sean, siempre se los tiene por gente de fuera.",
+   "gist_en": "Wherever they live, and however many they are, they are always taken for outsiders.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "forasteros",
+     "stance": "reported",
+     "what_es": "son siempre forasteros",
+     "what_en": "they are always outsiders"
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p06",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-87",
+   "words": "usa de las voces de Pueblo de Israel por el buen sonido que tienen",
+   "voice_in_work": "author",
+   "about": [
+    "fei8-bayona"
+   ],
+   "name_use": "denied",
+   "gist_es": "Dice que el judío usa ese nombre porque suena bien, y que solo era honroso en otro tiempo.",
+   "gist_en": "He says that the Jew uses that name because it sounds well, and that it was only honourable in another time.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "Pueblo de Israel",
+   "groups": [
+    "REL.JEW"
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p07",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-88",
+   "words": "juntamente con el desprecio, que acá se hace de la Nacion Judayca",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Admite que en España ha habido expulsiones y malos tratos, y que se los desprecia.",
+   "gist_en": "He admits that in Spain there have been expulsions and ill-treatment, and that they are despised.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "Nacion Judayca",
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "desprecio",
+     "stance": "affirmed",
+     "what_es": "en España se los desprecia",
+     "what_en": "in Spain they are despised"
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p08",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-88b",
+   "words": "sin motivo alguno, mas que la ojeriza comun á la Nacion Judayca",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Dice que muchas matanzas antiguas no tuvieron más motivo que la manía que se les tiene.",
+   "gist_en": "He says that many ancient massacres had no other motive than the general ill will towards them.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "Nacion Judayca",
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "ojeriza comun",
+     "stance": "affirmed",
+     "what_es": "todos les tienen ojeriza",
+     "what_en": "everybody bears them ill will"
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p09",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-89",
+   "words": "la pretextada aprehension de que la peste, que entonces se padeció, provenia de que los Judios habian envenenado las aguas",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "La acusación de envenenar los pozos fue un pretexto para matarlos.",
+   "gist_en": "The charge of poisoning the wells was a pretext for killing them.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "Judios",
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "habian envenenado las aguas",
+     "stance": "denied",
+     "what_es": "que envenenaran las aguas",
+     "what_en": "that they poisoned the water",
+     "of_whom": "all"
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p10",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-90",
+   "words": "como gente sin dueño se encarnizaron en los Judios",
+   "voice_in_work": "quoted_text",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Copia a Mariana: los navarros, sin rey fuerte, se ensañaron con los judíos.",
+   "gist_en": "He copies Mariana: the people of Navarre, with no strong king, fell savagely on the Jews.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "Judios",
+   "speaker_es": "el padre Mariana, citado por Feijoo",
+   "groups": [
+    "REL.JEW"
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p11",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-91",
+   "words": "unicamente intervino el motivo de zelo por nuestra Religion",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "untouched",
+   "gist_es": "Dice que a los judíos los expulsaron de España solo por la religión.",
+   "gist_en": "He says that the Jews were expelled from Spain only for religion.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "REL.JEW"
+   ],
+   "bases": [
+    {
+     "basis": "religion",
+     "words": "zelo por nuestra Religion",
+     "told": "stated",
+     "use": "against",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p12",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-92",
+   "words": "todo Principe Catholico le tiene para no permitir en su Reyno otra Religion que la suya",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "untouched",
+   "gist_es": "Dice que un rey católico tiene derecho a echar a los de otra religión.",
+   "gist_en": "He says that a Catholic king has the right to throw out those of another religion.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "REL.JEW"
+   ],
+   "bases": [
+    {
+     "basis": "religion",
+     "words": "otra Religion que la suya",
+     "told": "stated",
+     "use": "against",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p13",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-92b",
+   "words": "tiene por objeto, no su Nacion, sino su Religion",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "untouched",
+   "gist_es": "Dice que a los españoles no les disgusta la nación de los judíos, sino su religión.",
+   "gist_en": "He says that what Spaniards dislike is not the nation of the Jews but their religion.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "REL.JEW"
+   ],
+   "bases": [
+    {
+     "basis": "birthplace",
+     "words": "no su Nacion",
+     "told": "stated",
+     "use": "rejected",
+     "sure": 2,
+     "note_es": "«Nacion» es aquí el pueblo de que se nace. No dice sangre ni raza."
+    },
+    {
+     "basis": "religion",
+     "words": "sino su Religion",
+     "told": "stated",
+     "use": "against",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p14",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-93",
+   "words": "todo es á fin de chuparles el jugo nutricio",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "untouched",
+   "gist_es": "Dice que otros reyes admiten o echan a los judíos solo para sacarles el dinero.",
+   "gist_en": "He says that other kings admit or expel the Jews only to squeeze money out of them.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "chuparles el jugo nutricio",
+     "stance": "affirmed",
+     "what_es": "los reyes los explotan",
+     "what_en": "kings exploit them"
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p15",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-93b",
+   "words": "trayendolos á su casa, poniendolos á su mesa",
+   "voice_in_work": "quoted_text",
+   "about": [
+    "fei8-bayona"
+   ],
+   "name_use": "claimed",
+   "gist_es": "El judío de Bayona cuenta que los judíos españoles de Berbería compran cautivos para librarlos y los sientan a su mesa.",
+   "gist_en": "The Jew of Bayonne tells that the Spanish Jews of Barbary buy captives to free them, and seat them at their table.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "fei8-bayona",
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "poniendolos á su mesa",
+     "stance": "affirmed",
+     "what_es": "tratan bien a los cautivos",
+     "what_en": "they treat captives well"
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p16",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-93b",
+   "words": "los beneficios que por lo general reciben entre aquellos Barbaros de los Hebreos Españoles",
+   "voice_in_work": "quoted_text",
+   "about": [
+    "fei8-bayona"
+   ],
+   "name_use": "claimed",
+   "gist_es": "Llama a los suyos «hebreos españoles», aunque viven fuera de España.",
+   "gist_en": "He calls his own \"Spanish Hebrews\", though they live outside Spain.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "fei8-bayona",
+   "group_named": "Hebreos",
+   "groups": [
+    "REL.JEW"
+   ],
+   "bases": [
+    {
+     "basis": "birthplace",
+     "words": "Españoles",
+     "told": "stated",
+     "use": "defines",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p17",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-94",
+   "words": "cuida de la vida, y salud de su esclavo Christiano, como acá se cuida de la de un caballo, ú otra bestia",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "El amo cuida a su esclavo por interés, como quien cuida un caballo.",
+   "gist_en": "The master looks after his slave out of interest, as one looks after a horse.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "esclavo",
+   "groups": [
+    "LEG.ENSLAVED"
+   ],
+   "attributes": [
+    {
+     "words": "un caballo, ú otra bestia",
+     "stance": "affirmed",
+     "what_es": "se los cuida como a un animal",
+     "what_en": "they are looked after like an animal"
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p18",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-94b",
+   "words": "los Moros son hombres como nosotros",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Dice que los moros son hombres como los cristianos y sienten afecto por algunos esclavos.",
+   "gist_en": "He says that the Moors are men like Christians and feel affection for some slaves.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "Moros",
+   "groups": [
+    "REL.MUSLIM"
+   ],
+   "attributes": [
+    {
+     "words": "hombres como nosotros",
+     "stance": "affirmed",
+     "what_es": "son hombres como los cristianos",
+     "what_en": "they are men like the Christians"
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p19",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-95",
+   "words": "mas racionales, y tienen el entendimiento mas cultivado que los Moros",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Dice que los judíos son más razonables y cultos en el trato que los moros.",
+   "gist_en": "He says that Jews are more reasonable and cultivated in their dealings than Moors.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "mas racionales",
+     "stance": "affirmed",
+     "what_es": "son más razonables que los moros",
+     "what_en": "they are more reasonable than the Moors"
+    },
+    {
+     "words": "el entendimiento mas cultivado",
+     "stance": "affirmed",
+     "what_es": "son más cultos que los moros",
+     "what_en": "they are more cultivated than the Moors"
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p20",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-95b",
+   "words": "tratado mucho mas benigna, y amorosamente que de los Moros",
+   "voice_in_work": "author",
+   "about": [
+    "fei8-comprador"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Un cautivo contó que su amo judío lo trató con más cariño que sus tres amos moros.",
+   "gist_en": "A captive told that his Jewish master treated him more lovingly than his three Moorish masters.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "benigna, y amorosamente",
+     "stance": "reported",
+     "what_es": "trató bien al cautivo",
+     "what_en": "he treated the captive well"
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p21",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-95b",
+   "words": "succesivamente esclavo de tres Moros",
+   "voice_in_work": "author",
+   "about": [
+    "fei8-cautivo"
+   ],
+   "name_use": "applied",
+   "gist_es": "El cautivo pasó de amo en amo: tres moros y un judío.",
+   "gist_en": "The captive passed from master to master: three Moors and a Jew.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "esclavo",
+   "groups": [
+    "LEG.ENSLAVED"
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p22",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-96",
+   "words": "un Judio, llamado Sinaam Smirco",
+   "voice_in_work": "author",
+   "about": [
+    "fei8-sinaam"
+   ],
+   "name_use": "applied",
+   "gist_es": "Lo presenta como judío y como uno de los mejores capitanes de Barbarroja.",
+   "gist_en": "He presents him as a Jew and as one of the best captains of Barbarossa.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "Judio",
+   "groups": [
+    "REL.JEW"
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p23",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-96b",
+   "words": "á cuya generosa piedad debieron dos veces la vida los quince mil Christianos de Tunez",
+   "voice_in_work": "author",
+   "about": [
+    "fei8-sinaam"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Miles de esclavos cristianos se salvaron por la piedad de un judío.",
+   "gist_en": "Thousands of Christian slaves were saved by the mercy of a Jew.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "generosa piedad",
+     "stance": "affirmed",
+     "what_es": "es generoso y compasivo",
+     "what_en": "he is generous and merciful"
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p24",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-96c",
+   "words": "La Religion no influye en el temperamento",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "untouched",
+   "gist_es": "Dice que la religión no hace buena o mala a la gente: hay judíos generosos y cristianos crueles.",
+   "gist_en": "He says that religion does not make people good or bad: there are generous Jews and cruel Christians.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "no influye en el temperamento",
+     "stance": "denied",
+     "what_es": "que la religión decida el carácter",
+     "what_en": "that religion decides character",
+     "of_whom": "all"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "character",
+     "words": "temperamento",
+     "told": "stated",
+     "use": "rejected",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p25",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-96d",
+   "words": "la Nacion Judayca está notada generalmente de muy adicta al interés pecuniario",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Dice que todos tienen a los judíos por muy apegados al dinero, y con eso duda de que liberen cautivos por compasión.",
+   "gist_en": "He says that everybody takes the Jews for people very fond of money, and so doubts that they free captives out of pity.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "Nacion Judayca",
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "muy adicta al interés pecuniario",
+     "stance": "reported",
+     "what_es": "son muy apegados al dinero",
+     "what_en": "they are very fond of money"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "reputation",
+     "words": "notada generalmente",
+     "told": "stated",
+     "use": "against",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p26",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-97",
+   "words": "con animo de pervertirle",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "untouched",
+   "gist_es": "Sospecha que algunos compran cristianos para apartarlos de su fe.",
+   "gist_en": "He suspects that some buy Christians to turn them from their faith.",
+   "sure": 2,
+   "found_by": 1,
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "pervertirle",
+     "stance": "reported",
+     "what_es": "quizá quieren convertir al cautivo",
+     "what_en": "perhaps they want to convert the captive",
+     "note_es": "Lo dice como sospecha: «qué sé yo»."
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p27",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-98",
+   "words": "El vulgacho, arrebatado de un impetuoso furor, cometió aquellas violencias",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "untouched",
+   "gist_es": "Echa la culpa de las matanzas al pueblo bajo y no a las autoridades.",
+   "gist_en": "He puts the blame for the massacres on the common people and not on the authorities.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "REL.JEW"
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p28",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-98b",
+   "words": "dos Religiosos, que con una Cruz delante del populacho furioso le iban capitaneando",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "untouched",
+   "gist_es": "En Lisboa dos religiosos guiaban con una cruz a los que mataban judíos.",
+   "gist_en": "In Lisbon two friars led with a cross those who were killing Jews.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "REL.JEW"
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p29",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-101",
+   "words": "inventada para dár á la Nacion Judayca un caracter especial de horror, y abominacion",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Dice que esas historias se inventaron para dar horror de los judíos, y que la queja es justa.",
+   "gist_en": "He says that those stories were invented to make the Jews horrifying, and that the complaint is fair.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "Nacion Judayca",
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "un caracter especial de horror, y abominacion",
+     "stance": "denied",
+     "what_es": "que den horror",
+     "what_en": "that they are horrifying",
+     "of_whom": "all"
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p30",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-101b",
+   "words": "error vulgar, el que los Judios tienen cola",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Niega que los judíos tengan cola.",
+   "gist_en": "He denies that Jews have tails.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "Judios",
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "tienen cola",
+     "stance": "denied",
+     "what_es": "que tengan cola",
+     "what_en": "that they have tails",
+     "of_whom": "all"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "body",
+     "words": "tienen cola",
+     "told": "stated",
+     "use": "rejected",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p31",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-101b",
+   "words": "ser falso lo que tan comunmente se dice que los Medicos Judios quintan",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Niega que los médicos judíos maten a uno de cada cinco enfermos cristianos.",
+   "gist_en": "He denies that Jewish physicians kill one in five of their Christian patients.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "Judios",
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "quintan",
+     "stance": "denied",
+     "what_es": "que maten a uno de cada cinco enfermos",
+     "what_en": "that they kill one patient in five",
+     "of_whom": "all"
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p32",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-101c",
+   "words": "como falsa, la noticia de que todos los Judios exhalan mal olor",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Niega que todos los judíos huelan mal.",
+   "gist_en": "He denies that all Jews smell bad.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "Judios",
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "exhalan mal olor",
+     "stance": "denied",
+     "what_es": "que huelan mal",
+     "what_en": "that they smell bad",
+     "note_es": "Dice que es falso de «todos los Judios».",
+     "of_whom": "all"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "body",
+     "words": "exhalan mal olor",
+     "told": "stated",
+     "use": "rejected",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p33",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-102",
+   "words": "No entraré jamás en que entre los Judios haya estatuto, ó costumbre autorizada de matar los Christianos",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Niega que los judíos tengan regla o costumbre de matar cristianos.",
+   "gist_en": "He denies that the Jews have a rule or custom of killing Christians.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "Judios",
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "costumbre autorizada de matar los Christianos",
+     "stance": "denied",
+     "what_es": "que tengan costumbre de matar cristianos",
+     "what_en": "that they have a custom of killing Christians",
+     "of_whom": "all"
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p34",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-102",
+   "words": "no Nacion barbara, pues habita, y conversa con tantas Naciones bien cultivadas",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Su razón es que no son una nación bárbara, porque viven entre naciones cultas.",
+   "gist_en": "His reason is that they are not a barbarous nation, because they live among cultivated ones.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "barbara",
+     "stance": "denied",
+     "what_es": "que sean bárbaros",
+     "what_en": "that they are barbarous",
+     "of_whom": "all"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "contact",
+     "words": "conversa con tantas Naciones bien cultivadas",
+     "told": "stated",
+     "use": "proof",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p35",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-102b",
+   "words": "se ha practicado algunas veces por particulares individuos de la Nacion Judayca",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Pero cree que algunos judíos sí han matado niños.",
+   "gist_en": "But he believes that some Jews have killed children.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "Nacion Judayca",
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "algunas veces por particulares individuos",
+     "stance": "affirmed",
+     "what_es": "algunos han matado niños cristianos",
+     "what_en": "some have killed Christian children",
+     "note_es": "Lo dice de algunos y no de todos."
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p36",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-102c",
+   "words": "un Judio, llamado Rafaél Levi, hurtó un niño Christiano",
+   "voice_in_work": "author",
+   "about": [
+    "fei8-levi"
+   ],
+   "name_use": "applied",
+   "gist_es": "Cuenta como probado el robo y la muerte de un niño en Metz.",
+   "gist_en": "He tells as proved the theft and death of a child in Metz.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "Judio",
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "hurtó un niño Christiano",
+     "stance": "affirmed",
+     "what_es": "robó a un niño",
+     "what_en": "he stole a child"
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p37",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-103",
+   "words": "el grande odio, que la Plebe Christiana profesa á los Judios, á que es consiguiente igual inclinacion á calumniarlos",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Dice que del odio nace la calumnia, y que casi todas esas acusaciones serían mentira.",
+   "gist_en": "He says that hatred breeds slander, and that most of those charges were probably lies.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "Judios",
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "grande odio",
+     "stance": "affirmed",
+     "what_es": "la gente los odia y los calumnia",
+     "what_en": "people hate and slander them"
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p38",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-104",
+   "words": "forjado la calumnia por el odio que tenia á los Judios",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Un sacerdote confesó que había inventado la acusación por odio.",
+   "gist_en": "A priest confessed that he had made up the charge out of hatred.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "Judios",
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "la calumnia",
+     "stance": "denied",
+     "what_es": "que hirieran la hostia",
+     "what_en": "that they stabbed the host",
+     "of_whom": "these"
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p39",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-104b",
+   "words": "mas se hacia esto por pillar sus bienes, que por vengar el pretendido sacrilegio",
+   "voice_in_work": "quoted_text",
+   "about": [],
+   "name_use": "untouched",
+   "gist_es": "Copia a Fleury: los mataban más por robarles que por la hostia.",
+   "gist_en": "He copies Fleury: they were killed more to rob them than because of the host.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker_es": "el abad Fleury, citado por Feijoo",
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "pretendido sacrilegio",
+     "stance": "denied",
+     "what_es": "que cometieran el sacrilegio",
+     "what_en": "that they committed the sacrilege",
+     "of_whom": "these"
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p40",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-104c",
+   "words": "el testimonio de un Judio, y aun de mil Judios, en la materia es de ningun peso",
+   "voice_in_work": "author",
+   "about": [
+    "fei8-bayona"
+   ],
+   "name_use": "applied",
+   "gist_es": "Dice que sobre el Talmud no vale lo que diga un judío, ni lo que digan mil.",
+   "gist_en": "He says that about the Talmud the word of one Jew, or of a thousand, has no weight.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "Judio",
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "de ningun peso",
+     "stance": "affirmed",
+     "what_es": "su palabra no vale",
+     "what_en": "their word does not count"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "religion",
+     "words": "un Judio",
+     "told": "in_the_name",
+     "use": "against",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p41",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-108",
+   "words": "unos hombres ignorantes, credulos, supersticiosos",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Desprecia a los rabinos antiguos, autores del Talmud. A los de los últimos siglos los llama más instruidos.",
+   "gist_en": "He despises the ancient rabbis, authors of the Talmud. Those of the last centuries he calls better taught.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "ignorantes, credulos, supersticiosos",
+     "stance": "affirmed",
+     "what_es": "sus antiguos rabinos eran ignorantes y supersticiosos",
+     "what_en": "their ancient rabbis were ignorant and superstitious"
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p42",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-109",
+   "words": "un hombre de extraordinaria capacidad",
+   "voice_in_work": "author",
+   "about": [
+    "fei8-maimonides"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Alaba a Maimónides por su saber en leyes, medicina y matemáticas.",
+   "gist_en": "He praises Maimonides for his learning in law, medicine and mathematics.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "extraordinaria capacidad",
+     "stance": "affirmed",
+     "what_es": "tuvo un talento extraordinario",
+     "what_en": "he had extraordinary talent"
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p43",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-109b",
+   "words": "los Rabinos Españoles eran en aquel tiempo mucho mas habiles que los de las demás Naciones",
+   "voice_in_work": "author",
+   "about": [
+    "fei8-maimonides"
+   ],
+   "name_use": "applied",
+   "gist_es": "Llama españoles a los rabinos nacidos en España y los pone por encima de los demás.",
+   "gist_en": "He calls the rabbis born in Spain Spanish, and puts them above the others.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "Rabinos",
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "mucho mas habiles",
+     "stance": "affirmed",
+     "what_es": "los rabinos españoles eran los mejores",
+     "what_en": "the Spanish rabbis were the best"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "birthplace",
+     "words": "Españoles",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p44",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-111",
+   "words": "de tal modo detesto sus errores, que al mismo tiempo amo las personas",
+   "voice_in_work": "author",
+   "about": [
+    "fei8-bayona"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Dice que odia la religión de los judíos y ama a las personas.",
+   "gist_en": "He says that he hates the religion of the Jews and loves the persons.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "REL.JEW"
+   ],
+   "bases": [
+    {
+     "basis": "religion",
+     "words": "sus errores",
+     "told": "stated",
+     "use": "against",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p45",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-112",
+   "words": "en ninguna manera los despreciemos, ó insultemos porque ván descaminados",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "untouched",
+   "gist_es": "Sigue a san Agustín: no hay que despreciarlos ni insultarlos, sino atraerlos con cariño.",
+   "gist_en": "He follows Saint Augustine: they must not be despised or insulted, but drawn in with kindness.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "ván descaminados",
+     "stance": "affirmed",
+     "what_es": "van por mal camino",
+     "what_en": "they have lost their way"
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p46",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-114",
+   "words": "como hombres ridiculos, y halucinados",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Dice que sus falsos mesías los hicieron parecer ridículos ante el mundo.",
+   "gist_en": "He says that their false messiahs made them look ridiculous before the world.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "ridiculos, y halucinados",
+     "stance": "affirmed",
+     "what_es": "parecen ridículos y engañados",
+     "what_en": "they look ridiculous and deluded"
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p47",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-115",
+   "words": "aborrecidos, y despreciados como gente vilisima; arrojados ignominiosamente",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Cuenta la opresión de los judíos: odiados, echados de un sitio y de otro, con impuestos pesados y poca libertad.",
+   "gist_en": "He tells of the oppression of the Jews: hated, thrown out of one place and another, heavily taxed and with little freedom.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "REL.JEW"
+   ],
+   "attributes": [
+    {
+     "words": "gente vilisima",
+     "stance": "reported",
+     "what_es": "se los desprecia como gente vil",
+     "what_en": "they are despised as vile people"
+    }
+   ]
+  },
+  {
+   "key": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses-p48",
+   "work": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses",
+   "passage": "fei8-115b",
+   "words": "como castigo de la muerte que dieron al Salvador",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Explica todo lo que sufren como castigo de Dios por la muerte de Cristo.",
+   "gist_en": "He explains all that they suffer as God's punishment for the death of Christ.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "REL.JEW"
+   ],
+   "bases": [
+    {
+     "basis": "divine_curse",
+     "words": "castigo de la muerte que dieron al Salvador",
+     "told": "stated",
+     "use": "against",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "feijoo-contra-la-pretendida-multitud-de-hechiceros-p01",
+   "work": "feijoo-contra-la-pretendida-multitud-de-hechiceros",
+   "passage": "fei15-156",
+   "words": "La hechicera de una Aldéa del Tiról",
+   "voice_in_work": "author",
+   "about": [
+    "fei15-tirol"
+   ],
+   "name_use": "applied",
+   "gist_es": "Un viajero llamó hechicera a una aldeana.",
+   "gist_en": "A traveller called a village woman a sorceress.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "hechicera",
+   "groups": [
+    "DIS.SORCERY"
+   ]
+  },
+  {
+   "key": "feijoo-contra-la-pretendida-multitud-de-hechiceros-p02",
+   "work": "feijoo-contra-la-pretendida-multitud-de-hechiceros",
+   "passage": "fei15-157",
+   "words": "tanto creo el vuelo de la hechicera",
+   "voice_in_work": "author",
+   "about": [
+    "fei15-tirol"
+   ],
+   "name_use": "mocked",
+   "gist_es": "Se ríe: cree el vuelo de la hechicera tanto como las novelas de caballerías.",
+   "gist_en": "He laughs: he believes the flight of the sorceress as much as the novels of chivalry.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "hechicera",
+   "groups": [
+    "DIS.SORCERY"
+   ],
+   "attributes": [
+    {
+     "words": "el vuelo",
+     "stance": "mocked",
+     "what_es": "vuela",
+     "what_en": "she flies"
+    }
+   ]
+  },
+  {
+   "key": "feijoo-contra-la-pretendida-multitud-de-hechiceros-p03",
+   "work": "feijoo-contra-la-pretendida-multitud-de-hechiceros",
+   "passage": "fei15-157b",
+   "words": "yo no niego, que haya hechiceros: solo digo, que estos son rarisimos",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "No niega que existan hechiceros, pero dice que son rarísimos.",
+   "gist_en": "He does not deny that sorcerers exist, but says that they are very rare.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "hechiceros",
+   "groups": [
+    "DIS.SORCERY"
+   ],
+   "attributes": [
+    {
+     "words": "rarisimos",
+     "stance": "affirmed",
+     "what_es": "hay poquísimos",
+     "what_en": "there are very few"
+    }
+   ]
+  },
+  {
+   "key": "feijoo-contra-la-pretendida-multitud-de-hechiceros-p04",
+   "work": "feijoo-contra-la-pretendida-multitud-de-hechiceros",
+   "passage": "fei15-158",
+   "words": "teniendo por hechiceros á los embusteros, que quieren persuadirlos que lo son",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "replaced",
+   "gist_es": "Donde otros dicen «hechicero», él dice «embustero».",
+   "gist_en": "Where others say \"sorcerer\", he says \"trickster\".",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "hechiceros",
+   "groups": [
+    "DIS.SORCERY"
+   ],
+   "attributes": [
+    {
+     "words": "embusteros",
+     "stance": "affirmed",
+     "what_es": "son embusteros",
+     "what_en": "they are tricksters"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "reputation",
+     "words": "teniendo por",
+     "told": "stated",
+     "use": "supposed",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "feijoo-contra-la-pretendida-multitud-de-hechiceros-p05",
+   "work": "feijoo-contra-la-pretendida-multitud-de-hechiceros",
+   "passage": "fei15-159",
+   "words": "unos bribones, que se hacen temer, y respetar con ese embuste",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "replaced",
+   "gist_es": "Dice que los tenidos por hechiceros son bribones que viven del miedo.",
+   "gist_en": "He says that those taken for sorcerers are rogues who live on fear.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "DIS.SORCERY"
+   ],
+   "attributes": [
+    {
+     "words": "bribones",
+     "stance": "affirmed",
+     "what_es": "son unos bribones",
+     "what_en": "they are rogues"
+    },
+    {
+     "words": "se hacen temer",
+     "stance": "affirmed",
+     "what_es": "buscan que los teman",
+     "what_en": "they want to be feared"
+    }
+   ]
+  },
+  {
+   "key": "feijoo-contra-la-pretendida-multitud-de-hechiceros-p06",
+   "work": "feijoo-contra-la-pretendida-multitud-de-hechiceros",
+   "passage": "fei15-159b",
+   "words": "se reduce á un embustero, que se introduce á Medico",
+   "voice_in_work": "quoted_text",
+   "about": [],
+   "name_use": "replaced",
+   "gist_es": "Copia a Gumilla: el que cura entre los indios es un embustero que finge hablar con el demonio.",
+   "gist_en": "He copies Gumilla: the healer among the Indians is a trickster who pretends to talk to the devil.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker_es": "el padre Joseph Gumilla, citado por Feijoo",
+   "groups": [
+    "DIS.SORCERY",
+    "ORI.INDIGENOUS"
+   ],
+   "attributes": [
+    {
+     "words": "un embustero",
+     "stance": "affirmed",
+     "what_es": "es un embustero",
+     "what_en": "he is a trickster"
+    }
+   ]
+  },
+  {
+   "key": "feijoo-contra-la-pretendida-multitud-de-hechiceros-p07",
+   "work": "feijoo-contra-la-pretendida-multitud-de-hechiceros",
+   "passage": "fei15-160",
+   "words": "el embuste con que engañaba á los Indios, para ganar de comer",
+   "voice_in_work": "quoted_text",
+   "about": [
+    "fei15-piache"
+   ],
+   "name_use": "untouched",
+   "gist_es": "El piache engañaba para poder comer.",
+   "gist_en": "The piache deceived people in order to eat.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker_es": "el padre Joseph Gumilla, citado por Feijoo",
+   "groups": [
+    "ORI.INDIGENOUS"
+   ],
+   "attributes": [
+    {
+     "words": "para ganar de comer",
+     "stance": "affirmed",
+     "what_es": "engaña para comer",
+     "what_en": "he deceives in order to eat"
+    }
+   ]
+  },
+  {
+   "key": "feijoo-contra-la-pretendida-multitud-de-hechiceros-p08",
+   "work": "feijoo-contra-la-pretendida-multitud-de-hechiceros",
+   "passage": "fei15-161",
+   "words": "fue tenida de aquel gran Pueblo por hechicer insigne",
+   "voice_in_work": "author",
+   "about": [
+    "fei15-voisin"
+   ],
+   "name_use": "applied",
+   "gist_es": "Todo París la tuvo por hechicera; Feijoo explica que eran trucos.",
+   "gist_en": "All Paris took her for a sorceress; Feijoo explains that they were tricks.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "hechicer",
+   "note_es": "El impreso dice «hechicer», sin la última letra.",
+   "groups": [
+    "DIS.SORCERY"
+   ],
+   "bases": [
+    {
+     "basis": "reputation",
+     "words": "fue tenida",
+     "told": "stated",
+     "use": "supposed",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "torres-villarroel-vida-p01",
+   "work": "torres-villarroel-vida",
+   "passage": "tor-16",
+   "words": "un Escolar entre brujo y astrólogo, con visos de diablo, y perspectivas de hechicero",
+   "voice_in_work": "narrator",
+   "about": [
+    "tor-torres"
+   ],
+   "name_use": "mocked",
+   "gist_es": "Por sus almanaques y sus rarezas la gente lo pinta como medio brujo; él se burla.",
+   "gist_en": "Because of his almanacs and oddities people paint him as half a wizard; he makes fun of it.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "tor-torres",
+   "group_named": "brujo",
+   "groups": [
+    "DIS.SORCERY"
+   ],
+   "attributes": [
+    {
+     "words": "con visos de diablo",
+     "stance": "mocked",
+     "what_es": "parece un diablo",
+     "what_en": "he looks like a devil"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "reputation",
+     "words": "perspectivas de hechicero",
+     "told": "stated",
+     "use": "supposed",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "torres-villarroel-vida-p02",
+   "work": "torres-villarroel-vida",
+   "passage": "tor-16",
+   "words": "La pobreza, la mocedad, lo desentonado de mi aprehension, lo ridículo de mi estudio, mis almanaques",
+   "voice_in_work": "narrator",
+   "about": [
+    "tor-torres"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Da la pobreza y sus estudios como causas de la mala fama.",
+   "gist_en": "He gives poverty and his studies as causes of the bad name.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "tor-torres",
+   "groups": [
+    "DIS.SORCERY"
+   ],
+   "bases": [
+    {
+     "basis": "poverty",
+     "words": "La pobreza",
+     "told": "stated",
+     "use": "sign",
+     "sure": 2
+    },
+    {
+     "basis": "occupation",
+     "words": "mis almanaques",
+     "told": "stated",
+     "use": "sign",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "torres-villarroel-vida-p03",
+   "work": "torres-villarroel-vida",
+   "passage": "tor-32",
+   "words": "quedó pobre, viejo, y sin el recurso á sus libros y tareas",
+   "voice_in_work": "narrator",
+   "about": [
+    "tor-padre"
+   ],
+   "name_use": "applied",
+   "gist_es": "Su padre, librero, acabó pobre y sin oficio después de servir a la ciudad.",
+   "gist_en": "His father, a bookseller, ended up poor and without a trade after serving the city.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "tor-torres",
+   "group_named": "pobre",
+   "groups": [
+    "POV.POOR"
+   ]
+  },
+  {
+   "key": "torres-villarroel-vida-p04",
+   "work": "torres-villarroel-vida",
+   "passage": "tor-36",
+   "words": "se encontrará mas basura y mas limpieza",
+   "voice_in_work": "narrator",
+   "about": [
+    "tor-torres"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Dice que en su linaje habrá de todo, sucio y limpio, y que no le importa.",
+   "gist_en": "He says that his lineage will hold everything, dirty and clean, and that he does not care.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "tor-torres",
+   "note_es": "Sin grupo: habla de su propia familia.",
+   "bases": [
+    {
+     "basis": "descent",
+     "words": "limpieza",
+     "told": "inferred",
+     "use": "rejected",
+     "sure": 2,
+     "note_es": "«Limpieza» es la palabra con que se probaba la sangre limpia. Él habla de sus abuelos y no dice «sangre»."
+    }
+   ]
+  },
+  {
+   "key": "torres-villarroel-vida-p05",
+   "work": "torres-villarroel-vida",
+   "passage": "tor-36b",
+   "words": "Mi afrenta ó mi respeto estan colgados solamente de mis obras y de mis palabras",
+   "voice_in_work": "narrator",
+   "about": [
+    "tor-torres"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Su honra depende de lo que él hace y dice, y no de sus muertos.",
+   "gist_en": "His honour depends on what he does and says, and not on his dead.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "tor-torres",
+   "note_es": "Sin grupo: habla de su propia honra.",
+   "bases": [
+    {
+     "basis": "conduct",
+     "words": "mis obras",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "torres-villarroel-vida-p06",
+   "work": "torres-villarroel-vida",
+   "passage": "tor-37",
+   "words": "Los hombres todos somos unos: á todos nos rodea una misma carne",
+   "voice_in_work": "narrator",
+   "about": [
+    "tor-torres"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Todos los hombres son iguales: la misma carne, la misma alma y la misma muerte.",
+   "gist_en": "All men are the same: the same flesh, the same soul and the same death.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "tor-torres",
+   "note_es": "Sin grupo: habla de todos los hombres.",
+   "attributes": [
+    {
+     "words": "todos somos unos",
+     "stance": "affirmed",
+     "what_es": "todos los hombres son iguales",
+     "what_en": "all men are the same"
+    }
+   ]
+  },
+  {
+   "key": "torres-villarroel-vida-p07",
+   "work": "torres-villarroel-vida",
+   "passage": "tor-38",
+   "words": "Nuestra raza no es mas que una: todos nos derivamos de Adan",
+   "voice_in_work": "narrator",
+   "about": [
+    "tor-torres"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Dice que solo hay una raza de hombres, porque todos vienen de Adán.",
+   "gist_en": "He says that there is only one race of men, because all come from Adam.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "tor-torres",
+   "race_word": "raza",
+   "note_es": "Sin grupo: usa «raza» para negar que haya más de una.",
+   "bases": [
+    {
+     "basis": "race",
+     "words": "raza",
+     "told": "stated",
+     "use": "rejected",
+     "sure": 3
+    },
+    {
+     "basis": "descent",
+     "words": "nos derivamos de Adan",
+     "told": "stated",
+     "use": "proof",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "torres-villarroel-vida-p08",
+   "work": "torres-villarroel-vida",
+   "passage": "tor-38",
+   "words": "El arbol mas copetudo tiene muchos pedazos en las zapaterias, algunos zoquetes en las cardas, y muchos estillones y mendrugos en las horcas y los tablados",
+   "voice_in_work": "narrator",
+   "about": [
+    "tor-torres"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Toda familia noble tiene zapateros, cardadores y ahorcados entre los suyos.",
+   "gist_en": "Every noble family has shoemakers, carders and hanged men among its own.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "tor-torres",
+   "note_es": "Sin grupo: habla de los linajes altos.",
+   "bases": [
+    {
+     "basis": "occupation",
+     "words": "zapaterias",
+     "told": "stated",
+     "use": "rejected",
+     "sure": 2
+    },
+    {
+     "basis": "descent",
+     "words": "El arbol mas copetudo",
+     "told": "stated",
+     "use": "rejected",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "torres-villarroel-vida-p09",
+   "work": "torres-villarroel-vida",
+   "passage": "tor-38b",
+   "words": "no siendo Hidalgo, ni Caballero, sino Villanchon redondo",
+   "voice_in_work": "narrator",
+   "about": [
+    "tor-torres"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Se llama villano por los cuatro costados, con orgullo.",
+   "gist_en": "He calls himself a commoner on all four sides, with pride.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "tor-torres",
+   "note_es": "Sin grupo: «villano» es aquí el que no es noble. Dice el rango del personaje.",
+   "attributes": [
+    {
+     "words": "Hidalgo",
+     "stance": "denied",
+     "what_es": "que sea hidalgo",
+     "what_en": "that he is a nobleman",
+     "of_whom": "these"
+    },
+    {
+     "words": "Villanchon redondo",
+     "stance": "affirmed",
+     "what_es": "es villano por todas las ramas",
+     "what_en": "he is a commoner on every side"
+    }
+   ]
+  },
+  {
+   "key": "torres-villarroel-vida-p10",
+   "work": "torres-villarroel-vida",
+   "passage": "tor-122",
+   "words": "me sacan al semblante una burlona risa en vez de introducirme el miedo y el espanto",
+   "voice_in_work": "narrator",
+   "about": [],
+   "name_use": "mocked",
+   "gist_es": "Las brujas y hechiceras le dan risa y no miedo.",
+   "gist_en": "Witches and sorceresses make him laugh, not fear.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "tor-torres",
+   "groups": [
+    "DIS.SORCERY"
+   ],
+   "attributes": [
+    {
+     "words": "burlona risa",
+     "stance": "mocked",
+     "what_es": "dan miedo",
+     "what_en": "they are frightening"
+    }
+   ]
+  },
+  {
+   "key": "torres-villarroel-vida-p11",
+   "work": "torres-villarroel-vida",
+   "passage": "tor-122b",
+   "words": "para dárselo á quien me quiera hechizar, ó regalársele á una bruja",
+   "voice_in_work": "narrator",
+   "about": [],
+   "name_use": "mocked",
+   "gist_es": "Lleva una moneda de oro para la primera bruja que lo hechice; nadie la ha ganado.",
+   "gist_en": "He carries a gold coin for the first witch who puts a spell on him; nobody has won it.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "tor-torres",
+   "group_named": "bruja",
+   "groups": [
+    "DIS.SORCERY"
+   ]
+  },
+  {
+   "key": "torres-villarroel-vida-p12",
+   "work": "torres-villarroel-vida",
+   "passage": "tor-123",
+   "words": "todas han salido embustes: yo no he visto nada, y he andado á monteria de brujos, duendes y hechiceros lo mas de mi vida",
+   "voice_in_work": "narrator",
+   "about": [],
+   "name_use": "mocked",
+   "gist_es": "Ha buscado brujos toda la vida y solo ha encontrado mentiras. No lo niega del todo.",
+   "gist_en": "He has hunted for wizards all his life and has found only lies. He does not deny them altogether.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "tor-torres",
+   "group_named": "brujos",
+   "groups": [
+    "DIS.SORCERY"
+   ],
+   "attributes": [
+    {
+     "words": "embustes",
+     "stance": "denied",
+     "what_es": "que hagan lo que se cuenta",
+     "what_en": "that they do what is told",
+     "of_whom": "not_all"
+    }
+   ]
+  },
+  {
+   "key": "torres-villarroel-vida-p13",
+   "work": "torres-villarroel-vida",
+   "passage": "tor-124",
+   "words": "regularmente se castigan mas majaderos, tontos y delinqüentes en el primer Mandamiento de la Ley de Dios, que brujos y hechiceros",
+   "voice_in_work": "narrator",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Dice que en los autos de fe castigan a más tontos que brujos.",
+   "gist_en": "He says that at the autos de fe more fools than wizards are punished.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker": "tor-torres",
+   "group_named": "brujos y hechiceros",
+   "groups": [
+    "DIS.SORCERY"
+   ],
+   "attributes": [
+    {
+     "words": "majaderos, tontos",
+     "stance": "affirmed",
+     "what_es": "los castigados son sobre todo tontos",
+     "what_en": "those punished are mostly fools"
+    }
+   ]
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-p01",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "passage": "mel-273",
+   "words": "diez niños desvalidos que habia recogido el autor",
+   "voice_in_work": "quoted_text",
+   "about": [
+    "mel-diez"
+   ],
+   "name_use": "applied",
+   "gist_es": "El autor había recogido a diez niños sin amparo y pidió su entrada en el hospicio.",
+   "gist_en": "The author had taken in ten children with nobody to care for them and asked for them to be let into the poorhouse.",
+   "sure": 2,
+   "found_by": 1,
+   "group_named": "niños desvalidos",
+   "speaker_es": "el título de los fragmentos",
+   "note_es": "El texto dice «desvalidos» y no dice si eran huérfanos.",
+   "groups": [
+    "POV.ORPHAN"
+   ]
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-p02",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "passage": "mel-273b",
+   "words": "non viene ningun pro á la tierra, que non tan solamente fuesen echados de ella",
+   "voice_in_work": "quoted_text",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Abre con una ley de las Partidas: al mendigo sano hay que echarlo y no darle limosna.",
+   "gist_en": "He opens with a law of the Partidas: the healthy beggar must be thrown out and given no alms.",
+   "sure": 3,
+   "found_by": 1,
+   "speaker_es": "Partida VIII, título 20, ley 4, citada al frente",
+   "groups": [
+    "MOV.BEGGAR"
+   ],
+   "attributes": [
+    {
+     "words": "non viene ningun pro",
+     "stance": "affirmed",
+     "what_es": "no traen provecho",
+     "what_en": "they bring no benefit"
+    }
+   ]
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-p03",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "passage": "mel-275",
+   "words": "el odio con que se los mira por los pobres",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Dice que los pobres odian los hospicios porque son duros y los llevan asalariados.",
+   "gist_en": "He says that the poor hate the poorhouses because they are harsh and run by hired hands.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "pobres",
+   "groups": [
+    "POV.POOR"
+   ],
+   "attributes": [
+    {
+     "words": "el odio",
+     "stance": "affirmed",
+     "what_es": "los pobres odian los hospicios",
+     "what_en": "the poor hate the poorhouses"
+    }
+   ]
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-p04",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "passage": "mel-276",
+   "words": "todos tienen á ellos unos mismos derechos",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "untouched",
+   "gist_es": "Dice que todo el que pide socorro tiene el mismo derecho al hospicio.",
+   "gist_en": "He says that everybody who asks for help has the same right to the poorhouse.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "POV.POOR"
+   ],
+   "attributes": [
+    {
+     "words": "unos mismos derechos",
+     "stance": "affirmed",
+     "what_es": "tienen derecho al socorro",
+     "what_en": "they have a right to help"
+    }
+   ]
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-p05",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "passage": "mel-278",
+   "words": "Sin patria, sin residencia fija, sin consideracion ni miramiento alguno, sin freno de ninguna autoridad",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Define a los mendigos por lo que no tienen: patria, casa fija, respeto ni autoridad.",
+   "gist_en": "He defines beggars by what they lack: a country, a fixed home, respect or authority.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "MOV.BEGGAR"
+   ],
+   "attributes": [
+    {
+     "words": "sin freno de ninguna autoridad",
+     "stance": "affirmed",
+     "what_es": "no obedecen a nadie",
+     "what_en": "they obey nobody"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "residence",
+     "words": "sin residencia fija",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "birthplace",
+     "words": "Sin patria",
+     "told": "stated",
+     "use": "defines",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-p06",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "passage": "mel-278",
+   "words": "ni son vecinos de pueblo alguno, ni súbditos de ninguna autoridad, ni profesan la religion sino en el nombre",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Los deja fuera del pueblo, del reino y casi de la religión.",
+   "gist_en": "He leaves them outside the town, the kingdom and almost the religion.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "MOV.BEGGAR"
+   ],
+   "bases": [
+    {
+     "basis": "legal_status",
+     "words": "ni son vecinos de pueblo alguno",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    },
+    {
+     "basis": "religion",
+     "words": "ni profesan la religion sino en el nombre",
+     "told": "stated",
+     "use": "against",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-p07",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "passage": "mel-278b",
+   "words": "Dados al vino y á un asqueroso desaseo, y durmiendo en pajares y cuadras mezclados y revueltos",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Dice que beben, que van sucios y que duermen revueltos en pajares y cuadras.",
+   "gist_en": "He says that they drink, are dirty and sleep in a heap in haylofts and stables.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "MOV.BEGGAR"
+   ],
+   "attributes": [
+    {
+     "words": "Dados al vino",
+     "stance": "affirmed",
+     "what_es": "beben",
+     "what_en": "they drink"
+    },
+    {
+     "words": "asqueroso desaseo",
+     "stance": "affirmed",
+     "what_es": "van sucios",
+     "what_en": "they are dirty"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "way_of_life",
+     "words": "durmiendo en pajares y cuadras",
+     "told": "stated",
+     "use": "sign",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-p08",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "passage": "mel-279",
+   "words": "De la mendiguez á la ratería y el robo no hay sino un paso, y otro del robo hasta el suplicio",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Dice que el mendigo está a un paso de ser ladrón y a dos de la horca.",
+   "gist_en": "He says that a beggar is one step from being a thief and two from the gallows.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "MOV.BEGGAR"
+   ],
+   "attributes": [
+    {
+     "words": "no hay sino un paso",
+     "stance": "affirmed",
+     "what_es": "acaban en ladrones",
+     "what_en": "they end up as thieves"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "conduct",
+     "words": "la ratería y el robo",
+     "told": "stated",
+     "use": "supposed",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-p09",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "passage": "mel-279",
+   "words": "Los hijos toman de los padres esta vida corrompida y libre",
+   "voice_in_work": "author",
+   "about": [
+    "mel-ninos"
+   ],
+   "name_use": "applied",
+   "gist_es": "Dice que los hijos aprenden de los padres a ser mendigos.",
+   "gist_en": "He says that children learn begging from their parents.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "MOV.BEGGAR"
+   ],
+   "attributes": [
+    {
+     "words": "vida corrompida",
+     "stance": "affirmed",
+     "what_es": "llevan una vida corrompida",
+     "what_en": "they lead a corrupt life"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "upbringing",
+     "words": "Los hijos toman de los padres",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-p10",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "passage": "mel-279b",
+   "words": "estas cuadrillas de vagos andrajosos, que con sus alaridos, su palidez, sus importunidades nos persiguen sin cesar",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Pinta a los pobres que piden como cuadrillas que persiguen a la gente.",
+   "gist_en": "He paints the poor who beg as gangs who hound people.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "vagos",
+   "groups": [
+    "MOV.VAGRANT",
+    "MOV.BEGGAR"
+   ],
+   "attributes": [
+    {
+     "words": "nos persiguen sin cesar",
+     "stance": "affirmed",
+     "what_es": "persiguen a la gente",
+     "what_en": "they hound people"
+    },
+    {
+     "words": "andrajosos",
+     "stance": "affirmed",
+     "what_es": "van con harapos",
+     "what_en": "they go in rags"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "company",
+     "words": "cuadrillas",
+     "told": "stated",
+     "use": "sign",
+     "sure": 2
+    },
+    {
+     "basis": "body",
+     "words": "su palidez",
+     "told": "stated",
+     "use": "sign",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-p11",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "passage": "mel-280",
+   "words": "dos diferentes pueblos, uno de ciudadanos, y otro de siervos degradados",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Ve en España dos pueblos: los ciudadanos y unos siervos rebajados.",
+   "gist_en": "He sees two peoples in Spain: the citizens and some degraded serfs.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "MOV.BEGGAR"
+   ],
+   "attributes": [
+    {
+     "words": "siervos degradados",
+     "stance": "affirmed",
+     "what_es": "son como siervos",
+     "what_en": "they are like serfs"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "legal_status",
+     "words": "uno de ciudadanos, y otro de siervos",
+     "told": "stated",
+     "use": "defines",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-p12",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "passage": "mel-281",
+   "words": "el mendigo es siempre un hombre sin economía ni conducta, que ha disipado en vicios cuanto ganó",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Dice que casi todo mendigo lo es por su culpa: gastó en vicios lo que ganó.",
+   "gist_en": "He says that almost every beggar is one through his own fault: he spent on vice what he earned.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "mendigo",
+   "groups": [
+    "MOV.BEGGAR"
+   ],
+   "attributes": [
+    {
+     "words": "ha disipado en vicios cuanto ganó",
+     "stance": "affirmed",
+     "what_es": "es pobre por su culpa",
+     "what_en": "he is poor through his own fault",
+     "note_es": "Deja fuera «rarísimos casos»."
+    }
+   ],
+   "bases": [
+    {
+     "basis": "conduct",
+     "words": "sin economía ni conducta",
+     "told": "stated",
+     "use": "defines",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-p13",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "passage": "mel-281b",
+   "words": "colgado como un siervo de su mano y de su caridad, no será vil",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Dice que vivir de la caridad hace vil al mendigo, y que merece desprecio.",
+   "gist_en": "He says that living on charity makes the beggar vile, and that he deserves contempt.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "MOV.BEGGAR"
+   ],
+   "attributes": [
+    {
+     "words": "vil",
+     "stance": "affirmed",
+     "what_es": "es vil",
+     "what_en": "he is vile"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "poverty",
+     "words": "colgado como un siervo de su mano",
+     "told": "stated",
+     "use": "against",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-p14",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "passage": "mel-281c",
+   "words": "el pobre es una imagen viva del Redentor; la pobreza Dios la amó; pobre de Jesucristo; pobre, pero honrado",
+   "voice_in_work": "quoted_text",
+   "about": [],
+   "name_use": "denied",
+   "gist_es": "Copia los dichos que honran al pobre y dice que no valen para el mendigo.",
+   "gist_en": "He copies the sayings that honour the poor man and says that they do not hold for the beggar.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "pobre",
+   "speaker_es": "dichos comunes que Meléndez rechaza para el mendigo",
+   "groups": [
+    "POV.POOR",
+    "MOV.BEGGAR"
+   ],
+   "attributes": [
+    {
+     "words": "imagen viva del Redentor",
+     "stance": "denied",
+     "what_es": "que el mendigo sea imagen de Cristo",
+     "what_en": "that the beggar is an image of Christ",
+     "note_es": "Lo niega del mendigo; no del pobre de verdad.",
+     "of_whom": "these"
+    }
+   ]
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-p15",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "passage": "mel-282",
+   "words": "una plaga de la sociedad que la degrada y la destruye",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Llama a la mendicidad plaga, y mal ciudadano al que da limosna.",
+   "gist_en": "He calls begging a plague, and the man who gives alms a bad citizen.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "MOV.BEGGAR"
+   ],
+   "attributes": [
+    {
+     "words": "plaga de la sociedad",
+     "stance": "affirmed",
+     "what_es": "es una plaga",
+     "what_en": "it is a plague"
+    }
+   ]
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-p16",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "passage": "mel-282b",
+   "words": "al verdadero necesitado repartiéndolas entre borrachos y perdidos",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Separa al necesitado de verdad de los borrachos y perdidos que piden.",
+   "gist_en": "He separates the truly needy from the drunkards and lost men who beg.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "verdadero necesitado",
+   "groups": [
+    "MOV.BEGGAR",
+    "POV.POOR"
+   ],
+   "attributes": [
+    {
+     "words": "borrachos y perdidos",
+     "stance": "affirmed",
+     "what_es": "muchos que piden son borrachos",
+     "what_en": "many who beg are drunkards"
+    }
+   ]
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-p17",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "passage": "mel-283",
+   "words": "condenémosla á trabajos públicos, como lo hacian en Roma sus Censores, ó á esclavitud perpetua",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "untouched",
+   "gist_es": "Propone castigar la mendicidad con trabajos públicos o con esclavitud para siempre, como en Roma.",
+   "gist_en": "He proposes punishing begging with public works or lifelong slavery, as in Rome.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "MOV.BEGGAR"
+   ]
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-p18",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "passage": "mel-284",
+   "words": "cebo de la pereza, cual lo son los cadáveres de las aves de rapiña",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Pide prohibir la limosna: atrae al vago como el cadáver al buitre.",
+   "gist_en": "He asks for alms to be banned: they draw the idler as a corpse draws the vulture.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "MOV.BEGGAR"
+   ],
+   "attributes": [
+    {
+     "words": "aves de rapiña",
+     "stance": "affirmed",
+     "what_es": "son como aves de rapiña",
+     "what_en": "they are like birds of prey"
+    },
+    {
+     "words": "pereza",
+     "stance": "affirmed",
+     "what_es": "piden por pereza",
+     "what_en": "they beg out of laziness"
+    }
+   ]
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-p19",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "passage": "mel-284b",
+   "words": "tener como asalariado á un malhechor, que vive á costa de los pasageros que despoja",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Dar de comer a un vagabundo es como pagar a un salteador.",
+   "gist_en": "Feeding a vagabond is like paying a highwayman.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "MOV.VAGRANT"
+   ],
+   "attributes": [
+    {
+     "words": "un malhechor",
+     "stance": "affirmed",
+     "what_es": "es como un salteador",
+     "what_en": "he is like a highwayman"
+    }
+   ]
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-p20",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "passage": "mel-285",
+   "words": "mantiene á los pordioseros en un estado de fuerzas degradadas, ó mas bien de enfermedad habitual",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Dice que los mendigos viven siempre enfermos.",
+   "gist_en": "He says that beggars are always ill.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "pordioseros",
+   "groups": [
+    "MOV.BEGGAR"
+   ],
+   "bases": [
+    {
+     "basis": "illness",
+     "words": "enfermedad habitual",
+     "told": "stated",
+     "use": "sign",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-p21",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "passage": "mel-285",
+   "words": "su amarillez, su aspecto estenuado, su dificultad en el movimiento y accion, el fetor de su aliento",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Los describe amarillos, agotados, torpes y con mal aliento.",
+   "gist_en": "He describes them as yellow, worn out, slow and foul of breath.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "MOV.BEGGAR"
+   ],
+   "attributes": [
+    {
+     "words": "el fetor de su aliento",
+     "stance": "affirmed",
+     "what_es": "huelen mal",
+     "what_en": "they smell bad"
+    },
+    {
+     "words": "aspecto estenuado",
+     "stance": "affirmed",
+     "what_es": "están agotados",
+     "what_en": "they are worn out"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "body",
+     "words": "su amarillez",
+     "told": "stated",
+     "use": "sign",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-p22",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "passage": "mel-286",
+   "words": "estas criaturas son en mi juicio los seres mas miserables que viven sobre la haz de la tierra",
+   "voice_in_work": "author",
+   "about": [
+    "mel-ninos"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Dice que nadie sufre más en la tierra que los niños mendigos.",
+   "gist_en": "He says that nobody on earth suffers more than child beggars.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "MOV.BEGGAR"
+   ],
+   "attributes": [
+    {
+     "words": "los seres mas miserables",
+     "stance": "affirmed",
+     "what_es": "son los más desgraciados de la tierra",
+     "what_en": "they are the most wretched on earth"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "age",
+     "words": "estas criaturas",
+     "told": "stated",
+     "use": "sign",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-p23",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "passage": "mel-286b",
+   "words": "los dejan vagar desnudos y hambrientos por las calles",
+   "voice_in_work": "author",
+   "about": [
+    "mel-ninos"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Los niños andan desnudos y con hambre por la calle.",
+   "gist_en": "The children go naked and hungry through the streets.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "MOV.BEGGAR"
+   ],
+   "attributes": [
+    {
+     "words": "desnudos y hambrientos",
+     "stance": "affirmed",
+     "what_es": "van desnudos y con hambre",
+     "what_en": "they are naked and hungry"
+    }
+   ]
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-p24",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "passage": "mel-286b",
+   "words": "los pellizcan y hacen llorar, y aun llegan hasta el horror de estropearlos para que esciten mas la compasion",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Acusa a los padres de pellizcar y mutilar a sus hijos para que den más pena.",
+   "gist_en": "He accuses the parents of pinching and maiming their children so that they arouse more pity.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "MOV.BEGGAR"
+   ],
+   "attributes": [
+    {
+     "words": "estropearlos",
+     "stance": "affirmed",
+     "what_es": "mutilan a sus hijos para pedir",
+     "what_en": "they maim their children to beg"
+    }
+   ]
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-p25",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "passage": "mel-287",
+   "words": "muchos se hallaron muertos por las calles y plazas ó en los caminos públicos",
+   "voice_in_work": "author",
+   "about": [
+    "mel-ninos"
+   ],
+   "name_use": "untouched",
+   "gist_es": "Cuenta que aparecieron niños muertos en calles, plazas y caminos.",
+   "gist_en": "He tells that children were found dead in streets, squares and roads.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "MOV.BEGGAR"
+   ]
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-p26",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "passage": "mel-288",
+   "words": "corre de calle en calle, y de una en otra casa con el pordiosero que la exhala",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Dice que el mendigo lleva la peste de casa en casa.",
+   "gist_en": "He says that the beggar carries the plague from house to house.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "pordiosero",
+   "groups": [
+    "MOV.BEGGAR"
+   ],
+   "attributes": [
+    {
+     "words": "la exhala",
+     "stance": "affirmed",
+     "what_es": "contagia",
+     "what_en": "he spreads disease"
+    }
+   ],
+   "bases": [
+    {
+     "basis": "illness",
+     "words": "la exhala",
+     "told": "stated",
+     "use": "against",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-p27",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "passage": "mel-289",
+   "words": "aunque se los reunió en grandes edificios, fue sin embargo indispensable darles luego libertad, por el justo recelo de un contagio",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "untouched",
+   "gist_es": "Los encerraron para cuidarlos y hacerlos trabajar, y los soltaron por miedo al contagio.",
+   "gist_en": "They were shut up to be looked after and put to work, and set free for fear of contagion.",
+   "sure": 3,
+   "found_by": 1,
+   "groups": [
+    "MOV.BEGGAR"
+   ]
+  },
+  {
+   "key": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez-p28",
+   "work": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez",
+   "passage": "mel-289b",
+   "words": "cercado de tanto miserable estenuado y lleno de laceria",
+   "voice_in_work": "author",
+   "about": [],
+   "name_use": "applied",
+   "gist_es": "Al repartir limosna siente tristeza y miedo a enfermar.",
+   "gist_en": "When he hands out alms he feels sadness and fear of falling ill.",
+   "sure": 3,
+   "found_by": 1,
+   "group_named": "miserable",
+   "groups": [
+    "MOV.BEGGAR",
+    "POV.POOR"
+   ],
+   "attributes": [
+    {
+     "words": "estenuado y lleno de laceria",
+     "stance": "affirmed",
+     "what_es": "están agotados y enfermos",
+     "what_en": "they are worn out and diseased"
+    }
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "what": "Feijoo, «Theatro Critico», tomo V, discurso 5, números 13 y 14, y el «Suplemento», p. 177",
+   "why_es": "Allí rebate, según él mismo dice, que los judíos tengan cola, que sus médicos maten a uno de cada cinco y que huelan mal.",
+   "seen_in": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses, p. 101"
+  },
+  {
+   "what": "Feijoo, «Theatro Critico», tomo III, discurso 6, número 42, sobre la matanza de Lisboa",
+   "why_es": "Aquí corrige un dato de aquel texto: fue en un convento y no en la catedral.",
+   "seen_in": "feijoo-reconvenciones-caritativas-a-los-profesores-de-la-ley-de-moyses, p. 90"
+  },
+  {
+   "what": "Feijoo, «Theatro Critico», tomo II, discurso 5, sobre la rareza de los hechiceros",
+   "why_es": "La carta XV contesta a quien discute ese discurso.",
+   "seen_in": "feijoo-contra-la-pretendida-multitud-de-hechiceros, p. 156"
+  },
+  {
+   "what": "Feijoo, «Cartas eruditas», tomo III, cartas XVII, XXIII y XXIV: cómo trata el demonio a los suyos, los hospicios y el exterminio de los ladrones",
+   "why_es": "Están en el mismo tomo y no se han leído. Las dos últimas tratan de pobres y de ladrones.",
+   "seen_in": "el índice del tomo, en el texto por máquina"
+  },
+  {
+   "what": "Meléndez Valdés, epístola en verso sobre la mendicidad",
+   "why_es": "Los fragmentos hablan de «estos versos» (p. 280). Falta ver en qué tomo de sus poesías está la epístola.",
+   "seen_in": "melendez-valdes-fragmentos-de-un-discurso-sobre-la-mendiguez, p. 280"
+  },
+  {
+   "what": "Meléndez Valdés, el resto de los «Discursos forenses»",
+   "why_es": "Son acusaciones y dictámenes de un fiscal. No se han leído para este lote.",
+   "seen_in": "https://archive.org/details/discursosforens00valdgoog"
+  }
+ ],
+ "corrections": [
+  {
+   "table": "characters",
+   "record": "fei8-bayona",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "Feijoo contesta a su carta y copia frases de ella. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
+  },
+  {
+   "table": "characters",
+   "record": "fei8-sinaam",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "Feijoo lo toma de historiadores. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
+  },
+  {
+   "table": "characters",
+   "record": "fei8-levi",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "Feijoo cuenta su muerte en 1669, tomada de las «Causas célebres». Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
+  },
+  {
+   "table": "characters",
+   "record": "fei8-maimonides",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "Feijoo habla de él como del rabino de Córdoba que existió. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
+  },
+  {
+   "table": "characters",
+   "record": "fei8-cautivo",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "Feijoo dice que lo conoció. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
+  },
+  {
+   "table": "characters",
+   "record": "fei8-comprador",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "Feijoo lo cuenta por boca del cautivo que conoció. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
+  },
+  {
+   "table": "characters",
+   "record": "fei8-sacerdote",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "Feijoo lo toma de la historia de Fleury. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
+  },
+  {
+   "table": "characters",
+   "record": "fei15-piache",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "Feijoo cuenta el caso con el nombre del testigo. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
+  },
+  {
+   "table": "characters",
+   "record": "fei15-voisin",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "Feijoo habla de ella como de una mujer que vivió en París. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
+  },
+  {
+   "table": "characters",
+   "record": "tor-torres",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "Es el autor y cuenta su propia vida. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
+  },
+  {
+   "table": "characters",
+   "record": "tor-padre",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "El autor cuenta la vida de su propio padre. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
+  },
+  {
+   "table": "characters",
+   "record": "mel-diez",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "Meléndez cuenta que los recogió él mismo en Zamora. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
+  },
+  {
+   "table": "characters",
+   "record": "mel-ninos",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "Meléndez dice que los vio. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
+  },
+  {
+   "table": "characters",
+   "record": "mel-melendez",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "Es el autor y cuenta lo que hizo. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
+  }
+ ]
+}

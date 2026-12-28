@@ -1,0 +1,311 @@
+{
+ "schema": 3,
+ "batch": "gitanos-salamanca-1542-01",
+ "study": "gitanos_quincalleros",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-26",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitanos-salamanca-1542-01/report.md"
+ ],
+ "sources": {
+  "c5": {
+   "id": "F-c9d5499848b0",
+   "title": "Cortes de los antiguos reinos de León y de Castilla, V (Madrid, 1903)",
+   "type": "book",
+   "date": "1903",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/2981943.pdf",
+   "method": "study"
+  },
+  "ori": {
+   "shelfmark": "AGS, Cortes, leg. 2, f. 221",
+   "title": "Capítulos generales de Salamanca, 1542",
+   "type": "letter",
+   "date": "1542-01-21",
+   "url": "https://bnedigital.bne.es/bd/es/viewer?id=4f2c11e6-a486-41d0-beed-52ba95af45e4&page=188",
+   "method": "study",
+   "note": "Original que cita la edición de 1903, p. 185. No se ha visto"
+  }
+ },
+ "persons": {
+  "mon": {
+   "name": "Alonso de Azevedo y Çúñiga",
+   "sex": "male",
+   "level": "background",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Don, conde de Monterrey («monte rey»), regidor de Salamanca y uno de sus dos procuradores en las Cortes de Valladolid de 1542. La ciudad le mandó pedir que se cumplieran las leyes contra los gitanos."
+  },
+  "gir": {
+   "name": "Francisco Girón de Villasandino",
+   "sex": "male",
+   "level": "background",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Regidor de Salamanca y uno de sus dos procuradores en las Cortes de Valladolid de 1542. El impreso escribe «francisco giron de billa Sandino». La ciudad le mandó pedir que se cumplieran las leyes contra los gitanos."
+  },
+  "bar": {
+   "name": "Del Barco",
+   "sex": "male",
+   "level": "background",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Doctor. Firmó el 21 de enero de 1542 la instrucción de Salamanca a sus procuradores. Firmaron el corregidor y dos regidores, y su nombre va el primero, pero el texto no dice que fuera el corregidor."
+  },
+  "per": {
+   "name": "Juan Pereyra",
+   "sex": "male",
+   "level": "background",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Firmó el 21 de enero de 1542 la instrucción de Salamanca a sus procuradores. Firmaron el corregidor y dos regidores."
+  },
+  "sol": {
+   "name": "Pedro de Solís",
+   "sex": "male",
+   "level": "background",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Firmó el 21 de enero de 1542 la instrucción de Salamanca a sus procuradores. Firmaron el corregidor y dos regidores."
+  },
+  "esc": {
+   "name": "Antonio de Villarreal",
+   "sex": "male",
+   "level": "background",
+   "study": [
+    "gitanos_quincalleros"
+   ],
+   "summary_es": "Escribano de sus majestades y del consistorio de Salamanca. Dio fe de la instrucción a los procuradores el 21 de enero de 1542. El impreso escribe también «antonio de billa Real»."
+  }
+ },
+ "events": {
+  "es": {
+   "title_es": "Salamanca manda a sus procuradores pedir que se cumplan las leyes contra los gitanos",
+   "type": "RULE",
+   "date": "1542-01-21",
+   "place": "Salamanca",
+   "place_role": "decided",
+   "places_affected": [
+    {
+     "place": "Castilla"
+    }
+   ],
+   "source": "c5",
+   "page": "p. 185, capítulo 18",
+   "reality": "established",
+   "level": "main",
+   "reading_confidence": 95,
+   "interpretation_confidence": 90,
+   "groups": [
+    "COM.GITANO"
+   ],
+   "description_es": "Es el capítulo 18 de la instrucción para las Cortes de Valladolid. Pide que se guarden las leyes, que no se den más licencias a los gitanos y que se anulen las dadas. La razón: «los grandes daños e hurtos que en ellos fazen». Al margen, alguien anotó: «no y si esta ya proveydo que se suplique se guarde». El impreso no dice quién lo escribió. Otros capítulos llevan al margen solo «no»."
+  }
+ },
+ "claims": [
+  {
+   "subject": "es",
+   "predicate": "responds_to",
+   "object": "E-3d048cb07faf",
+   "source": "c5",
+   "page": "p. 185, capítulo 18",
+   "modality": "recorded",
+   "speaker": "administration",
+   "note": "Pide que se cumplan las leyes"
+  },
+  {
+   "subject": "mon",
+   "predicate": "occupation",
+   "value": "regidor de Salamanca y procurador en Cortes",
+   "source": "c5",
+   "page": "p. 181",
+   "modality": "recorded",
+   "speaker": "clerk",
+   "date": "1542",
+   "quote": "señores don alonso de azevedo e çuniga conde de monte rey e francisco giron de billa Sandino Regidores de la dicha cibdad",
+   "term": "Regidores"
+  },
+  {
+   "subject": "gir",
+   "predicate": "occupation",
+   "value": "regidor de Salamanca y procurador en Cortes",
+   "source": "c5",
+   "page": "p. 181",
+   "modality": "recorded",
+   "speaker": "clerk",
+   "date": "1542",
+   "quote": "señores don alonso de azevedo e çuniga conde de monte rey e francisco giron de billa Sandino Regidores de la dicha cibdad",
+   "term": "Regidores"
+  },
+  {
+   "subject": "bar",
+   "predicate": "signature",
+   "value": "Firmó la instrucción de Salamanca a sus procuradores",
+   "source": "c5",
+   "page": "p. 185",
+   "modality": "recorded",
+   "speaker": "clerk",
+   "date": "1542-01-21",
+   "quote": "el doctor del barco"
+  },
+  {
+   "subject": "per",
+   "predicate": "signature",
+   "value": "Firmó la instrucción de Salamanca a sus procuradores",
+   "source": "c5",
+   "page": "p. 185",
+   "modality": "recorded",
+   "speaker": "clerk",
+   "date": "1542-01-21",
+   "quote": "juan pereyra"
+  },
+  {
+   "subject": "sol",
+   "predicate": "signature",
+   "value": "Firmó la instrucción de Salamanca a sus procuradores",
+   "source": "c5",
+   "page": "p. 185",
+   "modality": "recorded",
+   "speaker": "clerk",
+   "date": "1542-01-21",
+   "quote": "pedro de solis"
+  },
+  {
+   "subject": "esc",
+   "predicate": "occupation",
+   "value": "escribano de sus majestades y del consistorio de Salamanca",
+   "source": "c5",
+   "page": "p. 185",
+   "modality": "recorded",
+   "speaker": "clerk",
+   "date": "1542-01-21",
+   "quote": "antonio de billa Real scriuano de sus magestades e del consistorio de la dicha cibdad",
+   "term": "scriuano"
+  }
+ ],
+ "passages": [
+  {
+   "key": "enc",
+   "source": "c5",
+   "page": "p. 181 (imagen 184)",
+   "image_from": 181,
+   "image_to": 181,
+   "text": "las cosas que la cibdad de salamanca da por memorial et instrucion a los señores don alonso de azevedo e çuniga conde de monte rey e francisco giron de billa Sandino Regidores de la dicha cibdad e sus procuradores de las cortes que por mandado de su magestad se celebrarán este ano de quinientos e quarenta e dos anos en la villa de valladolid para que suplique a su magestad que otorgue son las siguientes.",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-26",
+   "languages": [
+    "es"
+   ]
+  },
+  {
+   "key": "c18",
+   "source": "c5",
+   "page": "p. 185 (imagen 188)",
+   "image_from": 185,
+   "image_to": 185,
+   "text": "18. por cuanto por leyes destos Reynos está mandado que no anden en ellos gitanos por los grandes daños e hurtos que en ellos fazen, suplicar a su magestad mande que se guarden las dichas leyes e que no se den las licencias que se les dan para que anden por estos Reynos e las que estan dadas se reboquen. [al márgen] no y si esta ya proveydo que se suplique se guarde.",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-26",
+   "languages": [
+    "es"
+   ]
+  },
+  {
+   "key": "c21",
+   "source": "c5",
+   "page": "p. 185 (imagen 188)",
+   "image_from": 185,
+   "image_to": 185,
+   "text": "21. En el consistorio que se hizo en la muy noble cibdad de Salamanca a veynte e un dias de henero de mill e quinientos e quarenta e dos años estando en el dicho consistorio los muy magnificos señores concejo justicia e Regidores de la dicha cibdad e sesmeros della e de su tierra por ante mi antonio de billa Real scriuano de sus magestades e del consistorio de la dicha cibdad los dichos señores otorgaron estos capitulos e ynstruçiones para sus procuradores de cortes segun e como enellos se contiene el dicho señor coregidor e dos de los dichos señores Regidores lo firmaron de sus nombres. el doctor del barco. juan pereyra. pedro de solis. E yo el dicho antonio de villarreal scriuano sobre dicho fuy presente por ende hize aqui mi sygno ✠ en testimonio de verdad.—Antonio de villarreal.",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-26",
+   "languages": [
+    "es"
+   ]
+  },
+  {
+   "key": "p86",
+   "source": "c5",
+   "page": "petición 86, p. 253 (imagen 256)",
+   "image_from": 253,
+   "image_to": 253,
+   "text": "Otro si Suplicamos á vuestra magestad mande que se guarde la pragmatica que los gitanos no puedan andar ni entrar en estos reynos y que no se les de licencia para ello y que si les diere que sea obedescida y no cumplida y la dicha ley sea ejecutada (1). A esto vos respondemos que mandamos que se den las provisiones necesarias para ello.",
+   "words_by": "document",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-26",
+   "languages": [
+    "es"
+   ]
+  }
+ ],
+ "corrections": [
+  {
+   "about": "E-f1e49c851866",
+   "what": "description_es",
+   "before": "Piden también que no se den licencias para andar por el reino. Razón que dan: la petición no da ninguna. La instrucción de Salamanca a sus procuradores, de donde salió, dice que por los daños y hurtos que hacen. El rey manda dar las provisiones.",
+   "after": "Piden también que no se den licencias para andar por el reino. Razón que dan: la petición no da ninguna. La instrucción que Salamanca dio a sus procuradores el 21 de enero de 1542 pide lo mismo, y dice que por los daños y hurtos que hacen. El rey manda dar las provisiones.",
+   "cause": "wrong_inference",
+   "reason": "Decía que la petición salió de la instrucción de Salamanca. Ningún texto leído lo dice: piden lo mismo, y la nota al margen de la instrucción empieza por «no». Se añade el día.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "AT-0b62347477a5",
+   "what": "date_text",
+   "before": "1542",
+   "after": "1542-01-21",
+   "cause": "omitted_context",
+   "reason": "El capítulo 21 da el día: «a veynte e un dias de henero de mill e quinientos e quarenta e dos años».",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "AT-0b62347477a5",
+   "what": "images",
+   "before": "[253]",
+   "after": "[185]",
+   "cause": "entry",
+   "reason": "El lote anterior juntó en un pasaje la instrucción de Salamanca (p. 185) y la petición 86 de las Cortes (p. 253). Son dos textos. Se ha visto la imagen de la edición de 1903.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "AT-0b62347477a5",
+   "what": "note_es",
+   "before": "El número de imagen es el de la hoja o la página del libro impreso.",
+   "after": "El número de imagen es el de la hoja o la página del libro impreso. Es el capítulo 18, p. 185, imagen 188 de la BNE. Al margen: «no y si esta ya proveydo que se suplique se guarde». El impreso no dice de quién es la nota. Original, según la edición: AGS, Cortes, leg. 2, f. 221.",
+   "cause": "omitted_context",
+   "reason": "Se añade la nota al margen, que faltaba.",
+   "corrected_on": "2026-12-26"
+  },
+  {
+   "about": "AG-c7c42a701009",
+   "what": "image",
+   "before": "253",
+   "after": "185",
+   "cause": "entry",
+   "reason": "El lote anterior juntó en un pasaje la instrucción de Salamanca (p. 185) y la petición 86 de las Cortes (p. 253). Son dos textos. Se ha visto la imagen de la edición de 1903.",
+   "corrected_on": "2026-12-26"
+  }
+ ],
+ "primary_sources": [
+  {
+   "event": "es",
+   "source": "c5",
+   "primary_source": "ori",
+   "stated_by": "scholar",
+   "reference": "AGS, Cortes, leg. 2, f. 221",
+   "page": "p. 185",
+   "url": "https://bnedigital.bne.es/bd/es/viewer?id=4f2c11e6-a486-41d0-beed-52ba95af45e4&page=188"
+  }
+ ]
+}

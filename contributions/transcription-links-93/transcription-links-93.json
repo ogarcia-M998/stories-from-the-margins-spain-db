@@ -1,0 +1,5096 @@
+{
+ "schema": 3,
+ "batch": "transcription-links-93",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "transcription-links-93/report.md"
+ ],
+ "notes": "Edicts of the Gaceta copied from the machine-read text of the BOE: 561 claims are stated by them. No person, event or claim is new. See report.md.",
+ "sources": {
+  "s1": {
+   "id": "F-e3f725fd9251",
+   "shelfmark": "Gazeta de Madrid, 20-2-1810",
+   "type": "gazette",
+   "date": "1810-02-20",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1810/051/A00208-00208.pdf",
+   "method": "ocr"
+  },
+  "s2": {
+   "id": "F-d9669fb2b9a0",
+   "shelfmark": "Gaceta de Madrid, 1817/146",
+   "type": "gazette",
+   "date": "1817-12-06",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1817/146/A01329-01330.pdf",
+   "method": "ocr"
+  },
+  "s3": {
+   "id": "F-f73ef4672259",
+   "shelfmark": "Gaceta de Madrid, 1828/051",
+   "type": "gazette",
+   "date": "1828-04-26",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1828/051/A00203-00203.pdf",
+   "method": "ocr"
+  },
+  "s4": {
+   "id": "F-3b7c661d7aeb",
+   "shelfmark": "Gaceta de Madrid, 1836/508",
+   "type": "gazette",
+   "date": "1836-05-11",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1836/508/A00002-00002.pdf",
+   "method": "ocr"
+  },
+  "s5": {
+   "id": "F-e2de1e03c556",
+   "shelfmark": "Gaceta de Madrid, 1841/2517",
+   "type": "gazette",
+   "date": "1841-09-07",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1841/2517/A00003-00003.pdf",
+   "method": "ocr"
+  },
+  "s6": {
+   "id": "F-5c09107e3d71",
+   "shelfmark": "Gaceta de Madrid, 1845/3968",
+   "type": "gazette",
+   "date": "1845-07-26",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1845/3968/A00002-00002.pdf",
+   "method": "ocr"
+  },
+  "s7": {
+   "id": "F-61d8b0834d65",
+   "shelfmark": "Gaceta de Madrid, 1845/4006",
+   "type": "gazette",
+   "date": "1845",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1845/4006/A00004-00004.pdf",
+   "method": "ocr"
+  },
+  "s8": {
+   "id": "F-89303f6947d3",
+   "shelfmark": "Gaceta de Madrid, 1847/4517",
+   "type": "gazette",
+   "date": "1847-01-26",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1847/4517/A00003-00004.pdf",
+   "method": "ocr"
+  },
+  "s9": {
+   "id": "F-5874f2126273",
+   "shelfmark": "Gaceta de Madrid, 1850/5717",
+   "type": "gazette",
+   "date": "1850-03-26",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1850/5717/A00001-00002.pdf",
+   "method": "ocr"
+  },
+  "s10": {
+   "id": "F-5b1e714feb87",
+   "shelfmark": "Gaceta de Madrid, 1850/5755",
+   "type": "gazette",
+   "date": "1850-05-03",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1850/5755/A00002-00003.pdf",
+   "method": "ocr"
+  },
+  "s11": {
+   "id": "F-01c57df9fbca",
+   "shelfmark": "Gaceta de Madrid, 1851/6251",
+   "type": "gazette",
+   "date": "1851-08-25",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1851/6251/A00001-00001.pdf",
+   "method": "ocr"
+  },
+  "s12": {
+   "id": "F-030c86f926f1",
+   "shelfmark": "Gaceta de Madrid, 1851/6364",
+   "type": "gazette",
+   "date": "1851-12-16",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1851/6364/A00002-00003.pdf",
+   "method": "ocr"
+  },
+  "s13": {
+   "id": "F-0f603f5f92c7",
+   "shelfmark": "Gaceta de Madrid, 1852/6600",
+   "type": "gazette",
+   "date": "1852",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1852/6600/A00002-00003.pdf",
+   "method": "ocr"
+  },
+  "s14": {
+   "id": "F-90d4a2b7815b",
+   "shelfmark": "Gaceta de Madrid, 1853/031",
+   "type": "gazette",
+   "date": "1853-01-31",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1853/031/A00002-00002.pdf",
+   "method": "ocr"
+  },
+  "s15": {
+   "id": "F-565d4ce06cee",
+   "shelfmark": "Gaceta de Madrid, 1853/056",
+   "type": "gazette",
+   "date": "1853-02-25",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1853/056/A00002-00003.pdf",
+   "method": "ocr"
+  },
+  "s16": {
+   "id": "F-650bf1b23d54",
+   "shelfmark": "Gaceta de Madrid, 1854/532",
+   "type": "gazette",
+   "date": "1854-06-16",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1854/532/A00003-00004.pdf",
+   "method": "ocr"
+  },
+  "s17": {
+   "id": "F-f74677bf40eb",
+   "shelfmark": "Gaceta de Madrid, 1854/602",
+   "type": "gazette",
+   "date": "1854-08-26",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1854/602/A00006-00006.pdf",
+   "method": "ocr"
+  },
+  "s18": {
+   "id": "F-270714780724",
+   "shelfmark": "Gaceta de Madrid, 1854/671",
+   "type": "gazette",
+   "date": "1854-11-03",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1854/671/A00003-00003.pdf",
+   "method": "ocr"
+  },
+  "s19": {
+   "id": "F-419dfccaad9c",
+   "shelfmark": "Gaceta de Madrid, 1854/720",
+   "type": "gazette",
+   "date": "1854-12-22",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1854/720/A00002-00003.pdf",
+   "method": "ocr"
+  },
+  "s20": {
+   "id": "F-8164eef350a7",
+   "shelfmark": "Gaceta de Madrid, 1855/902",
+   "type": "gazette",
+   "date": "1855-06-22",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1855/902/A00004-00004.pdf",
+   "method": "ocr"
+  },
+  "s21": {
+   "id": "F-06282b7476af",
+   "shelfmark": "Gaceta de Madrid, 1856/1137",
+   "type": "gazette",
+   "date": "1856-02-14",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1856/1137/A00003-00005.pdf",
+   "method": "ocr"
+  },
+  "s22": {
+   "id": "F-18c9f5ed716d",
+   "shelfmark": "Gaceta de Madrid, 1857/1685",
+   "type": "gazette",
+   "date": "1857-08-16",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1857/1685/A00003-00003.pdf",
+   "method": "ocr"
+  },
+  "s23": {
+   "id": "F-027d5f9a160b",
+   "shelfmark": "Gaceta de Madrid, 1857/1785",
+   "type": "gazette",
+   "date": "1857-11-24",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1857/1785/A00003-00003.pdf",
+   "method": "ocr"
+  },
+  "s24": {
+   "id": "F-5580af813200",
+   "shelfmark": "Gaceta de Madrid, 1858/195",
+   "type": "gazette",
+   "date": "1858-07-14",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1858/195/A00002-00003.pdf",
+   "method": "ocr"
+  },
+  "s25": {
+   "id": "F-cc437535fc0d",
+   "shelfmark": "Gaceta de Madrid, 1858/219",
+   "type": "gazette",
+   "date": "1858-08-07",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1858/219/A00002-00003.pdf",
+   "method": "ocr"
+  },
+  "s26": {
+   "id": "F-20f8f8f1f2e3",
+   "shelfmark": "Gaceta de Madrid, 1858/305",
+   "type": "gazette",
+   "date": "1858-11-01",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1858/305/A00001-00001.pdf",
+   "method": "ocr"
+  },
+  "s27": {
+   "id": "F-9f7a9fcd7ba5",
+   "shelfmark": "Gaceta de Madrid, 1858/335",
+   "type": "gazette",
+   "date": "1858-12-01",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1858/335/A00003-00003.pdf",
+   "method": "ocr"
+  },
+  "s28": {
+   "id": "F-5912d4b37cd5",
+   "shelfmark": "Gaceta de Madrid, 1858/363",
+   "type": "gazette",
+   "date": "1858-12-29",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1858/363/A00003-00003.pdf",
+   "method": "ocr"
+  },
+  "s29": {
+   "id": "F-0123ce5d53f9",
+   "shelfmark": "Gaceta de Madrid, 1859/029",
+   "type": "gazette",
+   "date": "1859-01-29",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1859/029/A00003-00004.pdf",
+   "method": "ocr"
+  },
+  "s30": {
+   "id": "F-15a5392cb8e5",
+   "shelfmark": "Gaceta de Madrid, 1860/054",
+   "type": "gazette",
+   "date": "1860-02-23",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1860/054/A00003-00003.pdf",
+   "method": "ocr"
+  },
+  "s31": {
+   "id": "F-39dfd9e9ea0e",
+   "shelfmark": "Gaceta de Madrid, 1860/107",
+   "type": "gazette",
+   "date": "1860-04-16",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1860/107/A00003-00004.pdf",
+   "method": "ocr"
+  },
+  "s32": {
+   "id": "F-a0a2d6cfe409",
+   "shelfmark": "Gaceta de Madrid, 1861/047",
+   "type": "gazette",
+   "date": "1861-02-16",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1861/047/A00003-00003.pdf",
+   "method": "ocr"
+  },
+  "s33": {
+   "id": "F-5b4795b77061",
+   "shelfmark": "Gaceta de Madrid, 1861/212",
+   "type": "gazette",
+   "date": "1861-07-31",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1861/212/A00003-00003.pdf",
+   "method": "ocr"
+  },
+  "s34": {
+   "id": "F-c7e827f2793b",
+   "shelfmark": "Gaceta de Madrid, 1861/280",
+   "type": "gazette",
+   "date": "1861-10-07",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1861/280/A00004-00004.pdf",
+   "method": "ocr"
+  },
+  "s35": {
+   "id": "F-bb450ebe2c6d",
+   "shelfmark": "Gaceta de Madrid, 1861/293",
+   "type": "gazette",
+   "date": "1861-10-20",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1861/293/A00003-00004.pdf",
+   "method": "ocr"
+  },
+  "s36": {
+   "id": "F-22737c1af73d",
+   "shelfmark": "Gaceta de Madrid, 1862/287",
+   "type": "gazette",
+   "date": "1862-10-14",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1862/287/A00003-00004.pdf",
+   "method": "ocr"
+  },
+  "s37": {
+   "id": "F-426b588f32b4",
+   "shelfmark": "Gaceta de Madrid, 1863/201",
+   "type": "gazette",
+   "date": "1863-07-20",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1863/201/A00001-00001.pdf",
+   "method": "ocr"
+  },
+  "s38": {
+   "id": "F-ae0c72b850ee",
+   "shelfmark": "Gaceta de Madrid, 1863/221",
+   "type": "gazette",
+   "date": "1863-08-09",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1863/221/A00004-00004.pdf",
+   "method": "ocr"
+  },
+  "s39": {
+   "id": "F-70ae7a9b990e",
+   "shelfmark": "Gaceta de Madrid, 1864/125",
+   "type": "gazette",
+   "date": "1864-05-04",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1864/125/A00002-00003.pdf",
+   "method": "ocr"
+  },
+  "s40": {
+   "id": "F-aa0e19d6ebfc",
+   "shelfmark": "Gaceta de Madrid, 1865/013",
+   "type": "gazette",
+   "date": "1865-01-13",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1865/013/A00003-00003.pdf",
+   "method": "ocr"
+  },
+  "s41": {
+   "id": "F-7c1fc05fb5d1",
+   "shelfmark": "Gaceta de Madrid, 1865/242",
+   "type": "gazette",
+   "date": "1865-08-30",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1865/242/A00003-00004.pdf",
+   "method": "ocr"
+  },
+  "s42": {
+   "id": "F-c5b5407b5295",
+   "shelfmark": "Gaceta de Madrid, 1865/275",
+   "type": "gazette",
+   "date": "1865-10-02",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1865/275/A00003-00003.pdf",
+   "method": "ocr"
+  },
+  "s43": {
+   "id": "F-4feb4f47bd0a",
+   "shelfmark": "Gaceta de Madrid, 1866/019",
+   "type": "gazette",
+   "date": "1866-01-19",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1866/019/A00003-00004.pdf",
+   "method": "ocr"
+  },
+  "s44": {
+   "id": "F-32aeac7aafd1",
+   "shelfmark": "Gaceta de Madrid, 1866/028",
+   "type": "gazette",
+   "date": "1866-01-28",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1866/028/A00003-00004.pdf",
+   "method": "ocr"
+  },
+  "s45": {
+   "id": "F-52e9369e9578",
+   "shelfmark": "Gaceta de Madrid, 1867/225",
+   "type": "gazette",
+   "date": "1867-08-13",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1867/225/A00008-00011.pdf",
+   "method": "ocr"
+  },
+  "s46": {
+   "id": "F-6f45de4e942e",
+   "shelfmark": "Gaceta de Madrid, 1868/199",
+   "type": "gazette",
+   "date": "1868-07-17",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1868/199/A00013-00015.pdf",
+   "method": "ocr"
+  },
+  "s47": {
+   "id": "F-b850edb9347e",
+   "shelfmark": "Gaceta de Madrid, 1869/030",
+   "type": "gazette",
+   "date": "1869-01-30",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1869/030/A00003-00004.pdf",
+   "method": "ocr"
+  },
+  "s48": {
+   "id": "F-a53899bf9d82",
+   "shelfmark": "Gaceta de Madrid, 1869/172",
+   "type": "gazette",
+   "date": "1869-06-21",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1869/172/A00004-00004.pdf",
+   "method": "ocr"
+  },
+  "s49": {
+   "id": "F-8ae53147031d",
+   "shelfmark": "Gaceta de Madrid, 1870/211",
+   "type": "gazette",
+   "date": "1870-07-30",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1870/211/A00006-00007.pdf",
+   "method": "ocr"
+  },
+  "s50": {
+   "id": "F-b13bb49e18fb",
+   "shelfmark": "Gaceta de Madrid, 1870/300",
+   "type": "gazette",
+   "date": "1870-10-27",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1870/300/A00006-00007.pdf",
+   "method": "ocr"
+  },
+  "s51": {
+   "id": "F-d4462c875322",
+   "shelfmark": "Gaceta de Madrid, 1870/304",
+   "type": "gazette",
+   "date": "1870-10-31",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1870/304/A00005-00005.pdf",
+   "method": "ocr"
+  },
+  "s52": {
+   "id": "F-10b3fb673873",
+   "shelfmark": "Gaceta de Madrid, 1870/320",
+   "type": "gazette",
+   "date": "1870-11-16",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1870/320/A00006-00007.pdf",
+   "method": "ocr"
+  },
+  "s53": {
+   "id": "F-c509b12966dd",
+   "shelfmark": "Gaceta de Madrid, 1870/362",
+   "type": "gazette",
+   "date": "1870-12-28",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1870/362/A00010-00013.pdf",
+   "method": "ocr"
+  },
+  "s54": {
+   "id": "F-79b7812e1e6f",
+   "shelfmark": "Gaceta de Madrid, 1870/364",
+   "type": "gazette",
+   "date": "1870-12-30",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1870/364/A00010-00013.pdf",
+   "method": "ocr"
+  },
+  "s55": {
+   "id": "F-f0d6a4afa8ee",
+   "shelfmark": "Gaceta de Madrid, 1872/003",
+   "type": "gazette",
+   "date": "1872-01-03",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1872/003/A00023-00024.pdf",
+   "method": "ocr"
+  },
+  "s56": {
+   "id": "F-a48277622f2c",
+   "shelfmark": "Gaceta de Madrid, 1872/037",
+   "type": "gazette",
+   "date": "1872-02-06",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1872/037/A00397-00397.pdf",
+   "method": "ocr"
+  },
+  "s57": {
+   "id": "F-35746f4e5658",
+   "shelfmark": "Gaceta de Madrid, 1872/110",
+   "type": "gazette",
+   "date": "1872-04-19",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1872/110/A00188-00190.pdf",
+   "method": "ocr"
+  },
+  "s58": {
+   "id": "F-b06d4e81e294",
+   "shelfmark": "Gaceta de Madrid, 1872/137",
+   "type": "gazette",
+   "date": "1872-05-16",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1872/137/A00467-00469.pdf",
+   "method": "ocr"
+  },
+  "s59": {
+   "id": "F-52c32fc4ef82",
+   "shelfmark": "Gaceta de Madrid, 1872/227",
+   "type": "gazette",
+   "date": "1872-08-14",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1872/227/A00465-00471.pdf",
+   "method": "ocr"
+  },
+  "s60": {
+   "id": "F-4fa5484e1fe1",
+   "shelfmark": "Gaceta de Madrid, 1872/255",
+   "type": "gazette",
+   "date": "1872-09-11",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1872/255/A00758-00760.pdf",
+   "method": "ocr"
+  },
+  "s61": {
+   "id": "F-d24a98229271",
+   "shelfmark": "Gaceta de Madrid, 1873/025",
+   "type": "gazette",
+   "date": "1873-01-25",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1873/025/A00288-00289.pdf",
+   "method": "ocr"
+  },
+  "s62": {
+   "id": "F-d23955cf87a3",
+   "shelfmark": "Gaceta de Madrid, 1873/125",
+   "type": "gazette",
+   "date": "1873-05-05",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1873/125/A00317-00325.pdf",
+   "method": "ocr"
+  },
+  "s63": {
+   "id": "F-56be6c534a5a",
+   "shelfmark": "Gaceta de Madrid, 1873/130",
+   "type": "gazette",
+   "date": "1873-05-10",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1873/130/A00373-00374.pdf",
+   "method": "ocr"
+  },
+  "s64": {
+   "id": "F-9fd145ef8ed1",
+   "shelfmark": "Gaceta de Madrid, 1873/168",
+   "type": "gazette",
+   "date": "1873-06-17",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1873/168/A00754-00759.pdf",
+   "method": "ocr"
+  },
+  "s65": {
+   "id": "F-0fb5bf4f7a25",
+   "shelfmark": "Gaceta de Madrid, 1873/198",
+   "type": "gazette",
+   "date": "1873-07-17",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1873/198/A01084-01088.pdf",
+   "method": "ocr"
+  },
+  "s66": {
+   "id": "F-c048fcfaa11a",
+   "shelfmark": "Gaceta de Madrid, 1873/220",
+   "type": "gazette",
+   "date": "1873-08-08",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1873/220/A01306-01307.pdf",
+   "method": "ocr"
+  },
+  "s67": {
+   "id": "F-fba40d039d28",
+   "shelfmark": "Gaceta de Madrid, 4-10-1873",
+   "type": "gazette",
+   "date": "1873-10-04",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1873/277/A00028-00033.pdf",
+   "method": "ocr"
+  },
+  "s68": {
+   "id": "F-aa13af645533",
+   "shelfmark": "Gaceta de Madrid, 1873/284",
+   "type": "gazette",
+   "date": "1873-10-11",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1873/284/A00098-00102.pdf",
+   "method": "ocr"
+  },
+  "s69": {
+   "id": "F-4cc8fe402d7f",
+   "shelfmark": "Gaceta de Madrid, 1873/290",
+   "type": "gazette",
+   "date": "1873-10-17",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1873/290/A00147-00150.pdf",
+   "method": "ocr"
+  },
+  "s70": {
+   "id": "F-aaf5ed389f8f",
+   "shelfmark": "Gaceta de Madrid, 1874/078",
+   "type": "gazette",
+   "date": "1874-03-19",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1874/078/A00678-00683.pdf",
+   "method": "ocr"
+  },
+  "s71": {
+   "id": "F-c48a5b0cea35",
+   "shelfmark": "Gaceta de Madrid, 1874/158",
+   "type": "gazette",
+   "date": "1874-06-07",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1874/158/A00637-00644.pdf",
+   "method": "ocr"
+  },
+  "s72": {
+   "id": "F-4b2799a752de",
+   "shelfmark": "Gaceta de Madrid, 1874/159",
+   "type": "gazette",
+   "date": "1874-06-08",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1874/159/A00648-00652.pdf",
+   "method": "ocr"
+  },
+  "s73": {
+   "id": "F-9efc27746131",
+   "shelfmark": "Gaceta de Madrid, 1874/164",
+   "type": "gazette",
+   "date": "1874-06-13",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1874/164/A00700-00703.pdf",
+   "method": "ocr"
+  },
+  "s74": {
+   "id": "F-6437955b0ba2",
+   "shelfmark": "Gaceta de Madrid, 1874/182",
+   "type": "gazette",
+   "date": "1874-07-01",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1874/182/A00005-00012.pdf",
+   "method": "ocr"
+  },
+  "s75": {
+   "id": "F-89843c6b420d",
+   "shelfmark": "Gaceta de Madrid, 1874/202",
+   "type": "gazette",
+   "date": "1874-07-21",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1874/202/A00181-00184.pdf",
+   "method": "ocr"
+  },
+  "s76": {
+   "id": "F-59751a5bb5ef",
+   "shelfmark": "Gaceta de Madrid, 1874/330",
+   "type": "gazette",
+   "date": "1874-11-26",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1874/330/A00524-00527.pdf",
+   "method": "ocr"
+  },
+  "s77": {
+   "id": "F-06a6df463445",
+   "shelfmark": "Gaceta de Madrid, 1874/332",
+   "type": "gazette",
+   "date": "1874-11-28",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1874/332/A00543-00546.pdf",
+   "method": "ocr"
+  },
+  "s78": {
+   "id": "F-d16a2744e89b",
+   "shelfmark": "Gaceta de Madrid, 1874/341",
+   "type": "gazette",
+   "date": "1874-12-07",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1874/341/A00620-00626.pdf",
+   "method": "ocr"
+  },
+  "s79": {
+   "id": "F-e65f16937f33",
+   "shelfmark": "Gaceta de Madrid, 1874/361",
+   "type": "gazette",
+   "date": "1874-12-27",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1874/361/A00810-00812.pdf",
+   "method": "ocr"
+  },
+  "s80": {
+   "id": "F-2f419b1cca40",
+   "shelfmark": "Gaceta de Madrid, 1875/019",
+   "type": "gazette",
+   "date": "1875-01-19",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1875/019/A00157-00160.pdf",
+   "method": "ocr"
+  },
+  "s81": {
+   "id": "F-83b17b221a26",
+   "shelfmark": "Gaceta de Madrid, 1875/020",
+   "type": "gazette",
+   "date": "1875-01-20",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1875/020/A00166-00168.pdf",
+   "method": "ocr"
+  },
+  "s82": {
+   "id": "F-03299a42959e",
+   "shelfmark": "Gaceta de Madrid, 1875/021",
+   "type": "gazette",
+   "date": "1875-01-21",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1875/021/A00174-00177.pdf",
+   "method": "ocr"
+  },
+  "s83": {
+   "id": "F-46739bbd785c",
+   "shelfmark": "Gaceta de Madrid, 1875/151",
+   "type": "gazette",
+   "date": "1875-05-31",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1875/151/A00595-00600.pdf",
+   "method": "ocr"
+  },
+  "s84": {
+   "id": "F-f62b2414299e",
+   "shelfmark": "Gaceta de Madrid, 1875/153",
+   "type": "gazette",
+   "date": "1875-06-02",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1875/153/A00617-00620.pdf",
+   "method": "ocr"
+  },
+  "s85": {
+   "id": "F-7c0aa04c1533",
+   "shelfmark": "Gaceta de Madrid, 1875/169",
+   "type": "gazette",
+   "date": "1875-06-18",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1875/169/A00773-00775.pdf",
+   "method": "ocr"
+  }
+ },
+ "passages": [
+  {
+   "key": "s1_1",
+   "source": "s1",
+   "page": "p. 208",
+   "text": "Don Josef Napoleón por la gracia de Dios y por la constitución del estado, REI de las Españas y de las Indias., Visto el informe dé nuestro consejero de Estado, encargado del ministerio de la Justicia, sobre la causa seguida en la comisión militar de Madrid contra Juan Barceló y Lorenzo Campos, soldados del regimiento de infantería española núm. 2 aculados de deserción, y sentenciados á pena de muerte en 27 de octubre de 1809, cuya execucion fue suspendida por un acto de nuestra real clemencia; queriendo fixar la suerte de estos desgraciados con el uso de la prerogativa mas lisonjera que en la constitución se reconoce á nuestra real dignidad; y oido un consejo privado, compuesto de los mi- - uistros de la Guerra y de lo Interior, y de los consejeros de Estado donde de Montarco y de San Anastasio, Hemos decretado y decretamos lo siguiente: articulo 1. „ Los reos Juan Barceló y Lorenzo Campos quedan indultados de la pena de muerte que se les impuso por sentencia de 27 de octubre de 1809. art. n. Los expresados Barceló y Campos sufrirán i a pena de seis meses de detención en la cindadela de Pamplona",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s2_2",
+   "source": "s2",
+   "page": "p. 1329",
+   "text": "Luis Zoilo de Cuencas/organista de la iglesia parroquial de esta villa, ciego desde la edad de cinco años,y el mismo que ya en el de 1788, hallándose de organista en el convento de trinitarios descalzos de la ciudad de Toledo., dió á conocer el método que había inventado para enseñar la música á los ciegos, según se anunció en esta misma aceta y demás periódicos de esta corte (1); deseando en el dia que esta invención suya produzca todas las utilidades posibles, se compromete, guiado de su amor á la humanidad, á enseñar la música á cuantos niños ciegos se le presenten. Con este motivo advierte que por el método que inventó,",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s3_3",
+   "source": "s3",
+   "page": "p. 203",
+   "text": "Obispo de esta diócesi administró el santo Snátamcnto del Bautismo á un hebreo, natural de. Argel, de edad de 30 afios, siendo su padrino el Excmó. Señor D. Josef Aymerich, gobernador político y militar de esta,gU£ En seguida so le administró-el santo Sacramento dé la Confirmación, siendo sú padrino clSr.D. Carlos Aymerich,hijo del dicho Sr. Exentó.'; y recibiólaságxidaComunion de mano del Ünisrrio limo. Prelado, presenciando; tan augustas ceremonias un HMiénsó concurso, atraído del placer con que se miran estas conversiones á nuestra santa religión, edificada del tierno respecto con que recibió el convértido los santos Sacramentos, habiendo sido preparado de antemano con la instrucción competente >. por loe i®. Pp. capuchinos de está ciudad, por encano y i expemas del limó.. Obispo. __^Eri cartas particulares hemos recibido las siguientes noticias. Éutnos-Airet de Diciemtre. Káda tenemós de nuevo mas queunmóvimient",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s4_4",
+   "source": "s4",
+   "page": "p. 2",
+   "text": "Tarragona 27 de Abril. El 18 de los corrientes fue un dia de gloria para los tarraconenses y de grande satisfacción para la Real sociedad de amigos del Pais. Empeñado nuestro abate L’Epee, 6 sea el Dr. D. Juan Clot, abogado de la villa de Cambáis, en dar al público una muestra de sus adelantos en orden á la enseñanza de sordo-mudos, de cuyo ensayo se hizo ya una reseña en el Boletín oficial de 24 de Abril del año próximo pasado, se acordó por la Sociedad que se verificase en el precitado dia 18 y en la sala principal de su Real ateneo con toda aquella solemnidad y pomt) que requería un acto tan tierno é interesante. Un joven de 14 años y una muchacha de igual edad los dos sordo-mudos de nacimiento, fueron en aquel di el objeto de tan solemne publicidad y la admiración de u concurso de ambos sexos lucido",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s5_5",
+   "source": "s5",
+   "page": "p. 3",
+   "text": "Licenciado D. Luis María Barros, juez de primera instancia Je esta villa de Talayera de la Reina y su partido, que de ser asi y hallarse en ejercicio ef infrascrito escribano da fe; A V. S. el Sr. gefe político de la villa y corte de Madrid y su provincia, que este mi exorto recibirá por el correo ordinario, y prestado su cumplimiento, bago saber: que en este mi juzgado y por la escribanía del que refrenda pende causa criminal de oíicio contra Francisco Mora, Antonio Gutiérrez y Ramón Gil, de oíicio tenderos ó quinquilleros, por creérseles autores del robo de un cerdo, verificado en la villa del Almendral en i°. de Enero del corriente año, cuyos su getos fueron puestos en libertad bajo caución joratoria, y de no jalir de los pueblos sujetos á esle Juzgado; pero habiéndose librado exortos á los mismos y no hallarse en ninguno de ellos, según las diligencias en su busca practicadas, en su vista he dictado el auto cuyo tenor es el siguiente: Aulo.=En vista de lo propuesto por el promotor fiscal, y resultando como resulta no ser habidos los procesados Francisco Mora, vecino de Macacela, provincia de Extremadnra; Antonio Gutiérrez, de S. Román de la L1 a o i 11 a de Santander, y Ramón Gil de la Puebla de D. Fadrique, en esta provincia, cíteseles y empláceseles para que al término de nueve dias comparezcan á este juzgado á fin de enterarles de una previdencia pues en otro caso se sustanciará la causa con arreglo á derecho, parándoles ej perjuicio que hubiere lugar, librándose exorto con los insertos necesarios al Sr. gefe político de’la villa y corle de Madrid para que se s",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s6_6",
+   "source": "s6",
+   "page": "p. 2",
+   "text": "Aver mañana á las cinco y media de la madrugada salieron de esta capital con dirección á Valeria varios de los conhnado d presidio por las causas de los robos de Barbastro y de la muer te del general Estclicr: entre estos últimos marcharon i<^> señores Lacruz y Lasa la. A las nueve de la noche vimos salir en una carretera con escolta de caballos de la guardia civil al señor coronel Oro gele político de esta provincia, que parece piensa llegar hasta Bujuraloz ó Fraga á r< cibir y cumplimentar á S. M, Con el propio objeto han partido esta tarde una comisión de la audiencia territorial y otras de la diputación provincial y de la universidad literaria, juntamente con el Sr. intendente de rentas, que pasa tam bien á felicitar á S. M. Las autoridades, corporaciones y los gefes y oficiales de la guarnición se esmeran á potlia en adelantar los preparativo",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s7_7",
+   "source": "s7",
+   "page": "p. 4",
+   "text": "En virtud de providencia dada poF el juez que suscribe en la causa que sigue por robo hecho á Víctor Marina, quincallero ambulante, vecino de Sonseca, se ruega á todas las autoridades del reino que procuren detener y remitir á este juzgado a la persona que viaje con un pase expedido eu 8 de Julio último á favor de dicho Victor por el Sr. Miguel Merino, alcalde constitucional de Latorre de Esteban Ambran, en la provincia de Toledo. Escalona de AlLerche 13 de Agosto de 1845.= Eulogio Benaya.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s8_8",
+   "source": "s8",
+   "page": "p. 4",
+   "text": "D. Fiancisco de Gal vez v Fernandez, ge fe superior político de esta piuvii.eia, intendente interino y subdelegado de reñías de la misma SCv. Por el pnsenle se cita, llama y emplaza por edictos y pregones á Pedio Jo é Martínez, natural y vecino de Ja villa del Puetto de Lambieras, diputación de Lotea, en la provincia de dViuuia, de estada casado, oficio quinquillero, sin constar otra señas de la cansa que se le sigue en este juzgado de subdelega- ¿<ióh de Rentas por aprehensión de tabaco y ropa de contrabando, <1 cual ¿<e en< m ntra piófugo, para que se presente eu esta cárcel eacit nal y á disposición de esle juzgado, paiandolede Jo con iralio el pt juicio que haya lugar: pues asi lo tengo determinado con ini asesor enqnovidenci.i dictada eu dicha causa, excitando p. r medio del piési*nt á las Autoridades ante quienes se presente pa i a su debido t umplimieuto en obsequio á la recta uduiiuistiutioi de juaticra. Dado-én Jacn á 6 de Noviembre de 18",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s9_9",
+   "source": "s9",
+   "page": "p. 2",
+   "text": "Por el presente cito, llamo y emplazo á Cristóbal Jiménez y Hombre, natural de Calanda, vecino de Andorra jornalero, quincallero, de 29 años, para que por término de 30 dias, que empezarán á correr desde que se imprima en la Gaceta de Madrid y Boletín oficial de la provincia, se presente en el juzgado para notificarle el auto definitivo pronunciado en 28 de Noviembre de 1849 en la causa criminal que contra el mismo y Fernando Gal ve y Perez se ha seguido sobre hurto de una manta de la casa y patio de Mariano de Anadón; pues de no verificarlo en dicho término se hará su notificación por su ausencia y rebeldía en los estrados del Tribunal. Y para que",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s10_10",
+   "source": "s10",
+   "page": "p. 3",
+   "text": "Por el presente cito, llamo y emplazo á Juan Serrano Soria, natural de Albacete, vecino de la de Tarazona, casado, quinquillero y de 37 años de edad, para que inmediatamente se presente en este juzgado y por la escribanía del refrendatario para ser notificado del Real auto dictado por S. E. la Audiencia de Albacete en la causa seguida contra el mismo sobre quimera y heridas á Matías Martínez; apercibido que si no se presentase en el término de 30 dias le parará el perjuicio que haya lugar. Dado en Ciudad-Real á 29 de Abril",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s11_11",
+   "source": "s11",
+   "page": "p. 1",
+   "text": "D. Alvaro de Lezcano, Juez de primera instánómdetesta. Por eí presente cito, llamo emplazo por tercer 'pregóh y;edicto á un quinquillero; que en aeli dra 27 ¡de Setiembre del; éño iytiino jfné cohado en el sitio dé Ib Presa d£ lab Alamedas por un hombre como de 30 años, el que llevaba úna manta moreRana y un trabuco, para que dentro de nuevo dias, contado^.desde la publicación de este áiieto, sé presente en este j uzgado para recibirle cierta declaración en causa que se sigue contra Pedro Edo sobre robos en despoblado; en inteligencia que de no hacerlo le parará el per- v juicio que •.haya”Jugar., ?:: ' Dado en Álcaraz y Agosto 44 do 4.85!.=*Alvaro.de cano.==PÓr su mandado, Sebastián Camilo Lope. r.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s12_12",
+   "source": "s12",
+   "page": "p. 3",
+   "text": "Por el presente cito, llamo y emplazo por primer pregón á Juian Carretero, de oficio quinquillero ambulante, para que en el érmino de 30 dias, contados desde la publicación de este edicto, e presente en este juzgado á responder de los cargos que le resultan en causa que se sigue contra el mismo y otro sobre robo ejecuado en el mes de Agosto del año último, seguro de que se le adninistrará justicia; entendido que en otro caso se continuará la a usa en su rebeldía y le parará el perjuicio que haya lugar. Dado en Villanueva de los Infantes á 26 de Noviembre de 1851",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s13_13",
+   "source": "s13",
+   "page": "p. 3",
+   "text": "Ignorándose el domicilio ó paradero de los consortes Julián Rodríguez y Mana López, quincalleros ambulantes, y también el de D. Ambrosio IraYesero y D. Manuel Rodríguez de Llana, y siendo necesario recibirles declaraciones como testigos en cierta causa que se sigue contra varios individuos como sospechosos de rali ros y vagos, se Ls cita por el presente para que dentro del término de 15 dias comparezcan con dicho objeto en el juzgado de primera instancia de las Vistii'as que despacha el señor D. Juan Fiol, si toen fren te de 5a uta Cruz, y escribanía del numerario D. Francisco Montoya.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s14_14",
+   "source": "s14",
+   "page": "p. 2",
+   "text": "Por el presente único edicto y pregón cilo. llamo y emplazo á Francisco Ferrer, de oficio quinquillero, sin domicilio hjo. contra el cual estoy siguiendo causa criminal pm- el oficio del infrascrito os Tibano sobre disparo de un tiro:i Letona Romero, veoma deCashllojo de la Sierra, pn n que e:i o] lérmm de 3i) dios, si- i guiantes al de la inserción de este eo la Gaciu'a del Gobierno, que so le señala. s¡4 presente en la cárcel publica de osla villa. pues si asi lo hiciere se le oirá y hani*justicia en lo que la tenga; con apercibimiento de que pasado dicho término sin verificarlo se seguir,! la causa en rebeldía sin mas rilarle ni emplazarle, y le parará el perjuicio que baya lugar. Dado en Priego á 22 de Enero de 1 853",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s15_15",
+   "source": "s15",
+   "page": "p. 2",
+   "text": "Por el presente se cita, llama y emplaza á Fernando Alvarez, natural de Palombar concejo de la Ribera de arriba, provincia de Oviedo, hijo de Antonio y María González, de mas de cinco pies de estatura, como de edad de 25 á 26 años, de barba regular y buen color: visto pantalón de paño negro, chaleco, unas veces negro, otras de colores, chaqueta ne^ra sombrero gacho ó cachucha, que ejerce el oficio de lo:.doro ó quinquillero, para que dentro de nueve dias se presente en la cárcel nacional de. esta ciudad á responde]* á los cargos que con ira el mismo resultan en la cansa criminal que se sigue en este juzgado por intento de robo en la casa de Doña Rosenda Arienza, vecina de San Félix.de las Lavanderas, la noche del 16 al 17 de Octubre del año último, que se l",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s16_16",
+   "source": "s16",
+   "page": "p. 4",
+   "text": "Por el presente cito, llamo y emplazo á Francisco Ferrer, de oficio quinquillero, sin domicilio fijo, contra el cual estoy s-guiendo causa criminal por la actuación del que refrenda por robo de un macho mular á Juan Pozuelo, para que en el término de 30 dias siguientes al de esta fecha que se le señalan se presente en la cárcel pública de esta villa; apercibido de que pasado dicho término sin verificarlo se continuará la causa en rebeldía, sin mas citarle ni emplazarle, y le parará el perjuicio que haya iugar. Dado en Priego á 28 de Mayo de 1 854",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s17_17",
+   "source": "s17",
+   "page": "p. 6",
+   "text": "Por el presente llamo al quinquillero Juan Olivares y su muger, que residieron el año último en el pueblo del Éspartal, partido de Torrelaguna, y se hallaron en la posada del pueblo de Peñalba, de este partido, acompañados de uua niña de siete ú ocho años de edad, para que tan pronto como llegue á su noticia este llamamiento comparezcan en este juzgado á prestar una declaración en la causa criminal que estoy instruyendo con motivo de las ocurrencias, insultos y amenazas que en la tarde y noche del 25 de Junio último fueron dirigidas por bastante gente á D. Francisco López Rubio, vecino de Madrid, en dicho pueblo de Peñalba, y cuyas ocurrencias presenciaron el Juan y su muger, por ser en dicho dia cuando estuvieron en Peñalba, según declaración del D. Francisco. Asimismo, y como se ignore la habitación y paradero del citado D. Francbco López Rubio, le Hamo igualmente para que dentro de ocho dias, contados desde ia inserción de este llamamiento en la G aceta de Madrid, comparezca en este juzgado y escribanía del actuario para hacerle saber si quiere mostrarse ó no parte en dicha causa, y admitirle ia contestación que diere; en la inteligencia que de no hacerlo le parará el perjuicio que haya lugar, pues asi lo he mandado hoy en auto provisto en dicha causa. Dado en Cogolludo á 19 de Agosto de 1854",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s18_18",
+   "source": "s18",
+   "page": "p. 3",
+   "text": "Por el presente cito, llamo y emplazo á León Ramírez, natural de las Pedroñeras y de oficio quinquillero, para que en el término de nueve dias, siguientes al de la inserción de este edicto en la G aceta de Madrid, que por segundo le señalo, comparezca en este juzgado para hacerle saber una providencia dictada en causa que se le sigue sobre herida leve, ocasionada á su hermano Domingo Ramírez; en la inteligencia que de no verificarlo le parará el perjuicio que haya lugar. Dado en Tarancon á 29 de Octubre de 1854",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s19_19",
+   "source": "s19",
+   "page": "p. 2",
+   "text": "Por el presente se cita, llama y emplaza á Leonardo Arnai?, natural de Odas, del arzobispado de Toledo, de oficio quinquillero, y á Benito ■Fernandez, natural de Goeon, también de oficio quinquillero, para que en el término de 30 dias comparezcan en este juzgado á contestar á los cargos que contra ellos resultan en la causa formada por la muerte de Raimundo González, vecino que fue de esta villa, la noche del 29 de Setiembre último, que se les oirá y administrará justicia en lo que la tuvieren; con apercibimiento que no compareciendo les parará el perjuicio que haya lugar. Pado en Olmedo á 2 da Diciembre de 1854.== Santiago de Motta.=”Por su mandado, Nemesio Torres.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s20_20",
+   "source": "s20",
+   "page": "p. 4",
+   "text": "disponga lo conveniente para que el Capitán General, la Junta de Fomento y demás Autoridades dé la isla de Cuba procuren, utilizando los fondos destinados á la población blanca, sacar toda la enseñanza y ventajas posibles del ensayo acometido por el señor Feijóo, ampliando la adquisición por traspaso tan sábia y tan útilmente ensayada sobre la base de 500 trabajadores, á todos los que voluntariamente quieran desprenderse de la empresa, y á los cuarteles de aclimatación y material aprovechable que esta quiera ceder á justa y convenida valoración. Palacio de las Córtes 20 de Junio de 1855. —Jo>é Ordás.*=*Juan Bautista Alonso.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s21_21",
+   "source": "s21",
+   "page": "p. 3",
+   "text": "D. Pedro Gotarredona, doctor en la facultad de jurisprudencia del gremio y claustro de la Universidad literaria de Oviedo, Auditor honorario de Marina y Juez de primera instancia por S. M. con la consideración de término de este partido, en la causa que se instruye contra Diego de Chica Fernandez, José Larrúbía Molina, Manuel Vázquez García y Juan de Chica Pascual, vecinos de Periana, sobre violación á Antonia Sánchez, esposa de Juan Vázquez García, que lo son de Motril, de ejercicio quincalleros, se ha mandado citar, llamar y emplazar á estos dos últimos, como por el presente edicto se les cita, llama y emplaza, para que dentro de 30 dias se presenten en este juzgado, á fin de hacerles saber cierta providencia recaída en dicha causa; bajo apercibimiento, no Verificándolo, de pararles el perjuicio que haya lugar. Colmenar 7 de Noviembre de 4 855.=E1 escribano de la causa por la escribanía que despacho José de Marios, José Gutiérrez Guisao. 4419 Ignorándose el paradero y habitación que en esta cor- te ocupe D. José Carbajal Hué, 'se le ci",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s22_22",
+   "source": "s22",
+   "page": "p. 3",
+   "text": "D. Francisco María Donnet, Juez de primera instancia de esta villa y su partido. Hago saber: que el dia 7 de Mayo de este año se encontró cadáver en el barranco del Fajaron, término de la villa de ElGerro, un hombre desconocido, con varias heridas en la cabeza, inferidas, al parecer, con bala y perdigones; y según su traje denotaba ser quinquillero, teniendo de estatura cinco pies escasos, pelo negro, cabeza redonda, frente grande, ojos pardos, nariz aguileña, barba poblada con patillas, cara redonda, color moreno claro, como de 30 años de edad, vestido con sombrero cnlañes, mai selles de paño de color de pasa con adornos de pana y cordoncillo de distintos colores, chaleco de cuello vuelto de tela de algodón, pantalón de pan de pobre,",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s23_23",
+   "source": "s23",
+   "page": "p. 3",
+   "text": "Dado en Ávila á 21 de Noviembre de 1857.=Julian Martínez Yanguas.=Por su mandado, Francisco Agudiez. Señas de las personas, Un hombre como de 30 años, moreno, vestido con ropa como los quinquilleros ó gitanos, capa de paño negro. Otro más joven, vestido del mismo modo. Una mujer morena, vestida como las jitanas. Lleva una burra negra sin cola, y equipo como de tienda ambulante, y revisadas dos cartas de vecindad por Valladolid y Segurilla. Señas de las caballerías robadas. Una yegua negra, cerrada, como de 18 á 20 años, los dientes de arriba bastante estropeados, alzada sobro seis cuartas y media, pelo negro, herrada de patas y manos, un lunar blanco en la frente y otro en las costillas de resultas de una rozadura. Otra yegua de edad cerrada, de seis cuartas de alzada poco más ó",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s24_24",
+   "source": "s24",
+   "page": "p. 2",
+   "text": "D. Pablo Lazcano, Caballero de la Real Orden americana de Isabel la Católica y Juez de primera instancia del Burgo de Osma: A todas las Autoridades civiles y militares hago saber, que en la causa criminal de oficio que se está instruyendo en este Juzgado contra dos hombres desconocidos que en la noche del 28 de Junio último, en término de Alcoba de la Torre, robaron á Marcos Zorrilla y Bruno López, viniendo del mercado de Huerta de Rey, apoderándose, entre otras |cosas, de un macho mular mollino, edad seis años, pelo negro, alzada seis cuartas poco más ó ménos, con pintas blancas en un costillar causadas de rozaduras, herrado de las manos y aparejado con lomillos y brida, he acordado en este dia se proceda á su ocupación y de las peró senas que le conduzcan; cuyos ladrones parece son quinquilleros porque llevan un borriquillo cargado de arquillas que acostumbran los que se dedican á este modo de vivir. Para que tenga efecto, de parte de S. M. (Q. D. G.), cuya jurisdicción en su Real nombre ejerzo, exhorto, ruego y suplico á dichas Autoridades que por cuantos medios les sugiera su celo procuren la ocupación de aquel macho y captura de las personas que le conduzcan, y caso de conseguirse, sean remitidos á este Juzgado con los efectos y enseres que tuvieren y seguridades competentes, pues, en ello se interesa el servicio público. Dado en el Burgo de Osma á 8 de Julio de 1858",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s25_25",
+   "source": "s25",
+   "page": "p. 3",
+   "text": "En este Juzgado y por el oficio del Escribano D. Juan Antonio López se instruye causa criminal contra cuatro quinquilleros con sus mujeres y un platero, residente en la villa de Serrejon, por indicios de ser los autores del robo de alhajas de la iglesia de la villa de Tejada, ejecutado en la noche del 5 al 6 del actual, y como en la casa del precitado platero Julián Idalgo se haya encontrado ios galones de plata según se designa en la nota adjunta, he dispuesto dirigir á V. S. el presente para que se sirva disponer la inserción del hallazgo de tales galones en la Gaceta del Gobierno por si pudiesen corresponder aquellos á algunas de las iglesias robadas. Dios guarde á V. S. muchos años. Plasencia 31 de Julio de 1",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s26_26",
+   "source": "s26",
+   "page": "p. 1",
+   "text": "Por el presente se cita, llama y emplaza á José N., Quinquillero, vecino de Madrid, tendero de telas, como de 40 años, moreno, con patillas grandes, falto de la dentadura inferior, vestido con pantalón azul de rnahon rayado, chaqueta corta clara, con cordon negro; lleva reloj y manta un buen caballo, castaño claro, de más de siete cuartas, para que en el término de 30 dias de su inserción en la Gaceta del Gobierno se presente en este Juzgado á responder á los cargos que contra él resultan en la causa que se sigue por robo de alhajas en la iglesia de Riges, verificado la mañana del 24 de Julio último; bajo apercibimiento que si no lo verifica, será declarado contumaz y rebelde, y se seguirá la causa en su ausencia y rebeldía, entendiéndose con los estrados del tribunal, parándole el perjuicio que haya lugar. Dado en Atienza á 30 de Octubre de 1858",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s27_27",
+   "source": "s27",
+   "page": "p. 3",
+   "text": "Javier Soto, natural y vecino de Corte Goncepcion, soltenv de pequeña estatura, como de 20 años, color trigueño. Juan Martínez Cambroneras, vecino de Talayera la Vieja, casado, aunque no lleva la mujer por estar en la cárcel, quinquillero, de 20 á 25 años, de mediana estatura, color claro, hoyoso de viruelas. ‘ 4652",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s28_28",
+   "source": "s28",
+   "page": "p. 3",
+   "text": "En la causa criminal que se ha seguido en este Juzgado contra Antonio Barí, Pascual Rey y sus mujeres Manuela Bari y Lucía López, quinquilleros, vecinos del pueblo de Rábano, partido judicial de Peñafiel, sobre delito de robo de dos caballerías mulares, efectos y dinero, perpetrado en la noche del 28 de Junio último á Marcos Zorrilla y Bruno López, vecinos de Zayas de Torre, en el camino de Huerta de Rey y Alcoba de la Torre, ha recaído el Real fallo ejecutorio siguiente: Fallamos: Que debemos de condenar y condenamos á Pascual Rey García y Antonio Bari Melé en catorce años de cadena, en la interdicción civil durante el mismo tiempo, inhabilitación absoluta perpétua para cargos y derechos políticos, y sujeción á la vigilancia de la Autoridad durante el mismo tiempo, y otro tanto más, que empezará á con ir o desde el cumplimiento de la condena; á la restitución á sus dueños del macho mular, metálico y demas efectos que no han parecido ó su valor equivalente, conforme á la apreciación pericial del folio 158; indemnización de 68 rs. á Bruno López, á razón de 4 rs. diarios por cada uno de los 17 dias que estuvo imposibilitado de trabajar y necesitó d",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s29_29",
+   "source": "s29",
+   "page": "p. 4",
+   "text": "tra Mariano López, uno de los siete presos que se fugaron de la cárce nacional de esta villa la madrugada del 4 de Setiembre del año último por vagancia y sin domicilio fijo, el cual fué preso por una pareja de la Guardia civil del destacamento de esta villa la manaría del 17 de Abril último en la cuesta del Cascajal del Casar de Talavera, al que se le encontró un cachorrillo, una navaja, dos cadenas de plata, que demuestran ser de un incensario, y ocho napoleones y 2 rs con tres facturas de compra de géneros de lícito comercio de las casas-tiendas de D. José María del Valle, en la calle de Toledo, núm. 41 y en el almacén de quincalla de Patricia de Pereda, en la calle Imperial, número 13, en la villa y corte de Madrid, en los dias 6 y 7 de dicho Abril; cuyo sujeto es de edad de 26 años, su estatura de 5 piés y 3 pulgadas. moreno, con patilla y bigote, y el traje que vestía era como de quinquillero, con sombrero calañés; y con fecha de 28 del último mes de Diciembre se ha decretado oficial á V. S. como lo hago, con inserción del presente anuncio, para que tenga á bien el decretar se estampe en la Gaceta del Gobierno por ver si se puede conseguir la captura del Mariano López, y en este caso, que sea conducido por tránsitos de justicia y seguridad competente á este Juzgado. Dado en Talavera á 6 de Enero de 1859",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s30_30",
+   "source": "s30",
+   "page": "p. 3",
+   "text": "Por el presente cito, llamo y emplazo á Cándido, Remigio y Abundancia Perez, tenderos ambulantes, hermanos de José Pérez, áiias el Gallego gordo, natural de Entrambomós, pueblo del partido judicial de Celanova, en la provincia de Orensa, por cuya muerte violenta se siguió causa en este Juzgado, para que por sí 6 por apoderado en forma y dentro de 40 dias comparezcan en el mismo á recoger de la Escribanía del que refrenda diferentes efectos de quincallería y 1.949 rs. 90 cénta. que como1 herederos del mismo y por iguales partes les ha correspondido por indemnización de perjuicios; previniéndoles que de no hacerlo dentro del término señalado les parará el perjuicio que haya lugar. Dado en Villarcayo á 11 de Febrero de 1860",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s31_31",
+   "source": "s31",
+   "page": "p. 3",
+   "text": "Licenciado D. Antonio María Ortega, Juez de primera instancia de esta villa de Navalcarnero y su partido. A los S: es. Jueces primera instancia, Alcaldes constitucionales y demás Autoridades civiles y militares les exhorto de parte de S. M.,Q, D. GJ. y de la mia les pido y encmgo prac tiquen ias más activas diligencias para la busca y captura de la rematada María Felipa Gómez de Cfeballog, natural de la Puebla de D. Fadrique, casada, cesteia y quincallera, de 42 años de edad, y caso de ser habida la conduzcan á este Juzgado con toda seguridad, á fin de notificarla la sentencia ejecutoria dictada por señores de ¡a Sala coi reecional de la Exana. Audiencia dei territorio eu causa criminal seguida contra aquella por hacer yso de una cédula de vecindad enmendada, pues en olio se interesa la buena administración de justicia y servicio nacional. Dad') en Navaicai ñero á 13 de Abril de 1860.=Antonio María Ortega.=P. S. M., Lorenzo Izquierdo. 1865",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s32_32",
+   "source": "s32",
+   "page": "p. 3",
+   "text": "D. Bernardo Lillo, Juez de primera instancia de esta cuidad de Cazorla y su partido Ác. j Por el presente se encarga á ios Alcaldes constitucionales y uestes de Guardia civil practiquen en sus respectivos distritos jantas diligencias sean conducentes para la busca y captura de alvador García, vecino que era por el año pasado de 1844 def Ógrto de Lumbreras, y de ejercicio quincallero, reo ausente efr rufa qne so !c siguió sobre muerte y robo á Blas Cortés. Dado ez Cazorla á 21 de Enero de 1861.“Bernardo Lillo.-**- or mandado de S. S.. Simón Lain y Perez. 568",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s33_33",
+   "source": "s33",
+   "page": "p. 3",
+   "text": "Por el presente cito, llamo y emplazo á Juan Moreno Huertas, natural de Zaragoza, de oficio quincallero ambulante, confinado del presidio de esta ciudad, para que en el término de 30 diás, contados desde su inserción en la Gacela del Gobierno, comparezca en la cárcel de este partido ó establecimiento presidia[ c.tado á contestar á los cargos que contra él resultan en la causa que instruyo por quebrantamiento de condena ejecutado el dia 11 del corriente mes; bajo apercibimiento de que trascurrido dicho término sin haber comparecido se seguirá la causa en su rebeldía con los estrados de Juzgado, y le parará el perjuicio que haya lugar. Dado en Valladolid á 27 de Julio de 4 86",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s34_34",
+   "source": "s34",
+   "page": "p. 4",
+   "text": "Licenciado Victoriano Zarza y Delgado.=Por su mandado, Luis Martin Gutiérrez. Señas de los sujetos cuya captura se reclama. El hombre como de 28 á 30 años de edad, estatura más de cinco piés, vestido con pantalón negro y sombrero negro redondo: lleva una manta morellana con rayas negras, y una criatura de corta edad en los brazos. La mujer como de 24 á 26 años, de estatura regular, vestida con zagalejo azul, pañuelo á los hombros azul con flores encaranadas y blancas, y una vara de medir en la mano y un cobertor blanco. Ambos al parecer deben ser quinquilleros ambulantes. 6365",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s35_35",
+   "source": "s35",
+   "page": "p. 4",
+   "text": "Por el presente cito, llamo y emplazo á José NueJa Martínez natural de Montoro, casado, quinquillero, habitante que se ‘”ecia.-er en la calle de Cabestreros, núm. 4, cuarto principalroyo paradero actual se ignora, para que en el término de 9.0 día? se presen le en este Juzgado á cumplir tres meses de arresto mayor que se le han impuesto en causa contra el mismo y otro consorte por lesiones mutuas; prevenido deque pasado dicho término sin verificarlo le parará el perjuicio que haya lugar. Alcalá de Henares y Octubre 4 7 de 1861 ajusto Diaz GalloEl Escribano actuario, Jacinto Hermúa, 6685",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s36_36",
+   "source": "s36",
+   "page": "p. 4",
+   "text": "Por el presente cito, llamo y emplazo á Ildefonso del Castillo y Escribano, natural de la villa de Consuegra, vecino de la de Granátula, de oficio quinquillero, para que en el término de 30 dias se presente en esto Juzgado para notificarle la acusación fiscal en la causa que se le sigue por lesiones á Isabel Simona y otra; pues de lo contrario le parará el perjuicio que haya lugar. Dado en Ciudad-Real á 7 de Octubre de 4 862",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s37_37",
+   "source": "s37",
+   "page": "p. 1",
+   "text": "Don Manuel Román Sánchez y Aceituno, Alcalde de Menasalvas, por detención arbitraria, ha consultado lo Slguiente: “Excmo. Sr.: Esta Sección ha examinado el expediente en que el Gobernador de la provincia de Toledo denegó la autorización solicitada por el Juez de primera instancia del partido de Navaherrnosa para procesar á D. Manuel Román Sánchez y Aceituno, Alcalde de la villa de Menasalvas. Resulta: Que en la noche del dia 6 de Noviembre último egaron al referido pueblo dos quincalleros con otro ombre y algunas mujeres, los cuales en el dia posterior vendieron dos machos mulares á un vecino ^aniado Manuel Sánchez Colorado en la cantidad de **•000 rs., y además un burro que les dió; dando de iuisma manera á un gitano residente en el pueblo, e hombre José Iglesias, una yegua en cambio de dua muía: Qde habiendo tenido noticia el Alcalde de las expiadas venta y permuta, así como que de la mismanera habían vendido unos aparejos, marchánose en seguida de terminar tales tratos, le infundió apechas, tanto la venta de los aparejos como por parecerle que la de los machos habia sido en muy aJ° precio; y en esta consideración ofició sin pérdida momento á los Alcaldes de los pueblos más ^mediatos para que vieran si podían detener á aquellos sujetos, remitiéndolos á disposición de su ^utoridad, lo cual tuvo lugar al dia siguiente, á las os de la tarde, por una pareja de la Guardia civil del Puesto de Pdlan: Que pidiendo entónces ó todos la cédula de vecindad, los dos quincalleros presentaron las suyas respectivas, no haciéndolo el otro acompañado que dijo llamarse José López Acacio, natural de Villarrobledo, provincia de Albacete, y estar empadronado en Madrid: Que el Alcalde, en vista de esto, remitió al López Acacio con la misma Guardia civil al Gobernador de la provincia con oficio expresivo enterándole de todo: Que respecto á los quincalleros, para asegurarse bien el Alcalde de su procedencia, ofició en seguida sobre el particular á los Alcaldes de sus pueblos; y preguntando á los quincalleros por los 2.000 rs., producto de la venta de los machos, le contestaron que los conservaban en su poder, con cuyo motivo los recogió el Alcalde por via de precaución; y para mión",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s38_38",
+   "source": "s38",
+   "page": "p. 4",
+   "text": "En virtud del presente cito, iUrno y empl zo á Zacarías fy tañed y Huerta, natural de Almagro y vecino de La Roda, sado, quincallero ambulante y de 42 años de edad, y á Francisca Ramírez y Pairó, natural de Benifairó y vecina de Hurna. ne?, viuda, tendera ambulante, de 56 años de edad, para que cq el término de 30 dias, á contar desde la inser ción de este edicto en la Gacsta, m presenten en este Juzgado á oir cierta noiifi. Cíeion procedente ue ¡a causa criminal que se ha seguido contra los mismos sobre hurto de pañuelo”; pues que trascurrido sea dicho término sin haber comparecido continuará su.curso el expediente de ejecución de la sentencia dictada contra lo mismos, parándoles el perjuicio que enmustióla haya lugar. Y para que no se pueda alegar ignorancia mando publicar o presente. Dado en Hueica A 7 de Agosto de 1863",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s39_39",
+   "source": "s39",
+   "page": "p. 3",
+   "text": "Por el presente cito, llamo y emplazo á Ma?“ía Viedma y Buendía, vecina de esta ciudad, de estado viuda de Antonio Barberán, de ejercicio quinquillera y de edad de 56 años, para que en el término de nueve dias, contados desde el siguiente al ¡ de la inserción de este último edicto eñ la Gaceta del Gobierno, j se presente en este Juzgado para hacerle cierta notificación en ¡ la causa que se le ha seguido en el mismo contra Juan Manuel i Guzman por hurto. Cádiz 19 de Marzo de 4 864 —Francisco Chacon.=Licenciado Ramón M. Pardillo. 8557",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s40_40",
+   "source": "s40",
+   "page": "p. 3",
+   "text": "Por el presente segundo y último edicto y término de 20 dias se cita, llama y emplazó á D. Pablo Bayon Moyano, natural de la villa de La Seca, de estado soltero, de oficio quinquillero en ambulancia, spi vecindad y residencia fija, cuyo paradero se desconoce, de edad de 39 años, para que dentro del plazo mencionado se persone en este mi Juzgado y Escribanía del autorizante con el fin de que pueda inspeccionar las operaciones de inventario, avalúo y división délos bienes que á su fallecimiento dejó su señor padre D. Celestino Bayon, vecino que fué de dicha.villa, ejecutadas por el contador que el mismo nombró en su testamento, y manifieste si está ó no conforme con ellas, y muy especialmente con la adjudicación que en las mismas se le ha formado como á los demás interesados, que lo son su madrastra Doña Justina Sanz Hernaiz, y sus hermanos D. Isidro y Doña Severiana Bayon Moyano; bajo apercibimiento de que no haciéndolo le parará el perjuicio que haya lugar en derecho. Dado en Medina del Campo á 3 de Diciembre",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s41_41",
+   "source": "s41",
+   "page": "p. 4",
+   "text": "se Clta>llama y emplaza al Gitano blas Giménez, de oficio cestero, sin vecindad fija, y á un quinquillero ambuíanri nt0nÍ° Gamp 0 redondo, apodado el Chato, también 2“,“ ? y \"Ml,“ 1 \"” “1 eorjui1Sf =UIP ían0 Ungorio de hi, -. tnandado de S. S., Juan Antonio Nieto., 056 de AlldryínptZtMo°DtCneSr0'JU6Z P''Ímera ÍnStanda Wpmfñ j Presente cito, llamo y emplazo por segundo edicto v Vieja para aue™ d¡as á Sa,ldalio perez, vecino de Tala vera la Jld ? 1 comPa>’ezca en este Juzgado á fin de ampliarle l>or cortfraenaCaUSaCrÍmÍnalqUeCOntra el mismo lnsl™y° 1 orta en pradera; apercibido que en otro caso le parará o 1 perjuicio que haya lugar. P MomeÍ",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s42_42",
+   "source": "s42",
+   "page": "p. 3",
+   "text": "D. Tomás Juan y Seva, Caballero de la Real y distinguida Orden española de Cárlos III, individuo de varias Sociedades Económicas de Amigos del País, Abogado del Iltre. Colegio de Madrid, y Juez de primera instancia de esta villa y su partido &c, Por el presente cito, llamo y emplazo como primero y ultimo término de 30 dias á Gregorio Toboso Conejero, natural de esta villa, residencia ambulante en el oficio de quinquillero, contra quien y otros se sigue causa criminal por atentado y lesio nes, para que dentro del expresado plazo comparezca á responder á los cargos que le resultan, y en su caso á defenderse con apercibimiento que de no verificarlo se sustanciará la causa en su ausencia y rebeldía, entendiéndose las actuaciones con los estrados del Tribunal; con encargo á las Autoridades para qu( en el caso de que dicho sujeto fuere habido, cuyas señas detalladas se estampan á esta continuación, le remitan á este Juzgado. Dado en La Roda á 7 de Setiembre de 4 865.=Tomás Juan } Seva. ==Por mandado de S. S., Román Buena. Señas del Gregorio Toboso y Conejero. Es de edad de 24 á 26 años; viaja en compañía de su mujer y un chico de corta edad, con un burruchillo medio blanco de corta alzada; es más bien alto que bajo, delgado, moreno, pelo negro rizado; vestido con pantalón de pana verde, sombrero ancho negro calañé, faja de estambre con listas encarnadas en los cabos, en mangas de camisa y calzado de alpargatas. 4 399",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s43_43",
+   "source": "s43",
+   "page": "p. 4",
+   "text": "D. Jacinto de la Peña, Juez de primera instancia de la ciudad de Calatayud y su partido. Por el p: esentii se cita, llama y emplaza por primer pregón y edicto á Francisco Sánchez, quinquillero y vecino de esta ciudad, contra quien y otros estoy procediendo criminalmente sobro robo dedineio^y amenazas de muerte al MéJico de Santa Cruz de Toved, para que en el término de nueve dias primeros siguientes se presente á defenderse en.la indicada causa; pues si lo hace se le oirá y administrará justicia, y en otro caso se continuará la causa en rebeldía, parándole el perjuicio que haya lugar. Dado en Calatayud á 18 de Enero de 1866",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s44_44",
+   "source": "s44",
+   "page": "p. 4",
+   "text": "Por el presente se cita, llama y emplaza por segundo pregón y edicto á Francisco Sánchez, quinquillero y cedacero, vecino de esta ciudad, para que en el término de nueve dias se presente á defenderse en la causa que contra el mismo y otros se sigue en este Juzgado sobre robo de dinero y amenazas al Médico de Santa Cruz de Tovcd D. Mariano Lozano; que si lo hace se le oirá y admin'strará justicia, y en otro caso se continuará dicha causa en rebeldía, parándole el perjuicio que haya lugar. Dado en la ciudad de Calatayud á 23 de Enero de 1866",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s45_45",
+   "source": "s45",
+   "page": "p. 9",
+   "text": "Habiendo sido sorteado en esta vlla para el reemplazo del ejército en el corriente año Pablo Cornejo Gómez, natural de laTorre de Don Miguel, provincia de Cáceres, hijo de Pedro y de Josefa, tendero ambulante, que con carta de vecindad expedida en esta misma villa en 3 o de Enero último anda asociado ó en compañía desús padres y los de su esposa Josefa Martínez Osa vendiendo quincalla y otros efectos, y á cuyo mozo ha correspondido el número 11, y debe comparecer al acto de la declaración de soldados y suplentes que ha de tener lugar en esta villa el 18 del mes corriente en el local de la Aurora á las nueve e la mañana, se le cita y emplaza por virtud del presente para que concurra á dicho acto á ser hallado y alegar las exenciones de que se crea asistido, por sí, sus padres, parientes ó encargados. Ignorándose el paradero, residencia ó vecindad de este mozo ó su familia, se ruega á los Sres. Alcaldes de los pueblos que tengan conocimiento de este anunc",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s46_46",
+   "source": "s46",
+   "page": "p. 15",
+   "text": "Por el presente llamo, cito y emplazo á Mariana Cervera y Puig y á su marido isidro Gras, quinquilleros ambulantes, natura-íes y vecinos de Alcira, para que\"se presenten, ia primera en lis cárceles de esta capital de parii-; do, y el segundo ante mi Autoridad á fi 1 de rendir cierta declaración en la Causa que me hallo sustancia ¡do contra la Cervera sobre hurto de pañuelos de pita de la pertenencia de Ricardo Chicoy, de esta' vecindad; que así lo tengo acordado en la referida causa. Dado en Segorbe á 7 de Julio de 1868",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s47_47",
+   "source": "s47",
+   "page": "p. 4",
+   "text": "cito, llamo y emplazo á los dos hombres desconocidos que se fugaron de Monte de Loeclies en el acto de ser capturados por la fuerza de la Guardia civil del puesto de. la villa de Arganda la noche del 1.° de Julio último, cuyas señas se expresan á continuación, y contra quienes se procede en causa criminal sobre robo de alhajas y vasos sagrados de la iglesia par roquial de Buendia la noche del dia 30 de Junio anterior, para que se presenten en las cárceles de este partido á oir los cargos que contra ellos resultan; bajo apercibimiento de que de no hacerlo se continuará el procedimiento en su ausencia y rebeldía hasta su terminación, parándoles el perjuicio que haya lugar, y entendiéndose las diligencias sucesivas con los estrados de este Juzgado. Dado en Ilucte á 27 de Enero de 1869.=Gregorio Martínez Cepeda.=Por su mandado, Félix Almonacid. Señas de los dos hombres fugados. El uno como de 30 años de edad, estatura alfa, grueso, barba poblada, pelo largo, bigote rubio con patillas, vestido con pantalón oscuro, chaqueta corta del mismo color, con laja de lana morada, sombrero hongo negro y calzado fuerte. El otro 44 á 46 años, su estatura cuatro piés, delgado de cara y cuerpo, moreno y barba poblada, oficio quinquillero. H—10",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s48_48",
+   "source": "s48",
+   "page": "p. 4",
+   "text": "D. Federico de O imuu i y aLaioz, Ju¿z de primara instancia de esta villa deSepulveda y u partido. Por el presente, é ignorándose su paradero, se cit -á Inocent Simón Solve, natural de Valtierr.i. nrovinc.íi Mavam Lilia Lindo Grávalos, que lo es de Peñalva, provincia de Avila; Manuela Perez Sánchez, natural de Usagre, en la de Badajoz, y Estefanía Sebastian García, natural de Aldeonte, en esta provincia, quinquilleros, procesados en causa sobre expendicion de moneda f lea, para que á Ja vez ó unidos se presenten en este Juzgado á oir sentencia ejecutoria y recoger los efectos y demás que les pertenecen y en él obran. Dado en Sepúlveda á 14 dé Mayo de 4 869.=Federico de Orduña.=For su órden, el Escribano, Francisco de Pedro. S—458",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s49_49",
+   "source": "s49",
+   "page": "p. 6",
+   "text": "Por el presente y tercer edicto cito, llamo y.emplazo á P^dro San Julián, hijo de padres desconocidos, de 47 años de edad, de estado casado, do oficio quinquillero y vccin< que ha sido d l lugar cF Sisamon para que en el termino de nueve dia-, que empezarán á contarse cFsde el de la inserción de este anuncio n el periódico oficial, comparezca en este Juzgado á defenderse de lo cargos que resultan contra ”-l mismo en la causa criminal que me hallo instruyendo sobre robo de varias Mhajas de la iglesia parroquial de Contamina; que si F hiciere s,j le oi á y admini-trará justicia en lo que la tuviere, y de lo contrario se continúala en su ausencia y rebeldía, notficandose las providencias en los estrados del Juzgado y parándole el mismo perjuicio que si en su pers ma s h e eren. Dado en Ateca á 20 de Julio",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s50_50",
+   "source": "s50",
+   "page": "p. 6",
+   "text": "Por el presente cito, llamo y emplazo á los quinquilleros Angel y otro que dice ser su sobrino, el primero como de 46 á.47 años, estatura alta, grueso, cara ancha, vestido de pantalón paño pardo, chaqueta de Burgos sombrero chambergo, faja negra, calzado con alpargatas; y el segundo de 22, años, estatura regular, bien parecido, vestido con pantalón paño pardo, chaleco de seda, sombrero calañés, y calzado con alpargatas viejas, que í>stuJrje\" ron ei dia 2 de Agosto último en la villa de San Román, para que en el término de nueve dias comparezcan en este Juzgado á responder de los cargos que les resultan en causa que se sigue con motivo del robo de dinero que se dice hecho á Ramona Ortiz, vecina de dicho San Román; pues de hacerte así se les oirá y administrará la justicia que tuvieren, y en otro caso lespa rara el perjuicio consiguiente. Dado en Talavera de la Reina á 27 de Setiembre",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s51_51",
+   "source": "s51",
+   "page": "p. 5",
+   "text": "Por el presente primero, segundo y último edicto se llama, cita y emplaza á Lorenzo Puentenueva Gsrcía, natural de ViUanimva del Conde y empadronado en Miranda, de este partido,'casado, con hijos y su compañero cuyo nombre, apellidos, naturaleza, vecindad, estado y oficio se ignora. pero es de poco más de -i6 años, de estala; u regular, pelo rojo oscuro, redondo de cara, color encarnado y traje de quinquillero, para que en o[ preciso término de 30 dias, comprensivo de los (res períoel s de anuario que marca la ley, á contar desdo el si quien le al do la ¿nserci n do esto anuncio en la G aceta de M adrid, comparezcan ante este Juagado á eontedar a i s cargos que contra los mismos resultan en el",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s52_52",
+   "source": "s52",
+   "page": "p. 7",
+   "text": "Licenciado D. Baldomero de Ureña y Céspedes, Cura párroco de esta villa, se cita á Antonio Casas, de oficio quinquillero, padre legítimo de Juan Casas Ortiz, de la misma feligresía, de 24 años de edad, para que en el improrrogable término de 15 días, contados desde la inserción del presente anuncio en la G aceta, comparezca ante el expresado Párr< co y Notaría del infrascrito á conceder ó negar el consejo prevenido en el art*15 de la ley de 20 de Junio de 1862 á su expresado hijo Juan Casas Ortiz; con apercibimiento de que trascurrido dicho término sin comparecer se dará al expediente el curso que corresponda. Puebla de Don Fadrique 31 de Octubre de 1870.=,Tuan de la Cruz Fernandez Heras. X—2275",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s53_53",
+   "source": "s53",
+   "page": "p. 11",
+   "text": "en cuya causa por auto de 1.° del corriente se decretó la prisión comunicada de Juan José Arnaiz, avecindado en el pueblo del Almendral, y casado con una que es natural de dicho pueblo, en la provincia de Toledo, de ulicio quinquillero, de edad de 20 á 24 años, que se ha ausentado del pueblo de su vecindad y se ignora su paradero, llevando en su compañía á su piujer Agueda Fuentes y una niña de pecho de más de un año de edad, ñamada Felipa, y él es de estatura regular, más bien algo alto, bastante grueso, pecoso de viruelas, rubio, de buen color, con poca barba, y viste chaquetón y pantalón negro, sombrero bajo de copa y de ala ancha, faja negra, y también se dedica ó hace diferentes tratos de caballerías, que en el auto men. ionado se mandó también que consignadas que fueren las señas mencionadas,~e exhortase á todas las Autoridades á que tengo el honor de dirigirme por medio de la Gaceta y Boletines oficiales cíe las provincias de Madrid, Toledo y Cáceres, interesando la captura y remisión del José con las debidas seguridades á la cárcel de este partido, así como de las personas en cuyo poder se encuentre el caballo mencionado é infundan sospechas sobre su adquisición. Y para que tenga efecto lo por mí mandado dirijo á las expresadas Autoridades el pr esente, por el cual, en nombre deS. A. el Regente del Reino, las exhorto y requiero, y de mi parle pido y suplico que luego que le reciban ó vieren inserto en los periódicos oficiales, se sirvan aceptarle y disponer su cumplimiento; pues en hacer lo así administrarán justicia, quedando yo al tanto en casos análogos. Dado en San Martin de Valdeiglesias á 15 de Noviembre",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s54_54",
+   "source": "s54",
+   "page": "p. 12",
+   "text": "Por el presente edicto se cita, llama y emplaza á Rafael Virosta Fernandez, natural y vecino de Omañas. casado, comerciante ambulante, de 42 años de edad, para que en el término de 30 dias comparezca en este Juzgado á fin de notificarle Ja sentencia dictada en la causa criminal de oficio que contra el mismo y otros se sigue sobre estafa, y citarle y emplazarle para ante el Tribunal superior; bajo apercibimiento que de no verificarlo se le irrogarán los perjuicios de derecho. Dado en Valladolid á 15 de Diciembre de 1870",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s55_55",
+   "source": "s55",
+   "page": "p. 24",
+   "text": "D. Julián Maorad y Calraache, Juez de primera instancia de NavalCarnero y su partido. Por f1 presente primer edicto y término de nueve dias se ciUi, llama y emplaza á José Perez y Juan N., quinquilleros, que vivian en Madrid, calle de San José en Chamberí, núm. 7, en un mismo patio; el primero de 21 años de edad, viste pantalón á cuadros, sombrero blanco, y el segundo, ó sea el Juan, de 34, pantalón blanco, sombrero hongo, chaquetacazadora; ánabos vendían en la plazuela del Cárraen, y cuyo actual paradero se ignora, ^ara que dentro de dicho término se presenten en las cárceles de este partido para ser indagados y responder á los cargos que les resultan en la causa que contra ellos se mstruye en este Juzgado y Escribanía dé D. José de la Morena por robo de dos muías de D. Manuel Lozano y Diaz, vecino de Villamantilla; apercibidos que de ño verificarlo les parará el perjuicio que haya lugar. Dado en Navalcarnero á 29 de Diciembre de 1871",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s56_56",
+   "source": "s56",
+   "page": "p. 397",
+   "text": "Por el presente tercero y último edicto y término de nueve dms se cita, llama y emplaza á José Perez y Juan N., quinquilleros, que vivían en Madrid, calle de San José en Ghamberi, núm 7, en un mismo patio, el primero de 21 años de edad, viste pantalón á cuadros, sombrero blanco; y el segundo de 34 años, pantalón blanco, sombrero negro, chaqueta cazadora, ambos vendían en la plazuela del Gármen, y cuyo actual paradero se ignora, para que dentro de dicho término se presenten en las cárceles de este partido para responder á los cargos que les resultan en la causa criminal pendiente en este Juzgado y Escribanía de D. José de la Morena por robo de dos malas de la propiedad de Don Manuel Lozano y Díaz, vecino de Villamantilla; apercibidos que da no verificarlo les parará el perjuicio que haya lugar. Dado en Navalcarnero á 3 de Febrero de 1872",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s57_57",
+   "source": "s57",
+   "page": "p. 189",
+   "text": "Por el presente llamo, cito y emplazo á Manuel del Gampo Escribano, natural y vecino de Navas de la Jorquera, casado, quinquillero, de 42 años de edad; Juliana Rodriguez Belmente, de la propia vecindad, natural de Ghiva, mujer del anterior, de 44 años de edad; Manuel del Gampo Rodriguez, natural de Albacete, de 13 años de edad, y Felipe, del Gampo y Rodriguez, natural de Navas de la Jorquera, de 11 años de edad, ámbos solteros é hijos de los anteriores, procesados en este Juzgado por expendicion de moneda falsa, para que en término de 30 dias se presenten en este Juzgado á fin de notificarles la sentencia ejecutoria dictada por la Excma. Audiencia del distrito; previniéndoles que si en dicho término no comparecen en este Juzgado y Escribanía del infrascrito les parará el perjuicio á que haya lugar. Dado en Ghinchon á 7 de Abril de 1872",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s58_58",
+   "source": "s58",
+   "page": "p. 467",
+   "text": "D. Rafael López Prieto, Juez de primera instancia de este partido. - Por el presente cito, llamo y emplazo á José Gómez Lara y Rafael Paez Lara, vecinos de Archidona, quinquilleros ambulantes, de 3^ y 33 años de edad, para que en él término de 13 dias, á contar desde la publicación de este edicto, comparezcan en este Juzgado á prestar cierta declaración en la causa que en el mismo se sigue con motivo de la s-uspension en la Asilla de Herrera de las últimas elecciones para Diputados á Córtes. Estepa 7 de Mayo de 187^2.--= Rafael Lopoz.--=Por mandado:de S. S., José María Prieto. Jerez de la Frontera.—]§fan M%uel.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s59_59",
+   "source": "s59",
+   "page": "p. 467",
+   "text": "Por el presente primero y único edicto, se cita, llama y emplaza á dos quinquilleros, cuyos nombres se ignoran, pero sus señas se expresan á continuación, para que en el término de 30 dias, á contar desde la inserción de este edicto mn la Gaceta de Madrid, comparezcan en este Juzgado á responder de los cargos que contra ellos resultan en la causa que instruyo sobre hurto de un portamonedas que contenia metálico; pues de no hacerlo les parará el perjuicio que haya lugar. Lerma 7 de Agosto de 187^.= Antonio Vergara.= Por su mandado, Joaquin Martinez. ' Señas. El hombre como de 20 á 24 años, estatura baja, calor caldo, un poco romo, con un pañuelo de color de rosa á la cabeza, bombacho azul y una blusa de percal color de cielo. La mujer como de 18 á ^0 años, estatura regular, delgada, color moreno, afilada de cara; con saya de percal claro, chambra blanca",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s60_60",
+   "source": "s60",
+   "page": "p. 759",
+   "text": "Hago saber que en la causa criminal pendiente en este Juzgado por hurto de caballerías, cuyas señas se expresan á continuación, en la noche del 22 al ^3 de Julio último, de la propiedad de Bartolomé y Glemente Bueno, Pablo y Ensebio Domínguez, vecinos de Valdeobispo, he mandado se anuncien las señas de dichas caballerías en la Gaceta de Madrid, á fin de que por los Jueces municipales y Jefe de Guardia civil se procuren la busca de las indicadas caballerías, así como de tres hombres desconocidos, cuyas señas también se indican, para que procedan á la captura de estos y remisión de aquellas; poniéndolos á disposición de este Juzgado con los actuales poseedores de las mismas si no justificasen su legítima adquisición. Dado en Plasencia á 4 de Setiembre de 187£.=Gárlos Morell y Gomez.=Por órden de S. S., Juan Manuel Galvo. Señas de los malliecliores. Tres hombres vestidos como quinquilleros, uno con pantalón rayado, blusa clara como blancuzca, sombrero calañés de los de punta muy aguda como llevan los gitanos; los otros dos vestidos con pantalones negros, chaqueta del mismo color, sombreros negros hongos con las alas caídas para abajo. Idem de las caballerías. Una potra negra de dos años y medio, de seis cuartas de alzada, cabeza acarnerada, oreja de muía con un tetón en el vientre; un burro pardo de siete á ocho años, picón y con una oreja hendida; una jumenta negra un poco partipanda, parida y herradas las manos; otra jumenta negra, talla regular, orejas grandes parrad",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s61_61",
+   "source": "s61",
+   "page": "p. 288",
+   "text": "Por la presente y en atención á no tener domicilio conocido Mateo N., á quien se denomina el Barato, de oficio quinquillero, y Antonia Ruiz, que le acompaña, dedicán^^ose al mh'mo tráfico, se les cita, llama y emplaza para que en el término de 30 dias se presenten ó sean conducidos á las cárceles de este partido judicial por haberse decretado su prisión en la causa criminal que pende en el Juzgado del mismo sobre homicidio. Dado en Borja á 19 de Enero de 1873",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s62_62",
+   "source": "s62",
+   "page": "p. 323",
+   "text": "Por el presente cito, llamo y emplazo por primera y única vez á D. Antonio Ortiz Fernandez, Alcalde que fué de Competa; Antonio Perez Martin, Regidor; Francisco Cerezo Ruiz, Alguacil; Miguel Ortiz Fernandez, Miguel Ortiz López, José Cabra Cerezo, José González Ortega y José Ruiz Lara, guardas de dicha villa; José Pareja, áliasRana, José Recio García, José Salva Padre, Luis Cabra Domínguez, Eustasio López Maídonado, Miguel Maldonado Requena, el conocido por Guiñapo, el conocido por Pepe el Quinquillero, el padre del conocido por Quinquillero yol conocido por Pedro Paoña, vecinos del expresado Competa; José Navas Jiménez, alias Bailarín; un hijo de este que era guarda de monte, Francisco Roque, José Roque, José Romero Luque, hijo del Tunante, vecinos de Canillas Albaida, y Antonio Jiménez Ramos y Rafael Jiménez Ramos, conocidos por los Rufos de Sedella, y cuyas demás circunstancias no resultan, para que en el término de 30 dias se presenten en esta cárcel de partido á responder á los cargos que Jes resultan en la causa que se sigue en este Juzgado y Escribama del que refrenda sobre atentado á la Autoridad, excesos y'homicidio de Juan Alvarez Moreno, ocurrido todo en la mencionada villa de Competa el dia 15 de Febrero último; bajo apercibimiento de que no haciéndolo les parará el perjuicio que haya lugar. Al propio tiempo, y por tener decretada la prisión de los referidos D. Antonio Ortiz Fernandez y consortes, que es de presumir se liallen en el territorio de los Juzgados de esta provincia y la de Granada, se encarga y ruega á todas las Autoridades y agentes de policía judicial que en el caso de ser habidos los remitan á esta cárcel pública con las seguridades necesarias, á cuyo efecto se expide esta requisitoria, que se publicará en el Boleiin oficial de la provincia y G aceta de M adrid. Dada en Torrox á 23 de Abril de 1873",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s63_63",
+   "source": "s63",
+   "page": "p. 374",
+   "text": "D. Julián Búrgos, Médico-Cirujano de la villa de Cordobilla, contra dos quinquilleros, cuyos nombres, vecindad y paradero se ignora, pero que sus señas á continuación se fija, á fin de que tenga efecto su busca, prisión y remisión á este Juzgado, y a cuyos individuos se llama para que en el término de nueve dias se presenten en la cárcel de este partido; pues en otro caso se les declarará rebeldes y les parará el perjuicio á quehaya lugar, según lo dispuesto en el art. 1&9 de la ley de Enjuiciamiento criminal. Dado en Mérida á 17 de Abril de 1873. = Juan Bautista Alonso y Jular.= Por disposición de S. S., Vicente Calderón y Aguirre. Señas de los quinquilleros desconocidos. Uno como de 50 años llamado Juan, alto, de bastante cuerpo, barba canosa y afeitada; viste chaqueta y pantalón de paño oscuro, y sombrero negro portugués. El otro como de 30 años, de buena estatura, delgado, poca barba; visto pantalón y chaqueta de paño oscuro, faja encarnada, sombrero blanco de ala ancha, y otra negra por cima. Madrid—fínen a vi #“• En virtud de prov",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s64_64",
+   "source": "s64",
+   "page": "p. 755",
+   "text": "Y para que conste firmo la presente eiiB>n'jaá 10 de Mayo de 1873.= José Torres.” \" “Auto.—Resultando que aunque Leoncio Garrido Pérez aparece ser de Guadix, y sus hijos Francisco Garrido Villatoro éIsabel Garrido Yillatoro son de Sevilla, consta que son ambulantes; que no tienen domicilio fijo, y que es posible que anden por esta provincia, por lo que es inútil el hacerles citar en dichos pueblos, lo cual daría por resultado un considerable retraso á la causa; llámeseles por medio cicl BoiPtín oficial de.Almería y G aceta be M adrid para que bajo la multa de iOO pesetas se presenten á declarar en este Juzgado al segundo dia al en que se inserte la cédula de lO dd corriente y el presente auto, en este procedimiento que se sigue contra Pedro Cruz Onega sobre asesinato frustrado de José G",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s65_65",
+   "source": "s65",
+   "page": "p. 1087",
+   "text": "Por la presente requisitoria cito, llamo y emplazo á Francisca Rita García y Fernandez, casada, de 30 años de edad; María San Julián y García su hija, de 10, años-y Juliana Gime nez y Uguet, viuda de 21 años, las tres quinquilleras ambulantes, sin domicilio fijo, para que dentro del término de nueve dias, á contar desde el en que esta requisitoria se inserte en ia G aceta de M adrid, se presenten en este Juzgado para la prác-",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s66_66",
+   "source": "s66",
+   "page": "p. 1307",
+   "text": "Señas de los presuntos reos. Un padre, llamado Miguel, con tres hijos, vecinos de Símela, uno con pelo rubio, pantalón de verano, chaqueta corta y sombrero bajo; el más pequeño de los cuatro mellado; el padre como de 40 á 47 años, de oficio quinquilleros. Rivadavia.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s67_67",
+   "source": "s67",
+   "page": "p. 29",
+   "text": "Por el presente segundo edicto se cita, llama y emplaza á D. Miguel Carreño, vecino de Lozana; Manuel Gonzales, alias el Pradon, de la Hijuela de Santa Bárbara; Rufino Sánchez, Victoriano Vaidés y Salvador del Oro, de la Pola de Siero, y los conocidos por el Linoro de Cabranes y el Rojo Vaidés, de Tórazo, para que en el término de 10 dias desde la publicación de este edicto se presenten en esta Fiscalía-Gobierno militar á prestar declaración de inquirir en causa que sigo por rebelión carlista contra Francisco Corral y sus cómplices. Oviedo 23 de Setiembre de 1873.=Manuel Blanco. Juzgados de primera instancia. Alcalá de Henares.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s68_68",
+   "source": "s68",
+   "page": "p. 101",
+   "text": "D. Juan Aragonés, Juez de primera instancia de esta eiudad y su partido. A los Sres. Jueces de primera instancia y funcionarios que constituyen la policía judicial de la Nación hago saber que en este Juzgado, por ante el actuario que suscribe, se ha incoado causa crimina) sobre haber robado dos yeguas y un caballo de la propiedad de D. Francisco Castrillo, D. \"Estéban Lúeas, Don Manuel Peinador, vecinos los primeros de Ampudia y el último de.Valoría del Alcor, y otros efectos, por cuatro hombres al parecer chalanes ó quinquilleros, cuyo suceso tuvo lugar el dia 4 de los corrientes, á las ocho de la noche, cuyas señas se expresan: tres como de 30 años, y el otro como de 40 á 50, llevaban dos escopetas de dos cañones, uno de ellos con patillas y bigote; vestian chaqueta corta y pantalón estrecho; uno llevaba canana bastante grande, zapatos blancos, y los cuatro con sombreros grandes anchos: por tanto encargo por la presente requisitoria á dichas Autoridades que puedan saber el paradero de los cuatro sujetos indicados procedan á la prisión y detención de ellos, remitiéndolos á la cárcel de este partido; bajo apercibimiento á los mismos que de no presentarse en esta cárcel dentro del término de 42 dias les parará el perjuicio que haya lugar. Dado en Paleneia á 3 de Octubre de 1873",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s69_69",
+   "source": "s69",
+   "page": "p. 149",
+   "text": "D. Pedro Advíncula de Anoria, Juez municipal de esta villa é interino de primera instancia de este partido. A los Jueces de primera instancia y municipales, Alcaldes, fuerzas de Guardia civil y demás agentes de policía judicial de la Nación hago saber que en este Juzgado se sigue causa criminal de oficio por el delito de robo de metálico contra Josefa Heredia Peralta, María García y García y Antonia Jiménez Dugal, castellanas nuevas, vulgo gitanas, quinquilleras ambulantes, cuyas señas se expresan á continuación; en cuya causa he mandado dirigir ia presente requisitoria, por la que en nombre ele la Nación encargo á las expresadas Autoridades se proceda á la busca y captura de las mismas por ignorarse su paradero, y caso de ser habidas las remitirán á este Juzgado. Dada en Marchena á 3 de Octubre de 1873.=Pedro Advíncula de Anoria.=Por su mandado, José M. Vargas. Señas. Antonia Jiménez Dugal, natural de.Peña-fiel, provincia de Valladolid, de 22 años, vecina de la ciudad de Sevilla, calle Conde Negro, núm. 28, de estado soltera, quinquillera ambulante, con un hijo natural como de ocho meses, tnediana.de estatura, delgada, ojos azules, peio rubio, blanca”, con varias pecas. Josefa fíeredia Peralta, riatüral de Palma del Rio, de 42 años, vecina de Sevilla, calle Conde Negro, núm. 50, casada con Rafael Cortés Pacheco,",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s70_70",
+   "source": "s70",
+   "page": "p. 681",
+   "text": "Por el presente cito, llamo y emplazo á Juan y Ruperto Quesada, vecinos de esta ciudad, y otros dos quinquilleros llamados Ruperto y Joaquín, este alto, únicas señas que se han podido adquirir, con objeto de que se presenten en el Juzgado de primera instancia de esta ciudad dentro del término de Jodias, á contar desde hoy, á contestar los cargos que les resultan en la causa que contra los mismos se sigue con otros por robo de gallinas propias de Juan Rubio y á usar de su derecho; con la prevención de que si no comparecen les parará el perjuicio que hubiere lugar en derecho.. Y se excita el celo de las Autoridades para que si fuesen habidos procedan á su prisión y remisión á este Juzgado. Dado en Plasencia á 6 de Marzo de 4 874",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s71_71",
+   "source": "s71",
+   "page": "p. 641",
+   "text": "Por la presente se cita, llama y emplaza á Antonio Martínez Álcaráz, alias Quinquillero, soltero, lañador, natural de Ferraira, en cuyo pueblo tuvo su última vecindad, de 23 años, hijo de Juana y Torcuato, y cuyo paradero se ignora actualmente, para que en el término de 40 dias, contados desde la inserción de esta requisitoria en la Gac 0 ta de Madrid y Boletín, oficial, se presente en la Audiencia de este distrito á usar de su derecho en la causa que se le siguió en este Juzgado por Sesiones ménos graves á María. Josefa Moreno, y cuya sentencia de primera instancia le fué notificada por cédula y edictos; advertido que de no hacerlo se le declarará rebelde y le paspará el perjuicio á que hubiere lugar. Y en nombre del Presidente del Poder Ejecutivo de la República, se encarga á todas las Autoridades y agentes de policía judicial procedan á la busca del referido procesado y le hagan saber el objeto de este llamamiento. Dada en Montefrio á 28 de Mayo de 1874",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s72_72",
+   "source": "s72",
+   "page": "p. 650",
+   "text": "Por la presente se cita, llama y emplaza por término de nueve dias á dos hombres, uno lleva escopeta y un trabuco, de estatura regular, grueso, de buen color, barba poblada, pantalón de paño negro como de Torrejoneillo; lleva un poncho que le cubre hasta las rodillas, como de paño de monte, sombrero bastante ancho de ala, teniendo entre estas un aro de madera con unas zapatillas blancas; el otro estatura baja, color moreno, delgado, con toda la barba, aunque corta; que viste pantalón igual al anterior, chaqueta como del mismo paño, faja negra, con zapatillas también blancas, un pañuelo atado á la cabeza con bastantes dobleces, puesto á la cabeza como lo llevan los manchegos, y habla como los quinquilleros, para que comparezcan en este Juzgado á prestar declaración indagatoria encausa que contra los mismos se sigue por robo de una escopeta al pastor del ganado de D. Juan Rodríguez y Rodríguez, de esta vecindad; apercibidos que de no hacerlo así les parará el perjuicio que hubiere lugar en derecho. Habiendo acordado al propio tiempo que por todas las Autoridades, así civiles como militares, se proceda á la busca, captura y detención de los mismos sujetos desconocidos y remisión á este Juzgado caso de ser habidos. Dada en Jarandilla á 12 de Mayo de 1874",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s73_73",
+   "source": "s73",
+   "page": "p. 702",
+   "text": "D. Francisco Moreno y Ladrón de Guevara, Juez de primera instancia de La Veciila. A las Autoridades judiciales y agentes de la policía judicial que la presente vieren saluda y hace saber que por cuantos medios les sugiera su celo procedan á la busca, captura y conducción en su caso á disposición de este Juzgado de los tres sujetos de ignorado paradero, y cuyas señas á continuación se expresan, por presumirles autores de robo de caballerías, dinero y efectos, que también se expresan, perpetrado al anochecer del dia 2 del presente mes en el camino que desde el pueblo de Lugan conduce á la ciudad de León; ignorándose las señas de dos de los delincuentes, puesto que estos fueron, cinco. Dado en La Veciila á 4 de Junio de 1874.=Franciseo Moreno y Ladrón de Guevara.=Por mandado de S. S., Leandro Matto. Señas de tres delincuentes. Parecían quinquilleros de los que andan por las ferias jugando á la ruleta. El uno era alto, como de 25 años, poca barba y recien afeitada, color algo moreno, y vestía chaleco, pantalón de corte fondo azul, calzado de becerro blanco y boina blanca sin borla, todo en buen uso. Otro era de estatura regular, corpulento, barba cerrada, negra y larga, color bueno, nariz afilada, y vestía blusa azul, camisa sin corbata, chaquetón de paño debajo de la blusa que era larga, pantalón á cuadros con rayas blancas y azules y sombrero negro de fieltro ordinario, siendo como de 50 años de edad. Y el otro era al parecer má",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s74_74",
+   "source": "s74",
+   "page": "p. 7",
+   "text": "Por el presente edicto se cita, llama y emplaza á un quinquillero llamado Baltasar, cuyo apellido y vecindad se ignora, que lleva en su compañía una mujer y dos chicos, el uno como de nueve años y el otro como de 14, para que en el término de SO dias, á contar desde su inserción en el Boletín oficial de la provincia y G aceta de M adrid, se presente en este Juzgado á responder á los cargos que contra él resultan en la causa criminal que se le sigue sobre hurto de un pollino; que si lo hace se le oirá y administrará justicia, y de lo contrario se sustanciará la causa en su rebeldía y le parará el perjuicio que haya lugar. Dado en Lerma á 19 de Junio de 1874",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s75_75",
+   "source": "s75",
+   "page": "p. 182",
+   "text": "Por la presente requisitoria se cita, llama y emplaza á Quintma Orte y López ó Castañel, natural, según ella, de Piaseneia, soltera, quinquillera ambulante, de 14 ó 15 años de edad, para que en el término de 43 dias, á contar desde la inserción ae esta requisitoria en los Boletines oficiales de esta provincia, Segovia y G aceta de M adrid, comparezca en la Escribanía del refrendatario á fin de notificarla la sentencia dictada por S. E..a Audiencia del distrito en la causa contra ella seguida por hurto de dinero á Juliana Gómez, vecina de Villaciervos. Dada en el Burgo de Osma á 14 de Julio",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s76_76",
+   "source": "s76",
+   "page": "p. 526",
+   "text": "Por la presente requisitoria cito, llamo y emplazo á Gabriel, ■cuyo apellido se ignora, natural que dice ser de la ciudad de San Fernando, de estatura mediana, delgado, como de 20años de edad, cara rede neis, pelo negro rizado, color rubio, con Ja oreja izquierda mala, con sombrero blanco, chaqueta negra corta de Astracán, pantalón de la na oscuro con cuadros, alpargatas, y al parecer de oficio quinquillero, para que en el término de 20 dias, á contar desde la inserción de la presente en la G aceta be M adrid, comparezca en la sala-audiencia de este Juzgado, á fin de prestar la declaración de inquirir en la causa criminal que me hallo instruyendo contra el mismo por Lérida grave, inferida á Antonio Martin de les Rios en la villa de Niebla; apercibido que de no verificarlo le parará el p®rjuicio que haya' lugar. Dada en Moguer á 8 de Noviembre",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s77_77",
+   "source": "s77",
+   "page": "p. 544",
+   "text": "Por la presente requisitoria y término de 45 dias, cito llamo y emplazo á dos quinquilleros que han habitado de poco tiempo á esta parte en la casa llamada de Salas de Monzon, cuyo actual paradero se ignora, á fin de que dentro de dicho término se presenten en este Juzgado para declarar en causa criminal que me hallo instruyendo por robo de dinero á Pascual Araguas de esta ciudad. Y para que pueda llegar á su noticia se inserta la presente en la G aceta de M adrid. Dada en Barbastro á 24 de Noviembre",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s78_78",
+   "source": "s78",
+   "page": "pp. 621-622",
+   "text": "Por la presente requisitoria se cita, llama y emplaza, como comprendidos en el art. 429, núm. 1.* de la ley de Enjuicia miento criminal, á José Climent y Aguader, hijo de Francisco y de María, casado, natural de Barcelona, bautizado en 1a parroquia de San Pedro, vecino de Elda, partido judicial de Monóvar, quinquillero, de 28 años de edad; Baralides Pastor 5ascual, consorte del anterior, de 22 años,¡ hija de Juan y de […] Gabriela, natural y vecina de Elda, y Francisco y Mariano Clemente y Aguader, solteros, hijos de Francisco y de María, de 16 y 17 años de edad respectivamente, quinquilleros, residentes últimamente en Valencia, calle de la Badriola, núm. 2, piso segundo, cuyas señas personales se ignoran, para que en el término de 16 dias comparezcan ante este Juzgado con el objeto de notificarles la sentencia recaida en la causa que se les sigue sobre estafas, y citar y emplazar á José Climent y Aguader para que acuda dentro de 10 dias ante S. E. la §ala de lo criminal de la Audiencia del distrito á usar del derecho que le asista; pues trascurrido dicho plazo sin verificarlo le parará el perjuicio que hubiere lugar; interesando al propio tiempo para la captura y remisión á las cárceles de este Juzgado en calidad de detenido del procesado José Climent Aguader, que se firma José Clemente Aguader.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "gap_not_explained"
+   ]
+  },
+  {
+   "key": "s79_79",
+   "source": "s79",
+   "page": "p. 811",
+   "text": "Licenciado Andrés Fernandez.” Y para que tenga efecto la prisión y conducción á este Juzgado del desconocido quinquillero ó perfumista ambulante, cuyas señas se expresan á continuación, el cual sobre el $5 de Febrero del año último cambió á Santos Rueda Lorenzo, alias Moño, vecino de Valoría la Buena, el caballo de carga que llevaba, y que la noche del 19 á $0 de Febrero de 1873 había robado con un macho del pertenecido del Bartolomé Santa María y Tomasa Domínguez, os exhorto y requiero, y de la mía os suplico que os sirváis aceptarle y darle su debido cumplimiento, por estar interesada en ello la administración de justicia. Dado en la Mota del Marqués á 9 de Diciembre de 1874.= Rafael García Crespo.=Andrés Fernandez. Señas del desconocido. Un buhonero, perfumista ó quinquillero, alto, grueso, de buen color, sin barba; y vestía cuando cambió el caballo gorra de seda negra, gaban de paño del mismo color, pantalón también negro, calzado. Organ.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s80_80",
+   "source": "s80",
+   "page": "p. 160",
+   "text": "Por el presente se cita, llama y emplaza á Francisco Orté Gravosqui, natural de Oiempozuelos, de 45 años, soltero, tratante en caballerías, y Valentin Bravo López, natural de Lagartera de Oropesa, soltero, vendedor do quincalla, de 17 años, ambos sin vecindad ni residencia fija, que manifestaron habitar posada y calle de Calatrava, en Madrid, á fin de que en el término de 10 dias, á contar desde la inserción del presente en la G aceta de M adrid y Boletín oficial de esta provincia, se presenten en la sala-audiencia de este Juzgado á oir una notííicac on acordada en causa criminal seguida contra los mismos por uso de cédulas falsas; prevenidos que de no comparecer en dicho término les parará perjuicio. Dado en Segovia á 29 de Diciembre de 1874",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s81_81",
+   "source": "s81",
+   "page": "p. 167",
+   "text": "D. Manuel Poves Becerra, Juez de primera instancia de esta ciudad y su partido. Hago saber que en este Juzgado y por ante el actuario se sigue causa criminal de oficio contra Andrés de la Cruz Expósito, conocido por Antonio Soto Vargas, alias Sotiiio, natural de esta ciudad, vecino de Linares, soltero, quinquillero, de 20 años, sobre lesiones, en la cual se há acordado expedir requisitorias para su busca y captura; en cuya virtud por la presente se encarga á todos los funcionarios de policía judicia, procedan á la busca y captura de dicho procesado, y conseguida que sea le pongan á mi disposición con las seguridades convenientes. ’ Al mismo tiempo se llama, cita y emplaza al referido Andrés de la Cruz Expósito, conocido por Antonio Soto Vargas, para que en el término de 30 dias se presente en la cárcel de este partido; apercibido que de no hacerlo le parará el perjuicio que haya lugar. Dada en Baeza á 31 de Diciembre de 1874",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s81_82",
+   "source": "s81",
+   "page": "p. 168",
+   "text": "Por el presente cito, llamo y emplazo á los procesados José íjiez Perez y Máximo Calderón del Barrio, naturales el primero de Narabal, en el Concejo de Tineo, partido judicial de Cangas, de oficio paragüero, quinquillero, sin matrícula y sin domicilio cierto, y el segundo natural de Elecha, en el distrito de Villaren, casado, de 30 años, de igual oficio y domicilio que: el anterior, y cuya señas se dirán, contra quienes se sigue causa criminal de oficio por delito de estafa en este Juzgado, bag.o lSS actuación del que refrenda, y á quienes por auto del 19 de Setiembre último se les concedió libertad provisional mediante la-obligación apudacta que otorgaron de comparecer en el Juzgado los dias 15 y último de cada mes; apercibiéndoles que de no presentarse en el improrog&ble término de 20 dias erán de clarados rebeldes y les parará el perjuicio que haya lugar. Entre tanto suplico á las Autoridades que si fuesen habidos ¡os conduzcan con toda seguridad á disposición dé este Juzgado. Dado en Cervera de Rio Pisuerga á 29 de Diciembre de 1874.=Bráulio Mancebo.=Por mandado de S. S., Atanasio F. Zurita. Señas generales del José Perez. Edad 28 años, estatura un metro 555 milímetros, pelo negro rizoso ralo, cejas negras pobladas ásperas, ojos negros saltones alegres, nariz regular graciosa, barba afeitada cañón negro, cara redonda graciosa, color moreno claro; viste pantalón, blusa y gorra con variedad. Idem del Máximo Calderón. Edad 30 años, estatura un metro 560 milímetros, pelo castaño claro laso ralo, ojos semigarzos tristes, nariz",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s82_83",
+   "source": "s82",
+   "page": "p. 176",
+   "text": "D. José Ortega y Barsi, Juez municipal de esta ciudad é interino de primera instancia de la misma y su partido por ausencia del propietario. Por ia presente requisitoria se cita, llama y emplaza á Manuel Perez y Hernández, natural de Santa Cruz de Múdela, vecino de Miguelturra, casado, de 34 años, de ejercicio quinquillero, y Francisco Escribano Higueras, natural de Alanzo, casado, quinquillero, de 25 años de edad, los cuales en el término de 45 dias, contados desde el en que aparezca inserta la presente en la G aceta de M adrid, se presentarán en este Juzgado á fin de hacerles una notificación en causa que contra los mis-",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s83_84",
+   "source": "s83",
+   "page": "p. 596",
+   "text": "Por la presente requisitoria cito, llamo y emplazo á Juana Moreno y Sanz, natural de Torralba de Albal’ate de las Nogueras, en la provincia de Cuenca, hija de Claudio, difunto, y de María, soltera, de 45 años de edad, de oficio quinquillera; siendo su vida ambulante en unión de su hermano Féiix, de su madre y padrastro Antonio Sánchez, sin que tengan vecindad en punto de residencia fijo, y donde mas suelen parar es en el Botillo, pueblo del partido judicial de Cifueníes, pernoctando en un corral próximo al pueblo donde se quedan los pobres, la cual es bastante desarrollada, para que en el término de 4o dias se presente en este Juzgado á fin de que tenga lugar la práctica de una diligencia judicial que está acordada en la causa que se la sigue en unión de su hermano por tentativa de expendicion de moneda falsa; bajo apercibimiento de ser declarada rebelde, parándola el perjuicio á que hubiere lugar con arreglo á la ley. Dada en Pastrana á 18 de Mayo de 1875",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s84_85",
+   "source": "s84",
+   "page": "p. 618",
+   "text": "D. Ildefonso Sainz 'Gutterrez, Juez de primara instancia de esta ciudad de Guade.laja$*a y su partido. P oí la presente requisitoria hago saber que habiendo sido puertas en libertad Lucía Moreno Sauz, Micaeia Perez Sanz y Carlina Tébar Fernandez (cuya filiación y señas se expresan -al pié), con la obligación de presentarse en usté Juzgado cada 45 días, donde tienen causa pendiente por expendieron de moneda falsa; no habiéndolo verificado, é ignorándose su paraparo, he acordado sean nuevamente reducidas á prisión en la cárcel de esta ciudad, ínterin presten la fianza acordada. Y para que tenga efecto, en nombre de S. M. el Rey Don '.Alfonso XII (Q. D. G.) expido la presente, encargando á las ^Autoridades y dependientes de policía judicial procedan á su ! rnrision y conducción á esta cárcel á disposición de este Juzgando si fueren habidas. Dada en Gxadalajars. á 11 de Mayo de 187o.==Ildefcnso fJSain- 3.=Por mandado de S. S., Patricio Fernandez Herrera. Nota éo filiación y señas de las tres procesadas. Lucía Moreno Sanz.—Soltera, natural de la Cierva, en la provincia de Cuenca, de 15 años de edad; es de estatura baja, pelo negro, oara redonda, color moreno y nariz pequeña. Micaela Perez Sanz.—Natural de Valdearenas, casada, de 9o años de edad; es de estatura regular, pelo negro, color moreno, ojos pardos; nariz regular, con bozo en el bigote. Catalina Tébar Fernandez.—Natural de La Roda, en la provincia de Albacete, casada, de 25 años de edad, estatura alta, color blanco, pelo castaño, ojos pardos, nariz regular y bastante encarnada de cara. Las tres son quinquilleras de oficio y sin domicilio fijo. Haro.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  },
+  {
+   "key": "s85_86",
+   "source": "s85",
+   "page": "p. 774",
+   "text": "Por el presente cito, llamo y emplazo á Francisco Plana Marques, de estado soltero, de 15 años de edad, de oficio quinquillero, hijo de Eustaquio Plana, ya difunto, y de Dionisia Marques, vecina de la ciudad de Astorga, para que en el tér- mino de 15 dias se presente en este Juzgado á fin de ser examinado y observado por dos Profesores de instrucción primaria con objeto de averiguar si obró ó no con verdadero discernimiento en la perpetración del delito de hurto de una bolsa de lienzo blanca con cuatro monedas de 5 duros en oro, un duro y una peseta en plata ejecutado á Francisco Fernandez, vecino de Alcubilla de Nogales, hallándose en esta villa el día 16 de Mayo del año último; bajo apercibimiento de ser declarado rebelde; pues así lo tengo acordado por providencia de hoy, d",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "transcription_rules": [
+    "not_stated"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-5960c486bbbf",
+   "passage": "s1_1",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-69989a9d02a1",
+   "passage": "s1_1",
+   "relation": "supports",
+   "reason": "The paper gives the sentence."
+  },
+  {
+   "claim": "H-7259297a19a1",
+   "passage": "s1_1",
+   "relation": "supports",
+   "reason": "The paper gives the sentence."
+  },
+  {
+   "claim": "H-9654451bada8",
+   "passage": "s1_1",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-d78ab8f2fa44",
+   "passage": "s1_1",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-f045619e2830",
+   "passage": "s1_1",
+   "relation": "supports",
+   "reason": "The document gives it for this person or these people."
+  },
+  {
+   "claim": "H-6f010ae7ad26",
+   "passage": "s2_2",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-cea16fcb034c",
+   "passage": "s2_2",
+   "relation": "supports",
+   "reason": "The document names the one who did it."
+  },
+  {
+   "claim": "H-78129dda8fdb",
+   "passage": "s3_3",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-7386da807ab6",
+   "passage": "s4_4",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-d5a9128a399e",
+   "passage": "s4_4",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-4387b42c3b9e",
+   "passage": "s5_5",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-91b6b5f01f21",
+   "passage": "s5_5",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-f163181c53cd",
+   "passage": "s5_5",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-664a7c8b3e3c",
+   "passage": "s6_6",
+   "relation": "supports",
+   "reason": "The paper tells the part that they had in it."
+  },
+  {
+   "claim": "H-1e4fe9145178",
+   "passage": "s7_7",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-56da8706459a",
+   "passage": "s7_7",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-7017814b08ca",
+   "passage": "s7_7",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-b8f84e58ec3d",
+   "passage": "s7_7",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-1cb23fc4d6d9",
+   "passage": "s8_8",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-35645c5b10f8",
+   "passage": "s8_8",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-62b9deaa9905",
+   "passage": "s8_8",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-79db5dd91e8a",
+   "passage": "s8_8",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-cb96cdd02679",
+   "passage": "s8_8",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-d2549919d2d1",
+   "passage": "s8_8",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-1b65c39d5ef3",
+   "passage": "s9_9",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-497bc3ff99b0",
+   "passage": "s9_9",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-57ffbd317e83",
+   "passage": "s9_9",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-9eceb7d0b8ed",
+   "passage": "s9_9",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-ba0024834ca0",
+   "passage": "s9_9",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-f4d07ad54a2b",
+   "passage": "s9_9",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-432e0210b09b",
+   "passage": "s10_10",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-7e39be7fd8d3",
+   "passage": "s10_10",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-8e6d58e06ffe",
+   "passage": "s10_10",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-a65654a8c7f7",
+   "passage": "s10_10",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-ab5d0de64c06",
+   "passage": "s10_10",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-df3f43a12dd3",
+   "passage": "s10_10",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-2382509a1c41",
+   "passage": "s11_11",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-5c6bd9310ecf",
+   "passage": "s11_11",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-70f6fae7c0ee",
+   "passage": "s11_11",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-58a269d0dd0a",
+   "passage": "s12_12",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-7b88ab499908",
+   "passage": "s12_12",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-8dbdec5e4ffa",
+   "passage": "s12_12",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-b3dbf0d35869",
+   "passage": "s12_12",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-515014594dc9",
+   "passage": "s13_13",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-5cb9d390cc3a",
+   "passage": "s13_13",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-76fccd14393e",
+   "passage": "s13_13",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-a47ae081c3be",
+   "passage": "s13_13",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-c8d8626c62f7",
+   "passage": "s13_13",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-fa4e29bd4aa4",
+   "passage": "s13_13",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-00d3640581c6",
+   "passage": "s14_14",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-073ce246ec14",
+   "passage": "s14_14",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-9e5d86490fc8",
+   "passage": "s14_14",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-c9f66628a2a5",
+   "passage": "s14_14",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-70c876c20ed5",
+   "passage": "s15_15",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-910750b6ff5c",
+   "passage": "s15_15",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-98780454308c",
+   "passage": "s15_15",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-9d0e2c61d288",
+   "passage": "s15_15",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-aa05789e5164",
+   "passage": "s15_15",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-9fe9ef3b71d5",
+   "passage": "s16_16",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-a3cf9828e854",
+   "passage": "s16_16",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-c47dd14c9b0c",
+   "passage": "s16_16",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-f69d5b8c2e17",
+   "passage": "s16_16",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-04651b24d7d2",
+   "passage": "s17_17",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-178c26afe75d",
+   "passage": "s17_17",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-2588bbc5c2f7",
+   "passage": "s17_17",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-27f1c8283e22",
+   "passage": "s17_17",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-42ae2816cc24",
+   "passage": "s17_17",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-5029adf8b52b",
+   "passage": "s17_17",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-86f84d0c7db9",
+   "passage": "s17_17",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-8b8320f76e1b",
+   "passage": "s17_17",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-92d122ce5876",
+   "passage": "s17_17",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-dbd8d9eceeb2",
+   "passage": "s17_17",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-e18791a7dff7",
+   "passage": "s17_17",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-f2bd91ad5997",
+   "passage": "s17_17",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-f63d1c2c8c1e",
+   "passage": "s17_17",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-217f381992a8",
+   "passage": "s18_18",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-266eaecd56eb",
+   "passage": "s18_18",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-9222beace620",
+   "passage": "s18_18",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-e814abf8ff71",
+   "passage": "s18_18",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-ef0fe91b2a35",
+   "passage": "s18_18",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-3897b863a1ee",
+   "passage": "s19_19",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-4bc2fdc324eb",
+   "passage": "s19_19",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-64bad53f29c2",
+   "passage": "s19_19",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-875a1da8fb78",
+   "passage": "s19_19",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-b219a1586f8a",
+   "passage": "s19_19",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-c2884055249a",
+   "passage": "s19_19",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-d9b05c05cdcd",
+   "passage": "s20_20",
+   "relation": "supports",
+   "reason": "The document ends with the signature."
+  },
+  {
+   "claim": "H-48c406c36009",
+   "passage": "s21_21",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-58746c89abf6",
+   "passage": "s21_21",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-ae4c7f26d3fc",
+   "passage": "s21_21",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-d6bd1ee7377a",
+   "passage": "s21_21",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-e536fbaa8145",
+   "passage": "s21_21",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-ed19a27a5878",
+   "passage": "s21_21",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-5aa6f9c7ca55",
+   "passage": "s22_22",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-6802477d803d",
+   "passage": "s22_22",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-c8adebc7f721",
+   "passage": "s22_22",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-d1bebddb2480",
+   "passage": "s22_22",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-dbbdf577b1fd",
+   "passage": "s22_22",
+   "relation": "supports",
+   "reason": "The document tells that it was done to them."
+  },
+  {
+   "claim": "H-254d5d0f040d",
+   "passage": "s23_23",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-3eeb6ba94266",
+   "passage": "s23_23",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-43cad0b7578e",
+   "passage": "s23_23",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-55f3f2935b89",
+   "passage": "s23_23",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-714778c3e8b9",
+   "passage": "s23_23",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-9ab321fde7a9",
+   "passage": "s23_23",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-9d9cd1c6d081",
+   "passage": "s23_23",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-ac9fb9ad62c2",
+   "passage": "s23_23",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-dca8420f4fc7",
+   "passage": "s23_23",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-fe42cf865ce6",
+   "passage": "s23_23",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-1f5955fe10c7",
+   "passage": "s24_24",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-2db9904a08d2",
+   "passage": "s24_24",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-51e10611d6e1",
+   "passage": "s24_24",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-60f0adee7537",
+   "passage": "s24_24",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-960e1de55142",
+   "passage": "s24_24",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-cef61a0288cb",
+   "passage": "s24_24",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-e61381ab370b",
+   "passage": "s24_24",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-1a9c6ed82f3d",
+   "passage": "s25_25",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-33de173240aa",
+   "passage": "s25_25",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-49ec56b3e3a5",
+   "passage": "s25_25",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-4a02856c20a5",
+   "passage": "s25_25",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-512c9a7cd62c",
+   "passage": "s25_25",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-55e52f0581d5",
+   "passage": "s25_25",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-618a2b7d827f",
+   "passage": "s25_25",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-6a10ea26c8a7",
+   "passage": "s25_25",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-aabfd1dd9603",
+   "passage": "s25_25",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-b0db2e6d31fe",
+   "passage": "s25_25",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-b76e01178db7",
+   "passage": "s25_25",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-ba58d693b88b",
+   "passage": "s25_25",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-c492dd8862b0",
+   "passage": "s25_25",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-ef4daa3fe5e6",
+   "passage": "s25_25",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-fdd5419e9207",
+   "passage": "s25_25",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-ff9ac5b5d7d9",
+   "passage": "s25_25",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-247162b5f6ad",
+   "passage": "s26_26",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-94d0cb76ba0a",
+   "passage": "s26_26",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-ad9528a085f1",
+   "passage": "s26_26",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-ae5e4811934d",
+   "passage": "s26_26",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-d5c5191cb874",
+   "passage": "s26_26",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-eb99ee90303f",
+   "passage": "s26_26",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-f812de43d8f6",
+   "passage": "s26_26",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-4ab1de3c271a",
+   "passage": "s27_27",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-81ab36bb0a95",
+   "passage": "s27_27",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-cc9705f2a0f2",
+   "passage": "s27_27",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-1d556f5ef76f",
+   "passage": "s28_28",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-261ff9a74383",
+   "passage": "s28_28",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-2a76dc6bb316",
+   "passage": "s28_28",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-3d4a1c4e6ca1",
+   "passage": "s28_28",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-746aa24068d5",
+   "passage": "s28_28",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-80fe879def94",
+   "passage": "s28_28",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-91a182ebb979",
+   "passage": "s28_28",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-a28340c2d05d",
+   "passage": "s28_28",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-b0f73da73f80",
+   "passage": "s28_28",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-c021163da76c",
+   "passage": "s28_28",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-e2eb2ba5eea7",
+   "passage": "s28_28",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-eb226e93a395",
+   "passage": "s28_28",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-418a4899c88d",
+   "passage": "s29_29",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-92f4508e3f20",
+   "passage": "s29_29",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-bbcad3cb1052",
+   "passage": "s29_29",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-c696bd633913",
+   "passage": "s29_29",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-216e66346331",
+   "passage": "s30_30",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-571b36985d32",
+   "passage": "s30_30",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-8417a8c8d52e",
+   "passage": "s30_30",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-912ca59d43b7",
+   "passage": "s30_30",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-2ac94f04d39a",
+   "passage": "s31_31",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-9b372d60defa",
+   "passage": "s31_31",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-bc74dfa6d2fd",
+   "passage": "s31_31",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-f9567695c8bd",
+   "passage": "s31_31",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-2ee3bc3b60e0",
+   "passage": "s32_32",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-432acbc93b68",
+   "passage": "s32_32",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-c53800bf9e34",
+   "passage": "s32_32",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-0ac3eda7cba7",
+   "passage": "s33_33",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-0e8f428d4a77",
+   "passage": "s33_33",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-17dd22ce5261",
+   "passage": "s33_33",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-c5045e37b4f2",
+   "passage": "s33_33",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-dd9a97fadd43",
+   "passage": "s33_33",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-01d8b430d28b",
+   "passage": "s34_34",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-09cae742bb1f",
+   "passage": "s34_34",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-0db28741e310",
+   "passage": "s34_34",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-10a107bcfe7c",
+   "passage": "s34_34",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-140d8f663e9a",
+   "passage": "s34_34",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-30ab3162e8cb",
+   "passage": "s34_34",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-3a8032e38dab",
+   "passage": "s34_34",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-5b216cc89aa9",
+   "passage": "s34_34",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-98a5b4a92a04",
+   "passage": "s34_34",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-b563c8173f18",
+   "passage": "s34_34",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-c347fc8be4a6",
+   "passage": "s34_34",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-cbab8bf19f66",
+   "passage": "s34_34",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-e9106dbf121d",
+   "passage": "s34_34",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-7bd51342a8cc",
+   "passage": "s35_35",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-ff8df5d1f950",
+   "passage": "s35_35",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-37cbf3189ede",
+   "passage": "s36_36",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-40413cf60e1f",
+   "passage": "s36_36",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-7dbb35bce2ed",
+   "passage": "s36_36",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-9f98901cee13",
+   "passage": "s36_36",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-f50ca800b1fe",
+   "passage": "s36_36",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-f7b06f884459",
+   "passage": "s36_36",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-4da6227af73d",
+   "passage": "s37_37",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-5fb1a51c1b0b",
+   "passage": "s37_37",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-6ed16587964c",
+   "passage": "s37_37",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-a0c00bef403f",
+   "passage": "s37_37",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-ab95f2b8f153",
+   "passage": "s37_37",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-b2080521c2d4",
+   "passage": "s37_37",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-da5669f6bbc4",
+   "passage": "s37_37",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-ed03fd9e47fe",
+   "passage": "s37_37",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-ee156f9c2534",
+   "passage": "s37_37",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-008f8ff53adc",
+   "passage": "s38_38",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-0b90b2bf093b",
+   "passage": "s38_38",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-1526ac2145bc",
+   "passage": "s38_38",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-28ba85afab71",
+   "passage": "s38_38",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-2f2a9a336ae9",
+   "passage": "s38_38",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-357137caf64d",
+   "passage": "s38_38",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-358bb2d3c788",
+   "passage": "s38_38",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-3b2a5ea4c19b",
+   "passage": "s38_38",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-3bddfe000f93",
+   "passage": "s38_38",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-75f01aa9b1dc",
+   "passage": "s38_38",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-8d785600c13b",
+   "passage": "s38_38",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-942650d07c4a",
+   "passage": "s38_38",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-a57c36bb8c47",
+   "passage": "s38_38",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-ac13492519c2",
+   "passage": "s38_38",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-d5f57090755f",
+   "passage": "s38_38",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-de7ad0f91c75",
+   "passage": "s38_38",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-ed8983cc7181",
+   "passage": "s38_38",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-fa23bd1a33e7",
+   "passage": "s38_38",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-161ffe5938e2",
+   "passage": "s39_39",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-2106b9bc1824",
+   "passage": "s39_39",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-3a558ccd1a33",
+   "passage": "s39_39",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-c0949c224801",
+   "passage": "s39_39",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-c4168b976023",
+   "passage": "s39_39",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-e2316276554f",
+   "passage": "s39_39",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-2edeaa5ceb6d",
+   "passage": "s40_40",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-62cdc7d440ad",
+   "passage": "s40_40",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-6951cc660611",
+   "passage": "s40_40",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-7ca21657d18c",
+   "passage": "s40_40",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-847467944e81",
+   "passage": "s40_40",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-ad8d06b53233",
+   "passage": "s40_40",
+   "relation": "supports",
+   "reason": "The document names the person or the group on whom it falls."
+  },
+  {
+   "claim": "H-38566188e9ad",
+   "passage": "s41_41",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-4b29ff6c107d",
+   "passage": "s41_41",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-61cfb9c79734",
+   "passage": "s41_41",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-a500d5e102ab",
+   "passage": "s41_41",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-ad70cac6c908",
+   "passage": "s41_41",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-cbc7c8c7082e",
+   "passage": "s41_41",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-494d6841ba6d",
+   "passage": "s42_42",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-64d03149068e",
+   "passage": "s42_42",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-8851f727e855",
+   "passage": "s42_42",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-aea7c902db17",
+   "passage": "s42_42",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-b4bb9ab7d99a",
+   "passage": "s42_42",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-b977513a03f4",
+   "passage": "s42_42",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-bd07202cd049",
+   "passage": "s42_42",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-ceb66951b4ab",
+   "passage": "s42_42",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-e727cd7e695f",
+   "passage": "s42_42",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-1358e04093b8",
+   "passage": "s43_43",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-726b942d722a",
+   "passage": "s43_43",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-dca775ca32eb",
+   "passage": "s43_43",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-fbd8494b1028",
+   "passage": "s43_43",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-1128431115b3",
+   "passage": "s44_44",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-1d8cc9d2acb3",
+   "passage": "s44_44",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-c313bf68f419",
+   "passage": "s44_44",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-140988ef202b",
+   "passage": "s45_45",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-4d563073ba2d",
+   "passage": "s45_45",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-5bff00275707",
+   "passage": "s45_45",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-7164d104b775",
+   "passage": "s45_45",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-a642ca4f1f70",
+   "passage": "s45_45",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-a773cb74115c",
+   "passage": "s45_45",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-ca39a8a105e5",
+   "passage": "s45_45",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-d2c88ef44509",
+   "passage": "s45_45",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-0c2ebac7b441",
+   "passage": "s46_46",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-0daa01124bcc",
+   "passage": "s46_46",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-6167de99c9b0",
+   "passage": "s46_46",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-70402debe26d",
+   "passage": "s46_46",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-a02da9a77adf",
+   "passage": "s46_46",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-b8fc076da646",
+   "passage": "s46_46",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-f6a6496e5e30",
+   "passage": "s46_46",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-fadc4a2c0a99",
+   "passage": "s46_46",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-fc0c1580b84e",
+   "passage": "s46_46",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-63912084b33c",
+   "passage": "s47_47",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-67ab59d56b3a",
+   "passage": "s47_47",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-be581583c1e4",
+   "passage": "s47_47",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-ff21bbc69da0",
+   "passage": "s47_47",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-12dc7691c9eb",
+   "passage": "s48_48",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-42ae713f128d",
+   "passage": "s48_48",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-4a9b351de3f6",
+   "passage": "s48_48",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-7cc75f0dda07",
+   "passage": "s48_48",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-ef52c47bf65f",
+   "passage": "s48_48",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-ffb34e8a2097",
+   "passage": "s48_48",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-53632373cbbf",
+   "passage": "s49_49",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-8ecf35b16717",
+   "passage": "s49_49",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-1eb100dc6066",
+   "passage": "s50_50",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-223f8902fedb",
+   "passage": "s50_50",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-2aadae3e3786",
+   "passage": "s50_50",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-33dfd4b4160e",
+   "passage": "s50_50",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-3f7285aba72a",
+   "passage": "s50_50",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-51f3b5eeab0e",
+   "passage": "s50_50",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-5ee6c87ac064",
+   "passage": "s50_50",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-6104dd8743ab",
+   "passage": "s50_50",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-71d94455ec48",
+   "passage": "s50_50",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-7ac8659027cc",
+   "passage": "s50_50",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-7aca8f568dc4",
+   "passage": "s50_50",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-88bf58bbde09",
+   "passage": "s50_50",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-bd76a63bb9b5",
+   "passage": "s50_50",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-bfdaa2aa91b6",
+   "passage": "s50_50",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-c51d063b20ad",
+   "passage": "s50_50",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-d8087ed875de",
+   "passage": "s50_50",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-ef2806b0e982",
+   "passage": "s50_50",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-f877f9555b89",
+   "passage": "s50_50",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-f8a9830e9538",
+   "passage": "s50_50",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-0f2adf4fc2b1",
+   "passage": "s51_51",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-2ed50aad79e9",
+   "passage": "s51_51",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-5329b631a4d1",
+   "passage": "s51_51",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-6b5b30ee3fec",
+   "passage": "s51_51",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-7020954ebc5f",
+   "passage": "s51_51",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-7abc3e3ca690",
+   "passage": "s51_51",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-85e13b35efac",
+   "passage": "s51_51",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-9b581786ae0b",
+   "passage": "s51_51",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-ceddf1fda0f7",
+   "passage": "s51_51",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-da01b783a343",
+   "passage": "s51_51",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-54326ee7ed0d",
+   "passage": "s52_52",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-a9c4381e39ce",
+   "passage": "s52_52",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-01266b6ecd48",
+   "passage": "s53_53",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-06f3fa17f1d1",
+   "passage": "s53_53",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-19bc6b26238e",
+   "passage": "s53_53",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-332465983ca1",
+   "passage": "s53_53",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-33abc3700b98",
+   "passage": "s53_53",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-34cfae87fbed",
+   "passage": "s53_53",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-4c26a686a7b8",
+   "passage": "s53_53",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-5b955c3aa2e5",
+   "passage": "s53_53",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-661048d535da",
+   "passage": "s53_53",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-6815fc93bdca",
+   "passage": "s53_53",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-6adc8784a406",
+   "passage": "s53_53",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-6d98214ad2e4",
+   "passage": "s53_53",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-74260549790c",
+   "passage": "s53_53",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-8caf6729e293",
+   "passage": "s53_53",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-8e94e77ad5b5",
+   "passage": "s53_53",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-991d6bd7b7d2",
+   "passage": "s53_53",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-e16e19b7b9c5",
+   "passage": "s53_53",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-03a1630107a5",
+   "passage": "s54_54",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-51b26e6cbdd0",
+   "passage": "s54_54",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-520619064147",
+   "passage": "s54_54",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-952778913fc2",
+   "passage": "s54_54",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-c419f62d7e6e",
+   "passage": "s54_54",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-d071667dea1c",
+   "passage": "s54_54",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-073af4e92bd6",
+   "passage": "s55_55",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-0e9672c1e468",
+   "passage": "s55_55",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-1b8bf6876a97",
+   "passage": "s55_55",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-302221df3c29",
+   "passage": "s55_55",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-406fbdfb4920",
+   "passage": "s55_55",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-4eec628fb78e",
+   "passage": "s55_55",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-d9fad37c1ad5",
+   "passage": "s55_55",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-01f8b06eaa97",
+   "passage": "s56_56",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-12b02fc38d23",
+   "passage": "s56_56",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-22e3146c06a5",
+   "passage": "s56_56",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-61d0439b4d8c",
+   "passage": "s56_56",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-84b4dd19177f",
+   "passage": "s56_56",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-9c09337f5217",
+   "passage": "s56_56",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-fc95d7d77407",
+   "passage": "s56_56",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-3fe90e1c764d",
+   "passage": "s57_57",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-80dc64013f2c",
+   "passage": "s57_57",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-992d8d54d6f2",
+   "passage": "s57_57",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-cf924f227f94",
+   "passage": "s57_57",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-d8a090564272",
+   "passage": "s57_57",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-db7232308192",
+   "passage": "s57_57",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-eb2368076668",
+   "passage": "s57_57",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-eb7cd97f978c",
+   "passage": "s57_57",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-1ea23b8287ae",
+   "passage": "s58_58",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-63487f34bb89",
+   "passage": "s58_58",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-741b320c46f1",
+   "passage": "s58_58",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-7d80ab8f763d",
+   "passage": "s58_58",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-a22fdd978f26",
+   "passage": "s58_58",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-18df5de80f3f",
+   "passage": "s59_59",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-358350befd4f",
+   "passage": "s59_59",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-44551eb4e3b8",
+   "passage": "s59_59",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-75ae74229249",
+   "passage": "s59_59",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-7fb4bc3ae72b",
+   "passage": "s59_59",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-965fb81f5e8e",
+   "passage": "s59_59",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-c0b7fd1af149",
+   "passage": "s59_59",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-1f2da29fa450",
+   "passage": "s60_60",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-518ee5e353f1",
+   "passage": "s61_61",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-7b0e84cc547d",
+   "passage": "s61_61",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-7f6215e3ab02",
+   "passage": "s61_61",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-d7de6edba4d5",
+   "passage": "s61_61",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-faf97c4e0177",
+   "passage": "s61_61",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-124e7bca9725",
+   "passage": "s62_62",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-295b1b2d1630",
+   "passage": "s62_62",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-6fac27a87abb",
+   "passage": "s62_62",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-8ba60b6eca48",
+   "passage": "s62_62",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-932dd09339e5",
+   "passage": "s62_62",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-e1d7c4b1a068",
+   "passage": "s62_62",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-00b161b7acee",
+   "passage": "s63_63",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-0505e38ef935",
+   "passage": "s63_63",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-1060776bddf2",
+   "passage": "s63_63",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-1a495104fb38",
+   "passage": "s63_63",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-2e33489553d2",
+   "passage": "s63_63",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-6b385dced8e3",
+   "passage": "s63_63",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-7b0faf096066",
+   "passage": "s63_63",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-847a01b4b43f",
+   "passage": "s63_63",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-874a4947297e",
+   "passage": "s63_63",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-bdbf0698871c",
+   "passage": "s63_63",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-e75ae23261f6",
+   "passage": "s63_63",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-0ea0d253a38f",
+   "passage": "s64_64",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-12826c3ce432",
+   "passage": "s64_64",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-13c40135cc31",
+   "passage": "s64_64",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-689e8d788db4",
+   "passage": "s64_64",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-7564945b0231",
+   "passage": "s64_64",
+   "relation": "supports",
+   "reason": "The act names him among the witnesses."
+  },
+  {
+   "claim": "H-8bcc1c2fa196",
+   "passage": "s64_64",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-b6646c5d02f6",
+   "passage": "s64_64",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-d5b6d3ceaa42",
+   "passage": "s64_64",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-d96e9219d1de",
+   "passage": "s64_64",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-e698a858ab52",
+   "passage": "s64_64",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-16fce1c6817c",
+   "passage": "s65_65",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-213d7707c76a",
+   "passage": "s65_65",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-309c5a665ce1",
+   "passage": "s65_65",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-467db51f487b",
+   "passage": "s65_65",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-46aaaacad632",
+   "passage": "s65_65",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-4ed056c45f79",
+   "passage": "s65_65",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-51cb65dc62e5",
+   "passage": "s65_65",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-590c68128aa2",
+   "passage": "s65_65",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-5d72462e6266",
+   "passage": "s65_65",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-5fc45a1b46ef",
+   "passage": "s65_65",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-6f0ee29ee85f",
+   "passage": "s65_65",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-a1ec9aec9a13",
+   "passage": "s65_65",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-b67b7e677094",
+   "passage": "s65_65",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-e7ebb8f0e9fe",
+   "passage": "s65_65",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-e8d8bdaece5b",
+   "passage": "s65_65",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-f520519e9e5f",
+   "passage": "s65_65",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-066a042dd5d2",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-0e7204c6a32e",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-15cf899b2791",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-1b8131388fcf",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-27b2722b0443",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-2b6f24756d6b",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-38933ecc5d87",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-39a6cd37a77d",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-468571f7c43e",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-5113376d2b5a",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-5ecb7417c898",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-5ffcb1f0dba6",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-663ccd0afe91",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-673a3f6c95eb",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-84e75a616f27",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-88ae88dd2176",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-a21c6979f995",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-a7b4e240ce12",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-b46af0a22846",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-b662c4b37ce6",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-cbb4ec55d0a0",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-cf0972d88697",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-cf35548dde88",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-d189ca5969b2",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-d2924a33b41a",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-d4b4bdc1ce46",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-de079ffbf86e",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-debbbb3c1666",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-e72d8ec9ec29",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-e9c5f256b8cc",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-ec82dace6fc4",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-ef4e28466f90",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-f48303143a9c",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-f4fd89488773",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-ff0209e55e23",
+   "passage": "s66_66",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-01b1624254be",
+   "passage": "s67_67",
+   "relation": "supports",
+   "reason": "The document names the one who judges it or is to judge it."
+  },
+  {
+   "claim": "H-0cf71ae1c7c8",
+   "passage": "s67_67",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-18367f4077e1",
+   "passage": "s67_67",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-461f2d24e05b",
+   "passage": "s67_67",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-528af3e060b4",
+   "passage": "s68_68",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-3a1ef39f8138",
+   "passage": "s69_69",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-715974b7144d",
+   "passage": "s69_69",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-995816b8e5ea",
+   "passage": "s69_69",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-ab1fe58ba027",
+   "passage": "s69_69",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-cb09839bee2e",
+   "passage": "s69_69",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-2b40adee9e50",
+   "passage": "s70_70",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-bf68072ff446",
+   "passage": "s70_70",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-d3e6cf9618b8",
+   "passage": "s70_70",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-f213e8be6036",
+   "passage": "s70_70",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-060c482b041d",
+   "passage": "s71_71",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-7446621505c7",
+   "passage": "s71_71",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-7c5ccf8b9a33",
+   "passage": "s71_71",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-8bbe3a2aead0",
+   "passage": "s71_71",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-98d94ba7ad11",
+   "passage": "s71_71",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-c98a29398bf8",
+   "passage": "s71_71",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-e3c6dc699010",
+   "passage": "s71_71",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-f7e2a2e72479",
+   "passage": "s71_71",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-f81efff65bd1",
+   "passage": "s71_71",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-163f84fa9286",
+   "passage": "s72_72",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-4174b794ef04",
+   "passage": "s72_72",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-71e50f3740fa",
+   "passage": "s72_72",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-efec3083a245",
+   "passage": "s72_72",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-f26434920c88",
+   "passage": "s72_72",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-f311dd99a512",
+   "passage": "s72_72",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-f56e031e899f",
+   "passage": "s72_72",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-fe8eab75ebb0",
+   "passage": "s72_72",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-8cad24da16e7",
+   "passage": "s73_73",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-be478b15c59f",
+   "passage": "s74_74",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-deafbc5d9eb5",
+   "passage": "s74_74",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-e4f989bd31a0",
+   "passage": "s74_74",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-13685b72f6e5",
+   "passage": "s75_75",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-2c9b60cb481f",
+   "passage": "s75_75",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-4f275c1ae277",
+   "passage": "s75_75",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-8a529e2fe3f9",
+   "passage": "s75_75",
+   "relation": "supports",
+   "reason": "The paper uses this name for them."
+  },
+  {
+   "claim": "H-b4b266efc46b",
+   "passage": "s75_75",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-b78b220e0f99",
+   "passage": "s75_75",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-c75d338b1bc5",
+   "passage": "s75_75",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-803387b2358e",
+   "passage": "s76_76",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-a83e983d42cc",
+   "passage": "s76_76",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-bcc7f63f19fa",
+   "passage": "s76_76",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-df7ed4e15a8b",
+   "passage": "s76_76",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-e80962b61294",
+   "passage": "s76_76",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-735732a2d82b",
+   "passage": "s77_77",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-03c9fbbf1bfb",
+   "passage": "s78_78",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-0871e66ba7b2",
+   "passage": "s78_78",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-10d65590b18e",
+   "passage": "s78_78",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-1398f61387f6",
+   "passage": "s78_78",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-35a4a2281ccb",
+   "passage": "s78_78",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-616596123d7a",
+   "passage": "s78_78",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-647588df3ab3",
+   "passage": "s78_78",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-6af7a9d359c4",
+   "passage": "s78_78",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-7ca3755a8e55",
+   "passage": "s78_78",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-8c74e1f77e4a",
+   "passage": "s78_78",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-a7ca91678c3b",
+   "passage": "s78_78",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-12fe562631c2",
+   "passage": "s79_79",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-98803007ff54",
+   "passage": "s79_79",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-af0350a840b0",
+   "passage": "s79_79",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-b3a4284d4825",
+   "passage": "s79_79",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-1ebb410602d4",
+   "passage": "s80_80",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-2927a9320617",
+   "passage": "s80_80",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-d780fa56f93f",
+   "passage": "s80_80",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-f1e60d3b0ef7",
+   "passage": "s80_80",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-3229a81858af",
+   "passage": "s81_81",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-cd69a8b2d160",
+   "passage": "s81_81",
+   "relation": "supports",
+   "reason": "The paper says the place."
+  },
+  {
+   "claim": "H-41e6f08a7ba1",
+   "passage": "s81_82",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-4ffa30109dd8",
+   "passage": "s81_82",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-7869ea8b38f2",
+   "passage": "s81_82",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-93760c6da3f0",
+   "passage": "s81_82",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-cc04b2ab4917",
+   "passage": "s81_82",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-f8190cfb0db1",
+   "passage": "s81_82",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-0975853f050c",
+   "passage": "s82_83",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-3a2773c98dec",
+   "passage": "s82_83",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-7ccf016f8f8f",
+   "passage": "s82_83",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-1358a3a1c99b",
+   "passage": "s83_84",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-1d7473a38edd",
+   "passage": "s83_84",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-1e1a31689e37",
+   "passage": "s83_84",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-1ec43aa8dadf",
+   "passage": "s83_84",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-1ed2ba078b6f",
+   "passage": "s83_84",
+   "relation": "supports",
+   "reason": "The paper says when it happened."
+  },
+  {
+   "claim": "H-2755180be0bb",
+   "passage": "s83_84",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-44cfa05548fe",
+   "passage": "s83_84",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-4e880a6570dd",
+   "passage": "s83_84",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-5d2341c71a72",
+   "passage": "s83_84",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-798b2e8e8df9",
+   "passage": "s83_84",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-82102215a135",
+   "passage": "s83_84",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-87f399031258",
+   "passage": "s83_84",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-8f2279090bba",
+   "passage": "s83_84",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-933f5da782d6",
+   "passage": "s83_84",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-a37266dc286b",
+   "passage": "s83_84",
+   "relation": "supports",
+   "reason": "The paper says where it happened."
+  },
+  {
+   "claim": "H-a60763a1bd79",
+   "passage": "s83_84",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-ae6c24aad4f6",
+   "passage": "s83_84",
+   "relation": "supports",
+   "reason": "The paper says it."
+  },
+  {
+   "claim": "H-bedef77d079b",
+   "passage": "s83_84",
+   "relation": "supports",
+   "reason": "The document names them in the matter."
+  },
+  {
+   "claim": "H-4df1e041b065",
+   "passage": "s84_85",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-5480a8e06eda",
+   "passage": "s84_85",
+   "relation": "supports",
+   "reason": "The paper describes it."
+  },
+  {
+   "claim": "H-585b6204d1e2",
+   "passage": "s84_85",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-725346476990",
+   "passage": "s84_85",
+   "relation": "supports",
+   "reason": "The paper gives the number."
+  },
+  {
+   "claim": "H-7dfc198d817b",
+   "passage": "s84_85",
+   "relation": "supports",
+   "reason": "The document names the one of whom it is told."
+  },
+  {
+   "claim": "H-fea522fb0243",
+   "passage": "s84_85",
+   "relation": "supports",
+   "reason": "The paper gives the trade."
+  },
+  {
+   "claim": "H-278a93c717b6",
+   "passage": "s85_86",
+   "relation": "supports",
+   "reason": "The paper says the tie between them."
+  },
+  {
+   "claim": "H-76f593ab33de",
+   "passage": "s85_86",
+   "relation": "supports",
+   "reason": "The paper says it."
+  }
+ ]
+}

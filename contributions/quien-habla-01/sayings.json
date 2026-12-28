@@ -1,0 +1,8084 @@
+{
+ "schema": 1,
+ "batch": "quien-habla-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-27",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "quien-habla-01/report.md"
+ ],
+ "notes": "Quién habla y cómo se muestra a las personas. Las reglas, las pruebas y las cuentas están en el informe.",
+ "voices": [
+  {
+   "work": "WK-2e94c2d2939e",
+   "speaker": "los caballeros",
+   "name_es": "Los caballeros",
+   "name_en": "The gentlemen",
+   "stands": "own"
+  },
+  {
+   "work": "WK-ea91d1560b1b",
+   "speaker": "un pajecillo que anuncia su llegada",
+   "name_es": "Un pajecillo que anuncia su llegada",
+   "name_en": "A page who announces her",
+   "stands": "other"
+  },
+  {
+   "work": "WK-94822c32339d",
+   "speaker": "gente que murmura",
+   "name_es": "Gente que murmura",
+   "name_en": "People who murmur",
+   "stands": "other"
+  },
+  {
+   "work": "WK-94822c32339d",
+   "speaker": "don Juan Amarillo, el alcalde",
+   "name_es": "Don Juan Amarillo, el alcalde",
+   "name_en": "Don Juan Amarillo, the mayor",
+   "stands": "own"
+  }
+ ],
+ "profiles": [
+  {
+   "character": "CH-0c6fc184d33b",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-afa75618fc99",
+   "rank": "commoner",
+   "living": "carrying"
+  },
+  {
+   "character": "CH-c4282a74dcac",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-cf8d4ddfcbbb",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-8bd9f93542db",
+   "rank": "commoner",
+   "living": "show"
+  },
+  {
+   "character": "CH-141ff98ac00a",
+   "rank": "commoner",
+   "living": "office"
+  },
+  {
+   "character": "CH-352440b7580c",
+   "rank": "noble",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-27b1878b0ef7",
+   "rank": "not_stated",
+   "living": "not_stated",
+   "end": {
+    "rank": "ruler",
+    "living": "arms"
+   }
+  },
+  {
+   "character": "CH-1ccb38d7860c",
+   "rank": "commoner",
+   "living": "trade",
+   "end": {
+    "rank": "commoner",
+    "living": "not_stated"
+   },
+   "words": {
+    "living": "para negocios de mercadería"
+   }
+  },
+  {
+   "character": "CH-283706879b99",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-a0d8d0aff966",
+   "rank": "noble",
+   "living": "not_stated",
+   "end": {
+    "rank": "ruler",
+    "living": "office"
+   }
+  },
+  {
+   "character": "CH-086cc0541729",
+   "rank": "commoner",
+   "living": "not_stated",
+   "end": {
+    "rank": "ruler",
+    "living": "not_stated"
+   }
+  },
+  {
+   "character": "CH-826e2fffc43c",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-9c2c6781e601",
+   "rank": "clergy",
+   "living": "church"
+  },
+  {
+   "character": "CH-b5ff0f969d49",
+   "rank": "noble",
+   "living": "office",
+   "words": {
+    "rank": "al frente de los caballeros navarros",
+    "living": "Condestable"
+   }
+  },
+  {
+   "character": "CH-cd2b515943a8",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-180b2e786cea",
+   "rank": "commoner",
+   "living": "land"
+  },
+  {
+   "character": "CH-9eda5e648b1e",
+   "rank": "commoner",
+   "living": "show"
+  },
+  {
+   "character": "CH-8f99c7a27972",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-6e123e1afe66",
+   "rank": "commoner",
+   "living": "show"
+  },
+  {
+   "character": "CH-0ee58191ac85",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "character": "CH-36d8bbd4ccdc",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-c3e152cedf09",
+   "rank": "commoner",
+   "living": "property"
+  },
+  {
+   "character": "CH-21d8a300853d",
+   "rank": "noble",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-8a910faa1b4b",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-1db156f4e69a",
+   "rank": "clergy",
+   "living": "church",
+   "words": {
+    "rank": "el sacerdote",
+    "living": "el sacerdote"
+   }
+  },
+  {
+   "character": "CH-e59d1f2342c0",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-7a4b92a53cfb",
+   "rank": "commoner",
+   "living": "show",
+   "end": {
+    "rank": "noble",
+    "living": "kept"
+   }
+  },
+  {
+   "character": "CH-fc1865ecf252",
+   "rank": "commoner",
+   "living": "show",
+   "end": {
+    "rank": "commoner",
+    "living": "kept"
+   }
+  },
+  {
+   "character": "CH-338e266c7817",
+   "rank": "noble",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-0992638d8ffc",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "character": "CH-61fc4b83cd9d",
+   "rank": "not_stated",
+   "living": "taking",
+   "words": {
+    "living": "de dia trabajamos y de noche hurtamos"
+   }
+  },
+  {
+   "character": "CH-c075ed2d8d9b",
+   "rank": "not_stated",
+   "living": "taking"
+  },
+  {
+   "character": "CH-730c22e2a779",
+   "rank": "commoner",
+   "living": "show"
+  },
+  {
+   "character": "CH-d74d3be15a87",
+   "rank": "noble",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-2e753d6a88bf",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "character": "CH-d16c7e6e1565",
+   "rank": "commoner",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-83d562919d21",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "character": "CH-37f84d8fd653",
+   "rank": "commoner",
+   "living": "arms"
+  },
+  {
+   "character": "CH-be5c5aca50e2",
+   "rank": "noble",
+   "living": "office",
+   "words": {
+    "rank": "don Fernando de Azeuedo, Cauallero del Habito de Calatraua"
+   }
+  },
+  {
+   "character": "CH-0464bc0e2fa5",
+   "rank": "noble",
+   "living": "not_stated",
+   "words": {
+    "rank": "su madre doña Guiomar de Menesses, y su padre don Fernando de Azeuedo, Cauallero del Habito de Calatraua"
+   }
+  },
+  {
+   "character": "CH-38518697c4ae",
+   "rank": "commoner",
+   "living": "craft"
+  },
+  {
+   "character": "CH-4a76c14e7392",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-5cc00438fffd",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-c9b8cac51ab4",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-614c9df84452",
+   "rank": "commoner",
+   "living": "carrying"
+  },
+  {
+   "character": "CH-c0bcecb78945",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-ebb77fef7489",
+   "rank": "mixed",
+   "living": "mixed"
+  },
+  {
+   "character": "CH-a762f7ed3798",
+   "rank": "noble",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-bcefabe9b73f",
+   "rank": "commoner",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-896e89812745",
+   "rank": "commoner",
+   "living": "trade",
+   "words": {
+    "living": "al cobrar unos créditos"
+   }
+  },
+  {
+   "character": "CH-e52ea2275de8",
+   "rank": "commoner",
+   "living": "kept",
+   "words": {
+    "living": "vivía como una enfermera junto al padre"
+   }
+  },
+  {
+   "character": "CH-bdb62e59dbf6",
+   "rank": "commoner",
+   "living": "trade"
+  },
+  {
+   "character": "CH-edde1fcce42c",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-f96642892534",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-4d6740e17a59",
+   "rank": "commoner",
+   "living": "kept",
+   "words": {
+    "living": "única hija"
+   }
+  },
+  {
+   "character": "CH-e146d55f597d",
+   "rank": "commoner",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-53f3668ffee0",
+   "rank": "commoner",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-c59702c9e753",
+   "rank": "commoner",
+   "living": "trade",
+   "words": {
+    "living": "Dedicado á los negocios de banca, había sabido acrecentar su fortuna"
+   }
+  },
+  {
+   "character": "CH-108992b76b05",
+   "rank": "commoner",
+   "living": "property"
+  },
+  {
+   "character": "CH-1602ed29c414",
+   "rank": "clergy",
+   "living": "church"
+  },
+  {
+   "character": "CH-ecbd41915a0f",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "character": "CH-9162207383d4",
+   "rank": "commoner",
+   "living": "show"
+  },
+  {
+   "character": "CH-f051953c355b",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-9346529c730e",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-0119a57794f8",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-8aa213166ff4",
+   "rank": "commoner",
+   "living": "show"
+  },
+  {
+   "character": "CH-9aabfe11fe2b",
+   "rank": "commoner",
+   "living": "show"
+  },
+  {
+   "character": "CH-1b39a9350b17",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "character": "CH-9f5a549634da",
+   "rank": "noble",
+   "living": "property"
+  },
+  {
+   "character": "CH-7e43e28593c3",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "character": "CH-af8ba16f04a2",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-b389e2d72375",
+   "rank": "commoner",
+   "living": "learning",
+   "words": {
+    "living": "abogado de mucha fama"
+   }
+  },
+  {
+   "character": "CH-5d61e7ae0de6",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-f60232bfdec9",
+   "rank": "commoner",
+   "living": "office"
+  },
+  {
+   "character": "CH-828b58e5dc1e",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-572020b4ec7b",
+   "rank": "commoner",
+   "living": "craft"
+  },
+  {
+   "character": "CH-8d1d0732d7f5",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-3a5844393fa1",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-ff5d2af441c4",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-36e79b80b161",
+   "rank": "clergy",
+   "living": "church"
+  },
+  {
+   "character": "CH-f517192dc5bd",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-44090ad34671",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-21532bcf7036",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-745e9367cc23",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-9d8595df8ec3",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-aacecc3a3cad",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-f6ae2bb828cc",
+   "rank": "commoner",
+   "living": "craft",
+   "words": {
+    "rank": "los gitanos en sus fraguas",
+    "living": "los gitanos en sus fraguas"
+   }
+  },
+  {
+   "character": "CH-b37492731546",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-a21fae6c715f",
+   "rank": "commoner",
+   "living": "arms"
+  },
+  {
+   "character": "CH-449a5dce28a0",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-cd1a8c1d2bcb",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-90ce9439904d",
+   "rank": "commoner",
+   "living": "arms"
+  },
+  {
+   "character": "CH-48e0322340b8",
+   "rank": "commoner",
+   "living": "arms"
+  },
+  {
+   "character": "CH-4d98b0cf81a9",
+   "rank": "commoner",
+   "living": "arms"
+  },
+  {
+   "character": "CH-d9d27b25e3a2",
+   "rank": "commoner",
+   "living": "trade"
+  },
+  {
+   "character": "CH-a855e86e1fed",
+   "rank": "commoner",
+   "living": "craft",
+   "end": {
+    "rank": "noble",
+    "living": "not_stated"
+   }
+  },
+  {
+   "character": "CH-d85976964f07",
+   "rank": "not_stated",
+   "living": "taking"
+  },
+  {
+   "character": "CH-fdefbc333e60",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-54bbb18f4c3d",
+   "rank": "noble",
+   "living": "property"
+  },
+  {
+   "character": "CH-88692a47b604",
+   "rank": "noble",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-da6519b322b2",
+   "rank": "commoner",
+   "living": "learning"
+  },
+  {
+   "character": "CH-848967f056a9",
+   "rank": "noble",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-11c4036df737",
+   "rank": "commoner",
+   "living": "trade"
+  },
+  {
+   "character": "CH-ef41eb8fb60d",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "character": "CH-438ea9d81872",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-632d39c2bb33",
+   "speaker": "Carlos II",
+   "sex": "male",
+   "rank": "ruler",
+   "living": "office"
+  },
+  {
+   "source": "F-03c4a60fe5a4",
+   "speaker": "Martín de Busto, fiscal del rey",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-3bfe243899d8",
+   "speaker": "Carlos III",
+   "sex": "male",
+   "rank": "ruler",
+   "living": "office"
+  },
+  {
+   "source": "F-6a342f9a154a",
+   "speaker": "Andrés de Vallejo",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "learning"
+  },
+  {
+   "source": "F-4a5c5c80edd6",
+   "speaker": "administration",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-92a823833682",
+   "speaker": "El conde de Andrade, por su procurador Lucas Jiménez",
+   "sex": "male",
+   "rank": "noble",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-c0898ad266a1",
+   "speaker": "some laws and statutes of confraternities",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "source": "F-57fd8265abc5",
+   "speaker": "the hordenanzas e prebilexios of guipuzcoa",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "source": "F-e9ab493eb940",
+   "speaker": "the City of Mallorca; the University of Mallorca",
+   "sex": "group",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "source": "F-2619cc728cec",
+   "speaker": "lawyer",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "learning"
+  },
+  {
+   "source": "F-8ff795c35372",
+   "speaker": "Juan, Gonzalo y Amador de Bustamante",
+   "sex": "group",
+   "rank": "commoner",
+   "living": "craft"
+  },
+  {
+   "source": "F-e9ab493eb940",
+   "speaker": "lawyer",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "learning"
+  },
+  {
+   "source": "F-1ad3fc8f5e72",
+   "speaker": "Alvar Pérez de Espinaredo, procurador",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "learning"
+  },
+  {
+   "source": "F-14ebaaae87aa",
+   "speaker": "many of the people arrested",
+   "sex": "group",
+   "rank": "commoner",
+   "living": "mixed"
+  },
+  {
+   "source": "F-a8eca10dd95f",
+   "speaker": "family",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-8ff795c35372",
+   "speaker": "El corregidor del Principado de Asturias",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-7e4fa7e85a24",
+   "speaker": "the judges of the Chancery of Valladolid",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-4c3278802d12",
+   "speaker": "Carlos III",
+   "sex": "male",
+   "rank": "ruler",
+   "living": "office"
+  },
+  {
+   "source": "F-e21b62e2ceeb",
+   "speaker": "El rey, decreto de 16 de febrero de 1635",
+   "sex": "male",
+   "rank": "ruler",
+   "living": "office"
+  },
+  {
+   "source": "F-55dea66a8f8e",
+   "speaker": "Gaspar Melchor de Jovellanos",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-e8313378cc0b",
+   "speaker": "Juan Bonín, Tomás Aguiló, Tomás Cortés, Francisco Forteza, Bernardo Aguiló y Domingo Cortés",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-136dedef36b9",
+   "speaker": "Miguel Maura",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-c867c276bf97",
+   "speaker": "Felipe II",
+   "sex": "male",
+   "rank": "ruler",
+   "living": "office"
+  },
+  {
+   "source": "F-542e3e485021",
+   "speaker": "Blas López de Mella, por su procurador Juan de Velasco",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-49f26fbd7724",
+   "speaker": "Los diputados de Cize",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-c41f3c125579",
+   "speaker": "Felipe V",
+   "sex": "male",
+   "rank": "ruler",
+   "living": "office"
+  },
+  {
+   "source": "F-01e326349119",
+   "speaker": "the clerks of the Inquisition of Toledo",
+   "sex": "group",
+   "rank": "commoner",
+   "living": "office"
+  },
+  {
+   "source": "F-460300d19f70",
+   "speaker": "master",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-9efa263c8d0e",
+   "speaker": "Carlos III",
+   "sex": "male",
+   "rank": "ruler",
+   "living": "office"
+  },
+  {
+   "source": "F-e21b62e2ceeb",
+   "speaker": "Sebastián Hurtado de Corcuera",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-b96f3999d3a8",
+   "speaker": "Rafael Salillas",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "learning"
+  },
+  {
+   "source": "F-c3edd0bfd6a5",
+   "speaker": "Carlos III",
+   "sex": "male",
+   "rank": "ruler",
+   "living": "office"
+  },
+  {
+   "source": "F-d6388a2cf8e2",
+   "speaker": "the licenciado Gaona, priest",
+   "sex": "male",
+   "rank": "clergy",
+   "living": "church"
+  },
+  {
+   "source": "F-7e4fa7e85a24",
+   "speaker": "whoever petitions for Pedro del Peso",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-6a91a95dc9fe",
+   "speaker": "the alcaldes of the Crown",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-49f26fbd7724",
+   "speaker": "El síndico de los Estados de Navarra",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-d4c86f7676d2",
+   "speaker": "Graçia de Estepa; Maria de Oliva; Elena de Ribera",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-2dca709339a8",
+   "speaker": "Felipe V",
+   "sex": "male",
+   "rank": "ruler",
+   "living": "office"
+  },
+  {
+   "source": "F-b96f3999d3a8",
+   "speaker": "the police and the courts",
+   "sex": "group",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "source": "F-8860fe2f9890",
+   "speaker": "Gerónimo López",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-632d39c2bb33",
+   "speaker": "Felipe IV, in the law of 1633",
+   "sex": "male",
+   "rank": "ruler",
+   "living": "office"
+  },
+  {
+   "source": "F-14ebaaae87aa",
+   "speaker": "Fernando VI",
+   "sex": "male",
+   "rank": "ruler",
+   "living": "office"
+  },
+  {
+   "source": "F-d4c86f7676d2",
+   "speaker": "Gracia de Estepa, María de Oliva y Elena de Ribera",
+   "sex": "group",
+   "rank": "commoner",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-c9d5499848b0",
+   "speaker": "La ciudad de Salamanca, instrucción a sus procuradores",
+   "sex": "group",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "source": "F-648a039bb24a",
+   "speaker": "M. Roso de Luna",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-03c4a60fe5a4",
+   "speaker": "Juan Fernández Clavijo, fiscal",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-4716e9012f39",
+   "speaker": "Catalina",
+   "sex": "female",
+   "rank": "enslaved",
+   "living": "slave_work"
+  },
+  {
+   "source": "F-94604b649c49",
+   "speaker": "inquisition",
+   "sex": "group",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "source": "F-6c490cb33d92",
+   "speaker": "the alcalde ordinario",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-e5ee8b7dcd67",
+   "speaker": "the king",
+   "sex": "male",
+   "rank": "ruler",
+   "living": "office"
+  },
+  {
+   "source": "F-b96f3999d3a8",
+   "speaker": "the dictionary of the language",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "source": "F-8d8c698adf04",
+   "speaker": "whoever signs the certificate",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-53148dee99ee",
+   "speaker": "neighbour",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-1ad3fc8f5e72",
+   "speaker": "Fernando [?] de Castro, alcalde mayor del conde",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-0ccf52cfb0f0",
+   "speaker": "Felipe IV",
+   "sex": "male",
+   "rank": "ruler",
+   "living": "office"
+  },
+  {
+   "source": "F-2d3b5c1a0347",
+   "speaker": "scholar",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "learning"
+  },
+  {
+   "source": "F-e49996679a70",
+   "speaker": "administration",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-8fd93d07e65c",
+   "speaker": "Carlos III",
+   "sex": "male",
+   "rank": "ruler",
+   "living": "office"
+  },
+  {
+   "source": "F-c3edd0bfd6a5",
+   "speaker": "the older laws that Carlos III repeals",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "source": "F-ddeac9c7e1ec",
+   "speaker": "Diego Moreno, through whoever petitions for him",
+   "sex": "male",
+   "rank": "enslaved",
+   "living": "slave_work"
+  },
+  {
+   "source": "F-d6388a2cf8e2",
+   "speaker": "doctor Briçuela, alcalde mayor of Ávila",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-6eae45f0d2d2",
+   "speaker": "neighbour",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-28dbaf1666a5",
+   "speaker": "Los procuradores de las Cortes de Toledo",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-6d93ba3161b0",
+   "speaker": "the singer, whose husband is a quinaor",
+   "sex": "female",
+   "rank": "commoner",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-c3edd0bfd6a5",
+   "speaker": "the older laws of the Recopilación, as the editors of 1805 tell them",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "source": "F-7f9dffa635fc",
+   "speaker": "administration",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-d6388a2cf8e2",
+   "speaker": "El licenciado Gaona",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-943858bc96b9",
+   "speaker": "Fernando and Isabel, king and queen",
+   "sex": "group",
+   "rank": "ruler",
+   "living": "office"
+  },
+  {
+   "source": "F-38108a84aea4",
+   "speaker": "litigant",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-002a46f0d8a2",
+   "speaker": "inquisition",
+   "sex": "group",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "source": "F-5747a6528a53",
+   "speaker": "Carlos II",
+   "sex": "male",
+   "rank": "ruler",
+   "living": "office"
+  },
+  {
+   "source": "F-63805eb554d9",
+   "speaker": "Lope de Miranda, señor de Sangoñedo",
+   "sex": "male",
+   "rank": "noble",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-632d39c2bb33",
+   "speaker": "Felipe II, in the law of 1586",
+   "sex": "male",
+   "rank": "ruler",
+   "living": "office"
+  },
+  {
+   "source": "F-c9d5499848b0",
+   "speaker": "Los procuradores de las Cortes de Madrid",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-d31690f502ff",
+   "speaker": "administration",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-87e47ad6b8fe",
+   "speaker": "Alonso García, cerero",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "craft"
+  },
+  {
+   "source": "F-b3630b783fc8",
+   "speaker": "inquisition",
+   "sex": "group",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "source": "F-16651cacb18e",
+   "speaker": "scholar",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "learning"
+  },
+  {
+   "source": "F-1ad3fc8f5e72",
+   "speaker": "Pedro Garrido y otros vaqueros",
+   "sex": "group",
+   "rank": "commoner",
+   "living": "land"
+  },
+  {
+   "source": "F-f5c4437ac319",
+   "speaker": "Felipe V",
+   "sex": "male",
+   "rank": "ruler",
+   "living": "office"
+  },
+  {
+   "source": "F-b96f3999d3a8",
+   "speaker": "people, not named",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-0d3e1310fd91",
+   "speaker": "the teller of the paper (not named)",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-03c4a60fe5a4",
+   "speaker": "Lucas Jiménez, procurador",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "learning"
+  },
+  {
+   "source": "F-5fcbfa56e1d8",
+   "speaker": "Juan de Sierra de Pambley, hijo",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-6d93ba3161b0",
+   "speaker": "people, not named",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-1ad3fc8f5e72",
+   "speaker": "Juan del Otero, vaquero",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "land"
+  },
+  {
+   "source": "F-6a342f9a154a",
+   "speaker": "Doña Isabel Gómez Enríquez, por su procurador Andrés de Vallejo",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-4716e9012f39",
+   "speaker": "whoever petitions for the man who bought Catalina",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-4942746d29b2",
+   "speaker": "witness",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-87e47ad6b8fe",
+   "speaker": "Francisco de Luna, que curaba huesos rotos",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "learning"
+  },
+  {
+   "source": "F-659f13e4e6ad",
+   "speaker": "Diego de Ribera, apothecary",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "trade"
+  },
+  {
+   "source": "F-24f5d3229638",
+   "speaker": "Alonso Rico de Villarroel, prosecutor of the Council",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-14ebaaae87aa",
+   "speaker": "not named in these pages: whoever writes in the name of the king",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-4c3278802d12",
+   "speaker": "not named: those who lay the disorders on them",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-28dbaf1666a5",
+   "speaker": "Los procuradores de las Cortes de Madrid",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-bdc59a79b05b",
+   "speaker": "Felipe V",
+   "sex": "male",
+   "rank": "ruler",
+   "living": "office"
+  },
+  {
+   "source": "F-cba227d66bf0",
+   "speaker": "judge",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-7a92d3c59651",
+   "speaker": "administration",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-e8313378cc0b",
+   "speaker": "Carlos III, con el Consejo de Castilla",
+   "sex": "male",
+   "rank": "ruler",
+   "living": "office"
+  },
+  {
+   "source": "F-c0898ad266a1",
+   "speaker": "Carlos III",
+   "sex": "male",
+   "rank": "ruler",
+   "living": "office"
+  },
+  {
+   "source": "F-659f13e4e6ad",
+   "speaker": "Francisco Cardoso, physician",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "learning"
+  },
+  {
+   "source": "F-ddeac9c7e1ec",
+   "speaker": "the judges of the Chancery of Valladolid",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-6d93ba3161b0",
+   "speaker": "Rafael Salillas",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "learning"
+  },
+  {
+   "source": "F-943858bc96b9",
+   "speaker": "not named: whoever reported to the king and queen",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-1a64afbe3393",
+   "speaker": "administration",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-8860fe2f9890",
+   "speaker": "Galaz de Burgos, administrator of the moriscos of Granada",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-ddeac9c7e1ec",
+   "speaker": "Diego de Frías Carvajal",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-6a342f9a154a",
+   "speaker": "Laurián de Xerez",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "learning"
+  },
+  {
+   "work": "WK-2e94c2d2939e",
+   "speaker": "los caballeros",
+   "sex": "group",
+   "rank": "noble",
+   "living": "not_stated"
+  },
+  {
+   "work": "WK-2e94c2d2939e",
+   "speaker": "unos vecinos con trazas de pelaires",
+   "sex": "group",
+   "rank": "commoner",
+   "living": "craft"
+  },
+  {
+   "work": "WK-2e94c2d2939e",
+   "speaker": "una voz del pueblo",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "work": "WK-74c0a11b0c83",
+   "speaker": "el narrador cuenta lo que grita el alcalde",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "work": "WK-ea91d1560b1b",
+   "speaker": "un pajecillo que anuncia su llegada",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "work": "WK-94822c32339d",
+   "speaker": "un mendigo viejo",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "begging"
+  },
+  {
+   "work": "WK-94822c32339d",
+   "speaker": "gente que murmura",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "work": "WK-94822c32339d",
+   "speaker": "don Juan Amarillo, el alcalde",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "work": "WK-ad1757dae1aa",
+   "speaker": "narrator",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "work": "WK-10e246805d1b",
+   "speaker": "narrator",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "work": "WK-74c0a11b0c83",
+   "speaker": "a character (not said which)",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "work": "WK-94822c32339d",
+   "speaker": "narrator",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "work": "WK-74c0a11b0c83",
+   "speaker": "the narrator",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "work": "WK-f439169adc84",
+   "speaker": "narrator",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "work": "WK-2e94c2d2939e",
+   "speaker": "narrator",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "work": "WK-7b6e92e211f8",
+   "speaker": "narrator",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "work": "WK-ad1757dae1aa",
+   "speaker": "lyric",
+   "sex": "not_stated",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "work": "WK-74c0a11b0c83",
+   "speaker": "narrator",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "work": "WK-81eafa125e1a",
+   "speaker": "narrator",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "work": "WK-1670d2da6576",
+   "speaker": "author",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "learning"
+  }
+ ],
+ "judgements": [
+  {
+   "record": "PO-36f69a83db5d",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-36f69a83db5d",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-50eb714e348f",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-50eb714e348f",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-9eb5b5502c34",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-9eb5b5502c34",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-91f56b62a5c3",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-91f56b62a5c3",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-8c33f6dbbacb",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-8c33f6dbbacb",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-7a5c4f5989db",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-7a5c4f5989db",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-64306bcf66d4",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-64306bcf66d4",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-e37cf39d5164",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-e37cf39d5164",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "good",
+   "why_en": "He praises purity of type."
+  },
+  {
+   "record": "PO-a5e22276bc66",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-a5e22276bc66",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-eca0f125b66b",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-eca0f125b66b",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-57915735cebe",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-57915735cebe",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "mixed",
+   "settled": "mixed",
+   "why_en": "Gratitude is praised, by likening him to a dog."
+  },
+  {
+   "record": "PO-66159ba130b4",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-66159ba130b4",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-3b21482d8382",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-3b21482d8382",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-923918466e1a",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-923918466e1a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-dd33b1ebe27f",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-dd33b1ebe27f",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-f37466f6f0c7",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-f37466f6f0c7",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-7ffc443d77df",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-7ffc443d77df",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-33c2427538da",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-33c2427538da",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-803bc1303ad6",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-803bc1303ad6",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-a8188d84a1b4",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-a8188d84a1b4",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-1a43ee6f7f2d",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-1a43ee6f7f2d",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-30b5234e6b17",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-30b5234e6b17",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-5c1e457d7bd6",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-5c1e457d7bd6",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-fd1114e041e5",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-fd1114e041e5",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-c46bff0c7795",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-c46bff0c7795",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-ac69d585d796",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-ac69d585d796",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-be63dcf25641",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-be63dcf25641",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-68709595ce14",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-68709595ce14",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-ad9820d4a040",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-ad9820d4a040",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "The words tell the killing without judging it."
+  },
+  {
+   "record": "PO-7e9b1a68bc92",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-7e9b1a68bc92",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "bad",
+   "why_en": "He puts agote below everything, also if with bitterness."
+  },
+  {
+   "record": "PO-0b4a136c2331",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-0b4a136c2331",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-c6ef9f6444fb",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "PO-c6ef9f6444fb",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-8a987bde3fc6",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-8a987bde3fc6",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-1bc63212aff8",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-1bc63212aff8",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-081905a7eacc",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-081905a7eacc",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-55e06c55ad2e",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-55e06c55ad2e",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-0f86b9ab618a",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-0f86b9ab618a",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-43ec1ca460b4",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-43ec1ca460b4",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-5245fd53b32f",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-5245fd53b32f",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-f5236ae8fbdb",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-f5236ae8fbdb",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-29b551a86ad3",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-29b551a86ad3",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-913b73b3d4b3",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-913b73b3d4b3",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-d51602ff2520",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-d51602ff2520",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "mixed",
+   "settled": "mixed",
+   "why_en": "A fawning smile, and a people always persecuted."
+  },
+  {
+   "record": "PO-2a304f23e4b5",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-2a304f23e4b5",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-390bd8ac9e85",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-390bd8ac9e85",
+   "matter": "favour",
+   "reading_1": "mixed",
+   "reading_2": "bad",
+   "settled": "mixed",
+   "why_en": "A charge of begging and theft, and docility as a merit."
+  },
+  {
+   "record": "PO-36974a6b535d",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-36974a6b535d",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-97e85c58a06d",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-97e85c58a06d",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-dfe6043cefb9",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-dfe6043cefb9",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-3b4fc1ee98bf",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-3b4fc1ee98bf",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-358482ba6710",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-358482ba6710",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-cd19e1678a7f",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-cd19e1678a7f",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-09d5c0829372",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-09d5c0829372",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-93711ae86ab3",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-93711ae86ab3",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-c145a438297c",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-c145a438297c",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-f11bc5f20e31",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-f11bc5f20e31",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-df4f0a5cd573",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-df4f0a5cd573",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-b51d5440787c",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-b51d5440787c",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-140d7e476d80",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-140d7e476d80",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-8098db92e155",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-8098db92e155",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-e79deae94862",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-e79deae94862",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-21ebc785d12a",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-21ebc785d12a",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-21fdcd14fe17",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-21fdcd14fe17",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-2ae5c6bc551a",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-2ae5c6bc551a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-16d62a9d12b7",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-16d62a9d12b7",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-5e64245a9ff2",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-5e64245a9ff2",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-7ee3b64e452f",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-7ee3b64e452f",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-cae7eca3e3ad",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-cae7eca3e3ad",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-e336a5bdaadc",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-e336a5bdaadc",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-bd79fa03a981",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-bd79fa03a981",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-6dfd3eddad4a",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-6dfd3eddad4a",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-4862fc089e08",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-4862fc089e08",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-8f32cb5717ec",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-8f32cb5717ec",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-ef2df26aabb8",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-ef2df26aabb8",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-70f8da995801",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-70f8da995801",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-5ad0d3f32b1d",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-5ad0d3f32b1d",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-0eaf60c60e48",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-0eaf60c60e48",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-7d0c7e3026e6",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-7d0c7e3026e6",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-a9eb03aeedc8",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-a9eb03aeedc8",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-9b31bc5a6e10",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-9b31bc5a6e10",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-2a3a5bcbdee4",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-2a3a5bcbdee4",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-29e8bde38187",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-29e8bde38187",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-801bfebe989e",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-801bfebe989e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "cannot_tell",
+   "settled": "cannot_tell",
+   "why_en": "It may be harsh or bitter irony."
+  },
+  {
+   "record": "PO-4ea7247f251a",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-4ea7247f251a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-7e69b93adf48",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-7e69b93adf48",
+   "matter": "favour",
+   "reading_1": "mixed",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "PO-39f674b921e8",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-39f674b921e8",
+   "matter": "favour",
+   "reading_1": "mixed",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "PO-b9942eaec82c",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-b9942eaec82c",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-6f538f3c5543",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-6f538f3c5543",
+   "matter": "favour",
+   "reading_1": "mixed",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "PO-e0fa4b937a9a",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-e0fa4b937a9a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-a72cb1d7404a",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-a72cb1d7404a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-251fd939b1c9",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-251fd939b1c9",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-79bb44f404fe",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-79bb44f404fe",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-81e7c5b39d16",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-81e7c5b39d16",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-66d3d25c2174",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "PO-66d3d25c2174",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-0c7dad0bf3f4",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-0c7dad0bf3f4",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-7074504b58b9",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-7074504b58b9",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-a32835fa8186",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-a32835fa8186",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-91c01241c317",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-91c01241c317",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-c18f6a0bb303",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-c18f6a0bb303",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-5b39b1b835ff",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-5b39b1b835ff",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-4dfac1c4e8ed",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-4dfac1c4e8ed",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-5acaaadb61fa",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-5acaaadb61fa",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-ec408db5f635",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-ec408db5f635",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-9bc3a47a789b",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-9bc3a47a789b",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-c7d840b12fb6",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-c7d840b12fb6",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-beb778c7f6da",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-beb778c7f6da",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "neither",
+   "why_en": "The words tell the ban without judging it."
+  },
+  {
+   "record": "PO-7d40f54dcd65",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-7d40f54dcd65",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-0748cd181e41",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-0748cd181e41",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-e0fb41f4ea07",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-e0fb41f4ea07",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-161dde154a70",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-161dde154a70",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-8ec683843891",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-8ec683843891",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-1fab123367d2",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-1fab123367d2",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-43daf3aa50e4",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-43daf3aa50e4",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-1e38193406ec",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-1e38193406ec",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-ad87410acc21",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-ad87410acc21",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-86fbade63c36",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-86fbade63c36",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-ebba71d1acf6",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-ebba71d1acf6",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-ae717b0adba5",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-ae717b0adba5",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-9fdf75c81e44",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-9fdf75c81e44",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-d7f77f90448b",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-d7f77f90448b",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-fbfbe4548669",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-fbfbe4548669",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-5d86bd64c4c6",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-5d86bd64c4c6",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-5b2f474bc29f",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-5b2f474bc29f",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-4bd22af5e2a6",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-4bd22af5e2a6",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-85b04b07f714",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-85b04b07f714",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-95234b00aadc",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-95234b00aadc",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-f8a27113549a",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-f8a27113549a",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-4daa46a2f73b",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-4daa46a2f73b",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-d18c0546daab",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-d18c0546daab",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "cannot_tell",
+   "settled": "cannot_tell",
+   "why_en": "Mock titles may honour or laugh."
+  },
+  {
+   "record": "PO-247d005c1777",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-247d005c1777",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-32b24097de86",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-32b24097de86",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-da51e730f61f",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-da51e730f61f",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-89bcbbf2d10c",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-89bcbbf2d10c",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-b0355ab8051b",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-b0355ab8051b",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-d4f0a4968b91",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-d4f0a4968b91",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-0407873a5f6f",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-0407873a5f6f",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-381870734081",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-381870734081",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-e90216299efc",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-e90216299efc",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "bad",
+   "why_en": "The narrator gives the ancestor’s contempt."
+  },
+  {
+   "record": "PO-f2fb02b51249",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-f2fb02b51249",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-6c26b41fdddd",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-6c26b41fdddd",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-8935a3312916",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-8935a3312916",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-1706a4b520c2",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-1706a4b520c2",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-4a7b40fcc0c5",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-4a7b40fcc0c5",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-d8eb2b5e9d1b",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-d8eb2b5e9d1b",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-9b06e3eb0578",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-9b06e3eb0578",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-0183db7e4b96",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-0183db7e4b96",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-691d48849171",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-691d48849171",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-4b1e6da67b50",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-4b1e6da67b50",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-3d4b9be0daa4",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-3d4b9be0daa4",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-1dd3343b4645",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-1dd3343b4645",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-5c8f3240f2c4",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-5c8f3240f2c4",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-763a645bacb7",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-763a645bacb7",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-33f8d32c0b2a",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-33f8d32c0b2a",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-62c28e198fe8",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-62c28e198fe8",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-c17c39121dae",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-c17c39121dae",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-71872134d9f9",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-71872134d9f9",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-080c3bab110c",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-080c3bab110c",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-1daad3bc5c1d",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-1daad3bc5c1d",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-af3b50616a8b",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-af3b50616a8b",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-5c17fcb4ff69",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-5c17fcb4ff69",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-e23b6124a8d4",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-e23b6124a8d4",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-324d12b174f4",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-324d12b174f4",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-1dd0673132c6",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-1dd0673132c6",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-285949ed3488",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-285949ed3488",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-c73f8c659790",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-c73f8c659790",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-bab18d30603a",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-bab18d30603a",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "The praise is only around these words."
+  },
+  {
+   "record": "PO-b09a8809292b",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-b09a8809292b",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-764b8ac2c6ac",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-764b8ac2c6ac",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-b8be8e792561",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-b8be8e792561",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-2d8625ad3b29",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "beside",
+   "settled": "self",
+   "why_en": "He speaks of himself, dying."
+  },
+  {
+   "record": "PO-2d8625ad3b29",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "A call for help praises nobody."
+  },
+  {
+   "record": "PO-533c3924f507",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-533c3924f507",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-c99d1a156973",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-c99d1a156973",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-d33def549a40",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-d33def549a40",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-af69a16bb88d",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-af69a16bb88d",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-3ac245a1dd2e",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-3ac245a1dd2e",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "good",
+   "why_en": "They forge suns: their trade is raised to the heavens."
+  },
+  {
+   "record": "PO-d1c2a18d4dd7",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-d1c2a18d4dd7",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-d889ae7a7241",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-d889ae7a7241",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-4f37376df7b2",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-4f37376df7b2",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-3c1e71a4810e",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-3c1e71a4810e",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-3b192d2c4371",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-3b192d2c4371",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-5b9964541adb",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-5b9964541adb",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-14378d97f9ef",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-14378d97f9ef",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-156d2698b3eb",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-156d2698b3eb",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-9ea7e59f6497",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-9ea7e59f6497",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "good",
+   "why_en": "He sets the merit of the singing on the side of \"ours\"."
+  },
+  {
+   "record": "PO-42f959b6fed5",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-42f959b6fed5",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-5dbdcda5b3cc",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-5dbdcda5b3cc",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-ee0f78aa0288",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-ee0f78aa0288",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-a59ecbf9b978",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-a59ecbf9b978",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-271e324df2e8",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-271e324df2e8",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-04787b9b511d",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-04787b9b511d",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-ce95f9d1b408",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-ce95f9d1b408",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "bad",
+   "why_en": "The name alone is the ground of the arrest."
+  },
+  {
+   "record": "PO-1a3bf30cc514",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-1a3bf30cc514",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-04910e76e67e",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-04910e76e67e",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-7bef342fb4a5",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-7bef342fb4a5",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-ba94999ff8fe",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-ba94999ff8fe",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-05e7ce7442e0",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-05e7ce7442e0",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-870162671b47",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-870162671b47",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "He only asks for water."
+  },
+  {
+   "record": "PO-05390f4ef478",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-05390f4ef478",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-e9c9c3f0bbb6",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-e9c9c3f0bbb6",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-93815d86a5f7",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-93815d86a5f7",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-189a0c9de71e",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-189a0c9de71e",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-1cd85e6b220b",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-1cd85e6b220b",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-c9f6e61cf755",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-c9f6e61cf755",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-c6e64a6b43eb",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-c6e64a6b43eb",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-943321745c04",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-943321745c04",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-e0499d210f17",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-e0499d210f17",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "good",
+   "why_en": "He says \"poor\" to defend his shop."
+  },
+  {
+   "record": "PO-d0fec7a7a3ee",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-d0fec7a7a3ee",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-f8ca62d81456",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-f8ca62d81456",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-b4a005980f23",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-b4a005980f23",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-a3f759e7175c",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-a3f759e7175c",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-82fbaf0f2657",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-82fbaf0f2657",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-3cb7b82fc635",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-3cb7b82fc635",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-3f1f9317b19d",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-3f1f9317b19d",
+   "matter": "favour",
+   "reading_1": "mixed",
+   "reading_2": "bad",
+   "settled": "mixed",
+   "why_en": "A good heart is granted among the scorn."
+  },
+  {
+   "record": "PO-c3ecf0f066a4",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-c3ecf0f066a4",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-0176e4327fef",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-0176e4327fef",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-614b2283b30d",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-614b2283b30d",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-3e36091533f3",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-3e36091533f3",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-52c9bf47f3f9",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-52c9bf47f3f9",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-bf49a88851cd",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-bf49a88851cd",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-a763e54a5454",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-a763e54a5454",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "good",
+   "why_en": "He gives his poverty as the ground of his choice."
+  },
+  {
+   "record": "PO-5d41b883a9dc",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-5d41b883a9dc",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-94eefe917dfe",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-94eefe917dfe",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-ab41bf4b334f",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-ab41bf4b334f",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "AG-03779dcd8a68",
+   "words": "andaba bagando sin se abezindar",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-03779dcd8a68",
+   "words": "andaba bagando sin se abezindar",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-038e1ed35b97",
+   "words": "dellos se aprovechavan muchos pueblos en Castilla de carnes para matar, y de quesos e manteca",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "AG-038e1ed35b97",
+   "words": "dellos se aprovechavan muchos pueblos en Castilla de carnes para matar, y de quesos e manteca",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "AG-05572901e21a",
+   "words": "a pazer las yerbas e a beber las aguas della todo por fuerça e contra su boluntad",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-05572901e21a",
+   "words": "a pazer las yerbas e a beber las aguas della todo por fuerça e contra su boluntad",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-066ec49b78e6",
+   "words": "el susodicho abia estado en galeras e abia quebrantado el destierro",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-066ec49b78e6",
+   "words": "el susodicho abia estado en galeras e abia quebrantado el destierro",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-0c30ffb247a8",
+   "words": "por ser la gente de la calidad que es",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-0c30ffb247a8",
+   "words": "por ser la gente de la calidad que es",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-0dda4a663b5a",
+   "words": "por faltar ellos ya no avia ministro que quisiese servir, y çesava el ofiçio divino",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "AG-0dda4a663b5a",
+   "words": "por faltar ellos ya no avia ministro que quisiese servir, y çesava el ofiçio divino",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "AG-0f3fd6b1f8a0",
+   "words": "a la necesidad que del ay en la dicha villa",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "AG-0f3fd6b1f8a0",
+   "words": "a la necesidad que del ay en la dicha villa",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "AG-117c4a38958f",
+   "words": "hacian rrovos en las de la ovediencia de V.M., y se llevavan los indios christianos cautivos, niños y mugeres",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "AG-117c4a38958f",
+   "words": "hacian rrovos en las de la ovediencia de V.M., y se llevavan los indios christianos cautivos, niños y mugeres",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-12b26f9cc111",
+   "words": "avian pagado todas las alcavalas e mis [?] de tributo en la dicha Çiana e Ribas de Sil sin fraude",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "AG-12b26f9cc111",
+   "words": "avian pagado todas las alcavalas e mis [?] de tributo en la dicha Çiana e Ribas de Sil sin fraude",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "AG-131c832a6ea4",
+   "words": "idóneos para exercer las artes, oficios, y labranza, del mismo modo que á los demás vasallos",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "AG-131c832a6ea4",
+   "words": "idóneos para exercer las artes, oficios, y labranza, del mismo modo que á los demás vasallos",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "AG-20d59128b8b9",
+   "words": "no havian guardado la ley de dios",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-20d59128b8b9",
+   "words": "no havian guardado la ley de dios",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-21f3de6fd7b6",
+   "words": "roban los canpos e destruyen las heredades, e matan e hieren a quien se lo defiende",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-21f3de6fd7b6",
+   "words": "roban los canpos e destruyen las heredades, e matan e hieren a quien se lo defiende",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-220e262be635",
+   "words": "por los muchos rrobos, muertes y cautiberios que hacian a los obedientes a su Magestad",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-220e262be635",
+   "words": "por los muchos rrobos, muertes y cautiberios que hacian a los obedientes a su Magestad",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-23dbaaf73e37",
+   "words": "en los poblados hurtan e engañan a los que con ellos tratan",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-23dbaaf73e37",
+   "words": "en los poblados hurtan e engañan a los que con ellos tratan",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-26cdcff7f499",
+   "words": "tales maneras por donde fazian fraude en sus alcavalas e buscavan modos para no las pagar, yendo a ferias francas y otros lugares",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-26cdcff7f499",
+   "words": "tales maneras por donde fazian fraude en sus alcavalas e buscavan modos para no las pagar, yendo a ferias francas y otros lugares",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-305b49f986d9",
+   "words": "aunque la menor parte del año en los dichos conçejos stoviesen, por solo ello alli dezmavan y pagavan por toda casa",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "AG-305b49f986d9",
+   "words": "aunque la menor parte del año en los dichos conçejos stoviesen, por solo ello alli dezmavan y pagavan por toda casa",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "AG-45b125d19896",
+   "words": "a manera de los de Hegipto, de que yo ni aun sus vezinos se aprovechavan",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-45b125d19896",
+   "words": "a manera de los de Hegipto, de que yo ni aun sus vezinos se aprovechavan",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-4d128c0ff268",
+   "words": "no tienen otra manera de bivienda",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-4d128c0ff268",
+   "words": "no tienen otra manera de bivienda",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-529bbe5c8814",
+   "words": "conprando pan ante mano e vendiendolo despues en grandes preçios",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-529bbe5c8814",
+   "words": "conprando pan ante mano e vendiendolo despues en grandes preçios",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-52eddc139348",
+   "words": "no tenian casa ni morada, salvo los canpos y montes, donde en ynvierno y verano abitavan en sus cavañas con sus mugeres e hijos, sin entrar en poblado",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-52eddc139348",
+   "words": "no tenian casa ni morada, salvo los canpos y montes, donde en ynvierno y verano abitavan en sus cavañas con sus mugeres e hijos, sin entrar en poblado",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-56fc3c603f72",
+   "words": "en la guerra del nos sirvio, siendo official de curar quebrados y desconcertados y çirujia",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "AG-56fc3c603f72",
+   "words": "en la guerra del nos sirvio, siendo official de curar quebrados y desconcertados y çirujia",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "AG-57d56abfef79",
+   "words": "no abia andado ni andaba bagando quando le abian prendido",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-57d56abfef79",
+   "words": "no abia andado ni andaba bagando quando le abian prendido",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "AG-5f352fc609eb",
+   "words": "Por esto hemos visto con dolor que grandes porciones de esa clase se alistaban á ciertos partidos, y cabalmente de los más hostiles á la Iglesia.",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "AG-5f352fc609eb",
+   "words": "Por esto hemos visto con dolor que grandes porciones de esa clase se alistaban á ciertos partidos, y cabalmente de los más hostiles á la Iglesia.",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-698ed793d5e8",
+   "words": "sin tener ni exerzer ofizio alguno ni serbir a señor ni tener trato ni ministerio de donde poder ganar de comer",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-698ed793d5e8",
+   "words": "sin tener ni exerzer ofizio alguno ni serbir a señor ni tener trato ni ministerio de donde poder ganar de comer",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-6d2d77baf62b",
+   "words": "ansimismo pagan de los maravedis de las alcavalas e serviçios de su magestad",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "AG-6d2d77baf62b",
+   "words": "ansimismo pagan de los maravedis de las alcavalas e serviçios de su magestad",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "AG-744c644b1f0c",
+   "words": "avia muchos provechos en toda la tierra donde stavan",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "AG-744c644b1f0c",
+   "words": "avia muchos provechos en toda la tierra donde stavan",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "AG-78b3044df39b",
+   "words": "siendo los dichos sus partes unos pobres vaqueros, segund que heran, qualquier premia se divia juzgar por muy bastante",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-78b3044df39b",
+   "words": "siendo los dichos sus partes unos pobres vaqueros, segund que heran, qualquier premia se divia juzgar por muy bastante",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "AG-7c6d5bd16b8b",
+   "words": "ils portent des armes à feu et autres armes tranchantes avec pointe",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-7c6d5bd16b8b",
+   "words": "ils portent des armes à feu et autres armes tranchantes avec pointe",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-86a968ae76f6",
+   "words": "eran en todo iguales á los demás vasallos honrados, y hombres buenos de estos Dominios",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "AG-86a968ae76f6",
+   "words": "eran en todo iguales á los demás vasallos honrados, y hombres buenos de estos Dominios",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "AG-8dfd40c3f44f",
+   "words": "agora de pocos anos de esta parte las partes contrarias con cautela e fraude se estavan de ynbierno e de verano",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-8dfd40c3f44f",
+   "words": "agora de pocos anos de esta parte las partes contrarias con cautela e fraude se estavan de ynbierno e de verano",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-970c66c1e9b5",
+   "words": "la tache et le mépris qui suit encore les gens de cette sorte que rien n'est capable d'effacer",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-970c66c1e9b5",
+   "words": "la tache et le mépris qui suit encore les gens de cette sorte que rien n'est capable d'effacer",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-982668070268",
+   "words": "era buen cristiano e de buena bibienda e de opinion e fama",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-982668070268",
+   "words": "era buen cristiano e de buena bibienda e de opinion e fama",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "AG-9976e113532f",
+   "words": "porque no se pierdan y buelvan a su tierra con tanto peligro de condenarse",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "AG-9976e113532f",
+   "words": "porque no se pierdan y buelvan a su tierra con tanto peligro de condenarse",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-9d9dcee58aaf",
+   "words": "porque no se le fuese por ser como era fugitiba",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "AG-9d9dcee58aaf",
+   "words": "porque no se le fuese por ser como era fugitiba",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-9fac321276cd",
+   "words": "siendo como son hombres honrados y de buena vida y fama",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "AG-9fac321276cd",
+   "words": "siendo como son hombres honrados y de buena vida y fama",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "AG-a6c61a32ebfd",
+   "words": "hurtando e robando las cabalgaduras que allaba en el canpo, e con algunas dellas abia ssido aprehendido",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-a6c61a32ebfd",
+   "words": "hurtando e robando las cabalgaduras que allaba en el canpo, e con algunas dellas abia ssido aprehendido",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-b8600faf48c3",
+   "words": "ques muy buen offiçial de çerero y rico de posesiones y caudal",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "AG-b8600faf48c3",
+   "words": "ques muy buen offiçial de çerero y rico de posesiones y caudal",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "AG-bffac37f1b0e",
+   "words": "sustentandose de su offiçio de herreros",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "AG-bffac37f1b0e",
+   "words": "sustentandose de su offiçio de herreros",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "AG-c0718a891d77",
+   "words": "hera capaz de qualquiera trayçion",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "owner",
+   "settled": "asks_power",
+   "why_en": "The item does not say that he holds him."
+  },
+  {
+   "record": "AG-c0718a891d77",
+   "words": "hera capaz de qualquiera trayçion",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-c491c3e2e5a1",
+   "words": "quando no heran vistos, los panes, yervas y cotos de bueis de sus vezinos con puercos y otros ganados que trayan",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-c491c3e2e5a1",
+   "words": "quando no heran vistos, los panes, yervas y cotos de bueis de sus vezinos con puercos y otros ganados que trayan",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-c551fbb64b7e",
+   "words": "mas desto pagavan e contribuyen [en] los dichos conçejos e cotos y lugares dellos con los vezinos dellos en las otras pagas",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "AG-c551fbb64b7e",
+   "words": "mas desto pagavan e contribuyen [en] los dichos conçejos e cotos y lugares dellos con los vezinos dellos en las otras pagas",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "AG-c665c95e5a64",
+   "words": "para sustentarse de su trabajo e yndustria, o como la nuestra merced fuesse",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "AG-c665c95e5a64",
+   "words": "para sustentarse de su trabajo e yndustria, o como la nuestra merced fuesse",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "AG-c7c42a701009",
+   "words": "por los grandes daños e hurtos que en ellos fazen",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-c7c42a701009",
+   "words": "por los grandes daños e hurtos que en ellos fazen",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-c8b688b20b1a",
+   "words": "andaban e abian andado juntos e bagando juntos por estos rreynos",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-c8b688b20b1a",
+   "words": "andaban e abian andado juntos e bagando juntos por estos rreynos",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-c948d890ffdd",
+   "words": "haziendo otros exzessos e delitos que resultaban del andar bagando",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-c948d890ffdd",
+   "words": "haziendo otros exzessos e delitos que resultaban del andar bagando",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-d16b17b0e25b",
+   "words": "abia bibido sienpre muy bien de su trabaxo, sin azer agrabio a nayde [?]",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-d16b17b0e25b",
+   "words": "abia bibido sienpre muy bien de su trabaxo, sin azer agrabio a nayde [?]",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "AG-d26c2d5b6df8",
+   "words": "se andavan a su voluntad de puerto en puerto sin tener asiento alguno",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-d26c2d5b6df8",
+   "words": "se andavan a su voluntad de puerto en puerto sin tener asiento alguno",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-d6077ca778eb",
+   "words": "pagavan la terçera parte del encabeçamiento",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "AG-d6077ca778eb",
+   "words": "pagavan la terçera parte del encabeçamiento",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "AG-d6797d05ae82",
+   "words": "el demassiado cariño que les muestra les hace ser ingratos, poniendole pleitos tan injustos",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "AG-d6797d05ae82",
+   "words": "el demassiado cariño que les muestra les hace ser ingratos, poniendole pleitos tan injustos",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-e05ebe0b32f9",
+   "words": "fue y es muy buen cristiano y hombre de bien",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "AG-e05ebe0b32f9",
+   "words": "fue y es muy buen cristiano y hombre de bien",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "AG-e1ac1ec5a4b7",
+   "words": "heran vasallos de la corona real",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "AG-e1ac1ec5a4b7",
+   "words": "heran vasallos de la corona real",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "AG-ec073216835a",
+   "words": "antes lo abian pedido e pedian de limosna, quitandolo a los que tenian nezesidad dello",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-ec073216835a",
+   "words": "antes lo abian pedido e pedian de limosna, quitandolo a los que tenian nezesidad dello",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-f15087ce7b9e",
+   "words": "haziendo grandes daños e insultos, e lo que peor es contra la pobre gente",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-f15087ce7b9e",
+   "words": "haziendo grandes daños e insultos, e lo que peor es contra la pobre gente",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-f189197e54ac",
+   "words": "los dichos vaqueros presentes ni los pasados ningun provecho consiguio dellos el dicho prinçipado ni otra parte donde abitavan, sino muchos daños",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-f189197e54ac",
+   "words": "los dichos vaqueros presentes ni los pasados ningun provecho consiguio dellos el dicho prinçipado ni otra parte donde abitavan, sino muchos daños",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "AG-f3e829a6a2ec",
+   "words": "vaqueros y gentes tan sinple e de tan poco saber",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-f3e829a6a2ec",
+   "words": "vaqueros y gentes tan sinple e de tan poco saber",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "AG-f908b5cf8f09",
+   "words": "son herreros y usan el dicho offiçio, y son de buena vida, y los dos dellos casados",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-f908b5cf8f09",
+   "words": "son herreros y usan el dicho offiçio, y son de buena vida, y los dos dellos casados",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "AG-fd7ca8a568e8",
+   "words": "costunbre suya diziendo que los cautibaban siendo menores de diez años",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "AG-fd7ca8a568e8",
+   "words": "costunbre suya diziendo que los cautibaban siendo menores de diez años",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "E-2bde97de02fb",
+   "words": "so color q(ue) son adevinos engañan a los labradores e otras personas della y los roban",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "E-2bde97de02fb",
+   "words": "so color q(ue) son adevinos engañan a los labradores e otras personas della y los roban",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "E-9900c4d3c7fc",
+   "words": "consumiendose en ello el pan de los verdaderos pobres originarios",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "E-9900c4d3c7fc",
+   "words": "consumiendose en ello el pan de los verdaderos pobres originarios",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "E-9ca3a214c254",
+   "words": "fingidamente se hazen vecinos del dicho valle de Somyedo",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "E-9ca3a214c254",
+   "words": "fingidamente se hazen vecinos del dicho valle de Somyedo",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "H-08455173aa0a",
+   "words": "que son personas que non biven linpiamente",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "asks_power",
+   "settled": "asks_power",
+   "why_en": "He testifies for them; nothing says that he is one of them."
+  },
+  {
+   "record": "H-08455173aa0a",
+   "words": "que son personas que non biven linpiamente",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "H-0e13511827c7",
+   "words": "a sido mas violenta la tentacion del enemigo comun",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "H-0e13511827c7",
+   "words": "a sido mas violenta la tentacion del enemigo comun",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "H-1488e9e731bc",
+   "words": "no es borracho ladron ni guidor",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "H-1488e9e731bc",
+   "words": "no es borracho ladron ni guidor",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "H-23c9acf45a4b",
+   "words": "de aquellos que fueron a crucificar a christo",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "H-23c9acf45a4b",
+   "words": "de aquellos que fueron a crucificar a christo",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "H-23d07d39ef18",
+   "words": "es insigne embustera, y q(ue) con sus patrañas engaña la sinceridad, y simplicidad de aquellas gentes",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "H-23d07d39ef18",
+   "words": "es insigne embustera, y q(ue) con sus patrañas engaña la sinceridad, y simplicidad de aquellas gentes",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "H-288d8951f5a8",
+   "words": "nos molestaban con sus artificiosos clamores",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "H-288d8951f5a8",
+   "words": "nos molestaban con sus artificiosos clamores",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "H-34cfb1c8e2e7",
+   "words": "pertenecen á una raza infame y maldita",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "H-34cfb1c8e2e7",
+   "words": "pertenecen á una raza infame y maldita",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "H-83dca0f56b64",
+   "words": "atento el engaño con que bivia de azerse pobre teniendo caudal y que comer",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "H-83dca0f56b64",
+   "words": "atento el engaño con que bivia de azerse pobre teniendo caudal y que comer",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "H-8b395886c2e9",
+   "words": "no piensan ellos ocuparse en otra cosa que en su comercio",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "H-8b395886c2e9",
+   "words": "no piensan ellos ocuparse en otra cosa que en su comercio",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "H-9d62f309760c",
+   "words": "enfermas e corronpidas del mal de las bubas",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "H-9d62f309760c",
+   "words": "enfermas e corronpidas del mal de las bubas",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "H-afd38c3b8faa",
+   "words": "en lo general son desaliñados y sucios",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "H-afd38c3b8faa",
+   "words": "en lo general son desaliñados y sucios",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "H-c1d472cd1de3",
+   "words": "teniendolos generalm(en)te por sospechosos al modo que en Castilla los Portugueses",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "H-c1d472cd1de3",
+   "words": "teniendolos generalm(en)te por sospechosos al modo que en Castilla los Portugueses",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "H-ca4004fa79d3",
+   "words": "tan gran bebedor como el maior saludador",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "H-ca4004fa79d3",
+   "words": "tan gran bebedor como el maior saludador",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "H-d21f33aef397",
+   "words": "Dios nuestro Señor avia sido serbido de tocarle con su mano",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "H-d21f33aef397",
+   "words": "Dios nuestro Señor avia sido serbido de tocarle con su mano",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "H-d2aa148831dd",
+   "words": "los esclavos humildes y laboriosos cultivan por su cuenta",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "H-d2aa148831dd",
+   "words": "los esclavos humildes y laboriosos cultivan por su cuenta",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "H-de99a849bd81",
+   "words": "q(ue) Melo era un Judio rico",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "H-de99a849bd81",
+   "words": "q(ue) Melo era un Judio rico",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "H-e7af7f5bd05d",
+   "words": "El color nos parece que no es un obstáculo para que obre el ingenio",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "H-e7af7f5bd05d",
+   "words": "El color nos parece que no es un obstáculo para que obre el ingenio",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-02d92ca965f5",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-02d92ca965f5",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-03f6a1535f90",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "SC-03f6a1535f90",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-048458fd9252",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-048458fd9252",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-064118c857ca",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-064118c857ca",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-1148bec12473",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "SC-1148bec12473",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-12bde6d69df7",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-12bde6d69df7",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-138c03d3bf22",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "SC-138c03d3bf22",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-16f08ff10551",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-16f08ff10551",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-1c0c01685b32",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-1c0c01685b32",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-1ced8503faaa",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-1ced8503faaa",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-1e48e314dc52",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-1e48e314dc52",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-21d0f171f6d7",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-21d0f171f6d7",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-22f7a647e41c",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-22f7a647e41c",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-23486887c4bc",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-23486887c4bc",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-267e02063bb1",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-267e02063bb1",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-286c1fdafb18",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-286c1fdafb18",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-29008ef02c61",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-29008ef02c61",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-29ba5a427c88",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-29ba5a427c88",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-2a36e61e0416",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-2a36e61e0416",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-2aee21743c01",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-2aee21743c01",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-2ba95d85a221",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-2ba95d85a221",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-2c4a70532a97",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-2c4a70532a97",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-2e61f1f90c2b",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-2e61f1f90c2b",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-2e71c3480096",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-2e71c3480096",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-3076a941f725",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-3076a941f725",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-30dc5deac61d",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-30dc5deac61d",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-30eef59ae87f",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-30eef59ae87f",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-32f54a078a95",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-32f54a078a95",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-33639ce33773",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-33639ce33773",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-34cbe13aabc7",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-34cbe13aabc7",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-3a0d8de1b7bb",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "SC-3a0d8de1b7bb",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-3a4fe865639d",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-3a4fe865639d",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-3ab45697bad5",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-3ab45697bad5",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-3b19d13836cd",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-3b19d13836cd",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-3bfc27353696",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-3bfc27353696",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-3dea9adde2c6",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-3dea9adde2c6",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-3e24ff05e50e",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-3e24ff05e50e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-3fedced30863",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-3fedced30863",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-4373b3fdf391",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-4373b3fdf391",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-43bb3f282ea7",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-43bb3f282ea7",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-45fbcedd8e86",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-45fbcedd8e86",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-4b12920c12be",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-4b12920c12be",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-4f62cc00be6d",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "SC-4f62cc00be6d",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-50276bf57502",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-50276bf57502",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-5049e7237bfb",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-5049e7237bfb",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-51d61e89cb96",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-51d61e89cb96",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-5278000a2b13",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-5278000a2b13",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-52ada8b53285",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-52ada8b53285",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-53ea0ed1a4e2",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-53ea0ed1a4e2",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-566c3e77c9c1",
+   "matter": "power",
+   "reading_1": "not_stated",
+   "reading_2": "not_stated"
+  },
+  {
+   "record": "SC-566c3e77c9c1",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-582c362c71b6",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-582c362c71b6",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-5934a891364e",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-5934a891364e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-59f8f4c5e12c",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-59f8f4c5e12c",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-5c3a2d677374",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-5c3a2d677374",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-5f71b5a4de2a",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-5f71b5a4de2a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-61bea53cd0e3",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-61bea53cd0e3",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-61ffe7f56ef4",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "SC-61ffe7f56ef4",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-622146c3d237",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-622146c3d237",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-6392769cef9e",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-6392769cef9e",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-64445079b437",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-64445079b437",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-648de62910d4",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-648de62910d4",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-6680d92fac0f",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-6680d92fac0f",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-66d7d815f8d8",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-66d7d815f8d8",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-6857662d9ef0",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-6857662d9ef0",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-694e7c0cba55",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-694e7c0cba55",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-6bfd25dfe255",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-6bfd25dfe255",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-72cf6938c569",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-72cf6938c569",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-782fe1e15749",
+   "matter": "power",
+   "reading_1": "not_stated",
+   "reading_2": "not_stated"
+  },
+  {
+   "record": "SC-782fe1e15749",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-7a20fbab1707",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-7a20fbab1707",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-7ca5dab76402",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-7ca5dab76402",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-7d2d91b3087f",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-7d2d91b3087f",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-7fa5a92af148",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-7fa5a92af148",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-80a9073783d5",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "owner",
+   "settled": "owner",
+   "why_en": "The attorney speaks for her owner."
+  },
+  {
+   "record": "SC-80a9073783d5",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-8128cec34486",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-8128cec34486",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-8340e77c88bf",
+   "matter": "power",
+   "reading_1": "not_stated",
+   "reading_2": "not_stated"
+  },
+  {
+   "record": "SC-8340e77c88bf",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-8354a8192922",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-8354a8192922",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-87c15d14e322",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-87c15d14e322",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-882bb1b5591d",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-882bb1b5591d",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-890245eb2195",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "SC-890245eb2195",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-8b54e1858b4d",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-8b54e1858b4d",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-8b7b4782c31e",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-8b7b4782c31e",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-8d83130bca09",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-8d83130bca09",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-8dae91916ded",
+   "matter": "power",
+   "reading_1": "not_stated",
+   "reading_2": "decides",
+   "settled": "decides",
+   "why_en": "A town certifies; who signs is not told."
+  },
+  {
+   "record": "SC-8dae91916ded",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-94a82841b4dc",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-94a82841b4dc",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-975907f42a49",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-975907f42a49",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-9d5d52b99dab",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-9d5d52b99dab",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-9f784ea9debd",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "SC-9f784ea9debd",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-9f86d59b6903",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-9f86d59b6903",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-9fefc1b5cc09",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-9fefc1b5cc09",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-a1f4f3f36a10",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "SC-a1f4f3f36a10",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-a730a59ba703",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-a730a59ba703",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-ab68913cbc64",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-ab68913cbc64",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-ac8d1b61955f",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-ac8d1b61955f",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-ae816dee3127",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-ae816dee3127",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-af5286da177b",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-af5286da177b",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-afd2c0d020d0",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-afd2c0d020d0",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-b016b74d4459",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-b016b74d4459",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-b158cbaac4b0",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-b158cbaac4b0",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-b1e0c5daece2",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-b1e0c5daece2",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-b1fb4f945149",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-b1fb4f945149",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-b27b5b23347d",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "SC-b27b5b23347d",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-b36acd59b306",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "SC-b36acd59b306",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-b54b142870de",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-b54b142870de",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-b9c24ea90691",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "SC-b9c24ea90691",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-ba2935134861",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-ba2935134861",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-bb74cfdbd21e",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-bb74cfdbd21e",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-bd2608278c06",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-bd2608278c06",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-bf406b192efe",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-bf406b192efe",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-c0255a9732d5",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-c0255a9732d5",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-c207af513498",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-c207af513498",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-c2a00bc235a8",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-c2a00bc235a8",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-c3feb8479e6a",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-c3feb8479e6a",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-c477a30dfb6e",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "SC-c477a30dfb6e",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-c57359f3356f",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-c57359f3356f",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-c5861d6ed292",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-c5861d6ed292",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-c71b1cc5c1b7",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-c71b1cc5c1b7",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-cdcdc6324ff1",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-cdcdc6324ff1",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-d08eff507fb7",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-d08eff507fb7",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-d14f9a4118cd",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-d14f9a4118cd",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-d670e1b1c05f",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-d670e1b1c05f",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-d7d0176dfd2e",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-d7d0176dfd2e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-d82e8057c464",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-d82e8057c464",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-dc5acd191ac3",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-dc5acd191ac3",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-dca33cd98914",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "SC-dca33cd98914",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-e04067bf651d",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-e04067bf651d",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-e08f7cebadd5",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-e08f7cebadd5",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-e4b5c4125938",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-e4b5c4125938",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-e61817187519",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-e61817187519",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-e76cc2f5f6cd",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "owner",
+   "settled": "owner",
+   "why_en": "The attorney speaks for her owner."
+  },
+  {
+   "record": "SC-e76cc2f5f6cd",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-e79bad98b82b",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-e79bad98b82b",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-e86d16235ce8",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-e86d16235ce8",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-e87e6e35fa4a",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-e87e6e35fa4a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-e96e693a412a",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-e96e693a412a",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-ee3e7fabddfc",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-ee3e7fabddfc",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-eea8c00fd7d0",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-eea8c00fd7d0",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-f06525f589fa",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-f06525f589fa",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-f17fc6d0fad7",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-f17fc6d0fad7",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-f30962cf7514",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "SC-f30962cf7514",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-f4179ee254e6",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-f4179ee254e6",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-f59abeef07dd",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-f59abeef07dd",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-f764a8be7108",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "owner",
+   "settled": "owner",
+   "why_en": "The attorney speaks for her owner."
+  },
+  {
+   "record": "SC-f764a8be7108",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-f8b1a11fd557",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-f8b1a11fd557",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-f931cc5cbad4",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-f931cc5cbad4",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-f98229a27af6",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "SC-f98229a27af6",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-fb3e703773a6",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-fb3e703773a6",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-fff43aa1b3b6",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-fff43aa1b3b6",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-0c12616a692e",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-0c12616a692e",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-1957ec43dd69",
+   "matter": "power",
+   "reading_1": "not_stated",
+   "reading_2": "not_stated"
+  },
+  {
+   "record": "SC-1957ec43dd69",
+   "matter": "favour",
+   "reading_1": "mixed",
+   "reading_2": "good",
+   "settled": "mixed",
+   "why_en": "Sharp wit is praised beside \"embusteros\"."
+  },
+  {
+   "record": "SC-26fa944dd905",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-26fa944dd905",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-2d7b2a67863a",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-2d7b2a67863a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-4a9bf8c06f33",
+   "matter": "power",
+   "reading_1": "not_stated",
+   "reading_2": "not_stated"
+  },
+  {
+   "record": "SC-4a9bf8c06f33",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-579300687350",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-579300687350",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-76aee2348af2",
+   "matter": "power",
+   "reading_1": "not_stated",
+   "reading_2": "not_stated"
+  },
+  {
+   "record": "SC-76aee2348af2",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-7c52ab331ae6",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-7c52ab331ae6",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-947ece42ad7c",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-947ece42ad7c",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-a52b8253a485",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-a52b8253a485",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-b3afbe174fa3",
+   "matter": "power",
+   "reading_1": "not_stated",
+   "reading_2": "not_stated"
+  },
+  {
+   "record": "SC-b3afbe174fa3",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-b820c585e57a",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-b820c585e57a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-ba2a0d28b409",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-ba2a0d28b409",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-bb9361d4afc6",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-bb9361d4afc6",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-d0b2afafa127",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-d0b2afafa127",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-d442b66f4b46",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-d442b66f4b46",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-e32696b4d667",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-e32696b4d667",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-e6ef751d3b3e",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-e6ef751d3b3e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-ed6d08b6887f",
+   "matter": "power",
+   "reading_1": "not_stated",
+   "reading_2": "not_stated"
+  },
+  {
+   "record": "SC-ed6d08b6887f",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-f48c6d551784",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-f48c6d551784",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "CH-0c6fc184d33b",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-afa75618fc99",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-c4282a74dcac",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-cf8d4ddfcbbb",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-8bd9f93542db",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-141ff98ac00a",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "badly",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-352440b7580c",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-27b1878b0ef7",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-1ccb38d7860c",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-283706879b99",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-a0d8d0aff966",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "badly",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-086cc0541729",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-826e2fffc43c",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-9c2c6781e601",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "badly",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-b5ff0f969d49",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-cd2b515943a8",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "badly",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-180b2e786cea",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-9eda5e648b1e",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-8f99c7a27972",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-6e123e1afe66",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-0ee58191ac85",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "reading_2": "well",
+   "settled": "mixed",
+   "why_en": "He mocks Alcaparrón, and saves Mari-Cruz and stands up to the master."
+  },
+  {
+   "record": "CH-36d8bbd4ccdc",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-c3e152cedf09",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "badly",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-21d8a300853d",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "badly",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-8a910faa1b4b",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "badly",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-1db156f4e69a",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-e59d1f2342c0",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "badly",
+   "settled": "badly",
+   "why_en": "The joke laughs at their fear and the narrator approves of the compulsion."
+  },
+  {
+   "record": "CH-7a4b92a53cfb",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-fc1865ecf252",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "CH-338e266c7817",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-0992638d8ffc",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-61fc4b83cd9d",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "CH-c075ed2d8d9b",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "badly",
+   "reading_2": "mixed",
+   "settled": "mixed",
+   "why_en": "The narrator calls them born thieves, and the tale gives them laws, friendship and good company."
+  },
+  {
+   "record": "CH-730c22e2a779",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-d74d3be15a87",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-2e753d6a88bf",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-d16c7e6e1565",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "badly",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-83d562919d21",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "badly",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-37f84d8fd653",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "badly",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-be5c5aca50e2",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "CH-0464bc0e2fa5",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-38518697c4ae",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "badly",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-4a76c14e7392",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-5cc00438fffd",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-c9b8cac51ab4",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "badly",
+   "settled": "neither",
+   "why_en": "He only carries the news."
+  },
+  {
+   "record": "CH-614c9df84452",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-c0bcecb78945",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "badly",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-ebb77fef7489",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "cannot_tell",
+   "reading_2": "cannot_tell"
+  },
+  {
+   "record": "CH-a762f7ed3798",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "CH-bcefabe9b73f",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-896e89812745",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "CH-e52ea2275de8",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-bdb62e59dbf6",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "well",
+   "settled": "neither",
+   "why_en": "A friend who speaks his mind; nothing shows a judgement."
+  },
+  {
+   "record": "CH-edde1fcce42c",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-f96642892534",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-4d6740e17a59",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-e146d55f597d",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-53f3668ffee0",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "CH-c59702c9e753",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "badly",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-108992b76b05",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "badly",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-1602ed29c414",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "reading_2": "badly",
+   "settled": "mixed",
+   "why_en": "He drives Daniel out, and later wants to baptise him himself."
+  },
+  {
+   "record": "CH-ecbd41915a0f",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "badly",
+   "reading_2": "mixed",
+   "settled": "badly",
+   "why_en": "He is there to be laughed at."
+  },
+  {
+   "record": "CH-9162207383d4",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-f051953c355b",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-9346529c730e",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-0119a57794f8",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-8aa213166ff4",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-9aabfe11fe2b",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-1b39a9350b17",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-9f5a549634da",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "CH-7e43e28593c3",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "badly",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-af8ba16f04a2",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "badly",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-b389e2d72375",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-5d61e7ae0de6",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "badly",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-f60232bfdec9",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-828b58e5dc1e",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-572020b4ec7b",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-8d1d0732d7f5",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-3a5844393fa1",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-ff5d2af441c4",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-36e79b80b161",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-f517192dc5bd",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "cannot_tell",
+   "reading_2": "cannot_tell"
+  },
+  {
+   "record": "CH-44090ad34671",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-21532bcf7036",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-745e9367cc23",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-9d8595df8ec3",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "badly",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-aacecc3a3cad",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-f6ae2bb828cc",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-b37492731546",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-a21fae6c715f",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "badly",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-449a5dce28a0",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-cd1a8c1d2bcb",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-90ce9439904d",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "badly",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-48e0322340b8",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "badly",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-4d98b0cf81a9",
+   "covers": "part",
+   "matter": "treated",
+   "reading_1": "badly",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-d9d27b25e3a2",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-a855e86e1fed",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-d85976964f07",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "badly",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-fdefbc333e60",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-54bbb18f4c3d",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "well",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-88692a47b604",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "badly",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-da6519b322b2",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "reading_2": "neither",
+   "settled": "mixed",
+   "why_en": "He is helped in secret, and laughs at Tomás."
+  },
+  {
+   "record": "CH-848967f056a9",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "CH-11c4036df737",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "badly",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-ef41eb8fb60d",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-438ea9d81872",
+   "covers": "whole",
+   "matter": "treated",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  }
+ ]
+}

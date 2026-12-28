@@ -37,6 +37,19 @@ Goes in: the file itself.
 | `primary_sources` | block, see below |  |
 | `leads` | block, see below |  |
 | `objections` | block, see below |  |
+| `searches` | block, see below |  |
+| `rules_invoked` | block, see below |  |
+| `group_bases` | block, see below |  |
+| `group_consequences` | block, see below |  |
+| `group_attributes` | block, see below |  |
+| `basis_readings` | block, see below |  |
+| `place_names` | block, see below |  |
+| `place_relations` | block, see below |  |
+| `institutions` | block, see below |  |
+| `institution_relations` | block, see below |  |
+| `institution_powers` | block, see below |  |
+| `institution_acts` | block, see below |  |
+| `source_makers` | block, see below |  |
 
 ## source
 
@@ -133,6 +146,7 @@ Goes in: `events`, an object.
 | `date_kind` | code [date_kind](data-dictionary.md#codes-date_kind) |  |
 | `date_as_written` | text |  |
 | `calendar` | code [calendar](data-dictionary.md#codes-calendar) |  |
+| `date_basis` | code [date_basis](data-dictionary.md#codes-date_basis) |  |
 | `place` | text |  |
 | `place_role` | code [place_role](data-dictionary.md#codes-place_role) |  |
 | `place_words` | text |  |
@@ -210,6 +224,7 @@ Goes in: `claims`, a list.
 | `date_said` | date |  |
 | `date_as_written` | text |  |
 | `calendar` | code [calendar](data-dictionary.md#codes-calendar) |  |
+| `date_basis` | code [date_basis](data-dictionary.md#codes-date_basis) |  |
 | `sequence` | number |  |
 | `duration` | text |  |
 | `why` | text |  |
@@ -244,6 +259,8 @@ Goes in: `claims`, a list.
 | `reason` | text |  |
 | `superseded_by` | list of texts |  |
 | `rests_on` | list of texts |  |
+| `answers` | list of texts |  |
+| `answered_by` | list of texts |  |
 | `rival_of` | list of texts |  |
 | `same_statement` | list of texts |  |
 | `alternative_reading` | text |  |
@@ -439,6 +456,8 @@ Goes in: `readings`, a list.
 | `images_read` | text |  |
 | `images_not_read` | text |  |
 | `not_found` | text |  |
+| `copied` | code [extent_copied](data-dictionary.md#codes-extent_copied) |  |
+| `not_copied` | text |  |
 | `reader` | code [reader](data-dictionary.md#codes-reader) |  |
 | `read_on` | text |  |
 | `report` | text |  |
@@ -470,6 +489,286 @@ Goes in: `source_remarks`, a list.
 | `words` | text |  |
 | `speaker` | code [speaker](data-dictionary.md#codes-speaker) |  |
 | `reason` | text |  |
+
+## search
+
+Goes in: `searches`, a list.
+
+| Key | Type | Required |
+|---|---|---|
+| `id` | text | yes |
+| `question` | text | yes |
+| `where_searched` | text | yes |
+| `series` | text |  |
+| `territory` | list of texts |  |
+| `period` | text | yes |
+| `route` | text |  |
+| `terms` | list of texts |  |
+| `chosen_by` | code [chosen_by](data-dictionary.md#codes-chosen_by) | yes |
+| `unit` | text |  |
+| `units_total` | number |  |
+| `units_read` | number |  |
+| `units_with_findings` | number |  |
+| `count_note` | text |  |
+| `status` | code [search_status](data-dictionary.md#codes-search_status) | yes |
+| `limits` | text |  |
+| `groups` | list of codes [group](data-dictionary.md#codes-groups) |  |
+| `report` | text |  |
+
+## rule_invoked
+
+Goes in: `rules_invoked`, a list.
+
+| Key | Type | Required |
+|---|---|---|
+| `claim` | text |  |
+| `event` | text |  |
+| `source` | key or identifier | yes |
+| `page` | text |  |
+| `rule` | text | yes |
+| `rule_event` | key or identifier |  |
+| `rule_source` | key or identifier |  |
+| `given_as` | code [rule_given](data-dictionary.md#codes-rule_given) | yes |
+| `rule_read` | code [rule_read](data-dictionary.md#codes-rule_read) | yes |
+| `words` | text |  |
+| `our_words` | text |  |
+| `invoked_by` | code [speaker](data-dictionary.md#codes-speaker) | yes |
+| `invoked_by_name` | text |  |
+| `only_known_from_this_side` | true or false |  |
+| `note` | text |  |
+
+## group_basis
+
+Goes in: `group_bases`, a list.
+
+| Key | Type | Required |
+|---|---|---|
+| `claim` | text |  |
+| `event` | text |  |
+| `argument` | text |  |
+| `source` | key or identifier | yes |
+| `page` | text |  |
+| `group` | code [group](data-dictionary.md#codes-groups) |  |
+| `group_named` | text |  |
+| `basis` | code [grounds](data-dictionary.md#codes-grounds) | yes |
+| `words` | text | yes |
+| `told` | code [basis_told](data-dictionary.md#codes-basis_told) | yes |
+| `use` | code [basis_use](data-dictionary.md#codes-basis_use) | yes |
+| `speaker` | code [speaker](data-dictionary.md#codes-speaker) | yes |
+| `speaker_name` | text |  |
+| `sure` | number | yes |
+| `found_by` | number |  |
+| `note` | text |  |
+
+## group_consequence
+
+Goes in: `group_consequences`, a list.
+
+| Key | Type | Required |
+|---|---|---|
+| `key` | text |  |
+| `claim` | text |  |
+| `event` | text |  |
+| `argument` | text |  |
+| `source` | key or identifier | yes |
+| `page` | text |  |
+| `group` | code [group](data-dictionary.md#codes-groups) |  |
+| `group_named` | text |  |
+| `domain` | code [domain](data-dictionary.md#codes-domain) |  |
+| `direction` | code [direction](data-dictionary.md#codes-direction) | yes |
+| `words` | text | yes |
+| `told` | code [basis_told](data-dictionary.md#codes-basis_told) | yes |
+| `stance` | code [consequence_stance](data-dictionary.md#codes-consequence_stance) | yes |
+| `even_if` | true or false |  |
+| `undoes` | text |  |
+| `basis_words` | text |  |
+| `speaker` | code [speaker](data-dictionary.md#codes-speaker) | yes |
+| `speaker_name` | text |  |
+| `act_by` | text |  |
+| `only_known_from_this_side` | true or false |  |
+| `sure` | number | yes |
+| `found_by` | number |  |
+| `note` | text |  |
+
+## group_attribute
+
+Goes in: `group_attributes`, a list.
+
+| Key | Type | Required |
+|---|---|---|
+| `claim` | text |  |
+| `event` | text |  |
+| `argument` | text |  |
+| `source` | key or identifier | yes |
+| `page` | text |  |
+| `group` | code [group](data-dictionary.md#codes-groups) |  |
+| `group_named` | text |  |
+| `what_es` | text | yes |
+| `what_en` | text | yes |
+| `words` | text | yes |
+| `told` | code [basis_told](data-dictionary.md#codes-basis_told) | yes |
+| `stance` | code [attribute_stance](data-dictionary.md#codes-attribute_stance) | yes |
+| `of_whom` | code [attribute_of](data-dictionary.md#codes-attribute_of) |  |
+| `speaker` | code [speaker](data-dictionary.md#codes-speaker) | yes |
+| `speaker_name` | text |  |
+| `sure` | number | yes |
+| `found_by` | number |  |
+| `note` | text |  |
+
+## basis_reading
+
+Goes in: `basis_readings`, a list.
+
+| Key | Type | Required |
+|---|---|---|
+| `claim` | text |  |
+| `event` | text |  |
+| `argument` | text |  |
+| `source` | key or identifier | yes |
+| `group` | code [group](data-dictionary.md#codes-groups) |  |
+| `group_named` | text |  |
+| `result` | code [basis_reading](data-dictionary.md#codes-basis_reading) | yes |
+| `words_seen` | code [words_seen](data-dictionary.md#codes-words_seen) | yes |
+| `same_words_as` | text |  |
+| `found_by` | number |  |
+| `note` | text |  |
+
+## place_name
+
+Goes in: `place_names`, a list: how a place was called at a date.
+
+| Key | Type | Required |
+|---|---|---|
+| `key` | text |  |
+| `place` | text | yes |
+| `name` | text | yes |
+| `language` | text |  |
+| `kind` | code [place_name_kind](data-dictionary.md#codes-place_name_kind) | yes |
+| `date` | date |  |
+| `date_end` | date |  |
+| `date_kind` | code [date_kind](data-dictionary.md#codes-date_kind) |  |
+| `source` | key or identifier | yes |
+| `page` | text |  |
+| `words` | text |  |
+| `note` | text |  |
+
+## place_relation
+
+Goes in: `place_relations`, a list: what a place was part of, and who ruled it, at a date.
+
+| Key | Type | Required |
+|---|---|---|
+| `key` | text |  |
+| `place` | text | yes |
+| `relation` | code [place_relation](data-dictionary.md#codes-place_relation) | yes |
+| `other_place` | text |  |
+| `collective` | key or identifier |  |
+| `date` | date |  |
+| `date_end` | date |  |
+| `date_kind` | code [date_kind](data-dictionary.md#codes-date_kind) |  |
+| `event` | key or identifier |  |
+| `source` | key or identifier | yes |
+| `page` | text |  |
+| `words` | text |  |
+| `our_words` | text |  |
+| `sure` | number | yes |
+| `note` | text |  |
+
+## institution
+
+Goes in: `institutions`, a list: what a collective is as an institution, and its names.
+
+| Key | Type | Required |
+|---|---|---|
+| `collective` | key or identifier | yes |
+| `kind` | code [institution_kind](data-dictionary.md#codes-institution_kind) | yes |
+| `unit` | code [institution_unit](data-dictionary.md#codes-institution_unit) | yes |
+| `names` | list of texts |  |
+| `note` | text |  |
+
+## institution_relation
+
+Goes in: `institution_relations`, a list: whom it answered to, where it sat, over what.
+
+| Key | Type | Required |
+|---|---|---|
+| `key` | text |  |
+| `institution` | key or identifier | yes |
+| `relation` | code [institution_relation](data-dictionary.md#codes-institution_relation) | yes |
+| `other` | key or identifier |  |
+| `place` | text |  |
+| `matter` | text |  |
+| `date` | date |  |
+| `date_end` | date |  |
+| `date_kind` | code [date_kind](data-dictionary.md#codes-date_kind) |  |
+| `event` | key or identifier |  |
+| `source` | key or identifier | yes |
+| `page` | text |  |
+| `words` | text |  |
+| `our_words` | text |  |
+| `sure` | number | yes |
+| `note` | text |  |
+
+## institution_power
+
+Goes in: `institution_powers`, a list: what it could do.
+
+| Key | Type | Required |
+|---|---|---|
+| `key` | text |  |
+| `institution` | key or identifier | yes |
+| `power` | code [power](data-dictionary.md#codes-power) | yes |
+| `stance` | code [power_stance](data-dictionary.md#codes-power_stance) | yes |
+| `over` | text |  |
+| `limits` | text |  |
+| `date` | date |  |
+| `date_end` | date |  |
+| `date_kind` | code [date_kind](data-dictionary.md#codes-date_kind) |  |
+| `rule_event` | key or identifier |  |
+| `source` | key or identifier | yes |
+| `page` | text |  |
+| `words` | text |  |
+| `our_words` | text |  |
+| `sure` | number | yes |
+| `note` | text |  |
+
+## institution_act
+
+Goes in: `institution_acts`, a list: what it did in a claim or an event, through whom.
+
+| Key | Type | Required |
+|---|---|---|
+| `key` | text |  |
+| `claim` | text |  |
+| `event` | text |  |
+| `institution` | key or identifier |  |
+| `body_named` | text |  |
+| `office` | text |  |
+| `person` | key or identifier |  |
+| `person_named` | text |  |
+| `role` | code [institution_role](data-dictionary.md#codes-institution_role) | yes |
+| `basis` | code [act_basis](data-dictionary.md#codes-act_basis) | yes |
+| `source` | key or identifier | yes |
+| `page` | text |  |
+| `words` | text |  |
+| `our_words` | text |  |
+| `sure` | number | yes |
+| `note` | text |  |
+
+## source_maker
+
+Goes in: `source_makers`, a list: who made a paper.
+
+| Key | Type | Required |
+|---|---|---|
+| `source` | key or identifier | yes |
+| `institution` | key or identifier |  |
+| `kind` | code [institution_kind](data-dictionary.md#codes-institution_kind) |  |
+| `role` | code [maker_role](data-dictionary.md#codes-maker_role) | yes |
+| `basis` | code [act_basis](data-dictionary.md#codes-act_basis) | yes |
+| `words` | text |  |
+| `sure` | number | yes |
+| `note` | text |  |
 
 ## primary_source
 

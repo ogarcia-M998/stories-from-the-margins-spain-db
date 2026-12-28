@@ -43,7 +43,7 @@ These are the forks where two careful people entered the same paper differently.
 | Owner of an enslaved person, or employer? | `master_of` for slavery and for service without a free contract; `employer_of` for paid work |
 | Owner who pays, enslaved person who works | The wage goes on whoever earned it; `collected_by` is the owner |
 | Two witnesses say the same | Two claims with `speaker_id`. If one only repeats the other: `heard_from` |
-| A witness is asked if somebody was gitano | The question is `modality: asked`. The answer is another claim |
+| A witness is asked if somebody was gitano | The question is `modality: asked`. The answer is another claim, joined to it with `answers` |
 | Two sources give different figures | Two claims. Never an average |
 | "More than 300" | `300.. person`. "About 300": `300~ person` |
 | A number of rows that you counted yourself in a list | `origin: calculated`, with `formula` |
@@ -51,7 +51,10 @@ These are the forks where two careful people entered the same paper differently.
 | Illegible word | Quote up to there, `[...]` and `gap_unread` |
 | A word translated or modernised by the report | `our_words` or `term_unconfirmed` |
 | `affected` or `accused`? | `accused` only if somebody lays a charge, before a judge or in a complaint. An order, a tax, a search or an expulsion that falls on somebody with no charge: `affected` |
-| A judge asks the accused something that accuses them | `charged_with`, `modality: asked`, and the judge as speaker. What they answer is another claim |
+| A judge asks the accused something that accuses them | `charged_with`, `modality: asked`, and the judge as speaker. What they answer is another claim, joined to it with `answers` |
+| "Se ignora su vecindad", "sin domicilio conocido" | The document says that it does not know. A claim with those words, and never `stance: denies` nor "had no home" |
+| A law read in the Novísima, without its motives | The Novísima is the source, by its name. `reasons: left_out_by_edition`. Look for the register or a print of the time |
+| Words crossed out | A passage with `position: crossed_out`, apart from the text that stands |
 | Whoever writes the statement down | The clerk is a participant with value `clerk`, never the speaker |
 | A person denies a charge | Two claims `charged_with`: the charge, and the same with `stance: denies` and them as speaker. Do not add outcomes or penalties to the denial |
 | Bigamy, theft or any offence told in passing in a statement | `alleged`, not `charged`, until a judge or a complaint makes it a charge. The second marriage is also a claim `spouse_of` |
