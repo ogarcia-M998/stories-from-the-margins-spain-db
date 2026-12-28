@@ -1,0 +1,7701 @@
+{
+ "schema": 1,
+ "batch": "literatura-poema-de-jose-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-28",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "literatura-poema-de-jose-01/report.md"
+ ],
+ "notes": "Poema de José, taken apart: who says what of whom, and whether they affirm it. The judgements by two readers, and four of the twenty-four texts taken apart twice.",
+ "texts": [
+  {
+   "key": "non-querais-que-finque",
+   "work_passages": [
+    "WP-8e641f951c7a"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-28",
+   "note_en": "The child, left behind by his brothers, asks for water and is beaten.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator of the poem"
+      },
+      {
+       "role": "composer",
+       "who": "not known"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      },
+      {
+       "role": "addressee",
+       "who": "Los hermanos de Yusuf",
+       "id": "CH-69270bad1f7a"
+      }
+     ],
+     "words": "Dijoles: «Atendedme, hermanos, que voy muy cansado"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "leave behind",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the brothers",
+     "object": "Yusuf"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "still tender, and very broken"
+    },
+    {
+     "key": "s3",
+     "relation": "wait for",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the brothers of Yusuf",
+     "subject_ids": [
+      "CH-69270bad1f7a"
+     ],
+     "object": "him"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "very tired"
+    },
+    {
+     "key": "s5",
+     "relation": "is left",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "there without protection"
+    },
+    {
+     "key": "s6",
+     "relation": "is left without",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "father and mother"
+    },
+    {
+     "key": "s7",
+     "relation": "dies of",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "thirst or hunger"
+    },
+    {
+     "key": "s8",
+     "relation": "give him",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the brothers of Yusuf",
+     "subject_ids": [
+      "CH-69270bad1f7a"
+     ],
+     "object": "water, from a spring, a river or the sea"
+    },
+    {
+     "key": "s9",
+     "relation": "remember",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the brothers of Yusuf",
+     "subject_ids": [
+      "CH-69270bad1f7a"
+     ],
+     "object": "what his father told them"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s3"
+    },
+    {
+     "key": "s10",
+     "relation": "pours on the ground",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "one of the brothers",
+     "object": "the water"
+    },
+    {
+     "key": "s11",
+     "relation": "beats with fists and kicks",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "one of the brothers",
+     "object": "the child"
+    },
+    {
+     "key": "s12",
+     "relation": "falls to the ground from",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "the blows"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s11",
+     "to": "s12"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Dejábanlo zaguero, malandante e colpado"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Era el aun tierno, e fincó muy querebantado"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "Atendedme, hermanos"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "que voy muy cansado"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "forbids",
+     "words": "Non querais que finque aqui desmamparado",
+     "same_as": [
+      "PO-11d604bd3c35"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "forbids",
+     "words": "Non querais que finque de sin padre e sin madre"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "forbids",
+     "words": "E non querais que muera de sete ni de fambre"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "calls_for",
+     "words": "Dadme agua de fuente, de rio o de mare"
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s9",
+     "stance": "calls_for",
+     "words": "Miémbreos lo que os dijo el cano de mi padre"
+    },
+    {
+     "key": "c10",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Atendedme, hermanos, que voy muy cansado"
+    },
+    {
+     "key": "c11",
+     "saying": "y0",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "Dió de mano al agua, en tierra la vació"
+    },
+    {
+     "key": "c12",
+     "saying": "y0",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "Y de punnos e de calçes atan mal lo firió",
+     "same_as": [
+      "PO-15772aed36d0"
+     ]
+    },
+    {
+     "key": "c13",
+     "saying": "y0",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "El ninno con las sobras en tierra cayó",
+     "same_as": [
+      "PO-15772aed36d0"
+     ]
+    },
+    {
+     "key": "c14",
+     "saying": "y0",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "Y de punnos e de calçes atan mal lo firió,\nEl ninno con las sobras en tierra cayó",
+     "same_as": [
+      "PO-15772aed36d0"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "beside",
+     "told_by": "text",
+     "note_en": "Nobody answers with words: one brother throws the water away and beats him.",
+     "words": "en tierra la vació"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c11",
+     "says_en": "They answer the plea for water with the water itself, thrown away before him",
+     "why_en": "He asks for water and one brother empties it on the ground",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s11",
+     "what_en": "which brother beats him: the poem names Yahuda only as the one who then takes his side",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "su-cativo-lo-ficieron",
+   "work_passages": [
+    "WP-de1c73b74f97"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A brother becomes a captive because the others say so, and is sold with a deed.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator of the poem"
+      },
+      {
+       "role": "composer",
+       "who": "not known"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El mercader",
+       "id": "CH-4215efcaeb4a"
+      },
+      {
+       "role": "addressee",
+       "who": "Los hermanos de Yusuf",
+       "id": "CH-69270bad1f7a"
+      }
+     ],
+     "words": "Dijo el mercader: «Amigos, si los queredes,\nVeinte dineros daré por él, si lo vendedes"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Los hermanos de Yusuf",
+       "id": "CH-69270bad1f7a"
+      },
+      {
+       "role": "addressee",
+       "who": "El mercader",
+       "id": "CH-4215efcaeb4a"
+      }
+     ],
+     "words": "Placenos, dijieron ellos, con que lo empresionedes\nFasta la Tierra Santa",
+     "answers": "y1"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "came to claim",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the brothers of Yusuf",
+     "subject_ids": [
+      "CH-69270bad1f7a"
+     ],
+     "object": "Yusuf"
+    },
+    {
+     "key": "s2",
+     "relation": "made him",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "the brothers of Yusuf",
+     "subject_ids": [
+      "CH-69270bad1f7a"
+     ],
+     "object": "their captive",
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s3",
+     "relation": "granted him to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the merchant",
+     "subject_ids": [
+      "CH-4215efcaeb4a"
+     ],
+     "object": "the brothers"
+    },
+    {
+     "key": "s4",
+     "relation": "advised",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Yahuda",
+     "subject_ids": [
+      "CH-91ca8dcc1293"
+     ],
+     "object": "them"
+    },
+    {
+     "key": "s5",
+     "relation": "will give for him",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the merchant",
+     "subject_ids": [
+      "CH-4215efcaeb4a"
+     ],
+     "object": "twenty coins"
+    },
+    {
+     "key": "s6",
+     "relation": "sell",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the brothers of Yusuf",
+     "subject_ids": [
+      "CH-69270bad1f7a"
+     ],
+     "object": "him",
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s6",
+     "to": "s5"
+    },
+    {
+     "key": "s7",
+     "relation": "agree to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the brothers of Yusuf",
+     "subject_ids": [
+      "CH-69270bad1f7a"
+     ],
+     "object": "the sale"
+    },
+    {
+     "key": "s8",
+     "relation": "keep him bound as far as",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the merchant",
+     "subject_ids": [
+      "CH-4215efcaeb4a"
+     ],
+     "object": "the Holy Land",
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s9",
+     "relation": "let him loose",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the merchant",
+     "subject_ids": [
+      "CH-4215efcaeb4a"
+     ],
+     "object": "before then",
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s10",
+     "relation": "wrote with their own hands",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the brothers of Yusuf",
+     "subject_ids": [
+      "CH-69270bad1f7a"
+     ],
+     "object": "a deed of how they sold him",
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s11",
+     "relation": "handed to the merchant",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the brothers of Yusuf",
+     "subject_ids": [
+      "CH-69270bad1f7a"
+     ],
+     "object": "his deed"
+    },
+    {
+     "key": "s12",
+     "relation": "is taken away",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "in chains",
+     "subject_group": "LEG.ENSLAVED"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "A poco de rato sus hermanos vinieron\nE demandar a Yusuf",
+     "same_as": [
+      "PO-055353bf4f45"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "su cativo lo fiçieron",
+     "same_as": [
+      "PO-055353bf4f45"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Él se lo otorgó, pues ellos lo quisieron"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Yahuda los consejó alli por do vinieron"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "conditional",
+     "words": "Veinte dineros daré por él",
+     "same_as": [
+      "PO-6a44bac6c7d5"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "conditional",
+     "words": "si lo vendedes",
+     "same_as": [
+      "PO-6a44bac6c7d5"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Veinte dineros daré por él, si lo vendedes",
+     "same_as": [
+      "PO-6a44bac6c7d5"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "Placenos"
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "calls_for",
+     "words": "con que lo empresionedes\nFasta la Tierra Santa",
+     "same_as": [
+      "PO-55b8ed68ba14"
+     ]
+    },
+    {
+     "key": "c10",
+     "saying": "y2",
+     "statement": "s9",
+     "stance": "forbids",
+     "words": "que non lo soltarédes",
+     "same_as": [
+      "PO-55b8ed68ba14"
+     ]
+    },
+    {
+     "key": "c11",
+     "saying": "y0",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "Fiçieronle sus cartas de como lo vendieron,\nE todo por sus manos por escripto lo pusieron"
+    },
+    {
+     "key": "c12",
+     "saying": "y0",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "Ad aquel mercader su carta le rindieron",
+     "same_as": [
+      "PO-248b2866872c"
+     ]
+    },
+    {
+     "key": "c13",
+     "saying": "y0",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "E levanlo encadenado asi como pusieron",
+     "same_as": [
+      "PO-248b2866872c"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "They accept, on one condition.",
+     "answer": "y2",
+     "words": "Placenos"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "He is a captive by nothing but their word: no war, no debt, no capture",
+     "why_en": "The poem has just shown them throw him into the well, and says «lo fiçieron»",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c10",
+     "says_en": "They fear that he may come back or be believed",
+     "why_en": "They ask for him to be bound until he is far away",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s9",
+     "what_en": "why the Holy Land is the limit",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "como-si-fueses-ovelha",
+   "work_passages": [
+    "WP-20cd54bceb3c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The buyer is astonished at how they sold him.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator of the poem"
+      },
+      {
+       "role": "composer",
+       "who": "not known"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El mercader",
+       "id": "CH-4215efcaeb4a"
+      },
+      {
+       "role": "addressee",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      }
+     ],
+     "words": "Dijo el mercader: «Esta hi es maravella"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Los hermanos de Yusuf",
+       "id": "CH-69270bad1f7a"
+      },
+      {
+       "role": "addressee",
+       "who": "El mercader",
+       "id": "CH-4215efcaeb4a"
+      }
+     ],
+     "words": "Disiendo que eras ladron e de falsa pellelha"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the sale",
+     "object": "a thing to wonder at"
+    },
+    {
+     "key": "s2",
+     "relation": "sold",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the brothers of Yusuf",
+     "subject_ids": [
+      "CH-69270bad1f7a"
+     ],
+     "object": "Yusuf",
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s3",
+     "relation": "was sold as if he were",
+     "kind": "like",
+     "holds": "once",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "a sheep",
+     "subject_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "beast_or_thing",
+       "word": "ovelha"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "a thief",
+     "subject_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "ladron"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "is of",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "a false nature",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s6",
+     "relation": "would give for people like those",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the merchant",
+     "subject_ids": [
+      "CH-4215efcaeb4a"
+     ],
+     "object": "not a trifle"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Esta hi es maravella"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Ellos te vendieron",
+     "same_as": [
+      "PO-5a7ea7372355"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Ellos te vendieron como si fueses ovelha",
+     "same_as": [
+      "PO-5a7ea7372355"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Disiendo que eras ladron",
+     "same_as": [
+      "PO-16710dbb970c"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "e de falsa pellelha",
+     "same_as": [
+      "PO-16710dbb970c"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Yo por tales como aquesos non daria una arbella",
+     "same_as": [
+      "PO-b388f37263c9"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "He sees the wrong and keeps what he bought",
+     "why_en": "He goes on to take Yusuf away in chains",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c4",
+     "says_en": "The name of thief is the reason given for selling him",
+     "why_en": "It goes with the sale: they sold him saying it",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s6",
+     "what_en": "whether «tales como aquesos» are the brothers",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "llevanme-con-cadena",
+   "work_passages": [
+    "WP-3cbfa83c3627"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "At his mother's grave Yusuf tells what has been done to him.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator of the poem"
+      },
+      {
+       "role": "composer",
+       "who": "not known"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      },
+      {
+       "role": "addressee",
+       "who": "his dead mother"
+      }
+     ],
+     "words": "Dijo: «Madre, sennora, perdónete el Criador"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "jumps down from",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "the camel"
+    },
+    {
+     "key": "s2",
+     "relation": "noticed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the black man who guards Yusuf",
+     "subject_ids": [
+      "CH-463013255959"
+     ],
+     "object": "him",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s3",
+     "relation": "was guarding",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "the black man who guards Yusuf",
+     "subject_ids": [
+      "CH-463013255959"
+     ],
+     "object": "him",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s4",
+     "relation": "falls and drags",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "his chain",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s5",
+     "relation": "goes weeping to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "the grave of his mother"
+    },
+    {
+     "key": "s6",
+     "relation": "would grieve for",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "his mother",
+     "object": "him, if she saw him"
+    },
+    {
+     "key": "s7",
+     "relation": "is taken in chains as",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "a captive with a master",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s8",
+     "relation": "was sold by",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "his brothers",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s9",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "a traitor",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s10",
+     "relation": "had wronged",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "his brothers"
+    },
+    {
+     "key": "s11",
+     "relation": "parted him from",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the brothers of Yusuf",
+     "subject_ids": [
+      "CH-69270bad1f7a"
+     ],
+     "object": "his father before his death"
+    },
+    {
+     "key": "s12",
+     "relation": "dealt with him by",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the brothers of Yusuf",
+     "subject_ids": [
+      "CH-69270bad1f7a"
+     ],
+     "object": "craft and falsehood"
+    },
+    {
+     "key": "s13",
+     "relation": "sold him for",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the brothers of Yusuf",
+     "subject_ids": [
+      "CH-69270bad1f7a"
+     ],
+     "object": "a poor price",
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s14",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "worn and afflicted",
+     "subject_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "cueyto"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Dió salto del camello do iba cabalgando"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "No lo sintió el negro que lo iba guardando",
+     "same_as": [
+      "PO-e51445579220"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "el negro que lo iba guardando",
+     "same_as": [
+      "PO-e51445579220"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Cayó Yusuf en tierra, la cadena rastrando"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Fuese para la fuesa de su madre lorando"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "conditional",
+     "words": "Madre, si me veyeses, de mi hobieses dolor"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "Liévanme con cadena captivo, con sennor",
+     "same_as": [
+      "PO-87ce41e0a26e"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "Vendido de mis hermanos",
+     "same_as": [
+      "PO-47fff2af7c8b"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "como si fuera taraidor",
+     "same_as": [
+      "PO-47fff2af7c8b"
+     ]
+    },
+    {
+     "key": "c10",
+     "saying": "y1",
+     "statement": "s10",
+     "stance": "denies",
+     "words": "Ellos me han vendido non teniéndoles tuerto"
+    },
+    {
+     "key": "c11",
+     "saying": "y1",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "Partiéronme de mi padre ante que fuese muerto"
+    },
+    {
+     "key": "c12",
+     "saying": "y1",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "Con arte e con falsia ellos me hobieron vuelto"
+    },
+    {
+     "key": "c13",
+     "saying": "y1",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "Por mal presio me vendieron",
+     "same_as": [
+      "PO-de6e17fca9f2"
+     ]
+    },
+    {
+     "key": "c14",
+     "saying": "y1",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "e voy ajado e cueyto",
+     "same_as": [
+      "PO-de6e17fca9f2"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "cannot_say",
+     "told_by": "reader",
+     "note_en": "His mother is dead."
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c7",
+     "says_en": "To be a captive is to have a master",
+     "why_en": "He says the two things together, «captivo, con sennor»",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c13",
+     "says_en": "The low price hurts him as well as the sale",
+     "why_en": "He brings it up again as king, when he faces his brothers",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "no-soy-malo-ni-ladron",
+   "work_passages": [
+    "WP-47efe4d31179"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The guard repeats to the captive what his sellers said of him, and he denies it.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator of the poem"
+      },
+      {
+       "role": "composer",
+       "who": "not known"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El negro que guarda a Yusuf",
+       "id": "CH-463013255959"
+      },
+      {
+       "role": "addressee",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      }
+     ],
+     "words": "Dijo: «Tu eres malo e ladron complido"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      },
+      {
+       "role": "addressee",
+       "who": "El negro que guarda a Yusuf",
+       "id": "CH-463013255959"
+      }
+     ],
+     "words": "Dijole Yusuf: «Yo... no soy malo ni ladron"
+    },
+    {
+     "key": "y3",
+     "inside": "y2",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      },
+      {
+       "role": "addressee",
+       "who": "Alláh"
+      }
+     ],
+     "words": "Ruego ad Alláh del cielo e lo fago oraçion"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "looks for",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the black man who guards Yusuf",
+     "subject_ids": [
+      "CH-463013255959"
+     ],
+     "object": "Yusuf and does not find him on the camel",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s2",
+     "relation": "finds at the grave",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the black man who guards Yusuf",
+     "subject_ids": [
+      "CH-463013255959"
+     ],
+     "object": "Yusuf weeping",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s3",
+     "relation": "beats badly",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the black man who guards Yusuf",
+     "subject_ids": [
+      "CH-463013255959"
+     ],
+     "object": "Yusuf",
+     "subject_group": "ORI.NEGRO",
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s4",
+     "relation": "falls",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "senseless",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "wicked",
+     "subject_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "malo"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "a complete thief",
+     "subject_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "ladron"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "said so to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "those who sold him",
+     "object": "the merchant's people"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s7",
+     "to": "s6"
+    },
+    {
+     "key": "s8",
+     "relation": "lies",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "his mother",
+     "object": "here"
+    },
+    {
+     "key": "s9",
+     "relation": "comes to ask",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "his mother's pardon"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "explains",
+     "from": "s9",
+     "to": "s6",
+     "to_denied": true
+    },
+    {
+     "key": "s10",
+     "relation": "bears",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "any guilt towards the guard"
+    },
+    {
+     "key": "s11",
+     "relation": "gives to the guard",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Alláh",
+     "object": "his curse",
+     "object_group": "ORI.NEGRO"
+    },
+    {
+     "key": "l3",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s10",
+     "to": "s11",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Requirió a Yusuf, e non lo falló en ella"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Fallólo en el fosal llorando, ques maravella"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Cuando el negro lo vido, húbolo mal ferido",
+     "same_as": [
+      "PO-1cd7d5db9377"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "E luego en aquella hora cayó amortesido"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Tu eres malo",
+     "same_as": [
+      "PO-7498ccd37b0b"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Tu eres malo e ladron complido",
+     "same_as": [
+      "PO-7498ccd37b0b"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "Ansí nos lo dijeron los que te hobieron vendido"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Tu eres malo e ladron complido;\nAnsí nos lo dijeron los que te hobieron vendido",
+     "same_as": [
+      "PO-7498ccd37b0b"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "no soy malo ni ladron",
+     "same_as": [
+      "PO-e4d7c9c67629"
+     ]
+    },
+    {
+     "key": "c10",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "no soy malo ni ladron",
+     "same_as": [
+      "PO-e4d7c9c67629"
+     ]
+    },
+    {
+     "key": "c11",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "Mas aqui yas la mi madre"
+    },
+    {
+     "key": "c12",
+     "saying": "y2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "e véngola pedir perdon"
+    },
+    {
+     "key": "c13",
+     "saying": "y2",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "no soy malo ni ladron,\nMas aqui yas la mi madre, e véngola pedir perdon",
+     "same_as": [
+      "PO-e4d7c9c67629"
+     ]
+    },
+    {
+     "key": "c14",
+     "saying": "y3",
+     "statement": "s10",
+     "stance": "conditional",
+     "words": "Que si culpa non te tengo",
+     "same_as": [
+      "PO-156f8fcf929a"
+     ]
+    },
+    {
+     "key": "c15",
+     "saying": "y3",
+     "statement": "s11",
+     "stance": "calls_for",
+     "words": "él te dé su maldiçion",
+     "same_as": [
+      "PO-156f8fcf929a"
+     ]
+    },
+    {
+     "key": "c16",
+     "saying": "y3",
+     "statement": "l3",
+     "stance": "affirms",
+     "words": "Que si culpa non te tengo, él te dé su maldiçion",
+     "same_as": [
+      "PO-156f8fcf929a"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "beside",
+     "told_by": "text",
+     "note_en": "He denies the insult, and only then says why he left the camel.",
+     "words": "Mas aqui yas la mi madre"
+    },
+    {
+     "question": "y3",
+     "met": "not_told",
+     "told_by": "reader",
+     "note_en": "Nobody in the passage answers. The next day the sky goes dark and the guard confesses."
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c7",
+     "says_en": "The insult travels with the sale: the brothers say it, the merchant hears it, the guard believes it",
+     "why_en": "He gives them as his source",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s3",
+     "what_en": "whether the guard is himself enslaved",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "el-negro-perdonado",
+   "work_passages": [
+    "WP-f4e356df3c7f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The guard confesses, and the captive is offered his revenge and forgives.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator of the poem"
+      },
+      {
+       "role": "composer",
+       "who": "not known"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El negro que guarda a Yusuf",
+       "id": "CH-463013255959"
+      },
+      {
+       "role": "addressee",
+       "who": "El mercader",
+       "id": "CH-4215efcaeb4a"
+      }
+     ],
+     "words": "Dijo el negro: «Sennor, yo di una punnada"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El mercader",
+       "id": "CH-4215efcaeb4a"
+      },
+      {
+       "role": "addressee",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      }
+     ],
+     "words": "Llamó el mercader a Yusuf una vegada,\nQue se vengase del negro e de la su yerrada"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      },
+      {
+       "role": "addressee",
+       "who": "El mercader",
+       "id": "CH-4215efcaeb4a"
+      }
+     ],
+     "words": "Dijo Yusuf: «Amigo, eso no es de mi afar",
+     "answers": "y2"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El mercader",
+       "id": "CH-4215efcaeb4a"
+      },
+      {
+       "role": "addressee",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      }
+     ],
+     "words": "Dijo a Yusuf: «Ah hermano, ay amigo granado"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "gave a punch to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the black man who guards Yusuf",
+     "subject_ids": [
+      "CH-463013255959"
+     ],
+     "object": "the captive",
+     "subject_group": "ORI.NEGRO",
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s2",
+     "relation": "was running away",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "at dawn",
+     "subject_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "fugitive",
+       "word": "fuia"
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s1"
+    },
+    {
+     "key": "s3",
+     "relation": "takes revenge on",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "the black man",
+     "object_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s4",
+     "relation": "did",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the black man who guards Yusuf",
+     "subject_ids": [
+      "CH-463013255959"
+     ],
+     "object": "a wrong",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "revenge",
+     "object": "his business"
+    },
+    {
+     "key": "s6",
+     "relation": "is one of those who",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "want revenge",
+     "subject_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "vengeful",
+       "word": "vengar"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "comes of",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "a root that makes him want to forgive",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s8",
+     "relation": "wants to do so, though",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "the wrong is great"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s6",
+     "to": "s7",
+     "from_denied": true
+    },
+    {
+     "key": "s9",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the black man who guards Yusuf",
+     "subject_ids": [
+      "CH-463013255959"
+     ],
+     "object": "forgiven",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s10",
+     "relation": "grew",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "the day",
+     "object": "light"
+    },
+    {
+     "key": "l3",
+     "kind": "link",
+     "relation": "follows",
+     "from": "s10",
+     "to": "s9"
+    },
+    {
+     "key": "s11",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "not_said",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "brother and worthy friend",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s12",
+     "relation": "would have let loose",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the merchant",
+     "subject_ids": [
+      "CH-4215efcaeb4a"
+     ],
+     "object": "Yusuf",
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s13",
+     "relation": "holds back",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the agreement",
+     "object": "the merchant"
+    },
+    {
+     "key": "l4",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s11",
+     "to": "s13"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "yo di una punnada\nAd aquel vuestro cativo",
+     "same_as": [
+      "PO-7d5427bf0575",
+      "PO-d5377e7dc370"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Ad aquel vuestro cativo que fuia a la alborada",
+     "same_as": [
+      "PO-d5377e7dc370"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "yo di una punnada\nAd aquel vuestro cativo que fuia a la alborada",
+     "same_as": [
+      "PO-7d5427bf0575",
+      "PO-d5377e7dc370"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "Que se vengase del negro",
+     "same_as": [
+      "PO-2f20255c07fb"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "e de la su yerrada",
+     "same_as": [
+      "PO-2f20255c07fb"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "eso no es de mi afar"
+    },
+    {
+     "key": "c7",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "Que yo non so de aquesos que se quieren vengar",
+     "same_as": [
+      "PO-30ca8920baec"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y3",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "Mas soy de tal rais, que quiero perdonar",
+     "same_as": [
+      "PO-30ca8920baec"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y3",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "Gran yerra que seia, yo asi lo quiero far"
+    },
+    {
+     "key": "c10",
+     "saying": "y3",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "Que yo non so de aquesos que se quieren vengar,\nMas soy de tal rais, que quiero perdonar",
+     "same_as": [
+      "PO-30ca8920baec"
+     ]
+    },
+    {
+     "key": "c11",
+     "saying": "y0",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "el negro perdonado",
+     "same_as": [
+      "PO-e5ad5ce0ed01"
+     ]
+    },
+    {
+     "key": "c12",
+     "saying": "y0",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "Aclareçió el dia"
+    },
+    {
+     "key": "c13",
+     "saying": "y0",
+     "statement": "l3",
+     "stance": "affirms",
+     "words": "De que aquesto fue fecho, e el negro perdonado,\nAclareçió el dia",
+     "same_as": [
+      "PO-e5ad5ce0ed01"
+     ]
+    },
+    {
+     "key": "c14",
+     "saying": "y4",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "Ah hermano, ay amigo granado",
+     "same_as": [
+      "PO-7fbdff14025b"
+     ]
+    },
+    {
+     "key": "c15",
+     "saying": "y4",
+     "statement": "s12",
+     "stance": "conditional",
+     "words": "ya habriate soltado",
+     "same_as": [
+      "PO-7fbdff14025b"
+     ]
+    },
+    {
+     "key": "c16",
+     "saying": "y4",
+     "statement": "s13",
+     "stance": "conditional",
+     "words": "Si no por la composiçion",
+     "same_as": [
+      "PO-7fbdff14025b"
+     ]
+    },
+    {
+     "key": "c17",
+     "saying": "y4",
+     "statement": "l4",
+     "stance": "affirms",
+     "words": "Ah hermano, ay amigo granado,\nSi no por la composiçion, ya habriate soltado",
+     "same_as": [
+      "PO-7fbdff14025b"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y2",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "He will not.",
+     "answer": "y3",
+     "words": "eso no es de mi afar"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "He owns the blow and still gives his reason for it",
+     "why_en": "He adds that the captive was running away",
+     "sure": 2
+    },
+    {
+     "key": "i2",
+     "about": "c14",
+     "says_en": "The man who owns him calls him brother, and he stays in chains",
+     "why_en": "«Si no por la composiçion»",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s13",
+     "what_en": "what the agreement is: the condition of the brothers, it seems, not to loose him before the Holy Land",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "mi-es-cativo-leal",
+   "work_passages": [
+    "WP-72b2d69a61a2"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The captive is made ready for sale, and the crowd takes him for an angel.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator of the poem"
+      },
+      {
+       "role": "composer",
+       "who": "not known"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the people of the town"
+      },
+      {
+       "role": "addressee",
+       "who": "El mercader",
+       "id": "CH-4215efcaeb4a"
+      }
+     ],
+     "words": "Deçian las gentes ad aquel mercadero\nSe era aquel ángel u hombre santurero"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El mercader",
+       "id": "CH-4215efcaeb4a"
+      },
+      {
+       "role": "addressee",
+       "who": "the people of the town"
+      }
+     ],
+     "words": "Dijo: «Anda mi es cativo leal e verdadero",
+     "answers": "y1"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "let loose from the chain",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s2",
+     "relation": "dress in purple and silk",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the merchant's people",
+     "object": "Yusuf",
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s3",
+     "relation": "gives light to",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "the cloudy day"
+    },
+    {
+     "key": "s4",
+     "relation": "lights up",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "everything where he goes",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "an angel or a holy man",
+     "subject_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "admired",
+       "word": "santurero"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "is in his power as",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "a captive",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "loyal",
+     "subject_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "loyal",
+       "word": "leal"
+      }
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "truthful",
+     "subject_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "verdadero"
+      }
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "would like to sell",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the merchant",
+     "subject_ids": [
+      "CH-4215efcaeb4a"
+     ],
+     "object": "him, if he found a buyer",
+     "object_group": "LEG.ENSLAVED"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Yusuf luego fue suelto, en el rio lo vaçiaron"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "De púlpura e de seda muy bien lo aguisaron"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "El dia era nublo e él bien lo aclaraba"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Por do quier que pasaba él todo lo alombraba",
+     "same_as": [
+      "PO-d636e8a15942"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "questions",
+     "words": "Se era aquel ángel u hombre santurero",
+     "same_as": [
+      "PO-ee17efb9c92f"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Anda mi es cativo",
+     "same_as": [
+      "PO-a47a7768876e"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "cativo leal",
+     "same_as": [
+      "PO-a47a7768876e"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "cativo leal e verdadero",
+     "same_as": [
+      "PO-a47a7768876e"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "Querrialo vender, sil fallase mercadero",
+     "same_as": [
+      "PO-a47a7768876e"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "He answers what he is by saying whose he is.",
+     "answer": "y2",
+     "words": "mi es cativo leal e verdadero"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c6",
+     "says_en": "They ask whether he is an angel, and the answer is a price",
+     "why_en": "He says that he is his captive and is for sale",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c2",
+     "says_en": "The silk is for the market",
+     "why_en": "The sale is announced in the next quatrain",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "su-peso-de-plata",
+   "work_passages": [
+    "WP-5ae6fc50e6de"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The bids, and the king who buys him and takes him as a son.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator of the poem"
+      },
+      {
+       "role": "composer",
+       "who": "not known"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "offered for him",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "people",
+     "object": "his weight in silver",
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s2",
+     "relation": "offered another weight in",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "people",
+     "object": "enamelled gold"
+    },
+    {
+     "key": "s3",
+     "relation": "offered his weight in",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "people",
+     "object": "precious stones and pearls"
+    },
+    {
+     "key": "s4",
+     "relation": "bought him for",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the king",
+     "subject_ids": [
+      "CH-cefa6396583d"
+     ],
+     "object": "his weight in jewels",
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s5",
+     "relation": "took him to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the king",
+     "subject_ids": [
+      "CH-cefa6396583d"
+     ],
+     "object": "his wife Zalija"
+    },
+    {
+     "key": "s6",
+     "relation": "took him as",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the king and Zalija",
+     "subject_ids": [
+      "CH-cefa6396583d",
+      "CH-3fcf08fb632e"
+     ],
+     "object": "their lawful and eldest son",
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s7",
+     "relation": "loved",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "the king and Zalija",
+     "subject_ids": [
+      "CH-cefa6396583d",
+      "CH-3fcf08fb632e"
+     ],
+     "object": "him"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Por él daban su peso de plata bien pesado",
+     "same_as": [
+      "PO-6b266aa6d00c"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Asimismo facian otro de oro esmaltado"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "De piedras preçiosas, como diçe el deitado,\nAsimismo su peso de aljóhar granado"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Complólo el rey por su peso de alchohor",
+     "same_as": [
+      "PO-2bd555cd6c73"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Llevólo a su mujer Zalija, con amor"
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Tomáronlo por filho legitimo e mayor",
+     "same_as": [
+      "PO-7f5599031752"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "Amáronlo entrambos de muy buen amor"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c6",
+     "says_en": "Bought as a captive, he is a son in the house, and Zalija and the ladies still call him a captive",
+     "why_en": "They call him «mi cativo» and «su cativo» later",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s4",
+     "what_en": "whether this king is the one whose dream he reads later: the poem tells them as one",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "quien-compra-profeta",
+   "work_passages": [
+    "WP-ca7c5eceb1b5"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-28",
+   "note_en": "The crier and the captive discuss what to cry.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator of the poem"
+      },
+      {
+       "role": "composer",
+       "who": "not known"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El pregonero",
+       "id": "CH-5da1f26e1e57"
+      },
+      {
+       "role": "addressee",
+       "who": "the people of the town"
+      }
+     ],
+     "words": "Dijo: «¿Quién compra profeta cuerdo e sabidor"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      },
+      {
+       "role": "addressee",
+       "who": "El pregonero",
+       "id": "CH-5da1f26e1e57"
+      }
+     ],
+     "words": "Dijo Yusuf: «Non pergones, amado"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El pregonero",
+       "id": "CH-5da1f26e1e57"
+      },
+      {
+       "role": "addressee",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      }
+     ],
+     "words": "Dijo el pergonero: «Eso non faré, amado",
+     "answers": "y2"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      },
+      {
+       "role": "addressee",
+       "who": "El pregonero",
+       "id": "CH-5da1f26e1e57"
+      }
+     ],
+     "words": "Pergona la verdad, e non quieras falsar"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "cried with relish",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the crier",
+     "subject_ids": [
+      "CH-5da1f26e1e57"
+     ],
+     "object": "the sale"
+    },
+    {
+     "key": "s2",
+     "relation": "buys",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "somebody",
+     "object": "a wise prophet",
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "sensible and wise",
+     "subject_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "clever",
+       "word": "sabidor"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "loyal, truthful and firm in the Creator",
+     "subject_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "loyal",
+       "word": "Leal"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "shows in",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "his worth",
+     "object": "his deeds"
+    },
+    {
+     "key": "s6",
+     "relation": "cries",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the crier",
+     "subject_ids": [
+      "CH-5da1f26e1e57"
+     ],
+     "object": "that"
+    },
+    {
+     "key": "s7",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the crier",
+     "subject_ids": [
+      "CH-5da1f26e1e57"
+     ],
+     "object": "«who will buy a dull captive»"
+    },
+    {
+     "key": "s8",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "a dull captive",
+     "subject_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "dull",
+       "word": "torpe"
+      }
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "degraded",
+     "subject_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "despised",
+       "word": "aviltado"
+      }
+     ]
+    },
+    {
+     "key": "s10",
+     "relation": "will do",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the crier",
+     "subject_ids": [
+      "CH-5da1f26e1e57"
+     ],
+     "object": "that"
+    },
+    {
+     "key": "s11",
+     "relation": "would buy him gladly, if he said",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "people",
+     "object": "that",
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s11",
+     "to": "s10",
+     "from_denied": true,
+     "to_denied": true
+    },
+    {
+     "key": "s12",
+     "relation": "cries",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the crier",
+     "subject_ids": [
+      "CH-5da1f26e1e57"
+     ],
+     "object": "the truth"
+    },
+    {
+     "key": "s13",
+     "relation": "falsifies",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the crier",
+     "subject_ids": [
+      "CH-5da1f26e1e57"
+     ],
+     "object": "the cry"
+    },
+    {
+     "key": "s14",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "a prophet of high birth",
+     "subject_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "noble",
+       "word": "alto lugar"
+      }
+     ]
+    },
+    {
+     "key": "s15",
+     "relation": "is the son of",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "Yacop",
+     "subject_group": "LEG.ENSLAVED"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Levantóse el pergonero e pergonó a sabor"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "¿Quién compra profeta cuerdo e sabidor",
+     "same_as": [
+      "PO-6ebf187b0d4b"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "profeta cuerdo e sabidor",
+     "same_as": [
+      "PO-6ebf187b0d4b"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Leal e verdadero, firme en el Criador",
+     "same_as": [
+      "PO-6ebf187b0d4b"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Ansí como paresçe por su fecho e valor"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "forbids",
+     "words": "Non pergones, amado"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "Di, quien comprará cativo torpe e aviltado",
+     "same_as": [
+      "PO-9d897f74390e"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "cativo torpe e aviltado",
+     "same_as": [
+      "PO-9d897f74390e"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "cativo torpe e aviltado",
+     "same_as": [
+      "PO-9d897f74390e"
+     ]
+    },
+    {
+     "key": "c10",
+     "saying": "y3",
+     "statement": "s10",
+     "stance": "denies",
+     "words": "Eso non faré"
+    },
+    {
+     "key": "c11",
+     "saying": "y3",
+     "statement": "s11",
+     "stance": "conditional",
+     "words": "Que si aqueso dijiese non te mercarian de grado"
+    },
+    {
+     "key": "c12",
+     "saying": "y3",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Eso non faré, amado;\nQue si aqueso dijiese non te mercarian de grado"
+    },
+    {
+     "key": "c13",
+     "saying": "y4",
+     "statement": "s12",
+     "stance": "calls_for",
+     "words": "Pergona la verdad"
+    },
+    {
+     "key": "c14",
+     "saying": "y4",
+     "statement": "s13",
+     "stance": "forbids",
+     "words": "e non quieras falsar"
+    },
+    {
+     "key": "c15",
+     "saying": "y4",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "profeta e de alto lugar",
+     "same_as": [
+      "PO-ae189f6e0190"
+     ]
+    },
+    {
+     "key": "c16",
+     "saying": "y4",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "Filho es de Yacop, si le oistes nombrar",
+     "same_as": [
+      "PO-ae189f6e0190"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y2",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "He refuses, because nobody would buy him.",
+     "answer": "y3",
+     "words": "Eso non faré, amado"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c8",
+     "says_en": "He offers the two extremes: what a captive is worth in people's eyes, and who he is",
+     "why_en": "First «cativo torpe e aviltado», then «profeta e de alto lugar»",
+     "sure": 2
+    },
+    {
+     "key": "i2",
+     "about": "c11",
+     "says_en": "The crier thinks of the sale, and not of the truth",
+     "why_en": "He says that nobody would buy",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s8",
+     "what_en": "why he asks to be cried so low",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "tu-eres-mi-cativo",
+   "work_passages": [
+    "WP-a5a1632a3d53"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Zalija calls on her right as his mistress to make him yield.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator of the poem"
+      },
+      {
+       "role": "composer",
+       "who": "not known"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Zalija",
+       "id": "CH-3fcf08fb632e"
+      },
+      {
+       "role": "addressee",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      }
+     ],
+     "words": "Diçiéndole Zalija: «Esta es fiera... manera"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "her captive",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Zalija",
+     "subject_ids": [
+      "CH-3fcf08fb632e"
+     ],
+     "object": "his sure mistress"
+    },
+    {
+     "key": "s3",
+     "relation": "can make him",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Zalija",
+     "subject_ids": [
+      "CH-3fcf08fb632e"
+     ],
+     "object": "come her way",
+     "norm": "can"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s1",
+     "to": "s3",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Tú eres mi cativo",
+     "same_as": [
+      "PO-2686642f880f"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "e yo tu sennora sertera",
+     "same_as": [
+      "PO-2686642f880f"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "E no puedo faser te guies a mi carrera"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Tú eres mi cativo, e yo tu sennora sertera,\nE no puedo faser te guies a mi carrera",
+     "same_as": [
+      "PO-2686642f880f"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "To be his owner should be enough, she thinks, for him to give her his body",
+     "why_en": "She puts the title of mistress before the complaint that he does not come to her",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s2",
+     "what_en": "whether the damaged line «Esta es fiera... manera» lacks a word",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "no-vengo-de-tal-morgon",
+   "work_passages": [
+    "WP-b3cfa81c0cab"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Zalija accuses him, the king believes her, and he answers with his birth.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator of the poem"
+      },
+      {
+       "role": "composer",
+       "who": "not known"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Zalija",
+       "id": "CH-3fcf08fb632e"
+      },
+      {
+       "role": "addressee",
+       "who": "El rey",
+       "id": "CH-cefa6396583d"
+      }
+     ],
+     "words": "Diçiendo al buen rey: «Ya, sennor, de tus parelhos"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El rey",
+       "id": "CH-cefa6396583d"
+      },
+      {
+       "role": "addressee",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      }
+     ],
+     "words": "Dijo el rey a Yusuf aquesta razon:\n«¿Cómo me has pensado en tan grande traiçion"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      },
+      {
+       "role": "addressee",
+       "who": "El rey",
+       "id": "CH-cefa6396583d"
+      }
+     ],
+     "words": "La hora, dijo Yusuf, no vengo de tal morgon",
+     "answers": "y2"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has her hair loose like",
+     "kind": "like",
+     "holds": "once",
+     "subject": "Zalija",
+     "subject_ids": [
+      "CH-3fcf08fb632e"
+     ],
+     "object": "a woman who has been forced"
+    },
+    {
+     "key": "s2",
+     "relation": "are needed",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the king's counsels",
+     "object": "here"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "the king's captive, kept in trust",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s4",
+     "relation": "attacked without any pity",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "Zalija",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s5",
+     "relation": "brought him up as",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Zalija",
+     "subject_ids": [
+      "CH-3fcf08fb632e"
+     ],
+     "object": "a mother does a son"
+    },
+    {
+     "key": "s6",
+     "relation": "has planned against the king",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "a great treason",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s7",
+     "relation": "had placed him in",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "the king",
+     "subject_ids": [
+      "CH-cefa6396583d"
+     ],
+     "object": "his heart"
+    },
+    {
+     "key": "s8",
+     "relation": "comes of",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "such stock",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contradicts",
+     "from": "s8",
+     "to": "s6",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Zalija tenia tendidos sus cabellos,\nEn manera de forzada"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Aqui son menester todos los tus conselhos"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Cata aqui tu cativo que tenias en fieldad",
+     "same_as": [
+      "PO-8e1fc81cd35a"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Hame caesido por sin ninguna piedad",
+     "same_as": [
+      "PO-8e1fc81cd35a"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Como façe madre a filho, ansi yo lo quise far"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "¿Cómo me has pensado en tan grande traiçion",
+     "same_as": [
+      "PO-6725b1a7ad02"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "Toviendote aqui puesto en mi corazon"
+    },
+    {
+     "key": "c8",
+     "saying": "y3",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "no vengo de tal morgon",
+     "same_as": [
+      "PO-ce5c1948ec18"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y3",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "no vengo de tal morgon",
+     "same_as": [
+      "PO-ce5c1948ec18"
+     ]
+    }
+   ],
+   "markers": [
+    {
+     "words": "En manera de",
+     "effect": "contrary_to_fact",
+     "reach": [
+      {
+       "stance": "c1",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "En manera de forzada",
+     "effect": "contrary_to_fact",
+     "reach": [
+      {
+       "stance": "c4",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y2",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "He denies it by his birth, and does not accuse Zalija.",
+     "answer": "y3",
+     "words": "no vengo de tal morgon"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c8",
+     "says_en": "He gives his birth as proof that he could not do it",
+     "why_en": "He answers a charge about a deed with where he comes from",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s4",
+     "what_en": "what «caesido» means",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "con-su-cativo",
+   "work_passages": [
+    "WP-affd9f8c75f3"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-28",
+   "note_en": "The ladies of the place blame Zalija for wanting a captive.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator of the poem"
+      },
+      {
+       "role": "composer",
+       "who": "not known"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Las dueñas del lugar",
+       "id": "CH-6ead8fd0ba1e"
+      },
+      {
+       "role": "addressee",
+       "who": "Zalija",
+       "id": "CH-3fcf08fb632e"
+      }
+     ],
+     "words": "Reutaban a Zalija las duennas del lugar"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "reproach",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the ladies of the place",
+     "subject_ids": [
+      "CH-6ead8fd0ba1e"
+     ],
+     "object": "Zalija"
+    },
+    {
+     "key": "s2",
+     "relation": "wanted to dally with",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Zalija",
+     "subject_ids": [
+      "CH-3fcf08fb632e"
+     ],
+     "object": "her captive",
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s3",
+     "relation": "went with cunning to look for",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Zalija",
+     "subject_ids": [
+      "CH-3fcf08fb632e"
+     ],
+     "object": "the ladies"
+    },
+    {
+     "key": "s4",
+     "relation": "invited",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Zalija",
+     "subject_ids": [
+      "CH-3fcf08fb632e"
+     ],
+     "object": "all of them to eat"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s1"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Reutaban a Zalija las duennas del lugar",
+     "same_as": [
+      "PO-745326636403"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "con su cativo queria voltariar",
+     "same_as": [
+      "PO-745326636403"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "con su cativo queria voltariar",
+     "same_as": [
+      "PO-745326636403"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Ella de que lo supo arte las fue a buscar"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Convidólas a todas e llevólas a yantar"
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Reutaban a Zalija las duennas del lugar\nPorque con su cativo queria voltariar",
+     "same_as": [
+      "PO-745326636403"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "What they blame is that he is a captive, more than that she is married",
+     "why_en": "The word chosen is «cativo»",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s1",
+     "what_en": "the words that the ladies used",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "mas-quiero-ser-preso",
+   "work_passages": [
+    "WP-8fc10a4aea8a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "He chooses prison, and Zalija has him locked up.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator of the poem"
+      },
+      {
+       "role": "composer",
+       "who": "not known"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      },
+      {
+       "role": "addressee",
+       "who": "his father, who is far away"
+      }
+     ],
+     "words": "Yusuf, cuando aquesto vido, reclamóse al Criador,\nDiçiendo: «Padre mio, de mi hayades dolor"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Zalija",
+       "id": "CH-3fcf08fb632e"
+      },
+      {
+       "role": "addressee",
+       "who": "El rey",
+       "id": "CH-cefa6396583d"
+      }
+     ],
+     "words": "Dijo al buen rey: «Este me ha difamado"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "have turned to",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "many women",
+     "object": "love of him"
+    },
+    {
+     "key": "s2",
+     "relation": "would rather be",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "a prisoner"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "a traitor",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "instead_of",
+     "from": "s2",
+     "to": "s3",
+     "to_denied": true
+    },
+    {
+     "key": "s4",
+     "relation": "has defamed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "Zalija",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s5",
+     "relation": "is to blame",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Zalija",
+     "subject_ids": [
+      "CH-3fcf08fb632e"
+     ],
+     "object": "for it"
+    },
+    {
+     "key": "s6",
+     "relation": "puts in prison",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the king's wife",
+     "object": "Yusuf",
+     "object_group": "LEG.PRISONER"
+    },
+    {
+     "key": "s7",
+     "relation": "gives way and obeys",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "Zalija",
+     "subject_group": "LEG.PRISONER"
+    },
+    {
+     "key": "s8",
+     "relation": "swore that he would not come out",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the king",
+     "subject_ids": [
+      "CH-cefa6396583d"
+     ],
+     "object": "while he lived"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s7",
+     "to": "s6"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Son tornadas de una muchas en mi amor"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Pues mas quiero ser preso",
+     "same_as": [
+      "PO-3c63ff3dff02"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "que non ser traidor",
+     "same_as": [
+      "PO-3c63ff3dff02"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "mas quiero ser preso que non ser traidor",
+     "same_as": [
+      "PO-3c63ff3dff02"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Este me ha difamado",
+     "same_as": [
+      "PO-e9ae45c1a666"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "No teniendo yo culpa",
+     "same_as": [
+      "PO-e9ae45c1a666"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Echólo en la prision",
+     "same_as": [
+      "PO-6ae08bf29e27"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y0",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "a que se volviese\nE que por aquello a ella obedeçiese",
+     "same_as": [
+      "PO-6ae08bf29e27"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "E juró que non salria mientras que el viviese"
+    },
+    {
+     "key": "c10",
+     "saying": "y0",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "Echólo en la prision aqui a que se volviese\nE que por aquello a ella obedeçiese",
+     "same_as": [
+      "PO-6ae08bf29e27"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "The traitor would be the one who gave in to his master's wife, and not the one who disobeyed her",
+     "why_en": "He puts prison before treason",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s6",
+     "what_en": "who gives the order: the verb has no subject, and the king swears that he will not come out",
+     "mark": "not_stated"
+    },
+    {
+     "about": "s2",
+     "what_en": "whether «Padre mio» is Yacop or the Creator",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "muy-bien-los-castigaba",
+   "work_passages": [
+    "WP-e35c06129a78"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "What he does in prison.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator of the poem"
+      },
+      {
+       "role": "composer",
+       "who": "not known"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "advised",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "the prisoners very well",
+     "subject_group": "LEG.PRISONER",
+     "object_group": "LEG.PRISONER"
+    },
+    {
+     "key": "s2",
+     "relation": "cured",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "anybody who fell ill",
+     "subject_group": "LEG.PRISONER",
+     "object_group": "LEG.PRISONER"
+    },
+    {
+     "key": "s3",
+     "relation": "looked after",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "everybody",
+     "object": "him wherever he was"
+    },
+    {
+     "key": "s4",
+     "relation": "deserved",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "it"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Allí do estaban presos muy bien los castigaba",
+     "same_as": [
+      "PO-98275d1c11e6"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "E cualquiera que enfermaba muy bien lo curaba",
+     "same_as": [
+      "PO-98275d1c11e6"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Todos lo guardaban por do quiera que el estaba"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Porque él lo mereçia"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Todos lo guardaban por do quiera que el estaba,\nPorque él lo mereçia"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "He is one of the prisoners and the one who cares for them",
+     "why_en": "The poem has just put him in prison",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "doce-annos-en-carcel-negra",
+   "work_passages": [
+    "WP-9a9e29eb7f45"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "He will not leave prison until the king knows that he was held without cause.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator of the poem"
+      },
+      {
+       "role": "composer",
+       "who": "not known"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      },
+      {
+       "role": "addressee",
+       "who": "the king's cupbearer"
+      }
+     ],
+     "words": "Mas vuélvete al rey, e dile de esta manera"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      },
+      {
+       "role": "addressee",
+       "who": "El rey",
+       "id": "CH-cefa6396583d"
+      }
+     ],
+     "words": "Yo, ¿que fiuza tendré en tu merçed çertera"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "goes back and says this to",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the cupbearer",
+     "object": "the king"
+    },
+    {
+     "key": "s2",
+     "relation": "can trust in",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "the king's favour"
+    },
+    {
+     "key": "s3",
+     "relation": "held him a prisoner for",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "the king",
+     "subject_ids": [
+      "CH-cefa6396583d"
+     ],
+     "object": "twelve years in a black prison",
+     "object_group": "LEG.PRISONER",
+     "amount": "12"
+    },
+    {
+     "key": "s4",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "his prison",
+     "object": "wrongful and without reason"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s2"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "Mas vuélvete al rey, e dile de esta manera"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "Yo, ¿que fiuza tendré en tu merçed çertera"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Que me tuviste preso doçe annos en cárçel negra",
+     "same_as": [
+      "PO-7801f40bb33a"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "A tuerto e sin razon e a traiçion verdadera",
+     "same_as": [
+      "PO-7801f40bb33a"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "¿que fiuza tendré en tu merçed çertera,\nQue me tuviste preso doçe annos en cárçel negra",
+     "same_as": [
+      "PO-7801f40bb33a"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y2",
+     "met": "not_told",
+     "told_by": "reader",
+     "note_en": "Not in the passage. The king later questions the ladies and has him told that he is cleared."
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "The word of treason comes back to the king who had thrown it at him",
+     "why_en": "The king had said «tan grande traiçion» to him",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s3",
+     "what_en": "how long it was: quatrain 102 says ten years",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "la-prision-es-fuesa",
+   "work_passages": [
+    "WP-8cb6d6591d12"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "He comes out cleared and writes on the door what prison is.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator of the poem"
+      },
+      {
+       "role": "composer",
+       "who": "not known"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      }
+     ],
+     "words": "E en el portal de la prision fizo façer un escripto"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "once",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "cleared",
+     "subject_group": "LEG.PRISONER",
+     "ideas": [
+      {
+       "idea": "innocent",
+       "word": "quito"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "gave",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the ladies",
+     "object": "sure proof of it"
+    },
+    {
+     "key": "s3",
+     "relation": "came out of",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "the black prison",
+     "subject_group": "LEG.PRISONER"
+    },
+    {
+     "key": "s4",
+     "relation": "had a writing made on",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "the door of the prison"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "prison",
+     "object": "the grave of living men"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "prison",
+     "object": "a place of curse and the bench of the abyss"
+    },
+    {
+     "key": "s7",
+     "relation": "keeps from it",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Alláh",
+     "object": "all friends"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Como era quito, cosa verdadera",
+     "same_as": [
+      "PO-b726ea9b762c"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "De todas las duennas con prueba çertera",
+     "same_as": [
+      "PO-b726ea9b762c"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "E la hora salió Yusuf de la carçel negra"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "E en el portal de la prision fizo façer un escripto"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "La prision es fuesa de los hombres vivos",
+     "same_as": [
+      "PO-0cbefa7fc8ea"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "E sitio de maldiçion e banco del abismo",
+     "same_as": [
+      "PO-0cbefa7fc8ea"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "Alláh nos cure de ella a todos los amigos"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "He writes it for those who stay inside and for those who go by, now that he is free",
+     "why_en": "It is on the door, and he has just come out",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "perteneces-mandar",
+   "work_passages": [
+    "WP-9324539c6c87"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The king leaves the kingdom to the man he had bought.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator of the poem"
+      },
+      {
+       "role": "composer",
+       "who": "not known"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El rey",
+       "id": "CH-cefa6396583d"
+      },
+      {
+       "role": "addressee",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      }
+     ],
+     "words": "Porque tú perteneçes mandar el reinado"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is fit to rule",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "the kingdom"
+    },
+    {
+     "key": "s2",
+     "relation": "will obey",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "everybody",
+     "object": "Yusuf, young and old"
+    },
+    {
+     "key": "s3",
+     "relation": "wants to be",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the king",
+     "subject_ids": [
+      "CH-cefa6396583d"
+     ],
+     "object": "like the other people"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s1",
+     "to": "s2"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Porque tú perteneçes mandar el reinado",
+     "same_as": [
+      "PO-dbe643abbf96"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Todos te obedeçeremos, el joven e el cano"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Como las otras gentes quiero ser de grado"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Porque tú perteneçes mandar el reinado,\nE a toda la gente, ivierno e verano;\nTodos te obedeçeremos, el joven e el cano",
+     "same_as": [
+      "PO-dbe643abbf96"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "The one he bought now commands him",
+     "why_en": "He puts himself among those who will obey",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "vendieron-los-cuerpos",
+   "work_passages": [
+    "WP-252c52d86a2d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Hunger turns a whole people into captives.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator of the poem"
+      },
+      {
+       "role": "composer",
+       "who": "not known"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      },
+      {
+       "role": "addressee",
+       "who": "El rey",
+       "id": "CH-cefa6396583d"
+      }
+     ],
+     "words": "Dijo: «¿Qué te pareçe, rey, de lo que me has visto far?"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "bought bread the first years with",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "the people",
+     "object": "money and goods"
+    },
+    {
+     "key": "s2",
+     "relation": "used up",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the people",
+     "object": "their cattle"
+    },
+    {
+     "key": "s3",
+     "relation": "sold in the seventh year",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the people who sold themselves out of hunger",
+     "subject_ids": [
+      "CH-773227f31697"
+     ],
+     "object": "their bodies",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s4",
+     "relation": "all became",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "the people who sold themselves out of hunger",
+     "subject_ids": [
+      "CH-773227f31697"
+     ],
+     "object": "captives, the living and the dead",
+     "subject_group": "LEG.ENSLAVED",
+     "amount": "all"
+    },
+    {
+     "key": "s5",
+     "relation": "went to",
+     "kind": "tied",
+     "holds": "once",
+     "subject": "lands and peoples",
+     "object": "the king"
+    },
+    {
+     "key": "s6",
+     "relation": "spread to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "hunger",
+     "object": "foreign kingdoms"
+    },
+    {
+     "key": "s7",
+     "relation": "could sell or give away",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "all the captives",
+     "object_group": "LEG.ENSLAVED",
+     "norm": "can",
+     "amount": "all"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s4"
+    },
+    {
+     "key": "s8",
+     "relation": "has an opinion of",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the king",
+     "subject_ids": [
+      "CH-cefa6396583d"
+     ],
+     "object": "what Yusuf has done"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Los primeros annos con dinero e mobla mercaron"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "E luego, empues de aquello, la criazon gastaron"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Que al seteno anno vendieron los cuerpos",
+     "same_as": [
+      "PO-ccb49f3cbe3d"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "E fueron todos cativos, todos vivos e muertos",
+     "same_as": [
+      "PO-ccb49f3cbe3d"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "E todo volvió al rey, las tierras e los pueblos"
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "E extendióse la fambre en reinos extranjeros"
+    },
+    {
+     "key": "c7",
+     "saying": "y0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "E todos los cativos que podia vender o dar",
+     "same_as": [
+      "PO-101e18ef6865"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Que al seteno anno vendieron los cuerpos,\nE fueron todos cativos",
+     "same_as": [
+      "PO-ccb49f3cbe3d"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "questions",
+     "words": "¿Qué te pareçe, rey, de lo que me has visto far?"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "not_told",
+     "told_by": "reader",
+     "note_en": "Not in the passage. In the next quatrain the king says that he deserves to rule."
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "They sell themselves to the one whom his brothers had sold",
+     "why_en": "Yusuf rules when they do it",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "ya-fago-franco",
+   "work_passages": [
+    "WP-fd2cd8c700d5"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Yusuf sets free everybody who had sold themselves.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator of the poem"
+      },
+      {
+       "role": "composer",
+       "who": "not known"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      },
+      {
+       "role": "addressee",
+       "who": "El rey",
+       "id": "CH-cefa6396583d"
+      }
+     ],
+     "words": "Dijo Yusuf al rey aquesta razon:\n«Ya fago franco a todos"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "makes free",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "all the captives",
+     "object_group": "LEG.ENSLAVED",
+     "amount": "all"
+    },
+    {
+     "key": "s2",
+     "relation": "are",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "the people who sold themselves out of hunger",
+     "subject_ids": [
+      "CH-773227f31697"
+     ],
+     "object": "free",
+     "subject_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "free",
+       "word": "franco"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "releases them",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "with honour",
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s4",
+     "relation": "gives back to the king",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "his royal rights"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Ya fago franco a todos",
+     "same_as": [
+      "PO-107f1b698433"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Ya fago franco a todos",
+     "same_as": [
+      "PO-107f1b698433"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "e quito con honor",
+     "same_as": [
+      "PO-107f1b698433"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "E a ti tu reismo con todo sennor"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "not_told",
+     "told_by": "reader",
+     "note_en": "Not in the passage. The king then says that it would not be right for Yusuf to give up the kingdom. Nobody objects to the freeing."
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "He knows what he is freeing them from",
+     "why_en": "He was sold himself, and is the only one in the poem who frees anybody",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "cativo-quede-el-ladron",
+   "work_passages": [
+    "WP-c265d6496162"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The brothers themselves name captivity as the penalty for theft.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator of the poem"
+      },
+      {
+       "role": "composer",
+       "who": "not known"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "a knight"
+      },
+      {
+       "role": "addressee",
+       "who": "Los hermanos de Yusuf",
+       "id": "CH-69270bad1f7a"
+      }
+     ],
+     "words": "E dijo un caballero aquesta razon:\n«Amigos, si mentedes, ¿qué será en gualardon?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Los hermanos de Yusuf",
+       "id": "CH-69270bad1f7a"
+      },
+      {
+       "role": "addressee",
+       "who": "a knight"
+      }
+     ],
+     "words": "E ellos les dijeron: «Cativo quede el ladron",
+     "answers": "y1"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the brothers of Yusuf",
+     "subject_ids": [
+      "CH-69270bad1f7a"
+     ],
+     "object": "lying"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "something",
+     "object": "the penalty"
+    },
+    {
+     "key": "s3",
+     "relation": "becomes",
+     "kind": "becomes",
+     "holds": "not_said",
+     "subject": "the thief",
+     "object": "a captive",
+     "subject_group": "LEG.ENSLAVED",
+     "norm": "must",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "ladron"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "that penalty",
+     "object": "the custom of the land, and with good reason"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "conditional",
+     "words": "si mentedes"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "¿qué será en gualardon?"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "Cativo quede el ladron",
+     "same_as": [
+      "PO-10130c906811"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Al uso de la tierra con muy buena razon",
+     "same_as": [
+      "PO-10130c906811"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Cativo quede el ladron,\nAl uso de la tierra",
+     "same_as": [
+      "PO-10130c906811"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "They name the penalty.",
+     "answer": "y2",
+     "words": "Cativo quede el ladron"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "They pronounce on a thief the same lot that they gave the brother they called a thief",
+     "why_en": "They sold Yusuf «disiendo que eras ladron»",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s4",
+     "what_en": "which land's custom it is, theirs or the king's",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "ellos-eran-de-una-madre",
+   "work_passages": [
+    "WP-c2bf22579579"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-28",
+   "note_en": "They put the theft down to another mother, and he turns it back on them.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator of the poem"
+      },
+      {
+       "role": "composer",
+       "who": "not known"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Los hermanos de Yusuf",
+       "id": "CH-69270bad1f7a"
+      },
+      {
+       "role": "addressee",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      }
+     ],
+     "words": "Dijieron: «Sennor, si has furtado, no lo hayas a maravella"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      },
+      {
+       "role": "addressee",
+       "who": "Los hermanos de Yusuf",
+       "id": "CH-69270bad1f7a"
+      }
+     ],
+     "words": "Dijoles el rey: «Yo vos digo la sazon",
+     "answers": "y1"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has stolen",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the youngest brother",
+     "subject_ids": [
+      "CH-7b9c2cf947eb"
+     ],
+     "object": "the measure"
+    },
+    {
+     "key": "s2",
+     "relation": "wonders at",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the king",
+     "object": "the theft"
+    },
+    {
+     "key": "s3",
+     "relation": "was of",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "a very bad nature"
+    },
+    {
+     "key": "s4",
+     "relation": "stole from them when he was little",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "the fine belt"
+    },
+    {
+     "key": "s5",
+     "relation": "were born of",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Yusuf and the youngest brother",
+     "subject_ids": [
+      "CH-bcd366dbf4ea",
+      "CH-7b9c2cf947eb"
+     ],
+     "object": "one mother"
+    },
+    {
+     "key": "s6",
+     "relation": "were born of",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the brothers of Yusuf",
+     "subject_ids": [
+      "CH-69270bad1f7a"
+     ],
+     "object": "that mother"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s5",
+     "to": "s1"
+    },
+    {
+     "key": "s7",
+     "relation": "smiled at",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "the bad word, said without cause"
+    },
+    {
+     "key": "s8",
+     "relation": "look to him like",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the brothers of Yusuf",
+     "subject_ids": [
+      "CH-69270bad1f7a"
+     ],
+     "object": "thieves"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "conditional",
+     "words": "si has furtado"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "forbids",
+     "words": "no lo hayas a maravella"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Que un hermano tenia de muy mala pelelha",
+     "same_as": [
+      "PO-8d4151329dac"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Cuando era chico, furtónos la çinta bella",
+     "same_as": [
+      "PO-8d4151329dac"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Ellos eran de una madre",
+     "same_as": [
+      "PO-1536587c9502"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "e nosotros noú de aquella",
+     "same_as": [
+      "PO-1536587c9502"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Ellos eran de una madre, e nosotros noú de aquella",
+     "same_as": [
+      "PO-1536587c9502"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "E sourióse el rey dentro en su corazon,\nDe la palabra mala dicha a sin razon"
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "Que todos a mi tenedes trazas de ladron",
+     "same_as": [
+      "PO-2e3097d04b90"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "He tells them that they all look like thieves.",
+     "answer": "y2",
+     "words": "todos a mi tenedes trazas de ladron"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "They clear themselves by putting the fault in the blood of the other mother",
+     "why_en": "They add at once that they are not hers",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c8",
+     "says_en": "They say it to the very man they are speaking of",
+     "why_en": "He is the brother they sold, and they do not know him",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s4",
+     "what_en": "whether there was a stolen belt: the poem has not told of one",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "al-cativo-e-dejase-al-ladron",
+   "work_passages": [
+    "WP-6093713a4959"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The king will not take another brother in place of the one called a thief.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator of the poem"
+      },
+      {
+       "role": "composer",
+       "who": "not known"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      },
+      {
+       "role": "addressee",
+       "who": "Los hermanos de Yusuf",
+       "id": "CH-69270bad1f7a"
+      }
+     ],
+     "words": "Dijoles el rey. «Eso no seria razon"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      },
+      {
+       "role": "addressee",
+       "who": "Los hermanos de Yusuf",
+       "id": "CH-69270bad1f7a"
+      }
+     ],
+     "words": "Id de aqui, no me enojeis"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "would be",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "to exchange them",
+     "object": "right"
+    },
+    {
+     "key": "s2",
+     "relation": "takes",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "the captive and leaves the thief",
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the youngest brother",
+     "subject_ids": [
+      "CH-7b9c2cf947eb"
+     ],
+     "object": "a thief",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "ladron"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "go away",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the brothers of Yusuf",
+     "subject_ids": [
+      "CH-69270bad1f7a"
+     ],
+     "object": "from here"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "Eso no seria razon"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "forbids",
+     "words": "Que yo tomase al cativo e dejase al ladron",
+     "same_as": [
+      "PO-9f41c339380a"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "dejase al ladron",
+     "same_as": [
+      "PO-9f41c339380a"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "Id de aqui"
+    }
+   ],
+   "markers": [
+    {
+     "words": "dejase",
+     "effect": "contrary_to_fact",
+     "reach": [
+      {
+       "stance": "c3",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "He plays the part of a strict judge to see whether they will give up this brother too",
+     "why_en": "He has told the youngest that he hid the measure himself",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s2",
+     "what_en": "who «el cativo» is: the brother who would stay in exchange, it seems",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "como-mozo-abatido",
+   "work_passages": [
+    "WP-7e4ebd8fe80c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "He tells them how they sold their brother, and they deny it.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator of the poem"
+      },
+      {
+       "role": "composer",
+       "who": "not known"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      },
+      {
+       "role": "addressee",
+       "who": "Los hermanos de Yusuf",
+       "id": "CH-69270bad1f7a"
+      }
+     ],
+     "words": "E dijoles el rey: «Amigos, la mesura me ha fablado"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Los hermanos de Yusuf",
+       "id": "CH-69270bad1f7a"
+      },
+      {
+       "role": "addressee",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      }
+     ],
+     "words": "Rogámoste, sennor, que seamos creidos"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "says that they threw into a well",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the measure",
+     "object": "their brother"
+    },
+    {
+     "key": "s2",
+     "relation": "was sold for",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "a bad price",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s3",
+     "relation": "gave him for",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the brothers of Yusuf",
+     "subject_ids": [
+      "CH-69270bad1f7a"
+     ],
+     "object": "twenty coins",
+     "object_group": "LEG.ENSLAVED",
+     "amount": "20"
+    },
+    {
+     "key": "s4",
+     "relation": "was sold as",
+     "kind": "like",
+     "holds": "once",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "a lad of no account",
+     "subject_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "despised",
+       "word": "abatido"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "are believed",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the brothers of Yusuf",
+     "subject_ids": [
+      "CH-69270bad1f7a"
+     ],
+     "object": "by the king"
+    },
+    {
+     "key": "s6",
+     "relation": "believes",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the king",
+     "object": "such evil things"
+    },
+    {
+     "key": "s7",
+     "relation": "come of",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the brothers of Yusuf",
+     "subject_ids": [
+      "CH-69270bad1f7a"
+     ],
+     "object": "such a place"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s7",
+     "to": "s6",
+     "from_denied": true,
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "E diçe que ad aquel vueso hermano en un pozo habeis echado"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "por mal preçio fue vendido",
+     "same_as": [
+      "PO-5957bca44b0d"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Disteslo por veinte dineros",
+     "same_as": [
+      "PO-5957bca44b0d"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "como mozo abatido",
+     "same_as": [
+      "PO-5957bca44b0d"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "Rogámoste, sennor, que seamos creidos"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "forbids",
+     "words": "No creyas tales malezas",
+     "same_as": [
+      "PO-6fc2d8734674"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "de tal parte no venimos",
+     "same_as": [
+      "PO-6fc2d8734674"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "No creyas tales malezas, de tal parte no venimos",
+     "same_as": [
+      "PO-6fc2d8734674"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y2",
+     "met": "not_told",
+     "told_by": "reader",
+     "note_en": "Not in the passage. He takes out the deed of sale."
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c7",
+     "says_en": "They defend themselves with the reason that Yusuf gave when Zalija accused him: where they come from. His was true",
+     "why_en": "He had said «no vengo de tal morgon»",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c4",
+     "says_en": "He speaks of himself and does not say so",
+     "why_en": "They do not know yet that the king is Yusuf",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "del-cativo-que-teniamos",
+   "work_passages": [
+    "WP-598d86d219c1"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The deed of sale is put before them.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator of the poem"
+      },
+      {
+       "role": "composer",
+       "who": "not known"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Yahuda",
+       "id": "CH-91ca8dcc1293"
+      }
+     ],
+     "words": "Diçiendo: «¿Quién dió esta carta al rey en sus manos?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Los hermanos de Yusuf",
+       "id": "CH-69270bad1f7a"
+      },
+      {
+       "role": "addressee",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      }
+     ],
+     "words": "Dijieron: «Sennor, aquesta es la carta\nDel cativo que teniamos"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Yusuf",
+       "id": "CH-bcd366dbf4ea"
+      },
+      {
+       "role": "addressee",
+       "who": "Los hermanos de Yusuf",
+       "id": "CH-69270bad1f7a"
+      }
+     ],
+     "words": "Dijoles el rey: «Sois de muy mala casta"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "took out",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Yusuf",
+     "subject_ids": [
+      "CH-bcd366dbf4ea"
+     ],
+     "object": "a deed that he had kept"
+    },
+    {
+     "key": "s2",
+     "relation": "is written",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the deed",
+     "object": "in Hebrew"
+    },
+    {
+     "key": "s3",
+     "relation": "tells",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the deed",
+     "object": "how they sold him",
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s4",
+     "relation": "reads weeping",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Yahuda",
+     "subject_ids": [
+      "CH-91ca8dcc1293"
+     ],
+     "object": "the deed"
+    },
+    {
+     "key": "s5",
+     "relation": "gave the king",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "somebody",
+     "object": "this deed"
+    },
+    {
+     "key": "s6",
+     "relation": "is that of",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the deed",
+     "object": "the captive that they had",
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s7",
+     "relation": "gave out as",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the brothers of Yusuf",
+     "subject_ids": [
+      "CH-69270bad1f7a"
+     ],
+     "object": "false"
+    },
+    {
+     "key": "s8",
+     "relation": "are of",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the brothers of Yusuf",
+     "subject_ids": [
+      "CH-69270bad1f7a"
+     ],
+     "object": "a very bad breed"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "E sacó el rey una carta que tenia en alzado"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Escripta en hebráico del tiempo pasado"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "De como lo vendieron e lo hubieron mercado"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Yudas tomó la carta e leyó los dictados,\nLlorando de sus olhos"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "questions",
+     "words": "¿Quién dió esta carta al rey en sus manos?"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "aquesta es la carta\nDel cativo que teniamos",
+     "same_as": [
+      "PO-a7314750eecf"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "e dimosla por falsa"
+    },
+    {
+     "key": "c8",
+     "saying": "y3",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "Sois de muy mala casta",
+     "same_as": [
+      "PO-068458a4d6f0"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "beside",
+     "told_by": "text",
+     "note_en": "He only tells them not to doubt.",
+     "words": "Non seyades dudados"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c6",
+     "says_en": "With the paper before them they still say captive, and not brother",
+     "why_en": "«Del cativo que teniamos»",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c8",
+     "says_en": "He judges them by the breed that is also his, on the father's side",
+     "why_en": "They are sons of the same father",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s2",
+     "what_en": "who wrote it in Hebrew, and why the merchant's copy came to Yusuf",
+     "mark": "not_stated"
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "work": "WK-07bce1a2503d",
+   "speaker": "the narrator of the poem",
+   "name_es": "El narrador del poema",
+   "name_en": "The narrator of the poem",
+   "stands": "other"
+  },
+  {
+   "work": "WK-07bce1a2503d",
+   "speaker": "Yusuf",
+   "name_es": "Yusuf",
+   "name_en": "Yusuf",
+   "stands": "own"
+  },
+  {
+   "work": "WK-07bce1a2503d",
+   "speaker": "El mercader",
+   "name_es": "El mercader",
+   "name_en": "The merchant",
+   "stands": "other"
+  },
+  {
+   "work": "WK-07bce1a2503d",
+   "speaker": "Los hermanos de Yusuf",
+   "name_es": "Los hermanos de Yusuf",
+   "name_en": "The brothers of Yusuf",
+   "stands": "other"
+  },
+  {
+   "work": "WK-07bce1a2503d",
+   "speaker": "El negro que guarda a Yusuf",
+   "name_es": "El negro que guarda a Yusuf",
+   "name_en": "The black man who guards Yusuf",
+   "stands": "own"
+  },
+  {
+   "work": "WK-07bce1a2503d",
+   "speaker": "the people of the town",
+   "name_es": "Las gentes de la villa",
+   "name_en": "The people of the town",
+   "stands": "other"
+  },
+  {
+   "work": "WK-07bce1a2503d",
+   "speaker": "El pregonero",
+   "name_es": "El pregonero",
+   "name_en": "The crier",
+   "stands": "other"
+  },
+  {
+   "work": "WK-07bce1a2503d",
+   "speaker": "Zalija",
+   "name_es": "Zalija",
+   "name_en": "Zalija",
+   "stands": "other"
+  },
+  {
+   "work": "WK-07bce1a2503d",
+   "speaker": "El rey",
+   "name_es": "El rey",
+   "name_en": "The king",
+   "stands": "other"
+  },
+  {
+   "work": "WK-07bce1a2503d",
+   "speaker": "Las dueñas del lugar",
+   "name_es": "Las dueñas del lugar",
+   "name_en": "The ladies of the place",
+   "stands": "other"
+  },
+  {
+   "work": "WK-07bce1a2503d",
+   "speaker": "a knight",
+   "name_es": "Un caballero",
+   "name_en": "A knight",
+   "stands": "other"
+  },
+  {
+   "work": "WK-07bce1a2503d",
+   "speaker": "Yahuda",
+   "name_es": "Yahuda",
+   "name_en": "Yahuda",
+   "stands": "other"
+  }
+ ],
+ "voice_people": [
+  {
+   "work": "WK-07bce1a2503d",
+   "speaker": "Yusuf",
+   "id": "CH-bcd366dbf4ea",
+   "how": "is"
+  },
+  {
+   "work": "WK-07bce1a2503d",
+   "speaker": "El mercader",
+   "id": "CH-4215efcaeb4a",
+   "how": "is"
+  },
+  {
+   "work": "WK-07bce1a2503d",
+   "speaker": "Los hermanos de Yusuf",
+   "id": "CH-69270bad1f7a",
+   "how": "is"
+  },
+  {
+   "work": "WK-07bce1a2503d",
+   "speaker": "El negro que guarda a Yusuf",
+   "id": "CH-463013255959",
+   "how": "is"
+  },
+  {
+   "work": "WK-07bce1a2503d",
+   "speaker": "El pregonero",
+   "id": "CH-5da1f26e1e57",
+   "how": "is"
+  },
+  {
+   "work": "WK-07bce1a2503d",
+   "speaker": "Zalija",
+   "id": "CH-3fcf08fb632e",
+   "how": "is"
+  },
+  {
+   "work": "WK-07bce1a2503d",
+   "speaker": "El rey",
+   "id": "CH-cefa6396583d",
+   "how": "is"
+  },
+  {
+   "work": "WK-07bce1a2503d",
+   "speaker": "Las dueñas del lugar",
+   "id": "CH-6ead8fd0ba1e",
+   "how": "is"
+  },
+  {
+   "work": "WK-07bce1a2503d",
+   "speaker": "Yahuda",
+   "id": "CH-91ca8dcc1293",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "character": "CH-bcd366dbf4ea",
+   "rank": "not_stated",
+   "living": "kept",
+   "end": {
+    "rank": "ruler",
+    "living": "office"
+   }
+  },
+  {
+   "character": "CH-53200e7560aa",
+   "rank": "not_stated",
+   "living": "land"
+  },
+  {
+   "character": "CH-69270bad1f7a",
+   "rank": "not_stated",
+   "living": "land"
+  },
+  {
+   "character": "CH-91ca8dcc1293",
+   "rank": "not_stated",
+   "living": "land"
+  },
+  {
+   "character": "CH-4215efcaeb4a",
+   "rank": "commoner",
+   "living": "trade"
+  },
+  {
+   "character": "CH-463013255959",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "character": "CH-3fcf08fb632e",
+   "rank": "ruler",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-cefa6396583d",
+   "rank": "ruler",
+   "living": "office"
+  },
+  {
+   "character": "CH-6ead8fd0ba1e",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-5da1f26e1e57",
+   "rank": "commoner",
+   "living": "office"
+  },
+  {
+   "character": "CH-7b9c2cf947eb",
+   "rank": "not_stated",
+   "living": "kept"
+  },
+  {
+   "character": "CH-773227f31697",
+   "rank": "not_stated",
+   "living": "not_stated",
+   "end": {
+    "rank": "freed",
+    "living": "not_stated"
+   }
+  },
+  {
+   "work": "WK-07bce1a2503d",
+   "speaker": "the narrator of the poem",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "work": "WK-07bce1a2503d",
+   "speaker": "the people of the town",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "work": "WK-07bce1a2503d",
+   "speaker": "a knight",
+   "sex": "male",
+   "rank": "noble",
+   "living": "not_stated"
+  }
+ ],
+ "judgements": [
+  {
+   "record": "CH-bcd366dbf4ea",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-53200e7560aa",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-69270bad1f7a",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-91ca8dcc1293",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "covers": "whole",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "CH-4215efcaeb4a",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "covers": "whole",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "CH-463013255959",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "covers": "whole",
+   "reading_2": "badly",
+   "settled": "mixed",
+   "why_en": "The poem has him beat an innocent man, and also has him confess without being named, and the light comes back when he is forgiven."
+  },
+  {
+   "record": "CH-3fcf08fb632e",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "covers": "whole",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "CH-cefa6396583d",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-6ead8fd0ba1e",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-5da1f26e1e57",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-7b9c2cf947eb",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "neither",
+   "settled": "well",
+   "why_en": "He is held to be a thief and is not: a wronged character counts as shown well."
+  },
+  {
+   "record": "CH-773227f31697",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-11d604bd3c35",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-11d604bd3c35",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-15772aed36d0",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-15772aed36d0",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-055353bf4f45",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-055353bf4f45",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-6a44bac6c7d5",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "He is not yet the owner: he makes an offer to those who claim him."
+  },
+  {
+   "record": "PO-6a44bac6c7d5",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-55b8ed68ba14",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "PO-55b8ed68ba14",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-248b2866872c",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-248b2866872c",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-5a7ea7372355",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "PO-5a7ea7372355",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-16710dbb970c",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "PO-16710dbb970c",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-b388f37263c9",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-b388f37263c9",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-e51445579220",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-e51445579220",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-87ce41e0a26e",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-87ce41e0a26e",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-47fff2af7c8b",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-47fff2af7c8b",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-de6e17fca9f2",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-de6e17fca9f2",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "good",
+   "why_en": "The pity comes with the wrong done to him: they sold him, and for a bad price."
+  },
+  {
+   "record": "PO-1cd7d5db9377",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-1cd7d5db9377",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "neither",
+   "why_en": "It tells the blow and does not judge it. The poem blames it later, in its own words."
+  },
+  {
+   "record": "PO-7498ccd37b0b",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-7498ccd37b0b",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-e4d7c9c67629",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-e4d7c9c67629",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-156f8fcf929a",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "under",
+   "settled": "under",
+   "why_en": "He speaks to the man who holds him."
+  },
+  {
+   "record": "PO-156f8fcf929a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-7d5427bf0575",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-7d5427bf0575",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-d5377e7dc370",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "asks_power",
+   "settled": "asks_power",
+   "why_en": "He reports before his master, who decides about both."
+  },
+  {
+   "record": "PO-d5377e7dc370",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "bad",
+   "why_en": "He owns the blow, but gives the flight as its reason, and it was no flight."
+  },
+  {
+   "record": "PO-2f20255c07fb",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-2f20255c07fb",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-30ca8920baec",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-30ca8920baec",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-e5ad5ce0ed01",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-e5ad5ce0ed01",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-7fbdff14025b",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "PO-7fbdff14025b",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-d636e8a15942",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-d636e8a15942",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-a47a7768876e",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "PO-a47a7768876e",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-ee17efb9c92f",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-ee17efb9c92f",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-6b266aa6d00c",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-6b266aa6d00c",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-2bd555cd6c73",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-2bd555cd6c73",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-7f5599031752",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-7f5599031752",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "neither",
+   "why_en": "A bare fact: how they took him."
+  },
+  {
+   "record": "PO-6ebf187b0d4b",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-6ebf187b0d4b",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-9d897f74390e",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-9d897f74390e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-ae189f6e0190",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-ae189f6e0190",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-2686642f880f",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "PO-2686642f880f",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-8e1fc81cd35a",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "owner",
+   "settled": "owner",
+   "why_en": "An owner stays owner, also when accusing before the king."
+  },
+  {
+   "record": "PO-8e1fc81cd35a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-6725b1a7ad02",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "PO-6725b1a7ad02",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-ce5c1948ec18",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-ce5c1948ec18",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-745326636403",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-745326636403",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-3c63ff3dff02",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-3c63ff3dff02",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-e9ae45c1a666",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "owner",
+   "settled": "owner",
+   "why_en": "An owner stays owner, also when accusing before the king."
+  },
+  {
+   "record": "PO-e9ae45c1a666",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-6ae08bf29e27",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-6ae08bf29e27",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-98275d1c11e6",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-98275d1c11e6",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-7801f40bb33a",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-7801f40bb33a",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-b726ea9b762c",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-b726ea9b762c",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-0cbefa7fc8ea",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-0cbefa7fc8ea",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "neither",
+   "why_en": "The curse falls on the prison. Of those inside it says only that they are alive in a grave."
+  },
+  {
+   "record": "PO-dbe643abbf96",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-dbe643abbf96",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-ccb49f3cbe3d",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-ccb49f3cbe3d",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-101e18ef6865",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-101e18ef6865",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-107f1b698433",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "owner",
+   "settled": "owner",
+   "why_en": "Two quatrains earlier the poem says that he could sell them or give them away."
+  },
+  {
+   "record": "PO-107f1b698433",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-10130c906811",
+   "matter": "power",
+   "reading_1": "not_stated",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "They speak of whoever among them may have stolen."
+  },
+  {
+   "record": "PO-10130c906811",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-8d4151329dac",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "beside",
+   "settled": "asks_power",
+   "why_en": "They accuse a brother before the king, who decides."
+  },
+  {
+   "record": "PO-8d4151329dac",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-1536587c9502",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "beside",
+   "settled": "asks_power",
+   "why_en": "They accuse two brothers before the king, who decides."
+  },
+  {
+   "record": "PO-1536587c9502",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-2e3097d04b90",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-2e3097d04b90",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-9f41c339380a",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-9f41c339380a",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "neither",
+   "why_en": "He plays a part: he knows that there was no theft, because he had the measure hidden."
+  },
+  {
+   "record": "PO-5957bca44b0d",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-5957bca44b0d",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-6fc2d8734674",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-6fc2d8734674",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-a7314750eecf",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "PO-a7314750eecf",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-068458a4d6f0",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-068458a4d6f0",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-d0ea22978f4b",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "SC-d0ea22978f4b",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-55ea29f63a27",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "SC-55ea29f63a27",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "bad",
+   "settled": "good",
+   "why_en": "He repeats what the sellers said and turns on them in the next line."
+  },
+  {
+   "record": "SC-79b0b5119373",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-79b0b5119373",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "neither",
+   "why_en": "These words alone tell how he goes, and accuse nobody."
+  },
+  {
+   "record": "SC-7f324e24b3f6",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-7f324e24b3f6",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-91af5cf37d88",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-91af5cf37d88",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-dd99b76989ce",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-dd99b76989ce",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-dfa7d1efd54c",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-dfa7d1efd54c",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-c280b5ec2196",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "asks_power",
+   "settled": "asks_power",
+   "why_en": "He reports before his master, who decides about both."
+  },
+  {
+   "record": "SC-c280b5ec2196",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "bad",
+   "why_en": "He gives the flight as the reason for the blow, and it was no flight."
+  },
+  {
+   "record": "SC-b9d04d71173a",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-b9d04d71173a",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-e1a9c76f5e8f",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-e1a9c76f5e8f",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-017e6a82f285",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "SC-017e6a82f285",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-af75b0687d36",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "SC-af75b0687d36",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-e54424933349",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-e54424933349",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-54ca13d16994",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-54ca13d16994",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-739e55b95244",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-739e55b95244",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-5744c32b37dc",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-5744c32b37dc",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-6f7666d4cabd",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-6f7666d4cabd",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-8058fa724ba5",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-8058fa724ba5",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-6938af15d953",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "owner",
+   "settled": "owner",
+   "why_en": "Two quatrains earlier the poem says that he could sell them or give them away."
+  },
+  {
+   "record": "SC-6938af15d953",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-0f671c40af50",
+   "matter": "power",
+   "reading_1": "not_stated",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "They speak of whoever among them may have stolen."
+  },
+  {
+   "record": "SC-0f671c40af50",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-482e5db25297",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-482e5db25297",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  }
+ ],
+ "placed": [],
+ "trait_ideas": [
+  {
+   "record": "PO-11d604bd3c35",
+   "words": "desmamparado",
+   "idea": "unprotected"
+  },
+  {
+   "record": "PO-5a7ea7372355",
+   "words": "como si fueses ovelha",
+   "idea": "beast_or_thing"
+  },
+  {
+   "record": "PO-16710dbb970c",
+   "words": "ladron",
+   "idea": "thief"
+  },
+  {
+   "record": "PO-16710dbb970c",
+   "words": "de falsa pellelha",
+   "idea": "bad"
+  },
+  {
+   "record": "PO-b388f37263c9",
+   "words": "non daria una arbella",
+   "idea": "despised"
+  },
+  {
+   "record": "PO-47fff2af7c8b",
+   "words": "taraidor",
+   "idea": "loyal",
+   "against": true
+  },
+  {
+   "record": "PO-de6e17fca9f2",
+   "words": "ajado e cueyto",
+   "idea": "wretched"
+  },
+  {
+   "record": "PO-7498ccd37b0b",
+   "words": "malo",
+   "idea": "bad"
+  },
+  {
+   "record": "PO-7498ccd37b0b",
+   "words": "ladron complido",
+   "idea": "thief"
+  },
+  {
+   "record": "PO-e4d7c9c67629",
+   "words": "malo",
+   "idea": "bad"
+  },
+  {
+   "record": "PO-e4d7c9c67629",
+   "words": "ladron",
+   "idea": "thief"
+  },
+  {
+   "record": "PO-d5377e7dc370",
+   "words": "fuia",
+   "idea": "fugitive"
+  },
+  {
+   "record": "PO-30ca8920baec",
+   "words": "se quieren vengar",
+   "idea": "vengeful"
+  },
+  {
+   "record": "PO-30ca8920baec",
+   "words": "quiero perdonar",
+   "idea": "generous"
+  },
+  {
+   "record": "PO-d636e8a15942",
+   "words": "todo lo alombraba",
+   "idea": "admired"
+  },
+  {
+   "record": "PO-a47a7768876e",
+   "words": "leal",
+   "idea": "loyal"
+  },
+  {
+   "record": "PO-a47a7768876e",
+   "words": "verdadero",
+   "idea": "honest"
+  },
+  {
+   "record": "PO-ee17efb9c92f",
+   "words": "ángel u hombre santurero",
+   "idea": "admired"
+  },
+  {
+   "record": "PO-6ebf187b0d4b",
+   "words": "cuerdo e sabidor",
+   "idea": "clever"
+  },
+  {
+   "record": "PO-6ebf187b0d4b",
+   "words": "Leal e verdadero",
+   "idea": "loyal"
+  },
+  {
+   "record": "PO-9d897f74390e",
+   "words": "torpe",
+   "idea": "dull"
+  },
+  {
+   "record": "PO-9d897f74390e",
+   "words": "aviltado",
+   "idea": "despised"
+  },
+  {
+   "record": "PO-ae189f6e0190",
+   "words": "de alto lugar",
+   "idea": "noble"
+  },
+  {
+   "record": "PO-8e1fc81cd35a",
+   "words": "sin ninguna piedad",
+   "idea": "harmful"
+  },
+  {
+   "record": "PO-6725b1a7ad02",
+   "words": "traiçion",
+   "idea": "loyal",
+   "against": true
+  },
+  {
+   "record": "PO-3c63ff3dff02",
+   "words": "traidor",
+   "idea": "loyal",
+   "against": true
+  },
+  {
+   "record": "PO-e9ae45c1a666",
+   "words": "difamado",
+   "idea": "harmful"
+  },
+  {
+   "record": "PO-98275d1c11e6",
+   "words": "muy bien lo curaba",
+   "idea": "useful"
+  },
+  {
+   "record": "PO-b726ea9b762c",
+   "words": "quito",
+   "idea": "innocent"
+  },
+  {
+   "record": "PO-0cbefa7fc8ea",
+   "words": "fuesa de los hombres vivos",
+   "idea": "wretched"
+  },
+  {
+   "record": "PO-dbe643abbf96",
+   "words": "perteneçes mandar el reinado",
+   "idea": "able"
+  },
+  {
+   "record": "PO-101e18ef6865",
+   "words": "podia vender o dar",
+   "idea": "beast_or_thing"
+  },
+  {
+   "record": "PO-107f1b698433",
+   "words": "franco",
+   "idea": "free"
+  },
+  {
+   "record": "PO-10130c906811",
+   "words": "ladron",
+   "idea": "thief"
+  },
+  {
+   "record": "PO-8d4151329dac",
+   "words": "de muy mala pelelha",
+   "idea": "bad"
+  },
+  {
+   "record": "PO-8d4151329dac",
+   "words": "furtónos",
+   "idea": "thief"
+  },
+  {
+   "record": "PO-2e3097d04b90",
+   "words": "trazas de ladron",
+   "idea": "thief"
+  },
+  {
+   "record": "PO-9f41c339380a",
+   "words": "ladron",
+   "idea": "thief"
+  },
+  {
+   "record": "PO-5957bca44b0d",
+   "words": "mozo abatido",
+   "idea": "despised"
+  },
+  {
+   "record": "PO-068458a4d6f0",
+   "words": "de muy mala casta",
+   "idea": "tainted"
+  }
+ ]
+}
