@@ -22,13 +22,14 @@ Los dos son inteligencia artificial y leyeron por separado.
 
 | Obra | Quien habla | Frases | Bien | Mal | Las dos cosas | Ninguna |
 | --- | --- | --- | --- | --- | --- | --- |
-| Dembowski | Los del grupo | 2 | 2 | 0 | 0 | 0 |
-| Dembowski | Los demás | 33 | 6 | 13 | 0 | 14 |
+| Dembowski | Los del grupo | 3 | 2 | 0 | 0 | 1 |
+| Dembowski | Los demás | 32 | 6 | 13 | 0 | 13 |
 | El tizón de la nobleza | Los demás | 39 | 1 | 20 | 0 | 18 |
 | Del folklore asturiano | Los del grupo | 2 | 1 | 0 | 0 | 1 |
 | Del folklore asturiano | Los demás | 18 | 2 | 3 | 0 | 13 |
 
 - Son frases elegidas y no miden la obra entera.
+- Corregido el 28 de diciembre de 2026: la frase de los gitanos de Sierra Morena («Plutôt voleurs que fossoyeurs») se había contado en esta tabla con los demás (33 y 2) y va con los del grupo. Los datos ya estaban bien.
 - **Los gitanos de Dembowski hablan por boca del autor.** Van con los del grupo (`own`), pero lo que dicen lo cuenta él.
 - **Contra los chuetas habla el dueño de la casa, y no el autor**, que los compadece. Contra los gitanos habla el autor mismo.
 - **La «fille publique» de Palma va con los demás** (`other`): cada voz lleva un solo valor, y lo que dice va contra un chueta. De su propio oficio dice que es vil.
