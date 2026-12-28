@@ -1,0 +1,926 @@
+{
+ "schema": 3,
+ "batch": "correcciones-enlaces-13",
+ "study": "several",
+ "created_on": "2026-12-28",
+ "created_by": "claude",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "correcciones-enlaces-13/report.md"
+ ],
+ "sources": {
+  "s": {
+   "id": "F-9b9a60569226",
+   "shelfmark": "AGS, CCA, CED, 130",
+   "method": "image",
+   "type": "royal_order",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5360348"
+  }
+ },
+ "claims": [],
+ "corrections": [
+  {
+   "about": "H-54f9b125f2a3",
+   "what": "date",
+   "after": "..1552-12",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (almagro-emparedadas-y-costanza-cedulas-130-palabras-02): la orden es de junio de 1553 (img 119), y dice que el destierro por la muerte duraba ya siete meses.",
+   "before": "1555..1565"
+  },
+  {
+   "about": "H-e5e01481657c",
+   "what": "date",
+   "after": "..1552-12",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (almagro-emparedadas-y-costanza-cedulas-130-palabras-02): la orden es de junio de 1553 (img 119), y dice que el destierro por la muerte duraba ya siete meses.",
+   "before": "1555..1565"
+  },
+  {
+   "about": "E-8f2372827b66",
+   "what": "date",
+   "after": "..1552-12",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (almagro-emparedadas-y-costanza-cedulas-130-palabras-02): la orden es de junio de 1553 (img 119), y dice que el destierro por la muerte duraba ya siete meses.",
+   "before": "1555..1565"
+  },
+  {
+   "about": "H-161f436a30f9",
+   "what": "date",
+   "after": "1553-06",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (almagro-emparedadas-y-costanza-cedulas-130-palabras-02): la orden es de junio de 1553 (img 119), y dice que el destierro por la muerte duraba ya siete meses.",
+   "before": "1555..1565"
+  },
+  {
+   "about": "E-8f2372827b66",
+   "what": "description_es",
+   "after": "Murió de puñadas y coces. Lo cuenta una orden de junio de 1553, cuando el destierro del culpable duraba ya siete meses.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (almagro-emparedadas-y-costanza-cedulas-130-palabras-02): «de puñadas y cozes [...] de que murio». la orden es de junio de 1553 (img 119), y dice que el destierro por la muerte duraba ya siete meses.",
+   "before": "Solo visto en tira. Sin fecha en el informe; el intervalo se supone por la posición del libro."
+  },
+  {
+   "about": "H-4835634cb744",
+   "what": "value",
+   "after": "clerk",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (balandra-lazcano-marianas-manila-1681-palabras-01): «daua y dio Comision al presente escriuano de Gouierno para que al tenor deste Auto examine los testigos» (img 8-9).",
+   "before": "judge"
+  },
+  {
+   "about": "H-4835634cb744",
+   "what": "note",
+   "after": "Es el escribano de gobierno, con comisión para oír a los testigos.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (balandra-lazcano-marianas-manila-1681-palabras-01): «daua y dio Comision al presente escriuano de Gouierno para que al tenor deste Auto examine los testigos» (img 8-9)."
+  },
+  {
+   "about": "H-2f935daea7e5",
+   "what": "stance",
+   "after": "doubts",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (balandra-lazcano-marianas-manila-1681-palabras-01): ella declara «que es falso el que la quisiese forsar» (img 77)."
+  },
+  {
+   "about": "H-2f935daea7e5",
+   "what": "note",
+   "after": "Lo cuentan dos hombres que lo habían oído a otros. Ella lo niega: «que es falso el que la quisiese forsar».",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (balandra-lazcano-marianas-manila-1681-palabras-01): ella declara «que es falso el que la quisiese forsar» (img 77)."
+  },
+  {
+   "about": "E-e0e2467daed2",
+   "what": "description_es",
+   "after": "Llega de oídas y en dos versiones: el condestable la llama criada; el piloto, esclava. Ella declara que es falso que la quisiera forzar.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (balandra-lazcano-marianas-manila-1681-palabras-01): ella declara «que es falso el que la quisiese forsar» (img 77).",
+   "before": "Llega de oídas y en dos versiones: el condestable la llama criada; el piloto, esclava."
+  },
+  {
+   "about": "P-3177da274e96",
+   "what": "(ficha nueva)",
+   "after": "{\"name\": \"Pedro de la Carrera\", \"sex\": \"male\", \"level\": \"connected\", \"spellings\": [\"pº de la carrera\"], \"summary_es\": \"Vecino de Valladolid y factor de la tienda de Bernardino de Rueda. Muerto el mercader, pide 16.000 maravedís por nueve meses de trabajo y viajes a Segovia, Toledo y Cuenca.\"}",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (bernardino-de-rueda-mercader-valladolid-1549-palabras-01): «pº de la carrera vº de la dha villa de vallid hizo vn pedimº contra los dhos andres belazquez e alº de abila e blas micarro en que en efeto dixo que abia estado con el dho brmo de rrueda por fator suyo» (img 9)."
+  },
+  {
+   "about": "H-af47a6c533f0",
+   "what": "subject",
+   "before": "Blas Micarro",
+   "after": "Pedro de la Carrera",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (bernardino-de-rueda-mercader-valladolid-1549-palabras-01): «pº de la carrera vº de la dha villa de vallid hizo vn pedimº contra los dhos andres belazquez e alº de abila e blas micarro en que en efeto dixo que abia estado con el dho brmo de rrueda por fator suyo» (img 9)."
+  },
+  {
+   "about": "H-af2961b6bae0",
+   "what": "subject",
+   "before": "Blas Micarro",
+   "after": "Pedro de la Carrera",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (bernardino-de-rueda-mercader-valladolid-1549-palabras-01): «pº de la carrera vº de la dha villa de vallid hizo vn pedimº contra los dhos andres belazquez e alº de abila e blas micarro en que en efeto dixo que abia estado con el dho brmo de rrueda por fator suyo» (img 9)."
+  },
+  {
+   "about": "H-a71d1e4529fe",
+   "what": "subject",
+   "before": "Blas Micarro",
+   "after": "Pedro de la Carrera",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (bernardino-de-rueda-mercader-valladolid-1549-palabras-01): «pº de la carrera vº de la dha villa de vallid hizo vn pedimº contra los dhos andres belazquez e alº de abila e blas micarro en que en efeto dixo que abia estado con el dho brmo de rrueda por fator suyo» (img 9)."
+  },
+  {
+   "about": "H-634647d80557",
+   "what": "subject",
+   "before": "Blas Micarro",
+   "after": "Pedro de la Carrera",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (bernardino-de-rueda-mercader-valladolid-1549-palabras-01): «pº de la carrera vº de la dha villa de vallid hizo vn pedimº contra los dhos andres belazquez e alº de abila e blas micarro en que en efeto dixo que abia estado con el dho brmo de rrueda por fator suyo» (img 9)."
+  },
+  {
+   "about": "P-daa3042dd262",
+   "what": "summary_es",
+   "after": "Uno de los tres demandados por Pedro de la Carrera, factor de la tienda de Bernardino de Rueda en Valladolid. Luego fue curador de los hijos de Rueda.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (bernardino-de-rueda-mercader-valladolid-1549-palabras-01): «pº de la carrera vº de la dha villa de vallid hizo vn pedimº contra los dhos andres belazquez e alº de abila e blas micarro en que en efeto dixo que abia estado con el dho brmo de rrueda por fator suyo» (img 9).",
+   "before": "Factor de la tienda de Bernardino de Rueda en Valladolid. Muerto el mercader, pide 16.000 maravedís por nueve meses de trabajo y viajes a Segovia, Toledo y Cuenca. Luego fue curador de los hijos."
+  },
+  {
+   "about": "H-4289427f4914",
+   "what": "date",
+   "after": "..1534-03-13",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (cartas-consejo-inquisicion-mallorca-1534-1535-palabras-01): la fecha se lee mejor «a xiij[¿xij?] dias del mes de março».",
+   "before": "..1534-03-12"
+  },
+  {
+   "about": "H-4289427f4914",
+   "what": "note",
+   "after": "El día puede ser el 12 o el 13. Es más probable el 13.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (cartas-consejo-inquisicion-mallorca-1534-1535-palabras-01): la fecha se lee mejor «a xiij[¿xij?] dias del mes de março»."
+  },
+  {
+   "about": "P-46f3ecc7a5a2",
+   "what": "summary_es",
+   "after": "Pide en junio de 1520, con Luis de la Cueva, el rescate de un hijo y un hermano cautivos en Argel. El papel no dice cuál es de cada uno.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (cautivos-en-argel-1520-cedulas-44-palabras-02): él y don Luis de la Cueva «tienen cativos en argel a un hijo y un hermano» (img 499). Los cautivos son los parientes.",
+   "before": "Cautivo en Argel en junio de 1520."
+  },
+  {
+   "about": "H-ff34ac07a493",
+   "what": "value",
+   "after": "mentioned",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-panperdo-sanchez-1479-1482-palabras-01): en la carta es quien adelantó el dinero. La orden es del rey.",
+   "before": "author"
+  },
+  {
+   "about": "H-ff34ac07a493",
+   "what": "note",
+   "after": "Adelantó el dinero. No es autor de la orden.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-panperdo-sanchez-1479-1482-palabras-01): en la carta es quien adelantó el dinero. La orden es del rey."
+  },
+  {
+   "about": "E-04c9f2b651c4",
+   "what": "date",
+   "after": "1482-05",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-panperdo-sanchez-1479-1482-palabras-01): Córdoba, mayo de 1482. El día parece «xj».",
+   "before": "1482-03..1482-05"
+  },
+  {
+   "about": "H-840335c93f2e",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-panperdo-sanchez-1479-1482-palabras-01): de los dos esclavos, Antoni y Martí, uno había sido de Leonardo de Alagón y el otro de Salvador. No dice cuál de quién.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-840335c93f2e",
+   "what": "speaker",
+   "after": "researcher",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-panperdo-sanchez-1479-1482-palabras-01): de los dos esclavos, Antoni y Martí, uno había sido de Leonardo de Alagón y el otro de Salvador. No dice cuál de quién."
+  },
+  {
+   "about": "H-840335c93f2e",
+   "what": "basis",
+   "after": "inferred",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-panperdo-sanchez-1479-1482-palabras-01): de los dos esclavos, Antoni y Martí, uno había sido de Leonardo de Alagón y el otro de Salvador. No dice cuál de quién."
+  },
+  {
+   "about": "H-840335c93f2e",
+   "what": "probability",
+   "after": "50",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-panperdo-sanchez-1479-1482-palabras-01): de los dos esclavos, Antoni y Martí, uno había sido de Leonardo de Alagón y el otro de Salvador. No dice cuál de quién."
+  },
+  {
+   "about": "H-840335c93f2e",
+   "what": "note",
+   "after": "Cada amo tuvo a uno de los dos, Antoni o Martí. La carta no dice a cuál.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-panperdo-sanchez-1479-1482-palabras-01): de los dos esclavos, Antoni y Martí, uno había sido de Leonardo de Alagón y el otro de Salvador. No dice cuál de quién."
+  },
+  {
+   "about": "H-d3b0ad289ea1",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-panperdo-sanchez-1479-1482-palabras-01): de los dos esclavos, Antoni y Martí, uno había sido de Leonardo de Alagón y el otro de Salvador. No dice cuál de quién.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-d3b0ad289ea1",
+   "what": "speaker",
+   "after": "researcher",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-panperdo-sanchez-1479-1482-palabras-01): de los dos esclavos, Antoni y Martí, uno había sido de Leonardo de Alagón y el otro de Salvador. No dice cuál de quién."
+  },
+  {
+   "about": "H-d3b0ad289ea1",
+   "what": "basis",
+   "after": "inferred",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-panperdo-sanchez-1479-1482-palabras-01): de los dos esclavos, Antoni y Martí, uno había sido de Leonardo de Alagón y el otro de Salvador. No dice cuál de quién."
+  },
+  {
+   "about": "H-d3b0ad289ea1",
+   "what": "probability",
+   "after": "50",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-panperdo-sanchez-1479-1482-palabras-01): de los dos esclavos, Antoni y Martí, uno había sido de Leonardo de Alagón y el otro de Salvador. No dice cuál de quién."
+  },
+  {
+   "about": "H-d3b0ad289ea1",
+   "what": "note",
+   "after": "Cada amo tuvo a uno de los dos, Antoni o Martí. La carta no dice a cuál.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-panperdo-sanchez-1479-1482-palabras-01): de los dos esclavos, Antoni y Martí, uno había sido de Leonardo de Alagón y el otro de Salvador. No dice cuál de quién."
+  },
+  {
+   "about": "H-4cd921329b34",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-panperdo-sanchez-1479-1482-palabras-01): de los dos esclavos, Antoni y Martí, uno había sido de Leonardo de Alagón y el otro de Salvador. No dice cuál de quién.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-4cd921329b34",
+   "what": "speaker",
+   "after": "researcher",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-panperdo-sanchez-1479-1482-palabras-01): de los dos esclavos, Antoni y Martí, uno había sido de Leonardo de Alagón y el otro de Salvador. No dice cuál de quién."
+  },
+  {
+   "about": "H-4cd921329b34",
+   "what": "basis",
+   "after": "inferred",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-panperdo-sanchez-1479-1482-palabras-01): de los dos esclavos, Antoni y Martí, uno había sido de Leonardo de Alagón y el otro de Salvador. No dice cuál de quién."
+  },
+  {
+   "about": "H-4cd921329b34",
+   "what": "probability",
+   "after": "50",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-panperdo-sanchez-1479-1482-palabras-01): de los dos esclavos, Antoni y Martí, uno había sido de Leonardo de Alagón y el otro de Salvador. No dice cuál de quién."
+  },
+  {
+   "about": "H-4cd921329b34",
+   "what": "note",
+   "after": "Cada amo tuvo a uno de los dos, Antoni o Martí. La carta no dice a cuál.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-panperdo-sanchez-1479-1482-palabras-01): de los dos esclavos, Antoni y Martí, uno había sido de Leonardo de Alagón y el otro de Salvador. No dice cuál de quién."
+  },
+  {
+   "about": "H-cf0ba46a8b5e",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-panperdo-sanchez-1479-1482-palabras-01): de los dos esclavos, Antoni y Martí, uno había sido de Leonardo de Alagón y el otro de Salvador. No dice cuál de quién.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-cf0ba46a8b5e",
+   "what": "speaker",
+   "after": "researcher",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-panperdo-sanchez-1479-1482-palabras-01): de los dos esclavos, Antoni y Martí, uno había sido de Leonardo de Alagón y el otro de Salvador. No dice cuál de quién."
+  },
+  {
+   "about": "H-cf0ba46a8b5e",
+   "what": "basis",
+   "after": "inferred",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-panperdo-sanchez-1479-1482-palabras-01): de los dos esclavos, Antoni y Martí, uno había sido de Leonardo de Alagón y el otro de Salvador. No dice cuál de quién."
+  },
+  {
+   "about": "H-cf0ba46a8b5e",
+   "what": "probability",
+   "after": "50",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-panperdo-sanchez-1479-1482-palabras-01): de los dos esclavos, Antoni y Martí, uno había sido de Leonardo de Alagón y el otro de Salvador. No dice cuál de quién."
+  },
+  {
+   "about": "H-cf0ba46a8b5e",
+   "what": "note",
+   "after": "Cada amo tuvo a uno de los dos, Antoni o Martí. La carta no dice a cuál.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-panperdo-sanchez-1479-1482-palabras-01): de los dos esclavos, Antoni y Martí, uno había sido de Leonardo de Alagón y el otro de Salvador. No dice cuál de quién."
+  },
+  {
+   "about": "H-5970235f2a9d",
+   "what": "note",
+   "after": "Ese día el rey ya habla de ella como difunta: «Sclaramunda quondam».",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (corona-aragon-pardo-bertran-mallorca-1491-1493-palabras-01): «Sclaramunda quondam»."
+  },
+  {
+   "about": "H-8fba88aaaba0",
+   "what": "predicate",
+   "after": "vecino_of",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (fuga-carcel-miranda-de-ebro-1823-palabras-01): el documento dice «vecino», y escribe «Artesona» o «Artefona» (img 1 y 9). De Felipe García dice «nral de Tirgo» y «vecino dela de Haro»: el escribano distinguía.",
+   "before": "native_of"
+  },
+  {
+   "about": "H-8fba88aaaba0",
+   "what": "note",
+   "after": "El papel escribe «Artesona» o «Artefona». Que sea Artajona es entender nuestro.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (fuga-carcel-miranda-de-ebro-1823-palabras-01): el documento dice «vecino», y escribe «Artesona» o «Artefona» (img 1 y 9). De Felipe García dice «nral de Tirgo» y «vecino dela de Haro»: el escribano distinguía."
+  },
+  {
+   "about": "P-3b9cc20699ca",
+   "what": "summary_es",
+   "after": "Vecino de Artajona, según entendemos, preso en Miranda de Ebro por muertes y salteos y ya sentenciado. Se fugó el 3 de mayo de 1823 con grillos puestos; el rótulo de la causa dice que lo volvieron a coger.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (fuga-carcel-miranda-de-ebro-1823-palabras-01): el documento dice «vecino», y escribe «Artesona» o «Artefona» (img 1 y 9). De Felipe García dice «nral de Tirgo» y «vecino dela de Haro»: el escribano distinguía.",
+   "before": "De Artajona, preso en Miranda de Ebro por muertes y salteos y ya sentenciado. Se fugó el 3 de mayo de 1823 con grillos puestos; el rótulo de la causa dice que lo volvieron a coger."
+  },
+  {
+   "about": "P-f2deab035169",
+   "what": "name",
+   "after": "Diego de Bastida",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (fuga-carcel-miranda-de-ebro-1823-palabras-01): firma «Diego de Bastida» (img 5 y 10).",
+   "before": "Diego de Barrida"
+  },
+  {
+   "about": "P-f2deab035169",
+   "what": "spellings",
+   "after": "Diego de Barrida",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (fuga-carcel-miranda-de-ebro-1823-palabras-01): firma «Diego de Bastida» (img 5 y 10)."
+  },
+  {
+   "about": "H-7d14fda4b088",
+   "what": "note",
+   "after": "La sentencia era por los delitos anteriores, y no por la fuga.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (fuga-carcel-miranda-de-ebro-1823-palabras-01): la sentencia de que habla es por los delitos anteriores."
+  },
+  {
+   "about": "H-df277608e657",
+   "what": "value",
+   "after": "unos veinte hombres, treinta mujeres y muchos niños",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (gitanos-navarra-1581-1590-palabras-01): «la veintena poco más o menos, acompañados de treinta mujeres y muchas criaturas» (p. 447).",
+   "before": "50 personas"
+  },
+  {
+   "about": "H-df277608e657",
+   "what": "measures",
+   "after": "[{\"amount\": \"50.. person\", \"aspect\": \"other\", \"origin\": \"stated\", \"our_words\": \"unos veinte hombres, treinta mujeres y muchos niños\"}]",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (gitanos-navarra-1581-1590-palabras-01): «la veintena poco más o menos, acompañados de treinta mujeres y muchas criaturas» (p. 447).",
+   "before": "[{\"amount\": \"50 person\", \"aspect\": \"other\", \"origin\": \"stated\", \"our_words\": \"50 personas\"}]"
+  },
+  {
+   "about": "H-a354fd8dcb0e",
+   "what": "value",
+   "after": "más de 40",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-fe-barbara-perez-palabras-01): «de mas de quarenta años».",
+   "before": "40"
+  },
+  {
+   "about": "C-a451683bbf54",
+   "what": "(ficha nueva)",
+   "after": "{\"description_es\": \"Cárcel de la Hermandad de Toledo\", \"type\": \"prison\", \"place\": \"Toledo\", \"source\": \"co\"}",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-fe-juan-de-contreras-palabras-01): el 5 de octubre de 1649 el inquisidor lo manda «a la carçel de la hermandad desta ciudad» (img 28), y el 8 lo traen de allí (img 34)."
+  },
+  {
+   "about": "H-cf566c78df89",
+   "what": "object",
+   "before": "carcel-inq-toledo",
+   "after": "cárcel de la Hermandad de Toledo",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-fe-juan-de-contreras-palabras-01): el 5 de octubre de 1649 el inquisidor lo manda «a la carçel de la hermandad desta ciudad» (img 28), y el 8 lo traen de allí (img 34)."
+  },
+  {
+   "about": "H-cf566c78df89",
+   "what": "note",
+   "after": "Las páginas leídas solo hablan de la cárcel de la Hermandad, y no de la secreta.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-fe-juan-de-contreras-palabras-01): el 5 de octubre de 1649 el inquisidor lo manda «a la carçel de la hermandad desta ciudad» (img 28), y el 8 lo traen de allí (img 34)."
+  },
+  {
+   "about": "H-db3add309f50",
+   "what": "date",
+   "after": "1764-09..1765-05-09",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-fe-maria-domingo-vidarrai-palabras-01): la enviaron después de la orden del 15 de septiembre de 1764, y su primera audiencia es del 9 de mayo siguiente (img 3).",
+   "before": "1763..1764"
+  },
+  {
+   "about": "H-f41a27cfed81",
+   "what": "date",
+   "after": "1635-12-08",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-fe-maria-hernandez-palabras-01): está al pie de la carta del 8 de diciembre de 1635, del comisario de Santa Olalla (img 24).",
+   "before": "1636-01"
+  },
+  {
+   "about": "E-7db714afd753",
+   "what": "description_es",
+   "after": "Estuvo presa más de dos meses, con prisiones que le abrieron una pierna, según ella. El comisario dice que la prendieron el 7 de diciembre de 1635. Las dos cuentas no concuerdan.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-fe-maria-hernandez-palabras-01): el comisario escribe el 8 de diciembre de 1635 que no la pudieron prender hasta «ayer viernes siete». Ella dice el 22 de enero que lleva presa más de dos meses.",
+   "before": "Estuvo presa más de dos meses, con prisiones que le abrieron una pierna, según ella."
+  },
+  {
+   "about": "E-80baf8ebd3c7",
+   "what": "place",
+   "after": "Maqueda (Toledo)",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-fe-maria-hernandez-palabras-01): la primera testigo habla en Maqueda, de su propia casa. Quien vive en Santa Olalla es la gitana.",
+   "before": "Santa Olalla (Toledo)"
+  },
+  {
+   "about": "H-2db24d240e9d",
+   "what": "date",
+   "after": "1763-04-12",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-fe-mateo-montanel-palabras-01): lo dijo el 7 u 8 de marzo, y el cargo se hizo el 12 de abril de 1763.",
+   "before": "1763-03"
+  },
+  {
+   "about": "H-2db24d240e9d",
+   "what": "note",
+   "after": "Lo que se le imputa lo dijo el 7 u 8 de marzo.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-fe-mateo-montanel-palabras-01): lo dijo el 7 u 8 de marzo, y el cargo se hizo el 12 de abril de 1763."
+  },
+  {
+   "about": "H-4198468fef30",
+   "what": "stance",
+   "after": "doubts",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-fe-pedro-coen-palabras-01): la partida de boda falsa la hacía natural «de Ruon», contra lo que ella decía (img 3). No dice que estuviera allí."
+  },
+  {
+   "about": "H-4198468fef30",
+   "what": "note",
+   "after": "Sale de nuestro relato de su vida, hecho con esta fuente; no se ha copiado la frase original. La página que se cita solo dice que una partida de boda falsa la hacía natural de Ruan.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (inquisicion-fe-pedro-coen-palabras-01): la partida de boda falsa la hacía natural «de Ruon», contra lo que ella decía (img 3). No dice que estuviera allí.",
+   "before": "Sale de nuestro relato de su vida, hecho con esta fuente; no se ha copiado la frase original."
+  },
+  {
+   "about": "H-0ec32c9c6dec",
+   "what": "date",
+   "after": "1542-05-22?",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (juan-de-marbella-y-beatriz-cedulas-108-palabras-02): la orden es de Valladolid, 22 de mayo. El año parece 1542, escrito «s42».",
+   "before": "1544~"
+  },
+  {
+   "about": "H-999431fc0310",
+   "what": "date",
+   "after": "1542-05-22?",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (juan-de-marbella-y-beatriz-cedulas-108-palabras-02): la orden es de Valladolid, 22 de mayo. El año parece 1542, escrito «s42».",
+   "before": "1544~"
+  },
+  {
+   "about": "H-81aed019ec9b",
+   "what": "date",
+   "after": "1542-05-22?",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (juan-de-marbella-y-beatriz-cedulas-108-palabras-02): la orden es de Valladolid, 22 de mayo. El año parece 1542, escrito «s42».",
+   "before": "1544~"
+  },
+  {
+   "about": "H-a3f4ba2ce273",
+   "what": "date",
+   "after": "1542-05-22?",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (juan-de-marbella-y-beatriz-cedulas-108-palabras-02): la orden es de Valladolid, 22 de mayo. El año parece 1542, escrito «s42».",
+   "before": "1544~"
+  },
+  {
+   "about": "H-3e7a5e7d8ad3",
+   "what": "date",
+   "after": "1542-05-22?",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (juan-de-marbella-y-beatriz-cedulas-108-palabras-02): la orden es de Valladolid, 22 de mayo. El año parece 1542, escrito «s42».",
+   "before": "1544~"
+  },
+  {
+   "about": "E-fdc5d91f3eff",
+   "what": "date",
+   "after": "1542-05-22?",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (juan-de-marbella-y-beatriz-cedulas-108-palabras-02): la orden es de Valladolid, 22 de mayo. El año parece 1542, escrito «s42».",
+   "before": "1544~"
+  },
+  {
+   "about": "E-fdc5d91f3eff",
+   "what": "description_es",
+   "after": "El rey manda averiguar. La orden es de Valladolid, 22 de mayo. El año parece 1542.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (juan-de-marbella-y-beatriz-cedulas-108-palabras-02): la orden es de Valladolid, 22 de mayo. El año parece 1542, escrito «s42».",
+   "before": "El rey manda averiguar. Fecha no leída; se da la de otra cédula del mismo libro."
+  },
+  {
+   "about": "P-377985b51f2b",
+   "what": "life_story_es",
+   "after": "Juan de Marbella fue esclavo de niño. Quedó libre cuando murió su amo, hacía más de treinta años según el documento. Llegó a ser mayordomo de los frailes de la Merced de Valladolid y murió sin testar, con bienes por unos mil ducados. Adrián, de la cámara del rey, los pidió para sí y el rey mandó averiguar el caso. La orden es del 22 de mayo, y el año parece 1542. No consta el origen de Juan.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (juan-de-marbella-y-beatriz-cedulas-108-palabras-02): la orden es de Valladolid, 22 de mayo. El año parece 1542, escrito «s42».",
+   "before": "Juan de Marbella fue esclavo de niño. Quedó libre cuando murió su amo, hacía más de treinta años según el documento. Llegó a ser mayordomo de los frailes de la Merced de Valladolid y murió sin testar, con bienes por unos mil ducados. Adrián, de la cámara del rey, los pidió para sí y el rey mandó averiguar el caso. El informe no llegó a leer la fecha, que está en la página siguiente; el libro trae cédulas de hacia 1544. No consta el origen de Juan."
+  },
+  {
+   "about": "H-031c806cb846",
+   "what": "note",
+   "after": "La enemistad la alega la parte de Magdalena. La de Pedro cuenta lo del estiércol, y dice que después habían estado «en mucha amistad».",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (magdalena-de-hormaechea-serora-forua-1612-palabras-01): «avian estado en mucha amistad» (img 5); «no estaba enemistada» (img 7). La «pasion y enemiga» la alega la parte de ella (img 3)."
+  },
+  {
+   "about": "H-e1858694eb87",
+   "what": "date",
+   "after": "1669~..1672~",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-ana-sureda-criadas-palabras-01): «abra 8. años siruio en casa de Juanot Sureda platero por tpo y espacio de dos, o tres años», dicho el 26 de agosto de 1677 (img 34).",
+   "before": "1673..1677"
+  },
+  {
+   "about": "H-bd8943c75bda",
+   "what": "note",
+   "after": "Su nieta la llama Jacinta Martí, mujer de José Cortés.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-jacinta-cortes-juan-antonio-palabras-01): en la imagen 29 su nieta la llama «Jacinta Marti», mujer de José Cortés."
+  },
+  {
+   "about": "P-bf1b9d97f8cd",
+   "what": "note",
+   "after": "Su nieta la llama Jacinta Martí, mujer de José Cortés.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-jacinta-cortes-juan-antonio-palabras-01): en la imagen 29 su nieta la llama «Jacinta Marti», mujer de José Cortés."
+  },
+  {
+   "about": "H-7da43729eb6a",
+   "what": "note",
+   "after": "Lo dice su padre el 16 de febrero de 1678. Ella dice veinte.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-jacinta-cortes-juan-antonio-palabras-01): diecinueve según el padre, el 16 de febrero (img 9); veinte según ella, el 24 de marzo y el 18 de noviembre (img 23 y 29)."
+  },
+  {
+   "about": "H-be96a082e33b",
+   "what": "date",
+   "after": "1679-07-12",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-juana-aguilo-forteza-palabras-01): «en 12. dias del mes de Julio de 1679» (img 46 y 49).",
+   "before": "1679-04-12"
+  },
+  {
+   "about": "H-fd32db8b9869",
+   "what": "date",
+   "after": "1679-07-12",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-juana-aguilo-forteza-palabras-01): «en 12. dias del mes de Julio de 1679» (img 46 y 49).",
+   "before": "1679-04-12"
+  },
+  {
+   "about": "H-088be02e5607",
+   "what": "date",
+   "after": "1679-07-12",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-juana-aguilo-forteza-palabras-01): «en 12. dias del mes de Julio de 1679» (img 46 y 49).",
+   "before": "1679-04-12"
+  },
+  {
+   "about": "H-72ab9efa385b",
+   "what": "date",
+   "after": "1679-07-11",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-juana-aguilo-forteza-palabras-01): está en los artículos de la defensa, presentados el 11 de julio de 1679 (img 36 y 46).",
+   "before": "1679-04"
+  },
+  {
+   "about": "H-ddc8bb1c76f4",
+   "what": "date",
+   "after": "1679-07-11",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-juana-aguilo-forteza-palabras-01): está en los artículos de la defensa, presentados el 11 de julio de 1679 (img 36 y 46).",
+   "before": "1679-04"
+  },
+  {
+   "about": "E-c0b6215a1fcd",
+   "what": "date",
+   "after": "1679-07-11",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-juana-aguilo-forteza-palabras-01): está en los artículos de la defensa, presentados el 11 de julio de 1679 (img 36 y 46).",
+   "before": "1679-04"
+  },
+  {
+   "about": "P-8a50f1c74cfd",
+   "what": "life_story_es",
+   "after": "Nació hacia 1662 en Palma, hija del mercader Francisco Forteza de Joseph. El 28 de marzo de 1678, con 16 años, compareció por su voluntad y dijo que su padre le mandó ayunar y guardar secreto, y que al casarla le ordenó dejarlo y seguir la ley de su marido, la de Jesucristo. El 1 de octubre le dieron la ciudad por cárcel y en noviembre estaba presa. Dijo haber vivido siempre con sus padres hasta casarse, sabía las oraciones y no sabía leer; afirmó que los suyos eran cristianos viejos, cuando el margen anota que estaban reconciliados. En julio de 1679 el Dr. Bassa defendió que obedecía a sus padres, que el marido la aborrecería si salía a penitencia pública y que confesaba cada ocho días con un jesuita. El 15 de julio se votó que abjurase de levi en la sala, a puertas abiertas; lo hizo el 29. El fiscal protestó: decía que había confesado por miedo. Salió libre en 1683 según un testigo posterior.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-juana-aguilo-forteza-palabras-01): está en los artículos de la defensa, presentados el 11 de julio de 1679 (img 36 y 46).",
+   "before": "Nació hacia 1662 en Palma, hija del mercader Francisco Forteza de Joseph. El 28 de marzo de 1678, con 16 años, compareció por su voluntad y dijo que su padre le mandó ayunar y guardar secreto, y que al casarla le ordenó dejarlo y seguir la ley de su marido, la de Jesucristo. El 1 de octubre le dieron la ciudad por cárcel y en noviembre estaba presa. Dijo haber vivido siempre con sus padres hasta casarse, sabía las oraciones y no sabía leer; afirmó que los suyos eran cristianos viejos, cuando el margen anota que estaban reconciliados. En abril de 1679 el Dr. Bassa defendió que obedecía a sus padres, que el marido la aborrecería si salía a penitencia pública y que confesaba cada ocho días con un jesuita. El 15 de julio se votó que abjurase de levi en la sala, a puertas abiertas; lo hizo el 29. El fiscal protestó: decía que había confesado por miedo. Salió libre en 1683 según un testigo posterior."
+  },
+  {
+   "about": "E-5accc3387af7",
+   "what": "date",
+   "after": "1682-10-14",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-juana-aguilo-forteza-palabras-01): «Madrid y otubre a 14 de 1682» (img 54), y «a catorce dias del mes de Octt.e» (img 57).",
+   "before": "1682-12-14"
+  },
+  {
+   "about": "H-5678ab1bc9ed",
+   "what": "note",
+   "after": "al margen del folio se anota «Reconciliados». Quien la llama descendiente de conversos es el fiscal, el 26 de abril de 1678. Ella lo niega.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-juana-aguilo-forteza-palabras-01): «decendiente de comberços de Judios segun es notorio», petición del 26 de abril de 1678 (img 3).",
+   "before": "al margen del folio se anota «Reconciliados»"
+  },
+  {
+   "about": "H-c5d3ffa13c67",
+   "what": "note",
+   "after": "Las palabras del miedo son de una audiencia anterior del mismo mes, el 3 o el 13. El 19 volvió a negar el cargo.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-juana-ana-marti-palabras-01): las palabras del miedo son de una audiencia anterior: «á tres dias de el mes de Henero» (img 199), o el 13 según el fiscal (img 234). El 19 de enero volvió a negar el cargo (img 210-214)."
+  },
+  {
+   "about": "E-0a279d45b530",
+   "what": "note",
+   "after": "El informe fecha las retractaciones entre el 19 de enero y marzo de 1691. Lo del miedo de 1678 lo dijo en una audiencia anterior de enero, el 3 o el 13. Lo de su tía, el 19.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-juana-ana-marti-palabras-01): las palabras del miedo son de una audiencia anterior: «á tres dias de el mes de Henero» (img 199), o el 13 según el fiscal (img 234). El 19 de enero volvió a negar el cargo (img 210-214).",
+   "before": "El informe fecha las retractaciones entre el 19 de enero y marzo de 1691."
+  },
+  {
+   "about": "H-15f375aec989",
+   "what": "subject",
+   "before": "Francisco Forteza de Valentí",
+   "after": "Juanot Sureda",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-juanot-sureda-palabras-01): «sirue en casa de Juanot Sureda Platero» (img 7); «esta siruiendo á Juanot Sureda Platero de esta Ciudad» (img 8). La criada de Francisco Forteza era Apolonia Nicolau (img 9 y 15)."
+  },
+  {
+   "about": "P-577297024927",
+   "what": "life_story_es",
+   "after": "Natural de Pollença, sirvió al platero Juanot Sureda y a Pedro Onofre Cortés, en la Calle del Sagell. Escuchaba, seguía a sus amas y comparaba casas. Contó que la mujer de Pedro Onofre fingía ir a misa y almorzar; que él rezaba de rodillas al Dios de Israel; que guardaba bajo llave un cuchillo que otras casas pedían prestado; y que cerca de Todos Santos cenaban con mesa mejor. Entró en otras tres casas para ver si hacían lo mismo, llevando a un niño en brazos para disimular. También oyó a sus amos temer lo que ella sabía. Declaró al menos en 1673 o 1675 y el 25 de agosto de 1677. Es testigo de cargo, no una voz neutral.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-juanot-sureda-palabras-01): «sirue en casa de Juanot Sureda Platero» (img 7); «esta siruiendo á Juanot Sureda Platero de esta Ciudad» (img 8). La criada de Francisco Forteza era Apolonia Nicolau (img 9 y 15).",
+   "before": "Natural de Pollença, sirvió antes de 1673 a Francisco Forteza y a Pedro Onofre Cortés, en la Calle del Sagell. Escuchaba, seguía a sus amas y comparaba casas. Contó que la mujer de Pedro Onofre fingía ir a misa y almorzar; que él rezaba de rodillas al Dios de Israel; que guardaba bajo llave un cuchillo que otras casas pedían prestado; y que cerca de Todos Santos cenaban con mesa mejor. Entró en otras tres casas para ver si hacían lo mismo, llevando a un niño en brazos para disimular. También oyó a sus amos temer lo que ella sabía. Declaró al menos en 1673 o 1675 y el 25 de agosto de 1677. Es testigo de cargo, no una voz neutral."
+  },
+  {
+   "about": "H-1db70aa62bf8",
+   "what": "date",
+   "after": "1677-10-15",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-juanot-sureda-palabras-01): las palabras son de la audiencia del 15 de octubre de 1677 (img 26-27).",
+   "before": "1677-12-30"
+  },
+  {
+   "about": "H-d2e7c9b9071a",
+   "what": "date",
+   "after": "1668~..1671~",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-juanot-sureda-palabras-01): el 1 de abril de 1678 él dice «aura nueue, o, dies años, que este confessante galanteaba á Ana» (img 29), y que estuvieron prometidos dos o tres años (img 30).",
+   "before": "1668~"
+  },
+  {
+   "about": "H-d2e7c9b9071a",
+   "what": "note",
+   "after": "En marzo de 1689 dijo llevar 21 años casada, desde los 15. Las cuentas no concuerdan. Por lo que dice él en 1678, la boda sería hacia 1671.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-juanot-sureda-palabras-01): el 1 de abril de 1678 él dice «aura nueue, o, dies años, que este confessante galanteaba á Ana» (img 29), y que estuvieron prometidos dos o tres años (img 30).",
+   "before": "en marzo de 1689 dijo llevar 21 años casada, desde los 15"
+  },
+  {
+   "about": "H-91c2fb64a83b",
+   "what": "note",
+   "after": "El 1 de octubre es el día de la orden. Entró en la cárcel el 9 de noviembre de 1833.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-porreres-incendio-miro-palabras-01): el 1 de octubre es el día de la orden."
+  },
+  {
+   "about": "H-6307e0243597",
+   "what": "value",
+   "after": "Palma de Mallorca",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-rafael-bonin-de-joseph-palabras-01): «ambos naturales, y Vesinos desta Ciudad» (img 133). La casa de Manacor es de aquellos siete años (img 137).",
+   "before": "Manacor (Mallorca)"
+  },
+  {
+   "about": "H-6307e0243597",
+   "what": "date",
+   "after": "1688",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-rafael-bonin-de-joseph-palabras-01): «ambos naturales, y Vesinos desta Ciudad» (img 133). La casa de Manacor es de aquellos siete años (img 137)."
+  },
+  {
+   "about": "P-aea4d8293b3b",
+   "what": "summary_es",
+   "after": "Hermano de Rafael Bonín de José. Tuvo casa en Manacor, donde lo acogió siete años. En 1688 lo llaman vecino de Palma.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-rafael-bonin-de-joseph-palabras-01): «ambos naturales, y Vesinos desta Ciudad» (img 133). La casa de Manacor es de aquellos siete años (img 137).",
+   "before": "Hermano de Rafael Bonín de José. Vivía en Manacor, donde lo tuvo siete años en casa."
+  },
+  {
+   "about": "H-5dc127ed530f",
+   "what": "date",
+   "after": "1678-10-22",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-rafael-cristobal-forteza-menyus-palabras-01): lo dice en la audiencia del 22 de octubre de 1678 (img 105).",
+   "before": "1691..1692"
+  },
+  {
+   "about": "H-c65f6c6ce767",
+   "what": "date",
+   "after": "1678-10-22",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-rafael-cristobal-forteza-menyus-palabras-01): lo dice en la audiencia del 22 de octubre de 1678 (img 105).",
+   "before": "1691..1692"
+  },
+  {
+   "about": "H-aff721a24112",
+   "what": "date",
+   "after": "1678-06-11",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-rafael-cristobal-forteza-menyus-palabras-01): lo dice en la audiencia del 11 de junio de 1678 (img 65).",
+   "before": "1678-08-26"
+  },
+  {
+   "about": "H-a53cc9d2a9c0",
+   "what": "value",
+   "after": "alias el Malrich en 1709/14",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-rafael-cristobal-forteza-menyus-palabras-01): «alias el Malric» (img 153), «el mal rich» (img 145), «el Malrich» (img 120).",
+   "before": "alias el Mabrich en 1709/14"
+  },
+  {
+   "about": "E-23b502d0fbe8",
+   "what": "date",
+   "after": "1694-11-24",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-rafael-enrique-cortes-palabras-01): los testigos se oyen el 24 de noviembre de 1694 (img 192 y 199). La cena fue en julio de 1692.",
+   "before": "1692-07"
+  },
+  {
+   "about": "E-23b502d0fbe8",
+   "what": "description_es",
+   "after": "La cena fue en julio de 1692. Volvió enfermo de cobrar deudas en Petra y Montuïri. Su mujer le sacó tortillas de carne y huevos; al partir la primera recordó que era viernes y dijo que no la comió. Interrogaron a la criada, el tío, un primo de once o doce años y el cirujano.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-rafael-enrique-cortes-palabras-01): los testigos se oyen el 24 de noviembre de 1694 (img 192 y 199). La cena fue en julio de 1692.",
+   "before": "Volvió enfermo de cobrar deudas en Petra y Montuïri. Su mujer le sacó tortillas de carne y huevos; al partir la primera recordó que era viernes y dijo que no la comió. Interrogaron a la criada, el tío, un primo de once o doce años y el cirujano."
+  },
+  {
+   "about": "H-6360d1ac2eb4",
+   "what": "value",
+   "after": "28-30",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-rafael-geronimo-cortes-palabras-01): «de edad de veynte y ocho, á treynta años», el 14 de octubre de 1677 (img 7).",
+   "before": "30"
+  },
+  {
+   "about": "H-6360d1ac2eb4",
+   "what": "date",
+   "after": "1677-10-14",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-rafael-geronimo-cortes-palabras-01): «de edad de veynte y ocho, á treynta años», el 14 de octubre de 1677 (img 7).",
+   "before": "1679-02-11"
+  },
+  {
+   "about": "H-50fa9f257316",
+   "what": "stance",
+   "after": "doubts",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-rafael-geronimo-cortes-palabras-01): de los cuatro que nombra, dice que «los tres primeros» guardaban la ley y que «todos tres estan enterrados en el Conuento de San Fran.co» (img 13). Mariana es la cuarta."
+  },
+  {
+   "about": "H-50fa9f257316",
+   "what": "note",
+   "after": "La página nombra a cuatro y dice que tres están enterrados allí. Mariana es la cuarta, y parece que no va con ellos.",
+   "cause": "omitted_context",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-rafael-geronimo-cortes-palabras-01): de los cuatro que nombra, dice que «los tres primeros» guardaban la ley y que «todos tres estan enterrados en el Conuento de San Fran.co» (img 13). Mariana es la cuarta."
+  },
+  {
+   "about": "P-8bed925de98e",
+   "what": "summary_es",
+   "after": "Hermana de Rafael Jerónimo Cortés.",
+   "cause": "wrong_inference",
+   "reason": "Leído al unir la afirmación con sus palabras (xuetes-rafael-geronimo-cortes-palabras-01): de los cuatro que nombra, dice que «los tres primeros» guardaban la ley y que «todos tres estan enterrados en el Conuento de San Fran.co» (img 13). Mariana es la cuarta.",
+   "before": "Hermana de Rafael Jerónimo Cortés, enterrada en San Francisco."
+  },
+  {
+   "about": "H-5c09ba0354b7",
+   "what": "note",
+   "after": "Hay dos versiones. El secretario certifica en esta causa (img 521) que la relajaron «en persona» el 6 de mayo de 1691. Garau, impreso en 1691, dice que murió en la cárcel. La copia de su propia causa acaba en septiembre de 1690 y no lo decide.",
+   "cause": "wrong_inference",
+   "reason": "Segunda mirada a la imagen, 28 de diciembre de 2026: «Certifico, que Leonor Marti v.a de Raphael Ger.mo Cortes [...] haver sido relaxada en persona» (img 521).",
+   "before": "Los papeles no concuerdan. La imagen 521 de esta causa dice «relaxada en persona», y nosotros habíamos entendido «en estatua y huesos». Falta otra página que lo decida."
+  },
+  {
+   "about": "H-5c09ba0354b7",
+   "what": "stance",
+   "after": "doubts",
+   "cause": "wrong_inference",
+   "reason": "Segunda mirada a la imagen, 28 de diciembre de 2026: «Certifico, que Leonor Marti v.a de Raphael Ger.mo Cortes [...] haver sido relaxada en persona» (img 521)."
+  },
+  {
+   "about": "H-14ad0c2e6924",
+   "what": "note",
+   "after": "La segunda mirada a la imagen lo confirma: la sentencia no nombra mujeres ni hijos.",
+   "cause": "wrong_inference",
+   "reason": "Segunda mirada a la imagen, 28 de diciembre de 2026: en la imagen 30 pone «andando vagantes y rrobando de dia y de noche los devo de condenar y condeno a cada uno de los suso dhos en seis años de galeras». No hay mujeres ni hijos.",
+   "before": "Hay dos lecturas de la misma línea. La primera decía «ellos y sus mugeres y hijos de los hombres [?]». La segunda dice «de dia y de noche los devo de condenar», y no nombra mujeres ni hijos. Parece mejor la segunda."
+  },
+  {
+   "about": "H-c9261fea218f",
+   "what": "value",
+   "after": "Recibe a Ribas en fiado como carcelero, con pena de cincuenta ducados",
+   "cause": "wrong_inference",
+   "reason": "Segunda mirada a la imagen, 28 de diciembre de 2026: «y mas çinq.ta d.os p.a los gastos deste santo off.o» (img 12).",
+   "before": "Recibe a Ribas en fiado como carcelero, con pena de quince ducados"
+  },
+  {
+   "about": "H-c9261fea218f",
+   "what": "money",
+   "after": "[{\"kind\": \"other\", \"amount\": \"50 ducado\", \"direction\": \"out\", \"system\": \"CAS\", \"our_words\": \"pena de cincuenta ducados si no lo devuelve; no consta que la pagara\"}]",
+   "cause": "wrong_inference",
+   "reason": "Segunda mirada a la imagen, 28 de diciembre de 2026: «y mas çinq.ta d.os p.a los gastos deste santo off.o» (img 12).",
+   "before": "[{\"kind\": \"other\", \"amount\": \"15 ducado\", \"direction\": \"out\", \"system\": \"CAS\", \"our_words\": \"pena de quince ducados si no lo devuelve; no consta que la pagara\"}]"
+  },
+  {
+   "about": "E-5568b8661e6a",
+   "what": "date",
+   "after": "1571-12-31",
+   "cause": "wrong_inference",
+   "reason": "Segunda mirada a la imagen, 28 de diciembre de 2026: tras el acta del 31 de diciembre «de setenta y dos» (f. 217v) vienen la elección de Año Nuevo y el concejo de «quatro dias del mes de henero año del señor de mill e quinientos e setenta e dos» (f. 219). El escribano empezaba el año en Navidad.",
+   "before": "1571-12-31..1572-12-31"
+  },
+  {
+   "about": "E-5568b8661e6a",
+   "what": "description_es",
+   "after": "Uno dice que hay un médico natural; el otro lo defiende. Los regidores apoyan al primero y los jurados, al segundo. No se ve acuerdo. Nadie alega su origen. El acta pone 31 de diciembre de 1572, pero el escribano empezaba el año en Navidad: es 1571.",
+   "cause": "wrong_inference",
+   "reason": "Segunda mirada a la imagen, 28 de diciembre de 2026: tras el acta del 31 de diciembre «de setenta y dos» (f. 217v) vienen la elección de Año Nuevo y el concejo de «quatro dias del mes de henero año del señor de mill e quinientos e setenta e dos» (f. 219). El escribano empezaba el año en Navidad.",
+   "before": "Uno dice que hay un médico natural; el otro lo defiende. Los regidores apoyan al primero y los jurados, al segundo. No se ve acuerdo. Nadie alega su origen. El acta es del 31 de diciembre de 1572. Si el escribano empezaba el año en Navidad, es el 31 de diciembre de 1571."
+  },
+  {
+   "about": "H-29cbc641beaf",
+   "what": "date",
+   "after": "1713-09-10..1713-09-30",
+   "cause": "wrong_inference",
+   "reason": "Segunda mirada a la imagen, 28 de diciembre de 2026: la copia dice «à cinco dias del mes de Sep.re» (f. 28r), pero la carta que Fuster entrega es del 10 de septiembre (img 71 y 73). El 27 no aparece.",
+   "before": "1713-09-27"
+  },
+  {
+   "about": "H-5c8651a81125",
+   "what": "date",
+   "after": "1713-09-10..1713-09-30",
+   "cause": "wrong_inference",
+   "reason": "Segunda mirada a la imagen, 28 de diciembre de 2026: la copia dice «à cinco dias del mes de Sep.re» (f. 28r), pero la carta que Fuster entrega es del 10 de septiembre (img 71 y 73). El 27 no aparece.",
+   "before": "1713-09-27"
+  },
+  {
+   "about": "E-055e9996bb37",
+   "what": "date",
+   "after": "1713-09-10..1713-09-30",
+   "cause": "wrong_inference",
+   "reason": "Segunda mirada a la imagen, 28 de diciembre de 2026: la copia dice «à cinco dias del mes de Sep.re» (f. 28r), pero la carta que Fuster entrega es del 10 de septiembre (img 71 y 73). El 27 no aparece.",
+   "before": "1713-09-27"
+  },
+  {
+   "about": "E-055e9996bb37",
+   "what": "note",
+   "after": "La copia dice 5 de septiembre, y no puede ser: Fuster entrega una carta del día 10.",
+   "cause": "omitted_context",
+   "reason": "Segunda mirada a la imagen, 28 de diciembre de 2026: la copia dice «à cinco dias del mes de Sep.re» (f. 28r), pero la carta que Fuster entrega es del 10 de septiembre (img 71 y 73). El 27 no aparece."
+  }
+ ]
+}
