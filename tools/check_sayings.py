@@ -2,24 +2,26 @@
 """Checks texts broken down into who says what.   python3 tools/check_sayings.py [--show] contributions/<folder> [another folder…]
 It reads <folder>/sayings.json. docs/SAYINGS.md explains every field. It says whether the file is well formed, whether every quotation stands letter
 by letter in its passage, and whether everything it points to is in the database. It cannot say whether a text was well understood.
-A passage may also come in a batch of the same folder. --show prints each text in plain lines, to compare it with the words."""
-import sys,os,json,glob
+A passage, a person, an event or a claim may also come in a batch of the same folder. --show prints each text in plain lines, to compare it with the words."""
+import sys,os,json,glob,copy
 HERE=os.path.dirname(os.path.abspath(__file__)); BASE=os.path.dirname(HERE); sys.path.insert(0,HERE)
-from lib import hid,source_key
-import find,sayings as SY,passages as PS
+from lib import hid,source_key,IDS
+import find,sayings as SY,passages as PS,stamp as ST
 def check(folder):
     """-> (errors, notes, tables, the file)"""
     p=folder if folder.endswith('.json') else os.path.join(folder,'sayings.json')
     try: j=json.load(open(p,encoding='utf-8'))
     except (OSError,ValueError) as x: return [f'{p}: {x}'],[],None,None
     P={r['id']:(r['source_id'],r['text']) for r in find.q('SELECT id,source_id,text FROM passages')}; Q={r['id']:(r['edition_id'],r['text']) for r in find.q('SELECT id,edition_id,text FROM work_passages')}; E=[]
-    for f in glob.glob(os.path.join(os.path.dirname(p),'*.json')):   # passages that wait in the same folder
+    fresh=set()   # people, events, bodies and claims of a batch that waits in the same folder: they have no identifier yet, and these are the ones they will be given
+    for f in glob.glob(os.path.join(os.path.dirname(p),'*.json')):   # what waits in the same folder
         d=json.load(open(f,encoding='utf-8'))
         if not isinstance(d,dict) or not isinstance(d.get('sources'),dict): continue
+        w=copy.deepcopy(d); ST.stamp(w,set(),{},{}); fresh|={o['id'] for z in IDS.values() for o in (w.get(z) or {}).values()}|{h['id'] for h in w.get('claims') or []}
         for x in d.get('passages') or []:
             o=d['sources'].get(x.get('source')) or {}; s=o.get('id') or (o and hid('F',source_key(o)))   # a new document has no identifier yet: this is the one it will be given
             if s: t=PS.clean(x['text']); P[hid('T',s,t)]=(s,t)
-    ids=find.identifiers()|{r[0] for r in find.q('SELECT id FROM characters')}; there=lambda i:i if i in ids else None
+    ids=find.identifiers()|{r[0] for r in find.q('SELECT id FROM characters')}|fresh; there=lambda i:i if i in ids else None
     old=SY.kept(P,Q,find.q('SELECT id,source_id,words FROM arguments'),[dict(r) for r in find.q('SELECT id,passage_id,words,attributes FROM portrayals')])
     old['traits']=SY.traits([dict(r) for r in find.q('SELECT claim_id,event_id,argument_id,words FROM group_attributes')],[dict(r) for r in find.q('SELECT id,attributes FROM portrayals')])
     T,e,A=SY.rows_of(j,there,P,Q,there,old); E+=e
