@@ -1,0 +1,5426 @@
+{
+ "schema": 1,
+ "batch": "dichos-libros-02",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-28",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "dichos-libros-02/report.md"
+ ],
+ "notes": "Every document of the list, in a random order (seed 20261228), taken apart whole.",
+ "texts": [
+  {
+   "key": "dichos-libros-02-018a",
+   "passages": [
+    "T-d91a7a801350",
+    "T-edd7fc0b06f4",
+    "T-f232388d6472",
+    "T-cd867fd704ed",
+    "T-da3aa2207e52",
+    "T-e11a61a8c1e7",
+    "T-484d08a1c70f",
+    "T-6209a4db0e37",
+    "T-efd369158962",
+    "T-466135b8d612"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Badajoz, 1836. Borrow says one word in the street and the gitanos take him for one of their own. Paco tells his ruin, his prison in Portugal and his hatred. Antonio tells how a French soldier heard him cry «Zincalo» in a battle and let him live. Borrow answers with a harsh verdict of his own: they live by cheating and have no religion.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "I accordingly continued at Badajoz for nearly three weeks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "George Borrow",
+       "id": "P-3f3ff60ef877"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "they replied that they and their brethren principally gained a livelihood",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "two gitanos of Badajoz",
+       "group": "COM.GITANO"
+      },
+      {
+       "role": "addressee",
+       "who": "Borrow"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "tells",
+     "words": "I am, and to the best-looking and cleverest callee in Badajoz",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Paco",
+       "id": "P-a76f6e44f36c",
+       "group": "COM.GITANO"
+      },
+      {
+       "role": "addressee",
+       "who": "Borrow"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y1",
+     "force": "tells",
+     "words": "I served as a soldier in the war of the independence",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio López",
+       "id": "P-dfdbc61b6895",
+       "group": "COM.GITANO"
+      },
+      {
+       "role": "addressee",
+       "who": "Borrow"
+      }
+     ]
+    },
+    {
+     "key": "y5",
+     "inside": "y1",
+     "force": "tells",
+     "words": "say that their original country was Chal or Egypt",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the gitanos of Extremadura",
+       "group": "COM.GITANO"
+      },
+      {
+       "role": "addressee",
+       "who": "Borrow"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the gitanos",
+     "relation": "have kept everywhere",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "their customs and their own language",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s2",
+     "subject": "the gitanos of Badajoz",
+     "relation": "gain their bread by",
+     "kind": "acts",
+     "holds": "often",
+     "object": "cheating and swindling",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "swindling"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the men",
+     "relation": "are, at trading animals,",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "wonderfully expert",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "clever",
+       "word": "expert"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "the women",
+     "relation": "live by telling fortunes, smuggled goods and",
+     "kind": "acts",
+     "holds": "often",
+     "object": "love potions",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "sorcerer",
+       "word": "diablerie"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "the gitanos",
+     "relation": "have",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "a religion",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "blasphemy"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "the gitanos",
+     "relation": "go to",
+     "kind": "acts",
+     "holds": "often",
+     "object": "mass",
+     "subject_group": "COM.GITANO",
+     "amount": "none"
+    },
+    {
+     "key": "s7",
+     "subject": "Borrow",
+     "relation": "was held by them to be",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "one of themselves",
+     "subject_ids": [
+      "P-3f3ff60ef877"
+     ]
+    },
+    {
+     "key": "s8",
+     "subject": "the gitanos",
+     "relation": "live by",
+     "kind": "acts",
+     "holds": "often",
+     "object": "trading in mules and asses",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s9",
+     "subject": "those in Badajoz",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "for_now",
+     "object": "very poor",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "poor"
+      }
+     ]
+    },
+    {
+     "key": "s10",
+     "subject": "Paco",
+     "relation": "was once",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "rich",
+     "subject_ids": [
+      "P-a76f6e44f36c"
+     ],
+     "ideas": [
+      {
+       "idea": "rich",
+       "word": "rich"
+      }
+     ]
+    },
+    {
+     "key": "s11",
+     "subject": "Paco",
+     "relation": "spent on his wedding",
+     "kind": "acts",
+     "holds": "once",
+     "object": "all he had",
+     "subject_ids": [
+      "P-a76f6e44f36c"
+     ]
+    },
+    {
+     "key": "s12",
+     "subject": "Paco",
+     "relation": "was jailed at Estremoz as",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "a thief and vagabond",
+     "subject_ids": [
+      "P-a76f6e44f36c"
+     ],
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "thief"
+      }
+     ]
+    },
+    {
+     "key": "s13",
+     "subject": "his wife",
+     "relation": "got him out with",
+     "kind": "acts",
+     "holds": "once",
+     "object": "a wonderful fortune told to the corregidor's lady"
+    },
+    {
+     "key": "s14",
+     "subject": "the gitanos",
+     "relation": "are united and ready to",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "help each other",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s15",
+     "subject": "the gitano",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "often",
+     "object": "the worst enemy of his brother",
+     "subject_group": "COM.GITANO",
+     "object_group": "COM.GITANO"
+    },
+    {
+     "key": "s16",
+     "subject": "the gitanos",
+     "relation": "have become almost like",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the Busne",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s17",
+     "subject": "Paco",
+     "relation": "hates",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the blood of the Busne",
+     "subject_ids": [
+      "P-a76f6e44f36c"
+     ]
+    },
+    {
+     "key": "s18",
+     "subject": "the Busne",
+     "relation": "are made only to be",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "robbed and slaughtered"
+    },
+    {
+     "key": "s19",
+     "subject": "a French soldier",
+     "relation": "held a blade over",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Antonio",
+     "object_ids": [
+      "P-dfdbc61b6895"
+     ]
+    },
+    {
+     "key": "s20",
+     "subject": "the soldier, at the cry «Zincalo»,",
+     "relation": "wept and called him",
+     "kind": "acts",
+     "holds": "once",
+     "object": "brother",
+     "object_ids": [
+      "P-dfdbc61b6895"
+     ],
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s21",
+     "subject": "Antonio",
+     "relation": "fled with him to live among",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the Zincali of his land",
+     "subject_ids": [
+      "P-dfdbc61b6895"
+     ]
+    },
+    {
+     "key": "s22",
+     "subject": "God",
+     "relation": "shut up in a mountain",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Pharaoh and his armies"
+    },
+    {
+     "key": "s23",
+     "subject": "the people of Egypt",
+     "relation": "were driven out and scattered over",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the whole world",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s24",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s22",
+     "to": "s23"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "in all lands, has preserved more or less its original customs and its own peculiar language"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "By cheating and swindling they gained their daily bread"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "at which they are wonderfully expert"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "dealing in love-draughts and diablerie"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "Religion they have none"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "they never attend mass"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "was considered by them as one of themselves"
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "by trafficking in mules and asses"
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "all those in Badajoz were very poor"
+    },
+    {
+     "key": "c10",
+     "saying": "y3",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "I was once rich"
+    },
+    {
+     "key": "c11",
+     "saying": "y3",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "the day before my marriage I sold all I possessed, in order to have a grand fiesta"
+    },
+    {
+     "key": "c12",
+     "saying": "y3",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "At Estremoz I was cast into prison as a thief and vagabond"
+    },
+    {
+     "key": "c13",
+     "saying": "y3",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "so I was set at liberty"
+    },
+    {
+     "key": "c14",
+     "saying": "y3",
+     "statement": "s14",
+     "stance": "denies",
+     "words": "we are no longer united, ready to assist each other at all times and seasons"
+    },
+    {
+     "key": "c15",
+     "saying": "y3",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "very frequently the Gitano is the worst enemy of his brother"
+    },
+    {
+     "key": "c16",
+     "saying": "y3",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "we have lived amongst the Busne till we are become almost like them"
+    },
+    {
+     "key": "c17",
+     "saying": "y3",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "I hate that of the Busne"
+    },
+    {
+     "key": "c18",
+     "saying": "y3",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "the Busne are made only to be robbed and to be slaughtered"
+    },
+    {
+     "key": "c19",
+     "saying": "y4",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "he raised it to thrust me through the jaws"
+    },
+    {
+     "key": "c20",
+     "saying": "y4",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "he took my hand and called me Brother and Zincalo"
+    },
+    {
+     "key": "c21",
+     "saying": "y4",
+     "statement": "s21",
+     "stance": "denies",
+     "words": "my heart failed me; so we embraced, and he departed"
+    },
+    {
+     "key": "c22",
+     "saying": "y5",
+     "statement": "s22",
+     "stance": "affirms",
+     "words": "the abyss received them, and the mountain closed upon them"
+    },
+    {
+     "key": "c23",
+     "saying": "y5",
+     "statement": "s23",
+     "stance": "affirms",
+     "words": "dispersing them over all the world"
+    },
+    {
+     "key": "c24",
+     "saying": "y5",
+     "statement": "s24",
+     "stance": "affirms",
+     "words": "having lost her king and her armies, was left utterly without defence"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "sure": 3,
+     "says_en": "The man who lives by their trust writes the hardest line about them, and the words he copies from them do not say it",
+     "why_en": "\"By cheating and swindling they gained their daily bread\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-libros-02-018b",
+   "passages": [
+    "T-0acca76e3ed4",
+    "T-f0007580ad06",
+    "T-194e96336a41",
+    "T-374aade5702e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Tarifa, 1839. The family of the inn sells a lame, one-eyed mule at night to a drunken guest. The old woman tells Borrow that she harmed on purpose the child of a great house whom she nursed, for its white blood.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "In the autumn of the year 1839, I landed at Tarifa",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "George Borrow",
+       "id": "P-3f3ff60ef877"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "Ours is the only Calo family in Tarifa",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the old gitana of the inn",
+       "group": "COM.GITANO"
+      },
+      {
+       "role": "addressee",
+       "who": "Borrow"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the gitano family",
+     "relation": "exchanged with the guests a worthless mule for",
+     "kind": "acts",
+     "holds": "once",
+     "object": "their ass",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "exchanged"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the mule",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "the laughing-stock of all Tarifa"
+    },
+    {
+     "key": "s3",
+     "subject": "the young man who settled the quarrel",
+     "relation": "had been harmed as a child by",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the old woman",
+     "object_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "injured"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "theirs",
+     "relation": "is in Tarifa",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "the only gitano family",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s5",
+     "subject": "the family",
+     "relation": "goes smuggling to",
+     "kind": "acts",
+     "holds": "often",
+     "object": "Gibraltar",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s6",
+     "subject": "the first people of Tarifa",
+     "relation": "come to have",
+     "kind": "acts",
+     "holds": "often",
+     "object": "their fortune told",
+     "object_group": "COM.GITANO"
+    },
+    {
+     "key": "s7",
+     "subject": "the poor",
+     "relation": "hate and loathe",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the gitanos",
+     "object_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "despised",
+       "word": "loathe"
+      }
+     ]
+    },
+    {
+     "key": "s8",
+     "subject": "the old woman",
+     "relation": "did a private mischief to",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the child she nursed",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "mischief"
+      }
+     ]
+    },
+    {
+     "key": "s9",
+     "subject": "the old woman",
+     "relation": "hated the child for",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "its white blood",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s10",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s9",
+     "to": "s8"
+    },
+    {
+     "key": "s11",
+     "subject": "the old woman",
+     "relation": "will cut over the eyes",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the Busnee her tanner nephew visits",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "vengeful",
+       "word": "gash"
+      }
+     ]
+    },
+    {
+     "key": "s12",
+     "subject": "the guest",
+     "relation": "saw",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the mule",
+     "amount": "none"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "for which and the reckoning they had exchanged their own beautiful borrico"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "This animal was the laughing-stock of all Tarifa"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "the unfortunate being whom she had privately injured in his infancy"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Ours is the only Calo family in Tarifa"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "except occasionally to go on the smuggling lay to Gibraltar"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "The first people in Tarifa come to this house, to have their baji told"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "the poor, who hate and loathe us"
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "I did it a private mischief"
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "I hated it for its white blood"
+    },
+    {
+     "key": "c10",
+     "saying": "y2",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "I hated it for its white blood, as you may well believe"
+    },
+    {
+     "key": "c11",
+     "saying": "y2",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "when she comes out to gash her over the eyes"
+    },
+    {
+     "key": "c12",
+     "saying": "y2",
+     "statement": "s12",
+     "stance": "denies",
+     "words": "He did not see her at all"
+    }
+   ]
+  },
+  {
+   "key": "dichos-libros-02-018c",
+   "passages": [
+    "T-510291605183",
+    "T-8817b04d3cc6",
+    "T-f01fe5560740",
+    "T-131dd09b0f4a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Granada. Only one gitano is rich, and the others call him a false brother who wants to pass for a Spaniard. The death of Pindamonas, killed by Pepe Conde over who paid the bill, and the chase in the Alpujarras. Most live in caves and work iron.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Whilst speaking of the Gitanos of Granada",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "George Borrow",
+       "id": "P-3f3ff60ef877"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "It is no longer so now",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "a poor gitano of Granada",
+       "group": "COM.GITANO"
+      },
+      {
+       "role": "addressee",
+       "who": "Borrow"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the gitanos of Granada",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "for_now",
+     "object": "truly miserable",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "miserable"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "many of them",
+     "relation": "live in",
+     "kind": "tied",
+     "holds": "for_now",
+     "object": "caves",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s3",
+     "subject": "the gitanos of Granada",
+     "relation": "work in",
+     "kind": "acts",
+     "holds": "often",
+     "object": "iron",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "working"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "Pindamonas",
+     "relation": "was held to be",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "the most respectable of the race",
+     "subject_ids": [
+      "P-5572b52f427b"
+     ],
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "noble",
+       "word": "respectable"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "Pepe Conde",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "of proud untamable spirit",
+     "subject_ids": [
+      "P-7ad2e5643703"
+     ],
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s6",
+     "subject": "Pepe Conde",
+     "relation": "killed",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Pindamonas",
+     "subject_ids": [
+      "P-7ad2e5643703"
+     ],
+     "object_ids": [
+      "P-5572b52f427b"
+     ],
+     "ideas": [
+      {
+       "idea": "murderer",
+       "word": "murderer"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "subject": "Pindamonas",
+     "relation": "insisted on paying",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the bill of all",
+     "subject_ids": [
+      "P-5572b52f427b"
+     ]
+    },
+    {
+     "key": "s8",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s7",
+     "to": "s6"
+    },
+    {
+     "key": "s9",
+     "subject": "Pepe Conde",
+     "relation": "was shot dead by",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the soldiers",
+     "subject_ids": [
+      "P-7ad2e5643703"
+     ]
+    },
+    {
+     "key": "s10",
+     "subject": "the nephew of Pindamonas",
+     "relation": "is in prison for",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "stealing two mules",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "stealing"
+      }
+     ]
+    },
+    {
+     "key": "s11",
+     "subject": "the house of every rich gitano",
+     "relation": "was open to",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "his brother",
+     "subject_group": "COM.GITANO",
+     "object_group": "COM.GITANO"
+    },
+    {
+     "key": "s12",
+     "subject": "the rich ones",
+     "relation": "keep apart from",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "the rest",
+     "subject_group": "COM.GITANO",
+     "object_group": "COM.GITANO"
+    },
+    {
+     "key": "s13",
+     "subject": "the only rich man among them",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "object": "a false brother",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "false"
+      }
+     ]
+    },
+    {
+     "key": "s14",
+     "subject": "he",
+     "relation": "wants to pass for",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "a Busno",
+     "subject_group": "COM.GITANO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Their general condition in this place is truly miserable"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Many of them reside in caves"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "A common occupation of the Gitanos of Granada is working in iron"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "was considered as the most respectable of the race at Granada"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "being a man of proud untamable spirit"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "with a frightful gash opened the abdomen of Pindamonas"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "the amount of which Pindamonas insisted on discharging"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "which he considered as an undue assumption of superiority"
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "four balls entered the heart of the Gypsy contrabandista and murderer"
+    },
+    {
+     "key": "c10",
+     "saying": "y1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "in durance for stealing a pair of mules"
+    },
+    {
+     "key": "c11",
+     "saying": "y2",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "There was a time when the house of every Zincalo, however rich, was open to his brother"
+    },
+    {
+     "key": "c12",
+     "saying": "y2",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "those who are rich keep aloof from the rest"
+    },
+    {
+     "key": "c13",
+     "saying": "y2",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "Is there not a false brother in this foros"
+    },
+    {
+     "key": "c14",
+     "saying": "y2",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "he would fain appear as a Busno"
+    }
+   ],
+   "markers": [
+    {
+     "words": "who it appears",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c10",
+       "sure": "stated"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dichos-libros-02-018d",
+   "passages": [
+    "T-46b6f82edc92",
+    "T-f566ffd8b8cb",
+    "T-68b10fc0341a",
+    "T-ddab57b2edd9",
+    "T-f6888cb7943a",
+    "T-ea6a580a500e",
+    "T-eb7a1cfcdcf0",
+    "T-8ce359824a95",
+    "T-dbdd3ea10b1c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Córdoba, Sevilla, León. Twenty gitanos put the creed into their language by night. When one of them is put to death, all leave the city the day before. A rich family from Murcia is beaten out of the fair of León because the horses took fright. A wedding, and how many they are.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "One night more than twenty of us, men and women, were assembled",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "George Borrow",
+       "id": "P-3f3ff60ef877"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "it was said that they intended to steal the best horses",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the people of the fair of León"
+      },
+      {
+       "role": "addressee",
+       "who": "-"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "tells",
+     "words": "They said that they never admitted strangers to their houses",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the gitanos of Córdoba",
+       "group": "COM.GITANO"
+      },
+      {
+       "role": "addressee",
+       "who": "Borrow"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the gitanos of Córdoba",
+     "relation": "live in",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "brotherly amity",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s2",
+     "subject": "they",
+     "relation": "put into their language with great eagerness",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the creed",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s3",
+     "subject": "one of the poorest gitanos",
+     "relation": "murdered",
+     "kind": "acts",
+     "holds": "once",
+     "object": "a Spaniard",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "murderer",
+       "word": "murdered"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "every one of them",
+     "relation": "gave to save him",
+     "kind": "acts",
+     "holds": "once",
+     "object": "what he could",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s5",
+     "subject": "Fruto",
+     "relation": "offered",
+     "kind": "acts",
+     "holds": "once",
+     "object": "five thousand crowns",
+     "subject_ids": [
+      "P-7efa898ccad6"
+     ],
+     "amount": "5000"
+    },
+    {
+     "key": "s6",
+     "subject": "all of them",
+     "relation": "left Córdoba on",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the eve of the execution",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s7",
+     "subject": "the gitanos of Triana",
+     "relation": "work iron, shear, trade and",
+     "kind": "acts",
+     "holds": "often",
+     "object": "tell fortunes",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s8",
+     "subject": "a gitano family from Murcia",
+     "relation": "was driven off the fair with",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "sticks and cudgels",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s9",
+     "subject": "the horse dealers",
+     "relation": "had for hating the gitanos",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "their private reasons",
+     "object_group": "COM.GITANO"
+    },
+    {
+     "key": "s10",
+     "subject": "the groom",
+     "relation": "wastes on three days of feast",
+     "kind": "acts",
+     "holds": "often",
+     "object": "most of what he has",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s11",
+     "subject": "a gitana",
+     "relation": "marries",
+     "kind": "tied",
+     "holds": "often",
+     "object": "a Spaniard",
+     "subject_group": "COM.GITANO",
+     "amount": "none"
+    },
+    {
+     "key": "s12",
+     "subject": "the gitanos of Spain",
+     "relation": "are about",
+     "kind": "classed",
+     "holds": "for_now",
+     "object": "forty thousand",
+     "subject_group": "COM.GITANO",
+     "amount": "40000"
+    },
+    {
+     "key": "s13",
+     "subject": "one in three or four of the men",
+     "relation": "can",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "read or write",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s14",
+     "subject": "the gitano family",
+     "relation": "caused",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the horses' fright",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s15",
+     "subject": "the family",
+     "relation": "meant to steal in the confusion",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the best horses",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "steal"
+      }
+     ]
+    },
+    {
+     "key": "s16",
+     "subject": "they",
+     "relation": "let into their houses, but for weddings and people of rank,",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "strangers",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "apart",
+       "word": "strangers"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "I found them living in much more brotherly amity"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "They exhibited the greatest eagerness and interest in their unwonted occupation"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "One of the poorest of the Gitanos murdered a Spaniard"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "there was not an individual but contributed according to his means"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "offered for his own share of the ransom the sum of five thousand crowns"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "one and all quitted Cordova"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "Here they may be seen wielding the hammer"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "drove them off the field with sticks and cudgels"
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "who had their private reasons for hating the Gitanos"
+    },
+    {
+     "key": "c10",
+     "saying": "y1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "has been wasted in this strange kind of riot and dissipation"
+    },
+    {
+     "key": "c11",
+     "saying": "y1",
+     "statement": "s11",
+     "stance": "denies",
+     "words": "to find a Gitana united to a Spaniard is a thing of the rarest occurrence"
+    },
+    {
+     "key": "c12",
+     "saying": "y1",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "may be estimated at about forty thousand"
+    },
+    {
+     "key": "c13",
+     "saying": "y1",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "can read or write in the proportion of one man in three or four"
+    },
+    {
+     "key": "c14",
+     "saying": "y2",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "the Gitanos were forthwith accused as the authors of it"
+    },
+    {
+     "key": "c15",
+     "saying": "y2",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "it was said that they intended to steal the best horses during the confusion"
+    },
+    {
+     "key": "c16",
+     "saying": "y3",
+     "statement": "s16",
+     "stance": "denies",
+     "words": "they never admitted strangers to their houses save at their marriage festivals"
+    }
+   ]
+  },
+  {
+   "key": "dichos-libros-02-018e",
+   "passages": [
+    "T-894bdb8b274d",
+    "T-58b08493e63c",
+    "T-10f6162e90d1",
+    "T-d2b1e4cd1d4c",
+    "T-d2dbc091e189",
+    "T-71f1b7d6dd23",
+    "T-e87f8e119eb3",
+    "T-e5f341dce31b"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Madrid. Pepa, la Chicharona and la Tuerta put Saint Luke into caló, though they cannot read, and keep the book as a charm. The women get into the palace to ask the queen for a pardon. Aurora takes a hundred gold ounces from a widow. La Tuerta tells how they tortured an old man, and does not believe in God.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "At Madrid I had regular conversaziones",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "George Borrow",
+       "id": "P-3f3ff60ef877"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "I alone once robbed a cuadrilla of twenty Gallegos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "la Tuerta",
+       "id": "P-597e89e3211e",
+       "group": "COM.GITANO"
+      },
+      {
+       "role": "addressee",
+       "who": "Borrow"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "tells",
+     "words": "Christina at last saw and sent for us",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pepa",
+       "id": "P-208aa279ba17",
+       "group": "COM.GITANO"
+      },
+      {
+       "role": "addressee",
+       "who": "Borrow"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y1",
+     "force": "tells",
+     "words": "informed me that a priest",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pepa",
+       "id": "P-208aa279ba17"
+      },
+      {
+       "role": "addressee",
+       "who": "Borrow"
+      }
+     ]
+    },
+    {
+     "key": "y5",
+     "inside": "y1",
+     "force": "tells",
+     "words": "she informed me that she was once more on excellent terms",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Aurora",
+       "id": "P-91c7703f36b0"
+      },
+      {
+       "role": "addressee",
+       "who": "Borrow"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the gitanos",
+     "relation": "are beaten out of the fair by",
+     "kind": "undergoes",
+     "holds": "often",
+     "object": "the Spanish horse dealers",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "persecuted",
+       "word": "ejecting"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the gitanos",
+     "relation": "were made equal to the rest of the Spaniards by",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "the edict of Charles III",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s3",
+     "subject": "the gitanos",
+     "relation": "are still forbidden to live by",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "the traffic of markets and fairs",
+     "subject_group": "COM.GITANO",
+     "norm": "banned"
+    },
+    {
+     "key": "s4",
+     "subject": "Pepa and la Chicharona",
+     "relation": "live only by",
+     "kind": "acts",
+     "holds": "often",
+     "object": "fortune-telling and swindling",
+     "subject_ids": [
+      "P-208aa279ba17"
+     ],
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "swindling"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "Pepa",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "shrewd and witch-like",
+     "subject_ids": [
+      "P-208aa279ba17"
+     ],
+     "ideas": [
+      {
+       "idea": "clever",
+       "word": "shrewd"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "the two women",
+     "relation": "can",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "read or write",
+     "subject_ids": [
+      "P-208aa279ba17"
+     ],
+     "amount": "none"
+    },
+    {
+     "key": "s7",
+     "subject": "the two women",
+     "relation": "are fit to be",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "translators",
+     "subject_ids": [
+      "P-208aa279ba17"
+     ]
+    },
+    {
+     "key": "s8",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s6",
+     "to": "s7"
+    },
+    {
+     "key": "s9",
+     "subject": "the women",
+     "relation": "take the book for",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "a charm that keeps them from harm",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s10",
+     "subject": "the gospel in caló",
+     "relation": "was",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "forbidden"
+    },
+    {
+     "key": "s11",
+     "subject": "Aurora",
+     "relation": "took from the widow",
+     "kind": "acts",
+     "holds": "once",
+     "object": "a hundred ounces of gold",
+     "subject_ids": [
+      "P-91c7703f36b0"
+     ],
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "possessed"
+      }
+     ]
+    },
+    {
+     "key": "s12",
+     "subject": "la Tuerta",
+     "relation": "robbed alone",
+     "kind": "acts",
+     "holds": "once",
+     "object": "twenty Galician reapers",
+     "subject_ids": [
+      "P-597e89e3211e"
+     ],
+     "ideas": [
+      {
+       "idea": "bandit",
+       "word": "robbed"
+      }
+     ]
+    },
+    {
+     "key": "s13",
+     "subject": "she and others",
+     "relation": "tortured for his money",
+     "kind": "acts",
+     "holds": "once",
+     "object": "an old man",
+     "subject_ids": [
+      "P-597e89e3211e"
+     ],
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "tortured"
+      }
+     ]
+    },
+    {
+     "key": "s14",
+     "subject": "they",
+     "relation": "killed",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the old man",
+     "subject_ids": [
+      "P-597e89e3211e"
+     ]
+    },
+    {
+     "key": "s15",
+     "subject": "la Tuerta",
+     "relation": "believes in",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "God",
+     "subject_ids": [
+      "P-597e89e3211e"
+     ],
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "folly"
+      }
+     ]
+    },
+    {
+     "key": "s16",
+     "subject": "Pepa",
+     "relation": "asked the queen for",
+     "kind": "acts",
+     "holds": "once",
+     "object": "her son's pardon",
+     "subject_ids": [
+      "P-208aa279ba17"
+     ]
+    },
+    {
+     "key": "s17",
+     "subject": "the queen",
+     "relation": "gave her word to",
+     "kind": "acts",
+     "holds": "once",
+     "object": "look into it"
+    },
+    {
+     "key": "s18",
+     "subject": "a priest in love",
+     "relation": "asked her to steal",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the loadstone of the museum",
+     "object_ids": [
+      "P-208aa279ba17"
+     ]
+    },
+    {
+     "key": "s19",
+     "subject": "the spirit of the earth",
+     "relation": "had taken the gold away for",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the widow's haste"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "in the habit of ejecting them from the fair by force of palos or cudgels"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "by the edict of Carlos the Third the Gitanos were in other respects placed upon an equality"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "they were still forbidden to obtain their livelihood by the traffic of markets and fairs"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "These women subsisted entirely by fortune-telling and swindling"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "was a spare, shrewd, witch-like female"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "They could neither read nor write"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "did not disqualify them from being translators"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "They could neither read nor write, which, however, did not disqualify them from being translators"
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "they all looked upon it in the light of a charm"
+    },
+    {
+     "key": "c10",
+     "saying": "y1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "It was speedily prohibited"
+    },
+    {
+     "key": "c11",
+     "saying": "y1",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "possessed herself of the treasure"
+    },
+    {
+     "key": "c12",
+     "saying": "y2",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "I alone once robbed a cuadrilla of twenty Gallegos"
+    },
+    {
+     "key": "c13",
+     "saying": "y2",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "so we tortured him, pricking him with our knives"
+    },
+    {
+     "key": "c14",
+     "saying": "y2",
+     "statement": "s14",
+     "stance": "denies",
+     "words": "so we spared him"
+    },
+    {
+     "key": "c15",
+     "saying": "y2",
+     "statement": "s15",
+     "stance": "denies",
+     "words": "Brother, I do not; I hate all connected with that name"
+    },
+    {
+     "key": "c16",
+     "saying": "y3",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "then I asked for the pardon of my son"
+    },
+    {
+     "key": "c17",
+     "saying": "y3",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "she pledged her word to see into the matter"
+    },
+    {
+     "key": "c18",
+     "saying": "y4",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "proposed to her to steal the loadstone"
+    },
+    {
+     "key": "c19",
+     "saying": "y5",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "the spirit of the earth having removed it in anger"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "sure": 2,
+     "says_en": "The same women are swindlers in one page and, two pages on, the makers of the first printed book in their tongue",
+     "why_en": "\"it was the first book which ever appeared in Rommany\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-libros-02-018f",
+   "passages": [
+    "T-18225707a12f",
+    "T-fa9d1bf759bc"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Chaleco, captain and son of a gitana, comes to see Borrow in 1838. He tells how his mother hated his father and taught him to hate him, though the man had taken her in as an orphan.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "It was at Madrid one fine afternoon in the beginning of March 1838",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "George Borrow",
+       "id": "P-3f3ff60ef877"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "My name is Chaleco of Valdepeñas",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Chaleco",
+       "id": "P-3d26786eaaa6"
+      },
+      {
+       "role": "addressee",
+       "who": "Borrow"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Chaleco",
+     "relation": "is by his mother",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "Zincalo",
+     "subject_ids": [
+      "P-3d26786eaaa6"
+     ],
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s2",
+     "subject": "his mother's parents",
+     "relation": "were",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "executed",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s3",
+     "subject": "his father",
+     "relation": "brought up and married",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the orphan girl",
+     "object_group": "COM.GITANO"
+    },
+    {
+     "key": "s4",
+     "subject": "his mother",
+     "relation": "hated",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "his father",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s5",
+     "subject": "Chaleco",
+     "relation": "became in the hills",
+     "kind": "acts",
+     "holds": "once",
+     "object": "a highwayman",
+     "subject_ids": [
+      "P-3d26786eaaa6"
+     ],
+     "ideas": [
+      {
+       "idea": "bandit",
+       "word": "highwayman"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "Chaleco",
+     "relation": "has had for two years",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "any pay",
+     "subject_ids": [
+      "P-3d26786eaaa6"
+     ],
+     "amount": "none"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "I am Zincalo, by the mother's side"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "she lost her parents, who were executed"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "at last he made her his wife, though three times her age"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "remembered her blood and hated my father"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "I took to the sierra and became a highwayman"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "he had received no pay for two years"
+    }
+   ]
+  },
+  {
+   "key": "dichos-libros-02-018g",
+   "passages": [
+    "T-28f353bc4664",
+    "T-e12f0c5e3d57"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Two men drawn to the gitanos of Seville. Father Manso is called by the Inquisition for spending all his time with them; he answers that it is zeal for their souls. Manuel ends in a madhouse.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "is still remembered for his passion for the Gitanos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "George Borrow"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "he alleged, in his defence",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "father Manso",
+       "id": "P-861235bbd1e1"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "father Manso",
+     "relation": "seemed to be under",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a spell",
+     "subject_ids": [
+      "P-861235bbd1e1"
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "father Manso",
+     "relation": "spent with the gitanos",
+     "kind": "acts",
+     "holds": "often",
+     "object": "every moment he could",
+     "subject_ids": [
+      "P-861235bbd1e1"
+     ],
+     "object_group": "COM.GITANO"
+    },
+    {
+     "key": "s3",
+     "subject": "father Manso",
+     "relation": "was called before",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the Inquisition",
+     "subject_ids": [
+      "P-861235bbd1e1"
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "Manuel",
+     "relation": "was for several years in",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "a madhouse",
+     "subject_ids": [
+      "P-408685e91cc7"
+     ],
+     "subject_group": "HEA.MADNESS",
+     "ideas": [
+      {
+       "idea": "ill",
+       "word": "malady"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "father Manso",
+     "relation": "followed them only for",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "their spiritual conversion",
+     "subject_ids": [
+      "P-861235bbd1e1"
+     ],
+     "object_group": "COM.GITANO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "he seemed to be under the influence of fascination"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "passed every moment that he could steal from his clerical occupations in their company"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "he fell under the censure of the Inquisition, before which he was summoned"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "soon became the inmate of a madhouse"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "his sole motive for following the Gitanos was zeal for their spiritual conversion"
+    }
+   ]
+  },
+  {
+   "key": "dichos-libros-02-019a",
+   "passages": [
+    "T-04d4cb634233",
+    "T-0f3e2af5994c",
+    "T-25f127fed313",
+    "T-267287f97870",
+    "T-4798a1e661bf",
+    "T-50d484a02199",
+    "T-5b8f9d16d653",
+    "T-7da271e34983",
+    "T-9fed5c878ace",
+    "T-e295dd3b19b4",
+    "T-e4805ff5642b",
+    "T-f304f571c25f",
+    "T-f7a06d11fdf0",
+    "T-f805843d66fd",
+    "T-9d06c4fcae1c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Taronjí, chueta priest, writes in 1877 as the one who was kept from the pulpit. A sin of birth, he says, bars them from the offices of the Church. He asks why the descendants of 1691 are shut out and not those of the men who filled San Francisco with blood.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "me obligó á escribir el artículo Libros malos y cosas peores",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "José Taronjí",
+       "id": "P-360f383dcf81"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers in Palma"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "asks",
+     "words": "por qué se nos ha de excluir á nosotros",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "José Taronjí",
+       "id": "P-360f383dcf81"
+      },
+      {
+       "role": "addressee",
+       "who": "Miguel Maura",
+       "id": "P-d90ac6b8ca2f"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "tells",
+     "words": "nunca se ha visto cosa tal en la parroquia",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the parish priest in charge"
+      },
+      {
+       "role": "addressee",
+       "who": "those who ordered the sermon"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y1",
+     "force": "tells",
+     "words": "V., de raza privilegiada; yo de raza aborrecida",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "José Taronjí",
+       "id": "P-360f383dcf81",
+       "group": "COM.XUETA"
+      },
+      {
+       "role": "addressee",
+       "who": "Antonio Castellá",
+       "id": "P-175c6ecde2b0"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Taronjí",
+     "relation": "was kept in 1876 from",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "preaching",
+     "subject_ids": [
+      "P-360f383dcf81"
+     ],
+     "subject_group": "COM.XUETA"
+    },
+    {
+     "key": "s2",
+     "subject": "the reason, that he is «of the Calle»,",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "ridiculous"
+    },
+    {
+     "key": "s3",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s1"
+    },
+    {
+     "key": "s4",
+     "subject": "his class",
+     "relation": "is barred from most offices of the Church by",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "a sin of birth",
+     "subject_group": "COM.XUETA",
+     "ideas": [
+      {
+       "idea": "tainted",
+       "word": "pecado"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "the young men of his class",
+     "relation": "were shut out of",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "the seminary",
+     "subject_group": "COM.XUETA",
+     "ideas": [
+      {
+       "idea": "outcast",
+       "word": "desheredada"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "those who shut them out",
+     "relation": "had on their side",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "any right",
+     "amount": "none"
+    },
+    {
+     "key": "s7",
+     "subject": "most of his forerunners in the priesthood",
+     "relation": "died",
+     "kind": "undergoes",
+     "holds": "often",
+     "object": "mad or consumptive",
+     "subject_group": "COM.XUETA"
+    },
+    {
+     "key": "s8",
+     "subject": "Miguel Taronjí",
+     "relation": "died a victim of",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "your prejudices",
+     "subject_ids": [
+      "P-8194952d0e6c"
+     ],
+     "subject_group": "COM.XUETA"
+    },
+    {
+     "key": "s9",
+     "subject": "Ignacio Cortés",
+     "relation": "found among the Indians of Mexico",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the brotherhood his countrymen refused him",
+     "subject_ids": [
+      "P-626ed03d3149"
+     ],
+     "subject_group": "COM.XUETA",
+     "ideas": [
+      {
+       "idea": "good",
+       "word": "virtud"
+      }
+     ]
+    },
+    {
+     "key": "s10",
+     "subject": "a girl of his class",
+     "relation": "was refused by",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the nuns' school",
+     "subject_group": "COM.XUETA"
+    },
+    {
+     "key": "s11",
+     "subject": "a parish priest",
+     "relation": "said a mass for the dead on",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the day his sister married one of them",
+     "object_group": "COM.XUETA"
+    },
+    {
+     "key": "s12",
+     "subject": "another parish priest",
+     "relation": "stood against",
+     "kind": "acts",
+     "holds": "once",
+     "object": "a sermon by a priest of his class",
+     "object_group": "COM.XUETA"
+    },
+    {
+     "key": "s13",
+     "subject": "the honour of two thousand families",
+     "relation": "is hurt by",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "that conduct",
+     "subject_group": "COM.XUETA",
+     "amount": "2000"
+    },
+    {
+     "key": "s14",
+     "subject": "on 15 April 1877 Ignacio Aguiló",
+     "relation": "preached in",
+     "kind": "acts",
+     "holds": "once",
+     "object": "San Nicolás",
+     "subject_ids": [
+      "P-1c674972979c"
+     ],
+     "subject_group": "COM.XUETA"
+    },
+    {
+     "key": "s15",
+     "subject": "that sermon",
+     "relation": "shows that",
+     "kind": "classed",
+     "holds": "once",
+     "object": "a barrier has fallen"
+    },
+    {
+     "key": "s16",
+     "subject": "the so-called descendants of the victims of 1691",
+     "relation": "must be",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "shut out",
+     "subject_group": "COM.XUETA",
+     "norm": "must"
+    },
+    {
+     "key": "s17",
+     "subject": "the descendants of those who filled San Francisco with blood",
+     "relation": "must be",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "shut out",
+     "norm": "must"
+    },
+    {
+     "key": "s18",
+     "kind": "link",
+     "relation": "compares",
+     "from": "s16",
+     "to": "s17"
+    },
+    {
+     "key": "s19",
+     "subject": "a priest of the Calle",
+     "relation": "has preached in",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the parish",
+     "subject_group": "COM.XUETA",
+     "amount": "none"
+    },
+    {
+     "key": "s20",
+     "subject": "the parish",
+     "relation": "is the first to",
+     "kind": "acts",
+     "holds": "once",
+     "object": "break the fence",
+     "norm": "banned"
+    },
+    {
+     "key": "s21",
+     "subject": "Castellá",
+     "relation": "is of",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "a privileged race",
+     "subject_ids": [
+      "P-175c6ecde2b0"
+     ]
+    },
+    {
+     "key": "s22",
+     "subject": "Taronjí",
+     "relation": "is of",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "a hated race",
+     "subject_ids": [
+      "P-360f383dcf81"
+     ],
+     "subject_group": "COM.XUETA",
+     "ideas": [
+      {
+       "idea": "despised",
+       "word": "aborrecida"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "La circunstancia de habérseme impedido el ministerio de la predicación"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "por el ridículo motivo de ser yo de los que en Mallorca llaman de la Calle"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "por el ridículo motivo de ser yo de los que en Mallorca llaman de la Calle"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Un pecado de nacimiento, que se propaga de generación en generación",
+     "same_as": [
+      "AG-8ad1e79e02d5"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "excluyeron en 1866 á todos los jóvenes de la clase desheredada"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "contra toda razón, contra todo derecho"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "hayan muerto locos ó tísicos"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "víctima de vuestras preocupaciones"
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "la dulce fraternidad que le negaban sus compatriotas"
+    },
+    {
+     "key": "c10",
+     "saying": "y1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "se negaron, hace algunos meses, á admitir en su escuela á una niña de mi clase"
+    },
+    {
+     "key": "c11",
+     "saying": "y1",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "el párroco ofició de Réquiem el día de las bodas"
+    },
+    {
+     "key": "c12",
+     "saying": "y1",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "se opuso, erre que erre, á que predicara ese sacerdote"
+    },
+    {
+     "key": "c13",
+     "saying": "y1",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "zahieren la honra y matan el porvenir de dos mil familias",
+     "same_as": [
+      "AG-447cf010d321"
+     ]
+    },
+    {
+     "key": "c14",
+     "saying": "y1",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "El orador fué D. Ignacio Aguiló Blandí"
+    },
+    {
+     "key": "c15",
+     "saying": "y1",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "Indica que ha caído una barrera"
+    },
+    {
+     "key": "c16",
+     "saying": "y2",
+     "statement": "s16",
+     "stance": "questions",
+     "words": "por qué se nos ha de excluir á nosotros, los llamados descendientes de las víctimas de 1691",
+     "same_as": [
+      "AG-7278473a704c"
+     ]
+    },
+    {
+     "key": "c17",
+     "saying": "y2",
+     "statement": "s17",
+     "stance": "questions",
+     "words": "no se ha de excluir á los descendientes de los Armadans y Espanyols",
+     "same_as": [
+      "AG-7278473a704c"
+     ]
+    },
+    {
+     "key": "c18",
+     "saying": "y2",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "y no se ha de excluir á los descendientes",
+     "same_as": [
+      "AG-7278473a704c"
+     ]
+    },
+    {
+     "key": "c19",
+     "saying": "y3",
+     "statement": "s19",
+     "stance": "denies",
+     "words": "nunca se ha visto cosa tal en la parroquia"
+    },
+    {
+     "key": "c20",
+     "saying": "y3",
+     "statement": "s20",
+     "stance": "forbids",
+     "words": "nosotros no debemos ser los primeros en romper la valla"
+    },
+    {
+     "key": "c21",
+     "saying": "y4",
+     "statement": "s21",
+     "stance": "affirms",
+     "words": "V., de raza privilegiada"
+    },
+    {
+     "key": "c22",
+     "saying": "y4",
+     "statement": "s22",
+     "stance": "affirms",
+     "words": "yo de raza aborrecida"
+    }
+   ],
+   "markers": [
+    {
+     "words": "hasta se afirma",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c11",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y3",
+     "sure": 2,
+     "says_en": "The priest in charge gives no fault: that it was never done is his whole reason",
+     "why_en": "\"nosotros no debemos ser los primeros\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-libros-02-019b",
+   "passages": [
+    "T-31c1e6b33322",
+    "T-9aad856e6818",
+    "T-b7426ff187dc",
+    "T-d704bb34c0d7",
+    "T-2d3ecb0ebbb9",
+    "T-64c83bb937c1",
+    "T-e6ff214c446c",
+    "T-3ed0ba815149",
+    "T-225114a6f45e",
+    "T-1d05e8f069fa",
+    "T-c2c58f1e0616",
+    "T-0d68180b2f1d",
+    "T-ef80bb88674e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Taronjí tells the history of his people as a record: priests who rose outside the island, canons thrown out in fifteen days, a pulpit burned in 1810 because one of them had stood in it, the sack of 1809 and of 1823, a dinner for 3,871 poor to greet the Constitution.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Hé aquí una lista de personas notables",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "José Taronjí",
+       "id": "P-360f383dcf81"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers in Palma"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "Ya lo ve, usía ilustrísima: me ordené en Roma",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "a Majorcan priest banished to Cabrera",
+       "group": "COM.XUETA"
+      },
+      {
+       "role": "addressee",
+       "who": "the bishop"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "tells",
+     "words": "Vuecencia haga soldados y yo haré sacerdotes",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "bishop Nadal",
+       "id": "P-e6e1937df202"
+      },
+      {
+       "role": "addressee",
+       "who": "a general"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y1",
+     "force": "tells",
+     "words": "eran la causa de la guerra",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the wicked men of 1809"
+      },
+      {
+       "role": "addressee",
+       "who": "the soldiers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "all their families",
+     "relation": "descend from",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "the 37 punished",
+     "subject_group": "COM.XUETA"
+    },
+    {
+     "key": "s2",
+     "subject": "all Majorcans with certain surnames",
+     "relation": "were held back in",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "their own land",
+     "subject_group": "COM.XUETA"
+    },
+    {
+     "key": "s3",
+     "subject": "persons of these families",
+     "relation": "have held outside the island",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "honoured posts in the Church",
+     "subject_group": "COM.XUETA",
+     "ideas": [
+      {
+       "idea": "noble",
+       "word": "honrosos"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "most of the families",
+     "relation": "were faithful to",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Philip V",
+     "subject_group": "COM.XUETA",
+     "ideas": [
+      {
+       "idea": "loyal",
+       "word": "Fieles"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "for it they",
+     "relation": "suffered",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "prison and seizures",
+     "subject_group": "COM.XUETA"
+    },
+    {
+     "key": "s6",
+     "subject": "Guillermo and Francisco Taronjí and Juan Cortés",
+     "relation": "had to leave the island in",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "fifteen days",
+     "subject_ids": [
+      "P-97092f02190b"
+     ],
+     "subject_group": "COM.XUETA",
+     "amount": "15"
+    },
+    {
+     "key": "s7",
+     "subject": "Bernardo María Aguiló",
+     "relation": "was unjustly stripped of",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the benefice the king gave him",
+     "subject_ids": [
+      "P-2f9433533245"
+     ],
+     "subject_group": "COM.XUETA"
+    },
+    {
+     "key": "s8",
+     "subject": "bishop Bernardo Nadal",
+     "relation": "ordained in Majorca",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the first of them",
+     "subject_ids": [
+      "P-e6e1937df202"
+     ],
+     "object_group": "COM.XUETA"
+    },
+    {
+     "key": "s9",
+     "subject": "José Aguiló",
+     "relation": "preached in 1810 in",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the church of the Carmelites",
+     "subject_ids": [
+      "P-6febef99b928"
+     ],
+     "subject_group": "COM.XUETA"
+    },
+    {
+     "key": "s10",
+     "subject": "the friars",
+     "relation": "burned",
+     "kind": "acts",
+     "holds": "once",
+     "object": "their pulpit"
+    },
+    {
+     "key": "s11",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s9",
+     "to": "s10"
+    },
+    {
+     "key": "s12",
+     "subject": "José Pomar",
+     "relation": "was forbidden in 1824 to",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "preach",
+     "subject_ids": [
+      "P-20a569bd7c82"
+     ],
+     "subject_group": "COM.XUETA"
+    },
+    {
+     "key": "s13",
+     "subject": "the soldiers of 1809",
+     "relation": "were told that the cause of the war was",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "those of the Calle",
+     "object_group": "COM.XUETA"
+    },
+    {
+     "key": "s14",
+     "subject": "their quarter",
+     "relation": "was",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "sacked",
+     "subject_group": "COM.XUETA",
+     "ideas": [
+      {
+       "idea": "persecuted",
+       "word": "saquearon"
+      }
+     ]
+    },
+    {
+     "key": "s15",
+     "subject": "the houses of the Platería",
+     "relation": "were broken into in 1823 by",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the dregs of the people",
+     "subject_group": "COM.XUETA"
+    },
+    {
+     "key": "s16",
+     "subject": "Bartolomé Valentí",
+     "relation": "fed for the Constitution",
+     "kind": "acts",
+     "holds": "once",
+     "object": "3,871 poor",
+     "subject_ids": [
+      "P-d0e44604957a"
+     ],
+     "subject_group": "COM.XUETA",
+     "object_group": "POV.POOR",
+     "amount": "3871"
+    },
+    {
+     "key": "s17",
+     "subject": "the sambenitos of Santo Domingo",
+     "relation": "were destroyed in",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "1820"
+    },
+    {
+     "key": "s18",
+     "subject": "Onofre Aguiló",
+     "relation": "was chosen in 1836 as",
+     "kind": "acts",
+     "holds": "once",
+     "object": "regidor of Palma",
+     "subject_ids": [
+      "P-bb0a47409946"
+     ],
+     "subject_group": "COM.XUETA",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "probidad"
+      }
+     ]
+    },
+    {
+     "key": "s19",
+     "subject": "the lawsuit of 1856",
+     "relation": "proved",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the goodness of their cause",
+     "object_group": "COM.XUETA"
+    },
+    {
+     "key": "s20",
+     "subject": "the priest, ordained in Rome,",
+     "relation": "was refused in Majorca and sent to",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "Cabrera",
+     "subject_group": "COM.XUETA",
+     "ideas": [
+      {
+       "idea": "outcast",
+       "word": "Cabrera"
+      }
+     ]
+    },
+    {
+     "key": "s21",
+     "subject": "the bishop",
+     "relation": "will make",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "priests",
+     "subject_ids": [
+      "P-e6e1937df202"
+     ]
+    },
+    {
+     "key": "s22",
+     "subject": "those of the Calle",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "the cause of the war",
+     "subject_group": "COM.XUETA",
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "causa"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no todas nuestras familias son descendientes de los 37 penitenciados"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "quedaron postergados en su patria"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "han ocupado honrosos puestos, en la Iglesia, después de 1691"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Fieles á D. Felipe V"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "sufrieron prisiones, embargos y aun crueles tratamientos"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "mandó el Gobernador que saliesen de la Isla, dentro de quince días"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "fué despojado injustamente de un beneficio real"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "el primer obispo mallorquin que ordenó directamente á personas de la clase desheredada fué D. Bernardo Nadal"
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "D. José Aguiló subió al pulpito"
+    },
+    {
+     "key": "c10",
+     "saying": "y1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "Los buenos de los frailes quemaron su pulpito en 1810"
+    },
+    {
+     "key": "c11",
+     "saying": "y1",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "por haber subido á él un sacerdote de tal clase"
+    },
+    {
+     "key": "c12",
+     "saying": "y1",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "El Intendente de policía prohibió el sermón"
+    },
+    {
+     "key": "c13",
+     "saying": "y1",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "Hubo malvados que les dijeron que los de la Calle eran la causa de la guerra"
+    },
+    {
+     "key": "c14",
+     "saying": "y1",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "saquearon las casas como se hiciera en el siglo XIV"
+    },
+    {
+     "key": "c15",
+     "saying": "y1",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "Las casas fueron allanadas"
+    },
+    {
+     "key": "c16",
+     "saying": "y1",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "dio en la Rambla una abundante comida á todos los pobres"
+    },
+    {
+     "key": "c17",
+     "saying": "y1",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "fueron destruidos en 1820"
+    },
+    {
+     "key": "c18",
+     "saying": "y1",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "fué elegido en 1836 regidor"
+    },
+    {
+     "key": "c19",
+     "saying": "y1",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "probó la bondad de nuestra causa"
+    },
+    {
+     "key": "c20",
+     "saying": "y2",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "al regresar á Mallorca no quisieron admitirme, porque soy de ...; y me han mandado á Cabrera"
+    },
+    {
+     "key": "c21",
+     "saying": "y3",
+     "statement": "s21",
+     "stance": "affirms",
+     "words": "yo haré sacerdotes"
+    },
+    {
+     "key": "c22",
+     "saying": "y4",
+     "statement": "s22",
+     "stance": "affirms",
+     "words": "los de la Calle eran la causa de la guerra"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y2",
+     "sure": 2,
+     "says_en": "Even in the telling the name is left out: three dots stand for it",
+     "why_en": "\"porque soy de ...\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-libros-02-020a",
+   "passages": [
+    "T-6a3206c05687",
+    "T-7e7a726c09af",
+    "T-88dbbb1ed91e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Navia, 1720s. Luis de Peón asks the court to void an election in which six or seven vaqueiros voted. A powerful person, he says, brought them in. The regent had already put them out in 1713, after sixty witnesses. The judge who let them in did not know who was a vaqueiro.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "requests",
+     "words": "me presento en grado de apelación, nulidad",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Luis de Peón Valdés for Domingo Fuertes de Sierra and the neighbours of Navia",
+       "id": "P-fa39bb36568a"
+      },
+      {
+       "role": "addressee",
+       "who": "the regent and judges of the Audiencia"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "orders",
+     "words": "escluyó en dicha elección á los referidos vaqueros",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the regent, in his order of 25 February 1713"
+      },
+      {
+       "role": "addressee",
+       "who": "the council of Navia"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the court",
+     "relation": "declares void",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the whole election",
+     "norm": "must"
+    },
+    {
+     "key": "s2",
+     "subject": "the vaqueiros",
+     "relation": "are shut out from",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "the election",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "must"
+    },
+    {
+     "key": "s3",
+     "subject": "six or seven vaqueiros",
+     "relation": "were let into",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the election of 1718",
+     "subject_group": "COM.VAQUEIRO",
+     "amount": "7"
+    },
+    {
+     "key": "s4",
+     "subject": "José de la Cruz, who presided over it,",
+     "relation": "knew",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "who was a vaqueiro and who was not"
+    },
+    {
+     "key": "s5",
+     "subject": "a powerful person",
+     "relation": "pushed forward",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the vaqueiros",
+     "object_group": "COM.VAQUEIRO"
+    },
+    {
+     "key": "s6",
+     "subject": "the entry of the vaqueiros",
+     "relation": "does to all",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "general harm",
+     "subject_group": "COM.VAQUEIRO",
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "daños"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "subject": "since the order of 1713",
+     "relation": "nobody",
+     "kind": "acts",
+     "holds": "once",
+     "object": "appealed or protested",
+     "amount": "none"
+    },
+    {
+     "key": "s8",
+     "subject": "the vaqueiros",
+     "relation": "take part in",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "the election",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "banned"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "revocar y dar por nula en todo y por todo la elección referida"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "escluyendo de ella á los vaqueros de alzada y más personas que no deban gozar"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "se incluyeron seis ó siete vaqueros"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "ni por si propio tenia conocimiento de los que eran ó no vaqueros"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "la persona poderosa que los fomentaba"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "los daños y perjuicios generales que se seguían de la introducion de dichos vaqueros"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "hayan apelado ni protestado"
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "forbids",
+     "words": "escluyó en dicha elección á los referidos vaqueros de alzada"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "sure": 2,
+     "says_en": "Nothing is said against how they voted: what is feared is whom they would vote for",
+     "why_en": "\"que con ellos las personas poderosas hagan las justicias\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-libros-02-020b",
+   "passages": [
+    "T-0bf9f7d55308",
+    "T-3f3c1fc3131a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "José Fuertes, 1720 and 1721, argues that the land of the brañas belongs to the people of the place and not to the great lord who claims it with the water of its springs.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Esto es cuanto mi cortedad alcanza",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "José Fuertes de Sierra",
+       "id": "P-ba527217246d"
+      },
+      {
+       "role": "addressee",
+       "who": "Jacinto Márquez",
+       "id": "P-2fa88436e258"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "decir que todas las brañas en que habitan los vaqueros",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio José de Cepeda",
+       "id": "P-24275ec4839a"
+      },
+      {
+       "role": "addressee",
+       "who": "-"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "anyone",
+     "relation": "can own as such",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "the waters",
+     "norm": "can",
+     "amount": "none"
+    },
+    {
+     "key": "s2",
+     "subject": "the reason some places give, that they are charged for the water,",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "mistaken or malicious"
+    },
+    {
+     "key": "s3",
+     "subject": "all the brañas where the vaqueiros live",
+     "relation": "belong to",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "the prince's estate",
+     "subject_group": "COM.VAQUEIRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no pueden tener dominio de las aguas"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "toman pretesto erroneo ó malicioso"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "son propias de el mayorazgo de el Serenísimo príncipe"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "si esta doctrina fuera cierta muy poco pusieran los naturales"
+    }
+   ]
+  },
+  {
+   "key": "dichos-libros-02-020c",
+   "passages": [
+    "T-2886d961443a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A royal writ won against the neighbours of the brañas: they owe the lord food and drink, and six ducats for each pregnancy outside marriage.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Real ejecutoria ganada en pleito",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the writ of the Chancery of Valladolid"
+      },
+      {
+       "role": "addressee",
+       "who": "-"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the neighbours of the brañas",
+     "relation": "owe to the lord and his servants",
+     "kind": "undergoes",
+     "holds": "often",
+     "object": "food and drink",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "must"
+    },
+    {
+     "key": "s2",
+     "subject": "the neighbours",
+     "relation": "pay for each pregnancy outside marriage",
+     "kind": "undergoes",
+     "holds": "often",
+     "object": "six ducats",
+     "subject_group": "COM.VAQUEIRO",
+     "norm": "must",
+     "amount": "6"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "le deben los vecinos de comer y beber"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "se le paguen seis ducados de vellón"
+    }
+   ]
+  },
+  {
+   "key": "dichos-libros-02-021a",
+   "passages": [
+    "T-3823db4568ca",
+    "T-876e1975e3f6",
+    "T-bb052b7e9b90",
+    "T-c88808ff6822"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Medina de Rioseco, 1904. Twenty-eight days of strike without disorder. A striker asks that a peseta be taken from his share because he had earned it. Later the masters take the men back only if they leave their society. The men ask that no woman be hired while there are men without work.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "en Marzo surgió la primera desavenencia",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Institute of Social Reforms"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "merece estudiarse como hecho sociológico",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the newspaper of Rioseco"
+      },
+      {
+       "role": "addressee",
+       "who": "its readers"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y2",
+     "force": "requests",
+     "words": "de la cantidad que me corresponde descuénteme usted una peseta",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "a striker",
+       "group": "OCC.DAY_LABOURER"
+      },
+      {
+       "role": "addressee",
+       "who": "the mayor"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y1",
+     "force": "orders",
+     "words": "poniéndoselo por condición precisa para ser admitidos de nuevo",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the masters of Rioseco"
+      },
+      {
+       "role": "addressee",
+       "who": "the workers",
+       "group": "OCC.DAY_LABOURER"
+      }
+     ]
+    },
+    {
+     "key": "y5",
+     "inside": "y1",
+     "force": "requests",
+     "words": "cinco condiciones presentadas",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the workers of Rioseco",
+       "group": "OCC.DAY_LABOURER"
+      },
+      {
+       "role": "addressee",
+       "who": "the masters"
+      }
+     ]
+    },
+    {
+     "key": "y6",
+     "inside": "y1",
+     "force": "tells",
+     "words": "La cuarta la estiman importante",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the newspaper of 24 June 1904"
+      },
+      {
+       "role": "addressee",
+       "who": "its readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the workers",
+     "relation": "went on strike for",
+     "kind": "acts",
+     "holds": "once",
+     "object": "twenty-eight days",
+     "subject_group": "OCC.DAY_LABOURER",
+     "amount": "28"
+    },
+    {
+     "key": "s2",
+     "subject": "the workers",
+     "relation": "are shown by the masters",
+     "kind": "undergoes",
+     "holds": "often",
+     "object": "regard",
+     "subject_group": "OCC.DAY_LABOURER",
+     "amount": "none"
+    },
+    {
+     "key": "s3",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s1"
+    },
+    {
+     "key": "s4",
+     "subject": "bread, oil and a room for a family of four",
+     "relation": "cost more than",
+     "kind": "classed",
+     "holds": "often",
+     "object": "a day's pay"
+    },
+    {
+     "key": "s5",
+     "subject": "75 in a hundred",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "for_now",
+     "object": "unable to read",
+     "subject_group": "OCC.DAY_LABOURER",
+     "amount": "75"
+    },
+    {
+     "key": "s6",
+     "subject": "the workers",
+     "relation": "took, at least in show,",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the masters' condition",
+     "subject_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "s7",
+     "subject": "there",
+     "relation": "is in Rioseco",
+     "kind": "classed",
+     "holds": "for_now",
+     "object": "disorder or fear"
+    },
+    {
+     "key": "s8",
+     "subject": "the workers",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "honest",
+     "subject_group": "OCC.DAY_LABOURER",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "honradez"
+      }
+     ]
+    },
+    {
+     "key": "s9",
+     "subject": "the mayor",
+     "relation": "takes off his share",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the peseta he had earned"
+    },
+    {
+     "key": "s10",
+     "subject": "the workers",
+     "relation": "leave",
+     "kind": "acts",
+     "holds": "once",
+     "object": "their society",
+     "subject_group": "OCC.DAY_LABOURER",
+     "norm": "must"
+    },
+    {
+     "key": "s11",
+     "subject": "women",
+     "relation": "are hired while there are",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "men fit to work",
+     "norm": "banned"
+    },
+    {
+     "key": "s12",
+     "subject": "women",
+     "relation": "are, for their low pay,",
+     "kind": "classed",
+     "holds": "often",
+     "object": "terrible rivals",
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "terribles"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Así siguieron las cosas durante veintiocho días"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "por la falta de consideración de los patronos"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "motivada, como las demás que entonces y después ocurrieron"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Total 1,89"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "el número de analfabetos es crecidísimo, cerca de 75 por 100"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "por haber aceptado la condición, á lo menos en apariencia, la mayoría de los obreros"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "Se equivocan quienes creen que en Rioseco hay desorden, excitación, alarma ó miedo"
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "lo atestigua este hecho que habla muy alto de su honradez"
+    },
+    {
+     "key": "c9",
+     "saying": "y3",
+     "statement": "s9",
+     "stance": "calls_for",
+     "words": "descuénteme usted una peseta porque he llevado á la estación un equipaje"
+    },
+    {
+     "key": "c10",
+     "saying": "y4",
+     "statement": "s10",
+     "stance": "calls_for",
+     "words": "en que abandonasen la Asociación"
+    },
+    {
+     "key": "c11",
+     "saying": "y5",
+     "statement": "s11",
+     "stance": "forbids",
+     "words": "mientras haya hombres útiles para trabajar no se emplearán mujeres en ningún genero de labor"
+    },
+    {
+     "key": "c12",
+     "saying": "y6",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "las mujeres son terribles competidoras, por su escaso jornal"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y5",
+     "sure": 2,
+     "says_en": "Those who are shut out ask for others to be shut out",
+     "why_en": "\"no se emplearán mujeres en ningún genero de labor\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-libros-02-021b",
+   "passages": [
+    "T-5d5e037250b9",
+    "T-83fd68918976",
+    "T-931ee04bdd4c",
+    "T-397ee57f8e79"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Villalpando. The women ask for «bread and work»; thirty pickers go to prison for asking five reales. The mayor breaks up the society's meetings and jails those who sing. A sheet from the society answers that the masters are getting ready to use them worse than ever.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "No puede dudarse de la hostilidad de las clases pudientes",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Institute of Social Reforms"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "se presentaron las mujeres en la plaza del Ayuntamiento",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the women of Villalpando"
+      },
+      {
+       "role": "addressee",
+       "who": "the mayor"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "requests",
+     "words": "Proclama de la Asociación obrera á los trabajadores",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the workers' society of Villalpando",
+       "group": "OCC.DAY_LABOURER"
+      },
+      {
+       "role": "addressee",
+       "who": "the workers of the district"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the well-off of the town",
+     "relation": "are hostile to",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the workers' society",
+     "object_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "s2",
+     "subject": "some members",
+     "relation": "were detained for",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "singing socialist hymns",
+     "subject_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "s3",
+     "subject": "the secretary, a pedlar,",
+     "relation": "is besieged by",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "hunger",
+     "subject_group": "OCC.DAY_LABOURER",
+     "ideas": [
+      {
+       "idea": "persecuted",
+       "word": "sitia"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "a member",
+     "relation": "was put out of his orchard though",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "he paid his rent on time",
+     "subject_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "s5",
+     "subject": "thirty women pickers",
+     "relation": "were for a few hours in",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "prison",
+     "subject_group": "OCC.DAY_LABOURER",
+     "amount": "30"
+    },
+    {
+     "key": "s6",
+     "subject": "the workers' houses",
+     "relation": "are clean but not fit for",
+     "kind": "classed",
+     "holds": "for_now",
+     "object": "living in",
+     "subject_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "s7",
+     "subject": "the women",
+     "relation": "are given",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "bread and work",
+     "subject_group": "OCC.DAY_LABOURER",
+     "norm": "must"
+    },
+    {
+     "key": "s8",
+     "subject": "the bourgeoisie",
+     "relation": "is ready to use the workers",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "more wickedly than ever",
+     "object_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "s9",
+     "subject": "the workers",
+     "relation": "join together as",
+     "kind": "acts",
+     "holds": "once",
+     "object": "those of Villalpando have",
+     "subject_group": "OCC.DAY_LABOURER",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "No puede dudarse de la hostilidad de las clases pudientes de este pueblo á la Asociación obrera"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Ordenó la detención de algunos socios por cantar himnos socialistas"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "se le sitia hoy materialmente por hambre"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "El desahucio de que fué objeto un asociado, tan sólo por serlo"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "reduciendo á 30 á prisión, que duró pocas horas"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "aunque limpias, eran impropias para el uso á que se las destinaba"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "pidiendo “pan y trabajo”"
+    },
+    {
+     "key": "c8",
+     "saying": "y3",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "la burguesía se dispone para explotarnos este verano de la manera más inicua"
+    },
+    {
+     "key": "c9",
+     "saying": "y3",
+     "statement": "s9",
+     "stance": "calls_for",
+     "words": "Uniros como lo estamos nosotros"
+    }
+   ]
+  },
+  {
+   "key": "dichos-libros-02-021c",
+   "passages": [
+    "T-00aa2e942ecf",
+    "T-1cb501c628d0",
+    "T-5cd90d3eaf34",
+    "T-bd248ac7eb35",
+    "T-c6d82589c2c5"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "La Unión de Campos, Villalón, Villada, Sahagún. The masters threaten to do without whoever will not strike his name off the society's list, and carry it out. In Sahagún the strike is lost and the workers have to leave the town.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "la Asociación obrera solicitó de los patronos la subida del salario",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Institute of Social Reforms"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "threatens",
+     "words": "amenazaron los propietarios con prescindir de los obreros asociados",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the land owners of La Unión"
+      },
+      {
+       "role": "addressee",
+       "who": "the workers",
+       "group": "OCC.DAY_LABOURER"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "tells",
+     "words": "hecho también contradicho por ellos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the workers on trial",
+       "group": "OCC.DAY_LABOURER"
+      },
+      {
+       "role": "addressee",
+       "who": "the court"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "La Unión de Campos",
+     "relation": "was before the present troubles",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a model town"
+    },
+    {
+     "key": "s2",
+     "subject": "the workers who would not leave the society",
+     "relation": "were",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "sent away",
+     "subject_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "s3",
+     "subject": "the president and some workers, men and women,",
+     "relation": "spent held before trial",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "three months",
+     "subject_group": "OCC.DAY_LABOURER",
+     "amount": "3"
+    },
+    {
+     "key": "s4",
+     "subject": "the council",
+     "relation": "must set up works, mostly useless, so that the workers",
+     "kind": "acts",
+     "holds": "often",
+     "object": "do not starve",
+     "object_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "s5",
+     "subject": "the workers of Sahagún",
+     "relation": "lost",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the strike",
+     "subject_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "s6",
+     "subject": "they",
+     "relation": "had to leave",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the town",
+     "subject_group": "OCC.DAY_LABOURER",
+     "ideas": [
+      {
+       "idea": "outcast",
+       "word": "abandonar"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s5",
+     "to": "s6"
+    },
+    {
+     "key": "s8",
+     "subject": "the members, if they do not strike off their names,",
+     "relation": "lose",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "their work",
+     "subject_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "s9",
+     "subject": "the workers",
+     "relation": "resisted",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the Civil Guard",
+     "subject_group": "OCC.DAY_LABOURER",
+     "ideas": [
+      {
+       "idea": "rebel",
+       "word": "resistencia"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "era Unión de Campos un pueblo modelo en materia de relaciones entre patronos y obreros"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "fueron en efecto despedidos"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "han sufrido tres meses de prisión preventiva el Presidente de la Asociación y algunos obreros y obreras"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "para que aquéllos no perezcan de inanición"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "esta vez fué perdida por los trabajadores"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "los asociados se vieron obligados á abandonar el pueblo en busca de trabajo"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "y entonces los asociados se vieron obligados"
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "prescindir de los obreros asociados si no se borraban de sus listas"
+    },
+    {
+     "key": "c9",
+     "saying": "y3",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "por resistencia á la Guardia civil, hecho también contradicho por ellos"
+    }
+   ]
+  },
+  {
+   "key": "dichos-libros-02-021d",
+   "passages": [
+    "T-69694a8673b2"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Benavente. Some owners say openly why they let their workers gather wood in the hardest of winter: to have their votes.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "no tienen reparo en manifestar",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Institute of Social Reforms"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "algunos de los que así opinan no tienen reparo",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "some land owners of Benavente"
+      },
+      {
+       "role": "addressee",
+       "who": "the Institute"
+      }
+     ],
+     "obtained": "inquiry"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the owners",
+     "relation": "let the workers gather",
+     "kind": "acts",
+     "holds": "often",
+     "object": "wood in their hills",
+     "object_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "s2",
+     "subject": "the owners",
+     "relation": "want",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the workers' votes",
+     "object_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "s3",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s2",
+     "to": "s1"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "permitirles que en lo más crudo del invierno recojan algo de leña"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "para encontrarlos propicios al solicitar sus votos"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "es para encontrarlos propicios al solicitar sus votos"
+    }
+   ]
+  },
+  {
+   "key": "dichos-libros-02-021e",
+   "passages": [
+    "T-7ddea0311463"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Madrigal, June 1904. Four hundred workers on strike and some five hundred women in the street. The authorities speak of threats against the Galician reapers.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "A juzgar por las manifestaciones de las Autoridades",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Institute of Social Reforms"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "la huelga revistió ciertos caracteres de violencia",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the authorities"
+      },
+      {
+       "role": "addressee",
+       "who": "the Institute"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "tells",
+     "words": "recibimos la noticia de que",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the newspaper"
+      },
+      {
+       "role": "addressee",
+       "who": "its readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the strikers",
+     "relation": "threatened and forced",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the reapers from outside",
+     "subject_group": "OCC.DAY_LABOURER",
+     "object_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "s2",
+     "subject": "some five hundred women",
+     "relation": "went into the street against",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the authorities' order",
+     "subject_group": "OCC.DAY_LABOURER",
+     "amount": "500",
+     "ideas": [
+      {
+       "idea": "rebel",
+       "word": "desobedeciendo"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the masters",
+     "relation": "gave in to",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the rise in pay"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "por las amenazas y coacciones de los huelguistas hacia los segadores forasteros"
+    },
+    {
+     "key": "c2",
+     "saying": "y3",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "las mujeres de los obreros, en número de unas quinientas, lanzáronse á la calle el sábado, desobedeciendo á las Autoridades"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "terminó accediendo los patronos al aumento del salario"
+    }
+   ]
+  },
+  {
+   "key": "dichos-libros-02-021f",
+   "passages": [
+    "T-a72d2d417fa2",
+    "T-c9b5d3ae7c37",
+    "T-d7c308f1b800",
+    "T-dd04d8fcaad3"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Santa Olalla and Gerindote. Women unhitch the carts. A captain of the Civil Guard shuts up the leaders in the town hall until they declare their society dissolved. In Gerindote they strike so that the women may glean, as had been done since time out of mind.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "convencido de que sus intenciones eran seguir explotando",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Institute of Social Reforms"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "la declaraban disuelta",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the leaders of the society, held in the town hall",
+       "group": "OCC.DAY_LABOURER"
+      },
+      {
+       "role": "addressee",
+       "who": "the members"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "requests",
+     "words": "pidieron que se permitiera á las mujeres espigar",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the workers of Gerindote",
+       "group": "OCC.DAY_LABOURER"
+      },
+      {
+       "role": "addressee",
+       "who": "the owner"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y1",
+     "force": "tells",
+     "words": "me participan que en el primer punto los obreros",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the mayor of Gerindote and the Civil Guard of Torrijos"
+      },
+      {
+       "role": "addressee",
+       "who": "the governor"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the women",
+     "relation": "unhitched the carts and attacked",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the drivers",
+     "subject_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "s2",
+     "subject": "the captain",
+     "relation": "locked up in the town hall",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the president and the vice-president",
+     "object_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "s3",
+     "subject": "the captain",
+     "relation": "thought that the leaders wished only to",
+     "kind": "acts",
+     "holds": "once",
+     "object": "go on using the members",
+     "object_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "s4",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s2"
+    },
+    {
+     "key": "s5",
+     "subject": "the owner of the pasture",
+     "relation": "refused",
+     "kind": "acts",
+     "holds": "once",
+     "object": "what had always been done on other lands"
+    },
+    {
+     "key": "s6",
+     "subject": "the society",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "dissolved"
+    },
+    {
+     "key": "s7",
+     "subject": "the women",
+     "relation": "glean on",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the pasture",
+     "subject_group": "OCC.DAY_LABOURER",
+     "norm": "may"
+    },
+    {
+     "key": "s8",
+     "subject": "some four hundred workers",
+     "relation": "force out of the fields",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the peaceful workers",
+     "subject_group": "OCC.DAY_LABOURER",
+     "amount": "400"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "llegando á desenganchar los carros y á agredir á los conductores"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "los recluyó en el Ayuntamiento"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "convencido de que sus intenciones eran seguir explotando á los asociados"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "convencido de que sus intenciones eran seguir explotando á los asociados"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "como el propietario se opusiera á que hicieran en sus tierras lo que de inmemorial se realizaba"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "la declaraban disuelta"
+    },
+    {
+     "key": "c7",
+     "saying": "y3",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "que se permitiera á las mujeres espigar en la dehesa"
+    },
+    {
+     "key": "c8",
+     "saying": "y4",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "obligando á trabajadores pacíficos á abandonar los trabajos"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y2",
+     "sure": 3,
+     "says_en": "They dissolve it while they are locked up: the words are theirs, the will is the captain's",
+     "why_en": "\"en donde continuaban detenidos\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-libros-02-021g",
+   "passages": [
+    "T-6183ab770e02",
+    "T-b29a24f22389",
+    "T-4ed3c12450b6"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Toledo and Villamiel. The labourer's children live «half wild», naked on the roads, and at five they gather dung. The masters of Villamiel forbid the members to pick asparagus; the president is still in prison in September.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "nada más elocuente y significativo que el siguiente párrafo",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Institute of Social Reforms"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "yo los he visto en las eras y por los caminos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "a respected person"
+      },
+      {
+       "role": "addressee",
+       "who": "the Institute"
+      }
+     ],
+     "obtained": "inquiry"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the workers of Villamiel",
+     "relation": "have",
+     "kind": "tied",
+     "holds": "for_now",
+     "object": "a house, an orchard or a plot",
+     "subject_group": "OCC.DAY_LABOURER",
+     "amount": "none"
+    },
+    {
+     "key": "s2",
+     "subject": "the masters",
+     "relation": "forbade to the members to pick",
+     "kind": "acts",
+     "holds": "once",
+     "object": "asparagus on their lands",
+     "object_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "s3",
+     "subject": "the workers",
+     "relation": "defended themselves with",
+     "kind": "acts",
+     "holds": "once",
+     "object": "eight days of strike",
+     "subject_group": "OCC.DAY_LABOURER",
+     "amount": "8"
+    },
+    {
+     "key": "s4",
+     "subject": "the president of the society",
+     "relation": "is still in September in",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "prison",
+     "subject_group": "LEG.PRISONER"
+    },
+    {
+     "key": "s5",
+     "subject": "the children",
+     "relation": "live like",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "half savages, half clothed",
+     "subject_group": "OCC.DAY_LABOURER",
+     "ideas": [
+      {
+       "idea": "beast_or_thing",
+       "word": "semisalvajes"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "the children",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "for_now",
+     "object": "those who truly suffer their fathers' low pay",
+     "subject_group": "OCC.DAY_LABOURER",
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "desgraciados"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "subject": "the children",
+     "relation": "gather dung from the age of",
+     "kind": "acts",
+     "holds": "often",
+     "object": "five",
+     "subject_group": "OCC.DAY_LABOURER",
+     "amount": "5"
+    },
+    {
+     "key": "s8",
+     "subject": "their mortality",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "object": "too high",
+     "subject_group": "OCC.DAY_LABOURER"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "Los trabajadores no tienen casa, ni huerto, ni siquiera pegujar"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "prohibiendo á los asociados coger espárragos en sus tierras"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Defendiéronse los obreros con la huelga, que duró ocho días"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "que duraba todavía en el mes de Septiembre"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "viven como semisalvajes, medio vestidos"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Estos desgraciados son los que sufren, en realidad, las consecuencias de la poca remuneración del trabajo de sus padres"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "en cuanto llegan á la edad de cinco años, los dedican con una espuerta al hombro á recoger excrementos"
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "con una mortalidad excesiva"
+    }
+   ]
+  },
+  {
+   "key": "dichos-libros-02-022a",
+   "passages": [
+    "T-2bdac17c4097",
+    "T-d63e91e59fbf"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The Cortes of Valladolid, 1542, ask that the law against the gitanos be kept and that a licence given to them be «obeyed and not carried out». The king grants the letters needed.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "CORTES DE VALLADOLID DE 1542",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the book of the Cortes"
+      },
+      {
+       "role": "addressee",
+       "who": "-"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "Suplicamos á vuestra magestad",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Cortes of Valladolid"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "orders",
+     "words": "A esto vos respondemos que mandamos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king"
+      },
+      {
+       "role": "addressee",
+       "who": "the Cortes"
+      }
+     ],
+     "answers": "y2"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the gitanos",
+     "relation": "move about in or enter",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "these realms",
+     "subject_group": "COM.GITANO",
+     "norm": "banned"
+    },
+    {
+     "key": "s2",
+     "subject": "the gitanos",
+     "relation": "are given",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "licences",
+     "subject_group": "COM.GITANO",
+     "norm": "banned"
+    },
+    {
+     "key": "s3",
+     "subject": "a licence given to them",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "obeyed and not carried out",
+     "norm": "must"
+    },
+    {
+     "key": "s4",
+     "subject": "the needed letters",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "given",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "forbids",
+     "words": "los gitanos no puedan andar ni entrar en estos reynos"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "forbids",
+     "words": "que no se les de licencia para ello"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "si les diere que sea obedescida y no cumplida",
+     "same_as": [
+      "AG-1177a4be3066"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "que se den las provisiones necesarias para ello",
+     "same_as": [
+      "AG-7b32ba50989c"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dichos-libros-02-022b",
+   "passages": [
+    "T-80c963d14172",
+    "T-6b24605f9361"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Salamanca, 21 January 1542. The city writes it first for its deputies: no gitanos in the realm, for the great harm and thefts they do; the licences they have are to be revoked.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "los dichos señores otorgaron cestos capitulos e ynstruciones para sus procuradores",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the council of Salamanca"
+      },
+      {
+       "role": "addressee",
+       "who": "its deputies in the Cortes"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the gitanos",
+     "relation": "move about in",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "these realms",
+     "subject_group": "COM.GITANO",
+     "norm": "banned"
+    },
+    {
+     "key": "s2",
+     "subject": "the gitanos",
+     "relation": "do",
+     "kind": "acts",
+     "holds": "often",
+     "object": "great harm and thefts",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "hurtos"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s1",
+     "to_denied": true
+    },
+    {
+     "key": "s4",
+     "subject": "the licences already given",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "revoked",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "forbids",
+     "words": "está mandado que no anden en ellos gitanos"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "por los grandes daños e hurtos que en ellos fazen",
+     "same_as": [
+      "AG-c7c42a701009"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "está mandado que no anden en ellos gitanos por los grandes daños e hurtos"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "las que están dadas se reboquen"
+    }
+   ]
+  },
+  {
+   "key": "dichos-libros-02-023",
+   "passages": [
+    "T-62185af1fc81"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Castro, Chile, 1600. A Dutch sailor writes that the Spaniards stormed the fort before dawn on 10 May and took it.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "hebben ons de Spain",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "a Dutch sailor of the ship at Castro"
+      },
+      {
+       "role": "addressee",
+       "who": "-"
+      }
+     ],
+     "voice": "we_group"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the Spaniards",
+     "relation": "stormed and took",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the fort"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "ende ten lesten de fortresse ingecregen"
+    }
+   ]
+  }
+ ]
+}
