@@ -448,6 +448,9 @@ def an_event_takes_the_names_that_its_own_papers_give():
 def a_domicile_after_other_stops_says_so():
     reset(); build(); again(lambda d:d['claims'].extend([c('judge','native_of','Granada'),c('judge','was_in','Sevilla',date='1600'),c('judge','vecino_of','Toledo',date='1620')])); build(); assert q("select another_stop_may_fall_between from route_steps where who_id=? and track='domicile'",I('one','judge'))==[(1,)]
 @test
+def a_domicile_after_a_stop_told_in_order_says_so():
+    reset(); build(); again(lambda d:d['claims'].extend([c('judge','native_of','Granada'),c('judge','was_in','Sevilla',date='1600',sequence=1),c('judge','was_in','Toledo',date='1601',sequence=2),c('judge','vecino_of','Madrid',date='1620')])); build(); assert q("select another_stop_may_fall_between from route_steps where who_id=? and track='domicile'",I('one','judge'))==[(1,)]
+@test
 def a_batch_can_be_withdrawn_and_come_back():
     reset(); build(); A_=dump(); assert q('select 1 from passages')
     dec(dict(id='w',type='withdraw',batch='one')); build(); assert not q("select 1 from persons where id=?",I('one','ines')); assert not q('select 1 from passages where source_id not in(select id from sources)')
