@@ -484,3 +484,14 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [literatura-mendigos-torres-01](literatura-mendigos-torres-01/report.md) | 6.0.73 | Los mendigos, y pordioseros, almanaque de Diego de Torres Villarroel (1753) |
 | [quien-habla-05](quien-habla-05/report.md) | 6.0.73 | Who speaks, and how people are shown: executioners, Canuto Mojarra, La esfinge maragata and the beggars of Torres Villarroel |
 | [correcciones-enlaces-07](correcciones-enlaces-07/report.md) | 6.0.73 | Corrections: what a lawyer said of a Gitano in 1595, and the ballads that a blind man shared out in 1753 |
+| [curtade-quinquillero-murcia-1718-1721-01](curtade-quinquillero-murcia-1718-1721-01/report.md) | 6.0.74 | Antonio Curtade and the pot of gold in the house of Fernando Melo (Murcia, 1718-1721) |
+| [ordenes-gitanos-sevilla-1710-1734-01](ordenes-gitanos-sevilla-1710-1734-01/report.md) | 6.0.74 | Three printed orders on gitanos, in the copies of Seville (1710, 1726, 1734) |
+| [literatura-hospicio-esclava-01](literatura-hospicio-esclava-01/report.md) | 6.0.74 | Los pobres del hospicio, de Torres Villarroel (1736), y la esclava Teresa de Cádiz |
+| [literatura-esclavos-fingidos-01](literatura-esclavos-fingidos-01/report.md) | 6.0.74 | Dos que se hacen pasar por esclavos: El negro del cuerpo blanco y La esclava de su galán |
+| [literatura-gitanillas-01](literatura-gitanillas-01/report.md) | 6.0.74 | Tres gitanillas antes de 1800 |
+| [literatura-negros-escena-01](literatura-negros-escena-01/report.md) | 6.0.74 | Tres comedias con un negro por héroe, en impresos del siglo XVIII |
+| [literatura-raquel-urdimalas-01](literatura-raquel-urdimalas-01/report.md) | 6.0.74 | La Raquel y Pedro de Urdimalas, en impresos del siglo XVIII |
+| [literatura-expulsion-moriscos-01](literatura-expulsion-moriscos-01/report.md) | 6.0.74 | La expulsión de los moriscos (1873) y La morisca (1918) |
+| [quien-habla-06](quien-habla-06/report.md) | 6.0.74 | Who speaks, and how people are shown: two feigned slaves, the poor of the Hospicio and Teresa of Cádiz |
+| [quien-habla-07](quien-habla-07/report.md) | 6.0.74 | Who speaks, and how people are shown: gitanillas, black heroes, Raquel, Urdimalas and the expelled Moriscos |
+| [correcciones-enlaces-08](correcciones-enlaces-08/report.md) | 6.0.74 | Corrections from the case of Antonio Curtade (1718-1721) |
