@@ -5069,6 +5069,94 @@
    "modality": "alleged",
    "quote": "asi selo dixo vn honbre de su tierra q(ue) no saue su nonbre estando alla captiua",
    "date_said": "1571-07-12"
+  },
+  {
+   "subject": "hern",
+   "predicate": "other",
+   "source": "h",
+   "page": "img 4",
+   "value": "Bolodúy está a cuatro leguas de Almería",
+   "speaker": "self",
+   "speaker_id": "hern",
+   "modality": "alleged",
+   "quote": "nacio en bulodot que es quatro leguas de almeria"
+  },
+  {
+   "subject": "absH",
+   "predicate": "size",
+   "source": "h",
+   "page": "img 12",
+   "value": "Cinco rosarios, y otras cinco veces el padrenuestro con el avemaría",
+   "measures": [
+    {
+     "aspect": "repetition",
+     "amount": "5 occurrence",
+     "origin": "stated",
+     "words": "çinco vezes"
+    }
+   ],
+   "speaker": "inquisition",
+   "modality": "recorded",
+   "quote": "rezase çinco vezes el rrosario de n(uest)ra señora"
+  },
+  {
+   "subject": "absM",
+   "predicate": "size",
+   "source": "m",
+   "page": "img 15",
+   "value": "Cinco rosarios cada una, y otras cinco veces el padrenuestro y el avemaría",
+   "measures": [
+    {
+     "aspect": "repetition",
+     "amount": "5 occurrence",
+     "origin": "stated",
+     "words": "çinco Vezes"
+    }
+   ],
+   "speaker": "inquisition",
+   "modality": "recorded",
+   "quote": "Reçasen cada vna de las suso d(ic)has el rrosario. de n(uest)ra. s(eñor)a. çinco Vezes"
+  },
+  {
+   "subject": "llevR",
+   "predicate": "size",
+   "source": "m",
+   "page": "img 12",
+   "value": "Veinte días con los moriscos alzados",
+   "measures": [
+    {
+     "aspect": "duration",
+     "amount": "20 day",
+     "origin": "stated",
+     "words": "Veynte dias"
+    }
+   ],
+   "speaker": "self",
+   "speaker_id": "rioja",
+   "modality": "alleged",
+   "quote": "estuuieron Veynte dias con los moros"
+  },
+  {
+   "subject": "hern",
+   "predicate": "other",
+   "source": "h",
+   "page": "img 9",
+   "value": "Las dos esclavas se acostaban a la vez algunas noches y hablaban de rezar",
+   "speaker": "self",
+   "speaker_id": "hern",
+   "modality": "alleged",
+   "quote": "acostandose algunas noches esta y la d(ic)ha cecilia esta le dezia q(ue) se signase y sanctiguase"
+  },
+  {
+   "subject": "mend",
+   "predicate": "other",
+   "source": "m",
+   "page": "img 7",
+   "value": "No vio las ceremonias porque la tenían encerrada con su madre y sus hermanos",
+   "speaker": "self",
+   "speaker_id": "mend",
+   "modality": "alleged",
+   "quote": "ella y su madre y her(ma)nos estauan encerrados en Vna casa"
   }
  ],
  "events": {
@@ -6922,6 +7010,81 @@
    "basis": "in_the_words",
    "words": "a(l)onso de doriga s(ecretari)o. del d(ic)ho q(onsej)o",
    "sure": 3
+  }
+ ],
+ "rules_invoked": [
+  {
+   "event": "decH",
+   "source": "h",
+   "page": "img 3",
+   "rule": "A quien no tiene doce años no se le toma juramento en forma: promete decir verdad con la mano en una cruz",
+   "given_as": "summarised",
+   "rule_read": "not_read",
+   "words": "por parecer de muy poca hedad y q(ue) no tenia doze a(ñ)os y que no deuia pasar de diez o honze no se reciuio della juramento en forma",
+   "invoked_by": "inquisition",
+   "invoked_by_name": "Francisco de Soto Salazar",
+   "note": "El papel no cita la norma. La da por sabida."
+  }
+ ],
+ "primary_sources": [
+  {
+   "source": "h",
+   "event": "causaC",
+   "reference": "Proceso de Cecilia, morisca reconciliada",
+   "page": "img 2",
+   "stated_by": "clerk",
+   "note": "La cubierta dice que en él está «lo q(ue) falta A este proceso». No se ha encontrado."
+  },
+  {
+   "source": "h",
+   "event": "absH",
+   "reference": "Comisión del cardenal inquisidor general a Juan de Ovando para absolver a Ángela de Hernández, julio de 1571",
+   "page": "img 12",
+   "stated_by": "clerk",
+   "note": "Dice que va incorporada arriba, y en las imágenes no está."
+  },
+  {
+   "source": "m",
+   "event": "absM",
+   "reference": "Comisión del cardenal inquisidor general a Juan de Ovando para absolver a las dos Ángelas, julio de 1571",
+   "page": "img 15",
+   "stated_by": "clerk",
+   "note": "Dice que va incorporada arriba, y en las imágenes no está."
+  }
+ ],
+ "group_attributes": [
+  {
+   "event": "llevR",
+   "source": "m",
+   "page": "img 12",
+   "group": "REL.MUSLIM",
+   "group_named": "los moros",
+   "what_es": "hacían ceremonias de moros en el alzamiento y le decían que las hiciese",
+   "what_en": "performed Moorish ceremonies in the rising and told her to do so",
+   "words": "auer visto a los moros hazer cerimonias de moros enel d(ic)ho alcami(ent)o. en marsina",
+   "told": "stated",
+   "stance": "affirmed",
+   "of_whom": "these",
+   "speaker": "self",
+   "speaker_name": "Ángela Hernández, de Rioja",
+   "sure": 3
+  },
+  {
+   "event": "llevM",
+   "source": "m",
+   "page": "img 7",
+   "group": "REL.MUSLIM",
+   "group_named": "los moros",
+   "what_es": "hacían ceremonias de la ley de los moros en «files»",
+   "what_en": "performed ceremonies of the law of the Moors in «files»",
+   "words": "dezian q(ue) los moros lo hazian",
+   "told": "stated",
+   "stance": "reported",
+   "of_whom": "these",
+   "speaker": "self",
+   "speaker_name": "Ángela de Mendoza",
+   "sure": 3,
+   "note": "Lo oyó decir. Ella no vio nada: estaba encerrada en una casa con su madre y sus hermanos."
   }
  ]
 }

@@ -1,0 +1,302 @@
+{
+ "schema": 1,
+ "batch": "toledo-juan-hungaro-esclavo-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-28",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "toledo-juan-hungaro-esclavo-01/report.md"
+ ],
+ "notes": "Reasons for and against absolving Juan. One reader.",
+ "texts": [
+  {
+   "key": "j-t01",
+   "source": "F-9593ca2a2f0f",
+   "images": [
+    4
+   ],
+   "speaker": "Juan",
+   "speaker_persons": [
+    "P-130bc268c592"
+   ],
+   "composed_by": "party",
+   "reaches_us": "copied",
+   "for_whom": "él mismo",
+   "to_whom": "el Consejo de la Inquisición",
+   "kind": "petition",
+   "date": "..1620-03-17",
+   "place": "Madrid",
+   "discourse": "legal",
+   "discourse_sure": 3,
+   "discourse_why_es": "Es un papel de la Inquisición, o se dijo ante ella",
+   "discourse_why_en": "A paper of the Inquisition, or said before it",
+   "asks_es": "Misericordia y volver a la fe católica.",
+   "asks_en": "Mercy, and to be restored to the Catholic faith."
+  },
+  {
+   "key": "j-t02",
+   "source": "F-9593ca2a2f0f",
+   "images": [
+    7,
+    8,
+    9
+   ],
+   "speaker": "Juan",
+   "speaker_persons": [
+    "P-130bc268c592"
+   ],
+   "composed_by": "party",
+   "reaches_us": "retold",
+   "for_whom": "él mismo",
+   "to_whom": "el inquisidor Gaspar de Peralta",
+   "kind": "statement",
+   "date": "1620-03-24",
+   "place": "Madrid",
+   "discourse": "legal",
+   "discourse_sure": 3,
+   "discourse_why_es": "Es un papel de la Inquisición, o se dijo ante ella",
+   "discourse_why_en": "A paper of the Inquisition, or said before it",
+   "asks_es": "Perdón, penitencia con misericordia y licencia para confesarse.",
+   "asks_en": "Pardon, penance with mercy and leave to confess."
+  },
+  {
+   "key": "j-t03",
+   "source": "F-9593ca2a2f0f",
+   "images": [
+    11,
+    12
+   ],
+   "speaker": "Gaspar de Peralta",
+   "speaker_persons": [
+    "P-fd0ebdf0e6b3"
+   ],
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "Juan",
+   "to_whom": "el Consejo de la Inquisición",
+   "kind": "report",
+   "date": "1620-03-24",
+   "place": "Madrid",
+   "answers": [
+    "j-t02"
+   ],
+   "discourse": "legal",
+   "discourse_sure": 3,
+   "discourse_why_es": "Es un papel de la Inquisición, o se dijo ante ella",
+   "discourse_why_en": "A paper of the Inquisition, or said before it",
+   "asks_es": "Que den a Juan licencia para confesarse, sin absolverlo ad cautelam.",
+   "asks_en": "That Juan be given leave to confess, without absolving him ad cautelam."
+  },
+  {
+   "key": "j-t04",
+   "source": "F-9593ca2a2f0f",
+   "images": [
+    13
+   ],
+   "speaker": "Gaspar de Peralta",
+   "speaker_persons": [
+    "P-fd0ebdf0e6b3"
+   ],
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "for_whom": "Juan",
+   "to_whom": "el Consejo de la Inquisición",
+   "kind": "report",
+   "date": "1620-03-25",
+   "place": "Madrid",
+   "discourse": "legal",
+   "discourse_sure": 3,
+   "discourse_why_es": "Es un papel de la Inquisición, o se dijo ante ella",
+   "discourse_why_en": "A paper of the Inquisition, or said before it",
+   "asks_es": "Lo mismo, dicho más claro.",
+   "asks_en": "The same, said more clearly."
+  },
+  {
+   "key": "j-t05",
+   "source": "F-9593ca2a2f0f",
+   "images": [
+    11
+   ],
+   "speaker": "El Consejo de la Inquisición",
+   "composed_by": "authority",
+   "reaches_us": "copied",
+   "to_whom": "el inquisidor Gaspar de Peralta",
+   "kind": "order",
+   "date": "1620-03-26",
+   "place": "Madrid",
+   "answers": [
+    "j-t03",
+    "j-t04"
+   ],
+   "reasons": "none_given",
+   "discourse": "legal",
+   "discourse_sure": 3,
+   "discourse_why_es": "Es un papel de la Inquisición, o se dijo ante ella",
+   "discourse_why_en": "A paper of the Inquisition, or said before it"
+  }
+ ],
+ "arguments": [
+  {
+   "key": "j-a01",
+   "text": "j-t01",
+   "source": "F-9593ca2a2f0f",
+   "image": 4,
+   "words": "por fuerça le yçieron renegar",
+   "gist_es": "Renegó por fuerza.",
+   "gist_en": "He renounced by force.",
+   "group_named": "renegar",
+   "kind": "motive",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "j-a02",
+   "text": "j-t01",
+   "source": "F-9593ca2a2f0f",
+   "image": 4,
+   "words": "por coger me tan pequeño no se me acuerda ni se el apellido de mis padres",
+   "gist_es": "No sabe el apellido de sus padres porque lo cogieron muy pequeño.",
+   "gist_en": "He does not know the surname of his parents because he was taken very small.",
+   "kind": "origin",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "j-a03",
+   "text": "j-t02",
+   "source": "F-9593ca2a2f0f",
+   "image": 8,
+   "words": "antes y despues a sido. y es chatolico Xp(ist)iano",
+   "gist_es": "Siempre ha sido cristiano, antes, después y en aquellos dos años.",
+   "gist_en": "He has always been a Christian, before, after and in those two years.",
+   "group_named": "chatolico Xp(ist)iano",
+   "kind": "worth",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "j-a04",
+   "text": "j-t03",
+   "source": "F-9593ca2a2f0f",
+   "image": 12,
+   "words": "por estar çierto. este moço de que La Intençion tubo siempre de ser chatolico. Xp(ist)iano",
+   "gist_es": "No hace falta absolverlo: su intención fue siempre ser cristiano.",
+   "gist_en": "He need not be absolved: he always meant to be a Christian.",
+   "group_named": "Xp(ist)iano",
+   "kind": "motive",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "j-a05",
+   "text": "j-t03",
+   "source": "F-9593ca2a2f0f",
+   "image": 12,
+   "words": "el echo de Renegar fue sin. sentir que fuese en orden a Renegar de Xp(ist)o",
+   "gist_es": "Renegó sin entender que renegaba de Cristo.",
+   "gist_en": "He renounced without understanding that he was renouncing Christ.",
+   "group_named": "Renegar",
+   "kind": "offence",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "j-a06",
+   "text": "j-t03",
+   "source": "F-9593ca2a2f0f",
+   "image": 12,
+   "words": "La opinion de algunos que sintieron. que no era menester. La d(ic)ha. absoluçion. ad Cautelam",
+   "gist_es": "Hay autores que dicen que en un caso así no hace falta la absolución.",
+   "gist_en": "Some authors hold that in such a case the absolution is not needed.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "j-a07",
+   "text": "j-t04",
+   "source": "F-9593ca2a2f0f",
+   "image": 13,
+   "words": "confiesa el echo [he]retical y niega la Intencion",
+   "gist_es": "Confiesa el hecho y niega la intención.",
+   "gist_en": "He confesses the deed and denies the intention.",
+   "group_named": "[he]retical",
+   "kind": "offence",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "j-a08",
+   "text": "j-t05",
+   "source": "F-9593ca2a2f0f",
+   "image": 11,
+   "words": "absuelba ad cautelam a este moço",
+   "gist_es": "Que lo absuelva ad cautelam.",
+   "gist_en": "That he absolve him ad cautelam.",
+   "kind": "measure",
+   "side": "neither",
+   "act": "orders",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  }
+ ],
+ "links": [
+  {
+   "from": "j-a05",
+   "to": "j-a01",
+   "kind": "takes_up",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "j-a04",
+   "to": "j-a03",
+   "kind": "takes_up",
+   "basis": "stated",
+   "found_by": 1
+  },
+  {
+   "from": "j-a07",
+   "to": "j-a05",
+   "kind": "takes_up",
+   "basis": "stated",
+   "found_by": 1
+  },
+  {
+   "from": "j-a08",
+   "to": "j-a04",
+   "kind": "decides_on",
+   "basis": "stated",
+   "found_by": 1
+  },
+  {
+   "from": "j-a08",
+   "to": "j-a06",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  }
+ ]
+}
