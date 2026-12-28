@@ -1193,3 +1193,62 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [literatura-gitanos-siglos-xvi-xvii-01](literatura-gitanos-siglos-xvi-xvii-01/report.md) | 6.0.78 | Five works of 1567 to 1626 by Lope de Rueda, Espinel and Alcalá Yáñez: gitanas and gitanos, two black women and a Morisco |
 | [quien-habla-13](quien-habla-13/report.md) | 6.0.78 | Who speaks, and how people are shown: Lope de Rueda, Espinel and Alcalá Yáñez |
 | [correcciones-enlaces-14](correcciones-enlaces-14/report.md) | 6.0.78 | Corrections from the lists of 28 December of the rereading |
+| [aragon-y-otros-segunda-lectura-cuentas-01](aragon-y-otros-segunda-lectura-cuentas-01/report.md) | 6.0.79 | Accounts read again: galleys of Naples and the College of Alcalá |
+| [aragon-y-otros-segunda-lectura-papeles-sueltos-01](aragon-y-otros-segunda-lectura-papeles-sueltos-01/report.md) | 6.0.79 | Single papers and records, tied to their words |
+| [aragon-y-otros-segunda-lectura-registros-01](aragon-y-otros-segunda-lectura-registros-01/report.md) | 6.0.79 | Letters of the kings of Aragon, read again on the images |
+| [archivos-restantes-fichas-y-estudios-palabras-01](archivos-restantes-fichas-y-estudios-palabras-01/report.md) | 6.0.79 | Entries of the archive and two studies: people tried at Mallorca and Granada, a widow of a bookseller, two smiths of the Trocadero |
+| [archivos-restantes-inquisicion-curanderos-palabras-01](archivos-restantes-inquisicion-curanderos-palabras-01/report.md) | 6.0.79 | Healers before the Inquisition: the words of seven papers of the Archivo Histórico Nacional |
+| [archivos-restantes-simancas-cedulas-palabras-01](archivos-restantes-simancas-cedulas-palabras-01/report.md) | 6.0.79 | Books of royal orders of Simancas: midwives of the queens, a pardon, a school and an apothecary |
+| [archivos-restantes-simancas-sello-palabras-01](archivos-restantes-simancas-sello-palabras-01/report.md) | 6.0.79 | Royal letters of the Registro General del Sello, 1480-1512: words for statements still open |
+| [articulos-varios-cagots-cascarots-bearn-palabras-01](articulos-varios-cagots-cascarots-bearn-palabras-01/report.md) | 6.0.79 | Words for cagots and cascarots of the Basque Country, Béarn and Bigorre, from the book of Fay |
+| [articulos-varios-cagots-landas-palabras-01](articulos-varios-cagots-landas-palabras-01/report.md) | 6.0.79 | Words for the cagots of the Landes, from the book of Fay |
+| [articulos-varios-esclavitud-canarias-granada-palabras-01](articulos-varios-esclavitud-canarias-granada-palabras-01/report.md) | 6.0.79 | Enslaved people in Tenerife and Granada |
+| [articulos-varios-gitanos-navarra-sur-palabras-01](articulos-varios-gitanos-navarra-sur-palabras-01/report.md) | 6.0.79 | Gitanos in six articles: Navarre, Gipuzkoa, Almadén, Vera, Lorca, Granada and Alcalá la Real |
+| [articulos-varios-idoate-agotes-palabras-01](articulos-varios-idoate-agotes-palabras-01/report.md) | 6.0.79 | Idoate, the agotes of Baztan and Lantz |
+| [articulos-varios-libros-archive-palabras-01](articulos-varios-libros-archive-palabras-01/report.md) | 6.0.79 | Single statements from archive.org books and short articles |
+| [articulos-varios-mallorca-palabras-01](articulos-varios-mallorca-palabras-01/report.md) | 6.0.79 | Mallorca: six articles on Jews, conversos and Xuetes |
+| [articulos-varios-michel-isturits-vignau-palabras-01](articulos-varios-michel-isturits-vignau-palabras-01/report.md) | 6.0.79 | Michel, registers of Isturits, Andoins and Le Vignau |
+| [articulos-varios-prensa-tarragona-palabras-01](articulos-varios-prensa-tarragona-palabras-01/report.md) | 6.0.79 | Words for Gitanos in the newspapers of Tarragona, Reus and Montblanc, 1860-1928 |
+| [articulos-varios-tierra-de-barros-palabras-01](articulos-varios-tierra-de-barros-palabras-01/report.md) | 6.0.79 | Words for slaves, moriscos and gitanos of Tierra de Barros, 1552-1761 |
+| [articulos-varios-turcas-cadiz-palabras-01](articulos-varios-turcas-cadiz-palabras-01/report.md) | 6.0.79 | Words for the Turkish women of Cádiz, 1695-1738 |
+| [cedulas-segunda-lectura-gitanos-esclavos-y-bienes-palabras-01](cedulas-segunda-lectura-gitanos-esclavos-y-bienes-palabras-01/report.md) | 6.0.79 | Gypsies in the galleys, enslaved people and small goods in the books of cédulas: the words of the documents |
+| [cedulas-segunda-lectura-navarra-y-galeras-palabras-01](cedulas-segunda-lectura-navarra-y-galeras-palabras-01/report.md) | 6.0.79 | Navarre, galleys and houses of women in books 247 to 374 of the cédulas: the words of the documents |
+| [chancilleria-imagenes-pleitos-palabras-01](chancilleria-imagenes-pleitos-palabras-01/report.md) | 6.0.79 | Suits in Valladolid: debts, theft, slavery and an edict |
+| [chancilleria-imagenes-vaqueiros-palabras-01](chancilleria-imagenes-vaqueiros-palabras-01/report.md) | 6.0.79 | Vaqueros in the writs of Valladolid: the words of images that had not been opened |
+| [chancilleria-segunda-lectura-fichas-palabras-01](chancilleria-segunda-lectura-fichas-palabras-01/report.md) | 6.0.79 | Entries of the catalogue and other short sources of the Chancillería of Valladolid: the words |
+| [chancilleria-segunda-lectura-libertad-palabras-01](chancilleria-segunda-lectura-libertad-palabras-01/report.md) | 6.0.79 | Lawsuits over freedom in the Chancillería of Valladolid: how the steps belong together |
+| [chancilleria-segunda-lectura-vaqueiros-palabras-01](chancilleria-segunda-lectura-vaqueiros-palabras-01/report.md) | 6.0.79 | The vaqueros of Lavio and of Las Cerezales in two writs of Valladolid: more words |
+| [estudios-a-esclavizados-tejeda-segovia-cadiz-palabras-01](estudios-a-esclavizados-tejeda-segovia-cadiz-palabras-01/report.md) | 6.0.79 | Words for enslaved people and their children in Gran Canaria, Segovia and Cádiz, 1589-1765 |
+| [estudios-a-gitanos-blog-adonay55-palabras-01](estudios-a-gitanos-blog-adonay55-palabras-01/report.md) | 6.0.79 | Words for the first counts of Egipto Menor, 1415-1475, in three pages of Manuel Martínez Martínez |
+| [estudios-a-vaqueiros-verdicio-1721-1989-palabras-01](estudios-a-vaqueiros-verdicio-1721-1989-palabras-01/report.md) | 6.0.79 | Words for the vaqueiros of Les Cabañes and the priest of Verdicio, 1721-1989 |
+| [estudios-a-xuetes-dotes-confiscaciones-palabras-01](estudios-a-xuetes-dotes-confiscaciones-palabras-01/report.md) | 6.0.79 | Words for the women of the Calle and their goods, Mallorca 1677-1691 |
+| [estudios-b-aguilo-arbol-16-palabras-01](estudios-b-aguilo-arbol-16-palabras-01/report.md) | 6.0.79 | Words for the family ties in the tree of annex 16 (M. Aguiló Femenias, 2015) |
+| [estudios-b-aguilo-arbol-17-palabras-01](estudios-b-aguilo-arbol-17-palabras-01/report.md) | 6.0.79 | Words for the family ties in the tree of annex 17 (M. Aguiló Femenias, 2015) |
+| [estudios-b-aguilo-arbol-18-palabras-01](estudios-b-aguilo-arbol-18-palabras-01/report.md) | 6.0.79 | Words for the family ties in the tree of annex 18 (M. Aguiló Femenias, 2015) |
+| [estudios-b-aguilo-arbol-19-palabras-01](estudios-b-aguilo-arbol-19-palabras-01/report.md) | 6.0.79 | Words for the family ties in the tree of annex 19 (M. Aguiló Femenias, 2015) |
+| [estudios-b-aguilo-arbol-20-palabras-01](estudios-b-aguilo-arbol-20-palabras-01/report.md) | 6.0.79 | Words for the family ties in the tree of annex 20 (M. Aguiló Femenias, 2015) |
+| [estudios-b-aguilo-texto-palabras-01](estudios-b-aguilo-texto-palabras-01/report.md) | 6.0.79 | Words for the trades and goods of the xuetas of Palma, 1735-1862 (M. Aguiló Femenias, 2015) |
+| [estudios-b-aguilo-texto-palabras-02](estudios-b-aguilo-texto-palabras-02/report.md) | 6.0.79 | Words for the wealth, offices and kin of the xuetas of Palma, 1718-1891 (M. Aguiló Femenias, 2015) |
+| [estudios-b-varios-buhoneros-gitanos-comicos-palabras-01](estudios-b-varios-buhoneros-gitanos-comicos-palabras-01/report.md) | 6.0.79 | Words for pedlars, Gypsy counts, players, a surgeon and others, from ten studies and web pages |
+| [estudios-b-xuetas-colom-pons-palabras-01](estudios-b-xuetas-colom-pons-palabras-01/report.md) | 6.0.79 | Words for what two studies say about the seized goods of the xuetes (1679-1697) |
+| [indias-segunda-lectura-armada-drake-01](indias-segunda-lectura-armada-drake-01/report.md) | 6.0.79 | The fleet of Guatemala against Drake, second reading: the words of Juan Luis and of other witnesses |
+| [indias-segunda-lectura-caribes-trinidad-01](indias-segunda-lectura-caribes-trinidad-01/report.md) | 6.0.79 | The Caribs and the people of Trinidad, 1600-1615, second reading: questions, witnesses and letters |
+| [indias-segunda-lectura-papeles-sueltos-01](indias-segunda-lectura-papeles-sueltos-01/report.md) | 6.0.79 | Second reading: short papers of the Indies archive (Amusco, Jerez, Diu, Santo Domingo, Cádiz, A Coruña, Lima), 1533-1830 |
+| [indias-segunda-lectura-servicios-y-pleitos-01](indias-segunda-lectura-servicios-y-pleitos-01/report.md) | 6.0.79 | Second reading: services and lawsuits of the Indies (Penonomé, Mindanao, Loaísa, Caboto, the Canela), 1530-1613 |
+| [inquisicion-segunda-lectura-a-cautivos-y-esclavos-palabras-01](inquisicion-segunda-lectura-a-cautivos-y-esclavos-palabras-01/report.md) | 6.0.79 | Second reading of seven Inquisition papers: captives, slaves and strangers |
+| [inquisicion-segunda-lectura-a-xuetes-palabras-01](inquisicion-segunda-lectura-a-xuetes-palabras-01/report.md) | 6.0.79 | Second reading of ten Majorcan trials: the words that were missing, first part |
+| [inquisicion-segunda-lectura-a-xuetes-palabras-02](inquisicion-segunda-lectura-a-xuetes-palabras-02/report.md) | 6.0.79 | Second reading of ten Majorcan trials: the words that were missing, second part |
+| [inquisicion-segunda-lectura-b-01](inquisicion-segunda-lectura-b-01/report.md) | 6.0.79 | Trials of the Xuetes of Mallorca, second reading (1) |
+| [inquisicion-segunda-lectura-b-02](inquisicion-segunda-lectura-b-02/report.md) | 6.0.79 | Short Inquisition papers and catalogue entries, second reading (2) |
+| [rgs-segunda-lectura-beata-vaqueros-y-boyero-01](rgs-segunda-lectura-beata-vaqueros-y-boyero-01/report.md) | 6.0.79 | Sister Petronila, the cowherds of Fabero and a dead ox-herd, 1512-1513: the words behind the statements |
+| [rgs-segunda-lectura-convertidos-y-egipcianos-01](rgs-segunda-lectura-convertidos-y-egipcianos-01/report.md) | 6.0.79 | New converts, Egyptians, French and coppersmiths in letters of the Court Seal, 1502-1515: the words behind the statements |
+| [rgs-segunda-lectura-criadas-y-mujeres-01](rgs-segunda-lectura-criadas-y-mujeres-01/report.md) | 6.0.79 | Servants, a disputed nun, public women and others in letters of the Court Seal, 1479-1501: the words behind the statements |
+| [rgs-segunda-lectura-esclavos-01](rgs-segunda-lectura-esclavos-01/report.md) | 6.0.79 | Enslaved people in letters of the Court Seal, 1506-1513: the words behind the statements |
+| [rgs-segunda-lectura-palabras-ya-copiadas-01](rgs-segunda-lectura-palabras-ya-copiadas-01/report.md) | 6.0.79 | Letters of the Court Seal whose words were already copied, 1485-1501: the words behind the statements |
+| [rgs-segunda-lectura-peste-y-hospitales-01](rgs-segunda-lectura-peste-y-hospitales-01/report.md) | 6.0.79 | Plague, hospitals and healers in letters of the Court Seal, 1504-1517: the words behind the statements |
+| [vascos-y-navarra-badator-fichas-y-cartas-palabras-01](vascos-y-navarra-badator-fichas-y-cartas-palabras-01/report.md) | 6.0.79 | Records of the Basque archives and two papers read on the image: statements tied to their words |
+| [vascos-y-navarra-errenteria-magdalena-lepra-palabras-01](vascos-y-navarra-errenteria-magdalena-lepra-palabras-01/report.md) | 6.0.79 | The Magdalena of Rentería and its sick, 1561-1611: statements tied to their words |
+| [vascos-y-navarra-procesos-agn-fichas-palabras-01](vascos-y-navarra-procesos-agn-fichas-palabras-01/report.md) | 6.0.79 | Lawsuits of Navarre known by the record of the archive: statements tied to their words |
+| [quien-habla-14](quien-habla-14/report.md) | 6.0.79 | Who speaks in the songs of the vaqueiros |
+| [correcciones-enlaces-15](correcciones-enlaces-15/report.md) | 6.0.79 | Corrections from the twelfth and thirteenth groups of the rereading |
+| [restituciones-descripciones-01](restituciones-descripciones-01/report.md) | 6.0.79 | What a description said, and was lost from view when the name took its place |
