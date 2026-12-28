@@ -61,7 +61,8 @@
    "speaker": "self",
    "source": "f1",
    "page": "img 3",
-   "quote": "dixo que es natural de Toro"
+   "quote": "dixo que es natural de Toro",
+   "said_in": "pleito"
   },
   {
    "subject": "ana",
@@ -74,7 +75,8 @@
    "speaker": "self",
    "source": "f1",
    "page": "img 3",
-   "quote": "vino a esta villa por Tordesillas"
+   "quote": "vino a esta villa por Tordesillas",
+   "said_in": "pleito"
   },
   {
    "subject": "ana",
@@ -88,7 +90,8 @@
    "speaker": "self",
    "source": "f1",
    "page": "img 3",
-   "quote": "vino a esta villa por Tordesillas, avra tres años"
+   "quote": "vino a esta villa por Tordesillas, avra tres años",
+   "said_in": "pleito"
   },
   {
    "subject": "amo",
@@ -98,7 +101,8 @@
    "speaker": "litigant",
    "speaker_id": "ana",
    "source": "f1",
-   "page": "img 3"
+   "page": "img 3",
+   "said_in": "pleito"
   },
   {
    "subject": "ana",
@@ -153,6 +157,47 @@
    "source": "f1",
    "page": "img 9",
    "quote": "no firmo por no saber"
+  }
+ ],
+ "passages": [
+  {
+   "source": "f1",
+   "text": "dixo que es natural de Toro y que vino a esta villa por Tordesillas, avra tres años",
+   "image_from": 3,
+   "words_by": "document",
+   "read_from": "image",
+   "page": "img 3"
+  },
+  {
+   "source": "f1",
+   "text": "mando que el dicho Pedro de Exemplo le pague los seys ducados [...] no firmo por no saber",
+   "image_from": 9,
+   "words_by": "document",
+   "read_from": "image",
+   "page": "img 9",
+   "transcription_rules": [
+    "gap_unread"
+   ]
+  }
+ ],
+ "institutions": [
+  {
+   "collective": "alcalde",
+   "kind": "local_justice",
+   "unit": "one_body"
+  }
+ ],
+ "institution_acts": [
+  {
+   "event": "pleito",
+   "institution": "alcalde",
+   "office": "alcalde",
+   "role": "judged",
+   "basis": "from_the_case",
+   "source": "f1",
+   "page": "img 9",
+   "words": "mando que el dicho Pedro de Exemplo le pague los seys ducados",
+   "sure": 2
   }
  ]
 }

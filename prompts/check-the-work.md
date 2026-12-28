@@ -9,6 +9,7 @@
 5. Try to break the conclusions. What else could explain it? Could it be another person of the same name? Has it been published? Is the zero of a search being used as proof?
 6. Follow the life story place by place: each must be a stop, in that order, and no stop may say more than the text. Read the summary and the life story, and mark every sentence that no claim supports, every word that takes the side of the court, and every adjective that is ours.
 7. Does each decision say where it had its effect, and not only where it was taken? Does the report hold enough (the page of the archive, the transcription, what has no field) to fill a new field without opening the document again? Name what is missing.
+   Take from `pass.json` every answer "nothing" and five that say "filled", and look in the document yourself. A "nothing" that is false is a serious fault: it tells everybody that there is no need to look again. Look too at every passage in `left_out`: is its reason true?
 8. Is the person only their trial? Name what the document tells of their life that was not entered.
 9. Hand in a table:
 

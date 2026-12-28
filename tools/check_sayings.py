@@ -2,7 +2,8 @@
 """Checks texts broken down into who says what.   python3 tools/check_sayings.py [--show] contributions/<folder> [another folder…]
 It reads <folder>/sayings.json. docs/SAYINGS.md explains every field. It says whether the file is well formed, whether every quotation stands letter
 by letter in its passage, and whether everything it points to is in the database. It cannot say whether a text was well understood.
-A passage, a person, an event or a claim may also come in a batch of the same folder. --show prints each text in plain lines, to compare it with the words."""
+A passage, a person, an event or a claim may also come in a batch of the same folder, and a literary work with its characters in works.json of
+the same folder: use the identifiers that python3 tools/check_pass.py --ids contributions/<folder> prints. --show prints each text in plain lines, to compare it with the words."""
 import sys,os,json,glob,copy
 HERE=os.path.dirname(os.path.abspath(__file__)); BASE=os.path.dirname(HERE); sys.path.insert(0,HERE)
 from lib import hid,source_key,IDS
@@ -21,21 +22,30 @@ def check(folder):
         for x in d.get('passages') or []:
             o=d['sources'].get(x.get('source')) or {}; s=o.get('id') or (o and hid('F',source_key(o)))   # a new document has no identifier yet: this is the one it will be given
             if s: t=PS.clean(x['text']); P[hid('T',s,t)]=(s,t)
-    ids=find.identifiers()|{r[0] for r in find.q('SELECT id FROM characters')}|fresh; there=lambda i:i if i in ids else None
-    old=SY.kept(P,Q,find.q('SELECT id,source_id,words FROM arguments'),[dict(r) for r in find.q('SELECT id,passage_id,words,attributes FROM portrayals')])
-    old['traits']=SY.traits([dict(r) for r in find.q('SELECT claim_id,event_id,argument_id,words FROM group_attributes')],[dict(r) for r in find.q('SELECT id,attributes FROM portrayals')])
+    here=os.path.join(os.path.dirname(p),'works.json'); W={}   # a literary work that waits in the same folder, with the identifiers that it will be given
+    if os.path.exists(here):
+        import check_works
+        try: W=check_works.rows(here)
+        except (KeyError,TypeError,ValueError) as x: E.append(f'works.json cannot be read: {x}. Check it first with tools/check_works.py')
+    new=lambda k:W.get(k) or []; Q.update({r['id']:(r['edition'],r['text']) for r in new('work_passages')})
+    two=lambda s,*more:{**{r[0]:r[1] for r in find.q(s)},**{r['id']:r[more[1]] for r in (new(more[0]) if more else [])}}
+    ch=two('SELECT id,work_id FROM characters','characters','work'); of_work=two('SELECT id,work_id FROM work_editions','work_editions','work')
+    ids=find.identifiers()|set(ch)|fresh; there=lambda i:i if i in ids else None
+    shown=[dict(r) for r in find.q('SELECT id,passage_id,words,attributes FROM portrayals')]; have={r['id'] for r in shown}; shown+=[dict(id=r['id'],passage_id=r['passage'],words=r['words'],attributes=r['attributes']) for r in new('portrayals') if r['id'] not in have]
+    old=SY.kept(P,Q,find.q('SELECT id,source_id,words FROM arguments'),shown)
+    old['traits']=SY.traits([dict(r) for r in find.q('SELECT claim_id,event_id,argument_id,words FROM group_attributes')],shown)
     T,e,A=SY.rows_of(j,there,P,Q,there,old); E+=e
     if T['phrase_groups']: E+=SY.misplaced(T,{(a['id'],a['words']) for a in T['stances']}|{(r['id'],r['words']) for r in find.q('SELECT id,words FROM stances')},old['traits'])
     if T['voice_people'] or T['profiles'] or T['judgements']:
         key=lambda r:r.get('id') or (r['voice_id'],r['who_id'])
         def has(t): own={key(r) for r in T[t]}; return [dict(r,batch='the database') for r in map(dict,find.q(f'SELECT * FROM {t}')) if key(r) not in own] if find.q(f"SELECT 1 FROM sqlite_master WHERE name='{t}'") else []   # a table may be newer than this copy, and this file may already be in it
-        V_={r['id']:r for r in has('voices')+T['voices']}; ties=has('voice_people')+T['voice_people']; two=lambda s:{r[0]:r[1] for r in find.q(s)}; ch=two('SELECT id,work_id FROM characters')
+        V_={r['id']:r for r in has('voices')+T['voices']}; ties=has('voice_people')+T['voice_people']
         E+=SY.nobody(ties,{i:r['work_id'] for i,r in V_.items()},ch)
-        E+=SY.unfounded(T['profiles'],T['judgements'],dict(old,voices={i:r['source_id'] or r['work_id'] for i,r in V_.items()},joined={r['voice_id']:r['who_id'] for r in ties if r['how']=='is'},characters=ch,read=two('SELECT id,read FROM works'),sexes=two('SELECT id,sex FROM persons'),
-            said=SY.passages_of(P,Q,two('SELECT id,work_id FROM work_editions')),stances={r[0] for r in find.q('SELECT id FROM stances')}|{a['id'] for a in T['stances']},portrayals={r[0] for r in find.q('SELECT id FROM portrayals')}))
+        E+=SY.unfounded(T['profiles'],T['judgements'],dict(old,voices={i:r['source_id'] or r['work_id'] for i,r in V_.items()},joined={r['voice_id']:r['who_id'] for r in ties if r['how']=='is'},characters=ch,read=two('SELECT id,read FROM works','works','read'),sexes=two('SELECT id,sex FROM persons'),
+            said=SY.passages_of(P,Q,of_work),stances={r[0] for r in find.q('SELECT id FROM stances')}|{a['id'] for a in T['stances']},portrayals={r['id'] for r in shown}))
     if T['voices']:
-        works={r[0]:r[1] for r in find.q('SELECT id,work_id FROM work_editions')}; rows=lambda t:[dict(r) for r in find.q(f'SELECT * FROM {t}')]
-        known=SY.speakers(T,works)|SY.speakers({t:rows(t) for t in('saying_texts','sayings','saying_roles')},works)|SY.tellers(rows('group_attributes'),[dict(r) for r in find.q('SELECT p.*,h.name FROM portrayals p LEFT JOIN characters h ON h.id=p.speaker_id')])
+        works=of_work; rows=lambda t:[dict(r) for r in find.q(f'SELECT * FROM {t}')]
+        known=SY.speakers(T,works)|SY.speakers({t:rows(t) for t in('saying_texts','sayings','saying_roles')},works)|SY.tellers(rows('group_attributes'),[dict(r) for r in find.q('SELECT p.*,h.name FROM portrayals p LEFT JOIN characters h ON h.id=p.speaker_id')]+[dict(r,work_id=r['work'],name=next((c['name'] for c in new('characters') if c['id']==r['speaker']),None)) for r in new('portrayals')])
         E+=[f'nobody called "{r["speaker"]}" speaks in {r["source_id"] or r["work_id"]}' for r in T['voices'] if (r['source_id'] or r['work_id'],r['speaker']) not in known]
     for r in j.get('reports') or []:
         if not os.path.isfile(os.path.join(BASE,'contributions',str(r))): E.append(f'the report {r} is not there')

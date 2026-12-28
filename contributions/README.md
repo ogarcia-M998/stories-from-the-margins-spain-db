@@ -10,12 +10,13 @@ contributions/
     places.json    only if there are places that the database does not know
     arguments.json only if the work records arguments: docs/ARGUMENTS.md, checked with tools/check_arguments.py
     works.json     only if the work records literary works: docs/WORKS.md, checked with tools/check_works.py
-    sayings.json   only if the work breaks texts down into who says what: docs/SAYINGS.md, checked with tools/check_sayings.py
+    sayings.json   every new text, taken apart into who says what: docs/SAYINGS.md, checked with tools/check_sayings.py
+    pass.json      for each text, an answer to every question of the one pass: docs/READING_PASS.md, checked with tools/check_pass.py
     lives.json     only if several people of the database are probably one (see prompts/recipes.md)
 ```
 
 1. Follow [prompts/full-prompt.md](../prompts/full-prompt.md).
-2. Run `python3 tools/check_batch.py contributions/<area>-<topic>-NN`. It must show 0 errors. Claims about groups, kinship, justice, property and places must show the words they rest on: see [Show the words](../prompts/full-prompt.md#6-enter).
+2. Run `python3 tools/check_batch.py contributions/<area>-<topic>-NN`. It must show 0 errors, also about the one pass: for documents and works that are new, folders made from 29 December 2026 on have to answer every question and take apart every passage. Claims about groups, kinship, justice, property and places must show the words they rest on: see [Show the words](../prompts/full-prompt.md#6-enter).
 3. If you changed anything that was already here, run `git fetch origin main` and `python3 tools/no_worse.py`. It must report 0 losses.
 4. Open a pull request with the folder, or attach it to an issue.
 

@@ -1,6 +1,6 @@
 # Prompts for adding to the database
 
-Three rules stand above all of them, and are in [AGENTS.md](../AGENTS.md): **only ever for the better** (nothing here may be made worse, smaller, less readable or distorted), **go to the document** (reading primary sources comes before what others say about them), and **collect everything the first time** (the top priority: the primary information, broadly and in detail, so that nobody has to go back to the web record when the database changes or grows).
+Three rules stand above all of them, and are in [AGENTS.md](../AGENTS.md): **only ever for the better** (nothing here may be made worse, smaller, less readable or distorted), **go to the document** (reading primary sources comes before what others say about them), and **collect everything the first time** (the top priority: the primary information, broadly and in detail, so that nobody has to go back to the web record when the database changes or grows; and every table that the text can fill, [in one pass](../docs/READING_PASS.md)).
 
 These are complete instructions for an AI model, or for a person, to find new material and enter it. They can be pasted into any assistant that can read files. An agent that opens this repository finds them through [AGENTS.md](../AGENTS.md).
 
@@ -13,6 +13,7 @@ These are complete instructions for an AI model, or for a person, to find new ma
 | Record the reasons that a document gives for or against a group, and who answers them | [How arguments are recorded](../docs/ARGUMENTS.md) |
 | Record a novel, a tale, a play or a song that speaks of a group, with its characters | [How literary works are recorded](../docs/WORKS.md) |
 | Break a text down into who says what, and whether they affirm it, deny it or order it | [How to record who says what](../docs/SAYINGS.md) |
+| Know everything that has to be considered in each text, and record that you did | [One pass over each text](../docs/READING_PASS.md) |
 | Fill the gaps of a record that is already here | [complete-a-record.md](complete-a-record.md) |
 | Check what somebody else entered | [check-the-work.md](check-the-work.md) |
 

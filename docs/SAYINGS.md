@@ -6,6 +6,8 @@ A paper may say "he is no gitano". Somebody says it, to somebody, about somebody
 
 *Óscar, the owner of the project, asked for this and approved it on 27 December 2026, after three trials with 22 texts. The first file is [dichos-y-declaraciones-01](../contributions/dichos-y-declaraciones-01/report.md).*
 
+**This is a step of every new text**, of a document and of a literary work alike, and not a job for later. Every passage is taken apart, or left out with one of four reasons: [One pass over each text](READING_PASS.md#what-may-be-left-out-of-the-taking-apart).
+
 ## The parts
 
 | Part | What it is | In "el dicho Francisco Hernandez no hera xitano" |
@@ -30,7 +32,7 @@ A paper may say "he is no gitano". Somebody says it, to somebody, about somebody
 
 ## `sayings.json`
 
-It goes in the folder of the contribution, with its report. If a passage is not in the database, it goes in a batch of the same folder.
+It goes in the folder of the contribution, with its report. If a passage is not in the database, it goes in a batch of the same folder, and a literary work goes in `works.json` of the same folder. `python3 tools/check_pass.py --ids contributions/<folder>` prints the identifier that each passage, character and portrayal will be given: write those.
 
 | Field of a text | Meaning |
 | --- | --- |
@@ -334,4 +336,4 @@ It must report 0 errors. `--show` prints each text in plain lines: read them bes
 - **The order that is itself an event.** A royal letter does not tell the order: it gives it. No field ties a saying to the event that it carries out.
 - **More interrogations.** Who asked has been tried on five texts, in [dichos-interrogatorios-01](../contributions/dichos-interrogatorios-01/report.md). Two readers tied the same 14 answers to the same questions.
 - **What moves between people** (goods, people, messages). Two readers agreed in 6 texts of 20, so the rule has to be written again.
-- **Most of the database.** Only the trial texts are broken down. Counts from these tables say nothing about the rest.
+- **Most of the database.** Until 28 December 2026 only texts chosen for a trial or a question were broken down. Every new text is broken down when it is entered. `v_passages_apart` says how much is done of each text. Counts from these tables say nothing about the rest.

@@ -8,6 +8,8 @@ Un papel puede decir «no era gitano». Alguien lo dice, a alguien, sobre alguie
 
 *Óscar, dueño del proyecto, lo pidió y lo aprobó el 27 de diciembre de 2026, después de tres pruebas con 22 textos. El primer archivo es [dichos-y-declaraciones-01](../contributions/dichos-y-declaraciones-01/report.md).*
 
+**Es un paso de cada texto nuevo**, sea un documento o una obra literaria, y no un trabajo para después. Cada pasaje se descompone o se deja fuera con uno de cuatro motivos: [Una sola pasada por cada texto](READING_PASS.es.md#qué-puede-quedar-fuera-de-la-descomposición).
+
 ## Las partes
 
 | Parte | Qué es | En «el dicho Francisco Hernandez no hera xitano» |
@@ -32,7 +34,7 @@ Un papel puede decir «no era gitano». Alguien lo dice, a alguien, sobre alguie
 
 ## `sayings.json`
 
-Va en la carpeta de la contribución, con su informe. Si un pasaje no está en la base, va en un lote de la misma carpeta.
+Va en la carpeta de la contribución, con su informe. Si un pasaje no está en la base, va en un lote de la misma carpeta, y una obra literaria va en `works.json` de la misma carpeta. `python3 tools/check_pass.py --ids contributions/<carpeta>` imprime el identificador que recibirá cada pasaje, personaje y retrato: se escriben esos.
 
 | Campo de un texto | Qué significa |
 | --- | --- |
@@ -336,4 +338,4 @@ Debe dar 0 errores. `--show` escribe cada texto en líneas sencillas: hay que le
 - **La orden que es ella misma un hecho.** Una carta real no cuenta la orden: la da. Ningún campo une un dicho con el hecho que realiza.
 - **Más interrogatorios.** Quién preguntó se ha probado con cinco textos, en [dichos-interrogatorios-01](../contributions/dichos-interrogatorios-01/report.md). Dos lectores unieron las mismas 14 respuestas a las mismas preguntas.
 - **Lo que pasa de unas manos a otras** (bienes, personas, mensajes). Dos lectores coincidieron en 6 textos de 20, así que hay que volver a escribir la regla.
-- **Casi toda la base.** Solo están descompuestos los textos de la prueba. Las cuentas de estas tablas no dicen nada del resto.
+- **Casi toda la base.** Hasta el 28 de diciembre de 2026 solo se descompusieron textos elegidos para una prueba o una pregunta. Cada texto nuevo se descompone al anotarlo. `v_passages_apart` dice cuánto está hecho de cada texto. Las cuentas de estas tablas no dicen nada del resto.
