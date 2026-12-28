@@ -2029,4 +2029,4 @@ Two more joins go by text and not by identifier. A field whose values are codes 
 - `life_stops`: the view `v_life_stops`, saved.
 - `life_route_steps`: the view `v_life_route_steps`, saved.
 
-The 61 views hold no data of their own and are not drawn. They are in the [data dictionary](data-dictionary.md#views).
+The 62 views hold no data of their own and are not drawn. They are in the [data dictionary](data-dictionary.md#views).

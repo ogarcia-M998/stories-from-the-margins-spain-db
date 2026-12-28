@@ -45,10 +45,10 @@ def main(full):
             for t in n:
                 if t not in export_public.PUBLIC: continue
                 have={r[1] for r in c.execute(f'PRAGMA table_info("{t}")')}; later+=[f'{t}.{k}' for k in export_public.PUBLIC[t].split() if k not in have]; export_public.PUBLIC[t]=' '.join(k for k in export_public.PUBLIC[t].split() if k in have)
-            D_=export_public.D_; new={t for t in export_public.PUBLIC if t not in n}   # a view that reads a table or a column of the next release waits with it
-            cols=[x.split('.') for x in later]; had={r[0] for r in c.execute("SELECT name FROM sqlite_master WHERE type='view'")}
+            D_=export_public.D_; new={t for t in export_public.PUBLIC if t not in n}   # a view that is new, or that reads a table or a column of the next release, waits for it
+            cols=[x.split('.') for x in later]; had={r[0] for r in c.execute("SELECT name FROM sqlite_master WHERE type='view'")}; named=read('data/DICTIONARY.md').decode()+'\n'   # the views left out of the public copy are named there too
             for W in(D_.VIEWS,D_.PUBLIC_VIEWS):
-                for v in [v for v,(_,q) in W.items() if any(re.search(rf'\b(?:FROM|JOIN)\s+{t}\b',q) for t in new) or any(re.search(rf'\b(?:FROM|JOIN)\s+{t}\b',q) and re.search(rf'\b{k}\b',q) for t,k in cols)]:
+                for v in [v for v,(_,q) in W.items() if v not in had and f'- {v}\n' not in named or any(re.search(rf'\b(?:FROM|JOIN)\s+{t}\b',q) for t in new) or any(re.search(rf'\b(?:FROM|JOIN)\s+{t}\b',q) and re.search(rf'\b{k}\b',q) for t,k in cols)]:
                     later.append(v)
                     if v in had:   # it was here before and has learned to read what is new: this release is compared with what it said then
                         said=re.search(rf'^- `{v}`: (.*)$',read('data/DICTIONARY.md').decode(),re.M); was=c.execute("SELECT sql FROM sqlite_master WHERE type='view' AND name=?",(v,)).fetchone()[0]

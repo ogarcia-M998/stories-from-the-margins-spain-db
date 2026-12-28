@@ -448,6 +448,20 @@ def an_event_takes_the_names_that_its_own_papers_give():
 def a_domicile_after_other_stops_says_so():
     reset(); build(); again(lambda d:d['claims'].extend([c('judge','native_of','Granada'),c('judge','was_in','Sevilla',date='1600'),c('judge','vecino_of','Toledo',date='1620')])); build(); assert q("select another_stop_may_fall_between from route_steps where who_id=? and track='domicile'",I('one','judge'))==[(1,)]
 @test
+def a_domicile_after_a_stop_told_in_order_says_so():
+    reset(); build(); again(lambda d:d['claims'].extend([c('judge','native_of','Granada'),c('judge','was_in','Sevilla',date='1600',sequence=1),c('judge','was_in','Toledo',date='1601',sequence=2),c('judge','vecino_of','Madrid',date='1620')])); build(); assert q("select another_stop_may_fall_between from route_steps where who_id=? and track='domicile'",I('one','judge'))==[(1,)]
+@test
+def a_place_and_the_larger_one_that_holds_it_are_no_journey():
+    reset(); build(); again(lambda d:d['claims'].extend([c('judge','resides_in','Menorca',date='1684'),c('judge','resides_in','Ciutadella (Menorca)',date='1694'),c('judge','resides_in','Toledo',date='1700')])); build()
+    R=q("select from_place,to_place,draw,(select type from places where id=from_place_id) from route_steps where who_id=? and track='dated' order by from_position",I('one','judge')); assert [r[:3] for r in R][-2:]==[('Menorca','Ciutadella (Menorca)',0),('Ciutadella (Menorca)','Toledo',1)],R
+@test
+def claims_can_be_read_short_and_every_column_has_its_place():
+    reset(); build(); assert q('select count(*) from v_claims_short')==q('select count(*) from claims')
+    again(lambda d:d['claims'].append(c('judge','was_in','Toledo',date='1600',presence='arrived',sequence=1))); build()
+    r=q("select about,place_text,also_filled from v_claims_short where about_id=? and predicate='was_in' and also_filled like '%sequence%'",I('one','judge')); assert r==[(q('select label from entities where id=?',I('one','judge'))[0][0],'Toledo','sequence, presence, place_confidence')],r
+    t=open(R+'/schema/SCHEMA.md').read().split('### Which columns of `claims`')[1].split('\n## ')[0]; private={'exclude_from_dates','note','batch','subject_record','object_record'}
+    k=[k for k in (r[1] for r in q('pragma table_info(claims)')) if k not in private and f'`{k}`' not in t]; assert not k,k
+@test
 def a_batch_can_be_withdrawn_and_come_back():
     reset(); build(); A_=dump(); assert q('select 1 from passages')
     dec(dict(id='w',type='withdraw',batch='one')); build(); assert not q("select 1 from persons where id=?",I('one','ines')); assert not q('select 1 from passages where source_id not in(select id from sources)')
