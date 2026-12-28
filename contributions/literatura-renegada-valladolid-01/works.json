@@ -326,7 +326,7 @@
    "key": "ren-agueda",
    "work": "la-renegada-de-valladolid",
    "name": "Águeda de Azebedo",
-   "kind": "unclear",
+   "kind": "presented_as_real",
    "sex": "female",
    "summary_es": "Muchacha de Valladolid, hija de Juan de Azebedo y de Leonor Salcedo. En la impresión de 1842, Agueda de Azevedo.",
    "summary_en": "A girl of Valladolid, daughter of Juan de Azebedo and Leonor Salcedo. In the 1842 printing, Agueda de Azevedo.",
@@ -352,7 +352,7 @@
    "key": "ren-melchor",
    "work": "la-renegada-de-valladolid",
    "name": "Melchor",
-   "kind": "unclear",
+   "kind": "presented_as_real",
    "sex": "male",
    "summary_es": "Su hermano, clérigo de misa y beneficiado en Valladolid. Cautivado al volver de Roma.",
    "summary_en": "Her brother, a priest with a benefice in Valladolid. Captured on his way back from Rome.",
@@ -372,7 +372,7 @@
    "key": "ren-moro",
    "work": "la-renegada-de-valladolid",
    "name": "el Moro, un bajá",
-   "kind": "unclear",
+   "kind": "presented_as_real",
    "sex": "male",
    "summary_es": "Marido de Águeda. No se dice su nombre. Vive en «la Ciudad de Imàr» y el rey Marfuz lo hace capitán.",
    "summary_en": "Agueda's husband. He is not named. He lives in \"the City of Imàr\", and King Marfuz makes him a captain.",
@@ -390,7 +390,7 @@
    "key": "ren-capitan",
    "work": "la-renegada-de-valladolid",
    "name": "el capitán",
-   "kind": "unclear",
+   "kind": "presented_as_real",
    "sex": "male",
    "summary_es": "Nombrado por el rey para Bugía. Saca a la muchacha de su casa una noche.",
    "summary_en": "Appointed by the king to Bugía. He takes the girl from her home one night.",
@@ -1522,6 +1522,44 @@
    "what": "La toma de Bugía y si hubo una Águeda de Azebedo",
    "why_es": "El relato se dice verdadero, con nombres de padres, tíos (los Rosales) y calle (de la Obra). No se ha buscado en ningún archivo.",
    "seen_in": "pp. 2 y 5 de la impresión de Sotos"
+  }
+ ],
+ "corrections": [
+  {
+   "table": "characters",
+   "record": "ren-agueda",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "La relación la presenta como un caso ocurrido, con el nombre de sus padres. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
+  },
+  {
+   "table": "characters",
+   "record": "ren-melchor",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "La relación lo presenta como persona del caso ocurrido. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
+  },
+  {
+   "table": "characters",
+   "record": "ren-moro",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "La relación lo presenta como persona del caso ocurrido. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
+  },
+  {
+   "table": "characters",
+   "record": "ren-capitan",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "La relación lo presenta como persona del caso ocurrido. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
   }
  ]
 }

@@ -581,7 +581,7 @@
    "key": "ve-almirante",
    "work": "hijo-verdugo",
    "name": "el Almirante de Castilla",
-   "kind": "unclear",
+   "kind": "presented_as_real",
    "sex": "male",
    "summary_es": "Oye la verdad de boca de Fernando y lo presenta al rey como pariente suyo.",
    "summary_en": "He hears the truth from Fernando and presents him to the king as his relative.",
@@ -2359,6 +2359,17 @@
    "what": "Ley o costumbre que impedía llevar espada al hijo de un verdugo",
    "why_es": "El romance lo da por sabido. Hay que buscarla en los archivos, y eso es trabajo de quien lee documentos.",
    "seen_in": "parte 1, p. [1]"
+  }
+ ],
+ "corrections": [
+  {
+   "table": "characters",
+   "record": "ve-almirante",
+   "field": "kind",
+   "before": "unclear",
+   "after": "presented_as_real",
+   "reason_es": "El romance presenta el caso como verdadero y lo nombra por su título. Faltaba este tipo cuando se escribió la ficha. No prueba que existiera.",
+   "on": "2026-12-28"
   }
  ]
 }
