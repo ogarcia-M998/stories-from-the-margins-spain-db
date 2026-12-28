@@ -1,0 +1,6272 @@
+{
+ "schema": 1,
+ "batch": "literatura-locos-de-valencia-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-28",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "literatura-locos-de-valencia-01/report.md"
+ ],
+ "notes": "Los locos de Valencia, taken apart: who says what of whom, and whether they affirm it. The judgements by two readers, and four of the thirty-two texts taken apart twice.",
+ "texts": [
+  {
+   "key": "haceros-tan-furioso",
+   "work_passages": [
+    "WP-5d80f3e21796"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A friend finds the one place where a hunted man is safe.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Valerio",
+       "id": "CH-0fb735227fe5"
+      },
+      {
+       "role": "addressee",
+       "who": "Floriano",
+       "id": "CH-84054378b5bf"
+      }
+     ],
+     "words": "¿sabréis haceros loco, y disfrazaros?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Floriano",
+       "id": "CH-84054378b5bf"
+      },
+      {
+       "role": "addressee",
+       "who": "Valerio",
+       "id": "CH-0fb735227fe5"
+      }
+     ],
+     "words": "¿Y qué me importa quando loco sea?",
+     "answers": "y1"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Valerio",
+       "id": "CH-0fb735227fe5"
+      },
+      {
+       "role": "addressee",
+       "who": "Floriano",
+       "id": "CH-84054378b5bf"
+      }
+     ],
+     "words": "habeis de haceros tan furioso,\nque todo el mundo por furioso os crea"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "knows how to play",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Floriano",
+     "subject_ids": [
+      "CH-84054378b5bf"
+     ],
+     "object": "the madman",
+     "norm": "can"
+    },
+    {
+     "key": "s2",
+     "relation": "plays",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Floriano",
+     "subject_ids": [
+      "CH-84054378b5bf"
+     ],
+     "object": "the raving madman",
+     "norm": "must"
+    },
+    {
+     "key": "s3",
+     "relation": "takes him",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "everybody",
+     "object": "for a raving madman",
+     "amount": "all",
+     "object_group": "HEA.MADNESS"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s3",
+     "to": "s2"
+    },
+    {
+     "key": "s4",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Valencia",
+     "object": "a famous hospital"
+    },
+    {
+     "key": "s5",
+     "relation": "are treated",
+     "kind": "undergoes",
+     "holds": "often",
+     "subject": "the frenzied",
+     "object": "with great cleanliness and careful zeal",
+     "subject_group": "HEA.MADNESS"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "¿sabréis haceros loco"
+    },
+    {
+     "key": "c2",
+     "saying": "y3",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "habeis de haceros tan furioso",
+     "same_as": [
+      "PO-3295964c2b31"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "todo el mundo por furioso os crea",
+     "same_as": [
+      "PO-3295964c2b31"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "habeis de haceros tan furioso,\nque todo el mundo por furioso os crea",
+     "same_as": [
+      "PO-3295964c2b31"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Tiene Valencia un hospital famoso"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "adonde los frenéticos se curan\ncon gran limpieza, y celo cuidadoso",
+     "same_as": [
+      "PO-10229f9fcb66"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "beside",
+     "told_by": "text",
+     "note_en": "He asks what good it would do him.",
+     "words": "¿Y qué me importa quando loco sea?"
+    },
+    {
+     "question": "y2",
+     "met": "beside",
+     "told_by": "text",
+     "note_en": "Valerio does not answer the question. He goes on with his plan, and the use of it comes out: the hospital will keep him from death.",
+     "words": "habeis de haceros tan furioso"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "Whoever is taken for mad is not looked for as a killer",
+     "why_en": "A few lines further he says that a prison like this makes him safe from death",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "preso-sucio-y-mal-tratado",
+   "work_passages": [
+    "WP-b8844b77c61a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "What a madman looks like to those who come in.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Valerio",
+       "id": "CH-0fb735227fe5"
+      },
+      {
+       "role": "addressee",
+       "who": "Floriano",
+       "id": "CH-84054378b5bf"
+      }
+     ],
+     "words": "¿que quién ha de pensar que estais en estas,\nni viendoos preso, sucio, y mal tratado,\ncon tanta paja, y desventura acuestas,\ncreer que sois un hombre tan honrado?"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "think",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "people",
+     "object": "that he is in such a prison",
+     "amount": "none"
+    },
+    {
+     "key": "s2",
+     "relation": "will be seen",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "Floriano",
+     "subject_ids": [
+      "CH-84054378b5bf"
+     ],
+     "object": "a prisoner, dirty and badly treated",
+     "subject_group": "HEA.MADNESS",
+     "ideas": [
+      {
+       "idea": "dirty",
+       "word": "sucio"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "will carry",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "Floriano",
+     "subject_ids": [
+      "CH-84054378b5bf"
+     ],
+     "object": "straw and misfortune on his back",
+     "subject_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s4",
+     "relation": "believe",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "people",
+     "object": "that he is so honourable a man",
+     "amount": "none"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s4",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "quién ha de pensar que estais en estas"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "viendoos preso, sucio, y mal tratado",
+     "same_as": [
+      "PO-9eb8675241b7"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "con tanta paja, y desventura acuestas",
+     "same_as": [
+      "PO-9eb8675241b7"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "creer que sois un hombre tan honrado",
+     "same_as": [
+      "PO-81d1f495bfd5"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "viendoos preso, sucio, y mal tratado,\ncon tanta paja, y desventura acuestas,\ncreer que sois un hombre tan honrado",
+     "same_as": [
+      "PO-9eb8675241b7",
+      "PO-81d1f495bfd5"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "not_told",
+     "told_by": "reader",
+     "note_en": "He asks in order to say that nobody will."
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "An honourable man is not to be found among the mad",
+     "why_en": "He makes it the safest hiding place",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c2",
+     "says_en": "The hospital he has just praised for its cleanliness keeps people dirty and in chains",
+     "why_en": "The praise and this stand eleven lines apart",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "quitan-el-juicio",
+   "work_passages": [
+    "WP-e032cde0a6a5"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Two causes of madness, and a rule for the office of keeper.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Valerio",
+       "id": "CH-0fb735227fe5"
+      },
+      {
+       "role": "addressee",
+       "who": "Pisano",
+       "id": "CH-bf4ff2e88782"
+      }
+     ],
+     "words": "el estudio y el amor\nsuelen quitar el juicio"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pisano",
+       "id": "CH-bf4ff2e88782"
+      },
+      {
+       "role": "addressee",
+       "who": "Valerio",
+       "id": "CH-0fb735227fe5"
+      }
+     ],
+     "words": "Ha de ser aqueste oficio\ntemplado, y no con rigor"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "often take away",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "study and love",
+     "object": "people's reason",
+     "object_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s2",
+     "relation": "is done",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the office of keeping the mad",
+     "object": "with measure",
+     "norm": "must"
+    },
+    {
+     "key": "s3",
+     "relation": "is done",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the office of keeping the mad",
+     "object": "with harshness",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "el estudio y el amor\nsuelen quitar el juicio",
+     "same_as": [
+      "PO-e98d073af2e8"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "Ha de ser aqueste oficio\ntemplado"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "forbids",
+     "words": "y no con rigor"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "What he says is not what he does",
+     "why_en": "Later he threatens with the cage, orders fetters and carries the whip",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "grandes-estudiantes",
+   "work_passages": [
+    "WP-c60a8d1a1690"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The keeper presents two men who have been mad.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pisano",
+       "id": "CH-bf4ff2e88782"
+      },
+      {
+       "role": "addressee",
+       "who": "Valerio",
+       "id": "CH-0fb735227fe5"
+      }
+     ],
+     "words": "Eran grandes estudiantes,\ny á peligros semejantes\nlos truxo el mismo deseo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "were",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Tomás and Martín",
+     "subject_ids": [
+      "CH-06a54996bc0c",
+      "CH-8d68aff3064e"
+     ],
+     "object": "great students",
+     "subject_group": "HEA.MADNESS",
+     "ideas": [
+      {
+       "idea": "clever",
+       "word": "estudiantes"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "brought them",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the same desire",
+     "object": "to dangers like his"
+    },
+    {
+     "key": "s3",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Tomás and Martín",
+     "subject_ids": [
+      "CH-06a54996bc0c",
+      "CH-8d68aff3064e"
+     ],
+     "object": "now calm",
+     "subject_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s4",
+     "relation": "serve",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Tomás and Martín",
+     "subject_ids": [
+      "CH-06a54996bc0c",
+      "CH-8d68aff3064e"
+     ],
+     "object": "very well in the house",
+     "subject_group": "HEA.MADNESS",
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "sirven"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "beg for alms",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Tomás and Martín",
+     "subject_ids": [
+      "CH-06a54996bc0c",
+      "CH-8d68aff3064e"
+     ],
+     "subject_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s6",
+     "relation": "can run",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Tomás and Martín",
+     "subject_ids": [
+      "CH-06a54996bc0c",
+      "CH-8d68aff3064e"
+     ],
+     "object": "errands",
+     "subject_group": "HEA.MADNESS"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Eran grandes estudiantes",
+     "same_as": [
+      "PO-017b6f3d2a72"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "á peligros semejantes\nlos truxo el mismo deseo"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Estan agora templados",
+     "same_as": [
+      "PO-571d43d32656"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "en casa sirven muy bien",
+     "same_as": [
+      "PO-571d43d32656"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "piden limosna tambien"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "saben hacer mandados"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "Whoever recovers stays in the hospital and works for it",
+     "why_en": "They wear no chains, and seize Erifila at his order",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "negocio-de-su-tema",
+   "work_passages": [
+    "WP-cba599a83846"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Is he an hidalgo, or is it his madness?",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pisano",
+       "id": "CH-bf4ff2e88782"
+      },
+      {
+       "role": "addressee",
+       "who": "Martín",
+       "id": "CH-8d68aff3064e"
+      }
+     ],
+     "words": "Y vos, Martin,\nsois hidalgo?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Martín",
+       "id": "CH-8d68aff3064e"
+      },
+      {
+       "role": "addressee",
+       "who": "Pisano",
+       "id": "CH-bf4ff2e88782"
+      }
+     ],
+     "words": "Si algun ruin\nno pone falta en mi madre",
+     "answers": "y1"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pisano",
+       "id": "CH-bf4ff2e88782"
+      },
+      {
+       "role": "addressee",
+       "who": "Valerio",
+       "id": "CH-0fb735227fe5"
+      }
+     ],
+     "words": "Este dá en esta hidalguía,\nque es negocio de su tema"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Martín",
+     "subject_ids": [
+      "CH-8d68aff3064e"
+     ],
+     "object": "an hidalgo"
+    },
+    {
+     "key": "s2",
+     "relation": "finds fault",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "some base man",
+     "object": "with his mother"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s2",
+     "to": "s1",
+     "from_denied": true
+    },
+    {
+     "key": "s3",
+     "relation": "keeps coming back",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Martín",
+     "subject_ids": [
+      "CH-8d68aff3064e"
+     ],
+     "object": "to his being an hidalgo",
+     "subject_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s4",
+     "relation": "belongs to",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "his being an hidalgo",
+     "object": "his fixed idea"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "sois hidalgo?"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "conditional",
+     "words": "Si algun ruin\nno pone falta en mi madre"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Si algun ruin\nno pone falta en mi madre"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Si algun ruin\nno pone falta en mi madre"
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Este dá en esta hidalguía",
+     "same_as": [
+      "PO-6dcbb0294711"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "es negocio de su tema",
+     "same_as": [
+      "PO-6dcbb0294711"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "He is one, he says, as long as nobody speaks ill of his mother.",
+     "answer": "y2",
+     "words": "Si algun ruin\nno pone falta en mi madre"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c6",
+     "says_en": "What a madman says of his own birth does not count",
+     "why_en": "Pisano explains it away without asking further",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "quemaron-a-su-abuelo",
+   "work_passages": [
+    "WP-54a28d434880"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A madman throws at his keeper what others would whisper.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Martín",
+       "id": "CH-8d68aff3064e"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás",
+       "id": "CH-06a54996bc0c"
+      }
+     ],
+     "words": "Mira si lo jurará,\nque quemaron á su abuelo"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pisano",
+       "id": "CH-bf4ff2e88782"
+      },
+      {
+       "role": "addressee",
+       "who": "Martín",
+       "id": "CH-8d68aff3064e"
+      }
+     ],
+     "words": "Oh, bellaco, deso apelo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "will swear",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Pisano",
+     "subject_ids": [
+      "CH-bf4ff2e88782"
+     ],
+     "object": "that fire burns"
+    },
+    {
+     "key": "s2",
+     "relation": "was burnt",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the grandfather of Pisano",
+     "subject_group": "COM.BAD_BLOOD"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s1"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Martín",
+     "subject_ids": [
+      "CH-8d68aff3064e"
+     ],
+     "object": "a rogue"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Mira si lo jurará"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "quemaron á su abuelo",
+     "same_as": [
+      "PO-776b03fb6f42"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Mira si lo jurará,\nque quemaron á su abuelo",
+     "same_as": [
+      "PO-776b03fb6f42"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "deso apelo"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Oh, bellaco"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "He was burnt by the Inquisition, and his grandson is not of clean blood",
+     "why_en": "He says it right after they have spoken of being an hidalgo",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s2",
+     "what_en": "who burnt him, and what for",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "parece-loca",
+   "work_passages": [
+    "WP-922c786b504d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A robbed woman who cries for help.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Erifila",
+       "id": "CH-5605d7e510c3"
+      },
+      {
+       "role": "addressee",
+       "who": "Pisano",
+       "id": "CH-bf4ff2e88782"
+      },
+      {
+       "role": "addressee",
+       "who": "Valerio",
+       "id": "CH-0fb735227fe5"
+      }
+     ],
+     "words": "robarme un ladron á mí,\ntantas joyas, y vestido!"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Valerio",
+       "id": "CH-0fb735227fe5"
+      },
+      {
+       "role": "addressee",
+       "who": "Pisano",
+       "id": "CH-bf4ff2e88782"
+      }
+     ],
+     "words": "Parece loca"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has robbed her",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "a thief",
+     "object": "of many jewels and her clothes"
+    },
+    {
+     "key": "s2",
+     "relation": "seems",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Erifila",
+     "subject_ids": [
+      "CH-5605d7e510c3"
+     ],
+     "object": "mad",
+     "subject_group": "HEA.MADNESS"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "robarme un ladron á mí,\ntantas joyas, y vestido!"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Parece loca",
+     "same_as": [
+      "PO-ca4161a41e1e"
+     ]
+    }
+   ],
+   "markers": [
+    {
+     "words": "Parece",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c2",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "To cry in the street half undressed is enough to be taken for mad",
+     "why_en": "The public has just seen that all she says is true",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "perra-mora",
+   "work_passages": [
+    "WP-23f83ca83cad"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-28",
+   "note_en": "The mad arrest a woman who is in her right mind.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás",
+       "id": "CH-06a54996bc0c"
+      },
+      {
+       "role": "addressee",
+       "who": "Erifila",
+       "id": "CH-5605d7e510c3"
+      }
+     ],
+     "words": "Date á prision, perra mora"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Erifila",
+       "id": "CH-5605d7e510c3"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás",
+       "id": "CH-06a54996bc0c"
+      }
+     ],
+     "words": "A prision, pues soy yo esclava?"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pisano",
+       "id": "CH-bf4ff2e88782"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás",
+       "id": "CH-06a54996bc0c"
+      },
+      {
+       "role": "addressee",
+       "who": "Martín",
+       "id": "CH-8d68aff3064e"
+      }
+     ],
+     "words": "Asilda bien"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Erifila",
+       "id": "CH-5605d7e510c3"
+      },
+      {
+       "role": "addressee",
+       "who": "Pisano",
+       "id": "CH-bf4ff2e88782"
+      }
+     ],
+     "words": "Así remediais quien llora?\nesta piedad es la fama\nde las cosas de Valencia?"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "gives herself up",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Erifila",
+     "subject_ids": [
+      "CH-5605d7e510c3"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "called",
+     "holds": "lasting",
+     "subject": "Erifila",
+     "subject_ids": [
+      "CH-5605d7e510c3"
+     ],
+     "object": "a Moorish bitch",
+     "subject_group": "REL.MUSLIM",
+     "ideas": [
+      {
+       "idea": "beast_or_thing",
+       "word": "perra"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Erifila",
+     "subject_ids": [
+      "CH-5605d7e510c3"
+     ],
+     "object": "a slave",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s4",
+     "relation": "hold",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Tomás and Martín",
+     "subject_ids": [
+      "CH-06a54996bc0c",
+      "CH-8d68aff3064e"
+     ],
+     "object": "her fast"
+    },
+    {
+     "key": "s5",
+     "relation": "helps",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Pisano",
+     "subject_ids": [
+      "CH-bf4ff2e88782"
+     ],
+     "object": "a woman in tears"
+    },
+    {
+     "key": "s6",
+     "relation": "is famous",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Valencia",
+     "object": "for its mercy"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "Date á prision",
+     "same_as": [
+      "PO-ca43115e5fec"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "perra mora",
+     "same_as": [
+      "PO-ca43115e5fec"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "soy yo esclava?",
+     "same_as": [
+      "PO-9ce8159ef836"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y4",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "Asilda bien"
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "Así remediais quien llora?"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "questions",
+     "words": "esta piedad es la fama\nde las cosas de Valencia?"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y2",
+     "met": "beside",
+     "told_by": "text",
+     "note_en": "Pisano does not answer. He only orders them to hold her fast.",
+     "words": "Asilda bien"
+    },
+    {
+     "question": "y3",
+     "met": "not_told",
+     "told_by": "reader",
+     "note_en": "In the passage nobody answers. Pisano says in the next line that this mercy is now poured out on her."
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "Slaves can be seized in the street, and a free woman cannot",
+     "why_en": "She gives it as the reason why they may not",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c2",
+     "says_en": "He uses the insult thrown at Muslim slave women",
+     "why_en": "She understands it so, and answers about slavery",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "jaula-ha-de-haber",
+   "work_passages": [
+    "WP-66e9d749ea5d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "How a new madman is to be kept.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Valerio",
+       "id": "CH-0fb735227fe5"
+      },
+      {
+       "role": "addressee",
+       "who": "Pisano",
+       "id": "CH-bf4ff2e88782"
+      }
+     ],
+     "words": "dexalde sin prision\nmientras la furia le dexa"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pisano",
+       "id": "CH-bf4ff2e88782"
+      },
+      {
+       "role": "addressee",
+       "who": "Valerio",
+       "id": "CH-0fb735227fe5"
+      }
+     ],
+     "words": "Si haré, pero si se queja,\njaula ha de haber"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Valerio",
+       "id": "CH-0fb735227fe5"
+      },
+      {
+       "role": "addressee",
+       "who": "Pisano",
+       "id": "CH-bf4ff2e88782"
+      }
+     ],
+     "words": "Y es razon"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "leaves him",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Pisano",
+     "subject_ids": [
+      "CH-bf4ff2e88782"
+     ],
+     "object": "without chains, while the fury leaves him"
+    },
+    {
+     "key": "s2",
+     "relation": "complains",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Floriano",
+     "subject_ids": [
+      "CH-84054378b5bf"
+     ],
+     "subject_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s3",
+     "relation": "is put",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "Floriano",
+     "subject_ids": [
+      "CH-84054378b5bf"
+     ],
+     "object": "into the cage",
+     "norm": "must",
+     "subject_group": "HEA.MADNESS"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s2",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "dexalde sin prision\nmientras la furia le dexa"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Si haré"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "conditional",
+     "words": "si se queja",
+     "same_as": [
+      "PO-aa8d93956933"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "jaula ha de haber",
+     "same_as": [
+      "PO-aa8d93956933"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "si se queja,\njaula ha de haber",
+     "same_as": [
+      "PO-aa8d93956933"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Y es razon"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "A madman who complains is a madman in a fury",
+     "why_en": "The cage was meant for the fury, and he promises it for a complaint",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "indios-feos",
+   "work_passages": [
+    "WP-090c9295dc84"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-28",
+   "note_en": "To calm two women he says what he is not.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Floriano",
+       "id": "CH-84054378b5bf"
+      },
+      {
+       "role": "addressee",
+       "who": "Fedra",
+       "id": "CH-dc81e378f909"
+      },
+      {
+       "role": "addressee",
+       "who": "Laida",
+       "id": "CH-4a6bc4091d5d"
+      }
+     ],
+     "words": "No os altereis, deteneos,\nque ni entre los Indios feos,\nni en Etiopia nací"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was born",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Floriano",
+     "subject_ids": [
+      "CH-84054378b5bf"
+     ],
+     "object": "among the ugly Indians"
+    },
+    {
+     "key": "s2",
+     "relation": "was born",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Floriano",
+     "subject_ids": [
+      "CH-84054378b5bf"
+     ],
+     "object": "in Ethiopia"
+    },
+    {
+     "key": "s3",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the Indians",
+     "object": "ugly",
+     "subject_group": "ORI.INDIGENOUS"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "ni entre los Indios feos,\nni en Etiopia nací",
+     "same_as": [
+      "PO-1170dc9f9dc9"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "ni en Etiopia nací",
+     "same_as": [
+      "PO-1170dc9f9dc9"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "los Indios feos",
+     "same_as": [
+      "PO-1170dc9f9dc9"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "One is afraid of people who come from there",
+     "why_en": "He says it to keep the women from running away",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "yo-quiero-ser-loca",
+   "work_passages": [
+    "WP-6d2ddbcf700f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Nobody believes her, so she gives in.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Erifila",
+       "id": "CH-5605d7e510c3"
+      }
+     ],
+     "words": "Ya soy de seso incapaz,\nque en lugar donde no hay seso\nes la opinion pertinaz"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "have",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "those of this place",
+     "object": "wits",
+     "subject_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s2",
+     "relation": "change",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "those of this place",
+     "object": "their opinion",
+     "subject_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s3",
+     "relation": "wants to be",
+     "kind": "becomes",
+     "holds": "for_now",
+     "subject": "Erifila",
+     "subject_ids": [
+      "CH-5605d7e510c3"
+     ],
+     "object": "mad"
+    },
+    {
+     "key": "s4",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "Erifila",
+     "subject_ids": [
+      "CH-5605d7e510c3"
+     ],
+     "object": "any other way out"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s3",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "en lugar donde no hay seso",
+     "same_as": [
+      "PO-45f51a91ad33"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "es la opinion pertinaz",
+     "same_as": [
+      "PO-45f51a91ad33"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "yo quiero ser loca",
+     "same_as": [
+      "PO-a547c43cc3ab"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "ya no hay otro remedio"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "yo quiero ser loca,\npues ya no hay otro remedio",
+     "same_as": [
+      "PO-a547c43cc3ab"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "She speaks of the keepers as much as of the mad: they have decided that she is mad",
+     "why_en": "It is they who do not believe her",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "la-patente",
+   "work_passages": [
+    "WP-78c8a8e3fa78"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "New arrivals pay to come in, as in a guild or a prison.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás",
+       "id": "CH-06a54996bc0c"
+      },
+      {
+       "role": "addressee",
+       "who": "Martín",
+       "id": "CH-8d68aff3064e"
+      }
+     ],
+     "words": "Ya está en casa la hechicera,\npague la patente"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Erifila",
+       "id": "CH-5605d7e510c3"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás",
+       "id": "CH-06a54996bc0c"
+      },
+      {
+       "role": "addressee",
+       "who": "Martín",
+       "id": "CH-8d68aff3064e"
+      }
+     ],
+     "words": "Presa á mí desta manera?"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Martín",
+       "id": "CH-8d68aff3064e"
+      },
+      {
+       "role": "addressee",
+       "who": "Erifila",
+       "id": "CH-5605d7e510c3"
+      }
+     ],
+     "words": "No es bien que la ley se estrague"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás",
+       "id": "CH-06a54996bc0c"
+      },
+      {
+       "role": "addressee",
+       "who": "Erifila",
+       "id": "CH-5605d7e510c3"
+      }
+     ],
+     "words": "Pague, ó muera"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "called",
+     "holds": "lasting",
+     "subject": "Erifila",
+     "subject_ids": [
+      "CH-5605d7e510c3"
+     ],
+     "object": "the sorceress"
+    },
+    {
+     "key": "s2",
+     "relation": "pays",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Erifila",
+     "subject_ids": [
+      "CH-5605d7e510c3"
+     ],
+     "object": "the entry fee"
+    },
+    {
+     "key": "s3",
+     "relation": "is held",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "Erifila",
+     "subject_ids": [
+      "CH-5605d7e510c3"
+     ],
+     "object": "a prisoner in this way"
+    },
+    {
+     "key": "s4",
+     "relation": "is spoilt",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the law"
+    },
+    {
+     "key": "s5",
+     "relation": "dies",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Erifila",
+     "subject_ids": [
+      "CH-5605d7e510c3"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "la hechicera"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "pague la patente"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "Presa á mí desta manera?"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "forbids",
+     "words": "No es bien que la ley se estrague"
+    },
+    {
+     "key": "c5",
+     "saying": "y4",
+     "statement": "s5",
+     "stance": "conditional",
+     "words": "ó muera"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y2",
+     "met": "beside",
+     "told_by": "text",
+     "note_en": "They go back to the fee.",
+     "words": "No es bien que la ley se estrague"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "The mad have a law of their own among themselves",
+     "why_en": "He calls the fee a law",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "falte-entendimiento",
+   "work_passages": [
+    "WP-7de6b761f9c8"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "He believes her mad, and mourns it.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Floriano",
+       "id": "CH-84054378b5bf"
+      },
+      {
+       "role": "addressee",
+       "who": "Erifila",
+       "id": "CH-5605d7e510c3"
+      }
+     ],
+     "words": "¡Que en tan hermoso aposento\nno haya mas de voluntad,\ny que falte entendimiento!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "her body",
+     "object": "a beautiful lodging"
+    },
+    {
+     "key": "s2",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Erifila",
+     "subject_ids": [
+      "CH-5605d7e510c3"
+     ],
+     "object": "understanding",
+     "subject_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Erifila",
+     "subject_ids": [
+      "CH-5605d7e510c3"
+     ],
+     "object": "marble of great beauty"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s1",
+     "to": "s2",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "en tan hermoso aposento"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "que falte entendimiento",
+     "same_as": [
+      "PO-e6194b8ec68a"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "O marmol de gran beldad"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "en tan hermoso aposento\nno haya mas de voluntad,\ny que falte entendimiento",
+     "same_as": [
+      "PO-e6194b8ec68a"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "She thinks the same of him",
+     "why_en": "A few lines later she compares him to a gilded vessel full of poison",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "mucho-lugar-el-apetito",
+   "work_passages": [
+    "WP-850f142d5a77"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The keeper keeps men and women apart.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pisano",
+       "id": "CH-bf4ff2e88782"
+      },
+      {
+       "role": "addressee",
+       "who": "Floriano",
+       "id": "CH-84054378b5bf"
+      }
+     ],
+     "words": "y vos, Beltran, no os allegueis á ella"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "comes close",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Floriano",
+     "subject_ids": [
+      "CH-84054378b5bf"
+     ],
+     "object": "to her"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Floriano",
+     "subject_ids": [
+      "CH-84054378b5bf"
+     ],
+     "object": "handsome and bold"
+    },
+    {
+     "key": "s3",
+     "relation": "rules",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "appetite",
+     "object": "where understanding does not",
+     "object_group": "HEA.MADNESS"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s1",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "forbids",
+     "words": "no os allegueis á ella"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "sois muy gentil hombre, y atrevido"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "donde no gobierna entendimiento,\ntiene mucho lugar el apetito",
+     "same_as": [
+      "PO-995915fd3004"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "donde no gobierna entendimiento,\ntiene mucho lugar el apetito",
+     "same_as": [
+      "PO-995915fd3004"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "hago-el-loco",
+   "work_passages": [
+    "WP-2f83e8dac577"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "He tells her the truth as if it were a joke.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Floriano",
+       "id": "CH-84054378b5bf"
+      },
+      {
+       "role": "addressee",
+       "who": "Erifila",
+       "id": "CH-5605d7e510c3"
+      }
+     ],
+     "words": "Hago el loco, y guardo el cuello"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "plays",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Floriano",
+     "subject_ids": [
+      "CH-84054378b5bf"
+     ],
+     "object": "the madman",
+     "subject_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s2",
+     "relation": "saves",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Floriano",
+     "subject_ids": [
+      "CH-84054378b5bf"
+     ],
+     "object": "his neck"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s2",
+     "to": "s1"
+    },
+    {
+     "key": "s3",
+     "relation": "would rather bear",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Floriano",
+     "subject_ids": [
+      "CH-84054378b5bf"
+     ],
+     "object": "blows than lose his life"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Hago el loco",
+     "same_as": [
+      "PO-d5769b0ab156"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "guardo el cuello",
+     "same_as": [
+      "PO-d5769b0ab156"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Hago el loco, y guardo el cuello",
+     "same_as": [
+      "PO-d5769b0ab156"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "mas quiero sufrir palo\nque no perder el resuello"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "In the hospital they beat him",
+     "why_en": "He sets the blows against the death he has escaped",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "grillos-y-esposas",
+   "work_passages": [
+    "WP-b4632ef67764"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Two people taken for mad are found embracing.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pisano",
+       "id": "CH-bf4ff2e88782"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás",
+       "id": "CH-06a54996bc0c"
+      },
+      {
+       "role": "addressee",
+       "who": "Martín",
+       "id": "CH-8d68aff3064e"
+      }
+     ],
+     "words": "A fé que no se hablen mas"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pisano",
+       "id": "CH-bf4ff2e88782"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás",
+       "id": "CH-06a54996bc0c"
+      },
+      {
+       "role": "addressee",
+       "who": "Martín",
+       "id": "CH-8d68aff3064e"
+      }
+     ],
+     "words": "Al señor echá unos grillos,\ny á la dama unas esposas"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "speak",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Floriano and Erifila",
+     "subject_ids": [
+      "CH-84054378b5bf",
+      "CH-5605d7e510c3"
+     ],
+     "object": "to each other again"
+    },
+    {
+     "key": "s2",
+     "relation": "is put",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Floriano",
+     "subject_ids": [
+      "CH-84054378b5bf"
+     ],
+     "object": "in fetters",
+     "subject_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s3",
+     "relation": "is put",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Erifila",
+     "subject_ids": [
+      "CH-5605d7e510c3"
+     ],
+     "object": "in handcuffs",
+     "subject_group": "HEA.MADNESS"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "forbids",
+     "words": "A fé que no se hablen mas"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "Al señor echá unos grillos",
+     "same_as": [
+      "PO-7279b5003cd7"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "á la dama unas esposas",
+     "same_as": [
+      "PO-7279b5003cd7"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "The word also means wives, and they play on it later",
+     "why_en": "She comes in with «tres esposas», and he calls her his wife",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "loco-y-discreto",
+   "work_passages": [
+    "WP-e539f45bc467"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "One who has been mad trusts one whom he takes for mad.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás",
+       "id": "CH-06a54996bc0c"
+      },
+      {
+       "role": "addressee",
+       "who": "Floriano",
+       "id": "CH-84054378b5bf"
+      }
+     ],
+     "words": "No digas que te he dicho nada"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Floriano",
+       "id": "CH-84054378b5bf"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás",
+       "id": "CH-06a54996bc0c"
+      }
+     ],
+     "words": "Basta,\ná mí me importa mas que á tí el secreto"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás",
+       "id": "CH-06a54996bc0c"
+      },
+      {
+       "role": "addressee",
+       "who": "Floriano",
+       "id": "CH-84054378b5bf"
+      }
+     ],
+     "words": "Ya sé que aunque eres loco eres discreto"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "tells",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Floriano",
+     "subject_ids": [
+      "CH-84054378b5bf"
+     ],
+     "object": "that Tomás has told him"
+    },
+    {
+     "key": "s2",
+     "relation": "matters more",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "the secret",
+     "object": "to Floriano than to Tomás"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Floriano",
+     "subject_ids": [
+      "CH-84054378b5bf"
+     ],
+     "object": "mad",
+     "subject_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s4",
+     "relation": "has",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Floriano",
+     "subject_ids": [
+      "CH-84054378b5bf"
+     ],
+     "object": "good sense",
+     "subject_group": "HEA.MADNESS",
+     "ideas": [
+      {
+       "idea": "clever",
+       "word": "discreto"
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s4",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "forbids",
+     "words": "No digas que te he dicho nada"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "á mí me importa mas que á tí el secreto"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "eres loco",
+     "same_as": [
+      "PO-f76cb96cb062"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "eres discreto",
+     "same_as": [
+      "PO-f76cb96cb062"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "aunque eres loco eres discreto",
+     "same_as": [
+      "PO-f76cb96cb062"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "embaxador-de-guinea",
+   "work_passages": [
+    "WP-5986664d0505"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A white man with soot on his face jokes with the man who hunts him.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Liberto",
+       "id": "CH-5d3bd052efe5"
+      },
+      {
+       "role": "addressee",
+       "who": "Floriano",
+       "id": "CH-84054378b5bf"
+      }
+     ],
+     "words": "Teneis muy negra la cara"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Floriano",
+       "id": "CH-84054378b5bf"
+      },
+      {
+       "role": "addressee",
+       "who": "Liberto",
+       "id": "CH-5d3bd052efe5"
+      }
+     ],
+     "words": "Mas negro, á ser blanco, fuera"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Liberto",
+       "id": "CH-5d3bd052efe5"
+      },
+      {
+       "role": "addressee",
+       "who": "Floriano",
+       "id": "CH-84054378b5bf"
+      }
+     ],
+     "words": "De ser como soy me alegro"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Floriano",
+       "id": "CH-84054378b5bf"
+      },
+      {
+       "role": "addressee",
+       "who": "Liberto",
+       "id": "CH-5d3bd052efe5"
+      }
+     ],
+     "words": "Sabeis porque estoy tan negro?"
+    },
+    {
+     "key": "y5",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Floriano",
+       "id": "CH-84054378b5bf"
+      },
+      {
+       "role": "addressee",
+       "who": "Liberto",
+       "id": "CH-5d3bd052efe5"
+      }
+     ],
+     "words": "porque no deis en el blanco",
+     "answers": "y4"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Floriano",
+     "subject_ids": [
+      "CH-84054378b5bf"
+     ],
+     "object": "a very black face"
+    },
+    {
+     "key": "s2",
+     "relation": "would be",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Floriano",
+     "subject_ids": [
+      "CH-84054378b5bf"
+     ],
+     "object": "blacker, if he were white"
+    },
+    {
+     "key": "s3",
+     "relation": "is glad",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Liberto",
+     "subject_ids": [
+      "CH-5d3bd052efe5"
+     ],
+     "object": "to be as he is"
+    },
+    {
+     "key": "s4",
+     "relation": "hits",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Liberto",
+     "subject_ids": [
+      "CH-5d3bd052efe5"
+     ],
+     "object": "the mark, which is also the white man"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s4",
+     "to": "s1",
+     "from_denied": true
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Floriano",
+     "subject_ids": [
+      "CH-84054378b5bf"
+     ],
+     "object": "the madman of the Three Kings and the ambassador of Guinea"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Teneis muy negra la cara",
+     "same_as": [
+      "PO-0c8d8889f53c"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "conditional",
+     "words": "Mas negro, á ser blanco, fuera"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "De ser como soy me alegro"
+    },
+    {
+     "key": "c4",
+     "saying": "y5",
+     "statement": "s4",
+     "stance": "forbids",
+     "words": "porque no deis en el blanco"
+    },
+    {
+     "key": "c5",
+     "saying": "y5",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "porque no deis en el blanco"
+    },
+    {
+     "key": "c6",
+     "saying": "y5",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "porque no deis en el blanco"
+    },
+    {
+     "key": "c7",
+     "saying": "y5",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "loco de los Reyes Magos,\ny Embaxador de Guinea",
+     "same_as": [
+      "PO-73b043655664"
+     ]
+    }
+   ],
+   "markers": [
+    {
+     "words": "fuera",
+     "effect": "contrary_to_fact",
+     "reach": [
+      {
+       "stance": "c2",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y4",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "So that he does not hit the white, that is, the mark.",
+     "answer": "y5",
+     "words": "porque no deis en el blanco"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "If they knew him, white as he is, he would be in a blacker plight",
+     "why_en": "He hides so as not to be hanged",
+     "sure": 2
+    },
+    {
+     "key": "i2",
+     "about": "c7",
+     "says_en": "A black face makes people think of Guinea and of the black king of the Three",
+     "why_en": "He strings the two together without explaining",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "si-es-furiosa",
+   "work_passages": [
+    "WP-d932c514caa1"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The administrator does not know his own maid.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Gerardo",
+       "id": "CH-b252958aeee1"
+      },
+      {
+       "role": "addressee",
+       "who": "the keepers"
+      }
+     ],
+     "words": "recoged esta loca"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Gerardo",
+       "id": "CH-b252958aeee1"
+      },
+      {
+       "role": "addressee",
+       "who": "the keepers"
+      }
+     ],
+     "words": "si es furiosa\npor qué razon la sacan de su carcel?"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "take away",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the keepers",
+     "object": "the madwoman",
+     "object_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Laida",
+     "subject_ids": [
+      "CH-4a6bc4091d5d"
+     ],
+     "object": "raving",
+     "subject_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s3",
+     "relation": "take her out",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the keepers",
+     "object": "of her prison",
+     "object_group": "HEA.MADNESS"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "recoged esta loca",
+     "same_as": [
+      "PO-428fd26d0368"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "conditional",
+     "words": "si es furiosa",
+     "same_as": [
+      "PO-428fd26d0368"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "la sacan de su carcel",
+     "same_as": [
+      "PO-428fd26d0368"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y2",
+     "met": "not_told",
+     "told_by": "reader",
+     "note_en": "Laida speaks to him before anybody answers."
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "The raving are to stay locked up",
+     "why_en": "He asks why she is not",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "el-castigo-ha-de-curalla",
+   "work_passages": [
+    "WP-10ee277be20b"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Two men agree on how to cure a lady.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Valerio",
+       "id": "CH-0fb735227fe5"
+      },
+      {
+       "role": "addressee",
+       "who": "Gerardo",
+       "id": "CH-b252958aeee1"
+      }
+     ],
+     "words": "Por mejor tengo encerralla\nantes que nadie la vea"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Gerardo",
+       "id": "CH-b252958aeee1"
+      },
+      {
+       "role": "addressee",
+       "who": "Valerio",
+       "id": "CH-0fb735227fe5"
+      }
+     ],
+     "words": "Yo haré que bastante sea\ná curalla, ó acaballa"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is locked up",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Fedra",
+     "subject_ids": [
+      "CH-dc81e378f909"
+     ],
+     "object": "before anybody sees her"
+    },
+    {
+     "key": "s2",
+     "relation": "will cure",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "punishment",
+     "object": "her",
+     "object_group": "HEA.MADNESS"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s1"
+    },
+    {
+     "key": "s3",
+     "relation": "is enough",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the punishment",
+     "object": "to cure her or to finish her"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "Por mejor tengo encerralla\nantes que nadie la vea"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "el castigo ha de curalla",
+     "same_as": [
+      "PO-934c37435af3"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "que el castigo ha de curalla",
+     "same_as": [
+      "PO-934c37435af3"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "bastante sea\ná curalla, ó acaballa"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "Madness in the family is a shame to be hidden",
+     "why_en": "He wants it done before anybody sees her",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c2",
+     "says_en": "The physician says the opposite in the next act",
+     "why_en": "He forbids locking up the melancholy",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "nuestra-cordura",
+   "work_passages": [
+    "WP-5b4b0d2cafc8"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The keeper sees two sane women turned mad.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pisano",
+       "id": "CH-bf4ff2e88782"
+      }
+     ],
+     "words": "Qué incierta es nuestra cordura!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "our sanity",
+     "object": "uncertain",
+     "amount": "all"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Qué incierta es nuestra cordura!",
+     "same_as": [
+      "PO-fbf43bc15cfa"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "Between him and those he guards there is little distance",
+     "why_en": "He says «nuestra»",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "erotes",
+   "work_passages": [
+    "WP-78eeef11b19b"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-28",
+   "note_en": "The physician gives the illness a name.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Verino",
+       "id": "CH-4e41252037c4"
+      },
+      {
+       "role": "addressee",
+       "who": "Gerardo",
+       "id": "CH-b252958aeee1"
+      }
+     ],
+     "words": "aunque mas propiamente los antiguos\nllamaron este mal de vuestra Fedra\nerotes"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "called this illness",
+     "kind": "called",
+     "holds": "once",
+     "subject": "the ancients",
+     "object": "erotes",
+     "object_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s2",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "those who suffer from it",
+     "object": "sad, and sick with love alone",
+     "subject_group": "HEA.MADNESS",
+     "amount": "all"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "los antiguos\nllamaron este mal de vuestra Fedra\nerotes"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "es un género de tristes,\nque solo del amor estan enfermos",
+     "same_as": [
+      "PO-3e640c18ca8d"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "nunca-encerreis",
+   "work_passages": [
+    "WP-bdd8845324aa"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The physician against the lock.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Verino",
+       "id": "CH-4e41252037c4"
+      },
+      {
+       "role": "addressee",
+       "who": "Gerardo",
+       "id": "CH-b252958aeee1"
+      }
+     ],
+     "words": "nunca encerreis al loco melancólico"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "locks up",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Gerardo",
+     "subject_ids": [
+      "CH-b252958aeee1"
+     ],
+     "object": "the melancholy madman",
+     "object_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s2",
+     "relation": "takes him out",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Gerardo",
+     "subject_ids": [
+      "CH-b252958aeee1"
+     ],
+     "object": "to see pleasures and feasts",
+     "object_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s3",
+     "relation": "gives him",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Gerardo",
+     "subject_ids": [
+      "CH-b252958aeee1"
+     ],
+     "object": "wine, if he wants to drink it",
+     "object_group": "HEA.MADNESS"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "instead_of",
+     "from": "s2",
+     "to": "s1",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "forbids",
+     "words": "nunca encerreis al loco melancólico",
+     "same_as": [
+      "PO-e7e9ee219815"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "sacalde á ver gustos y fiestas"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "dalde vino, si beberlo quiere"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "nunca encerreis al loco melancólico,\nsino sacalde á ver gustos y fiestas",
+     "same_as": [
+      "PO-e7e9ee219815"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "Only the melancholy are spared the lock, and not the raving",
+     "why_en": "He names one kind of madman",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "yo-soy-muy-cuerdo",
+   "work_passages": [
+    "WP-597970392b7c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "He says the truth, and it passes for madness.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Floriano",
+       "id": "CH-84054378b5bf"
+      },
+      {
+       "role": "addressee",
+       "who": "Gerardo",
+       "id": "CH-b252958aeee1"
+      }
+     ],
+     "words": "Quieren que esta tarde\nal patio salga con los otros locos"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "want him to go out",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the keepers",
+     "object": "into the courtyard with the other madmen"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Floriano",
+     "subject_ids": [
+      "CH-84054378b5bf"
+     ],
+     "object": "mad as they are"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Floriano",
+     "subject_ids": [
+      "CH-84054378b5bf"
+     ],
+     "object": "quite sane",
+     "subject_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s4",
+     "relation": "has",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Floriano",
+     "subject_ids": [
+      "CH-84054378b5bf"
+     ],
+     "object": "more sense than all those in the house",
+     "subject_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s5",
+     "relation": "wants to go out",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Floriano",
+     "subject_ids": [
+      "CH-84054378b5bf"
+     ],
+     "object": "where people can see him"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Quieren que esta tarde\nal patio salga con los otros locos"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "como si fuese yo loco como ellos"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "yo soy muy cuerdo",
+     "same_as": [
+      "PO-8a2593012aa1"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "tengo mas sentido\nque vos, ni vos, ni quantos hay en casa",
+     "same_as": [
+      "PO-8a2593012aa1"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "no quiero salir donde me vean"
+    }
+   ],
+   "markers": [
+    {
+     "words": "fuese",
+     "effect": "contrary_to_fact",
+     "reach": [
+      {
+       "stance": "c2",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "He is afraid of being recognised",
+     "why_en": "He says so when he is left alone",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c3",
+     "says_en": "Madmen say that they are sane, and so nobody listens",
+     "why_en": "Gerardo grants him the wish, and still calls him mad afterwards",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "con-un-azote",
+   "work_passages": [
+    "WP-c58017595d74"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-28",
+   "note_en": "On Holy Innocents' Day the mad are shown to the city.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pisano",
+       "id": "CH-bf4ff2e88782"
+      },
+      {
+       "role": "addressee",
+       "who": "Los locos del hospital",
+       "id": "CH-404826d35598"
+      }
+     ],
+     "words": "Pasen delante, y ponganse por órden,\nsin hacer, ni decir cosa que enfade"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás",
+       "id": "CH-06a54996bc0c"
+      },
+      {
+       "role": "addressee",
+       "who": "Pisano",
+       "id": "CH-bf4ff2e88782"
+      }
+     ],
+     "words": "No sabe qué ha de hacer? estarse quedo,\ny llevar el azote poco á poco"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "comes in",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Pisano",
+     "subject_ids": [
+      "CH-bf4ff2e88782"
+     ],
+     "object": "with a whip"
+    },
+    {
+     "key": "s2",
+     "relation": "go before him",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Laida and Tomás and Martín and Belardo and Mordacho and Calandrio",
+     "subject_ids": [
+      "CH-4a6bc4091d5d",
+      "CH-06a54996bc0c",
+      "CH-8d68aff3064e",
+      "CH-ef72ab9be32d",
+      "CH-d1b04889e2a6",
+      "CH-83f0db521345"
+     ],
+     "object_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s3",
+     "relation": "go forward in order",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the mad of the hospital",
+     "subject_ids": [
+      "CH-404826d35598"
+     ],
+     "object": "without annoying anybody",
+     "subject_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s4",
+     "relation": "amuse",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the mad of the hospital",
+     "subject_ids": [
+      "CH-404826d35598"
+     ],
+     "object": "the people who see them",
+     "subject_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s5",
+     "relation": "give",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the people",
+     "object": "alms freely",
+     "object_group": "HEA.MADNESS"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s4",
+     "to": "s3"
+    },
+    {
+     "key": "s6",
+     "relation": "keeps still",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Pisano",
+     "subject_ids": [
+      "CH-bf4ff2e88782"
+     ],
+     "object": "and goes easy with the whip"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "entra Pisano con un azote"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "todos los locos delante, que serán Laida, Tomás, y Martin, Belardo, Mordacho y Calandrio"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "Pasen delante, y ponganse por órden,\nsin hacer, ni decir cosa que enfade"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "porque alegren la gente que los vea",
+     "same_as": [
+      "PO-28e943b75c26"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "den liberalmente la limosna",
+     "same_as": [
+      "PO-28e943b75c26"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "porque alegren la gente que los vea",
+     "same_as": [
+      "PO-28e943b75c26"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "estarse quedo,\ny llevar el azote poco á poco",
+     "same_as": [
+      "PO-a9408c1c426f"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "The mad pay for their keep by being looked at",
+     "why_en": "They must amuse, and the alms are for the house",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "limosna-a-aquestos-locos",
+   "work_passages": [
+    "WP-8a9047985887"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Two of them beg, each with another word.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Martín",
+       "id": "CH-8d68aff3064e"
+      },
+      {
+       "role": "addressee",
+       "who": "the people who come to see them"
+      }
+     ],
+     "words": "Hay quien nos dé limosna, hay quien nos haga\nalguna caridad á aquestos pobres?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Belardo",
+       "id": "CH-ef72ab9be32d"
+      },
+      {
+       "role": "addressee",
+       "who": "the people who come to see them"
+      }
+     ],
+     "words": "Hay quien les dé limosna á aquestos locos?"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "give",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "people",
+     "object": "alms to these poor people",
+     "object_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s2",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the mad of the hospital",
+     "subject_ids": [
+      "CH-404826d35598"
+     ],
+     "object": "poor",
+     "subject_group": "HEA.MADNESS",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "pobres"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "are",
+     "kind": "called",
+     "holds": "lasting",
+     "subject": "the mad of the hospital",
+     "subject_ids": [
+      "CH-404826d35598"
+     ],
+     "object": "mad",
+     "subject_group": "HEA.MADNESS"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "Hay quien nos dé limosna, hay quien nos haga\nalguna caridad á aquestos pobres?",
+     "same_as": [
+      "PO-950db9bc5a80"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "aquestos pobres",
+     "same_as": [
+      "PO-950db9bc5a80"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "Hay quien les dé limosna á aquestos locos?",
+     "same_as": [
+      "PO-069bffe30fe7"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "aquestos locos",
+     "same_as": [
+      "PO-069bffe30fe7"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "not_told",
+     "told_by": "reader",
+     "note_en": "Later in the scene a gentleman promises twenty escudos."
+    },
+    {
+     "question": "y2",
+     "met": "not_told",
+     "told_by": "reader",
+     "note_en": "The same."
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "Belardo speaks of the mad as of others",
+     "why_en": "He says «les», and Martín has said «nos»",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "tanto-puede-la-costumbre",
+   "work_passages": [
+    "WP-8ec940e4bd17"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "She has played the madwoman until she doubts herself.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Laida",
+       "id": "CH-4a6bc4091d5d"
+      }
+     ],
+     "words": "Todo fué comenzar esta locura,\nque apenas juraria que estoy cuerda"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "began",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Laida",
+     "subject_ids": [
+      "CH-4a6bc4091d5d"
+     ],
+     "object": "this madness"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Laida",
+     "subject_ids": [
+      "CH-4a6bc4091d5d"
+     ],
+     "object": "sane"
+    },
+    {
+     "key": "s3",
+     "relation": "has",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "habit",
+     "object": "great power over things"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s2"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Todo fué comenzar esta locura"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "apenas juraria que estoy cuerda",
+     "same_as": [
+      "PO-f353b15efd25"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "tanto puede en las cosas la costumbre"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "apenas juraria que estoy cuerda,\ntanto puede en las cosas la costumbre",
+     "same_as": [
+      "PO-f353b15efd25"
+     ]
+    }
+   ],
+   "markers": [
+    {
+     "words": "apenas juraria",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c2",
+       "sure": "stated"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "con-el-tiempo-tratables",
+   "work_passages": [
+    "WP-2aa344ba88fc"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A visitor asks about the people he is shown.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El príncipe Reynero",
+       "id": "CH-40d79d6b06a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Pisano",
+       "id": "CH-bf4ff2e88782"
+      }
+     ],
+     "words": "Estos, amigo, agora estan templados"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pisano",
+       "id": "CH-bf4ff2e88782"
+      },
+      {
+       "role": "addressee",
+       "who": "El príncipe Reynero",
+       "id": "CH-40d79d6b06a2"
+      }
+     ],
+     "words": "Algunos dellos suelen ser furiosos,\nque agora con el tiempo estan tratables"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El príncipe Reynero",
+       "id": "CH-40d79d6b06a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Pisano",
+       "id": "CH-bf4ff2e88782"
+      }
+     ],
+     "words": "Quién es aqueste?"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pisano",
+       "id": "CH-bf4ff2e88782"
+      },
+      {
+       "role": "addressee",
+       "who": "El príncipe Reynero",
+       "id": "CH-40d79d6b06a2"
+      }
+     ],
+     "words": "Aqueste es un gran músico,\ncuyo nombre es Mordacho, aunque fingido",
+     "answers": "y3"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "the mad of the hospital",
+     "subject_ids": [
+      "CH-404826d35598"
+     ],
+     "object": "now calm",
+     "subject_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s2",
+     "relation": "are often",
+     "kind": "classed",
+     "holds": "often",
+     "subject": "some of them",
+     "object": "raving",
+     "subject_group": "HEA.MADNESS",
+     "amount": "some"
+    },
+    {
+     "key": "s3",
+     "relation": "have become",
+     "kind": "becomes",
+     "holds": "for_now",
+     "subject": "some of them",
+     "object": "manageable with time",
+     "subject_group": "HEA.MADNESS",
+     "amount": "some"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Mordacho",
+     "subject_ids": [
+      "CH-d1b04889e2a6"
+     ],
+     "object": "a great musician",
+     "subject_group": "HEA.MADNESS",
+     "ideas": [
+      {
+       "idea": "artist",
+       "word": "músico"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "lasting",
+     "subject": "Mordacho",
+     "subject_ids": [
+      "CH-d1b04889e2a6"
+     ],
+     "object": "Mordacho, a feigned name"
+    },
+    {
+     "key": "s6",
+     "relation": "was called",
+     "kind": "called",
+     "holds": "not_said",
+     "subject": "Mordacho",
+     "subject_ids": [
+      "CH-d1b04889e2a6"
+     ],
+     "object": "Lisandro, when he was in his right mind"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s5",
+     "to": "s6"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Estos, amigo, agora estan templados"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Algunos dellos suelen ser furiosos",
+     "same_as": [
+      "PO-387fa540f2bd"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "agora con el tiempo estan tratables",
+     "same_as": [
+      "PO-387fa540f2bd"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y4",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Aqueste es un gran músico",
+     "same_as": [
+      "PO-b7cf258e1f46"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y4",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "cuyo nombre es Mordacho, aunque fingido"
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "el que tuvo en su seso fué Lisandro"
+    },
+    {
+     "key": "c7",
+     "saying": "y4",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "cuyo nombre es Mordacho, aunque fingido,\nque el que tuvo en su seso fué Lisandro"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y3",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "Mordacho, a musician, who had another name before.",
+     "answer": "y4",
+     "words": "Aqueste es un gran músico,\ncuyo nombre es Mordacho"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c6",
+     "says_en": "Whoever goes mad loses their name too",
+     "why_en": "Floriano and Erifila also have another name in the hospital",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "belardo-escribe-versos",
+   "work_passages": [
+    "WP-c1ffad9678f5"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The keeper presents a poet.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pisano",
+       "id": "CH-bf4ff2e88782"
+      },
+      {
+       "role": "addressee",
+       "who": "El príncipe Reynero",
+       "id": "CH-40d79d6b06a2"
+      }
+     ],
+     "words": "Belardo fué su nombre,\nescribe versos"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "writes",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Belardo",
+     "subject_ids": [
+      "CH-ef72ab9be32d"
+     ],
+     "object": "verses",
+     "subject_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Belardo",
+     "subject_ids": [
+      "CH-ef72ab9be32d"
+     ],
+     "object": "the talk of the world for the events of his life",
+     "subject_group": "HEA.MADNESS",
+     "ideas": [
+      {
+       "idea": "infamous",
+       "word": "fábula"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "deserve",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "some who look at him",
+     "object": "this same place with a better title",
+     "amount": "some"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "escribe versos"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "es del mundo fábula\ncon los varios sucesos de su vida",
+     "same_as": [
+      "PO-dc3eb411736f"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "algunos le miran, que merecen\neste mismo lugar con mejor título",
+     "same_as": [
+      "PO-157217833077"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "Lope laughs at himself",
+     "why_en": "Belardo is a name that Lope used for himself in his ballads; the play does not say it",
+     "sure": 1
+    }
+   ]
+  },
+  {
+   "key": "un-hombre-tan-perfecto",
+   "work_passages": [
+    "WP-6551585e8f00"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A madman turns the look back on the visitor.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Belardo",
+       "id": "CH-ef72ab9be32d"
+      },
+      {
+       "role": "addressee",
+       "who": "El príncipe Reynero",
+       "id": "CH-40d79d6b06a2"
+      }
+     ],
+     "words": "Porque en este tiempo\nno me daréis un hombre tan perfecto,\nque no haya hecho alguna gran locura"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has done",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "every man",
+     "object": "some great madness",
+     "amount": "all"
+    },
+    {
+     "key": "s2",
+     "relation": "judges",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Prince Reynero",
+     "subject_ids": [
+      "CH-40d79d6b06a2"
+     ],
+     "object": "by his own heart what Belardo reads on his forehead",
+     "norm": "can"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "no me daréis un hombre tan perfecto,\nque no haya hecho alguna gran locura",
+     "same_as": [
+      "PO-3958b1c28ff3"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "vos podeis juzgar por vuestro pecho\nlo que conozco yo por vuestra frente"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "The visitor too has done something mad",
+     "why_en": "He has let himself pass for dead, as is known at the end",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "todo-este-mundo",
+   "work_passages": [
+    "WP-a76a0f77fd32"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Two who have been mad speak of the rest.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás",
+       "id": "CH-06a54996bc0c"
+      }
+     ],
+     "words": "Todo este mundo es locos"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Martín",
+       "id": "CH-8d68aff3064e"
+      }
+     ],
+     "words": "Y encubiertos"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the whole world",
+     "object": "mad",
+     "amount": "all"
+    },
+    {
+     "key": "s2",
+     "relation": "hides",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "the whole world",
+     "object": "that it is mad",
+     "amount": "all"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Todo este mundo es locos",
+     "same_as": [
+      "PO-ef5dc1fafa6b"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Y encubiertos",
+     "same_as": [
+      "PO-6bf9d19bf10b"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Y encubiertos",
+     "same_as": [
+      "PO-6bf9d19bf10b"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "The only difference is that those inside do not hide it",
+     "why_en": "He adds it to what Tomás has said",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "solo-ser-loca-fingi",
+   "work_passages": [
+    "WP-d8a58171c86f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "At the end she says why she did it.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Lope de Vega"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Fedra",
+       "id": "CH-dc81e378f909"
+      },
+      {
+       "role": "addressee",
+       "who": "Valerio",
+       "id": "CH-0fb735227fe5"
+      },
+      {
+       "role": "addressee",
+       "who": "El príncipe Reynero",
+       "id": "CH-40d79d6b06a2"
+      }
+     ],
+     "words": "aunque por tí le perdí\nsolo ser loca fingí\npara con Beltran casarme"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "feigned",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Fedra",
+     "subject_ids": [
+      "CH-dc81e378f909"
+     ],
+     "object": "to be mad",
+     "subject_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s2",
+     "relation": "marries",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Fedra",
+     "subject_ids": [
+      "CH-dc81e378f909"
+     ],
+     "object": "Beltrán"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s2",
+     "to": "s1"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "solo ser loca fingí",
+     "same_as": [
+      "PO-2854725d0dc9"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "leaves_open",
+     "words": "para con Beltran casarme",
+     "same_as": [
+      "PO-2854725d0dc9"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "solo ser loca fingí\npara con Beltran casarme",
+     "same_as": [
+      "PO-2854725d0dc9"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "To be mad is the only way in which a lady may choose her husband",
+     "why_en": "Her family was sending her away, and the wedding was granted to her as a cure",
+     "sure": 2
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "work": "WK-7c955f680af3",
+   "speaker": "the play, which has no narrator",
+   "name_es": "La obra, que no tiene narrador",
+   "name_en": "The play, which has no narrator",
+   "stands": "other"
+  },
+  {
+   "work": "WK-7c955f680af3",
+   "speaker": "Valerio",
+   "name_es": "Valerio",
+   "name_en": "Valerio",
+   "stands": "other"
+  },
+  {
+   "work": "WK-7c955f680af3",
+   "speaker": "Floriano",
+   "name_es": "Floriano",
+   "name_en": "Floriano",
+   "stands": "other"
+  },
+  {
+   "work": "WK-7c955f680af3",
+   "speaker": "Pisano",
+   "name_es": "Pisano",
+   "name_en": "Pisano",
+   "stands": "other"
+  },
+  {
+   "work": "WK-7c955f680af3",
+   "speaker": "Martín",
+   "name_es": "Martín",
+   "name_en": "Martín",
+   "stands": "own"
+  },
+  {
+   "work": "WK-7c955f680af3",
+   "speaker": "Erifila",
+   "name_es": "Erifila",
+   "name_en": "Erifila",
+   "stands": "other"
+  },
+  {
+   "work": "WK-7c955f680af3",
+   "speaker": "Tomás",
+   "name_es": "Tomás",
+   "name_en": "Tomás",
+   "stands": "own"
+  },
+  {
+   "work": "WK-7c955f680af3",
+   "speaker": "Liberto",
+   "name_es": "Liberto",
+   "name_en": "Liberto",
+   "stands": "other"
+  },
+  {
+   "work": "WK-7c955f680af3",
+   "speaker": "Gerardo",
+   "name_es": "Gerardo",
+   "name_en": "Gerardo",
+   "stands": "other"
+  },
+  {
+   "work": "WK-7c955f680af3",
+   "speaker": "Verino",
+   "name_es": "Verino",
+   "name_en": "Verino",
+   "stands": "other"
+  },
+  {
+   "work": "WK-7c955f680af3",
+   "speaker": "Belardo",
+   "name_es": "Belardo",
+   "name_en": "Belardo",
+   "stands": "own"
+  },
+  {
+   "work": "WK-7c955f680af3",
+   "speaker": "Laida",
+   "name_es": "Laida",
+   "name_en": "Laida",
+   "stands": "other"
+  },
+  {
+   "work": "WK-7c955f680af3",
+   "speaker": "El príncipe Reynero",
+   "name_es": "El príncipe Reynero",
+   "name_en": "Prince Reynero",
+   "stands": "other"
+  },
+  {
+   "work": "WK-7c955f680af3",
+   "speaker": "Fedra",
+   "name_es": "Fedra",
+   "name_en": "Fedra",
+   "stands": "other"
+  }
+ ],
+ "voice_people": [
+  {
+   "work": "WK-7c955f680af3",
+   "speaker": "Valerio",
+   "id": "CH-0fb735227fe5",
+   "how": "is"
+  },
+  {
+   "work": "WK-7c955f680af3",
+   "speaker": "Floriano",
+   "id": "CH-84054378b5bf",
+   "how": "is"
+  },
+  {
+   "work": "WK-7c955f680af3",
+   "speaker": "Pisano",
+   "id": "CH-bf4ff2e88782",
+   "how": "is"
+  },
+  {
+   "work": "WK-7c955f680af3",
+   "speaker": "Martín",
+   "id": "CH-8d68aff3064e",
+   "how": "is"
+  },
+  {
+   "work": "WK-7c955f680af3",
+   "speaker": "Erifila",
+   "id": "CH-5605d7e510c3",
+   "how": "is"
+  },
+  {
+   "work": "WK-7c955f680af3",
+   "speaker": "Tomás",
+   "id": "CH-06a54996bc0c",
+   "how": "is"
+  },
+  {
+   "work": "WK-7c955f680af3",
+   "speaker": "Liberto",
+   "id": "CH-5d3bd052efe5",
+   "how": "is"
+  },
+  {
+   "work": "WK-7c955f680af3",
+   "speaker": "Gerardo",
+   "id": "CH-b252958aeee1",
+   "how": "is"
+  },
+  {
+   "work": "WK-7c955f680af3",
+   "speaker": "Verino",
+   "id": "CH-4e41252037c4",
+   "how": "is"
+  },
+  {
+   "work": "WK-7c955f680af3",
+   "speaker": "Belardo",
+   "id": "CH-ef72ab9be32d",
+   "how": "is"
+  },
+  {
+   "work": "WK-7c955f680af3",
+   "speaker": "Laida",
+   "id": "CH-4a6bc4091d5d",
+   "how": "is"
+  },
+  {
+   "work": "WK-7c955f680af3",
+   "speaker": "El príncipe Reynero",
+   "id": "CH-40d79d6b06a2",
+   "how": "is"
+  },
+  {
+   "work": "WK-7c955f680af3",
+   "speaker": "Fedra",
+   "id": "CH-dc81e378f909",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "character": "CH-84054378b5bf",
+   "rank": "noble",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-5605d7e510c3",
+   "rank": "noble",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-0fb735227fe5",
+   "rank": "noble",
+   "living": "property"
+  },
+  {
+   "character": "CH-12401cdc8e9c",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "character": "CH-bf4ff2e88782",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "character": "CH-06a54996bc0c",
+   "rank": "not_stated",
+   "living": "service"
+  },
+  {
+   "character": "CH-8d68aff3064e",
+   "rank": "not_stated",
+   "living": "service"
+  },
+  {
+   "character": "CH-b252958aeee1",
+   "rank": "noble",
+   "living": "office"
+  },
+  {
+   "character": "CH-dc81e378f909",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-4a6bc4091d5d",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "character": "CH-4e41252037c4",
+   "rank": "not_stated",
+   "living": "learning"
+  },
+  {
+   "character": "CH-5d3bd052efe5",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "character": "CH-40d79d6b06a2",
+   "rank": "noble",
+   "living": "not_stated",
+   "end": {
+    "rank": "ruler",
+    "living": "not_stated"
+   }
+  },
+  {
+   "character": "CH-ef72ab9be32d",
+   "rank": "not_stated",
+   "living": "begging"
+  },
+  {
+   "character": "CH-d1b04889e2a6",
+   "rank": "not_stated",
+   "living": "begging"
+  },
+  {
+   "character": "CH-83f0db521345",
+   "rank": "not_stated",
+   "living": "begging"
+  },
+  {
+   "character": "CH-404826d35598",
+   "rank": "not_stated",
+   "living": "begging"
+  },
+  {
+   "work": "WK-7c955f680af3",
+   "speaker": "the play, which has no narrator",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  }
+ ],
+ "judgements": [
+  {
+   "record": "CH-84054378b5bf",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-5605d7e510c3",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-0fb735227fe5",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-12401cdc8e9c",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "mixed",
+   "settled": "mixed",
+   "why_en": "He robs her, and at the end he confesses, gives the jewels back and is forgiven."
+  },
+  {
+   "record": "CH-bf4ff2e88782",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "covers": "whole",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "CH-06a54996bc0c",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "covers": "whole",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "CH-8d68aff3064e",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "covers": "whole",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "CH-b252958aeee1",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "covers": "whole",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "CH-dc81e378f909",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "covers": "whole",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "CH-4a6bc4091d5d",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "covers": "whole",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "CH-4e41252037c4",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-5d3bd052efe5",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-40d79d6b06a2",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-ef72ab9be32d",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "covers": "whole",
+   "reading_2": "well",
+   "settled": "well",
+   "why_en": "He is mad, and the play gives him the best answer of the scene."
+  },
+  {
+   "record": "CH-d1b04889e2a6",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-83f0db521345",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-404826d35598",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "covers": "whole",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "PO-3295964c2b31",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-3295964c2b31",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-10229f9fcb66",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-10229f9fcb66",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "The praise is for the hospital, not for the mad."
+  },
+  {
+   "record": "PO-9eb8675241b7",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "He speaks to his friend about where he will be."
+  },
+  {
+   "record": "PO-9eb8675241b7",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "A bare fact that he puts to use."
+  },
+  {
+   "record": "PO-81d1f495bfd5",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-81d1f495bfd5",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-e98d073af2e8",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-e98d073af2e8",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-017b6f3d2a72",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-017b6f3d2a72",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-571d43d32656",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-571d43d32656",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-6dcbb0294711",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-6dcbb0294711",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-776b03fb6f42",
+   "matter": "power",
+   "reading_1": "under",
+   "reading_2": "under"
+  },
+  {
+   "record": "PO-776b03fb6f42",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-ca4161a41e1e",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-ca4161a41e1e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "He says what she looks like to him, and nothing for or against her."
+  },
+  {
+   "record": "PO-ca43115e5fec",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "beside",
+   "settled": "decides",
+   "why_en": "He seizes her by order of the keeper."
+  },
+  {
+   "record": "PO-ca43115e5fec",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-9ce8159ef836",
+   "matter": "power",
+   "reading_1": "under",
+   "reading_2": "self",
+   "settled": "self",
+   "why_en": "The words are about the speaker alone."
+  },
+  {
+   "record": "PO-9ce8159ef836",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "neither",
+   "why_en": "She denies that the name is hers, and says nothing for or against slaves."
+  },
+  {
+   "record": "PO-aa8d93956933",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-aa8d93956933",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "neither",
+   "why_en": "To lock up or chain is an act and goes in the episodes. The words say nothing of what the mad are like."
+  },
+  {
+   "record": "PO-1170dc9f9dc9",
+   "matter": "power",
+   "reading_1": "not_stated",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "He speaks of far-off people who are not there."
+  },
+  {
+   "record": "PO-1170dc9f9dc9",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-a547c43cc3ab",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-a547c43cc3ab",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-45f51a91ad33",
+   "matter": "power",
+   "reading_1": "under",
+   "reading_2": "beside",
+   "settled": "under",
+   "why_en": "They have her locked up while she says it."
+  },
+  {
+   "record": "PO-45f51a91ad33",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-e6194b8ec68a",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-e6194b8ec68a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-995915fd3004",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-995915fd3004",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-d5769b0ab156",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-d5769b0ab156",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-7279b5003cd7",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-7279b5003cd7",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "neither",
+   "why_en": "To lock up or chain is an act and goes in the episodes. The words say nothing of what the mad are like."
+  },
+  {
+   "record": "PO-f76cb96cb062",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-f76cb96cb062",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-0c8d8889f53c",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-0c8d8889f53c",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-73b043655664",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-73b043655664",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-428fd26d0368",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-428fd26d0368",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "neither",
+   "why_en": "To lock up or chain is an act and goes in the episodes. The words say nothing of what the mad are like."
+  },
+  {
+   "record": "PO-934c37435af3",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-934c37435af3",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-fbf43bc15cfa",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-fbf43bc15cfa",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-3e640c18ca8d",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "He explains the illness in general."
+  },
+  {
+   "record": "PO-3e640c18ca8d",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-e7e9ee219815",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "asks_power",
+   "settled": "asks_power",
+   "why_en": "He advises, and the administrator decides."
+  },
+  {
+   "record": "PO-e7e9ee219815",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-8a2593012aa1",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "self",
+   "settled": "self",
+   "why_en": "The words are about the speaker alone."
+  },
+  {
+   "record": "PO-8a2593012aa1",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "neither",
+   "why_en": "He praises himself against the mad, whom he leaves as they are."
+  },
+  {
+   "record": "PO-28e943b75c26",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-28e943b75c26",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-a9408c1c426f",
+   "matter": "power",
+   "reading_1": "under",
+   "reading_2": "self",
+   "settled": "self",
+   "why_en": "He is one of those led with the whip."
+  },
+  {
+   "record": "PO-a9408c1c426f",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-950db9bc5a80",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-950db9bc5a80",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-069bffe30fe7",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-069bffe30fe7",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "neither",
+   "why_en": "He only asks for alms."
+  },
+  {
+   "record": "PO-f353b15efd25",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-f353b15efd25",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-387fa540f2bd",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-387fa540f2bd",
+   "matter": "favour",
+   "reading_1": "mixed",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "A bare account of how they are and have been."
+  },
+  {
+   "record": "PO-b7cf258e1f46",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-b7cf258e1f46",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-dc3eb411736f",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-dc3eb411736f",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-157217833077",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "He speaks of the visitors, over whom he decides nothing."
+  },
+  {
+   "record": "PO-157217833077",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "bad",
+   "settled": "good",
+   "why_en": "He sets the madman above some of those who look at him."
+  },
+  {
+   "record": "PO-3958b1c28ff3",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-3958b1c28ff3",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "He says that nobody is free of madness, and counts himself in."
+  },
+  {
+   "record": "PO-ef5dc1fafa6b",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-ef5dc1fafa6b",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-6bf9d19bf10b",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-6bf9d19bf10b",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "neither",
+   "why_en": "He speaks of the whole world, himself included."
+  },
+  {
+   "record": "PO-2854725d0dc9",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "self",
+   "settled": "self",
+   "why_en": "The words are about the speaker alone."
+  },
+  {
+   "record": "PO-2854725d0dc9",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-ffab8ebdfa5d",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "He speaks to his friend about where he will be."
+  },
+  {
+   "record": "SC-ffab8ebdfa5d",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "A bare fact that he puts to use."
+  },
+  {
+   "record": "SC-ee56c57dd172",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-ee56c57dd172",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-18ea1aee133a",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-18ea1aee133a",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-b4d5464f3dc2",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "beside",
+   "settled": "decides",
+   "why_en": "He seizes her by order of the keeper."
+  },
+  {
+   "record": "SC-b4d5464f3dc2",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-08c12b98ecef",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-08c12b98ecef",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-6f57b949cdbe",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-6f57b949cdbe",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-859ababd0d88",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-859ababd0d88",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-de6c808ff6de",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-de6c808ff6de",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  }
+ ],
+ "placed": [],
+ "trait_ideas": [
+  {
+   "record": "PO-9eb8675241b7",
+   "words": "mal tratado",
+   "idea": "wretched"
+  },
+  {
+   "record": "PO-9eb8675241b7",
+   "words": "sucio",
+   "idea": "dirty"
+  },
+  {
+   "record": "PO-81d1f495bfd5",
+   "words": "un hombre tan honrado",
+   "idea": "honest",
+   "against": true
+  },
+  {
+   "record": "PO-017b6f3d2a72",
+   "words": "grandes estudiantes",
+   "idea": "clever"
+  },
+  {
+   "record": "PO-571d43d32656",
+   "words": "sirven muy bien",
+   "idea": "worker"
+  },
+  {
+   "record": "PO-ca43115e5fec",
+   "words": "perra",
+   "idea": "beast_or_thing"
+  },
+  {
+   "record": "PO-f76cb96cb062",
+   "words": "discreto",
+   "idea": "clever"
+  },
+  {
+   "record": "PO-950db9bc5a80",
+   "words": "pobres",
+   "idea": "poor"
+  },
+  {
+   "record": "PO-b7cf258e1f46",
+   "words": "un gran músico",
+   "idea": "artist"
+  },
+  {
+   "record": "PO-dc3eb411736f",
+   "words": "del mundo fábula",
+   "idea": "infamous"
+  },
+  {
+   "record": "PO-d5769b0ab156",
+   "words": "Hago el loco",
+   "idea": "liar"
+  },
+  {
+   "record": "PO-2854725d0dc9",
+   "words": "ser loca fingí",
+   "idea": "liar"
+  },
+  {
+   "record": "PO-3e640c18ca8d",
+   "words": "tristes",
+   "idea": "wretched"
+  },
+  {
+   "record": "PO-3e640c18ca8d",
+   "words": "del amor estan enfermos",
+   "idea": "ill"
+  }
+ ]
+}
