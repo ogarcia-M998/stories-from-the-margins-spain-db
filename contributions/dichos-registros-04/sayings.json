@@ -1,0 +1,5057 @@
+{
+ "schema": 1,
+ "batch": "dichos-registros-04",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-28",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "dichos-registros-04/report.md"
+ ],
+ "notes": "Every document of the list, in a random order (seed 20261228), taken apart whole.",
+ "texts": [
+  {
+   "key": "dichos-registros-04-053",
+   "passages": [
+    "T-1aa1d6989351",
+    "T-1d2f0576883c",
+    "T-2d21b87edade",
+    "T-85dd4b4814ea",
+    "T-dc0bd3f0707e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The sick of San Lázaro de León ask Queen Juana in 1510 to confirm a privilege that goes from king to king back to the thirteenth century: twenty men free of taxes to serve the house. King Sancho had confirmed it in 1284 «to do good and grace to the malatos».",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "por fazer bien e merçed a vos los d(ic)hos malatos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the crown"
+      },
+      {
+       "role": "addressee",
+       "who": "the sick of San Lázaro de León",
+       "group": "HEA.LEPROSY"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "me fue suplicado e pedido por m(erçe)d",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the sick of San Lázaro de León",
+       "group": "HEA.LEPROSY"
+      },
+      {
+       "role": "addressee",
+       "who": "the crown"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "orders",
+     "words": "confirmamosles este previllejo",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Sancho IV"
+      },
+      {
+       "role": "addressee",
+       "who": "the sick of San Lázaro de León"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "their privilege",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "confirmed",
+     "norm": "must"
+    },
+    {
+     "key": "s2",
+     "subject": "the sick of San Lázaro",
+     "relation": "keep",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "their privilege",
+     "subject_group": "HEA.LEPROSY",
+     "norm": "must"
+    },
+    {
+     "key": "s3",
+     "subject": "the sick, those now and those to come,",
+     "relation": "have free of tax",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "twenty men and vassals",
+     "subject_group": "HEA.LEPROSY",
+     "amount": "20"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "q(ue) vos confirmase la d(ic)ha c(art)a de previll(ej)o"
+    },
+    {
+     "key": "c2",
+     "saying": "y3",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "confirmamosles este previllejo"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "ho(m)i(n)es et basallos q(uos) habent de pecto"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "tovelo por bien"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-054a",
+   "passages": [
+    "T-2f31d034c09f",
+    "T-43f7a1b2133f",
+    "T-6cf3f7cce8fa",
+    "T-d57b983f3968",
+    "T-db8a327fb6c0",
+    "T-f43ce8025c53"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Granada, 15 October 1500. The moors of Borja complain that the chapter of Tarazona wearies them over the tithe and has put the town under a ban of the Church. The king has it lifted for three months. When a moor dies without heirs, the lords of his kin keep the goods from strangers: let them be put in safe hands.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "fagays suspender la dicha excomunion o entredicho",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Fernando II of Aragon"
+      },
+      {
+       "role": "addressee",
+       "who": "the bishop of Tarazona, the justice and the bailiff"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "por parte del alJama delos moros dela ciudat de borja ha seydo recorrido",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the moors of Borja",
+       "group": "REL.MUDEJAR"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "tells",
+     "words": "diziendo q(ue) no quieren",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "kin of dead moors, vassals of lords"
+      },
+      {
+       "role": "addressee",
+       "who": "-"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the moors of Borja",
+     "relation": "are wearied and troubled by",
+     "kind": "undergoes",
+     "holds": "often",
+     "object": "the chapter of Tarazona",
+     "subject_group": "REL.MUDEJAR",
+     "ideas": [
+      {
+       "idea": "persecuted",
+       "word": "molestados"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the town of Borja",
+     "relation": "is, over the moors' tithe, under",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "a ban of the Church"
+    },
+    {
+     "key": "s3",
+     "subject": "the ban",
+     "relation": "is lifted for",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "three months",
+     "norm": "must",
+     "amount": "3"
+    },
+    {
+     "key": "s4",
+     "subject": "anybody but the lords' vassals",
+     "relation": "inherits from",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the moors of their towns",
+     "object_group": "REL.MUDEJAR",
+     "norm": "banned"
+    },
+    {
+     "key": "s5",
+     "subject": "such goods",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "put in safe hands",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "ellos han seydo e son muy fatigados e molestados porel capitulo"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "por razo(n) d(e)la decima quel capit(u)lo"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "por termino de tres meses"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "forbids",
+     "words": "no quieren q(ue) ningunas personas que no sean sus vassallos hereden"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "los fareys depositar"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-054b",
+   "passages": [
+    "T-3d8c257bb806",
+    "T-66d14864633b",
+    "T-72bb00010c73",
+    "T-a05b0c6db3f1"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Toledo, 24 May 1502. Two moors of the viscount of Chelva turned Christian in Utiel. He kept the daughter of one, a girl whom a moor had wanted to take by force; and he sentenced her to forty lashes or twenty pounds, because she had not complained of it. He keeps their goods and threatens to seize them. The town pays the fine as alms. The king: set her free to be a Christian like her father; as Christians they must be treated better, not worse.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "pongays luego en libertat la dicha donzella",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Fernando II of Aragon"
+      },
+      {
+       "role": "addressee",
+       "who": "the viscount of Chelva"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "orders",
+     "words": "la co(n)dempnasteis en quarenta açotes",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the viscount of Chelva"
+      },
+      {
+       "role": "addressee",
+       "who": "the daughter of Pero Yuste"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Pero Yuste and Francisco de Moya, moors,",
+     "relation": "turned out of devotion to",
+     "kind": "becomes",
+     "holds": "once",
+     "object": "the Catholic faith",
+     "subject_group": "REL.MORISCO",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "deuocio"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the girl",
+     "relation": "gets forty lashes or pays",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "twenty pounds",
+     "subject_group": "REL.MUSLIM",
+     "norm": "must",
+     "amount": "20"
+    },
+    {
+     "key": "s3",
+     "subject": "a moor",
+     "relation": "wanted by force to take into his house and lie with",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the girl",
+     "subject_group": "REL.MUDEJAR"
+    },
+    {
+     "key": "s4",
+     "subject": "the girl and her father",
+     "relation": "were the ones who suffered",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the wrong"
+    },
+    {
+     "key": "s5",
+     "subject": "the girl",
+     "relation": "complained of",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the moor"
+    },
+    {
+     "key": "s6",
+     "subject": "the town of Utiel",
+     "relation": "pays as alms",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the fine",
+     "ideas": [
+      {
+       "idea": "generous",
+       "word": "limosna"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "subject": "the girl",
+     "relation": "is set free and becomes, like her father,",
+     "kind": "becomes",
+     "holds": "once",
+     "object": "a Christian",
+     "norm": "must"
+    },
+    {
+     "key": "s8",
+     "subject": "the viscount",
+     "relation": "keeps the goods of, and threatens with prison,",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "the two converts",
+     "object_group": "REL.MORISCO",
+     "ideas": [
+      {
+       "idea": "persecuted",
+       "word": "amenazays"
+      }
+     ]
+    },
+    {
+     "key": "s9",
+     "subject": "the converts",
+     "relation": "are treated better than when they were",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "moors",
+     "subject_group": "REL.MORISCO",
+     "object_group": "REL.MUSLIM",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "mouidos de deuocio(n) se conuertiero(n) a n(uest)ra Sancta ffe Cathalica"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "en quarenta açotes o por ellos veynte libras"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "vn moro la hauia querido forçosame(n)te poner en su casa"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "la Injuria se fazia ala moça y a su padre"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "no se fue a quexar dela descortesia del moro"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "las quales por limosna las da la dicha villa"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "p(ar)a que siga la condicio(n) de su padre y sea xp(ist)iana"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "les deteneys los bienes y ahun les amenazays"
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s9",
+     "stance": "calls_for",
+     "words": "antes de mejor y mas bien tractados q(ue) siendo moros"
+    }
+   ],
+   "markers": [
+    {
+     "words": "dizq(ue) mouidos",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c1",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y2",
+     "sure": 3,
+     "says_en": "She who was wronged is the one sentenced, for her silence",
+     "why_en": "\"no se fue a quexar dela descortesia del moro\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-054c",
+   "passages": [
+    "T-f66ea1411f62"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Madrid, 7 December 1502. Some black men held captive in Valencia robbed the house of Galcerán de Santángel. They were sentenced to death, and then to the galleys. Part of the loot is missing: the king has them sold and the owner paid with their price.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "vos encarregam y manam que de continent",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Fernando II of Aragon"
+      },
+      {
+       "role": "addressee",
+       "who": "the regent Galcerán de Santángel's judge"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "orders",
+     "words": "son estats condemnats a mort",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the court of Valencia"
+      },
+      {
+       "role": "addressee",
+       "who": "the black men"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "some black men of the city",
+     "relation": "robbed",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the house of Galcerán de Santángel",
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "furt"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the black men",
+     "relation": "are put to",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "death",
+     "subject_group": "ORI.NEGRO",
+     "norm": "must"
+    },
+    {
+     "key": "s3",
+     "subject": "the captives",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "sold",
+     "subject_group": "ORI.NEGRO",
+     "norm": "must",
+     "ideas": [
+      {
+       "idea": "beast_or_thing",
+       "word": "vendre"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "what is missing of the loot",
+     "relation": "is paid out of",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "their price",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "certs negres de aqueixa Ciutat feren hun furt"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "son estats condemnats a mort"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "se deguen vendre los dits catius"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "del preu de aq(ue)lls satisfet lo que fall d(e)l dit furt"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-055",
+   "passages": [
+    "T-aee68cd4ce32",
+    "T-e9e558fe509c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Barcelona, 12 March 1493. Antonio Castellón, a Sicilian, taken by the Saracens, left his brother as a hostage and promised a hundred and twenty pounds. He cannot pay and may beg for it.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Cum igitur anthonius castellon vassalus",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Fernando II of Aragon"
+      },
+      {
+       "role": "addressee",
+       "who": "all the faithful"
+      }
+     ],
+     "voice": "we_office"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Antonio Castellón",
+     "relation": "was taken captive by",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the infidel Saracens",
+     "subject_group": "LEG.CAPTIVE",
+     "object_group": "REL.MUSLIM"
+    },
+    {
+     "key": "s2",
+     "subject": "Antonio, with no hope of freedom,",
+     "relation": "left as a hostage",
+     "kind": "acts",
+     "holds": "once",
+     "object": "his brother",
+     "subject_group": "LEG.CAPTIVE",
+     "object_group": "LEG.CAPTIVE"
+    },
+    {
+     "key": "s3",
+     "subject": "Antonio",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "for_now",
+     "object": "the hundred and twenty pounds",
+     "subject_group": "LEG.CAPTIVE"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "ab infidelibus sarracenis fuerit captus"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "videns se omni spe recuperandi libertatem destitutum fratrem suum obsidem reliquit"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "Cumque facultates sibi non suppetant"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-056",
+   "passages": [
+    "T-08025d748ddc",
+    "T-60577896533e",
+    "T-b4330a8b666e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Luc-de-Béarn, 10 May 1391. Peyrolet, crestian of Luc, binds himself to Berdolet, who acts for all the crestians in the works of the castle of Montaner, to bring a receipt, or go to prison in its tower.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "promises",
+     "words": "prometo, autreya es obliga",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Peyrolet, crestian of Luc",
+       "group": "COM.AGOTE"
+      },
+      {
+       "role": "addressee",
+       "who": "Berdolet, crestian of Luc",
+       "group": "COM.AGOTE"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Peyrolet and Berdolet",
+     "relation": "are called",
+     "kind": "called",
+     "holds": "lasting",
+     "object": "crestians of Luc",
+     "subject_group": "COM.AGOTE"
+    },
+    {
+     "key": "s2",
+     "subject": "Berdolet",
+     "relation": "acts for all the crestians in",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "the works of the castle of Montaner",
+     "subject_group": "COM.AGOTE",
+     "object_group": "COM.AGOTE"
+    },
+    {
+     "key": "s3",
+     "subject": "Peyrolet",
+     "relation": "goes to be held in",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the tower of the castle",
+     "subject_group": "COM.AGOTE",
+     "norm": "must"
+    },
+    {
+     "key": "s4",
+     "subject": "Johan",
+     "relation": "is called",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "crestian of Sus",
+     "subject_group": "COM.AGOTE"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Peyrolet, crestiaa de Luc"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "procurador deus crestiaas de las obres deu casteg de Montaner"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "s’en sera entrat tenir saub arrest en la tor"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Johan, crestiaa de Ssus"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-057a",
+   "passages": [
+    "T-24119f442405"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Monzón, 5 December 1533. The suburb of San Juan in Xàtiva, once the moorish quarter, has its own justice. The city's officer comes in, takes arms from the new converts and even the skittles and bowls from those who play. They ask that, now they are Christians, they be treated better. The king passes it to the viceroys.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "vos dezimos cometemos y rogamos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the emperor Carlos V"
+      },
+      {
+       "role": "addressee",
+       "who": "Queen Germana and the duke of Calabria, viceroys of Valencia"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "nos ha sido recorrido por parte de miguel cerda",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Miguel Cerdà, syndic of the suburb",
+       "group": "REL.MORISCO"
+      },
+      {
+       "role": "addressee",
+       "who": "the emperor"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the justice of the city",
+     "relation": "has tried to take from the new converts",
+     "kind": "acts",
+     "holds": "often",
+     "object": "their arms",
+     "object_group": "REL.MORISCO"
+    },
+    {
+     "key": "s2",
+     "subject": "the justice of the city",
+     "relation": "takes when they play",
+     "kind": "acts",
+     "holds": "often",
+     "object": "their skittles and bowls",
+     "object_group": "REL.MORISCO",
+     "ideas": [
+      {
+       "idea": "persecuted",
+       "word": "birlos"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the justice of the city",
+     "relation": "meddles in",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the suburb",
+     "norm": "banned"
+    },
+    {
+     "key": "s4",
+     "subject": "the people of the suburb",
+     "relation": "have come to",
+     "kind": "becomes",
+     "holds": "once",
+     "object": "the Catholic faith",
+     "subject_group": "REL.MORISCO",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "catholica"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "the people of the suburb",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "better treated",
+     "subject_group": "REL.MORISCO",
+     "norm": "must"
+    },
+    {
+     "key": "s6",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s5"
+    },
+    {
+     "key": "s7",
+     "subject": "the king",
+     "relation": "wants",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "the good and growth of the suburb",
+     "object_group": "REL.MORISCO"
+    },
+    {
+     "key": "s8",
+     "subject": "the viceroys",
+     "relation": "find out the truth and",
+     "kind": "acts",
+     "holds": "once",
+     "object": "provide",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "ha intentado de tomar las armas en los limitos del dicho raval a los nuevos convertidos"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "tomar les los birlos y bolas quando juegan en las eras"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "forbids",
+     "words": "no se entremeta en cosa delas suso dichas"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "agora que los del dicho Raval son reduzidos a nuestra sancta fe catholica"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "sean mejor tratados y conservados en sus drechos"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "sea razon que agora que los del dicho Raval son reduzidos"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "desseamos el bien augmento y buen govierno delos vezinos"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "calls_for",
+     "words": "informados bien dela verdad de como todo lo suso dicho passa"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-057b",
+   "passages": [
+    "T-2527375aec1c",
+    "T-266afba89039",
+    "T-66083195216b",
+    "T-90fa4c9f28ba"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Toledo, April 1534. Licences to beg for ransoms: Martín de la Malla of Orihuela for his mother and his brother, a priest; Juan Ruiz de la Batalla for his brother, a friar in Tunis; Jerónimo Oliver of Elche for two sons caught on the shore and taken to Tetouan.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "ut fide dignorum Informacione et testimonio percepimus",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the emperor Carlos V"
+      },
+      {
+       "role": "addressee",
+       "who": "all the faithful"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "exhibita et presentata per hieronimum oliver",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the kin of the captives",
+       "group": "LEG.CAPTIVE"
+      },
+      {
+       "role": "addressee",
+       "who": "the emperor"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Martín de la Malla, his mother and his brother",
+     "relation": "were taken near Mallorca by",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "barbarians, enemies of the faith",
+     "subject_group": "LEG.CAPTIVE",
+     "object_group": "REL.MUSLIM"
+    },
+    {
+     "key": "s2",
+     "subject": "the captives",
+     "relation": "were held",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "inhumanly",
+     "subject_group": "LEG.CAPTIVE",
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "miserabilem"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "Martín",
+     "relation": "left in the hands of the infidels",
+     "kind": "acts",
+     "holds": "once",
+     "object": "his mother and brother",
+     "object_group": "LEG.CAPTIVE"
+    },
+    {
+     "key": "s4",
+     "subject": "fray Francisco de la Batalla",
+     "relation": "suffers in Tunis for the faith",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "many hurts of the body",
+     "subject_group": "LEG.CAPTIVE"
+    },
+    {
+     "key": "s5",
+     "subject": "his keeper",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "treacherous",
+     "subject_group": "REL.MUSLIM"
+    },
+    {
+     "key": "s6",
+     "subject": "the two sons of Jerónimo Oliver",
+     "relation": "suffer in Tetouan",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "hunger, thirst and torments",
+     "subject_group": "LEG.CAPTIVE",
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "sitim"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "subject": "the kin",
+     "relation": "can pay without",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "alms",
+     "norm": "can",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "paupertatem"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "a barbaris sancte fidei catholice inimicis"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "In miserabilem captivitatem ducti ubi per aliquod tempus Inhumane detenti"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "relicto prefatis matre et fratre in ipsorum infidelium manibus"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "complura corporis detrimenta pro christi fide patitur"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Cum illius perfido detentore"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "ubi famem sitim labores corporeos et etiam alia tormenta pro fide christi paciuntur"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "maximam paupertatem prefatam quantitatem persolvere non poss"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-058",
+   "passages": [
+    "T-62d8995a515f",
+    "T-6b548e549b42",
+    "T-f8e5c7d53fb2"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Burgos, 5 December 1506. Shipmasters of Biscay and Guipúzcoa complain that Joan Castelló, consul in Barcelona, has been reconciled twice by the Inquisition and his sambenito hangs in Santo Domingo: he may hold no public office. The crown orders him to keep the law.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "vos mando q(ue) veades las dichas cartas e pragmaticas",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the crown"
+      },
+      {
+       "role": "addressee",
+       "who": "Joan Castelló and the judges of Barcelona",
+       "group": "REL.PENANCED"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "me fue fecha rrelaçion por su petiçion",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the shipmasters of Biscay and Guipúzcoa"
+      },
+      {
+       "role": "addressee",
+       "who": "the crown"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Joan Castelló",
+     "relation": "has been twice",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "reconciled",
+     "subject_group": "REL.PENANCED"
+    },
+    {
+     "key": "s2",
+     "subject": "his sambenito",
+     "relation": "hangs as a sign in",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "the monastery of Santo Domingo",
+     "subject_group": "REL.PENANCED",
+     "ideas": [
+      {
+       "idea": "infamous",
+       "word": "sanbenyto"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "Joan Castelló",
+     "relation": "may hold",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "a public office",
+     "subject_group": "REL.PENANCED",
+     "norm": "may"
+    },
+    {
+     "key": "s4",
+     "subject": "Joan Castelló",
+     "relation": "acts as",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "consul",
+     "subject_group": "REL.PENANCED"
+    },
+    {
+     "key": "s5",
+     "kind": "link",
+     "relation": "contradicts",
+     "from": "s4",
+     "to": "s3"
+    },
+    {
+     "key": "s6",
+     "subject": "Joan Castelló",
+     "relation": "holds",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the office of consul",
+     "subject_group": "REL.PENANCED",
+     "norm": "banned"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "syendo como soys rreconçiliado dos vezes"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "v(uest)ro sanbenyto puesto por señal"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no podiendo vsar ni exerçer ofi(çi)o pu(bli)co"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "diz q(ue) vos vsays del ofi(çi)o de consul"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "lo q(ua)l es contra la dicha pragmatica"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "forbids",
+     "words": "no vos consientan thener el dicho ofi(çi)o"
+    }
+   ],
+   "markers": [
+    {
+     "words": "diz q(ue) vos vsays",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c4",
+       "sure": "stated"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-059",
+   "passages": [
+    "T-40dd2cdec4cb"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Peyrot, cagot of Monein, will learn the carpenter's trade for five years from Jehan, cagot of Pardies, 1532.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "s’engage à apprendre pendant cinq ans",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the notary of Pau"
+      },
+      {
+       "role": "addressee",
+       "who": "-"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Peyrot and Jehan",
+     "relation": "are called",
+     "kind": "called",
+     "holds": "lasting",
+     "object": "cagots",
+     "subject_group": "COM.AGOTE"
+    },
+    {
+     "key": "s2",
+     "subject": "Peyrot",
+     "relation": "learns for five years, from Jehan,",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "carpentry",
+     "subject_group": "COM.AGOTE",
+     "amount": "5",
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "charpentier"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Peyrot, cagot de Monein"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "le métier de charpentier"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-060a",
+   "passages": [
+    "T-4776a1af4efb"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Valladolid, 5 February 1515. Juan, a black man enslaved to the merchant Joan Anglada of Mallorca, cut the watchman's son-in-law, who was provoking him; in prison he was charged with an earlier death. Owners and hurt had all come to terms, and by the island's custom that ends it. The regent banished him for ever, or the gallows. Now he may only stay indoors, and the owner needs him outside.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "encargamos y mandamos q(ue) hauiendo el respecto",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Fernando II of Aragon"
+      },
+      {
+       "role": "addressee",
+       "who": "Miguel de Gurrea, lieutenant in Mallorca"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "ha sydo recorrido a nos diziendo",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Joan Anglada, merchant"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y2",
+     "force": "tells",
+     "words": "alli le acusaro(n)",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "those who accused Juan"
+      },
+      {
+       "role": "addressee",
+       "who": "-"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y2",
+     "force": "orders",
+     "words": "dio sentencia de destierro p(er)petual",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the regent of Mallorca"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Juan, a black man, enslaved,",
+     "relation": "wounded with a knife",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the watchman's son-in-law",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s2",
+     "subject": "the watchman",
+     "relation": "had provoked",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Juan",
+     "object_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s3",
+     "subject": "Juan",
+     "relation": "had killed",
+     "kind": "acts",
+     "holds": "once",
+     "object": "another man's enslaved man",
+     "subject_group": "ORI.NEGRO",
+     "object_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "murderer",
+       "word": "muerto"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "the watchman and his son-in-law",
+     "relation": "forgave",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Juan",
+     "object_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s5",
+     "subject": "the law",
+     "relation": "has any say when the owners agree in what is done by",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "enslaved people",
+     "object_group": "LEG.ENSLAVED",
+     "amount": "none"
+    },
+    {
+     "key": "s6",
+     "subject": "Juan",
+     "relation": "is banished for ever, and if found",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "hanged",
+     "subject_group": "ORI.NEGRO",
+     "norm": "must"
+    },
+    {
+     "key": "s7",
+     "subject": "Anglada",
+     "relation": "needs Juan's work",
+     "kind": "tied",
+     "holds": "for_now",
+     "object": "outside the house",
+     "object_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "useful",
+       "word": "seruirse"
+      }
+     ]
+    },
+    {
+     "key": "s8",
+     "subject": "the lieutenant",
+     "relation": "decides with all",
+     "kind": "acts",
+     "holds": "once",
+     "object": "fairness",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "dio con vn cuchillo a vn hierno de aq(ue)ll"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "haziendole sobras el maestre de guayta"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "hauia muerto vn esclauo de otro"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "p(er)donaro(n) al dicho Sclauo"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "siendo Los senyores concordes, de semejantes cosas fechas por esclauos la Justicia no tiene que hazer en ello"
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "si era hallado enel reyno que fuesse enforcado"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "tiene necessidat de seruirse del de fuera de casa"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "calls_for",
+     "words": "hauiendos enello con toda equitat"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-060b",
+   "passages": [
+    "T-5ec8d2cca477",
+    "T-ae0a974a92bf"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Medina, 2 March 1515. Joan Gomban has the oven of the moorish quarter of Alzira and pays the hospital out of it. The bailiff Rodrigo de Salcedo is building another there, trusting that the moors under his rule will use it. The king has the building stopped while he looks into it.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "vos diem encarregam y manam que rebau la Informacio",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Fernando II of Aragon"
+      },
+      {
+       "role": "addressee",
+       "who": "the bailiff general of Valencia"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "supplicant nos per co fos de nostra merce",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Joan Gomban"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the bailiff of Alzira",
+     "relation": "builds in the moorish quarter",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "another oven",
+     "object_group": "REL.MUDEJAR"
+    },
+    {
+     "key": "s2",
+     "subject": "the bailiff",
+     "relation": "has jurisdiction over",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "the moors",
+     "object_group": "REL.MUDEJAR"
+    },
+    {
+     "key": "s3",
+     "subject": "the moorish quarter",
+     "relation": "needs",
+     "kind": "tied",
+     "holds": "for_now",
+     "object": "another oven",
+     "object_group": "REL.MUDEJAR"
+    },
+    {
+     "key": "s4",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s1"
+    },
+    {
+     "key": "s5",
+     "subject": "the bailiff",
+     "relation": "goes on with",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "the oven",
+     "norm": "banned"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "fer un altre forn en la dita moreria"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "puix te Iurisdiccio en los moros de aquella"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "sens tenir necessitat de altre forn"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "creent que puix te Iurisdiccio en los moros"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "forbids",
+     "words": "fareu sobreseure"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-060c",
+   "passages": [
+    "T-8870d7dc7062"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Segovia, 30 July 1514. Cabras, in Sardinia, lies by the sea and is raided every year by Saracens and Turks, who once carried off all its people. The king frees it of all dues for ten years, so that they bear the fear and keep watch.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "vos facimus liberos exemptos et Immunes",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Fernando II of Aragon"
+      },
+      {
+       "role": "addressee",
+       "who": "the people of Cabras"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "supplicati vestri pro parte",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the people of Cabras"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the town",
+     "relation": "is troubled every year by",
+     "kind": "undergoes",
+     "holds": "often",
+     "object": "Saracen and Turkish pirates",
+     "object_group": "REL.MUSLIM",
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "piratis"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the Turks",
+     "relation": "carried off captive",
+     "kind": "acts",
+     "holds": "once",
+     "object": "all the people of the town",
+     "subject_group": "REL.MUSLIM",
+     "object_group": "LEG.CAPTIVE"
+    },
+    {
+     "key": "s3",
+     "subject": "the people of Cabras",
+     "relation": "live in",
+     "kind": "classed",
+     "holds": "for_now",
+     "object": "constant fear",
+     "ideas": [
+      {
+       "idea": "fearful",
+       "word": "timore"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "the people of Cabras",
+     "relation": "are free of all dues for",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "ten years",
+     "norm": "must",
+     "amount": "10"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "quot annis a piratis Saracenis et turquis ibidem frequenter discurentibus molestatur"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "turchi radicitus omnes predicte ville habitatores captivos asportaverant"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "sitisque Incontinuo timore"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "per tempus annorum decem"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-061",
+   "passages": [
+    "T-603129758762"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Valladolid, 2 January 1555. Princess Juana writes to her brother and her father, twice over: the bishop of Tortosa has been to Valencia for the reform of the new converts. She asks for a decision on taking away their arms. She has told the lords to forbid their vassals the ceremonies.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "El obispo de Tortosa fue ala ciudad de valencia",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Princess Juana, regent"
+      },
+      {
+       "role": "addressee",
+       "who": "Prince Felipe and the emperor"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "q(ue) se resuelua con la breuedad possible",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Princess Juana"
+      },
+      {
+       "role": "addressee",
+       "who": "the emperor"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "orders",
+     "words": "he mandado screuir alos perlados",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Princess Juana"
+      },
+      {
+       "role": "addressee",
+       "who": "the prelates and lords of Valencia"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the bishop of Tortosa",
+     "relation": "went to Valencia to see to",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the reform of the new converts",
+     "object_group": "REL.MORISCO"
+    },
+    {
+     "key": "s2",
+     "subject": "the new converts",
+     "relation": "are stripped of",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "their arms",
+     "subject_group": "REL.MORISCO",
+     "norm": "must"
+    },
+    {
+     "key": "s3",
+     "subject": "this",
+     "relation": "is of",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "great weight"
+    },
+    {
+     "key": "s4",
+     "subject": "the lords' vassals",
+     "relation": "keep",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "those ceremonies and rites",
+     "subject_group": "REL.MORISCO",
+     "norm": "banned",
+     "ideas": [
+      {
+       "idea": "rebel",
+       "word": "ritos"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "para entender en la reformacion delos nuevame(n)te convertidos"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "se aura de tener en quitar las armas alos dichos nuevame(n)te convertidos"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "por ser cosa de tanto peso y qualidad"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "forbids",
+     "words": "q(ue) no permitan q(ue) sus vassallos hagan las dichas cirimonias y ritos"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-062",
+   "passages": [
+    "T-542ec8961b5f",
+    "T-edb6f1d1c180",
+    "T-f122ce41678d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Saint-Cricq, 22 June 1439. Arnaud, «son of the place and crestianat» of Saint-Cricq and owner of that of Sorde, gives a pair of oxen; his brother Peyrot is head of the cagots' place.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "donne une paire de bœufs",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the notary of Pau"
+      },
+      {
+       "role": "addressee",
+       "who": "-"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Arnaud",
+     "relation": "is the owner of",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "the crestianat of Sorde",
+     "subject_group": "COM.AGOTE"
+    },
+    {
+     "key": "s2",
+     "subject": "Peyrot, his brother,",
+     "relation": "is head of",
+     "kind": "tied",
+     "holds": "for_now",
+     "object": "the cagoterie of Saint-Cricq",
+     "subject_group": "COM.AGOTE"
+    },
+    {
+     "key": "s3",
+     "subject": "Étienne, the witness,",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "lasting",
+     "object": "cagot of Peyrehorade",
+     "subject_group": "COM.AGOTE"
+    },
+    {
+     "key": "s4",
+     "subject": "Arnaud",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "object": "a pair of oxen",
+     "subject_group": "COM.AGOTE"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "proprietary deu loc et crestiantat de Sorde"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "chef de la cagoterie de Saint-Cricq"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Témoin, Étienne, cagot de Peyrehorade"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "donne une paire de bœufs"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-063",
+   "passages": [
+    "T-bc5cd17ce938"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Momour, 4 August 1471. The start of an order against master Ramon, chrestian of the place, his wife, son-in-law, daughter and all his household. What they may not do was not copied.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "maeste Ramon, chrestian deudit loc",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the notary of Pau, for the authority"
+      },
+      {
+       "role": "addressee",
+       "who": "Ramon and his household",
+       "group": "COM.AGOTE"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "master Ramon",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "lasting",
+     "object": "chrestian of Momour",
+     "subject_group": "COM.AGOTE"
+    },
+    {
+     "key": "s2",
+     "subject": "the order",
+     "relation": "falls also on",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "his wife, son-in-law, daughter and household",
+     "object_group": "COM.AGOTE"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "chrestian deudit loc de Momor"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "que eg ni sa molher, gendre, filhe, ni autes de ssa familie"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-064",
+   "passages": [
+    "T-0ce3dabed2d3"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Mugron, 10 March 1630. The parents of the child Bernard are «gésitains».",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Bernard de Puntenabe, fils naturel et légitime",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the parish register of Mugron"
+      },
+      {
+       "role": "addressee",
+       "who": "-"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Vincent de Puntenabe and Catherine de Gardère",
+     "relation": "are called",
+     "kind": "called",
+     "holds": "lasting",
+     "object": "gésitains",
+     "subject_group": "COM.AGOTE"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "de Catherine de Gardère, gésitains"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-065",
+   "passages": [
+    "T-f0870a1ce78d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Barcelona, 11 September 1484. Gaspar Riart of Girona is charged with raping a girl who served in his father's house. He complains that the officers do not send the papers. The infante's judge finds nothing yet to hold him for: he goes out on fifty pounds' bail, and witnesses may still be taken. The girl has no name and nobody speaks for her.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "mandamus vobis et cuilibet vestrum",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the infante Enrique, lieutenant of the king"
+      },
+      {
+       "role": "addressee",
+       "who": "the veguer and judge of Girona"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "plura querelose coram nobis",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Gaspar Riart"
+      },
+      {
+       "role": "addressee",
+       "who": "the infante"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "tells",
+     "words": "delatum seu Inculpatum",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "those who accuse Gaspar"
+      },
+      {
+       "role": "addressee",
+       "who": "the officers of Girona"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y1",
+     "force": "tells",
+     "words": "fuit visum dictum Gasparem non esse detinendum",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ponç d'Orcs, judge"
+      },
+      {
+       "role": "addressee",
+       "who": "the infante"
+      }
+     ],
+     "obtained": "inquiry"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Gaspar Riart",
+     "relation": "raped",
+     "kind": "acts",
+     "holds": "once",
+     "object": "a girl who served in his father's house",
+     "object_group": "OCC.SERVANT"
+    },
+    {
+     "key": "s2",
+     "subject": "the officers",
+     "relation": "have been slow and careless with",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "the papers"
+    },
+    {
+     "key": "s3",
+     "subject": "Gaspar",
+     "relation": "is freed and paid by his accusers",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "costs and harm",
+     "norm": "must"
+    },
+    {
+     "key": "s4",
+     "subject": "Gaspar",
+     "relation": "should be held for",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "what is said against him",
+     "norm": "must"
+    },
+    {
+     "key": "s5",
+     "subject": "Gaspar",
+     "relation": "is let out on bail of",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "fifty pounds",
+     "norm": "must",
+     "amount": "50"
+    },
+    {
+     "key": "s6",
+     "subject": "the officers",
+     "relation": "take any",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "new witnesses",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y3",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Inculpatum de violacione cuiusdam puelle que loco ancille"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "propter moram et negligenciam"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "expensas et damna a querelantibus uti Justicia suadet reffici"
+    },
+    {
+     "key": "c4",
+     "saying": "y4",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "non esse detinendum ex hiis que contra eum opponuntur"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "detis ad Manuleutam Quinquaginta librarum"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "si aliqui testes Invenientur"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-066",
+   "passages": [
+    "T-4f879a2c0ab1",
+    "T-546f1d8ad29b"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Roquefort, 14 February 1669. The father is «gezitain and carpenter»; the godfather is «gezitain too».",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "A été baptisé Anthonine Despagnet",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the parish register of Roquefort"
+      },
+      {
+       "role": "addressee",
+       "who": "-"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Antoine Despagnet, the father,",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "lasting",
+     "object": "gezitain and carpenter",
+     "subject_group": "COM.AGOTE",
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "charpentier"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "Jean Lacrouts, the godfather,",
+     "relation": "is called too",
+     "kind": "called",
+     "holds": "lasting",
+     "object": "gezitain",
+     "subject_group": "COM.AGOTE"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Antoine Despagnet gezitain et charpentier"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Parrain Jean Lacrouts, aussi gezitain"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-067",
+   "passages": [
+    "T-7bda606ce1f7",
+    "T-8f31517f0f7a",
+    "T-a35fb0b21466"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The washerwoman's pay at the hospital of Arahal, 1746 to 1757: twenty-four ducats a year, and thirty-three reales for the church linen; María del Pozo, from 1750, twenty-six ducats with the church linen in.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Sirve la plaza de Lavandera",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the hospital of Arahal"
+      },
+      {
+       "role": "addressee",
+       "who": "-"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the washerwoman of the hospital",
+     "relation": "is paid each year",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "twenty-four ducats, and thirty-three reales",
+     "subject_group": "OCC.SERVANT",
+     "amount": "24"
+    },
+    {
+     "key": "s2",
+     "subject": "María del Pozo, washerwoman,",
+     "relation": "is paid each year",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "twenty-six ducats",
+     "subject_group": "OCC.SERVANT",
+     "amount": "26"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "a q(uie)n se dan Veinte y quatro duc(ado)s cada a(ño)"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "María del Pozo p(o)r Veinte y seis duc(ado)s cada a(ño)"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-068",
+   "passages": [
+    "T-7ae8b0b2988c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Bonnut, 16 October 1633. The godparents are «gesuitains», the parents «not gésitains»: here the entry marks also who is not.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "sont parrain et marraine de Brune de Minville",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the parish register of Bonnut"
+      },
+      {
+       "role": "addressee",
+       "who": "-"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Estienne d'Araignés and Brune de Labaig",
+     "relation": "are called",
+     "kind": "called",
+     "holds": "lasting",
+     "object": "jésuitains",
+     "subject_group": "COM.AGOTE"
+    },
+    {
+     "key": "s2",
+     "subject": "Pierre de Minville and Marie de Laborde",
+     "relation": "are",
+     "kind": "called",
+     "holds": "lasting",
+     "object": "gésitains",
+     "subject_group": "COM.AGOTE"
+    },
+    {
+     "key": "s3",
+     "subject": "the two jésuitains",
+     "relation": "are godparents of",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Brune, a child of others",
+     "subject_group": "COM.AGOTE",
+     "ideas": [
+      {
+       "idea": "equal",
+       "word": "marraine"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Brune de Labaig, jésuitains"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "Marie de Laborde, non gésitains"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "sont parrain et marraine de Brune de Minville"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-069",
+   "passages": [
+    "T-10de4db0b991",
+    "T-c27d7dd6ed73"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Barcelona, 12 March 1481. Faraig Aucoudor, a moor of Lleida, appeals against the qadi. The king gives the case to a Christian lawyer, who may take the alfaquí as adviser, since it is between moors, and judge by their law.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "vobis de cuius fide et peritia",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Fernando II of Aragon"
+      },
+      {
+       "role": "addressee",
+       "who": "Joan de Bardaxí, lawyer of Lleida"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "Causam appellacionis ad nos emisse",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Faraig Aucoudor",
+       "group": "REL.MUDEJAR"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Faraig",
+     "relation": "is at law with",
+     "kind": "tied",
+     "holds": "for_now",
+     "object": "the qadi of the moors of Lleida",
+     "subject_group": "REL.MUDEJAR",
+     "object_group": "REL.MUDEJAR"
+    },
+    {
+     "key": "s2",
+     "subject": "the lawyer",
+     "relation": "may take as adviser",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the alfaquí of the moors",
+     "object_group": "REL.MUDEJAR",
+     "norm": "may",
+     "ideas": [
+      {
+       "idea": "able",
+       "word": "Alfaquino"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the case",
+     "relation": "is judged by",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the sunna and sharia of the moors",
+     "object_group": "REL.MUDEJAR",
+     "norm": "must"
+    },
+    {
+     "key": "s4",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s1",
+     "to": "s2"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Inter predictum faraig ex una et alcadium Sarracenorum"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "Alfaquino dictorum agarenorum procedendo"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "secundum çunam et xaram agarenorum"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "eo quia agitur Inter agarenos"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-070",
+   "passages": [
+    "T-80178b79963b"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Capbreton, 20 August 1606. The town pays «Petit l'Agot» four pounds: his group has become his name.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "ay paigé, par permission des juratz",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the treasurer of Capbreton"
+      },
+      {
+       "role": "addressee",
+       "who": "-"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Petit l'Agot",
+     "relation": "was paid",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "four pounds",
+     "subject_group": "COM.AGOTE",
+     "amount": "4"
+    },
+    {
+     "key": "s2",
+     "subject": "he",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "lasting",
+     "object": "Petit l'Agot",
+     "subject_group": "COM.AGOTE"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "à Petit l’Agot quatre livres"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "à Petit l’Agot"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-071",
+   "passages": [
+    "T-05ef2270dfaa"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Vitoria, January 1524. Juan Aragonés, living in Rodalquilar, was taken with his wife and only son to Tetouan. He left both as a pledge for two hundred and eighty gold ducats.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "uti per Instrumentum publicum testimoniale constare videtur",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the emperor Carlos V"
+      },
+      {
+       "role": "addressee",
+       "who": "all the faithful"
+      }
+     ],
+     "voice": "we_office"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Juan Aragonés, his wife and his son",
+     "relation": "were taken captive by",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "enemies of the faith",
+     "subject_group": "LEG.CAPTIVE",
+     "object_group": "REL.MUSLIM"
+    },
+    {
+     "key": "s2",
+     "subject": "Juan",
+     "relation": "promised for the ransom",
+     "kind": "acts",
+     "holds": "once",
+     "object": "two hundred and eighty gold ducats",
+     "subject_group": "LEG.CAPTIVE",
+     "amount": "280"
+    },
+    {
+     "key": "s3",
+     "subject": "Juan",
+     "relation": "left as a pledge",
+     "kind": "acts",
+     "holds": "once",
+     "object": "his wife and son",
+     "subject_group": "LEG.CAPTIVE",
+     "object_group": "LEG.CAPTIVE"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "ab Infidelibus et sancte fidei nostre Inimicis captivati"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "ducentos octuaginta ducatos aureos"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "pro cuius securitate dictam eius uxorem et filium dimisit"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-072",
+   "passages": [
+    "T-31a91507f31e",
+    "T-3c089f5a65b5"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Madrid, 19 September 1539. The new converts of Benifallet complain that, being Christians, they are made to pay more than the tithe of the old Christians. The council has not answered the king. He asks again.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "les mandareys de n(uest)ra p(ar)te",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the emperor Carlos V"
+      },
+      {
+       "role": "addressee",
+       "who": "the marquis, lieutenant general"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "cierto agrauio q(ue) pretiende(n)",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the new converts of Benifallet",
+       "group": "REL.MORISCO"
+      },
+      {
+       "role": "addressee",
+       "who": "the emperor"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the new converts of Benifallet",
+     "relation": "are made to pay",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "more than the old Christians",
+     "subject_group": "REL.MORISCO"
+    },
+    {
+     "key": "s2",
+     "subject": "the new converts",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "Christians",
+     "subject_group": "REL.MORISCO",
+     "ideas": [
+      {
+       "idea": "equal",
+       "word": "siendo"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the council",
+     "relation": "has",
+     "kind": "acts",
+     "holds": "once",
+     "object": "answered"
+    },
+    {
+     "key": "s4",
+     "subject": "the council",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "object": "its answer",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "haziendoles pagar siendo xp(ist)ianos mas dela decima q(ue) los xp(ist)ianos viejos pagan"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "siendo xp(ist)ianos"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no nos han respondido"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "q(ue) hos den la respuesta"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-073a",
+   "passages": [
+    "T-03f377e4179f",
+    "T-6c0f642e55a8"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Barcelona, 1480. The king calls to his own court the cases of the poor: the hospital of Santa Creu with the widow Joana Comes and her daughter Eulàlia, and Joan Torró, once a furrier in Tortosa. They pay nothing for the letters; clerks must copy for him free. The other side has eight days.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "vos et vestrum quemlibet citamus",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Fernando II of Aragon"
+      },
+      {
+       "role": "addressee",
+       "who": "Bernat Argimir, and three men of Tortosa"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "Eodem Igitur paupere Instante",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the poor who plead",
+       "group": "POV.POOR"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Joana, widow, and her daughter Eulàlia",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "for_now",
+     "object": "poor and wretched",
+     "subject_group": "POV.POOR",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "pauperes"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "Joan Torró, once a furrier,",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "object": "poor and wretched",
+     "subject_group": "POV.POOR",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "pauperis"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the cases of the poor",
+     "relation": "are heard by",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the king's own court",
+     "norm": "must"
+    },
+    {
+     "key": "s4",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s3"
+    },
+    {
+     "key": "s5",
+     "subject": "Joan Torró",
+     "relation": "is charged by the clerks",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "a fee",
+     "subject_group": "POV.POOR",
+     "norm": "banned"
+    },
+    {
+     "key": "s6",
+     "subject": "the poor",
+     "relation": "paid for the letters",
+     "kind": "acts",
+     "holds": "once",
+     "object": "anything",
+     "subject_group": "POV.POOR"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "matrem et filiam pauperes et miserabiles personas"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "olim pelliparii pauperis et miserabilis persone"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "ad nostram sacram audienciam evocavimus"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Quia nos pretextu paupertatis"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "forbids",
+     "words": "nullo ab eodem paupere exacto salario"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "Nihil solvit quia pauper"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-073b",
+   "passages": [
+    "T-572768161582",
+    "T-ae2e58037eb7"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Barcelona, 23 December 1480. Francesc Valls, surgeon of Ciutadella, bought a Saracen man for sixty pounds; then the man's true owner took him back. The buyer wants the seller called to answer.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "vos citamus vobisque dicimus et mandamus",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Fernando II of Aragon"
+      },
+      {
+       "role": "addressee",
+       "who": "Miquel Diermendariz, knight"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "Expositum extitit coram nobis",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Francesc Valls, surgeon"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "an enslaved man of the Saracen nation",
+     "relation": "was sold for",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "sixty pounds",
+     "subject_group": "LEG.ENSLAVED",
+     "amount": "60",
+     "ideas": [
+      {
+       "idea": "beast_or_thing",
+       "word": "venditus"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the enslaved man",
+     "relation": "was claimed and taken by",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "his true owner",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s3",
+     "subject": "the buyer",
+     "relation": "suffered by it",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "great loss"
+    },
+    {
+     "key": "s4",
+     "subject": "the seller",
+     "relation": "comes before the judge within",
+     "kind": "acts",
+     "holds": "once",
+     "object": "twenty-six days",
+     "norm": "must",
+     "amount": "26"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "fuit venditus quidam servus nacione sarracenorum"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "evictus per suum verum dominum"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "In maximum dampnum et preiudicium"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "Infra viginti sex dies"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-073c",
+   "passages": [
+    "T-af42270f1d96"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "An appeal over a captive woman, Margarida: the bailiff of Xàtiva and the citizen Bernat Català went to law about her. She is only the matter of the case.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "Causam appellacionis ad nos emisse",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Fernando II of Aragon"
+      },
+      {
+       "role": "addressee",
+       "who": "Lluís de Cabanyelles, governor of Valencia"
+      }
+     ],
+     "voice": "we_office"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Joan Puig, bailiff of Xàtiva,",
+     "relation": "goes to law with Bernat Català over",
+     "kind": "tied",
+     "holds": "for_now",
+     "object": "a captive called Margarida",
+     "object_group": "LEG.CAPTIVE"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "pretextu cuiusdam captive appellate margarita"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-074",
+   "passages": [
+    "T-6a0297363598",
+    "T-83796f274f79",
+    "T-98cd3f3f551f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Mont-de-Marsan, 1670. The tax roll lists the houses of the cagots with what each pays: forty, twenty, thirty écus. The words copied do not say the name.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Jean et Arnaud de Tamon père et fils",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the tax roll of Mont-de-Marsan"
+      },
+      {
+       "role": "addressee",
+       "who": "-"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Jean and Arnaud de Tamon",
+     "relation": "pay for house and garden",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "forty écus",
+     "norm": "must",
+     "amount": "40"
+    },
+    {
+     "key": "s2",
+     "subject": "Pierre Darrouzet",
+     "relation": "pays for house and garden",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "twenty écus",
+     "norm": "must",
+     "amount": "20"
+    },
+    {
+     "key": "s3",
+     "subject": "Navarrine de Casaubon and Jean Darrouzet, called Gillot,",
+     "relation": "pay",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "thirty écus",
+     "norm": "must",
+     "amount": "30"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "pour leur maison et jardrin en entier quarante escus"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "pour sa maison et jardrin vingt escus"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "pour son bien trente escus"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-075",
+   "passages": [
+    "T-71fd1eb1e224",
+    "T-81a9def9d32a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Burgos, 14 June 1508. María de Prados of Utiel: her husband Juan del Horno lost his mind in an illness. She asks for her share of the goods, and the rest for the man who keeps him and the children.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "me fue f(ec)ha rrelaçio(n) por su petiçio(n)",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the crown"
+      },
+      {
+       "role": "addressee",
+       "who": "the mayors of Utiel"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "me suplicava e pedia por m(erçe)d",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "María de Prados"
+      },
+      {
+       "role": "addressee",
+       "who": "the crown"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Juan del Horno",
+     "relation": "lost his mind in an illness and was left",
+     "kind": "becomes",
+     "holds": "once",
+     "object": "mad",
+     "subject_group": "HEA.MADNESS",
+     "ideas": [
+      {
+       "idea": "ill",
+       "word": "loco"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "María",
+     "relation": "is given of the goods",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "her share",
+     "norm": "must"
+    },
+    {
+     "key": "s3",
+     "subject": "Juan and his children",
+     "relation": "are kept out of",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "the other goods",
+     "subject_group": "HEA.MADNESS",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "perdio el seso e q(ue)do loco"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "le fuesen dados e entregados ala d(ic)ha mari(a) de prados"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "se ma(n)toviese el d(ic)ho su marido e sus fijos"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-076a",
+   "passages": [
+    "T-0f88813e2dd4",
+    "T-73542ddbddc7"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Barcelona, September 1519. Licences to beg: Joan Guàrdia for his son of twenty-seven, held in Algiers, hungry and thirsty; Joan Chaparino, already free, who owes two merchants fifty-two gold ducats.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Intelleximus quod diebus exactis(?)",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Carlos I"
+      },
+      {
+       "role": "addressee",
+       "who": "all the faithful"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "pro parte Joannis guardia",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Joan Guàrdia, father of a captive, and Joan Chaparino",
+       "group": "LEG.CAPTIVE"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Joan Guàrdia, the son,",
+     "relation": "is held in wretched bondage in",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "Algiers",
+     "subject_group": "LEG.CAPTIVE",
+     "object_group": "REL.MUSLIM",
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "miserabilem"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the son",
+     "relation": "suffers for the Christian faith",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "hunger, thirst and toil",
+     "subject_group": "LEG.CAPTIVE"
+    },
+    {
+     "key": "s3",
+     "subject": "the father",
+     "relation": "can",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "redeem him",
+     "norm": "can",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "paupertatem"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "Joan Chaparino",
+     "relation": "gave for his ransom, on loan,",
+     "kind": "acts",
+     "holds": "once",
+     "object": "fifty-two gold ducats",
+     "subject_group": "LEG.CAPTIVE",
+     "amount": "52"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "In miserabilem servitutem redactus"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "famem sitim laboresque corporeos Incessanter pro christiana Religione sustinet"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "propter suam magnam paupertatem et Indigentiam non valet suum filium predictum"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "duo et quinquaginta ducatos aureos quos ei comodarunt duo mercatores"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-076b",
+   "passages": [
+    "T-465b600a4b86"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Burgos, 27 February 1512, confirmed in Barcelona on 15 September 1519. A captive moor who is ransomed in Bugia or Algiers must also pay the king eleven doblas before he goes out: ten for the gate and one for the irons. If not, the owner loses the price and the moor becomes the king's.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "confirmamos y de nuevo concedemos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Carlos I"
+      },
+      {
+       "role": "addressee",
+       "who": "all captains and governors"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "orders",
+     "words": "statuhimos proveemos y ordenamos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Fernando II of Aragon"
+      },
+      {
+       "role": "addressee",
+       "who": "the officers of Bugia and Algiers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "any captive moor who is ransomed",
+     "relation": "pays for the gate and the irons",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "eleven doblas",
+     "subject_group": "LEG.CAPTIVE",
+     "norm": "must",
+     "amount": "11"
+    },
+    {
+     "key": "s2",
+     "subject": "the moor",
+     "relation": "goes free before",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "paying them",
+     "subject_group": "LEG.CAPTIVE",
+     "norm": "banned"
+    },
+    {
+     "key": "s3",
+     "subject": "the owner, if not,",
+     "relation": "loses",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "the price of the ransom",
+     "norm": "must"
+    },
+    {
+     "key": "s4",
+     "subject": "the ransomed moor, if not,",
+     "relation": "becomes",
+     "kind": "becomes",
+     "holds": "not_said",
+     "object": "the king's slave",
+     "subject_group": "REL.MUSLIM",
+     "norm": "must",
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "sclavo"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "in Oran",
+     "relation": "they already take from each moor",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the same eleven doblas",
+     "object_group": "REL.MUSLIM"
+    },
+    {
+     "key": "s6",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s5",
+     "to": "s1"
+    },
+    {
+     "key": "s7",
+     "subject": "that order",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "kept",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "qualquier moro Cativo que se rescatare ante de salir"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "forbids",
+     "words": "hasta haver aquellas pagado no pueda ser puesto en libertat"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "pierda el precio que le daran por el rescate"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "el tal moro que se rescatara sea nuestro sclavo"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "en la dicha Ciudad de oran se acostumbran levar y exigir de cada moro"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "por quanto a nos consta legitimamente"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "confirmamos y de nuevo concedemos la dicha e preinserta Real provision"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y2",
+     "sure": 2,
+     "says_en": "The irons he wore are charged to him",
+     "why_en": "\"una dobla por razon delos fierros\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-076c",
+   "passages": [
+    "T-a7e705187d89"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Barcelona, 22 December 1519. Vic's hospital takes in the poor and orphan children and cannot feed them. Joan Çaplana left it rents, once some girls had been helped to marry and some students paid; that was never done. The king lets the city coin a thousand pounds of small money to pay it.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "licenciam et facultatem et permissum",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Carlos I"
+      },
+      {
+       "role": "addressee",
+       "who": "the city of Vic"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "Magestati nostre humiliter supplicavit",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the syndic of Vic"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the poor and orphan children",
+     "relation": "are taken in by",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "the hospital",
+     "subject_group": "POV.POOR",
+     "ideas": [
+      {
+       "idea": "unprotected",
+       "word": "orfani"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the poor and the children",
+     "relation": "suffer",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "many hardships",
+     "subject_group": "POV.POOR"
+    },
+    {
+     "key": "s3",
+     "subject": "the girls and students",
+     "relation": "have been",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "paid"
+    },
+    {
+     "key": "s4",
+     "subject": "this work",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "so pious and praiseworthy"
+    },
+    {
+     "key": "s5",
+     "subject": "the city",
+     "relation": "coins small money for",
+     "kind": "acts",
+     "holds": "once",
+     "object": "a thousand pounds",
+     "norm": "may",
+     "amount": "1000"
+    },
+    {
+     "key": "s6",
+     "subject": "the money",
+     "relation": "is spent on",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "other works or uses",
+     "norm": "banned"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "receptantur christi pauperes et Infantes orfani"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "christi pauperes et Infantes multa detrimenta sustinent"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "hucusque non fuerunt solute ob malam administracionem"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "tam pium et laudabile opus"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "usque ad quantitatem Mille librarum"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "forbids",
+     "words": "non ad alia opera nec ad alios usus"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-077",
+   "passages": [
+    "T-623b5e961859"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Vieux-Boucau, 7 October 1642. The groom is «gésitain»; the bride carries no such word.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Mariage de « Jean de Labache, gésitain",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the parish register of Vieux-Boucau"
+      },
+      {
+       "role": "addressee",
+       "who": "-"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Jean de Labache",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "lasting",
+     "object": "gésitain",
+     "subject_group": "COM.AGOTE"
+    },
+    {
+     "key": "s2",
+     "subject": "Jean de Labache",
+     "relation": "married",
+     "kind": "tied",
+     "holds": "once",
+     "object": "Jeanne Dongieux",
+     "subject_group": "COM.AGOTE"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Jean de Labache, gésitain"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "et de Jeanne Dongieux"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-078",
+   "passages": [
+    "T-4577278c4398"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Two cagots exchange houses, 1383.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Échange de maisons",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the notary of Pau"
+      },
+      {
+       "role": "addressee",
+       "who": "-"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Guilhemet and Arnauld-Guilhem",
+     "relation": "are called",
+     "kind": "called",
+     "holds": "lasting",
+     "object": "cagots",
+     "subject_group": "COM.AGOTE"
+    },
+    {
+     "key": "s2",
+     "subject": "Guilhemet",
+     "relation": "exchanges houses with",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Arnauld-Guilhem, cagot of Lagor",
+     "subject_group": "COM.AGOTE",
+     "object_group": "COM.AGOTE"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Guilhemet, cagot d’Estiron"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Arnauld-Guilhem, cagot de Lagor"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-079a",
+   "passages": [
+    "T-0af5cab1ff7b"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Two men of the mountains of Jaca drowned crossing the river Gállego. Pedro Díez Daux may build a ferry there at his own cost.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "concedimus ac licencia(m) et facultatem plenarias",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Fernando II of Aragon"
+      },
+      {
+       "role": "addressee",
+       "who": "Pedro Díez Daux"
+      }
+     ],
+     "voice": "we_office"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "two men of Jaca",
+     "relation": "were drowned in",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the river Gállego"
+    },
+    {
+     "key": "s2",
+     "subject": "Pedro Díez Daux",
+     "relation": "keeps at his own cost",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "a ferry",
+     "norm": "may"
+    },
+    {
+     "key": "s3",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s1",
+     "to": "s2"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "submersi ibidem et sufocati fuerunt"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "construere et tenere"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Ob quam rem"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-079b",
+   "passages": [
+    "T-0d19fbc0f332",
+    "T-1abf4d857a0c",
+    "T-b66231999b49",
+    "T-f998afb776c1"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Camp before Granada, 2 September 1491. The king extends to fifteen more reconciled converts of Mallorca, weaver, merchant, tanner, broker, wives and widows, what he had granted others in April: to keep what came to them from kin condemned for heresy. They confess their faults. They have given five hundred and fifty gold ducats «for this holy war against the moors».",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "volem determinam e declaram que vosaltres quinze persones",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Fernando II of Aragon"
+      },
+      {
+       "role": "addressee",
+       "who": "Llorenç de Luna and fourteen more",
+       "group": "REL.PENANCED"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "Confessant v(ost)res culpes y errors",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the fifteen",
+       "group": "REL.PENANCED"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ],
+     "obtained": "not_stated"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "they",
+     "relation": "are commonly called",
+     "kind": "called",
+     "holds": "lasting",
+     "object": "reconciled converts",
+     "subject_group": "REL.PENANCED"
+    },
+    {
+     "key": "s2",
+     "subject": "the fifteen",
+     "relation": "have come to reconciliation and union with",
+     "kind": "becomes",
+     "holds": "once",
+     "object": "Holy Mother Church",
+     "subject_group": "REL.PENANCED",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "esglesia"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the fifteen",
+     "relation": "committed",
+     "kind": "acts",
+     "holds": "once",
+     "object": "faults and errors",
+     "subject_group": "REL.PENANCED"
+    },
+    {
+     "key": "s4",
+     "subject": "their parents and kin",
+     "relation": "are condemned, or will be, for",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the crime of heresy",
+     "subject_group": "REL.HERETIC"
+    },
+    {
+     "key": "s5",
+     "subject": "the fifteen",
+     "relation": "have a share in",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "the grant of April",
+     "subject_group": "REL.PENANCED",
+     "norm": "must"
+    },
+    {
+     "key": "s6",
+     "subject": "the fifteen",
+     "relation": "gave to the war against the moors",
+     "kind": "acts",
+     "holds": "once",
+     "object": "five hundred and fifty gold ducats",
+     "subject_group": "REL.PENANCED",
+     "object_group": "REL.MUSLIM",
+     "amount": "550"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "vulgarment dits conuersos reconciliats"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "son venguts aximateix a reconciliacio"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Confessant v(ost)res culpes y errors"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "condemnats o ques condemnaran daciauant per lo delicte dela heretica prauitat"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "siau aximateix compresos"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "nos hauen seruit de Cinchcents Cinquanta ducats dor"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "sure": 3,
+     "says_en": "The converts pay for the war on the moors to keep their dead kin's goods",
+     "why_en": "\"pa(ra) aiuda de aquesta sancta guerra contra los moros\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-079c",
+   "passages": [
+    "T-215908264ea2",
+    "T-74495a332eef",
+    "T-7640d1a06f92",
+    "T-7e1c59b362ab"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Córdoba, 12 September 1491. Joan Garcia, a Basque in Ibiza, lent money on a chest. The lieutenant Francesc Camaró gave out that the debtor was dead and that the lender had kept his money; without hearing him he took his enslaved man and woman, bought with his own work. Then the dead man came back. Garcia wants his ten ducats and the pay for three and a half months of the enslaved man's work.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "Al magnifich e amat Conseller nostre",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Fernando II of Aragon"
+      },
+      {
+       "role": "addressee",
+       "who": "Bernat Joan Çalba, governor of Ibiza"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "per exposicio no sens gran querela",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Joan Garcia, Basque"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y2",
+     "force": "tells",
+     "words": "dient que li eran stats comanats",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Francesc Camaró, lieutenant of the king's attorney"
+      },
+      {
+       "role": "addressee",
+       "who": "-"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y2",
+     "force": "tells",
+     "words": "confessa e dix",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Perrucho the sailor"
+      },
+      {
+       "role": "addressee",
+       "who": "-"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the sailor Perrucho",
+     "relation": "had left with Garcia",
+     "kind": "acts",
+     "holds": "once",
+     "object": "many ducats"
+    },
+    {
+     "key": "s2",
+     "subject": "Camaró",
+     "relation": "took from Garcia",
+     "kind": "acts",
+     "holds": "once",
+     "object": "an enslaved man and an enslaved woman",
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s3",
+     "subject": "Garcia",
+     "relation": "had bought them with",
+     "kind": "acts",
+     "holds": "once",
+     "object": "his own work and money",
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s4",
+     "subject": "Garcia",
+     "relation": "was",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "heard"
+    },
+    {
+     "key": "s5",
+     "subject": "Perrucho, given out for dead,",
+     "relation": "came to",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the island"
+    },
+    {
+     "key": "s6",
+     "subject": "Perrucho",
+     "relation": "had left with Garcia",
+     "kind": "acts",
+     "holds": "once",
+     "object": "any money"
+    },
+    {
+     "key": "s7",
+     "subject": "Camaró's charge",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "once",
+     "object": "slander"
+    },
+    {
+     "key": "s8",
+     "subject": "the enslaved man",
+     "relation": "was made to work for three and a half months",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "carrying salt",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s9",
+     "subject": "Garcia",
+     "relation": "is given back the ducats and",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the daily pay of the enslaved man",
+     "object_group": "LEG.ENSLAVED",
+     "norm": "must",
+     "ideas": [
+      {
+       "idea": "beast_or_thing",
+       "word": "Jornals"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y3",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "mas encara molts ducats o diners"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "li pres hun sclau e altra sclava"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "ab son treball e propries peccunies havia comprat"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no fou oyt ne li fou feta Justicia"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Lo dit perrucho qui pretenia esser mort arriba ala dita ylla"
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "diners alguns ne altres coses ell no havia comanat"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "fon en aço manifestada la calupnia"
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "fent li continuament treballar en portar e tarrejar(?) sal"
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "s9",
+     "stance": "calls_for",
+     "words": "ab los Jornals e treballs del dit sclau"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y2",
+     "sure": 3,
+     "says_en": "The work was the enslaved man's; the pay is claimed by his owner",
+     "why_en": "\"Jornals e treballs del dit sclau\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-079d",
+   "passages": [
+    "T-37bcfb4b397d",
+    "T-bb5b7c07530a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Barcelona, June 1493. Bernardino de Arévalo may beg for a year for the ransom of his brother.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Cum igitur bernardinus de arevalo",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Fernando II of Aragon"
+      },
+      {
+       "role": "addressee",
+       "who": "all the faithful"
+      }
+     ],
+     "voice": "we_office"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Bernardino's brother",
+     "relation": "is held by",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "infidel Saracens, enemies of the faith",
+     "subject_group": "LEG.CAPTIVE",
+     "object_group": "REL.MUSLIM"
+    },
+    {
+     "key": "s2",
+     "subject": "Bernardino",
+     "relation": "has set out to ask for",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "alms among the faithful"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "qui ab infidelibus sarracenis nostreque sancte fidei Catholice Inimicis detinetur"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "elemosinas Inter fideles christianos petere Instituit"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-079e",
+   "passages": [
+    "T-5a103d3b3c05",
+    "T-63551185914b",
+    "T-7a7b6a3496f7",
+    "T-c2fa26a1e2c4",
+    "T-e82632ba318d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "June 1491. Pere d'Eubrí Dezcallar's children hold a tax-free right of the mint of Mallorca. The Inquisition is auctioning it for what their father owed to people condemned for heresy. Without the exemption it will sell for nothing, and the crown loses too. The king has it judged fast.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "vos diem cometem e manam que vists",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Fernando II of Aragon"
+      },
+      {
+       "role": "addressee",
+       "who": "Ximén Pérez Escrivà de Romaní"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "Relacio nos es feta per part dels fills",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the heirs of Pere d'Eubrí Dezcallar"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the heirs",
+     "relation": "were sentenced by the inquisitors to pay what was owed to",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "people condemned for heresy",
+     "object_group": "REL.HERETIC"
+    },
+    {
+     "key": "s2",
+     "subject": "the right, sold without the exemption,",
+     "relation": "would go for",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "a mean price"
+    },
+    {
+     "key": "s3",
+     "subject": "the right, if it is found free,",
+     "relation": "is auctioned with",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the exemption",
+     "norm": "must"
+    },
+    {
+     "key": "s4",
+     "subject": "the auction",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "held up",
+     "norm": "banned"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "diverses persones condemnades per lo crim de heregia"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "se haurien liurar e donar per vil preu"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "provehireu e manareu la dita bossa"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "forbids",
+     "words": "la dita subastacio e exequcio no hagues star parada"
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-079f",
+   "passages": [
+    "T-669b08e34269",
+    "T-b411bd9642d9"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Barcelona, 28 June 1493. Berenguer de Bardaxí, lord of Pertusa, complains a year after the Jews were expelled: the commissioners took their goods without calling him, and those who hold them, his own vassals too, do not pay him the rents the Jews paid. The king has him heard.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "vos dezimos encargamos y mandamos expressamente",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Fernando II of Aragon"
+      },
+      {
+       "role": "addressee",
+       "who": "the commissioners of the expulsion of the Jews"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "Con grande querella han reccorrido a nos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Berenguer de Bardaxí, lord of Pertusa"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the Jews of his land",
+     "relation": "were",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "expelled",
+     "subject_group": "REL.JEW",
+     "ideas": [
+      {
+       "idea": "outcast",
+       "word": "expulsion"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the commissioners",
+     "relation": "seized and let others seize",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the goods of the Jews",
+     "object_group": "REL.JEW"
+    },
+    {
+     "key": "s3",
+     "subject": "the lord",
+     "relation": "is paid",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "the rents and taxes the Jews owed",
+     "object_group": "REL.JEW"
+    },
+    {
+     "key": "s4",
+     "subject": "the lord",
+     "relation": "is given what other barons have had from",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the goods of their Jews",
+     "object_group": "REL.JEW"
+    },
+    {
+     "key": "s5",
+     "subject": "the commissioners",
+     "relation": "do him",
+     "kind": "acts",
+     "holds": "once",
+     "object": "quick justice",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "sobre la expulsion delos Iudios desu tierra y lugares"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "muchos bienes mobles y sitios que fueron delos dichos Iudios"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no quieren responder ni pagar al dicho mossen belenguer las rentas"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "assi como diz que los otros barones que tenian vassallos Iudios"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "bien e presto y despachado complimiento de Iusticia"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y2",
+     "sure": 2,
+     "says_en": "What the lord mourns in the Jews is their rents",
+     "why_en": "\"las rentas drechos y cargos\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-registros-04-079g",
+   "passages": [
+    "T-aa55d589f34e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Camp before Granada, 6 October 1491. By a sentence the moors of Xàtiva owe the bailiff Joan Despuig thirteen pounds a year. He says they put it off by clever means. The king orders them made to pay.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "prememoratos serracenos et alios quoscunque ad eam compellendo",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Fernando II of Aragon"
+      },
+      {
+       "role": "addressee",
+       "who": "the bailiff general of Valencia"
+      }
+     ],
+     "voice": "we_office"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "fuit nobis reverenter expositum",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Joan Despuig, bailiff of Xàtiva"
+      },
+      {
+       "role": "addressee",
+       "who": "the king"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the moors of Xàtiva",
+     "relation": "owe him each year",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "thirteen pounds and eleven sous",
+     "subject_group": "REL.MUDEJAR",
+     "norm": "must",
+     "amount": "13"
+    },
+    {
+     "key": "s2",
+     "subject": "the moors",
+     "relation": "try with far-fetched ways to put off",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "the sentence",
+     "subject_group": "REL.MUDEJAR",
+     "ideas": [
+      {
+       "idea": "clever",
+       "word": "exquisitis"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the moors",
+     "relation": "pay",
+     "kind": "acts",
+     "holds": "once",
+     "object": "what they owe",
+     "subject_group": "REL.MUDEJAR",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "super solucione terdecim librarum undecim solidorum"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "serraceni predicti vijs et modis exquisitis"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "prememoratos serracenos et alios quoscunque ad eam compellendo"
+    }
+   ]
+  }
+ ]
+}
