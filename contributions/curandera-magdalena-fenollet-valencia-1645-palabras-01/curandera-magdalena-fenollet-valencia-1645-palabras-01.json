@@ -1,0 +1,86 @@
+{
+ "schema": 3,
+ "batch": "curandera-magdalena-fenollet-valencia-1645-palabras-01",
+ "study": "medicine",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "curandera-magdalena-fenollet-valencia-1645-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_mem",
+   "source": "s1",
+   "page": "img 1-4",
+   "text": "Madalena fenollet y de [¿Riuech?] Viuda de Bauti\nsta [¿Riuech?] quondam natural de la Ciudad de Mallorca\nSuplicante dice que el d.ho su marido siruio a V.M.d en\ndicha Ciudad de Mallorca y su Reyno de Sargento de la\nCompañia d.ha dels dosents siendo Capitan della\nJoan Anthonio Rosiñol por mas tiempo de quareinta\naños con la satisfacion que es notoria en muchas ocasiones\npor acudir bien a su oficio y al seruicio de V.M.d a pues\nto su vida en arriezgo y por hauer quedado muy pobre\nLa d.ha suplicante y hallarse con siete hijos por [...]\nmuerte del d.ho su marido se ha ayudado de medeci\nnar algunas enfermedades desausiadas de los medicos\ncurandolas boluiendo bracos y piernas sacadas de su\nLugar con gracia particular que dios a sido seruido darle\ny a muchos a curado y cura sin interes alguno solo\npor amor de dios y Como por parte de los medicos de la\npresente Ciudad de Val.a y sirujanos de aquella\nLe an querido y quieren Jmpedir que no pueda\nexcercir d.ha su abilidad por parecerles que d.ha Supp.te\nLes quiere quitar y quita Sus estipendios siendo assi\nLa verdad que la d.ha Suplicante no les quita sus emo\nLumentos ni prouechos pues como tiene d.ho cura a los\nenfermos desausiados por ellos Jullidos y mancos\npor gracia particular Supp.a por tanto a V.M.d\nSea de su Real Seruicio mandar a d.hos medicos y\nsirujanos no inquieten a d.ha Supp.te antes bien\nLe dexen excercir Su abilidad pues es publico bene\nficio mayormente en los pobres que recibira sin\ngular merced de manos de V.M.d\n[...]\nSeñor\nde Madalena fenollet\nSup.ca a V.M.d haga m.d de man\ndar a los medicos y sirujanos no\nla ympidan el curar\n[...]\nEn Balencia 15 de 9bre de 1645",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "image_from": 1,
+   "image_to": 4
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-0133dd2dc4c1",
+   "passage": "l_mem",
+   "relation": "supports",
+   "reason": "\"boluiendo bracos y piernas sacadas de su Lugar\"; papers dated in Valencia, November 1645"
+  },
+  {
+   "claim": "H-55c443e87a25",
+   "passage": "l_mem",
+   "relation": "supports",
+   "reason": "\"cura sin interes alguno solo por amor de dios\""
+  },
+  {
+   "claim": "H-7d8b953ddc79",
+   "passage": "l_mem",
+   "relation": "supports",
+   "reason": "\"Viuda de Bautista [¿Riuech?]\", sergeant in Mallorca"
+  },
+  {
+   "claim": "H-ec15a320d7dd",
+   "passage": "l_mem",
+   "relation": "supports",
+   "reason": "\"Viuda de Bautista [¿Riuech?]\", sergeant in Mallorca"
+  },
+  {
+   "claim": "H-3479b3a2b918",
+   "passage": "l_mem",
+   "relation": "supports",
+   "reason": "\"hallarse con siete hijos\""
+  },
+  {
+   "claim": "H-c00d72458b8f",
+   "passage": "l_mem",
+   "relation": "supports",
+   "reason": "She asks the king to order doctors and surgeons \"no inquieten a dicha Suplicante\""
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "curandera-magdalena-fenollet-valencia-1645-palabras-01/report.md",
+   "not_copied": "The last three lines of the petition, on image 2."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "ACA, Consejo de Aragón, leg. 888, nº 83",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2904606",
+   "type": "case_file",
+   "date": "1645-11",
+   "method": "image"
+  }
+ }
+}

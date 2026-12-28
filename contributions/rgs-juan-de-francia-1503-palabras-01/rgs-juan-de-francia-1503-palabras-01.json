@@ -1,0 +1,114 @@
+{
+ "schema": 3,
+ "batch": "rgs-juan-de-francia-1503-palabras-01",
+ "study": "outside_lineage",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "rgs-juan-de-francia-1503-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "source": "s1",
+   "page": "img 1-2",
+   "image_from": 1,
+   "image_to": 2,
+   "text": "n(uest)ro corr(egid)or o juez de rresydençia de la çibdad de Veles Malaga [...] Juan de Françia françes vesino de la d(ic)ha çibdad nos hiso rrelaçion por su petiçion [...] ha mas de quinze años q(ue) esta en esa d(ic)ha çibdad guardando ganados e q(ue) al t(ien)po q(ue) nos mandamos q(ue) los françeses e subditos del rrey de Françia q(ue) estavan en estos n(uest)ros rreynos saliesen dellos e fuesen presos diz q(ue)l fue preso por françes por Fran(cis)co de Salas teniente de corregidor q(ue) fue en esa d(ic)ha çibdad e le fueron enbargados çiertos m(a)r(avedi)s e asy mismo dis q(ue)l es onbre viejo e enfermo de su persona [...] de hebr(er)o de jUdiij años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "key": "l_f"
+  },
+  {
+   "source": "s1",
+   "page": "img 1-2",
+   "image_from": 1,
+   "image_to": 2,
+   "text": "n(uest)ro corr(egid)or o juez de rresydençia de la çibdad de Veles Malaga [...] ha mas de quinze años q(ue) esta en esa d(ic)ha çibdad guardando ganados e q(ue) al t(ien)po q(ue) nos mandamos q(ue) los françeses e subditos del rrey de Françia q(ue) estavan en estos n(uest)ros rreynos saliesen dellos e fuesen presos diz q(ue)l fue preso por françes por Fran(cis)co de Salas teniente de corregidor q(ue) fue en esa d(ic)ha çibdad e le fueron enbargados çiertos m(a)r(avedi)s e asy mismo dis q(ue)l es onbre viejo e enfermo de su persona [...] vos mandamos q(ue) al d(ic)ho Juan de Françia pastor q(ue) asy esta preso por la d(ic)ha cabsa le solteys de la d(ic)ha prisyon e le dexeys estar en esa d(ic)ha çibdad o se yr donde quisyere con tanto q(ue) no este en la frontera de Françia [...] de hebr(er)o de jUdiij años",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "key": "l_g"
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-0b37a8c4dded",
+   "passage": "l_f",
+   "relation": "supports",
+   "reason": "«Le fueron enbargados çiertos maravedis». Letter of February 1503."
+  },
+  {
+   "claim": "H-19dc2d661c45",
+   "passage": "l_f",
+   "relation": "supports",
+   "reason": "«Onbre viejo e enfermo de su persona»."
+  },
+  {
+   "claim": "H-b159961a2356",
+   "passage": "l_f",
+   "relation": "supports",
+   "reason": "«Guardando ganados»."
+  },
+  {
+   "claim": "H-dc5169eb1e71",
+   "passage": "l_f",
+   "relation": "supports",
+   "reason": "«Vesino de la dicha çibdad», and there for more than fifteen years in February 1503, so since about 1488."
+  },
+  {
+   "claim": "H-9e7d2ff82d5c",
+   "passage": "l_f",
+   "relation": "supports",
+   "reason": "He was arrested as a Frenchman when the French were ordered to leave."
+  },
+  {
+   "claim": "H-63e3df84beb3",
+   "passage": "l_g",
+   "relation": "supports",
+   "reason": "«Asy esta preso»: he is in prison in the city in February 1503."
+  },
+  {
+   "claim": "H-7d57cb59d5f4",
+   "passage": "l_g",
+   "relation": "supports",
+   "reason": "The king and queen order that he be released and may stay or go."
+  },
+  {
+   "claim": "H-ba1093c62cbd",
+   "passage": "l_g",
+   "relation": "supports",
+   "reason": "The order releases him from the arrest that he complains of."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "rgs-juan-de-francia-1503-palabras-01/report.md",
+   "not_copied": "Formulas and signatures at the end are only partly copied."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AGS, RGS, 1503-02, 365",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "type": "royal_order",
+   "date": "1503-02",
+   "method": "image"
+  }
+ }
+}

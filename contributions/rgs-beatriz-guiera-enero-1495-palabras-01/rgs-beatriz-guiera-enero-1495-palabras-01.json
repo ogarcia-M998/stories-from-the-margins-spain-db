@@ -1,0 +1,103 @@
+{
+ "schema": 3,
+ "batch": "rgs-beatriz-guiera-enero-1495-palabras-01",
+ "study": "several",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "rgs-beatriz-guiera-enero-1495-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "source": "s1",
+   "page": "img 1",
+   "image_from": 1,
+   "image_to": 1,
+   "text": "la d(ic)ha doña Beatriz es fija de Pero Suares v(ezin)o de la d(ic)ha çibdad e de doña Catalina Guiera defunta, e que al t(ien)po que fallesçio la d(ic)ha su madre dexo por sus fijos [...] a la d(ic)ha doña Beatriz e a otro su herm(an)o, niños menores de quatro años [...] a esta cabsa maltrato a la d(ic)ha doña Beatriz e a su her(man)o poniendoles en ofiçios viles e dandoles desmesyurados castigos e feridas",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-23",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "key": "l_a"
+  },
+  {
+   "source": "s1",
+   "page": "img 1-2",
+   "image_from": 1,
+   "image_to": 2,
+   "text": "la d(ic)ha doña Beatriz es fija de Pero Suares v(ezin)o de la d(ic)ha çibdad e de doña Catalina Guiera defunta, e que al t(ien)po que fallesçio la d(ic)ha su madre dexo por sus fijos [...] a la d(ic)ha doña Beatriz e a otro su herm(an)o, niños menores de quatro años [...] lugar honesto e seguro donde este en su libertad e se pueda saber la verdad",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-23",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "key": "l_b"
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-10d78c6b7328",
+   "passage": "l_a",
+   "relation": "supports",
+   "reason": "Doña Catalina died and left as her children Beatriz and a brother, both under four years old."
+  },
+  {
+   "claim": "H-d933d900f2d5",
+   "passage": "l_a",
+   "relation": "supports",
+   "reason": "She was under four years old when her mother died."
+  },
+  {
+   "claim": "H-06fbadb68998",
+   "passage": "l_a",
+   "relation": "supports",
+   "reason": "The father put them to mean trades and gave them punishments and wounds."
+  },
+  {
+   "claim": "H-d1cfb5b4b34f",
+   "passage": "l_a",
+   "relation": "supports",
+   "reason": "The father put them to mean trades and gave them punishments and wounds."
+  },
+  {
+   "claim": "H-f3bd63eeb5e0",
+   "passage": "l_a",
+   "relation": "supports",
+   "reason": "The petition says that Pero Suárez ill-treated both children."
+  },
+  {
+   "claim": "H-91f19bf4311c",
+   "passage": "l_b",
+   "relation": "supports",
+   "reason": "The council orders that she be put in an honest and safe place, in freedom."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "rgs-beatriz-guiera-enero-1495-palabras-01/report.md",
+   "not_copied": "The head and address of the letter, and most of image 2, are only summed up in the earlier copy. The earlier copy gives its day."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AGS, RGS, 1495-01, 136",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/1638815",
+   "type": "letter",
+   "date": "1495-01-26",
+   "method": "image",
+   "pares_id": "1638815"
+  }
+ }
+}

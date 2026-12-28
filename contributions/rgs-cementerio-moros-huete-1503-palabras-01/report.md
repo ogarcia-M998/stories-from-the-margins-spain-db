@@ -1,0 +1,31 @@
+# The burial ground of the Moors of Huete, 1503: the words behind the statements
+
+This batch ties 6 of 6 statements to the words of the document. It adds no new statement and no new person.
+
+## The document
+
+- **Archive:** Archivo General de Simancas, Registro General del Sello. Shelfmark in the database: AGS, RGS, 1503-09, 100. 
+- **Date:** 1503-09-29
+- **Link:** https://pares.cultura.gob.es/pares-htr/ (series «General Register of the Court Seal (1502-1517)». The search has no link to one page. The label of the pages there is AGS_RGS_1503_09_0100_0001, and so on.)
+- **Images:** 3. Not opened for this batch. 
+- **How it was copied:** by an earlier reader from the image, letters as written. For this batch the words were taken from the words already in the database, copied by earlier batches, and the images were not opened again. Letters that the clerk left out are in ( ). [¿word?] is a doubtful word, [...] marks words left out or lost.
+
+## Words that earlier batches had already copied
+
+```
+Don Fernando e doña Ysabel por la gracia de Dios etc. A vos / el que es o fuere nuestro corregidor o juez de residençia / de la çibdad de Huete, e a vuestro alcalde en el dicho ofiçio, e / a cada uno e qualquier de vos a quien esta nuestra carta fuere / mostrada, salud e graçia. Sepades que yo la Reyna mande / dar e di una mi çedula firmada de mi nonbre, / su tenor de la qual es este que se sygue: La Reyna. Por / hazer bien e merçed a vos Juan Osorio, mi repostero / de plata, por [la] presente vos fago merçed del honsario / con dos haçuelas que [e]stan çerca dél e de la mezquita, que todo / era bienes de comunes de los moros de la çibdad de Huete, / segund que ellos lo tenian e poseyan al tienpo que se convertieron / a nuestra santa fe catolica, para que sea vuestro e de vuestros herederos / e suçesores, e lo podades vender e fazer dello e en ello / todo lo que quisyeredes e por bien tovieredes, como de / cosa vuestra propia. E por esta mi carta mando al corregidor / que es o fuere de la dicha çibdad que, seyendo asy, vos / ponga e enpodere en la posysion vel casi de lo suso / dicho, e puesto vos anpare e defienda en ella, e non con/syenta que de fecho e contra derecho seays della despojado / syn ser primeramente oydo e vençido en juyzio. La qual / dicha merçed vos fago con tanto que seays obligado a pagar / por renta qualquier sytuado que qualesquier personas / tengan sobre el aljama de los que eran moros {tachado, manchado: ¿moradores…?} / e vezinos de la dicha çibdad, con que non podays vender / la dicha mezquita a ningund xpiano nuevamente con/vertido para que biva en ella. E los unos ni los otros / no fagades ende al por alguna manera, so pena de la / mi merçed e de diez mile mrs para la mi camara a cada uno // que lo contrario hiziere. Fecha en la villa de Alcala de / Henares a veynte e ocho dias del mes de junio de / mile e quinientos e tres años. Yo la Reyna. Por / mandado de la Reyna, Gaspar de Grizio. Asentada, / Juan Lopez. E agora el dicho Juan Osorio nos fizo / relaçion por su petiçion diziendo que él vos / requirio con la dicha çedula / para que la cunpliesedes e fiziesedes / guardar e conplir, e por vos / fue respondido que estavades / presto de la conplir; e diz que el / comendador del monesterio de nuestra / señora Santa Maria de la Merçed de la dicha çibdad se opuso / contra la dicha merçed diziendo que la dicha çedula era ganada / con relaçion no verdadera, callada la verdad, porque los / moros de la dicha çibdad, antes que se convertiesen a nuestra / santa fee catolica, diz que avian hecho donaçion / del dicho honsario e haçuelas al dicho monesterio, / e por virtud della el dicho monesterio tenia e poseya / el dicho honsario e haçuelas, e que aquellas estavan / junto con la dicha casa, e que los dichos moros lo tenian con / çiertas condiçiones tributarias al dicho monesteryo, / e que por esto la dicha çedula era de obedeçer e no[n] / conplir; a cuya cabsa diz que lo contenido en la dicha / çedula no a avido efebto, segund que pareçia por un / testimonio sygnado de que ante nos fazia presentaçion. / En lo qual diz que sy asy oviese de pasar él reçebiria / mucho agravio e daño, e nos suplico e pidio por / merçed çerca dello le mandasemos proveer e remediar / con justiçia, mandando guardar e conplir la dicha çedula / de mi la Reyna e la merçed en ella contenida, syn enbargo / de las razones dichas e alegadas por el dicho comendador, / espeçialmente que dize que la dicha donaçion que los dichos / nuevamente convertidos lo oviese[n] hecho era quando / se querian tornar xpianos, que veyan que les avian de / tomar para nos los dichos bienes comunes, o como la / nuestra merçed fuese. Lo qual visto en nuestro consejo, fue a/cordado que deviamos mandar dar esta nuestra carta / para vos en la dicha razon, e nos tovimoslo por bien. / Por que vos mandamos que veades la dicha çedula // de mi la Reyna que de suso va encorporada, e sy asy / es que los dichos honsario e haçuelas eran bienes comunes / de los dichos moros, syn enbargo de las razones / por el dicho comendador dichas e alegadas, la guardedes / e cunplades e fagades guardar e conplir en todo e / por todo segund que en ella se contiene, e contra el tenor / e forma della no vayades ni pasedes ni consintades / yr ni pasar en tienpo alguno / ni por alguna manera. E los / unos ni los otros non fagades / ni fagan ende al por alguna / manera, so pena de la nuestra merçed / e de diez mile mrs para la nuestra / camara. E demas mandamos al ome que vos esta carta / mostrare que vos enplaze que parescades ante nos en la / nuestra corte, do quier que nos seamos, del dia que vos enpla/zare fasta quinze dias primeros syguientes, so la dicha / pena… [cláusula de escribano]. Dada / en la çibdad de Segovia a xxix dias del mes de / setienbre del año del naçimiento de nuestro señor Ihu / Xpo de mile e quinientos e tres años. Liçençiatus [Fernando…?]. / Liçençiatus Çapata. Fernandus Tello liçençiatus. Liçençiatus / de la Fuente. Liçençiatus Santiago. Yo Juan Ramires, escrivano / de camara del Rey e de la Reyna nuestros señores, la fiz escrevir / por mandado e acuerdo de los del su consejo.
+```
+
+(T-d080831c98b8, pág. 2)
+
+## Where the source and the statement do not agree
+
+Nothing seen.
+
+## What is not tied, and why
+
+Nothing is left.
+
+## What has no field yet
+
+Nothing more was seen.

@@ -1,0 +1,125 @@
+{
+ "schema": 3,
+ "batch": "esclavizados-granada-iglesia-mayor-1533-1570-palabras-01",
+ "study": "enslaved",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "esclavizados-granada-iglesia-mayor-1533-1570-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_siloe",
+   "source": "s1",
+   "page": "journal p. 324, note 36, with the head of the page",
+   "text": "ESCLAVOS EN LA GRANADA DEL SIGLO XVI (1508-1568)\n[...]\nLas actas nos proporcionan noticias del bautismo de Beatriz, hija de un esclavo de Diego de Siloé, maestro de obras, apadrinada por el propio Siloé y su hermana Ana (Iglesia Mayor, 27-4-1533)",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "l_cas",
+   "source": "s1",
+   "page": "journal pp. 333-334",
+   "text": "ESCLAVOS EN LA GRANADA DEL SIGLO XVI (1508-1568)\n[...]\ntal como ocurrió en el casamiento entre Francisco Carrillo de Guzmán, moreno, y Jerónima de Rivera, morena, los quales dieron ynformación ante el Sr. Provisor, el Dr. Romero, ser libres (Iglesia Mayor, 11-08-1567).\n[...]\no el matrimonio entre Juan García, ganadero de Antonio de Peralta, y Juliana Rodríguez, criada cautiva [esclava] de la guerra de los moriscos (Iglesia Mayor, 18-9-1570).",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "l_mar",
+   "source": "s1",
+   "page": "journal p. 339, note 84",
+   "text": "ESCLAVOS EN LA GRANADA DEL SIGLO XVI (1508-1568)\n[...]\nEjemplos extraídos de bautizos celebrados en la Iglesia Mayor: [...] Martín, hijo de Juana, que consta como esclava de Martín de la Torre, capellán de la Capilla Real (4-3-1551)",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-b46b9483e258",
+   "passage": "l_siloe",
+   "relation": "supports",
+   "reason": "«Bautismo de Beatriz», in the Iglesia Mayor of Granada, 27 April 1533."
+  },
+  {
+   "claim": "H-02ff83c1de84",
+   "passage": "l_siloe",
+   "relation": "supports",
+   "reason": "She stood as godmother in the Iglesia Mayor of Granada on that day."
+  },
+  {
+   "claim": "H-0dda794b8a5c",
+   "passage": "l_cas",
+   "relation": "supports",
+   "reason": "«El casamiento entre Francisco Carrillo de Guzmán, moreno, y Jerónima de Rivera»."
+  },
+  {
+   "claim": "H-33b80b958c4e",
+   "passage": "l_cas",
+   "relation": "supports",
+   "reason": "Married in the Iglesia Mayor of Granada on 11 August 1567."
+  },
+  {
+   "claim": "H-ac7fd2aa5dfc",
+   "passage": "l_cas",
+   "relation": "supports",
+   "reason": "Married in the Iglesia Mayor of Granada on 11 August 1567."
+  },
+  {
+   "claim": "H-682e6b20f640",
+   "passage": "l_cas",
+   "relation": "supports",
+   "reason": "Married in the Iglesia Mayor of Granada on 18 September 1570."
+  },
+  {
+   "claim": "H-8e589d30d940",
+   "passage": "l_cas",
+   "relation": "supports",
+   "reason": "Married in the Iglesia Mayor of Granada on 18 September 1570."
+  },
+  {
+   "claim": "H-3812362e38c5",
+   "passage": "l_mar",
+   "relation": "supports",
+   "reason": "«Bautizos celebrados en la Iglesia Mayor»: Martín, 4 March 1551."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "esclavizados-granada-iglesia-mayor-1533-1570-palabras-01/report.md",
+   "not_copied": "Only the notes and lines about these people were copied. The parish books were not seen."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "id": "F-4a2634bc4b3d",
+   "shelfmark": "Granada, archivo de la parroquia de la Iglesia Mayor, libros de bautismos y desposorios",
+   "type": "register",
+   "date": "1533..1570",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/9229435.pdf",
+   "method": "study"
+  }
+ }
+}

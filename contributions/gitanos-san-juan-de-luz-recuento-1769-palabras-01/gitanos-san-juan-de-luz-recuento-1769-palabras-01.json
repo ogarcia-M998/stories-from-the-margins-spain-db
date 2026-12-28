@@ -1,0 +1,103 @@
+{
+ "schema": 3,
+ "batch": "gitanos-san-juan-de-luz-recuento-1769-palabras-01",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitanos-san-juan-de-luz-recuento-1769-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_t",
+   "source": "s1",
+   "page": "book pp. 657-658",
+   "text": "Nombre de Bohémiens qui sont à Saint-Jean-de-Luz de l’aveu de Marie Meharra. Le 18 septembre 1769.\n[...]\nCher.\nMaria Mehana. . 1 liomme 2 femmes 3 enfants. 6.\nMartin Dol.-lo . . 2 — 3 — 6—11.\nBehaily 2 — 2 — 2 — 0.\nJoan Detcheverry. 2 — 2 — 4.\nMichel saint Pé. . 2 — 3 — 1 — 6.\nDominica I — 1 — 2 — i.\nCheiné 1 — 2 — _J^ — H.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "ocr_raw",
+    "gap_skipped"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-4f7a27bfafaf",
+   "passage": "l_t",
+   "relation": "supports",
+   "reason": "«1 homme 2 femmes 3 enfants.» The columns of the houses below follow this order: men, women, children, and the sum."
+  },
+  {
+   "claim": "H-4e638d99b677",
+   "passage": "l_t",
+   "relation": "supports",
+   "reason": "«2 — 3 — 6—11»: men, women, children, and the sum."
+  },
+  {
+   "claim": "H-49c15ff2fbec",
+   "passage": "l_t",
+   "relation": "supports",
+   "reason": "In the count of the bohemians «qui sont à Saint-Jean-de-Luz»."
+  },
+  {
+   "claim": "H-3b278a43be73",
+   "passage": "l_t",
+   "relation": "supports",
+   "reason": "In the count of the bohemians «qui sont à Saint-Jean-de-Luz»."
+  },
+  {
+   "claim": "H-1ea5b5823ea9",
+   "passage": "l_t",
+   "relation": "supports",
+   "reason": "In the count of the bohemians «qui sont à Saint-Jean-de-Luz»."
+  },
+  {
+   "claim": "H-4d1324eef026",
+   "passage": "l_t",
+   "relation": "supports",
+   "reason": "«2 — 2 — 2 — 0»: men, women and children. The sum 6 is read 0 here and G in the other copy."
+  },
+  {
+   "claim": "H-d0bc5c8f122c",
+   "passage": "l_t",
+   "relation": "supports",
+   "reason": "«2 — 2 — 4»: men, women, and the sum."
+  },
+  {
+   "claim": "H-a73b1faa014b",
+   "passage": "l_t",
+   "relation": "supports",
+   "reason": "«2 — 3 — 1 — 6»: men, women, children, and the sum."
+  },
+  {
+   "claim": "H-c01ea1fd4edf",
+   "passage": "l_t",
+   "relation": "supports",
+   "reason": "«I — 1 — 2 — i»: men, women and children. The sum 4 is read i here and 4 in the other copy."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "gitanos-san-juan-de-luz-recuento-1769-palabras-01/report.md",
+   "not_copied": "The image of the page was not seen. The table was copied from the machine text."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "id": "F-fecec59c2696",
+   "shelfmark": "Archivo de San Juan de Luz, FF 12, recuento de bohemios",
+   "type": "register",
+   "date": "1769-09-18",
+   "url": "https://archive.org/stream/b24877736/b24877736_djvu.txt",
+   "method": "ocr"
+  }
+ }
+}

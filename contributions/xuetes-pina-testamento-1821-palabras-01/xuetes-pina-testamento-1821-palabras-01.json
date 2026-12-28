@@ -1,0 +1,125 @@
+{
+ "schema": 3,
+ "batch": "xuetes-pina-testamento-1821-palabras-01",
+ "study": "xuetas",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "xuetes-pina-testamento-1821-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_gui",
+   "source": "s1",
+   "page": "pp. 132 and 135",
+   "text": "El segundo, Guillem, casará décadas después, en 1859, con Maria Luisa Cortés, nieta y heredera del legendario Domingo Cortés\n[...]\nmientras que Guillem, pronto viudo, le vende a Luís la porción de la casa paterna que ha heredado, para retirarse con su única hija Aina, a una vida casi de anacoreta a un rafal de la localidad de Santa María del Camí, hasta regresar a Ciutat, en la década de los ochenta\n[...]\nmientras que sus hermanos Guillem, ya casado, y Luis se ubicaban en dos viviendas del segundo piso\n[...]\nfallecimiento de la última en 1883",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "l_ant",
+   "source": "s1",
+   "page": "pp. 121 and 123-124",
+   "text": "Se trata del testamento común y abierto –nuncupatiu– que el 22 de octubre de 1821, en la ciudad de Palma, otorga Don Antonio Piña y Bonnín, nacido en dicha ciudad el 3 de julio de 1784.\n[...]\nSabemos que con una María Bonnín había casado el bisabueno Antoni Piña en 1731; con una Violant Bonnín el abuelo en 1756; y con Esperanza Bonnín matrimonia el padre del Antoni de nuestra historia, el cual finalmente romperá la cadena con los Bonnín, casando con Anna Forteza, hija de Guillermo y de Isabel Cortés.",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "l_tat",
+   "source": "s1",
+   "page": "pp. 121 and 123-125",
+   "text": "Se trata del testamento común y abierto –nuncupatiu– que el 22 de octubre de 1821, en la ciudad de Palma, otorga Don Antonio Piña y Bonnín, nacido en dicha ciudad el 3 de julio de 1784.\n[...]\nSabemos que con una María Bonnín había casado el bisabueno Antoni Piña en 1731; con una Violant Bonnín el abuelo en 1756\n[...]\nPor la línea paterna de los Piña, sus ascendientes\n[...]\nAsí vemos como Antoni Piña, tatarabuelo del testador, bautizado en Santa Eulalia en 1664, es hijo de Rafel Piña, que se dice velluter, y de Beatriu Segura\n[...]\nEl Antoni Piña Segura, tatarabuelo, nacido en 1664, hereda los telares de su padre y contrae matrimonio en 1691",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-5a7a10b28e3d",
+   "passage": "l_gui",
+   "relation": "supports",
+   "reason": "«Sus hermanos Guillem, ya casado, y Luis»; the older sold to the younger his part of the house."
+  },
+  {
+   "claim": "H-6d65424a54c7",
+   "passage": "l_gui",
+   "relation": "supports",
+   "reason": "He married María Luisa Cortés in 1859."
+  },
+  {
+   "claim": "H-77467cd33be2",
+   "passage": "l_gui",
+   "relation": "supports",
+   "reason": "He went to live with «su única hija Aina» in Santa María del Camí until the eighties."
+  },
+  {
+   "claim": "H-f37f50afae5b",
+   "passage": "l_ant",
+   "relation": "supports",
+   "reason": "«Con una Violant Bonnín el abuelo en 1756»."
+  },
+  {
+   "claim": "H-2c7e92186583",
+   "passage": "l_ant",
+   "relation": "supports",
+   "reason": "The Antoni of this story, who made his will in 1821, married «con Anna Forteza»."
+  },
+  {
+   "claim": "H-698f33c5ce11",
+   "passage": "l_ant",
+   "relation": "supports",
+   "reason": "The study calls the one of 1731 great-grandfather and the one of 1756 grandfather, in the line of the Piña."
+  },
+  {
+   "claim": "H-bd4f658227b5",
+   "passage": "l_tat",
+   "relation": "supports",
+   "reason": "«Tatarabuelo del testador»; the testator was born in 1784."
+  },
+  {
+   "claim": "H-4c70ecce56ee",
+   "passage": "l_tat",
+   "relation": "supports",
+   "reason": "In the paternal line he is «tatarabuelo» and the one who married in 1731 «bisabuelo» of the same man."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "xuetes-pina-testamento-1821-palabras-01/report.md",
+   "not_copied": "The text of the testament (pages 129 to 135) and the inventory were not copied here."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "id": "F-8f45ccd7f41c",
+   "shelfmark": "R. Piña Homs, El testamento de un hacendado xueta, MRAMEGH",
+   "type": "article",
+   "date": "2011",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/3790375.pdf",
+   "method": "study"
+  }
+ }
+}

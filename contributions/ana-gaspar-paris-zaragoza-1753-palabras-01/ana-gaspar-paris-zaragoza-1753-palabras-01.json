@@ -1,0 +1,92 @@
+{
+ "schema": 3,
+ "batch": "ana-gaspar-paris-zaragoza-1753-palabras-01",
+ "study": "itinerants",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "ana-gaspar-paris-zaragoza-1753-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_tod",
+   "source": "s1",
+   "page": "img 1, f. 1r",
+   "text": "El Inq.or fiscal de Zaragoza contra Ana Gaspar natural de [¿Charelenosminot?] provincia del franco\ncondado Obp.ado de Besanson en Francia de 19 años costurera, de estado soltera\nPor sospechas de Judaismo.\nEsta reo fue una de las q aseguro en la real carcel el theniente corregidor de Zaragoza à 1.o de Sep.re de\n1753 por recado q se le embio por el tribunal, pues iba en compania de los 3 q se sospechaban judios,\ny siendo conducida à las del santo oficio en 27 del mismo en audiencia primera de oficio à 25 de oc\ntubre dijo ser de casta, y gener.on de christianos viejos: q allandose sirviendo en Paris, y pasando\nPedro Coen vendiendo quinquilleria por la calle, le llamo su ama, y queriendo regalar à la confesante de\nlas cosas q vendia, nada le quiso tomar; pero aviendo vuelto à los 3 dias à t.po q sus amos estaban fuera\nde casa, la dijo si queria venir en su compania, pues la daba palabra de casarse con ella, q la trataria bien\ny con decencia, y seria mejor q sirviendo, y asintiendo la confesante, sin noticia de sus amos vino con\nel amancevada dejando de confesar, y comulgar por no cometer sacrilegio",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ],
+   "image_from": 1,
+   "image_to": 1,
+   "folio": "1r"
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-56430aaba8e4",
+   "passage": "l_tod",
+   "relation": "supports",
+   "reason": "\"de 19 años costurera, de estado soltera\"; first hearing on 25 October 1753"
+  },
+  {
+   "claim": "H-c5dfca4f68dd",
+   "passage": "l_tod",
+   "relation": "supports",
+   "reason": "\"de 19 años costurera, de estado soltera\"; first hearing on 25 October 1753"
+  },
+  {
+   "claim": "H-fc021cb4f343",
+   "passage": "l_tod",
+   "relation": "supports",
+   "reason": "\"de 19 años costurera, de estado soltera\"; first hearing on 25 October 1753"
+  },
+  {
+   "claim": "H-24237e68cffe",
+   "passage": "l_tod",
+   "relation": "supports",
+   "reason": "\"vino con el amancevada\""
+  },
+  {
+   "claim": "H-9da90c7015e5",
+   "passage": "l_tod",
+   "relation": "supports",
+   "reason": "\"allandose sirviendo en Paris\", in the house of her masters"
+  },
+  {
+   "claim": "H-f4716e8c9929",
+   "passage": "l_tod",
+   "relation": "supports",
+   "reason": "She agrees to go with him, \"sin noticia de sus amos\""
+  },
+  {
+   "claim": "H-40a21734c335",
+   "passage": "l_tod",
+   "relation": "supports",
+   "reason": "\"Pedro Coen vendiendo quinquilleria por la calle\""
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "ana-gaspar-paris-zaragoza-1753-palabras-01/report.md",
+   "not_copied": "The second half of image 1 and image 2, read and summarised."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AHN, Inquisición, 3735, Exp.408",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/1682151",
+   "type": "case_file",
+   "date": "1753",
+   "method": "image"
+  }
+ }
+}

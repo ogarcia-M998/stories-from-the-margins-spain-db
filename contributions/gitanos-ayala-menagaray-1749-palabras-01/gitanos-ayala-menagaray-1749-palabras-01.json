@@ -1,0 +1,72 @@
+{
+ "schema": 3,
+ "batch": "gitanos-ayala-menagaray-1749-palabras-01",
+ "study": "gitanos_quincalleros",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "gitanos-ayala-menagaray-1749-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_fic",
+   "source": "s1",
+   "page": "ficha del catálogo",
+   "text": "Embargo de los bienes y encarcelamiento de los gitanos de la tierra de Ayala: Andrés de Alzate y su hija Josefa de Alzate, esposa de Gregorio de Erasu, por orden del Diputado General de la provincia de Álava.\n[...]\nFecha Creación: 1749-09-14 , Menagaray (Álava)",
+   "words_by": "archive_staff",
+   "read_from": "catalogue",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-6ed5d27ae009",
+   "passage": "l_fic",
+   "relation": "supports",
+   "reason": "\"los gitanos de la tierra de Ayala: Andrés de Alzate y su hija Josefa de Alzate\"; paper of 14 September 1749"
+  },
+  {
+   "claim": "H-b77f7f4a3e0e",
+   "passage": "l_fic",
+   "relation": "supports",
+   "reason": "\"los gitanos de la tierra de Ayala: Andrés de Alzate y su hija Josefa de Alzate\"; paper of 14 September 1749"
+  },
+  {
+   "claim": "H-ef8202350e07",
+   "passage": "l_fic",
+   "relation": "supports",
+   "reason": "\"Embargo de los bienes y encarcelamiento de los gitanos [...] Josefa de Alzate\""
+  },
+  {
+   "claim": "H-ce8c74ebe437",
+   "passage": "T-35415381c757",
+   "relation": "supports",
+   "reason": "\"Actúa como escribano: Francisco Antonio de Mendieta\""
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "gitanos-ayala-menagaray-1749-palabras-01/report.md",
+   "not_copied": "The document itself, which has not been read. The document was not opened for this batch: the words were copied on this day from the earlier transcription."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "JUS,32577 (Menagaray, Álava)",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2100159",
+   "type": "catalogue",
+   "date": "1749-09-14",
+   "method": "catalogue"
+  }
+ }
+}

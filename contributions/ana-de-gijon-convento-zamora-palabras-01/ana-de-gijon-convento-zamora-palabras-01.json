@@ -1,0 +1,129 @@
+{
+ "schema": 3,
+ "batch": "ana-de-gijon-convento-zamora-palabras-01",
+ "study": "several",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "ana-de-gijon-convento-zamora-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_ele",
+   "source": "s1",
+   "page": "img 2-3",
+   "text": "lo q(ue) este co(n)bento quyere es q(ue) doña\n[¿El?]ena salga del q(ue) sea [¿desonorado?] mu\ncho en q(ue) se aya entrado syn [...]\n[...] byen\nbastantes son las co(n)dyzyones de sus\ntyas porq(ue) sy fuera hyja de V. S.a [...]\naverla entrado syn bolu(n)tad des\nte co(n)bento estamos obly[¿ga?]das a ec\nharla fuera",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "image_from": 2,
+   "image_to": 3
+  },
+  {
+   "key": "l_leo",
+   "source": "s1",
+   "page": "img 3-4",
+   "text": "ana osoryo [...]\ny las demas co(n) ella dyzyendo q(ue) V. S.a\nabya ydo a hablar al obyspo por do\nña marya desamano y esto dezyan [...]\na gritos q(ue) lo oyeron cuantos beny[...]\npor [¿doña?] leonor de quynones y q(ue) abya\nella dycho a V. S.a lo azyan",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "image_from": 3,
+   "image_to": 4
+  },
+  {
+   "key": "l_fir",
+   "source": "s1",
+   "page": "img 4",
+   "text": "Yll(ustrísi)mo senor\nbeso las yll(ustrísi)mas\nmanos de V. S.a\nAna de\ngyjon",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ],
+   "image_from": 4,
+   "image_to": 4
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-0d8a2e1240be",
+   "passage": "l_ele",
+   "relation": "supports",
+   "reason": "The girl was brought in without the will of the convent, which wants her to leave."
+  },
+  {
+   "claim": "H-ad3c37109a42",
+   "passage": "l_ele",
+   "relation": "supports",
+   "reason": "She writes as one of the convent («estamos»), which was not asked."
+  },
+  {
+   "claim": "H-ad3c37109a42",
+   "passage": "l_fir",
+   "relation": "supports",
+   "reason": "Her signature on the letter."
+  },
+  {
+   "claim": "H-50cdc8af5704",
+   "passage": "l_leo",
+   "relation": "supports",
+   "reason": "Both ladies are named in this same letter."
+  },
+  {
+   "claim": "H-d2ea054c48f9",
+   "passage": "l_leo",
+   "relation": "supports",
+   "reason": "Both ladies are named in this same letter."
+  },
+  {
+   "claim": "H-e6b2fa77e227",
+   "passage": "T-c33cb864ab70",
+   "relation": "supports",
+   "reason": "The secret vote goes «against the abbess»."
+  },
+  {
+   "claim": "H-fa9b8bc2a84c",
+   "passage": "T-c33cb864ab70",
+   "relation": "supports",
+   "reason": "She asks for a secret vote, taken by two people."
+  },
+  {
+   "claim": "H-fa9b8bc2a84c",
+   "passage": "l_fir",
+   "relation": "supports",
+   "reason": "Her signature on the same letter."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "ana-de-gijon-convento-zamora-palabras-01/report.md",
+   "not_copied": "The left margin of image 1 and several lines of images 1, 2 and 4 were not made out."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AHNOB, OSUNA, C.419, D.525",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5474318",
+   "type": "letter",
+   "date": "1581~",
+   "method": "image"
+  }
+ }
+}

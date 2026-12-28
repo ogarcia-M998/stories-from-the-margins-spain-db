@@ -1,0 +1,114 @@
+{
+ "schema": 3,
+ "batch": "rgs-caceres-peste-julio-1507-palabras-01",
+ "study": "medicine",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "rgs-caceres-peste-julio-1507-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "source": "s1",
+   "page": "img 1-2",
+   "image_from": 1,
+   "image_to": 2,
+   "text": "q(ue) Alv(ar)o de Aldana vezino desa d(ic)ha villa por sy e en nonbre de Ju(an) de C(ar)vajal y el comendador F(erna)ndo de Obando e [...] Holguin e de [...] Sanches Bezerra rregidores e en nonbre de otros muchos cavalleros e escud(er)os desa d(ic)ha villa me fizo rr(elaçi)on por su pet(içi)on dizi(end)o q(ue) desde mediado el mes de hebrero deste año presente en esa d(ic)ha villa ha andado mucha pestylençia [...] por la q(ua)l vos m(an)do a todos e a cada uno de vos q(ue) dexeys e consyntays a quales q(uie)r cavalleros e escud(er)os e otras personas naturales desa d(ic)ha villa entrar [...] avnque vengan feridos de pestilençia [...] Dada en la çibdad de Palençia a q(uatr)o de jullio de IUdvii",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "key": "l_pet"
+  },
+  {
+   "source": "s1",
+   "page": "img 1-2",
+   "image_from": 1,
+   "image_to": 2,
+   "text": "q(ue) Alv(ar)o de Aldana vezino desa d(ic)ha villa por sy e en nonbre de Ju(an) de C(ar)vajal y el comendador F(erna)ndo de Obando e [...] Holguin e de [...] Sanches Bezerra rregidores e en nonbre de otros muchos cavalleros e escud(er)os desa d(ic)ha villa me fizo rr(elaçi)on por su pet(içi)on dizi(end)o q(ue) desde mediado el mes de hebrero deste año presente en esa d(ic)ha villa ha andado mucha pestylençia [...] q(ue) no rresçibiesen en ella ninguno de los cavalleros ni otras quales q(uie)r personas q(ue) oviesen salido della sy vynesen feridos de la d(ic)ha pestilençia [...] por la q(ua)l vos m(an)do a todos e a cada uno de vos q(ue) dexeys e consyntays a quales q(uie)r cavalleros e escud(er)os e otras personas naturales desa d(ic)ha villa entrar [...] avnque vengan feridos de pestilençia [...] Dada en la çibdad de Palençia a q(uatr)o de jullio de IUdvii",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "key": "l_res"
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-3027d0d37605",
+   "passage": "l_pet",
+   "relation": "supports",
+   "reason": "Álvaro de Aldana makes the petition for himself and for others."
+  },
+  {
+   "claim": "H-2d0498602375",
+   "passage": "l_pet",
+   "relation": "supports",
+   "reason": "Álvaro de Aldana makes the petition in his name too."
+  },
+  {
+   "claim": "H-7d908df52490",
+   "passage": "l_pet",
+   "relation": "supports",
+   "reason": "Álvaro de Aldana makes the petition in his name too."
+  },
+  {
+   "claim": "H-d055e8f49bd4",
+   "passage": "l_pet",
+   "relation": "supports",
+   "reason": "Álvaro de Aldana makes the petition in his name too."
+  },
+  {
+   "claim": "H-d9c3f872f171",
+   "passage": "l_pet",
+   "relation": "supports",
+   "reason": "Álvaro de Aldana makes the petition in his name too."
+  },
+  {
+   "claim": "H-805a8d94dd85",
+   "passage": "l_pet",
+   "relation": "supports",
+   "reason": "«Vezino desa d(ic)ha villa», in a letter to the council of Cáceres."
+  },
+  {
+   "claim": "H-20b566a162f4",
+   "passage": "l_res",
+   "relation": "supports",
+   "reason": "The petition complains that those who had left were not let back in if they came ill. The letter orders the town to let them in."
+  },
+  {
+   "claim": "H-aa494c5fb259",
+   "passage": "T-e09c74ac319a",
+   "relation": "supports",
+   "reason": "The order is for those who come «feridos de pestilençia», and for the dead."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "rgs-caceres-peste-julio-1507-palabras-01/report.md",
+   "not_copied": "The lines on the guards and the penalties (img 1, second half, and the first lines of img 2) were read only in part."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AGS, RGS, 1507-07, 166",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "type": "royal_order",
+   "date": "1507-07-04",
+   "method": "image"
+  }
+ }
+}

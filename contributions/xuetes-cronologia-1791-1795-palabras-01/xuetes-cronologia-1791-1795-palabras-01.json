@@ -1,0 +1,74 @@
+{
+ "schema": 3,
+ "batch": "xuetes-cronologia-1791-1795-palabras-01",
+ "study": "xuetas",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "xuetes-cronologia-1791-1795-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_v",
+   "source": "s1",
+   "page": "pp. 301-302",
+   "text": "El 8/11/1791, Bru Cortès, fill únic de Domingo Cortès i Elionor Aguiló, presenta una petició al Sr. Alcalde Major de Palma on fa constar els seus mèrits familiars i personals, econòmics i socials, amb proves i testimonis per escrit, per ésser declarat Ciutadà Militar i Mercader de Llotja tancada.\n[...]\nEl 18/10/1793, després de les preceptives informacions dels regidors de la Sala i del fiscal de l'Audiència de Palma respecte a la petició de Bru Cortès, aquesta informà Carles IV en contra de la promoció de Bru Cortès a Ciutadà Militar.",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "l_r",
+   "source": "s1",
+   "page": "p. 305",
+   "text": "El 31/05/1795, una Reial Ordre arriva al Sr. D. Manuel Antonio de Denia, Alcalde Mayor de Palma, enviada per D. Joaquín Sierra, l'encarregat de \"tomar conocimiento de los nombres y apellidos de varios Individuos llamados de la Calle de esta Ciudad\" per al seu allistament.\n[...]\nEl 29/07/1795, el Capità General, marquès de Castelldosrius, envia un ofici a la cort de Madrid on argumenta profusament a favor deis xuetes i on desautoritza el projecte i la persona d'Antoni Aguiló Pinya.",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-ba9b1c41e022",
+   "passage": "l_v",
+   "relation": "supports",
+   "reason": "The report of 1793 is about the petition that Bru Cortès had given in 1791 «amb proves i testimonis per escrit»."
+  },
+  {
+   "claim": "H-001d2666ccc1",
+   "passage": "l_r",
+   "relation": "supports",
+   "reason": "In July he writes to the court against the plan to enlist the people of the Calle, which the order of 31 May had taken up."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "xuetes-cronologia-1791-1795-palabras-01/report.md",
+   "not_copied": "Only the lines that the two ties need were copied."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "id": "F-77fd73865c4a",
+   "title": "Alistamiento de 1795, BSAL 63 (2007), pp. 301-306",
+   "type": "article",
+   "url": "https://ibdigital.uib.es/greenstone/sites/localsite/collect/bolletiSocietatLulliana/import/volums/BSAL_Tom_063.pdf",
+   "method": "study"
+  }
+ }
+}

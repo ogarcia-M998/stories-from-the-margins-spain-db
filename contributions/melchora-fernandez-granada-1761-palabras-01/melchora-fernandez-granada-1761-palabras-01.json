@@ -1,0 +1,98 @@
+{
+ "schema": 3,
+ "batch": "melchora-fernandez-granada-1761-palabras-01",
+ "study": "moriscos",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "melchora-fernandez-granada-1761-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_neg",
+   "source": "s1",
+   "page": "img 1-2",
+   "text": "El Inq(uisid)or fiscal de Granada contra Melchora Fr(nand)ez, y Gimenez, natural, y vecina de la misma ciudad de 54 años. Relapsia en el mahometismo. [...] El tribunal en vista de los antec(eden)tes à 7 de Marzo de este año de 761 voto à q(ue) fuesse presa esta reo [...] En audiencia voluntaria à 18 de Abril [...] dijo q(ue) la avia pedido para declarar q(ue) despues q(ue) la trageron à las carceles, empezo à discurrir qual seria el moti-vo, y no ha allado cosa positiva, q(ue) la grave su conciencia de tocante al santo oficio, y q(ue) si ha cometido algunos delitos avra sido sin advertencia",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "image_from": 1,
+   "image_to": 2
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-302fe3df4541",
+   "passage": "l_neg",
+   "relation": "supports",
+   "reason": "In the hearing of 18 April 1761, charged with relapse, she says she finds nothing on her conscience"
+  },
+  {
+   "claim": "H-07e9d9faf6fc",
+   "passage": "T-fd9591c366f4",
+   "relation": "supports",
+   "reason": "\"natural, y vecina de la misma ciudad\", that is Granada; the case is of \"este año de 761\""
+  },
+  {
+   "claim": "H-7e3ace5c61d9",
+   "passage": "T-fd9591c366f4",
+   "relation": "supports",
+   "reason": "\"natural, y vecina de la misma ciudad\", that is Granada; the case is of \"este año de 761\""
+  },
+  {
+   "claim": "H-1405abb4b402",
+   "passage": "T-fd9591c366f4",
+   "relation": "supports",
+   "reason": "\"Fue presa en 15 de Abril\", after the Council ordered \"carceles secretas\""
+  },
+  {
+   "claim": "H-d878b681bab4",
+   "passage": "T-fd9591c366f4",
+   "relation": "supports",
+   "reason": "The Council ordered prison \"con sequestro de bienes\"; \"Fue presa en 15 de Abril\""
+  },
+  {
+   "claim": "H-dcc9f1739b87",
+   "passage": "T-fd9591c366f4",
+   "relation": "supports",
+   "reason": "\"un escrito, que con fecha de 5 de Agosto de 1760 escrivio [...] Frai Gabriel de Granada\""
+  },
+  {
+   "claim": "H-6cd8be8a3853",
+   "passage": "T-45ed28ac3d94",
+   "relation": "supports",
+   "reason": "\"darla de bofetadas, diciendola morisca, y otros oprovrios\""
+  },
+  {
+   "claim": "H-266a4a92bef6",
+   "passage": "T-45ed28ac3d94",
+   "relation": "supports",
+   "reason": "\"todos los hermanos de esta, y aun los hermanos de su padre, fueron reconciliados por el mismo delito\""
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "melchora-fernandez-granada-1761-palabras-01/report.md",
+   "not_copied": "Nothing was copied anew; the day is the day on which the older passages were joined."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AHN, Inquisición, 3732, Exp.54",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3656641",
+   "type": "case_file",
+   "date": "1761",
+   "method": "image"
+  }
+ }
+}

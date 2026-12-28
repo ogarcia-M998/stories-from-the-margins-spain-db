@@ -1,0 +1,127 @@
+{
+ "schema": 3,
+ "batch": "moriscos-almeria-avis-venegas-palabras-03",
+ "study": "moriscos",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "moriscos-almeria-avis-venegas-palabras-03/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_ser",
+   "source": "s1",
+   "page": "p. 604",
+   "text": "VIII. DON JOSÉ AVÍS VENEGAS DE CAREAGA Y GIBAJE\n[...]\nDesposó en Almería en la parroquia del Sagrario el día 4 de octubre de 1699 a su parienta en cuarto grado doña MARÍA SERAFINA DE BALLESTEROS",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "l_ter",
+   "source": "s1",
+   "page": "pp. 606-607",
+   "text": "X. DON JOSÉ AVÍS VENEGAS DE CAREAGA GIBAJE Y BALLESTEROS\n[...]\ncreado I Marqués de Torre Alta\n[...]\nHabía casado también en Almería el 23 de marzo de 1765 en la parroquia de Santiago con MARÍA TERESA MARÍN Y BENAVIDES",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "l_tri",
+   "source": "s1",
+   "page": "pp. 590-591 and 598",
+   "text": "en 1618 Luis Jacinto de la Trinidad de Benegas, recupera su ascendencia para acogerse al privilegio que los Reyes Católicos concedieron\n[...]\nDoña ISABEL GIBAJA VENEGAS, esposa de Luis de la Trinidad, también regidor de Almería, padres de: Leonor, Francisca y Luis Jacinto de la Trinidad Benegas",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "l_seb",
+   "source": "s1",
+   "page": "p. 603",
+   "text": "1) Don JUAN DE GIBAJE CAREGA AVÍS VENEGAS (que sigue)\n[...]\nDoña SEBASTIANA CAREAGA AVÍS VENEGAS, que en 1662 junto a su hermano se acogió al privilegio (seguramente falso) que los Reyes Católicos otorgaron en 1501 a su antepasado don Pedro de Granada —o Cidi Yahya—",
+   "words_by": "scholar",
+   "read_from": "edition_or_study",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-3c0c7b925241",
+   "passage": "l_ser",
+   "relation": "supports",
+   "reason": "«Desposó […] el día 4 de octubre de 1699 a […] doña María Serafina de Ballesteros»."
+  },
+  {
+   "claim": "H-083817a5fae2",
+   "passage": "l_ter",
+   "relation": "supports",
+   "reason": "«Había casado […] el 23 de marzo de 1765 […] con María Teresa Marín y Benavides»."
+  },
+  {
+   "claim": "H-2c369477198e",
+   "passage": "l_tri",
+   "relation": "supports",
+   "reason": "She and Luis de la Trinidad are «padres de: Leonor, Francisca y Luis Jacinto». Luis Jacinto claimed the privilege in 1618."
+  },
+  {
+   "claim": "H-9d369de3d5a5",
+   "passage": "l_tri",
+   "relation": "supports",
+   "reason": "She and Luis de la Trinidad are «padres de: Leonor, Francisca y Luis Jacinto». Luis Jacinto claimed the privilege in 1618."
+  },
+  {
+   "claim": "H-c940b45a4001",
+   "passage": "l_tri",
+   "relation": "supports",
+   "reason": "She and Luis de la Trinidad are «padres de: Leonor, Francisca y Luis Jacinto». Luis Jacinto claimed the privilege in 1618."
+  },
+  {
+   "claim": "H-277d37ead2bd",
+   "passage": "l_seb",
+   "relation": "supports",
+   "reason": "«Que en 1662 junto a su hermano se acogió al privilegio»."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "moriscos-almeria-avis-venegas-palabras-03/report.md",
+   "not_copied": "The rest of the article was not copied here."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "id": "F-7c539f22b395",
+   "shelfmark": "Archivo del Ministerio de Justicia, Marquesado de Torre Alta, leg. 140-3, exp. 1220, pieza 18",
+   "type": "case_file",
+   "date": "1545..1789",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/6273762.pdf",
+   "method": "study"
+  }
+ }
+}

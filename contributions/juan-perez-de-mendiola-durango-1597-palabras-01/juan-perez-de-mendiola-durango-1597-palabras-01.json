@@ -1,0 +1,177 @@
+{
+ "schema": 3,
+ "batch": "juan-perez-de-mendiola-durango-1597-palabras-01",
+ "study": "agotes",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "juan-perez-de-mendiola-durango-1597-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_enc",
+   "source": "s1",
+   "page": "img 2",
+   "text": "Entre Ju(an) perez de mendiola v(ecin)o de la d(ic)ha billa de duran(g)o",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ],
+   "image_from": 2,
+   "image_to": 2
+  },
+  {
+   "key": "l_acu",
+   "source": "s1",
+   "page": "img 2",
+   "text": "pareçio El d(ic)ho\n[...] perez de mendiola E pres(ent)o vn escripto de acus(aci)on\n[...] acusaba crimin(al)m(en)te\n[...] E contando El caso que siendo El",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "image_from": 2,
+   "image_to": 2
+  },
+  {
+   "key": "l_ago",
+   "source": "s1",
+   "page": "img 3",
+   "text": "que fue a diez y seis del d(ic)ho mes E año estando En la\ncalle nueba de la d(ic)ha billa sin que le diese causa ny\nocasion alguna por le haçer mal y daño E quitalle\nsu fama E rreputaçion le abia llamado a altas\nboçes con animo diabolico E ayrado E de ynju\nriarle E afrontarle grave m(en)te En el d(ic)ho lugar pu(bli)co\ny delante de mucho concurso de xente que hera vn\nagote hijo de agote",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ],
+   "image_from": 3,
+   "image_to": 3
+  },
+  {
+   "key": "l_apo",
+   "source": "s1",
+   "page": "img 4",
+   "text": "En la v(ill)a de bilbao a v(ein)te y dos dias del mes de noui(embr)e\ndel d(ic)ho año de mill E quin(ient)os E nob(en)ta y siete [...]\n[...] pareçio El d(ic)ho pero diaz de apodaca\nE presento otro escrito de acus(aci)on contra El d(ic)ho Ju(an)\nperez de mendiola",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "image_from": 4,
+   "image_to": 4
+  },
+  {
+   "key": "l_sin",
+   "source": "s1",
+   "page": "img 4",
+   "text": "que por ser de las d(ic)has cali\ndades abia sido fiel sindico de la d(ic)ha v(ill)a E sindico pro(curado)r\ngen(era)l de toda la merindad de dur(ang)o",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ],
+   "image_from": 4,
+   "image_to": 4
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-5e244e797002",
+   "passage": "l_enc",
+   "relation": "supports",
+   "reason": "«v(ecin)o de la d(ic)ha billa de duran(g)o»."
+  },
+  {
+   "claim": "H-5e244e797002",
+   "passage": "l_apo",
+   "relation": "supports",
+   "reason": "The year, 1597, and the complaint of Pedro Díaz de Apodaca against Juan Pérez de Mendiola."
+  },
+  {
+   "claim": "H-d80a93a19195",
+   "passage": "l_apo",
+   "relation": "supports",
+   "reason": "The year, 1597, and the complaint of Pedro Díaz de Apodaca against Juan Pérez de Mendiola."
+  },
+  {
+   "claim": "H-d2fde619a076",
+   "passage": "l_acu",
+   "relation": "supports",
+   "reason": "Juan Pérez de Mendiola brings an accusation."
+  },
+  {
+   "claim": "H-bbd17ad815c2",
+   "passage": "l_acu",
+   "relation": "supports",
+   "reason": "Juan Pérez de Mendiola brings an accusation."
+  },
+  {
+   "claim": "H-bbd17ad815c2",
+   "passage": "l_ago",
+   "relation": "supports",
+   "reason": "What he complains of: he was called «agote hijo de agote», on the 16th of the month."
+  },
+  {
+   "claim": "H-116f77b11132",
+   "passage": "l_ago",
+   "relation": "supports",
+   "reason": "What he complains of: he was called «agote hijo de agote», on the 16th of the month."
+  },
+  {
+   "claim": "H-33118364a548",
+   "passage": "l_ago",
+   "relation": "supports",
+   "reason": "What he complains of: he was called «agote hijo de agote», on the 16th of the month."
+  },
+  {
+   "claim": "H-33118364a548",
+   "passage": "l_acu",
+   "relation": "supports",
+   "reason": "The accusation for these words opens the lawsuit."
+  },
+  {
+   "claim": "H-8a8e55684a80",
+   "passage": "l_sin",
+   "relation": "supports",
+   "reason": "He says so of himself."
+  },
+  {
+   "claim": "H-8a8e55684a80",
+   "passage": "l_apo",
+   "relation": "supports",
+   "reason": "The date in the same document."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "juan-perez-de-mendiola-durango-1597-palabras-01/report.md",
+   "not_copied": "In images 2 and 3 many lines can be read only in part, because the ink of the other side covers them. The sentence, after image 4, was not opened."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1876,13",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/7165877",
+   "type": "case_file",
+   "date": "1598-12-18",
+   "method": "image"
+  }
+ }
+}

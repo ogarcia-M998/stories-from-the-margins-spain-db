@@ -1,0 +1,173 @@
+{
+ "schema": 3,
+ "batch": "diego-lopez-de-alcaraz-1620-palabras-01",
+ "study": "itinerants",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "diego-lopez-de-alcaraz-1620-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_dic",
+   "source": "s1",
+   "page": "img 254, f. 97",
+   "text": "Por quanto Por parte de vos Diego Lopez de alcaraz\nvecino de la ciu(da)d de Granada autor de comedias nos\na sido hecha relacion que porque se os opusso que\nen el corral de comedias de la villa de marchena\nestando representando un dia del mes de diciembre\ndel ano de 1619 en una folla de cuchilladas que\nen ella huvo salistes vos erido y luego entrastes\ndiciendo que os havia muerto manuel de masedo\nportugues y bolbistes a salir y entre los demas\nque alli estavan distes al d(ic)ho manuel de\nmassedo una estocada en los pechos de que\nmurio luego por lo q(ual) el alcalde mayor",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ],
+   "image_from": 254,
+   "image_to": 254,
+   "folio": "97"
+  },
+  {
+   "key": "l_sen",
+   "source": "s1",
+   "page": "img 255",
+   "text": "de la d(ic)ha v(ill)a proçedio contra vos y fuistes preso\ny por los alcaldes del crimen de la n(uest)ra audiençia\ny chançilleria que reside en la çiud(a)d de granada en\nveinte de otubre deste año fuistes condenado en\ndiez años de destierro del reyno y docientos duca\ndos para n(uest)ra camara y gastos de Justiçia [...]\ndando como dieron a maria paloma que salio al\nd(ic)ho Pleyto contra vos por no parte en el",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "image_from": 255,
+   "image_to": 255
+  },
+  {
+   "key": "l_per",
+   "source": "s1",
+   "page": "img 256, f. 98",
+   "text": "presente os alçamos y remitimos los d(ic)hos\ndiez años de destierro del Reyno y os re\nmitimos y perdonamos los d(ic)hos docientos duca\ndos en que ansi fuistes condenado para la d(ic)ha\nn(uest)ra camara y gastos de Justiçia y os damos\npor libre de todo ello [...]\n[...] f(ech)a en m(adri)d el d(ic)ho dia postrero de diciembre\nde 1620",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "image_from": 256,
+   "image_to": 256,
+   "folio": "98"
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-f8c470f414a5",
+   "passage": "l_dic",
+   "relation": "supports",
+   "reason": "The order calls him manager of plays and «vecino» of Granada."
+  },
+  {
+   "claim": "H-4719a6ca326f",
+   "passage": "l_dic",
+   "relation": "supports",
+   "reason": "The order calls him manager of plays and «vecino» of Granada."
+  },
+  {
+   "claim": "H-f0ab64fd6e17",
+   "passage": "l_dic",
+   "relation": "supports",
+   "reason": "The order calls him manager of plays and «vecino» of Granada."
+  },
+  {
+   "claim": "H-f8c470f414a5",
+   "passage": "l_per",
+   "relation": "supports",
+   "reason": "The date of the order."
+  },
+  {
+   "claim": "H-4719a6ca326f",
+   "passage": "l_per",
+   "relation": "supports",
+   "reason": "The date of the order."
+  },
+  {
+   "claim": "H-f0ab64fd6e17",
+   "passage": "l_per",
+   "relation": "supports",
+   "reason": "The date of the order."
+  },
+  {
+   "claim": "H-2c931673bb39",
+   "passage": "l_dic",
+   "relation": "supports",
+   "reason": "The stab in the chest that killed him, in Marchena, in December 1619."
+  },
+  {
+   "claim": "H-e253f59286c9",
+   "passage": "l_dic",
+   "relation": "supports",
+   "reason": "The charge against him."
+  },
+  {
+   "claim": "H-152ecdee6955",
+   "passage": "l_sen",
+   "relation": "supports",
+   "reason": "The mayor of the town and then the court of Granada take up the killing."
+  },
+  {
+   "claim": "H-ee8d1ea95118",
+   "passage": "l_sen",
+   "relation": "supports",
+   "reason": "The sentence of 20 October «of this year»."
+  },
+  {
+   "claim": "H-396db129c00b",
+   "passage": "l_sen",
+   "relation": "supports",
+   "reason": "The sentence of 20 October «of this year»."
+  },
+  {
+   "claim": "H-396db129c00b",
+   "passage": "l_per",
+   "relation": "supports",
+   "reason": "The king lifts the whole sentence. The order gives the year, 1620."
+  },
+  {
+   "claim": "H-a26623be6c56",
+   "passage": "l_sen",
+   "relation": "supports",
+   "reason": "She came to the lawsuit against him, and the judges did not accept her as a party."
+  },
+  {
+   "claim": "H-0ce7e4d1cd69",
+   "passage": "l_per",
+   "relation": "supports",
+   "reason": "The king lifts the banishment and the fine."
+  },
+  {
+   "claim": "H-c0d751fccdd4",
+   "passage": "l_per",
+   "relation": "supports",
+   "reason": "The king lifts the banishment and the fine."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "diego-lopez-de-alcaraz-1620-palabras-01/report.md",
+   "not_copied": "The rest of the book was not opened. Nothing that matters was left out of the order, except legal formulas."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AGS, CCA, CED, 190",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5361965",
+   "type": "letter",
+   "date": "1620-12-31",
+   "method": "image"
+  }
+ }
+}

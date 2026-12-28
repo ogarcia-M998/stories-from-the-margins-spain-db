@@ -1,0 +1,129 @@
+{
+ "schema": 3,
+ "batch": "cagots-pau-obligacion-1383-palabras-01",
+ "study": "agotes",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "cagots-pau-obligacion-1383-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_n",
+   "source": "s1",
+   "page": "book pp. 363-364",
+   "text": "Los crestiaas qui dejuus se seguin prometon e s’obligan cascun per lo tôt e l’un per l’autre [...] fentz la glisie de pau, lo XXII, jorns de jener, l’an M.CCC.LXXXIII.\nSeguiense los crestiaas obligatz en la carte dessus dite :\n[...]\nBidaü, crestiaa de Gasterar.\nJohanet, crestiaa d’Aüsaüt.\n[...]\nGuilharnaüd, d’Arrinques, cres- [...] Gaa*\n[...]\nLos soberditz crestiaas ensemps ab lor Johanët crestiaa de lac, Johanet crestiaa de monenh, berdolet crestiaa, e peyrot crestiaa de narcastet, cascun per lo tôt e l’un per l’an te prometon e s’obligan a mossen lo comte d’aver lo pagat LXIII. Floriis d’aur de la date de las présentes en VIII jorns",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  },
+  {
+   "key": "l_l",
+   "source": "s1",
+   "page": "book p. 364",
+   "text": "Peyroton crestiaa de Parreule, e moniton crestian de begloc s’obligan per la medixe maneyre que los autes crestiaas son obligats [...] juus la date a lascar lo XX“U jorn de jener l’an M. CCC. LXXXIII.",
+   "words_by": "document",
+   "read_from": "ocr",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-e8c932f36152",
+   "passage": "l_n",
+   "relation": "supports",
+   "reason": "«Johanet, crestiaa d’Aüsaüt»: the crestiaa is named by the place whose crestiaa he is."
+  },
+  {
+   "claim": "H-36444ec8913e",
+   "passage": "l_n",
+   "relation": "supports",
+   "reason": "«Bidaü, crestiaa de Gasterar»: named by his place. The machine or the print has G for C."
+  },
+  {
+   "claim": "H-96af61343636",
+   "passage": "l_n",
+   "relation": "supports",
+   "reason": "«Guilharnaüd, d’Arrinques, crestiaa». The word «crestiaa» is broken by the machine across two columns."
+  },
+  {
+   "claim": "H-08a3dfd5853d",
+   "passage": "l_n",
+   "relation": "supports",
+   "reason": "«Johanët crestiaa de lac»."
+  },
+  {
+   "claim": "H-0ed8af8af550",
+   "passage": "l_l",
+   "relation": "supports",
+   "reason": "«Peyroton crestiaa de Parreule». The first letter is a slip for Larreule."
+  },
+  {
+   "claim": "H-acac167209ec",
+   "passage": "l_n",
+   "relation": "supports",
+   "reason": "Both are among the four named together, «cascun per lo tôt e l’un per l’an te», who bind themselves to pay the count 63 gold florins."
+  },
+  {
+   "claim": "H-2b713f1a721e",
+   "passage": "l_n",
+   "relation": "supports",
+   "reason": "Both are among the four named together, «cascun per lo tôt e l’un per l’an te», who bind themselves to pay the count 63 gold florins."
+  },
+  {
+   "claim": "H-67d88b25f747",
+   "passage": "l_n",
+   "relation": "supports",
+   "reason": "Both are among the four named together, «cascun per lo tôt e l’un per l’an te», who bind themselves to pay the count 63 gold florins."
+  },
+  {
+   "claim": "H-2d019f8cd058",
+   "passage": "l_n",
+   "relation": "supports",
+   "reason": "Both are among the four named together, «cascun per lo tôt e l’un per l’an te», who bind themselves to pay the count 63 gold florins."
+  },
+  {
+   "claim": "H-981bed8e43f0",
+   "passage": "l_n",
+   "relation": "supports",
+   "reason": "Both are among the four named together, «cascun per lo tôt e l’un per l’an te», who bind themselves to pay the count 63 gold florins."
+  },
+  {
+   "claim": "H-f8b6e3557463",
+   "passage": "l_n",
+   "relation": "supports",
+   "reason": "Both are among the four named together, «cascun per lo tôt e l’un per l’an te», who bind themselves to pay the count 63 gold florins."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "cagots-pau-obligacion-1383-palabras-01/report.md",
+   "not_copied": "Only the passages that the statements need were copied here. The manuscript was not seen."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "id": "F-92e941583090",
+   "shelfmark": "Archivo de los Bajos Pirineos (Pau), E 304, f.º 92 (1383..1384): obligación de los crestiaas en la iglesia de Pau",
+   "type": "register",
+   "date": "1383..1384",
+   "url": "https://archive.org/stream/b24877736/b24877736_djvu.txt",
+   "method": "ocr"
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "schema": 3,
+ "batch": "rgs-esclavo-almendral-1514-palabras-01",
+ "study": "enslaved",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "rgs-esclavo-almendral-1514-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "source": "s1",
+   "page": "img 1",
+   "image_from": 1,
+   "image_to": 1,
+   "text": "RGS 1514-8-355 [pencil mark of the archive] [...] Fernando Al(ons)o v(ezin)o de la d(ic)ha villa de Almendral me hizo rrelaçion por su pet(içi)on q(ue) ante mi en el my consejo presento diziendo q(ue)l tiene vn esclavo negro [...] e mançebo q(ue) puede valer a comunal estimaçion veynte e çinco myll m(a)r(avedi)s q(ue) diz q(ue) al t(ien)po q(ue) su mug(e)r del d(ic)ho Fernando Alonso murio le avia ahorrado la mytad por su testamento q(ue) hizo [...] e q(ue)l d(ic)ho esclavo diz q(ue) a puesto demanda contra el ante el d(ic)ho [...] pidiendo libertad",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "key": "l_s"
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-b22c3ce5db07",
+   "passage": "l_s",
+   "relation": "supports",
+   "reason": "«Vn esclavo negro». The month is only in the pencil mark of the archive."
+  },
+  {
+   "claim": "H-f0832f4aa275",
+   "passage": "l_s",
+   "relation": "supports",
+   "reason": "«Vn esclavo negro». The month is only in the pencil mark of the archive."
+  },
+  {
+   "claim": "H-e3af003eff45",
+   "passage": "l_s",
+   "relation": "supports",
+   "reason": "«Puede valer a comunal estimaçion veynte e çinco myll maravedis». The month is only in the pencil mark of the archive."
+  },
+  {
+   "claim": "H-8c2b743258dd",
+   "passage": "l_s",
+   "relation": "supports",
+   "reason": "The slave sued before the local judge, «pidiendo libertad». The petition to the queen's council, which this letter answers, is not his: it is of the owner, Fernando Alonso. The month is only in the pencil mark of the archive."
+  },
+  {
+   "claim": "H-f92d98362dde",
+   "passage": "l_s",
+   "relation": "supports",
+   "reason": "The wife of Fernando Alonso had freed «la mytad» of him in her will. The month is only in the pencil mark of the archive."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "rgs-esclavo-almendral-1514-palabras-01/report.md",
+   "not_copied": "Some lines at the foot of image 1 were read only in part. Image 3, with the date, could not be shown."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AGS, RGS, 1514-08, 355",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "type": "letter",
+   "date": "1514-08",
+   "method": "image"
+  }
+ }
+}

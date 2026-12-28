@@ -1,0 +1,92 @@
+{
+ "schema": 3,
+ "batch": "rgs-elvira-ferrel-cadiz-1511-palabras-01",
+ "study": "medicine",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "rgs-elvira-ferrel-cadiz-1511-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "source": "s1",
+   "page": "img 1-2",
+   "image_from": 1,
+   "image_to": 2,
+   "text": "Elvira Ferrel muger de Fernando Chermo ya defunto vesina de esa d(ic)ha çibdad me fizo rrelaçion por su petiçion disiendo q(ue) syendo bivo el d(ic)ho su marido puede aver q(ua)t(r)o años poco mas o menos q(ue) aviendo pestilençia en la d(ic)ha çibdad los rregidores della mandaron al d(ic)ho su marido q(ue) guardase vna p(ar)te de las torres e muros de la d(ic)ha çibdad [...] q(ue) asy mysmo fue veedor de las obras de la d(ic)ha çibdad e le asentaron en los libros tres mill m(a)r(avedi)s de salario cada año el q(ua)l dis q(ue) tovo el d(ic)ho cargo çinco años [...] dada en la çibdad de Sevilla a veynte e q(ua)t(r)o dias del mes de março de mill e q(uinient)os e onze",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "key": "l_b"
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-00f022e5f0f0",
+   "passage": "l_b",
+   "relation": "supports",
+   "reason": "About four years before March 1511, so about 1507, in time of plague, he was ordered to guard towers and walls of Cádiz."
+  },
+  {
+   "claim": "H-507b7ae30cb3",
+   "passage": "l_b",
+   "relation": "supports",
+   "reason": "«Veedor de las obras de la dicha çibdad», five years."
+  },
+  {
+   "claim": "H-2c23e8081525",
+   "passage": "l_b",
+   "relation": "supports",
+   "reason": "«Fernando Chermo ya defunto» on 24 March 1511."
+  },
+  {
+   "claim": "H-3b018f74ef04",
+   "passage": "l_b",
+   "relation": "supports",
+   "reason": "The petition is about the wages owed to him."
+  },
+  {
+   "claim": "H-aa55c0568bb1",
+   "passage": "l_b",
+   "relation": "supports",
+   "reason": "She makes the petition."
+  },
+  {
+   "claim": "H-bb5d77ec8c87",
+   "passage": "l_b",
+   "relation": "supports",
+   "reason": "«Elvira Ferrel muger de Fernando Chermo»."
+  },
+  {
+   "claim": "H-d26adbcee294",
+   "passage": "l_b",
+   "relation": "supports",
+   "reason": "Her husband is «ya defunto» on 24 March 1511."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "rgs-elvira-ferrel-cadiz-1511-palabras-01/report.md",
+   "not_copied": "Formulas and signatures at the end are only partly copied."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AGS, RGS, 1511-03, 408",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "type": "royal_order",
+   "date": "1511-03-24",
+   "method": "image"
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "schema": 3,
+ "batch": "rgs-juan-huido-jimena-1511-palabras-01",
+ "study": "enslaved",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "rgs-juan-huido-jimena-1511-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "source": "s1",
+   "page": "img 1",
+   "image_from": 1,
+   "image_to": 1,
+   "text": "R.G.S. 1511-5-224 [pencil mark of the archive] [...] me fiso rrelaçion por su pet(içi)o(n) q(ue) en el my consejo fue presentada disiendo q(ue) podra aver dos años poco mas o menos t(ien)po q(ue) a el se le fue vn esclavo suyo negro de hedad de [¿...?] años poco mas o menos q(ue) se llama Ju(an) [...] fue a esa d(ic)ha v(ill)a de Ximena [...] el q(ua)l d(ic)ho al(ca)lde dis q(ue) prendio el d(ic)ho esclavo e q(ue) estando asy preso el d(ic)ho esclavo confeso ser suyo",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "key": "l_a"
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-5809ec1c450b",
+   "passage": "l_a",
+   "relation": "supports",
+   "reason": "He left his master about two years before. The month is only in the pencil mark of the archive."
+  },
+  {
+   "claim": "H-bf943822eb1a",
+   "passage": "l_a",
+   "relation": "supports",
+   "reason": "He left his master about two years before. The month is only in the pencil mark of the archive."
+  },
+  {
+   "claim": "H-84b6995227f6",
+   "passage": "l_a",
+   "relation": "supports",
+   "reason": "The judge of Jimena arrested him, and there he was «asy preso». The month is only in the pencil mark of the archive."
+  },
+  {
+   "claim": "H-fac3752ff953",
+   "passage": "l_a",
+   "relation": "supports",
+   "reason": "The judge of Jimena arrested him, and there he was «asy preso». The month is only in the pencil mark of the archive."
+  },
+  {
+   "claim": "H-94249db48d6a",
+   "passage": "l_a",
+   "relation": "supports",
+   "reason": "«Vn esclavo suyo negro [...] que se llama Juan». The month is only in the pencil mark of the archive."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "rgs-juan-huido-jimena-1511-palabras-01/report.md",
+   "not_copied": "The age of the slave and a word after his name were not read. Image 2 could not be shown."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AGS, RGS, 1511-05, 224",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "type": "letter",
+   "date": "1511-05",
+   "method": "image"
+  }
+ }
+}

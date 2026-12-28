@@ -1,0 +1,102 @@
+{
+ "schema": 3,
+ "batch": "rgs-ali-safi-jerez-1509-palabras-01",
+ "study": "enslaved",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "rgs-ali-safi-jerez-1509-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "source": "s1",
+   "page": "img 1",
+   "image_from": 1,
+   "image_to": 1,
+   "text": "sepades q(ue) Pedro [¿Patyño?] vesyno de la çibdad de Xeres de la Frontera me fyso rrelaçion por su petyçion [...] puede aver q(uatr)o años poco mas o menos q(ue) teniendo el en su casa vn esclavo blanco de Çafy q(ue) se desya Ali dis q(ue) Anfreon Cataño v(ezin)o de la villa de Sanlucar de Barrameda gelo [¿conpro?] [...] por setenta e q(uatr)o metycales de oro [...] q(ue)l d(ic)ho esclavo q(ue)l d(ic)ho Anfreon le conpro era para el d(ic)ho duque don Ju(an)",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "key": "l_t"
+  },
+  {
+   "source": "s1",
+   "page": "img 1",
+   "image_from": 1,
+   "image_to": 1,
+   "text": "R.G.S. 1509-3-237 [pencil mark of the archive] [...] q(ue) la pestylençia q(ue) agora paso [...] el d(ic)ho Anfreon e paso desta presente vida",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written",
+    "gap_skipped"
+   ],
+   "key": "l_d"
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-2517be784ef2",
+   "passage": "l_t",
+   "relation": "supports",
+   "reason": "He makes the petition about the unpaid price of the slave."
+  },
+  {
+   "claim": "H-6685bfc40908",
+   "passage": "l_t",
+   "relation": "supports",
+   "reason": "Anfreón Cataño bought him («le conpro»)."
+  },
+  {
+   "claim": "H-8a3361c3800b",
+   "passage": "l_t",
+   "relation": "supports",
+   "reason": "«Vn esclavo blanco de Çafy que se desya Ali»."
+  },
+  {
+   "claim": "H-ea1234a4d3c3",
+   "passage": "l_t",
+   "relation": "supports",
+   "reason": "Alí is the man sold."
+  },
+  {
+   "claim": "H-f05a46009ad2",
+   "passage": "l_t",
+   "relation": "supports",
+   "reason": "Pedro had him «en su casa» as his slave until he sold him."
+  },
+  {
+   "claim": "H-a261ef52ad3d",
+   "passage": "l_d",
+   "relation": "supports",
+   "reason": "He died in the plague «que agora paso». The month is only in the pencil mark of the archive."
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "rgs-ali-safi-jerez-1509-palabras-01/report.md",
+   "not_copied": "Several lines of image 1 were read only in part. Image 2, with the date, could not be shown."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AGS, RGS, 1509-03, 237",
+   "url": "https://pares.cultura.gob.es/pares-htr/",
+   "type": "royal_order",
+   "date": "1509-03",
+   "method": "image"
+  }
+ }
+}

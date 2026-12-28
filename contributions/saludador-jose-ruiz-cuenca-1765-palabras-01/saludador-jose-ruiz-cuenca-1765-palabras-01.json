@@ -1,0 +1,98 @@
+{
+ "schema": 3,
+ "batch": "saludador-jose-ruiz-cuenca-1765-palabras-01",
+ "study": "medicine",
+ "created_on": "2026-12-28",
+ "created_by": "Claude, project thread \"Close the transcription gap\"",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "saludador-jose-ruiz-cuenca-1765-palabras-01/report.md"
+ ],
+ "passages": [
+  {
+   "key": "l_tod",
+   "source": "s1",
+   "page": "img 1, f. 1r",
+   "text": "El Inq.or fiscal de Cuenca contra Joseph Ruiz, n.ral de Murcia, de 54 años,\nsu oficio saludador\nHonor de oficio\nD.n Melchor Laguna Com.rio del santo oficio, y residente en Siguenza, escrivio al\ntribunal en 9 de Julio de este año de 1765 dando parte del modo q usaba el reo, para\nsaludar à las personas, y brutos Vide fol. 1\nEl titulo, ò licencia, q se allo al reo, suena dado en la Inq.on de Llerena à 10 de ene\nro de 1762 firmado por el",
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "transcription_rules": [
+    "as_written"
+   ],
+   "image_from": 1,
+   "image_to": 1,
+   "folio": "1r"
+  }
+ ],
+ "links": [
+  {
+   "claim": "H-567fa47cf42a",
+   "passage": "l_tod",
+   "relation": "supports",
+   "reason": "\"residente en Siguenza\""
+  },
+  {
+   "claim": "H-85299e201583",
+   "passage": "l_tod",
+   "relation": "supports",
+   "reason": "\"Comisario del santo oficio\""
+  },
+  {
+   "claim": "H-3d6c23d3d82d",
+   "passage": "l_tod",
+   "relation": "supports",
+   "reason": "He writes to the tribunal on 9 July 1765 about the way the prisoner works"
+  },
+  {
+   "claim": "H-645631f7a342",
+   "passage": "l_tod",
+   "relation": "supports",
+   "reason": "\"Joseph Ruiz, natural de Murcia, de 54 años, su oficio saludador\""
+  },
+  {
+   "claim": "H-b9c28379b254",
+   "passage": "l_tod",
+   "relation": "supports",
+   "reason": "\"Joseph Ruiz, natural de Murcia, de 54 años, su oficio saludador\""
+  },
+  {
+   "claim": "H-ab71b0a1e5a2",
+   "passage": "l_tod",
+   "relation": "supports",
+   "reason": "\"Joseph Ruiz, natural de Murcia, de 54 años, su oficio saludador\""
+  },
+  {
+   "claim": "H-d55c8d8f1e3a",
+   "passage": "l_tod",
+   "relation": "supports",
+   "reason": "\"Joseph Ruiz, natural de Murcia, de 54 años, su oficio saludador\""
+  },
+  {
+   "claim": "H-db6007148cd4",
+   "passage": "l_tod",
+   "relation": "supports",
+   "reason": "\"El Inquisidor fiscal de Cuenca contra Joseph Ruiz\""
+  }
+ ],
+ "readings": [
+  {
+   "source": "s1",
+   "copied": "extract",
+   "reader": "ai_model",
+   "read_on": "2026-12-28",
+   "report": "saludador-jose-ruiz-cuenca-1765-palabras-01/report.md",
+   "not_copied": "Nothing: the text is complete."
+  }
+ ],
+ "sources": {
+  "s1": {
+   "shelfmark": "AHN, Inquisición, 3735, Exp.111",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3626054",
+   "type": "case_file",
+   "date": "1765",
+   "method": "image"
+  }
+ }
+}
