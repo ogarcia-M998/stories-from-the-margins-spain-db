@@ -140,6 +140,8 @@ def the_words_tell_whether_they_name_the_person():
     reset(); build(); L=q("select l.claim_id,l.passage_id,l.decided_by from passage_links l join claims c on c.id=l.claim_id where c.predicate='testimony' and l.relation='supports'"); assert L and L[0][2]=='rule',L
     batch('weak',links=[dict(claim=L[0][0],passage=L[0][1],relation='not_judged',reason='the words do not say it')]); build('--incorporate')
     assert q('select relation,decided_by from passage_links where claim_id=? and passage_id=?',*L[0][:2])==[('not_judged','reader')],'a reader prevails over the rule'
+    batch('read',links=[dict(claim=L[0][0],passage=L[0][1],relation='supports',reason='read beside the page')]); build('--incorporate')
+    assert q('select relation,decided_by from passage_links where claim_id=? and passage_id=?',*L[0][:2]).count(('supports','reader'))==1 and not q("select 1 from passage_links where relation='not_judged' and claim_id=? and passage_id=?",*L[0][:2]),'a link that nobody had judged gives way to a reader who judged it'
 @test
 def a_name_stands_beside_the_persons_own_words():
     reset(); build()
