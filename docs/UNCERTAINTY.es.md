@@ -1,4 +1,4 @@
-# Hasta dónde es seguro: versión 6.0.83
+# Hasta dónde es seguro: versión 6.0.84
 
 *Lo hace `python3 tools/uncertainty.py` a partir de la base pública. No se edita a mano. Las mismas cifras, y todos los casos encontrados, están en `releases/<versión>/uncertainty.json`. [In English](UNCERTAINTY.md).*
 
@@ -15,7 +15,7 @@
 
 ## En qué se apoyan las afirmaciones
 
-Las 120.385 afirmaciones en pie que se introdujeron desde una lectura. El 80 % se leyó en el propio documento, en su imagen o en texto de máquina. El 55 % se leyó en la imagen y tiene además palabras que, según se ha juzgado, lo dicen. Cada afirmación tiene una respuesta para cada una de seis preguntas. No hay una nota única, porque leer bien algo dudoso y leer con dudas algo claro son cosas distintas.
+Las 121.033 afirmaciones en pie que se introdujeron desde una lectura. El 80 % se leyó en el propio documento, en su imagen o en texto de máquina. El 55 % se leyó en la imagen y tiene además palabras que, según se ha juzgado, lo dicen. Cada afirmación tiene una respuesta para cada una de seis preguntas. No hay una nota única, porque leer bien algo dudoso y leer con dudas algo claro son cosas distintas.
 
 Para una afirmación, una persona o un suceso: `python3 tools/uncertainty.py show H-…`.
 
@@ -23,7 +23,7 @@ Para una afirmación, una persona o un suceso: `python3 tools/uncertainty.py sho
 
 | Respuesta | Código | Afirmaciones | Parte |
 |---|---|---|---|
-| Un modelo miró la imagen de la página | `image` | 72.009 | 60 % |
+| Un modelo miró la imagen de la página | `image` | 72.657 | 60 % |
 | Texto que reconoció una máquina, con sus errores | `machine_text` | 24.384 | 20 % |
 | Un estudio o una edición modernos. La base no los distingue todavía | `study` | 19.284 | 16 % |
 | La descripción del propio archivo | `catalogue` | 3.639 | 3 % |
@@ -36,65 +36,65 @@ Para una afirmación, una persona o un suceso: `python3 tools/uncertainty.py sho
 | Respuesta | Código | Afirmaciones | Parte |
 |---|---|---|---|
 | Copiadas y comparadas con otra lectura | `copied_and_compared` | 192 | menos del 1 % |
-| Copiadas una vez | `copied` | 112.069 | 93 % |
+| Copiadas una vez | `copied` | 112.672 | 93 % |
 | Leídas dos veces según el informe, pero no están aquí | `read_twice_not_copied` | 499 | menos del 1 % |
 | Una cita que nuestro informe no muestra palabra por palabra | `quotation_not_confirmed` | 141 | menos del 1 % |
-| Sin copiar: hay que ir a la página | `not_copied` | 7.484 | 6 % |
+| Sin copiar: hay que ir a la página | `not_copied` | 7.529 | 6 % |
 
 ### Si esas palabras lo dicen (`relation`)
 
 | Respuesta | Código | Afirmaciones | Parte |
 |---|---|---|---|
-| Se ha juzgado que lo dicen: un modelo, o porque las palabras de la afirmación están en ellas | `supports` | 109.459 | 91 % |
+| Se ha juzgado que lo dicen: un modelo, o porque las palabras de la afirmación están en ellas | `supports` | 109.824 | 91 % |
 | Dicen otra cosa | `contradicts` | 4 | menos del 1 % |
-| Enlazadas, y nadie lo ha juzgado | `not_judged` | 2.798 | 2 % |
-| No hay palabras que juzgar | `no_words` | 8.124 | 7 % |
+| Enlazadas, y nadie lo ha juzgado | `not_judged` | 3.036 | 3 % |
+| No hay palabras que juzgar | `no_words` | 8.169 | 7 % |
 
 ### Qué clase de afirmación es (`statement`)
 
 | Respuesta | Código | Afirmaciones | Parte |
 |---|---|---|---|
-| Lo afirma, lo falla o lo manda la fuente o una autoridad en ella | `stated` | 26.482 | 22 % |
-| Alguien lo alega, lo imputa o lo repite | `reported` | 24.563 | 20 % |
+| Lo afirma, lo falla o lo manda la fuente o una autoridad en ella | `stated` | 26.789 | 22 % |
+| Alguien lo alega, lo imputa o lo repite | `reported` | 24.891 | 21 % |
 | Lo dice un autor moderno o quien catalogó | `modern_author` | 11.329 | 9 % |
-| Lo deducimos nosotros | `our_inference` | 4.554 | 4 % |
-| Se disputa, se duda o se niega | `contested` | 778 | menos del 1 % |
+| Lo deducimos nosotros | `our_inference` | 4.560 | 4 % |
+| Se disputa, se duda o se niega | `contested` | 785 | menos del 1 % |
 | Nadie anotó con qué fuerza se dijo: el programa lo dio por registrado | `force_not_noted` | 52.679 | 44 % |
 
 ### Si sabemos de qué persona se trata (`identity`)
 
 | Respuesta | Código | Afirmaciones | Parte |
 |---|---|---|---|
-| Una sola ficha, con el nombre que da la fuente | `one_record` | 86.001 | 71 % |
+| Una sola ficha, con el nombre que da la fuente | `one_record` | 86.579 | 72 % |
 | Alguien cuyo nombre no da la fuente | `without_a_name` | 4.815 | 4 % |
 | Unimos varias fichas en una persona | `joined_by_us` | 9.114 | 8 % |
-| Otra ficha quizá sea la misma persona, y no está resuelto | `perhaps_also_another_record` | 11.857 | 10 % |
-| Trata de un suceso o de un colectivo | `not_a_person` | 8.598 | 7 % |
+| Otra ficha quizá sea la misma persona, y no está resuelto | `perhaps_also_another_record` | 11.859 | 10 % |
+| Trata de un suceso o de un colectivo | `not_a_person` | 8.666 | 7 % |
 
 ### De dónde sale su lugar en el mapa (`coordinates`)
 
 | Respuesta | Código | Afirmaciones | Parte |
 |---|---|---|---|
-| Comparado con un nomenclátor | `gazetteer` | 12.698 | 11 % |
+| Comparado con un nomenclátor | `gazetteer` | 12.773 | 11 % |
 | De la memoria de un modelo de IA | `estimated` | 5.574 | 5 % |
-| No tiene lugar | `no_place` | 102.113 | 85 % |
+| No tiene lugar | `no_place` | 102.686 | 85 % |
 
 ## Personas, familias, lugares y fechas
 
-- **Personas:** 26.345. De 6.614 nadie ha leído aquí el documento: solo un catálogo, un índice o un estudio. 797 no tienen ninguna afirmación con palabras que, según se ha juzgado, la apoyen. 983 son varias fichas que unimos, y 2.062 quizá sean la misma persona que otra ficha.
-- **Nombres de grupo:** de 20.936 veces que alguien recibe uno, 1.666 son deducción nuestra, 2.796 vienen de un autor moderno o de quien catalogó y 458 se discuten.
-- **Lazos de familia:** 10.134 constan como escritos en una fuente y 1.274 los proponemos nosotros. En 5.494 quien leyó no dijo cuál de las dos cosas, y el programa los dio por escritos. Los porcentajes de los lazos propuestos son estimaciones que nadie ha puesto a prueba. Sirven para ordenar y elegir, y no son probabilidades con las que calcular.
+- **Personas:** 26.403. De 6.614 nadie ha leído aquí el documento: solo un catálogo, un índice o un estudio. 806 no tienen ninguna afirmación con palabras que, según se ha juzgado, la apoyen. 983 son varias fichas que unimos, y 2.062 quizá sean la misma persona que otra ficha.
+- **Nombres de grupo:** de 20.949 veces que alguien recibe uno, 1.666 son deducción nuestra, 2.796 vienen de un autor moderno o de quien catalogó y 459 se discuten.
+- **Lazos de familia:** 10.152 constan como escritos en una fuente y 1.274 los proponemos nosotros. En 5.496 quien leyó no dijo cuál de las dos cosas, y el programa los dio por escritos. Los porcentajes de los lazos propuestos son estimaciones que nadie ha puesto a prueba. Sirven para ordenar y elegir, y no son probabilidades con las que calcular.
 - **Lugares:** 1.635 de 2.814 se compararon con un nomenclátor. Los demás están donde los recuerda un modelo de IA.
 
 Qué exactitud tienen las fechas de los sucesos:
 
 | Fecha | Sucesos | Parte |
 |---|---|---|
-| Al día | 4.730 | 62 % |
-| Dentro de un año | 1.431 | 19 % |
-| Dentro de diez años | 726 | 10 % |
-| Más de diez años | 83 | 1 % |
-| Solo antes o después de una fecha | 659 | 9 % |
+| Al día | 4.751 | 62 % |
+| Dentro de un año | 1.439 | 19 % |
+| Dentro de diez años | 731 | 10 % |
+| Más de diez años | 84 | 1 % |
+| Solo antes o después de una fecha | 661 | 9 % |
 | Sin fecha | 0 | 0 % |
 
 Por qué se une una parada de una vida con la siguiente. Ninguna línea es el camino que alguien siguió:
@@ -104,9 +104,9 @@ Por qué se une una parada de una vida con la siguiente. Ninguna línea es el ca
 | Una fuente cuenta el viaje | 46 | 22 |
 | Quien habla da el orden de los lugares | 56 | 7 |
 | Unimos el lugar de origen con la parada siguiente | 880 | 75 |
-| Unimos dos paradas porque una fecha es anterior | 405 | 20 |
-| Unida a un lugar que quizá no va antes | 0 | 121 |
-| No se sabe el orden | 0 | 783 |
+| Unimos dos paradas porque una fecha es anterior | 404 | 20 |
+| Unida a un lugar que quizá no va antes | 0 | 122 |
+| No se sabe el orden | 0 | 801 |
 
 ## Dos lecturas comparadas
 
@@ -141,15 +141,15 @@ Un programa recorre toda la base buscándolas. **Un caso no es un error: es una 
 | En una misma causa consta la absolución y la pena, o el indulto y la ejecución | `acquitted_and_punished` | 0 | 0 |
 | Se propone que dos fichas quizá son una persona, y el sexo o los años no casan | `maybe_same_but_different` | 5 | 1 |
 
-### Las fuentes no coinciden, y muchas veces eso es historia y no un fallo: 117
+### Las fuentes no coinciden, y muchas veces eso es historia y no un fallo: 118
 
 | Qué se buscó | Clase | Casos | Mirados |
 |---|---|---|---|
 | Dos padres o dos madres, y a los dos los nombra una fuente | `two_parents_written` | 6 | 0 |
-| Alguien da a una persona o a un colectivo el nombre de un grupo, y otra voz lo niega | `name_given_and_denied` | 90 | 0 |
+| Alguien da a una persona o a un colectivo el nombre de un grupo, y otra voz lo niega | `name_given_and_denied` | 91 | 0 |
 | Las fuentes dan más de una fecha, lugar o clase para un suceso | `event_versions_differ` | 21 | 0 |
 
-### Algo se apoya en menos de lo que parece: 2.306
+### Algo se apoya en menos de lo que parece: 2.308
 
 | Qué se buscó | Clase | Casos | Mirados |
 |---|---|---|---|
@@ -158,9 +158,9 @@ Un programa recorre toda la base buscándolas. **Un caso no es un error: es una 
 | Una cifra de probabilidad sin ninguna razón escrita | `estimate_without_reasons` | 167 | 0 |
 | Una persona tiene el nombre de un grupo solo porque lo deducimos nosotros | `group_only_from_us` | 957 | 0 |
 | Un suceso consta como establecido, y aquí nadie ha leído su documento: solo un catálogo, un índice o un estudio | `established_second_hand` | 924 | 0 |
-| Consta la muerte de una persona, y solo la apoya una acusación, una orden, una sentencia, un dicho o una deducción | `death_not_stated` | 208 | 0 |
+| Consta la muerte de una persona, y solo la apoya una acusación, una orden, una sentencia, un dicho o una deducción | `death_not_stated` | 209 | 0 |
 | Una afirmación que solo descansa en lo que mostró un buscador | `only_a_search_result` | 5 | 0 |
-| Una afirmación consta como apoyada por las palabras de su documento, y no consta que esas palabras sean del documento | `words_not_of_the_document` | 20 | 0 |
+| Una afirmación consta como apoyada por las palabras de su documento, y no consta que esas palabras sean del documento | `words_not_of_the_document` | 21 | 0 |
 | Una cita que nuestro informe pone bajo la referencia de otro documento | `quotation_of_another_document` | 0 | 0 |
 
 Qué resultó de los casos mirados:
