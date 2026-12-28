@@ -63,7 +63,7 @@ Cases that are already well known enter like any other. `novelty` says how new a
 - **where the order comes from** (`order_from`): a date, the order in which the source tells it, or unknown;
 - its date and kind of date, the certainty of the place, the rival places, and the source.
 
-`v_route_steps` joins one stop to the next and says how: the source tells the journey, the speaker gives the order, or only we join them because one date is earlier. `draw = 0` means that no line may be drawn. **A line is never the road they took.** No line is drawn from or to a place whose meaning we only assumed, between two rival birthplaces, or to a trial held when the person was dead or absent.
+`v_route_steps` joins one stop to the next and says how: the source tells the journey, the speaker gives the order, or only we join them because one date is earlier. `draw = 0` means that no line may be drawn. **A line is never the road they took.** Nor is a line drawn when only the dates join a place to the larger one that holds it (Menorca and Ciutadella, in Menorca): one paper is more exact than the other, and nobody is said to have travelled. No line is drawn from or to a place whose meaning we only assumed, between two rival birthplaces, or to a trial held when the person was dead or absent.
 
 Both are saved as tables too, `stops` and `route_steps`, for questions about everybody at once.
 
