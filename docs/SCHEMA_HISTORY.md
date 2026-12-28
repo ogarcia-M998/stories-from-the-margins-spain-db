@@ -69,6 +69,7 @@ Made from the public files themselves: each release is compared with the one bef
 | 6.0.78 | 2026-12-28 | 86 | 1112 | new codes: `character_kind:presented_as_real` |
 | 6.0.79 | 2026-12-28 | 86 | 1112 | Nothing |
 | 6.0.80 | 2026-12-28 | 86 | 1112 | new views: `v_claims_short` |
+| 6.0.81 | 2026-12-28 | 87 | 1116 | new tables: `support_gaps`; new codes: `support_gap:no_copy`, `support_gap:not_checked`, `support_gap:own_deduction`, `support_gap:page_says_otherwise`, `support_gap:words_fall_short` |
 <!-- end -->
 
 The file of release 6.0.6 says inside that it is 6.0.5. That was a mistake. Since then the export refuses to write when the two numbers differ.

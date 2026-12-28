@@ -1001,6 +1001,11 @@ differs|difiere|differing_words required"""),
 relation=_v("""supports|apoya|The words say what the claim says: a reader judged it, or the words of the claim stand in them
 not_judged|sin comprobar|The words come from the same place in the document. Nobody has checked that they say what the claim says
 contradicts|contradice|"""),
+support_gap=_v("""own_deduction|deducción nuestra|No document says it. We deduce it: it is our reasoning
+no_copy|sin copia a mano|We have no link to a copy, or the site does not let our programs open it. Nobody could check it here
+words_fall_short|las palabras no bastan|We hold words of the source, and they do not say it, or not all of it. The rest of the paper may say it
+page_says_otherwise|la página dice otra cosa|The page says something else. The statement may be wrong
+not_checked|sin comprobar|A copy or some words can be reached, and nobody has compared the statement with them again. It is still to be checked: it is not a failed search"""),
 names_person=_v("""in_words|en las palabras|The quoted words name the person
 in_passage|en el pasaje|The quoted words do not name the person, but the rest of the copied passage does
 not_named|sin nombrar|Neither the words nor the passage name the person. Who it is comes from elsewhere in the document, or only from our report"""),

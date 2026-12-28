@@ -1438,6 +1438,15 @@ The places of each person, group and event: the view v_stops, saved.
 - `voice`
 - `stands`
 
+## support_gaps
+
+Why a statement has no words that support it, for those that somebody sorted when the search for pages stopped (28 December 2026). A claim without a row here is not thereby supported: look for a passage_links row with relation supports.
+
+- `claim_id`: Claim, always one that stands
+- `code`: Why. When a passage that supports the claim is linked, its row leaves, except page_says_otherwise, which only a reader closes. own_deduction is given only where evidence is inferred
+- `decided_by`: reader: the reason was read line by line; rule: a program sorted it from the reports, checked only on samples, so some rows can be under the wrong code
+- `report`: Folder in contributions/ whose report.md tells more, where there is one
+
 ## trait_ideas
 
 The idea under which a reader puts a trait that another table keeps (group_attributes, or the attributes of portrayals), so that it can be set beside the words of the texts broken down. The trait stays where it is.

@@ -305,6 +305,7 @@ erDiagram
   claims |o--o{ unverified_quotes : "claim_id"
   events |o--o{ unverified_quotes : "event_id"
   sources ||--o{ unverified_quotes : "source_id"
+  claims ||--o{ support_gaps : "claim_id"
   claims ||--o{ claim_trades : "claim_id"
   places |o--o{ place_wordings : "place_id"
   places |o--o{ place_names : "place_id"
