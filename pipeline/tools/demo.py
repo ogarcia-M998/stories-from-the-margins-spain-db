@@ -13,7 +13,10 @@ def once(M,src,n):
     for f in('tools','schema'): shutil.copytree(f'{R}/{f}',f'{B}/{f}',ignore=shutil.ignore_patterns('__pycache__'))
     shutil.copy(R+'/data/places.json',B+'/data/')
     for f in glob.glob(src+'/*.md'): shutil.copy(f,f'{M}/{n}/{x}/')
-    shutil.copy(f'{src}/{x}.json',B+'/incoming/'); run(B,'tools/build.py','--incorporate'); run(B,'tools/build.py'); run(B,'tools/export_public.py',f'{M}/{n}/out')
+    shutil.copy(f'{src}/{x}.json',B+'/incoming/')
+    for f in('arguments','works','sayings','pass'):   # each has a folder of its own, with the name of the contribution
+        if os.path.exists(f'{src}/{f}.json'): os.makedirs(f'{B}/data/{f}',exist_ok=True); shutil.copy(f'{src}/{f}.json',f'{B}/data/{f}/{x}.json')
+    run(B,'tools/build.py','--incorporate'); run(B,'tools/build.py'); run(B,'tools/export_public.py',f'{M}/{n}/out')
     return {os.path.relpath(p,f'{M}/{n}/out'):hashlib.sha256(open(p,'rb').read()).hexdigest() for p in glob.glob(f'{M}/{n}/out/**/*',recursive=True) if os.path.isfile(p)}
 def main(a):
     src=os.path.abspath(a[0] if a else K+'/contributions/example-area').rstrip('/'); M=tempfile.mkdtemp(prefix='demo-')

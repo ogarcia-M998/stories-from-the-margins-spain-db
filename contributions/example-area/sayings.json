@@ -1,0 +1,224 @@
+{
+ "schema": 1,
+ "batch": "example-area",
+ "created_by": "Name of the person",
+ "created_on": "2026-12-24",
+ "reports": [
+  "example-area/report.md"
+ ],
+ "texts": [
+  {
+   "key": "ana-statement",
+   "passages": [
+    "T-446c019b1861"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-24",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "voice": "nobody",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk, not named"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "words": "es natural de Toro y que vino a esta villa por Tordesillas",
+     "force": "tells",
+     "obtained": "not_stated",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ana de Prueba"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Ana de Prueba",
+     "relation": "is a native of",
+     "object": "Toro",
+     "kind": "tied",
+     "holds": "lasting"
+    },
+    {
+     "key": "s2",
+     "subject": "Ana de Prueba",
+     "relation": "comes to",
+     "object": "esta villa",
+     "kind": "acts",
+     "holds": "once",
+     "pieces": {
+      "how": "by way of Tordesillas",
+      "when": "some three years before"
+     }
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "es natural de Toro"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "vino a esta villa por Tordesillas, avra tres años"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s2",
+     "what_en": "why she left Toro",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "sentence",
+   "passages": [
+    "T-6b561f880604"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-24",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "mando que el dicho Pedro de Exemplo le pague los seys ducados",
+     "voice": "yo",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the alcalde of Valladolid"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "words": "no firmo por no saber",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk, not named"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Pedro de Exemplo",
+     "relation": "pays",
+     "object": "six ducados",
+     "kind": "acts",
+     "holds": "once",
+     "pieces": {
+      "to whom": "Ana de Prueba"
+     }
+    },
+    {
+     "key": "s2",
+     "subject": "somebody",
+     "relation": "signs",
+     "object": "the paper",
+     "kind": "acts",
+     "holds": "once"
+    },
+    {
+     "key": "s3",
+     "subject": "somebody",
+     "relation": "can",
+     "object": "sign",
+     "kind": "like",
+     "holds": "not_said"
+    },
+    {
+     "key": "s4",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "from_denied": true,
+     "to": "s2",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "mando que el dicho Pedro de Exemplo le pague los seys ducados"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no firmo"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no saber"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "por no saber"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s2",
+     "what_en": "who does not sign: the words left out before it would say",
+     "mark": "not_read"
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "source": "F-cd73889c88c2",
+   "speaker": "Ana de Prueba",
+   "name_es": "Ana de Prueba",
+   "name_en": "Ana de Prueba",
+   "stands": "own"
+  },
+  {
+   "source": "F-cd73889c88c2",
+   "speaker": "the alcalde of Valladolid",
+   "name_es": "El alcalde de Valladolid",
+   "name_en": "The alcalde of Valladolid",
+   "stands": "other"
+  },
+  {
+   "source": "F-cd73889c88c2",
+   "speaker": "the clerk, not named",
+   "name_es": "El escribano, sin nombre",
+   "name_en": "The clerk, not named",
+   "stands": "other"
+  }
+ ]
+}
