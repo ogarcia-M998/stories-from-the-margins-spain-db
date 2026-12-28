@@ -1,0 +1,363 @@
+{
+ "schema": 3,
+ "batch": "correcciones-enlaces-07",
+ "study": "several",
+ "created_on": "2026-12-27",
+ "created_by": "claude",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "correcciones-enlaces-07/report.md"
+ ],
+ "sources": {
+  "s": {
+   "id": "F-03c4a60fe5a4",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 1794,35",
+   "type": "case_file",
+   "url": "https://pares.mcu.es/ParesBusquedas20/catalogo/description/6039424",
+   "method": "image"
+  }
+ },
+ "claims": [],
+ "links": [
+  {
+   "claim": "H-e581e2bb5fc2",
+   "passage": "T-f9e74b420a84",
+   "relation": "supports",
+   "reason": "His lawyer denies that he is a gitano: «no era xitano, sino castellano español».",
+   "words": "no era xitano, sino castellano español"
+  },
+  {
+   "claim": "H-5df0435e6c0a",
+   "passage": "T-38036d31b611",
+   "relation": "supports",
+   "reason": "The count in the margin gives his number: «Juan Benito 024»."
+  },
+  {
+   "claim": "H-3a9ff5da445e",
+   "passage": "T-38036d31b611",
+   "relation": "supports",
+   "reason": "The count in the margin gives his number: «Fran(cis)co Domin(gue)z 012»."
+  },
+  {
+   "claim": "H-5651d2d64050",
+   "passage": "T-38036d31b611",
+   "relation": "supports",
+   "reason": "The count in the margin gives his number: «Phelipe Garcia 300»."
+  },
+  {
+   "claim": "H-bda9fecbe297",
+   "passage": "T-38036d31b611",
+   "relation": "supports",
+   "reason": "The count in the margin gives his number: «Jph Garcia 020»."
+  },
+  {
+   "claim": "H-bd3a660ab714",
+   "passage": "T-38036d31b611",
+   "relation": "supports",
+   "reason": "The count in the margin gives his number: «Ber(nar)do Alva 022»."
+  },
+  {
+   "claim": "H-e5e1e74293f2",
+   "passage": "T-38036d31b611",
+   "relation": "supports",
+   "reason": "The count in the margin gives his number: «Estevan Cernadas 026»."
+  },
+  {
+   "claim": "H-893dcc13552b",
+   "passage": "T-38036d31b611",
+   "relation": "supports",
+   "reason": "The count in the margin gives his number: «Man(ue)l Barrero» … «romances 512»."
+  },
+  {
+   "claim": "H-781c970fdab2",
+   "passage": "T-38036d31b611",
+   "relation": "supports",
+   "reason": "The count in the margin gives his number: «Fran(cis)co Perez 016»."
+  },
+  {
+   "claim": "H-9457099b6efb",
+   "passage": "T-38036d31b611",
+   "relation": "supports",
+   "reason": "The count in the margin gives his number: «Mathias Benche» … «romances 512»."
+  },
+  {
+   "claim": "H-4b7806aff4f4",
+   "passage": "T-38036d31b611",
+   "relation": "supports",
+   "reason": "The count in the margin gives his number: «el mismo Carvallo 52»."
+  }
+ ],
+ "corrections": [
+  {
+   "about": "H-e581e2bb5fc2",
+   "what": "quote",
+   "after": "no era xitano, sino castellano español",
+   "cause": "misreading",
+   "reason": "Fuentes volvió a mirar la imagen 11 (ARCHV, Registro de Ejecutorias, caja 1794,35): «no era xitano sino castellano español», sin «e» y sin duda. La lectura anterior se paraba en «castellano» y daba «[e español?]» como dudoso.",
+   "before": "no hera xitano sino castellano"
+  },
+  {
+   "about": "P-5664656dff7e",
+   "what": "summary_es",
+   "after": "Preso en Mombeltrán en 1595 con Jorge de Soto, por gitano y vagabundo. Su defensa dice que «no era xitano, sino castellano español». Lo destierran para siempre de la villa y no consta que apelara.",
+   "cause": "misreading",
+   "reason": "Fuentes volvió a mirar la imagen 11 (ARCHV, Registro de Ejecutorias, caja 1794,35): «no era xitano sino castellano español», sin «e» y sin duda. ",
+   "before": "Preso en Mombeltrán en 1595 con Jorge de Soto, por gitano y vagabundo. Su defensa dice que «no hera xitano sino castellano». Lo destierran para siempre de la villa y no consta que apelara."
+  },
+  {
+   "about": "H-5df0435e6c0a",
+   "what": "value",
+   "after": "le apuntan 24 ejemplares del romance",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos.",
+   "before": "le apuntan 24 pliegos del romance"
+  },
+  {
+   "about": "H-5df0435e6c0a",
+   "what": "money",
+   "before": "24 pliego",
+   "after": "24 ejemplar",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos."
+  },
+  {
+   "about": "H-3a9ff5da445e",
+   "what": "value",
+   "after": "le apuntan 12 ejemplares del romance",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos.",
+   "before": "le apuntan 12 pliegos del romance"
+  },
+  {
+   "about": "H-3a9ff5da445e",
+   "what": "money",
+   "before": "12 pliego",
+   "after": "12 ejemplar",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos."
+  },
+  {
+   "about": "H-5651d2d64050",
+   "what": "value",
+   "after": "le apuntan 300 ejemplares del romance",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos.",
+   "before": "le apuntan 300 pliegos del romance"
+  },
+  {
+   "about": "H-5651d2d64050",
+   "what": "money",
+   "before": "300 pliego",
+   "after": "300 ejemplar",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos."
+  },
+  {
+   "about": "H-bda9fecbe297",
+   "what": "value",
+   "after": "le apuntan 20 ejemplares del romance",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos.",
+   "before": "le apuntan 20 pliegos del romance"
+  },
+  {
+   "about": "H-bda9fecbe297",
+   "what": "money",
+   "before": "20 pliego",
+   "after": "20 ejemplar",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos."
+  },
+  {
+   "about": "H-bd3a660ab714",
+   "what": "value",
+   "after": "le apuntan 22 ejemplares del romance",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos.",
+   "before": "le apuntan 22 pliegos del romance"
+  },
+  {
+   "about": "H-bd3a660ab714",
+   "what": "money",
+   "before": "22 pliego",
+   "after": "22 ejemplar",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos."
+  },
+  {
+   "about": "H-e5e1e74293f2",
+   "what": "value",
+   "after": "le apuntan 26 ejemplares del romance",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos.",
+   "before": "le apuntan 26 pliegos del romance"
+  },
+  {
+   "about": "H-e5e1e74293f2",
+   "what": "money",
+   "before": "26 pliego",
+   "after": "26 ejemplar",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos."
+  },
+  {
+   "about": "H-893dcc13552b",
+   "what": "value",
+   "after": "le apuntan 30 ejemplares del romance",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos.",
+   "before": "le apuntan 30 pliegos del romance"
+  },
+  {
+   "about": "H-893dcc13552b",
+   "what": "money",
+   "before": "30 pliego",
+   "after": "30 ejemplar",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos."
+  },
+  {
+   "about": "H-781c970fdab2",
+   "what": "value",
+   "after": "le apuntan 16 ejemplares del romance",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos.",
+   "before": "le apuntan 16 pliegos del romance"
+  },
+  {
+   "about": "H-781c970fdab2",
+   "what": "money",
+   "before": "16 pliego",
+   "after": "16 ejemplar",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos."
+  },
+  {
+   "about": "H-9457099b6efb",
+   "what": "value",
+   "after": "le apuntan 10 ejemplares del romance",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos.",
+   "before": "le apuntan 10 pliegos del romance"
+  },
+  {
+   "about": "H-9457099b6efb",
+   "what": "money",
+   "before": "10 pliego",
+   "after": "10 ejemplar",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos."
+  },
+  {
+   "about": "H-4b7806aff4f4",
+   "what": "value",
+   "after": "Le apuntan 52 ejemplares del romance",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos.",
+   "before": "Le apuntan 52 pliegos del romance"
+  },
+  {
+   "about": "H-4b7806aff4f4",
+   "what": "money",
+   "before": "52 pliego",
+   "after": "52 ejemplar",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos."
+  },
+  {
+   "about": "P-0c19f9f7f114",
+   "what": "summary_es",
+   "after": "Recibió 24 ejemplares del romance que repartió en 1753 el ciego Carvallo entre los de su congregación, en Madrid.",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos.",
+   "before": "Recibió 24 pliegos del romance que repartió en 1753 el ciego Carvallo entre los de su congregación, en Madrid."
+  },
+  {
+   "about": "P-e3ff61ff1a4a",
+   "what": "summary_es",
+   "after": "Recibió 12 ejemplares del romance que repartió en 1753 el ciego Carvallo entre los de su congregación, en Madrid.",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos.",
+   "before": "Recibió 12 pliegos del romance que repartió en 1753 el ciego Carvallo entre los de su congregación, en Madrid."
+  },
+  {
+   "about": "P-69c6ed0b4663",
+   "what": "summary_es",
+   "after": "Recibió 300 ejemplares del romance que repartió en 1753 el ciego Carvallo entre los de su congregación, en Madrid.",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos.",
+   "before": "Recibió 300 pliegos del romance que repartió en 1753 el ciego Carvallo entre los de su congregación, en Madrid."
+  },
+  {
+   "about": "P-2ba7f2256fea",
+   "what": "summary_es",
+   "after": "Recibió 20 ejemplares del romance que repartió en 1753 el ciego Carvallo entre los de su congregación, en Madrid.",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos.",
+   "before": "Recibió 20 pliegos del romance que repartió en 1753 el ciego Carvallo entre los de su congregación, en Madrid."
+  },
+  {
+   "about": "P-62c16d2e19d7",
+   "what": "summary_es",
+   "after": "Recibió 22 ejemplares del romance que repartió en 1753 el ciego Carvallo entre los de su congregación, en Madrid.",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos.",
+   "before": "Recibió 22 pliegos del romance que repartió en 1753 el ciego Carvallo entre los de su congregación, en Madrid."
+  },
+  {
+   "about": "P-6f71dccdf79a",
+   "what": "summary_es",
+   "after": "Recibió 26 ejemplares del romance que repartió en 1753 el ciego Carvallo entre los de su congregación, en Madrid.",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos.",
+   "before": "Recibió 26 pliegos del romance que repartió en 1753 el ciego Carvallo entre los de su congregación, en Madrid."
+  },
+  {
+   "about": "P-42ceb3f7e1b9",
+   "what": "summary_es",
+   "after": "Recibió 30 ejemplares del romance que repartió en 1753 el ciego Carvallo entre los de su congregación, en Madrid.",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos.",
+   "before": "Recibió 30 pliegos del romance que repartió en 1753 el ciego Carvallo entre los de su congregación, en Madrid."
+  },
+  {
+   "about": "P-a1b7860e7f1d",
+   "what": "summary_es",
+   "after": "Recibió 16 ejemplares del romance que repartió en 1753 el ciego Carvallo entre los de su congregación, en Madrid.",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos.",
+   "before": "Recibió 16 pliegos del romance que repartió en 1753 el ciego Carvallo entre los de su congregación, en Madrid."
+  },
+  {
+   "about": "P-cf80bcd0684a",
+   "what": "summary_es",
+   "after": "Recibió 10 ejemplares del romance que repartió en 1753 el ciego Carvallo entre los de su congregación, en Madrid. Él lo niega: dice que canta romances con su guitarra.",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos.",
+   "before": "Recibió 10 pliegos del romance que repartió en 1753 el ciego Carvallo entre los de su congregación, en Madrid. Él lo niega: dice que canta romances con su guitarra."
+  },
+  {
+   "about": "E-bbe18753b479",
+   "what": "title_es",
+   "after": "Reparto de 512 ejemplares de un romance entre los ciegos de Madrid",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos.",
+   "before": "Reparto de 512 pliegos de un romance entre los ciegos de Madrid"
+  },
+  {
+   "about": "P-9a5e931c8123",
+   "what": "summary_es",
+   "after": "Ciego de Orense que vivía en Madrid de vender gacetas y romances, y repartía los ejemplares entre los demás ciegos. En 1753 la Inquisición lo procesa por un romance prohibido. Ya había estado preso en 1731 y 1735.",
+   "cause": "wrong_inference",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): la nota al margen cuenta romances y no pliegos: «romances 512», y Carvallo «quedo con 26 pliegos, q(ue) hacen 52». De cada pliego salían dos.",
+   "before": "Ciego de Orense que vivía en Madrid de vender gacetas y romances, y repartía los pliegos entre los demás ciegos. En 1753 la Inquisición lo procesa por un romance prohibido. Ya había estado preso en 1731 y 1735."
+  },
+  {
+   "about": "H-2473ff349999",
+   "what": "note",
+   "after": "La copia entera del expediente, de diciembre de 2026, lee «de 50 años».",
+   "cause": "omitted_context",
+   "reason": "Leído al copiar entero el expediente (ciego-carvallo-romances-madrid-1753-01, AHN, Inquisición, 3733, Exp.66): «de 50 años vecino de esta villa ciego»."
+  }
+ ]
+}
