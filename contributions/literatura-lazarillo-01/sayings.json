@@ -1,0 +1,6338 @@
+{
+ "schema": 1,
+ "batch": "literatura-lazarillo-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-28",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "literatura-lazarillo-01/report.md"
+ ],
+ "notes": "La vida de Lazarillo de Tormes, taken apart: who says what of whom, and whether they affirm it. By one reader.",
+ "texts": [
+  {
+   "key": "padre-y-madre",
+   "work_passages": [
+    "WP-18b7a7375f01",
+    "WP-b9ed784f6e06"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-28",
+   "note_en": "Lázaro tells his origins. He uses the words of the gospel for a sentence for theft, and the joke is marked only as an interpretation.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Lázaro de Tormes",
+       "id": "CH-7e6fc193dfc1"
+      },
+      {
+       "role": "composer",
+       "who": "an author who is not named"
+      },
+      {
+       "role": "addressee",
+       "who": "Vuestra Merced"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "those who accused him, not named"
+      }
+     ],
+     "words": "achacaron a mi padre ciertas sangrias mal hechas"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomé González",
+       "id": "CH-d0d18c681894"
+      }
+     ],
+     "obtained": "confession",
+     "words": "confessô, y no nego"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the gospel"
+      }
+     ],
+     "words": "los lláma bienauenturados"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "makes bad bleedings in",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Tome Gonçalez",
+     "object": "the sacks of those who came to grind",
+     "subject_ids": [
+      "CH-d0d18c681894"
+     ],
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "sangrias"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is jailed",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Tome Gonçalez",
+     "subject_ids": [
+      "CH-d0d18c681894"
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s1",
+     "to": "s2"
+    },
+    {
+     "key": "s3",
+     "relation": "confesses",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Tome Gonçalez",
+     "subject_ids": [
+      "CH-d0d18c681894"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "suffers",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Tome Gonçalez",
+     "object": "persecution by justicia",
+     "subject_ids": [
+      "CH-d0d18c681894"
+     ],
+     "ideas": [
+      {
+       "idea": "persecuted",
+       "word": "persecucion"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "is in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Tome Gonçalez",
+     "object": "glory",
+     "subject_ids": [
+      "CH-d0d18c681894"
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "are",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "those who suffer persecution por justicia",
+     "object": "bienauenturados"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s6",
+     "to": "s5"
+    },
+    {
+     "key": "s7",
+     "relation": "is banished",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "Tome Gonçalez",
+     "subject_ids": [
+      "CH-d0d18c681894"
+     ],
+     "ideas": [
+      {
+       "idea": "outcast",
+       "word": "desterrado"
+      }
+     ]
+    },
+    {
+     "key": "l3",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s7"
+    },
+    {
+     "key": "s8",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the case of the sacks",
+     "object": "a mishap"
+    },
+    {
+     "key": "s9",
+     "relation": "is muleteer of",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "Tome Gonçalez",
+     "object": "a caballero",
+     "subject_ids": [
+      "CH-d0d18c681894"
+     ]
+    },
+    {
+     "key": "s10",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Tome Gonçalez",
+     "object": "a loyal servant",
+     "subject_ids": [
+      "CH-d0d18c681894"
+     ],
+     "ideas": [
+      {
+       "idea": "loyal",
+       "word": "leal"
+      }
+     ]
+    },
+    {
+     "key": "s11",
+     "relation": "dies with",
+     "kind": "undergoes",
+     "holds": "once",
+     "pieces": {
+      "where": "an expedition against Moros"
+     },
+     "subject": "Tome Gonçalez",
+     "object": "his master",
+     "subject_ids": [
+      "CH-d0d18c681894"
+     ]
+    },
+    {
+     "key": "s12",
+     "relation": "is without",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "the mother of Lázaro",
+     "object": "husband and shelter",
+     "subject_ids": [
+      "CH-a3adbe5caaea"
+     ],
+     "ideas": [
+      {
+       "idea": "unprotected",
+       "word": "sin abrigo"
+      }
+     ]
+    },
+    {
+     "key": "s13",
+     "relation": "resolves to lean on",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the mother of Lázaro",
+     "object": "the good",
+     "subject_ids": [
+      "CH-a3adbe5caaea"
+     ]
+    },
+    {
+     "key": "l4",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s12",
+     "to": "s13"
+    },
+    {
+     "key": "s14",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the mother of Lázaro",
+     "object": "one of the good",
+     "subject_ids": [
+      "CH-a3adbe5caaea"
+     ],
+     "ideas": [
+      {
+       "idea": "good",
+       "word": "buenos"
+      }
+     ]
+    },
+    {
+     "key": "l5",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s14",
+     "to": "s13"
+    },
+    {
+     "key": "s15",
+     "relation": "cooks for",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the mother of Lázaro",
+     "object": "some students",
+     "subject_ids": [
+      "CH-a3adbe5caaea"
+     ],
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "guisar"
+      }
+     ]
+    },
+    {
+     "key": "s16",
+     "relation": "washes the clothes of",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the mother of Lázaro",
+     "object": "the stable lads of the Comendador de la Madalena",
+     "subject_ids": [
+      "CH-a3adbe5caaea"
+     ],
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "lauaua"
+      }
+     ]
+    },
+    {
+     "key": "s17",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the man whom the mother of Lázaro meets",
+     "object": "moreno",
+     "subject_ids": [
+      "CH-52a3d60093f4"
+     ]
+    },
+    {
+     "key": "s18",
+     "relation": "looks after",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the man whom the mother of Lázaro meets",
+     "object": "the horses",
+     "subject_ids": [
+      "CH-52a3d60093f4"
+     ],
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "curauan"
+      }
+     ]
+    },
+    {
+     "key": "s19",
+     "relation": "come to know",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "the mother of Lázaro and Zaide",
+     "object": "each other",
+     "subject_ids": [
+      "CH-a3adbe5caaea",
+      "CH-52a3d60093f4"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "leaves_open",
+     "words": "ciertas sangrias mal hechas en los costales"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "ciertas sangrias mal hechas en los costales de los que alli a moler venian"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "fue preso"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Porlo qual fue preso"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "confessô, y no nego"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "confessô, y no nego"
+    },
+    {
+     "key": "c7",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "padecio persecucion por justicia",
+     "same_as": [
+      "PO-a0e1f7877da7"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "está en la gloria",
+     "same_as": [
+      "PO-a0e1f7877da7"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "bienauenturados",
+     "same_as": [
+      "PO-a0e1f7877da7"
+     ]
+    },
+    {
+     "key": "c10",
+     "saying": "y0",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "pues el euangelio los lláma bienauenturados"
+    },
+    {
+     "key": "c11",
+     "saying": "y0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "estaua desterrado",
+     "same_as": [
+      "PO-b8caaaabe6c0"
+     ]
+    },
+    {
+     "key": "c12",
+     "saying": "y0",
+     "statement": "l3",
+     "stance": "affirms",
+     "words": "desterrado por el desastre ya dicho",
+     "same_as": [
+      "PO-b8caaaabe6c0"
+     ]
+    },
+    {
+     "key": "c13",
+     "saying": "y0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "el desastre ya dicho",
+     "same_as": [
+      "PO-b8caaaabe6c0"
+     ]
+    },
+    {
+     "key": "c14",
+     "saying": "y0",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "con cargo de azemilero de vn cauallero",
+     "same_as": [
+      "PO-b8caaaabe6c0"
+     ]
+    },
+    {
+     "key": "c15",
+     "saying": "y0",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "como leal criado",
+     "same_as": [
+      "PO-b8caaaabe6c0"
+     ]
+    },
+    {
+     "key": "c16",
+     "saying": "y0",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "con su señor como leal criado fenecio su vida",
+     "same_as": [
+      "PO-b8caaaabe6c0"
+     ]
+    },
+    {
+     "key": "c17",
+     "saying": "y0",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "sin marido, y sin abrigo",
+     "same_as": [
+      "PO-c41830d461a2"
+     ]
+    },
+    {
+     "key": "c18",
+     "saying": "y0",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "determinô arrimarse a los buenos",
+     "same_as": [
+      "PO-c41830d461a2"
+     ]
+    },
+    {
+     "key": "c19",
+     "saying": "y0",
+     "statement": "l4",
+     "stance": "affirms",
+     "words": "como sin marido, y sin abrigo se viesse",
+     "same_as": [
+      "PO-c41830d461a2"
+     ]
+    },
+    {
+     "key": "c20",
+     "saying": "y0",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "por ser vno d'ellos",
+     "same_as": [
+      "PO-c41830d461a2"
+     ]
+    },
+    {
+     "key": "c21",
+     "saying": "y0",
+     "statement": "l5",
+     "stance": "affirms",
+     "words": "por ser vno d'ellos",
+     "same_as": [
+      "PO-c41830d461a2"
+     ]
+    },
+    {
+     "key": "c22",
+     "saying": "y0",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "guisar de comer a ciertos estudiantes"
+    },
+    {
+     "key": "c23",
+     "saying": "y0",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "lauaua la ropa a ciertos moços de cauallos del Comendador de la Madalena",
+     "same_as": [
+      "PO-7a1bbf5ae906"
+     ]
+    },
+    {
+     "key": "c24",
+     "saying": "y0",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "vn hombre moreno",
+     "same_as": [
+      "PO-22667450514c"
+     ]
+    },
+    {
+     "key": "c25",
+     "saying": "y0",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "de aquellos q(ue) las bestias curauan",
+     "same_as": [
+      "PO-22667450514c"
+     ]
+    },
+    {
+     "key": "c26",
+     "saying": "y0",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "vinieron en conocimiento"
+    }
+   ],
+   "markers": [
+    {
+     "words": "Espéro en Dios",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c8",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c7",
+     "says_en": "He laughs at the sentence and at the gospel: his father was punished by the law for stealing, and is called blessed as those persecuted for being just",
+     "why_en": "«por justicia» can be both, and he has just said that his father confessed",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "s14",
+     "says_en": "His mother was poor and had to serve: «los buenos» are those who can keep her",
+     "why_en": "The same words come back at the end, when he accepts what the archpriest offers. Against it: he may only mean honest people",
+     "sure": 2
+    },
+    {
+     "key": "i3",
+     "about": "y0",
+     "says_en": "He tells the theft as a mishap and never says that his father stole",
+     "why_en": "He writes «sangrias» and «desastre»",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y1",
+     "what_en": "who accused the miller",
+     "mark": "not_stated"
+    },
+    {
+     "about": "s7",
+     "what_en": "who banished him, and for how long",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "zaide",
+   "work_passages": [
+    "WP-fd8179a9bd30",
+    "WP-cf86208929b0",
+    "WP-7d6fe5529d47",
+    "WP-706e1f323047"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Zaide speaks only four words in the whole work, and they are in jest. Everything else about him is told by Lázaro.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Lázaro de Tormes",
+       "id": "CH-7e6fc193dfc1"
+      },
+      {
+       "role": "composer",
+       "who": "an author who is not named"
+      },
+      {
+       "role": "addressee",
+       "who": "Vuestra Merced"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El hermano pequeño de Lázaro",
+       "id": "CH-6a1597d22999"
+      },
+      {
+       "role": "addressee",
+       "who": "Antona Pérez",
+       "id": "CH-a3adbe5caaea"
+      }
+     ],
+     "words": "mama coco"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Zaide",
+       "id": "CH-52a3d60093f4"
+      },
+      {
+       "role": "addressee",
+       "who": "El hermano pequeño de Lázaro",
+       "id": "CH-6a1597d22999"
+      }
+     ],
+     "answers": "y1",
+     "words": "o hide puta ruyn"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Lázaro de Tormes",
+       "id": "CH-7e6fc193dfc1"
+      }
+     ],
+     "words": "quantos deue d'auer enel mundo"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "those who made the inquiry for the steward, not named"
+      }
+     ],
+     "words": "hecha pesquisa, hallóse que la mitad por medio de la ceuada que para las bestias le dauan hurtaua"
+    },
+    {
+     "key": "y5",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the justicia"
+      },
+      {
+       "role": "addressee",
+       "who": "Antona Pérez",
+       "id": "CH-a3adbe5caaea"
+      }
+     ],
+     "words": "a mi madre pusiero(n) pena por justicia"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is afraid of",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Lázaro",
+     "object": "Zaide",
+     "subject_ids": [
+      "CH-7e6fc193dfc1"
+     ],
+     "object_ids": [
+      "CH-52a3d60093f4"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "has",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Zaide",
+     "object": "a colour",
+     "subject_ids": [
+      "CH-52a3d60093f4"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "has",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Zaide",
+     "object": "a bad face",
+     "subject_ids": [
+      "CH-52a3d60093f4"
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s1"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s1"
+    },
+    {
+     "key": "s4",
+     "relation": "brings",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Zaide",
+     "object": "bread, meat and firewood",
+     "subject_ids": [
+      "CH-52a3d60093f4"
+     ],
+     "ideas": [
+      {
+       "idea": "generous",
+       "word": "traya"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "grows fond of",
+     "kind": "becomes",
+     "holds": "lasting",
+     "subject": "Lázaro",
+     "object": "Zaide",
+     "subject_ids": [
+      "CH-7e6fc193dfc1"
+     ],
+     "object_ids": [
+      "CH-52a3d60093f4"
+     ]
+    },
+    {
+     "key": "l3",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s5"
+    },
+    {
+     "key": "s6",
+     "relation": "has by Zaide",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the mother of Lázaro",
+     "object": "a son",
+     "subject_ids": [
+      "CH-a3adbe5caaea"
+     ],
+     "object_ids": [
+      "CH-6a1597d22999"
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the small brother",
+     "object": "negrito",
+     "subject_ids": [
+      "CH-6a1597d22999"
+     ],
+     "object_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s8",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the small brother",
+     "object": "very pretty",
+     "subject_ids": [
+      "CH-6a1597d22999"
+     ],
+     "ideas": [
+      {
+       "idea": "beautiful",
+       "word": "bonito"
+      }
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "plays with and hushes",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Lázaro",
+     "object": "the small brother",
+     "subject_ids": [
+      "CH-7e6fc193dfc1"
+     ],
+     "object_ids": [
+      "CH-6a1597d22999"
+     ]
+    },
+    {
+     "key": "s10",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the stepfather of Lázaro",
+     "object": "negro",
+     "subject_ids": [
+      "CH-52a3d60093f4"
+     ],
+     "object_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s11",
+     "relation": "plays with",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Zaide",
+     "object": "his small son",
+     "subject_ids": [
+      "CH-52a3d60093f4"
+     ],
+     "object_ids": [
+      "CH-6a1597d22999"
+     ]
+    },
+    {
+     "key": "s12",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the mother of Lázaro and Lázaro",
+     "object": "white",
+     "subject_ids": [
+      "CH-a3adbe5caaea",
+      "CH-7e6fc193dfc1"
+     ]
+    },
+    {
+     "key": "s13",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Zaide",
+     "object": "white",
+     "subject_ids": [
+      "CH-52a3d60093f4"
+     ]
+    },
+    {
+     "key": "s14",
+     "relation": "runs from",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the small brother",
+     "object": "his father",
+     "subject_ids": [
+      "CH-6a1597d22999"
+     ],
+     "object_ids": [
+      "CH-52a3d60093f4"
+     ]
+    },
+    {
+     "key": "l4",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s13",
+     "to": "s14",
+     "from_denied": true
+    },
+    {
+     "key": "s15",
+     "relation": "is",
+     "kind": "called",
+     "holds": "for_now",
+     "subject": "Zaide",
+     "object": "coco",
+     "subject_ids": [
+      "CH-52a3d60093f4"
+     ],
+     "ideas": [
+      {
+       "idea": "beast_or_thing",
+       "word": "coco"
+      }
+     ]
+    },
+    {
+     "key": "s16",
+     "relation": "is",
+     "kind": "called",
+     "holds": "not_said",
+     "subject": "the small brother",
+     "object": "hide puta",
+     "subject_ids": [
+      "CH-6a1597d22999"
+     ]
+    },
+    {
+     "key": "s17",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the small brother",
+     "object": "ruyn",
+     "subject_ids": [
+      "CH-6a1597d22999"
+     ]
+    },
+    {
+     "key": "s18",
+     "relation": "run from",
+     "kind": "acts",
+     "holds": "often",
+     "amount": "several",
+     "subject": "many people",
+     "object": "others"
+    },
+    {
+     "key": "s19",
+     "relation": "see",
+     "kind": "acts",
+     "holds": "often",
+     "amount": "several",
+     "subject": "many people",
+     "object": "themselves"
+    },
+    {
+     "key": "l5",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s19",
+     "to": "s18",
+     "from_denied": true
+    },
+    {
+     "key": "s20",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "lasting",
+     "subject": "the stepfather of Lázaro",
+     "object": "Zayde",
+     "subject_ids": [
+      "CH-52a3d60093f4"
+     ]
+    },
+    {
+     "key": "s21",
+     "relation": "steals",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Zaide",
+     "object": "half of the barley, and bran, firewood, blankets and sheets",
+     "subject_ids": [
+      "CH-52a3d60093f4"
+     ],
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "hurtaua"
+      }
+     ]
+    },
+    {
+     "key": "s22",
+     "relation": "takes the shoes off",
+     "kind": "acts",
+     "holds": "often",
+     "pieces": {
+      "when": "when he can do nothing else"
+     },
+     "subject": "Zaide",
+     "object": "the horses",
+     "subject_ids": [
+      "CH-52a3d60093f4"
+     ],
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "desherraua"
+      }
+     ]
+    },
+    {
+     "key": "s23",
+     "relation": "helps the mother of Lázaro",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Zaide",
+     "object": "to raise their son",
+     "subject_ids": [
+      "CH-52a3d60093f4"
+     ]
+    },
+    {
+     "key": "l6",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s23",
+     "to": "s21"
+    },
+    {
+     "key": "s24",
+     "relation": "is flogged",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Zaide",
+     "subject_ids": [
+      "CH-52a3d60093f4"
+     ]
+    },
+    {
+     "key": "s25",
+     "relation": "is basted with",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Zaide",
+     "object": "hot fat",
+     "subject_ids": [
+      "CH-52a3d60093f4"
+     ]
+    },
+    {
+     "key": "s26",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Zaide",
+     "object": "triste",
+     "subject_ids": [
+      "CH-52a3d60093f4"
+     ],
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "triste"
+      }
+     ]
+    },
+    {
+     "key": "s27",
+     "relation": "enters",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the mother of Lázaro",
+     "object": "the house of the Comendador",
+     "subject_ids": [
+      "CH-a3adbe5caaea"
+     ]
+    },
+    {
+     "key": "s28",
+     "relation": "takes in",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the mother of Lázaro",
+     "object": "Zaide",
+     "subject_ids": [
+      "CH-a3adbe5caaea"
+     ],
+     "object_ids": [
+      "CH-52a3d60093f4"
+     ]
+    },
+    {
+     "key": "s29",
+     "relation": "is",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Zaide",
+     "object": "hurt",
+     "subject_ids": [
+      "CH-52a3d60093f4"
+     ],
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "lastimado"
+      }
+     ]
+    },
+    {
+     "key": "s30",
+     "relation": "carries out",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the mother of Lázaro",
+     "object": "the sentence",
+     "subject_ids": [
+      "CH-a3adbe5caaea"
+     ]
+    },
+    {
+     "key": "s31",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the mother of Lázaro",
+     "object": "triste",
+     "subject_ids": [
+      "CH-a3adbe5caaea"
+     ],
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "triste"
+      }
+     ]
+    },
+    {
+     "key": "s32",
+     "relation": "goes to serve at",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the mother of Lázaro",
+     "object": "the inn of la solana",
+     "subject_ids": [
+      "CH-a3adbe5caaea"
+     ],
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "seruir"
+      }
+     ]
+    },
+    {
+     "key": "s33",
+     "relation": "is free of",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the mother of Lázaro",
+     "object": "danger and evil tongues",
+     "subject_ids": [
+      "CH-a3adbe5caaea"
+     ]
+    },
+    {
+     "key": "l7",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s33",
+     "to": "s32"
+    },
+    {
+     "key": "s34",
+     "relation": "suffers",
+     "kind": "undergoes",
+     "holds": "often",
+     "pieces": {
+      "where": "at the inn"
+     },
+     "subject": "the mother of Lázaro",
+     "object": "a thousand vexations",
+     "subject_ids": [
+      "CH-a3adbe5caaea"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "auiale miedo",
+     "same_as": [
+      "PO-a197c31af9b5"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "viendo el color",
+     "same_as": [
+      "PO-a197c31af9b5"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "mal gesto que tenia",
+     "same_as": [
+      "PO-a197c31af9b5"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "auiale miedo, viendo el color",
+     "same_as": [
+      "PO-a197c31af9b5"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "viendo el color y mal gesto",
+     "same_as": [
+      "PO-a197c31af9b5"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "siempre traya pan: pedaços de carne, y el inuierno leños",
+     "same_as": [
+      "PO-fb7ef6c40617"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "fuyle queriendo bie(n)",
+     "same_as": [
+      "PO-fb7ef6c40617"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y0",
+     "statement": "l3",
+     "stance": "affirms",
+     "words": "porque siempre traya pan",
+     "same_as": [
+      "PO-fb7ef6c40617"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "mi madre vino a darme d(e)l vn negrito",
+     "same_as": [
+      "PO-3e28386c690b"
+     ]
+    },
+    {
+     "key": "c10",
+     "saying": "y0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "vn negrito",
+     "same_as": [
+      "PO-3e28386c690b"
+     ]
+    },
+    {
+     "key": "c11",
+     "saying": "y0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "muy bonito",
+     "same_as": [
+      "PO-3e28386c690b"
+     ]
+    },
+    {
+     "key": "c12",
+     "saying": "y0",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "yo brincaua, y ayudaua a acallar",
+     "same_as": [
+      "PO-3e28386c690b"
+     ]
+    },
+    {
+     "key": "c13",
+     "saying": "y0",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "el negro de mi padrastro"
+    },
+    {
+     "key": "c14",
+     "saying": "y0",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "trebejando con el moçuelo"
+    },
+    {
+     "key": "c15",
+     "saying": "y0",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "mi madre y a mi blancos",
+     "same_as": [
+      "PO-236c5d19fdfd"
+     ]
+    },
+    {
+     "key": "c16",
+     "saying": "y0",
+     "statement": "s13",
+     "stance": "denies",
+     "words": "y a el no",
+     "same_as": [
+      "PO-236c5d19fdfd"
+     ]
+    },
+    {
+     "key": "c17",
+     "saying": "y0",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "huya del con miedo",
+     "same_as": [
+      "PO-236c5d19fdfd"
+     ]
+    },
+    {
+     "key": "c18",
+     "saying": "y0",
+     "statement": "l4",
+     "stance": "affirms",
+     "words": "como el niño via a mi madre y a mi blancos, y a el no, huya del",
+     "same_as": [
+      "PO-236c5d19fdfd"
+     ]
+    },
+    {
+     "key": "c19",
+     "saying": "y1",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "coco",
+     "same_as": [
+      "PO-7b2dec7e5756"
+     ]
+    },
+    {
+     "key": "c20",
+     "saying": "y2",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "hide puta",
+     "same_as": [
+      "PO-664740ad21f5"
+     ]
+    },
+    {
+     "key": "c21",
+     "saying": "y2",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "ruyn",
+     "same_as": [
+      "PO-664740ad21f5"
+     ]
+    },
+    {
+     "key": "c22",
+     "saying": "y3",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "huye(n) de otros",
+     "same_as": [
+      "PO-1b78db654fff"
+     ]
+    },
+    {
+     "key": "c23",
+     "saying": "y3",
+     "statement": "s19",
+     "stance": "denies",
+     "words": "no se vee(n) a si mismos",
+     "same_as": [
+      "PO-1b78db654fff"
+     ]
+    },
+    {
+     "key": "c24",
+     "saying": "y3",
+     "statement": "l5",
+     "stance": "affirms",
+     "words": "porque no se vee(n) a si mismos",
+     "same_as": [
+      "PO-1b78db654fff"
+     ]
+    },
+    {
+     "key": "c25",
+     "saying": "y0",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "Zayde, que assi se llamaua"
+    },
+    {
+     "key": "c26",
+     "saying": "y4",
+     "statement": "s21",
+     "stance": "affirms",
+     "words": "hurtaua",
+     "same_as": [
+      "PO-d7189513b015"
+     ]
+    },
+    {
+     "key": "c27",
+     "saying": "y0",
+     "statement": "s21",
+     "stance": "affirms",
+     "words": "prouosele quanto digo, y aun mas"
+    },
+    {
+     "key": "c28",
+     "saying": "y4",
+     "statement": "s22",
+     "stance": "affirms",
+     "words": "las bestias desherraua"
+    },
+    {
+     "key": "c29",
+     "saying": "y0",
+     "statement": "s23",
+     "stance": "affirms",
+     "words": "acudia a mi madre para criar a mi hermanico",
+     "same_as": [
+      "PO-42a9b20fe72f"
+     ]
+    },
+    {
+     "key": "c30",
+     "saying": "y0",
+     "statement": "l6",
+     "stance": "affirms",
+     "words": "con todo esto acudia a mi madre para criar a mi hermanico",
+     "same_as": [
+      "PO-42a9b20fe72f"
+     ]
+    },
+    {
+     "key": "c31",
+     "saying": "y0",
+     "statement": "s24",
+     "stance": "affirms",
+     "words": "açotaron",
+     "same_as": [
+      "PO-86cdfd42bab3"
+     ]
+    },
+    {
+     "key": "c32",
+     "saying": "y0",
+     "statement": "s25",
+     "stance": "affirms",
+     "words": "pringaro(n)",
+     "same_as": [
+      "PO-86cdfd42bab3"
+     ]
+    },
+    {
+     "key": "c33",
+     "saying": "y0",
+     "statement": "s26",
+     "stance": "affirms",
+     "words": "triste de mi padrastro",
+     "same_as": [
+      "PO-86cdfd42bab3"
+     ]
+    },
+    {
+     "key": "c34",
+     "saying": "y5",
+     "statement": "s27",
+     "stance": "forbids",
+     "words": "qu'en casa d(e)l sobredicho come(n)dador no entrasse"
+    },
+    {
+     "key": "c35",
+     "saying": "y5",
+     "statement": "s28",
+     "stance": "forbids",
+     "words": "ni al lastimado Zayde en la suya acogiesse",
+     "same_as": [
+      "PO-e2f3071aa75f"
+     ]
+    },
+    {
+     "key": "c36",
+     "saying": "y0",
+     "statement": "s29",
+     "stance": "affirms",
+     "words": "lastimado",
+     "same_as": [
+      "PO-e2f3071aa75f"
+     ]
+    },
+    {
+     "key": "c37",
+     "saying": "y0",
+     "statement": "s30",
+     "stance": "affirms",
+     "words": "se esforçô y cu(m)plio la sentencia",
+     "same_as": [
+      "PO-04719036a875"
+     ]
+    },
+    {
+     "key": "c38",
+     "saying": "y0",
+     "statement": "s31",
+     "stance": "affirms",
+     "words": "la triste",
+     "same_as": [
+      "PO-04719036a875"
+     ]
+    },
+    {
+     "key": "c39",
+     "saying": "y0",
+     "statement": "s32",
+     "stance": "affirms",
+     "words": "se fue a seruir",
+     "same_as": [
+      "PO-04719036a875"
+     ]
+    },
+    {
+     "key": "c40",
+     "saying": "y0",
+     "statement": "l7",
+     "stance": "affirms",
+     "words": "por euitar peligro, y quitarse de malas le(n)guas",
+     "same_as": [
+      "PO-04719036a875"
+     ]
+    },
+    {
+     "key": "c41",
+     "saying": "y0",
+     "statement": "s34",
+     "stance": "affirms",
+     "words": "padecie(n)do mil importunidades"
+    }
+   ],
+   "markers": [
+    {
+     "words": "deue d'auer",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c22",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c20",
+     "says_en": "It is said with love, and is no insult",
+     "why_en": "He says it laughing",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "s19",
+     "says_en": "The child is negro too, and does not know it",
+     "why_en": "He has just been called negrito, and runs from his father for not being white",
+     "sure": 3
+    },
+    {
+     "key": "i3",
+     "about": "y3",
+     "says_en": "He speaks of everybody, and not only of the child: people reject in others what they do not see in themselves",
+     "why_en": "He passes from the child to «quantos deue d'auer enel mundo»",
+     "sure": 3
+    },
+    {
+     "key": "i4",
+     "about": "s30",
+     "says_en": "She obeys the ban so as not to lose what she has left",
+     "why_en": "He gives as a reason the saying «no echar la soga tras el caldero»",
+     "sure": 2,
+     "rule_en": "She may not enter the house of the comendador nor take Zaide in",
+     "words": "la triste se esforçô y cu(m)plio la sentencia",
+     "response": "accepts",
+     "how": [
+      "carries_out"
+     ]
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s21",
+     "what_en": "whether Zaide was heard before the punishment",
+     "mark": "not_stated"
+    },
+    {
+     "about": "s2",
+     "what_en": "that Zaide is a slave: this edition, corrected with leave of the Inquisition, never says it. See the text esclavo",
+     "mark": "not_stated"
+    },
+    {
+     "about": "y5",
+     "what_en": "which court gave the sentence",
+     "mark": "not_stated"
+    },
+    {
+     "about": "c20",
+     "what_en": "whether the words of the child reached the others as he said them",
+     "mark": "undecided"
+    }
+   ]
+  },
+  {
+   "key": "esclavo",
+   "work_passages": [
+    "WP-27cb85d59650"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-28",
+   "note_en": "One sentence, taken from an edition of 1884 because the edition of 1573 leaves it out.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Lázaro de Tormes",
+       "id": "CH-7e6fc193dfc1"
+      },
+      {
+       "role": "composer",
+       "who": "an author who is not named"
+      },
+      {
+       "role": "addressee",
+       "who": "Vuestra Merced"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "steals from",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "a cleric",
+     "object": "the poor",
+     "object_group": "POV.POOR",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "hurta"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "steals from",
+     "kind": "acts",
+     "holds": "often",
+     "pieces": {
+      "for what": "for his women devotees"
+     },
+     "subject": "a friar",
+     "object": "his house",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "hurta"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the stepfather of Lázaro",
+     "object": "a slave",
+     "subject_ids": [
+      "CH-52a3d60093f4"
+     ],
+     "object_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclavo"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the stepfather of Lázaro",
+     "object": "poor",
+     "subject_ids": [
+      "CH-52a3d60093f4"
+     ],
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "pobre"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "moves to steal",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "love",
+     "object": "the stepfather of Lázaro",
+     "object_ids": [
+      "CH-52a3d60093f4"
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "wonder at",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "we",
+     "object": "a cleric or a friar who steals"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s5",
+     "to": "s6",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "hurta de los pobres",
+     "same_as": [
+      "PO-919b6038695a"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "el otro de casa",
+     "same_as": [
+      "PO-919b6038695a"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "esclavo",
+     "same_as": [
+      "PO-919b6038695a"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "pobre esclavo",
+     "same_as": [
+      "PO-919b6038695a"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "el amor le animaba á esto",
+     "same_as": [
+      "PO-919b6038695a"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "s6",
+     "stance": "forbids",
+     "words": "No nos maravillemos de un clérigo, ni de un fraile",
+     "same_as": [
+      "PO-919b6038695a"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "cuando á un pobre esclavo el amor le animaba á esto",
+     "same_as": [
+      "PO-919b6038695a"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "s5",
+     "says_en": "He excuses the slave, who stole for love of his child, and accuses clerics and friars, who steal with less reason",
+     "why_en": "He puts the poor slave as the case that explains the others",
+     "sure": 2
+    },
+    {
+     "key": "i2",
+     "about": "y0",
+     "says_en": "The sentence was taken out in 1573 for what it says of clerics and friars, and with it went the only word that says that he was a slave",
+     "why_en": "The notice to the reader says that some things were corrected because they had been forbidden, and does not say which",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "el-ciego-ensena",
+   "work_passages": [
+    "WP-b4512d8469c1",
+    "WP-d2a09dd2ffa9",
+    "WP-6ce818c2d6fe",
+    "WP-7d3b39ec87f7"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The blind man speaks in his own voice. Lázaro praises and blames him in the same breath.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Lázaro de Tormes",
+       "id": "CH-7e6fc193dfc1"
+      },
+      {
+       "role": "composer",
+       "who": "an author who is not named"
+      },
+      {
+       "role": "addressee",
+       "who": "Vuestra Merced"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antona Pérez",
+       "id": "CH-a3adbe5caaea"
+      },
+      {
+       "role": "addressee",
+       "who": "El ciego",
+       "id": "CH-3d2163ff1162"
+      }
+     ],
+     "words": "dizie(n)dole como era hijo d(e) vn bue(n) ho(m)bre"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antona Pérez",
+       "id": "CH-a3adbe5caaea"
+      },
+      {
+       "role": "addressee",
+       "who": "El ciego",
+       "id": "CH-3d2163ff1162"
+      }
+     ],
+     "words": "le rogaua, me tratasse bien, y mirasse por mi"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El ciego",
+       "id": "CH-3d2163ff1162"
+      },
+      {
+       "role": "addressee",
+       "who": "Antona Pérez",
+       "id": "CH-a3adbe5caaea"
+      }
+     ],
+     "answers": "y2",
+     "words": "El respondio q(ue) assi lo haria"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El ciego",
+       "id": "CH-3d2163ff1162"
+      },
+      {
+       "role": "addressee",
+       "who": "Lázaro de Tormes",
+       "id": "CH-7e6fc193dfc1"
+      }
+     ],
+     "words": "necio, aprénde"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the father of Lázaro",
+     "object": "a good man",
+     "subject_ids": [
+      "CH-d0d18c681894"
+     ],
+     "ideas": [
+      {
+       "idea": "good",
+       "word": "bue(n)"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "dies at",
+     "kind": "undergoes",
+     "holds": "once",
+     "pieces": {
+      "for what": "to exalt the faith"
+     },
+     "subject": "the father of Lázaro",
+     "object": "los Gelues",
+     "subject_ids": [
+      "CH-d0d18c681894"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "turns out worse than",
+     "kind": "becomes",
+     "holds": "not_said",
+     "subject": "Lázaro",
+     "object": "his father",
+     "subject_ids": [
+      "CH-7e6fc193dfc1"
+     ],
+     "object_ids": [
+      "CH-d0d18c681894"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Lázaro",
+     "object": "huerfano",
+     "subject_ids": [
+      "CH-7e6fc193dfc1"
+     ],
+     "object_group": "POV.ORPHAN",
+     "ideas": [
+      {
+       "idea": "unprotected",
+       "word": "huerfano"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "treats well and looks after",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the blind man",
+     "object": "Lázaro",
+     "subject_ids": [
+      "CH-3d2163ff1162"
+     ],
+     "object_ids": [
+      "CH-7e6fc193dfc1"
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s5"
+    },
+    {
+     "key": "s6",
+     "relation": "takes Lázaro",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "the blind man",
+     "object": "as a servant",
+     "subject_ids": [
+      "CH-3d2163ff1162"
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "takes Lázaro",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "the blind man",
+     "object": "as a son",
+     "subject_ids": [
+      "CH-3d2163ff1162"
+     ]
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "instead_of",
+     "from": "s7",
+     "to": "s6",
+     "to_denied": true
+    },
+    {
+     "key": "s8",
+     "relation": "dashes the head of Lázaro",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the blind man",
+     "object": "against a stone bull",
+     "subject_ids": [
+      "CH-3d2163ff1162"
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "is",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Lázaro",
+     "object": "a fool",
+     "subject_ids": [
+      "CH-7e6fc193dfc1"
+     ],
+     "ideas": [
+      {
+       "idea": "dull",
+       "word": "necio"
+      }
+     ]
+    },
+    {
+     "key": "s10",
+     "relation": "learns",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Lázaro",
+     "subject_ids": [
+      "CH-7e6fc193dfc1"
+     ]
+    },
+    {
+     "key": "s11",
+     "relation": "knows a point more than",
+     "kind": "like",
+     "holds": "lasting",
+     "norm": "must",
+     "subject": "the servant of the blind man",
+     "object": "the devil",
+     "ideas": [
+      {
+       "idea": "clever",
+       "word": "saber mas"
+      }
+     ]
+    },
+    {
+     "key": "s12",
+     "relation": "laughs at",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the blind man",
+     "object": "the trick",
+     "subject_ids": [
+      "CH-3d2163ff1162"
+     ]
+    },
+    {
+     "key": "s13",
+     "relation": "gives light to and guides",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "the blind man",
+     "object": "Lázaro in the course of life",
+     "subject_ids": [
+      "CH-3d2163ff1162"
+     ]
+    },
+    {
+     "key": "s14",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the blind man",
+     "object": "ciego",
+     "subject_ids": [
+      "CH-3d2163ff1162"
+     ],
+     "object_group": "HEA.DISABILITY"
+    },
+    {
+     "key": "l3",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s14",
+     "to": "s13"
+    },
+    {
+     "key": "s15",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "pieces": {
+      "except": "after God"
+     },
+     "subject": "the blind man",
+     "object": "life to Lázaro",
+     "subject_ids": [
+      "CH-3d2163ff1162"
+     ]
+    },
+    {
+     "key": "s16",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "to rise",
+     "object": "a virtue in low men"
+    },
+    {
+     "key": "s17",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "to sink",
+     "object": "a vice in high men"
+    },
+    {
+     "key": "s18",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "the blind man",
+     "object": "the most cunning and shrewd man since the world began",
+     "subject_ids": [
+      "CH-3d2163ff1162"
+     ],
+     "ideas": [
+      {
+       "idea": "clever",
+       "word": "astuto"
+      }
+     ]
+    },
+    {
+     "key": "s19",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "the blind man",
+     "object": "an eagle at his trade",
+     "subject_ids": [
+      "CH-3d2163ff1162"
+     ],
+     "ideas": [
+      {
+       "idea": "able",
+       "word": "aguila"
+      }
+     ]
+    },
+    {
+     "key": "s20",
+     "relation": "knows by heart",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "the blind man",
+     "object": "more than a hundred prayers",
+     "subject_ids": [
+      "CH-3d2163ff1162"
+     ]
+    },
+    {
+     "key": "s21",
+     "relation": "believe",
+     "kind": "acts",
+     "holds": "often",
+     "pieces": {
+      "who most": "women"
+     },
+     "subject": "people",
+     "object": "what the blind man tells them",
+     "object_ids": [
+      "CH-3d2163ff1162"
+     ]
+    },
+    {
+     "key": "s22",
+     "relation": "earns in a month",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the blind man",
+     "object": "more than a hundred ciegos in a year",
+     "subject_ids": [
+      "CH-3d2163ff1162"
+     ],
+     "object_group": "HEA.DISABILITY",
+     "ideas": [
+      {
+       "idea": "rich",
+       "word": "ganaua mas"
+      }
+     ]
+    },
+    {
+     "key": "s23",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "the blind man",
+     "object": "the greatest miser that Lázaro ever saw",
+     "subject_ids": [
+      "CH-3d2163ff1162"
+     ],
+     "ideas": [
+      {
+       "idea": "greedy",
+       "word": "auariento"
+      }
+     ]
+    },
+    {
+     "key": "s24",
+     "relation": "starves",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the blind man",
+     "object": "Lázaro",
+     "subject_ids": [
+      "CH-3d2163ff1162"
+     ],
+     "object_ids": [
+      "CH-7e6fc193dfc1"
+     ]
+    },
+    {
+     "key": "l4",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s23",
+     "to": "s24"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "bue(n) ho(m)bre",
+     "same_as": [
+      "PO-e95924fc072c"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "hauia muerto en la de los Gelues",
+     "same_as": [
+      "PO-e95924fc072c"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no saldria peor ho(m)bre q(ue) mi padre"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "era huerfano",
+     "same_as": [
+      "PO-9b1d7e5ce31d"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "me tratasse bien, y mirasse por mi",
+     "same_as": [
+      "PO-9b1d7e5ce31d"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "pues era huerfano",
+     "same_as": [
+      "PO-9b1d7e5ce31d"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "assi lo haria"
+    },
+    {
+     "key": "c8",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "no por moço",
+     "same_as": [
+      "PO-41b4de25c41a"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y3",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "sino por hijo",
+     "same_as": [
+      "PO-41b4de25c41a"
+     ]
+    },
+    {
+     "key": "c10",
+     "saying": "y3",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "no por moço, sino por hijo",
+     "same_as": [
+      "PO-41b4de25c41a"
+     ]
+    },
+    {
+     "key": "c11",
+     "saying": "y0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "diome vna gra(n) calabaçada enel diablo del Toro"
+    },
+    {
+     "key": "c12",
+     "saying": "y4",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "necio",
+     "same_as": [
+      "PO-b5ac1dfe8175"
+     ]
+    },
+    {
+     "key": "c13",
+     "saying": "y4",
+     "statement": "s10",
+     "stance": "calls_for",
+     "words": "aprénde",
+     "same_as": [
+      "PO-b5ac1dfe8175"
+     ]
+    },
+    {
+     "key": "c14",
+     "saying": "y4",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "ha de saber mas que el diablo",
+     "same_as": [
+      "PO-b5ac1dfe8175"
+     ]
+    },
+    {
+     "key": "c15",
+     "saying": "y0",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "rio mucho de la burla"
+    },
+    {
+     "key": "c16",
+     "saying": "y0",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "me alumbrô, y adestrô en la carrera de biuir",
+     "same_as": [
+      "PO-7ff9975629dc"
+     ]
+    },
+    {
+     "key": "c17",
+     "saying": "y0",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "siendo ciego",
+     "same_as": [
+      "PO-7ff9975629dc"
+     ]
+    },
+    {
+     "key": "c18",
+     "saying": "y0",
+     "statement": "l3",
+     "stance": "affirms",
+     "words": "siendo ciego me alumbrô",
+     "same_as": [
+      "PO-7ff9975629dc"
+     ]
+    },
+    {
+     "key": "c19",
+     "saying": "y0",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "éste me dio la vida"
+    },
+    {
+     "key": "c20",
+     "saying": "y0",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "quanta virtud sea saber los hombres subir siendo baxos",
+     "same_as": [
+      "PO-7ed264e325f1"
+     ]
+    },
+    {
+     "key": "c21",
+     "saying": "y0",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "dexarse baxar siendo altos, quanto vicio",
+     "same_as": [
+      "PO-7ed264e325f1"
+     ]
+    },
+    {
+     "key": "c22",
+     "saying": "y0",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "ninguno formô mas astuto, ni sagaz",
+     "same_as": [
+      "PO-657ef20ab78d"
+     ]
+    },
+    {
+     "key": "c23",
+     "saying": "y0",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "en su officio era vn aguila",
+     "same_as": [
+      "PO-657ef20ab78d"
+     ]
+    },
+    {
+     "key": "c24",
+     "saying": "y0",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "ciento y tantas oraciones sabia de coro",
+     "same_as": [
+      "PO-657ef20ab78d"
+     ]
+    },
+    {
+     "key": "c25",
+     "saying": "y0",
+     "statement": "s21",
+     "stance": "affirms",
+     "words": "qua(n)to les dezia creyan"
+    },
+    {
+     "key": "c26",
+     "saying": "y0",
+     "statement": "s22",
+     "stance": "affirms",
+     "words": "ganaua mas en vn mes, que cien ciegos en vn año",
+     "same_as": [
+      "PO-c9120d285648"
+     ]
+    },
+    {
+     "key": "c27",
+     "saying": "y0",
+     "statement": "s23",
+     "stance": "affirms",
+     "words": "tan auariento, ni mezquino hombre no vi",
+     "same_as": [
+      "PO-3109bf29e449"
+     ]
+    },
+    {
+     "key": "c28",
+     "saying": "y0",
+     "statement": "s24",
+     "stance": "affirms",
+     "words": "me mataua a mi de hambre",
+     "same_as": [
+      "PO-3109bf29e449"
+     ]
+    },
+    {
+     "key": "c29",
+     "saying": "y0",
+     "statement": "l4",
+     "stance": "affirms",
+     "words": "tanto que me mataua a mi de hambre",
+     "same_as": [
+      "PO-3109bf29e449"
+     ]
+    }
+   ],
+   "markers": [
+    {
+     "words": "ella co(n)fiaua en Dios",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c3",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "She hides that he was sentenced for theft and banished",
+     "why_en": "Lázaro has told it a page before",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "s16",
+     "says_en": "He speaks of himself: he was born low and has risen",
+     "why_en": "He says that this is what he tells his childhood for",
+     "sure": 3
+    },
+    {
+     "key": "i3",
+     "about": "s13",
+     "says_en": "He plays with the word: a man who cannot see gives light",
+     "why_en": "«siendo ciego me alumbrô»",
+     "sure": 3
+    },
+    {
+     "key": "i4",
+     "about": "s7",
+     "says_en": "The promise is broken at once",
+     "why_en": "The next deed of the blind man is the blow against the stone bull",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y1",
+     "what_en": "whether the blind man knew who the father was",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "el-ciego-castigado",
+   "work_passages": [
+    "WP-057dcfcbf813",
+    "WP-ca8e38659591",
+    "WP-2b36b5b7d89e",
+    "WP-d9a66fce5d22"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The revenge of the boy on the blind man. The blow against the post is a joke in the text, and years later he is sorry.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Lázaro de Tormes",
+       "id": "CH-7e6fc193dfc1"
+      },
+      {
+       "role": "composer",
+       "who": "an author who is not named"
+      },
+      {
+       "role": "addressee",
+       "who": "Vuestra Merced"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Lázaro de Tormes",
+       "id": "CH-7e6fc193dfc1"
+      },
+      {
+       "role": "addressee",
+       "who": "El ciego",
+       "id": "CH-3d2163ff1162"
+      }
+     ],
+     "words": "Como, olistes la lo(n)ganiza, y no el poste?"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is fond of",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the blind man",
+     "object": "Lázaro",
+     "subject_ids": [
+      "CH-3d2163ff1162"
+     ],
+     "object_ids": [
+      "CH-7e6fc193dfc1"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "nurses",
+     "kind": "acts",
+     "holds": "often",
+     "pieces": {
+      "when": "after breaking the jug on his face"
+     },
+     "subject": "the blind man",
+     "object": "Lázaro",
+     "subject_ids": [
+      "CH-3d2163ff1162"
+     ],
+     "object_ids": [
+      "CH-7e6fc193dfc1"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "enjoys",
+     "kind": "like",
+     "holds": "once",
+     "subject": "the blind man",
+     "object": "the cruel punishment",
+     "subject_ids": [
+      "CH-3d2163ff1162"
+     ],
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "cruel"
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s1",
+     "to": "s3"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the blind man",
+     "object": "bad",
+     "subject_ids": [
+      "CH-3d2163ff1162"
+     ],
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "mal"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "hates",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Lázaro",
+     "object": "the blind man",
+     "subject_ids": [
+      "CH-7e6fc193dfc1"
+     ],
+     "object_ids": [
+      "CH-3d2163ff1162"
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "leads the blind man along",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Lázaro",
+     "object": "the worst paths",
+     "subject_ids": [
+      "CH-7e6fc193dfc1"
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "is harmed",
+     "kind": "undergoes",
+     "holds": "often",
+     "subject": "the blind man",
+     "subject_ids": [
+      "CH-3d2163ff1162"
+     ]
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s7",
+     "to": "s6"
+    },
+    {
+     "key": "s8",
+     "relation": "would break an eye of his own to break two of",
+     "kind": "like",
+     "holds": "often",
+     "subject": "Lázaro",
+     "object": "the blind man",
+     "subject_ids": [
+      "CH-7e6fc193dfc1"
+     ],
+     "object_ids": [
+      "CH-3d2163ff1162"
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "has",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "the blind man",
+     "object": "an eye",
+     "subject_ids": [
+      "CH-3d2163ff1162"
+     ]
+    },
+    {
+     "key": "s10",
+     "relation": "has",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "the blind man",
+     "object": "a spirit of prophecy",
+     "subject_ids": [
+      "CH-3d2163ff1162"
+     ],
+     "ideas": [
+      {
+       "idea": "able",
+       "word": "profecia"
+      }
+     ]
+    },
+    {
+     "key": "s11",
+     "relation": "is sorry for",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Lázaro",
+     "object": "the troubles that he gave the blind man",
+     "subject_ids": [
+      "CH-7e6fc193dfc1"
+     ],
+     "object_ids": [
+      "CH-3d2163ff1162"
+     ]
+    },
+    {
+     "key": "s12",
+     "relation": "pays the blind man well for",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Lázaro",
+     "object": "those troubles",
+     "subject_ids": [
+      "CH-7e6fc193dfc1"
+     ],
+     "object_ids": [
+      "CH-3d2163ff1162"
+     ]
+    },
+    {
+     "key": "l3",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s12",
+     "to": "s11"
+    },
+    {
+     "key": "s13",
+     "relation": "is",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "the blind man",
+     "object": "poor, to be pitied",
+     "subject_ids": [
+      "CH-3d2163ff1162"
+     ],
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "pobre"
+      }
+     ]
+    },
+    {
+     "key": "s14",
+     "relation": "leaps like",
+     "kind": "like",
+     "holds": "once",
+     "subject": "the blind man",
+     "object": "a he-goat",
+     "subject_ids": [
+      "CH-3d2163ff1162"
+     ],
+     "ideas": [
+      {
+       "idea": "beast_or_thing",
+       "word": "cabron"
+      }
+     ]
+    },
+    {
+     "key": "s15",
+     "relation": "strikes his head against",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the blind man",
+     "object": "the post",
+     "subject_ids": [
+      "CH-3d2163ff1162"
+     ]
+    },
+    {
+     "key": "s16",
+     "relation": "is left",
+     "kind": "becomes",
+     "holds": "for_now",
+     "subject": "the blind man",
+     "object": "half dead, with his head split",
+     "subject_ids": [
+      "CH-3d2163ff1162"
+     ]
+    },
+    {
+     "key": "s17",
+     "relation": "smells",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the blind man",
+     "object": "the sausage",
+     "subject_ids": [
+      "CH-3d2163ff1162"
+     ]
+    },
+    {
+     "key": "s18",
+     "relation": "smells",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the blind man",
+     "object": "the post",
+     "subject_ids": [
+      "CH-3d2163ff1162"
+     ]
+    },
+    {
+     "key": "l4",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s17",
+     "to": "s18",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "me queria y regalaua",
+     "same_as": [
+      "PO-06cbcd0b691e"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "y me curaua",
+     "same_as": [
+      "PO-06cbcd0b691e"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "se auia holgado del cruel castigo",
+     "same_as": [
+      "PO-06cbcd0b691e"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "au(n)que me queria y regalaua",
+     "same_as": [
+      "PO-06cbcd0b691e"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "mal ciego",
+     "same_as": [
+      "PO-06cbcd0b691e"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "quise mal al mal ciego",
+     "same_as": [
+      "PO-06cbcd0b691e"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "sie(m)pre le lleuaua por los peores caminos"
+    },
+    {
+     "key": "c8",
+     "saying": "y0",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "adrede por le hazer mal y daño"
+    },
+    {
+     "key": "c9",
+     "saying": "y0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "me holgaua de q(ue)brarme a mi vn ojo, por q(ue)brar dos",
+     "same_as": [
+      "PO-34d6c6393404"
+     ]
+    },
+    {
+     "key": "c10",
+     "saying": "y0",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "al que ninguno tenia",
+     "same_as": [
+      "PO-34d6c6393404"
+     ]
+    },
+    {
+     "key": "c11",
+     "saying": "y0",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "deuia tener espiritu de profecia",
+     "same_as": [
+      "PO-6cc253ff5c0c"
+     ]
+    },
+    {
+     "key": "c12",
+     "saying": "y0",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "me pesa de los sinsabores que le hize",
+     "same_as": [
+      "PO-6cc253ff5c0c"
+     ]
+    },
+    {
+     "key": "c13",
+     "saying": "y0",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "bien se lo pague",
+     "same_as": [
+      "PO-6cc253ff5c0c"
+     ]
+    },
+    {
+     "key": "c14",
+     "saying": "y0",
+     "statement": "l3",
+     "stance": "affirms",
+     "words": "aunque bien se lo pague",
+     "same_as": [
+      "PO-6cc253ff5c0c"
+     ]
+    },
+    {
+     "key": "c15",
+     "saying": "y0",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "pobre ciego",
+     "same_as": [
+      "PO-160399394c0e"
+     ]
+    },
+    {
+     "key": "c16",
+     "saying": "y0",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "como cabron",
+     "same_as": [
+      "PO-160399394c0e"
+     ]
+    },
+    {
+     "key": "c17",
+     "saying": "y0",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "da co(n) la cabeça enel poste"
+    },
+    {
+     "key": "c18",
+     "saying": "y0",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "medio muerto, y hendida la cabeça"
+    },
+    {
+     "key": "c19",
+     "saying": "y1",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "olistes la lo(n)ganiza",
+     "same_as": [
+      "PO-2b6d05471507"
+     ]
+    },
+    {
+     "key": "c20",
+     "saying": "y1",
+     "statement": "s18",
+     "stance": "denies",
+     "words": "y no el poste",
+     "same_as": [
+      "PO-2b6d05471507"
+     ]
+    },
+    {
+     "key": "c21",
+     "saying": "y1",
+     "statement": "l4",
+     "stance": "affirms",
+     "words": "olistes la lo(n)ganiza, y no el poste",
+     "same_as": [
+      "PO-2b6d05471507"
+     ]
+    }
+   ],
+   "markers": [
+    {
+     "words": "sin duda, deuia",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c11",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "says_en": "It is no question: he mocks him for having found out the theft by smell",
+     "why_en": "The blind man had smelled the stolen sausage in his mouth",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "y0",
+     "says_en": "Lázaro laughs at the harm and pities him at the same time",
+     "why_en": "He calls him «pobre ciego» in the same sentence in which he likens him to a he-goat. «Pobre» may also be a set phrase",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s12",
+     "what_en": "how he paid him. He may mean the blow against the post, or only what he suffered",
+     "mark": "undecided"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "not_told",
+     "told_by": "reader",
+     "note_en": "The blind man is left half dead, and nothing more is told of him in these words"
+    }
+   ]
+  },
+  {
+   "key": "pedir-y-servir",
+   "work_passages": [
+    "WP-5e250dabf8de",
+    "WP-899f6761197e",
+    "WP-3d4e47956a50",
+    "WP-d5ce0aea0ea7",
+    "WP-75b09933cac8",
+    "WP-98196b29e2bb",
+    "WP-06fb5d98b68a",
+    "WP-67c181859249"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Begging, serving and being poor, in Maqueda and Toledo. The women by the river are never named for what they are.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Lázaro de Tormes",
+       "id": "CH-7e6fc193dfc1"
+      },
+      {
+       "role": "composer",
+       "who": "an author who is not named"
+      },
+      {
+       "role": "addressee",
+       "who": "Vuestra Merced"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El clérigo de Maqueda",
+       "id": "CH-0be4fc89de34"
+      },
+      {
+       "role": "addressee",
+       "who": "Lázaro de Tormes",
+       "id": "CH-7e6fc193dfc1"
+      }
+     ],
+     "words": "búsca amo, y vete con Dios"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Los de Toledo",
+       "id": "CH-1a055c6791ac"
+      },
+      {
+       "role": "addressee",
+       "who": "Lázaro de Tormes",
+       "id": "CH-7e6fc193dfc1"
+      }
+     ],
+     "words": "Tu bellaco, gallofero eres"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Los de Toledo",
+       "id": "CH-1a055c6791ac"
+      },
+      {
+       "role": "addressee",
+       "who": "Lázaro de Tormes",
+       "id": "CH-7e6fc193dfc1"
+      }
+     ],
+     "words": "busca, busca vn ámo a quie(n) siruas"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Lázaro de Tormes",
+       "id": "CH-7e6fc193dfc1"
+      }
+     ],
+     "answers": "y3",
+     "words": "Y ado(n)de se hallarâ esse?"
+    },
+    {
+     "key": "y5",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El escudero",
+       "id": "CH-6209c773fc8f"
+      },
+      {
+       "role": "addressee",
+       "who": "Lázaro de Tormes",
+       "id": "CH-7e6fc193dfc1"
+      }
+     ],
+     "words": "Mas tu hazes como hombre de bien en esso"
+    },
+    {
+     "key": "y6",
+     "inside": "y0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El escudero",
+       "id": "CH-6209c773fc8f"
+      },
+      {
+       "role": "addressee",
+       "who": "Lázaro de Tormes",
+       "id": "CH-7e6fc193dfc1"
+      }
+     ],
+     "words": "solamente te encomiendo, no sepan q(ue) biues comigo"
+    },
+    {
+     "key": "y7",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Lázaro de Tormes",
+       "id": "CH-7e6fc193dfc1"
+      }
+     ],
+     "words": "Este (dezia yo) es pobre, y nadie dà lo que no tiene"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "a man who comes to the door",
+     "object": "calderero",
+     "subject_ids": [
+      "CH-b5d5d1c6a083"
+     ],
+     "object_group": "OCC.COPPERSMITH"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "like",
+     "holds": "once",
+     "subject": "the calderero",
+     "object": "an angel sent by God",
+     "subject_ids": [
+      "CH-b5d5d1c6a083"
+     ],
+     "ideas": [
+      {
+       "idea": "good",
+       "word": "angel"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "heals with",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "an old woman",
+     "object": "charms",
+     "subject_ids": [
+      "CH-5e9e8a64cb8c"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "leaves",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Lázaro",
+     "object": "the house of the priest",
+     "subject_ids": [
+      "CH-7e6fc193dfc1"
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "wants in his house",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "the priest",
+     "object": "so diligent a servant",
+     "subject_ids": [
+      "CH-0be4fc89de34"
+     ],
+     "object_ids": [
+      "CH-7e6fc193dfc1"
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "has been",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Lázaro",
+     "object": "servant of a blind man",
+     "subject_ids": [
+      "CH-7e6fc193dfc1"
+     ],
+     "object_group": "HEA.DISABILITY"
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Lázaro",
+     "object": "possessed",
+     "subject_ids": [
+      "CH-7e6fc193dfc1"
+     ],
+     "ideas": [
+      {
+       "idea": "devilish",
+       "word": "endemoniado"
+      }
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "give alms to",
+     "kind": "acts",
+     "holds": "often",
+     "pieces": {
+      "when": "while he is hurt"
+     },
+     "subject": "the people of Toledo",
+     "object": "Lázaro",
+     "subject_ids": [
+      "CH-1a055c6791ac"
+     ],
+     "object_ids": [
+      "CH-7e6fc193dfc1"
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Lázaro",
+     "object": "bellaco",
+     "subject_ids": [
+      "CH-7e6fc193dfc1"
+     ],
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "bellaco"
+      }
+     ]
+    },
+    {
+     "key": "s10",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Lázaro",
+     "object": "gallofero",
+     "subject_ids": [
+      "CH-7e6fc193dfc1"
+     ],
+     "object_group": "MOV.BEGGAR",
+     "ideas": [
+      {
+       "idea": "idle",
+       "word": "gallofero"
+      }
+     ]
+    },
+    {
+     "key": "s11",
+     "relation": "looks for",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Lázaro",
+     "object": "a master to serve",
+     "subject_ids": [
+      "CH-7e6fc193dfc1"
+     ]
+    },
+    {
+     "key": "s12",
+     "relation": "is found in",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "a master to serve",
+     "object": "?"
+    },
+    {
+     "key": "s13",
+     "relation": "goes up to",
+     "kind": "becomes",
+     "holds": "lasting",
+     "subject": "charity",
+     "object": "heaven"
+    },
+    {
+     "key": "s14",
+     "relation": "are of",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "two women with covered faces",
+     "object": "those of whom Toledo has no lack",
+     "subject_ids": [
+      "CH-ec69ac562cdb"
+     ]
+    },
+    {
+     "key": "s15",
+     "relation": "go to the river to breakfast",
+     "kind": "acts",
+     "holds": "often",
+     "amount": "several",
+     "subject": "many women of that kind",
+     "object": "taking nothing with them"
+    },
+    {
+     "key": "s16",
+     "relation": "bring those women to",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the hidalgos of Toledo",
+     "object": "this custom"
+    },
+    {
+     "key": "s17",
+     "relation": "ask him for",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the women with the squire",
+     "object": "breakfast, with the usual payment",
+     "subject_ids": [
+      "CH-ec69ac562cdb"
+     ],
+     "object_ids": [
+      "CH-6209c773fc8f"
+     ]
+    },
+    {
+     "key": "s18",
+     "relation": "feel",
+     "kind": "like",
+     "holds": "once",
+     "subject": "the women with the squire",
+     "object": "shame",
+     "subject_ids": [
+      "CH-ec69ac562cdb"
+     ]
+    },
+    {
+     "key": "s19",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "begging",
+     "object": "a trade"
+    },
+    {
+     "key": "s20",
+     "relation": "sucks in begging with",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Lázaro",
+     "object": "milk",
+     "subject_ids": [
+      "CH-7e6fc193dfc1"
+     ]
+    },
+    {
+     "key": "s21",
+     "relation": "learns begging from",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Lázaro",
+     "object": "the blind man",
+     "subject_ids": [
+      "CH-7e6fc193dfc1"
+     ],
+     "object_ids": [
+      "CH-3d2163ff1162"
+     ]
+    },
+    {
+     "key": "s22",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "the blind man",
+     "object": "a great master",
+     "subject_ids": [
+      "CH-3d2163ff1162"
+     ],
+     "ideas": [
+      {
+       "idea": "able",
+       "word": "maestro"
+      }
+     ]
+    },
+    {
+     "key": "s23",
+     "relation": "charity in",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "there is",
+     "object": "Toledo"
+    },
+    {
+     "key": "s24",
+     "relation": "acts as",
+     "kind": "like",
+     "holds": "once",
+     "subject": "Lázaro",
+     "object": "a good man",
+     "subject_ids": [
+      "CH-7e6fc193dfc1"
+     ],
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "hombre de bien"
+      }
+     ]
+    },
+    {
+     "key": "s25",
+     "relation": "is worth more than",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "to beg",
+     "object": "to steal"
+    },
+    {
+     "key": "s26",
+     "relation": "know",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "people",
+     "object": "that Lázaro lives with the squire",
+     "object_ids": [
+      "CH-7e6fc193dfc1"
+     ]
+    },
+    {
+     "key": "s27",
+     "relation": "is touched",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the honour of the squire"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s27",
+     "to": "s26",
+     "to_denied": true
+    },
+    {
+     "key": "s28",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the squire",
+     "object": "poor",
+     "subject_ids": [
+      "CH-6209c773fc8f"
+     ],
+     "object_group": "POV.POOR",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "pobre"
+      }
+     ]
+    },
+    {
+     "key": "s29",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "somebody",
+     "object": "what they do not have"
+    },
+    {
+     "key": "s30",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "the blind man",
+     "object": "a miser",
+     "subject_ids": [
+      "CH-3d2163ff1162"
+     ],
+     "ideas": [
+      {
+       "idea": "greedy",
+       "word": "auariento"
+      }
+     ]
+    },
+    {
+     "key": "s31",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "the priest",
+     "object": "a miser",
+     "subject_ids": [
+      "CH-0be4fc89de34"
+     ],
+     "ideas": [
+      {
+       "idea": "greedy",
+       "word": "mezquino"
+      }
+     ]
+    },
+    {
+     "key": "s32",
+     "relation": "starve",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the blind man and the priest",
+     "object": "Lázaro",
+     "subject_ids": [
+      "CH-3d2163ff1162",
+      "CH-0be4fc89de34"
+     ],
+     "object_ids": [
+      "CH-7e6fc193dfc1"
+     ]
+    },
+    {
+     "key": "s33",
+     "relation": "deserve not to be loved",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "the blind man and the priest",
+     "subject_ids": [
+      "CH-3d2163ff1162",
+      "CH-0be4fc89de34"
+     ]
+    },
+    {
+     "key": "s34",
+     "relation": "deserves",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "the squire",
+     "object": "pity",
+     "subject_ids": [
+      "CH-6209c773fc8f"
+     ],
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "manzilla"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "calderero",
+     "same_as": [
+      "PO-c080e62274d9"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "angel embiado a mi porla mano d(e) Dios",
+     "same_as": [
+      "PO-c080e62274d9"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "vna vieja que ensalmaua",
+     "same_as": [
+      "PO-e0f4842f3297"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "vete con Dios"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "yo no quiero en mi co(m)pañia tan dilige(n)te seruidor"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "ayas sido moço de ciego",
+     "same_as": [
+      "PO-08090c6aa7bc"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y0",
+     "statement": "s7",
+     "stance": "conditional",
+     "words": "como si yo estuuiera endemoniado",
+     "same_as": [
+      "PO-347834e25300"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "sie(m)pre me dauan alguna limosna"
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "bellaco",
+     "same_as": [
+      "PO-28478c608a02"
+     ]
+    },
+    {
+     "key": "c10",
+     "saying": "y2",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "gallofero eres",
+     "same_as": [
+      "PO-28478c608a02"
+     ]
+    },
+    {
+     "key": "c11",
+     "saying": "y3",
+     "statement": "s11",
+     "stance": "calls_for",
+     "words": "busca vn ámo a quie(n) siruas",
+     "same_as": [
+      "PO-28478c608a02"
+     ]
+    },
+    {
+     "key": "c12",
+     "saying": "y4",
+     "statement": "s12",
+     "stance": "questions",
+     "words": "ado(n)de se hallarâ esse?"
+    },
+    {
+     "key": "c13",
+     "saying": "y0",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "la caridad se subio al cielo",
+     "same_as": [
+      "PO-e1f295372aab"
+     ]
+    },
+    {
+     "key": "c14",
+     "saying": "y0",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "de las que en aquel lugar no hazen fálta",
+     "same_as": [
+      "PO-9c9e3e965037"
+     ]
+    },
+    {
+     "key": "c15",
+     "saying": "y0",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "muchas tienen por estylo de yrse a las mañanicas del verano a refrescar y almorzar sin lleuar quê"
+    },
+    {
+     "key": "c16",
+     "saying": "y0",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "las tienen puestas en ésta costumbre aquellos Hidalgos del lugar",
+     "same_as": [
+      "PO-2065c35c9881"
+     ]
+    },
+    {
+     "key": "c17",
+     "saying": "y0",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "pedirle d'almorzar con el acostumbrado págo",
+     "same_as": [
+      "PO-af945c61b148"
+     ]
+    },
+    {
+     "key": "c18",
+     "saying": "y0",
+     "statement": "s18",
+     "stance": "denies",
+     "words": "no se les hizo de verguença",
+     "same_as": [
+      "PO-af945c61b148"
+     ]
+    },
+    {
+     "key": "c19",
+     "saying": "y0",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "éste officio",
+     "same_as": [
+      "PO-372970c5ae4f"
+     ]
+    },
+    {
+     "key": "c20",
+     "saying": "y0",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "mamado en la leche",
+     "same_as": [
+      "PO-372970c5ae4f"
+     ]
+    },
+    {
+     "key": "c21",
+     "saying": "y0",
+     "statement": "s21",
+     "stance": "affirms",
+     "words": "co(n) el gra(n) maestro el ciego lo apre(n)di",
+     "same_as": [
+      "PO-372970c5ae4f"
+     ]
+    },
+    {
+     "key": "c22",
+     "saying": "y0",
+     "statement": "s22",
+     "stance": "affirms",
+     "words": "gra(n) maestro",
+     "same_as": [
+      "PO-372970c5ae4f"
+     ]
+    },
+    {
+     "key": "c23",
+     "saying": "y0",
+     "statement": "s23",
+     "stance": "denies",
+     "words": "en este pueblo no hauia caridad"
+    },
+    {
+     "key": "c24",
+     "saying": "y5",
+     "statement": "s24",
+     "stance": "affirms",
+     "words": "hazes como hombre de bien",
+     "same_as": [
+      "PO-a4d776024270"
+     ]
+    },
+    {
+     "key": "c25",
+     "saying": "y5",
+     "statement": "s25",
+     "stance": "affirms",
+     "words": "mas vale pedillo por Dios que no hurtallo",
+     "same_as": [
+      "PO-a4d776024270"
+     ]
+    },
+    {
+     "key": "c26",
+     "saying": "y6",
+     "statement": "s26",
+     "stance": "forbids",
+     "words": "no sepan q(ue) biues comigo",
+     "same_as": [
+      "PO-dc84ec831fef"
+     ]
+    },
+    {
+     "key": "c27",
+     "saying": "y6",
+     "statement": "s27",
+     "stance": "affirms",
+     "words": "por lo que tóca a mi honrra",
+     "same_as": [
+      "PO-dc84ec831fef"
+     ]
+    },
+    {
+     "key": "c28",
+     "saying": "y6",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "por lo que tóca a mi honrra",
+     "same_as": [
+      "PO-dc84ec831fef"
+     ]
+    },
+    {
+     "key": "c29",
+     "saying": "y7",
+     "statement": "s28",
+     "stance": "affirms",
+     "words": "es pobre",
+     "same_as": [
+      "PO-53d34d589211"
+     ]
+    },
+    {
+     "key": "c30",
+     "saying": "y7",
+     "statement": "s29",
+     "stance": "denies",
+     "words": "nadie dà lo que no tiene",
+     "same_as": [
+      "PO-53d34d589211"
+     ]
+    },
+    {
+     "key": "c31",
+     "saying": "y7",
+     "statement": "s30",
+     "stance": "affirms",
+     "words": "auariento ciego",
+     "same_as": [
+      "PO-be4b959c10cb"
+     ]
+    },
+    {
+     "key": "c32",
+     "saying": "y7",
+     "statement": "s31",
+     "stance": "affirms",
+     "words": "mezquino clerigo",
+     "same_as": [
+      "PO-be4b959c10cb"
+     ]
+    },
+    {
+     "key": "c33",
+     "saying": "y7",
+     "statement": "s32",
+     "stance": "affirms",
+     "words": "me matauan de hambre"
+    },
+    {
+     "key": "c34",
+     "saying": "y7",
+     "statement": "s33",
+     "stance": "affirms",
+     "words": "aquellos es jústo desamar"
+    },
+    {
+     "key": "c35",
+     "saying": "y7",
+     "statement": "s34",
+     "stance": "affirms",
+     "words": "aqueste es de auer manzilla"
+    }
+   ],
+   "markers": [
+    {
+     "words": "yo creo",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c2",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "no es possible sino",
+     "effect": "strengthens",
+     "reach": [
+      {
+       "stance": "c6",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "como si",
+     "effect": "contrary_to_fact",
+     "reach": [
+      {
+       "stance": "c7",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "al parecer",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c14",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "He means a thief: he praises him in mockery",
+     "why_en": "He throws him out, and has just found the key with which he stole the bread",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c6",
+     "says_en": "Boys who lead blind men are taken for thieves or for very sharp",
+     "why_en": "He gives it as the only explanation of what Lázaro did",
+     "sure": 3
+    },
+    {
+     "key": "i3",
+     "about": "c14",
+     "says_en": "They sell their company",
+     "why_en": "«con el acostumbrado págo», and they leave when he has no money. The text never says it",
+     "sure": 2
+    },
+    {
+     "key": "i4",
+     "about": "c17",
+     "says_en": "The usual payment is what the men get from them in return",
+     "why_en": "He offers love words and they ask for food. It could also be what he should pay",
+     "sure": 2
+    },
+    {
+     "key": "i5",
+     "about": "s26",
+     "says_en": "To live with a beggar would stain an hidalgo, although he eats what the beggar brings",
+     "why_en": "He has just called begging the act of a good man",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "c17",
+     "what_en": "what the usual payment is and who gives it",
+     "mark": "undecided"
+    },
+    {
+     "about": "y2",
+     "what_en": "who says it: «todos»",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y4",
+     "met": "not_told",
+     "told_by": "reader",
+     "note_en": "Lázaro asks it of himself, and gives no answer"
+    }
+   ]
+  },
+  {
+   "key": "pobres-de-fuera",
+   "work_passages": [
+    "WP-8cd71be32b22",
+    "WP-2a18d947b590",
+    "WP-4b04c534f7e0",
+    "WP-1ae363028b61",
+    "WP-ede5b6d4eb8d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The order of the town council is told by Lázaro, not quoted: it goes as a rule that is told.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Lázaro de Tormes",
+       "id": "CH-7e6fc193dfc1"
+      },
+      {
+       "role": "composer",
+       "who": "an author who is not named"
+      },
+      {
+       "role": "addressee",
+       "who": "Vuestra Merced"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the town council of Toledo"
+      },
+      {
+       "role": "addressee",
+       "who": "the poor from elsewhere"
+      }
+     ],
+     "words": "acordaro(n) en el ayu(n)tamie(n)to, que todos los pobres estrangeros se fuessen de la ciudad"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Las hilanderas vecinas",
+       "id": "CH-c3dd76d0e1be"
+      },
+      {
+       "role": "addressee",
+       "who": "the constable, the clerk and the creditors"
+      }
+     ],
+     "words": "Señores éste es vn niño inocente"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "some friends of Lázaro"
+      },
+      {
+       "role": "addressee",
+       "who": "Lázaro de Tormes",
+       "id": "CH-7e6fc193dfc1"
+      }
+     ],
+     "words": "algunos de mis amigos me han dicho algo desso"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "like",
+     "holds": "for_now",
+     "pieces": {
+      "where": "Toledo"
+     },
+     "subject": "the year",
+     "object": "barren of bread"
+    },
+    {
+     "key": "s2",
+     "relation": "leave",
+     "kind": "acts",
+     "holds": "once",
+     "amount": "all",
+     "subject": "pobres estrangeros",
+     "object": "the city",
+     "subject_ids": [
+      "CH-240110068ced"
+     ],
+     "subject_group": "POV.POOR",
+     "ideas": [
+      {
+       "idea": "outsider",
+       "word": "estrangeros"
+      },
+      {
+       "idea": "poor",
+       "word": "pobres"
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s1",
+     "to": "s2"
+    },
+    {
+     "key": "s3",
+     "relation": "are found in the city",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "amount": "one",
+     "subject": "pobres estrangeros",
+     "subject_ids": [
+      "CH-240110068ced"
+     ],
+     "subject_group": "POV.POOR"
+    },
+    {
+     "key": "s4",
+     "relation": "are flogged",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "pobres estrangeros",
+     "subject_ids": [
+      "CH-240110068ced"
+     ],
+     "subject_group": "POV.POOR"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s3",
+     "to": "s4"
+    },
+    {
+     "key": "s5",
+     "relation": "is flogged through",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "a procession of pobres",
+     "object": "the four streets",
+     "subject_ids": [
+      "CH-240110068ced"
+     ],
+     "subject_group": "POV.POOR",
+     "ideas": [
+      {
+       "idea": "persecuted",
+       "word": "açotando"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Lázaro",
+     "object": "terrified",
+     "subject_ids": [
+      "CH-7e6fc193dfc1"
+     ],
+     "ideas": [
+      {
+       "idea": "fearful",
+       "word": "espánto"
+      }
+     ]
+    },
+    {
+     "key": "l3",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s5",
+     "to": "s6"
+    },
+    {
+     "key": "s7",
+     "relation": "dares to beg",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Lázaro",
+     "subject_ids": [
+      "CH-7e6fc193dfc1"
+     ]
+    },
+    {
+     "key": "l4",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s6",
+     "to": "s7",
+     "to_denied": true
+    },
+    {
+     "key": "s8",
+     "relation": "give",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the spinners",
+     "object": "life to Lázaro",
+     "subject_ids": [
+      "CH-c3dd76d0e1be"
+     ],
+     "object_ids": [
+      "CH-7e6fc193dfc1"
+     ],
+     "ideas": [
+      {
+       "idea": "generous",
+       "word": "dieronme"
+      }
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the spinners",
+     "object": "mugercillas",
+     "subject_ids": [
+      "CH-c3dd76d0e1be"
+     ]
+    },
+    {
+     "key": "s10",
+     "relation": "spin cotton and make",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the spinners",
+     "object": "caps",
+     "subject_ids": [
+      "CH-c3dd76d0e1be"
+     ],
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "hilanderas"
+      }
+     ]
+    },
+    {
+     "key": "s11",
+     "relation": "give Lázaro something of",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the spinners",
+     "object": "their own poor food",
+     "subject_ids": [
+      "CH-c3dd76d0e1be"
+     ],
+     "object_ids": [
+      "CH-7e6fc193dfc1"
+     ]
+    },
+    {
+     "key": "s12",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Lázaro",
+     "object": "an innocent child",
+     "subject_ids": [
+      "CH-7e6fc193dfc1"
+     ],
+     "ideas": [
+      {
+       "idea": "innocent",
+       "word": "inocente"
+      }
+     ]
+    },
+    {
+     "key": "s13",
+     "relation": "knows of the squire more than",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Lázaro",
+     "object": "the constable and the clerk do",
+     "subject_ids": [
+      "CH-7e6fc193dfc1"
+     ]
+    },
+    {
+     "key": "s14",
+     "relation": "feed",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the neighbours",
+     "object": "Lázaro",
+     "subject_ids": [
+      "CH-c3dd76d0e1be"
+     ],
+     "object_ids": [
+      "CH-7e6fc193dfc1"
+     ],
+     "ideas": [
+      {
+       "idea": "generous",
+       "word": "por amor de Dios"
+      }
+     ]
+    },
+    {
+     "key": "s15",
+     "relation": "is set",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Lázaro",
+     "object": "free",
+     "subject_ids": [
+      "CH-7e6fc193dfc1"
+     ]
+    },
+    {
+     "key": "l5",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s12",
+     "to": "s15"
+    },
+    {
+     "key": "s16",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Lázaro",
+     "object": "town crier",
+     "subject_ids": [
+      "CH-7e6fc193dfc1"
+     ]
+    },
+    {
+     "key": "s17",
+     "relation": "goes with",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Lázaro",
+     "object": "those who suffer persecution por justicia",
+     "subject_ids": [
+      "CH-7e6fc193dfc1"
+     ]
+    },
+    {
+     "key": "s18",
+     "relation": "cries",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Lázaro",
+     "object": "their crimes",
+     "subject_ids": [
+      "CH-7e6fc193dfc1"
+     ]
+    },
+    {
+     "key": "s19",
+     "relation": "gives birth",
+     "kind": "acts",
+     "holds": "once",
+     "pieces": {
+      "when": "before the wedding"
+     },
+     "subject": "the wife of Lázaro",
+     "object": "three times",
+     "subject_ids": [
+      "CH-21e7019a5a5f"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "el año en ésta tierra fuesse esteril de pa(n)"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "todos los pobres estrangeros se fuessen de la ciudad",
+     "same_as": [
+      "PO-6a5a63517772"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "como el año en ésta tierra fuesse esteril de pa(n)"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "conditional",
+     "words": "el que de alli adelante topassen",
+     "same_as": [
+      "PO-6a5a63517772"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "fuesse punido con açotes",
+     "same_as": [
+      "PO-6a5a63517772"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "el que de alli adelante topassen, fuesse punido con açotes",
+     "same_as": [
+      "PO-6a5a63517772"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "vna procession de pobres açotando por las quatro calles",
+     "same_as": [
+      "PO-1712ad3fb2b6"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "me puso tan gran espánto",
+     "same_as": [
+      "PO-1712ad3fb2b6"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y0",
+     "statement": "l3",
+     "stance": "affirms",
+     "words": "Lo qual me puso tan gran espánto",
+     "same_as": [
+      "PO-1712ad3fb2b6"
+     ]
+    },
+    {
+     "key": "c10",
+     "saying": "y0",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "nunca osê desmandarme a demandar",
+     "same_as": [
+      "PO-1712ad3fb2b6"
+     ]
+    },
+    {
+     "key": "c11",
+     "saying": "y0",
+     "statement": "l4",
+     "stance": "affirms",
+     "words": "tan gran espánto, que nunca osê desmandarme a demandar",
+     "same_as": [
+      "PO-1712ad3fb2b6"
+     ]
+    },
+    {
+     "key": "c12",
+     "saying": "y0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "dieronme la vida",
+     "same_as": [
+      "PO-3f437181321a"
+     ]
+    },
+    {
+     "key": "c13",
+     "saying": "y0",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "mugercillas",
+     "same_as": [
+      "PO-3f437181321a"
+     ]
+    },
+    {
+     "key": "c14",
+     "saying": "y0",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "hilanderas de algodon que hazian bonetes",
+     "same_as": [
+      "PO-3f437181321a"
+     ]
+    },
+    {
+     "key": "c15",
+     "saying": "y0",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "de la lazeria que les trayan me dauan alguna cosilla"
+    },
+    {
+     "key": "c16",
+     "saying": "y2",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "vn niño inocente",
+     "same_as": [
+      "PO-d07e8f42c693"
+     ]
+    },
+    {
+     "key": "c17",
+     "saying": "y2",
+     "statement": "s13",
+     "stance": "denies",
+     "words": "no sabe del mas q(ue) vuessas mercedes"
+    },
+    {
+     "key": "c18",
+     "saying": "y2",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "le damos de comer lo q(ue) podemos por amor de Dios",
+     "same_as": [
+      "PO-445ce70288f5"
+     ]
+    },
+    {
+     "key": "c19",
+     "saying": "y0",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "da(n)dome por libre"
+    },
+    {
+     "key": "c20",
+     "saying": "y0",
+     "statement": "l5",
+     "stance": "affirms",
+     "words": "Vista mi inoce(n)cia, dexaro(n)me"
+    },
+    {
+     "key": "c21",
+     "saying": "y0",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "pregonero habla(n)do en bue(n) romance",
+     "same_as": [
+      "PO-e8a2a2bae9c7"
+     ]
+    },
+    {
+     "key": "c22",
+     "saying": "y0",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "aco(m)pañar los q(ue) padecen persecuciones por justicia",
+     "same_as": [
+      "PO-e8a2a2bae9c7"
+     ]
+    },
+    {
+     "key": "c23",
+     "saying": "y0",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "declarar a bozes sus delitos",
+     "same_as": [
+      "PO-e8a2a2bae9c7"
+     ]
+    },
+    {
+     "key": "c24",
+     "saying": "y3",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "hauia parido tres vezes",
+     "same_as": [
+      "PO-a493614bb2d9"
+     ]
+    },
+    {
+     "key": "c25",
+     "saying": "y0",
+     "statement": "s19",
+     "stance": "leaves_open",
+     "words": "antes que comigo casasse hauia parido tres vezes",
+     "same_as": [
+      "PO-a493614bb2d9"
+     ]
+    }
+   ],
+   "markers": [
+    {
+     "words": "por mas de tres vezes me han certificado",
+     "effect": "strengthens",
+     "reach": [
+      {
+       "stance": "c24",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "s7",
+     "says_en": "He obeys out of fear, although he is not said to be one of those driven out",
+     "why_en": "He is from Salamanca and begs in Toledo, so the order reached him",
+     "sure": 3,
+     "rule_en": "The poor from elsewhere must leave the city, on pain of flogging",
+     "words": "nunca osê desmandarme a demandar",
+     "response": "accepts",
+     "how": [
+      "carries_out"
+     ]
+    },
+    {
+     "key": "i2",
+     "about": "c22",
+     "says_en": "He now cries out the crimes of people like his father",
+     "why_en": "The words are those with which he told the sentence of his father, «padecio persecucion por justicia»",
+     "sure": 3
+    },
+    {
+     "key": "i3",
+     "about": "s4",
+     "says_en": "The city punishes the hungry in a year without bread",
+     "why_en": "He gives the barren year as the reason of the order and calls the pity of the neighbours «por amor de Dios»",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s2",
+     "what_en": "whether an order like this one was really given in Toledo in those years",
+     "mark": "not_stated"
+    },
+    {
+     "about": "y2",
+     "what_en": "that «las vezinas» are the same women as the spinners. The spinners live «par de nosotros», and the neighbours feed him, so they are taken for the same",
+     "mark": "undecided"
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "Lázaro de Tormes",
+   "name_es": "Lázaro de Tormes",
+   "name_en": "Lázaro de Tormes",
+   "stands": "own"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "those who accused him, not named",
+   "name_es": "Quienes acusaron al padre, sin nombre",
+   "name_en": "Those who accused him, not named",
+   "stands": "other"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "Tomé González",
+   "name_es": "Tomé González",
+   "name_en": "Tomé González",
+   "stands": "own"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "the gospel",
+   "name_es": "El evangelio",
+   "name_en": "The gospel",
+   "stands": "other"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "El hermano pequeño de Lázaro",
+   "name_es": "El hermano pequeño de Lázaro",
+   "name_en": "The small brother of Lázaro",
+   "stands": "own"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "Zaide",
+   "name_es": "Zaide",
+   "name_en": "Zaide",
+   "stands": "own"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "those who made the inquiry for the steward, not named",
+   "name_es": "Quienes hicieron la pesquisa para el mayordomo, sin nombre",
+   "name_en": "Those who made the inquiry for the steward, not named",
+   "stands": "other"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "the justicia",
+   "name_es": "La justicia",
+   "name_en": "The justicia",
+   "stands": "other"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "Antona Pérez",
+   "name_es": "Antona Pérez",
+   "name_en": "Antona Pérez",
+   "stands": "own"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "El ciego",
+   "name_es": "El ciego",
+   "name_en": "The blind man",
+   "stands": "own"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "El clérigo de Maqueda",
+   "name_es": "El clérigo de Maqueda",
+   "name_en": "The priest of Maqueda",
+   "stands": "other"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "Los de Toledo",
+   "name_es": "Los de Toledo",
+   "name_en": "The people of Toledo",
+   "stands": "other"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "El escudero",
+   "name_es": "El escudero",
+   "name_en": "The squire",
+   "stands": "other"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "the town council of Toledo",
+   "name_es": "El ayuntamiento de Toledo",
+   "name_en": "The town council of Toledo",
+   "stands": "other"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "Las hilanderas vecinas",
+   "name_es": "Las hilanderas vecinas",
+   "name_en": "The spinners next door",
+   "stands": "other"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "some friends of Lázaro",
+   "name_es": "Unos amigos de Lázaro",
+   "name_en": "Some friends of Lázaro",
+   "stands": "other"
+  }
+ ],
+ "voice_people": [
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "Lázaro de Tormes",
+   "id": "CH-7e6fc193dfc1",
+   "how": "is"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "Tomé González",
+   "id": "CH-d0d18c681894",
+   "how": "is"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "El hermano pequeño de Lázaro",
+   "id": "CH-6a1597d22999",
+   "how": "is"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "Zaide",
+   "id": "CH-52a3d60093f4",
+   "how": "is"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "Antona Pérez",
+   "id": "CH-a3adbe5caaea",
+   "how": "is"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "El ciego",
+   "id": "CH-3d2163ff1162",
+   "how": "is"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "El clérigo de Maqueda",
+   "id": "CH-0be4fc89de34",
+   "how": "is"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "Los de Toledo",
+   "id": "CH-1a055c6791ac",
+   "how": "is"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "El escudero",
+   "id": "CH-6209c773fc8f",
+   "how": "is"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "Las hilanderas vecinas",
+   "id": "CH-c3dd76d0e1be",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "character": "CH-7e6fc193dfc1",
+   "rank": "commoner",
+   "living": "service",
+   "end": {
+    "rank": "commoner",
+    "living": "office",
+    "words": {
+     "living": "pregonero"
+    }
+   }
+  },
+  {
+   "character": "CH-52a3d60093f4",
+   "rank": "enslaved",
+   "living": "service",
+   "words": {
+    "rank": "esclavo",
+    "living": "las bestias curauan"
+   }
+  },
+  {
+   "character": "CH-6a1597d22999",
+   "rank": "commoner",
+   "living": "kept"
+  },
+  {
+   "character": "CH-a3adbe5caaea",
+   "rank": "commoner",
+   "living": "service",
+   "words": {
+    "living": "metiose a guisar de comer a ciertos estudiantes, y lauaua la ropa"
+   }
+  },
+  {
+   "character": "CH-d0d18c681894",
+   "rank": "commoner",
+   "living": "craft",
+   "end": {
+    "rank": "commoner",
+    "living": "carrying",
+    "words": {
+     "living": "con cargo de azemilero de vn cauallero"
+    }
+   }
+  },
+  {
+   "character": "CH-3d2163ff1162",
+   "rank": "commoner",
+   "living": "begging"
+  },
+  {
+   "character": "CH-0be4fc89de34",
+   "rank": "clergy",
+   "living": "church",
+   "words": {
+    "rank": "clerigo"
+   }
+  },
+  {
+   "character": "CH-b5d5d1c6a083",
+   "rank": "commoner",
+   "living": "craft",
+   "words": {
+    "living": "calderero"
+   }
+  },
+  {
+   "character": "CH-5e9e8a64cb8c",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-1a055c6791ac",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-6209c773fc8f",
+   "rank": "noble",
+   "living": "begging"
+  },
+  {
+   "character": "CH-ec69ac562cdb",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-240110068ced",
+   "rank": "commoner",
+   "living": "begging"
+  },
+  {
+   "character": "CH-c3dd76d0e1be",
+   "rank": "commoner",
+   "living": "craft",
+   "words": {
+    "living": "hilanderas de algodon que hazian bonetes"
+   }
+  },
+  {
+   "character": "CH-21e7019a5a5f",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "character": "CH-9e6a6546e6ae",
+   "rank": "clergy",
+   "living": "church"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "those who accused him, not named",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "the gospel",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "those who made the inquiry for the steward, not named",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "the justicia",
+   "sex": "group",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "the town council of Toledo",
+   "sex": "group",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "some friends of Lázaro",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "not_stated"
+  }
+ ],
+ "judgements": [
+  {
+   "record": "CH-7e6fc193dfc1",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "covers": "whole",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "CH-52a3d60093f4",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-6a1597d22999",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-a3adbe5caaea",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-d0d18c681894",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "covers": "whole",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "CH-3d2163ff1162",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "covers": "whole",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "CH-0be4fc89de34",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-b5d5d1c6a083",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "well",
+   "settled": "neither",
+   "why_en": "He passes by once and has a function. «angel» is what the boy thinks of the key he brings."
+  },
+  {
+   "record": "CH-5e9e8a64cb8c",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-1a055c6791ac",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-6209c773fc8f",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "covers": "whole",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "CH-ec69ac562cdb",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "mixed",
+   "settled": "badly",
+   "why_en": "They ask for breakfast and leave when he has no money. That the hidalgos taught them the habit is one half sentence, and does not make the picture clearly both."
+  },
+  {
+   "record": "CH-240110068ced",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-c3dd76d0e1be",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-21e7019a5a5f",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "cannot_tell",
+   "settled": "cannot_tell",
+   "why_en": "There are signs both ways, the rumour and her oath, and the work does not settle it."
+  },
+  {
+   "record": "CH-9e6a6546e6ae",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "PO-a0e1f7877da7",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-a0e1f7877da7",
+   "matter": "favour",
+   "reading_1": "mixed",
+   "reading_2": "cannot_tell",
+   "settled": "cannot_tell",
+   "why_en": "The same words can defend him or mock him. They are not praise in one part and blame in another."
+  },
+  {
+   "record": "PO-b8caaaabe6c0",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-b8caaaabe6c0",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-c41830d461a2",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-c41830d461a2",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "good",
+   "why_en": "He counts her among the good, whatever smile there is in it."
+  },
+  {
+   "record": "PO-7a1bbf5ae906",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-7a1bbf5ae906",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-22667450514c",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-22667450514c",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-a197c31af9b5",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-a197c31af9b5",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-fb7ef6c40617",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-fb7ef6c40617",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-3e28386c690b",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-3e28386c690b",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-236c5d19fdfd",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-236c5d19fdfd",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-7b2dec7e5756",
+   "matter": "power",
+   "reading_1": "under",
+   "reading_2": "under"
+  },
+  {
+   "record": "PO-7b2dec7e5756",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-664740ad21f5",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-664740ad21f5",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-1b78db654fff",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-1b78db654fff",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "bad",
+   "why_en": "He blames those who run from others without seeing themselves."
+  },
+  {
+   "record": "PO-d7189513b015",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-d7189513b015",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-42a9b20fe72f",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-42a9b20fe72f",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-919b6038695a",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-919b6038695a",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-86cdfd42bab3",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-86cdfd42bab3",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-e2f3071aa75f",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-e2f3071aa75f",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "neither",
+   "why_en": "«lastimado» says that he was hurt. Pity alone does not count as defence."
+  },
+  {
+   "record": "PO-04719036a875",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-04719036a875",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "good",
+   "why_en": "He praises the effort she makes to obey."
+  },
+  {
+   "record": "PO-9b1d7e5ce31d",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "PO-9b1d7e5ce31d",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-e95924fc072c",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "She speaks here of her dead husband, not of the boy she is pleading for."
+  },
+  {
+   "record": "PO-e95924fc072c",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-41b4de25c41a",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "PO-41b4de25c41a",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-b5ac1dfe8175",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "PO-b5ac1dfe8175",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-7ff9975629dc",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-7ff9975629dc",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-7ed264e325f1",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-7ed264e325f1",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-657ef20ab78d",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-657ef20ab78d",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-c9120d285648",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-c9120d285648",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-3109bf29e449",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-3109bf29e449",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-06cbcd0b691e",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-06cbcd0b691e",
+   "matter": "favour",
+   "reading_1": "mixed",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "PO-34d6c6393404",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-34d6c6393404",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-6cc253ff5c0c",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-6cc253ff5c0c",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-160399394c0e",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-160399394c0e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-2b6d05471507",
+   "matter": "power",
+   "reading_1": "under",
+   "reading_2": "under"
+  },
+  {
+   "record": "PO-2b6d05471507",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-c080e62274d9",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-c080e62274d9",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-e0f4842f3297",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-e0f4842f3297",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-08090c6aa7bc",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "PO-08090c6aa7bc",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-347834e25300",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-347834e25300",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-28478c608a02",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-28478c608a02",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-e1f295372aab",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-e1f295372aab",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-9c9e3e965037",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-9c9e3e965037",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-af945c61b148",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-af945c61b148",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-2065c35c9881",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-2065c35c9881",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "neither",
+   "why_en": "He tells where the habit comes from. The blame goes to the hidalgos."
+  },
+  {
+   "record": "PO-372970c5ae4f",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-372970c5ae4f",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-a4d776024270",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "PO-a4d776024270",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-dc84ec831fef",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "PO-dc84ec831fef",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-53d34d589211",
+   "matter": "power",
+   "reading_1": "under",
+   "reading_2": "tells",
+   "settled": "under",
+   "why_en": "He says it to himself while he serves the squire."
+  },
+  {
+   "record": "PO-53d34d589211",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-be4b959c10cb",
+   "matter": "power",
+   "reading_1": "under",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "He no longer serves the blind man or the priest when he thinks it."
+  },
+  {
+   "record": "PO-be4b959c10cb",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-6a5a63517772",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-6a5a63517772",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-1712ad3fb2b6",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-1712ad3fb2b6",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-3f437181321a",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-3f437181321a",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-d07e8f42c693",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "PO-d07e8f42c693",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-445ce70288f5",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "PO-445ce70288f5",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-e8a2a2bae9c7",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-e8a2a2bae9c7",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-a493614bb2d9",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-a493614bb2d9",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "neither",
+   "why_en": "He repeats what friends told him and does not show his own side in these words."
+  }
+ ],
+ "placed": [
+  {
+   "record": "SC-4c9bf8634ad9",
+   "words": "ciertas sangrias mal hechas en los costales",
+   "group": "LEG.BANISHED",
+   "about": "person"
+  },
+  {
+   "record": "SC-fdd0d181639d",
+   "words": "ciertas sangrias mal hechas en los costales de los que alli a moler venian",
+   "group": "LEG.BANISHED",
+   "about": "person"
+  },
+  {
+   "record": "SC-defdc1f6e37c",
+   "words": "padecio persecucion por justicia",
+   "group": "LEG.BANISHED",
+   "about": "person"
+  },
+  {
+   "record": "SC-3c9c5bd3d12a",
+   "words": "estaua desterrado",
+   "group": "LEG.BANISHED",
+   "about": "person"
+  },
+  {
+   "record": "SC-29d77d769206",
+   "words": "como leal criado",
+   "group": "LEG.BANISHED",
+   "about": "person"
+  },
+  {
+   "record": "SC-cc42baab6671",
+   "words": "lauaua la ropa a ciertos moços de cauallos del Comendador de la Madalena",
+   "group": "OCC.LAUNDRESS",
+   "about": "person"
+  },
+  {
+   "record": "SC-91e2e9d8f1b0",
+   "words": "de aquellos q(ue) las bestias curauan",
+   "group": "ORI.NEGRO",
+   "about": "person"
+  },
+  {
+   "record": "SC-6f7f4c887c29",
+   "words": "siempre traya pan: pedaços de carne, y el inuierno leños",
+   "group": "ORI.NEGRO",
+   "about": "person"
+  },
+  {
+   "record": "SC-d0c6cc871087",
+   "words": "muy bonito",
+   "group": "ORI.NEGRO",
+   "about": "person"
+  },
+  {
+   "record": "SC-7a617dc7fddf",
+   "words": "coco",
+   "group": "ORI.NEGRO",
+   "about": "person"
+  },
+  {
+   "record": "SC-824be20b6300",
+   "words": "hurtaua",
+   "group": "ORI.NEGRO",
+   "about": "person"
+  },
+  {
+   "record": "SC-f2d6ed080fcc",
+   "words": "las bestias desherraua",
+   "group": "ORI.NEGRO",
+   "about": "person"
+  },
+  {
+   "record": "SC-8eb26c7ba617",
+   "words": "triste de mi padrastro",
+   "group": "ORI.NEGRO",
+   "about": "person"
+  },
+  {
+   "record": "SC-17515b0e5029",
+   "words": "lastimado",
+   "group": "ORI.NEGRO",
+   "about": "person"
+  },
+  {
+   "record": "SC-38c1873279f7",
+   "words": "esclavo",
+   "group": "LEG.ENSLAVED",
+   "about": "person"
+  },
+  {
+   "record": "SC-6220827fa843",
+   "words": "pobre esclavo",
+   "group": "LEG.ENSLAVED",
+   "about": "person"
+  },
+  {
+   "record": "SC-2364a55648b7",
+   "words": "bue(n) ho(m)bre",
+   "group": "LEG.BANISHED",
+   "about": "person"
+  },
+  {
+   "record": "SC-2576c0e8264a",
+   "words": "era huerfano",
+   "group": "POV.ORPHAN",
+   "about": "person"
+  },
+  {
+   "record": "SC-70773141998f",
+   "words": "ninguno formô mas astuto, ni sagaz",
+   "group": "HEA.DISABILITY",
+   "about": "person"
+  },
+  {
+   "record": "SC-f5679d1bd9cc",
+   "words": "en su officio era vn aguila",
+   "group": "HEA.DISABILITY",
+   "about": "person"
+  },
+  {
+   "record": "SC-9647da99cbfc",
+   "words": "ganaua mas en vn mes, que cien ciegos en vn año",
+   "group": "HEA.DISABILITY",
+   "about": "person"
+  },
+  {
+   "record": "SC-12c7fb20e217",
+   "words": "tan auariento, ni mezquino hombre no vi",
+   "group": "HEA.DISABILITY",
+   "about": "person"
+  },
+  {
+   "record": "SC-3135560db069",
+   "words": "se auia holgado del cruel castigo",
+   "group": "HEA.DISABILITY",
+   "about": "person"
+  },
+  {
+   "record": "SC-f5d0e28460cb",
+   "words": "mal ciego",
+   "group": "HEA.DISABILITY",
+   "about": "person"
+  },
+  {
+   "record": "SC-73c55a22d919",
+   "words": "deuia tener espiritu de profecia",
+   "group": "HEA.DISABILITY",
+   "about": "person"
+  },
+  {
+   "record": "SC-51b3a6b3d335",
+   "words": "pobre ciego",
+   "group": "HEA.DISABILITY",
+   "about": "person"
+  },
+  {
+   "record": "SC-218dcaa4fd64",
+   "words": "como cabron",
+   "group": "HEA.DISABILITY",
+   "about": "person"
+  },
+  {
+   "record": "SC-befc700b3030",
+   "words": "angel embiado a mi porla mano d(e) Dios",
+   "group": "OCC.COPPERSMITH",
+   "about": "person"
+  },
+  {
+   "record": "SC-8b7e16aa123f",
+   "words": "bellaco",
+   "group": "MOV.BEGGAR",
+   "about": "person"
+  },
+  {
+   "record": "SC-91b3d731ae2e",
+   "words": "gallofero eres",
+   "group": "MOV.BEGGAR",
+   "about": "person"
+  },
+  {
+   "record": "SC-f1dd9ed5ac8d",
+   "words": "gra(n) maestro",
+   "group": "HEA.DISABILITY",
+   "about": "person"
+  },
+  {
+   "record": "SC-197cf40337f0",
+   "words": "hazes como hombre de bien",
+   "group": "MOV.BEGGAR",
+   "about": "person"
+  },
+  {
+   "record": "SC-bb53dd45182a",
+   "words": "es pobre",
+   "group": "POV.POOR",
+   "about": "person"
+  },
+  {
+   "record": "SC-7909a8793704",
+   "words": "auariento ciego",
+   "group": "HEA.DISABILITY",
+   "about": "person"
+  },
+  {
+   "record": "SC-c8f65841ac8b",
+   "words": "aqueste es de auer manzilla",
+   "group": "POV.POOR",
+   "about": "person"
+  }
+ ]
+}
