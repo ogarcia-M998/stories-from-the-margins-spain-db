@@ -1,0 +1,4489 @@
+{
+ "schema": 1,
+ "batch": "literatura-sem-tob-proverbios-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-28",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "literatura-sem-tob-proverbios-01/report.md"
+ ],
+ "notes": "Sem Tob de Carrión, Proverbios morales, taken apart: who says what of whom, and whether they affirm it. The judgements by two readers, and four of the twenty-two texts taken apart twice.",
+ "texts": [
+  {
+   "key": "que-vos-dise-don-santo",
+   "work_passages": [
+    "WP-04cc0b6b3339"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Don Santo opens by telling the king who is speaking: a Jew of Carrión.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Santo",
+       "id": "CH-ebf3737e7f2e"
+      },
+      {
+       "role": "composer",
+       "who": "Sem Tob de Carrión"
+      },
+      {
+       "role": "addressee",
+       "who": "El rey don Pedro",
+       "id": "CH-03182dbb3583"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Santo",
+       "id": "CH-ebf3737e7f2e"
+      },
+      {
+       "role": "addressee",
+       "who": "El rey don Pedro",
+       "id": "CH-03182dbb3583"
+      }
+     ],
+     "words": "Oyd este sermon"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "hears",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "King Pedro",
+     "subject_ids": [
+      "CH-03182dbb3583"
+     ],
+     "object": "this sermon"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "King Pedro",
+     "subject_ids": [
+      "CH-03182dbb3583"
+     ],
+     "object": "a noble lord and a high king",
+     "ideas": [
+      {
+       "idea": "noble",
+       "word": "noble"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "speaks",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Don Santo",
+     "subject_ids": [
+      "CH-ebf3737e7f2e"
+     ],
+     "object": "this sermon to the king",
+     "subject_group": "REL.JEW"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Don Santo",
+     "subject_ids": [
+      "CH-ebf3737e7f2e"
+     ],
+     "object": "a Jew",
+     "subject_group": "REL.JEW"
+    },
+    {
+     "key": "s5",
+     "relation": "is from",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Don Santo",
+     "subject_ids": [
+      "CH-ebf3737e7f2e"
+     ],
+     "object": "Carrión"
+    },
+    {
+     "key": "s6",
+     "relation": "is drawn from",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the discourse",
+     "object": "philosophy, with glosses, in common rhyme"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "Oyd este sermon"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Sennor noble, rrey alto"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Que vos dise don Santo,\nJudio de Carrion",
+     "same_as": [
+      "PO-15ca5ab1eb75"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Judio de Carrion",
+     "same_as": [
+      "PO-15ca5ab1eb75"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Judio de Carrion",
+     "same_as": [
+      "PO-15ca5ab1eb75"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Comunal-mente rrimado,\nDe glosas y moral-mente\nDe phylosophya sacado"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "The name of Jew comes from his own mouth, with «don» before it, and before any advice",
+     "why_en": "It is the last thing said in the opening quatrain",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s5",
+     "what_en": "whether he was born in Carrión or lives there",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "la-debda-mia",
+   "work_passages": [
+    "WP-a4f084216bbc"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "He praises the new king and slips in his own debt among what the dead king wanted done.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Santo",
+       "id": "CH-ebf3737e7f2e"
+      },
+      {
+       "role": "composer",
+       "who": "Sem Tob de Carrión"
+      },
+      {
+       "role": "addressee",
+       "who": "El rey don Pedro",
+       "id": "CH-03182dbb3583"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was left by his father to",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "King Pedro",
+     "subject_ids": [
+      "CH-03182dbb3583"
+     ],
+     "object": "last long and carry out what he wished"
+    },
+    {
+     "key": "s2",
+     "relation": "owes",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "King Pedro",
+     "subject_ids": [
+      "CH-03182dbb3583"
+     ],
+     "object": "don Santo a debt"
+    },
+    {
+     "key": "s3",
+     "relation": "matters very little to",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the debt",
+     "object": "the king"
+    },
+    {
+     "key": "s4",
+     "relation": "could live without",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Don Santo",
+     "subject_ids": [
+      "CH-ebf3737e7f2e"
+     ],
+     "object": "any shame, with that debt paid",
+     "norm": "can"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "example_of",
+     "from": "s2",
+     "to": "s1"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Asy quedastes vos dél\nPara mucho durar,\nY librar lo que él\nCobdiçiaua librar"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Commo la debda mia",
+     "same_as": [
+      "PO-4180e7d7b969"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Que a vos muy poco monta",
+     "same_as": [
+      "PO-4180e7d7b969"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Con la qual yo podia\nBeuir syn toda honta",
+     "same_as": [
+      "PO-4180e7d7b969"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Y librar lo que él\nCobdiçiaua librar.\nCommo la debda mia",
+     "same_as": [
+      "PO-4180e7d7b969"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "He lives in some shame now, for want of what he is owed",
+     "why_en": "It says that he could live without shame if he had it",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s2",
+     "what_en": "what the king owed him, and since when",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "las-mis-canas",
+   "work_passages": [
+    "WP-e11c2aaf2d8a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Don Santo dyes his grey hair and says why.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Santo",
+       "id": "CH-ebf3737e7f2e"
+      },
+      {
+       "role": "composer",
+       "who": "Sem Tob de Carrión"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "dyed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Don Santo",
+     "subject_ids": [
+      "CH-ebf3737e7f2e"
+     ],
+     "object": "his grey hair"
+    },
+    {
+     "key": "s2",
+     "relation": "hates",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Don Santo",
+     "subject_ids": [
+      "CH-ebf3737e7f2e"
+     ],
+     "object": "his grey hair"
+    },
+    {
+     "key": "s3",
+     "relation": "wants to look",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Don Santo",
+     "subject_ids": [
+      "CH-ebf3737e7f2e"
+     ],
+     "object": "young"
+    },
+    {
+     "key": "s4",
+     "relation": "would look in him for",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "people",
+     "object": "an old man's sense"
+    },
+    {
+     "key": "s5",
+     "relation": "would find",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "people",
+     "object": "that sense in him"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Don Santo",
+     "subject_ids": [
+      "CH-ebf3737e7f2e"
+     ],
+     "object": "old"
+    },
+    {
+     "key": "s7",
+     "relation": "is very afraid that",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Don Santo",
+     "subject_ids": [
+      "CH-ebf3737e7f2e"
+     ],
+     "object": "people will look for it in vain",
+     "ideas": [
+      {
+       "idea": "fearful",
+       "word": "miedo"
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s7",
+     "to": "s1"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "instead_of",
+     "from": "s7",
+     "to": "s3",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Las mis canas tennilas"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "Non por las aborresçer"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "Nin moço paresçer"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "leaves_open",
+     "words": "Que honbres buscarian\nEn mi seso de viejo",
+     "same_as": [
+      "PO-e4e53ccc35ea"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "Y non lo fallarian",
+     "same_as": [
+      "PO-e4e53ccc35ea"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "seso de viejo",
+     "same_as": [
+      "PO-e4e53ccc35ea"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "Mas con miedo sobejo\nQue honbres buscarian",
+     "same_as": [
+      "PO-e4e53ccc35ea"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Mas con miedo sobejo\nQue honbres buscarian\nEn mi seso de viejo\nY non lo fallarian",
+     "same_as": [
+      "PO-e4e53ccc35ea"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y0",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "Nin moço paresçer.\nMas con miedo sobejo"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "He laughs at himself: he hides his age so as not to be asked for wisdom, in a poem that gives it",
+     "why_en": "The whole poem is advice",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "otros-de-mi-ley",
+   "work_passages": [
+    "WP-0145e9f11947"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Silence has cost him: other Jews received lands from the king, and he did not.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Santo",
+       "id": "CH-ebf3737e7f2e"
+      },
+      {
+       "role": "composer",
+       "who": "Sem Tob de Carrión"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "thought that",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Don Santo",
+     "subject_ids": [
+      "CH-ebf3737e7f2e"
+     ],
+     "object": "silence would be better"
+    },
+    {
+     "key": "s2",
+     "relation": "fared worse by",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Don Santo",
+     "subject_ids": [
+      "CH-ebf3737e7f2e"
+     ],
+     "object": "keeping silent"
+    },
+    {
+     "key": "s3",
+     "relation": "is worth less than",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Don Santo",
+     "subject_ids": [
+      "CH-ebf3737e7f2e"
+     ],
+     "object": "others of his law",
+     "subject_group": "REL.JEW",
+     "object_group": "REL.JEW",
+     "ideas": [
+      {
+       "idea": "equal",
+       "word": "menos"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "had",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "others of his law",
+     "object": "many good grants of land from the king",
+     "subject_group": "REL.JEW",
+     "amount": "several"
+    },
+    {
+     "key": "s5",
+     "relation": "is of",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Don Santo",
+     "subject_ids": [
+      "CH-ebf3737e7f2e"
+     ],
+     "object": "the Jewish law",
+     "subject_group": "REL.JEW"
+    },
+    {
+     "key": "s6",
+     "relation": "throws off",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Don Santo",
+     "subject_ids": [
+      "CH-ebf3737e7f2e"
+     ],
+     "object": "shame"
+    },
+    {
+     "key": "s7",
+     "relation": "would be left without",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "Don Santo",
+     "subject_ids": [
+      "CH-ebf3737e7f2e"
+     ],
+     "object": "honour and gain, if he had not thrown it off"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s6",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Cuydé que en callar\nAbria mejoria"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Aborresçi el fablar\nY fallé peoria"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "Que non so para menos\nQue otros de mi ley",
+     "same_as": [
+      "PO-5e603f929e18"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Que ouieron mucho buenos\nDonadios del rey",
+     "same_as": [
+      "PO-5e603f929e18"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "otros de mi ley",
+     "same_as": [
+      "PO-5e603f929e18"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Mas verguença afuera\nMe tiro ya"
+    },
+    {
+     "key": "c7",
+     "saying": "y0",
+     "statement": "s7",
+     "stance": "conditional",
+     "words": "Sy no tanto no fuera\nSyn honrra e syn pro"
+    },
+    {
+     "key": "c8",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Que non so para menos\nQue otros de mi ley"
+    }
+   ],
+   "markers": [
+    {
+     "words": "Cuydé",
+     "effect": "contrary_to_fact",
+     "reach": [
+      {
+       "stance": "c1",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "He gives as known that kings had granted lands to Jews",
+     "why_en": "He says it in passing, as the measure of what he deserves",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s4",
+     "what_en": "who those others were, and which king gave them the lands",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "non-sea-despreciada",
+   "work_passages": [
+    "WP-cd5ca241a91b"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-28",
+   "note_en": "He asks that his words are judged by their worth, and gives images of good things that come out of poor wrappings.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Santo",
+       "id": "CH-ebf3737e7f2e"
+      },
+      {
+       "role": "composer",
+       "who": "Sem Tob de Carrión"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Santo",
+       "id": "CH-ebf3737e7f2e"
+      }
+     ],
+     "words": "Non sea despreçiada"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "his argument",
+     "object": "good"
+    },
+    {
+     "key": "s2",
+     "relation": "despise",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "people",
+     "object": "his argument"
+    },
+    {
+     "key": "s3",
+     "relation": "sounds as if it came from",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "his argument",
+     "object": "a man of no account",
+     "ideas": [
+      {
+       "idea": "unworthy",
+       "word": "Rrahes"
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s1",
+     "to": "s2",
+     "to_denied": true
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s3",
+     "to": "s2",
+     "to_denied": true
+    },
+    {
+     "key": "s4",
+     "relation": "comes out of",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "fine steel",
+     "object": "a broken sheath"
+    },
+    {
+     "key": "s5",
+     "relation": "is made from",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "fine silk",
+     "object": "a worm"
+    },
+    {
+     "key": "s6",
+     "relation": "makes",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "a wretched catapult",
+     "object": "very sure shots"
+    },
+    {
+     "key": "s7",
+     "relation": "uncovers",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "a torn fur coat",
+     "object": "white breasts"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "conditional",
+     "words": "Sy mi rason es buena"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "forbids",
+     "words": "Non sea despreçiada",
+     "same_as": [
+      "PO-1d850e5e6168"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Por que de honbre suena\nRrahes",
+     "same_as": [
+      "PO-1d850e5e6168"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Sy mi rason es buena\nNon sea despreçiada"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "Non sea despreçiada,\nPor que de honbre suena\nRrahes",
+     "same_as": [
+      "PO-1d850e5e6168"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "De fyno asero sano\nSale de rota bayna"
+    },
+    {
+     "key": "c7",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Y del fyno l gusano\nSe fase seda fyna"
+    },
+    {
+     "key": "c8",
+     "saying": "y0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Y astroso garrote\nFase muy çiertos trechos"
+    },
+    {
+     "key": "c9",
+     "saying": "y0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "Algund rroto pellote\nDescubre blancos pechos"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "He takes for granted that he will be looked down on before he is heard",
+     "why_en": "He answers a contempt that nobody has yet voiced in the poem",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c6",
+     "says_en": "He is the steel and the silk, and what others see of him is the sheath and the worm",
+     "why_en": "Two quatrains later he names himself, a Jew, after the same kind of image",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s6",
+     "what_en": "whether «garrote» is a catapult or a stick",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "por-que-judio-los-diga",
+   "work_passages": [
+    "WP-de7c8a974fa9"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-28",
+   "note_en": "The rose, the wine and the goshawk: good examples lose nothing because a Jew tells them.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Santo",
+       "id": "CH-ebf3737e7f2e"
+      },
+      {
+       "role": "composer",
+       "who": "Sem Tob de Carrión"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Santo",
+       "id": "CH-ebf3737e7f2e"
+      }
+     ],
+     "words": "Non me tengan por corto"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "loses worth by",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the rose",
+     "object": "being born of a thorn"
+    },
+    {
+     "key": "s2",
+     "relation": "loses worth by",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "good wine",
+     "object": "coming out of the vine shoot"
+    },
+    {
+     "key": "s3",
+     "relation": "is worth less for",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the goshawk",
+     "object": "being in a vile nest"
+    },
+    {
+     "key": "s4",
+     "relation": "are worth less because",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "good examples",
+     "object": "a Jew tells them",
+     "object_group": "REL.JEW"
+    },
+    {
+     "key": "s5",
+     "relation": "tells",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "a Jew",
+     "object": "the good examples",
+     "subject_group": "REL.JEW"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "compares",
+     "from": "s3",
+     "to": "s4",
+     "from_denied": true,
+     "to_denied": true
+    },
+    {
+     "key": "s6",
+     "relation": "take him for",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "people",
+     "object": "a man who falls short"
+    },
+    {
+     "key": "s7",
+     "relation": "could bring",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "many a long Jew",
+     "object": "what he carries",
+     "subject_group": "REL.JEW",
+     "amount": "several",
+     "norm": "can"
+    },
+    {
+     "key": "s8",
+     "relation": "would bear",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "many a long Jew",
+     "object": "so great a load",
+     "subject_group": "REL.JEW",
+     "amount": "several"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s7",
+     "to": "s6",
+     "from_denied": true,
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "Por nasçer en espino\nLa rrosa, yo no syento\nQue pierde"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "nin el buen vino\nPor salir del sarmiento"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "Nyn vale el açor menos\nPor que en vil nido syga",
+     "same_as": [
+      "PO-4ba67efa61f9"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "Nin los enxenplos buenos\nPor que judio los diga",
+     "same_as": [
+      "PO-4ba67efa61f9"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Por que judio los diga",
+     "same_as": [
+      "PO-4ba67efa61f9"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Nyn vale el açor menos\nPor que en vil nido syga,\nNin los enxenplos buenos\nPor que judio los diga",
+     "same_as": [
+      "PO-4ba67efa61f9"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "forbids",
+     "words": "Non me tengan por corto",
+     "same_as": [
+      "PO-ac537c3c52c4"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "Que mucho judio largo\nNon traheria lo que porto",
+     "same_as": [
+      "PO-0aa3019423b6"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "mucho judio largo\nNon traheria lo que porto,\nNin leuaria tanto cargo",
+     "same_as": [
+      "PO-0aa3019423b6"
+     ]
+    },
+    {
+     "key": "c10",
+     "saying": "y2",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "Non me tengan por corto,\nQue mucho judio largo\nNon traheria lo que porto",
+     "same_as": [
+      "PO-0aa3019423b6"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "He does not say that the nest is not vile: he says that it takes nothing from the goshawk",
+     "why_en": "The image leaves the low opinion of Jews standing and denies only what follows from it",
+     "sure": 2
+    },
+    {
+     "key": "i2",
+     "about": "c8",
+     "says_en": "To raise himself he measures himself against other Jews, and not against Christians",
+     "why_en": "«mucho judio largo»",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s7",
+     "what_en": "what «largo» means here: tall, open-handed, or of much talk",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "han-lo-por-encogido",
+   "work_passages": [
+    "WP-22541cff4868"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Whoever understands and is modest is taken for a man of little worth.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Santo",
+       "id": "CH-ebf3737e7f2e"
+      },
+      {
+       "role": "composer",
+       "who": "Sem Tob de Carrión"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "take for",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "people",
+     "object": "timid the man of understanding"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the man of understanding",
+     "object": "of little use and wretched, in people's eyes"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the man of understanding",
+     "object": "very shy"
+    },
+    {
+     "key": "s4",
+     "relation": "sees",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the man of understanding",
+     "object": "his moment"
+    },
+    {
+     "key": "s5",
+     "relation": "would say his argument better than",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the man of understanding",
+     "object": "whoever insults him"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s1"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s4",
+     "to": "s5"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Al honbre entendido\nPor ser muy vergonnoso,\nHan-lo por encogido",
+     "same_as": [
+      "PO-a78b42405812"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Han-lo por encogido\nPara poco y astroso",
+     "same_as": [
+      "PO-a78b42405812"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Por ser muy vergonnoso"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "conditional",
+     "words": "Y si viese sason"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "conditional",
+     "words": "Mejor y mas apuesta\nDiria su rason\nQue aquel que lo denuesta"
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Por ser muy vergonnoso,\nHan-lo por encogido"
+    },
+    {
+     "key": "c7",
+     "saying": "y0",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "Y si viese sason,\nMejor y mas apuesta\nDiria su rason"
+    }
+   ],
+   "markers": [
+    {
+     "words": "Han-lo por",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c2",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "Somebody insults him, or he expects it",
+     "why_en": "«aquel que lo denuesta» has no name",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "al-acucioso-pobre",
+   "work_passages": [
+    "WP-4706bad9a194"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-28",
+   "note_en": "The world makes the diligent poor and the sleeper rich, and God does it so that nobody trusts in their own wit.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Santo",
+       "id": "CH-ebf3737e7f2e"
+      },
+      {
+       "role": "composer",
+       "who": "Sem Tob de Carrión"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "saves alike",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the world",
+     "object": "the great and the small, beast and man"
+    },
+    {
+     "key": "s2",
+     "relation": "makes poor",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the world",
+     "object": "the hard-working man",
+     "object_group": "POV.POOR"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the hard-working man",
+     "object": "diligent",
+     "subject_group": "POV.POOR",
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "acuçioso"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "makes rich",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the world",
+     "object": "the man who sleeps"
+    },
+    {
+     "key": "s5",
+     "relation": "does",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "God",
+     "object": "this work"
+    },
+    {
+     "key": "s6",
+     "relation": "thinks that he does well by",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "anybody",
+     "object": "his own understanding"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s6",
+     "to": "s5",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Ansi bestia, commo honbre,\nSalua al grande y chico"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Fase al acuçioso pobre",
+     "same_as": [
+      "PO-cb5898abe0c0"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "al acuçioso pobre",
+     "same_as": [
+      "PO-cb5898abe0c0"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Y al que se duerme rrico",
+     "same_as": [
+      "PO-cb5898abe0c0"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Fase Dios esta obra"
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "s6",
+     "stance": "forbids",
+     "words": "Non cuyde que bien obra\nPor su entendimiento"
+    },
+    {
+     "key": "c7",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Fase Dios esta obra\nPorque vno de çiento\nNon cuyde que bien obra"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "Being poor is not the fault of the poor man",
+     "why_en": "Here the poor man is the one who works",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s1",
+     "what_en": "who makes the one poor and the other rich: the quatrain names no subject, and the next one says that it is God's work",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "pobre-el-cobdicioso",
+   "work_passages": [
+    "WP-967c2396fe42"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "He changes what «poor» and «rich» mean.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Santo",
+       "id": "CH-ebf3737e7f2e"
+      },
+      {
+       "role": "composer",
+       "who": "Sem Tob de Carrión"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "a poor man",
+     "object": "nobody but the greedy man",
+     "subject_group": "POV.POOR",
+     "ideas": [
+      {
+       "idea": "greedy",
+       "word": "cobdiçioso"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "a rich man",
+     "object": "nobody but the man who enjoys what he has"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s1",
+     "to": "s2"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Ca non ha pobre honbre\nSy non el cobdiçioso",
+     "same_as": [
+      "PO-1cd3d70aaf83"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Nin rrico sy non honbre\nCon lo que tiene gososo"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Ca non ha pobre honbre\nSy non el cobdiçioso;\nNin rrico sy non honbre\nCon lo que tiene gososo"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "Who has little and is content is not poor by this rule",
+     "why_en": "The name goes to the greedy, whatever they own",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "atreguada-la-pobresa",
+   "work_passages": [
+    "WP-3c95a65ea247"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Poverty is left in peace and wealth is attacked.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Santo",
+       "id": "CH-ebf3737e7f2e"
+      },
+      {
+       "role": "composer",
+       "who": "Sem Tob de Carrión"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is more at truce than",
+     "kind": "classed",
+     "holds": "often",
+     "subject": "poverty",
+     "object": "anything"
+    },
+    {
+     "key": "s2",
+     "relation": "is more attacked than",
+     "kind": "classed",
+     "holds": "often",
+     "subject": "wealth",
+     "object": "anything"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s1",
+     "to": "s2"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Non ay tan atreguada\nCosa commo la pobresa",
+     "same_as": [
+      "PO-60424899d424"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Nin ay mas querreada\nCosa que la rryquesa"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Non ay tan atreguada\nCosa commo la pobresa;\nNin ay mas querreada\nCosa que la rryquesa"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "Nobody fights over what the poor have",
+     "why_en": "It is praised for its peace, and not for a virtue of the poor",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "el-omne-notable",
+   "work_passages": [
+    "WP-350768d37e49"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-28",
+   "note_en": "How the man of note behaves with those above and below him, and in poverty.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Santo",
+       "id": "CH-ebf3737e7f2e"
+      },
+      {
+       "role": "composer",
+       "who": "Sem Tob de Carrión"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "rises before",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the man of note",
+     "subject_ids": [
+      "CH-7d7449d5cda1"
+     ],
+     "object": "the high"
+    },
+    {
+     "key": "s2",
+     "relation": "shows himself plain and reasonable to",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the man of note",
+     "subject_ids": [
+      "CH-7d7449d5cda1"
+     ],
+     "object": "the low"
+    },
+    {
+     "key": "s3",
+     "relation": "shows his greatness to",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the man of note",
+     "subject_ids": [
+      "CH-7d7449d5cda1"
+     ],
+     "object": "strangers"
+    },
+    {
+     "key": "s4",
+     "relation": "shows great simplicity to",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the man of note",
+     "subject_ids": [
+      "CH-7d7449d5cda1"
+     ],
+     "object": "the low who have fallen"
+    },
+    {
+     "key": "s5",
+     "relation": "is cheerful in",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the man of note",
+     "subject_ids": [
+      "CH-7d7449d5cda1"
+     ],
+     "object": "his poverty"
+    },
+    {
+     "key": "s6",
+     "relation": "is very courteous in",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the man of note",
+     "subject_ids": [
+      "CH-7d7449d5cda1"
+     ],
+     "object": "his wealth"
+    },
+    {
+     "key": "s7",
+     "relation": "hides",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the man of note",
+     "subject_ids": [
+      "CH-7d7449d5cda1"
+     ],
+     "object": "his poverty"
+    },
+    {
+     "key": "s8",
+     "relation": "gives himself out as",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the man of note",
+     "subject_ids": [
+      "CH-7d7449d5cda1"
+     ],
+     "object": "fortunate"
+    },
+    {
+     "key": "s9",
+     "relation": "bears with a good face",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the man of note",
+     "subject_ids": [
+      "CH-7d7449d5cda1"
+     ],
+     "object": "his hardship"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s5",
+     "to": "s6"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Usa el omne notable\nA los altos alçarse"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Llano y rrasable\nA los baxos mostrarse"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Muestra la su grandesa\nA los desconoçidos"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Otrosy grande sinplesa\nA los baxos caydos"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Es en la su pobresa\nMuy alegre y pagado",
+     "same_as": [
+      "PO-b254935f8fbd"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Es con la su riquesa\nMuy cortes mesurado"
+    },
+    {
+     "key": "c7",
+     "saying": "y0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "Encubre su pobresa",
+     "same_as": [
+      "PO-89bf2d5450c0"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "Dase por bien andante",
+     "same_as": [
+      "PO-89bf2d5450c0"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y0",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "Sufre la su grauesa\nMostrando buen talante"
+    },
+    {
+     "key": "c10",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Es en la su pobresa\nMuy alegre y pagado:\nEs con la su riquesa\nMuy cortes mesurado"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c7",
+     "says_en": "Poverty is something to hide even for the best of men",
+     "why_en": "He is praised for hiding it",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "su-reues-el-villano",
+   "work_passages": [
+    "WP-2b4b05539f9d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The villano does the opposite of the man of note.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Santo",
+       "id": "CH-ebf3737e7f2e"
+      },
+      {
+       "role": "composer",
+       "who": "Sem Tob de Carrión"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is the reverse of",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "the villano",
+     "subject_ids": [
+      "CH-5b94f4194117"
+     ],
+     "object": "the man of note"
+    },
+    {
+     "key": "s2",
+     "relation": "lowers himself before",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the villano",
+     "subject_ids": [
+      "CH-5b94f4194117"
+     ],
+     "object": "the great"
+    },
+    {
+     "key": "s3",
+     "relation": "is proud and boastful to",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the villano",
+     "subject_ids": [
+      "CH-5b94f4194117"
+     ],
+     "object": "the small"
+    },
+    {
+     "key": "s4",
+     "relation": "shows his misfortune as",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the villano",
+     "subject_ids": [
+      "CH-5b94f4194117"
+     ],
+     "object": "twice what it is"
+    },
+    {
+     "key": "s5",
+     "relation": "frightens the world with",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the villano",
+     "subject_ids": [
+      "CH-5b94f4194117"
+     ],
+     "object": "the little good that he gets"
+    },
+    {
+     "key": "s6",
+     "relation": "is lower than",
+     "kind": "like",
+     "holds": "often",
+     "subject": "the villano",
+     "subject_ids": [
+      "CH-5b94f4194117"
+     ],
+     "object": "the earth, in his misfortune"
+    },
+    {
+     "key": "s7",
+     "relation": "wants to make war on",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the villano",
+     "subject_ids": [
+      "CH-5b94f4194117"
+     ],
+     "object": "heaven, with a little good fortune"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s6",
+     "to": "s7"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Su reues el villano"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Baxarse a los mayores",
+     "same_as": [
+      "PO-16199bc0ca18"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Soberuio muy hufano\nSe muestra a los menores",
+     "same_as": [
+      "PO-16199bc0ca18"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Mas de lo que es dos tanta,\nMuestra su mal andança"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Y al mundo espanta\nPor poco bien que alcança"
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "En la su mal andança\nEs mas baxo que tierra",
+     "same_as": [
+      "PO-cbac61ad0eec"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "Con poca bien andança\nQuiere al çielo dar guerra",
+     "same_as": [
+      "PO-cbac61ad0eec"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Es mas baxo que tierra;\nCon poca bien andança\nQuiere al çielo dar guerra",
+     "same_as": [
+      "PO-cbac61ad0eec"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "The vice is told as belonging to the kind of man, and not to one",
+     "why_en": "«el villano» against «el omne notable»",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s1",
+     "what_en": "whether «villano» is here the villager or the man of base conduct",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "quebrantadlo",
+   "work_passages": [
+    "WP-008188db4dd8"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "How to know a villano: he obeys only when he is broken.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Santo",
+       "id": "CH-ebf3737e7f2e"
+      },
+      {
+       "role": "composer",
+       "who": "Sem Tob de Carrión"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Santo",
+       "id": "CH-ebf3737e7f2e"
+      }
+     ],
+     "words": "Quebrantadlo y verés luego\nCommo vos hes obidiente"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "does anything for",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the villano",
+     "subject_ids": [
+      "CH-5b94f4194117"
+     ],
+     "object": "a plea"
+    },
+    {
+     "key": "s2",
+     "relation": "gives in to",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the villano",
+     "subject_ids": [
+      "CH-5b94f4194117"
+     ],
+     "object": "force"
+    },
+    {
+     "key": "s3",
+     "relation": "breaks",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "whoever listens",
+     "object": "the villano"
+    },
+    {
+     "key": "s4",
+     "relation": "will be",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the villano",
+     "subject_ids": [
+      "CH-5b94f4194117"
+     ],
+     "object": "obedient"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s3"
+    },
+    {
+     "key": "s5",
+     "relation": "does right without",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the villano",
+     "subject_ids": [
+      "CH-5b94f4194117"
+     ],
+     "object": "being wronged first"
+    },
+    {
+     "key": "s6",
+     "relation": "are like",
+     "kind": "like",
+     "holds": "often",
+     "subject": "all his doings",
+     "object": "the bow"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "explains",
+     "from": "s5",
+     "to": "s6",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "Non fase cosa por ruego",
+     "same_as": [
+      "PO-08e56222384e"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Y la premia consyente",
+     "same_as": [
+      "PO-08e56222384e"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "Quebrantadlo",
+     "same_as": [
+      "PO-08e56222384e"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "y verés luego\nCommo vos hes obidiente",
+     "same_as": [
+      "PO-08e56222384e"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Y la premia consyente\nQuebrantadlo",
+     "same_as": [
+      "PO-08e56222384e"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "Fasta que le fasen tuerto\nNunca el fase derecho",
+     "same_as": [
+      "PO-1f6ca5739173"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Commo el arco por çierto\nParesçe todo su fecho"
+    },
+    {
+     "key": "c8",
+     "saying": "y0",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "Commo el arco por çierto\nParesçe todo su fecho:\nFasta que le fasen tuerto\nNunca el fase derecho"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "The man who asked not to be judged by his birth tells others to break the villano by force",
+     "why_en": "In quatrain 48 he denied that a vile nest takes away worth",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "al-pobre-commo-al-rrico",
+   "work_passages": [
+    "WP-101da3d11570"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The law treats everybody alike, for harm and for honour.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Santo",
+       "id": "CH-ebf3737e7f2e"
+      },
+      {
+       "role": "composer",
+       "who": "Sem Tob de Carrión"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "kills without pity",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the law",
+     "object": "the poor man as it does the rich one",
+     "object_group": "POV.POOR"
+    },
+    {
+     "key": "s2",
+     "relation": "looks with one eye on",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the law",
+     "object": "the great and the small"
+    },
+    {
+     "key": "s3",
+     "relation": "treats the lord like",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the law",
+     "object": "the servant",
+     "object_group": "OCC.SERVANT"
+    },
+    {
+     "key": "s4",
+     "relation": "gives the king the same honour as",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the law",
+     "object": "his officer"
+    },
+    {
+     "key": "s5",
+     "relation": "is stronger than",
+     "kind": "classed",
+     "holds": "often",
+     "subject": "the law",
+     "object": "anything"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Tan syn piadad mata\nAl pobre commo al rrico",
+     "same_as": [
+      "PO-0183ffb0992e"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Y con vn ojo cata\nAl grande y al chico"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Al sennor asy tracta\nCommo al seruiçial"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Al rrey tal honrra cata\nQual a su ofiçial"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Nyn cosa en sy sesfuerça\nAsy commo el derecho"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "Equality is told by its hardest side: it kills everybody alike",
+     "why_en": "«Tan syn piadad mata»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "el-pobre-peresoso",
+   "work_passages": [
+    "WP-205f4521af9c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Three ills that cannot be cured: the lazy poor man, the hatred of the envious and the illness of the old.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Santo",
+       "id": "CH-ebf3737e7f2e"
+      },
+      {
+       "role": "composer",
+       "who": "Sem Tob de Carrión"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "can",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "three ills",
+     "object": "be cured",
+     "norm": "can"
+    },
+    {
+     "key": "s2",
+     "relation": "can have",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the lazy poor man",
+     "subject_ids": [
+      "CH-0d54fef47d68"
+     ],
+     "object": "any help",
+     "subject_group": "POV.POOR",
+     "norm": "can"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the lazy poor man",
+     "subject_ids": [
+      "CH-0d54fef47d68"
+     ],
+     "object": "lazy",
+     "subject_group": "POV.POOR",
+     "ideas": [
+      {
+       "idea": "idle",
+       "word": "peresoso"
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "example_of",
+     "from": "s2",
+     "to": "s1",
+     "from_denied": true,
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "Fallo que tres dolençias\nNon pueden guaresçer"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "El pobre peresoso\nNon puede aver consejo",
+     "same_as": [
+      "PO-30b91dbc5406"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "El pobre peresoso",
+     "same_as": [
+      "PO-30b91dbc5406"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Fallo que tres dolençias\nNon pueden guaresçer,\nNin ay tales hemençias\nQue las puedan vençer.\nEl pobre peresoso\nNon puede aver consejo"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "His poverty is told as an illness, with the age of the old",
+     "why_en": "The three are called «dolençias»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "a-mano-de-vilesa",
+   "work_passages": [
+    "WP-912bf2e469d5"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The first of three men for whom everybody should grieve: the hidalgo who needs a villano.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Santo",
+       "id": "CH-ebf3737e7f2e"
+      },
+      {
+       "role": "composer",
+       "who": "Sem Tob de Carrión"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "live in",
+     "kind": "undergoes",
+     "holds": "often",
+     "subject": "three men",
+     "object": "deep care"
+    },
+    {
+     "key": "s2",
+     "relation": "should grieve for",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "everybody",
+     "object": "those three men",
+     "norm": "must",
+     "amount": "all"
+    },
+    {
+     "key": "s3",
+     "relation": "needs",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the hidalgo",
+     "subject_ids": [
+      "CH-cdc04e64f8fb"
+     ],
+     "object": "the villano"
+    },
+    {
+     "key": "s4",
+     "relation": "comes under the hand of",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "the hidalgo",
+     "subject_ids": [
+      "CH-cdc04e64f8fb"
+     ],
+     "object": "the villano, out of want"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "by_nature",
+     "subject": "the hidalgo",
+     "subject_ids": [
+      "CH-cdc04e64f8fb"
+     ],
+     "object": "a hidalgo by nature, used to generosity",
+     "ideas": [
+      {
+       "idea": "generous",
+       "word": "franquesa"
+      },
+      {
+       "idea": "noble",
+       "word": "Fidalgo"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "brought the hidalgo to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "chance",
+     "object": "the hand of vileness"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "example_of",
+     "from": "s4",
+     "to": "s1"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Tres viuen, yo diria,\nEn cuydado profundo"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "De los que mas debria\nDolerse todo el mundo"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Fidalgo que menester\nHa al honbre villano",
+     "same_as": [
+      "PO-42731ea9a228"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Y con mengua meter\nSe viene so su mano",
+     "same_as": [
+      "PO-42731ea9a228"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Fidalgo de natura,\nVsado de franquesa"
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Que le trujo la ventura\nA mano de vilesa",
+     "same_as": [
+      "PO-19c63f34f5bb"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Tres viuen, yo diria,\nEn cuydado profundo\nDe los que mas debria\nDolerse todo el mundo.\nFidalgo que menester\nHa al honbre villano"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c6",
+     "says_en": "The pity goes to the fallen hidalgo, and the villano who has what he needs is vileness itself",
+     "why_en": "«A mano de vilesa» stands for the villano's hand",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "dormir-en-el-mercado",
+   "work_passages": [
+    "WP-6f40e3801c54"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The low man without shame is the only one who lives happily.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Santo",
+       "id": "CH-ebf3737e7f2e"
+      },
+      {
+       "role": "composer",
+       "who": "Sem Tob de Carrión"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "by_nature",
+     "subject": "the shameless man",
+     "subject_ids": [
+      "CH-ba8dd1f19768"
+     ],
+     "object": "shame"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the shameless man",
+     "subject_ids": [
+      "CH-ba8dd1f19768"
+     ],
+     "object": "low and wretched",
+     "ideas": [
+      {
+       "idea": "unworthy",
+       "word": "rraes"
+      },
+      {
+       "idea": "wretched",
+       "word": "astroso"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "lives",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the shameless man",
+     "subject_ids": [
+      "CH-ba8dd1f19768"
+     ],
+     "object": "pleasantly, without a thought or a dream"
+    },
+    {
+     "key": "s4",
+     "relation": "minds",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the shameless man",
+     "subject_ids": [
+      "CH-ba8dd1f19768"
+     ],
+     "object": "wearing a poor cloak and sleeping in the market"
+    },
+    {
+     "key": "s5",
+     "relation": "lives on",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the shameless man",
+     "subject_ids": [
+      "CH-ba8dd1f19768"
+     ],
+     "object": "bread and snatched fruit"
+    },
+    {
+     "key": "s6",
+     "relation": "drinks his fill in",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the shameless man",
+     "subject_ids": [
+      "CH-ba8dd1f19768"
+     ],
+     "object": "every tavern",
+     "ideas": [
+      {
+       "idea": "drunk",
+       "word": "Beue hasta hartar"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "is the only one who lives",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the shameless man",
+     "subject_ids": [
+      "CH-ba8dd1f19768"
+     ],
+     "object": "a sweet life"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "Tal que non ha verguenna",
+     "same_as": [
+      "PO-57ba43b985ce"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Honbre rraes astroso",
+     "same_as": [
+      "PO-57ba43b985ce"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Este viue viçioso\nQue nin piensa nin suenna"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "Nin es menos-cabo\nPor vestir capa mala\nY dormir en el mercado",
+     "same_as": [
+      "PO-ed2739f719d1"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Con el pan se gouierna,\nY de fructa a rebatar"
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Y en cada tauerna\nBeue hasta hartar",
+     "same_as": [
+      "PO-761ab20d94b1"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "Este solo en el mundo\nViue sabrosa vida"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c7",
+     "says_en": "The praise is a bitter joke: to live well one must feel nothing",
+     "why_en": "The wise and the noble live in care, in the quatrains around",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s5",
+     "what_en": "whether he pays for the bread and the fruit",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "non-es-mas-que-muerto",
+   "work_passages": [
+    "WP-8959fa580540"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The cares of the noble, the toil of the villano, and the poor man, worth what a dead man is.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Santo",
+       "id": "CH-ebf3737e7f2e"
+      },
+      {
+       "role": "composer",
+       "who": "Sem Tob de Carrión"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "ever comes",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the noble man",
+     "object": "rested"
+    },
+    {
+     "key": "s2",
+     "relation": "suffers his toil in",
+     "kind": "undergoes",
+     "holds": "often",
+     "subject": "the hidalgo",
+     "subject_ids": [
+      "CH-cdc04e64f8fb"
+     ],
+     "object": "his cares"
+    },
+    {
+     "key": "s3",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "often",
+     "subject": "the villano",
+     "subject_ids": [
+      "CH-5b94f4194117"
+     ],
+     "object": "his goods, and toil in his ribs"
+    },
+    {
+     "key": "s4",
+     "relation": "is valued more than",
+     "kind": "classed",
+     "holds": "often",
+     "subject": "a poor man",
+     "object": "a dead man",
+     "subject_group": "POV.POOR",
+     "ideas": [
+      {
+       "idea": "despised",
+       "word": "Non es mas que muerto"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "is attacked",
+     "kind": "undergoes",
+     "holds": "often",
+     "subject": "the rich man",
+     "object": "without doing wrong"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s2",
+     "to": "s3"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s4",
+     "to": "s5",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "El honbre que es noble,\nNunca viene folgado"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "El afan el fidalgo\nSufre en sus cuydados",
+     "same_as": [
+      "PO-729e76e351d0"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "El villano su algo\nY afan en los costados",
+     "same_as": [
+      "PO-b932290e69e4"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "Honbre pobre, presçiado\nNon es mas que muerto",
+     "same_as": [
+      "PO-57e83c693bb5"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "El rrico guerreado\nEs, non fasiendo tuerto"
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "El afan el fidalgo\nSufre en sus cuydados:\nEl villano su algo\nY afan en los costados"
+    },
+    {
+     "key": "c7",
+     "saying": "y0",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "Honbre pobre, presçiado\nNon es mas que muerto:\nEl rrico guerreado\nEs, non fasiendo tuerto"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "He tells how the poor are valued and does not say that it is just",
+     "why_en": "The next lines protest for the rich man, who does no wrong",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s3",
+     "what_en": "what the line means: it has no verb, and the other codex has other words",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "el-suelo-del-cabdal",
+   "work_passages": [
+    "WP-0a50e3bf5f34"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "A cheerful guest asks at the door and knows nothing of the want inside.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Santo",
+       "id": "CH-ebf3737e7f2e"
+      },
+      {
+       "role": "composer",
+       "who": "Sem Tob de Carrión"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "asks for him",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the guest",
+     "object": "cheerfully at the door"
+    },
+    {
+     "key": "s2",
+     "relation": "knows whether",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the guest",
+     "object": "the wife was left half dead"
+    },
+    {
+     "key": "s3",
+     "relation": "is short of",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "Don Santo",
+     "subject_ids": [
+      "CH-ebf3737e7f2e"
+     ],
+     "object": "flour and money"
+    },
+    {
+     "key": "s4",
+     "relation": "soon came to",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Don Santo",
+     "subject_ids": [
+      "CH-ebf3737e7f2e"
+     ],
+     "object": "the bottom of his means"
+    },
+    {
+     "key": "s5",
+     "relation": "sold",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Don Santo",
+     "subject_ids": [
+      "CH-ebf3737e7f2e"
+     ],
+     "object": "his livestock"
+    },
+    {
+     "key": "s6",
+     "relation": "lacks",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "Don Santo",
+     "subject_ids": [
+      "CH-ebf3737e7f2e"
+     ],
+     "object": "barley"
+    },
+    {
+     "key": "s7",
+     "relation": "thinks of",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the guest",
+     "object": "any of this"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s6",
+     "to": "s5"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Sy me preguntaua\nAlegre por mi puerta"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "Non sabie sy quedaua\nLa muger medio muerta"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Con la poca farina\nDel dinero otro tal",
+     "same_as": [
+      "PO-10212c1e8470"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Descubriose ayna\nEl suelo del cabdal",
+     "same_as": [
+      "PO-10212c1e8470"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "leaves_open",
+     "words": "Sy vendi mi ganado"
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Por mengua de çeuada"
+    },
+    {
+     "key": "c7",
+     "saying": "y0",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "Él de resien llegado\nNon piensa desto nada"
+    },
+    {
+     "key": "c8",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Sy vendi mi ganado\nPor mengua de çeuada"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "The one who speaks may be an example, and not don Santo's own life",
+     "why_en": "It comes among sayings on company, and is told in the first person",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "sieruo-que-mendrugo",
+   "work_passages": [
+    "WP-18effe0976d0"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "Because of the guest, the household eats better than it does by itself.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Santo",
+       "id": "CH-ebf3737e7f2e"
+      },
+      {
+       "role": "composer",
+       "who": "Sem Tob de Carrión"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "would get by with",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "those of his household",
+     "object": "anything"
+    },
+    {
+     "key": "s2",
+     "relation": "gives his household",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Don Santo",
+     "subject_ids": [
+      "CH-ebf3737e7f2e"
+     ],
+     "object": "a whole meal, to make a show"
+    },
+    {
+     "key": "s3",
+     "relation": "would eat",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the servant of the house",
+     "subject_ids": [
+      "CH-80b5c402de05"
+     ],
+     "object": "crusts of rye"
+    },
+    {
+     "key": "s4",
+     "relation": "gets up early to buy",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Don Santo",
+     "subject_ids": [
+      "CH-ebf3737e7f2e"
+     ],
+     "object": "good bread for the servant"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "instead_of",
+     "from": "s4",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Ca los de mi conpanna\nPasarian con que esquiera"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Por mostrar-les fasanna,\nDoles yantar entera"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Y sieruo que mendrugo\nComeria de çenteno",
+     "same_as": [
+      "PO-d5455eac62f7"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Por su causa madrugo\nA comprar-le pan bueno",
+     "same_as": [
+      "PO-d5455eac62f7"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Y sieruo que mendrugo\nComeria de çenteno,\nPor su causa madrugo\nA comprar-le pan bueno",
+     "same_as": [
+      "PO-d5455eac62f7"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "The servant's good bread is told as a loss for the master",
+     "why_en": "It is in his list of complaints about the guest",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s3",
+     "what_en": "whether «sieruo» is an enslaved man or a hired servant",
+     "mark": "not_stated"
+    },
+    {
+     "about": "s4",
+     "what_en": "whether «su causa» is the guest or the servant",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "nuestro-mantenedor",
+   "work_passages": [
+    "WP-7bb55d02ef6d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "The law and a good king hold up the world, so that the powerful do not kill the weak.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Santo",
+       "id": "CH-ebf3737e7f2e"
+      },
+      {
+       "role": "composer",
+       "who": "Sem Tob de Carrión"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Santo",
+       "id": "CH-ebf3737e7f2e"
+      },
+      {
+       "role": "addressee",
+       "who": "God"
+      }
+     ],
+     "words": "Dias dé Dios al rrey"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "hold up",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the law and a good king",
+     "object": "the world"
+    },
+    {
+     "key": "s2",
+     "relation": "kill",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the proud and powerful",
+     "object": "the weak"
+    },
+    {
+     "key": "s3",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "God",
+     "object": "the king long life"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "King Pedro",
+     "subject_ids": [
+      "CH-03182dbb3583"
+     ],
+     "object": "our upholder"
+    },
+    {
+     "key": "s5",
+     "relation": "is guard and defender of",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "King Pedro",
+     "subject_ids": [
+      "CH-03182dbb3583"
+     ],
+     "object": "this flock"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s5",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Dos son mantenimiento\nMundanal: vna ley,\nQue es su ordenamiento,\nY la otra buen rrey"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "forbids",
+     "words": "Y soberuios potentes\nA los flacos non maten"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "Dias dé Dios al rrey\nNuestro mantenedor"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Nuestro mantenedor"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Que guarda de esta grey\nEs y defendedor",
+     "same_as": [
+      "PO-9ad82eceb02e"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Dias dé Dios al rrey\nNuestro mantenedor,\nQue guarda de esta grey\nEs y defendedor"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "He puts himself among the king's people",
+     "why_en": "«Nuestro mantenedor», said by a Jew of a Christian king",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "manterna-a-don-santo",
+   "work_passages": [
+    "WP-27b2638e649a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-28",
+   "note_en": "He ends as he began: with his name, the word Jew and what is owed to him.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Santo",
+       "id": "CH-ebf3737e7f2e"
+      },
+      {
+       "role": "composer",
+       "who": "Sem Tob de Carrión"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "bring war and tumult on",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the people of his land",
+     "object": "themselves, all at his service"
+    },
+    {
+     "key": "s2",
+     "relation": "promised",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "King Alfonso",
+     "subject_ids": [
+      "CH-4251977b2a8e"
+     ],
+     "object": "a grant to don Santo"
+    },
+    {
+     "key": "s3",
+     "relation": "will keep for don Santo",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "King Pedro",
+     "subject_ids": [
+      "CH-03182dbb3583"
+     ],
+     "object": "the grant",
+     "object_group": "REL.JEW"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Don Santo",
+     "subject_ids": [
+      "CH-ebf3737e7f2e"
+     ],
+     "object": "a Jew",
+     "subject_group": "REL.JEW"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "follows",
+     "from": "s3",
+     "to": "s2"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Las gentes de su tierra,\nTodas a su seruiçio\nTrayan alçando guerra\nDellos y mal bolliçio"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Y la merçed que el alto\nRey su padre prometió"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Manterná a don Santo\nCommo cunple el judio",
+     "same_as": [
+      "PO-b10d8ac8c218"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "el judio",
+     "same_as": [
+      "PO-b10d8ac8c218"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Y la merçed que el alto\nRey su padre prometió,\nManterná a don Santo",
+     "same_as": [
+      "PO-b10d8ac8c218"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "A promise made to a Jew binds the next king",
+     "why_en": "He says «manterná», will keep, as a thing that is certain",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s3",
+     "what_en": "what «Commo cunple el judio» means: as the Jew needs, or as he deserves",
+     "mark": "not_stated"
+    },
+    {
+     "about": "s1",
+     "what_en": "who is to be driven out: the quatrain does not make clear sense",
+     "mark": "not_stated"
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "work": "WK-fab2f776f990",
+   "speaker": "Don Santo",
+   "name_es": "Don Santo",
+   "name_en": "Don Santo",
+   "stands": "own"
+  }
+ ],
+ "voice_people": [
+  {
+   "work": "WK-fab2f776f990",
+   "speaker": "Don Santo",
+   "id": "CH-ebf3737e7f2e",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "character": "CH-ebf3737e7f2e",
+   "rank": "not_stated",
+   "living": "learning"
+  },
+  {
+   "character": "CH-03182dbb3583",
+   "rank": "ruler",
+   "living": "office"
+  },
+  {
+   "character": "CH-4251977b2a8e",
+   "rank": "ruler",
+   "living": "office"
+  },
+  {
+   "character": "CH-7d7449d5cda1",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-5b94f4194117",
+   "rank": "commoner",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-cdc04e64f8fb",
+   "rank": "noble",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-0d54fef47d68",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-ba8dd1f19768",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-80b5c402de05",
+   "rank": "commoner",
+   "living": "service"
+  }
+ ],
+ "judgements": [
+  {
+   "record": "CH-ebf3737e7f2e",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-03182dbb3583",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-4251977b2a8e",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-7d7449d5cda1",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-5b94f4194117",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-cdc04e64f8fb",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-0d54fef47d68",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-ba8dd1f19768",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "covers": "whole",
+   "reading_2": "badly",
+   "settled": "badly",
+   "why_en": "He is called low, wretched and shameless. That only he lives pleasantly mocks the world, and does not praise him."
+  },
+  {
+   "record": "CH-80b5c402de05",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-15ca5ab1eb75",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-15ca5ab1eb75",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-4180e7d7b969",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-4180e7d7b969",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-e4e53ccc35ea",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-e4e53ccc35ea",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-5e603f929e18",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-5e603f929e18",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-1d850e5e6168",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-1d850e5e6168",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-4ba67efa61f9",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-4ba67efa61f9",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-ac537c3c52c4",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-ac537c3c52c4",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-0aa3019423b6",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-0aa3019423b6",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-a78b42405812",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-a78b42405812",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-cb5898abe0c0",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-cb5898abe0c0",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-1cd3d70aaf83",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-1cd3d70aaf83",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "The blame falls on the greedy man, who is given the name. Of those who are poor it says nothing bad."
+  },
+  {
+   "record": "PO-60424899d424",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-60424899d424",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-b254935f8fbd",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-b254935f8fbd",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-89bf2d5450c0",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-89bf2d5450c0",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-16199bc0ca18",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-16199bc0ca18",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-cbac61ad0eec",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-cbac61ad0eec",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-08e56222384e",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-08e56222384e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-1f6ca5739173",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-1f6ca5739173",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-0183ffb0992e",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-0183ffb0992e",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-30b91dbc5406",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-30b91dbc5406",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-42731ea9a228",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-42731ea9a228",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-19c63f34f5bb",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-19c63f34f5bb",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-57ba43b985ce",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-57ba43b985ce",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-ed2739f719d1",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-ed2739f719d1",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "neither",
+   "why_en": "It tells how he dresses and where he sleeps. The blame is in the quatrain before."
+  },
+  {
+   "record": "PO-761ab20d94b1",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-761ab20d94b1",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-729e76e351d0",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-729e76e351d0",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-b932290e69e4",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-b932290e69e4",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-57e83c693bb5",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-57e83c693bb5",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-10212c1e8470",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-10212c1e8470",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-d5455eac62f7",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "PO-d5455eac62f7",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-9ad82eceb02e",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "under",
+   "settled": "under",
+   "why_en": "He speaks of the king who upholds him, as one of his people. He asks God, and not the king."
+  },
+  {
+   "record": "PO-9ad82eceb02e",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-b10d8ac8c218",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-b10d8ac8c218",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "good",
+   "why_en": "He asks for what is owed to him, and does it with the name of Jew."
+  },
+  {
+   "record": "SC-0aab0527e432",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-0aab0527e432",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-1a3422eea12d",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-1a3422eea12d",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-f0e9e709f6a6",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-f0e9e709f6a6",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-af4334219dbb",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-af4334219dbb",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "The blame falls on the greedy man, who is given the name. Of those who are poor it says nothing bad."
+  },
+  {
+   "record": "SC-1adfa2b3f678",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-1adfa2b3f678",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-b3c7b0bca423",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-b3c7b0bca423",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  }
+ ],
+ "placed": [
+  {
+   "record": "SC-0aab0527e432",
+   "words": "Mas con miedo sobejo\nQue honbres buscarian",
+   "group": "REL.JEW",
+   "about": "person"
+  }
+ ],
+ "trait_ideas": [
+  {
+   "record": "PO-5e603f929e18",
+   "words": "non so para menos",
+   "idea": "equal"
+  },
+  {
+   "record": "PO-1d850e5e6168",
+   "words": "Rrahes",
+   "idea": "despised"
+  },
+  {
+   "record": "PO-4ba67efa61f9",
+   "words": "en vil nido",
+   "idea": "unworthy"
+  },
+  {
+   "record": "PO-a78b42405812",
+   "words": "encogido",
+   "idea": "fearful"
+  },
+  {
+   "record": "PO-a78b42405812",
+   "words": "astroso",
+   "idea": "wretched"
+  },
+  {
+   "record": "PO-cb5898abe0c0",
+   "words": "acuçioso",
+   "idea": "worker"
+  },
+  {
+   "record": "PO-1cd3d70aaf83",
+   "words": "cobdiçioso",
+   "idea": "greedy"
+  },
+  {
+   "record": "PO-cbac61ad0eec",
+   "words": "mas baxo que tierra",
+   "idea": "despised"
+  },
+  {
+   "record": "PO-30b91dbc5406",
+   "words": "peresoso",
+   "idea": "idle"
+  },
+  {
+   "record": "PO-19c63f34f5bb",
+   "words": "vilesa",
+   "idea": "unworthy"
+  },
+  {
+   "record": "PO-761ab20d94b1",
+   "words": "Beue hasta hartar",
+   "idea": "drunk"
+  },
+  {
+   "record": "PO-57e83c693bb5",
+   "words": "Non es mas que muerto",
+   "idea": "despised"
+  }
+ ]
+}
