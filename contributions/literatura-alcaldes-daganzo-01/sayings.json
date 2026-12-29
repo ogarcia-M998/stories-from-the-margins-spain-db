@@ -1,0 +1,3584 @@
+{
+ "schema": 1,
+ "batch": "literatura-alcaldes-daganzo-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-29",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "literatura-alcaldes-daganzo-01/report.md"
+ ],
+ "notes": "La elección de los alcaldes de Daganzo, taken apart: who says what of whom, and whether they affirm it.",
+ "texts": [
+  {
+   "key": "who-is-in-the-council",
+   "work_passages": [
+    "WP-d855bdabe6f6"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The cast list.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "names",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the cast list",
+     "object": "men and women gitanos, without names",
+     "object_group": "COM.GITANO"
+    },
+    {
+     "key": "s2",
+     "relation": "want",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "four farmers",
+     "object": "to be judged"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Gitanos y gitanas",
+     "same_as": [
+      "PO-bb37cb87b17a"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "HUMILLOS, RANA, BERROCAL y JARRETE, labradores"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "The people of the village have names, and the gitanos have none",
+     "why_en": "Ten people are named or have an office, and then «Gitanos y gitanas»",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "an-old-christian-if-you-please",
+   "work_passages": [
+    "WP-ad185f5b0510"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Blood as an answer.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Alonso Algarroba",
+       "id": "CH-89682bca315b"
+      },
+      {
+       "role": "addressee",
+       "who": "Panduro",
+       "id": "CH-d786f5c086d0"
+      }
+     ],
+     "words": "Cristiano viejo soy á todo ruego"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El bachiller Pezuña",
+       "id": "CH-914112d41c2f"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Algarroba",
+       "id": "CH-89682bca315b"
+      }
+     ],
+     "words": "No hay más que desear"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Alonso Algarroba",
+     "subject_ids": [
+      "CH-89682bca315b"
+     ],
+     "object": "an old Christian",
+     "ideas": [
+      {
+       "idea": "clean_blood",
+       "word": "Cristiano viejo",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "believes",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Alonso Algarroba",
+     "subject_ids": [
+      "CH-89682bca315b"
+     ],
+     "object": "in God firmly",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "creo en Dios",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "that",
+     "object": "all that can be wished for"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Cristiano viejo soy á todo ruego",
+     "same_as": [
+      "PO-f51ba586f75b"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "creo en Dios á pies jontillas"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "No hay más que desear"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "A charge of speaking ill of heaven is answered with descent before faith",
+     "why_en": "«Cristiano viejo soy» comes first and «creo en Dios» after",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "let-toledo-find-no-fault",
+   "work_passages": [
+    "WP-58e7e28c6858"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Who approves the elected.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pedro Estornudo, el escribano",
+       "id": "CH-132ad89c1c26"
+      },
+      {
+       "role": "addressee",
+       "who": "bac, alg, pan"
+      }
+     ],
+     "words": "que sean tales,\nQue no los pueda calumniar Toledo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "name",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the council",
+     "object": "alcaldes for the coming year"
+    },
+    {
+     "key": "s2",
+     "relation": "find fault",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Toledo",
+     "object": "with them"
+    },
+    {
+     "key": "s3",
+     "relation": "confirm",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Toledo",
+     "object": "them"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "instead_of",
+     "from": "s3",
+     "to": "s2"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "Y mírese qué alcaldes nombraremos\nPara el año que viene"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "forbids",
+     "words": "Que no los pueda calumniar Toledo"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "Sino que los confirme y dé por buenos"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Sino que los confirme"
+    }
+   ]
+  },
+  {
+   "key": "can-you-read-humillos",
+   "work_passages": [
+    "WP-4c58c75613b2"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Ignorance as a proof of lineage.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El bachiller Pezuña",
+       "id": "CH-914112d41c2f"
+      },
+      {
+       "role": "addressee",
+       "who": "Francisco de Humillos",
+       "id": "CH-feef3c2e56f0"
+      }
+     ],
+     "words": "¿Sabéis leer, Humillos?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Francisco de Humillos",
+       "id": "CH-feef3c2e56f0"
+      },
+      {
+       "role": "addressee",
+       "who": "El bachiller Pezuña",
+       "id": "CH-914112d41c2f"
+      }
+     ],
+     "words": "No por cierto",
+     "answers": "y1"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "can read",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Francisco de Humillos",
+     "subject_ids": [
+      "CH-feef3c2e56f0"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "learned",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "anybody of his lineage",
+     "object": "to read, being of so little sense"
+    },
+    {
+     "key": "s3",
+     "relation": "takes",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "reading",
+     "object": "men to the brazier",
+     "object_group": "REL.HERETIC"
+    },
+    {
+     "key": "s4",
+     "relation": "takes",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "reading",
+     "object": "women to the brothel",
+     "object_group": "OCC.SEX_SELLER"
+    },
+    {
+     "key": "s5",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Francisco de Humillos",
+     "subject_ids": [
+      "CH-feef3c2e56f0"
+     ],
+     "object": "other things that are worth more than reading"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "¿Sabéis leer, Humillos?"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "No por cierto",
+     "same_as": [
+      "PO-95c6211d50c0"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "Ni tal se probará que en mi linaje\nHaya persona de tan poco asiento,\nQue se ponga á aprender esas quimeras",
+     "same_as": [
+      "PO-95c6211d50c0"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Que llevan á los hombres al brasero",
+     "same_as": [
+      "PO-72ee5c774776"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Y á las mujeres á la casa llana",
+     "same_as": [
+      "PO-31ab2a6ea38f"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "sé otras cosas tales,\nQue llevan al leer ventajas muchas"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "He cannot read.",
+     "answer": "y2",
+     "words": "No por cierto"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "He denies reading in his family in the way that others denied a stain of blood",
+     "why_en": "«Ni tal se probará que en mi linaje»",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c4",
+     "says_en": "The «brasero» is where the Inquisition had people burnt, so reading leads to heresy",
+     "why_en": "He sets it beside the brothel as the place where each sex ends",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "because-i-am-an-old-christian",
+   "work_passages": [
+    "WP-373a54236972"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "What is enough to rule.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Francisco de Humillos",
+       "id": "CH-feef3c2e56f0"
+      },
+      {
+       "role": "addressee",
+       "who": "El bachiller Pezuña",
+       "id": "CH-914112d41c2f"
+      }
+     ],
+     "words": "Sé de memoria\nTodas cuatro oraciones"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pedro de la Rana",
+       "id": "CH-9a62b060b2fb"
+      },
+      {
+       "role": "addressee",
+       "who": "Francisco de Humillos",
+       "id": "CH-feef3c2e56f0"
+      }
+     ],
+     "words": "Y ¿con eso pensáis de ser alcalde?"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Francisco de Humillos",
+       "id": "CH-feef3c2e56f0"
+      },
+      {
+       "role": "addressee",
+       "who": "Pedro de la Rana",
+       "id": "CH-9a62b060b2fb"
+      }
+     ],
+     "words": "Con esto, y con ser yo cristiano viejo,\nMe atrevo á ser un senador romano",
+     "answers": "y2"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El bachiller Pezuña",
+       "id": "CH-914112d41c2f"
+      },
+      {
+       "role": "addressee",
+       "who": "Francisco de Humillos",
+       "id": "CH-feef3c2e56f0"
+      }
+     ],
+     "words": "Está muy bien"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "knows",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Francisco de Humillos",
+     "subject_ids": [
+      "CH-feef3c2e56f0"
+     ],
+     "object": "the four prayers by heart and says them four or five times a week"
+    },
+    {
+     "key": "s2",
+     "relation": "is fit",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Francisco de Humillos",
+     "subject_ids": [
+      "CH-feef3c2e56f0"
+     ],
+     "object": "to be alcalde with that"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Francisco de Humillos",
+     "subject_ids": [
+      "CH-feef3c2e56f0"
+     ],
+     "object": "an old Christian",
+     "ideas": [
+      {
+       "idea": "clean_blood",
+       "word": "cristiano viejo",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "dares",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Francisco de Humillos",
+     "subject_ids": [
+      "CH-feef3c2e56f0"
+     ],
+     "object": "to be a Roman senator"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s4"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "his answer",
+     "object": "good"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Sé de memoria\nTodas cuatro oraciones, y las rezo\nCada semana cuatro y cinco veces"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "¿con eso pensáis de ser alcalde?"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "con ser yo cristiano viejo",
+     "same_as": [
+      "PO-6f2f65ab9772"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Me atrevo á ser un senador romano",
+     "same_as": [
+      "PO-6f2f65ab9772"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "con ser yo cristiano viejo",
+     "same_as": [
+      "PO-6f2f65ab9772"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Está muy bien"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y2",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "Yes, with that and with being an old Christian.",
+     "answer": "y3",
+     "words": "Con esto, y con ser yo cristiano viejo"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "The play laughs at the idea that blood and four prayers are enough to govern",
+     "why_en": "An alcalde of a village becomes a Roman senator",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "an-old-christian-like-everybody",
+   "work_passages": [
+    "WP-a8f1ddbf6df2"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The merits of a farmer.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Miguel Jarrete",
+       "id": "CH-f0f6e8484f8c"
+      },
+      {
+       "role": "addressee",
+       "who": "El bachiller Pezuña",
+       "id": "CH-914112d41c2f"
+      }
+     ],
+     "words": "soy cristiano viejo como todos"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "can",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Miguel Jarrete",
+     "subject_ids": [
+      "CH-f0f6e8484f8c"
+     ],
+     "object": "fit a ploughshare and brand young bulls",
+     "ideas": [
+      {
+       "idea": "able",
+       "word": "bravamente",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Miguel Jarrete",
+     "subject_ids": [
+      "CH-f0f6e8484f8c"
+     ],
+     "object": "sound of body"
+    },
+    {
+     "key": "s3",
+     "relation": "has",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Miguel Jarrete",
+     "subject_ids": [
+      "CH-f0f6e8484f8c"
+     ],
+     "object": "deafness, cataracts, a cough or rheums"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Miguel Jarrete",
+     "subject_ids": [
+      "CH-f0f6e8484f8c"
+     ],
+     "object": "an old Christian",
+     "ideas": [
+      {
+       "idea": "clean_blood",
+       "word": "cristiano viejo",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "everybody",
+     "object": "an old Christian"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Sé calzar un arado bravamente,\nY herrar, casi en tres horas, cuatro pares\nDe novillos"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Soy sano de mis miembros",
+     "same_as": [
+      "PO-2a28926d307f"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no tengo\nSordez ni cataratas, tos ni reumas",
+     "same_as": [
+      "PO-2a28926d307f"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "soy cristiano viejo como todos",
+     "same_as": [
+      "PO-a8957955837f"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "cristiano viejo como todos",
+     "same_as": [
+      "PO-a8957955837f"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "A whole body and old blood stand in one list of merits for ruling",
+     "why_en": "«Soy sano de mis miembros [...] Y soy cristiano viejo»",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "i-would-never-dishonour-the-wretch",
+   "work_passages": [
+    "WP-42f96a220ad2"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "How to judge.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pedro de la Rana",
+       "id": "CH-9a62b060b2fb"
+      },
+      {
+       "role": "addressee",
+       "who": "bac, alg, pan, esc"
+      }
+     ],
+     "words": "Nunca deshonraría al miserable\nQue ante mí le trajesen sus delitos"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "would dishonour",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Pedro de la Rana",
+     "subject_ids": [
+      "CH-9a62b060b2fb"
+     ],
+     "object": "the wretch whom his crimes brought before him"
+    },
+    {
+     "key": "s2",
+     "relation": "hurts",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "an insulting word from a judge",
+     "object": "much more than his sentence"
+    },
+    {
+     "key": "s3",
+     "relation": "take away",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "power",
+     "object": "good manners"
+    },
+    {
+     "key": "s4",
+     "relation": "make",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the submission of an offender",
+     "object": "the judge proud and arrogant"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s1",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "Nunca deshonraría al miserable\nQue ante mí le trajesen sus delitos",
+     "same_as": [
+      "PO-6ffefd9f5184"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "suele lastimar una palabra\nDe un jüez arrojado, de afrentosa,\nMucho más que lastima su sentencia"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "forbids",
+     "words": "No es bien que el poder quite la crianza"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "forbids",
+     "words": "Ni que la sumisión de un delincuente\nHaga el juez soberbio y arrogante"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Que suele lastimar una palabra"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "Contempt is told as a second punishment, which no sentence orders",
+     "why_en": "«Lastimar una palabra» more than «cruel castigo»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "even-a-deaf-or-mute-man",
+   "work_passages": [
+    "WP-33650f130fd4"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A saying.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Alonso Algarroba",
+       "id": "CH-89682bca315b"
+      },
+      {
+       "role": "addressee",
+       "who": "Francisco de Humillos",
+       "id": "CH-feef3c2e56f0"
+      }
+     ],
+     "words": "Pues ¿no es zurda esta vara?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Alonso Algarroba",
+       "id": "CH-89682bca315b"
+      },
+      {
+       "role": "addressee",
+       "who": "Francisco de Humillos",
+       "id": "CH-feef3c2e56f0"
+      }
+     ],
+     "words": "Un sordo ó mudo\nLo podrá echar de ver desde una legua"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the staff",
+     "object": "left-handed"
+    },
+    {
+     "key": "s2",
+     "relation": "could see",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "a deaf or mute person",
+     "object": "it from a league away",
+     "subject_group": "HEA.DISABILITY"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Pues ¿no es zurda esta vara?"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Un sordo ó mudo\nLo podrá echar de ver desde una legua",
+     "same_as": [
+      "PO-7d8184d8baef"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "here-are-some-gitanos",
+   "work_passages": [
+    "WP-8a222255a998"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "At the door of the council.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El hombre que avisa",
+       "id": "CH-2f3ef1fd8720"
+      },
+      {
+       "role": "addressee",
+       "who": "bac, alg, pan, esc"
+      }
+     ],
+     "words": "aquí están unos gitanos,\nCon unas gitanillas milagrosas"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El bachiller Pezuña",
+       "id": "CH-914112d41c2f"
+      },
+      {
+       "role": "addressee",
+       "who": "El hombre que avisa",
+       "id": "CH-2f3ef1fd8720"
+      }
+     ],
+     "words": "Entren, y veremos\nSi nos podrán servir para la fiesta\nDel Corpus"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Panduro",
+       "id": "CH-d786f5c086d0"
+      },
+      {
+       "role": "addressee",
+       "who": "El hombre que avisa",
+       "id": "CH-2f3ef1fd8720"
+      }
+     ],
+     "words": "Entren mucho en buen hora"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are",
+     "kind": "tied",
+     "holds": "once",
+     "subject": "some gitanos",
+     "object": "here",
+     "subject_ids": [
+      "CH-17e142021263"
+     ],
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s2",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the two gitanas who dance",
+     "subject_ids": [
+      "CH-7ca568741cd7"
+     ],
+     "object": "a marvel",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "admired",
+       "word": "milagrosas",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "insist",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the gitanos who sing",
+     "subject_ids": [
+      "CH-17e142021263"
+     ],
+     "object": "on coming in to give them pleasure",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s4",
+     "relation": "have been told",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "they",
+     "object": "what the council is busy with",
+     "subject_ids": [
+      "CH-17e142021263"
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s4",
+     "to": "s3"
+    },
+    {
+     "key": "s5",
+     "relation": "come in",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the gitanos who sing and the two gitanas who dance",
+     "subject_ids": [
+      "CH-17e142021263",
+      "CH-7ca568741cd7"
+     ],
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s6",
+     "relation": "can be of use",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the gitanos who sing and the two gitanas who dance",
+     "subject_ids": [
+      "CH-17e142021263",
+      "CH-7ca568741cd7"
+     ],
+     "object": "for the feast of Corpus Christi",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "useful",
+       "word": "servir",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the bachelor Pezuña",
+     "subject_ids": [
+      "CH-914112d41c2f"
+     ],
+     "object": "steward of the feast"
+    },
+    {
+     "key": "s8",
+     "relation": "come in",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the gitanos who sing and the two gitanas who dance",
+     "subject_ids": [
+      "CH-17e142021263",
+      "CH-7ca568741cd7"
+     ],
+     "object": "and welcome"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "aquí están unos gitanos",
+     "same_as": [
+      "PO-0a39e79d1832"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "unas gitanillas milagrosas",
+     "same_as": [
+      "PO-0a39e79d1832"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "todavía\nPorfían que han de entrar á dar solacio\nÁ sus mercedes",
+     "same_as": [
+      "PO-646cd4f606c1"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "aunque la ocupación se les ha dicho,\nEn que están sus mercedes"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "aunque la ocupación se les ha dicho"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "Entren",
+     "same_as": [
+      "PO-a7aa0186579e"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "questions",
+     "words": "veremos\nSi nos podrán servir para la fiesta\nDel Corpus",
+     "same_as": [
+      "PO-a7aa0186579e"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "la fiesta\nDel Corpus, de quien yo soy mayordomo"
+    },
+    {
+     "key": "c9",
+     "saying": "y3",
+     "statement": "s8",
+     "stance": "calls_for",
+     "words": "Entren mucho en buen hora"
+    }
+   ]
+  },
+  {
+   "key": "let-them-not-steal-our-noses",
+   "work_passages": [
+    "WP-5d29ab8bcb41"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The warning.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Francisco de Humillos",
+       "id": "CH-feef3c2e56f0"
+      },
+      {
+       "role": "addressee",
+       "who": "El bachiller Pezuña",
+       "id": "CH-914112d41c2f"
+      }
+     ],
+     "words": "Por mí, ya los deseo"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pedro de la Rana",
+       "id": "CH-9a62b060b2fb"
+      },
+      {
+       "role": "addressee",
+       "who": "bac, alg, pan, hum, jar"
+      }
+     ],
+     "words": "¿Ellos no son gitanos? pues adviertan\nQue no nos hurten las narices"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El hombre que avisa",
+       "id": "CH-2f3ef1fd8720"
+      },
+      {
+       "role": "addressee",
+       "who": "Pedro de la Rana",
+       "id": "CH-9a62b060b2fb"
+      }
+     ],
+     "words": "Ellos,\nSin que los llamen, vienen"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "wishes",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Francisco de Humillos",
+     "subject_ids": [
+      "CH-feef3c2e56f0"
+     ],
+     "object": "for them already"
+    },
+    {
+     "key": "s2",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the gitanos who sing and the two gitanas who dance",
+     "subject_ids": [
+      "CH-17e142021263",
+      "CH-7ca568741cd7"
+     ],
+     "object": "gitanos",
+     "object_group": "COM.GITANO"
+    },
+    {
+     "key": "s3",
+     "relation": "steal",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the gitanos who sing and the two gitanas who dance",
+     "subject_ids": [
+      "CH-17e142021263",
+      "CH-7ca568741cd7"
+     ],
+     "object": "their noses",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "hurten",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s3"
+    },
+    {
+     "key": "s4",
+     "relation": "come",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the gitanos who sing and the two gitanas who dance",
+     "subject_ids": [
+      "CH-17e142021263",
+      "CH-7ca568741cd7"
+     ],
+     "object": "without being called"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Por mí, ya los deseo"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "¿Ellos no son gitanos?",
+     "same_as": [
+      "PO-0d32537d735a"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "forbids",
+     "words": "adviertan\nQue no nos hurten las narices",
+     "same_as": [
+      "PO-0d32537d735a"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "¿Ellos no son gitanos? pues adviertan",
+     "same_as": [
+      "PO-0d32537d735a"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Ellos,\nSin que los llamen, vienen"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "The name alone is the proof: nobody has seen them take anything",
+     "why_en": "«¿Ellos no son gitanos? pues»",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "y2",
+     "says_en": "The same man who would not insult an offender suspects these people before they come in",
+     "why_en": "He speaks both lines, on pages 232 and 234",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "two-well-dressed-gitanas",
+   "work_passages": [
+    "WP-53f0d2857a04"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "They sing to the council.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Los gitanos que cantan",
+       "id": "CH-17e142021263"
+      },
+      {
+       "role": "addressee",
+       "who": "alg, pan"
+      }
+     ],
+     "words": "Reverencia os hace el cuerpo,\nRegidores de Daganzo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "the two gitanas who dance",
+     "subject_ids": [
+      "CH-7ca568741cd7"
+     ],
+     "object": "well dressed",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s2",
+     "relation": "dance",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the two gitanas who dance",
+     "subject_ids": [
+      "CH-7ca568741cd7"
+     ],
+     "object": "to the ballad of the musicians",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s3",
+     "relation": "bow",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the gitanos who sing",
+     "subject_ids": [
+      "CH-17e142021263"
+     ],
+     "object": "to the councillors of Daganzo",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s4",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the councillors",
+     "object": "good men, with wit to fill the posts",
+     "ideas": [
+      {
+       "idea": "good",
+       "word": "Hombres buenos",
+       "against": false
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "dos gitanas bien aderezadas",
+     "same_as": [
+      "PO-8b08ba6e378e"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "al son de este romance, que han de cantar los músicos, ellas dancen"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Reverencia os hace el cuerpo,\nRegidores de Daganzo"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Hombres buenos de repente,\nHombres buenos de pensado;\nDe caletre prevenidos\nPara proveer los cargos"
+    }
+   ]
+  },
+  {
+   "key": "one-of-a-kind",
+   "work_passages": [
+    "WP-bdd83c905b70"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "What the council thinks of them.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Francisco de Humillos",
+       "id": "CH-feef3c2e56f0"
+      },
+      {
+       "role": "addressee",
+       "who": "jar, alg"
+      }
+     ],
+     "words": "Ellas y ellos son únicos y ralos"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Alonso Algarroba",
+       "id": "CH-89682bca315b"
+      },
+      {
+       "role": "addressee",
+       "who": "Francisco de Humillos",
+       "id": "CH-feef3c2e56f0"
+      }
+     ],
+     "words": "Algo tienen de espesos"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the gitanos who sing and the two gitanas who dance",
+     "subject_ids": [
+      "CH-17e142021263",
+      "CH-7ca568741cd7"
+     ],
+     "object": "unique and rare",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "admired",
+       "word": "únicos y ralos",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the gitanos who sing and the two gitanas who dance",
+     "subject_ids": [
+      "CH-17e142021263",
+      "CH-7ca568741cd7"
+     ],
+     "object": "somewhat thick",
+     "subject_group": "COM.GITANO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Ellas y ellos son únicos y ralos",
+     "same_as": [
+      "PO-e41cd51170cf"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Algo tienen de espesos",
+     "same_as": [
+      "PO-b04d8e02f0f3"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "«Espeso» may also call them dirty",
+     "why_en": "The word is the opposite of «ralo», and Algarroba lives by such corrections",
+     "sure": 1
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s2",
+     "what_en": "whether «espesos» means more than the opposite of «ralos»",
+     "mark": "undecided"
+    }
+   ]
+  },
+  {
+   "key": "as-the-winds-change",
+   "work_passages": [
+    "WP-1b4179c6b4d0"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The ballad goes on.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Los gitanos que cantan",
+       "id": "CH-17e142021263"
+      },
+      {
+       "role": "addressee",
+       "who": "alg, pan"
+      }
+     ],
+     "words": "Mudaremos nuestros bailes\nPor puntos, y á cada paso"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Los gitanos que cantan",
+       "id": "CH-17e142021263"
+      },
+      {
+       "role": "addressee",
+       "who": "alg, pan"
+      }
+     ],
+     "words": "¡Vivan de Daganzo los regidores,\nQue parecen palmas, puesto que son robles!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "will change",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the gitanos who sing and the two gitanas who dance",
+     "subject_ids": [
+      "CH-17e142021263",
+      "CH-7ca568741cd7"
+     ],
+     "object": "their dances at every step"
+    },
+    {
+     "key": "s2",
+     "relation": "change",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "women",
+     "object": "and it is nothing new"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s1"
+    },
+    {
+     "key": "s3",
+     "relation": "look",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the councillors",
+     "object": "like palms"
+    },
+    {
+     "key": "s4",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the councillors",
+     "object": "oaks"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s4",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Mudaremos nuestros bailes\nPor puntos, y á cada paso"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "mudarse las mujeres\nNo es nuevo ni extraño caso"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Pues mudarse las mujeres\nNo es nuevo ni extraño caso"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Que parecen palmas"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "puesto que son robles"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "puesto que son robles"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "The praise has a sting: an oak is a hard, coarse tree",
+     "why_en": "The bachelor says that the refrain displeases him in part (p. 236)",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "gitanos-are-devils",
+   "work_passages": [
+    "WP-d55714f29730"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A cry at the song.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Panduro",
+       "id": "CH-d786f5c086d0"
+      },
+      {
+       "role": "addressee",
+       "who": "Francisco de Humillos",
+       "id": "CH-feef3c2e56f0"
+      }
+     ],
+     "words": "Estos músicos hacen pepitoria\nDe su cantar"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Francisco de Humillos",
+       "id": "CH-feef3c2e56f0"
+      },
+      {
+       "role": "addressee",
+       "who": "Panduro",
+       "id": "CH-d786f5c086d0"
+      }
+     ],
+     "words": "Son diablos los gitanos"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "make",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the gitanos who sing",
+     "subject_ids": [
+      "CH-17e142021263"
+     ],
+     "object": "a stew of their singing"
+    },
+    {
+     "key": "s2",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "gitanos",
+     "object": "devils",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "devilish",
+       "word": "diablos",
+       "against": false
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Estos músicos hacen pepitoria\nDe su cantar"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Son diablos los gitanos",
+     "same_as": [
+      "PO-53aa7d61e022"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "From one song he makes a saying about all of them, and it may be praise",
+     "why_en": "«Los gitanos», with the article, while he enjoys the dance",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "is-this-how-the-town-is-ruled",
+   "work_passages": [
+    "WP-eb37b8377667"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The scolding and its price.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El sota-sacristán",
+       "id": "CH-42b2d399a985"
+      },
+      {
+       "role": "addressee",
+       "who": "alg, pan"
+      }
+     ],
+     "words": "¿Así se rige el pueblo, noramala,\nEntre guitarras, bailes y bureos?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El bachiller Pezuña",
+       "id": "CH-914112d41c2f"
+      },
+      {
+       "role": "addressee",
+       "who": "alg, jar"
+      }
+     ],
+     "words": "se ha de mantear este bellaco"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "so much pastime",
+     "object": "for rogues"
+    },
+    {
+     "key": "s2",
+     "relation": "is ruled",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the town",
+     "object": "among guitars, dances and revels"
+    },
+    {
+     "key": "s3",
+     "relation": "be tossed",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the under-sacristan",
+     "subject_ids": [
+      "CH-42b2d399a985"
+     ],
+     "object": "in a blanket"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the under-sacristan",
+     "subject_ids": [
+      "CH-42b2d399a985"
+     ],
+     "object": "a fool, shameless and insolent",
+     "ideas": [
+      {
+       "idea": "dull",
+       "word": "Necio",
+       "against": false
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Que es de bellacos tanto pasatiempo"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "¿Así se rige el pueblo, noramala,\nEntre guitarras, bailes y bureos?"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "Que se ha de mantear este bellaco",
+     "same_as": [
+      "PO-5b3df203a541"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Necio, desvergonzado é insolente",
+     "same_as": [
+      "PO-5b3df203a541"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "let-no-gitanos-be-left-out",
+   "work_passages": [
+    "WP-464ed7188d55"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "All to the blanket.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El bachiller Pezuña",
+       "id": "CH-914112d41c2f"
+      },
+      {
+       "role": "addressee",
+       "who": "git, bai, alg, jar"
+      }
+     ],
+     "words": "Asgan, pues, todos\nSin que queden gitanos ni gitanas"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El sota-sacristán",
+       "id": "CH-42b2d399a985"
+      }
+     ],
+     "words": "¡Dios, que va de veras!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "take hold",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "all",
+     "object": "of the blanket"
+    },
+    {
+     "key": "s2",
+     "relation": "are left out",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "gitanos",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "this",
+     "object": "in earnest"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "Asgan, pues, todos",
+     "same_as": [
+      "PO-a6b1f0f27b3c"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "forbids",
+     "words": "Sin que queden gitanos ni gitanas",
+     "same_as": [
+      "PO-a6b1f0f27b3c"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "¡Dios, que va de veras!"
+    }
+   ]
+  },
+  {
+   "key": "come-to-my-house",
+   "work_passages": [
+    "WP-c9b6ac03076c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The end.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El bachiller Pezuña",
+       "id": "CH-914112d41c2f"
+      },
+      {
+       "role": "addressee",
+       "who": "Los gitanos que cantan",
+       "id": "CH-17e142021263"
+      }
+     ],
+     "words": "Vénganse los gitanos á mi casa;\nQue tengo qué decilles"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Los gitanos que cantan",
+       "id": "CH-17e142021263"
+      },
+      {
+       "role": "addressee",
+       "who": "El bachiller Pezuña",
+       "id": "CH-914112d41c2f"
+      }
+     ],
+     "words": "Tras ti vamos"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El bachiller Pezuña",
+       "id": "CH-914112d41c2f"
+      },
+      {
+       "role": "addressee",
+       "who": "alg, pan, esc"
+      }
+     ],
+     "words": "Quedarse ha la elección para mañana"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Los gitanos que cantan",
+       "id": "CH-17e142021263"
+      },
+      {
+       "role": "addressee",
+       "who": "El bachiller Pezuña",
+       "id": "CH-914112d41c2f"
+      }
+     ],
+     "words": "¿Cantaremos, señor?"
+    },
+    {
+     "key": "y5",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El bachiller Pezuña",
+       "id": "CH-914112d41c2f"
+      },
+      {
+       "role": "addressee",
+       "who": "Los gitanos que cantan",
+       "id": "CH-17e142021263"
+      }
+     ],
+     "words": "Lo que quisiéredes",
+     "answers": "y4"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "come",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the gitanos who sing and the two gitanas who dance",
+     "subject_ids": [
+      "CH-17e142021263",
+      "CH-7ca568741cd7"
+     ],
+     "object": "to his house",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s2",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "the bachelor Pezuña",
+     "subject_ids": [
+      "CH-914112d41c2f"
+     ],
+     "object": "something to tell them"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s1"
+    },
+    {
+     "key": "s3",
+     "relation": "follow",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the gitanos who sing and the two gitanas who dance",
+     "subject_ids": [
+      "CH-17e142021263",
+      "CH-7ca568741cd7"
+     ],
+     "object": "him",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s4",
+     "relation": "is left",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the election",
+     "object": "for the next day"
+    },
+    {
+     "key": "s5",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the bachelor Pezuña",
+     "subject_ids": [
+      "CH-914112d41c2f"
+     ],
+     "object": "his vote to Rana"
+    },
+    {
+     "key": "s6",
+     "relation": "will sing",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the gitanos who sing",
+     "subject_ids": [
+      "CH-17e142021263"
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "sing",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the gitanos who sing",
+     "subject_ids": [
+      "CH-17e142021263"
+     ],
+     "object": "whatever they like"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "Vénganse los gitanos á mi casa",
+     "same_as": [
+      "PO-8d0c1fbd2ede"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "tengo qué decilles",
+     "same_as": [
+      "PO-8d0c1fbd2ede"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Que tengo qué decilles",
+     "same_as": [
+      "PO-8d0c1fbd2ede"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Tras ti vamos",
+     "same_as": [
+      "PO-965e279eb9d0"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Quedarse ha la elección para mañana"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "desde luego doy mi voto á Rana"
+    },
+    {
+     "key": "c7",
+     "saying": "y4",
+     "statement": "s6",
+     "stance": "questions",
+     "words": "¿Cantaremos, señor?"
+    },
+    {
+     "key": "c8",
+     "saying": "y5",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "Lo que quisiéredes"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y4",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "They may sing whatever they like.",
+     "answer": "y5",
+     "words": "Lo que quisiéredes"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s2",
+     "what_en": "what the bachelor wants to tell them",
+     "mark": "not_stated"
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "work": "WK-6658bf1d9ae3",
+   "speaker": "the narrator",
+   "name_es": "El narrador",
+   "name_en": "The narrator",
+   "stands": "other"
+  },
+  {
+   "work": "WK-6658bf1d9ae3",
+   "speaker": "Alonso Algarroba",
+   "name_es": "Alonso Algarroba",
+   "name_en": "Alonso Algarroba",
+   "stands": "other"
+  },
+  {
+   "work": "WK-6658bf1d9ae3",
+   "speaker": "El bachiller Pezuña",
+   "name_es": "El bachiller Pezuña",
+   "name_en": "The bachelor Pezuña",
+   "stands": "other"
+  },
+  {
+   "work": "WK-6658bf1d9ae3",
+   "speaker": "Pedro Estornudo, el escribano",
+   "name_es": "Pedro Estornudo, el escribano",
+   "name_en": "Pedro Estornudo, the clerk",
+   "stands": "other"
+  },
+  {
+   "work": "WK-6658bf1d9ae3",
+   "speaker": "Francisco de Humillos",
+   "name_es": "Francisco de Humillos",
+   "name_en": "Francisco de Humillos",
+   "stands": "other"
+  },
+  {
+   "work": "WK-6658bf1d9ae3",
+   "speaker": "Pedro de la Rana",
+   "name_es": "Pedro de la Rana",
+   "name_en": "Pedro de la Rana",
+   "stands": "other"
+  },
+  {
+   "work": "WK-6658bf1d9ae3",
+   "speaker": "Miguel Jarrete",
+   "name_es": "Miguel Jarrete",
+   "name_en": "Miguel Jarrete",
+   "stands": "other"
+  },
+  {
+   "work": "WK-6658bf1d9ae3",
+   "speaker": "El hombre que avisa",
+   "name_es": "El hombre que avisa",
+   "name_en": "The man who brings word",
+   "stands": "other"
+  },
+  {
+   "work": "WK-6658bf1d9ae3",
+   "speaker": "Panduro",
+   "name_es": "Panduro",
+   "name_en": "Panduro",
+   "stands": "other"
+  },
+  {
+   "work": "WK-6658bf1d9ae3",
+   "speaker": "Los gitanos que cantan",
+   "name_es": "Los gitanos que cantan",
+   "name_en": "The gitanos who sing",
+   "stands": "own"
+  },
+  {
+   "work": "WK-6658bf1d9ae3",
+   "speaker": "El sota-sacristán",
+   "name_es": "El sota-sacristán",
+   "name_en": "The under-sacristan",
+   "stands": "other"
+  }
+ ],
+ "voice_people": [
+  {
+   "work": "WK-6658bf1d9ae3",
+   "speaker": "Alonso Algarroba",
+   "id": "CH-89682bca315b",
+   "how": "is"
+  },
+  {
+   "work": "WK-6658bf1d9ae3",
+   "speaker": "El bachiller Pezuña",
+   "id": "CH-914112d41c2f",
+   "how": "is"
+  },
+  {
+   "work": "WK-6658bf1d9ae3",
+   "speaker": "Pedro Estornudo, el escribano",
+   "id": "CH-132ad89c1c26",
+   "how": "is"
+  },
+  {
+   "work": "WK-6658bf1d9ae3",
+   "speaker": "Francisco de Humillos",
+   "id": "CH-feef3c2e56f0",
+   "how": "is"
+  },
+  {
+   "work": "WK-6658bf1d9ae3",
+   "speaker": "Pedro de la Rana",
+   "id": "CH-9a62b060b2fb",
+   "how": "is"
+  },
+  {
+   "work": "WK-6658bf1d9ae3",
+   "speaker": "Miguel Jarrete",
+   "id": "CH-f0f6e8484f8c",
+   "how": "is"
+  },
+  {
+   "work": "WK-6658bf1d9ae3",
+   "speaker": "El hombre que avisa",
+   "id": "CH-2f3ef1fd8720",
+   "how": "is"
+  },
+  {
+   "work": "WK-6658bf1d9ae3",
+   "speaker": "Panduro",
+   "id": "CH-d786f5c086d0",
+   "how": "is"
+  },
+  {
+   "work": "WK-6658bf1d9ae3",
+   "speaker": "Los gitanos que cantan",
+   "id": "CH-17e142021263",
+   "how": "is"
+  },
+  {
+   "work": "WK-6658bf1d9ae3",
+   "speaker": "El sota-sacristán",
+   "id": "CH-42b2d399a985",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "character": "CH-17e142021263",
+   "rank": "commoner",
+   "living": "show",
+   "words": {
+    "rank": "gitanos",
+    "living": "los músicos de gitanos"
+   }
+  },
+  {
+   "character": "CH-7ca568741cd7",
+   "rank": "commoner",
+   "living": "show",
+   "words": {
+    "rank": "gitanas",
+    "living": "ellas dancen"
+   }
+  },
+  {
+   "character": "CH-9a62b060b2fb",
+   "rank": "commoner",
+   "living": "land",
+   "words": {
+    "rank": "labradores",
+    "living": "HUMILLOS, RANA, BERROCAL y JARRETE, labradores"
+   }
+  },
+  {
+   "character": "CH-feef3c2e56f0",
+   "rank": "commoner",
+   "living": "land",
+   "words": {
+    "rank": "labradores",
+    "living": "HUMILLOS, RANA, BERROCAL y JARRETE, labradores"
+   }
+  },
+  {
+   "character": "CH-f0f6e8484f8c",
+   "rank": "commoner",
+   "living": "land",
+   "words": {
+    "rank": "labradores",
+    "living": "Sé calzar un arado bravamente"
+   }
+  },
+  {
+   "character": "CH-5eb6360c9c7a",
+   "rank": "commoner",
+   "living": "land",
+   "words": {
+    "rank": "labradores",
+    "living": "HUMILLOS, RANA, BERROCAL y JARRETE, labradores"
+   }
+  },
+  {
+   "character": "CH-914112d41c2f",
+   "rank": "not_stated",
+   "living": "not_stated",
+   "why_en": "He leads the council and is steward of Corpus Christi, and it is not said what he lives from"
+  },
+  {
+   "character": "CH-89682bca315b",
+   "rank": "commoner",
+   "living": "office",
+   "words": {
+    "rank": "regidores",
+    "living": "regidores"
+   }
+  },
+  {
+   "character": "CH-d786f5c086d0",
+   "rank": "commoner",
+   "living": "office",
+   "words": {
+    "rank": "regidores",
+    "living": "regidores"
+   }
+  },
+  {
+   "character": "CH-132ad89c1c26",
+   "rank": "commoner",
+   "living": "office",
+   "words": {
+    "rank": "EL ESBRIBANO",
+    "living": "EL ESBRIBANO"
+   },
+   "why_en": "He is the clerk of the council"
+  },
+  {
+   "character": "CH-42b2d399a985",
+   "rank": "clergy",
+   "living": "church",
+   "words": {
+    "rank": "UN SOTA-SACRISTÁN",
+    "living": "UN SOTA-SACRISTÁN"
+   },
+   "why_en": "He says that he is a priest or tonsured, and the bachelor does not believe that he is a priest"
+  },
+  {
+   "character": "CH-2f3ef1fd8720",
+   "rank": "not_stated",
+   "living": "not_stated",
+   "why_en": "He only brings the message"
+  },
+  {
+   "work": "WK-6658bf1d9ae3",
+   "speaker": "the narrator",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  }
+ ],
+ "judgements": [
+  {
+   "record": "CH-17e142021263",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-7ca568741cd7",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-9a62b060b2fb",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-feef3c2e56f0",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-f0f6e8484f8c",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-5eb6360c9c7a",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-914112d41c2f",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-89682bca315b",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "A councillor of a village of farmers, with wine jars at home. He corrects others with reason and is caught out himself."
+  },
+  {
+   "record": "CH-d786f5c086d0",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-132ad89c1c26",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-42b2d399a985",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-2f3ef1fd8720",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-bb37cb87b17a",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-bb37cb87b17a",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-f51ba586f75b",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-f51ba586f75b",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-95c6211d50c0",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-95c6211d50c0",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-72ee5c774776",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-72ee5c774776",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-31ab2a6ea38f",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-31ab2a6ea38f",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-6f2f65ab9772",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-6f2f65ab9772",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-a8957955837f",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-a8957955837f",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-2a28926d307f",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-2a28926d307f",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-6ffefd9f5184",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-6ffefd9f5184",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-7d8184d8baef",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-7d8184d8baef",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "bad",
+   "why_en": "The saying takes deaf and mute people for those who notice least."
+  },
+  {
+   "record": "PO-0a39e79d1832",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-0a39e79d1832",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-646cd4f606c1",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-646cd4f606c1",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-a7aa0186579e",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-a7aa0186579e",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-0d32537d735a",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-0d32537d735a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-8b08ba6e378e",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-8b08ba6e378e",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-e41cd51170cf",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-e41cd51170cf",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-b04d8e02f0f3",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-b04d8e02f0f3",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-53aa7d61e022",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-53aa7d61e022",
+   "matter": "favour",
+   "reading_1": "cannot_tell",
+   "reading_2": "cannot_tell"
+  },
+  {
+   "record": "PO-a6b1f0f27b3c",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-a6b1f0f27b3c",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-8d0c1fbd2ede",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "beside",
+   "settled": "decides",
+   "why_en": "They follow his order and ask him whether they are to sing."
+  },
+  {
+   "record": "PO-8d0c1fbd2ede",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-965e279eb9d0",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-965e279eb9d0",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-5b3df203a541",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-5b3df203a541",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-f00d4ea13029",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-f00d4ea13029",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-f1eacbdc05aa",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-f1eacbdc05aa",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-2e72766f90d8",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-2e72766f90d8",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-7e8882aa89a3",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-7e8882aa89a3",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-e7d5533e7907",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-e7d5533e7907",
+   "matter": "favour",
+   "reading_1": "cannot_tell",
+   "reading_2": "cannot_tell"
+  }
+ ],
+ "placed": [
+  {
+   "record": "SC-b9d6aa4c1582",
+   "words": "Un sordo ó mudo\nLo podrá echar de ver desde una legua",
+   "group": "HEA.DISABILITY",
+   "about": "group"
+  },
+  {
+   "record": "SC-f9a7a9ff29b9",
+   "words": "aquí están unos gitanos",
+   "group": "COM.GITANO",
+   "about": "these"
+  },
+  {
+   "record": "SC-f00d4ea13029",
+   "words": "unas gitanillas milagrosas",
+   "group": "COM.GITANO",
+   "about": "these"
+  },
+  {
+   "record": "SC-67aa2a3eb37f",
+   "words": "todavía\nPorfían que han de entrar á dar solacio\nÁ sus mercedes",
+   "group": "COM.GITANO",
+   "about": "these"
+  },
+  {
+   "record": "SC-e9d385eda408",
+   "words": "Entren",
+   "group": "COM.GITANO",
+   "about": "these"
+  },
+  {
+   "record": "SC-f1eacbdc05aa",
+   "words": "veremos\nSi nos podrán servir para la fiesta\nDel Corpus",
+   "group": "COM.GITANO",
+   "about": "these"
+  },
+  {
+   "record": "SC-2e72766f90d8",
+   "words": "adviertan\nQue no nos hurten las narices",
+   "group": "COM.GITANO",
+   "about": "these"
+  },
+  {
+   "record": "SC-555e58399ea8",
+   "words": "dos gitanas bien aderezadas",
+   "group": "COM.GITANO",
+   "about": "these"
+  },
+  {
+   "record": "SC-36b5bc6b7fb5",
+   "words": "al son de este romance, que han de cantar los músicos, ellas dancen",
+   "group": "COM.GITANO",
+   "about": "these"
+  },
+  {
+   "record": "SC-6905c9faef32",
+   "words": "Reverencia os hace el cuerpo,\nRegidores de Daganzo",
+   "group": "COM.GITANO",
+   "about": "these"
+  },
+  {
+   "record": "SC-7e8882aa89a3",
+   "words": "Ellas y ellos son únicos y ralos",
+   "group": "COM.GITANO",
+   "about": "these"
+  },
+  {
+   "record": "SC-fd5367e023bd",
+   "words": "Algo tienen de espesos",
+   "group": "COM.GITANO",
+   "about": "these"
+  },
+  {
+   "record": "SC-e7d5533e7907",
+   "words": "Son diablos los gitanos",
+   "group": "COM.GITANO",
+   "about": "group"
+  },
+  {
+   "record": "SC-5ac8eec5e818",
+   "words": "Sin que queden gitanos ni gitanas",
+   "group": "COM.GITANO",
+   "about": "group"
+  },
+  {
+   "record": "SC-76b178a36f22",
+   "words": "Vénganse los gitanos á mi casa",
+   "group": "COM.GITANO",
+   "about": "these"
+  },
+  {
+   "record": "SC-68d5dc02e0fe",
+   "words": "Tras ti vamos",
+   "group": "COM.GITANO",
+   "about": "these"
+  }
+ ],
+ "trait_ideas": [
+  {
+   "record": "PO-f51ba586f75b",
+   "words": "Cristiano viejo",
+   "idea": "clean_blood"
+  },
+  {
+   "record": "PO-6f2f65ab9772",
+   "words": "cristiano viejo",
+   "idea": "clean_blood"
+  },
+  {
+   "record": "PO-a8957955837f",
+   "words": "cristiano viejo",
+   "idea": "clean_blood"
+  },
+  {
+   "record": "PO-0a39e79d1832",
+   "words": "milagrosas",
+   "idea": "admired"
+  },
+  {
+   "record": "PO-0d32537d735a",
+   "words": "hurten",
+   "idea": "thief"
+  },
+  {
+   "record": "PO-e41cd51170cf",
+   "words": "únicos y ralos",
+   "idea": "admired"
+  },
+  {
+   "record": "PO-53aa7d61e022",
+   "words": "diablos",
+   "idea": "devilish"
+  },
+  {
+   "record": "PO-5b3df203a541",
+   "words": "Necio",
+   "idea": "dull"
+  }
+ ],
+ "sides": [
+  {
+   "work": "WK-6658bf1d9ae3",
+   "speaker": "Los gitanos que cantan",
+   "group": "COM.GITANO",
+   "stands": "own",
+   "why_en": "They are the gitanos who sing"
+  }
+ ]
+}
