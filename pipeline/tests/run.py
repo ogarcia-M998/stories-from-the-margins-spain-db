@@ -312,6 +312,9 @@ def who_says_what_is_no_claim():
     v=dict(source=src,speaker='the clerk',name_es='El escribano',name_en='The clerk',stands='other',year=1583); who=q('select distinct speaker from v_words_said'); assert who and not q('select 1 from v_words_said where voice_en is not null')
     v['speaker']=who[0][0]; put('data/sayings/voices.json',dict(schema=1,batch='voices',created_by='t',created_on='2026-12-27',reports=['t/r.md'],voices=[v])); build(); assert q('select distinct voice_es,voice_en,stands,year,carried_by_en from v_words_said where speaker=?',v['speaker'])==[('El escribano','The clerk','other',1583,None)]
     r,_=export(); assert not r.returncode,r.stderr[-400:]
+    # words that name the group may speak of one person: until somebody judges it, "about" is empty
+    g_=copy.deepcopy(j); g_['texts'][0]['statements'][1]['subject_group']='LEG.ENSLAVED'; old_=open(B+'/data/sayings/who.json').read(); put('data/sayings/who.json',g_); build(); assert q("select distinct group_code,shown_under,about from v_words_said where group_code is not null")==[('LEG.ENSLAVED','LEG.ENSLAVED',None)],q("select distinct group_code,shown_under,about from v_words_said")
+    put('data/sayings/who.json',json.loads(old_)); build()
     # the side of a voice for one group is judged apart, and the rest repeats that of the whole paper
     sd=dict(source=src,speaker=v['speaker'],group='LEG.ENSLAVED',stands='own',why_en='t'); sides=lambda *L:put('data/sayings/sides.json',dict(schema=1,batch='sides',created_by='t',created_on='2026-12-29',reports=['t/r.md'],sides=list(L)))
     sides(sd); build(); assert q('select distinct stands,stands_here,side_judged from v_words_said where shown_under is null and speaker=?',v['speaker'])==[('other','other',0)]
