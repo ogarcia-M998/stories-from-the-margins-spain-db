@@ -558,7 +558,7 @@
   {
    "record": "PO-7d2b8b331bf6",
    "words": "de villano",
-   "idea": "rustic"
+   "idea": "low_born"
   },
   {
    "record": "PO-d972f5951046",
@@ -4575,6 +4575,19 @@
    "words": "si pega, pega",
    "group": "OCC.HEALER",
    "about": "person"
+  }
+ ],
+ "corrections": [
+  {
+   "table": "trait",
+   "id": "PO-7d2b8b331bf6",
+   "words": "de villano",
+   "field": "idea",
+   "before": "rustic",
+   "after": "low_born",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 30 de diciembre de 2026. Las palabras solo nombran el nacimiento o la condición baja de la persona. Desde hoy eso tiene su propia idea, «de baja condición».",
+   "on": "2026-12-30"
   }
  ]
 }

@@ -231,6 +231,13 @@
      "object": "with blood of lesser quality",
      "subject_ids": [
       "CH-516316c64f58"
+     ],
+     "ideas": [
+      {
+       "idea": "low_born",
+       "word": "menor calidad",
+       "against": false
+      }
      ]
     },
     {
@@ -2665,7 +2672,13 @@
      "subject_ids": [
       "CH-522d36b2c022"
      ],
-     "object": "his obscure condition"
+     "object": "his obscure condition",
+     "ideas": [
+      {
+       "idea": "low_born",
+       "word": "oscura condicion"
+      }
+     ]
     },
     {
      "key": "s2",
@@ -2698,8 +2711,8 @@
      "subject_group": "DIS.AGERMANADO",
      "ideas": [
       {
-       "idea": "unworthy",
-       "word": "nada"
+       "idea": "low_born",
+       "word": "la nada de mi orígen"
       }
      ]
     },
@@ -2826,7 +2839,13 @@
       "CH-522d36b2c022"
      ],
      "object": "of humble condition",
-     "subject_group": "DIS.AGERMANADO"
+     "subject_group": "DIS.AGERMANADO",
+     "ideas": [
+      {
+       "idea": "low_born",
+       "word": "humilde"
+      }
+     ]
     },
     {
      "key": "s2",
@@ -2843,6 +2862,10 @@
       {
        "idea": "poor",
        "word": "Pobre"
+      },
+      {
+       "idea": "low_born",
+       "word": "oscuro"
       }
      ]
     },
@@ -5648,6 +5671,10 @@
       {
        "idea": "infamous",
        "word": "infaman"
+      },
+      {
+       "idea": "low_born",
+       "word": "plebe"
       }
      ]
     },
@@ -7837,7 +7864,14 @@
       "CH-1f12494cdd3c",
       "CH-b5b12a27711a"
      ],
-     "subject_group": "DIS.AGERMANADO"
+     "subject_group": "DIS.AGERMANADO",
+     "ideas": [
+      {
+       "idea": "low_born",
+       "word": "plebeyo orígen",
+       "against": true
+      }
+     ]
     },
     {
      "key": "l1",
@@ -10535,7 +10569,7 @@
   {
    "record": "PO-510a13295a48",
    "words": "nada de mi orígen",
-   "idea": "unworthy"
+   "idea": "low_born"
   },
   {
    "record": "PO-bc8150586151",
@@ -10761,6 +10795,30 @@
    "record": "PO-84d42a291f64",
    "words": "venenosa sierpe",
    "idea": "harmful"
+  }
+ ],
+ "corrections": [
+  {
+   "table": "text",
+   "text": "in-the-nothing-of-my-origin",
+   "record": "in-the-nothing-of-my-origin",
+   "field": "statements.s3.ideas",
+   "before": "unworthy:nada",
+   "after": "low_born:la nada de mi orígen",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 30 de diciembre de 2026. Las palabras solo nombran el nacimiento o la condición baja de la persona. Desde hoy eso tiene su propia idea, «de baja condición».",
+   "on": "2026-12-30"
+  },
+  {
+   "table": "trait",
+   "id": "PO-510a13295a48",
+   "words": "nada de mi orígen",
+   "field": "idea",
+   "before": "unworthy",
+   "after": "low_born",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 30 de diciembre de 2026. Las palabras solo nombran el nacimiento o la condición baja de la persona. Desde hoy eso tiene su propia idea, «de baja condición».",
+   "on": "2026-12-30"
   }
  ]
 }
