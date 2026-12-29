@@ -634,6 +634,13 @@ def a_signature_in_a_new_batch_does_not_draw_a_statement_away_from_its_page():
     for f1,f2 in((dict(page='f. 5'),dict(page='f. 90')),(dict(page=None),dict(page=None))):
         reset(); build(); one('sig-01','t/sig1.md',f1,'Doctor Mendoza manda que Inés Prova quede presa en esta villa'); build(); before=at(); assert 'manda' in before['sig-01'],before
         one('sig-02','t/sig2.md',f2,'firmó el Doctor Mendoza'); build(); now=at(); assert now['sig-01']==before['sig-01'] and now['sig-02'].startswith('firmó'),now
+@test
+def english_from_the_translations_fills_only_what_is_empty_and_only_the_very_text():
+    reset(); build(); again(lambda d:(d['persons']['ines'].update(summary_es='Tejedora de Granada.'),d['persons']['boy'].update(summary_es='Hijo de Inés.',summary_en='Son of Inés.',translation_status='reviewed'),d['persons']['judge'].update(summary_es='Juez de Toledo.')))
+    put('data/translations/one.json',[dict(es='Tejedora de Granada.',en='A weaver from Granada.'),dict(es='Hijo de Inés.',en='WRONG'),dict(es='Juez de Toledo',en='WRONG'),dict(es='Proceso de Inés',en='Trial of Inés',status='machine')]); build()
+    L={s:(a,b) for s,a,b in q('select summary_es,summary_en,translation_status from persons where summary_es is not null')}
+    assert L['Tejedora de Granada.']==('A weaver from Granada.','machine') and L['Hijo de Inés.']==('Son of Inés.','reviewed') and L['Juez de Toledo.']==(None,None),L
+    assert q("select title_en,translation_status from events where title_es='Proceso de Inés'")==[('Trial of Inés','machine')]
 
 if __name__=='__main__':
     bad=0; a=sys.argv[1] if len(sys.argv)>1 else ''; k,n=map(int,a.split('/')) if '/' in a else (0,0)

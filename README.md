@@ -33,16 +33,16 @@ This repository contains the ongoing work of documenting people, families, event
    - Open, queryable dataset  
    - Clear documentation of uncertainty and source criticism
 
-### The database today: release 6.0.86
+### The database today: release 6.0.87
 
 | | |
 |---|---|
-| People | 26,595 (25,036 with a name) |
-| Events | 7,779 |
-| Statements, each with its source | 153,198 |
-| Sources | 5,533 |
-| Passages copied from documents | 43,959 |
-| Sums of money | 2,697 |
+| People | 26,742 (25,161 with a name) |
+| Events | 7,885 |
+| Statements, each with its source | 154,752 |
+| Sources | 5,536 |
+| Passages copied from documents | 44,302 |
+| Sums of money | 2,698 |
 
 People appear with their full names, as the sources give them.
 
@@ -57,7 +57,7 @@ An AI-assisted historical research corpus whose claims can be traced to their so
 - It is what we have read, not a sample of the past. A rise in one decade may be a rise in our reading.
 - A group name is what somebody called somebody. It does not say what the person was, and a surname proves nothing.
 - Documents were read, entered and summarised by AI models under human direction. No person has checked most of it. The fields `verification`, `evidence`, `assumed` and `derived` say how far each row can be trusted.
-- Most statements have no transcription yet: 126,038 are linked to words copied from a source, and for 100,641 it has been judged that those words support them. How everything was read is counted in [docs/PROVENANCE.md](docs/PROVENANCE.md).
+- Most statements have no transcription yet: 127,257 are linked to words copied from a source, and for 101,848 it has been judged that those words support them. How everything was read is counted in [docs/PROVENANCE.md](docs/PROVENANCE.md).
 - Summaries are in Spanish. The labels of the codes are in Spanish and English.
 - Coordinates come from an AI model and have not been checked.
 
@@ -90,4 +90,4 @@ The design has passed through five rounds of critical review. The data keeps gro
 Words copied from archives and books keep the terms of whoever holds them.
 
 ### Citation
-If you use this work, please cite the repository and acknowledge the project “Stories from the Margins – Spain”, release 6.0.86. For a single fact, cite its source (shelfmark and page) and its identifier `H-…`.
+If you use this work, please cite the repository and acknowledge the project “Stories from the Margins – Spain”, release 6.0.87. For a single fact, cite its source (shelfmark and page) and its identifier `H-…`.

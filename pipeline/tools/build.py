@@ -745,6 +745,15 @@ def compute(batches,today,known_ledger,public,av):
         for x in read_json(f):
             if x['es'] in tra and tra[x['es']]['text_en']!=x['en'] and tra[x['es']]['status']==x.get('status','machine'): stop(f'data/translations: two English texts for "{x["es"][:60]}"')
             if x['es'] not in tra or x.get('status')=='reviewed': tra[x['es']]=dict(text_es=x['es'],text_en=x['en'],status=x.get('status','machine'))
+    # an English text of ours that no batch gives comes from data/translations, by the very Spanish text; when the Spanish changes, its old English no longer applies
+    def in_english(L,status,*F):
+        for o in L:
+            for f in F:
+                t=tra.get(o.get(f+'_es')) if not o.get(f+'_en') else None
+                if t:
+                    o[f+'_en']=t['text_en']
+                    if status and (t['status']=='machine' or not o.get('translation_status')): o['translation_status']=t['status']
+    in_english(pers,1,'summary','life_story'); in_english(ev2,1,'title','description'); in_english(col2,0,'description')
     # --- hypotheses, searches, objections
     folder=lambda t:[y for f in files('data/'+t) for y in read_json(f)]; hyp=folder('hypotheses'); hev=[]
     for h in hyp:
