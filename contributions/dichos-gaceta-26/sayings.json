@@ -1,0 +1,1770 @@
+{
+ "schema": 1,
+ "batch": "dichos-gaceta-26",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-29",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "dichos-gaceta-26/report.md"
+ ],
+ "notes": "Every document of the list, in a random order (seed 20261228), taken apart whole.",
+ "texts": [
+  {
+   "key": "dichos-gaceta-26-045e",
+   "passages": [
+    "T-fb3af8e915c5"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Cazorla, November 1886. The gitano Domingo Camacho and a companion without a name are called as witnesses. Of the companion it is noted that he \"is decently dressed\" and has a watch.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "providencia con esta fecha mandando se cite",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the judge of Cazorla, 20 November 1886"
+      },
+      {
+       "role": "addressee",
+       "who": "Domingo Camacho and another man",
+       "group": "COM.GITANO"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "threatens",
+     "words": "bajo apercibimiento de que si no lo realizan",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the judge"
+      },
+      {
+       "role": "addressee",
+       "who": "Domingo Camacho and the other man",
+       "group": "COM.GITANO"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Domingo Camacho",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "gitano",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s2",
+     "subject": "the other man",
+     "relation": "is dressed",
+     "kind": "like",
+     "holds": "for_now",
+     "object": "decently",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "decentemente"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "Domingo Camacho and the other man",
+     "relation": "make before the court",
+     "kind": "acts",
+     "holds": "once",
+     "object": "a statement",
+     "subject_group": "COM.GITANO",
+     "pieces": {
+      "when": "within ten days"
+     }
+    },
+    {
+     "key": "s4",
+     "subject": "the two men, if they do not come",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "fined",
+     "subject_group": "COM.GITANO",
+     "amount": "5"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "al gitano Domingo Camacho"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "usa reloj y está vestido decentemente"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "comparezcan en este Juzgado á prestar declaración en la referida causa"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "incurrirán en la multa de 5 á 50 pesetas"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-26-380d",
+   "passages": [
+    "T-9432a3b448bf"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Illescas, December 1892. Four men have escaped from gaol. The description of the first, Manuel Quirós Montoya, ends in one word: \"gitano\".",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "requiero á todas las Autoridades judiciales",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Enrique Aguilera de Paz, judge of Illescas, 15 December 1892"
+      },
+      {
+       "role": "addressee",
+       "who": "the authorities",
+       "group": "LEG.PRISONER"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the four prisoners",
+     "relation": "escaped from",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the gaol of Illescas",
+     "subject_group": "LEG.PRISONER",
+     "amount": "4",
+     "ideas": [
+      {
+       "idea": "fugitive",
+       "word": "fugado"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "Manuel Quirós Montoya",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "gitano",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s3",
+     "subject": "Manuel Quirós Montoya",
+     "relation": "is in colour",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "sallow",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s4",
+     "subject": "the four prisoners",
+     "relation": "are looked for and",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "caught",
+     "subject_group": "LEG.PRISONER"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "se han fugado de la cárcel correccional de este partido los presos"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "no usa barba ni bigote, gitano"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Manuel Quirós Montoya, de treinta años de edad, soltero, color cetrino"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "procedan á la busca, detención y captura de los referidos fugados"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-26-421d",
+   "passages": [
+    "T-3fb5147c3b18",
+    "T-50951917bb6c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Zafra, October 1908. Two asses taken from the door of a shepherds' hut. \"It is supposed\" that the thieves are some unknown gitanos who had passed that afternoon. That they passed is all that is told against them.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "Por el presente excito el celo de todas las Autoridades",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Manuel Romero González, judge of Zafra, 2 October 1908"
+      },
+      {
+       "role": "addressee",
+       "who": "the authorities",
+       "group": "COM.GITANO"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "some unknown gitanos",
+     "relation": "stole",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the two asses",
+     "subject_group": "COM.GITANO",
+     "amount": "2",
+     "ideas": [
+      {
+       "idea": "suspect",
+       "word": "supone"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the gitanos",
+     "relation": "passed that afternoon by",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the pasture",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s3",
+     "subject": "the two asses",
+     "relation": "are looked for and",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "found",
+     "object_group": "COM.GITANO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "leaves_open",
+     "words": "se supone que los autores de tal sustracción sean unos gitanos desconocidos"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "en la tarde de dicho día pasaron por la referida dehesa como en dirección á Llerena"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "procedan á la busca y rescate de las dos caballerías"
+    }
+   ],
+   "markers": [
+    {
+     "words": "se supone",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c1",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "sure": 2,
+     "says_en": "Passing by is the only ground that the edict gives for the suspicion",
+     "why_en": "\"pasaron por la referida dehesa\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-26-421e",
+   "passages": [
+    "T-80fe331c98db"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Fuente de Cantos, September 1908. Juan Moreno Soto, 21, and Carmen Pérez Cano, 23, gitanos without a known home, are called to be tried in Badajoz for four stolen mares.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "ordenando se cite y emplace á los procesados",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Aurelio Conejo y Sola, judge of Fuente de Cantos, 18 August 1908"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan Moreno Soto and Carmen Pérez Cano",
+       "group": "COM.GITANO"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Juan Moreno Soto and Carmen Pérez Cano",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "gitanos",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s2",
+     "subject": "Juan Moreno Soto and Carmen Pérez Cano",
+     "relation": "are on trial for stealing",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "four mares",
+     "subject_group": "COM.GITANO",
+     "amount": "4",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "hurto"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "Juan Moreno Soto and Carmen Pérez Cano",
+     "relation": "come before",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the court of Badajoz",
+     "subject_group": "COM.GITANO",
+     "pieces": {
+      "when": "within ten days"
+     }
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "ambos solteros, gitanos, sin domicilio conocido"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "se instruye por hurto de cuatro yeguas contra Juan Moreno Soto"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "comparezcan ante la Sección segunda de la Audiencia provincial de Badajoz"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-26-549c",
+   "passages": [
+    "T-e8ce57466dd4"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Cangas de Tineo, December 1884. A witness is known only as \"Manuel the quinquillero\". The trade serves him as a surname.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "acordó se citase de comparecencia",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the examining judge of Cangas de Tineo, 4 December 1884"
+      },
+      {
+       "role": "addressee",
+       "who": "Manuel",
+       "group": "OCC.QUINCALLERO"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the witness",
+     "relation": "is known as",
+     "kind": "called",
+     "holds": "not_said",
+     "object": "Manuel the quinquillero",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "subject": "Manuel",
+     "relation": "makes about a break-in",
+     "kind": "acts",
+     "holds": "once",
+     "object": "a statement",
+     "subject_group": "OCC.QUINCALLERO",
+     "pieces": {
+      "when": "within ten days"
+     }
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "al testigo conocido por Manuel el quinquillero"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "de recibirle declaración en dicha causa"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-26-570c",
+   "passages": [
+    "T-33fe33c11a98"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "La Palma, February 1907. Romana Polonia Suero, \"María\", itinerant seller, was tried over false coin. She is called to get back the goods that were seized and to be told that her donkey has died in the hands of the court.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "que se cite por cédula á la procesada Romana Polonia Suero Serrano",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the examining judge of La Palma, 25 February 1907"
+      },
+      {
+       "role": "addressee",
+       "who": "Romana Polonia Suero Serrano",
+       "group": "OCC.PEDLAR"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Romana Polonia Suero Serrano",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "an itinerant seller",
+     "subject_group": "OCC.PEDLAR"
+    },
+    {
+     "key": "s2",
+     "subject": "her donkey, held by the court",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "dead",
+     "object_group": "OCC.PEDLAR"
+    },
+    {
+     "key": "s3",
+     "subject": "Romana Polonia Suero Serrano",
+     "relation": "is given back",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the goods that were seized",
+     "subject_group": "OCC.PEDLAR",
+     "pieces": {
+      "when": "within five days"
+     }
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "soltera, vendedora ambulante"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "hacerle saber la muerte del burro intervenido"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "entregarle los géneros que le fueron embargados"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-26-669c",
+   "passages": [
+    "T-6ff6ba9994b4"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Martos, February 1900. Miguel Álvarez Sánchez, quincallero of Écija, is called to give a statement about a murder of which others are accused.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "ha acordado se cite en legal forma",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the acting judge of Martos, 26 February 1900"
+      },
+      {
+       "role": "addressee",
+       "who": "Miguel Álvarez Sánchez",
+       "group": "OCC.QUINCALLERO"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Miguel Álvarez Sánchez",
+     "relation": "is by trade",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "quincallero",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "subject": "Juan Francisco Martos Moreno and others",
+     "relation": "are on trial for the murder of",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "Juan Francisco Gordo Romero",
+     "ideas": [
+      {
+       "idea": "murderer",
+       "word": "asesinato"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "Miguel Álvarez Sánchez",
+     "relation": "makes before the court",
+     "kind": "acts",
+     "holds": "once",
+     "object": "a statement",
+     "subject_group": "OCC.QUINCALLERO",
+     "pieces": {
+      "when": "within ten days"
+     }
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Miguel Alvarez Sánchez, de profesión quincalero"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "se instruye contra Juan Francisco Martos Moreno y otros sobre asesinato de Juan Francisco Gordo Romero"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "comparezca en este Juzgado á prestar declaración en dicha causa"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-26-728d",
+   "passages": [
+    "T-42cc21055d61"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Berja, March 1916. An ass is stolen. A gitano and a gitana without names, described by their clothes, \"are said\" to have done it, and are to be arrested.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "se ruega á todas las Autoridades de la Nación",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Gregorio Fernández Merayo, judge of Berja, 31 March 1916"
+      },
+      {
+       "role": "addressee",
+       "who": "the authorities",
+       "group": "COM.GITANO"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "los que se dice ser autores",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "people in the village, not named"
+      },
+      {
+       "role": "addressee",
+       "who": "the judge",
+       "group": "COM.GITANO"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the gitano and the gitana",
+     "relation": "stole",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the ass",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "hurto"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the man and the woman",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "gitanos",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s3",
+     "subject": "the gitano and the gitana",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "arrested",
+     "subject_group": "COM.GITANO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "los que se dice ser autores del hurto de dicha burra"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "de un gitano de unos treinta años de edad, pintado de viruelas"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "también ruego se proceda á la detención de un gitano"
+    }
+   ],
+   "markers": [
+    {
+     "words": "se dice",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c1",
+       "sure": "stated"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-26-1014c",
+   "passages": [
+    "T-cc07041272cd"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Seville, April 1876. Diego Franco, mender of pots, Tomás Pinto, quinquillero, and a widow who sells had each been given 24 months for theft. The court notes that they have \"no schooling and no record\". What the higher court decided is cut off.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "venida á este superior Tribunal en consulta",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the high court of Seville, 18 April 1876"
+      },
+      {
+       "role": "addressee",
+       "who": "the parties",
+       "group": "OCC.QUINCALLERO"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "orders",
+     "words": "se condenó á cada uno de dichos procesados",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the judge of Sanlúcar la Mayor, 29 October 1875"
+      },
+      {
+       "role": "addressee",
+       "who": "the accused",
+       "group": "OCC.QUINCALLERO"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Diego Franco Blanco",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a mender of pots",
+     "subject_group": "OCC.TINSMITH"
+    },
+    {
+     "key": "s2",
+     "subject": "Tomás Pinto Calderón",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "quinquillero",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s3",
+     "subject": "Tomás Pinto Calderón",
+     "relation": "has",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "schooling or a criminal record",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s4",
+     "subject": "each of the accused",
+     "relation": "is kept in prison for",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "24 months",
+     "subject_group": "OCC.QUINCALLERO",
+     "amount": "24",
+     "ideas": [
+      {
+       "idea": "criminal",
+       "word": "presidio"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "casado, lañador, sin instrucción ni antecedentes penales"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "de 29 años de edad, quinquillero"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "quinquillero, sin instrucción ni antecedentes penales"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "en 24 meses de presidio correccional"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "y1",
+     "what_en": "what the high court of Seville decided",
+     "mark": "illegible"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-26-1027c",
+   "passages": [
+    "T-fc39972e4625"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Cazalla, June 1904. The quincallero Joaquín Rojas is looked for together with two horses. If \"this fellow or those animals\" are found, they are to be brought in.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "se ha acordado que por los dependientes",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the court of Cazalla, 23 June 1904"
+      },
+      {
+       "role": "addressee",
+       "who": "the police",
+       "group": "OCC.QUINCALLERO"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Joaquín Rojas",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "quincallero",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "subject": "Joaquín Rojas or the two horses",
+     "relation": "are brought before",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the court",
+     "subject_group": "OCC.QUINCALLERO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "así como del quincallero Joaquín Rojas"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "caso de ser hallado este sujeto ó aquellos semovientes se conduzcan á disposición de este Juzgado"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-26-1260b",
+   "passages": [
+    "T-1872905409a9"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Valencia, April 1876. Salvador Menero, fan maker, and Juan María Fernández, dealer, sentenced for wounding two men, are to be caught.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "he acordado se publique la presente",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Manuel Vicente y Corso, judge of Valencia, 5 April 1876"
+      },
+      {
+       "role": "addressee",
+       "who": "the authorities",
+       "group": "OCC.LIVESTOCK_DEALER"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Salvador Menero Fandos",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a fan maker"
+    },
+    {
+     "key": "s2",
+     "subject": "Juan María Fernández y Menero",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "a dealer",
+     "subject_group": "OCC.LIVESTOCK_DEALER"
+    },
+    {
+     "key": "s3",
+     "subject": "Salvador Menero and Juan María Fernández",
+     "relation": "wounded",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Camilo Miró and Manuel Capuz"
+    },
+    {
+     "key": "s4",
+     "subject": "Salvador Menero and Juan María Fernández",
+     "relation": "are looked for and",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "caught",
+     "ideas": [
+      {
+       "idea": "criminal",
+       "word": "penados"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "natural y vecino de Villareal, soltero, abaniquero"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "natural y vecino de Baza, tratante"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "sobre lesiones á Camilo Miró y Manuel Capuz"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "á la busca y captura de dichos penados"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-26-1278i",
+   "passages": [
+    "T-93a9f68cf081"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Ledesma, May 1919. A stolen ass is found with a gitano, who runs away when its owner chases him. The judge asks for his arrest. He has no name, but his cheeks and clothes are described.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "Ruego a todas las Autoridades y sus Agentes",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Romualdo Hernández Serrano, judge of Ledesma, 4 May 1919"
+      },
+      {
+       "role": "addressee",
+       "who": "the authorities",
+       "group": "COM.GITANO"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "a gitano",
+     "relation": "had taken from him",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the stolen ass",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s2",
+     "subject": "the gitano",
+     "relation": "ran away from",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the owner of the ass",
+     "subject_group": "COM.GITANO",
+     "ideas": [
+      {
+       "idea": "fugitive",
+       "word": "huyó"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the gitano",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "high and very red cheekbones",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s4",
+     "subject": "the gitano",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "arrested",
+     "subject_group": "COM.GITANO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "donde le fué ocupada a un gitano"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "que huyó al ser perseguido por el dueño de la caballería"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "de pómulos salientes, y muy encarnados"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "muy especialmente se interesa la detención y conducción a disposición de este Juzgado, del gitano que huyó"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-26-1373c",
+   "passages": [
+    "T-1b7b27fc7f2e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Ramales, October 1900. Basilisa Rubio, about 20, ill with jaundice and in mourning, was carried off by a man called Pedro. The judge calls both \"to be heard\", and describes her as he does him.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "Por el presente se cita y llama á Basilisa Rubio Miralles",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the judge of Ramales, 27 October 1900"
+      },
+      {
+       "role": "addressee",
+       "who": "Basilisa Rubio Miralles and Pedro"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Basilisa Rubio Miralles",
+     "relation": "was",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "carried off"
+    },
+    {
+     "key": "s2",
+     "subject": "Basilisa Rubio Miralles",
+     "relation": "is ill with",
+     "kind": "like",
+     "holds": "for_now",
+     "object": "jaundice",
+     "ideas": [
+      {
+       "idea": "ill",
+       "word": "enferma"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "Basilisa Rubio Miralles and Pedro",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "heard"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "en causa que pende por rapto de dicha mujer"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "delgada, estatura regular, enferma de ictericia"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "á fin de ser oídos en causa que pende"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-26-1382c",
+   "passages": [
+    "T-e48998f19ffe"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Monforte, June 1875. Isidoro Paz left home ten years ago to beg. His daughter Antonia has been murdered. The judge looks for him, to hear what he knows and to offer him a part in the case.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "he acordado en providencia de 28 de Mayo último",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antonio Goyanes Meneses, judge of Monforte, 1 June 1875"
+      },
+      {
+       "role": "addressee",
+       "who": "Isidoro Paz",
+       "group": "MOV.BEGGAR"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Isidoro Paz",
+     "relation": "left ten years ago",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "begging",
+     "subject_group": "MOV.BEGGAR",
+     "ideas": [
+      {
+       "idea": "beggar",
+       "word": "pordioseando"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "Manuel Díaz",
+     "relation": "murdered",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Antonia Paz",
+     "object_group": "MOV.BEGGAR",
+     "ideas": [
+      {
+       "idea": "murderer",
+       "word": "asesinato"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "Isidoro Paz",
+     "relation": "says in court what he knows of",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the murder of his daughter",
+     "subject_group": "MOV.BEGGAR",
+     "pieces": {
+      "when": "within ten days"
+     }
+    },
+    {
+     "key": "s4",
+     "subject": "Isidoro Paz",
+     "relation": "is offered",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "a part in the case",
+     "subject_group": "MOV.BEGGAR"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "que hace unos 10 años marchó de.la referida de Labrada pordioseando"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "leaves_open",
+     "words": "como presunto autor del asesinato de Antonia Paz"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "declarar sobre las noticias que tenga y haya adquirido del indicado asesinato de su hija"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "para ofrecerle el procedimiento"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s1",
+     "what_en": "where Isidoro Paz is, and whether he knows that his daughter is dead",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-26-1480c",
+   "passages": [
+    "T-a6a3adb7cc84",
+    "T-f363a871193c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Serón, July 1908. Esteban Lobera, quincallero without a known home, sentenced for theft, is sent the bill of the trial: 45.43 pesetas. The largest item is the two notices put in the Gazette because he could not be found.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "se le requiere de inmediato pago",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the town court of Serón, 22 July 1908"
+      },
+      {
+       "role": "addressee",
+       "who": "Esteban Lobera",
+       "group": "OCC.QUINCALLERO"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Esteban Lobera",
+     "relation": "is by trade",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "quincallero",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "subject": "Esteban Lobera",
+     "relation": "committed",
+     "kind": "acts",
+     "holds": "once",
+     "object": "a theft",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "hurto"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "Esteban Lobera",
+     "relation": "pays",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the costs",
+     "subject_group": "OCC.QUINCALLERO",
+     "amount": "45"
+    },
+    {
+     "key": "s4",
+     "subject": "two notices in the Gazette",
+     "relation": "cost",
+     "kind": "like",
+     "holds": "once",
+     "object": "67.50 pesetas",
+     "object_group": "OCC.QUINCALLERO",
+     "amount": "67"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "contra Esteban Lobera, de oficio quincallero"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "dictada en juicio verbal de faltas seguido en este Juzgado contra Esteban Lobera, de oficio quincallero, natural de Villanueva del Huerva, partido judicial de Belchite, provincia de Zaragoza, sin domicilio conocido, sobre hurto"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "Importa la presente tasación de costas las nominadas cuarenta y cinco pesetas cuarenta y tres céntimos"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Idem de inserción de dos cédulas en la GACETA DE MADRID, según aviso del Consejero-Delegado 67'50"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-26-1632b",
+   "passages": [
+    "T-fc9c244ef760"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Chinchón, September 1875. María Méndez Casadiego, from Asturias, who sold small wares, died there alone. Nobody knows of a will or of relatives. The court keeps all she left: a showcase with the wares that she was selling.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "se cita, llama. y em- ' plaza por término de 30 dias",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "José González Cabeza, judge of Chinchón, 23 September 1875"
+      },
+      {
+       "role": "addressee",
+       "who": "those with a right to her goods",
+       "group": "OCC.QUINCALLERO"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "María Méndez Casadiego",
+     "relation": "died in",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "Chinchón",
+     "subject_group": "OCC.QUINCALLERO",
+     "pieces": {
+      "when": "5 April 1875"
+     }
+    },
+    {
+     "key": "s2",
+     "subject": "María Méndez Casadiego",
+     "relation": "sold from a showcase",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "small wares",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s3",
+     "subject": "María Méndez Casadiego",
+     "relation": "has, as far as is known",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "a will or near relatives",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "unprotected",
+       "word": "sin que se tenga noticia"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "those with a right to her goods",
+     "relation": "come before",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the court",
+     "object_group": "OCC.QUINCALLERO",
+     "pieces": {
+      "when": "within thirty days"
+     }
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "habiendo fallecido en esta villa María Mendez Casadiego"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "un escaparate con diferentes objetos de quincalla que iba vendiendo"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "sin que se tenga noticia de que hubiera otorgado testamento ni quiénes sean sus parientes más próximos"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "á los que se crean con derecho á.los efectos dejados á su fallecimiento"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-26-1687b",
+   "passages": [
+    "T-9cbc550ae9af"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Baltanás, February 1905. Manuel Pérez González, 21, itinerant, son of an innkeeper, is called as a witness against Miguel González and Cándida Palacios.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "se cita y llama al sujeto llamado Manuel Pérez González",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "José López Arbizu, judge of Baltanás, 22 February 1905"
+      },
+      {
+       "role": "addressee",
+       "who": "Manuel Pérez González",
+       "group": "MOV.ITINERANT"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Manuel Pérez González",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "itinerant",
+     "subject_group": "MOV.ITINERANT"
+    },
+    {
+     "key": "s2",
+     "subject": "Miguel González Fuertes and Cándida Palacios León",
+     "relation": "are on trial for stealing",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "a box",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "hurto"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "Manuel Pérez González",
+     "relation": "makes as a witness",
+     "kind": "acts",
+     "holds": "once",
+     "object": "a statement",
+     "subject_group": "MOV.ITINERANT",
+     "pieces": {
+      "when": "within ten days"
+     }
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "como de veintiún años de edad ambulante"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "se sigue contra Miguel González Fuertes y Cándida Palacios León, sobre hurto de una caja"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "como testigo comparezca ante este Juzgado dentro de diez días á prestar declaración"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-26-1687c",
+   "passages": [
+    "T-e2a470fe01dd"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "March 1905. Emilio Pérez Hernández, quincallero, is called as one who was robbed, in a case of stolen horses.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "que se cite al perjudicado Emilio Pérez Hernández",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "an examining judge, in the Gazette of 11 March 1905"
+      },
+      {
+       "role": "addressee",
+       "who": "Emilio Pérez Hernández",
+       "group": "OCC.QUINCALLERO"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Emilio Pérez Hernández and others",
+     "relation": "were harmed by the theft of",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "horses",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "hurto"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "Emilio Pérez Hernández",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "quincallero",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s3",
+     "subject": "Emilio Pérez Hernández",
+     "relation": "comes before",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the court",
+     "subject_group": "OCC.QUINCALLERO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "En el sumario por hurto de caballerías de la propiedad de Julián Sebastián Méndez Rocha y otros"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "soltero, quincallero"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "á fin de que comparezca dentro del término y al objeto indicados"
+    }
+   ]
+  }
+ ]
+}
