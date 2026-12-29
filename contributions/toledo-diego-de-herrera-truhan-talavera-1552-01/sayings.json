@@ -1,0 +1,8545 @@
+{
+ "schema": 1,
+ "batch": "toledo-diego-de-herrera-truhan-talavera-1552-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-29",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "toledo-diego-de-herrera-truhan-talavera-1552-01/report.md"
+ ],
+ "notes": "The papers of Diego de Herrera, jester, Talavera and Toledo 1552, taken apart text by text: the covers, the order of the court, the memorial of the priest on him and on Loçoya, the six witnesses, the case of the town with its sentence, the letter of the Council and the two hearings.",
+ "texts": [
+  {
+   "key": "portada-moderna-de-diego-de-herrera",
+   "passages": [
+    "T-abd1fb0fafac",
+    "T-764487bf5f7a",
+    "T-b823a402ea03",
+    "T-7bcbd39f610f",
+    "T-bd0dbb296f65"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The modern cover.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the hand on the modern cover"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "truhan",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s2",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "almagro"
+    },
+    {
+     "key": "s3",
+     "relation": "wanted to arrest",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "a Portuguese man in talavera, in the name of the Inquisition"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "truhan, natural de Almagro",
+     "claim": "H-ace536a8dddf"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "natural de Almagro"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "por querer prender á un Portugue en Talavera, á nombre de la Inquisicion"
+    }
+   ]
+  },
+  {
+   "key": "cubiertas-antiguas-de-diego-de-herrera-1552",
+   "passages": [
+    "T-f9f735d13106",
+    "T-1a9c3b1a140a",
+    "T-6763923bce69",
+    "T-a1796b16f1b1",
+    "T-b999327e8315",
+    "T-9a5cd7c6bcab",
+    "T-c565c52cbcb4",
+    "T-86eb553f2ea4"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "What the court wrote outside its papers, and who his parents were.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the hand on the old covers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "truhan",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s2",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "almagro"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "penanced on 5 February 1552"
+    },
+    {
+     "key": "s4",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "pedro del colmenar de arenas",
+     "subject_ids": [
+      "P-8f1a56853453"
+     ],
+     "object": "monbeltran"
+    },
+    {
+     "key": "s5",
+     "relation": "is a slave of",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "ysabel, his mother",
+     "subject_ids": [
+      "P-796619a9cef0"
+     ],
+     "object": "la herrera, innkeeper",
+     "object_ids": [
+      "P-9d74d582f208"
+     ],
+     "object_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclaba"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "la herrera, innkeeper",
+     "subject_ids": [
+      "P-9d74d582f208"
+     ],
+     "object": "an innkeeper in the square of almagro"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "diego de herrera truhan",
+     "claim": "H-ace536a8dddf"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "natural de almagro"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "pen(itencia)d(o). 5. de heb(re)ro 1552.",
+     "tells": [
+      "E-a166793cbee1"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "su pa dre natural de mo(n)beltra(n)"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "su madre esclaba de la de herrera",
+     "claim": "H-53843f565379"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "en la plaça de almagro q(ue) es mesonera"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "Being the son of a slave is written on the papers as something worth knowing",
+     "why_en": "It stands at the head of the leaf, beside his name, and nobody uses it against him",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "mandamiento-de-toledo-5-enero-1552",
+   "passages": [
+    "T-9fefb21cdbf6",
+    "T-760c6541325b",
+    "T-ee01d1b43d90",
+    "T-7429aa2327a7"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The court orders the priest to question witnesses in secret, about both men.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "orders",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the licenciate valtodano, inquisitor",
+       "id": "P-a7ae5e166414"
+      },
+      {
+       "role": "addressee",
+       "who": "the bachelor Alonso sanchez, priest",
+       "id": "P-bde03f9d45ed"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "truhan",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "loçoya",
+     "subject_ids": [
+      "P-7b1cda75d2b6"
+     ],
+     "object": "loro",
+     "object_group": "ORI.LORO"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "loçoya",
+     "subject_ids": [
+      "P-7b1cda75d2b6"
+     ],
+     "object": "a scraper of bricks"
+    },
+    {
+     "key": "s4",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela and loçoya",
+     "subject_ids": [
+      "P-15aeb7c06b46",
+      "P-7b1cda75d2b6"
+     ],
+     "object": "the words of the memorial"
+    },
+    {
+     "key": "s5",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the bachelor Alonso sanchez, priest",
+     "subject_ids": [
+      "P-bde03f9d45ed"
+     ],
+     "object": "rectitude and conscience",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "Rectitud"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "questions",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the bachelor Alonso sanchez, priest",
+     "subject_ids": [
+      "P-bde03f9d45ed"
+     ],
+     "object": "the witnesses, one by one, in secret",
+     "norm": "must"
+    },
+    {
+     "key": "s7",
+     "relation": "sends",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the bachelor Alonso sanchez, priest",
+     "subject_ids": [
+      "P-bde03f9d45ed"
+     ],
+     "object": "their statements, closed and sealed",
+     "norm": "must"
+    },
+    {
+     "key": "s8",
+     "relation": "has said or done",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "somebody",
+     "object": "anything against the faith"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "un herreruela truhan"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "loçoya loro",
+     "claim": "H-96646fc3ce37"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Raspador de ladrillo"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "dixo las palabras contenidas en los capitulos del memorial"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "confiamos de v(uest)ra Rectitud E conçiençia"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "secreta y apartadam(en)te A cada uno por si les preguntad"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "nos lo enbiad çerrado y sellado"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "questions",
+     "words": "si sabe(n) q(ue) alg(un)a p(er)sona aya hecho d(ic)ho o cometido"
+    }
+   ],
+   "markers": [
+    {
+     "words": "somos informados",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c4",
+       "sure": "stated"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "memorial-sobre-herrera-diciembre-1551",
+   "passages": [
+    "T-9f2dbd4311ae",
+    "T-7aff70052ac7",
+    "T-c8177e103234"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The first of three charges that the priest takes to Toledo. The only one that says that the governor did nothing.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the bachelor Alonso sanchez, priest",
+       "id": "P-bde03f9d45ed"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego hernandez, tundidor",
+       "id": "P-9dfe1ac870e0"
+      },
+      {
+       "role": "addressee",
+       "who": "the bachelor Alonso sanchez, priest",
+       "id": "P-bde03f9d45ed"
+      }
+     ],
+     "words": "denuncio a mi el b(achille)r alonso sanchez que un herreruela truham",
+     "obtained": "unasked"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "the Portuguese man",
+       "id": "P-0596664579f6"
+      }
+     ],
+     "words": "le dixo sed preso"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Portuguese man",
+       "id": "P-0596664579f6"
+      },
+      {
+       "role": "addressee",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      }
+     ],
+     "words": "el portuges dixo por que me prendeis"
+    },
+    {
+     "key": "w4",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "the Portuguese man",
+       "id": "P-0596664579f6"
+      }
+     ],
+     "words": "le dixo prendo os por la inquisi cio(n)",
+     "answers": "w3"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "truhan",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s2",
+     "relation": "seizes",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "a Portuguese man"
+    },
+    {
+     "key": "s3",
+     "relation": "draws",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "a small rod of justice"
+    },
+    {
+     "key": "s4",
+     "relation": "was",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "it",
+     "object": "in public, before many"
+    },
+    {
+     "key": "s5",
+     "relation": "causes",
+     "kind": "becomes",
+     "holds": "not_said",
+     "subject": "what he did",
+     "object": "a scandal"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the Portuguese man",
+     "subject_ids": [
+      "P-0596664579f6"
+     ],
+     "object": "affronted"
+    },
+    {
+     "key": "s7",
+     "relation": "complained to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Portuguese man",
+     "subject_ids": [
+      "P-0596664579f6"
+     ],
+     "object": "the governor"
+    },
+    {
+     "key": "s8",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "that he arrests him for the Inquisition"
+    },
+    {
+     "key": "s9",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "a reason to arrest him"
+    },
+    {
+     "key": "s10",
+     "relation": "punished",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the governor of talavera",
+     "subject_ids": [
+      "P-2565927ca958"
+     ],
+     "object": "diego de herrera, herreruela",
+     "object_ids": [
+      "P-15aeb7c06b46"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "un herreruela truham",
+     "claim": "H-54f54533073c"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "se allego a un portuges y asio de la capa al portuges",
+     "tells": [
+      "E-fa170a800e33"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "dos o tres palmos de vara de Justicia"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "fue en lugar pu(bli)co y delante de muchos"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "ovo gram escandalo"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "el portuges afrentado"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "se fue a quexar al governador",
+     "tells": [
+      "E-8ac03e3929d2"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "w2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "sed preso"
+    },
+    {
+     "key": "c9",
+     "saying": "w3",
+     "statement": "s9",
+     "stance": "questions",
+     "words": "por que me prendeis"
+    },
+    {
+     "key": "c10",
+     "saying": "w4",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "prendo os por la inquisi cio(n)"
+    },
+    {
+     "key": "c11",
+     "saying": "n0",
+     "statement": "s10",
+     "stance": "denies",
+     "words": "no hizo caudal de la querella ni castigo"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "What the note in the margin says, and of whom",
+     "mark": "illegible"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w3",
+     "answer": "w4",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "memorial-sobre-locoya-y-la-hostia-diciembre-1551",
+   "passages": [
+    "T-e0a7362e47c7"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The second charge. A quarrel over a mortar becomes a quarrel over the Eucharist.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the bachelor Alonso sanchez, priest",
+       "id": "P-bde03f9d45ed"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "mari alvarez",
+       "id": "P-6aa8355f352b"
+      }
+     ],
+     "words": "dixo mari alvarez. enbia al beneff(icia)do var gas este almirez"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "loçoya",
+       "id": "P-7b1cda75d2b6"
+      },
+      {
+       "role": "addressee",
+       "who": "mari alvarez",
+       "id": "P-6aa8355f352b"
+      }
+     ],
+     "words": "dixo loçoya dad al diablo el almirez y a cuyo es"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "mari alvarez",
+       "id": "P-6aa8355f352b"
+      },
+      {
+       "role": "addressee",
+       "who": "loçoya",
+       "id": "P-7b1cda75d2b6"
+      }
+     ],
+     "words": "porque dais al diablo al beneff(icia)do vargas"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "loçoya",
+       "id": "P-7b1cda75d2b6"
+      },
+      {
+       "role": "addressee",
+       "who": "mari alvarez",
+       "id": "P-6aa8355f352b"
+      }
+     ],
+     "words": "pardios mientes que no es lo que. Recibe"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "mari alvarez",
+       "id": "P-6aa8355f352b"
+      },
+      {
+       "role": "addressee",
+       "who": "loçoya",
+       "id": "P-7b1cda75d2b6"
+      }
+     ],
+     "words": "la mari alvarez le dixo al d(ic)ho loçoya"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "loçoya",
+       "id": "P-7b1cda75d2b6"
+      },
+      {
+       "role": "addressee",
+       "who": "mari alvarez",
+       "id": "P-6aa8355f352b"
+      }
+     ],
+     "words": "el d(ic)ho loçoya Respondio otra vez"
+    },
+    {
+     "key": "w7",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "mari alvarez",
+       "id": "P-6aa8355f352b"
+      },
+      {
+       "role": "addressee",
+       "who": "loçoya",
+       "id": "P-7b1cda75d2b6"
+      }
+     ],
+     "words": "pues vos a que vais a la ygl(es)ia"
+    },
+    {
+     "key": "w8",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "mari alvarez",
+       "id": "P-6aa8355f352b"
+      },
+      {
+       "role": "addressee",
+       "who": "the people present"
+      }
+     ],
+     "words": "sed me t(estig)os de lo q(ue) dize loçoya"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "loçoya",
+     "subject_ids": [
+      "P-7b1cda75d2b6"
+     ],
+     "object": "loro",
+     "object_group": "ORI.LORO"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "pero gomez",
+     "subject_ids": [
+      "P-55522e17d658"
+     ],
+     "object": "loro",
+     "object_group": "ORI.LORO"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "mari alvarez",
+     "subject_ids": [
+      "P-6aa8355f352b"
+     ],
+     "object": "morena",
+     "object_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "loçoya",
+     "subject_ids": [
+      "P-7b1cda75d2b6"
+     ],
+     "object": "stubborn"
+    },
+    {
+     "key": "s5",
+     "relation": "sends",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "somebody",
+     "object": "the mortar to vargas"
+    },
+    {
+     "key": "s6",
+     "relation": "is given",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the beneficed priest vargas",
+     "subject_ids": [
+      "P-896f9e725a5b"
+     ],
+     "object": "to the devil"
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the beneficed priest vargas",
+     "subject_ids": [
+      "P-896f9e725a5b"
+     ],
+     "object": "a priest"
+    },
+    {
+     "key": "s8",
+     "relation": "receives",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the priest",
+     "object": "the body and blood of God"
+    },
+    {
+     "key": "s9",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "cursing a priest",
+     "object": "wrong"
+    },
+    {
+     "key": "s10",
+     "relation": "lies",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "mari alvarez",
+     "subject_ids": [
+      "P-6aa8355f352b"
+     ],
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "mientes"
+      }
+     ]
+    },
+    {
+     "key": "s11",
+     "relation": "is in",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "God",
+     "object": "heaven and not on earth"
+    },
+    {
+     "key": "s12",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "loçoya",
+     "subject_ids": [
+      "P-7b1cda75d2b6"
+     ],
+     "object": "good sense"
+    },
+    {
+     "key": "s13",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "loçoya",
+     "subject_ids": [
+      "P-7b1cda75d2b6"
+     ],
+     "object": "drunk",
+     "ideas": [
+      {
+       "idea": "drunk",
+       "word": "borracho"
+      }
+     ]
+    },
+    {
+     "key": "s14",
+     "relation": "become",
+     "kind": "becomes",
+     "holds": "by_nature",
+     "subject": "the bread and the wine",
+     "object": "the body and blood of Christ, by the words of any priest"
+    },
+    {
+     "key": "s15",
+     "relation": "bets on",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "loçoya",
+     "subject_ids": [
+      "P-7b1cda75d2b6"
+     ],
+     "object": "what he says"
+    },
+    {
+     "key": "s16",
+     "relation": "goes to church",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "loçoya",
+     "subject_ids": [
+      "P-7b1cda75d2b6"
+     ],
+     "object": "for some reason"
+    },
+    {
+     "key": "s17",
+     "relation": "bear witness to",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "those present",
+     "object": "what loçoya says"
+    },
+    {
+     "key": "s18",
+     "relation": "insists and bets",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "loçoya",
+     "subject_ids": [
+      "P-7b1cda75d2b6"
+     ],
+     "object": "again"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "loçoya loro",
+     "claim": "H-96646fc3ce37"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "p(er)o gomez loro"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "mari alvarez. morena"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "tam pertinaz"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "enbia al beneff(icia)do var gas este almirez"
+    },
+    {
+     "key": "c6",
+     "saying": "w2",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "dad al diablo el almirez y a cuyo es"
+    },
+    {
+     "key": "c7",
+     "saying": "w3",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "es sacerdote"
+    },
+    {
+     "key": "c8",
+     "saying": "w3",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "tiene y Recibe ca da dia el cuerpo de n(uest)ro s(eñ)or"
+    },
+    {
+     "key": "c9",
+     "saying": "w3",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "es malo que vos deis al diablo"
+    },
+    {
+     "key": "c10",
+     "saying": "w4",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "pardios mientes"
+    },
+    {
+     "key": "c11",
+     "saying": "w4",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "no es lo que. Recibe cuerpo ni san gre. de dios sino pam y vino"
+    },
+    {
+     "key": "c12",
+     "saying": "w4",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "dios en el cielo esta que no en la tierra"
+    },
+    {
+     "key": "c13",
+     "saying": "w5",
+     "statement": "s12",
+     "stance": "denies",
+     "words": "o no tenes seso"
+    },
+    {
+     "key": "c14",
+     "saying": "w5",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "o estais borracho"
+    },
+    {
+     "key": "c15",
+     "saying": "w5",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "el pam se convierte en verdadero Cuerpo"
+    },
+    {
+     "key": "c16",
+     "saying": "w6",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "dios en el cielo esta y no en la tierra"
+    },
+    {
+     "key": "c17",
+     "saying": "w6",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "ni ay alli Cuerpo ni sangre de dios"
+    },
+    {
+     "key": "c18",
+     "saying": "w6",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "te apostare lo que quisieres"
+    },
+    {
+     "key": "c19",
+     "saying": "w7",
+     "statement": "s16",
+     "stance": "questions",
+     "words": "a que vais a la ygl(es)ia"
+    },
+    {
+     "key": "c20",
+     "saying": "w7",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "aquella hostia se convierte en v(er)dadero Cuerpo"
+    },
+    {
+     "key": "c21",
+     "saying": "w8",
+     "statement": "s17",
+     "stance": "calls_for",
+     "words": "sed me t(estig)os de lo q(ue) dize loçoya"
+    },
+    {
+     "key": "c22",
+     "saying": "n0",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "el sienpre porfio"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w5",
+     "says_en": "She takes what he says as madness or drink before she takes it as heresy",
+     "why_en": "She offers him the two excuses first, and then explains the doctrine",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Who told all this to the priest",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "memorial-sobre-locoya-y-santiago-diciembre-1551",
+   "passages": [
+    "T-55cab4fd7663",
+    "T-12822feeda57"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The third charge: a man is worth more than a woman, even in heaven.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the bachelor Alonso sanchez, priest",
+       "id": "P-bde03f9d45ed"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "bartolome de alva, carpenter",
+       "id": "P-9e38488bb3d1"
+      },
+      {
+       "role": "addressee",
+       "who": "the bachelor Alonso sanchez, priest",
+       "id": "P-bde03f9d45ed"
+      }
+     ],
+     "words": "llego al d(ic)ho loçoya y le dixo",
+     "obtained": "unasked"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "bartolome de alva, carpenter",
+       "id": "P-9e38488bb3d1"
+      },
+      {
+       "role": "addressee",
+       "who": "loçoya",
+       "id": "P-7b1cda75d2b6"
+      }
+     ],
+     "words": "loçoya dad me para n(uest)ra s(eñor)a del Rosario"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "loçoya",
+       "id": "P-7b1cda75d2b6"
+      },
+      {
+       "role": "addressee",
+       "who": "bartolome de alva, carpenter",
+       "id": "P-9e38488bb3d1"
+      }
+     ],
+     "words": "Respondio el d(ic)ho loçoya pardios no quiero"
+    },
+    {
+     "key": "w4",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "bartolome de alva, carpenter",
+       "id": "P-9e38488bb3d1"
+      },
+      {
+       "role": "addressee",
+       "who": "loçoya",
+       "id": "P-7b1cda75d2b6"
+      }
+     ],
+     "words": "mas vale q(ue) la deis a n(uest)ra s(eñor)a"
+    },
+    {
+     "key": "w5",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "loçoya",
+       "id": "P-7b1cda75d2b6"
+      },
+      {
+       "role": "addressee",
+       "who": "bartolome de alva, carpenter",
+       "id": "P-9e38488bb3d1"
+      }
+     ],
+     "words": "por dios mas es s(an)tiago que n(uest)ra s(eñor)a"
+    },
+    {
+     "key": "w6",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "bartolome de alva, carpenter",
+       "id": "P-9e38488bb3d1"
+      },
+      {
+       "role": "addressee",
+       "who": "loçoya",
+       "id": "P-7b1cda75d2b6"
+      }
+     ],
+     "words": "no sabeis que n(uest)ra s(eñor)a es madre de dios"
+    },
+    {
+     "key": "w7",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "loçoya",
+       "id": "P-7b1cda75d2b6"
+      },
+      {
+       "role": "addressee",
+       "who": "bartolome de alva, carpenter",
+       "id": "P-9e38488bb3d1"
+      }
+     ],
+     "words": "mas es s(an)tiago q(ue) es honbre"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "begs for",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "bartolome de alva, carpenter",
+     "subject_ids": [
+      "P-9e38488bb3d1"
+     ],
+     "object": "Our Lady of the Rosary"
+    },
+    {
+     "key": "s2",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "loçoya",
+     "subject_ids": [
+      "P-7b1cda75d2b6"
+     ],
+     "object": "his coin to Our Lady"
+    },
+    {
+     "key": "s3",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "loçoya",
+     "subject_ids": [
+      "P-7b1cda75d2b6"
+     ],
+     "object": "his coin to Saint James"
+    },
+    {
+     "key": "s4",
+     "relation": "is greater than",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Saint James",
+     "object": "Our Lady"
+    },
+    {
+     "key": "s5",
+     "relation": "is greater than",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Our Lady",
+     "object": "all the saints"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Our Lady",
+     "object": "the mother of God"
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Saint James",
+     "object": "a man, and Our Lady a woman"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s7",
+     "to": "s4",
+     "from_denied": false,
+     "to_denied": false
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "anda(n) do a pedir para n(uest)ra s(eñor)a del Rosario"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "dad me para n(uest)ra s(eñor)a del Rosario"
+    },
+    {
+     "key": "c3",
+     "saying": "w3",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "pardios no quiero"
+    },
+    {
+     "key": "c4",
+     "saying": "w3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "mas la quiero dar a santiago"
+    },
+    {
+     "key": "c5",
+     "saying": "w4",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "mas vale q(ue) la deis a n(uest)ra s(eñor)a"
+    },
+    {
+     "key": "c6",
+     "saying": "w4",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "es mas n(uest)ra s(eñor)a q(ue) s(an)tiago"
+    },
+    {
+     "key": "c7",
+     "saying": "w5",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "mas es s(an)tiago que n(uest)ra s(eñor)a"
+    },
+    {
+     "key": "c8",
+     "saying": "w6",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "sin conparacio(n) es mas que todos los s(an)tos"
+    },
+    {
+     "key": "c9",
+     "saying": "w6",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "n(uest)ra s(eñor)a es madre de dios"
+    },
+    {
+     "key": "c10",
+     "saying": "w7",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "mas es s(an)tiago q(ue) es honbre q(ue) no s(an)ta maria q(ue) es muger"
+    },
+    {
+     "key": "c11",
+     "saying": "w7",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "mas es s(an)tiago q(ue) es honbre q(ue) no s(an)ta maria q(ue) es muger"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w7",
+     "says_en": "He holds that a man is worth more than a woman, whoever they are",
+     "why_en": "He gives no other reason: «q(ue) es honbre q(ue) no s(an)ta maria q(ue) es muger»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "memorial-sobre-locoya-y-la-vina-diciembre-1551",
+   "passages": [
+    "T-1bf2fc462792"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A suspicion: the vineyard was finished on Monday morning, so he must have dug on Sunday.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the bachelor Alonso sanchez, priest",
+       "id": "P-bde03f9d45ed"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "bartolome de alva, carpenter",
+       "id": "P-9e38488bb3d1"
+      },
+      {
+       "role": "addressee",
+       "who": "the bachelor Alonso sanchez, priest",
+       "id": "P-bde03f9d45ed"
+      }
+     ],
+     "words": "este mismo b(arto)lome de alva me denuncio",
+     "obtained": "unasked"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "loçoya",
+       "id": "P-7b1cda75d2b6"
+      },
+      {
+       "role": "addressee",
+       "who": "palencia or plazencia, espartero",
+       "id": "P-38d2879b1eb9"
+      }
+     ],
+     "words": "pagame q(ue) v(uest)ra viña esta acavada"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "palencia or plazencia, espartero",
+       "id": "P-38d2879b1eb9"
+      },
+      {
+       "role": "addressee",
+       "who": "loçoya",
+       "id": "P-7b1cda75d2b6"
+      }
+     ],
+     "words": "como es possible que aveis cavado toda la viña"
+    },
+    {
+     "key": "w4",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "loçoya",
+       "id": "P-7b1cda75d2b6"
+      },
+      {
+       "role": "addressee",
+       "who": "palencia or plazencia, espartero",
+       "id": "P-38d2879b1eb9"
+      }
+     ],
+     "words": "v(uest)ra viña esta acabada de cavar pagame y no que rais saber mas",
+     "answers": "w3"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "gave",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "palencia or plazencia, espartero",
+     "subject_ids": [
+      "P-38d2879b1eb9"
+     ],
+     "object": "loçoya a vineyard to dig, at piece rate"
+    },
+    {
+     "key": "s2",
+     "relation": "pays",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "palencia or plazencia, espartero",
+     "subject_ids": [
+      "P-38d2879b1eb9"
+     ],
+     "object": "loçoya",
+     "object_ids": [
+      "P-7b1cda75d2b6"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the vineyard",
+     "object": "finished"
+    },
+    {
+     "key": "s4",
+     "relation": "dug",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "loçoya",
+     "subject_ids": [
+      "P-7b1cda75d2b6"
+     ],
+     "object": "on Sunday"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "avie dado un sabado a destajo a cabar una viña"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "pagame"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "v(uest)ra viña esta acavada"
+    },
+    {
+     "key": "c4",
+     "saying": "w3",
+     "statement": "s4",
+     "stance": "questions",
+     "words": "cavastes ayer domingo"
+    },
+    {
+     "key": "c5",
+     "saying": "w4",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "v(uest)ra viña esta acabada de cavar"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "que cavo el domingo porq(ue) no era possi ble menos"
+    }
+   ],
+   "markers": [
+    {
+     "words": "p(re)suncio(n)",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c6",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "w3",
+     "answer": "w4",
+     "met": "wont_say",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "decreto-sobre-el-memorial-5-enero-1552",
+   "passages": [
+    "T-a0e8901de182"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The inquisitor orders the inquiry.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Julian de alpuche, notary",
+       "id": "P-9ab249e38c01"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the licenciate valtodano, inquisitor",
+       "id": "P-a7ae5e166414"
+      }
+     ],
+     "words": "Dixo q(ue) man dava y mando se aya informaçion"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "inquires into",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "what the memorial tells"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "se aya informaçion sobre las cosas Contenidas en la d(ic)ha Relaçion"
+    }
+   ]
+  },
+  {
+   "key": "testigo-catalina-gomez-9-enero-1552",
+   "passages": [
+    "T-869d3684f6df",
+    "T-0cab739b9d06",
+    "T-7e5ec44cd306"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The shopkeeper. It happened in her shop, and she rebuked him. She says that he let go when people came.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "domingo sanchez del Castillo, notary",
+       "id": "P-5dcaa85e1eec"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Catalina gomez, wife of Rosa",
+       "id": "P-e94d3e8fb617"
+      },
+      {
+       "role": "addressee",
+       "who": "the bachelor Alonso sanchez, priest",
+       "id": "P-bde03f9d45ed"
+      }
+     ],
+     "words": "dixo q(ue) lo q(ue) sabe es q(ue) conosçe a diego herreruela",
+     "obtained": "inquiry"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the bachelor Alonso sanchez, priest",
+       "id": "P-bde03f9d45ed"
+      },
+      {
+       "role": "addressee",
+       "who": "Catalina gomez, wife of Rosa",
+       "id": "P-e94d3e8fb617"
+      }
+     ],
+     "words": "fue le mandado q(ue) tenga secreto"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Portuguese man",
+       "id": "P-0596664579f6"
+      },
+      {
+       "role": "addressee",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      }
+     ],
+     "words": "plega a dios n(uest)ro señor. os de un poco de lo q(ue) os falta"
+    },
+    {
+     "key": "w4",
+     "inside": "w1",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "the Portuguese man",
+       "id": "P-0596664579f6"
+      }
+     ],
+     "words": "dixo q(ue) dize de dios"
+    },
+    {
+     "key": "w5",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Portuguese man",
+       "id": "P-0596664579f6"
+      },
+      {
+       "role": "addressee",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      }
+     ],
+     "words": "dixo q(ue) dios. sea comygo e n(uest)ra señora",
+     "answers": "w4"
+    },
+    {
+     "key": "w6",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "the Portuguese man",
+       "id": "P-0596664579f6"
+      }
+     ],
+     "words": "sed preso por la ynquisiçion"
+    },
+    {
+     "key": "w7",
+     "inside": "w1",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Portuguese man",
+       "id": "P-0596664579f6"
+      },
+      {
+       "role": "addressee",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      }
+     ],
+     "words": "le dixo q(ue) por amor de dios le dexase"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "knows",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Catalina gomez, wife of Rosa",
+     "subject_ids": [
+      "P-e94d3e8fb617"
+     ],
+     "object": "diego de herrera, herreruela",
+     "object_ids": [
+      "P-15aeb7c06b46"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "buys",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Portuguese man",
+     "subject_ids": [
+      "P-0596664579f6"
+     ],
+     "object": "some cheese in her shop"
+    },
+    {
+     "key": "s3",
+     "relation": "seizes",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "a Portuguese man"
+    },
+    {
+     "key": "s4",
+     "relation": "draws",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "a small rod of justice"
+    },
+    {
+     "key": "s5",
+     "relation": "causes",
+     "kind": "becomes",
+     "holds": "not_said",
+     "subject": "what he did",
+     "object": "a scandal"
+    },
+    {
+     "key": "s6",
+     "relation": "let go of",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "the Portuguese man when people came"
+    },
+    {
+     "key": "s7",
+     "relation": "rebuked",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Catalina gomez, wife of Rosa",
+     "subject_ids": [
+      "P-e94d3e8fb617"
+     ],
+     "object": "diego de herrera, herreruela",
+     "object_ids": [
+      "P-15aeb7c06b46"
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "insults",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "the wife of Rosa"
+    },
+    {
+     "key": "s9",
+     "relation": "was present",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "alonso de talavera",
+     "subject_ids": [
+      "P-87712a37dab9"
+     ]
+    },
+    {
+     "key": "s10",
+     "relation": "hates",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Catalina gomez, wife of Rosa",
+     "subject_ids": [
+      "P-e94d3e8fb617"
+     ],
+     "object": "diego de herrera, herreruela",
+     "object_ids": [
+      "P-15aeb7c06b46"
+     ]
+    },
+    {
+     "key": "s11",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Catalina gomez, wife of Rosa",
+     "subject_ids": [
+      "P-e94d3e8fb617"
+     ],
+     "object": "25 years old"
+    },
+    {
+     "key": "s12",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Catalina gomez, wife of Rosa",
+     "subject_ids": [
+      "P-e94d3e8fb617"
+     ],
+     "object": "the secret",
+     "norm": "must"
+    },
+    {
+     "key": "s13",
+     "relation": "lacks",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "something"
+    },
+    {
+     "key": "s14",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Portuguese man",
+     "subject_ids": [
+      "P-0596664579f6"
+     ],
+     "object": "something of God"
+    },
+    {
+     "key": "s15",
+     "relation": "are with",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "God and Our Lady",
+     "object": "the Portuguese man"
+    },
+    {
+     "key": "s16",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "that he arrests him for the Inquisition"
+    },
+    {
+     "key": "s17",
+     "relation": "lets go of",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "the Portuguese man"
+    },
+    {
+     "key": "s18",
+     "relation": "did",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the Portuguese man",
+     "subject_ids": [
+      "P-0596664579f6"
+     ],
+     "object": "anything to be arrested for"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "conosçe a diego herreruela"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "conprando un poco de queso"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "arreme tio al d(ic)ho portugues y le asyo por los pechos",
+     "tells": [
+      "E-fa170a800e33"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "un poco de palo. como vara de Justi(ci)a"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "ovo escandalo dello"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "vido q(ue) se llegava la gente. dexo al d(ic)ho portugues"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "este t(estig)o. le Reprehendio lo suso d(ic)ho"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "le dixo muchas palabras feas"
+    },
+    {
+     "key": "c9",
+     "saying": "w1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "se hallo p(re)sente al(ons)o de t(a)lavera"
+    },
+    {
+     "key": "c10",
+     "saying": "w1",
+     "statement": "s10",
+     "stance": "denies",
+     "words": "no le q(ui)ere mal"
+    },
+    {
+     "key": "c11",
+     "saying": "w1",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "de hedad de veynte e çinco años",
+     "claim": "H-813d2b4adde6"
+    },
+    {
+     "key": "c12",
+     "saying": "w2",
+     "statement": "s12",
+     "stance": "calls_for",
+     "words": "fue le mandado q(ue) tenga secreto"
+    },
+    {
+     "key": "c13",
+     "saying": "w3",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "de lo q(ue) os falta"
+    },
+    {
+     "key": "c14",
+     "saying": "w4",
+     "statement": "s14",
+     "stance": "questions",
+     "words": "q(ue) dize de dios"
+    },
+    {
+     "key": "c15",
+     "saying": "w5",
+     "statement": "s15",
+     "stance": "calls_for",
+     "words": "dios. sea comygo e n(uest)ra señora"
+    },
+    {
+     "key": "c16",
+     "saying": "w6",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "sed preso por la ynquisiçion"
+    },
+    {
+     "key": "c17",
+     "saying": "w7",
+     "statement": "s17",
+     "stance": "calls_for",
+     "words": "por amor de dios le dexase"
+    },
+    {
+     "key": "c18",
+     "saying": "w7",
+     "statement": "s18",
+     "stance": "denies",
+     "words": "no avia f(ech)o por q(ue) le prendiesse"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w3",
+     "says_en": "He tells him that he has no sense",
+     "why_en": "Another witness heard «seso» in the same wish (img 11)",
+     "sure": 2
+    }
+   ],
+   "replies": [
+    {
+     "question": "w4",
+     "answer": "w5",
+     "met": "beside",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "testigo-diego-hernandez-tundidor-9-enero-1552",
+   "passages": [
+    "T-8dc24e1df617"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The man who denounced him. He only knows what the armourer told him.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "domingo sanchez del Castillo, notary",
+       "id": "P-5dcaa85e1eec"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego hernandez, tundidor",
+       "id": "P-9dfe1ac870e0"
+      },
+      {
+       "role": "addressee",
+       "who": "the bachelor Alonso sanchez, priest",
+       "id": "P-bde03f9d45ed"
+      }
+     ],
+     "words": "dixo q(ue) lo q(ue) sabe es. q(ue) un dia. del mes de dizienbre",
+     "obtained": "inquiry"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the bachelor Alonso sanchez, priest",
+       "id": "P-bde03f9d45ed"
+      },
+      {
+       "role": "addressee",
+       "who": "diego hernandez, tundidor",
+       "id": "P-9dfe1ac870e0"
+      }
+     ],
+     "words": "fue le m(anda)do q(ue) tenga secreto"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "nicolas hernandez, armourer",
+       "id": "P-d38dcf7eb537"
+      },
+      {
+       "role": "addressee",
+       "who": "diego hernandez, tundidor",
+       "id": "P-9dfe1ac870e0"
+      }
+     ],
+     "words": "no sabes q(ue) ha acontecido aora a herreruela truhan"
+    },
+    {
+     "key": "w4",
+     "inside": "w3",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "the Portuguese man",
+       "id": "P-0596664579f6"
+      }
+     ],
+     "words": "por la s(an)ta ynqui(sici)on"
+    },
+    {
+     "key": "w5",
+     "inside": "w3",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Portuguese man",
+       "id": "P-0596664579f6"
+      },
+      {
+       "role": "addressee",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      }
+     ],
+     "words": "pues q(ue) es Justi(ci)a aqui si algo devo quiero lo pagar"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "complained to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Portuguese man",
+     "subject_ids": [
+      "P-0596664579f6"
+     ],
+     "object": "the alcalde"
+    },
+    {
+     "key": "s2",
+     "relation": "thinks it",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego hernandez, tundidor",
+     "subject_ids": [
+      "P-9dfe1ac870e0"
+     ],
+     "object": "very bad"
+    },
+    {
+     "key": "s3",
+     "relation": "denounced",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego hernandez, tundidor",
+     "subject_ids": [
+      "P-9dfe1ac870e0"
+     ],
+     "object": "diego de herrera, herreruela",
+     "object_ids": [
+      "P-15aeb7c06b46"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "ill-sounding words, at other times"
+    },
+    {
+     "key": "s5",
+     "relation": "hates",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "diego hernandez, tundidor",
+     "subject_ids": [
+      "P-9dfe1ac870e0"
+     ],
+     "object": "diego de herrera, herreruela",
+     "object_ids": [
+      "P-15aeb7c06b46"
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego hernandez, tundidor",
+     "subject_ids": [
+      "P-9dfe1ac870e0"
+     ],
+     "object": "52 years old"
+    },
+    {
+     "key": "s7",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "diego hernandez, tundidor",
+     "subject_ids": [
+      "P-9dfe1ac870e0"
+     ],
+     "object": "the secret",
+     "norm": "must"
+    },
+    {
+     "key": "s8",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "truhan",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s9",
+     "relation": "draws",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "a small rod of justice"
+    },
+    {
+     "key": "s10",
+     "relation": "treats",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "the Portuguese man ill"
+    },
+    {
+     "key": "s11",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "that he arrests him for the Inquisition"
+    },
+    {
+     "key": "s12",
+     "relation": "pays",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the Portuguese man",
+     "subject_ids": [
+      "P-0596664579f6"
+     ],
+     "object": "whatever he owes"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s3",
+     "from_denied": false,
+     "to_denied": false
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "se avia ydo a quexar al al(ca)ldde",
+     "tells": [
+      "E-8ac03e3929d2"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "le pareçio muy mal"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "por eso lo denunçio",
+     "tells": [
+      "E-4de1e1c40a18"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "otras vezes. le ha oydo algunas palabras mal sonantes"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "no le q(ui)ere mal"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "çinq(uen)ta e dos años",
+     "claim": "H-7a71f9ee6fd3"
+    },
+    {
+     "key": "c7",
+     "saying": "w2",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "fue le m(anda)do q(ue) tenga secreto"
+    },
+    {
+     "key": "c8",
+     "saying": "w3",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "herreruela truhan"
+    },
+    {
+     "key": "c9",
+     "saying": "w3",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "saco debaxo de la capa una vara de Justi(ci)a pequena"
+    },
+    {
+     "key": "c10",
+     "saying": "w3",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "le tratava mal"
+    },
+    {
+     "key": "c11",
+     "saying": "w4",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "por la s(an)ta ynqui(sici)on"
+    },
+    {
+     "key": "c12",
+     "saying": "w5",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "si algo devo quiero lo pagar"
+    },
+    {
+     "key": "c13",
+     "saying": "w1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "le pareçio muy mal e por eso lo denunçio"
+    }
+   ]
+  },
+  {
+   "key": "testigo-diego-gomez-9-enero-1552",
+   "passages": [
+    "T-a0730c3f97e3",
+    "T-62e4cba69cd1"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The fruit seller saw it. The only one who counts the crowd, and says that they took the man from him and that he drew his sword.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "domingo sanchez del Castillo, notary",
+       "id": "P-5dcaa85e1eec"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego gomes, fruit seller",
+       "id": "P-187ce9f800f5"
+      },
+      {
+       "role": "addressee",
+       "who": "the bachelor Alonso sanchez, priest",
+       "id": "P-bde03f9d45ed"
+      }
+     ],
+     "words": "dixo q(ue) conosçe a di(eg)o de herreruela truhan",
+     "obtained": "inquiry"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the bachelor Alonso sanchez, priest",
+       "id": "P-bde03f9d45ed"
+      },
+      {
+       "role": "addressee",
+       "who": "diego gomes, fruit seller",
+       "id": "P-187ce9f800f5"
+      }
+     ],
+     "words": "fue le m(anda)do q(ue) tenga se creto"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "the Portuguese man",
+       "id": "P-0596664579f6"
+      }
+     ],
+     "words": "sed preso por la s(an)ta ynqui(sici)on"
+    },
+    {
+     "key": "w4",
+     "inside": "w1",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Portuguese man",
+       "id": "P-0596664579f6"
+      },
+      {
+       "role": "addressee",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      }
+     ],
+     "words": "plega a dios my s(eñ)or. que os de mas. seso"
+    },
+    {
+     "key": "w5",
+     "inside": "w1",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "the Portuguese man",
+       "id": "P-0596664579f6"
+      }
+     ],
+     "words": "le dixo q(ue) dezis de dios"
+    },
+    {
+     "key": "w6",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Portuguese man",
+       "id": "P-0596664579f6"
+      },
+      {
+       "role": "addressee",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      }
+     ],
+     "words": "no digo nada de dios syno q(ue) os de mas seso",
+     "answers": "w5"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "knows",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "diego gomes, fruit seller",
+     "subject_ids": [
+      "P-187ce9f800f5"
+     ],
+     "object": "diego de herrera, herreruela",
+     "object_ids": [
+      "P-15aeb7c06b46"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "truhan",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s3",
+     "relation": "seizes",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "a Portuguese man"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the Portuguese man",
+     "subject_ids": [
+      "P-0596664579f6"
+     ],
+     "object": "a stranger",
+     "ideas": [
+      {
+       "idea": "outsider",
+       "word": "forastero"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "draws",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "a small rod of justice"
+    },
+    {
+     "key": "s6",
+     "relation": "took",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "more than a hundred people",
+     "object": "the Portuguese man from him"
+    },
+    {
+     "key": "s7",
+     "relation": "draws",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "his sword"
+    },
+    {
+     "key": "s8",
+     "relation": "causes",
+     "kind": "becomes",
+     "holds": "not_said",
+     "subject": "what he did",
+     "object": "a scandal"
+    },
+    {
+     "key": "s9",
+     "relation": "hates",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "diego gomes, fruit seller",
+     "subject_ids": [
+      "P-187ce9f800f5"
+     ],
+     "object": "diego de herrera, herreruela",
+     "object_ids": [
+      "P-15aeb7c06b46"
+     ]
+    },
+    {
+     "key": "s10",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego gomes, fruit seller",
+     "subject_ids": [
+      "P-187ce9f800f5"
+     ],
+     "object": "25 years old"
+    },
+    {
+     "key": "s11",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "diego gomes, fruit seller",
+     "subject_ids": [
+      "P-187ce9f800f5"
+     ],
+     "object": "the secret",
+     "norm": "must"
+    },
+    {
+     "key": "s12",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "that he arrests him for the Inquisition"
+    },
+    {
+     "key": "s13",
+     "relation": "gets",
+     "kind": "becomes",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "more sense from God"
+    },
+    {
+     "key": "s14",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Portuguese man",
+     "subject_ids": [
+      "P-0596664579f6"
+     ],
+     "object": "something of God"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "conosçe a di(eg)o de herreruela"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "herreruela truhan"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "arremetio a un portugues forastero",
+     "tells": [
+      "E-fa170a800e33"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "un portugues forastero"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "saco una vari ta de Justi(ci)a pequena"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "hasta q(ue) se llegaron mas de çient p(er)sonas e se le quytaron"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "sobre quytarsele echo mano a la espada contra dos dellos"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "ovo grande escandalo e alboroto"
+    },
+    {
+     "key": "c9",
+     "saying": "w1",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "no le q(ui)ere mal"
+    },
+    {
+     "key": "c10",
+     "saying": "w1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "de hedad veynte E çinco años",
+     "claim": "H-a8df9c6a6fc1"
+    },
+    {
+     "key": "c11",
+     "saying": "w2",
+     "statement": "s11",
+     "stance": "calls_for",
+     "words": "fue le m(anda)do q(ue) tenga se creto"
+    },
+    {
+     "key": "c12",
+     "saying": "w3",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "sed preso por la s(an)ta ynqui(sici)on"
+    },
+    {
+     "key": "c13",
+     "saying": "w4",
+     "statement": "s13",
+     "stance": "calls_for",
+     "words": "que os de mas. seso de lo q(ue) traes"
+    },
+    {
+     "key": "c14",
+     "saying": "w5",
+     "statement": "s14",
+     "stance": "questions",
+     "words": "q(ue) dezis de dios"
+    },
+    {
+     "key": "c15",
+     "saying": "w6",
+     "statement": "s14",
+     "stance": "denies",
+     "words": "no digo nada de dios"
+    },
+    {
+     "key": "c16",
+     "saying": "w6",
+     "statement": "s13",
+     "stance": "calls_for",
+     "words": "os de mas seso del q(ue) teneys"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w5",
+     "answer": "w6",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "testigo-nicolas-hernandez-9-enero-1552",
+   "passages": [
+    "T-b881f8267c00",
+    "T-24c322e4b745"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The armourer. By hearsay, from the shoemaker. He thinks him a great rascal.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "domingo sanchez del Castillo, notary",
+       "id": "P-5dcaa85e1eec"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "nicolas hernandez, armourer",
+       "id": "P-d38dcf7eb537"
+      },
+      {
+       "role": "addressee",
+       "who": "the bachelor Alonso sanchez, priest",
+       "id": "P-bde03f9d45ed"
+      }
+     ],
+     "words": "dixo q(ue) lo q(ue) sabe es q(ue) un dia del mes de dizienbre del año pasado",
+     "obtained": "inquiry"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the bachelor Alonso sanchez, priest",
+       "id": "P-bde03f9d45ed"
+      },
+      {
+       "role": "addressee",
+       "who": "nicolas hernandez, armourer",
+       "id": "P-d38dcf7eb537"
+      }
+     ],
+     "words": "fue le m(anda)do. q(ue) tenga secreto"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego corrijano, shoemaker",
+       "id": "P-f65e1dffdd91"
+      },
+      {
+       "role": "addressee",
+       "who": "nicolas hernandez, armourer",
+       "id": "P-d38dcf7eb537"
+      }
+     ],
+     "words": "oyo dezir. a di(eg)o corrijano"
+    },
+    {
+     "key": "w4",
+     "inside": "w3",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "the Portuguese man",
+       "id": "P-0596664579f6"
+      }
+     ],
+     "words": "dixo al d(ic)ho portugues. sed preso"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the Portuguese man",
+     "subject_ids": [
+      "P-0596664579f6"
+     ],
+     "object": "a stranger",
+     "ideas": [
+      {
+       "idea": "outsider",
+       "word": "forastero"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "draws",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "a small rod of justice"
+    },
+    {
+     "key": "s3",
+     "relation": "complained to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Portuguese man",
+     "subject_ids": [
+      "P-0596664579f6"
+     ],
+     "object": "the alcalde"
+    },
+    {
+     "key": "s4",
+     "relation": "thought it",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "those who heard",
+     "object": "bad"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "a great rascal",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "vellaco"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "hates",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "nicolas hernandez, armourer",
+     "subject_ids": [
+      "P-d38dcf7eb537"
+     ],
+     "object": "diego de herrera, herreruela",
+     "object_ids": [
+      "P-15aeb7c06b46"
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "nicolas hernandez, armourer",
+     "subject_ids": [
+      "P-d38dcf7eb537"
+     ],
+     "object": "35 years old"
+    },
+    {
+     "key": "s8",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "nicolas hernandez, armourer",
+     "subject_ids": [
+      "P-d38dcf7eb537"
+     ],
+     "object": "the secret",
+     "norm": "must"
+    },
+    {
+     "key": "s9",
+     "relation": "seizes",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "a Portuguese man"
+    },
+    {
+     "key": "s10",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "that he arrests him for the Inquisition"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "un portugues forastero"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "una vara de Justi(ci)a pequena"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "ydo a quexar al al(ca)ldde",
+     "tells": [
+      "E-8ac03e3929d2"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "le pareçio. mal / e a los q(ue) lo oyan"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "le tiene por grand vellaco"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "no le q(ui)ere mal"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "de hedad treynta E çinco años",
+     "claim": "H-836acac452a7"
+    },
+    {
+     "key": "c8",
+     "saying": "w2",
+     "statement": "s8",
+     "stance": "calls_for",
+     "words": "fue le m(anda)do. q(ue) tenga secreto"
+    },
+    {
+     "key": "c9",
+     "saying": "w3",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "avia aRemetydo a el e asydole",
+     "tells": [
+      "E-fa170a800e33"
+     ]
+    },
+    {
+     "key": "c10",
+     "saying": "w4",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "sed preso"
+    }
+   ]
+  },
+  {
+   "key": "testigo-alonso-de-talavera-9-enero-1552",
+   "passages": [
+    "T-25227071895a",
+    "T-e6eafe9fb77e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He says that he came when it was over. He gives what the crowd asked: how could a jester make himself a constable of the Inquisition?",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "domingo sanchez del Castillo, notary",
+       "id": "P-5dcaa85e1eec"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "alonso de talavera",
+       "id": "P-87712a37dab9"
+      },
+      {
+       "role": "addressee",
+       "who": "the bachelor Alonso sanchez, priest",
+       "id": "P-bde03f9d45ed"
+      }
+     ],
+     "words": "dixo q(ue) lo q(ue) sabe es q(ue) publicam(en)te ha oydo dezir",
+     "obtained": "inquiry"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the bachelor Alonso sanchez, priest",
+       "id": "P-bde03f9d45ed"
+      },
+      {
+       "role": "addressee",
+       "who": "alonso de talavera",
+       "id": "P-87712a37dab9"
+      }
+     ],
+     "words": "fuele m(anda)do q(ue) tenga secreto"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the people in the square"
+      },
+      {
+       "role": "addressee",
+       "who": "alonso de talavera",
+       "id": "P-87712a37dab9"
+      }
+     ],
+     "words": "q(ue) dezian. q(ue) como se podia el d(ic)ho. herreruela hazer alguazil"
+    },
+    {
+     "key": "w4",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "the Portuguese man",
+       "id": "P-0596664579f6"
+      }
+     ],
+     "words": "diziendo q(ue) le prendia por la s(an)ta ynqui(sici)on"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "truhan",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s2",
+     "relation": "came",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "alonso de talavera",
+     "subject_ids": [
+      "P-87712a37dab9"
+     ],
+     "object": "when it was over"
+    },
+    {
+     "key": "s3",
+     "relation": "causes",
+     "kind": "becomes",
+     "holds": "not_said",
+     "subject": "what he did",
+     "object": "a scandal"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "a troublemaker",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "Reboltosso"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "a bad name",
+     "ideas": [
+      {
+       "idea": "infamous",
+       "word": "Ruyn credito"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "hates",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "alonso de talavera",
+     "subject_ids": [
+      "P-87712a37dab9"
+     ],
+     "object": "diego de herrera, herreruela",
+     "object_ids": [
+      "P-15aeb7c06b46"
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "alonso de talavera",
+     "subject_ids": [
+      "P-87712a37dab9"
+     ],
+     "object": "25 years old"
+    },
+    {
+     "key": "s8",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "alonso de talavera",
+     "subject_ids": [
+      "P-87712a37dab9"
+     ],
+     "object": "the secret",
+     "norm": "must"
+    },
+    {
+     "key": "s9",
+     "relation": "makes himself",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "a constable of the Inquisition",
+     "norm": "can"
+    },
+    {
+     "key": "s10",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "that he arrests him for the Inquisition"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "herreruela truhan"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "llego quando avia pasado lo suso d(ic)ho"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "mucho escandalo"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "honbre Reboltosso"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "de Ruyn credito"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "no le q(ui)ere mal"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "de hedad. de veynte E çinco años",
+     "claim": "H-982ba99e1cec"
+    },
+    {
+     "key": "c8",
+     "saying": "w2",
+     "statement": "s8",
+     "stance": "calls_for",
+     "words": "fuele m(anda)do q(ue) tenga secreto"
+    },
+    {
+     "key": "c9",
+     "saying": "w3",
+     "statement": "s9",
+     "stance": "questions",
+     "words": "como se podia el d(ic)ho. herreruela hazer alguazil de la s(an)ta ynqui(sici)on"
+    },
+    {
+     "key": "c10",
+     "saying": "w4",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "le prendia por la s(an)ta ynqui(sici)on"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w3",
+     "says_en": "What scandalises them is that such a man plays at being the Inquisition",
+     "why_en": "They ask how he could make himself its constable, and not what the other man had done",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "testigo-diego-corrijano-10-enero-1552",
+   "passages": [
+    "T-a35ce77b2cae",
+    "T-24b0cfdb2961"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The shoemaker. He came late, saw the man before the alcalde, unable to speak, and thought that it was about his own shoes.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "domingo sanchez del Castillo, notary",
+       "id": "P-5dcaa85e1eec"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego corrijano, shoemaker",
+       "id": "P-f65e1dffdd91"
+      },
+      {
+       "role": "addressee",
+       "who": "the bachelor Alonso sanchez, priest",
+       "id": "P-bde03f9d45ed"
+      }
+     ],
+     "words": "dixo q(ue) lo q(ue) sabe es q(ue) un dia o dos dias despues",
+     "obtained": "inquiry"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the bachelor Alonso sanchez, priest",
+       "id": "P-bde03f9d45ed"
+      },
+      {
+       "role": "addressee",
+       "who": "diego corrijano, shoemaker",
+       "id": "P-f65e1dffdd91"
+      }
+     ],
+     "words": "fuele mandado q(ue) tenga secretto"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "some people"
+      },
+      {
+       "role": "addressee",
+       "who": "diego corrijano, shoemaker",
+       "id": "P-f65e1dffdd91"
+      }
+     ],
+     "words": "le di xero(n). algunas p(er)sonas"
+    },
+    {
+     "key": "w4",
+     "inside": "w3",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "the Portuguese man",
+       "id": "P-0596664579f6"
+      }
+     ],
+     "words": "dicho le sed preso por la s(an)ta ynqui(sici)on"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the bachelor Alonso sanchez, priest",
+       "id": "P-bde03f9d45ed"
+      },
+      {
+       "role": "addressee",
+       "who": "diego corrijano, shoemaker",
+       "id": "P-f65e1dffdd91"
+      }
+     ],
+     "words": "fue p(re)g(unta)do en q(ue) posesion tiene a el d(ic)ho herreruela"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego corrijano, shoemaker",
+       "id": "P-f65e1dffdd91"
+      },
+      {
+       "role": "addressee",
+       "who": "the bachelor Alonso sanchez, priest",
+       "id": "P-bde03f9d45ed"
+      }
+     ],
+     "words": "dixo q(ue) es un chu carrero truhan",
+     "obtained": "examination",
+     "answers": "w5"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "stood before",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Portuguese man",
+     "subject_ids": [
+      "P-0596664579f6"
+     ],
+     "object": "the alcalde"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the Portuguese man",
+     "subject_ids": [
+      "P-0596664579f6"
+     ],
+     "object": "so upset that he cannot speak"
+    },
+    {
+     "key": "s3",
+     "relation": "took",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the governor of talavera",
+     "subject_ids": [
+      "P-2565927ca958"
+     ],
+     "object": "shoes from him at the price of the tariff"
+    },
+    {
+     "key": "s4",
+     "relation": "rebuked",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Catalina gomez, wife of Rosa",
+     "subject_ids": [
+      "P-e94d3e8fb617"
+     ],
+     "object": "diego de herrera, herreruela",
+     "object_ids": [
+      "P-15aeb7c06b46"
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "insults",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "the wife of Rosa"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "becomes",
+     "holds": "not_said",
+     "subject": "diego corrijano, shoemaker",
+     "subject_ids": [
+      "P-f65e1dffdd91"
+     ],
+     "object": "scandalised by his mischief"
+    },
+    {
+     "key": "s7",
+     "relation": "hates",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "diego corrijano, shoemaker",
+     "subject_ids": [
+      "P-f65e1dffdd91"
+     ],
+     "object": "diego de herrera, herreruela",
+     "object_ids": [
+      "P-15aeb7c06b46"
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego corrijano, shoemaker",
+     "subject_ids": [
+      "P-f65e1dffdd91"
+     ],
+     "object": "35 years old"
+    },
+    {
+     "key": "s9",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "diego corrijano, shoemaker",
+     "subject_ids": [
+      "P-f65e1dffdd91"
+     ],
+     "object": "the secret",
+     "norm": "must"
+    },
+    {
+     "key": "s10",
+     "relation": "seizes",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "a Portuguese man"
+    },
+    {
+     "key": "s11",
+     "relation": "draws",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "a small rod of justice"
+    },
+    {
+     "key": "s12",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "that he arrests him for the Inquisition"
+    },
+    {
+     "key": "s13",
+     "relation": "is held to be",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "?"
+    },
+    {
+     "key": "s14",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "chucarrero truhan",
+     "object_group": "OCC.PLAYER"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "estava un por tugues forastero. Junto al al(ca)ldde",
+     "tells": [
+      "E-8ac03e3929d2"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "demudado q(ue) no açertava a hablar"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "tomado le çiertos pares de çapatos al p(re)çio de la tassa"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "la muger de Rossa se lo Reprehendio"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "le avia d(ic)ho muchas pa labras feas"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "este t(estig)o se escandalizo de la vellaq(ue)ria"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "no le q(ui)ere mal"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "de hedad. de mas de treynta E çinco años",
+     "claim": "H-84ab2871ef2d"
+    },
+    {
+     "key": "c9",
+     "saying": "w2",
+     "statement": "s9",
+     "stance": "calls_for",
+     "words": "fuele mandado q(ue) tenga secretto"
+    },
+    {
+     "key": "c10",
+     "saying": "w3",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "avia asydo del d(ic)ho portugues",
+     "tells": [
+      "E-fa170a800e33"
+     ]
+    },
+    {
+     "key": "c11",
+     "saying": "w3",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "un pedaço de vara de Justi(ci)a pequena"
+    },
+    {
+     "key": "c12",
+     "saying": "w4",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "sed preso por la s(an)ta ynqui(sici)on"
+    },
+    {
+     "key": "c13",
+     "saying": "w5",
+     "statement": "s13",
+     "stance": "questions",
+     "words": "en q(ue) posesion tiene a el d(ic)ho herreruela"
+    },
+    {
+     "key": "c14",
+     "saying": "w6",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "es un chu carrero truhan",
+     "claim": "H-c63b1231cbe9"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w3",
+     "what_en": "What he had been doing with the Portuguese man before: the words are not read",
+     "mark": "illegible"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w5",
+     "answer": "w6",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "fe-del-notario-domingo-sanchez-1552",
+   "passages": [
+    "T-70548d6d3ed0",
+    "T-dcc465eaff5f",
+    "T-883d8569acad",
+    "T-a14e6568b01b"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The notary certifies the inquiry.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "domingo sanchez del Castillo, notary",
+       "id": "P-5dcaa85e1eec"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "wrote",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "domingo sanchez del Castillo, notary",
+     "subject_ids": [
+      "P-5dcaa85e1eec"
+     ],
+     "object": "what the witnesses said"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "como los d(ic)hos testigos lo declararon. lo escrevi"
+    }
+   ]
+  },
+  {
+   "key": "auto-del-alcalde-de-talavera-enero-1552",
+   "passages": [
+    "T-47f134fe402b",
+    "T-44f8f2b3d9f0"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The town begins a case of its own. It says nothing of the Inquisition, and calls him Pedro.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the notary of the town of talavera"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the licenciate andres fernandes, alcalde of talavera",
+       "id": "P-4054de492083"
+      }
+     ],
+     "words": "dixo q(ue) por quanto a su notiçia es venido"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "a stranger",
+     "ideas": [
+      {
+       "idea": "outsider",
+       "word": "forastero"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "has been in",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "the town for many days"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "a troublemaker",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "Reboltoso"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "harmful",
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "perjudiçial"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "has",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the alcalde",
+     "object": "information of it"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "p(edr)o de herr(er)a forastero",
+     "claim": "H-9c1511631241"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "esta en esta villa muchos dias a"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "es onbre Reboltoso"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "perjudiçial"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "para aver ynformaçion"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "The day",
+     "mark": "illegible"
+    },
+    {
+     "about": "n0",
+     "what_en": "Why he is called Pedro here and Diego by the Inquisition",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "testigo-pedro-de-estrada-enero-1552",
+   "passages": [
+    "T-ecb574ed013d",
+    "T-a182e8163871"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The best look at how he jokes: he puts himself into a talk about servants, says that the wine speaks, and praises his own neck for the gallows.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the notary of the town of talavera"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "pedro de estrada",
+       "id": "P-4930a03c88b5"
+      },
+      {
+       "role": "addressee",
+       "who": "the licenciate andres fernandes, alcalde of talavera",
+       "id": "P-4054de492083"
+      }
+     ],
+     "words": "dixo q(ue) lo q(ue) sabe es que abra tres o quatro dias",
+     "obtained": "inquiry"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "pedro de estrada",
+       "id": "P-4930a03c88b5"
+      },
+      {
+       "role": "addressee",
+       "who": "domingo de torres",
+       "id": "P-5dfcaba6e676"
+      }
+     ],
+     "words": "que le buscase un moço"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "pedro de estrada",
+       "id": "P-4930a03c88b5"
+      }
+     ],
+     "words": "o va en vos o en los moços"
+    },
+    {
+     "key": "w4",
+     "inside": "w1",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "pedro de estrada",
+       "id": "P-4930a03c88b5"
+      },
+      {
+       "role": "addressee",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      }
+     ],
+     "words": "eso quien lo dize"
+    },
+    {
+     "key": "w5",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "pedro de estrada",
+       "id": "P-4930a03c88b5"
+      }
+     ],
+     "words": "el vyno lo dize",
+     "answers": "w4"
+    },
+    {
+     "key": "w6",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "pedro de estrada",
+       "id": "P-4930a03c88b5"
+      },
+      {
+       "role": "addressee",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      }
+     ],
+     "words": "yo creo q(ue) es asy"
+    },
+    {
+     "key": "w7",
+     "inside": "w1",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "pedro de estrada",
+       "id": "P-4930a03c88b5"
+      }
+     ],
+     "words": "que me myrays"
+    },
+    {
+     "key": "w8",
+     "inside": "w1",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "pedro de estrada",
+       "id": "P-4930a03c88b5"
+      },
+      {
+       "role": "addressee",
+       "who": "the licenciate andres fernandes, alcalde of talavera",
+       "id": "P-4054de492083"
+      }
+     ],
+     "words": "vyno al s(eñ)or al(ca)l(d)e. y dixole"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "laugh at",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "people",
+     "object": "his nonsense"
+    },
+    {
+     "key": "s2",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "nonsense"
+    },
+    {
+     "key": "s3",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "rascally things",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "vellaq(ue)rias"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "draws",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "his sword"
+    },
+    {
+     "key": "s5",
+     "relation": "can take him out of",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "they",
+     "object": "the churchyard of Santa Leocadia",
+     "norm": "can"
+    },
+    {
+     "key": "s6",
+     "relation": "finds",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "domingo de torres",
+     "subject_ids": [
+      "P-5dfcaba6e676"
+     ],
+     "object": "him a servant"
+    },
+    {
+     "key": "s7",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the servants",
+     "object": "rascals",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "vellacos"
+      }
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "fails to pay",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "pedro de estrada",
+     "subject_ids": [
+      "P-4930a03c88b5"
+     ],
+     "object": "his servants"
+    },
+    {
+     "key": "s9",
+     "relation": "serves",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "pedro de estrada",
+     "object_ids": [
+      "P-4930a03c88b5"
+     ]
+    },
+    {
+     "key": "s10",
+     "relation": "pays him",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "pedro de estrada",
+     "subject_ids": [
+      "P-4930a03c88b5"
+     ],
+     "object": "very well",
+     "norm": "must"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s9",
+     "to": "s10",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s11",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "somebody",
+     "object": "that"
+    },
+    {
+     "key": "s12",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the wine",
+     "object": "it"
+    },
+    {
+     "key": "s13",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "drunk",
+     "ideas": [
+      {
+       "idea": "drunk",
+       "word": "borracho"
+      }
+     ]
+    },
+    {
+     "key": "s14",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "a very good neck for the gallows",
+     "ideas": [
+      {
+       "idea": "criminal",
+       "word": "horca"
+      }
+     ]
+    },
+    {
+     "key": "s15",
+     "relation": "is put",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "in prison"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "de q(ue) se Reyan los q(ue) estavan alli"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "dezi(en)do otros desatinos"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "las vellaq(ue)rias q(ue) dezia"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "saco el espada debaxo del sobaco"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "q(ue) no le podia(n) sacar de alli"
+    },
+    {
+     "key": "c6",
+     "saying": "w2",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "que le buscase un moço"
+    },
+    {
+     "key": "c7",
+     "saying": "w3",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "va en ellos ser vellacos"
+    },
+    {
+     "key": "c8",
+     "saying": "w3",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "en vos q(ue) no los pagays"
+    },
+    {
+     "key": "c9",
+     "saying": "w3",
+     "statement": "l1",
+     "stance": "conditional",
+     "words": "si yo os syrviese q(ue) me aviades de pagar muy bien"
+    },
+    {
+     "key": "c10",
+     "saying": "w4",
+     "statement": "s11",
+     "stance": "questions",
+     "words": "eso quien lo dize"
+    },
+    {
+     "key": "c11",
+     "saying": "w5",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "el vyno lo dize"
+    },
+    {
+     "key": "c12",
+     "saying": "w5",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "q(ue) estoy borracho"
+    },
+    {
+     "key": "c13",
+     "saying": "w6",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "yo creo q(ue) es asy"
+    },
+    {
+     "key": "c14",
+     "saying": "w7",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "muy buen pescueço tengo para la horca"
+    },
+    {
+     "key": "c15",
+     "saying": "w8",
+     "statement": "s15",
+     "stance": "calls_for",
+     "words": "en la carçel"
+    }
+   ],
+   "markers": [
+    {
+     "words": "o va",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c7",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "o en vos",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c8",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w5",
+     "says_en": "He jokes: he hides behind the wine to say what he wants",
+     "why_en": "They laugh, and he calls himself drunk to answer who says it",
+     "sure": 2
+    },
+    {
+     "key": "i2",
+     "about": "w7",
+     "says_en": "He makes a joke of being taken for a criminal",
+     "why_en": "He says it when he sees that the other stares at him",
+     "sure": 2
+    }
+   ],
+   "replies": [
+    {
+     "question": "w4",
+     "answer": "w5",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "testigo-pedro-de-salinas-enero-1552",
+   "passages": [
+    "T-fa6d10b0e8c4",
+    "T-5ee83fec4d5d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He warned him that such an arrest was punished with death. Herrera answered that he could arrest for the Hermandad too.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the notary of the town of talavera"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "pedro de salinas",
+       "id": "P-66f24099a961"
+      },
+      {
+       "role": "addressee",
+       "who": "the licenciate andres fernandes, alcalde of talavera",
+       "id": "P-4054de492083"
+      }
+     ],
+     "words": "q(ue) abra ocho dias poco mas o menos",
+     "obtained": "inquiry"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "pedro de salinas",
+       "id": "P-66f24099a961"
+      },
+      {
+       "role": "addressee",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      }
+     ],
+     "words": "le dixo este t(estig)o q(ue) hera aquello"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "pedro de salinas",
+       "id": "P-66f24099a961"
+      }
+     ],
+     "words": "prendia este vellaco por la ynquisiçion",
+     "answers": "w2"
+    },
+    {
+     "key": "w4",
+     "inside": "w1",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "pedro de salinas",
+       "id": "P-66f24099a961"
+      },
+      {
+       "role": "addressee",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      }
+     ],
+     "words": "le dixo que no dixese nada"
+    },
+    {
+     "key": "w5",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "pedro de salinas",
+       "id": "P-66f24099a961"
+      }
+     ],
+     "words": "bien puedo prender por la ynquisiçion y aun por la hermandad"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "draws",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "his sword"
+    },
+    {
+     "key": "s2",
+     "relation": "comes at",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "the witness and his companion"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "it",
+     "object": "?"
+    },
+    {
+     "key": "s4",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "that he arrests him for the Inquisition"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the other man",
+     "object": "a rascal",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "vellaco"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "stops saying",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "that he arrests for the Inquisition"
+    },
+    {
+     "key": "s7",
+     "relation": "has",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "saying so",
+     "object": "the penalty of death"
+    },
+    {
+     "key": "s8",
+     "relation": "arrests for",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "the Inquisition and the Hermandad",
+     "norm": "can"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "puso mano a la espada"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "se vyno para este t(estig)o y para otro conpañero suyo"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "q(ue) hera aquello"
+    },
+    {
+     "key": "c4",
+     "saying": "w3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "prendia este vellaco por la ynquisiçion",
+     "tells": [
+      "E-2e4cc3b31cd9"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "w3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "este vellaco"
+    },
+    {
+     "key": "c6",
+     "saying": "w4",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "no dixese nada q(ue) prendia por la ynquisiçion"
+    },
+    {
+     "key": "c7",
+     "saying": "w4",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "por q(ue) thenia pena de muerte"
+    },
+    {
+     "key": "c8",
+     "saying": "w5",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "bien puedo prender por la ynquisiçion y aun por la hermandad"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w5",
+     "says_en": "He goes on with the joke and raises it",
+     "why_en": "He adds a second court to the first, just after he is told of the penalty",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w1",
+     "what_en": "Where it was and with whom he quarrelled",
+     "mark": "illegible"
+    },
+    {
+     "about": "w1",
+     "what_en": "What he showed, two palms long, from his breast",
+     "mark": "illegible"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w2",
+     "answer": "w3",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "testigo-alonso-de-talavera-enero-1552",
+   "passages": [
+    "T-11b650b34816"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The same man as before the priest. Here he speaks of quarrels and of the shopkeeper, and not of the Inquisition.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the notary of the town of talavera"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "alonso de talavera",
+       "id": "P-87712a37dab9"
+      },
+      {
+       "role": "addressee",
+       "who": "the licenciate andres fernandes, alcalde of talavera",
+       "id": "P-4054de492083"
+      }
+     ],
+     "words": "dixo que conosçe al d(ic)ho p(edr)o de herrera",
+     "obtained": "inquiry"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "Catalina gomez, wife of Rosa",
+       "id": "P-e94d3e8fb617"
+      }
+     ],
+     "words": "diziendo q(ue) hera una borracha"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "a troublemaker",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "Reboltoso"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "harmful in this town",
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "perjudiçial"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "quarrels with",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "the constable"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Catalina gomez, wife of Rosa",
+     "subject_ids": [
+      "P-e94d3e8fb617"
+     ],
+     "object": "an honest woman",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "honrrada"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "insults",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "the wife of Rosa"
+    },
+    {
+     "key": "s6",
+     "relation": "draws",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "his sword on the wife of Rosa"
+    },
+    {
+     "key": "s7",
+     "relation": "can sign",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "alonso de talavera",
+     "subject_ids": [
+      "P-87712a37dab9"
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Catalina gomez, wife of Rosa",
+     "subject_ids": [
+      "P-e94d3e8fb617"
+     ],
+     "object": "drunk",
+     "ideas": [
+      {
+       "idea": "drunk",
+       "word": "borracha"
+      }
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "cuts",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "something of hers"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "es on bre Reboltoso"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "perjudiçial en este pueblo"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "le a v(is)to Reñir los dias pasados con el alguazil"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "es muger honrrada"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "le dixo muchas palabras ynjuriosas",
+     "tells": [
+      "E-495cf252f7de"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "puno el espada contra la d(ic)ha muger"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "no sabia firmar"
+    },
+    {
+     "key": "c8",
+     "saying": "w2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "hera una borracha"
+    },
+    {
+     "key": "c9",
+     "saying": "w2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "le cortaria los mo[…]os"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w1",
+     "what_en": "What he would cut: «mo…os»",
+     "mark": "illegible"
+    }
+   ]
+  },
+  {
+   "key": "testigo-diego-tamayo-enero-1552",
+   "passages": [
+    "T-b75063555c11",
+    "T-b3532f706b15",
+    "T-dea03141d690"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He judges his talk: too many words, without ground. He does not take him for a man to be trusted.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the notary of the town of talavera"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego tamayo",
+       "id": "P-d660e5684046"
+      },
+      {
+       "role": "addressee",
+       "who": "the licenciate andres fernandes, alcalde of talavera",
+       "id": "P-4054de492083"
+      }
+     ],
+     "words": "dixo q(ue) conosçe al d(ic)ho / p(edr)o de herrera",
+     "obtained": "inquiry"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "very harmful to the town",
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "perjudiçial"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "quarrels with",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "many people without cause"
+    },
+    {
+     "key": "s3",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "many needless and groundless things"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "a reliable man",
+     "ideas": [
+      {
+       "idea": "trustworthy",
+       "word": "autentico"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "is known",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "it",
+     "object": "by everybody"
+    },
+    {
+     "key": "s6",
+     "relation": "quarrels with",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "alonso, vezino of talavera",
+     "object_ids": [
+      "P-aaa5df9dc95a"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "es honbre muy perjudiçial en la Republica"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "tener diferençias con muchas personas"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "habla muchas cosas superfluas e syn fundamy(ent)o"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no le tiene este t(estig)o por honbre autentico"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "es publico e notorio en esta villa"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "le an v(is)to Reñir con al(ons)o"
+    }
+   ]
+  },
+  {
+   "key": "testigo-sebastian-enero-1552",
+   "passages": [
+    "T-eae83695904b",
+    "T-5aa8cbcb1f7a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He went about with him in the street, and was insulted. Herrera then flatters so as not to be reported.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the notary of the town of talavera"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "sebastian, witness",
+       "id": "P-48cca7ddc854"
+      },
+      {
+       "role": "addressee",
+       "who": "the licenciate andres fernandes, alcalde of talavera",
+       "id": "P-4054de492083"
+      }
+     ],
+     "words": "dixo q(ue) lo que sabe es q(ue) el d(ic)ho p(edr)o de herrera es honbre Reboltoso",
+     "obtained": "inquiry"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "a man in the square",
+       "id": "P-6b5e77bbaabf"
+      }
+     ],
+     "words": "le dezia que hera un gran vellaco"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "a troublemaker",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "Reboltoso"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "insults",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "honourable people who walk with him"
+    },
+    {
+     "key": "s3",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the people with him",
+     "object": "honourable",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "onrradas"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "a great rascal",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "vellaco"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "then speaks with",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "good words, so that the man does not complain"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "a man in the square",
+     "subject_ids": [
+      "P-6b5e77bbaabf"
+     ],
+     "object": "a great rascal",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "vellaco"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "cuts",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "the face of the man in the square"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "es honbre Reboltoso"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "les dezia muchas pa labras feas e afrentosas"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "otras personas onrradas"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "tan gran vellaco como lo es"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "le hablava con buenas palabras"
+    },
+    {
+     "key": "c6",
+     "saying": "w2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "hera un gran vellaco"
+    },
+    {
+     "key": "c7",
+     "saying": "w2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "le daria una cuchillada por la cara"
+    }
+   ]
+  },
+  {
+   "key": "testigo-diego-gomez-enero-1552",
+   "passages": [
+    "T-0302addbe42e",
+    "T-b05ceb280761"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The fruit seller again. He says nothing here of the Portuguese man.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the notary of the town of talavera"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego gomes, fruit seller",
+       "id": "P-187ce9f800f5"
+      },
+      {
+       "role": "addressee",
+       "who": "the licenciate andres fernandes, alcalde of talavera",
+       "id": "P-4054de492083"
+      }
+     ],
+     "words": "dixo q(ue) lo q(ue) este t(estig)o sabe",
+     "obtained": "inquiry"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "Catalina gomez, wife of Rosa",
+       "id": "P-e94d3e8fb617"
+      }
+     ],
+     "words": "le dixo que hera una borracha e vellaca"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "a troublemaker",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "Reboltoso"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Catalina gomez, wife of Rosa",
+     "subject_ids": [
+      "P-e94d3e8fb617"
+     ],
+     "object": "an honest woman",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "honrrada"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "insults",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "the wife of Rosa"
+    },
+    {
+     "key": "s4",
+     "relation": "quarrels with",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "many people"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Catalina gomez, wife of Rosa",
+     "subject_ids": [
+      "P-e94d3e8fb617"
+     ],
+     "object": "a drunk and a rascal",
+     "ideas": [
+      {
+       "idea": "drunk",
+       "word": "borracha"
+      },
+      {
+       "idea": "bad",
+       "word": "vellaca"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "cuts",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "something of hers"
+    },
+    {
+     "key": "s7",
+     "relation": "can sign",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego gomes, fruit seller",
+     "subject_ids": [
+      "P-187ce9f800f5"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "es honbre Reboltoso"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "es muger honrrada"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "le a v(is)to Reñir con la muger de Rosa",
+     "tells": [
+      "E-495cf252f7de"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "le be Reñir con muchas personas"
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "hera una borracha e vellaca"
+    },
+    {
+     "key": "c6",
+     "saying": "w2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "le cortaria los mo[…]os"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "no sabe firmar"
+    }
+   ]
+  },
+  {
+   "key": "confesion-y-autos-en-talavera-enero-1552",
+   "passages": [
+    "T-ee7d6d3ad058",
+    "T-52e4ada33fc0",
+    "T-46035017594f",
+    "T-03531411203c",
+    "T-803d9e5c49ae",
+    "T-594018c7397b",
+    "T-3961991edf2a",
+    "T-85afe0560e26"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He gives up every term and every defence. His only plea is that it was a joke.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the notary of the town of talavera"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the licenciate andres fernandes, alcalde of talavera",
+       "id": "P-4054de492083"
+      },
+      {
+       "role": "addressee",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      }
+     ],
+     "words": "le fue p(re)g(unta)do sy es verdad"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "the licenciate andres fernandes, alcalde of talavera",
+       "id": "P-4054de492083"
+      }
+     ],
+     "words": "dixo q(ue) no a d(ic)ho nyng(un)a cosa",
+     "obtained": "examination",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the licenciate andres fernandes, alcalde of talavera",
+       "id": "P-4054de492083"
+      },
+      {
+       "role": "addressee",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      }
+     ],
+     "words": "le hizo cargo de la culpa"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "the licenciate andres fernandes, alcalde of talavera",
+       "id": "P-4054de492083"
+      }
+     ],
+     "words": "dixo q(ue) no q(ui)ere treslado"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "what the inquiry tells"
+    },
+    {
+     "key": "s2",
+     "relation": "was",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "what he said",
+     "object": "a joke"
+    },
+    {
+     "key": "s3",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "guilt",
+     "ideas": [
+      {
+       "idea": "criminal",
+       "word": "culpa"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "alleges",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "his right, within three days",
+     "norm": "can"
+    },
+    {
+     "key": "s5",
+     "relation": "wants",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "a copy or a defence"
+    },
+    {
+     "key": "s6",
+     "relation": "accepts",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "the statements as if taken in full trial"
+    },
+    {
+     "key": "s7",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the alcalde",
+     "object": "the sentence"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "sy es verdad lo q(ue)"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no a d(ic)ho nyng(un)a cosa"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "q(ue) sy lo a d(ic)ho a sydo con burla"
+    },
+    {
+     "key": "c4",
+     "saying": "w3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "la culpa q(ue) contra el Resulta"
+    },
+    {
+     "key": "c5",
+     "saying": "w3",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "alegue de su d(e)r(ech)o"
+    },
+    {
+     "key": "c6",
+     "saying": "w4",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "no q(ui)ere treslado de cosa nyng(un)a"
+    },
+    {
+     "key": "c7",
+     "saying": "w4",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "avia e ovo por R(e)p(roduzi)dos los d(ic)hos"
+    },
+    {
+     "key": "c8",
+     "saying": "w4",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "concluyo e pidio s(entenç)ia"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w2",
+     "says_en": "He says two things that do not fit: that he said nothing, and that it was in jest",
+     "why_en": "«no a d(ic)ho nyng(un)a cosa e q(ue) sy lo a d(ic)ho a sydo con burla»",
+     "sure": 3
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "sentencia-de-talavera-contra-herrera-1552",
+   "passages": [
+    "T-afd4a39a2356",
+    "T-c2e130cfe2ff",
+    "T-b2e3bffab3ce",
+    "T-a5c1ff0db960",
+    "T-d8063d2be0cd"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Exile for six months. The Portuguese man is not named.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "orders",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the licenciate andres fernandes, alcalde of talavera",
+       "id": "P-4054de492083"
+      },
+      {
+       "role": "addressee",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is banished from",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "talavera and its land for six months",
+     "norm": "must"
+    },
+    {
+     "key": "s2",
+     "relation": "pays",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "the costs",
+     "norm": "must"
+    },
+    {
+     "key": "s3",
+     "relation": "breaks",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "the exile"
+    },
+    {
+     "key": "s4",
+     "relation": "is given",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "a hundred lashes"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s3",
+     "to": "s4",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s5",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "guilt",
+     "ideas": [
+      {
+       "idea": "criminal",
+       "word": "culpa"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "condeno en destierro desta villa de t(a)lav(er)a e su jurediçion por t(ien)po de seys meses",
+     "tells": [
+      "E-78ccca51e4e7"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "le condeno en las costas desta cabsa"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "l1",
+     "stance": "conditional",
+     "words": "no q(ue)brante so pena q(ue) le seran dados çient açotes"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "por la culpa q(ue) contra el d(ic)ho p(edr)o"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Whether he accepted the sentence",
+     "mark": "illegible"
+    },
+    {
+     "about": "n0",
+     "what_en": "The date of the sentence, and what exactly it punishes",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "carta-del-consejo-de-la-inquisicion-enero-1552",
+   "passages": [
+    "T-4b5b120672cd",
+    "T-92781febab7b",
+    "T-34736e9d8df0"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The only text that draws something from his being a jester: treat him lightly, and frighten him.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Agustin yllan, notary",
+       "id": "P-9bb63ba72255"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don diego tavera",
+       "id": "P-9c0bf9af09f8"
+      },
+      {
+       "role": "speaker",
+       "who": "diego de los cobos",
+       "id": "P-f3796923649b"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor alonso perez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "the licenciate valtodano, inquisitor",
+       "id": "P-a7ae5e166414"
+      }
+     ],
+     "words": "Vimos las ynformaçiones contra fran(cis)co de loçoya"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "consulted",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "the Council about herreruela"
+    },
+    {
+     "key": "s2",
+     "relation": "arrests",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "both men",
+     "norm": "can"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "truhan",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s4",
+     "relation": "deals with",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "herreruela lightly",
+     "norm": "must"
+    },
+    {
+     "key": "s5",
+     "relation": "frightens",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "diego de herrera, herreruela",
+     "object_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "norm": "must"
+    },
+    {
+     "key": "s6",
+     "relation": "keeps from",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "doing such a thing again"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s4",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s7",
+     "relation": "were made",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the inquiries",
+     "object": "before the provision of his lordship"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s7",
+     "to": "s2",
+     "from_denied": false,
+     "to_denied": false
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "consultaron con los señores del con sejo"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "los podreys mandar prender"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "por ser truhan"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "os deveys señor aver con el livianamente"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "amedren tandole"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "para q(ue) otra vez no se atreva hazer cosa semejante"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "por ser truhan os deveys señor aver con el livianamente"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "pues estan resçibidas antes de la provision"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w1",
+     "says_en": "They hold that a jester is not to be taken in earnest",
+     "why_en": "They ask for a light hand for him and for no such thing for Loçoya, and give his being a truhan as the only reason",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w1",
+     "what_en": "Which provision they speak of",
+     "mark": "not_stated"
+    },
+    {
+     "about": "n0",
+     "what_en": "Whether the day is 27 or 17",
+     "mark": "undecided"
+    }
+   ]
+  },
+  {
+   "key": "primera-audiencia-de-herrera-4-febrero-1552",
+   "passages": [
+    "T-16b011fcd698",
+    "T-dcad4b25a243",
+    "T-e59823f9e389",
+    "T-9f64b9a8ac41",
+    "T-bbec1eeb495a",
+    "T-71bfe0ecd288",
+    "T-41511699bd31",
+    "T-4b834f9e4210",
+    "T-09ec403dc898",
+    "T-89c744520cff",
+    "T-840c8d69cbd5",
+    "T-4e2ee1e00aaa",
+    "T-3ad900d08944",
+    "T-7263aa1d9ab0"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He tells who he is, prays, and does not remember.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Agustin yllan, notary",
+       "id": "P-9bb63ba72255"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor alonso perez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "the licenciate valtodano, inquisitor",
+       "id": "P-a7ae5e166414"
+      }
+     ],
+     "words": "dixo q(ue) se llama diego de herrera",
+     "obtained": "examination"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor alonso perez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "speaker",
+       "who": "the licenciate valtodano, inquisitor",
+       "id": "P-a7ae5e166414"
+      },
+      {
+       "role": "addressee",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      }
+     ],
+     "words": "preguntado si tiene otro ofiçio alguno"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor alonso perez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "the licenciate valtodano, inquisitor",
+       "id": "P-a7ae5e166414"
+      }
+     ],
+     "words": "dixo q(ue) no",
+     "obtained": "examination",
+     "answers": "w2"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor alonso perez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "the licenciate valtodano, inquisitor",
+       "id": "P-a7ae5e166414"
+      }
+     ],
+     "words": "padres deste declar(ante) pedro del colmenar de arenas",
+     "obtained": "examination"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor alonso perez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "speaker",
+       "who": "the licenciate valtodano, inquisitor",
+       "id": "P-a7ae5e166414"
+      },
+      {
+       "role": "addressee",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      }
+     ],
+     "words": "preguntado si a estado en talavera"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor alonso perez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "the licenciate valtodano, inquisitor",
+       "id": "P-a7ae5e166414"
+      }
+     ],
+     "words": "dixo q(ue) a estado en talavera con hernan duq(ue)",
+     "obtained": "examination",
+     "answers": "w5"
+    },
+    {
+     "key": "w7",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor alonso perez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "speaker",
+       "who": "the licenciate valtodano, inquisitor",
+       "id": "P-a7ae5e166414"
+      },
+      {
+       "role": "addressee",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      }
+     ],
+     "words": "preguntado si sabe los articulos de la fe"
+    },
+    {
+     "key": "w8",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor alonso perez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "the licenciate valtodano, inquisitor",
+       "id": "P-a7ae5e166414"
+      }
+     ],
+     "words": "e los dies mandami(ent)os dixo q(ue) no",
+     "obtained": "examination",
+     "answers": "w7"
+    },
+    {
+     "key": "w9",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor alonso perez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "the licenciate valtodano, inquisitor",
+       "id": "P-a7ae5e166414"
+      }
+     ],
+     "words": "dixo q(ue) ha beynte e seis años",
+     "obtained": "examination"
+    },
+    {
+     "key": "w10",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor alonso perez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "speaker",
+       "who": "the licenciate valtodano, inquisitor",
+       "id": "P-a7ae5e166414"
+      },
+      {
+       "role": "addressee",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      }
+     ],
+     "words": "preguntado si sabe la cabsa por q(ue) le an traydo p(re)so"
+    },
+    {
+     "key": "w11",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor alonso perez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "the licenciate valtodano, inquisitor",
+       "id": "P-a7ae5e166414"
+      }
+     ],
+     "words": "la cabsa por q(ue) le an traydo p(re)so dixo q(ue) no",
+     "obtained": "examination",
+     "answers": "w10"
+    },
+    {
+     "key": "w12",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor alonso perez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "speaker",
+       "who": "the licenciate valtodano, inquisitor",
+       "id": "P-a7ae5e166414"
+      },
+      {
+       "role": "addressee",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      }
+     ],
+     "words": "preguntado q(ue) fue lo q(ue) paso en talabera"
+    },
+    {
+     "key": "w13",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor alonso perez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "speaker",
+       "who": "the licenciate valtodano, inquisitor",
+       "id": "P-a7ae5e166414"
+      },
+      {
+       "role": "addressee",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      }
+     ],
+     "words": "preguntado si quiso prender un portugues en talabera"
+    },
+    {
+     "key": "w14",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor alonso perez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "the licenciate valtodano, inquisitor",
+       "id": "P-a7ae5e166414"
+      }
+     ],
+     "words": "dixo q(ue) si lo dixo no se acuerda",
+     "obtained": "examination",
+     "answers": "w13"
+    },
+    {
+     "key": "w15",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor alonso perez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "the licenciate valtodano, inquisitor",
+       "id": "P-a7ae5e166414"
+      }
+     ],
+     "words": "dixo q(ue) no se le acuerda de tal cosa",
+     "obtained": "examination"
+    },
+    {
+     "key": "w16",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor alonso perez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "speaker",
+       "who": "the licenciate valtodano, inquisitor",
+       "id": "P-a7ae5e166414"
+      },
+      {
+       "role": "addressee",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      }
+     ],
+     "words": "fuele mandado q(ue) diga la verdad"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is brought",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "a prisoner, the evening before"
+    },
+    {
+     "key": "s2",
+     "relation": "was born in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "almagro"
+    },
+    {
+     "key": "s3",
+     "relation": "grew up in",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "malaga"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "a wool carder and a biscuit baker"
+    },
+    {
+     "key": "s5",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "another trade"
+    },
+    {
+     "key": "s6",
+     "relation": "is the father of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "pedro del colmenar de arenas",
+     "subject_ids": [
+      "P-8f1a56853453"
+     ],
+     "object": "diego de herrera, herreruela",
+     "object_ids": [
+      "P-15aeb7c06b46"
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "pedro del colmenar de arenas",
+     "subject_ids": [
+      "P-8f1a56853453"
+     ],
+     "object": "a muleteer"
+    },
+    {
+     "key": "s8",
+     "relation": "is the mother of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "ysabel, his mother",
+     "subject_ids": [
+      "P-796619a9cef0"
+     ],
+     "object": "diego de herrera, herreruela",
+     "object_ids": [
+      "P-15aeb7c06b46"
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "ysabel, his mother",
+     "subject_ids": [
+      "P-796619a9cef0"
+     ],
+     "object": "morisca, from azamor",
+     "object_group": "REL.MORISCO"
+    },
+    {
+     "key": "s10",
+     "relation": "is a slave of",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "ysabel, his mother",
+     "subject_ids": [
+      "P-796619a9cef0"
+     ],
+     "object": "la herrera, innkeeper",
+     "object_ids": [
+      "P-9d74d582f208"
+     ],
+     "object_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclava"
+      }
+     ]
+    },
+    {
+     "key": "s11",
+     "relation": "has been in",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "talavera"
+    },
+    {
+     "key": "s12",
+     "relation": "looked after the mules or horses of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "hernan duque and onorato de carabajal",
+     "object_ids": [
+      "P-5ff3f2ac4b2b",
+      "P-c6222eda7d2d"
+     ]
+    },
+    {
+     "key": "s13",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "four prayers, with some mistakes in the creed"
+    },
+    {
+     "key": "s14",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "the articles of the faith and the ten commandments"
+    },
+    {
+     "key": "s15",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "26 years old"
+    },
+    {
+     "key": "s16",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "married"
+    },
+    {
+     "key": "s17",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "why he is a prisoner"
+    },
+    {
+     "key": "s18",
+     "relation": "happened with",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "something",
+     "object": "a Portuguese man in talavera"
+    },
+    {
+     "key": "s19",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "that he arrests him for the Inquisition"
+    },
+    {
+     "key": "s20",
+     "relation": "remembers",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "saying it"
+    },
+    {
+     "key": "s21",
+     "relation": "tells",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "the truth",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "truxeron ayer tarde p(re)so",
+     "tells": [
+      "E-b8d783ccc707"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "natural de almagro e alli nasçio",
+     "claim": "H-cb45e1176cbf"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "se a criado lo mas del t(ien)po en malaga",
+     "claim": "H-f644f4b30c77"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "es perayle e bizcochero"
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s5",
+     "stance": "questions",
+     "words": "si tiene otro ofiçio alguno"
+    },
+    {
+     "key": "c6",
+     "saying": "w3",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "dixo q(ue) no"
+    },
+    {
+     "key": "c7",
+     "saying": "w4",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "padres deste declar(ante) pedro del colmenar de arenas",
+     "claim": "H-2c1e3c4faa10"
+    },
+    {
+     "key": "c8",
+     "saying": "w4",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "arriero"
+    },
+    {
+     "key": "c9",
+     "saying": "w4",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "su madre ysabel",
+     "claim": "H-5f29c1cea355"
+    },
+    {
+     "key": "c10",
+     "saying": "w4",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "ysabel morisca de azamor",
+     "claim": "H-81add3a00564"
+    },
+    {
+     "key": "c11",
+     "saying": "w4",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "esclava de la herrera mesonera",
+     "claim": "H-5bad16f4199a"
+    },
+    {
+     "key": "c12",
+     "saying": "w5",
+     "statement": "s11",
+     "stance": "questions",
+     "words": "si a estado en talavera"
+    },
+    {
+     "key": "c13",
+     "saying": "w6",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "a estado en talavera"
+    },
+    {
+     "key": "c14",
+     "saying": "w6",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "les curaba las mulas o caballos"
+    },
+    {
+     "key": "c15",
+     "saying": "n0",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "el credo herro poco del"
+    },
+    {
+     "key": "c16",
+     "saying": "w7",
+     "statement": "s14",
+     "stance": "questions",
+     "words": "si sabe los articulos de la fe"
+    },
+    {
+     "key": "c17",
+     "saying": "w8",
+     "statement": "s14",
+     "stance": "denies",
+     "words": "dixo q(ue) no"
+    },
+    {
+     "key": "c18",
+     "saying": "w9",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "ha beynte e seis años",
+     "claim": "H-faa9f772c358"
+    },
+    {
+     "key": "c19",
+     "saying": "w9",
+     "statement": "s16",
+     "stance": "denies",
+     "words": "no es casado"
+    },
+    {
+     "key": "c20",
+     "saying": "w10",
+     "statement": "s17",
+     "stance": "questions",
+     "words": "si sabe la cabsa"
+    },
+    {
+     "key": "c21",
+     "saying": "w11",
+     "statement": "s17",
+     "stance": "denies",
+     "words": "dixo q(ue) no"
+    },
+    {
+     "key": "c22",
+     "saying": "w12",
+     "statement": "s18",
+     "stance": "questions",
+     "words": "q(ue) fue lo q(ue) paso en talabera ogaño antes de nabidad con un portugues"
+    },
+    {
+     "key": "c23",
+     "saying": "w13",
+     "statement": "s19",
+     "stance": "questions",
+     "words": "diziendole sed p(re)so por la ynq(ui)siçion"
+    },
+    {
+     "key": "c24",
+     "saying": "w14",
+     "statement": "s20",
+     "stance": "denies",
+     "words": "no se acuerda"
+    },
+    {
+     "key": "c25",
+     "saying": "w15",
+     "statement": "s20",
+     "stance": "denies",
+     "words": "no se le acuerda de tal cosa"
+    },
+    {
+     "key": "c26",
+     "saying": "w16",
+     "statement": "s21",
+     "stance": "calls_for",
+     "words": "q(ue) diga la verdad"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "They do not ask him if he is a jester, and he does not say it",
+     "why_en": "He is asked for another trade and answers no",
+     "sure": 2
+    }
+   ],
+   "replies": [
+    {
+     "question": "w2",
+     "answer": "w3",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w5",
+     "answer": "w6",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w7",
+     "answer": "w8",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w10",
+     "answer": "w11",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w13",
+     "answer": "w14",
+     "met": "cannot_say",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "segunda-audiencia-y-reprension-de-herrera-5-febrero-1552",
+   "passages": [
+    "T-64952e45aec0",
+    "T-dfcd188451f8",
+    "T-8294fe0d2ac1",
+    "T-b1973c032ff0",
+    "T-b336b729d4c2"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He admits it and calls it a jest. They rebuke him, forgive him the lashes and let him go the same day.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Agustin yllan, notary",
+       "id": "P-9bb63ba72255"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor alonso perez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "the licenciate valtodano, inquisitor",
+       "id": "P-a7ae5e166414"
+      }
+     ],
+     "words": "el d(ic)ho di(eg)o de herrera dixo q(ue) es verdad",
+     "obtained": "confession"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor alonso perez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "speaker",
+       "who": "the licenciate valtodano, inquisitor",
+       "id": "P-a7ae5e166414"
+      },
+      {
+       "role": "addressee",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      }
+     ],
+     "words": "preguntado por q(ue) dixo sed p(re)so por la ynq(ui)siçion"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor alonso perez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "the licenciate valtodano, inquisitor",
+       "id": "P-a7ae5e166414"
+      }
+     ],
+     "words": "dixo q(ue) por burlar del se lo dixo",
+     "obtained": "examination",
+     "answers": "w2"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor alonso perez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "speaker",
+       "who": "the licenciate valtodano, inquisitor",
+       "id": "P-a7ae5e166414"
+      },
+      {
+       "role": "addressee",
+       "who": "diego de herrera, herreruela",
+       "id": "P-15aeb7c06b46"
+      }
+     ],
+     "words": "repre hendieron al d(ic)ho di(eg)o de herrera"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "that he arrests him for the Inquisition"
+    },
+    {
+     "key": "s2",
+     "relation": "remembers",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "who the man was"
+    },
+    {
+     "key": "s3",
+     "relation": "said it",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "to get something from him"
+    },
+    {
+     "key": "s4",
+     "relation": "makes himself",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "an officer of the Inquisition"
+    },
+    {
+     "key": "s5",
+     "relation": "said it",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "to make fun of him"
+    },
+    {
+     "key": "s6",
+     "relation": "comes to the hearings",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "in irons"
+    },
+    {
+     "key": "s7",
+     "relation": "keeps from",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "doing such things",
+     "norm": "must"
+    },
+    {
+     "key": "s8",
+     "relation": "is forgiven",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ],
+     "object": "the lashes"
+    },
+    {
+     "key": "s9",
+     "relation": "is set free",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "diego de herrera, herreruela",
+     "subject_ids": [
+      "P-15aeb7c06b46"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "dixo a un honbre en talabera",
+     "tells": [
+      "E-fa170a800e33"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no se acuerda quien era"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "si lo dixo por q(ue) le diese algo"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "questions",
+     "words": "a q(ue) fin se hazia ministro de la ynq(uisici)on"
+    },
+    {
+     "key": "c5",
+     "saying": "w3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "q(ue) por burlar del se lo dixo"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "vino con unos grillos"
+    },
+    {
+     "key": "c7",
+     "saying": "w4",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "q(ue) no hiziese semejantes cosas"
+    },
+    {
+     "key": "c8",
+     "saying": "w4",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "le dixeron q(ue) le perdonaban los açotes",
+     "tells": [
+      "E-a166793cbee1"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "e asi fue suelto de la carçel"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w2",
+     "says_en": "They suspect that he wanted money",
+     "why_en": "They ask whether he said it so that the man would give him something",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "w4",
+     "says_en": "The lashes are named to frighten him, as the Council had asked",
+     "why_en": "They forgive a penalty that nobody had yet given him here",
+     "sure": 2
+    }
+   ],
+   "replies": [
+    {
+     "question": "w2",
+     "answer": "w3",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "diego de herrera, herreruela",
+   "name_es": "Diego de Herrera, truhán",
+   "name_en": "Diego de Herrera, jester",
+   "stands": "own",
+   "year": 1552,
+   "through_es": "según los testigos y el notario",
+   "through_en": "as told by the witnesses and the notary"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "the licenciate valtodano, inquisitor",
+   "name_es": "Cristóbal Hernández de Valtodano, inquisidor de Toledo",
+   "name_en": "Cristóbal Hernández de Valtodano, inquisitor of Toledo",
+   "stands": "other",
+   "year": 1552
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "doctor alonso perez, inquisitor; the licenciate valtodano, inquisitor",
+   "name_es": "Los inquisidores Alonso Pérez y Valtodano",
+   "name_en": "The inquisitors Alonso Pérez and Valtodano",
+   "stands": "other",
+   "year": 1552,
+   "through_es": "según el notario Agustín Yllán",
+   "through_en": "as told by the notary Agustín Yllán"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "don diego tavera; diego de los cobos",
+   "name_es": "El Consejo de la Inquisición",
+   "name_en": "The Council of the Inquisition",
+   "stands": "other",
+   "year": 1552,
+   "through_es": "según la copia de Agustín Yllán",
+   "through_en": "as copied by Agustín Yllán"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "Agustin yllan, notary",
+   "name_es": "Agustín Yllán, notario de la Inquisición",
+   "name_en": "Agustín Yllán, notary of the Inquisition",
+   "stands": "other",
+   "year": 1552
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "Julian de alpuche, notary",
+   "name_es": "Julián de Alpuche, notario de la Inquisición",
+   "name_en": "Julián de Alpuche, notary of the Inquisition",
+   "stands": "other",
+   "year": 1552
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "domingo sanchez del Castillo, notary",
+   "name_es": "Domingo Sánchez del Castillo, notario",
+   "name_en": "Domingo Sánchez del Castillo, notary",
+   "stands": "other",
+   "year": 1552
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "the bachelor Alonso sanchez, priest",
+   "name_es": "El bachiller Alonso Sánchez, teniente de cura",
+   "name_en": "The bachelor Alonso Sánchez, assistant priest",
+   "stands": "other",
+   "year": 1552
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "the licenciate andres fernandes, alcalde of talavera",
+   "name_es": "El licenciado Andrés Fernández, alcalde mayor de Talavera",
+   "name_en": "The licenciate Andrés Fernández, alcalde mayor of Talavera",
+   "stands": "other",
+   "year": 1552
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "the Portuguese man",
+   "name_es": "El portugués de la plaza",
+   "name_en": "The Portuguese man in the square",
+   "stands": "other",
+   "year": 1552,
+   "through_es": "según los testigos",
+   "through_en": "as told by the witnesses"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "Catalina gomez, wife of Rosa",
+   "name_es": "Catalina Gómez, que tiene tienda",
+   "name_en": "Catalina Gómez, who keeps a shop",
+   "stands": "other",
+   "year": 1552
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "diego hernandez, tundidor",
+   "name_es": "Diego Hernández, tundidor",
+   "name_en": "Diego Hernández, cloth shearer",
+   "stands": "other",
+   "year": 1552
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "diego gomes, fruit seller",
+   "name_es": "Diego Gómez, frutero",
+   "name_en": "Diego Gómez, fruit seller",
+   "stands": "other",
+   "year": 1552
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "nicolas hernandez, armourer",
+   "name_es": "Nicolás Hernández, armero",
+   "name_en": "Nicolás Hernández, armourer",
+   "stands": "other",
+   "year": 1552
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "alonso de talavera",
+   "name_es": "Alonso de Talavera",
+   "name_en": "Alonso de Talavera",
+   "stands": "other",
+   "year": 1552
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "diego corrijano, shoemaker",
+   "name_es": "Diego Corrijano, zapatero",
+   "name_en": "Diego Corrijano, shoemaker",
+   "stands": "other",
+   "year": 1552
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "pedro de estrada",
+   "name_es": "Pedro de Estrada",
+   "name_en": "Pedro de Estrada",
+   "stands": "other",
+   "year": 1552
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "pedro de salinas",
+   "name_es": "Pedro de Salinas",
+   "name_en": "Pedro de Salinas",
+   "stands": "other",
+   "year": 1552
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "diego tamayo",
+   "name_es": "Diego Tamayo",
+   "name_en": "Diego Tamayo",
+   "stands": "other",
+   "year": 1552
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "sebastian, witness",
+   "name_es": "Sebastián, vecino de Talavera",
+   "name_en": "Sebastián, vecino of Talavera",
+   "stands": "other",
+   "year": 1552
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "mari alvarez",
+   "name_es": "Mari Álvarez, llamada morena",
+   "name_en": "Mari Álvarez, called morena",
+   "stands": "other",
+   "year": 1552,
+   "through_es": "según el memorial del clérigo",
+   "through_en": "as told by the priest"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "loçoya",
+   "name_es": "Francisco de Loçoya, raspador de ladrillos",
+   "name_en": "Francisco de Loçoya, scraper of bricks",
+   "stands": "own",
+   "year": 1552,
+   "through_es": "según el memorial del clérigo",
+   "through_en": "as told by the priest"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "bartolome de alva, carpenter",
+   "name_es": "Bartolomé de Alva, carpintero",
+   "name_en": "Bartolomé de Alva, carpenter",
+   "stands": "other",
+   "year": 1552,
+   "through_es": "según el memorial del clérigo",
+   "through_en": "as told by the priest"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "palencia or plazencia, espartero",
+   "name_es": "Un espartero, Palencia o Plasencia",
+   "name_en": "An esparto worker, Palencia or Plasencia",
+   "stands": "other",
+   "year": 1552,
+   "through_es": "según el memorial del clérigo",
+   "through_en": "as told by the priest"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "the people in the square",
+   "name_es": "La gente de la plaza",
+   "name_en": "The people in the square",
+   "stands": "other",
+   "year": 1552,
+   "through_es": "según Alonso de Talavera",
+   "through_en": "as told by Alonso de Talavera"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "some people",
+   "name_es": "Algunas personas en la plaza",
+   "name_en": "Some people in the square",
+   "stands": "other",
+   "year": 1552,
+   "through_es": "según Diego Corrijano",
+   "through_en": "as told by Diego Corrijano"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "the hand on the modern cover",
+   "name_es": "Quien escribió la cubierta moderna",
+   "name_en": "Whoever wrote the modern cover",
+   "stands": "other",
+   "year": 1552
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "the hand on the old covers",
+   "name_es": "Quienes escribieron las cubiertas antiguas",
+   "name_en": "Whoever wrote the old covers",
+   "stands": "other",
+   "year": 1552
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "the notary of the town of talavera",
+   "name_es": "El escribano de la justicia de Talavera",
+   "name_en": "The notary of the justice of Talavera",
+   "stands": "other",
+   "year": 1552
+  }
+ ],
+ "voice_people": [
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "diego de herrera, herreruela",
+   "id": "P-15aeb7c06b46",
+   "how": "is"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "the licenciate valtodano, inquisitor",
+   "id": "P-a7ae5e166414",
+   "how": "is"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "Agustin yllan, notary",
+   "id": "P-9bb63ba72255",
+   "how": "is"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "Julian de alpuche, notary",
+   "id": "P-9ab249e38c01",
+   "how": "is"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "domingo sanchez del Castillo, notary",
+   "id": "P-5dcaa85e1eec",
+   "how": "is"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "the bachelor Alonso sanchez, priest",
+   "id": "P-bde03f9d45ed",
+   "how": "is"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "the licenciate andres fernandes, alcalde of talavera",
+   "id": "P-4054de492083",
+   "how": "is"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "the Portuguese man",
+   "id": "P-0596664579f6",
+   "how": "is"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "Catalina gomez, wife of Rosa",
+   "id": "P-e94d3e8fb617",
+   "how": "is"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "diego hernandez, tundidor",
+   "id": "P-9dfe1ac870e0",
+   "how": "is"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "diego gomes, fruit seller",
+   "id": "P-187ce9f800f5",
+   "how": "is"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "nicolas hernandez, armourer",
+   "id": "P-d38dcf7eb537",
+   "how": "is"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "alonso de talavera",
+   "id": "P-87712a37dab9",
+   "how": "is"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "diego corrijano, shoemaker",
+   "id": "P-f65e1dffdd91",
+   "how": "is"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "pedro de estrada",
+   "id": "P-4930a03c88b5",
+   "how": "is"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "pedro de salinas",
+   "id": "P-66f24099a961",
+   "how": "is"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "diego tamayo",
+   "id": "P-d660e5684046",
+   "how": "is"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "sebastian, witness",
+   "id": "P-48cca7ddc854",
+   "how": "is"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "mari alvarez",
+   "id": "P-6aa8355f352b",
+   "how": "is"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "loçoya",
+   "id": "P-7b1cda75d2b6",
+   "how": "is"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "bartolome de alva, carpenter",
+   "id": "P-9e38488bb3d1",
+   "how": "is"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "palencia or plazencia, espartero",
+   "id": "P-38d2879b1eb9",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "diego de herrera, herreruela",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "show"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "the licenciate valtodano, inquisitor",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "doctor alonso perez, inquisitor; the licenciate valtodano, inquisitor",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "don diego tavera; diego de los cobos",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "Agustin yllan, notary",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "Julian de alpuche, notary",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "domingo sanchez del Castillo, notary",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "the bachelor Alonso sanchez, priest",
+   "sex": "male",
+   "rank": "clergy",
+   "living": "church"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "the licenciate andres fernandes, alcalde of talavera",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "the Portuguese man",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "Catalina gomez, wife of Rosa",
+   "sex": "female",
+   "rank": "commoner",
+   "living": "trade"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "diego hernandez, tundidor",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "craft"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "diego gomes, fruit seller",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "trade"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "nicolas hernandez, armourer",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "craft"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "alonso de talavera",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "diego corrijano, shoemaker",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "craft"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "pedro de estrada",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "pedro de salinas",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "diego tamayo",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "sebastian, witness",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "mari alvarez",
+   "sex": "female",
+   "rank": "commoner",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "loçoya",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "craft"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "bartolome de alva, carpenter",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "craft"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "palencia or plazencia, espartero",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "craft"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "the people in the square",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "some people",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "the hand on the modern cover",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "the hand on the old covers",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-9b399cb74a3b",
+   "speaker": "the notary of the town of talavera",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  }
+ ]
+}
