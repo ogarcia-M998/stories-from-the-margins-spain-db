@@ -1410,3 +1410,15 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [toledo-ines-diaz-borox-1624-01](toledo-ines-diaz-borox-1624-01/report.md) | 6.0.86 | Inés Díaz of Borox, who took communion twice in one day, 1624 |
 | [toledo-joaquin-santa-teresa-1758-01](toledo-joaquin-santa-teresa-1758-01/report.md) | 6.0.86 | Fray Joaquín de Santa Teresa before the Inquisition, 1758-1760 |
 | [toledo-juan-de-herrera-madrid-1539-01](toledo-juan-de-herrera-madrid-1539-01/report.md) | 6.0.86 | Juan de Herrera, born at sea of a captive mother and freed in Madrid, tried for blasphemy in Toledo, 1539 |
+| [quien-habla-18](quien-habla-18/report.md) | 6.0.87 | Who speaks, and how they show people: the Gazette, early prints, books and registers |
+| [ideas-de-rasgos-03](ideas-de-rasgos-03/report.md) | 6.0.87 | The idea behind each trait in La Celestina, the picaresque and Los baños de Argel |
+| [literatura-encubierto-01](literatura-encubierto-01/report.md) | 6.0.87 | El encubierto de Valencia, by García Gutiérrez, read whole and taken apart |
+| [literatura-guanches-01](literatura-guanches-01/report.md) | 6.0.87 | Los guanches de Tenerife, by Lope de Vega, read whole and taken apart |
+| [literatura-quijote-primera-01](literatura-quijote-primera-01/report.md) | 6.0.87 | Don Quixote, part one: Andrés, the galley slaves and the captive, taken apart |
+| [literatura-rufian-viudo-01](literatura-rufian-viudo-01/report.md) | 6.0.87 | El rufián viudo, by Cervantes, read whole and taken apart |
+| [literatura-villava-alumbrados-01](literatura-villava-alumbrados-01/report.md) | 6.0.87 | Villava against the alumbrados (1613), completed |
+| [literatura-viuda-de-padilla-01](literatura-viuda-de-padilla-01/report.md) | 6.0.87 | La viuda de Padilla, by Martínez de la Rosa, read whole and taken apart |
+| [toledo-alonso-de-abalos-comediante-1589-01](toledo-alonso-de-abalos-comediante-1589-01/report.md) | 6.0.87 | The actor Alonso de Abalos and his two wives, before the Inquisition of Toledo, 1589 |
+| [toledo-antonia-de-ango-guadalajara-1538-01](toledo-antonia-de-ango-guadalajara-1538-01/report.md) | 6.0.87 | Antona de Ango of Guadalajara, married twice, 1538 |
+| [toledo-cecilia-fernandez-cabanillas-1538-01](toledo-cecilia-fernandez-cabanillas-1538-01/report.md) | 6.0.87 | Cecilia Fernández of Guadalajara and Cabanillas, married three times, 1538 |
+| [correcciones-enlaces-21](correcciones-enlaces-21/report.md) | 6.0.87 | Corrections: links and references of sources, and what was our own deduction |
