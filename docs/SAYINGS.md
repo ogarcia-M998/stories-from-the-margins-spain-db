@@ -195,7 +195,7 @@ A reader names a speaker as the paper lets them ("whoever petitions for the man 
 - `speaker` is the name as `v_words_said` has it, letter by letter, in one document (`source`) or one literary work (`work`). It stays where it is. **Never show a vaguer name than the paper gives.**
 - `stands`: `own` if one of those whom the paper or the work sets apart speaks, or their husband, wife or child; `for_them` if somebody speaks for them because it is their task, such as an attorney; `other`; `unclear`. It says who speaks, and puts nobody in a group: whoever answers that they are no gitano is an own voice too.
 - `through`: whose text carries the words to us, if it is not their own. For a literary work leave it out: the view gives the author, because every voice of a novel is the work of whoever wrote it.
-- `year` is that of the words. Leave it out if the passage does not give it.
+- `year` is that of the words. Leave it out if the passage does not give it. It is **not** the year of the modern edition that copies them (Michel, 1847, prints words of 1517), nor the year in which the volume or the file begins (a register of 1530 to 1536 holds a petition of 1533). For somebody who speaks in several dated passages, put the earliest. If the passages are centuries apart, leave it out.
 
 A voice without a row has an empty name in the view: nobody has looked at it yet. First file: [voces-de-la-red-01](../contributions/voces-de-la-red-01/report.md).
 

@@ -399,3 +399,14 @@ Solo las 1570 frases leídas una a una.
 | «aço deya trahent se scarn», Marquesa, mujer de Pau Badia | Bien o mal | neither | bad | bad | It is used against them |
 | «pensant e creent era cosa bona e sancta», Gabriel Rabacer, sastre | Bien o mal | neither | good | neither | It denies a fact, and says nothing of what they are like |
 | «ella no pensava lavons que guardar la ley de Moyses e dels Juheus fos peccat», Isabel, mujer de Francesc Pallares | Bien o mal | neither | good | good | It is said to defend them from a burden or a charge |
+
+## Años corregidos el 29 de diciembre de 2026
+
+El año de una voz es el de sus palabras. En 255 voces de `quien-habla-16`, `-17`, `-18` y `toledo-joaquin-santa-teresa-1758-01` se había puesto otro:
+
+- **El de la edición moderna o del libro que las copia** (25 voces): los textos de los agotes que imprime Michel en 1847 son de 1515 a 1817; el edicto de los Reyes Católicos, de 1492 y no de 1887; las conversaciones de Borrow, de 1836 y 1839 y no de 1841.
+- **El del primer documento del volumen o del expediente** (230 voces): el registro de la Corona de Aragón de 1530 a 1536, el de cédulas de 1575 a 1579, el libro de Carbonell de 1482 a 1507.
+
+Cómo se decidió: para cada voz se buscó el pasaje donde están sus palabras y se tomó la fecha escrita en él; si no la lleva, la de los hechos y afirmaciones que esta base saca de ese mismo pasaje. Si habla en varios, el año más antiguo. Los expedientes de causa y las ediciones se leyeron uno a uno. En 11 voces ningún texto da el año, o hablan en textos separados por tres siglos, y se quedan sin él. Cada cambio guarda el año de antes y la razón en `corrections`.
+
+**Lo que no se sabe:** unas 60 voces más, casi todas de expedientes de uno a cuatro años de duración, hablan en pasajes sin fecha y conservan el año en que empieza el expediente. Vale como aproximación, no como fecha leída. La más ancha es la de los testigos del capitán de Abanilla (1614 a 1626).
