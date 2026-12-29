@@ -68,6 +68,7 @@ Goes in: `sources`, an object: key → source.
 | `page` | text |  |
 | `note` | text |  |
 | `copy_of` | key or identifier |  |
+| `read_in` | list of texts |  |
 | `reuse` | code [reuse](data-dictionary.md#codes-reuse) |  |
 | `credit` | text |  |
 | `found_by` | text |  |

@@ -723,6 +723,14 @@
    "our_words",
    "derived"
   ],
+  "page_numbers": [
+   "source_id",
+   "page",
+   "counts",
+   "how",
+   "printed",
+   "in_file"
+  ],
   "passage_checks": [
    "passage_id",
    "second_passage_id",
@@ -1089,6 +1097,10 @@
    "sure",
    "note"
   ],
+  "source_read_in": [
+   "source_id",
+   "read_in_source_id"
+  ],
   "source_remarks": [
    "source_id",
    "kind",
@@ -1216,7 +1228,8 @@
   "translations": [
    "text_es",
    "text_en",
-   "status"
+   "status",
+   "kind"
   ],
   "unknowns": [
    "id",
@@ -2226,6 +2239,16 @@
   "outcome:suspended",
   "outcome:warned",
   "outcome:won_as_defendant",
+  "page_counts:entry",
+  "page_counts:file",
+  "page_counts:image",
+  "page_counts:issue",
+  "page_counts:leaf",
+  "page_counts:other",
+  "page_counts:page",
+  "page_counts:printed",
+  "page_how:file_name",
+  "page_how:words",
   "pass_answer:filled",
   "pass_answer:not_asked",
   "pass_answer:not_done",
@@ -3155,6 +3178,8 @@
   "transcription_rule:not_stated",
   "transcription_rule:ocr_corrected",
   "transcription_rule:ocr_raw",
+  "translation_kind:ours",
+  "translation_kind:quotation",
   "undermined:event_refuted",
   "undermined:joined_since",
   "undermined:rests_on_refuted",

@@ -74,6 +74,7 @@ Made from the public files themselves: each release is compared with the one bef
 | 6.0.83 to 6.0.89 | 2026-12-28 | 89 | 1131 | Nothing |
 | 6.0.90 | 2026-12-29 | 89 | 1135 | new columns: `places.country_en`, `places.name_en`, `places.province_en`, `places.region_en` |
 | 6.0.91 | 2026-12-29 | 90 | 1142 | new tables: `voice_sides`; new columns: `idea_words.against` |
+| 6.0.92 | 2026-12-29 | 92 | 1151 | new tables: `page_numbers`, `source_read_in`; new codes: `page_counts:entry`, `page_counts:file`, `page_counts:image`, `page_counts:issue`, `page_counts:leaf`, `page_counts:other`, `page_counts:page`, `page_counts:printed`, `page_how:file_name`, `page_how:words`, `translation_kind:ours`, `translation_kind:quotation`; new columns: `translations.kind` |
 <!-- end -->
 
 The file of release 6.0.6 says inside that it is 6.0.5. That was a mistake. Since then the export refuses to write when the two numbers differ.
