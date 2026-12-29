@@ -6,7 +6,7 @@
 Tables, columns, types and links come from schema_def.py; the logic of each value is here. The order of the files never changes the result."""
 import functools,sys,os,glob,sqlite3,shutil,collections,csv,tempfile,datetime,copy,time
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-from lib import *; import vocabulary as V, schema_def as D, stamp as ST_, passages as PS, arguments as ARG_, works as WO_, sayings as SY_, reading_pass as RP_, support as SU, trades as TR
+from lib import *; import vocabulary as V, schema_def as D, stamp as ST_, passages as PS, arguments as ARG_, works as WO_, sayings as SY_, reading_pass as RP_, support as SU, trades as TR, place_names as PN
 from validate import validate,check_life
 DD=collections.defaultdict; MIN,MAX='0000-01-01','9999-12-31'
 class Stop(Exception): pass
@@ -827,6 +827,10 @@ def compute(batches,today,known_ledger,public,av):
      groups=[dict(g,code=k) for k,g in V.GROUPS.items()],vocabulary=[dict(vocabulary=v,code=c,label_en=x[0],label_es=x[1],definition_en=x[2],family=V.FAMILY.get(v,{}).get(c)) for v,L_ in V.VOCAB.items() for c,x in L_.items()],places=pl['places'],place_wordings=[dict(wording=k,n=n,place_id=geo(k),confidence=entry(k).get('confidence'),reason=entry(k).get('reason') or (pl.get('not_located') or {}).get(k)) for k,n in lit.items()],
      corrections=corr,novelty=nov,discarded=disc,searches=sea,leads=leads,hypotheses=hyp,hypothesis_evidence=hev,objections=objs,batches=[{k:v for k,v in batches[l].items() if k in('batch','study','created_on','created_by','model','reports','notes')} for l in names_],
      decisions=[dict({k:x.get(k) for k in('id','type','decided_on','author','probability','reason')},data=x,in_force=int(not any(x is y for y in cut_) and x['id'] not in blocked)) for x in all_dec+auto],meta=[dict(key=k,value=v if isinstance(v,str) else json.dumps(v,ensure_ascii=False)) for k,v in rel.items()]+[dict(key='schema',value='3'),dict(key='fingerprint',value=sha(now_))])
+    for t,L in ROWS.items():   # our own English says places as the map does ("Seville"); the words of documents and the lists of codes stay as they are
+        for k in [c['name'] for c in D.TABLES[t]['columns'] if c['name'].endswith('_en') and c['name']!='words_en' and t not in('places','groups','vocabulary')]:
+            for f in L:
+                if f.get(k): f[k]=PN.names(f[k])
     srt=lambda t:lambda f:json.dumps([f.get(c['name']) for c in D.TABLES[t]['columns']],ensure_ascii=False,default=str)
     ROWS={t:sorted(L,key=srt(t)) if t not in('vocabulary','groups') else L for t,L in ROWS.items()}   # the same data give the same file
     left_out=sorted(k for k in lit if not geo(k)); return ROWS,new,now_,sorted({c for m in(mp,me,mc) for c in m}),left_out

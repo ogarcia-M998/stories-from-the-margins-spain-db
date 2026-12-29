@@ -384,6 +384,8 @@ erDiagram
   sayings |o--o{ question_replies : "question_id"
   sayings |o--o{ question_replies : "answer_id"
   sources |o--o{ voices : "source_id"
+  voices ||--o{ voice_sides : "voice_id"
+  groups ||--o{ voice_sides : "group_code"
   voices ||--o{ voice_people : "voice_id"
   groups ||--o{ phrase_groups : "group_code"
   saying_texts ||--o{ unknowns : "text_id"

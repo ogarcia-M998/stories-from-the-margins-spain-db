@@ -1445,3 +1445,14 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [correcciones-enlaces-24](correcciones-enlaces-24/report.md) | 6.0.90 | Corrections: 11 marital states written in English, and what the trials of Isabel de la Cruz and Juan de Nigroponte correct |
 | [correcciones-enlaces-25](correcciones-enlaces-25/report.md) | 6.0.90 | Corrections: officials of the Inquisition of Toledo, with all their years |
 | [quien-habla-20](quien-habla-20/report.md) | 6.0.90 | Who has power, and who is for or against, in 754 phrases of the Toledo trials |
+| [toledo-antonio-de-torres-musico-madrid-1570-01](toledo-antonio-de-torres-musico-madrid-1570-01/report.md) | 6.0.91 | Antonio de Torres, musician with a dancing school in Madrid, 1570 |
+| [toledo-luisa-nunez-mulata-mejicana-madrid-1625-01](toledo-luisa-nunez-mulata-mejicana-madrid-1625-01/report.md) | 6.0.91 | Luisa Núñez, born in Mexico City and called mulata, Madrid, 1625 |
+| [toledo-catalina-de-osses-madrid-1721-01](toledo-catalina-de-osses-madrid-1721-01/report.md) | 6.0.91 | Catalina de Osses, gitana, Madrid, 1721 |
+| [correcciones-enlaces-26](correcciones-enlaces-26/report.md) | 6.0.91 | Corrections: eight officials of the Inquisition of Toledo, also in 1625 |
+| [toledo-diego-de-herrera-truhan-talavera-1552-01](toledo-diego-de-herrera-truhan-talavera-1552-01/report.md) | 6.0.91 | Diego de Herrera, jester of Almagro, son of a slave woman, Talavera, 1552 |
+| [toledo-flora-valentin-berberisca-1645-01](toledo-flora-valentin-berberisca-1645-01/report.md) | 6.0.91 | Flora Valentín, called berberisca, keeper of an inn in Toledo, 1645 |
+| [toledo-juan-roge-jugador-de-manos-1655-01](toledo-juan-roge-jugador-de-manos-1655-01/report.md) | 6.0.91 | Juan Roge of Lille, conjuror and drinker of water, 1655 |
+| [toledo-maria-alvarez-brihuega-1493-01](toledo-maria-alvarez-brihuega-1493-01/report.md) | 6.0.91 | María Álvarez of Brihuega, wife of a minstrel, 1493-1494 |
+| [correcciones-enlaces-27](correcciones-enlaces-27/report.md) | 6.0.91 | Corrections: five officials of the Inquisition of Toledo, also in 1552 and 1645 |
+| [quien-habla-21](quien-habla-21/report.md) | 6.0.91 | Ideas said by a denial, and the side of each voice |
+| [quien-habla-22](quien-habla-22/report.md) | 6.0.91 | Who speaks, and for or against, in the four Toledo trials read last |
