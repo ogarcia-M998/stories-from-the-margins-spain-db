@@ -2,7 +2,7 @@
 
 *Written by `tools/diagram.py` from the definition of the tables. Do not edit by hand.* [En español](DIAGRAM.es.md).
 
-It has 100 tables, 1281 fields and 307 joins. 89 of the tables are published in [`data/`](../data/README.md). The other 11 belong to the working files: they are described here so that anybody can see how the database is made, but their rows are not published.
+It has 100 tables, 1285 fields and 307 joins. 89 of the tables are published in [`data/`](../data/README.md). The other 11 belong to the working files: they are described here so that anybody can see how the database is made, but their rows are not published.
 
 What each field means is in the [data dictionary](data-dictionary.md), and why the database is built this way in [SCHEMA.md](SCHEMA.md). If a field was added after the last release, it is drawn here already and its data come with the next one.
 
@@ -800,10 +800,14 @@ erDiagram
   places {
     text id PK
     text name "required"
+    text name_en
     text type
     text province
+    text province_en
     text region
+    text region_en
     text country
+    text country_en
     number lat
     number lon
     number radius_km

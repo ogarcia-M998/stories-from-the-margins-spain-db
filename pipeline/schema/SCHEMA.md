@@ -191,7 +191,7 @@ Every table and every join is drawn in the diagram. These have not been named ye
 
 ## Places through time
 
-`places` holds each place once, with its name, province, region and country **of today**. What it was called, what it was part of and who ruled it changed, so each of those is a row of its own, with its dates and its document:
+`places` holds each place once, with its name, province, region and country **of today**. The names are in Spanish. `name_en`, `province_en`, `region_en` and `country_en` give the usual English one, and only where it is another (Burdeos, Bordeaux): if they are empty, show the Spanish one. An AI model wrote them, and nobody has compared them with a gazetteer. The list is `pipeline/schema/place-names-en.json`. What it was called, what it was part of and who ruled it changed, so each of those is a row of its own, with its dates and its document:
 
 - **`place_names`**: a name that the place had, in which language, and whether it is the one of a document, of the authority, of the people there or an old one.
 - **`place_relations`**: what the place was `part_of`, by whom it was `ruled_by`, which court or bishopric it belonged to (`court_district_of`, `diocese_of`), which earlier place it `continues`, from which it `split_from`. The other end is a place, or a collective such as a court or a lord. If an event brought it about, a treaty or a sale, the row names it.

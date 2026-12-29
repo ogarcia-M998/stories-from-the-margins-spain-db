@@ -577,10 +577,14 @@ family T | The wider heading under which a list shows this code: a code of the l
 @places | Places, located. All coordinates come from the memory of an AI model unless checked = 1. | pk id
 id T! | Identifier L-…
 name T! | Name today
+name_en T | The usual name of today in English, if it is another. Empty: the same as name
 type T #place_type | Kind
 province T | Province
+province_en T | The same in English, if it is another
 region T | Region
+region_en T | The same in English, if it is another
 country T | Country
+country_en T | The same in English, if it is another
 lat R | Latitude
 lon R | Longitude
 radius_km R | How far the point may be from the truth, or from the edge of a large place
