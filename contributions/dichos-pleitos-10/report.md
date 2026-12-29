@@ -268,3 +268,15 @@ Repiten lo que ya dicen los pasajes usados del mismo documento, o son cuentas, f
 | dichos-pleitos-10-437 | [AHN, Inquisición, 196, Exp.5](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4549182) | 8 | Ángela Muñoz, Morisca of Almería and slave of the princess of Portugal, tells how she was carried off by those who rose and then captured by the others. The Council absolves her in case it is needed. |
 | dichos-pleitos-10-438 | [ARCHV, Registro de Ejecutorias, caja 1191,33](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4438346) | 6 | Juan Pérez, a slave of twenty-five, flees from Valladolid with a friend who promises him freedom in Flanders or France, and is killed on the way. The sentence pays his owners his price. |
 | dichos-pleitos-10-439 | [AHN, Inquisición, 3730, Exp.380](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3593735) | 8 | Ángela Quintas, a midwife, is charged with marrying an invalid soldier while her first husband lives. She says that a carrier told her that he was dead, and that she had been married against her will. |
+
+## Corrected on 29 December 2026
+
+The Database thread found that two court papers of 1591 shared the record F-62bf89a7f855. The passages of Juan Jerónimo Cedrián now stand in their own document, F-0ed570531d68, and have new identifiers. Their words are the same:
+
+- `T-290eab0efb8e` is now `T-d6dc30cc5109`
+- `T-311c697818a0` is now `T-c00472447f1b`
+- `T-d2194cfdc37d` is now `T-2e05421c3acd`
+- `T-d8ce9d8834ca` is now `T-00fbd462338e`
+- `T-e910c4a6fd55` is now `T-2ee3167b713c`
+
+The text `dichos-pleitos-10-413` had therefore taken two trials for one. It now holds only Luis González. The trial of Juan Jerónimo Cedrián is the new text `dichos-pleitos-10-413b`, read again from its five copied passages by two readers who had not seen each other: the Database thread and the Discourse thread. The second reading added the sentence of the lower judges and kept apart how far the exile reaches and how long it lasts. The passages do not call Cedrián a vagrant; the title of the paper in the archive does, and the group rests on it.

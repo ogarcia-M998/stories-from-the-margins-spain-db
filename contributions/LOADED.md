@@ -1422,3 +1422,11 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [toledo-antonia-de-ango-guadalajara-1538-01](toledo-antonia-de-ango-guadalajara-1538-01/report.md) | 6.0.87 | Antona de Ango of Guadalajara, married twice, 1538 |
 | [toledo-cecilia-fernandez-cabanillas-1538-01](toledo-cecilia-fernandez-cabanillas-1538-01/report.md) | 6.0.87 | Cecilia Fernández of Guadalajara and Cabanillas, married three times, 1538 |
 | [correcciones-enlaces-21](correcciones-enlaces-21/report.md) | 6.0.87 | Corrections: links and references of sources, and what was our own deduction |
+| [toledo-isabel-de-la-pena-1644-01](toledo-isabel-de-la-pena-1644-01/report.md) | 6.0.88 | The second trial of Isabel de la Peña before the Inquisition of Toledo, 1644 |
+| [literatura-diego-corrientes-01](literatura-diego-corrientes-01/report.md) | 6.0.88 | Diego Corrientes, by Gutiérrez de Alba, read whole and taken apart |
+| [literatura-retablo-maravillas-01](literatura-retablo-maravillas-01/report.md) | 6.0.88 | El retablo de las maravillas, by Cervantes, read whole and taken apart |
+| [literatura-persiles-01](literatura-persiles-01/report.md) | 6.0.88 | Persiles, book III, chapters 10 to 12, taken apart |
+| [literatura-haz-de-lena-01](literatura-haz-de-lena-01/report.md) | 6.0.88 | El haz de leña, by Núñez de Arce, read whole and taken apart |
+| [literatura-rufian-dichoso-01](literatura-rufian-dichoso-01/report.md) | 6.0.88 | El rufián dichoso, by Cervantes, read whole and taken apart |
+| [literatura-serrallonga-01](literatura-serrallonga-01/report.md) | 6.0.88 | El catalán Serrallonga, by Coello, Rojas and Vélez de Guevara, read whole and taken apart |
+| [correcciones-enlaces-22](correcciones-enlaces-22/report.md) | 6.0.88 | Corrections: one record that was two papers, one judge who was four records, and two family ties |

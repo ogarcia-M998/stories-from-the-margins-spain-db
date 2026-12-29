@@ -734,7 +734,9 @@ C-4aff01bc30ba,takes_part_in,E-cbe5d1899b3a,judge,,,,current,1,,H-c4134a90903c,F
 C-4aff01bc30ba,takes_part_in,E-cc4781cf320f,judge,,,,current,1,inquisition,H-d0d7afc836d9,F-15505caf33ab
 C-4aff01bc30ba,takes_part_in,E-d30a6785017d,affected,,,,current,1,inquisition,H-255698f25811,F-a4ac6ea7f7e2
 C-4aff01bc30ba,takes_part_in,E-d744893fcdd3,judge,,,,current,1,inquisition,H-15f9fea1d0d7,F-ba6c21e53b62
+C-4aff01bc30ba,takes_part_in,E-d79a198fea48,judge,,,,current,1,clerk,H-46720ab1ffce,F-efc0a3451884
 C-4aff01bc30ba,takes_part_in,E-dc0fff16deb8,judge,,,,current,1,inquisition,H-0ee710b0776c,F-fbe658d417c1
+C-4aff01bc30ba,takes_part_in,E-fb57b83a138c,judge,,,,current,1,prosecutor,H-6186ae5cd373,F-efc0a3451884
 C-4aff01bc30ba,takes_part_in,E-fd12d17e911e,judge,,,,current,1,inquisition,H-ee85440c7098,F-baf04509f413
 C-4b14919abdc1,takes_part_in,E-237354b93041,affected,,,,current,1,,H-bd839e8a81d9,F-d7bff67a22fd
 C-4b14919abdc1,takes_part_in,E-88e91dbfa0c1,victim,,,,current,1,litigant,H-0ee4501b7371,F-d7bff67a22fd
@@ -2524,6 +2526,7 @@ E-03e29b5575af,part_of,E-32d3a795584d,,,,,current,1,,H-4bb690e1f105,F-8794a42d64
 E-044b992fc0ae,follows,E-b7ae5aa19255,,,,,current,1,,H-33e3e26d24b6,F-1462179a02a2
 E-04667ffa4e5a,follows,E-39bb29b911e7,,,,,current,1,,H-11e520cd5c65,F-ee425a4c5229
 E-04b604a1128c,responds_to,E-a22be918671a,,,,,current,1,administration,H-8876a7e191ba,F-d7f3bd200efa
+E-04e7a385ff88,follows,E-fb57b83a138c,,,,,current,1,witness,H-b33cbf2cbfe1,F-efc0a3451884
 E-051f3b23b959,part_of,E-392e5dc67e4a,,,,,current,1,,H-fbc77c28cd23,F-1ad3fc8f5e72
 E-051f3b23b959,revokes,E-804a784464cd,,,,,current,1,,H-11fe001e7460,F-1ad3fc8f5e72
 E-051f3b23b959,revokes,E-e238bd6fbbb6,,,,,current,1,,H-f3da50b05d35,F-1ad3fc8f5e72
@@ -2575,6 +2578,8 @@ E-086393bdd24c,follows,E-c5c373184678,,,,,current,1,administration,H-8355f52a433
 E-086496ea61ca,revokes,E-969e4d1dffd0,,,,,current,1,,H-88def804008a,F-5c9cac9d00be
 E-086b015269d6,part_of,E-2f2c4e13bc0e,,,,,current,1,,H-234b06924236,F-704bc25c60bb
 E-08a684b68ff3,responds_to,E-6e077a0d4bf7,,,,,current,1,,H-8fbead185087,F-74cfa725c060
+E-08b174d66933,follows,E-9b9f4473ecb2,,,,,current,1,self,H-9556636b69b6,F-efc0a3451884
+E-08b174d66933,part_of,E-d79a198fea48,,,,,current,1,,H-448f5471b913,F-efc0a3451884
 E-08f55377e997,revokes,E-997f08330e0d,part,,,,current,1,judge,H-7aa19ca2a4be,F-fbf36d4daaa8
 E-0918a6862476,responds_to,E-e92257b73ff9,,,,,current,1,administration,H-77b88905e4c1,F-5b328ea5096b
 E-0926039f086d,revokes,E-c4ae66975e3f,part,,,,current,1,judge,H-e5b14b24e33d,F-f52fcf43acb5
@@ -2888,6 +2893,8 @@ E-2cb0d9a72684,follows,E-625f4ddbc11b,,,,,current,1,,H-bd928660304d,F-9402cea2c4
 E-2cb0d9a72684,part_of,E-06e971de60bf,,,,,current,1,,H-8720cc6e979e,F-9402cea2c45d
 E-2ce4a54cb742,responds_to,E-f66df05411ef,,,,,provisional,1,,H-49782767efbf,F-8e9fd45815e8
 E-2ceccbc4e5dc,part_of,E-6bb9b75411e7,,,,,current,1,scholar,H-c05056785189,F-8d929a7129a3
+E-2cee8522c5b2,cause_of,E-bb2740feedd7,,,,,current,1,self,H-95b7d619ab06,F-efc0a3451884
+E-2cee8522c5b2,cause_of,E-bb2740feedd7,,,,,current,1,witness,H-55f5cdac7ed8,F-efc0a3451884
 E-2d1b4939a16d,carries_out,E-d7ef3e49bdf2,,,,,current,1,,H-33065f218c53,F-833d9458e478
 E-2d3729a2de98,cites,E-292634247356,,,inferred,97.0,current,1,researcher,H-d0a6bfa4ee2b,
 E-2d3729a2de98,cites,E-8d23465c7739,,,inferred,97.0,current,1,researcher,H-899ea736a335,
@@ -2986,6 +2993,7 @@ E-36abd4a26c16,carries_out,E-6d96bf44ffd0,,,,,current,1,,H-129ccb2cc20c,F-1d1c63
 E-36d2efaf6618,part_of,E-75be59b6e273,,,,,current,1,cataloguer,H-c16135f44af4,F-4ac1127c1b7b
 E-36dee6185280,part_of,E-6b6134e369eb,,,inferred,88.0,current,1,researcher,H-c8da20d98cc0,
 E-36f4db8ef480,cause_of,E-9770639ba292,,,,,current,1,not_recorded,H-97c70c0af9ba,F-58f6abb9d4bb
+E-370b568f9ee6,follows,E-fb57b83a138c,,,,,current,1,self,H-60acce40a8f7,F-efc0a3451884
 E-375a29b6db65,follows,E-9d132ebbe0c4,,,inferred,,current,1,researcher,H-e89f317ce7a4,F-410087a3a0cb
 E-375b68e593ec,responds_to,E-876725f443dd,,,,,current,1,,H-c0b581cc0617,F-87e47ad6b8fe
 E-37b626849cfb,responds_to,E-3d05a8f68049,,,,,current,1,,H-eb9820b20e8d,F-fe2ae5744f28
@@ -3125,6 +3133,7 @@ E-4542923ed630,follows,E-a22df0596bd7,,,,,current,1,inquisition,H-3392799abef0,F
 E-455bf015d3e5,cause_of,E-992e12d41810,,,,,current,1,not_recorded,H-cf3bfce3ad5b,F-6404245c9309
 E-455c03ff9c88,cause_of,E-f25efc86e39c,,,inferred,90.0,current,1,not_recorded,H-9c468dfd3a4f,F-3458f10ed516
 E-455c03ff9c88,responds_to,E-3bbd2d5bc75b,,,,,current,1,,H-167ff3976d9d,F-3458f10ed516
+E-455f09006d02,cause_of,E-d79a198fea48,,,,,current,1,witness,H-be0c3eb90201,F-efc0a3451884
 E-45ac5ec67cce,follows,E-7cb196308a11,,,,,current,1,,H-05df601fc8f4,F-c80ce3e7da01
 E-45acdd590268,part_of,E-fe9becf303f6,,,,,current,1,,H-f56d1d107112,F-c90e1700b121
 E-45b4e3e7a05e,follows,E-b6f5a744609c,,,,,current,1,,H-b20fb7a114cf,F-ce7d31156ca9
@@ -3136,11 +3145,15 @@ E-46472a517077,responds_to,E-0780a8b642f0,,,,,current,1,administration,H-64bbed0
 E-464824841b59,part_of,E-392e5dc67e4a,,,,,current,1,,H-1164321aedad,F-1ad3fc8f5e72
 E-464824841b59,responds_to,E-051f3b23b959,,,,,current,1,,H-0959ae0cecd7,F-1ad3fc8f5e72
 E-46641c038271,cause_of,E-781f2a2db02a,,,,,current,1,not_recorded,H-29ae978c21e0,F-1d0c1b65f243
+E-467d789fe598,follows,E-de95dae238ce,,,,,current,1,self,H-0c11d68eae91,F-efc0a3451884
+E-467d789fe598,part_of,E-d79a198fea48,,,,,current,1,,H-3837f2654f06,F-efc0a3451884
 E-46a2c3667a49,responds_to,E-d75de018c077,,,,,current,1,,H-ddc6d99737dd,F-e71950071002
 E-46c0af993e44,responds_to,E-43eaee8e5c6d,,,,,current,1,administration,H-38ceff7b3927,F-d0a592f4f682
 E-46c1b75ee375,responds_to,E-655b191baebf,,,,,current,1,,H-1d2cc1cd743e,F-8c9008f6e855
 E-46e92994467c,cause_of,E-7a2ff3bb0083,,,,,current,1,not_recorded,H-c60de28f3d17,F-a7d1b15d736f
 E-4712722555ca,part_of,E-9af3076e7187,,,,,current,1,,H-9f1448cd1121,F-e35408eb0fc5
+E-471edf4b2c45,follows,E-08b174d66933,,,,,current,1,clerk,H-5e280435c4ca,F-efc0a3451884
+E-471edf4b2c45,part_of,E-d79a198fea48,,,,,current,1,,H-2a55b746bda3,F-efc0a3451884
 E-4734f3ee38af,follows,E-57c4c5551bf7,,,,,current,1,administration,H-a52ed914838e,F-a0e5fd9c03ab
 E-47387c705b3d,responds_to,E-8f7c1eaf75b0,,,,,current,1,administration,H-1480db25fe67,F-767e8f313927
 E-47460bbb5ebe,follows,E-dca0a72e5b12,,,,,current,1,witness,H-ea4e6333513e,F-baf04509f413
@@ -3163,6 +3176,8 @@ E-49bc54aa3d6b,follows,E-dfb468d7470f,,,,,current,1,researcher,H-ef084be429ed,F-
 E-49bc54aa3d6b,responds_to,E-97423ab01da5,,,,,current,1,administration,H-1b8a0a91fa8b,F-c27524f7b10b
 E-49eddb5c6236,cause_of,E-aa704762cdfd,,,,,current,1,witness,H-72e3c83c6493,F-2c100dfa8308
 E-49eddb5c6236,part_of,E-e5ed7fdc01ac,,,,,current,1,,H-86e989673214,F-bb1c73ad1765
+E-4a026abaa2f8,follows,E-98e7abe1ff8a,,,,,current,1,clerk,H-7c0dbf498578,F-efc0a3451884
+E-4a026abaa2f8,part_of,E-d79a198fea48,,,,,current,1,,H-8cb9ed068742,F-efc0a3451884
 E-4a731f2071ed,follows,E-308c5f28231f,,,,,current,1,administration,H-714bd35844b0,F-4d4f0a0dd498
 E-4a731f2071ed,part_of,E-98f3e2831db6,,,,,current,1,administration,H-a48f3ac1ed92,F-4d4f0a0dd498
 E-4a7577b7d3dd,responds_to,E-03cbe97acb3c,,,,,current,1,administration,H-de7309901bf8,F-88bd4abd3ee9
@@ -3218,6 +3233,8 @@ E-5089ac2c3ec3,follows,E-9aa3e69e8db6,,,,,current,1,,H-537550a9234f,F-ec7da24369
 E-508c709c5de5,cause_of,E-ced566789bca,,,,,provisional,1,not_recorded,H-e5168885063c,F-4c462ec6645f
 E-508d46953729,responds_to,E-9306c562a122,,,,,current,1,administration,H-9c48eec87e67,F-cc16eefc1b0e
 E-509439d158d3,follows,E-2609c06b5372,,,inferred,,current,1,researcher,H-9553b8c74a03,F-6ca9117298b4
+E-50ab621c51be,follows,E-8f1b19f9bb1d,,,,,current,1,prosecutor,H-76f07e977e0f,F-efc0a3451884
+E-50ab621c51be,part_of,E-d79a198fea48,,,,,current,1,,H-29c491366817,F-efc0a3451884
 E-50cec07ad126,responds_to,E-91021a3c7a4d,,,,,current,1,,H-bbcfc730f155,F-abe1b988a538
 E-50d808d2fe2f,responds_to,E-669213d7f6ad,,,,,current,1,administration,H-74ab371a0f34,F-d0a592f4f682
 E-50ebc8e7e2b8,follows,E-d916e5bef54b,,,,,current,1,,H-4ed382e091a8,F-a4ac6ea7f7e2
@@ -3233,6 +3250,8 @@ E-5140900470f6,revokes,E-c1ea96585ed0,part,,,,current,1,judge,H-274bcc240c9c,F-2
 E-514f4b5c811d,follows,E-bae52939db7f,,,,,current,1,administration,H-ce209a726dfc,F-6479c44c9900
 E-517c2cbfa9de,follows,E-88317597b86d,,,,,current,1,,H-672ab9c1a933,F-321b797a1aad
 E-517c2cbfa9de,part_of,E-cbe5d1899b3a,,,,,current,1,,H-b5f6c70d5e25,F-321b797a1aad
+E-519e2537fbb6,follows,E-9d6b46a109bf,,,,,current,1,clerk,H-b8d730a40f4e,F-efc0a3451884
+E-519e2537fbb6,part_of,E-d79a198fea48,,,,,current,1,,H-ea6cc650b1f4,F-efc0a3451884
 E-51d4baee745d,follows,E-cd9d6adb2ac1,,,,,current,1,,H-1b20503be50f,F-a4ac6ea7f7e2
 E-51d4baee745d,part_of,E-55424f0cdab1,,,,,current,1,,H-a1520a15f2b3,F-a4ac6ea7f7e2
 E-51e0e20c89a9,responds_to,E-fe761eb44ae3,,,,,current,1,,H-495c4465d907,F-b17656af1e23
@@ -3424,6 +3443,8 @@ E-692c60ef51a9,cause_of,E-ed6394cbb4bc,,,,,current,1,not_recorded,H-9ecc3bf6e9aa
 E-692c60ef51a9,responds_to,E-39d33e6e693b,,,,,current,1,,H-52937e09c463,F-6eacb84a47c2
 E-694d2fcc43a4,part_of,E-704093d606a4,,,,,current,1,,H-d6b842d5005a,F-d4c86f7676d2
 E-6977d9facc75,responds_to,E-fb06c3b31ed6,,,,,current,1,,H-7b554217474c,F-cdffd7777ef6
+E-69817ef8576b,follows,E-f7c9e68fc753,,,,,current,1,clerk,H-e0d5a27aedf3,F-efc0a3451884
+E-69817ef8576b,part_of,E-d79a198fea48,,,,,current,1,,H-2dd32d79c040,F-efc0a3451884
 E-6981f28aba4a,follows,E-17dcb465d40f,,,,,current,1,administration,H-483bed8a77d1,F-16c2fda7d96a
 E-699e59d7eceb,follows,E-12ba0e4a89a6,,,,,current,1,,H-d15fa8835243,F-4145d4db78bf
 E-69b5545cf440,cause_of,E-62fb44c665d9,,,,,current,1,not_recorded,H-67488ec58f0e,F-fab12a70a1f8
@@ -3606,6 +3627,8 @@ E-7d1c8c06c880,responds_to,E-284c56b3edcf,,,,,current,1,administration,H-483ca9d
 E-7d3ec4236dc1,responds_to,E-30364990d812,,,,,current,1,,H-3c566b981af3,F-2b46aa7f8e63
 E-7d445199a7e3,follows,E-ef8f55b5d05d,,,,,current,1,,H-3fa522743992,F-321b797a1aad
 E-7d445199a7e3,part_of,E-cbe5d1899b3a,,,,,current,1,,H-1a86e31a6e59,F-321b797a1aad
+E-7d495771f004,follows,E-8f55060f0bb6,,,,,current,1,clerk,H-b52ff8c2a400,F-efc0a3451884
+E-7d495771f004,part_of,E-d79a198fea48,,,,,current,1,,H-07788ab11765,F-efc0a3451884
 E-7d4f322d2237,follows,E-60be2cf2c877,,,,,current,1,,H-412516ffc3e5,F-3dd2462e8fb2
 E-7d57484c6f49,follows,E-c2f59483fe8e,,,,,current,1,,H-e9ce28298767,F-a4ac6ea7f7e2
 E-7de1e205dfc6,follows,E-29acbc0beea1,,,,,current,1,clerk,H-a58a13d735f3,F-fbe658d417c1
@@ -3696,6 +3719,8 @@ E-88317597b86d,follows,E-7d445199a7e3,,,,,current,1,,H-ad84d8cd708b,F-321b797a1a
 E-88317597b86d,part_of,E-cbe5d1899b3a,,,,,current,1,,H-440266f8a924,F-321b797a1aad
 E-8839b82ed6fb,carries_out,E-5c13953c4ef5,,,,,current,1,,H-3ff6415cea37,F-398f82c40543
 E-8852a353fced,responds_to,E-4e28e6812e9b,,,,,current,1,,H-cae30b899aa4,F-58babf493ab7
+E-885a0e0ea06e,follows,E-bb2740feedd7,,,,,current,1,clerk,H-172bc84aa68e,F-efc0a3451884
+E-885a0e0ea06e,part_of,E-d79a198fea48,,,,,current,1,,H-4791c8c4ab3c,F-efc0a3451884
 E-888df73b4b57,cause_of,E-dc1a9daa4d79,,,,,current,1,not_recorded,H-3ab146f87949,F-f8c66199140b
 E-889e2e264839,revokes,E-64c78c1deaa4,,,,,current,1,,H-1ad4e99d8df6,F-472905a417da
 E-88a66d2e4dd2,follows,E-e8257d4040b1,,,,,current,1,,H-89b6bb471a6b,F-cfd8defea519
@@ -3755,8 +3780,13 @@ E-8e9b472f50ee,revokes,E-05d16ef58602,,,inferred,95.0,current,1,researcher,H-94d
 E-8eca6c93e59f,responds_to,E-bc3c8bb33001,,,,,current,1,,H-b2e98317b725,F-c3d122f67272
 E-8f1241770a98,follows,E-d971e6ffb3fc,,,,,current,1,,H-747984c14dfa,F-1ad3fc8f5e72
 E-8f1241770a98,part_of,E-392e5dc67e4a,,,,,current,1,,H-8a5fcd393ef7,F-1ad3fc8f5e72
+E-8f1b19f9bb1d,follows,E-885a0e0ea06e,,,,,current,1,clerk,H-96dd8a05015a,F-efc0a3451884
+E-8f1b19f9bb1d,part_of,E-d79a198fea48,,,,,current,1,,H-2e0382c4ab81,F-efc0a3451884
 E-8f4ca7467aa8,part_of,E-cc4781cf320f,,,,,current,1,,H-e50839a490a2,F-15505caf33ab
 E-8f4f701b3fce,responds_to,E-884cab7d14c3,,,inferred,90.0,current,1,,H-0b7d393ad0c3,F-98a6cbf9e338
+E-8f55060f0bb6,contradicts,E-8f1b19f9bb1d,En agosto figura que Isabel nombró a las Sosa. En septiembre Lorenza dice que no nombró a nadie,,,,current,1,witness,H-7d2f8727088e,F-efc0a3451884
+E-8f55060f0bb6,follows,E-69817ef8576b,,,,,current,1,clerk,H-c794f8d68bee,F-efc0a3451884
+E-8f55060f0bb6,part_of,E-d79a198fea48,,,,,current,1,,H-48ab05f6da77,F-efc0a3451884
 E-8f64a0c439ef,responds_to,E-f81901938beb,,,,,current,1,administration,H-d857b4153707,F-46aaeedc444b
 E-8f66dc20b6f0,follows,E-f0c4a150a29a,,,,,current,1,clerk,H-95ebe4e7fcb9,F-ba6c21e53b62
 E-8f66dc20b6f0,part_of,E-d744893fcdd3,,,,,current,1,,H-b4ce15e16756,F-ba6c21e53b62
@@ -3837,6 +3867,8 @@ E-98861b5b39ce,responds_to,E-b10ca7624c3e,,,,,current,1,administration,H-de3afa4
 E-98892c568c86,responds_to,E-7c6028be5d7d,,,,,current,1,administration,H-1bff49cea6fe,F-f9055d14a796
 E-98aa9e6d5109,responds_to,E-faf3224b6999,,,,,current,1,,H-87db664166c2,F-624d22284771
 E-98cc67fd22c8,cause_of,E-c48faa290f2d,,,,,current,1,not_recorded,H-8f0d76906a76,F-9e0af82e2a35
+E-98e7abe1ff8a,follows,E-ea25355a4594,,,,,current,1,clerk,H-fe8c52230645,F-efc0a3451884
+E-98e7abe1ff8a,part_of,E-d79a198fea48,,,,,current,1,,H-742a61a17f07,F-efc0a3451884
 E-98f3bcf35564,follows,E-cc2268acad13,,,,,current,1,inquisition,H-0a4c023f92c6,F-dac4ed5e0dca
 E-98f3bcf35564,part_of,E-2cb0d9a72684,,,,,current,1,clerk,H-5505e7c506bc,F-dac4ed5e0dca
 E-98febb896d0b,responds_to,E-07a976eccba9,,,,,current,1,,H-f8ed9c13b2f3,F-489c566d8a64
@@ -3860,6 +3892,7 @@ E-9b32012c80d7,responds_to,E-c0d9cdd038ff,,,inferred,72.0,current,1,researcher,H
 E-9b4dbccf0386,responds_to,E-07540149e585,,,,,current,1,,H-d9170cd57f4f,F-272c39cce51a
 E-9b5a7edfa8f5,follows,E-cfd5fc489068,,,,,current,1,,H-d56591a7179e,F-936b2e9a56e7
 E-9b8812e8f02e,follows,E-61b7f7a09b30,,,,,current,1,,H-211f8b52337e,F-f92c50102864
+E-9b9f4473ecb2,part_of,E-d79a198fea48,,,,,current,1,,H-cb05d3f0e98f,F-efc0a3451884
 E-9ba594dc9eb6,follows,E-fec6c955e804,,,,,current,1,,H-20947c7309c1,F-4e73b9baf65d
 E-9bc8397e8638,follows,E-6bb9b75411e7,,,,,current,1,scholar,H-3e3d521f5537,F-11fb3a3b83d6
 E-9bccc4bc7709,follows,E-c3381539529a,,,,,current,1,administration,H-eaf3654d747a,F-266143929663
@@ -3876,6 +3909,8 @@ E-9d0ad2e5823b,cites,E-b80a5bf2bb77,,,inferred,70.0,current,1,,H-27be21976070,F-
 E-9d3a54f3441c,responds_to,E-61ecbad987ce,,,,,current,1,,H-b5fde6a2e224,F-bb1c73ad1765
 E-9d5e961acc1d,follows,E-9916e7458aec,,,,,current,1,administration,H-05ce7fddb981,F-6a342f9a154a
 E-9d5e961acc1d,part_of,E-6af765deb073,,,,,current,1,administration,H-aeed14a212b3,F-6a342f9a154a
+E-9d6b46a109bf,follows,E-7d495771f004,,,,,current,1,lawyer,H-ea9dc6108f81,F-efc0a3451884
+E-9d6b46a109bf,part_of,E-d79a198fea48,,,,,current,1,,H-89d0de3d6376,F-efc0a3451884
 E-9d980787dc06,responds_to,E-13061c53ccfc,,,,,current,1,,H-9c78bb9511a0,F-4ec1b1994f9a
 E-9dac91e92f5a,responds_to,E-ddafee757000,,,,,current,1,,H-2821cb52dc6b,F-c3029f84fdc0
 E-9dba33f06b2a,responds_to,E-57cb2b7db624,,,,,current,1,,H-6fdc09ee8b2f,F-e994764827d2
@@ -4160,6 +4195,7 @@ E-bae6428e2eb6,responds_to,E-26a9c484a694,,,,,current,1,administration,H-0542006
 E-bb00bd674753,carries_out,E-5f47945bb600,,,inferred,85.0,current,1,researcher,H-c631c0c2ef49,
 E-bb0b43e3d7fb,responds_to,E-c4d59eed581f,,,,,current,1,administration,H-b1ccda758a1e,F-e10c043d49c9
 E-bb1776aab4b3,carries_out,E-069206b225e6,,,,,current,1,,H-f5dd0641eb61,F-47b972e50d59
+E-bb2740feedd7,follows,E-63f1eb562ab1,,,,,current,1,witness,H-f6234be11738,F-efc0a3451884
 E-bb27a7b08393,follows,E-509439d158d3,,,,,current,1,researcher,H-056e3b8e705a,F-59350a7cf4f8
 E-bb31c5c035d4,follows,E-2befed6c26fb,,,,,current,1,,H-f285e700aae6,F-1db0bcdbc8d5
 E-bb54e4968961,part_of,E-5ff1693226d4,,,,,current,1,,H-cb485686aa58,F-d7bff67a22fd
@@ -4188,6 +4224,7 @@ E-bd640f7dd995,responds_to,E-00aa363186b3,,,,,current,1,,H-41b870d2df4c,F-87efdd
 E-bd76a7d657cd,part_of,E-4ab8e9b3dc44,,,inferred,93.0,current,1,researcher,H-c116bf2bd445,
 E-bdbe08a7e195,follows,E-1f7f5f6726dc,,,,,current,1,,H-5cb308b6b254,F-e3dbdc5ae9a7
 E-bdbe08a7e195,part_of,E-316b1290ed72,,,,,current,1,,H-8ef10d5b3858,F-e3dbdc5ae9a7
+E-bdd25e297cbf,part_of,E-d79a198fea48,,,,,current,1,,H-1e76327be4b2,F-efc0a3451884
 E-bddfccc48d56,follows,E-d7e9a99c23f3,,,,,current,1,,H-04cb3cbceff2,F-57fd8265abc5
 E-be3321c9d6a1,follows,E-9ba594dc9eb6,,,,,current,1,,H-211a1ee7f1a0,F-4e73b9baf65d
 E-be50317c7483,follows,E-6259a54aabeb,,,,,current,1,,H-5cd2c49c27cc,F-9faf2633b56c
@@ -4451,6 +4488,14 @@ E-d744893fcdd3,started_by,P-fc6457e8f347,self,,,,current,1,clerk,H-f29da583f9a7,
 E-d75de018c077,carries_out,E-972bc8c441e5,,,,,current,1,,H-5978d76849e8,F-e71950071002
 E-d76f1b13fd0b,responds_to,E-253b9996c6ac,,,,,current,1,administration,H-80f6eb665777,F-45da5d979232
 E-d795782d9d9d,part_of,E-a08f38ae4c90,,,,,current,1,,H-629bf99c839b,F-074b5d9d60ad
+E-d79a198fea48,follows,E-fb57b83a138c,,,,,current,1,inquisition,H-b434ba613901,F-efc0a3451884
+E-d79a198fea48,proof,P-c2e84ca36214,Catorce testigos de la defensa,,,,current,1,clerk,H-c6911c09ced0,F-efc0a3451884
+E-d79a198fea48,proof,P-c2e84ca36214,El bolsillo y lo que hay dentro. Ella lo reconoce,,,,current,1,clerk,H-ef3f250d5f08,F-efc0a3451884
+E-d79a198fea48,proof,P-c2e84ca36214,El fiscal pide tormento. No consta que se lo den,,,,current,1,prosecutor,H-bf9c5c69499c,F-efc0a3451884
+E-d79a198fea48,proof,P-c2e84ca36214,"La partida de bautismo, que prueba su edad",,,,current,1,clergy,H-d614c5f3d219,F-efc0a3451884
+E-d79a198fea48,proof,P-c2e84ca36214,Lo que ella ha confesado,,,,current,1,self,H-11b5701f306c,F-efc0a3451884
+E-d79a198fea48,proof,P-c2e84ca36214,Seis testigos de cargo,,,,current,1,inquisition,H-9be012ba3f7b,F-efc0a3451884
+E-d79a198fea48,started_by,P-1141be4fd17c,neighbour,,,,current,1,clerk,H-88d7a378cd19,F-efc0a3451884
 E-d7cf0c1866e0,follows,E-075dfc4b4b5b,,,,,current,1,administration,H-7d06864a5e3d,F-00d5142f41f6
 E-d7cf0c1866e0,part_of,E-1f166be3d0c6,,,,,current,1,administration,H-9211e2d93553,F-00d5142f41f6
 E-d7e9a99c23f3,follows,E-20e12749d2b7,,,,,current,1,,H-099ef83bce78,F-57fd8265abc5
@@ -4529,6 +4574,8 @@ E-ddb81ec8550d,carries_out,E-6570f5033de3,,,inferred,85.0,current,1,,H-562be0a76
 E-ddb81ec8550d,cause_of,E-b393d2c3bb22,,,,,current,1,not_recorded,H-9711a097e13b,F-06431229230b
 E-de6733ddb096,follows,E-21c090e7a191,,,,,current,1,administration,H-1a631d0a7b81,F-6479c44c9900
 E-de6733ddb096,part_of,E-937b76c6e9fb,,,,,current,1,administration,H-72c30f1fe496,F-6479c44c9900
+E-de95dae238ce,follows,E-50ab621c51be,,,,,current,1,clerk,H-4ca3d1f8159b,F-efc0a3451884
+E-de95dae238ce,part_of,E-d79a198fea48,,,,,current,1,,H-672955c2b619,F-efc0a3451884
 E-ded731594852,responds_to,E-e168e524d07c,,,inferred,82.0,current,1,researcher,H-00703a02b476,
 E-def3807fe29f,responds_to,E-6f378dfddfc3,,,,,current,1,administration,H-9d58c6a27ddb,F-2663db6ed1bf
 E-df32702075f5,cites,E-dcf383bfd83f,,,,,current,1,administration,H-13bfbb920633,F-bac2b526752c
@@ -4650,11 +4697,14 @@ E-e9962dc18e98,follows,E-0844d0e8ee68,,,,,current,1,,H-6ef247f2855e,F-01e3263491
 E-e9bf2e40d5bc,responds_to,E-480de97cfdc7,,,,,current,1,,H-c7619eb3aab0,F-a409ab2d8871
 E-e9bffae28c02,follows,E-6fa716ff7139,,,,,current,1,,H-71449447eedc,F-a4ac6ea7f7e2
 E-e9bffae28c02,part_of,E-e112d17b3173,,,,,current,1,,H-e27597e1cf1b,F-a4ac6ea7f7e2
+E-e9c46c302aee,part_of,E-d79a198fea48,,,,,current,1,,H-edf6123cf333,F-efc0a3451884
 E-e9de64938f65,follows,E-03b6106c132d,,,,,current,1,administration,H-10e985ceb606,F-92a823833682
 E-e9e0344f091d,carries_out,E-9ca3a214c254,,,,,current,1,,H-ed8972c9403f,F-d31690f502ff
 E-e9e0344f091d,part_of,E-beae7a5ee22a,,,,,current,1,,H-e44587f3c7c2,F-d31690f502ff
 E-e9e0344f091d,revokes,E-c89784fb5437,,,,,current,1,,H-6bcb7f9c363e,F-d31690f502ff
 E-ea172dfa877d,responds_to,E-a99ef163a2a3,,,,,current,1,administration,H-40be046045c7,F-163b3e7f0f96
+E-ea25355a4594,follows,E-519e2537fbb6,,,,,current,1,clerk,H-0943071a38c0,F-efc0a3451884
+E-ea25355a4594,part_of,E-d79a198fea48,,,,,current,1,,H-8de8d2716480,F-efc0a3451884
 E-ea2cd0b8e413,cause_of,E-e1c7644b8b92,,,,,refuted,0,not_recorded,H-566100937d18,F-833d9458e478
 E-ea2cd0b8e413,part_of,E-c8b0584facb8,,,inferred,88.0,current,1,researcher,H-ea3c4f049c0e,
 E-ea9d9087a63e,responds_to,E-704093d606a4,,,inferred,95.0,current,1,researcher,H-3ad920167911,
@@ -4774,6 +4824,8 @@ E-f6d4faad98d2,part_of,E-5ff844ecbad5,,,,,current,1,administration,H-a1fc3fe4aa7
 E-f6e542298bda,part_of,E-a06ccb1930e5,,,,,current,1,,H-4ab9903abbb4,F-4942746d29b2
 E-f77510040358,cause_of,E-7165a8e7c6a0,,,,,current,1,litigant,H-1047bda8ad6d,F-1ef985087490
 E-f797b4c980b2,part_of,E-6bb9b75411e7,,,inferred,,current,1,researcher,H-67fa7b11f12c,F-a252626e4b6b
+E-f7c9e68fc753,follows,E-471edf4b2c45,,,,,current,1,clerk,H-9b96be7d8a94,F-efc0a3451884
+E-f7c9e68fc753,part_of,E-d79a198fea48,,,,,current,1,,H-5536163d4fd8,F-efc0a3451884
 E-f809ff515802,follows,E-291f33a49327,,,,,current,1,,H-77692ff7b2dd,F-321b797a1aad
 E-f80b357676e5,contradicts,E-682f2b5ec30f,,,inferred,80.0,current,1,researcher,H-833ec5a05c99,
 E-f80f8db447fc,responds_to,E-e8146386ab4f,,,,,current,1,administration,H-d7ab662722f5,F-09f56fca9957
@@ -4812,6 +4864,9 @@ E-faafaa5c6b11,part_of,E-181eb9bc89c2,,,,,current,1,administration,H-3f3589fac1c
 E-fae5c1aa7bf3,carries_out,E-d4363c2f23f8,,,inferred,85.0,current,1,,H-47cbbd470558,F-6eae45f0d2d2
 E-fb1ee5d2293e,follows,E-51a5a225b8fc,,,,,current,1,administration,H-19f9fb00290a,F-47a29aa5900c
 E-fb3c16d2ac9a,part_of,E-4968b3af8873,,,,,current,1,administration,H-eb0e06a18b71,F-a5e41b9b264e
+E-fb57b83a138c,cause_of,E-370b568f9ee6,,,,,current,1,witness,H-eaaec4358fe3,F-efc0a3451884
+E-fb57b83a138c,cause_of,E-bb2740feedd7,,,,,current,1,self,H-bddb5b96115e,F-efc0a3451884
+E-fb57b83a138c,cause_of,E-bb2740feedd7,,,,,current,1,witness,H-b06bf778d04c,F-efc0a3451884
 E-fba7972bf17e,follows,E-12c57061214a,,,,,current,1,,H-49e71e12ce2f,F-d7bff67a22fd
 E-fbbca188bfd4,responds_to,E-b92e7418f0fa,,,,,current,1,,H-7891c7e74942,F-3d1c6584558c
 E-fbd952a208fa,part_of,E-8a10c6ada1f3,,,,,current,1,administration,H-936c6bb7aaec,F-072f6ee08789
@@ -5095,7 +5150,16 @@ P-017c6ae5fddd,takes_part_in,E-a42116262146,claimant,,,,current,1,,H-3ca1ded6479
 P-017d27d2a111,takes_part_in,E-781a8a934c49,petitioner,,,,current,1,,H-06a36572430c,F-324f9278fa47
 P-017d27d2a111,takes_part_in,E-ded731594852,petitioner,,,,current,1,administration,H-b84f5bcc701a,F-e8313378cc0b
 P-017d27d2a111,takes_part_in,E-e168e524d07c,petitioner,,,,current,1,,H-12e2f5d2a74b,F-05efa906de45
+P-017e1dc4a3e7,possibly_same,P-017e1dc4a3e7,,,inferred,75.0,current,0,researcher,H-f5cb724d0e95,F-baf04509f413
+P-017e1dc4a3e7,possibly_same,P-017e1dc4a3e7,,,inferred,90.0,current,0,researcher,H-62ea9c023ed1,F-dac4ed5e0dca
+P-017e1dc4a3e7,possibly_same,P-017e1dc4a3e7,,,inferred,90.0,current,0,researcher,H-ca80122b8a39,F-dac4ed5e0dca
+P-017e1dc4a3e7,possibly_same,P-017e1dc4a3e7,,,inferred,90.0,current,0,researcher,H-f342d1c2e82b,F-baf04509f413
+P-017e1dc4a3e7,possibly_same,P-78a19af8827d,,,inferred,40.0,current,1,researcher,H-d3c62e0f120a,F-dac4ed5e0dca
+P-017e1dc4a3e7,takes_part_in,E-0d4ffb406e50,judge,,,,current,1,self,H-d35c95471c73,F-baf04509f413
 P-017e1dc4a3e7,takes_part_in,E-2cb0d9a72684,judge,,,,current,1,clerk,H-c23c4f17f554,F-9402cea2c45d
+P-017e1dc4a3e7,takes_part_in,E-2cb0d9a72684,judge,,,,current,1,self,H-e65651199ce0,F-9402cea2c45d
+P-017e1dc4a3e7,takes_part_in,E-98f3bcf35564,judge,,,,current,1,self,H-d44334aad8b6,F-dac4ed5e0dca
+P-017e1dc4a3e7,takes_part_in,E-cb1908632029,judge,,,,current,1,clerk,H-09d3dffd0502,F-dac4ed5e0dca
 P-018022b61225,master_of,P-51255e73b3bc,"La tuvo diecinueve años, hasta que murió",,written,,current,1,scholar,H-1ecf4978b18f,F-fe46d200bb84
 P-0186cf3917fa,takes_part_in,E-19b36bc60f00,affected,,,,current,1,administration,H-141a0995906e,F-d4f7b968f48e
 P-0186cf3917fa,tied_to,P-12f9d37bce12,Presos por la misma causa,complicity,written,,current,1,administration,H-18ac434191c0,F-d4f7b968f48e
@@ -5284,6 +5348,10 @@ P-02485bb42f00,takes_part_in,E-fda1e7f85ea3,author,,,,current,1,,H-4d321f532a4f,
 P-0248641a9677,father_of,P-902389739eb0,,,written,,current,1,administration,H-b03f3ba4be09,F-d0a592f4f682
 P-0248641a9677,takes_part_in,E-07b72a2793c0,petitioner,,,,current,1,,H-aeb05c26bb4a,F-ef5c946c91fc
 P-0248641a9677,takes_part_in,E-efdd65403b0c,petitioner,,,,current,1,,H-4ee6428a48f2,F-d0a592f4f682
+P-024a84a7ddb6,lives_with,P-c2e84ca36214,,,written,,current,1,self,H-080c0933bf9f,F-efc0a3451884
+P-024a84a7ddb6,member_of,C-a9eece1e79bc,Parroquiana,,,,current,1,clerk,H-d97674020a0b,F-efc0a3451884
+P-024a84a7ddb6,takes_part_in,E-519e2537fbb6,witness,,,,current,1,clerk,H-e3dcf44c3f65,F-efc0a3451884
+P-024a84a7ddb6,tied_to,P-c2e84ca36214,"La conoce desde hace tres años, y ha vivido con ella dos",other,written,,current,1,self,H-01e2ca87c9c5,F-efc0a3451884
 P-024aad22c7ce,spouse_of,P-50e6f980fced,,,written,,current,1,scholar,H-9b3834de61ef,F-d80be159b521
 P-025235a0a925,takes_part_in,E-6cad8ab39ebe,beneficiary,,,,current,1,clerk,H-c49cd56f939a,F-a4ac6ea7f7e2
 P-02548f603431,mother_of,P-00497af0a8f0,,,written,,current,1,,H-e21601fd8370,F-c90e1700b121
@@ -5337,6 +5405,7 @@ P-0292acc7c410,takes_part_in,E-23b337b3b684,petitioner,,,,current,1,judge,H-076d
 P-029346420357,takes_part_in,E-bed301906b68,affected,,,,current,1,administration,H-f0a0d96497a0,F-4bb04bd74607
 P-0293d47d4ff9,tied_to,P-021744483153,Le vende la cagotería de Navarrenx,,written,,current,1,witness,H-284cf6bbbd7f,F-8570ceb52819
 P-0293f90f905c,takes_part_in,E-f7694a3a8b7b,accused,,,,current,1,,H-7cc75f0dda07,F-a53899bf9d82
+P-0295609f68b1,takes_part_in,E-98e7abe1ff8a,judge,,,,current,1,clerk,H-f2f4638916e0,F-efc0a3451884
 P-029780c25d4a,member_of,C-860c7fc067c3,,,,,current,1,,H-b5566348ed0f,F-1db0bcdbc8d5
 P-0298ca30ab4d,takes_part_in,E-be10f1574aa2,judge,,,,current,1,,H-77141dcb5cb0,F-f5047fa12a39
 P-029a23172988,spouse_of,P-f40057b74e06,,,written,,current,1,administration,H-18f52b6aac20,F-62a9cb70090c
@@ -5931,6 +6000,8 @@ P-0585ca98d0b3,spouse_of,P-4b40ecb49884,,,written,,current,1,scholar,H-b74e1d540
 P-0586b24c6674,member_of,C-ed1724cd3f31,,,,,current,1,,H-2f2618bd53b0,F-3862b54558ba
 P-0586b24c6674,takes_part_in,E-78e6abd0c6b7,beneficiary,,,,current,1,,H-9ce8dbfbeec9,F-3862b54558ba
 P-058933021f57,takes_part_in,E-ff260e837085,author,,,,current,1,,H-cc066f321bba,F-489c566d8a64
+P-058c1cae5dde,godparent_of,P-c2e84ca36214,,,written,,current,1,clergy,H-ce195707927a,F-efc0a3451884
+P-058c1cae5dde,spouse_of,P-3c4f6604fcfa,,,written,,current,1,clergy,H-852a7b12093a,F-efc0a3451884
 P-058d91a88d1b,tied_to,P-51255e73b3bc,la lleva a Tarifa y la vende por encargo de los herederos,other,written,,current,1,litigant,H-d470e6acbc6f,F-fe46d200bb84
 P-058e027b0316,master_of,P-ce6e1a59e3ec,Ama hasta que murió,,written,,current,1,scholar,H-ed0e017b0ab8,F-fcc108e0d7a2
 P-058e027b0316,master_of,P-f1c462dcc0f5,Ama hasta que murió,,written,,current,1,scholar,H-4025b8f803f9,F-fcc108e0d7a2
@@ -5947,11 +6018,6 @@ P-05abf2c08739,takes_part_in,E-ccb52a002234,convicted,,,,current,1,administratio
 P-05acbc8088bd,godparent_of,P-0692321fbd73,,,written,,current,1,clergy,H-ab908a86a5be,F-a3d0c61a4777
 P-05ad1f7ec415,takes_part_in,E-849b48f78984,affected,,,,current,1,administration,H-b188d7460fa0,F-300b20f28bf4
 P-05ad6a7dc75b,takes_part_in,E-5f0569feacf9,affected,,,,current,1,administration,H-5050e1b38dd4,F-3b01c44387a1
-P-05ae9a757afc,possibly_same,P-017e1dc4a3e7,,,inferred,90.0,current,1,researcher,H-ca80122b8a39,F-dac4ed5e0dca
-P-05ae9a757afc,possibly_same,P-78a19af8827d,,,inferred,40.0,current,1,researcher,H-d3c62e0f120a,F-dac4ed5e0dca
-P-05ae9a757afc,possibly_same,P-c05912c946e5,,,inferred,90.0,current,1,researcher,H-62ea9c023ed1,F-dac4ed5e0dca
-P-05ae9a757afc,takes_part_in,E-98f3bcf35564,judge,,,,current,1,self,H-d44334aad8b6,F-dac4ed5e0dca
-P-05ae9a757afc,takes_part_in,E-cb1908632029,judge,,,,current,1,clerk,H-09d3dffd0502,F-dac4ed5e0dca
 P-05af3b96a95c,takes_part_in,E-18936be5c2da,mentioned,,,,current,1,scholar,H-89c9e426a722,F-72ba3f3473cc
 P-05b12e746ea0,father_of,P-14b64aa10d99,,birth,written,,current,1,scholar,H-28c806e356ef,F-6b70302a2eef
 P-05b12e746ea0,father_of,P-60471d7a76cb,,birth,written,,current,1,scholar,H-3c9a21524ccf,F-6b70302a2eef
@@ -6159,6 +6225,9 @@ P-06d3496631e7,takes_part_in,E-bb1776aab4b3,beneficiary,,,,current,1,,H-5b2683d3
 P-06d64d8e363e,member_of,C-5ed3ae40b427,,,,,current,1,administration,H-a4a1f37abf62,F-d4f7b968f48e
 P-06d64d8e363e,takes_part_in,E-19b36bc60f00,affected,,,,current,1,administration,H-1a86f381079d,F-d4f7b968f48e
 P-06d64d8e363e,tied_to,P-7452f061b872,Acusado de su muerte,other,written,,current,1,administration,H-bf5b4b7405ce,F-d4f7b968f48e
+P-06d9f3c43861,relative_of,P-b363c496251b,Nieto,,written,,current,1,witness,H-37c5c0796bd8,F-efc0a3451884
+P-06d9f3c43861,relative_of,P-b363c496251b,Pariente,,written,,current,1,witness,H-2a988d8c8752,F-efc0a3451884
+P-06d9f3c43861,takes_part_in,E-2cee8522c5b2,victim,,,,current,1,witness,H-7fae01b531a6,F-efc0a3451884
 P-06df0adb5cc7,possibly_same,P-a0db86130c0e,,,inferred,94.0,current,1,researcher,H-c950e423d0d4,F-423223f03538
 P-06df0adb5cc7,sibling_of,P-4520bdf5b3ec,,,written,,current,1,scholar,H-c531998e03ac,F-423223f03538
 P-06df0adb5cc7,spouse_of,P-03183fed6415,,,written,,current,1,scholar,H-23ace0eea281,F-423223f03538
@@ -6297,6 +6366,12 @@ P-07d4b5b218a3,takes_part_in,E-cd695d88e52f,victim,,,,current,1,family,H-f3309d2
 P-07d4f7569637,father_of,P-69d1e0fa7490,,,written,,current,1,,H-184f724c7f56,F-cc9412e54620
 P-07d4f7569637,father_of,P-69d1e0fa7490,,,written,,current,1,,H-c10bfb9ac440,F-6437955b0ba2
 P-07d6f5f9b693,mother_of,P-938c3d2c081b,,birth,written,,current,1,clergy,H-1d7ca7828991,F-a3042b5f88c8
+P-07d726634763,takes_part_in,E-2cee8522c5b2,author,,,,current,1,witness,H-3fd8841b4339,F-efc0a3451884
+P-07d726634763,takes_part_in,E-8f1b19f9bb1d,witness,,,,current,1,clerk,H-57a3ca30b542,F-efc0a3451884
+P-07d726634763,takes_part_in,E-8f55060f0bb6,witness,,,,current,1,clerk,H-336a779c77af,F-efc0a3451884
+P-07d726634763,takes_part_in,E-9d6b46a109bf,mentioned,,,,current,1,lawyer,H-e4a75157828c,F-efc0a3451884
+P-07d726634763,takes_part_in,E-bb2740feedd7,victim,,,,current,1,self,H-304786988c61,F-efc0a3451884
+P-07d726634763,tied_to,P-c2e84ca36214,Enemiga capital,enmity,written,,current,1,witness,H-7815c5822cb0,F-efc0a3451884
 P-07dbaf3b378d,takes_part_in,E-3108d08bff7c,author,,,,current,1,clerk,H-96599c1aa903,F-15505caf33ab
 P-07dbaf3b378d,takes_part_in,E-a24e5a1e8656,author,,,,current,1,clerk,H-7aabd0a669f7,F-15505caf33ab
 P-07dc6038aa72,takes_part_in,E-273384e0086f,mentioned,,,,current,1,clerk,H-71050dc2e13d,F-bedb5b38635a
@@ -8150,6 +8225,24 @@ P-113841fc1aa7,spouse_of,P-837c1e2d9f3c,,,written,,current,1,scholar,H-7aaaa5061
 P-1138f732bf29,member_of,C-860c7fc067c3,,,,,current,1,,H-2a7aa6c1ac16,F-1db0bcdbc8d5
 P-113e774d3348,spouse_of,P-c46f6441681e,,,written,,current,1,administration,H-7ef249adf361,F-62a9cb70090c
 P-113e774d3348,takes_part_in,E-9f693bd39bd4,convicted,,,,current,1,administration,H-5d0fac6cd46d,F-62a9cb70090c
+P-1141be4fd17c,accuses,P-c2e84ca36214,,,written,,current,1,clerk,H-5749b858c3e2,F-efc0a3451884
+P-1141be4fd17c,employer_of,P-07d726634763,,,written,,current,1,clerk,H-fe15ba811b1d,F-efc0a3451884
+P-1141be4fd17c,takes_part_in,E-04e7a385ff88,affected,,,,current,1,witness,H-b812936ebb82,F-efc0a3451884
+P-1141be4fd17c,takes_part_in,E-370b568f9ee6,mentioned,,,,current,1,witness,H-a7be006c1657,F-efc0a3451884
+P-1141be4fd17c,takes_part_in,E-455f09006d02,author,,,,current,1,witness,H-429b4b729de3,F-efc0a3451884
+P-1141be4fd17c,takes_part_in,E-68ab515d1740,author,,,,current,1,witness,H-b5cfcbc54cb4,F-efc0a3451884
+P-1141be4fd17c,takes_part_in,E-68dd7cc048ca,victim,,,,current,1,witness,H-7d188d47016b,F-efc0a3451884
+P-1141be4fd17c,takes_part_in,E-885a0e0ea06e,complainant,,,,current,1,clerk,H-e91592f836ec,F-efc0a3451884
+P-1141be4fd17c,takes_part_in,E-8f1b19f9bb1d,witness,,,,current,1,clerk,H-96f185cab5b9,F-efc0a3451884
+P-1141be4fd17c,takes_part_in,E-8f55060f0bb6,witness,,,,current,1,clerk,H-f5d208926de9,F-efc0a3451884
+P-1141be4fd17c,takes_part_in,E-bb2740feedd7,mentioned,,,,current,1,self,H-6804a94e1d4b,F-efc0a3451884
+P-1141be4fd17c,tied_to,P-c2e84ca36214,Enemigas capitales y declaradas,enmity,written,,current,1,witness,H-2439adc6330c,F-efc0a3451884
+P-1141be4fd17c,tied_to,P-c2e84ca36214,Enemigas capitales,enmity,written,,current,1,lawyer,H-af42bb6277e7,F-efc0a3451884
+P-1141be4fd17c,tied_to,P-c2e84ca36214,Enemigas capitales,enmity,written,,current,1,witness,H-5d5c9ba1afad,F-efc0a3451884
+P-1141be4fd17c,tied_to,P-c2e84ca36214,Enemigas capitales,enmity,written,,current,1,witness,H-6c99e12bfe8c,F-efc0a3451884
+P-1141be4fd17c,tied_to,P-c2e84ca36214,Enemigas capitales. Este testigo no lo sabe,enmity,written,,current,1,witness,H-9028e7655c1a,F-efc0a3451884
+P-1141be4fd17c,tied_to,P-c2e84ca36214,Enemigas suyas,enmity,written,,current,1,witness,H-ec6c8fe157d4,F-efc0a3451884
+P-1141be4fd17c,tied_to,P-c2e84ca36214,Le tienen mala voluntad desde antes de que enviudara,enmity,written,,current,1,witness,H-30dd6de51e82,F-efc0a3451884
 P-1148d2a2be87,takes_part_in,E-c10f8752b8c5,victim,,,,current,1,administration,H-a72f7f373be1,F-7b20dcfbe4c3
 P-114aca5959cf,possibly_same,P-19f753b2f1b4,,,inferred,58.0,current,1,researcher,H-5f1ee3cfd3d4,F-849041b6be34
 P-114c2486a9e8,master_of,P-4035a6cbcfc4,,,written,,current,1,master,H-8beda3e6f325,F-6f9151484061
@@ -8828,6 +8921,8 @@ P-150435e073e1,takes_part_in,E-90cb2e008c22,victim,,,,current,1,self,H-bfcd088b5
 P-150435e073e1,takes_part_in,E-f9f1841cc839,petitioner,,,,current,1,,H-ccea1db830eb,F-d0a592f4f682
 P-150524c5b0c6,takes_part_in,E-0d2627692401,convicted,,,,current,1,administration,H-16c9cef9d02a,F-62a9cb70090c
 P-1508c9f2f716,member_of,C-6d2b8d4e366d,,,,,current,1,researcher,H-4b388eba14db,F-ec82601d9ffe
+P-15092e5a634f,takes_part_in,E-f7c9e68fc753,mentioned,,,,current,1,witness,H-bd02b3ed248a,F-efc0a3451884
+P-15092e5a634f,tied_to,P-c2e84ca36214,Su confesor,other,written,,current,1,witness,H-b0efd80ee6fc,F-efc0a3451884
 P-151ba8539176,takes_part_in,E-2c96e6ac9d38,petitioner,,,,current,1,,H-15c12e4d51f3,F-307630127db9
 P-151ba8539176,takes_part_in,E-9189343b7b22,petitioner,,,,current,1,,H-a28561cc5608,F-d50ded2c33b7
 P-151ba8539176,takes_part_in,E-98aa9e6d5109,petitioner,,,,current,1,,H-a382fdd2af5b,F-624d22284771
@@ -10937,6 +11032,7 @@ P-20ca6896e61b,takes_part_in,E-46bedb7be312,petitioner,,,,current,1,administrati
 P-20d01d2ac815,spouse_of,P-db4bbce08c38,,,written,,current,1,,H-ee41e564adf5,F-8e041a1abebb
 P-20d04d9e7770,mother_of,P-6d731ade806d,,,written,,current,1,judge,H-c6eba76b6fcb,F-b9ccd9b9dcc6
 P-20d15a8ac4c3,mother_of,P-497a6929006a,,,written,,current,1,,H-5cd79dadc7ee,F-b23da30fef28
+P-20d15a8ac4c3,spouse_of,P-6198bf9b8fa4,,,written,,current,1,administration,H-43e6c636eaed,F-b779c59c2629
 P-20d15a8ac4c3,spouse_of,P-6198bf9b8fa4,,,written,,current,1,,H-822b17cb37d3,F-b23da30fef28
 P-20d15a8ac4c3,takes_part_in,E-9677b6e40e14,mentioned,,,,current,1,,H-009a9ed086fe,F-b779c59c2629
 P-20d617fc6c41,takes_part_in,E-24a576757b4c,convicted,,,,current,1,administration,H-fb7b44698af3,F-62a9cb70090c
@@ -11359,6 +11455,8 @@ P-23fa6f09ca6b,takes_part_in,E-b2b162ee5650,convicted,,,,current,1,administratio
 P-23fae766f868,takes_part_in,E-c012f7cb5ac9,accused,,,,current,1,cataloguer,H-4029384d98b9,F-4da93cac360f
 P-23fcc48d2650,takes_part_in,E-39c493548170,author,,,,current,1,administration,H-408146b6089f,F-9789739b3da1
 P-24004aab1966,takes_part_in,E-dc5ee4d53868,petitioner,,,,current,1,administration,H-9f578d13c7d0,F-91dadf57be88
+P-240961e5fc5d,member_of,C-ee3a7c5a74ce,Fraile,,,,current,1,clergy,H-263b5b5d6245,F-efc0a3451884
+P-240961e5fc5d,takes_part_in,E-e9c46c302aee,judge,,,,current,1,clergy,H-f248bb523490,F-efc0a3451884
 P-240bfb8e07a0,mother_of,P-623643fb58f4,,,written,,current,1,,H-36b15149dffa,F-8b160a08ce91
 P-240bfb8e07a0,mother_of,P-e5d671956d5e,,,written,,current,1,,H-46ee7f4ee562,F-8b160a08ce91
 P-240bfb8e07a0,spouse_of,P-6f60ad1b5c72,,,written,,current,1,,H-22b5c54c785e,F-8b160a08ce91
@@ -13218,6 +13316,7 @@ P-2ddf002e1fdf,godparent_of,P-310a4dcdbeca,,,written,,current,1,clergy,H-58d12bb
 P-2ddf002e1fdf,mother_of,P-9df5c21c3584,,birth,written,,current,1,scholar,H-69013d8f7832,F-408cc0e63d50
 P-2ddf002e1fdf,relative_of,P-f123b058cddd,quizás pariente,,inferred,75.0,current,1,researcher,H-5541caec1c20,F-0bbcd78c8a2e
 P-2ddf1517d27e,godparent_of,P-fef28b29aabb,,,written,,current,1,clergy,H-ce634a186d14,F-0bbcd78c8a2e
+P-2de21b985c06,takes_part_in,E-bdd25e297cbf,witness,,,,current,1,self,H-272243ca4d62,F-efc0a3451884
 P-2de5c8fbf6ad,spouse_of,P-ac8ba2654832,,,written,,current,1,scholar,H-07dab507f853,F-2df539d4bf78
 P-2de60b52be1e,possibly_same,P-7d669b52e6c1,,,inferred,92.0,current,1,researcher,H-bd28d7354a24,F-6fb0f2fcb92a
 P-2de60b52be1e,relative_of,P-43fb92473dc0,abuela,,written,,current,1,administration,H-c8e4c258b72a,F-6fb0f2fcb92a
@@ -13252,6 +13351,7 @@ P-2e0e960bab20,sibling_of,P-868e992bc1dc,,,written,,current,1,,H-59f625fb0a30,F-
 P-2e0e960bab20,takes_part_in,E-3fb40a2030fa,mentioned,,,,current,1,,H-ee3b55cc2bf7,F-f8c66199140b
 P-2e0f7d39adc8,takes_part_in,E-75c42c98464e,enforcer,,,,current,1,administration,H-9e4277077c3a,F-8c8faa6795c8
 P-2e13a767e03c,master_of,P-995142738cc3,Hasta que la vendió en 1469,,written,,current,1,scholar,H-3a6f1110df98,F-93383c523eb9
+P-2e13feeaf331,takes_part_in,E-455f09006d02,mentioned,,,,current,1,witness,H-be2c5891237c,F-efc0a3451884
 P-2e17630126c3,father_of,P-b4ae9c163276,,,written,,current,1,witness,H-8bdae91a9ed9,F-89ddc9807b12
 P-2e17af1982db,takes_part_in,E-e49f96f60053,affected,,,,current,1,administration,H-e79c870c5659,F-7fc8f99a23bd
 P-2e18eaff71c0,takes_part_in,E-3af73f8a3c52,beneficiary,,,,current,1,,H-818315e04069,F-3bc462f68017
@@ -14796,6 +14896,8 @@ P-35fa8159888c,tied_to,P-493bf389a7bf,Quizá hermanos: el aviso da un solo apell
 P-35fac8361efa,possibly_same,P-35fac8361efa,,,inferred,95.0,current,0,researcher,H-cd33b772d0cf,F-89843c6b420d
 P-35fac8361efa,takes_part_in,E-ee1b8ae015d6,accused,,,,current,1,,H-2c9b60cb481f,F-89843c6b420d
 P-35fac8361efa,takes_part_in,E-ee1b8ae015d6,accused,,,,current,1,,H-c75d338b1bc5,F-89843c6b420d
+P-35fb9c3fc244,member_of,C-65c4f5f54d04,Fraile,,,,current,1,clerk,H-1ea99013b506,F-efc0a3451884
+P-35fb9c3fc244,takes_part_in,E-8f55060f0bb6,witness,,,,current,1,clerk,H-9a964dcfb195,F-efc0a3451884
 P-35fe32dd1281,possibly_same,P-eaf48b14addd,,,inferred,58.0,current,1,researcher,H-7a78763a4c37,
 P-36011c51db27,father_of,P-57a9cac99018,,,written,,current,1,,H-8bacd742cc12,F-4deaf77b9320
 P-360183128b29,possibly_same,P-360183128b29,,,inferred,95.0,current,0,researcher,H-660e7c3e9263,F-49d2d08eeedd
@@ -15618,6 +15720,7 @@ P-3a8e959fc13f,takes_part_in,E-da51c9d27847,accused,,,,current,1,administration,
 P-3a90d7e77980,takes_part_in,E-d9742fa9f336,protector,,,,current,1,,H-bac11306cd95,F-7b645a4c2d2a
 P-3a999a49d16f,master_of,P-20ad8eabdbdb,,,written,,current,1,,H-c641460aae77,F-ef821649b77a
 P-3a999a49d16f,takes_part_in,E-532183552cf1,mentioned,,,,current,1,,H-8535fdffaef8,F-ef821649b77a
+P-3a9b4ebc5849,takes_part_in,E-63f1eb562ab1,affected,,,,current,1,witness,H-08b698535b54,F-efc0a3451884
 P-3aa4780115c1,spouse_of,P-6df5aaaef51b,,,written,,current,1,,H-0b0bc7bf3d3d,F-df6e313d31f8
 P-3aa63a36c37e,father_of,P-77995806b828,,,written,,current,1,,H-02a42fcf1ea3,F-5a7c542f6a12
 P-3aa63a36c37e,possibly_same,P-ba9fbb87db1e,,,inferred,88.0,current,1,researcher,H-b35b40e8c5a3,
@@ -15948,6 +16051,7 @@ P-3c47698e7932,takes_part_in,E-641d73d64a1c,witness,,,,current,1,,H-36ae40fc71de
 P-3c4a0eb97ae6,takes_part_in,E-539a76489ff4,petitioner,,,,provisional,1,,H-4e267ce83207,F-99f92df519c0
 P-3c4de11933ba,takes_part_in,E-29c7250692be,convicted,,,,current,1,administration,H-1a46a408072d,F-62a9cb70090c
 P-3c4ebc131fce,tied_to,P-7b1d8e7364e1,ella vivía en su casa tras dejar la de su amo,other,written,,current,1,scholar,H-c45c8c7c508e,F-8ee7e02d042e
+P-3c4f6604fcfa,godparent_of,P-c2e84ca36214,,,written,,current,1,clergy,H-8faab71a2e2f,F-efc0a3451884
 P-3c50e1487314,tied_to,P-f26c58c713be,le da poder para los pleitos de los guanches libres,defence,written,,current,1,clerk,H-47c1a2bfcb2b,F-a5978612a1d3
 P-3c520799a54a,spouse_of,P-b362ec02d432,,,written,,current,1,administration,H-449df57c3b5f,F-62a9cb70090c
 P-3c520799a54a,takes_part_in,E-29c7250692be,convicted,,,,current,1,administration,H-0119a1cee591,F-62a9cb70090c
@@ -16211,6 +16315,7 @@ P-3deac2e662f8,takes_part_in,E-c0dfb09df143,affected,,,,current,1,,H-d89d92e71f2
 P-3df2a19e4e8b,takes_part_in,E-1156e735151e,affected,,,,current,1,administration,H-452f8e4f5c30,F-16efe125dd3e
 P-3df34b31cea7,takes_part_in,E-6c56d9a5fcd1,judge,,,,current,1,clerk,H-96b97389e6e7,F-a4ac6ea7f7e2
 P-3df502dc624d,takes_part_in,E-52ea20e17832,witness,,,,current,1,,H-3d4a6ebbfc8d,F-c219e5913f11
+P-3df9c9a06149,takes_part_in,E-bdd25e297cbf,enforcer,,,,current,1,clerk,H-b75d7553c997,F-efc0a3451884
 P-3dfed83924f0,takes_part_in,E-b570c20e9855,accused,,,,current,1,cataloguer,H-3c3a4667a2c9,F-5438f0a6b40e
 P-3e0436fd4c91,takes_part_in,E-701399ad93e1,mentioned,,,,current,1,,H-d8e94985e845,F-2d3aed45cbab
 P-3e09d0da6daf,takes_part_in,E-be2ed98d355d,complainant,,,,current,1,cataloguer,H-b4a099e92790,F-c53058ba48e5
@@ -16310,6 +16415,7 @@ P-3e9bbae709ec,takes_part_in,E-19b36bc60f00,affected,,,,current,1,administration
 P-3e9bbae709ec,tied_to,P-0e198590d63f,Presos por la misma causa,complicity,written,,current,1,administration,H-09383d8d5fe6,F-f19c2423c71b
 P-3e9bbae709ec,tied_to,P-7d060ecfc465,Presos por la misma causa,complicity,written,,current,1,administration,H-4a6224bee3c3,F-f19c2423c71b
 P-3ea429ef0baf,takes_part_in,E-3f26eee72502,convicted,,,,current,1,judge,H-49fac21e0466,F-934fae957564
+P-3ea952cf96f6,takes_part_in,E-885a0e0ea06e,clerk,,,,current,1,self,H-106d8d9fa6b3,F-efc0a3451884
 P-3ea99e567e62,accuses,P-895be7df43ee,,,written,,current,1,,H-7fbe224045da,F-d0b04e505b6a
 P-3ea99e567e62,mother_of,P-aef7d0d6b4c1,,,written,,current,1,,H-e2a5140cbb17,F-bc53d81009fb
 P-3ea99e567e62,stays_in,C-16ab039ee40f,prisoner,,,,current,1,,H-dd3b94733f9d,F-d0b04e505b6a
@@ -18337,6 +18443,9 @@ P-49e829dd3e1b,member_of,C-860c7fc067c3,,,,,current,1,,H-fa8256eddf74,F-1db0bcdb
 P-49ebac7b461e,father_of,P-6eb36e69e9bc,,birth,written,,current,1,administration,H-d54a2b612929,F-cfbac1588c37
 P-49ecacca395a,takes_part_in,E-ee841b973909,author,,,,current,1,press,H-2183da9063e5,F-6a726a1bcc6c
 P-49ecacca395a,teacher_of,C-916d1b5e2967,,,written,,current,1,press,H-49358df5ea3e,F-6a726a1bcc6c
+P-49f72a9516da,possibly_same,P-4714045a27b0,,,inferred,60.0,current,1,researcher,H-bccd35866965,F-efc0a3451884
+P-49f72a9516da,takes_part_in,E-471edf4b2c45,signatory,,,,current,1,clerk,H-8a4af343aa51,F-efc0a3451884
+P-49f72a9516da,tied_to,P-a06be55268a8,Su fiador en la curaduría,credit,written,,current,1,clerk,H-81b35683b59e,F-efc0a3451884
 P-49f809e45ab5,takes_part_in,E-606fcb7b0719,convicted,,,,current,1,inquisition,H-49e0e8f51431,F-8df5ab09713d
 P-49f9979fe148,takes_part_in,E-db66b0bf0555,witness,,,,current,1,clerk,H-762897e89e9b,F-a4ac6ea7f7e2
 P-49fb85fa2739,father_of,P-eafa449e5b73,,birth,written,,current,1,witness,H-337854dcca5e,F-496404424cb6
@@ -18791,9 +18900,6 @@ P-4c4d2d38f3ad,sibling_of,P-c442163eeac1,,,inferred,92.0,current,1,researcher,H-
 P-4c4d2d38f3ad,sibling_of,P-cd58ec8028db,,,inferred,95.0,current,1,researcher,H-9e3f8debe315,
 P-4c4d2d38f3ad,takes_part_in,E-b3f98494ed8f,accused,,,,current,1,,H-b9cd2f6ed6d0,F-bae176000523
 P-4c4d2d38f3ad,takes_part_in,E-e46148d26dfa,accused,,,,current,1,,H-5f81dad76185,F-ba2157ae4e3c
-P-4c504b10ae24,possibly_same,P-017e1dc4a3e7,,,inferred,75.0,current,1,researcher,H-f5cb724d0e95,F-baf04509f413
-P-4c504b10ae24,possibly_same,P-c05912c946e5,,,inferred,90.0,current,1,researcher,H-f342d1c2e82b,F-baf04509f413
-P-4c504b10ae24,takes_part_in,E-0d4ffb406e50,judge,,,,current,1,self,H-d35c95471c73,F-baf04509f413
 P-4c56c9efa40f,takes_part_in,E-3fe406c7482a,accused,,,,current,1,rumour,H-7e40521d9fb4,F-43ca7fa33ec5
 P-4c570d7c74e9,takes_part_in,E-0d6b8006e2e8,enforcer,,,,current,1,,H-3ce46fc50b9e,F-87e47ad6b8fe
 P-4c595f689f6b,teacher_of,P-ee26e9139e03,,,written,,current,1,self,H-694b6f27580d,F-58babf493ab7
@@ -19122,6 +19228,7 @@ P-4e8bf4d7fe92,takes_part_in,E-7a1c4003dd76,victim,,,,current,1,administration,H
 P-4e8c31a58e80,takes_part_in,E-e6ed229e1d95,judge,,,,current,1,,H-d17034d819b6,F-398f82c40543
 P-4e8f3dda5649,mother_of,P-9ad206e93f56,,,written,,current,1,family,H-87cfcd94eeed,F-2ccf595b137c
 P-4e92c14621cd,master_of,P-657196931c46,Amo,,written,,current,1,administration,H-8016ed0a46a1,F-e3483137ca71
+P-4e93ed82854b,takes_part_in,E-f7c9e68fc753,mentioned,,,,current,1,clerk,H-a522ba1209cb,F-efc0a3451884
 P-4e97670b5944,takes_part_in,E-b7578b4ecf6d,author,,,,current,1,,H-d3f86987f4d0,F-a9bf7141d7c8
 P-4e9a66aa9e1a,father_of,P-6ac8888a1d02,,birth,written,,current,1,administration,H-408b56e5301f,F-ab846d73ab24
 P-4e9d7fce9600,sibling_of,P-a36274cbaaa8,,,written,,current,1,,H-5d9bbb98372b,F-345721ce6aa1
@@ -19151,6 +19258,8 @@ P-4ec1083dcb12,takes_part_in,E-ad51f71bc8c8,witness,,,,current,1,,H-c36da1503849
 P-4ec1083dcb12,takes_part_in,E-b9fad336106e,convicted,,,,current,1,,H-a929aaef85b0,F-87efddcb8288
 P-4ec1083dcb12,takes_part_in,E-be1bb2bc0733,author,,,,current,1,,H-fe05ffdb3fe2,F-abe1b988a538
 P-4ec1083dcb12,tied_to,P-7ccf36929569,amigo con quien pasea fuera de las murallas,friendship,written,,current,1,witness,H-5cefc1583bd6,F-89ddc9807b12
+P-4ec1fb5eb1b1,takes_part_in,E-519e2537fbb6,witness,,,,current,1,clerk,H-3cb4b1e03162,F-efc0a3451884
+P-4ec1fb5eb1b1,tied_to,P-c2e84ca36214,La conoce desde hace tres años,other,written,,current,1,self,H-5fe0c2991151,F-efc0a3451884
 P-4ec359f92890,takes_part_in,E-9ff8605d56d9,witness,,,,current,1,,H-9034b5d89bcc,F-a3cdac987dd7
 P-4ec7c27924b1,takes_part_in,E-dc22d216f74c,accused,,,,current,1,judge,H-d0a86d61f041,F-e4dcc5585a41
 P-4ec9f740cea2,takes_part_in,E-3524e10163c7,beneficiary,,,,current,1,administration,H-b66d2eebde27,F-39bf2a4a0313
@@ -19495,6 +19604,8 @@ P-50c2953515a8,takes_part_in,E-88dcbc1edbd8,mentioned,,,,current,1,cataloguer,H-
 P-50c2953515a8,tied_to,P-3efda566163e,Cuidaba en Pradillo a uno de sus hijos,care,written,,current,1,cataloguer,H-f0975e9d45a4,F-96f5a47c714f
 P-50c2953515a8,tied_to,P-3efda566163e,Procesado por acogerlo en sus fugas,complicity,written,,current,1,cataloguer,H-07964cf7bbf5,F-96f5a47c714f
 P-50c8bfa006ba,spouse_of,P-655b913b001f,,,written,,current,1,scholar,H-88cf7c14dd5b,F-67d3511f55a5
+P-50d2ffa7ff97,father_of,P-c2e84ca36214,,birth,written,,current,1,clergy,H-a8b6e9d0bed3,F-efc0a3451884
+P-50d2ffa7ff97,spouse_of,P-6a846b0e01c1,,,written,,current,1,clergy,H-c28e5513ca7c,F-efc0a3451884
 P-50d8d96936ea,takes_part_in,E-81c4b8d67f74,author,,,,current,1,,H-c361ea0b1f1f,F-275dc50b9fcb
 P-50db7021819a,takes_part_in,E-8b2c04654809,petitioner,,,,current,1,,H-49159124786f,F-7102a5715425
 P-50db7021819a,takes_part_in,E-9d43fc672b0e,victim,,,,current,1,complainant,H-6f576114b343,F-7102a5715425
@@ -19747,6 +19858,7 @@ P-522b7109bebe,travels_with,P-d842efb21e08,,,written,,current,1,,H-11122ed87de0,
 P-522c6a870bd9,father_of,P-7bbac8db3bd0,,birth,written,,current,1,scholar,H-3179f0c3312d,F-98501e80bdc2
 P-522f92fa61fc,mother_of,P-4c4cb9b2ccba,,,written,,current,1,,H-799d4f6b080a,F-3e6ca46b5aaf
 P-5234213ca13c,takes_part_in,E-849b48f78984,affected,,,,current,1,administration,H-b331708e9d7e,F-300b20f28bf4
+P-523736c13c6e,takes_part_in,E-471edf4b2c45,witness,,,,current,1,clerk,H-320e960429f3,F-efc0a3451884
 P-523c3d3993d6,relative_of,P-1c115b0c3073,pariente,,inferred,72.0,current,1,researcher,H-bad0991f431b,F-7c539f22b395
 P-523c3d3993d6,tied_to,P-4a8a3ce12ecc,Intérprete de su testamento,,written,,current,1,scholar,H-8b222f88b52f,F-7c539f22b395
 P-523ca543aa23,takes_part_in,E-a77675435a9b,judge,,,,current,1,administration,H-ec6bfd7ca5f6,F-9c5066201f07
@@ -20488,6 +20600,8 @@ P-564d67f2ffbd,possibly_same,P-fa7311b73c11,,,inferred,35.0,current,1,researcher
 P-56504052d65f,takes_part_in,E-7daf34b84617,protector,,,,current,1,self,H-3a9618bd37f3,F-35040b3a96a2
 P-565196882ae3,possibly_same,P-70e987569b71,"El mismo nombre, o casi, está en la lista de presos de 1820",,inferred,80.0,current,1,researcher,H-a27cc624b3a1,F-caada3b831d4
 P-565196882ae3,takes_part_in,E-c3ccdee08a53,affected,,,,current,1,administration,H-9940a8265501,F-caada3b831d4
+P-5653cfdf0e6d,relative_of,P-c0855e602477,Tía,,written,,current,1,witness,H-2977d237a7b1,F-efc0a3451884
+P-5653cfdf0e6d,takes_part_in,E-b4a94f7b98b3,author,,,,current,1,witness,H-c8c62263e33c,F-efc0a3451884
 P-565631d3e5ac,takes_part_in,E-e373fe2face7,affected,,,,current,1,witness,H-c567e74a1dce,F-dac4ed5e0dca
 P-565685c1283d,takes_part_in,E-348fd845ed35,accused,,,,current,1,,H-bf9c89210b5a,F-b6590743a596
 P-5659d7cbdf20,takes_part_in,E-a22564d3a25b,author,,,,current,1,complainant,H-d8b469bb89cd,F-9383e4baed58
@@ -21086,6 +21200,10 @@ P-598cb3c0140f,father_of,P-0f22f032bece,,,inferred,95.0,current,1,researcher,H-a
 P-598cb3c0140f,relative_of,P-3468a4fad6cf,abuelo paterno,,written,,current,1,,H-9e81871ab651,F-f5182ea23f3b
 P-598cb3c0140f,sibling_of,P-8454b2887141,,,written,,disputed,1,witness,H-070b54ec2a7b,F-f5182ea23f3b
 P-598cb3c0140f,takes_part_in,E-ab17fedcf039,affected,,,,current,1,,H-68ab4250bd34,F-f5182ea23f3b
+P-598ea2f23f86,possibly_same,P-b8ad6eb4ee94,,,inferred,45.0,current,1,researcher,H-51299a6c308f,F-efc0a3451884
+P-598ea2f23f86,stays_in,C-3d60562b5ae0,lives_there,,,,current,1,clerk,H-5e2edd215ac7,F-efc0a3451884
+P-598ea2f23f86,takes_part_in,E-519e2537fbb6,witness,,,,current,1,clerk,H-232df4a29215,F-efc0a3451884
+P-598ea2f23f86,tied_to,P-c2e84ca36214,La conoce desde hace un año,other,written,,current,1,self,H-6ad261ba5aad,F-efc0a3451884
 P-59920cd28feb,member_of,C-860c7fc067c3,,,,,current,1,,H-47bece183dd0,F-1db0bcdbc8d5
 P-5993341b4dd1,takes_part_in,E-bed301906b68,affected,,,,current,1,administration,H-c0fcf1165e36,F-4bb04bd74607
 P-59956549124f,relative_of,P-51d53f0bb957,yerno,,written,,current,1,administration,H-b1291bb83d82,F-5b328ea5096b
@@ -21629,6 +21747,7 @@ P-5c9edef5ba81,mother_of,P-52bb0b1fd200,,,written,,provisional,1,litigant,H-9ace
 P-5c9edef5ba81,mother_of,P-8a4833824f29,,,written,,provisional,1,litigant,H-1d937bd0d6a5,F-8e9fd45815e8
 P-5c9edef5ba81,takes_part_in,E-8f74b17b86b1,petitioner,,,,provisional,1,,H-d2a5d5e7a6e5,F-8e9fd45815e8
 P-5ca5f2cb4e3f,takes_part_in,E-7f91d1caed92,affected,,,,current,1,,H-1d5b050352ff,F-3fa4eb20f987
+P-5ca6eb77467e,employer_of,P-598ea2f23f86,,,written,,current,1,clerk,H-28fec61dbe56,F-efc0a3451884
 P-5ca784793a4f,possibly_same,P-984da5cc5f42,,,inferred,80.0,current,1,researcher,H-91e8a501488a,
 P-5ca784793a4f,takes_part_in,E-d8569421fd11,accused,,,,current,1,,H-bc4d0b9a7b3a,F-9091ff8b94dc
 P-5caa50a8b665,father_of,P-9f3a034d868c,,birth,inferred,70.0,current,1,researcher,H-4fb4aac7a76c,F-f42183b4d0e9
@@ -22912,6 +23031,15 @@ P-644f7be7366a,spouse_of,P-3d418c33366a,,,written,,current,1,scholar,H-57861dfaf
 P-64512ea8f6c5,father_of,P-1ec49ff3afc4,,birth,written,,current,1,scholar,H-18e2a06f0c21,F-2df539d4bf78
 P-64512ea8f6c5,father_of,P-884654f96d3f,,birth,written,,current,1,scholar,H-9ed5e88cfc0d,F-2df539d4bf78
 P-64512ea8f6c5,father_of,P-ac6620afe53f,,birth,written,,current,1,scholar,H-835afacf4634,F-2df539d4bf78
+P-6451e93aa7ba,takes_part_in,E-4a026abaa2f8,clerk,,,,current,1,self,H-073290f3dcb8,F-efc0a3451884
+P-6451e93aa7ba,takes_part_in,E-69817ef8576b,clerk,,,,current,1,self,H-eb1921a119f5,F-efc0a3451884
+P-6451e93aa7ba,takes_part_in,E-7d495771f004,clerk,,,,current,1,self,H-19cb5fae3983,F-efc0a3451884
+P-6451e93aa7ba,takes_part_in,E-8f55060f0bb6,clerk,,,,current,1,self,H-8f26a4e11e5e,F-efc0a3451884
+P-6451e93aa7ba,takes_part_in,E-98e7abe1ff8a,clerk,,,,current,1,self,H-ed1fcc743fe3,F-efc0a3451884
+P-6451e93aa7ba,takes_part_in,E-9b9f4473ecb2,clerk,,,,current,1,self,H-af07150963c1,F-efc0a3451884
+P-6451e93aa7ba,takes_part_in,E-9d6b46a109bf,clerk,,,,current,1,self,H-f77fac02ca72,F-efc0a3451884
+P-6451e93aa7ba,takes_part_in,E-ea25355a4594,clerk,,,,current,1,self,H-7c3043bbd77b,F-efc0a3451884
+P-6451e93aa7ba,takes_part_in,E-f7c9e68fc753,clerk,,,,current,1,self,H-f186747f81e3,F-efc0a3451884
 P-645284dae14e,father_of,P-12cbb070cd38,,,written,,current,1,scholar,H-f9fee8549e6a,F-a447ac6b1b1e
 P-645284dae14e,father_of,P-5b85d07f8cbb,,,written,,current,1,scholar,H-6e15619798c4,F-a447ac6b1b1e
 P-645284dae14e,father_of,P-9adf48e16004,,,written,,current,1,scholar,H-a6a29353eb66,F-a447ac6b1b1e
@@ -23404,6 +23532,14 @@ P-673745196971,takes_part_in,E-bb6ded46e01d,affected,,,,current,1,self,H-4c4003b
 P-673b36e65c26,takes_part_in,E-72af1783a767,enforcer,,,,current,1,,H-ff3ef2930135,F-7390099619cb
 P-673b3ef93703,takes_part_in,E-91e4cfdce7a9,affected,,,,current,1,,H-1505fc4725f0,F-b0289f916959
 P-673cc0a6558d,mother_of,P-bfe2c193f7de,,,written,,current,1,judge,H-a26738d4a126,F-9bf8eb4778be
+P-673d729039fb,sibling_of,P-b363c496251b,,,written,,current,1,lawyer,H-fcaf6d236a09,F-efc0a3451884
+P-673d729039fb,stays_in,C-3d60562b5ae0,lives_there,,,,current,1,lawyer,H-39a38090c8ae,F-efc0a3451884
+P-673d729039fb,stays_in,C-3d60562b5ae0,lives_there,,,,current,1,witness,H-7ac658806d94,F-efc0a3451884
+P-673d729039fb,takes_part_in,E-519e2537fbb6,witness,,,,current,1,clerk,H-8710f54adf1a,F-efc0a3451884
+P-673d729039fb,takes_part_in,E-63f1eb562ab1,affected,,,,current,1,witness,H-6ab8b85a59e3,F-efc0a3451884
+P-673d729039fb,takes_part_in,E-8f1b19f9bb1d,witness,,,,current,1,clergy,H-cefedfa9e3b0,F-efc0a3451884
+P-673d729039fb,takes_part_in,E-bb2740feedd7,witness,,,,current,1,self,H-849d81c367dc,F-efc0a3451884
+P-673d729039fb,tied_to,P-c2e84ca36214,La conoce desde que salió de la Inquisición,neighbourhood,written,,current,1,self,H-e800cfdb34e9,F-efc0a3451884
 P-673f2175871a,takes_part_in,E-b7239e1526c3,convicted,,,,current,1,administration,H-d585675f9c2b,F-62a9cb70090c
 P-67402b69276e,takes_part_in,E-4b480d307d06,mentioned,,,,current,1,,H-2a078a326050,F-4f73ed5890cb
 P-67402b69276e,takes_part_in,E-72fa89d5c57a,mentioned,,,,current,1,,H-318f076e7892,F-4f73ed5890cb
@@ -24071,6 +24207,10 @@ P-6a7b27f987ac,takes_part_in,E-dad6391a7a4a,signatory,,,,current,1,,H-f902c506b5
 P-6a7c0509e950,master_of,P-bc7a08f36545,Ama,,written,,current,1,administration,H-f24d16c17530,F-39bf2a4a0313
 P-6a7cb25ca3ae,takes_part_in,E-25eb308638e8,mentioned,,,,current,1,,H-992a8e29536f,F-89db2ec41b9b
 P-6a7cb25ca3ae,takes_part_in,E-a58027069326,witness,,,,current,1,,H-f55368598ffd,F-ce9bbd0e506a
+P-6a846b0e01c1,mother_of,P-c2e84ca36214,,birth,written,,current,1,clergy,H-e2da43eaf9e3,F-efc0a3451884
+P-6a846b0e01c1,takes_part_in,E-04e7a385ff88,mentioned,,,,current,1,witness,H-500f9d627ec9,F-efc0a3451884
+P-6a846b0e01c1,takes_part_in,E-68dd7cc048ca,witness,,,,current,1,witness,H-9c944d9bb234,F-efc0a3451884
+P-6a846b0e01c1,takes_part_in,E-bb2740feedd7,protector,,,,current,1,witness,H-54261421abd1,F-efc0a3451884
 P-6a847bf46cf7,mother_of,P-7d761ab3d43a,,,written,,current,1,,H-a34036c6b593,F-9038766ac6d0
 P-6a8501a4e5d1,takes_part_in,E-19b36bc60f00,affected,,,,current,1,administration,H-09ccac9683fb,F-9a29ebb9aa3c
 P-6a85c0507b6a,tied_to,P-95a894dc7ca0,"Testigo a su favor, que lo conoce desde hace años",,written,,current,1,witness,H-a27b40dfa24f,F-149db06c6129
@@ -24661,6 +24801,9 @@ P-6e7d697057d9,tied_to,P-261ed8fc64ef,nombrado con ella en un papel,other,writte
 P-6e7e0a7a0854,takes_part_in,E-3524e10163c7,beneficiary,,,,current,1,administration,H-b997e03645b4,F-39bf2a4a0313
 P-6e7ed1fbd505,spouse_of,P-1e55f16e56e6,,,written,,current,1,clerk,H-6d2d0c3720b0,F-d7bff67a22fd
 P-6e7ed1fbd505,takes_part_in,E-75cbb64e85b1,affected,,,,current,1,,H-383836debfd2,F-d7bff67a22fd
+P-6e8206817962,member_of,C-a9eece1e79bc,Parroquiano,,,,current,1,clerk,H-c77a239d3c00,F-efc0a3451884
+P-6e8206817962,takes_part_in,E-519e2537fbb6,witness,,,,current,1,clerk,H-73a3ecbf581a,F-efc0a3451884
+P-6e8206817962,tied_to,P-c2e84ca36214,La conoce desde hace seis años,other,written,,current,1,self,H-b170d8affb18,F-efc0a3451884
 P-6e824be6df0e,spouse_of,P-0b1431011fb5,,,written,,current,1,scholar,H-d78fa82ca061,F-423223f03538
 P-6e8492cc2b17,takes_part_in,E-aa33379b2386,author,,,,current,1,,H-c409f0d4124d,F-13e1410943df
 P-6e8492cc2b17,takes_part_in,E-e244c65d011d,convicted,,,,current,1,inquisition,H-0341124844e9,F-cb307d71272a
@@ -24702,6 +24845,10 @@ P-6ec446e8bbb8,mother_of,P-19846cc6babf,,birth,written,,current,1,scholar,H-5231
 P-6ec5be204361,father_of,P-6e824be6df0e,,birth,written,,current,1,scholar,H-83efbc9265b0,F-423223f03538
 P-6ec5be204361,spouse_of,P-635cbd93f7fe,,,written,,current,1,scholar,H-3fa4d57362d1,F-423223f03538
 P-6ec70ef657c6,master_of,P-7b4ebdb45b3f,,,written,,current,1,master,H-84abb1186247,F-6f9151484061
+P-6ecbd3c780fb,father_of,P-be5184d79490,,birth,written,,current,1,clerk,H-c9312da0c52a,F-efc0a3451884
+P-6ecbd3c780fb,member_of,C-a9eece1e79bc,Parroquiano,,,,current,1,clerk,H-2fdd20279b80,F-efc0a3451884
+P-6ecbd3c780fb,takes_part_in,E-519e2537fbb6,witness,,,,current,1,clerk,H-0b8d32588d90,F-efc0a3451884
+P-6ecbd3c780fb,tied_to,P-c2e84ca36214,La conoce desde hace dos años,other,written,,current,1,self,H-f1973ddd36a3,F-efc0a3451884
 P-6ecc94ebb261,member_of,C-5c44c77e8705,,,,,current,1,,H-71f8b23982d8,F-ebe5af1147fa
 P-6ecc94ebb261,takes_part_in,E-26b98faf1546,victim,,,,current,1,witness,H-95effd1716fa,F-ebe5af1147fa
 P-6ecc94ebb261,takes_part_in,E-475df7a0a884,affected,,,,current,1,,H-f9f45d547726,F-ebe5af1147fa
@@ -25827,6 +25974,7 @@ P-74b91e43418c,takes_part_in,E-1220dc6d56b6,convicted,,,,current,1,self,H-61ddfa
 P-74b91e43418c,takes_part_in,E-e4ad450f130b,petitioner,,,,current,1,self,H-b05a615166c1,F-5abfcf7507f6
 P-74b9262ac1f0,takes_part_in,E-bfe5566d9654,witness,,,,current,1,,H-3e75db2b2c36,F-0f0a7076fd45
 P-74b934218f5c,takes_part_in,E-9c30ad8f008e,beneficiary,,,,current,1,,H-5e9a371fa8f4,F-f15ece745d77
+P-74ba238b32d7,takes_part_in,E-471edf4b2c45,witness,,,,current,1,clerk,H-1ea08e7ab7d6,F-efc0a3451884
 P-74becf3917bf,master_of,P-0bece77c0436,,,written,,current,1,scholar,H-79df6338f097,F-77ceaf4b998f
 P-74c3005635f4,mother_of,P-e390d992fd0d,,birth,written,,current,1,clergy,H-f38c45ee7147,F-675184ad2d1e
 P-74ca7f6c5bfa,mother_of,P-99102d3a1125,,,written,,current,1,,H-509c3bb9e672,F-38a68165f7af
@@ -26074,6 +26222,7 @@ P-768eb99cea38,travels_with,P-f2294779d733,,,written,,current,1,,H-b2080521c2d4,
 P-7690aa23a80f,stays_in,C-f89caca372e5,works_there,,,,current,1,,H-99ae98b44f1b,F-6ba57cb522a4
 P-7690aa23a80f,takes_part_in,E-68398ed6b040,petitioner,,,,current,1,,H-9583a0a0f15a,F-6ba57cb522a4
 P-7694902946b7,takes_part_in,E-46bedb7be312,petitioner,,,,current,1,administration,H-5c9447a30495,F-56a18cd8f003
+P-769f4c2693f2,takes_part_in,E-8f55060f0bb6,witness,,,,current,1,clerk,H-cb6c5f56ceeb,F-efc0a3451884
 P-769fbe26df3d,takes_part_in,E-208c865bc617,beneficiary,,,,current,1,administration,H-68406fb1a770,F-3e7bfcedfda8
 P-76a4bac3ba91,takes_part_in,E-e7e3cd1db97e,accused,,,,current,1,scholar,H-ff6dc5d1754f,F-1f11e39a01fa
 P-76a6b0d9282c,takes_part_in,E-82ecea00a727,accused,,,,current,1,,H-d6dba0156f85,F-9a804cad3d92
@@ -26101,6 +26250,7 @@ P-76cb1e13c5b6,takes_part_in,E-5f0569feacf9,affected,,,,current,1,administration
 P-76d1e2defa70,member_of,C-238b80817da6,,,,,current,1,,H-dfcb8df13811,F-eb707329c3e1
 P-76d5acb8c15b,takes_part_in,E-bb54e4968961,author,,,,current,1,,H-ff14479ef5c9,F-d7bff67a22fd
 P-76dbf77b7fb9,takes_part_in,E-0d7a369725f8,mentioned,,,,current,1,not_recorded,H-2ea3cd0d0c09,F-58c58daeb622
+P-76e1c1b3ff4b,takes_part_in,E-8f55060f0bb6,witness,,,,current,1,clerk,H-e3cfe2f6203e,F-efc0a3451884
 P-76e24d0f9a88,stays_in,C-e6f912d25cab,prisoner,,,,current,1,,H-d72cc37c2b8f,F-8d899e53a5da
 P-76e24d0f9a88,takes_part_in,E-449c07ecb66f,mentioned,,,,current,1,,H-e0a066b1e98f,F-687e523d6d10
 P-76e772cca79e,takes_part_in,E-c7b6c53bc0d1,convicted,,,,current,1,administration,H-055e834371ba,F-62a9cb70090c
@@ -26275,6 +26425,8 @@ P-77dd182023bf,takes_part_in,E-bb1776aab4b3,beneficiary,,,,current,1,,H-f74114b4
 P-77dd9d6379c5,stays_in,C-5f9c2ac367a2,prisoner,,,,current,1,,H-6bedfb414037,F-9e0af82e2a35
 P-77dd9d6379c5,takes_part_in,E-1762d5c4d0e5,convicted,,,,current,1,,H-956f65841a3d,F-9e0af82e2a35
 P-77e4dc9b8581,takes_part_in,E-2533b16d890c,victim,,,,current,1,judge,H-95085a5414ae,F-96559599529f
+P-77e73fc3d82a,takes_part_in,E-4a026abaa2f8,mentioned,,,,current,1,witness,H-9fbde3f0fae6,F-efc0a3451884
+P-77e73fc3d82a,takes_part_in,E-9b9f4473ecb2,mentioned,,,,current,1,clerk,H-e11af4ae3f7a,F-efc0a3451884
 P-77eade0788fb,takes_part_in,E-67b31146801f,beneficiary,,,,current,1,,H-4df292669c66,F-d0a592f4f682
 P-77eade0788fb,takes_part_in,E-67b31146801f,petitioner,,,,current,1,,H-2ce7ef651624,F-d0a592f4f682
 P-77eade0788fb,takes_part_in,E-abdcf14a5dce,victim,,,,current,1,self,H-dfc8b0ba2ebd,F-d0a592f4f682
@@ -26952,6 +27104,7 @@ P-7bdcf87518f1,takes_part_in,E-e075b11b6093,accused,,,,current,1,inquisition,H-2
 P-7bdcf87518f1,tied_to,C-a90cb13a531c,Las esconde y miente por ellas,complicity,written,,current,1,inquisition,H-f473962a7ddd,F-a4ac6ea7f7e2
 P-7be5dc36ae7d,takes_part_in,E-f4c9281f5068,affected,,,,current,1,administration,H-b98d668636ef,F-eac073547ce7
 P-7beb980c9bc9,takes_part_in,E-91e4cfdce7a9,affected,,,,current,1,,H-30af1b0e7709,F-b0289f916959
+P-7bebdc08c6f7,tied_to,P-c2e84ca36214,Enemiga suya,enmity,written,,current,1,witness,H-fefee93386ef,F-efc0a3451884
 P-7bee76103cd4,takes_part_in,E-be3321c9d6a1,accused,,,,current,1,,H-cc15229ae55a,F-4e73b9baf65d
 P-7befdc5be022,takes_part_in,E-f7bbd1c2037b,author,,,,current,1,clerk,H-a661d463b5ff,F-58a862f65294
 P-7befdc5be022,tied_to,P-2a9caa5d1c01,Quizá parientes: mismo apellido y mismo pueblo,other,inferred,55.0,current,1,researcher,H-6fa743506a6e,F-58a862f65294
@@ -29178,6 +29331,11 @@ P-8845867df525,takes_part_in,E-92667badf194,accused,,,,current,1,prosecutor,H-eb
 P-8845867df525,takes_part_in,E-92667badf194,convicted,,,,current,1,judge,H-1fba69a77b01,F-38735470b114
 P-884654f96d3f,sibling_of,P-1ec49ff3afc4,,,written,,current,1,scholar,H-8f58f13fc407,F-2df539d4bf78
 P-884654f96d3f,sibling_of,P-ac6620afe53f,,,written,,current,1,scholar,H-8da13eae6634,F-2df539d4bf78
+P-884872a5afe0,sibling_of,P-1141be4fd17c,,,written,,current,1,witness,H-50614641eb41,F-efc0a3451884
+P-884872a5afe0,takes_part_in,E-63f1eb562ab1,witness,,,,current,1,self,H-4c54b43c29c9,F-efc0a3451884
+P-884872a5afe0,takes_part_in,E-8f1b19f9bb1d,witness,,,,current,1,clerk,H-7a8fa7ee776c,F-efc0a3451884
+P-884872a5afe0,takes_part_in,E-8f55060f0bb6,witness,,,,current,1,clerk,H-b925dd74d9a4,F-efc0a3451884
+P-884872a5afe0,tied_to,P-c2e84ca36214,Enemigo capital,enmity,written,,current,1,witness,H-78c8e61a9986,F-efc0a3451884
 P-884bb25da47f,father_of,P-0f725fe89cf7,,,written,,current,1,,H-7600f24a172a,F-f3ed48a97ac5
 P-884cfd223553,takes_part_in,E-b7239e1526c3,convicted,,,,current,1,administration,H-48f9ce376037,F-62a9cb70090c
 P-884ef65a15c7,master_of,P-b1349d111a39,Ama,,written,,current,1,administration,H-94e2b9a2d840,F-39bf2a4a0313
@@ -29647,6 +29805,13 @@ P-8ab0bcee089c,spouse_of,P-6df65771898d,,,written,,current,1,clergy,H-1f9144f64d
 P-8ab5771c06dc,takes_part_in,E-dc7f610cf1f9,protector,,,,current,1,,H-2f8ca4a21a35,F-1fe95b7bd29e
 P-8ab6a64b157c,employer_of,P-de5ec76f66ce,,,written,,current,1,,H-47a9654f2328,F-b097fd3fcf28
 P-8ab6a64b157c,takes_part_in,E-834975118d53,victim,,,,current,1,not_recorded,H-b0104b83f26d,F-b097fd3fcf28
+P-8ab96d7ada47,lives_with,P-cd8c80624bde,,,written,,current,1,witness,H-09601ef4e2e2,F-efc0a3451884
+P-8ab96d7ada47,mother_of,P-be5184d79490,,,written,,current,1,lawyer,H-2fa8b86d85bb,F-efc0a3451884
+P-8ab96d7ada47,spouse_of,P-6ecbd3c780fb,,,written,,current,1,clerk,H-45dae79c203b,F-efc0a3451884
+P-8ab96d7ada47,takes_part_in,E-370b568f9ee6,witness,,,,current,1,self,H-e6cc380d1c4f,F-efc0a3451884
+P-8ab96d7ada47,takes_part_in,E-519e2537fbb6,mentioned,,,,current,1,clerk,H-11463b6e9b44,F-efc0a3451884
+P-8ab96d7ada47,takes_part_in,E-8f1b19f9bb1d,witness,,,,current,1,clerk,H-e47c3991ee5a,F-efc0a3451884
+P-8ab96d7ada47,takes_part_in,E-8f55060f0bb6,witness,,,,current,1,clerk,H-5dc331928b12,F-efc0a3451884
 P-8ac0d103239b,father_of,P-ed0d9ea06c30,,birth,inferred,74.0,current,1,researcher,H-0c92c181218d,F-1ad3fc8f5e72
 P-8ac0d103239b,member_of,C-9f25d883a07f,,,,,current,1,,H-694ad64161e7,F-1ad3fc8f5e72
 P-8ac0d103239b,takes_part_in,E-9108d34708d4,beneficiary,,,,current,1,,H-262e07b6090c,F-1ad3fc8f5e72
@@ -29714,6 +29879,8 @@ P-8b2278645245,tied_to,P-207c8fe765f1,Presos por la misma causa,complicity,writt
 P-8b2278645245,tied_to,P-69c941784f58,Presos por la misma causa,complicity,written,,current,1,administration,H-ab5577f11f6c,F-bd2e398439d1
 P-8b292cb026d6,takes_part_in,E-d2713c82213f,affected,,,,current,1,administration,H-24afe9a060f4,F-386ba7f94c5d
 P-8b2cd3655feb,takes_part_in,E-7a50c365746b,judge,,,,current,1,administration,H-a6156bfbe434,F-c895f1f9512e
+P-8b3d51375003,relative_of,P-c2e84ca36214,Sobrina,,written,,current,1,witness,H-e7002acc89bf,F-efc0a3451884
+P-8b3d51375003,takes_part_in,E-2cee8522c5b2,victim,,,,current,1,witness,H-3589fbb77fa3,F-efc0a3451884
 P-8b441083bd9a,takes_part_in,E-21f6568c3bae,enforcer,,,,current,1,clerk,H-b9bb18c385ba,F-1462179a02a2
 P-8b441083bd9a,takes_part_in,E-250c7b73719c,enforcer,,,,current,1,clerk,H-9d19b7b08759,F-1462179a02a2
 P-8b4520265b23,member_of,C-05a3ae1b2722,Preso de la leva,,,,current,1,administration,H-89bcbbddef44,F-73dd5845fda2
@@ -29811,6 +29978,8 @@ P-8ba8a539da6c,takes_part_in,E-6ca62c0e2c78,accused,,,,current,1,,H-aaeb6214e677
 P-8ba9b7569247,master_of,P-d7eb068ee1ef,Ama,,written,,current,1,litigant,H-1c31ee012337,F-64871f0767d2
 P-8ba9b7569247,takes_part_in,E-ca05d05c2dd7,author,,,,current,1,litigant,H-b106c9348caa,F-64871f0767d2
 P-8bab2b7d74a2,takes_part_in,E-0d2627692401,convicted,,,,current,1,administration,H-d4dc7cffcb7c,F-62a9cb70090c
+P-8bb695c7f138,takes_part_in,E-519e2537fbb6,witness,,,,current,1,clerk,H-b950218eec4d,F-efc0a3451884
+P-8bb695c7f138,tied_to,P-c2e84ca36214,La conoce desde hace ocho años,other,written,,current,1,self,H-35357e5f2a27,F-efc0a3451884
 P-8bb8e626bd18,tied_to,P-9fd996dbc81e,Lo acompaña en sus capítulos matrimoniales,,written,,current,1,witness,H-d1e9dd006a4d,F-3f30e3d53e2b
 P-8bbc5ca2a268,takes_part_in,E-c3ccdee08a53,affected,,,,current,1,administration,H-c2f0d9e757ee,F-4cf61ad60587
 P-8bbd8e3791fe,member_of,C-6d2b8d4e366d,,,inferred,85.0,current,1,researcher,H-27b8cb1172cb,F-ec82601d9ffe
@@ -30171,6 +30340,9 @@ P-8d7dd2081f56,takes_part_in,E-1156e735151e,affected,,,,current,1,administration
 P-8d7e9feab0f8,mother_of,P-e7913c313ea4,,,written,,current,1,,H-74022dbfd87e,F-14a7c498630f
 P-8d8091a77ea0,mother_of,P-d0115a758b1f,,,written,,current,1,,H-8d0927c58c99,F-e351749d84c6
 P-8d84d9ae7cbf,takes_part_in,E-92954d60a875,mentioned,,,,current,1,,H-661a04eed3c4,F-2527c3766063
+P-8d8511c20e20,father_of,P-c0855e602477,,birth,written,,current,1,clerk,H-b2c2cb2422ff,F-efc0a3451884
+P-8d8511c20e20,relative_of,P-c2e84ca36214,Suegro,,written,,current,1,self,H-2a777b76c722,F-efc0a3451884
+P-8d8511c20e20,takes_part_in,E-519e2537fbb6,witness,,,,current,1,clerk,H-6515474d7d0d,F-efc0a3451884
 P-8d86443f9a7a,takes_part_in,E-2f9be9bec3b1,enforcer,,,,current,1,,H-a485f10096b9,F-798030c0e87b
 P-8d87c008b666,spouse_of,P-2bbe3f41f07b,,,written,,current,1,,H-5f8ac05e7dea,F-5ea9d812186e
 P-8d87c008b666,spouse_of,P-9beffafa8772,,,written,,current,1,,H-4fa7731bd837,F-5ea9d812186e
@@ -30713,6 +30885,8 @@ P-90abdce1d447,tied_to,P-07a58773a3b8,Lo cita ante el Consejo del rey,,written,,
 P-90abdce1d447,tied_to,P-c7f32289b26a,Lo cita ante el Consejo del rey,,written,,current,1,witness,H-5a4e15c31d52,F-77a00846782b
 P-90b00d31be98,possibly_same,P-dcb06349a0e7,El mismo nombre está en la lista de presos de Madrid de un año antes,,inferred,85.0,current,1,researcher,H-dc5a5b58d11d,F-16efe125dd3e
 P-90b00d31be98,takes_part_in,E-1156e735151e,affected,,,,current,1,administration,H-8f6ebcd0c590,F-16efe125dd3e
+P-90b2ee97c1b5,member_of,C-65c4f5f54d04,Fraile,,,,current,1,clerk,H-d77515343ad2,F-efc0a3451884
+P-90b2ee97c1b5,takes_part_in,E-8f55060f0bb6,witness,,,,current,1,clerk,H-49ccd1a3224a,F-efc0a3451884
 P-90b578f6c35c,takes_part_in,E-289e7fa4d49d,beneficiary,,,,current,1,,H-3d8c32bf4a47,F-87e47ad6b8fe
 P-90b8cf23674b,takes_part_in,E-95f74c865946,accused,,,,current,1,,H-0b350197029b,F-4ba345cd5523
 P-90bdbe9100f7,takes_part_in,E-b12227dc7c8c,victim,,,,current,1,not_recorded,H-bc8057012357,F-5eb226ac6141
@@ -30898,7 +31072,19 @@ P-91aa91331287,takes_part_in,E-fbd952a208fa,petitioner,,,,current,1,judge,H-15ed
 P-91ac84f654ed,father_of,P-8c1fd3059556,,,written,,current,1,,H-9f8ea3e8dd3b,F-739e632ad5f6
 P-91ad5c4a1c4c,possibly_same,P-ebfb43cc37f9,,,inferred,40.0,current,1,researcher,H-c24b96245261,
 P-91ad5c4a1c4c,takes_part_in,E-da1a3ab029f0,witness,,,,current,1,,H-c8b41c0d8f88,F-8474710e3845
+P-91ae62aa128e,takes_part_in,E-08b174d66933,judge,,,,current,1,clerk,H-49da369cd3ce,F-efc0a3451884
+P-91ae62aa128e,takes_part_in,E-4a026abaa2f8,judge,,,,current,1,clerk,H-66597f1b4249,F-efc0a3451884
+P-91ae62aa128e,takes_part_in,E-69817ef8576b,judge,,,,current,1,clerk,H-bcd782376c36,F-efc0a3451884
+P-91ae62aa128e,takes_part_in,E-7d495771f004,judge,,,,current,1,clerk,H-588b502e6211,F-efc0a3451884
+P-91ae62aa128e,takes_part_in,E-885a0e0ea06e,judge,,,,current,1,clerk,H-1fc048a19253,F-efc0a3451884
+P-91ae62aa128e,takes_part_in,E-8f55060f0bb6,judge,,,,current,1,clerk,H-d147309dff5d,F-efc0a3451884
+P-91ae62aa128e,takes_part_in,E-98e7abe1ff8a,judge,,,,current,1,clerk,H-1c84712b0e3c,F-efc0a3451884
+P-91ae62aa128e,takes_part_in,E-9b9f4473ecb2,judge,,,,current,1,clerk,H-23b56f27dc7e,F-efc0a3451884
+P-91ae62aa128e,takes_part_in,E-9d6b46a109bf,judge,,,,current,1,clerk,H-24c04fa57e83,F-efc0a3451884
 P-91ae62aa128e,takes_part_in,E-ab3a571c7de3,judge,,,,current,1,,H-208a42ea2c74,F-de6a6b90b547
+P-91ae62aa128e,takes_part_in,E-de95dae238ce,judge,,,,current,1,clerk,H-5817e20fdbcf,F-efc0a3451884
+P-91ae62aa128e,takes_part_in,E-ea25355a4594,judge,,,,current,1,clerk,H-a1b54cb3474c,F-efc0a3451884
+P-91ae62aa128e,takes_part_in,E-f7c9e68fc753,judge,,,,current,1,clerk,H-d8dd4333f660,F-efc0a3451884
 P-91b06523ea3b,takes_part_in,E-cf8cc509acb8,accused,,,,current,1,,H-19292c1fb4f3,F-6a3b2f36a947
 P-91b0d8617baa,takes_part_in,E-5bda19559a4c,mentioned,,,,current,1,administration,H-b7aa151d76c0,F-da4078da9c7a
 P-91b0d8617baa,takes_part_in,E-bb8f443e5362,mentioned,,,,current,1,administration,H-be7e55474327,F-da4078da9c7a
@@ -32031,6 +32217,9 @@ P-9845455a6051,takes_part_in,E-990d5a736e8b,beneficiary,,,,current,1,administrat
 P-98472810a483,takes_part_in,E-19b36bc60f00,affected,,,,current,1,administration,H-a653c90bb762,F-9a29ebb9aa3c
 P-9848fd053a2b,takes_part_in,E-d0855b3a3bf6,defendant,,,,current,1,,H-a8e6962e3e01,F-503e7792a453
 P-984da5cc5f42,takes_part_in,E-9170b9e0c7c9,accused,,,,current,1,,H-ba6a098af0e4,F-b58727edf735
+P-985106070df2,stays_in,C-4aff01bc30ba,prisoner,,,,current,1,witness,H-2491b472815a,F-efc0a3451884
+P-985106070df2,takes_part_in,E-04e7a385ff88,author,,,,current,1,witness,H-422c0c6da76b,F-efc0a3451884
+P-985106070df2,takes_part_in,E-519e2537fbb6,mentioned,,,,current,1,witness,H-d94c2e17c289,F-efc0a3451884
 P-9851d59f9a1d,takes_part_in,E-4caa1fbdfc3d,affected,,,,current,1,,H-d00a4af154be,F-c9af6b84b203
 P-9854dd3ea2e4,sibling_of,P-ab5942954bc0,,,written,,current,1,witness,H-2f4756d6cbaa,F-90031ec28a1d
 P-9854dd3ea2e4,takes_part_in,E-973f8c7b5427,victim,,,,current,1,witness,H-f3cd963360c5,F-90031ec28a1d
@@ -32072,6 +32261,7 @@ P-987ecbb8fa0c,master_of,P-80d29d4f4422,vendedor,,written,,current,1,cataloguer,
 P-987ecbb8fa0c,takes_part_in,E-809ab15f7201,defendant,,,,current,1,,H-47e08645b787,F-868d6b046c1d
 P-98819c48d21e,spouse_of,P-532677d2e4f4,,,written,,current,1,scholar,H-24a20049895d,F-423223f03538
 P-988261841c65,takes_part_in,E-39cb24c2c723,convicted,,,,current,1,administration,H-6ed9c11a243d,F-62a9cb70090c
+P-988aa462689e,takes_part_in,E-bdd25e297cbf,clerk,,,,current,1,self,H-ac967b854a01,F-efc0a3451884
 P-989b472cf118,takes_part_in,E-19b36bc60f00,affected,,,,current,1,administration,H-49caba3cdae4,F-0a01522722f4
 P-989b472cf118,takes_part_in,E-8cf8aace3f61,accused,,,,current,1,administration,H-53f2f7f9948a,F-0a01522722f4
 P-989b472cf118,tied_to,C-1311b8ac4ba0,Acusado de apedrearlos,other,written,,current,1,administration,H-0e89af687d3d,F-0a01522722f4
@@ -32933,6 +33123,7 @@ P-9db9b395965c,mother_of,P-536109997c51,,birth,written,,current,1,clergy,H-04b90
 P-9dbca67d48c7,takes_part_in,E-c3ccdee08a53,affected,,,,current,1,administration,H-fe8096665368,F-caada3b831d4
 P-9dc8b775be3a,takes_part_in,E-cadb5022a6f6,accused,,,,current,1,,H-1c7a641f7fb9,F-df73c6bfd493
 P-9dc9ebf02a3d,possibly_same,P-83af380e8ec4,,,inferred,65.0,current,1,researcher,H-24f2c9f0edb3,
+P-9dcaf4efc513,takes_part_in,E-de95dae238ce,clerk,,,,current,1,self,H-cfb56b8cd79f,F-efc0a3451884
 P-9dd39420146f,takes_part_in,E-91e4cfdce7a9,affected,,,,current,1,,H-8e28401b67eb,F-b0289f916959
 P-9dd3f0fe86f9,takes_part_in,E-582bf6bef544,witness,,,,current,1,,H-f0894c9c6d59,F-dc852a6046a0
 P-9dd4f78b930f,sibling_of,P-5dec4f905f92,,,written,,current,1,scholar,H-18f8c8d1cdd0,F-d80be159b521
@@ -33377,6 +33568,12 @@ P-a054c77d4e01,travels_with,P-0c1eb69ff7bc,,,written,,current,1,,H-79b354540550,
 P-a056c0aec0de,mother_of,P-4b2caf15d366,,,written,,current,1,judge,H-c373c0910ab5,F-01bafc65dfbe
 P-a065172e8e00,takes_part_in,E-99cfffc2015b,convicted,,,,current,1,administration,H-32781ccb24c0,F-62a9cb70090c
 P-a069e9499e94,takes_part_in,E-b4109e8d4be9,witness,,,,current,1,,H-821e8b1a6c38,F-225e10791c40
+P-a06be55268a8,takes_part_in,E-471edf4b2c45,protector,,,,current,1,clerk,H-e02e7faa66dd,F-efc0a3451884
+P-a06be55268a8,takes_part_in,E-69817ef8576b,protector,,,,current,1,clerk,H-e580c626b093,F-efc0a3451884
+P-a06be55268a8,takes_part_in,E-7d495771f004,protector,,,,current,1,clerk,H-d3d9cc48721c,F-efc0a3451884
+P-a06be55268a8,takes_part_in,E-9d6b46a109bf,protector,,,,current,1,self,H-679b77e15f13,F-efc0a3451884
+P-a06be55268a8,takes_part_in,E-ea25355a4594,protector,,,,current,1,clerk,H-1d9e030c5671,F-efc0a3451884
+P-a06be55268a8,tied_to,P-c2e84ca36214,"Su curador, y luego su letrado",defence,written,,current,1,clerk,H-67a8f2aec7e5,F-efc0a3451884
 P-a06d8207c2bc,spouse_of,P-c4f648f2e410,,,written,,current,1,administration,H-9231ec1079d0,F-62a9cb70090c
 P-a06d8207c2bc,takes_part_in,E-c7b6c53bc0d1,convicted,,,,current,1,administration,H-a66b2c2e6b13,F-62a9cb70090c
 P-a07d64821c42,takes_part_in,E-387c5ba2644a,beneficiary,,,,current,1,,H-1b4def2b5f8e,F-e857a010b750
@@ -34022,6 +34219,7 @@ P-a43d43e443a1,takes_part_in,E-310087c1f498,victim,,,,current,1,not_recorded,H-d
 P-a43faf46cac1,father_of,P-3f4e009f0278,,birth,written,,current,1,scholar,H-fecd0f7e5278,F-fec3a183e2a0
 P-a43faf46cac1,father_of,P-dbcdbb932446,,birth,written,,current,1,scholar,H-8c382c80a714,F-fec3a183e2a0
 P-a43feb6b4b7f,mother_of,P-7907af6d6c11,,,written,,current,1,,H-9059547ebbbd,F-e2625b7fe7bf
+P-a441a3518cf3,takes_part_in,E-467d789fe598,clerk,,,,current,1,self,H-10b1590411de,F-efc0a3451884
 P-a442e9a7ac8f,takes_part_in,E-5b07749d2d92,claimant,,,,current,1,,H-f17b3cbb2d08,F-5a81b1e8c83a
 P-a44baf31c1d1,employer_of,P-3210862a3748,,,written,,current,1,self,H-0842429a4a7f,F-203bf2563f8c
 P-a44baf31c1d1,spouse_of,P-e7ca0d62830a,,,written,,current,1,self,H-8fd91683bdce,F-203bf2563f8c
@@ -35278,6 +35476,12 @@ P-abf819903cf2,takes_part_in,E-69d533011b7e,beneficiary,,,,current,1,,H-1c2188a6
 P-abf8e9990fcd,mother_of,P-8d273fb98185,,birth,inferred,73.0,current,1,researcher,H-7db4daff5996,F-f42183b4d0e9
 P-abf8e9990fcd,mother_of,P-a7cdf094b3e9,,birth,inferred,73.0,current,1,researcher,H-fc22c9a84e7b,F-f42183b4d0e9
 P-abf964a5239c,takes_part_in,E-b86d78d4618b,accused,,,,current,1,,H-8e5f324602bc,F-d4c626863d46
+P-abfaec43bdf6,accuses,P-c2e84ca36214,,,written,,current,1,self,H-2a86f55adc47,F-efc0a3451884
+P-abfaec43bdf6,accuses,P-c2e84ca36214,,,written,,current,1,self,H-6e3112a2aa6e,F-efc0a3451884
+P-abfaec43bdf6,takes_part_in,E-50ab621c51be,complainant,,,,current,1,prosecutor,H-62f223e0e803,F-efc0a3451884
+P-abfaec43bdf6,takes_part_in,E-69817ef8576b,complainant,,,,current,1,clerk,H-8e2db7065ad6,F-efc0a3451884
+P-abfaec43bdf6,takes_part_in,E-7d495771f004,complainant,,,,current,1,clerk,H-5e2a5ea1893e,F-efc0a3451884
+P-abfaec43bdf6,takes_part_in,E-f7c9e68fc753,complainant,,,,current,1,clerk,H-c7989a311a5f,F-efc0a3451884
 P-abfe6d951bb8,takes_part_in,E-3d7b6af09603,complainant,,,,current,1,,H-f09034efacb9,F-03c4a60fe5a4
 P-ac027daec28a,takes_part_in,E-55aeec37b47f,petitioner,,,,current,1,administration,H-a59bf35290e2,F-da30c0bb5c92
 P-ac027daec28a,takes_part_in,E-773303ee00c3,author,,,,current,1,administration,H-25d4997947cc,F-da30c0bb5c92
@@ -35726,6 +35930,8 @@ P-af1679b5e9bb,possibly_same,P-82aaeeae4207,,,inferred,50.0,current,1,researcher
 P-af1679b5e9bb,takes_part_in,E-6085b2f1d959,signatory,,,,current,1,,H-7d0cc7579d5e,F-b556cd0c3b97
 P-af16bcafc196,takes_part_in,E-13061c53ccfc,accused,,,,current,1,administration,H-b457bd39afd3,F-4ec1b1994f9a
 P-af16bcafc196,takes_part_in,E-9d980787dc06,beneficiary,,,,current,1,,H-7a7e8fb45f8e,F-4ec1b1994f9a
+P-af172e3932f0,member_of,C-ee3a7c5a74ce,Fraile,,,,current,1,clergy,H-3286c2d9b2dc,F-efc0a3451884
+P-af172e3932f0,takes_part_in,E-e9c46c302aee,judge,,,,current,1,clergy,H-25e0d46d3763,F-efc0a3451884
 P-af19377ab6d7,member_of,C-310f701f3ce8,,,,,current,1,administration,H-5b3a08f7a5f2,F-8e73e61d78a4
 P-af19377ab6d7,takes_part_in,E-938127426777,beneficiary,,,,current,1,administration,H-d8c67143790b,F-8e73e61d78a4
 P-af1fcb6f4958,employer_of,P-8b9c9f14a117,,,written,,current,1,,H-b8d618dcec82,F-392bd32f690f
@@ -35810,6 +36016,8 @@ P-afa2504b7c2b,mother_of,P-cc759df1e1a9,,,written,,current,1,,H-1292bfb5a2a9,F-e
 P-afa2504b7c2b,mother_of,P-cc759df1e1a9,,,written,,current,1,,H-803b18ee8afb,F-edb2ab39787c
 P-afb261418f5a,takes_part_in,E-fe2fa9581464,convicted,,,,current,1,administration,H-5bdbb87f0ed4,F-62a9cb70090c
 P-afb60832bb62,member_of,C-5cccda745894,,,,,current,1,,H-741c5792b0c1,F-5047a7d6d414
+P-afb84e87239b,relative_of,P-c2e84ca36214,Hijastra,,written,,current,1,witness,H-1357285674f4,F-efc0a3451884
+P-afb84e87239b,tied_to,P-c2e84ca36214,Enemiga suya,enmity,written,,current,1,witness,H-2e2fd0de0598,F-efc0a3451884
 P-afbc9270cab0,member_of,C-60dfa13b6376,,,written,,current,1,judge,H-21a1242d80ef,F-f860419f0ca5
 P-afbc9270cab0,takes_part_in,E-bb1776aab4b3,beneficiary,,,,current,1,,H-390c9bd8e962,F-f860419f0ca5
 P-afbe925467ec,takes_part_in,E-13181b5c27c2,beneficiary,,,,current,1,,H-ba715eef326e,F-74ea9d6a0df2
@@ -36341,6 +36549,7 @@ P-b2e2cbc64a56,takes_part_in,E-56ac0b051af3,witness,,,,current,1,,H-9a7bd7575ef4
 P-b2e2cbc64a56,takes_part_in,E-c8e01b5a3aa1,witness,,,,current,1,,H-4254a11fbfd4,F-0483e006ebd3
 P-b2e3637a1328,takes_part_in,E-faa99b7c54ab,witness,,,,current,1,,H-1dc98cb71f5d,F-61247ae9046a
 P-b2e366d8d3c4,father_of,P-0894043c362c,,,written,,current,1,family,H-b406bd05d1e0,F-b53f9f190be7
+P-b2e62d8cd839,takes_part_in,E-bdc18c61a90f,beneficiary,,,,current,1,witness,H-7d46e0fff7a4,F-efc0a3451884
 P-b2e69bbec2ac,tied_to,P-7b1d8e7364e1,declara a su favor,defence,written,,current,1,scholar,H-b74cef043af7,F-8ee7e02d042e
 P-b2eb85924213,member_of,C-238b80817da6,,,,,current,1,,H-d546b2704d22,F-eb707329c3e1
 P-b2ee8d9587d9,takes_part_in,E-22fbb10d6901,affected,,,,current,1,administration,H-ab6492875271,F-fc54244bebec
@@ -36396,6 +36605,10 @@ P-b36246060082,sibling_of,P-093f1eea16ce,,,written,,disputed,1,litigant,H-d3c975
 P-b362ec02d432,father_of,P-096a58f765a2,,,written,,current,1,administration,H-ed45b54736dc,F-62a9cb70090c
 P-b362ec02d432,father_of,P-7fba0d5312f2,,,written,,current,1,administration,H-a5256e39452a,F-62a9cb70090c
 P-b362ec02d432,takes_part_in,E-29c7250692be,convicted,,,,current,1,administration,H-971a81b6a313,F-62a9cb70090c
+P-b363c496251b,employer_of,P-b8ad6eb4ee94,,,written,,current,1,witness,H-02c64e318db6,F-efc0a3451884
+P-b363c496251b,takes_part_in,E-2cee8522c5b2,affected,,,,current,1,witness,H-1d4bce233b0e,F-efc0a3451884
+P-b363c496251b,takes_part_in,E-519e2537fbb6,witness,,,,current,1,clerk,H-25ca0a792b54,F-efc0a3451884
+P-b363c496251b,tied_to,P-c2e84ca36214,La conoce desde hace año y medio,neighbourhood,written,,current,1,self,H-ffd284d73f4e,F-efc0a3451884
 P-b36798d16896,father_of,P-3f3551b4a9ec,,,written,,current,1,,H-c5da7d286bfd,F-398f82c40543
 P-b36798d16896,father_of,P-4292aa391a86,,,written,,current,1,,H-7aa2465a82d0,F-398f82c40543
 P-b36798d16896,father_of,P-4650efdf67a4,,,written,,current,1,,H-18c2e0d601d6,F-398f82c40543
@@ -37419,6 +37632,7 @@ P-b8a57505281c,takes_part_in,E-cbd8d8869db3,petitioner,,,,current,1,,H-4329fd921
 P-b8a578defeb2,mother_of,P-18c8c36b6b84,,birth,written,,current,1,scholar,H-4fde439729bb,F-4fad5b6e1db6
 P-b8a847477929,takes_part_in,E-da70621933a8,witness,,,,current,1,,H-464d025f75ef,F-5e4fa4e1dccf
 P-b8ab4589da6d,spouse_of,P-a4fd3d4977af,,,written,,current,1,,H-ba5c6a3b1fba,F-89db2ec41b9b
+P-b8ad6eb4ee94,takes_part_in,E-2cee8522c5b2,witness,,,,current,1,witness,H-ea77e8c1f64f,F-efc0a3451884
 P-b8b100217501,father_of,P-1257a3987c51,,birth,written,,current,1,scholar,H-f2e5719b671a,F-6b70302a2eef
 P-b8b100217501,father_of,P-b97e8c1450aa,,birth,written,,current,1,scholar,H-59585e343a89,F-6b70302a2eef
 P-b8b100217501,relative_of,P-7042131516a5,primo y sobrino,,written,,current,1,scholar,H-8d7f6235af1f,F-7c539f22b395
@@ -37428,6 +37642,7 @@ P-b8b122af7c27,takes_part_in,E-6b6134e369eb,mentioned,,,,current,1,,H-f37d3376ea
 P-b8b122af7c27,travels_with,P-356b1b2709f4,,,written,,current,1,,H-ae59dc836334,F-8b3d314969f9
 P-b8b122af7c27,travels_with,P-59a5a448a5da,,,written,,current,1,,H-b0f98e1ae92d,F-8b3d314969f9
 P-b8b122af7c27,travels_with,P-6971650487b0,,,written,,current,1,,H-ce3979758396,F-8b3d314969f9
+P-b8b6b8a0b3da,takes_part_in,E-8f55060f0bb6,witness,,,,current,1,clerk,H-3cb2668aa741,F-efc0a3451884
 P-b8ba5108ebec,takes_part_in,E-5f0569feacf9,affected,,,,current,1,administration,H-e192b9c07fed,F-d1da3a6ef9b9
 P-b8bcc6a75826,mother_of,P-79fd738ad614,,,written,,current,1,clerk,H-22e3dfa80e25,F-046ee1e01da6
 P-b8bcc6a75826,mother_of,P-89155a734148,,,written,,current,1,clerk,H-88354e8d2fd8,F-046ee1e01da6
@@ -38416,6 +38631,10 @@ P-be4a00f1360b,takes_part_in,E-24e688637914,beneficiary,,,,current,1,administrat
 P-be4acb88c4ea,possibly_same,P-58b29e632a56,,,inferred,88.0,current,1,researcher,H-8f5e656f80aa,F-97d29b7b3f7d
 P-be4acb88c4ea,takes_part_in,E-07f1230c00c9,accused,,,,current,1,,H-8a228ee53778,F-6b7eb2319ee2
 P-be4cb981e40c,takes_part_in,E-d2e8fecc3e1e,mentioned,,,,current,1,witness,H-81d1c8ef28e4,F-15505caf33ab
+P-be5184d79490,member_of,C-a9eece1e79bc,Parroquiana,,,,current,1,clerk,H-a70d4212375e,F-efc0a3451884
+P-be5184d79490,takes_part_in,E-519e2537fbb6,witness,,,,current,1,clerk,H-a7059265aff2,F-efc0a3451884
+P-be5184d79490,takes_part_in,E-b4a94f7b98b3,witness,,,,current,1,self,H-5b3f461830a8,F-efc0a3451884
+P-be5184d79490,tied_to,P-c2e84ca36214,"Vecina, desde que se casó",neighbourhood,written,,current,1,self,H-b9d0da25a618,F-efc0a3451884
 P-be5226bc3df8,father_of,P-19dc258759c5,,,inferred,85.0,current,1,researcher,H-87ce56344cef,F-569843b1e45c
 P-be5226bc3df8,father_of,P-4b4ee3b693fe,,,inferred,95.0,current,1,,H-59a4745e5301,F-079907df5d4b
 P-be5226bc3df8,father_of,P-ab1f9fe2b840,,,written,,current,1,,H-d15092122af0,F-569843b1e45c
@@ -38757,7 +38976,6 @@ P-c0561c760a33,takes_part_in,E-46c77f5a046f,victim,,,,current,1,family,H-bbdefd4
 P-c05663e67dfe,godparent_of,P-8f7ad8ca3be8,,,written,,current,1,,H-5efbee161abf,F-d5ee3bb2ca68
 P-c05663e67dfe,relative_of,P-568a3441b961,"pariente, sin que se sepa el grado",,inferred,70.0,current,1,researcher,H-566b33825e9f,F-d5ee3bb2ca68
 P-c0584531e39c,takes_part_in,E-e49f96f60053,affected,,,,current,1,administration,H-f20905902f15,F-7fc8f99a23bd
-P-c05912c946e5,takes_part_in,E-2cb0d9a72684,judge,,,,current,1,self,H-e65651199ce0,F-9402cea2c45d
 P-c05cf3a5ac7c,takes_part_in,E-15f9874250e1,clerk,,,,current,1,self,H-74ba44cf851f,F-ba6c21e53b62
 P-c05d0d32b845,takes_part_in,E-f3c6ebebaa6f,beneficiary,,,,current,1,administration,H-50b8bbe00538,F-0110c871d1b4
 P-c068811aac71,member_of,C-096e2fbc389c,Soldado,,written,,current,1,clerk,H-7831b1246dc4,F-bedb5b38635a
@@ -38787,6 +39005,10 @@ P-c08461ea9d05,godparent_of,P-67752479a1d8,,,written,,current,1,clergy,H-9595e9c
 P-c08461ea9d05,relative_of,P-d8a8d1e3c28f,quizás padre o hermano,,inferred,65.0,current,1,researcher,H-4fa4ad1c1020,F-23c4c7935a0f
 P-c08461ea9d05,spouse_of,P-e9a9e3c97d81,,,written,,current,1,clergy,H-321d64d513aa,F-23c4c7935a0f
 P-c0853ea8fb35,mother_of,P-b973b09cb3e9,,,written,,current,1,,H-789a3eb08f2a,F-81592370816c
+P-c0855e602477,takes_part_in,E-370b568f9ee6,affected,,,,current,1,witness,H-ba3e61a47133,F-efc0a3451884
+P-c0855e602477,takes_part_in,E-455f09006d02,victim,,,,current,1,witness,H-13050af3d57d,F-efc0a3451884
+P-c0855e602477,takes_part_in,E-68ab515d1740,mentioned,,,,current,1,witness,H-07b7772c1a5f,F-efc0a3451884
+P-c0855e602477,takes_part_in,E-b4a94f7b98b3,beneficiary,,,,current,1,witness,H-f212d2b25aec,F-efc0a3451884
 P-c087ba4b714a,takes_part_in,E-5a4ed34b5072,witness,,,,current,1,,H-4de4eda3b9f2,F-d803e27f5f1a
 P-c08d10acc256,takes_part_in,E-d2713c82213f,affected,,,,current,1,administration,H-f715cb52b671,F-386ba7f94c5d
 P-c08eddf09540,takes_part_in,E-c4e58305dbb2,accused,,,,current,1,,H-cb96cdd02679,F-89303f6947d3
@@ -38842,6 +39064,8 @@ P-c0d1f9dca3f9,member_of,C-f52d187448e0,,,inferred,80.0,current,1,researcher,H-e
 P-c0d2d1e5624b,takes_part_in,E-7966988ed950,mentioned,,,,current,1,,H-a9ce70c14446,F-6c23295a8256
 P-c0d5151257b2,takes_part_in,E-7f91d1caed92,affected,,,,current,1,,H-b446d4662b72,F-3fa4eb20f987
 P-c0d5151257b2,takes_part_in,E-b23c438e8515,affected,,,,current,1,,H-c6cbe56a7904,F-cfbac1588c37
+P-c0d682fc73e6,employer_of,P-c2e84ca36214,,,written,,current,1,witness,H-0fbb441eb639,F-efc0a3451884
+P-c0d682fc73e6,stays_in,C-7dbc5afd6bd4,lives_there,,,,current,1,witness,H-62290b216f6c,F-efc0a3451884
 P-c0d863e5b0e5,father_of,P-92ecea308db6,,,written,,current,1,judge,H-5e68c194aaa3,F-52dba10a0846
 P-c0da6405880a,father_of,P-7abdecf3a0b6,,birth,written,,current,1,scholar,H-b01f5ca511bb,F-1f11e39a01fa
 P-c0e102b2a286,takes_part_in,E-471719e9beb9,convicted,,,,current,1,administration,H-1fd3efdd59c9,F-62a9cb70090c
@@ -39219,6 +39443,44 @@ P-c2e349456e07,member_of,C-8757afc9c1f6,,,,,current,1,administration,H-bef094139
 P-c2e64fdb01a8,takes_part_in,E-342d886f7b18,petitioner,,,,current,1,,H-abacb429e74e,F-f134bcce0340
 P-c2e759b8cb60,takes_part_in,E-3524e10163c7,beneficiary,,,,current,1,administration,H-fd32687916d9,F-39bf2a4a0313
 P-c2e7818b2483,takes_part_in,E-c7b6c53bc0d1,convicted,,,,current,1,administration,H-5dab47749522,F-62a9cb70090c
+P-c2e84ca36214,lives_with,P-6a846b0e01c1,,,written,,current,1,witness,H-a3310f93b2be,F-efc0a3451884
+P-c2e84ca36214,spouse_of,P-c0855e602477,,,written,,current,1,self,H-4bf766e31f95,F-efc0a3451884
+P-c2e84ca36214,stays_in,C-4aff01bc30ba,prisoner,,,,current,1,prosecutor,H-42df56e37bb2,F-efc0a3451884
+P-c2e84ca36214,stays_in,C-4aff01bc30ba,prisoner,,,,current,1,self,H-053b7b099b8d,F-efc0a3451884
+P-c2e84ca36214,stays_in,C-7dbc5afd6bd4,works_there,,,,current,1,witness,H-9f60bc1b9d74,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-04e7a385ff88,beneficiary,,,,current,1,witness,H-b06562ab9620,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-08b174d66933,accused,,,,current,1,clerk,H-4be6da32f05f,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-2cee8522c5b2,affected,,,,current,1,witness,H-ba7235e60c61,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-370b568f9ee6,affected,,,,current,1,witness,H-f018b4b0422d,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-455f09006d02,victim,,,,current,1,self,H-1770b6c80536,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-467d789fe598,accused,,,,current,1,clerk,H-366f65b40813,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-471edf4b2c45,beneficiary,,,,current,1,clerk,H-5e6e667accb6,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-4a026abaa2f8,accused,,,,current,1,clerk,H-0d6792b2e3cd,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-50ab621c51be,accused,,,,current,1,prosecutor,H-c44854ec7c4d,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-519e2537fbb6,beneficiary,,,,current,1,clerk,H-042afc7aaeb3,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-63f1eb562ab1,author,,,,current,1,witness,H-ac4ea58ca93c,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-68ab515d1740,victim,,,,current,1,witness,H-2e79d27e80ea,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-68dd7cc048ca,author,,,,current,1,self,H-8f01ea7150e4,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-68dd7cc048ca,author,,,,current,1,witness,H-0aadbc949839,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-69817ef8576b,accused,,,,current,1,clerk,H-1f4ffcd296a3,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-7d495771f004,accused,,,,current,1,clerk,H-c5316bbe8ce3,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-885a0e0ea06e,accused,,,,current,1,clerk,H-ce9a6d8203cc,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-8f1b19f9bb1d,accused,,,,current,1,clerk,H-6d467c50f681,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-8f55060f0bb6,accused,,,,current,1,clerk,H-4a3763a9d239,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-98e7abe1ff8a,accused,,,,current,1,inquisition,H-49c3b7d27a3b,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-9b9f4473ecb2,accused,,,,current,1,clerk,H-5d3867bdb2e5,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-9d6b46a109bf,petitioner,,,,current,1,clerk,H-c1f742999328,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-b4a94f7b98b3,author,,,,current,1,witness,H-2c6b7e3d3743,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-bb2740feedd7,author,,,,current,1,self,H-b2557805d17e,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-bb2740feedd7,author,,,,current,1,witness,H-2745933f1816,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-bdc18c61a90f,author,,,,current,1,self,H-5c89284158ab,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-bdd25e297cbf,affected,,,,current,1,inquisition,H-d2abd023e7fa,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-d79a198fea48,accused,,,,current,1,prosecutor,H-bc6e906b1bc3,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-de95dae238ce,accused,,,,current,1,inquisition,H-598cf6e7ea41,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-e9c46c302aee,accused,,,,current,1,clergy,H-48d2ebe99c29,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-ea25355a4594,accused,,,,current,1,clerk,H-3f072024f435,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-f7c9e68fc753,accused,,,,current,1,prosecutor,H-f5f12b2adf35,F-efc0a3451884
+P-c2e84ca36214,takes_part_in,E-fb57b83a138c,convicted,,,,current,1,prosecutor,H-d7ea00c499c2,F-efc0a3451884
 P-c2eda40097a1,member_of,C-238b80817da6,,,,,current,1,,H-75d57624a454,F-eb707329c3e1
 P-c2f38863f982,takes_part_in,E-1156e735151e,affected,,,,current,1,administration,H-a667395d31ab,F-63ed480f5011
 P-c2f70ddaa943,father_of,P-cfc1075e7648,,birth,written,,current,1,scholar,H-7a87a59179c1,F-d80be159b521
@@ -39945,6 +40207,25 @@ P-c797136b17c8,takes_part_in,E-eae4402dc44e,judge,,,,current,1,,H-817f42c2338d,F
 P-c797b183d56b,father_of,P-78d4b02bacd1,,,written,,current,1,,H-fadecd9294c3,F-11aac08440a7
 P-c79a15fa908d,possibly_same,P-f3bb18138b4f,El nombre está dos veces en las listas de 1821,,inferred,70.0,current,1,researcher,H-6ed13299408f,F-4cf61ad60587
 P-c79a15fa908d,takes_part_in,E-c3ccdee08a53,affected,,,,current,1,administration,H-d467cf69699d,F-4cf61ad60587
+P-c79edf359343,employer_of,P-07d726634763,,,written,,current,1,clerk,H-62833f11e4b2,F-efc0a3451884
+P-c79edf359343,mother_of,P-1141be4fd17c,,birth,written,,current,1,witness,H-99570dffa53f,F-efc0a3451884
+P-c79edf359343,mother_of,P-884872a5afe0,,birth,written,,current,1,witness,H-57735094f497,F-efc0a3451884
+P-c79edf359343,spouse_of,P-5e852834f958,,,written,,current,1,clerk,H-adb9803fe2de,F-efc0a3451884
+P-c79edf359343,takes_part_in,E-04e7a385ff88,affected,,,,current,1,witness,H-3de6592a5a4a,F-efc0a3451884
+P-c79edf359343,takes_part_in,E-370b568f9ee6,mentioned,,,,current,1,witness,H-04c57ead86b3,F-efc0a3451884
+P-c79edf359343,takes_part_in,E-455f09006d02,author,,,,current,1,witness,H-badb9b4df45d,F-efc0a3451884
+P-c79edf359343,takes_part_in,E-68ab515d1740,author,,,,current,1,witness,H-f636bb46821e,F-efc0a3451884
+P-c79edf359343,takes_part_in,E-68dd7cc048ca,victim,,,,current,1,self,H-bcc3ef899ca3,F-efc0a3451884
+P-c79edf359343,takes_part_in,E-8f1b19f9bb1d,witness,,,,current,1,clerk,H-c6b5fbd5427a,F-efc0a3451884
+P-c79edf359343,takes_part_in,E-8f55060f0bb6,witness,,,,current,1,clerk,H-c1ecb03cb093,F-efc0a3451884
+P-c79edf359343,takes_part_in,E-bb2740feedd7,mentioned,,,,current,1,witness,H-a78497879e50,F-efc0a3451884
+P-c79edf359343,tied_to,P-c2e84ca36214,Enemigas capitales y declaradas,enmity,written,,current,1,witness,H-807f9fbf701b,F-efc0a3451884
+P-c79edf359343,tied_to,P-c2e84ca36214,Enemigas capitales,enmity,written,,current,1,lawyer,H-82e928162076,F-efc0a3451884
+P-c79edf359343,tied_to,P-c2e84ca36214,Enemigas capitales,enmity,written,,current,1,witness,H-784719c00f96,F-efc0a3451884
+P-c79edf359343,tied_to,P-c2e84ca36214,Enemigas capitales,enmity,written,,current,1,witness,H-eb0bd7451c59,F-efc0a3451884
+P-c79edf359343,tied_to,P-c2e84ca36214,Enemigas capitales. Este testigo no lo sabe,enmity,written,,current,1,witness,H-7941e8492692,F-efc0a3451884
+P-c79edf359343,tied_to,P-c2e84ca36214,Enemigas suyas,enmity,written,,current,1,witness,H-e4dc9633edb9,F-efc0a3451884
+P-c79edf359343,tied_to,P-c2e84ca36214,Le tienen mala voluntad desde antes de que enviudara,enmity,written,,current,1,witness,H-bdaedc0fc669,F-efc0a3451884
 P-c7a06ee7b749,takes_part_in,E-b98c14ac7e3e,mentioned,,,,current,1,,H-2cc7c9dd4d6e,F-122709dfd283
 P-c7a26eee79ae,takes_part_in,E-51b2972a9001,affected,,,,current,1,administration,H-d1f489610d50,F-b9cfe7c16b68
 P-c7a50e5748b0,takes_part_in,E-19b36bc60f00,affected,,,,current,1,administration,H-979c6bdcb607,F-d4f7b968f48e
@@ -40348,9 +40629,13 @@ P-c9c67092292d,sibling_of,P-2cbda2c9e60a,,,written,,current,1,administration,H-e
 P-c9ce594237cc,takes_part_in,E-54034eb83d70,accused,,,,current,1,,H-1fc7e1737c09,F-3041af6e3886
 P-c9cfc16de17b,master_of,P-ba40ce16e56c,,,written,,current,1,scholar,H-783b90e9c6d8,F-8ee7e02d042e
 P-c9d8b9a3f3ac,takes_part_in,E-ff3a3a15092c,enforcer,,,,current,1,,H-c0fdff3d5424,F-9146827ab7dd
+P-c9da806e5b4a,member_of,C-ee3a7c5a74ce,Fraile,,,,current,1,clergy,H-ff58ec964a82,F-efc0a3451884
+P-c9da806e5b4a,takes_part_in,E-e9c46c302aee,judge,,,,current,1,clergy,H-90fd29c5691b,F-efc0a3451884
 P-c9db15966976,father_of,P-67e1d68d3708,,birth,written,,current,1,self,H-7204c36fbb64,F-f8977f2c4812
 P-c9db15966976,takes_part_in,E-77bb9ab5c5b6,signatory,,,,current,1,,H-aba931d50af6,F-f8977f2c4812
 P-c9dba3851ca8,takes_part_in,E-99cfffc2015b,convicted,,,,current,1,administration,H-bb306d19277c,F-62a9cb70090c
+P-c9dbaf25bd9e,mother_of,P-673d729039fb,,birth,written,,current,1,witness,H-3b46b9481780,F-efc0a3451884
+P-c9dbaf25bd9e,takes_part_in,E-8f1b19f9bb1d,witness,,,,current,1,clergy,H-53ff7afb34b1,F-efc0a3451884
 P-c9dc5aea7a76,partner_of,P-6e7b7c6591af,,,written,,current,1,,H-5f8244dfd9a0,F-f42183b4d0e9
 P-c9dcefdd5f6f,guardian_of,P-5d4f52d14c05,,,written,,current,1,administration,H-08092403d14c,F-d745c97429a6
 P-c9dcefdd5f6f,takes_part_in,E-4192d75d22e3,enforcer,,,,current,1,administration,H-2e93421c27f0,F-199ad7e08a38
@@ -40907,6 +41192,15 @@ P-cd2b12608c38,spouse_of,P-a52daff01540,,,written,,current,1,,H-cef10a2aa2f5,F-3
 P-cd2b12608c38,takes_part_in,E-668a7c6acb4e,accused,,,,current,1,cataloguer,H-ef72b7eb98c0,F-356f1413ca1f
 P-cd2b12608c38,takes_part_in,E-668a7c6acb4e,mentioned,,,,current,1,,H-6b7cbd5a38b4,F-356f1413ca1f
 P-cd2f9e64daa5,takes_part_in,E-61466c08435b,signatory,,,,current,1,witness,H-04d4036ed708,F-03e6e56c82e8
+P-cd2faf4a6516,lives_with,P-5653cfdf0e6d,,,written,,current,1,self,H-674a41f31d94,F-efc0a3451884
+P-cd2faf4a6516,lives_with,P-c0855e602477,,,written,,current,1,self,H-54bb3ee1f18b,F-efc0a3451884
+P-cd2faf4a6516,lives_with,P-c2e84ca36214,,,written,,current,1,self,H-d1a0e5448663,F-efc0a3451884
+P-cd2faf4a6516,mother_of,P-c0855e602477,,birth,written,,current,1,clerk,H-df8db4419f77,F-efc0a3451884
+P-cd2faf4a6516,relative_of,P-c2e84ca36214,Suegra,,written,,current,1,witness,H-eba380478cce,F-efc0a3451884
+P-cd2faf4a6516,spouse_of,P-8d8511c20e20,,,written,,current,1,clerk,H-523fd35e20b4,F-efc0a3451884
+P-cd2faf4a6516,takes_part_in,E-370b568f9ee6,affected,,,,current,1,witness,H-837d8e12e3fa,F-efc0a3451884
+P-cd2faf4a6516,takes_part_in,E-519e2537fbb6,witness,,,,current,1,clerk,H-5c8db1ff2675,F-efc0a3451884
+P-cd2faf4a6516,takes_part_in,E-b4a94f7b98b3,author,,,,current,1,self,H-8a7016bd353d,F-efc0a3451884
 P-cd341887ca19,takes_part_in,E-23d28a1d3a24,summoned,,,,current,1,judge,H-b51400730c95,F-236fc3f99d51
 P-cd341887ca19,travels_with,P-103c141cd71e,,,written,,current,1,judge,H-d5c3137d82b2,F-236fc3f99d51
 P-cd3843549108,takes_part_in,E-2d9effdfddfa,accused,,,,current,1,,H-8710bad8b424,F-68198ad6bc27
@@ -40969,6 +41263,10 @@ P-cd853ceb1a74,takes_part_in,E-85f6ea9d77dc,author,,,,current,1,,H-9f13f6b40847,
 P-cd863d0a3ed6,takes_part_in,E-dca0a72e5b12,witness,,,,current,1,witness,H-cb36faa05ee4,F-baf04509f413
 P-cd863d0a3ed6,tied_to,P-04157b6f0863,"Vecina, en el Barrio Nuevo",neighbourhood,written,,current,1,witness,H-9e810aa48a3a,F-baf04509f413
 P-cd86dcd734b3,sibling_of,P-8b7c69c0771c,,,written,,current,1,scholar,H-4c3ee62915f9,F-d4228624fcb4
+P-cd8c80624bde,spouse_of,P-d04b94d49a44,,,written,,current,1,clerk,H-e07bd78edcd7,F-efc0a3451884
+P-cd8c80624bde,takes_part_in,E-519e2537fbb6,mentioned,,,,current,1,clerk,H-0269cc3a7e3d,F-efc0a3451884
+P-cd8c80624bde,takes_part_in,E-8f1b19f9bb1d,witness,,,,current,1,clerk,H-cdf1dcb8fc55,F-efc0a3451884
+P-cd8c80624bde,takes_part_in,E-8f55060f0bb6,witness,,,,current,1,clerk,H-619e0856b7e7,F-efc0a3451884
 P-cd8cd09da492,member_of,C-5cccda745894,,,,,current,1,,H-2bad46d6405b,F-5047a7d6d414
 P-cd8e3ece721a,takes_part_in,E-57c4c5551bf7,accused,,,,current,1,not_recorded,H-130362b9d340,F-a0e5fd9c03ab
 P-cd92a1a18805,godparent_of,P-d7672b5cfe5b,,,written,,current,1,,H-af3f604bbde1,F-3d4737b315fb
@@ -41505,6 +41803,9 @@ P-d0457daabd10,mother_of,P-993122195f64,,,written,,current,1,judge,H-380a94c7bb9
 P-d04795d2d931,takes_part_in,E-34cc454f1f1d,accused,,,,current,1,complainant,H-547fbabb2102,F-9402cea2c45d
 P-d04795d2d931,takes_part_in,E-4dcda8acc741,author,,,,current,1,witness,H-d0496e8d9c80,F-9402cea2c45d
 P-d047aefb217f,takes_part_in,E-c791ef645f31,accused,,,,current,1,,H-fcd10b8fc08b,F-decd84fe62ad
+P-d04b94d49a44,member_of,C-a9eece1e79bc,Parroquiano,,,,current,1,clerk,H-000de86f5780,F-efc0a3451884
+P-d04b94d49a44,takes_part_in,E-519e2537fbb6,witness,,,,current,1,clerk,H-f639fbce322f,F-efc0a3451884
+P-d04b94d49a44,tied_to,P-c2e84ca36214,La conoce desde hace más de ocho años,other,written,,current,1,self,H-1c94a060c958,F-efc0a3451884
 P-d051a382055a,takes_part_in,E-7165945577f4,witness,,,,current,1,,H-fb975a1de7fc,F-a280464409af
 P-d061151ac5bf,takes_part_in,E-0ff9d8c863e5,accused,,,,current,1,judge,H-c9c0cacd8b1d,F-cbf91114135c
 P-d063ea8ee895,takes_part_in,E-11ee10d81e99,mentioned,,,,current,1,,H-e3cabfa210b2,F-a238e735251e
@@ -41582,6 +41883,9 @@ P-d0d94e67f9f4,takes_part_in,E-972bc8c441e5,affected,,,,current,1,,H-57f2f35587f
 P-d0d94e67f9f4,takes_part_in,E-d75de018c077,affected,,,,current,1,,H-328c92a254be,F-e71950071002
 P-d0d9cfc312ca,takes_part_in,E-91e4cfdce7a9,affected,,,,current,1,,H-4e568d4121ac,F-b0289f916959
 P-d0dd340935d2,takes_part_in,E-670acdb1eae3,victim,,,,current,1,scholar,H-a8324e32ac66,F-b40218c749ab
+P-d0dff6397d7d,employer_of,P-6a846b0e01c1,,,written,,current,1,witness,H-9283c5bde8b8,F-efc0a3451884
+P-d0dff6397d7d,employer_of,P-d285b97e41cb,,,written,,current,1,witness,H-8d6aa2150010,F-efc0a3451884
+P-d0dff6397d7d,takes_part_in,E-bb2740feedd7,mentioned,,,,current,1,witness,H-cdbff8e87b47,F-efc0a3451884
 P-d0e33e68e64e,takes_part_in,E-78762431ad9d,affected,,,,current,1,administration,H-75abb0bc763e,F-30e57a3b4463
 P-d0e44604957a,father_of,P-310b913156ef,,,written,,current,1,scholar,H-8538d5381e3e,F-bb3e0e866b4b
 P-d0e44604957a,possibly_same,P-808cad520cef,,,inferred,70.0,current,1,scholar,H-78cecbdc92fa,F-bb3e0e866b4b
@@ -41841,6 +42145,9 @@ P-d2793d98af55,takes_part_in,E-da575c1caeae,beneficiary,,,,current,1,,H-537ac5ec
 P-d282cf1b9649,takes_part_in,E-641d73d64a1c,witness,,,,current,1,,H-a5147832bb2a,F-38fa54c911e3
 P-d28327d290fe,member_of,C-5cccda745894,,,,,current,1,,H-1cd7c8b64cde,F-5047a7d6d414
 P-d284ae711ef8,takes_part_in,E-c6f6f7c1a0a0,accused,,,,current,1,judge,H-8bf3e2694e02,F-8fe5de5191d5
+P-d285b97e41cb,takes_part_in,E-519e2537fbb6,witness,,,,current,1,clerk,H-f7d79e9eee3a,F-efc0a3451884
+P-d285b97e41cb,takes_part_in,E-68ab515d1740,witness,,,,current,1,self,H-05409b91b4ba,F-efc0a3451884
+P-d285b97e41cb,tied_to,P-c2e84ca36214,"La conoce desde hace tres años, porque sirve en la misma casa que su madre",other,written,,current,1,self,H-c91d28f37d3c,F-efc0a3451884
 P-d28707d291cb,spouse_of,P-a64166e62f2a,,,written,,current,1,,H-a441447ddab1,F-6b2d7e10616a
 P-d289af3485ee,takes_part_in,E-368b56d7de3f,witness,,,,current,1,,H-16213059a139,F-754062a94005
 P-d28a873b5a20,takes_part_in,E-99cfffc2015b,convicted,,,,current,1,administration,H-ce04fe5ad1a9,F-62a9cb70090c
@@ -42526,6 +42833,12 @@ P-d6ce9026ef2c,mother_of,P-545dc47c6233,,,written,,current,1,judge,H-f267bde4977
 P-d6d15288f3b8,takes_part_in,E-9d3f2a79169f,mentioned,,,,current,1,,H-c165f6db6bcb,F-20fbfe1a44a8
 P-d6d15288f3b8,takes_part_in,E-e8853560ca30,author,,,,current,1,,H-33b34c08ecfe,F-763b83cbe9ee
 P-d6d15288f3b8,takes_part_in,E-f9cd4a650236,author,,,,current,1,,H-ac2a21f70caf,F-dd02f61ac04d
+P-d6d4e3407683,possibly_same,P-7688f84b92ac,,,inferred,85.0,current,1,researcher,H-1ea7410d4935,F-efc0a3451884
+P-d6d4e3407683,takes_part_in,E-467d789fe598,judge,,,,current,1,clerk,H-4ad97ac80285,F-efc0a3451884
+P-d6d4e3407683,takes_part_in,E-4a026abaa2f8,judge,,,,current,1,clerk,H-a16751d25566,F-efc0a3451884
+P-d6d4e3407683,takes_part_in,E-885a0e0ea06e,judge,,,,current,1,clerk,H-964754c3f04d,F-efc0a3451884
+P-d6d4e3407683,takes_part_in,E-98e7abe1ff8a,judge,,,,current,1,clerk,H-b79defc65af7,F-efc0a3451884
+P-d6d4e3407683,takes_part_in,E-de95dae238ce,judge,,,,current,1,clerk,H-136d87cef878,F-efc0a3451884
 P-d6d7b542de76,takes_part_in,E-56129ae27970,victim,,,,current,1,not_recorded,H-e917519fdf2d,F-6eae45f0d2d2
 P-d6d83f856651,takes_part_in,E-565e85cd2796,beneficiary,,,,current,1,,H-38dab4230e35,F-8e9fd45815e8
 P-d6d83f856651,takes_part_in,E-8da3b791e875,victim,,,,current,1,litigant,H-d78b997cb802,F-8e9fd45815e8
@@ -42681,6 +42994,10 @@ P-d7b6449211db,takes_part_in,E-fe2fa9581464,convicted,,,,current,1,administratio
 P-d7bbf34ced7f,tied_to,P-166a754b9fb5,Compra telas a su compañía,,written,,current,1,witness,H-eadda730d2dc,F-9f37741648e0
 P-d7bbf34ced7f,tied_to,P-21f6d10c2583,Compra telas a la compañía de la que es socio,,written,,current,1,witness,H-f980a946243e,F-9f37741648e0
 P-d7bfc1ce1177,takes_part_in,E-b96a8c3b9148,accused,,,,current,1,,H-786f8e2d338b,F-956e3d2964d0
+P-d7c0c730197c,partner_of,P-c2e84ca36214,,,written,,current,1,witness,H-49582dbace02,F-efc0a3451884
+P-d7c0c730197c,takes_part_in,E-519e2537fbb6,mentioned,,,,current,1,witness,H-53a7a22058e7,F-efc0a3451884
+P-d7c0c730197c,takes_part_in,E-68ab515d1740,victim,,,,current,1,witness,H-922a58b854a7,F-efc0a3451884
+P-d7c0c730197c,tied_to,P-c0855e602477,Juegan a los naipes en su casa,friendship,written,,current,1,witness,H-10cb565a2bf8,F-efc0a3451884
 P-d7c45e3aa46d,mother_of,P-d8b246e7ecf3,,,written,,current,1,,H-302255afcac4,F-b98c9a821dd2
 P-d7c45e3aa46d,takes_part_in,E-2bf9953d890d,petitioner,,,,current,1,,H-9ea8f56b6a9e,F-466aa6925503
 P-d7cdecee921d,takes_part_in,E-9f693bd39bd4,convicted,,,,current,1,administration,H-d0bd6f6955bf,F-62a9cb70090c
@@ -46332,6 +46649,8 @@ P-ebf250f2ff20,takes_part_in,E-d20f8e7006ca,witness,,,,current,1,clerk,H-b6d5c67
 P-ebf250f2ff20,takes_part_in,E-f1e6956a52f0,witness,,,,current,1,clerk,H-5f84e74ce327,F-a4ac6ea7f7e2
 P-ebf250f2ff20,tied_to,P-eb3bcc0ee05f,Se curaba en su casa: Eleno era su cirujano,care,written,,current,1,self,H-876be5214ab3,F-a4ac6ea7f7e2
 P-ebf2a32f7c03,takes_part_in,E-99cfffc2015b,convicted,,,,current,1,administration,H-9529ffbf64d1,F-62a9cb70090c
+P-ebf2e98213ce,takes_part_in,E-519e2537fbb6,clerk,,,,current,1,self,H-940fb583eae4,F-efc0a3451884
+P-ebf2e98213ce,takes_part_in,E-8f1b19f9bb1d,clerk,,,,current,1,self,H-d46a7c2ba21b,F-efc0a3451884
 P-ebf99d6d9728,mother_of,P-1c9104f8b737,,birth,written,,current,1,scholar,H-ebfe6eee9bdb,F-423223f03538
 P-ebf9b5e8109c,relative_of,P-e992d9aaf501,hermano,,written,,current,1,administration,H-c9cf9f1c482e,F-a0e5fd9c03ab
 P-ebf9b5e8109c,takes_part_in,E-0287b2069ad8,mentioned,,,,current,1,,H-d26ec615359a,F-7412150a0968
@@ -47091,6 +47410,10 @@ P-f019824c6c65,takes_part_in,E-c3f702c6f571,mentioned,,,,current,1,,H-9ce2575e2a
 P-f019824c6c65,takes_part_in,E-e19767e1ceb5,mentioned,,,,current,1,,H-aa5b6cc56dcf,F-16ddd72c8a86
 P-f01b7d17db38,takes_part_in,E-4d10d86448ab,claimant,,,,current,1,self,H-f8148aecde12,F-b556cd0c3b97
 P-f01e48d48283,takes_part_in,E-77bb9ab5c5b6,signatory,,,,current,1,,H-5e2cf3a23033,F-f8977f2c4812
+P-f02096bc9352,takes_part_in,E-519e2537fbb6,enforcer,,,,current,1,clerk,H-eaa825b7ccfe,F-efc0a3451884
+P-f02096bc9352,takes_part_in,E-885a0e0ea06e,summoned,,,,current,1,inquisition,H-acad362c43a9,F-efc0a3451884
+P-f02096bc9352,takes_part_in,E-8f1b19f9bb1d,enforcer,,,,current,1,clerk,H-e980284405b1,F-efc0a3451884
+P-f02096bc9352,takes_part_in,E-8f55060f0bb6,witness,,,,current,1,clerk,H-fcf37ca41821,F-efc0a3451884
 P-f0230eed2a33,takes_part_in,E-75bff6f18e63,enforcer,,,,current,1,,H-6f31eca84230,F-7b5f519e6faa
 P-f023b4510af2,takes_part_in,E-9f693bd39bd4,convicted,,,,current,1,administration,H-f5ad15b00292,F-62a9cb70090c
 P-f02688e8ff41,takes_part_in,E-edeecb7db381,affected,,,,current,1,administration,H-3a6dd1be4639,F-1d113f7b0c8d
@@ -48772,6 +49095,8 @@ P-f89ff99fed40,mother_of,P-afcb26569d9a,,birth,written,,current,1,scholar,H-4383
 P-f8a1fb98c3b0,mother_of,P-33a574d932da,,,written,,current,1,,H-fe7f53ef743d,F-60df296cc35f
 P-f8a27ed49e76,father_of,P-ef83f51aa68e,,birth,written,,current,1,clergy,H-730d9728d2ab,F-8507c3fcd562
 P-f8a27ed49e76,spouse_of,P-b1bd10210369,,,written,,current,1,clergy,H-74e3980fdecd,F-8507c3fcd562
+P-f8a715c33aaf,takes_part_in,E-d79a198fea48,complainant,,,,current,1,clerk,H-38f6ef81e426,F-efc0a3451884
+P-f8a715c33aaf,takes_part_in,E-ea25355a4594,mentioned,,,,current,1,clerk,H-77cc75211193,F-efc0a3451884
 P-f8a8a701f3ee,member_of,C-860c7fc067c3,,,,,current,1,,H-afe5b4024bac,F-1db0bcdbc8d5
 P-f8adf30248b2,sibling_of,P-c96226b8f841,,,written,,current,1,scholar,H-647f3077ef50,F-5ec74f6d378f
 P-f8b1bc3db5e0,takes_part_in,E-62745aaed544,mentioned,,,,current,1,,H-5728dd9659ef,F-6d9c5b40ca75
@@ -49309,6 +49634,9 @@ P-fb64a52937fd,takes_part_in,E-bb1776aab4b3,beneficiary,,,,current,1,,H-2dccda7a
 P-fb6709dcedb8,takes_part_in,E-8b1a6531c817,summoned,,,,current,1,not_recorded,H-e6ee35ceddb5,F-3ef67a48ec4d
 P-fb6709dcedb8,takes_part_in,E-af385f3779e0,accused,,,,current,1,,H-d68fcf37dad2,F-9b6a0202b959
 P-fb6709dcedb8,takes_part_in,E-af385f3779e0,witness,,,,current,1,,H-5dda62897e02,F-9b6a0202b959
+P-fb69240729da,member_of,C-a9eece1e79bc,Parroquiano,,,,current,1,clerk,H-354a78490a6b,F-efc0a3451884
+P-fb69240729da,takes_part_in,E-519e2537fbb6,witness,,,,current,1,clerk,H-937217341a7e,F-efc0a3451884
+P-fb69240729da,tied_to,P-c2e84ca36214,La conoce desde hace dieciséis años. Vivía enfrente,neighbourhood,written,,current,1,self,H-f878e0d01391,F-efc0a3451884
 P-fb692f12c252,takes_part_in,E-f4c9281f5068,affected,,,,current,1,administration,H-cdd03c7fa5a8,F-eac073547ce7
 P-fb6941861a03,spouse_of,P-4621ab3a4af7,,,written,,current,1,administration,H-3f811b8f53b8,F-62a9cb70090c
 P-fb6941861a03,takes_part_in,E-99cfffc2015b,convicted,,,,current,1,administration,H-731cdf45c2a7,F-62a9cb70090c
