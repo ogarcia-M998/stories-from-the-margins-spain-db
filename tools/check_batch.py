@@ -7,7 +7,7 @@ HERE=os.path.dirname(os.path.abspath(__file__)); BASE=os.path.dirname(HERE)
 os.environ['PROJECT_ROOT']=os.path.join(BASE,'contributions'); sys.path.insert(0,HERE)
 from check_together import loaded
 import validate as VA, find, passages as PS, vocabulary as V_
-from lib import source_key
+from lib import source_key,hid
 def files(arg):
     if os.path.isfile(arg): return [arg]
     return sorted(p for p in glob.glob(os.path.join(arg,'*.json')) if os.path.basename(p)not in('places.json','places-corrections.json','lives.json','arguments.json','works.json','sayings.json','pass.json'))
@@ -105,6 +105,20 @@ def corrected_places(p):
         if not str(x.get('reason') or '').strip(): bad.append(f'{i}: it does not say why ("reason")')
         if ('lat' in x)!=('lon' in x) or 'lat' in x and not (-90<=x['lat']<=90 and -180<=x['lon']<=180): bad.append(f'{i}: lat and lon go together, and are degrees')
     return bad
+def undescribed(d,beside=()):
+    """Bodies that a batch gives powers, acts, papers or a relation to, and that nobody says what they are: the build stops there. beside: the other batches of the same folder"""
+    now=dict(map(tuple,find.q(find.REDIRECTS))); last=lambda i:now.get(i,i); same=lambda b,i:(b.get('collectives') or {}).get(i,{}).get('id') or i   # a key of the batch, or the identifier it stands for
+    said={r[0] for r in find.q('SELECT collective_id FROM institutions')}
+    for b in(d,*beside):
+        for o in b.get('institutions') or []:
+            if o.get('collective'): said.add(last(same(b,o['collective']))); said|={hid('C',b.get('batch'),o['collective'])}
+    bad={}
+    for t in('institution_relations','institution_powers','institution_acts','source_makers'):
+        for o in d.get(t) or []:
+            for k in('institution','other'):
+                i=o.get(k)
+                if i and last(same(d,i)) not in said and hid('C',d.get('batch'),i) not in said: bad.setdefault(i,set()).add(t)
+    return [f'{i} is in {", ".join(sorted(L))} and not in "institutions": say there what kind of body it is' for i,L in bad.items()]
 def main(args):
     if not args: print(__doc__); return 2
     known=find.identifiers(); wrong=0
@@ -127,7 +141,7 @@ def main(args):
             when=loaded().get(str(d.get('batch')))   # its corrections are already made: "before" is no longer what the database says
             if when: print(f'{d["batch"]} is already in the database, since release {when}. To change it now, write a new batch with corrections')
             else:
-                e,a=worse(d); E+=e; A+=a; e,a,(n,k)=without_words(d); E+=e; A+=a
+                E+=undescribed(d,[json.load(open(f,encoding='utf-8')) for f in F if f!=p]); e,a=worse(d); E+=e; A+=a; e,a,(n,k)=without_words(d); E+=e; A+=a
                 if n: print(f'  words  {k} of {n} claims about groups, kinship, justice, property and places show the words of their source ({100*k//n} in 100)')
             E+=[f'reports: contributions/{r} is not there' for r in lost]
             print(f'{p}: {len(E)} errors, {len(A)} warnings | '+', '.join(f'{len(d.get(k) or [])} {k}' for k in('sources','persons','collectives','events','claims')))
