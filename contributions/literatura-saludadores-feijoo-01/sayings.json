@@ -1,0 +1,5903 @@
+{
+ "schema": 1,
+ "batch": "literatura-saludadores-feijoo-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-29",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "literatura-saludadores-feijoo-01/report.md"
+ ],
+ "notes": "Feijoo's Saludadores, taken apart: who says what of whom, and whether they affirm it.",
+ "texts": [
+  {
+   "key": "the-theologians-dispute",
+   "work_passages": [
+    "WP-87480cce1db6"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The question as it stood.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Spanish moral theologians"
+      }
+     ],
+     "words": "unos tienen aquella curacion por lícita, otros por supersticiosa"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "make a special profession",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "the men called saludadores",
+     "object": "of curing rabies",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s2",
+     "relation": "are divided",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "the theologians",
+     "object": "into several opinions"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the cure of the saludadores",
+     "object": "lawful",
+     "subject_group": "OCC.SALUDADOR",
+     "amount": "some"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the cure of the saludadores",
+     "object": "superstitious",
+     "subject_group": "OCC.SALUDADOR",
+     "amount": "some",
+     "ideas": [
+      {
+       "idea": "sorcerer",
+       "word": "supersticiosa",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "there is",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "among the saludadores",
+     "object": "some of everything",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s3",
+     "to": "s4"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "debaxo del nombre de Saludadores hacen profesion especial de curar la hydrophobia, ó mal de rabia",
+     "same_as": [
+      "PO-02b05436b42d"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "dividiéndose en varias opiniones"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "unos tienen aquella curacion por lícita",
+     "same_as": [
+      "PO-c6ce0ea96922"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "otros por supersticiosa",
+     "same_as": [
+      "PO-c6ce0ea96922"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "entre los que se llaman Saludadores hay de todo"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "unos tienen aquella curacion por lícita, otros por supersticiosa",
+     "same_as": [
+      "PO-c6ce0ea96922"
+     ]
+    }
+   ],
+   "markers": [
+    {
+     "words": "unos",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c3",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "otros",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c4",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "Learned people had been arguing about whether to condemn them, and not about whether they cure",
+     "why_en": "Feijoo opens by asking the other question",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "neither-good-nor-bad-power",
+   "work_passages": [
+    "WP-a5bfb44f8a72"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "His own answer.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "cure",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "the saludadores",
+     "object": "by grace or by misfortune",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s2",
+     "relation": "have",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the saludadores",
+     "object": "some power, good or bad, to cure rabies",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "a power they may have",
+     "object": "common to all men",
+     "subject_group": "OCC.SALUDADOR"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "los que se dicen Saludadores, ni curan por gracia, ni por desgracia particular",
+     "same_as": [
+      "PO-9c6dcd29c1b6"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no tienen virtud alguna buena, ni mala para curar la rabia",
+     "same_as": [
+      "PO-9c6dcd29c1b6"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "conditional",
+     "words": "si tienen alguna, no es particular, sino comun á todos los hombres"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "The denial takes away from them both the holy gift and the crime",
+     "why_en": "«Ni buena, ni mala»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "a-few-good-swigs",
+   "work_passages": [
+    "WP-1bb136afd04f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A doctor's guess about wine.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the saludadores"
+      }
+     ],
+     "words": "despues de echar buenos tragos tienen mas virtud"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "have",
+     "kind": "tied",
+     "holds": "often",
+     "subject": "the saludadores",
+     "object": "more power after some good swigs",
+     "subject_group": "OCC.SALUDADOR",
+     "ideas": [
+      {
+       "idea": "drunk",
+       "word": "buenos tragos",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "strengthens",
+     "kind": "acts",
+     "holds": "by_nature",
+     "subject": "wine",
+     "object": "their chest so that they blow harder"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "despues de echar buenos tragos tienen mas virtud",
+     "same_as": [
+      "PO-bd63bd16fe73"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "esforzarles el pecho para soplar con mas valentía"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s1",
+     "what_en": "Whether people say it or the saludadores themselves",
+     "mark": "undecided"
+    }
+   ]
+  },
+  {
+   "key": "a-bellows-would-be-better",
+   "work_passages": [
+    "WP-b0c4d1c7f942"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Blowing is common to all.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "by_nature",
+     "subject": "blowing",
+     "object": "common to all men and all animals"
+    },
+    {
+     "key": "s2",
+     "relation": "could be",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "anybody",
+     "object": "a saludador",
+     "object_group": "OCC.SALUDADOR",
+     "norm": "can"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s1",
+     "to": "s2"
+    },
+    {
+     "key": "s3",
+     "relation": "would cure rabies better",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "a bellows",
+     "object": "than all the saludadores in the world",
+     "object_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s4",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the saludadores",
+     "object": "good drinkers",
+     "subject_group": "OCC.SALUDADOR",
+     "ideas": [
+      {
+       "idea": "drunk",
+       "word": "buenos bebedores",
+       "against": false
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "el soplar es comun, no solo á todos los hombres, sino á todos los animales"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "todos podrian ser Saludadores"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "porque el soplar es comun, no solo á todos los hombres, sino á todos los animales: y así todos podrian ser Saludadores"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "mucho mejores serian, para curar la rabia, unos fuelles de órgano, ó de fragua, que quantos Saludadores hay en el mundo",
+     "same_as": [
+      "PO-6d7bfe05b6ec"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "por buenos bebedores que sean",
+     "same_as": [
+      "PO-6d7bfe05b6ec"
+     ]
+    }
+   ],
+   "markers": [
+    {
+     "words": "Pero mucho mejores serian",
+     "effect": "contrary_to_fact",
+     "reach": [
+      {
+       "stance": "c4",
+       "sure": "stated"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "only-in-spain",
+   "work_passages": [
+    "WP-2ace4e876757"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Where there are saludadores.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "exists",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "this kind of healers",
+     "object": "only in Spain",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s2",
+     "relation": "know",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "foreign theologians",
+     "object": "them"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s1"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "solo en España hay esta especie de Curanderos",
+     "same_as": [
+      "PO-cb46c907897e"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "Los demás no hablan de ellos porque no los conocen"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "solo en España hay esta especie de Curanderos. [...] Los demás no hablan de ellos porque no los conocen",
+     "same_as": [
+      "PO-cb46c907897e"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "not-the-most-virtuous",
+   "work_passages": [
+    "WP-9d8515206128"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Would God choose them?",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "grants",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "God",
+     "object": "this power only to them",
+     "object_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s2",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "these people",
+     "object": "the most virtuous",
+     "subject_group": "OCC.SALUDADOR",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "no es la mas virtuosa",
+       "against": true
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "are generally noted",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "subject": "these people",
+     "object": "for drinking too much wine",
+     "subject_group": "OCC.SALUDADOR",
+     "ideas": [
+      {
+       "idea": "drunk",
+       "word": "beber vino con exceso",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s2",
+     "to_denied": true
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "contradicts",
+     "from": "s2",
+     "to": "s1",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "¿es creible que solo conceda esta virtud á una gente que no es la mas virtuosa",
+     "same_as": [
+      "PO-e2286ae875aa"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "una gente que no es la mas virtuosa",
+     "same_as": [
+      "PO-e2286ae875aa"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "está generalmente notada de beber vino con exceso",
+     "same_as": [
+      "PO-e2286ae875aa"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "no es la mas virtuosa; pues está generalmente notada de beber vino con exceso",
+     "same_as": [
+      "PO-e2286ae875aa"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "¿es creible que solo conceda esta virtud á una gente que no es la mas virtuosa",
+     "same_as": [
+      "PO-e2286ae875aa"
+     ]
+    }
+   ],
+   "markers": [
+    {
+     "words": "generalmente notada",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c3",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "How they live is brought as proof that their gift is false",
+     "why_en": "He says himself that such graces do not depend on virtue, and goes on with the argument",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "people-who-need-alms",
+   "work_passages": [
+    "WP-5e68aeb2f880"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Money and rank.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the saludadores"
+      }
+     ],
+     "words": "reciben algo por via de limosna, no de paga"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "trade",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "these people",
+     "object": "in the grace",
+     "subject_group": "OCC.SALUDADOR",
+     "ideas": [
+      {
+       "idea": "greedy",
+       "word": "hace grangeria",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "receive",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the saludadores",
+     "object": "something as alms and not as pay",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s3",
+     "relation": "is found",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "this grace",
+     "object": "only in people who need alms",
+     "subject_group": "OCC.SALUDADOR",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "necesita de limosna",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the grace",
+     "object": "an invention to get alms"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s4"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "a gentleman or a powerful man",
+     "object": "a saludador",
+     "object_group": "OCC.SALUDADOR"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "gente que hace grangeria de ella",
+     "same_as": [
+      "PO-9cf8bc262065"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "reciben algo por via de limosna, no de paga"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "esta gracia solo reside en gente que necesita de limosna",
+     "same_as": [
+      "PO-258bff97295b"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "leaves_open",
+     "words": "es invencion para sacarla",
+     "same_as": [
+      "PO-258bff97295b"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "el ver que esta gracia solo reside en gente que necesita de limosna, induce una fuerte sospecha de que es invencion para sacarla",
+     "same_as": [
+      "PO-258bff97295b"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "no hemos de ver algun Caballero, ó hombre poderoso Saludador",
+     "same_as": [
+      "PO-9d69722e2e2b"
+     ]
+    }
+   ],
+   "markers": [
+    {
+     "words": "induce una fuerte sospecha",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c4",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "¡Es posible",
+     "effect": "contrary_to_fact",
+     "reach": [
+      {
+       "stance": "c6",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "Being poor makes them suspect",
+     "why_en": "The suspicion rests on the need and on nothing that they did",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "saint-catherines-wheel",
+   "work_passages": [
+    "WP-88681acbcc04"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The marks in the mouth.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "show",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the saludadores",
+     "object": "a wheel on the palate and a crucifix under the tongue as signs of their power",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s2",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the signs",
+     "object": "mere imposture",
+     "subject_group": "OCC.SALUDADOR",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "mera impostura",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "saw",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the author",
+     "object": "anything but natural lines in the one he examined"
+    },
+    {
+     "key": "s4",
+     "relation": "invented",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "a fraud",
+     "object": "the sign",
+     "subject_group": "OCC.SALUDADOR",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "embustero",
+       "against": false
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Las notas que muestran de su virtud, esto es, la rueda de Santa Catalina en el cielo de la boca, y la imagen de un Crucifixo debaxo de la lengua",
+     "same_as": [
+      "PO-4c9062d9efaa"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "todo es mera impostura",
+     "same_as": [
+      "PO-4c9062d9efaa"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no vi otra cosa que dichos lineamentos naturales"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "invencion de algun embustero",
+     "same_as": [
+      "PO-2e64c1ee77f6"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "A mark on the body makes a man a saludador for those who believe, and the author takes the mark away",
+     "why_en": "«Notas que muestran de su virtud» against «mera impostura»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "for-a-dozen-reales",
+   "work_passages": [
+    "WP-1dc8a7ce73ca"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The wheel can be bought.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Dictionary of the French Academy"
+      }
+     ],
+     "words": "son meros embusteros"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "our saludadores",
+     "object": "mere frauds",
+     "subject_group": "OCC.SALUDADOR",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "meros embusteros",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "have",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the saludadores",
+     "object": "the wheel printed on them by art",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s3",
+     "relation": "had",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the saludador with the wheel on his chest",
+     "subject_ids": [
+      "CH-8272b8c736c4"
+     ],
+     "object": "the wheel on his chest",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s4",
+     "relation": "offered",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the saludador with the wheel on his chest",
+     "subject_ids": [
+      "CH-8272b8c736c4"
+     ],
+     "object": "to print it on another man for a dozen reales",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s5",
+     "relation": "had set up",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "another man",
+     "object": "as a saludador",
+     "subject_group": "OCC.SALUDADOR",
+     "subject_ids": [
+      "CH-182cf33791a0"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "son meros embusteros",
+     "same_as": [
+      "PO-0fd56730fb37"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "la imagen de la rueda de Santa Catalina se la imprimen con arte"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "un Saludador que tenia dicha rueda en el pecho",
+     "same_as": [
+      "PO-cb19afba4c32"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "le ofreció imprimírsela tambien á él por una docena de reales",
+     "same_as": [
+      "PO-cb19afba4c32"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "á otro hombre, que tambien se habia metido á Saludador",
+     "same_as": [
+      "PO-cb19afba4c32"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "always-low-people",
+   "work_passages": [
+    "WP-72bdc6a34bb3"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Rank as an argument.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the power",
+     "object": "a natural one"
+    },
+    {
+     "key": "s2",
+     "relation": "is always found",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the power",
+     "object": "in low people",
+     "subject_group": "OCC.SALUDADOR",
+     "ideas": [
+      {
+       "idea": "despised",
+       "word": "gente baxa",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "some gentlemen",
+     "object": "saludadores",
+     "object_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s4",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the saludadores",
+     "object": "many",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s4",
+     "to": "s3",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "Si fuese virtud natural"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "residir ésta siempre en gente baxa",
+     "same_as": [
+      "PO-2d9be4454a04"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no vemos algunos Caballeros que lo sean"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Siendo tantos los Saludadores"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Siendo tantos los Saludadores, ¿cómo no vemos algunos Caballeros que lo sean?"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "That they are all low people is the proof, and nobody asks why gentlemen do not need such a trade",
+     "why_en": "The question is put as if it answered itself",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "nobody-may-be-believed-guilty-without-proof",
+   "work_passages": [
+    "WP-32ff7c781e41"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The defence.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "may be believed",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "anybody",
+     "object": "to have a pact with the devil without constant proof",
+     "norm": "must"
+    },
+    {
+     "key": "s2",
+     "relation": "such proof",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "there is",
+     "object": "of the saludadores",
+     "object_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s3",
+     "relation": "cure",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the saludadores",
+     "object": "by a pact with the devil",
+     "subject_group": "OCC.SALUDADOR",
+     "ideas": [
+      {
+       "idea": "devilish",
+       "word": "pacto con el demonio",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "attributing so atrocious a crime without proof",
+     "object": "a very grave wrong"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s3",
+     "from_denied": true,
+     "to_denied": true
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s1"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "forbids",
+     "words": "De nadie se debe, ni puede creer que tenga pacto con el demonio, sin que haya prueba constante de ello"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no hay tal prueba respecto de los Saludadores"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no se debe, ni puede creer que estos curen por pacto con el demonio",
+     "same_as": [
+      "PO-b089e9266cda"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "se haria una gravísima injuria en atribuir al que se supone reo un delito tan atroz sin bastante prueba"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "no hay tal prueba respecto de los Saludadores: luego no se debe, ni puede creer que estos curen por pacto con el demonio",
+     "same_as": [
+      "PO-b089e9266cda"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "porque se haria una gravísima injuria en atribuir al que se supone reo un delito tan atroz sin bastante prueba"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "He defends them from the crime that could take them to the Inquisition, and leaves them the lesser one",
+     "why_en": "Later he says that they are frauds",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "as-rustic-people",
+   "work_passages": [
+    "WP-889f83fd0a11"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The pact that they might not know about.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "whoever might answer the author"
+      },
+      {
+       "role": "addressee",
+       "who": "the author"
+      }
+     ],
+     "words": "el pacto es implicito, é ignorado de los que obran con él"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the pact",
+     "object": "implicit and unknown to those who act by it"
+    },
+    {
+     "key": "s2",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the saludadores",
+     "object": "rustic people",
+     "subject_group": "OCC.SALUDADOR",
+     "ideas": [
+      {
+       "idea": "rustic",
+       "word": "gente rústica",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "can tell",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "the saludadores",
+     "object": "which practices are superstitious",
+     "subject_group": "OCC.SALUDADOR",
+     "ideas": [
+      {
+       "idea": "dull",
+       "word": "no distinguen",
+       "against": true
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s3",
+     "to_denied": true
+    },
+    {
+     "key": "s4",
+     "relation": "holds",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "this answer",
+     "object": "-"
+    },
+    {
+     "key": "s5",
+     "relation": "are examined",
+     "kind": "undergoes",
+     "holds": "often",
+     "subject": "the saludadores",
+     "object": "by the bishops or by the Holy Office",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s5",
+     "to": "s4",
+     "to_denied": true
+    },
+    {
+     "key": "s6",
+     "relation": "consult",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the saludadores",
+     "object": "learned men",
+     "subject_group": "OCC.SALUDADOR",
+     "norm": "must"
+    },
+    {
+     "key": "s7",
+     "relation": "be punished",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the saludadores",
+     "object": "as if they used the pact knowingly",
+     "subject_group": "OCC.SALUDADOR",
+     "norm": "must"
+    },
+    {
+     "key": "s8",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "their ignorance",
+     "object": "guilty"
+    },
+    {
+     "key": "l3",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s8",
+     "to": "s7"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "el pacto es implicito, é ignorado de los que obran con él"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "como gente rústica",
+     "same_as": [
+      "PO-429553c0dca7"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no distinguen quáles prácticas son supersticiosas, y quáles no",
+     "same_as": [
+      "PO-429553c0dca7"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "como gente rústica, no distinguen quáles prácticas son supersticiosas",
+     "same_as": [
+      "PO-429553c0dca7"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "esta solucion no há lugar"
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "los Saludadores por lo comun son exâminados, ó por los señores Obispos, ó por el Santo Tribunal"
+    },
+    {
+     "key": "c7",
+     "saying": "y0",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "esta solucion no há lugar, porque los Saludadores por lo comun son exâminados, ó por los señores Obispos, ó por el Santo Tribunal"
+    },
+    {
+     "key": "c8",
+     "saying": "y0",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "deben consultar á hombres doctos que los desengañen"
+    },
+    {
+     "key": "c9",
+     "saying": "y0",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "deben ser castigados, como si á sabiendas usasen de pacto",
+     "same_as": [
+      "PO-9f247c6d7e98"
+     ]
+    },
+    {
+     "key": "c10",
+     "saying": "y0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "su ignorancia es culpable"
+    },
+    {
+     "key": "c11",
+     "saying": "y0",
+     "statement": "l3",
+     "stance": "affirms",
+     "words": "ya su ignorancia es culpable, y deben ser castigados",
+     "same_as": [
+      "PO-9f247c6d7e98"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "for-a-wretched-gain",
+   "work_passages": [
+    "WP-7cf31138209b"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The lesser of two crimes.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the saludadores",
+     "object": "frauds",
+     "subject_group": "OCC.SALUDADOR",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "embusteros",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "pretend",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "the saludadores",
+     "object": "to have a power that they do not have",
+     "subject_group": "OCC.SALUDADOR",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "fingen",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "do it",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "they",
+     "object": "for a wretched gain",
+     "subject_group": "OCC.SALUDADOR",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "mísera ganancia",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "fraud",
+     "object": "a much lesser crime than the pact"
+    },
+    {
+     "key": "s5",
+     "relation": "oblige us",
+     "kind": "undergoes",
+     "holds": "by_nature",
+     "subject": "charity and justice",
+     "object": "to believe the lesser crime",
+     "norm": "must"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s2"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "son unos embusteros",
+     "same_as": [
+      "PO-1dacf07a593a"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "fingen tener una virtud curativa que no tienen",
+     "same_as": [
+      "PO-1dacf07a593a"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "por la mísera ganancia",
+     "same_as": [
+      "PO-1dacf07a593a"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "aunque este tambien es delito, es mucho menor que el otro"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "la caridad, y la justicia nos obligan á creer el menor"
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "por la mísera ganancia fingen tener una virtud curativa que no tienen",
+     "same_as": [
+      "PO-1dacf07a593a"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "Calling them frauds is offered as an act of charity",
+     "why_en": "«La caridad, y la justicia nos obligan»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "the-page-died",
+   "work_passages": [
+    "WP-39d26e2f7027"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A case in Oviedo.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "one of the two saludadores"
+      }
+     ],
+     "words": "no le habian dexado obrar"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was bitten",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the page of the bishop of Oviedo",
+     "subject_ids": [
+      "CH-3d8247167a7b"
+     ],
+     "object": "by a rabid dog"
+    },
+    {
+     "key": "s2",
+     "relation": "were called",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "two saludadores",
+     "object": "-",
+     "subject_group": "OCC.SALUDADOR",
+     "amount": "2"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the most famous saludador of the Principality",
+     "subject_ids": [
+      "CH-73e351172225"
+     ],
+     "object": "the most famous in the Principality",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s4",
+     "relation": "did",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "both",
+     "object": "their arts",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s5",
+     "relation": "died",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "the page of the bishop of Oviedo",
+     "subject_ids": [
+      "CH-3d8247167a7b"
+     ],
+     "object": "raging"
+    },
+    {
+     "key": "s6",
+     "relation": "had let",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "they",
+     "object": "him work"
+    },
+    {
+     "key": "s7",
+     "relation": "keep up",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the saludadores",
+     "object": "their name among the common people with lies",
+     "subject_group": "OCC.SALUDADOR",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "mentiras",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "ever have",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the saludadores",
+     "object": "a happy result",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s8",
+     "to": "s7",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "un Page del Señor Obispo de esta Santa Iglesia, hoy electo para la de la Puebla de los Angeles, fue mordido de un perro rabioso"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "fueron llamados dos Saludadores",
+     "same_as": [
+      "PO-61e8e3396bf4"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "uno de ellos el mas famoso que hay en este Principado",
+     "same_as": [
+      "PO-61e8e3396bf4"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "hicieron entrambos sus habilidades",
+     "same_as": [
+      "PO-61e8e3396bf4"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "el enfermo murió rabiando"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "no le habian dexado obrar"
+    },
+    {
+     "key": "c7",
+     "saying": "y0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "Con estas, y semejantes mentiras mantienen su opinion en el vulgo",
+     "same_as": [
+      "PO-6f4afba44ad0"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y0",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "nunca logren feliz suceso"
+    },
+    {
+     "key": "c9",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "mantienen su opinion en el vulgo, aunque nunca logren feliz suceso",
+     "same_as": [
+      "PO-6f4afba44ad0"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c6",
+     "says_en": "The saludador gives his own reason for the failure, and the author counts it as a lie",
+     "why_en": "«Con estas, y semejantes mentiras»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "the-cow",
+   "work_passages": [
+    "WP-463b9ef1b737"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A case in a village.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "dared",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the most famous saludador of the Principality",
+     "subject_ids": [
+      "CH-73e351172225"
+     ],
+     "object": "to go into the yard where the cow was",
+     "subject_group": "OCC.SALUDADOR",
+     "ideas": [
+      {
+       "idea": "fearful",
+       "word": "no se atrevió",
+       "against": true
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "blew",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the most famous saludador of the Principality",
+     "subject_ids": [
+      "CH-73e351172225"
+     ],
+     "object": "through the half-open door",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s3",
+     "relation": "was killed",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the cow",
+     "object": "with a shotgun"
+    },
+    {
+     "key": "s4",
+     "relation": "were",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "his blowing and his prayers",
+     "object": "of use"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s3",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no se atrevió á entrar en el corral donde estaba la baca",
+     "same_as": [
+      "PO-dcaf64d1f632"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "entreabrir un poco la puerta, y desde allí soplar, y mas soplar"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "se tomó la providencia de matar la baca de un escopetazo"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no aprovechando nada, ni sus soplos, ni sus deprecaciones"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "no aprovechando nada, ni sus soplos, ni sus deprecaciones, se tomó la providencia de matar la baca de un escopetazo"
+    }
+   ]
+  },
+  {
+   "key": "their-farce",
+   "work_passages": [
+    "WP-72f3efaa784e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "What they do with healthy cattle.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "a gentleman of the Principality"
+      },
+      {
+       "role": "addressee",
+       "who": "the author"
+      }
+     ],
+     "words": "su farándula consiste en que quando los llaman para visitar alguna porcion de ganado"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "what the saludadores do",
+     "object": "a farce",
+     "subject_group": "OCC.SALUDADOR",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "farándula",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "point out",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the saludadores",
+     "object": "animals that they say are ill, among quite healthy cattle",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s3",
+     "relation": "blow on them and bless them",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the saludadores",
+     "object": "-",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s4",
+     "relation": "receive",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the saludadores",
+     "object": "their reward",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s5",
+     "relation": "believes",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the owner",
+     "object": "that he owes their life to the power of the saludador",
+     "object_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s6",
+     "relation": "died",
+     "kind": "becomes",
+     "holds": "not_said",
+     "subject": "those animals",
+     "object": "-"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s6",
+     "to": "s5",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "su farándula consiste",
+     "same_as": [
+      "PO-a8de7ae5d224"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "aunque esté todo sanísimo, y sin sospecha de rabia, señalan tales, ó tales cabezas, que dicen estan dañadas"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "sóplanlas, y bendícenlas"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "reciben su gratificacion"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "cree que debe la vida de ellos á la virtud del Saludador"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "aquellos animales no murieron"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "como despues el dueño ve que aquellos animales no murieron, cree que debe la vida de ellos á la virtud del Saludador"
+    }
+   ]
+  },
+  {
+   "key": "i-have-no-other-trade",
+   "work_passages": [
+    "WP-42cff1c31098"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A saludador speaks of his trade.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El saludador que estaba preso",
+       "id": "CH-49573f7ac828"
+      },
+      {
+       "role": "addressee",
+       "who": "the other prisoners"
+      }
+     ],
+     "words": "Señores mios, Vmds. dicen la verdad"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "begged",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the saludador who was in prison",
+     "subject_ids": [
+      "CH-49573f7ac828"
+     ],
+     "object": "the gaoler to let him out on a feast day to bless the people",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s2",
+     "relation": "offered",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the saludador who was in prison",
+     "subject_ids": [
+      "CH-49573f7ac828"
+     ],
+     "object": "to share the money with him"
+    },
+    {
+     "key": "s3",
+     "relation": "tell",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the other prisoners",
+     "object": "the truth"
+    },
+    {
+     "key": "s4",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the saludador who was in prison",
+     "subject_ids": [
+      "CH-49573f7ac828"
+     ],
+     "object": "another trade to live from",
+     "subject_group": "OCC.SALUDADOR",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "no tengo otro oficio de qué vivir",
+       "against": true
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "went into",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "the saludador who was in prison",
+     "subject_ids": [
+      "CH-49573f7ac828"
+     ],
+     "object": "this trade on a friend's advice",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s6",
+     "relation": "lived",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "his friend",
+     "object": "from the same fraud",
+     "subject_group": "OCC.SALUDADOR",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "embuste",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "the saludador who was in prison",
+     "subject_ids": [
+      "CH-49573f7ac828"
+     ],
+     "object": "very well"
+    },
+    {
+     "key": "s8",
+     "relation": "earns",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the saludador who was in prison",
+     "subject_ids": [
+      "CH-49573f7ac828"
+     ],
+     "object": "what he needs for the week by blowing on feast days",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s5",
+     "from_denied": true
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s8",
+     "to": "s7"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "instaba con importunos ruegos al Carcelero, sobre que le dexase salir un dia de fiesta á saludar"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "ofreciendo partir con él el dinero que habia de sacar"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Vmds. dicen la verdad"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "yo no tengo otro oficio de qué vivir",
+     "same_as": [
+      "PO-b20156ab4822"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "me metí á este por induccion, y consejo de un amigo mio",
+     "same_as": [
+      "PO-b20156ab4822"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "se sustentaba con el mismo embuste",
+     "same_as": [
+      "PO-c4011f63eb17"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "me hallo lindamente"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "con soplar los dias de fiesta gano lo que he menester para holgar, comer, y beber toda la semana"
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "como yo no tengo otro oficio de qué vivir, me metí á este",
+     "same_as": [
+      "PO-b20156ab4822"
+     ]
+    },
+    {
+     "key": "c10",
+     "saying": "y1",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "me hallo lindamente, porque con soplar los dias de fiesta gano lo que he menester"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "The only saludador who explains himself gives need as the reason, and not a gift",
+     "why_en": "His words come through his fellow prisoners, Reyes and Feijoo",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "his-father-and-grandfather",
+   "work_passages": [
+    "WP-1b3a7a005157"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The examination at Tornabacas.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Francisco Ribera"
+      },
+      {
+       "role": "addressee",
+       "who": "El saludador examinado en Tornabacas",
+       "id": "CH-182cf33791a0"
+      }
+     ],
+     "words": "Preguntado sobre la rueda de Santa Catalina"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El saludador examinado en Tornabacas",
+       "id": "CH-182cf33791a0"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Francisco Ribera"
+      }
+     ],
+     "words": "se habia metido á Saludador solo porque su padre, y abuelo habian exercido este ministerio",
+     "answers": "y3"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the father of the man examined"
+      },
+      {
+       "role": "addressee",
+       "who": "El saludador examinado en Tornabacas",
+       "id": "CH-182cf33791a0"
+      }
+     ],
+     "words": "la tenia en una parte secreta del cuerpo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "became",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "the saludador examined in Tornabacas",
+     "subject_ids": [
+      "CH-182cf33791a0"
+     ],
+     "object": "a saludador",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s2",
+     "relation": "had practised",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "his father and grandfather",
+     "object": "this ministry",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s1"
+    },
+    {
+     "key": "s3",
+     "relation": "had noticed",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the saludador examined in Tornabacas",
+     "subject_ids": [
+      "CH-182cf33791a0"
+     ],
+     "object": "any sign of such a grace in himself",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s4",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the saludador examined in Tornabacas",
+     "subject_ids": [
+      "CH-182cf33791a0"
+     ],
+     "object": "Saint Catherine's wheel",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s5",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "his father",
+     "object": "the wheel in a secret part of his body"
+    },
+    {
+     "key": "s6",
+     "relation": "had ever seen",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the saludador examined in Tornabacas",
+     "subject_ids": [
+      "CH-182cf33791a0"
+     ],
+     "object": "it"
+    },
+    {
+     "key": "s7",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the account of the examination",
+     "object": "the same idea of these people",
+     "object_group": "OCC.SALUDADOR"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "se habia metido á Saludador",
+     "same_as": [
+      "PO-006795964953"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "su padre, y abuelo habian exercido este ministerio",
+     "same_as": [
+      "PO-006795964953"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "se habia metido á Saludador solo porque su padre, y abuelo habian exercido este ministerio",
+     "same_as": [
+      "PO-006795964953"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no habia conocido en sí seña alguna de tener tal gracia",
+     "same_as": [
+      "PO-f4f880c749ab"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "confesó que no la tenia"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "questions",
+     "words": "Preguntado sobre la rueda de Santa Catalina"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "la tenia en una parte secreta del cuerpo"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "nunca se la habia visto"
+    },
+    {
+     "key": "c9",
+     "saying": "y0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "nos da la misma idea de esta gente"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y3",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "He says that he does not have it.",
+     "answer": "y1",
+     "words": "confesó que no la tenia"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "The trade passes from father to son, and the mark is always on somebody else",
+     "why_en": "Neither he nor anybody he saw has the wheel",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "not-a-bitch-but-a-dog",
+   "work_passages": [
+    "WP-defa1744b34b"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A joke told by Ribera.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El saludador que confunde un perro con una perra",
+       "id": "CH-eb671540afc6"
+      },
+      {
+       "role": "addressee",
+       "who": "those present"
+      }
+     ],
+     "words": "Aquella perra está preñada, parirá siete cachorros, y los cinco rabiarán."
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the owner of the dog"
+      },
+      {
+       "role": "addressee",
+       "who": "El saludador que confunde un perro con una perra",
+       "id": "CH-eb671540afc6"
+      }
+     ],
+     "words": "No es perra, sino perro."
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El saludador que confunde un perro con una perra",
+       "id": "CH-eb671540afc6"
+      },
+      {
+       "role": "addressee",
+       "who": "the owner of the dog"
+      }
+     ],
+     "words": "Si es perro, en verdad que va bien harto."
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "will bear",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "that bitch",
+     "object": "seven puppies, and five will have rabies"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the animal",
+     "object": "a bitch"
+    },
+    {
+     "key": "s3",
+     "relation": "was troubled",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the saludador who takes a dog for a bitch",
+     "subject_ids": [
+      "CH-eb671540afc6"
+     ],
+     "object": "-",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "the dog",
+     "object": "well fed"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "parirá siete cachorros, y los cinco rabiarán"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "No es perra, sino perro"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "Nada se turbó por eso el buen Saludador",
+     "same_as": [
+      "PO-5108f9e583a9"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "va bien harto"
+    }
+   ],
+   "markers": [
+    {
+     "words": "el buen Saludador",
+     "effect": "contrary_to_fact",
+     "reach": [
+      {
+       "stance": "c3",
+       "sure": "stated"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "the-bishops-approve-them",
+   "work_passages": [
+    "WP-512bc483a2d2"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "What the approval means.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "only frees",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "subject": "the approval of the bishops and the Inquisition",
+     "object": "them from the crime of superstition",
+     "object_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s2",
+     "relation": "is obliged",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the Holy Office",
+     "object": "to exterminate all frauds",
+     "object_group": "OCC.SALUDADOR",
+     "norm": "must",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "embusteros",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is obliged",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the Holy Office",
+     "object": "to exterminate the superstitious and those suspect in the faith",
+     "norm": "must"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s2",
+     "to": "s3",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "esta aprobacion solo es respectiva á eximirlos del crimen de supersticion"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no es de su obligacion exterminar á todos embusteros",
+     "same_as": [
+      "PO-8dfd0d54f201"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "sí solo á los supersticiosos, ó delinqüentes en otra especie de pecado, que los constituya sospechosos en la Fé",
+     "same_as": [
+      "PO-8dfd0d54f201"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "no es de su obligacion exterminar á todos embusteros, sí solo á los supersticiosos",
+     "same_as": [
+      "PO-8dfd0d54f201"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "He answers those who point to the licences that the saludadores carry: to be approved is not to be believed",
+     "why_en": "The page before gives the approval as the first argument against him",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "it-suits-them-better",
+   "work_passages": [
+    "WP-b4c00fa00833"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Fraud or the devil.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "that we do not believe the saludadores",
+     "object": "good for themselves",
+     "object_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s2",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the saludadores",
+     "object": "mere frauds",
+     "subject_group": "OCC.SALUDADOR",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "meros embusteros",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "feign",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the saludadores",
+     "object": "by art that fire does not harm them",
+     "subject_group": "OCC.SALUDADOR",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "simulan",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "suits",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "being judged guilty of fraud",
+     "object": "them much better than of a pact with the devil",
+     "object_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s1"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Estáles, pues, bien á los mismos Saludadores el que no los creamos"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "son unos meros embusteros",
+     "same_as": [
+      "PO-e0fd2cbd0c14"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "con artificio simulan la indemnidad del fuego que no gozan"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "harto mas cuenta les tiene que los juzguemos delinqüentes en aquel, que en este"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "el que creamos que son unos meros embusteros, que con artificio simulan la indemnidad del fuego que no gozan; pues entre los dos males de embuste, ó pacto con el demonio, harto mas cuenta les tiene que los juzguemos delinqüentes en aquel"
+    }
+   ]
+  },
+  {
+   "key": "they-found-him-burnt",
+   "work_passages": [
+    "WP-46bb4b3808ca"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A story from Delrio, who cites Vairo.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "went into",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the saludador who went into the oven",
+     "subject_ids": [
+      "CH-e246aba7d554"
+     ],
+     "object": "the oven"
+    },
+    {
+     "key": "s2",
+     "relation": "shut",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "another man",
+     "object": "the door of the oven"
+    },
+    {
+     "key": "s3",
+     "relation": "was found",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the saludador who went into the oven",
+     "subject_ids": [
+      "CH-e246aba7d554"
+     ],
+     "object": "burnt"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "the saludador who went into the oven",
+     "subject_ids": [
+      "CH-e246aba7d554"
+     ],
+     "object": "a wretch",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s5",
+     "relation": "hoped",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the saludador who went into the oven",
+     "subject_ids": [
+      "CH-e246aba7d554"
+     ],
+     "object": "to come out very soon"
+    },
+    {
+     "key": "s6",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the man who shut the door",
+     "object": "cruelly rash"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "habiendo entrado uno"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "otro hombre cerró la puerta del horno"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "le hallaron quemado"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Aquel infeliz",
+     "same_as": [
+      "PO-d7b33ea5f7d9"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "debaxo de la esperanza de salir muy presto de él"
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "la cruel temeridad del asistente"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s1",
+     "what_en": "What happened to the man who shut the door",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "two-pieces-of-eight",
+   "work_passages": [
+    "WP-f471fc086c5b"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A bet.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "bet",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "a friend of the author",
+     "object": "two pieces of eight that he would not do it if his feet were washed"
+    },
+    {
+     "key": "s2",
+     "relation": "drew back",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the saludador of the bet",
+     "subject_ids": [
+      "CH-d0411b5423c2"
+     ],
+     "object": "-",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s3",
+     "relation": "refused",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the saludador of the bet",
+     "subject_ids": [
+      "CH-d0411b5423c2"
+     ],
+     "object": "the trial with frivolous excuses",
+     "subject_group": "OCC.SALUDADOR",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "frívolas escusas",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "had",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "the saludador of the bet",
+     "subject_ids": [
+      "CH-d0411b5423c2"
+     ],
+     "object": "some protection on his soles",
+     "subject_group": "OCC.SALUDADOR"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "le apostó dos reales de á ocho á que no lo hacia, como le permitiese lavarle antes las plantas de los pies á su gusto"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "el Saludador retrocedió",
+     "same_as": [
+      "PO-71cea0eeb1b5"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "negándose á la prueba con frívolas escusas",
+     "same_as": [
+      "PO-71cea0eeb1b5"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "ninguno de los que estaban presentes dudó de que trahía algun defensivo en las plantas"
+    }
+   ]
+  },
+  {
+   "key": "a-saludador-from-elsewhere",
+   "work_passages": [
+    "WP-29ba402d4886"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The smoke of the bar.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "walked",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the saludador from elsewhere, in Villaviciosa",
+     "subject_ids": [
+      "CH-1e5fd732e7bf"
+     ],
+     "object": "over the burning bar",
+     "subject_group": "OCC.SALUDADOR",
+     "ideas": [
+      {
+       "idea": "outsider",
+       "word": "forastero",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "what burned",
+     "object": "his flesh or his calluses"
+    },
+    {
+     "key": "s3",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "what burned",
+     "object": "some paste put on"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "la prueba de pasar la barra encendida, que hizo un Saludador forastero",
+     "same_as": [
+      "PO-66778550b4eb"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "lo que se quemaba no era la carne, ó callos del Saludador"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "sino alguna pasta sobreañadida"
+    }
+   ]
+  },
+  {
+   "key": "not-to-be-believed-lightly",
+   "work_passages": [
+    "WP-73462c220560"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "What the author wants.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "what he has said",
+     "object": "a final sentence"
+    },
+    {
+     "key": "s2",
+     "relation": "believe",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "people",
+     "object": "the saludadores lightly",
+     "object_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s3",
+     "relation": "be tested",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "their power",
+     "object": "with rigour"
+    },
+    {
+     "key": "s4",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "one among thousands",
+     "object": "the grace of curing rabies",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s5",
+     "relation": "believe",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "people",
+     "object": "it without proof from the cures and from an exemplary life"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "Yo no pretendo que todo lo que llevo dicho se reciba como una sentencia difinitiva"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "forbids",
+     "words": "no creer á los Saludadores de ligero",
+     "same_as": [
+      "PO-871c86d9e8d9"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "que se hagan los experimentos de su ostentada virtud con rigor"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "leaves_open",
+     "words": "Posible es que entre millares haya alguno que tenga gracia gratis data curativa de la rabia",
+     "same_as": [
+      "PO-c89c3e689f76"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "forbids",
+     "words": "esto no se ha de creer á menos que lo acrediten los efectos de la curacion, y la vida exemplar del sugeto"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "After denying it to all of them he leaves one door open",
+     "why_en": "«Posible es que entre millares haya alguno»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "the-seventh-brother",
+   "work_passages": [
+    "WP-e926ffc31f0b"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Another power that comes by birth.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the common people"
+      }
+     ],
+     "words": "virtud curativa de la rabia, ó de los lamparones"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "have",
+     "kind": "tied",
+     "holds": "by_nature",
+     "subject": "those born after six brothers",
+     "object": "the power to cure rabies or scrofula"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "attributing the power to them",
+     "object": "most ridiculous and vain"
+    },
+    {
+     "key": "s3",
+     "relation": "touched and blessed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the two seventh brothers",
+     "subject_ids": [
+      "CH-21bf7c93b181"
+     ],
+     "object": "a young lady ill with scrofula"
+    },
+    {
+     "key": "s4",
+     "relation": "got",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "the young lady",
+     "object": "worse"
+    },
+    {
+     "key": "s5",
+     "relation": "hinder",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the magistrates of Church and State",
+     "object": "this",
+     "norm": "must"
+    },
+    {
+     "key": "s6",
+     "relation": "cure",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the seventh brothers",
+     "object": "-"
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "what they do",
+     "object": "fraud, if they do not cure"
+    },
+    {
+     "key": "s8",
+     "relation": "is involved",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "an implicit pact",
+     "object": "if they do cure"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s7",
+     "to": "s5"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "virtud curativa de la rabia, ó de los lamparones, á los que nacen despues de otros seis hermanos varones",
+     "same_as": [
+      "PO-66283c97fdd9"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "no hay cosa mas ridícula, ni mas vana, que atribuir"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "á quien tocaron, y bendixeron los dos"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "aun se le fue agravando despues"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "Esto lo deben estorvar los Magistrados Eclesiásticos, y Seculares",
+     "same_as": [
+      "PO-eb847f51aea3"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "es cierto que no curan"
+    },
+    {
+     "key": "c7",
+     "saying": "y0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "si no curan (como es cierto que no curan) es embuste"
+    },
+    {
+     "key": "c8",
+     "saying": "y0",
+     "statement": "s8",
+     "stance": "conditional",
+     "words": "si curan, interviene pacto implícito"
+    },
+    {
+     "key": "c9",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Esto lo deben estorvar los Magistrados Eclesiásticos, y Seculares: porque si no curan (como es cierto que no curan) es embuste",
+     "same_as": [
+      "PO-eb847f51aea3"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "They are guilty whether they cure or not",
+     "why_en": "Fraud in one case and a pact in the other",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "all-humbugs",
+   "work_passages": [
+    "WP-11400842287e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A missionary has the last word.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Fray Bernabé de Uzeda",
+       "id": "CH-330f1170ce9d"
+      },
+      {
+       "role": "addressee",
+       "who": "the author"
+      }
+     ],
+     "words": "habia conocido á muchos, y todos patarateros"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "had known",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Fray Bernabé de Uzeda",
+     "subject_ids": [
+      "CH-330f1170ce9d"
+     ],
+     "object": "many saludadores",
+     "object_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s2",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the saludadores",
+     "object": "humbugs, all of them",
+     "subject_group": "OCC.SALUDADOR",
+     "amount": "all",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "patarateros",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "go",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "saludadores and goblins",
+     "object": "side by side",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s4",
+     "relation": "had ever found",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Fray Bernabé de Uzeda",
+     "subject_ids": [
+      "CH-330f1170ce9d"
+     ],
+     "object": "any truth in either"
+    },
+    {
+     "key": "s5",
+     "relation": "there are",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "for one true energumen",
+     "object": "thousands of feigned ones"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s3",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "habia conocido á muchos",
+     "same_as": [
+      "PO-cbb5f7decaa8"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "todos patarateros",
+     "same_as": [
+      "PO-cbb5f7decaa8"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Saludadores, y Duendes corrian parejas"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "nunca habia hallado verdad alguna ni en uno, ni en otro"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "para uno que hay verdadero, llegan á millares los fingidos"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Saludadores, y Duendes corrian parejas, porque nunca habia hallado verdad alguna ni en uno, ni en otro"
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "the narrator",
+   "name_es": "Benito Jerónimo Feijoo, el autor",
+   "name_en": "The narrator",
+   "stands": "other"
+  },
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "the Spanish moral theologians",
+   "name_es": "Los teólogos morales españoles",
+   "name_en": "The Spanish moral theologians",
+   "stands": "other"
+  },
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "the saludadores",
+   "name_es": "Los saludadores",
+   "name_en": "The saludadores",
+   "stands": "own"
+  },
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "the Dictionary of the French Academy",
+   "name_es": "El Diccionario de la Academia Francesa",
+   "name_en": "The Dictionary of the French Academy",
+   "stands": "other"
+  },
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "whoever might answer the author",
+   "name_es": "Quien pudiera replicar al autor",
+   "name_en": "Whoever might answer the author",
+   "stands": "other"
+  },
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "one of the two saludadores",
+   "name_es": "Uno de los dos saludadores",
+   "name_en": "One of the two saludadores",
+   "stands": "own"
+  },
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "a gentleman of the Principality",
+   "name_es": "Un caballero del Principado",
+   "name_en": "A gentleman of the Principality",
+   "stands": "other"
+  },
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "El saludador que estaba preso",
+   "name_es": "El saludador que estaba preso",
+   "name_en": "The saludador who was in prison",
+   "stands": "own"
+  },
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "doctor Francisco Ribera",
+   "name_es": "El doctor Francisco Ribera",
+   "name_en": "Doctor Francisco Ribera",
+   "stands": "other"
+  },
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "El saludador examinado en Tornabacas",
+   "name_es": "El saludador examinado en Tornabacas",
+   "name_en": "The saludador examined in Tornabacas",
+   "stands": "own"
+  },
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "the father of the man examined",
+   "name_es": "El padre del examinado",
+   "name_en": "The father of the man examined",
+   "stands": "own"
+  },
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "El saludador que confunde un perro con una perra",
+   "name_es": "El saludador que confunde un perro con una perra",
+   "name_en": "The saludador who takes a dog for a bitch",
+   "stands": "own"
+  },
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "the owner of the dog",
+   "name_es": "El dueño del perro",
+   "name_en": "The owner of the dog",
+   "stands": "other"
+  },
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "the common people",
+   "name_es": "El vulgo",
+   "name_en": "The common people",
+   "stands": "other"
+  },
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "Fray Bernabé de Uzeda",
+   "name_es": "Fray Bernabé de Uzeda",
+   "name_en": "Fray Bernabé de Uzeda",
+   "stands": "other"
+  }
+ ],
+ "voice_people": [
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "El saludador que estaba preso",
+   "id": "CH-49573f7ac828",
+   "how": "is"
+  },
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "El saludador examinado en Tornabacas",
+   "id": "CH-182cf33791a0",
+   "how": "is"
+  },
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "El saludador que confunde un perro con una perra",
+   "id": "CH-eb671540afc6",
+   "how": "is"
+  },
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "Fray Bernabé de Uzeda",
+   "id": "CH-330f1170ce9d",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "character": "CH-49573f7ac828",
+   "rank": "commoner",
+   "living": "healing",
+   "words": {
+    "rank": "yo no tengo otro oficio de qué vivir",
+    "living": "con soplar los dias de fiesta gano"
+   }
+  },
+  {
+   "character": "CH-182cf33791a0",
+   "rank": "commoner",
+   "living": "healing",
+   "words": {
+    "living": "se habia metido á Saludador"
+   }
+  },
+  {
+   "character": "CH-73e351172225",
+   "rank": "commoner",
+   "living": "healing",
+   "words": {
+    "living": "hicieron entrambos sus habilidades"
+   },
+   "why_en": "He goes about with the trade of saludador, and nothing is said of his birth"
+  },
+  {
+   "character": "CH-8272b8c736c4",
+   "rank": "commoner",
+   "living": "healing",
+   "words": {
+    "living": "un Saludador que tenia dicha rueda"
+   },
+   "why_en": "He goes about with the trade of saludador, and nothing is said of his birth"
+  },
+  {
+   "character": "CH-eb671540afc6",
+   "rank": "commoner",
+   "living": "healing",
+   "words": {
+    "living": "el buen Saludador"
+   },
+   "why_en": "He goes about with the trade of saludador, and nothing is said of his birth"
+  },
+  {
+   "character": "CH-e246aba7d554",
+   "rank": "commoner",
+   "living": "healing",
+   "why_en": "The page before tells that he had become a saludador; nothing is said of his birth"
+  },
+  {
+   "character": "CH-1e5fd732e7bf",
+   "rank": "commoner",
+   "living": "healing",
+   "words": {
+    "living": "un Saludador forastero"
+   },
+   "why_en": "He goes about with the trade of saludador, and nothing is said of his birth"
+  },
+  {
+   "character": "CH-d0411b5423c2",
+   "rank": "commoner",
+   "living": "healing",
+   "words": {
+    "living": "ofrecerse un Saludador"
+   },
+   "why_en": "He goes about with the trade of saludador, and nothing is said of his birth"
+  },
+  {
+   "character": "CH-3d8247167a7b",
+   "rank": "not_stated",
+   "living": "service",
+   "words": {
+    "living": "un Page del Señor Obispo"
+   },
+   "why_en": "Nothing is said of his family"
+  },
+  {
+   "character": "CH-21bf7c93b181",
+   "rank": "not_stated",
+   "living": "not_stated",
+   "why_en": "Only that they touch and bless"
+  },
+  {
+   "character": "CH-330f1170ce9d",
+   "rank": "clergy",
+   "living": "church"
+  },
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "the narrator",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "learning"
+  },
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "the Spanish moral theologians",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "learning"
+  },
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "the saludadores",
+   "sex": "group",
+   "rank": "commoner",
+   "living": "healing"
+  },
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "the Dictionary of the French Academy",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "whoever might answer the author",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "one of the two saludadores",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "healing"
+  },
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "a gentleman of the Principality",
+   "sex": "male",
+   "rank": "noble",
+   "living": "not_stated"
+  },
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "doctor Francisco Ribera",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "learning"
+  },
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "the father of the man examined",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "healing"
+  },
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "the owner of the dog",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "work": "WK-bdc327e865ee",
+   "speaker": "the common people",
+   "sex": "group",
+   "rank": "commoner",
+   "living": "not_stated"
+  }
+ ],
+ "judgements": [
+  {
+   "record": "CH-49573f7ac828",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-182cf33791a0",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-73e351172225",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-8272b8c736c4",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-eb671540afc6",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-e246aba7d554",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "covers": "whole",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "CH-1e5fd732e7bf",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-d0411b5423c2",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-3d8247167a7b",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-21bf7c93b181",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-330f1170ce9d",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "PO-02b05436b42d",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-02b05436b42d",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-c6ce0ea96922",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-c6ce0ea96922",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "mixed",
+   "settled": "mixed",
+   "why_en": "The theologians hold both opinions."
+  },
+  {
+   "record": "PO-9c6dcd29c1b6",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-9c6dcd29c1b6",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-bd63bd16fe73",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-bd63bd16fe73",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "bad",
+   "why_en": "He repeats it to mock."
+  },
+  {
+   "record": "PO-6d7bfe05b6ec",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-6d7bfe05b6ec",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-cb46c907897e",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-cb46c907897e",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-e2286ae875aa",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-e2286ae875aa",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-9cf8bc262065",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-9cf8bc262065",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-258bff97295b",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-258bff97295b",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-9d69722e2e2b",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-9d69722e2e2b",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-4c9062d9efaa",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-4c9062d9efaa",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-2e64c1ee77f6",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-2e64c1ee77f6",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-0fd56730fb37",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-0fd56730fb37",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-cb19afba4c32",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-cb19afba4c32",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "No word here judges the deed."
+  },
+  {
+   "record": "PO-2d9be4454a04",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-2d9be4454a04",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-b089e9266cda",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-b089e9266cda",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-429553c0dca7",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-429553c0dca7",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-9f247c6d7e98",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-9f247c6d7e98",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-1dacf07a593a",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-1dacf07a593a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-61e8e3396bf4",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-61e8e3396bf4",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-6f4afba44ad0",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-6f4afba44ad0",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-dcaf64d1f632",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-dcaf64d1f632",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-a8de7ae5d224",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "He speaks of people who are not there."
+  },
+  {
+   "record": "PO-a8de7ae5d224",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-b20156ab4822",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-b20156ab4822",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-c4011f63eb17",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-c4011f63eb17",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "bad",
+   "why_en": "He admits that the power is not there."
+  },
+  {
+   "record": "PO-006795964953",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-006795964953",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-f4f880c749ab",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-f4f880c749ab",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "bad",
+   "why_en": "He admits that the power is not there."
+  },
+  {
+   "record": "PO-5108f9e583a9",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-5108f9e583a9",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-8dfd0d54f201",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-8dfd0d54f201",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-e0fd2cbd0c14",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-e0fd2cbd0c14",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-d7b33ea5f7d9",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-d7b33ea5f7d9",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "Bare pity."
+  },
+  {
+   "record": "PO-71cea0eeb1b5",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "He speaks of people who are not there."
+  },
+  {
+   "record": "PO-71cea0eeb1b5",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-66778550b4eb",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-66778550b4eb",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-871c86d9e8d9",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-871c86d9e8d9",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-c89c3e689f76",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-c89c3e689f76",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "A merit granted only to be limited at once."
+  },
+  {
+   "record": "PO-66283c97fdd9",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The words only say which brothers they are."
+  },
+  {
+   "record": "PO-66283c97fdd9",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "The words only say which brothers they are."
+  },
+  {
+   "record": "PO-eb847f51aea3",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "asks_power",
+   "settled": "tells",
+   "why_en": "He writes for readers and addresses no magistrate."
+  },
+  {
+   "record": "PO-eb847f51aea3",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-cbb5f7decaa8",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "He speaks of people who are not there."
+  },
+  {
+   "record": "PO-cbb5f7decaa8",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-d5fe3bf74e8b",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-d5fe3bf74e8b",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "bad",
+   "why_en": "To call the cure superstitious speaks against it."
+  },
+  {
+   "record": "SC-0479725c9b3b",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "self",
+   "settled": "self",
+   "why_en": "Here the words are their own boast."
+  },
+  {
+   "record": "SC-0479725c9b3b",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "good",
+   "why_en": "Here the words are their own boast."
+  },
+  {
+   "record": "SC-db1e73ccae02",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-db1e73ccae02",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-c9dec39a6d20",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-c9dec39a6d20",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-7cc1e6438941",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-7cc1e6438941",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-3606a62514bd",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-3606a62514bd",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-3cd2e979c9d1",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-3cd2e979c9d1",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-34c236c1b744",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-34c236c1b744",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-f647d9dbcba0",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-f647d9dbcba0",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-66736d8626b6",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-66736d8626b6",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-04299bcb6ada",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-04299bcb6ada",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-a9e74816475d",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-a9e74816475d",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-9e7055ea0110",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-9e7055ea0110",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-08f3a175e5bc",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-08f3a175e5bc",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-f24e324f60ab",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-f24e324f60ab",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-4c8a0db30876",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-4c8a0db30876",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-be13501409ba",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-be13501409ba",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-01f23cb39ddc",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-01f23cb39ddc",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-c05a14e43272",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-c05a14e43272",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-ff9a52b7cb84",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "He speaks of people who are not there."
+  },
+  {
+   "record": "SC-ff9a52b7cb84",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-370f9e0856b3",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-370f9e0856b3",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-ac6f96d189a2",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-ac6f96d189a2",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "bad",
+   "why_en": "He admits that the power is not there."
+  },
+  {
+   "record": "SC-e34bf07968ef",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-e34bf07968ef",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-09ec51d1ae7e",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-09ec51d1ae7e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-8c97729f5fd2",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "He speaks of people who are not there."
+  },
+  {
+   "record": "SC-8c97729f5fd2",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-d8e5f66e5e81",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-d8e5f66e5e81",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-a5f297112406",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "He speaks of people who are not there."
+  },
+  {
+   "record": "SC-a5f297112406",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  }
+ ],
+ "placed": [
+  {
+   "record": "SC-be24d5bcf6ab",
+   "words": "debaxo del nombre de Saludadores hacen profesion especial de curar la hydrophobia, ó mal de rabia",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-c1b0c27eb90e",
+   "words": "unos tienen aquella curacion por lícita",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-d5fe3bf74e8b",
+   "words": "otros por supersticiosa",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-2d6db19bb9d2",
+   "words": "entre los que se llaman Saludadores hay de todo",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-98c8ffa616d7",
+   "words": "los que se dicen Saludadores, ni curan por gracia, ni por desgracia particular",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-a8a88e2e53b8",
+   "words": "no tienen virtud alguna buena, ni mala para curar la rabia",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-1a4666916650",
+   "words": "si tienen alguna, no es particular, sino comun á todos los hombres",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-0479725c9b3b",
+   "words": "despues de echar buenos tragos tienen mas virtud",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-db1e73ccae02",
+   "words": "por buenos bebedores que sean",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-6cdc46b8cd81",
+   "words": "solo en España hay esta especie de Curanderos",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-c9dec39a6d20",
+   "words": "una gente que no es la mas virtuosa",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-7cc1e6438941",
+   "words": "está generalmente notada de beber vino con exceso",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-3606a62514bd",
+   "words": "gente que hace grangeria de ella",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-4b63f0aa2087",
+   "words": "reciben algo por via de limosna, no de paga",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-3cd2e979c9d1",
+   "words": "esta gracia solo reside en gente que necesita de limosna",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-ecca3979f5ac",
+   "words": "Las notas que muestran de su virtud, esto es, la rueda de Santa Catalina en el cielo de la boca, y la imagen de un Crucifixo debaxo de la lengua",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-34c236c1b744",
+   "words": "todo es mera impostura",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-f647d9dbcba0",
+   "words": "invencion de algun embustero",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-66736d8626b6",
+   "words": "son meros embusteros",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-f8436dfca5b1",
+   "words": "la imagen de la rueda de Santa Catalina se la imprimen con arte",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-f504c2a7f583",
+   "words": "un Saludador que tenia dicha rueda en el pecho",
+   "group": "OCC.SALUDADOR",
+   "about": "person"
+  },
+  {
+   "record": "SC-3fda1d3f5070",
+   "words": "le ofreció imprimírsela tambien á él por una docena de reales",
+   "group": "OCC.SALUDADOR",
+   "about": "person"
+  },
+  {
+   "record": "SC-6a25bdf6ae06",
+   "words": "á otro hombre, que tambien se habia metido á Saludador",
+   "group": "OCC.SALUDADOR",
+   "about": "person"
+  },
+  {
+   "record": "SC-04299bcb6ada",
+   "words": "residir ésta siempre en gente baxa",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-5a830a252a92",
+   "words": "Siendo tantos los Saludadores",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-a9e74816475d",
+   "words": "no se debe, ni puede creer que estos curen por pacto con el demonio",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-9e7055ea0110",
+   "words": "como gente rústica",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-08f3a175e5bc",
+   "words": "no distinguen quáles prácticas son supersticiosas, y quáles no",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-ad43f19fdeb4",
+   "words": "los Saludadores por lo comun son exâminados, ó por los señores Obispos, ó por el Santo Tribunal",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-801883bf14c9",
+   "words": "deben consultar á hombres doctos que los desengañen",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-087709eb2955",
+   "words": "deben ser castigados, como si á sabiendas usasen de pacto",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-f24e324f60ab",
+   "words": "son unos embusteros",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-4c8a0db30876",
+   "words": "fingen tener una virtud curativa que no tienen",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-be13501409ba",
+   "words": "por la mísera ganancia",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-f17c6ef4e935",
+   "words": "fueron llamados dos Saludadores",
+   "group": "OCC.SALUDADOR",
+   "about": "these"
+  },
+  {
+   "record": "SC-caa7839c8005",
+   "words": "uno de ellos el mas famoso que hay en este Principado",
+   "group": "OCC.SALUDADOR",
+   "about": "person"
+  },
+  {
+   "record": "SC-f037ff2a6967",
+   "words": "hicieron entrambos sus habilidades",
+   "group": "OCC.SALUDADOR",
+   "about": "these"
+  },
+  {
+   "record": "SC-01f23cb39ddc",
+   "words": "Con estas, y semejantes mentiras mantienen su opinion en el vulgo",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-85d77d878c88",
+   "words": "nunca logren feliz suceso",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-c05a14e43272",
+   "words": "no se atrevió á entrar en el corral donde estaba la baca",
+   "group": "OCC.SALUDADOR",
+   "about": "person"
+  },
+  {
+   "record": "SC-b8a24aba770c",
+   "words": "entreabrir un poco la puerta, y desde allí soplar, y mas soplar",
+   "group": "OCC.SALUDADOR",
+   "about": "person"
+  },
+  {
+   "record": "SC-ff9a52b7cb84",
+   "words": "su farándula consiste",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-9a41bd115464",
+   "words": "aunque esté todo sanísimo, y sin sospecha de rabia, señalan tales, ó tales cabezas, que dicen estan dañadas",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-dae692d55550",
+   "words": "sóplanlas, y bendícenlas",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-35d8fcb23c74",
+   "words": "reciben su gratificacion",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-a64ca11c99e0",
+   "words": "instaba con importunos ruegos al Carcelero, sobre que le dexase salir un dia de fiesta á saludar",
+   "group": "OCC.SALUDADOR",
+   "about": "person"
+  },
+  {
+   "record": "SC-370f9e0856b3",
+   "words": "yo no tengo otro oficio de qué vivir",
+   "group": "OCC.SALUDADOR",
+   "about": "person"
+  },
+  {
+   "record": "SC-fe057c809852",
+   "words": "me metí á este por induccion, y consejo de un amigo mio",
+   "group": "OCC.SALUDADOR",
+   "about": "person"
+  },
+  {
+   "record": "SC-ac6f96d189a2",
+   "words": "se sustentaba con el mismo embuste",
+   "group": "OCC.SALUDADOR",
+   "about": "person"
+  },
+  {
+   "record": "SC-3d5c42e19d94",
+   "words": "con soplar los dias de fiesta gano lo que he menester para holgar, comer, y beber toda la semana",
+   "group": "OCC.SALUDADOR",
+   "about": "person"
+  },
+  {
+   "record": "SC-f328c06c7b0c",
+   "words": "se habia metido á Saludador",
+   "group": "OCC.SALUDADOR",
+   "about": "person"
+  },
+  {
+   "record": "SC-6689c3f004f1",
+   "words": "su padre, y abuelo habian exercido este ministerio",
+   "group": "OCC.SALUDADOR",
+   "about": "these"
+  },
+  {
+   "record": "SC-20eba0928505",
+   "words": "no habia conocido en sí seña alguna de tener tal gracia",
+   "group": "OCC.SALUDADOR",
+   "about": "person"
+  },
+  {
+   "record": "SC-9bc8f5fd3056",
+   "words": "confesó que no la tenia",
+   "group": "OCC.SALUDADOR",
+   "about": "person"
+  },
+  {
+   "record": "SC-36168e5a148f",
+   "words": "Preguntado sobre la rueda de Santa Catalina",
+   "group": "OCC.SALUDADOR",
+   "about": "person"
+  },
+  {
+   "record": "SC-7af54a1863db",
+   "words": "Nada se turbó por eso el buen Saludador",
+   "group": "OCC.SALUDADOR",
+   "about": "person"
+  },
+  {
+   "record": "SC-e34bf07968ef",
+   "words": "son unos meros embusteros",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-09ec51d1ae7e",
+   "words": "con artificio simulan la indemnidad del fuego que no gozan",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-bbd21182b48b",
+   "words": "Aquel infeliz",
+   "group": "OCC.SALUDADOR",
+   "about": "person"
+  },
+  {
+   "record": "SC-87c9c66ce998",
+   "words": "el Saludador retrocedió",
+   "group": "OCC.SALUDADOR",
+   "about": "person"
+  },
+  {
+   "record": "SC-8c97729f5fd2",
+   "words": "negándose á la prueba con frívolas escusas",
+   "group": "OCC.SALUDADOR",
+   "about": "person"
+  },
+  {
+   "record": "SC-6e382d8beeac",
+   "words": "ninguno de los que estaban presentes dudó de que trahía algun defensivo en las plantas",
+   "group": "OCC.SALUDADOR",
+   "about": "person"
+  },
+  {
+   "record": "SC-d8e5f66e5e81",
+   "words": "la prueba de pasar la barra encendida, que hizo un Saludador forastero",
+   "group": "OCC.SALUDADOR",
+   "about": "person"
+  },
+  {
+   "record": "SC-d467cbb63241",
+   "words": "Posible es que entre millares haya alguno que tenga gracia gratis data curativa de la rabia",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-a5f297112406",
+   "words": "todos patarateros",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-efe5eb713da9",
+   "words": "Saludadores, y Duendes corrian parejas",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  }
+ ],
+ "trait_ideas": [
+  {
+   "record": "PO-bd63bd16fe73",
+   "words": "buenos tragos",
+   "idea": "drunk"
+  },
+  {
+   "record": "PO-6d7bfe05b6ec",
+   "words": "buenos bebedores",
+   "idea": "drunk"
+  },
+  {
+   "record": "PO-e2286ae875aa",
+   "words": "no es la mas virtuosa",
+   "idea": "bad"
+  },
+  {
+   "record": "PO-e2286ae875aa",
+   "words": "beber vino con exceso",
+   "idea": "drunk"
+  },
+  {
+   "record": "PO-9cf8bc262065",
+   "words": "hace grangeria",
+   "idea": "greedy"
+  },
+  {
+   "record": "PO-258bff97295b",
+   "words": "necesita de limosna",
+   "idea": "poor"
+  },
+  {
+   "record": "PO-4c9062d9efaa",
+   "words": "mera impostura",
+   "idea": "liar"
+  },
+  {
+   "record": "PO-2e64c1ee77f6",
+   "words": "embustero",
+   "idea": "liar"
+  },
+  {
+   "record": "PO-0fd56730fb37",
+   "words": "meros embusteros",
+   "idea": "liar"
+  },
+  {
+   "record": "PO-b089e9266cda",
+   "words": "pacto con el demonio",
+   "idea": "devilish",
+   "against": true
+  },
+  {
+   "record": "PO-429553c0dca7",
+   "words": "gente rústica",
+   "idea": "rustic"
+  },
+  {
+   "record": "PO-9f247c6d7e98",
+   "words": "su ignorancia es culpable",
+   "idea": "dull"
+  },
+  {
+   "record": "PO-1dacf07a593a",
+   "words": "embusteros",
+   "idea": "liar"
+  },
+  {
+   "record": "PO-1dacf07a593a",
+   "words": "mísera ganancia",
+   "idea": "poor"
+  },
+  {
+   "record": "PO-6f4afba44ad0",
+   "words": "mentiras",
+   "idea": "liar"
+  },
+  {
+   "record": "PO-dcaf64d1f632",
+   "words": "no se atrevió",
+   "idea": "fearful"
+  },
+  {
+   "record": "PO-a8de7ae5d224",
+   "words": "farándula",
+   "idea": "liar"
+  },
+  {
+   "record": "PO-c4011f63eb17",
+   "words": "embuste",
+   "idea": "liar"
+  },
+  {
+   "record": "PO-8dfd0d54f201",
+   "words": "embusteros",
+   "idea": "liar"
+  },
+  {
+   "record": "PO-e0fd2cbd0c14",
+   "words": "meros embusteros",
+   "idea": "liar"
+  },
+  {
+   "record": "PO-71cea0eeb1b5",
+   "words": "frívolas escusas",
+   "idea": "liar"
+  },
+  {
+   "record": "PO-66778550b4eb",
+   "words": "forastero",
+   "idea": "outsider"
+  },
+  {
+   "record": "PO-cbb5f7decaa8",
+   "words": "todos patarateros",
+   "idea": "liar"
+  }
+ ]
+}
