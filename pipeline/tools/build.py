@@ -6,7 +6,7 @@
 Tables, columns, types and links come from schema_def.py; the logic of each value is here. The order of the files never changes the result."""
 import functools,sys,os,glob,sqlite3,shutil,collections,csv,tempfile,datetime,copy,time
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-from lib import *; import vocabulary as V, schema_def as D, stamp as ST_, passages as PS, arguments as ARG_, works as WO_, sayings as SY_, reading_pass as RP_, support as SU, trades as TR, place_names as PN
+from lib import *; import vocabulary as V, schema_def as D, stamp as ST_, passages as PS, arguments as ARG_, works as WO_, sayings as SY_, reading_pass as RP_, support as SU, trades as TR, place_names as PN, page_numbers as PG
 from validate import validate,check_life
 DD=collections.defaultdict; MIN,MAX='0000-01-01','9999-12-31'
 class Stop(Exception): pass
@@ -831,6 +831,7 @@ def compute(batches,today,known_ledger,public,av):
         for k in [c['name'] for c in D.TABLES[t]['columns'] if c['name'].endswith('_en') and c['name']!='words_en' and t not in('places','groups','vocabulary')]:
             for f in L:
                 if f.get(k): f[k]=PN.names(f[k])
+    ROWS['page_numbers']=PG.rows(ROWS)
     srt=lambda t:lambda f:json.dumps([f.get(c['name']) for c in D.TABLES[t]['columns']],ensure_ascii=False,default=str)
     ROWS={t:sorted(L,key=srt(t)) if t not in('vocabulary','groups') else L for t,L in ROWS.items()}   # the same data give the same file
     left_out=sorted(k for k in lit if not geo(k)); return ROWS,new,now_,sorted({c for m in(mp,me,mc) for c in m}),left_out

@@ -75,6 +75,13 @@ def the_public_recipes_and_the_public_example_are_valid():
 def a_doubtful_place_keeps_its_coordinates():
     reset(); build(); again(lambda d:d['claims'].append(c('judge','was_in','Toledo',place_confidence=50))); build(); assert q("select place_id,place_confidence from claims where value='Toledo' and place_confidence=50")==[('L-toledo-toledo',50.0)]
 @test
+def a_page_number_says_what_it_counts_only_if_something_shows_it():
+    sys.path.insert(0,B+'/tools'); import page_numbers as PG; g='https://www.boe.es/datos/pdfs/BOE//1908/311/A00532-00537.pdf'; one='https://www.boe.es/datos/pdfs/BOE//1874/182/A00005-00012.pdf'
+    for p,u,want in(('4',g,('file','file_name',535,4)),('pp. 533-534',g,('printed','file_name',533,2)),('932 ó 935',g,('page',None,None,None)),('p. 12 del PDF',g,('file','words',None,12)),('p. 2 del PDF',g,('file','words',533,2)),('p. 7 of the issue',g,('issue','words',None,None)),
+        ('7',one,('page',None,None,None)),('p. 1','https://www.boe.es/datos/pdfs/BOE//1863/201/A00001-00001.pdf',('printed','file_name',1,1)),('p. 171','https://dialnet.unirioja.es/descarga/articulo/2921613.pdf',('page',None,None,None)),('journal pp. 73-77',None,('printed','words',73,None)),
+        ('img 131, f. 68',None,('image','words',None,None)),('fols. 36-37; article, pp. 24-26 of the PDF',None,('file','words',None,24)),('ff. 69v-71r',None,('leaf','words',None,None)),('ficha del catálogo',None,('entry','words',None,None)),('n.º 69',None,('other',None,None,None)),('fragmento 3',None,('other',None,None,None))): assert tuple(PG.of(p,u)[k] for k in('counts','how','printed','in_file'))==want,(p,PG.of(p,u))
+    reset(); build(); assert q('select count(*) from claims c left join page_numbers n on n.source_id=c.source_id and n.page=c.page where c.page is not null and n.page is null')==[(0,)] and q('select count(*) from page_numbers')[0][0]
+@test
 def a_place_has_its_english_name_only_if_it_is_another():
     reset(); build(); E=json.load(open(B+'/schema/place-names-en.json')); Z=json.load(open(B+'/data/places.json'))['places']
     assert q("select name_en,country_en from places where name in('Burdeos','Sevilla','Teruel') order by name")==[('Bordeaux','France'),('Seville','Spain'),(None,'Spain')]

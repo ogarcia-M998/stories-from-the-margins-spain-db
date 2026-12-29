@@ -2,7 +2,7 @@
 
 *Written by `tools/diagram.py` from the definition of the tables. Do not edit by hand.* [En español](DIAGRAM.es.md).
 
-It has 101 tables, 1293 fields and 309 joins. 90 of the tables are published in [`data/`](../data/README.md). The other 11 belong to the working files: they are described here so that anybody can see how the database is made, but their rows are not published.
+It has 102 tables, 1299 fields and 310 joins. 91 of the tables are published in [`data/`](../data/README.md). The other 11 belong to the working files: they are described here so that anybody can see how the database is made, but their rows are not published.
 
 What each field means is in the [data dictionary](data-dictionary.md), and why the database is built this way in [SCHEMA.md](SCHEMA.md). If a field was added after the last release, it is drawn here already and its data come with the next one.
 
@@ -18,7 +18,7 @@ An arrow goes from the part that holds the field to the part that it leads to. T
 
 ```mermaid
 flowchart TB
-  sources["<b>Documents and the words copied from them</b><br/>11 tables"]
+  sources["<b>Documents and the words copied from them</b><br/>12 tables"]
   claims["<b>What a source says: the claims</b><br/>13 tables"]
   people["<b>People, collectives and joined lives</b><br/>8 tables"]
   events["<b>Events and what they did</b><br/>4 tables"]
@@ -93,7 +93,7 @@ flowchart TB
 
 ### Documents and the words copied from them
 
-- [`sources`](data-dictionary.md#sources), [`source_remarks`](data-dictionary.md#source_remarks), [`primary_sources`](data-dictionary.md#primary_sources), [`readings`](data-dictionary.md#readings), [`searches`](data-dictionary.md#searches), [`passages`](data-dictionary.md#passages), [`passage_locations`](data-dictionary.md#passage_locations), [`passage_checks`](data-dictionary.md#passage_checks), [`passage_links`](data-dictionary.md#passage_links), [`unverified_quotes`](data-dictionary.md#unverified_quotes), [`support_gaps`](data-dictionary.md#support_gaps).
+- [`sources`](data-dictionary.md#sources), [`source_remarks`](data-dictionary.md#source_remarks), [`primary_sources`](data-dictionary.md#primary_sources), [`readings`](data-dictionary.md#readings), [`searches`](data-dictionary.md#searches), [`page_numbers`](data-dictionary.md#page_numbers), [`passages`](data-dictionary.md#passages), [`passage_locations`](data-dictionary.md#passage_locations), [`passage_checks`](data-dictionary.md#passage_checks), [`passage_links`](data-dictionary.md#passage_links), [`unverified_quotes`](data-dictionary.md#unverified_quotes), [`support_gaps`](data-dictionary.md#support_gaps).
 
 ```mermaid
 erDiagram
@@ -109,6 +109,7 @@ erDiagram
   sources ||--o{ readings : "source_id"
   batches |o--o{ readings : "batch"
   groups |o..o{ searches : "groups"
+  sources ||--o{ page_numbers : "source_id"
   sources ||--o{ passages : "source_id"
   sources |o--o{ passages : "read_in_source_id"
   passages ||--o{ passage_locations : "passage_id"
@@ -191,6 +192,14 @@ erDiagram
     text limits
     json groups FK "not published"
     text report "not published"
+  }
+  page_numbers {
+    text source_id PK, FK
+    text page PK
+    text counts "required"
+    text how
+    int printed
+    int in_file
   }
   passages {
     text id PK

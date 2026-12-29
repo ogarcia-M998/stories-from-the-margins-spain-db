@@ -56,7 +56,7 @@ for x in SECTIONS:
 BY={x['code']:x for x in SECTIONS}
 # Tables that nobody fills from a text, and why
 OUTSIDE={**dict.fromkeys('groups vocabulary places place_wordings translations batches meta'.split(),'A list or a file of the project, common to all texts'),
- **dict.fromkeys('entities records versions event_groups claim_links claim_trades institution_names institution_mentions unverified_quotes passage_links lives life_persons life_clashes reading_pass passages_left_out'.split(),'The program makes it from what was entered'),
+ **dict.fromkeys('page_numbers entities records versions event_groups claim_links claim_trades institution_names institution_mentions unverified_quotes passage_links lives life_persons life_clashes reading_pass passages_left_out'.split(),'The program makes it from what was entered'),
  **dict.fromkeys('passage_checks argument_readings corrections withdrawn decisions objections novelty discarded hypotheses hypothesis_evidence support_gaps'.split(),'It comes later, from whoever checks, corrects or discusses'),
  **dict.fromkeys('searches leads'.split(),'It belongs to the search, and not to one text')}
 # Blocks of a batch, and fields of a claim or an event, that no question asks for: they go with every row, or with the work of entering it

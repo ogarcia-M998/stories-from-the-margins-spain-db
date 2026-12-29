@@ -1531,6 +1531,16 @@ voice_person=_v("""is|es|The voice is this person, this body or this character
 one_of|es una de ellas|Several speak together, or a body does, and this is one of them
 through|lleva la voz|Carries the words of the voice because it is their task, such as an attorney who signs the petition
 for|habla por|The voice speaks in the name of this person, who does not speak here"""),
+page_counts=_v("""printed|impresa|The number printed on the paper
+file|del archivo|The order of the page inside the file that we link to, counting from 1. The number printed on the paper is another
+issue|del número|The order of the page inside that issue of the newspaper, which may be longer than the file
+image|imagen|An image of the archive
+leaf|folio|A leaf of the document
+entry|ficha|No page: the entry of the catalogue
+page|página|A page, and nobody said whether it is the printed number or the order in the file
+other|otra cosa|Something else: a number of a list, a chapter, words that are no number"""),
+page_how=_v("""words|lo dice la página|The page says so: "p. 12 del PDF", "img 3"
+file_name|por el nombre del archivo|The name of the file gives the printed pages that it holds, and the number fits only as one of the two. We did not open the file to see it"""),
 voice_stands=_v("""own|voz propia|One of those whom that paper or work sets apart speaks, or their husband, wife or child. It says who speaks and puts nobody in a group: whoever answers "we are no gitanos" is an own voice too
 for_them|en su favor|Somebody else speaks for them because it is their task: an attorney, a protector
 other|voz ajena|Somebody else speaks of them
