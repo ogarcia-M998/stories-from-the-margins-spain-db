@@ -23,7 +23,7 @@
 
 - **Lo que se dice de una persona no se dice del grupo.** Al contar lo que se dice de un grupo, hay que apartar las filas con `about: person`.
 - Una frase bajo tres grupos es una sola frase. Al sumar grupos se contaría tres veces.
-- Las frases de muchas personas de la Gaceta y de los registros no tienen todavía voz ni juicio.
+- Quién dice cada frase, desde qué poder y si habla bien o mal está en [quien-habla-23](../quien-habla-23/report.md) para las que no lo tenían.
 
 ## Frases por grupo
 
